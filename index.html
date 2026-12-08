@@ -8739,15 +8739,16 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         setDoc,
       } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore.js";
 
-      const app = initializeApp({
-        apiKey: "AIzaSyAAtq3ibeAnaUN8a5vm-LlU-vwWMrOKoBY",
-        authDomain: "spektrum-deutsch-a2.firebaseapp.com",
-        projectId: "spektrum-deutsch-a2",
-        storageBucket: "spektrum-deutsch-a2.firebasestorage.app",
-        messagingSenderId: "883162675041",
-        appId: "1:883162675041:web:1ca87a61fce405ce81b720",
-        measurementId: "G-HGWDFQF483",
-      });
+      const firebaseConfig = {
+        apiKey: "AIzaSyCoRm0rv_jhVD3Ztsi3yPVpZDifL13hNCQ",
+        authDomain: "deutsche-spektrum-b1.firebaseapp.com",
+        projectId: "deutsche-spektrum-b1",
+        storageBucket: "deutsche-spektrum-b1.firebasestorage.app",
+        messagingSenderId: "566127443159",
+        appId: "1:566127443159:web:78512e7c02a9b4c45f0492",
+        measurementId: "G-CDHRTCN68T",
+      };
+      const app = initializeApp(firebaseConfig);
       const auth = getAuth(app);
       const db = getFirestore(app);
       const LS_KEY = SITE_CONFIG.ID + "_STUDENT_PROGRESS";

@@ -3428,7 +3428,7 @@ Antwort: A"
                 <span>${escapeA2Html(ch.curriculumTopics)}</span>
               </div>
             ` : ""}
-            <div class="flex flex-wrap gap-2 text-[11px] font-extrabold"><span class="px-2.5 py-1.5 rounded-lg bg-rose-50 text-rose-800 border border-rose-100">Grammatik: ${rules.length}</span><span class="px-2.5 py-1.5 rounded-lg bg-orange-50 text-orange-800 border border-orange-100">Redemittel: ${structuresCount}</span><span class="px-2.5 py-1.5 rounded-lg bg-pink-50 text-rose-800 border border-pink-100">Dialoge: ${dialoguesCount}</span></div>
+            <div class="flex flex-wrap gap-2 text-[11px] font-extrabold"><span class="chapter-metric chapter-metric-grammar px-2.5 py-1.5 rounded-lg">Grammatik: ${rules.length}</span><span class="chapter-metric chapter-metric-structures px-2.5 py-1.5 rounded-lg">Redemittel: ${structuresCount}</span><span class="chapter-metric chapter-metric-dialogues px-2.5 py-1.5 rounded-lg">Dialoge: ${dialoguesCount}</span></div>
             <div class="pt-3 border-t border-slate-100 dark:border-slate-700/70 space-y-2.5">
               <div class="text-xs font-extrabold text-slate-500 dark:text-slate-400">القواعد المشروحة (${rules.length}):</div>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 w-full">
@@ -3448,7 +3448,7 @@ Antwort: A"
               <h2 class="sp-gradient-heading font-extrabold text-xl sm:text-2xl">Lektionen – Grammatikübersicht</h2>
               <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Wählen Sie eine Lektion aus, um Grammatik, Redemittel und Dialoge zu öffnen.</p>
             </div>
-            <span class="px-3 py-1.5 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold">
+            <span class="chapter-count-badge px-3 py-1.5 rounded-xl text-xs font-extrabold">
               ${chapters.length} فصول
             </span>
           </div>

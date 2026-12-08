@@ -3898,7 +3898,7 @@ Antwort: A"
         const printTopicsHTML = (ch.rules || [])
           .map((rule, index) => ({ title: String(rule.titleDe || rule.title || "").trim(), index }))
           .filter((item) => item.title)
-          .map((item) => `<li class="print-chapter-topic-item"><span class="print-chapter-topic-number">${item.index + 1}.</span><span>${escapeA2Html(item.title)}</span></li>`)
+          .map((item) => `<li class="print-chapter-topic-item" dir="ltr" lang="de"><bdi class="print-chapter-topic-number" dir="ltr">${item.index + 1}.</bdi><bdi class="print-chapter-topic-text" dir="ltr" lang="de">${escapeA2Html(item.title)}</bdi></li>`)
           .join("");
 
         if (customChapterHTML[ch.id] && !includePageBreak && !printMode) {
@@ -5903,7 +5903,91 @@ Antwort: A"
         padding: 1rem 1.1rem !important;
       }
     }
-  </style>
+  
+      /* Stable German grammar index layout: isolate text direction and prevent
+         inherited list/grid styles from moving words or numbering out of place. */
+      #printContent .print-chapter-topics,
+      #contentViewport .print-chapter-topics {
+        display:block !important;
+        direction:ltr !important;
+        unicode-bidi:isolate !important;
+        text-align:left !important;
+        writing-mode:horizontal-tb !important;
+        box-sizing:border-box !important;
+        overflow:visible !important;
+      }
+      #printContent .print-chapter-topic-list,
+      #contentViewport .print-chapter-topic-list {
+        display:flex !important;
+        flex-direction:column !important;
+        align-items:stretch !important;
+        justify-content:flex-start !important;
+        list-style:none !important;
+        list-style-type:none !important;
+        margin:0 !important;
+        padding:0 !important;
+        gap:3px !important;
+        direction:ltr !important;
+        text-align:left !important;
+        width:100% !important;
+      }
+      #printContent .print-chapter-topic-item,
+      #contentViewport .print-chapter-topic-item {
+        display:grid !important;
+        grid-template-columns:16px minmax(0,1fr) !important;
+        align-items:start !important;
+        justify-content:start !important;
+        gap:4px !important;
+        width:100% !important;
+        min-width:0 !important;
+        margin:0 !important;
+        padding:0 !important;
+        direction:ltr !important;
+        unicode-bidi:isolate !important;
+        text-align:left !important;
+        white-space:normal !important;
+        word-break:normal !important;
+        overflow-wrap:normal !important;
+        hyphens:none !important;
+        writing-mode:horizontal-tb !important;
+        line-height:1.2 !important;
+      }
+      #printContent .print-chapter-topic-number,
+      #contentViewport .print-chapter-topic-number {
+        display:block !important;
+        width:auto !important;
+        min-width:0 !important;
+        direction:ltr !important;
+        unicode-bidi:isolate !important;
+        text-align:right !important;
+        white-space:nowrap !important;
+      }
+      #printContent .print-chapter-topic-text,
+      #contentViewport .print-chapter-topic-text {
+        display:block !important;
+        min-width:0 !important;
+        direction:ltr !important;
+        unicode-bidi:isolate !important;
+        text-align:left !important;
+        white-space:normal !important;
+        word-break:normal !important;
+        overflow-wrap:normal !important;
+        hyphens:none !important;
+      }
+
+      /* B1 print page canvas: remove the light-blue app canvas from paper output. */
+      @media print {
+        html, html body, body, body > #contentViewport.print-document,
+        html body #contentViewport, html body #contentViewport > #printContent,
+        html body #mainContentShell, html body #mainContentArea {
+          background:#FFFFFF !important;
+          background-color:#FFFFFF !important;
+          background-image:none !important;
+          box-shadow:none !important;
+        }
+        @page { background:#FFFFFF !important; }
+      }
+</style>
   <style>
     /* Keep the brand on the left; place search directly beside dark mode. */
     header.no-print > div {

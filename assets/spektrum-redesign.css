@@ -4086,7 +4086,7 @@ html:is(.dark,[data-theme="dark"]) .chapter-metric-dialogues {
 
 /* =========================================================
    SPACING SYSTEM — 4px BASE / 8px GRID
-   Applied to the B1 interface on screen only.
+   Applied to the B1 HTML interface; print has a matching dedicated layer below.
    Core rhythm: Tight 8px, Default 16px, Section 32px.
    ========================================================= */
 @media screen {
@@ -4218,3 +4218,152 @@ html:is(.dark,[data-theme="dark"]) .chapter-metric-dialogues {
   #contentViewport > .space-y-6 { gap: var(--sp-gap-default) !important; }
 }
 
+
+
+/* =========================================================
+   SPACING SYSTEM — PRINT LAYOUT
+   Same 4px base / 8px grid as the HTML interface.
+   Tight 8px, Default 16px, Section 32px.
+   Covers both the full-book print view and single-chapter print view.
+   ========================================================= */
+@media print {
+  :root {
+    --sp-space-1: 4px;
+    --sp-space-2: 8px;
+    --sp-space-4: 16px;
+    --sp-space-6: 24px;
+    --sp-space-8: 32px;
+    --sp-space-12: 48px;
+    --sp-gap-tight: var(--sp-space-2);
+    --sp-gap-default: var(--sp-space-4);
+    --sp-gap-section: var(--sp-space-8);
+  }
+
+  /* Main content gutters: print page margins are controlled by @page;
+     content itself uses a consistent 16px inset. */
+  #mainContentArea,
+  #singleChapterPrintRoot {
+    padding: var(--sp-space-4) !important;
+  }
+
+  #mainContentArea > * + *,
+  #singleChapterPrintRoot > * + * {
+    margin-top: var(--sp-gap-section) !important;
+  }
+
+  /* Main lesson and reading cards */
+  #mainContentArea .book-page,
+  #mainContentArea .grammar-rule-card,
+  #mainContentArea .shortcut-card,
+  #mainContentArea .exam-index-card,
+  #singleChapterPrintRoot .book-page,
+  #singleChapterPrintRoot .grammar-rule-card,
+  #singleChapterPrintRoot .shortcut-card,
+  #singleChapterPrintRoot .exam-index-card {
+    padding: var(--sp-space-6) !important;
+  }
+
+  /* Grammar content: keep the outer rule card distinct from its inner panels. */
+  #mainContentArea .grammar-rule-card,
+  #singleChapterPrintRoot .grammar-rule-card {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: var(--sp-gap-default) !important;
+  }
+
+  #mainContentArea .grammar-rule-heading,
+  #mainContentArea .grammar-rule-title-group,
+  #singleChapterPrintRoot .grammar-rule-heading,
+  #singleChapterPrintRoot .grammar-rule-title-group {
+    gap: var(--sp-gap-tight) !important;
+  }
+
+  #mainContentArea .grammar-explanation-card,
+  #mainContentArea .grammatikregel-box,
+  #mainContentArea .satzbau-card,
+  #singleChapterPrintRoot .grammar-explanation-card,
+  #singleChapterPrintRoot .grammatikregel-box,
+  #singleChapterPrintRoot .satzbau-card {
+    padding: var(--sp-space-4) !important;
+    margin-block: var(--sp-space-2) !important;
+  }
+
+  #mainContentArea .grammar-explanation-card > * + *,
+  #mainContentArea .grammatikregel-box > * + *,
+  #mainContentArea .satzbau-card > * + *,
+  #singleChapterPrintRoot .grammar-explanation-card > * + *,
+  #singleChapterPrintRoot .grammatikregel-box > * + *,
+  #singleChapterPrintRoot .satzbau-card > * + * {
+    margin-top: var(--sp-gap-tight) !important;
+  }
+
+  /* Headings and section hierarchy */
+  #mainContentArea .chapter-hero,
+  #mainContentArea .lesson-hero,
+  #singleChapterPrintRoot .chapter-hero,
+  #singleChapterPrintRoot .lesson-hero {
+    padding: var(--sp-space-6) !important;
+    margin-bottom: var(--sp-gap-section) !important;
+  }
+
+  #mainContentArea h1,
+  #mainContentArea h2,
+  #singleChapterPrintRoot h1,
+  #singleChapterPrintRoot h2 {
+    margin-bottom: var(--sp-gap-default) !important;
+  }
+
+  /* Paragraphs, lists, dialogue cards and Redemittel rows */
+  #mainContentArea p + p,
+  #mainContentArea li + li,
+  #singleChapterPrintRoot p + p,
+  #singleChapterPrintRoot li + li {
+    margin-top: var(--sp-gap-tight) !important;
+  }
+
+  #mainContentArea .dialogue-print-card,
+  #mainContentArea .redemittel-print-row,
+  #singleChapterPrintRoot .dialogue-print-card,
+  #singleChapterPrintRoot .redemittel-print-row {
+    margin-block: var(--sp-gap-default) !important;
+  }
+
+  #mainContentArea .dialogue-print-card > div,
+  #singleChapterPrintRoot .dialogue-print-card > div {
+    padding-block: var(--sp-gap-tight) !important;
+  }
+
+  #mainContentArea th,
+  #mainContentArea td,
+  #singleChapterPrintRoot th,
+  #singleChapterPrintRoot td {
+    padding: var(--sp-gap-tight) !important;
+  }
+
+  /* Controls that may appear in printable lesson material */
+  #mainContentArea button,
+  #mainContentArea [role="button"],
+  #singleChapterPrintRoot button,
+  #singleChapterPrintRoot [role="button"] {
+    padding: var(--sp-space-2) var(--sp-space-4) !important;
+    gap: var(--sp-gap-tight) !important;
+  }
+
+  /* Normalize Tailwind vertical spacing utilities in printed content. */
+  #mainContentArea .space-y-1 > :not([hidden]) ~ :not([hidden]),
+  #mainContentArea .space-y-2 > :not([hidden]) ~ :not([hidden]),
+  #mainContentArea .space-y-3 > :not([hidden]) ~ :not([hidden]),
+  #mainContentArea .space-y-4 > :not([hidden]) ~ :not([hidden]),
+  #mainContentArea .space-y-5 > :not([hidden]) ~ :not([hidden]),
+  #mainContentArea .space-y-6 > :not([hidden]) ~ :not([hidden]),
+  #mainContentArea .space-y-8 > :not([hidden]) ~ :not([hidden]),
+  #singleChapterPrintRoot .space-y-1 > :not([hidden]) ~ :not([hidden]),
+  #singleChapterPrintRoot .space-y-2 > :not([hidden]) ~ :not([hidden]),
+  #singleChapterPrintRoot .space-y-3 > :not([hidden]) ~ :not([hidden]),
+  #singleChapterPrintRoot .space-y-4 > :not([hidden]) ~ :not([hidden]),
+  #singleChapterPrintRoot .space-y-5 > :not([hidden]) ~ :not([hidden]),
+  #singleChapterPrintRoot .space-y-6 > :not([hidden]) ~ :not([hidden]),
+  #singleChapterPrintRoot .space-y-8 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: var(--sp-gap-tight) !important;
+  }
+}

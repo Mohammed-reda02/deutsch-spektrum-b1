@@ -6346,3 +6346,115 @@ html.dark #redesignMobileDock .dock-action { color: var(--sp-dark-text, var(--sp
   direction: ltr !important;
   unicode-bidi: isolate !important;
 }
+
+
+/* Quiz answer feedback: calm, theme-aware semantic colors. */
+#contentViewport button[onclick^="answerQuizQuestion("] {
+  background:#F1F4F7 !important;
+  color:#344054 !important;
+  border-color:#D5DDE6 !important;
+  box-shadow:none !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("]:not(:disabled):hover {
+  background:#E7EDF3 !important;
+  border-color:#B8C5D3 !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("] .quiz-option-icon,
+#contentViewport button[onclick^="answerQuizQuestion("] span:first-child {
+  background:#E2E8F0 !important;
+  color:#475467 !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct,
+#contentViewport button[onclick^="answerQuizQuestion("][class*="bg-emerald-600"] {
+  background:#E4F4E9 !important;
+  color:#176B3A !important;
+  border-color:#79C995 !important;
+  box-shadow:inset 0 0 0 1px rgba(35,135,76,.08) !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong,
+#contentViewport button[onclick^="answerQuizQuestion("][class*="bg-red-600"] {
+  background:#FCE9E8 !important;
+  color:#A83232 !important;
+  border-color:#E6A09A !important;
+  box-shadow:none !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-muted {
+  background:#F3F5F7 !important;
+  color:#98A2B3 !important;
+  border-color:#E1E6EC !important;
+  opacity:.78 !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct .quiz-option-icon,
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct span:first-child {
+  background:#CDEBD7 !important;
+  color:#176B3A !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong .quiz-option-icon,
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong span:first-child {
+  background:#F7D1CE !important;
+  color:#A83232 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("] {
+  background:#252E39 !important;
+  color:#E4EAF0 !important;
+  border-color:#3C4958 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("]:not(:disabled):hover {
+  background:#303B48 !important;
+  border-color:#566678 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct,
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("][class*="bg-emerald-600"] {
+  background:#1D402D !important;
+  color:#C2F0D0 !important;
+  border-color:#4E9E6B !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong,
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("][class*="bg-red-600"] {
+  background:#48292B !important;
+  color:#FFD0CC !important;
+  border-color:#B96767 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-muted {
+  background:#202832 !important;
+  color:#8995A3 !important;
+  border-color:#35414E !important;
+  opacity:.78 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct .quiz-option-icon,
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct span:first-child {
+  background:#28583D !important;
+  color:#C2F0D0 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong .quiz-option-icon,
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong span:first-child {
+  background:#633638 !important;
+  color:#FFD0CC !important;
+}
+
+/* German typography: standalone German stays Inter; German fragments in Arabic text use ADLaM Display. */
+#contentViewport .de-text,
+#printContent .de-text,
+#singleChapterPrintRoot .de-text,
+#contentViewport [lang="de"],
+#printContent [lang="de"],
+#singleChapterPrintRoot [lang="de"],
+#contentViewport .grammar-rule-title-de,
+#printContent .grammar-rule-title-de {
+  font-family:"Inter","Plus Jakarta Sans","Segoe UI",Arial,sans-serif !important;
+}
+#contentViewport .mixed-content bdi.mixed-ltr,
+#contentViewport .mixed-content .mixed-ltr,
+#contentViewport .ar-text bdi.mixed-ltr,
+#contentViewport .ar-text .mixed-ltr,
+#contentViewport [dir="rtl"] bdi.mixed-ltr,
+#contentViewport [dir="rtl"] .mixed-ltr,
+#printContent .mixed-content bdi.mixed-ltr,
+#printContent .mixed-content .mixed-ltr,
+#printContent .ar-text bdi.mixed-ltr,
+#printContent .ar-text .mixed-ltr,
+#printContent [dir="rtl"] bdi.mixed-ltr,
+#printContent [dir="rtl"] .mixed-ltr,
+#singleChapterPrintRoot [dir="rtl"] .mixed-ltr {
+  font-family:"ADLaM Display","Inter",sans-serif !important;
+}

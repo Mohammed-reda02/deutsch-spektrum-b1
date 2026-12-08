@@ -8432,6 +8432,11 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
       var A1_ADMIN_MENU = (function () {
         var LS_ADMIN = SITE_CONFIG.ID + "_ADMINKEY";
+        // Remove any legacy persistent admin key; the current implementation
+        // keeps this bearer credential in sessionStorage for this tab only.
+        try {
+          localStorage.removeItem(LS_ADMIN);
+        } catch (e) {}
 
         function isAuthorized() {
           try {

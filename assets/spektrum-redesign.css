@@ -6199,3 +6199,25 @@ html:is(.dark,[data-theme="dark"]) .chapter-metric-dialogues {
   unicode-bidi: isolate !important;
   font-synthesis: none;
 }
+
+
+/* German typography in every Arabic/German mixed block and in print. */
+#contentViewport .mixed-content bdi[dir="ltr"],
+#contentViewport .mixed-content .mixed-ltr,
+#contentViewport .ar-text bdi[dir="ltr"],
+#contentViewport .ar-text .mixed-ltr,
+#printContent .mixed-content bdi[dir="ltr"],
+#printContent .mixed-content .mixed-ltr,
+#printContent .ar-text bdi[dir="ltr"],
+#printContent .ar-text .mixed-ltr,
+#contentViewport [lang="de"],
+#printContent [lang="de"],
+#contentViewport .de-text,
+#printContent .de-text,
+#contentViewport .grammar-rule-title-de,
+#printContent .grammar-rule-title-de,
+#contentViewport .struktur-highlight,
+#printContent .struktur-highlight {
+  font-family: "Agrozza Demo", "Inter", "Segoe UI", sans-serif !important;
+  font-synthesis: none;
+}

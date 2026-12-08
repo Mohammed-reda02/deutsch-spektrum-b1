@@ -345,3 +345,32 @@ html.dark #redesignMobileMenu .redesign-index-link:hover {
   background-color:transparent !important;
   background-image:none !important;
 }
+
+
+/* Ocean Breeze final motion-layer compatibility: no independent palette. */
+html.dark #sidebarNav .redesign-section-submenu,
+html.dark #redesignMobileMenu .redesign-section-submenu,
+html.dark .redesign-section-submenu,
+html.dark #sidebarNav .redesign-chapter-group,
+html.dark #redesignMobileMenu .redesign-chapter-group,
+html.dark .redesign-chapter-group,
+html.dark #sidebarNav .redesign-exam-link,
+html.dark #redesignMobileMenu .redesign-exam-link,
+html.dark .redesign-exam-link {
+  background:var(--dark-card-bg) !important;
+  background-color:var(--dark-card-bg) !important;
+  border-color:var(--dark-border-color) !important;
+  color:var(--dark-text-main) !important;
+}
+html.dark #sidebarNav .redesign-section-submenu .redesign-index-link,
+html.dark #redesignMobileMenu .redesign-index-link,
+html.dark #sidebarNav .redesign-section-submenu .redesign-index-link-title {
+  background-color:transparent !important;
+  color:var(--dark-text-main) !important;
+}
+html.dark #sidebarNav .redesign-section-submenu .redesign-exam-link,
+html.dark #redesignMobileMenu .redesign-exam-link {
+  background:var(--dark-card-bg) !important;
+  border-color:var(--dark-border-color) !important;
+  color:var(--dark-text-main) !important;
+}

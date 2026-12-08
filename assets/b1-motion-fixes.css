@@ -1,0 +1,401 @@
+/* B1 motion fixes: one circular theme reveal and local quiz feedback. */
+
+/* The theme snapshot itself is the only theme transition. Disable legacy
+   per-element color transitions while the circular reveal is running. */
+html.sp-theme-changing,
+html.sp-theme-changing * {
+  transition: none !important;
+}
+
+::view-transition-old(root) {
+  animation: none !important;
+}
+
+::view-transition-new(root) {
+  animation: b1-theme-circle-reveal 720ms cubic-bezier(.2,.72,.22,1) both;
+}
+
+@keyframes b1-theme-circle-reveal {
+  from {
+    clip-path: circle(0 at var(--b1-theme-x, 50%) var(--b1-theme-y, 50%));
+  }
+  to {
+    clip-path: circle(var(--b1-theme-radius, 150vmax) at var(--b1-theme-x, 50%) var(--b1-theme-y, 50%));
+  }
+}
+
+/* Quiz feedback is confined to the selected question and its answer buttons. */
+.quiz-option-result {
+  cursor: default !important;
+  transition: background-color 180ms ease, color 180ms ease,
+              border-color 180ms ease, transform 220ms cubic-bezier(.2,.8,.2,1),
+              box-shadow 180ms ease !important;
+}
+
+.quiz-option-result:disabled { opacity: 1; }
+
+.quiz-option-correct {
+  background: #15803d !important;
+  border-color: #15803d !important;
+  color: #fff !important;
+  transform: scale(1.035);
+  transform-origin: center;
+  animation: b1-answer-correct-pop 280ms cubic-bezier(.2,.8,.2,1) both;
+  box-shadow: 0 7px 22px rgba(21,128,61,.3);
+  z-index: 2;
+}
+
+.quiz-option-wrong {
+  background: #dc2626 !important;
+  border-color: #dc2626 !important;
+  color: #fff !important;
+  animation: b1-answer-shake 340ms ease-in-out both;
+}
+
+.quiz-option-muted {
+  opacity: .48 !important;
+  filter: saturate(.65);
+}
+
+.quiz-option-icon {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: #fff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.quiz-icon-correct { color: #15803d; }
+.quiz-icon-wrong { color: #dc2626; }
+
+.quiz-result-correct {
+  background-color: rgba(220,252,231,.42) !important;
+  border-color: rgba(34,197,94,.78) !important;
+}
+
+.quiz-result-wrong {
+  background-color: rgba(254,226,226,.42) !important;
+  border-color: rgba(239,68,68,.78) !important;
+}
+
+.dark .quiz-result-correct {
+  background-color: rgba(20,83,45,.16) !important;
+}
+
+.dark .quiz-result-wrong {
+  background-color: rgba(127,29,29,.16) !important;
+}
+
+.quiz-answer-feedback {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(148,163,184,.35);
+  font-size: 13px;
+  line-height: 1.65;
+  animation: b1-feedback-in 220ms ease both;
+}
+
+.quiz-feedback-correct { color: #166534; }
+.quiz-feedback-wrong { color: #991b1b; }
+.quiz-answer-feedback p { margin-top: 4px; color: #64748b; }
+.dark .quiz-feedback-correct { color: #86efac; }
+.dark .quiz-feedback-wrong { color: #fca5a5; }
+.dark .quiz-answer-feedback p { color: #cbd5e1; }
+
+@keyframes b1-answer-correct-pop {
+  0% { transform: scale(1); box-shadow: 0 0 0 rgba(21,128,61,0); }
+  58% { transform: scale(1.065); box-shadow: 0 8px 24px rgba(21,128,61,.34); }
+  100% { transform: scale(1.035); box-shadow: 0 7px 22px rgba(21,128,61,.3); }
+}
+
+@keyframes b1-answer-shake {
+  0%, 100% { transform: translateX(0); }
+  22% { transform: translateX(-3px); }
+  44% { transform: translateX(3px); }
+  66% { transform: translateX(-2px); }
+  82% { transform: translateX(2px); }
+}
+
+@keyframes b1-feedback-in {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-new(root),
+  .quiz-option-correct,
+  .quiz-option-wrong,
+  .quiz-answer-feedback {
+    animation: none !important;
+  }
+  .quiz-option-result { transition: none !important; }
+  .quiz-option-correct { transform: none !important; }
+}
+
+
+
+
+/* Theme changes use the single palette layer in spektrum-redesign.css.
+   This file keeps motion/transition behavior only; it must not define colors. */
+#contentViewport .redemittel-hero,
+#contentViewport .exam-index-card,
+#contentViewport .exam-index-card *,
+#contentViewport .grammar-explanation-card,
+#contentViewport .satzbau-card,
+#contentViewport .shortcut-card,
+#contentViewport .rule-shortcut-card,
+#contentViewport .grammatikregel-box,
+#contentViewport .stats-bar,
+#contentViewport .stats-bar > div,
+#contentViewport .redemittel-print-row,
+#contentViewport .redemittel-print-row > td,
+#contentViewport table thead,
+#contentViewport table thead th,
+#contentViewport table tbody,
+#contentViewport table tbody td {
+  transition: background-color .25s ease, color .25s ease,
+    border-color .25s ease, box-shadow .2s ease !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  #contentViewport .redemittel-hero,
+  #contentViewport .exam-index-card,
+  #contentViewport .exam-index-card *,
+  #contentViewport .grammar-explanation-card,
+  #contentViewport .satzbau-card,
+  #contentViewport .shortcut-card,
+  #contentViewport .rule-shortcut-card,
+  #contentViewport .grammatikregel-box,
+  #contentViewport .stats-bar,
+  #contentViewport .stats-bar > div,
+  #contentViewport .redemittel-print-row,
+  #contentViewport .redemittel-print-row > td,
+  #contentViewport table thead,
+  #contentViewport table thead th,
+  #contentViewport table tbody,
+  #contentViewport table tbody td {
+    transition: none !important;
+  }
+}
+
+
+/* The full outer grammar card is pure white in Light Mode.
+   Dark Mode keeps the original theme surface. */
+#contentViewport .grammar-rule-card.book-page {
+  background:#FFFFFF !important;
+  background-color:#FFFFFF !important;
+}
+.dark #contentViewport .grammar-rule-card.book-page {
+  background:var(--dark-card-bg) !important;
+  background-color:var(--dark-card-bg) !important;
+}
+
+
+/* B1 RESULT STATE SPECIFICITY FIX
+   The existing theme stylesheet gives #contentViewport quiz buttons and
+   white cards higher-specificity !important rules. These focused selectors
+   ensure the intended feedback colors win without changing unanswered UI. */
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct {
+  background:#15803D !important;
+  border-color:#15803D !important;
+  color:#FFFFFF !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong {
+  background:#DC2626 !important;
+  border-color:#DC2626 !important;
+  color:#FFFFFF !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct .quiz-option-icon {
+  color:#15803D !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong .quiz-option-icon {
+  color:#DC2626 !important;
+}
+#contentViewport [data-quiz-question].quiz-result-correct {
+  background-color:rgba(220,252,231,.42) !important;
+  border-color:rgba(34,197,94,.78) !important;
+}
+#contentViewport [data-quiz-question].quiz-result-wrong {
+  background-color:rgba(254,226,226,.42) !important;
+  border-color:rgba(239,68,68,.78) !important;
+}
+.dark #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct {
+  background:#15803D !important;
+  border-color:#15803D !important;
+  color:#FFFFFF !important;
+}
+.dark #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong {
+  background:#B91C1C !important;
+  border-color:#B91C1C !important;
+  color:#FFFFFF !important;
+}
+.dark #contentViewport [data-quiz-question].quiz-result-correct {
+  background-color:rgba(20,83,45,.2) !important;
+  border-color:rgba(34,197,94,.65) !important;
+}
+.dark #contentViewport [data-quiz-question].quiz-result-wrong {
+  background-color:rgba(127,29,29,.2) !important;
+  border-color:rgba(239,68,68,.65) !important;
+}
+
+/* B1 palette cleanup: remove any inherited wine surface behind the white
+   grammar cards without changing the cards or their educational inner panels. */
+#contentViewport .space-y-6:has(> .grammar-rule-card) {
+  background:transparent !important;
+  background-color:transparent !important;
+  background-image:none !important;
+}
+
+/* Dark-mode submenu surfaces.
+   The final theme authority sets these navigation panels to --card-bg
+   (white) with !important, but --card-bg intentionally remains the Light
+   token. Override those exact surfaces with the Dark semantic token. */
+.dark #redesignSidebarNav .redesign-section-submenu,
+.dark #redesignMobileMenu .redesign-section-submenu,
+.dark .redesign-section-submenu,
+.dark #redesignSidebarNav .redesign-chapter-group,
+.dark #redesignMobileMenu .redesign-chapter-group,
+.dark .redesign-chapter-group,
+.dark #redesignSidebarNav .redesign-exam-link,
+.dark #redesignMobileMenu .redesign-exam-link,
+.dark .redesign-exam-link {
+  background:var(--dark-card-bg) !important;
+  background-color:var(--dark-card-bg) !important;
+  border-color:var(--dark-ui-border) !important;
+  color:var(--dark-text-main) !important;
+}
+
+/* Keep the chapter heading as the established dark burgundy/gold surface. */
+.dark #redesignSidebarNav .redesign-chapter-title,
+.dark #redesignMobileMenu .redesign-chapter-title,
+.dark .redesign-chapter-title {
+  background:var(--dark-header-bg) !important;
+  background-color:var(--dark-header-bg) !important;
+  border-color:rgba(226,178,91,.38) !important;
+  color:#FFFFFF !important;
+}
+.dark #redesignSidebarNav .redesign-chapter-title *,
+.dark #redesignMobileMenu .redesign-chapter-title *,
+.dark .redesign-chapter-title * {
+  color:#FFFFFF !important;
+}
+
+
+/* Corrected selectors: the navigation is generated with these actual classes
+   (not redesignSection* IDs), and chapter cards are nested inside the submenu. */
+html.dark #sidebarNav .redesign-section-submenu,
+html.dark #redesignMobileMenu,
+html.dark #redesignMobileMenu .redesign-section-submenu {
+  background-color:#211318 !important;
+  color:#F8EDF0 !important;
+}
+html.dark #sidebarNav .redesign-chapter-group,
+html.dark #redesignMobileMenu .redesign-chapter-group {
+  background:#211318 !important;
+  background-color:#211318 !important;
+  border-color:#514044 !important;
+}
+html.dark #sidebarNav .redesign-section-submenu .redesign-index-link,
+html.dark #redesignMobileMenu .redesign-index-link,
+html.dark #sidebarNav .redesign-section-submenu .redesign-index-link-title {
+  background-color:transparent !important;
+  color:#F8EDF0 !important;
+}
+html.dark #sidebarNav .redesign-section-submenu .redesign-exam-link,
+html.dark #redesignMobileMenu .redesign-exam-link {
+  background:#211318 !important;
+  background-color:#211318 !important;
+  border-color:#514044 !important;
+  color:#F8EDF0 !important;
+}
+html.dark #sidebarNav .redesign-section-submenu .redesign-index-link:hover,
+html.dark #redesignMobileMenu .redesign-index-link:hover {
+  background:#38232B !important;
+  border-color:#71404A !important;
+  color:#FFFFFF !important;
+}
+
+/* The burgundy panel is an ancestor of the grammar cards; make the actual
+   wrapper transparent while preserving each grammar card's own surface. */
+#contentViewport .space-y-6:has(.grammar-rule-card) {
+  background:transparent !important;
+  background-color:transparent !important;
+  background-image:none !important;
+  box-shadow:none !important;
+}
+
+
+/* Remove the burgundy surface behind the grammar cards.
+   The actual renderer wraps all rule cards in this direct child of the chapter article. */
+#contentViewport article[id^="chapterRenderRoot_"] > div.space-y-6,
+#contentViewport article[id^="chapterRenderRoot_"] > div.space-y-6:has(> .grammar-rule-card),
+#contentViewport article[id^="chapterRenderRoot_"] > div.space-y-6 > .grammar-rule-card {
+  background:transparent !important;
+  background-color:transparent !important;
+  background-image:none !important;
+  box-shadow:none !important;
+}
+.dark #contentViewport article[id^="chapterRenderRoot_"] > div.space-y-6,
+.dark #contentViewport article[id^="chapterRenderRoot_"] > div.space-y-6:has(> .grammar-rule-card) {
+  background:transparent !important;
+  background-color:transparent !important;
+  background-image:none !important;
+}
+
+
+/* Ocean Breeze final motion-layer compatibility: no independent palette. */
+html.dark #sidebarNav .redesign-section-submenu,
+html.dark #redesignMobileMenu .redesign-section-submenu,
+html.dark .redesign-section-submenu,
+html.dark #sidebarNav .redesign-chapter-group,
+html.dark #redesignMobileMenu .redesign-chapter-group,
+html.dark .redesign-chapter-group,
+html.dark #sidebarNav .redesign-exam-link,
+html.dark #redesignMobileMenu .redesign-exam-link,
+html.dark .redesign-exam-link {
+  background:var(--dark-card-bg) !important;
+  background-color:var(--dark-card-bg) !important;
+  border-color:var(--dark-border-color) !important;
+  color:var(--dark-text-main) !important;
+}
+html.dark #sidebarNav .redesign-section-submenu .redesign-index-link,
+html.dark #redesignMobileMenu .redesign-index-link,
+html.dark #sidebarNav .redesign-section-submenu .redesign-index-link-title {
+  background-color:transparent !important;
+  color:var(--dark-text-main) !important;
+}
+html.dark #sidebarNav .redesign-section-submenu .redesign-exam-link,
+html.dark #redesignMobileMenu .redesign-exam-link {
+  background:var(--dark-card-bg) !important;
+  border-color:var(--dark-border-color) !important;
+  color:var(--dark-text-main) !important;
+}
+
+
+/* Final theme authority for the mobile navigation; avoid legacy burgundy surfaces. */
+html.dark #redesignMobileMenu,
+html.dark #redesignMobileMenu .redesign-section-submenu,
+html.dark #redesignMobileMenu .redesign-chapter-group,
+html.dark #redesignMobileMenu .redesign-exam-link {
+  background: var(--dark-card-bg) !important;
+  background-color: var(--dark-card-bg) !important;
+  border-color: var(--dark-border-color) !important;
+  color: var(--dark-text-main) !important;
+}
+html.dark #redesignMobileMenu .redesign-index-link,
+html.dark #redesignMobileMenu .redesign-index-link-title,
+html.dark #redesignMobileMenu .redesign-nav-btn {
+  background-color: transparent !important;
+  color: var(--dark-text-main) !important;
+}
+html.dark #redesignMobileMenu .redesign-index-link:hover,
+html.dark #redesignMobileMenu .redesign-nav-btn:hover,
+html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
+  background: var(--dark-accent-soft) !important;
+  border-color: var(--dark-secondary-sky) !important;
+  color: var(--dark-text-main) !important;
+}

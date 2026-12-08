@@ -4083,3 +4083,138 @@ html:is(.dark,[data-theme="dark"]) .chapter-metric-structures {
 html:is(.dark,[data-theme="dark"]) .chapter-metric-dialogues {
   background:#142b46!important;color:#dbeafe!important;border-color:#5aaee8!important;
 }
+
+/* =========================================================
+   SPACING SYSTEM — 4px BASE / 8px GRID
+   Applied to the B1 interface on screen only.
+   Core rhythm: Tight 8px, Default 16px, Section 32px.
+   ========================================================= */
+@media screen {
+  :root {
+    --sp-space-1: 4px;
+    --sp-space-2: 8px;
+    --sp-space-4: 16px;
+    --sp-space-6: 24px;
+    --sp-space-8: 32px;
+    --sp-space-12: 48px;
+    --sp-gap-tight: var(--sp-space-2);
+    --sp-gap-default: var(--sp-space-4);
+    --sp-gap-section: var(--sp-space-8);
+  }
+
+  /* Main page gutters and major section rhythm */
+  #mainContentArea { padding: var(--sp-space-6) !important; }
+  #contentViewport > .space-y-6 {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-gap-section) !important;
+  }
+  #contentViewport > .space-y-6 > * + * { margin-top: 0 !important; }
+
+  /* Reading cards: consistent outer and inner spacing */
+  #contentViewport .book-page,
+  #contentViewport .grammar-rule-card,
+  #contentViewport .shortcut-card,
+  #contentViewport .exam-index-card {
+    padding: var(--sp-space-6) !important;
+  }
+  #contentViewport .grammar-rule-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--sp-gap-default) !important;
+  }
+  #contentViewport .grammar-rule-heading,
+  #contentViewport .grammar-rule-title-group {
+    gap: var(--sp-gap-tight) !important;
+  }
+  #contentViewport .grammar-explanation-card,
+  #contentViewport .grammatikregel-box,
+  #contentViewport .satzbau-card {
+    padding: var(--sp-space-4) !important;
+    margin-block: var(--sp-space-2) !important;
+  }
+  #contentViewport .grammar-explanation-card > * + *,
+  #contentViewport .grammatikregel-box > * + *,
+  #contentViewport .satzbau-card > * + * {
+    margin-top: var(--sp-gap-tight) !important;
+  }
+
+  /* Chapter/lesson headings and their content groups */
+  #contentViewport .chapter-hero,
+  #contentViewport .lesson-hero {
+    padding: var(--sp-space-8) !important;
+    margin-bottom: var(--sp-space-8) !important;
+  }
+  #contentViewport .chapter-hero h1,
+  #contentViewport .lesson-hero h1,
+  #contentViewport .book-page > h1,
+  #contentViewport .book-page > h2 {
+    margin-bottom: var(--sp-space-8) !important;
+  }
+  #contentViewport .chapter-hero p + p,
+  #contentViewport .lesson-hero p + p { margin-top: var(--sp-space-4) !important; }
+
+  /* Interactive controls: predictable touch padding and related-item gaps */
+  #contentViewport button,
+  #contentViewport [role="button"] {
+    gap: var(--sp-gap-tight);
+  }
+  #contentViewport input,
+  #contentViewport select,
+  #contentViewport textarea {
+    padding: var(--sp-space-2) var(--sp-space-4) !important;
+  }
+
+  /* Navigation hierarchy */
+  #redesignSidebarNav {
+    gap: var(--sp-gap-tight) !important;
+    padding: var(--sp-space-4) var(--sp-space-2) !important;
+  }
+  .redesign-nav-btn {
+    gap: var(--sp-gap-tight) !important;
+    padding: var(--sp-space-2) var(--sp-space-4) !important;
+  }
+  .redesign-submenu,
+  .redesign-section-submenu {
+    gap: var(--sp-gap-tight) !important;
+    padding: var(--sp-space-2) var(--sp-space-2) var(--sp-space-2) var(--sp-space-4) !important;
+  }
+  .redesign-section-group,
+  .redesign-chapter-group {
+    gap: var(--sp-gap-tight) !important;
+    padding: var(--sp-space-2) !important;
+  }
+  .redesign-index-link,
+  .redesign-chapter-topics .redesign-index-link {
+    gap: var(--sp-gap-tight) !important;
+    padding: var(--sp-space-2) !important;
+  }
+
+  /* Remove default vertical margins when parent gap controls the rhythm */
+  #contentViewport .space-y-1 > :not([hidden]) ~ :not([hidden]),
+  #contentViewport .space-y-2 > :not([hidden]) ~ :not([hidden]),
+  #contentViewport .space-y-3 > :not([hidden]) ~ :not([hidden]),
+  #contentViewport .space-y-4 > :not([hidden]) ~ :not([hidden]),
+  #contentViewport .space-y-5 > :not([hidden]) ~ :not([hidden]),
+  #contentViewport .space-y-6 > :not([hidden]) ~ :not([hidden]),
+  #contentViewport .space-y-8 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: var(--sp-gap-tight) !important;
+  }
+}
+
+/* Smaller screens: retain the same scale without oversized page gutters. */
+@media screen and (max-width: 767px) {
+  #mainContentArea { padding: var(--sp-space-4) !important; }
+  #contentViewport .book-page,
+  #contentViewport .grammar-rule-card,
+  #contentViewport .shortcut-card,
+  #contentViewport .exam-index-card {
+    padding: var(--sp-space-4) !important;
+  }
+  #contentViewport .chapter-hero,
+  #contentViewport .lesson-hero {
+    padding: var(--sp-space-6) !important;
+  }
+  #contentViewport > .space-y-6 { gap: var(--sp-gap-default) !important; }
+}
+

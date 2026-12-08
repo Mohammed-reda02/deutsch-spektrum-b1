@@ -3870,176 +3870,176 @@ html.dark #contentViewport > .space-y-6 {
   --structure-bg:#e6f4ea; --structure-border:#10b981; --structure-text:#064e3b;
   --badge-red-bg:#ffeeea; --badge-red-border:#ef4444; --badge-red-text:#991b1b;
 }
-html:not(.dark), html:not(.dark) body,
-html:not(.dark) #mainWorkspace, html:not(.dark) #mainContentShell,
-html:not(.dark) #mainContentArea, html:not(.dark) #contentViewport {
+html:not(.dark):not([data-theme="dark"]), html:not(.dark):not([data-theme="dark"]) body,
+html:not(.dark):not([data-theme="dark"]) #mainWorkspace, html:not(.dark):not([data-theme="dark"]) #mainContentShell,
+html:not(.dark):not([data-theme="dark"]) #mainContentArea, html:not(.dark):not([data-theme="dark"]) #contentViewport {
   background-color:var(--site-bg) !important; color:var(--text-main) !important;
 }
-html:not(.dark) header.no-print {
+html:not(.dark):not([data-theme="dark"]) header.no-print {
   background:var(--primary-ocean) !important; border-color:var(--border-color) !important;
 }
-html:not(.dark) header.no-print #siteLogo,
-html:not(.dark) header.no-print #siteBadge {
+html:not(.dark):not([data-theme="dark"]) header.no-print #siteLogo,
+html:not(.dark):not([data-theme="dark"]) header.no-print #siteBadge {
   background:var(--tertiary-mint) !important; color:var(--primary-ocean) !important;
 }
-html:not(.dark) header.no-print #globalSearchInput {
+html:not(.dark):not([data-theme="dark"]) header.no-print #globalSearchInput {
   background:rgba(5,27,64,.22) !important; border-color:rgba(127,231,214,.55) !important;
 }
-html:not(.dark) #sidebarNav, html:not(.dark) #sidebarAccountActions,
-html:not(.dark) #sidebarFooter, html:not(.dark) #redesignSidebarNav,
-html:not(.dark) #redesignMobileMenu {
+html:not(.dark):not([data-theme="dark"]) #sidebarNav, html:not(.dark):not([data-theme="dark"]) #sidebarAccountActions,
+html:not(.dark):not([data-theme="dark"]) #sidebarFooter, html:not(.dark):not([data-theme="dark"]) #redesignSidebarNav,
+html:not(.dark):not([data-theme="dark"]) #redesignMobileMenu {
   background:var(--card-bg) !important; border-color:var(--border-color) !important; color:var(--text-main) !important;
 }
-html:not(.dark) .redesign-nav-btn, html:not(.dark) .redesign-index-link { color:var(--text-main) !important; }
-html:not(.dark) .redesign-nav-btn i, html:not(.dark) .redesign-index-link-main > i { color:var(--primary-ocean) !important; }
-html:not(.dark) .redesign-nav-btn:hover, html:not(.dark) .redesign-nav-btn.is-active,
-html:not(.dark) .redesign-index-link:hover, html:not(.dark) .redesign-nav-arrow:hover {
+html:not(.dark):not([data-theme="dark"]) .redesign-nav-btn, html:not(.dark):not([data-theme="dark"]) .redesign-index-link { color:var(--text-main) !important; }
+html:not(.dark):not([data-theme="dark"]) .redesign-nav-btn i, html:not(.dark):not([data-theme="dark"]) .redesign-index-link-main > i { color:var(--primary-ocean) !important; }
+html:not(.dark):not([data-theme="dark"]) .redesign-nav-btn:hover, html:not(.dark):not([data-theme="dark"]) .redesign-nav-btn.is-active,
+html:not(.dark):not([data-theme="dark"]) .redesign-index-link:hover, html:not(.dark):not([data-theme="dark"]) .redesign-nav-arrow:hover {
   background:var(--rule-bg) !important; border-color:var(--secondary-sky) !important; color:var(--primary-ocean) !important;
 }
-html:not(.dark) .redesign-chapter-title,
-html:not(.dark) #redesignSidebarNav .redesign-chapter-title,
-html:not(.dark) #redesignMobileMenu .redesign-chapter-title {
+html:not(.dark):not([data-theme="dark"]) .redesign-chapter-title,
+html:not(.dark):not([data-theme="dark"]) #redesignSidebarNav .redesign-chapter-title,
+html:not(.dark):not([data-theme="dark"]) #redesignMobileMenu .redesign-chapter-title {
   background:var(--primary-ocean) !important; background-image:none !important;
   border-color:var(--primary-ocean) !important; color:#fff !important;
 }
-html:not(.dark) .redesign-chapter-title * { color:#fff !important; }
-html:not(.dark) .redesign-chapter-metric { color:var(--structure-text) !important; }
-html:not(.dark) .redesign-chapter-metric strong { color:var(--primary-ocean) !important; }
-html:not(.dark) #contentViewport .book-page,
-html:not(.dark) #contentViewport .bg-white,
-html:not(.dark) #contentViewport .bg-slate-50,
-html:not(.dark) #contentViewport .bg-slate-100,
-html:not(.dark) .exam-index-card {
+html:not(.dark):not([data-theme="dark"]) .redesign-chapter-title * { color:#fff !important; }
+html:not(.dark):not([data-theme="dark"]) .redesign-chapter-metric { color:var(--structure-text) !important; }
+html:not(.dark):not([data-theme="dark"]) .redesign-chapter-metric strong { color:var(--primary-ocean) !important; }
+html:not(.dark):not([data-theme="dark"]) #contentViewport .book-page,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .bg-white,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .bg-slate-50,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .bg-slate-100,
+html:not(.dark):not([data-theme="dark"]) .exam-index-card {
   background:var(--card-bg) !important; color:var(--text-main) !important; border-color:var(--border-color) !important;
 }
-html:not(.dark) #contentViewport .text-slate-900,
-html:not(.dark) #contentViewport .text-slate-800,
-html:not(.dark) #contentViewport .text-slate-700 { color:var(--text-main) !important; }
-html:not(.dark) #contentViewport .text-slate-600,
-html:not(.dark) #contentViewport .text-slate-500 { color:var(--text-muted) !important; }
-html:not(.dark) #contentViewport .chapter-hero,
-html:not(.dark) #contentViewport .lesson-hero,
-html:not(.dark) #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r,
-html:not(.dark) #contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-900,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-800,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-700 { color:var(--text-main) !important; }
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-600,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-500 { color:var(--text-muted) !important; }
+html:not(.dark):not([data-theme="dark"]) #contentViewport .chapter-hero,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .lesson-hero,
+html:not(.dark):not([data-theme="dark"]) #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r,
+html:not(.dark):not([data-theme="dark"]) #contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
   background:var(--primary-ocean) !important; background-image:linear-gradient(112deg,#0b3d91 0%,#1768b5 58%,#3ba7f2 100%) !important;
   color:#fff !important; border-color:var(--secondary-sky) !important;
 }
-html:not(.dark) #contentViewport .chapter-hero *,
-html:not(.dark) #contentViewport .lesson-hero *,
-html:not(.dark) #contentViewport > .space-y-6 > div[class*="bg-gradient-"] * { color:#fff !important; }
-html:not(.dark) #contentViewport button[class*="bg-brand-"],
-html:not(.dark) #contentViewport button[class*="bg-amber-500"],
-html:not(.dark) #contentViewport button[class*="bg-yellow-500"] {
+html:not(.dark):not([data-theme="dark"]) #contentViewport .chapter-hero *,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .lesson-hero *,
+html:not(.dark):not([data-theme="dark"]) #contentViewport > .space-y-6 > div[class*="bg-gradient-"] * { color:#fff !important; }
+html:not(.dark):not([data-theme="dark"]) #contentViewport button[class*="bg-brand-"],
+html:not(.dark):not([data-theme="dark"]) #contentViewport button[class*="bg-amber-500"],
+html:not(.dark):not([data-theme="dark"]) #contentViewport button[class*="bg-yellow-500"] {
   background:var(--primary-ocean) !important; color:#fff !important; border-color:var(--primary-ocean) !important;
 }
-html:not(.dark) #contentViewport .grammar-rule-card {
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-rule-card {
   background:var(--rule-bg) !important; color:var(--rule-text) !important; border-color:var(--rule-border) !important;
 }
-html:not(.dark) #contentViewport .grammar-rule-title-ar,
-html:not(.dark) #contentViewport .grammar-rule-title-de,
-html:not(.dark) #contentViewport .grammar-rule-card .mixed-content { color:var(--rule-text) !important; }
-html:not(.dark) #contentViewport .grammar-explanation-card {
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-rule-title-ar,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-rule-title-de,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-rule-card .mixed-content { color:var(--rule-text) !important; }
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-explanation-card {
   background:var(--explain-bg) !important; color:var(--explain-text) !important; border-color:var(--explain-border) !important;
 }
-html:not(.dark) #contentViewport .grammar-explanation-card .mixed-content,
-html:not(.dark) #contentViewport .grammar-explanation-card .grammar-explanation-label { color:var(--explain-text) !important; }
-html:not(.dark) #contentViewport .satzbau-card {
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-explanation-card .mixed-content,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-explanation-card .grammar-explanation-label { color:var(--explain-text) !important; }
+html:not(.dark):not([data-theme="dark"]) #contentViewport .satzbau-card {
   background:var(--structure-bg) !important; color:var(--structure-text) !important; border-color:var(--structure-border) !important;
 }
-html:not(.dark) #contentViewport .satzbau-card .satzbau-part-label,
-html:not(.dark) #contentViewport .satzbau-card .text-brand-700,
-html:not(.dark) #contentViewport .satzbau-card .text-brand-800 { color:var(--structure-text) !important; }
-html:not(.dark) #contentViewport button[onclick^="answerQuizQuestion("] {
+html:not(.dark):not([data-theme="dark"]) #contentViewport .satzbau-card .satzbau-part-label,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .satzbau-card .text-brand-700,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .satzbau-card .text-brand-800 { color:var(--structure-text) !important; }
+html:not(.dark):not([data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("] {
   background:var(--badge-red-bg) !important; color:var(--badge-red-text) !important; border-color:var(--badge-red-border) !important;
 }
-html:not(.dark) #contentViewport button[class*="bg-rose-100"],
-html:not(.dark) #contentViewport button[class*="bg-pink-"] {
+html:not(.dark):not([data-theme="dark"]) #contentViewport button[class*="bg-rose-100"],
+html:not(.dark):not([data-theme="dark"]) #contentViewport button[class*="bg-pink-"] {
   background:var(--badge-red-bg) !important; color:var(--badge-red-text) !important; border-color:var(--badge-red-border) !important;
 }
 
 /* Dark mode */
-html.dark, html.dark body, html.dark #mainWorkspace, html.dark #mainContentShell,
-html.dark #mainContentArea, html.dark #contentViewport,
-html.dark #contentViewport > .space-y-6 {
+html:is(.dark,[data-theme="dark"]), html:is(.dark,[data-theme="dark"]) body, html:is(.dark,[data-theme="dark"]) #mainWorkspace, html:is(.dark,[data-theme="dark"]) #mainContentShell,
+html:is(.dark,[data-theme="dark"]) #mainContentArea, html:is(.dark,[data-theme="dark"]) #contentViewport,
+html:is(.dark,[data-theme="dark"]) #contentViewport > .space-y-6 {
   background:var(--dark-site-bg) !important; background-image:none !important; color:var(--dark-text-main) !important;
 }
-html.dark header.no-print {
+html:is(.dark,[data-theme="dark"]) header.no-print {
   background:var(--dark-primary-ocean) !important; border-color:var(--dark-border-color) !important; color:var(--dark-text-main) !important;
 }
-html.dark header.no-print #siteLogo, html.dark header.no-print #siteBadge {
+html:is(.dark,[data-theme="dark"]) header.no-print #siteLogo, html:is(.dark,[data-theme="dark"]) header.no-print #siteBadge {
   background:var(--dark-tertiary-mint) !important; color:var(--dark-primary-ocean) !important;
 }
-html.dark header.no-print #globalSearchInput {
+html:is(.dark,[data-theme="dark"]) header.no-print #globalSearchInput {
   background:rgba(11,19,43,.72) !important; border-color:var(--dark-border-color) !important; color:var(--dark-text-main) !important;
 }
-html.dark #sidebarNav, html.dark #sidebarAccountActions, html.dark #sidebarFooter,
-html.dark #redesignSidebarNav, html.dark #redesignMobileMenu,
-html.dark #sidebarNav .redesign-section-submenu, html.dark #redesignMobileMenu .redesign-section-submenu,
-html.dark .redesign-section-submenu, html.dark .redesign-chapter-group,
-html.dark .redesign-exam-link {
+html:is(.dark,[data-theme="dark"]) #sidebarNav, html:is(.dark,[data-theme="dark"]) #sidebarAccountActions, html:is(.dark,[data-theme="dark"]) #sidebarFooter,
+html:is(.dark,[data-theme="dark"]) #redesignSidebarNav, html:is(.dark,[data-theme="dark"]) #redesignMobileMenu,
+html:is(.dark,[data-theme="dark"]) #sidebarNav .redesign-section-submenu, html:is(.dark,[data-theme="dark"]) #redesignMobileMenu .redesign-section-submenu,
+html:is(.dark,[data-theme="dark"]) .redesign-section-submenu, html:is(.dark,[data-theme="dark"]) .redesign-chapter-group,
+html:is(.dark,[data-theme="dark"]) .redesign-exam-link {
   background:var(--dark-card-bg) !important; background-color:var(--dark-card-bg) !important;
   border-color:var(--dark-border-color) !important; color:var(--dark-text-main) !important;
 }
-html.dark .redesign-nav-btn, html.dark .redesign-index-link,
-html.dark .redesign-chapter-metric { color:var(--dark-text-main) !important; }
-html.dark .redesign-nav-btn i, html.dark .redesign-index-link-main > i,
-html.dark .redesign-chapter-metric i { color:var(--dark-secondary-sky) !important; }
-html.dark .redesign-nav-btn:hover, html.dark .redesign-nav-btn.is-active,
-html.dark .redesign-index-link:hover, html.dark .redesign-nav-arrow:hover {
+html:is(.dark,[data-theme="dark"]) .redesign-nav-btn, html:is(.dark,[data-theme="dark"]) .redesign-index-link,
+html:is(.dark,[data-theme="dark"]) .redesign-chapter-metric { color:var(--dark-text-main) !important; }
+html:is(.dark,[data-theme="dark"]) .redesign-nav-btn i, html:is(.dark,[data-theme="dark"]) .redesign-index-link-main > i,
+html:is(.dark,[data-theme="dark"]) .redesign-chapter-metric i { color:var(--dark-secondary-sky) !important; }
+html:is(.dark,[data-theme="dark"]) .redesign-nav-btn:hover, html:is(.dark,[data-theme="dark"]) .redesign-nav-btn.is-active,
+html:is(.dark,[data-theme="dark"]) .redesign-index-link:hover, html:is(.dark,[data-theme="dark"]) .redesign-nav-arrow:hover {
   background:var(--dark-rule-bg) !important; border-color:var(--dark-secondary-sky) !important; color:var(--dark-text-main) !important;
 }
-html.dark .redesign-chapter-title,
-html.dark #redesignSidebarNav .redesign-chapter-title,
-html.dark #redesignMobileMenu .redesign-chapter-title {
+html:is(.dark,[data-theme="dark"]) .redesign-chapter-title,
+html:is(.dark,[data-theme="dark"]) #redesignSidebarNav .redesign-chapter-title,
+html:is(.dark,[data-theme="dark"]) #redesignMobileMenu .redesign-chapter-title {
   background:var(--dark-primary-ocean) !important; background-image:none !important;
   border-color:var(--dark-border-color) !important; color:var(--dark-text-main) !important;
 }
-html.dark .redesign-chapter-title * { color:var(--dark-text-main) !important; }
-html.dark #contentViewport .book-page, html.dark #contentViewport .bg-white,
-html.dark #contentViewport .bg-slate-50, html.dark #contentViewport .bg-slate-100,
-html.dark #contentViewport .bg-slate-800, html.dark .exam-index-card {
+html:is(.dark,[data-theme="dark"]) .redesign-chapter-title * { color:var(--dark-text-main) !important; }
+html:is(.dark,[data-theme="dark"]) #contentViewport .book-page, html:is(.dark,[data-theme="dark"]) #contentViewport .bg-white,
+html:is(.dark,[data-theme="dark"]) #contentViewport .bg-slate-50, html:is(.dark,[data-theme="dark"]) #contentViewport .bg-slate-100,
+html:is(.dark,[data-theme="dark"]) #contentViewport .bg-slate-800, html:is(.dark,[data-theme="dark"]) .exam-index-card {
   background:var(--dark-card-bg) !important; color:var(--dark-text-main) !important; border-color:var(--dark-border-color) !important;
 }
-html.dark #contentViewport .text-slate-900, html.dark #contentViewport .text-slate-800,
-html.dark #contentViewport .text-slate-700, html.dark #contentViewport .text-slate-600 { color:var(--dark-text-main) !important; }
-html.dark #contentViewport .text-slate-500, html.dark #contentViewport .text-slate-400 { color:var(--dark-text-muted) !important; }
-html.dark #contentViewport input, html.dark #contentViewport textarea, html.dark #contentViewport select {
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-900, html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-800,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-700, html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-600 { color:var(--dark-text-main) !important; }
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-500, html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-400 { color:var(--dark-text-muted) !important; }
+html:is(.dark,[data-theme="dark"]) #contentViewport input, html:is(.dark,[data-theme="dark"]) #contentViewport textarea, html:is(.dark,[data-theme="dark"]) #contentViewport select {
   background:var(--dark-site-bg) !important; color:var(--dark-text-main) !important; border-color:var(--dark-border-color) !important;
 }
-html.dark #contentViewport .chapter-hero, html.dark #contentViewport .lesson-hero,
-html.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r,
-html.dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
+html:is(.dark,[data-theme="dark"]) #contentViewport .chapter-hero, html:is(.dark,[data-theme="dark"]) #contentViewport .lesson-hero,
+html:is(.dark,[data-theme="dark"]) #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r,
+html:is(.dark,[data-theme="dark"]) #contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
   background:var(--dark-primary-ocean) !important;
   background-image:linear-gradient(112deg,#0f2b5b 0%,#17427d 58%,#245a91 100%) !important;
   color:var(--dark-text-main) !important; border-color:var(--dark-border-color) !important;
 }
-html.dark #contentViewport .chapter-hero *, html.dark #contentViewport .lesson-hero *,
-html.dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] * { color:var(--dark-text-main) !important; }
-html.dark #contentViewport button[class*="bg-brand-"],
-html.dark #contentViewport button[class*="bg-amber-500"],
-html.dark #contentViewport button[class*="bg-yellow-500"] {
+html:is(.dark,[data-theme="dark"]) #contentViewport .chapter-hero *, html:is(.dark,[data-theme="dark"]) #contentViewport .lesson-hero *,
+html:is(.dark,[data-theme="dark"]) #contentViewport > .space-y-6 > div[class*="bg-gradient-"] * { color:var(--dark-text-main) !important; }
+html:is(.dark,[data-theme="dark"]) #contentViewport button[class*="bg-brand-"],
+html:is(.dark,[data-theme="dark"]) #contentViewport button[class*="bg-amber-500"],
+html:is(.dark,[data-theme="dark"]) #contentViewport button[class*="bg-yellow-500"] {
   background:var(--dark-primary-ocean) !important; color:var(--dark-text-main) !important; border-color:var(--dark-border-color) !important;
 }
-html.dark #contentViewport .grammar-rule-card {
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card {
   background:var(--dark-rule-bg) !important; color:var(--dark-rule-text) !important; border-color:var(--dark-rule-border) !important;
 }
-html.dark #contentViewport .grammar-rule-title-ar, html.dark #contentViewport .grammar-rule-title-de,
-html.dark #contentViewport .grammar-rule-card .mixed-content { color:var(--dark-rule-text) !important; }
-html.dark #contentViewport .grammar-explanation-card {
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-title-ar, html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-title-de,
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card .mixed-content { color:var(--dark-rule-text) !important; }
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-explanation-card {
   background:var(--dark-explain-bg) !important; color:var(--dark-explain-text) !important; border-color:var(--dark-explain-border) !important;
 }
-html.dark #contentViewport .grammar-explanation-card .mixed-content,
-html.dark #contentViewport .grammar-explanation-card .grammar-explanation-label { color:var(--dark-explain-text) !important; }
-html.dark #contentViewport .satzbau-card {
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-explanation-card .mixed-content,
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-explanation-card .grammar-explanation-label { color:var(--dark-explain-text) !important; }
+html:is(.dark,[data-theme="dark"]) #contentViewport .satzbau-card {
   background:var(--dark-structure-bg) !important; color:var(--dark-structure-text) !important; border-color:var(--dark-structure-border) !important;
 }
-html.dark #contentViewport .satzbau-card .satzbau-part-label,
-html.dark #contentViewport .satzbau-card .text-brand-700,
-html.dark #contentViewport .satzbau-card .text-brand-800 { color:var(--dark-structure-text) !important; }
-html.dark #contentViewport button[onclick^="answerQuizQuestion("] {
+html:is(.dark,[data-theme="dark"]) #contentViewport .satzbau-card .satzbau-part-label,
+html:is(.dark,[data-theme="dark"]) #contentViewport .satzbau-card .text-brand-700,
+html:is(.dark,[data-theme="dark"]) #contentViewport .satzbau-card .text-brand-800 { color:var(--dark-structure-text) !important; }
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("] {
   background:var(--dark-badge-red-bg) !important; color:var(--dark-badge-red-text) !important; border-color:var(--dark-badge-red-border) !important;
 }
-html.dark #contentViewport button[class*="bg-rose-100"],
-html.dark #contentViewport button[class*="bg-pink-"] {
+html:is(.dark,[data-theme="dark"]) #contentViewport button[class*="bg-rose-100"],
+html:is(.dark,[data-theme="dark"]) #contentViewport button[class*="bg-pink-"] {
   background:var(--dark-badge-red-bg) !important; color:var(--dark-badge-red-text) !important; border-color:var(--dark-badge-red-border) !important;
 }

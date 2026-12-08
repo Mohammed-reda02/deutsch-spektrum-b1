@@ -6084,3 +6084,90 @@ html:is(.dark,[data-theme="dark"]) .chapter-metric-dialogues {
     row-gap:calc(3px * var(--cover-fit-scale, 1)) !important;
   }
 }
+
+
+/* Final spacing refinement: compact rule titles and the gaps around rule cards. */
+#contentViewport .lesson-content-stack {
+  gap:8px !important;
+}
+#contentViewport .grammar-rule-card .grammar-rule-title-stack {
+  display:flex !important;
+  flex-direction:column !important;
+  gap:0 !important;
+  margin:0 !important;
+  padding:0 !important;
+}
+#contentViewport .grammar-rule-card .grammar-rule-title-de,
+#contentViewport .grammar-rule-card .grammar-rule-title-ar {
+  display:block !important;
+  margin:0 !important;
+  padding:0 !important;
+  line-height:1.05 !important;
+}
+#contentViewport .grammar-rule-card .grammar-rule-title-de { order:0 !important; }
+#contentViewport .grammar-rule-card .grammar-rule-title-ar { order:1 !important; }
+
+/* Print only: actual chapter rule list, one-page cover, quieter tables and white paper. */
+@media print {
+  html, body, #mainContentShell, #mainContentArea, #contentViewport, #printContent {
+    background:#FFFFFF !important;
+    background-color:#FFFFFF !important;
+    background-image:none !important;
+  }
+  #contentViewport .lesson-content-stack { gap:8px !important; }
+  #printContent .grammar-rule-card, #contentViewport .grammar-rule-card {
+    margin-block:8px !important;
+  }
+  #printContent .grammar-rule-heading, #contentViewport .grammar-rule-heading,
+  #printContent .grammar-rule-title-stack, #contentViewport .grammar-rule-title-stack {
+    gap:0 !important; margin:0 !important; padding:0 !important;
+  }
+  #printContent .grammar-rule-title-de, #contentViewport .grammar-rule-title-de,
+  #printContent .grammar-rule-title-ar, #contentViewport .grammar-rule-title-ar {
+    margin:0 !important; padding:0 !important; line-height:1.05 !important;
+  }
+  #printContent, #contentViewport { font-size:8.5pt !important; }
+  #printContent h1, #contentViewport h1,
+  #printContent .lesson-title-de, #contentViewport .lesson-title-de { font-size:15pt !important; }
+  #printContent h2, #contentViewport h2,
+  #printContent h3, #contentViewport h3,
+  #printContent .grammar-rule-title-de, #contentViewport .grammar-rule-title-de { font-size:10pt !important; }
+  #printContent .grammar-rule-title-ar, #contentViewport .grammar-rule-title-ar { font-size:8pt !important; }
+  #printContent p, #contentViewport p,
+  #printContent li, #contentViewport li,
+  #printContent .mixed-content, #contentViewport .mixed-content,
+  #printContent .ar-text, #contentViewport .ar-text,
+  #printContent .de-text, #contentViewport .de-text { font-size:8.5pt !important; }
+  #printContent table, #contentViewport table {
+    width:100% !important; max-width:100% !important;
+    table-layout:fixed !important; border-collapse:collapse !important;
+  }
+  #printContent table th, #printContent table td,
+  #contentViewport table th, #contentViewport table td {
+    box-sizing:border-box !important; min-width:0 !important;
+    padding:3px 4px !important; font-size:7.5pt !important; line-height:1.15 !important;
+    white-space:normal !important; word-break:normal !important;
+    overflow-wrap:normal !important; hyphens:none !important;
+    border-width:0.5pt !important; border-color:#D4D9E0 !important;
+  }
+  #printContent table th, #contentViewport table th {
+    background:#F1F3F5 !important; color:#20252B !important;
+  }
+  #printContent table td, #contentViewport table td {
+    background:#FFFFFF !important; color:#20252B !important;
+  }
+  #printContent .print-chapter-topics, #contentViewport .print-chapter-topics {
+    font-size:8pt !important; line-height:1.1 !important; padding:5px 8px !important;
+  }
+  #printContent .print-chapter-topics .index-curriculum-label,
+  #contentViewport .print-chapter-topics .index-curriculum-label {
+    font-size:8.5pt !important; margin:0 !important;
+  }
+  #printContent .print-chapter-topic-list, #contentViewport .print-chapter-topic-list {
+    gap:2px 8px !important;
+  }
+  #printContent .print-chapter-topic-item, #contentViewport .print-chapter-topic-item {
+    font-size:7.5pt !important; line-height:1.08 !important;
+    overflow-wrap:normal !important; word-break:normal !important; hyphens:none !important;
+  }
+}

@@ -6221,3 +6221,115 @@ html:is(.dark,[data-theme="dark"]) .chapter-metric-dialogues {
   font-family: "Agrozza Demo", "Inter", "Segoe UI", sans-serif !important;
   font-synthesis: none;
 }
+
+
+/* Audit fix: match the German text inside Arabic explanations to the footer signature font. */
+#contentViewport .mixed-ltr,
+#printContent .mixed-ltr,
+#singleChapterPrintRoot .mixed-ltr,
+#contentViewport .mixed-content [dir="ltr"],
+#printContent .mixed-content [dir="ltr"],
+#singleChapterPrintRoot .mixed-content [dir="ltr"],
+#contentViewport .ar-text [dir="ltr"],
+#printContent .ar-text [dir="ltr"],
+#singleChapterPrintRoot .ar-text [dir="ltr"],
+#contentViewport [dir="rtl"] [lang="de"],
+#printContent [dir="rtl"] [lang="de"],
+#singleChapterPrintRoot [dir="rtl"] [lang="de"],
+#contentViewport [dir="rtl"] .de-text,
+#printContent [dir="rtl"] .de-text,
+#singleChapterPrintRoot [dir="rtl"] .de-text {
+  font-family: "ADLaM Display", cursive !important;
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+  font-synthesis: none;
+}
+
+
+/* Audit fix: keep legacy navigation components inside the active project theme. */
+html:not(.dark) header.no-print {
+  background: var(--sp-primary) !important;
+  border-color: var(--sp-secondary) !important;
+}
+html:not(.dark) #sidebarNav,
+html:not(.dark) #sidebarAccountActions,
+html:not(.dark) #sidebarFooter {
+  background: var(--sp-surface) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border) !important;
+}
+html:not(.dark) .redesign-nav-label { color: var(--sp-muted, var(--sp-text)) !important; }
+html:not(.dark) .redesign-nav-btn,
+html:not(.dark) .redesign-index-link { color: var(--sp-text) !important; }
+html:not(.dark) .redesign-nav-btn i,
+html:not(.dark) .redesign-index-link-main > i { color: var(--sp-secondary) !important; }
+html:not(.dark) .redesign-nav-btn:hover,
+html:not(.dark) .redesign-nav-btn.is-active,
+html:not(.dark) .redesign-index-link:hover {
+  background: var(--sp-secondary-soft, var(--sp-soft)) !important;
+  border-color: var(--sp-accent, var(--sp-border)) !important;
+  color: var(--sp-primary) !important;
+}
+html:not(.dark) #sidebarAccountActions #loginBtn,
+html:not(.dark) #sidebarFooter button {
+  background: var(--sp-primary) !important;
+  color: #fff !important;
+}
+html:not(.dark) .exam-index-card {
+  background: var(--sp-surface) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border) !important;
+}
+html:not(.dark) .exam-index-card:hover,
+html:not(.dark) .exam-index-count {
+  background: var(--sp-secondary-soft, var(--sp-soft)) !important;
+  color: var(--sp-primary) !important;
+  border-color: var(--sp-accent, var(--sp-border)) !important;
+}
+html:not(.dark) #redesignMobileDock,
+html:not(.dark) #redesignMobileMenu {
+  background: var(--sp-primary-deep, var(--sp-primary)) !important;
+  color: #fff !important;
+  border-color: var(--sp-border) !important;
+}
+html:not(.dark) #redesignMobileDock .dock-action,
+html:not(.dark) #redesignMobileMenu .redesign-nav-btn { color: #fff !important; }
+html.dark header.no-print {
+  background: var(--sp-dark-page, var(--sp-dark-bg)) !important;
+  border-color: var(--sp-dark-border, var(--sp-border)) !important;
+}
+html.dark #sidebarNav,
+html.dark #sidebarAccountActions,
+html.dark #sidebarFooter,
+html.dark #redesignMobileMenu {
+  background: var(--sp-dark-surface, var(--sp-dark-bg)) !important;
+  color: var(--sp-dark-text, var(--sp-text)) !important;
+  border-color: var(--sp-dark-border, var(--sp-border)) !important;
+}
+html.dark .redesign-nav-btn,
+html.dark .redesign-index-link { color: var(--sp-dark-text, var(--sp-text)) !important; }
+html.dark .redesign-nav-btn i,
+html.dark .redesign-index-link-main > i { color: var(--sp-dark-secondary, var(--sp-accent)) !important; }
+html.dark .redesign-nav-btn:hover,
+html.dark .redesign-nav-btn.is-active,
+html.dark .redesign-index-link:hover {
+  background: var(--sp-dark-accent-soft, var(--sp-dark-surface)) !important;
+  border-color: var(--sp-dark-secondary, var(--sp-border)) !important;
+  color: var(--sp-dark-text, var(--sp-text)) !important;
+}
+html.dark #sidebarAccountActions #loginBtn,
+html.dark #sidebarFooter button {
+  background: var(--sp-dark-primary, var(--sp-primary)) !important;
+  color: #fff !important;
+}
+html.dark .exam-index-card {
+  background: var(--sp-dark-surface, var(--sp-dark-bg)) !important;
+  color: var(--sp-dark-text, var(--sp-text)) !important;
+  border-color: var(--sp-dark-border, var(--sp-border)) !important;
+}
+html.dark #redesignMobileDock {
+  background: var(--sp-dark-page, var(--sp-dark-bg)) !important;
+  color: var(--sp-dark-text, var(--sp-text)) !important;
+  border-color: var(--sp-dark-border, var(--sp-border)) !important;
+}
+html.dark #redesignMobileDock .dock-action { color: var(--sp-dark-text, var(--sp-text)) !important; }

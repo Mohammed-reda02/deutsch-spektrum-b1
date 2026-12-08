@@ -2874,85 +2874,112 @@ header.no-print #siteBadge {
 :root {
   color-scheme: light;
 
-  /* Rich Luxury Burgundy & Educational Pastels — Light */
-  --header-bg:#4A1521;
-  --banner-bg:#4A1521;
-  --accent-gold:#E2B25B;
-  --accent-gold-hover:#C99A46;
-  --rule-bg:#E3F2FD;
-  --rule-border:#2563EB;
-  --explain-bg:#FFF9C4;
-  --explain-border:#D97706;
-  --structure-bg:#E6F4EA;
-  --structure-border:#16A34A;
-  --badge-pink-bg:#FFEEEA;
-  --badge-pink-text:#C93B2B;
-  --site-bg:#FBF9F5;
-  --card-bg:#FFFFFF;
-  --text-main:#2B0B13;
-  --text-muted:#6B5E61;
-  --ui-border:#E8DDE0;
+  /* Ocean Breeze — exact user-approved palette */
+  --primary-ocean:#0b3d91;
+  --secondary-sky:#3ba7f2;
+  --tertiary-mint:#7fe7d6;
+  --site-bg:#e8f6ff;
+  --card-bg:#ffffff;
+  --border-color:#d1e5f7;
+  --rule-bg:#e3f2fd;
+  --rule-border:#3ba7f2;
+  --rule-text:#0b3d91;
+  --explain-bg:#fff9c4;
+  --explain-border:#f59e0b;
+  --explain-text:#78350f;
+  --structure-bg:#e6f4ea;
+  --structure-border:#10b981;
+  --structure-text:#064e3b;
+  --badge-red-bg:#ffeeea;
+  --badge-red-border:#ef4444;
+  --badge-red-text:#991b1b;
+  --text-main:#051b40;
+  --text-muted:#5c7ca6;
 
-  /* Dark-mode semantic counterparts */
-  --dark-header-bg:#210D13;
-  --dark-banner-bg:#210D13;
-  --dark-accent-gold:#E2B25B;
-  --dark-accent-gold-hover:#F0C879;
-  --dark-rule-bg:#172B3D;
-  --dark-rule-border:#60A5FA;
-  --dark-explain-bg:#3A2D18;
-  --dark-explain-border:#F2B84B;
-  --dark-structure-bg:#173329;
-  --dark-structure-border:#4ADE80;
-  --dark-badge-pink-bg:#3B211F;
-  --dark-badge-pink-text:#FFB6A7;
-  --dark-site-bg:#140A0C;
-  --dark-card-bg:#211318;
-  --dark-text-main:#F8EDF0;
-  --dark-text-muted:#C5B2B6;
-  --dark-ui-border:#49333A;
+  /* Dark palette */
+  --dark-primary-ocean:#0f2b5b;
+  --dark-secondary-sky:#3ba7f2;
+  --dark-tertiary-mint:#7fe7d6;
+  --dark-site-bg:#0b132b;
+  --dark-card-bg:#1c2541;
+  --dark-border-color:#2a3759;
+  --dark-rule-bg:#132e4f;
+  --dark-rule-border:#3ba7f2;
+  --dark-rule-text:#e0f2fe;
+  --dark-explain-bg:#332a15;
+  --dark-explain-border:#f59e0b;
+  --dark-explain-text:#fef3c7;
+  --dark-structure-bg:#123324;
+  --dark-structure-border:#10b981;
+  --dark-structure-text:#d1fae5;
+  --dark-badge-red-bg:#3b181a;
+  --dark-badge-red-border:#f87171;
+  --dark-badge-red-text:#fecaca;
+  --dark-text-main:#f1f5f9;
+  --dark-text-muted:#94a3b8;
 
-  /* Backwards-compatible tokens used by the existing redesign layers */
-  --sp-primary:#4A1521;
-  --sp-secondary:#6B3440;
-  --sp-accent:#E2B25B;
-  --sp-premium:#E2B25B;
-  --sp-page:#FBF9F5;
-  --sp-surface:#FFFFFF;
-  --sp-text:#2B0B13;
-  --sp-primary-soft:#F6E9EB;
-  --sp-secondary-soft:#F4E9E7;
-  --sp-accent-soft:#FFF3D8;
-  --sp-border:#E8DDE0;
-  --sp-dark-primary:#9B4657;
-  --sp-dark-secondary:#D09A64;
-  --sp-dark-accent:#E2B25B;
-  --sp-dark-premium:#E2B25B;
-  --sp-dark-page:#140A0C;
-  --sp-dark-surface:#211318;
-  --sp-dark-text:#F8EDF0;
-  --sp-dark-primary-soft:#3B2028;
-  --sp-dark-secondary-soft:#382A22;
-  --sp-dark-accent-soft:#3A2D18;
-  --sp-dark-border:#49333A;
-  --sp-wine:var(--sp-primary);
-  --sp-crimson:var(--sp-primary);
-  --sp-coral:var(--badge-pink-text);
-  --sp-bright:var(--sp-dark-primary);
-  --sp-light:#FFF9F5;
-  --sp-pink:var(--badge-pink-bg);
+  /* Backwards-compatible semantic aliases used by legacy selectors */
+  --header-bg:var(--primary-ocean);
+  --banner-bg:var(--primary-ocean);
+  --accent-gold:var(--tertiary-mint);
+  --accent-gold-hover:var(--secondary-sky);
+  --rule-text-color:var(--rule-text);
+  --explain-text-color:var(--explain-text);
+  --structure-text-color:var(--structure-text);
+  --badge-pink-bg:var(--badge-red-bg);
+  --badge-pink-text:var(--badge-red-text);
+  --site-bg:var(--site-bg);
+  --card-bg:var(--card-bg);
+  --text-main:var(--text-main);
+  --text-muted:var(--text-muted);
+  --ui-border:var(--border-color);
+
+  --dark-header-bg:var(--dark-primary-ocean);
+  --dark-banner-bg:var(--dark-primary-ocean);
+  --dark-accent-gold:var(--dark-tertiary-mint);
+  --dark-accent-gold-hover:var(--dark-secondary-sky);
+  --dark-badge-pink-bg:var(--dark-badge-red-bg);
+  --dark-badge-pink-text:var(--dark-badge-red-text);
+  --dark-ui-border:var(--dark-border-color);
+
+  --sp-primary:var(--primary-ocean);
+  --sp-secondary:var(--secondary-sky);
+  --sp-accent:var(--tertiary-mint);
+  --sp-premium:var(--tertiary-mint);
+  --sp-page:var(--site-bg);
+  --sp-surface:var(--card-bg);
+  --sp-text:var(--text-main);
+  --sp-primary-soft:var(--rule-bg);
+  --sp-secondary-soft:var(--structure-bg);
+  --sp-accent-soft:var(--badge-red-bg);
+  --sp-border:var(--border-color);
+  --sp-dark-primary:var(--dark-primary-ocean);
+  --sp-dark-secondary:var(--dark-secondary-sky);
+  --sp-dark-accent:var(--dark-tertiary-mint);
+  --sp-dark-premium:var(--dark-tertiary-mint);
+  --sp-dark-page:var(--dark-site-bg);
+  --sp-dark-surface:var(--dark-card-bg);
+  --sp-dark-text:var(--dark-text-main);
+  --sp-dark-primary-soft:var(--dark-rule-bg);
+  --sp-dark-secondary-soft:var(--dark-structure-bg);
+  --sp-dark-accent-soft:var(--dark-badge-red-bg);
+  --sp-dark-border:var(--dark-border-color);
+  --sp-wine:var(--primary-ocean);
+  --sp-crimson:var(--secondary-sky);
+  --sp-coral:var(--badge-red-text);
+  --sp-bright:var(--dark-primary-ocean);
+  --sp-light:#ffffff;
+  --sp-pink:var(--badge-red-bg);
   --sp-paper:var(--site-bg);
   --sp-ink:var(--text-main);
   --sp-dark-bg:var(--dark-site-bg);
-  --sp-dark-surface-raised:#302027;
-
-  /* Repair legacy references to previously undefined tokens */
+  --sp-dark-surface-raised:#263454;
   --sp-reading-ivory:var(--site-bg);
   --sp-reading-white:var(--card-bg);
   --sp-reading-ink:var(--text-main);
   --sp-accent-green:var(--structure-border);
   --sp-accent-green-soft:var(--structure-bg);
-  --sp-accent-green-border:#B7DCC2;
+  --sp-accent-green-border:var(--border-color);
 }
 
 .dark {
@@ -3832,4 +3859,191 @@ html.dark #contentViewport > .space-y-6 {
   background-color: #140A0C !important;
   background-image: none !important;
   box-shadow: none !important;
+}
+
+
+/* =========================================================
+   OCEAN BREEZE — FINAL AUTHORITATIVE THEME OVERRIDES
+   Keeps legacy hard-coded burgundy/green rules from leaking
+   into either mode. Educational panels retain their semantic
+   blue / yellow / green / coral identities.
+   ========================================================= */
+:root {
+  --rule-bg:#e3f2fd; --rule-border:#3ba7f2; --rule-text:#0b3d91;
+  --explain-bg:#fff9c4; --explain-border:#f59e0b; --explain-text:#78350f;
+  --structure-bg:#e6f4ea; --structure-border:#10b981; --structure-text:#064e3b;
+  --badge-red-bg:#ffeeea; --badge-red-border:#ef4444; --badge-red-text:#991b1b;
+}
+html:not(.dark), html:not(.dark) body,
+html:not(.dark) #mainWorkspace, html:not(.dark) #mainContentShell,
+html:not(.dark) #mainContentArea, html:not(.dark) #contentViewport {
+  background-color:var(--site-bg) !important; color:var(--text-main) !important;
+}
+html:not(.dark) header.no-print {
+  background:var(--primary-ocean) !important; border-color:var(--border-color) !important;
+}
+html:not(.dark) header.no-print #siteLogo,
+html:not(.dark) header.no-print #siteBadge {
+  background:var(--tertiary-mint) !important; color:var(--primary-ocean) !important;
+}
+html:not(.dark) header.no-print #globalSearchInput {
+  background:rgba(5,27,64,.22) !important; border-color:rgba(127,231,214,.55) !important;
+}
+html:not(.dark) #sidebarNav, html:not(.dark) #sidebarAccountActions,
+html:not(.dark) #sidebarFooter, html:not(.dark) #redesignSidebarNav,
+html:not(.dark) #redesignMobileMenu {
+  background:var(--card-bg) !important; border-color:var(--border-color) !important; color:var(--text-main) !important;
+}
+html:not(.dark) .redesign-nav-btn, html:not(.dark) .redesign-index-link { color:var(--text-main) !important; }
+html:not(.dark) .redesign-nav-btn i, html:not(.dark) .redesign-index-link-main > i { color:var(--primary-ocean) !important; }
+html:not(.dark) .redesign-nav-btn:hover, html:not(.dark) .redesign-nav-btn.is-active,
+html:not(.dark) .redesign-index-link:hover, html:not(.dark) .redesign-nav-arrow:hover {
+  background:var(--rule-bg) !important; border-color:var(--secondary-sky) !important; color:var(--primary-ocean) !important;
+}
+html:not(.dark) .redesign-chapter-title,
+html:not(.dark) #redesignSidebarNav .redesign-chapter-title,
+html:not(.dark) #redesignMobileMenu .redesign-chapter-title {
+  background:var(--primary-ocean) !important; background-image:none !important;
+  border-color:var(--primary-ocean) !important; color:#fff !important;
+}
+html:not(.dark) .redesign-chapter-title * { color:#fff !important; }
+html:not(.dark) .redesign-chapter-metric { color:var(--structure-text) !important; }
+html:not(.dark) .redesign-chapter-metric strong { color:var(--primary-ocean) !important; }
+html:not(.dark) #contentViewport .book-page,
+html:not(.dark) #contentViewport .bg-white,
+html:not(.dark) #contentViewport .bg-slate-50,
+html:not(.dark) #contentViewport .bg-slate-100,
+html:not(.dark) .exam-index-card {
+  background:var(--card-bg) !important; color:var(--text-main) !important; border-color:var(--border-color) !important;
+}
+html:not(.dark) #contentViewport .text-slate-900,
+html:not(.dark) #contentViewport .text-slate-800,
+html:not(.dark) #contentViewport .text-slate-700 { color:var(--text-main) !important; }
+html:not(.dark) #contentViewport .text-slate-600,
+html:not(.dark) #contentViewport .text-slate-500 { color:var(--text-muted) !important; }
+html:not(.dark) #contentViewport .chapter-hero,
+html:not(.dark) #contentViewport .lesson-hero,
+html:not(.dark) #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r,
+html:not(.dark) #contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
+  background:var(--primary-ocean) !important; background-image:linear-gradient(112deg,#0b3d91 0%,#1768b5 58%,#3ba7f2 100%) !important;
+  color:#fff !important; border-color:var(--secondary-sky) !important;
+}
+html:not(.dark) #contentViewport .chapter-hero *,
+html:not(.dark) #contentViewport .lesson-hero *,
+html:not(.dark) #contentViewport > .space-y-6 > div[class*="bg-gradient-"] * { color:#fff !important; }
+html:not(.dark) #contentViewport button[class*="bg-brand-"],
+html:not(.dark) #contentViewport button[class*="bg-amber-500"],
+html:not(.dark) #contentViewport button[class*="bg-yellow-500"] {
+  background:var(--primary-ocean) !important; color:#fff !important; border-color:var(--primary-ocean) !important;
+}
+html:not(.dark) #contentViewport .grammar-rule-card {
+  background:var(--rule-bg) !important; color:var(--rule-text) !important; border-color:var(--rule-border) !important;
+}
+html:not(.dark) #contentViewport .grammar-rule-title-ar,
+html:not(.dark) #contentViewport .grammar-rule-title-de,
+html:not(.dark) #contentViewport .grammar-rule-card .mixed-content { color:var(--rule-text) !important; }
+html:not(.dark) #contentViewport .grammar-explanation-card {
+  background:var(--explain-bg) !important; color:var(--explain-text) !important; border-color:var(--explain-border) !important;
+}
+html:not(.dark) #contentViewport .grammar-explanation-card .mixed-content,
+html:not(.dark) #contentViewport .grammar-explanation-card .grammar-explanation-label { color:var(--explain-text) !important; }
+html:not(.dark) #contentViewport .satzbau-card {
+  background:var(--structure-bg) !important; color:var(--structure-text) !important; border-color:var(--structure-border) !important;
+}
+html:not(.dark) #contentViewport .satzbau-card .satzbau-part-label,
+html:not(.dark) #contentViewport .satzbau-card .text-brand-700,
+html:not(.dark) #contentViewport .satzbau-card .text-brand-800 { color:var(--structure-text) !important; }
+html:not(.dark) #contentViewport button[onclick^="answerQuizQuestion("] {
+  background:var(--badge-red-bg) !important; color:var(--badge-red-text) !important; border-color:var(--badge-red-border) !important;
+}
+html:not(.dark) #contentViewport button[class*="bg-rose-100"],
+html:not(.dark) #contentViewport button[class*="bg-pink-"] {
+  background:var(--badge-red-bg) !important; color:var(--badge-red-text) !important; border-color:var(--badge-red-border) !important;
+}
+
+/* Dark mode */
+html.dark, html.dark body, html.dark #mainWorkspace, html.dark #mainContentShell,
+html.dark #mainContentArea, html.dark #contentViewport,
+html.dark #contentViewport > .space-y-6 {
+  background:var(--dark-site-bg) !important; background-image:none !important; color:var(--dark-text-main) !important;
+}
+html.dark header.no-print {
+  background:var(--dark-primary-ocean) !important; border-color:var(--dark-border-color) !important; color:var(--dark-text-main) !important;
+}
+html.dark header.no-print #siteLogo, html.dark header.no-print #siteBadge {
+  background:var(--dark-tertiary-mint) !important; color:var(--dark-primary-ocean) !important;
+}
+html.dark header.no-print #globalSearchInput {
+  background:rgba(11,19,43,.72) !important; border-color:var(--dark-border-color) !important; color:var(--dark-text-main) !important;
+}
+html.dark #sidebarNav, html.dark #sidebarAccountActions, html.dark #sidebarFooter,
+html.dark #redesignSidebarNav, html.dark #redesignMobileMenu,
+html.dark #sidebarNav .redesign-section-submenu, html.dark #redesignMobileMenu .redesign-section-submenu,
+html.dark .redesign-section-submenu, html.dark .redesign-chapter-group,
+html.dark .redesign-exam-link {
+  background:var(--dark-card-bg) !important; background-color:var(--dark-card-bg) !important;
+  border-color:var(--dark-border-color) !important; color:var(--dark-text-main) !important;
+}
+html.dark .redesign-nav-btn, html.dark .redesign-index-link,
+html.dark .redesign-chapter-metric { color:var(--dark-text-main) !important; }
+html.dark .redesign-nav-btn i, html.dark .redesign-index-link-main > i,
+html.dark .redesign-chapter-metric i { color:var(--dark-secondary-sky) !important; }
+html.dark .redesign-nav-btn:hover, html.dark .redesign-nav-btn.is-active,
+html.dark .redesign-index-link:hover, html.dark .redesign-nav-arrow:hover {
+  background:var(--dark-rule-bg) !important; border-color:var(--dark-secondary-sky) !important; color:var(--dark-text-main) !important;
+}
+html.dark .redesign-chapter-title,
+html.dark #redesignSidebarNav .redesign-chapter-title,
+html.dark #redesignMobileMenu .redesign-chapter-title {
+  background:var(--dark-primary-ocean) !important; background-image:none !important;
+  border-color:var(--dark-border-color) !important; color:var(--dark-text-main) !important;
+}
+html.dark .redesign-chapter-title * { color:var(--dark-text-main) !important; }
+html.dark #contentViewport .book-page, html.dark #contentViewport .bg-white,
+html.dark #contentViewport .bg-slate-50, html.dark #contentViewport .bg-slate-100,
+html.dark #contentViewport .bg-slate-800, html.dark .exam-index-card {
+  background:var(--dark-card-bg) !important; color:var(--dark-text-main) !important; border-color:var(--dark-border-color) !important;
+}
+html.dark #contentViewport .text-slate-900, html.dark #contentViewport .text-slate-800,
+html.dark #contentViewport .text-slate-700, html.dark #contentViewport .text-slate-600 { color:var(--dark-text-main) !important; }
+html.dark #contentViewport .text-slate-500, html.dark #contentViewport .text-slate-400 { color:var(--dark-text-muted) !important; }
+html.dark #contentViewport input, html.dark #contentViewport textarea, html.dark #contentViewport select {
+  background:var(--dark-site-bg) !important; color:var(--dark-text-main) !important; border-color:var(--dark-border-color) !important;
+}
+html.dark #contentViewport .chapter-hero, html.dark #contentViewport .lesson-hero,
+html.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r,
+html.dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
+  background:var(--dark-primary-ocean) !important;
+  background-image:linear-gradient(112deg,#0f2b5b 0%,#17427d 58%,#245a91 100%) !important;
+  color:var(--dark-text-main) !important; border-color:var(--dark-border-color) !important;
+}
+html.dark #contentViewport .chapter-hero *, html.dark #contentViewport .lesson-hero *,
+html.dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] * { color:var(--dark-text-main) !important; }
+html.dark #contentViewport button[class*="bg-brand-"],
+html.dark #contentViewport button[class*="bg-amber-500"],
+html.dark #contentViewport button[class*="bg-yellow-500"] {
+  background:var(--dark-primary-ocean) !important; color:var(--dark-text-main) !important; border-color:var(--dark-border-color) !important;
+}
+html.dark #contentViewport .grammar-rule-card {
+  background:var(--dark-rule-bg) !important; color:var(--dark-rule-text) !important; border-color:var(--dark-rule-border) !important;
+}
+html.dark #contentViewport .grammar-rule-title-ar, html.dark #contentViewport .grammar-rule-title-de,
+html.dark #contentViewport .grammar-rule-card .mixed-content { color:var(--dark-rule-text) !important; }
+html.dark #contentViewport .grammar-explanation-card {
+  background:var(--dark-explain-bg) !important; color:var(--dark-explain-text) !important; border-color:var(--dark-explain-border) !important;
+}
+html.dark #contentViewport .grammar-explanation-card .mixed-content,
+html.dark #contentViewport .grammar-explanation-card .grammar-explanation-label { color:var(--dark-explain-text) !important; }
+html.dark #contentViewport .satzbau-card {
+  background:var(--dark-structure-bg) !important; color:var(--dark-structure-text) !important; border-color:var(--dark-structure-border) !important;
+}
+html.dark #contentViewport .satzbau-card .satzbau-part-label,
+html.dark #contentViewport .satzbau-card .text-brand-700,
+html.dark #contentViewport .satzbau-card .text-brand-800 { color:var(--dark-structure-text) !important; }
+html.dark #contentViewport button[onclick^="answerQuizQuestion("] {
+  background:var(--dark-badge-red-bg) !important; color:var(--dark-badge-red-text) !important; border-color:var(--dark-badge-red-border) !important;
+}
+html.dark #contentViewport button[class*="bg-rose-100"],
+html.dark #contentViewport button[class*="bg-pink-"] {
+  background:var(--dark-badge-red-bg) !important; color:var(--dark-badge-red-text) !important; border-color:var(--dark-badge-red-border) !important;
 }

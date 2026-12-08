@@ -5812,3 +5812,124 @@ html:is(.dark,[data-theme="dark"]) .chapter-metric-dialogues {
     --sp-gap-section: 32px;
   }
 }
+
+
+/* =========================================================
+   A4 PRINT DESIGN SYSTEM — consistent typography and spacing
+   Applied only to printed/PDF output; live UI and themes stay unchanged.
+   ========================================================= */
+@page { size: A4; margin: 20mm 16mm; }
+
+@media print {
+  html { font-size: 10pt !important; -webkit-text-size-adjust: 100% !important; text-size-adjust: 100% !important; }
+  body, #mainContentArea, #contentViewport, #printContent { font-size: 10pt !important; line-height: 1.6 !important; }
+  #printContent *, #contentViewport * { box-sizing: border-box; overflow-wrap: break-word; }
+
+  #printContent h1, #contentViewport h1,
+  #printContent .page-title, #contentViewport .page-title,
+  #printContent .lesson-title-de, #contentViewport .lesson-title-de,
+  #printContent .chapter-title-de, #contentViewport .chapter-title-de {
+    font-size: 18pt !important; line-height: 1.3 !important; font-weight: 700 !important;
+    margin: 0 0 8px !important; overflow-wrap: anywhere !important;
+  }
+
+  #printContent h2, #contentViewport h2,
+  #printContent h3, #contentViewport h3,
+  #printContent .grammar-rule-title-de, #contentViewport .grammar-rule-title-de,
+  #printContent .grammar-rule-title-ar, #contentViewport .grammar-rule-title-ar,
+  #printContent .grammar-explanation-label, #contentViewport .grammar-explanation-label,
+  #printContent .grammatikregel-box, #contentViewport .grammatikregel-box {
+    font-size: 12.5pt !important; line-height: 1.4 !important;
+    font-weight: 700 !important; margin-bottom: 8px !important;
+  }
+
+  #printContent p, #contentViewport p,
+  #printContent li, #contentViewport li,
+  #printContent .mixed-content, #contentViewport .mixed-content,
+  #printContent .ar-text, #contentViewport .ar-text,
+  #printContent .de-text, #contentViewport .de-text {
+    font-size: 10pt !important; line-height: 1.6 !important;
+  }
+
+  #printContent .mixed-content, #contentViewport .mixed-content,
+  #printContent [dir="rtl"], #contentViewport [dir="rtl"] {
+    direction: rtl !important; text-align: right !important;
+    unicode-bidi: isolate !important; line-height: 1.7 !important;
+  }
+
+  #printContent [dir="ltr"], #contentViewport [dir="ltr"] {
+    direction: ltr !important; text-align: left !important; unicode-bidi: isolate !important;
+  }
+
+  /* German words embedded inside Arabic explanations use Agrozza Demo. */
+  #printContent .mixed-content bdi, #contentViewport .mixed-content bdi,
+  #printContent .mixed-content .mixed-ltr, #contentViewport .mixed-content .mixed-ltr,
+  #printContent .mixed-content [dir="ltr"], #contentViewport .mixed-content [dir="ltr"],
+  #printContent .mixed-content [lang="de"], #contentViewport .mixed-content [lang="de"] {
+    font-family: "Agrozza Demo", "Inter", "Segoe UI", sans-serif !important;
+    direction: ltr !important; text-align: left !important; unicode-bidi: isolate !important;
+  }
+
+  #printContent table, #contentViewport table,
+  #printContent table td, #contentViewport table td {
+    font-size: 9.5pt !important; line-height: 1.4 !important;
+  }
+  #printContent table th, #contentViewport table th {
+    font-size: 10pt !important; line-height: 1.4 !important; font-weight: 700 !important;
+    text-align: center !important;
+  }
+  #printContent table td, #contentViewport table td,
+  #printContent table th, #contentViewport table th {
+    padding: 8px 12px !important; vertical-align: middle !important;
+    white-space: normal !important; overflow-wrap: anywhere !important;
+  }
+  #printContent table th:first-child, #printContent table td:first-child,
+  #contentViewport table th:first-child, #contentViewport table td:first-child,
+  #printContent table th:not(:first-child), #printContent table td:not(:first-child),
+  #contentViewport table th:not(:first-child), #contentViewport table td:not(:first-child) {
+    text-align: center !important;
+  }
+
+  #printContent .grammar-rule-card, #contentViewport .grammar-rule-card,
+  #printContent .print-table-block, #contentViewport .print-table-block {
+    padding: 16px !important; margin-block: 24px !important;
+  }
+  #printContent .grammar-rule-heading, #contentViewport .grammar-rule-heading,
+  #printContent .grammar-rule-title-stack, #contentViewport .grammar-rule-title-stack {
+    margin-bottom: 8px !important; gap: 8px !important;
+  }
+  #printContent .grammar-explanation-card, #contentViewport .grammar-explanation-card {
+    margin-top: 8px !important; padding: 16px !important;
+  }
+  #printContent .satzbau-card, #contentViewport .satzbau-card {
+    padding: 16px !important; margin-top: 16px !important; line-height: 1.5 !important;
+  }
+  #printContent .satzbau-card > div, #contentViewport .satzbau-card > div,
+  #printContent .satzbau-example-line, #contentViewport .satzbau-example-line {
+    gap: 8px !important;
+  }
+  #printContent .satzbau-example-line, #contentViewport .satzbau-example-line { margin-top: 8px !important; }
+  #printContent .satzbau-example-token, #contentViewport .satzbau-example-token,
+  #printContent .satzbau-part-legend, #contentViewport .satzbau-part-legend {
+    font-size: 10pt !important; line-height: 1.3 !important;
+  }
+  #printContent .satzbau-part-label, #contentViewport .satzbau-part-label {
+    font-size: 8.5pt !important; line-height: 1.3 !important;
+  }
+  #printContent .rule-shortcut-card, #contentViewport .rule-shortcut-card,
+  #printContent .shortcut-card, #contentViewport .shortcut-card {
+    padding: 16px !important; font-size: 9.5pt !important;
+    line-height: 1.5 !important; margin-top: 16px !important;
+  }
+  #printContent h1 + *, #printContent h2 + *, #printContent h3 + *,
+  #contentViewport h1 + *, #contentViewport h2 + *, #contentViewport h3 + * { margin-top: 0 !important; }
+
+  #printContent .print-keep-together, #contentViewport .print-keep-together {
+    break-inside: avoid-page; page-break-inside: avoid;
+  }
+  #printContent p, #contentViewport p,
+  #printContent td, #contentViewport td,
+  #printContent th, #contentViewport th {
+    word-break: normal !important; overflow-wrap: anywhere !important;
+  }
+}

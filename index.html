@@ -3894,8 +3894,14 @@ Antwort: A"
       }
 
       // ==================== CHAPTER RENDERER ====================
-      function buildChapterHTML(ch, includePageBreak = false) {
-        if (customChapterHTML[ch.id] && !includePageBreak) {
+      function buildChapterHTML(ch, includePageBreak = false, printMode = false) {
+        const printTopicsHTML = (ch.rules || [])
+          .map((rule, index) => ({ title: String(rule.titleDe || "").trim(), index }))
+          .filter((item) => item.title)
+          .map((item) => `<li class="print-chapter-topic-item"><span class="print-chapter-topic-number">${item.index + 1}.</span><span>${escapeA2Html(item.title)}</span></li>`)
+          .join("");
+
+        if (customChapterHTML[ch.id] && !includePageBreak && !printMode) {
           return `<div id="chapterRenderRoot_${ch.id}" ${isEditMode ? 'contenteditable="true"' : ""}>${customChapterHTML[ch.id]}</div>`;
         }
 
@@ -4164,10 +4170,17 @@ Antwort: A"
             <h1 class="lesson-title-de de-text text-2xl sm:text-3xl font-extrabold tracking-tight">${ch.titleDe}</h1>
             <h2 class="lesson-title-ar ar-text text-lg sm:text-xl font-bold mt-1" lang="ar" dir="rtl">${ch.titleAr || ""}</h2>
             <p class="chapter-description mixed-content text-xs sm:text-sm mt-3 leading-relaxed" lang="ar" dir="rtl">${renderMixedDirection(ch.introAr || "")}</p>
-            <div class="chapter-description chapter-curriculum index-curriculum-banner mt-4" lang="de" dir="ltr">
-              <strong class="index-curriculum-label" lang="ar" dir="rtl">موضوعات الفصل:</strong>
-              <span>${ch.curriculumTopics || ""}</span>
-            </div>
+            ${printMode ? `
+              <div class="chapter-description chapter-curriculum index-curriculum-banner print-chapter-topics" lang="de" dir="ltr">
+                <strong class="index-curriculum-label" lang="de">Grammatikthemen:</strong>
+                ${printTopicsHTML ? `<ol class="print-chapter-topic-list">${printTopicsHTML}</ol>` : `<span class="print-chapter-topics-empty">Keine Grammatikthemen hinterlegt</span>`}
+              </div>
+            ` : `
+              <div class="chapter-description chapter-curriculum index-curriculum-banner mt-4" lang="de" dir="ltr">
+                <strong class="index-curriculum-label" lang="ar" dir="rtl">موضوعات الفصل:</strong>
+                <span>${ch.curriculumTopics || ""}</span>
+              </div>
+            `}
           </div>
 
           <div class="space-y-6">${rulesHTML}</div>
@@ -5482,7 +5495,7 @@ Antwort: A"
             if (isChapterIndexView) {
               printTitle += " – Gesamtbuch";
               printMarkup = bookData.map((chapter) =>
-                buildChapterHTML(chapter, false)
+                buildChapterHTML(chapter, false, true)
               ).join("");
             } else {
               const chapter = bookData.find((item) => item.id === currentChapterId);
@@ -5491,7 +5504,7 @@ Antwort: A"
                 return;
               }
               printTitle += " – " + (chapter.title || chapter.titleDe || chapter.code || "Kapitel");
-              printMarkup = buildChapterHTML(chapter, false);
+              printMarkup = buildChapterHTML(chapter, false, true);
             }
           } else if (mode === "appendix") {
             appendixFilter = "ALL";
@@ -6104,7 +6117,7 @@ Antwort: A"
       function printFullBookView() {
         const viewport = document.getElementById("contentViewport");
         const allChapsHTML = bookData
-          .map((ch, idx) => buildChapterHTML(ch, idx > 0))
+          .map((ch, idx) => buildChapterHTML(ch, idx > 0, true))
           .join('<hr class="my-10 border-slate-300 dark:border-slate-700" />');
         viewport.innerHTML = `
         <div class="space-y-8">

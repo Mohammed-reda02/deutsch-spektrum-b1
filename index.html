@@ -5739,7 +5739,21 @@ Antwort: A"
       #printContent .print-lesson-cover .lesson-hero-kicker { font-size: 9pt !important; }
       #printContent .print-lesson-cover .chapter-curriculum { font-size: 9pt !important; }
 
-      /* Rule cards blend into the white page; their content remains grouped. */
+      /* Force the OUTER grammar-rule card to print white.
+         The app stylesheet contains higher-specificity .book-page theme rules;
+         this scoped selector intentionally overrides those rules in the print
+         snapshot only, without changing the live site or inner explanation cards. */
+      html body #contentViewport #printContent .grammar-rule-card.book-page {
+        background: #FFFFFF !important;
+        background-color: #FFFFFF !important;
+        background-image: none !important;
+        color: #171717 !important;
+        box-shadow: none !important;
+      }
+      #printContent .grammar-rule-card .grammatikregel-box {
+        background: #FFFFFF !important;
+        color: #171717 !important;
+      }
       #printContent .grammar-rule-card,
       #printContent .grammar-rule-card .grammatikregel-box {
         background: #FFFFFF !important;

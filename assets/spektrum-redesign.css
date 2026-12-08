@@ -6009,3 +6009,67 @@ html:is(.dark,[data-theme="dark"]) .chapter-metric-dialogues {
   #printContent .print-lesson-cover .lesson-title-ar,
   #contentViewport .print-lesson-cover .lesson-title-ar { font-size:11pt !important; margin:0 !important; }
 }
+
+
+/* Chapter cover: print the actual grammar rules from ch.rules, not the optional topic summary. */
+@media print {
+  #printContent .print-chapter-topics, #contentViewport .print-chapter-topics {
+    box-sizing:border-box !important; width:min(100%,165mm) !important; max-width:100% !important;
+    margin:0 auto !important; padding:7px 10px !important; display:flex !important;
+    flex-direction:column !important; align-items:center !important; gap:4px !important;
+    text-align:center !important; font-size:8pt !important; line-height:1.15 !important;
+  }
+  #printContent .print-chapter-topics .index-curriculum-label,
+  #contentViewport .print-chapter-topics .index-curriculum-label {
+    display:block !important; font-size:9pt !important; font-weight:850 !important;
+    margin:0 0 2px !important;
+  }
+  #printContent .print-chapter-topic-list, #contentViewport .print-chapter-topic-list {
+    list-style:none !important; counter-reset:none !important;
+    display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+    gap:3px 12px !important; width:100% !important; margin:0 !important; padding:0 !important;
+    text-align:start !important;
+  }
+  #printContent .print-chapter-topic-item, #contentViewport .print-chapter-topic-item {
+    display:flex !important; align-items:flex-start !important; gap:4px !important;
+    min-width:0 !important; margin:0 !important; padding:0 !important;
+    font-size:8pt !important; line-height:1.15 !important; break-inside:avoid !important;
+    overflow-wrap:anywhere !important;
+  }
+  #printContent .print-chapter-topic-number, #contentViewport .print-chapter-topic-number {
+    flex:0 0 auto !important; font-weight:800 !important;
+  }
+  #printContent .print-chapter-topics-empty, #contentViewport .print-chapter-topics-empty {
+    font-size:8pt !important; line-height:1.1 !important;
+  }
+}
+
+
+/* Keep German rule title directly above its Arabic translation, with no inherited spacing. */
+#contentViewport .grammar-rule-card .grammar-rule-title-stack {
+  display:flex !important; flex-direction:column !important;
+  align-items:flex-start !important; gap:0 !important; margin:0 !important; padding:0 !important;
+}
+#contentViewport .grammar-rule-card .grammar-rule-title-de {
+  order:0 !important; display:block !important; margin:0 !important; padding:0 !important;
+  line-height:1.15 !important;
+}
+#contentViewport .grammar-rule-card .grammar-rule-title-ar {
+  order:1 !important; display:block !important; margin:0 !important; padding:0 !important;
+  line-height:1.12 !important;
+}
+@media print {
+  #printContent .grammar-rule-card .grammar-rule-title-stack,
+  #contentViewport .grammar-rule-card .grammar-rule-title-stack {
+    display:flex !important; flex-direction:column !important; gap:0 !important;
+    margin:0 !important; padding:0 !important;
+  }
+  #printContent .grammar-rule-card .grammar-rule-title-de,
+  #contentViewport .grammar-rule-card .grammar-rule-title-de {
+    order:0 !important; margin:0 !important; padding:0 !important; line-height:1.1 !important;
+  }
+  #printContent .grammar-rule-card .grammar-rule-title-ar,
+  #contentViewport .grammar-rule-card .grammar-rule-title-ar {
+    order:1 !important; margin:0 !important; padding:0 !important; line-height:1.05 !important;
+  }
+}

@@ -503,7 +503,7 @@
       }
     </style>
     <!-- TOP HEADER BAR -->
-      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261208-agrozza-mixed-2" />
+      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261208-audit-1" />
       <link rel="stylesheet" href="assets/a2-motion-fixes.css?v=20261208-4" />
   </head>
 
@@ -2361,13 +2361,16 @@ Antwort: A"
       // ==================== GITHUB DIRECT SAVE (GH_SYNC) ====================
       const GH_SYNC = (function () {
         const TOKEN_KEY = SITE_CONFIG.ID + "_GH_TOKEN";
+        let sessionToken = "";
+
+        // Remove any legacy persistent token. GitHub credentials must not survive
+        // a page reload in browser storage.
+        try {
+          localStorage.removeItem(TOKEN_KEY);
+        } catch (e) {}
 
         function getToken() {
-          try {
-            return localStorage.getItem(TOKEN_KEY) || "";
-          } catch (e) {
-            return "";
-          }
+          return sessionToken;
         }
 
         function utf8ToBase64(str) {
@@ -2394,10 +2397,10 @@ Antwort: A"
                 <h3 class="font-extrabold text-base"><i class="fa-brands fa-github mr-1.5"></i> GitHub Token</h3>
                 <button type="button" onclick="GH_SYNC.closeModal()" class="text-slate-400 hover:text-red-500"><i class="fa-solid fa-xmark"></i></button>
               </div>
-              <p class="text-xs text-slate-500 dark:text-slate-300">أدخل مفتاح GitHub (Fine-grained Token) مرة واحدة ليُحفظ في متصفحك فقط ويتم رفع التعديلات مباشرة.</p>
+              <p class="text-xs text-slate-500 dark:text-slate-300">أدخل مفتاح GitHub (Fine-grained Token). سيُستخدم في الجلسة الحالية فقط ولن يُحفظ في تخزين المتصفح.</p>
               <input id="ghTokenInput" type="password" dir="ltr" placeholder="github_pat_..." class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 de-text text-xs">
               <div class="flex gap-2 pt-1">
-                <button type="button" onclick="GH_SYNC.saveTokenAndPush()" class="flex-1 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs">حفظ المفتاح والرفع الآن</button>
+                <button type="button" onclick="GH_SYNC.saveTokenAndPush()" class="flex-1 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs">استخدام المفتاح والرفع الآن</button>
                 <button type="button" onclick="GH_SYNC.clearToken()" class="px-3 py-2 rounded-xl bg-red-100 dark:bg-red-900/40 text-red-700 dark:text-red-300 font-bold text-xs">مسح المفتاح</button>
               </div>
             </div>
@@ -2622,18 +2625,14 @@ Antwort: A"
           saveTokenAndPush: function () {
             const val = document.getElementById("ghTokenInput").value.trim();
             if (!val) return showToast("أدخل الـ Token أولاً!");
-            try {
-              localStorage.setItem(TOKEN_KEY, val);
-            } catch (e) {}
+            sessionToken = val;
             this.closeModal();
             pushChanges();
           },
           clearToken: function () {
-            try {
-              localStorage.removeItem(TOKEN_KEY);
-            } catch (e) {}
+            sessionToken = "";
             this.closeModal();
-            showToast("تم مسح مفتاح GitHub من المتصفح.");
+            showToast("تم مسح مفتاح GitHub من ذاكرة الجلسة.");
           },
         };
       })();

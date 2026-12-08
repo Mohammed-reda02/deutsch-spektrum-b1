@@ -1,4 +1,4 @@
-/* SPEKTRUM DEUTSCH A2+ — focused motion fixes */
+/* SPEKTRUM DEUTSCH B1 — focused motion fixes */
 (function () {
   "use strict";
 
@@ -23,9 +23,9 @@
         Math.hypot(window.innerWidth - x, window.innerHeight - y)
       )) + 2;
 
-      root.style.setProperty("--a2-theme-x", x + "px");
-      root.style.setProperty("--a2-theme-y", y + "px");
-      root.style.setProperty("--a2-theme-radius", radius + "px");
+      root.style.setProperty("--b1-theme-x", x + "px");
+      root.style.setProperty("--b1-theme-y", y + "px");
+      root.style.setProperty("--b1-theme-radius", radius + "px");
 
       const reduced = window.matchMedia &&
         window.matchMedia("(prefers-reduced-motion: reduce)").matches;

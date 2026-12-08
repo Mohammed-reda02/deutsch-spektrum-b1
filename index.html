@@ -3943,8 +3943,8 @@ Antwort: A"
               <div class="grammar-rule-title-group flex items-center gap-2.5">
                 <span class="w-8 h-8 rounded-xl bg-teal-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0">${rule.num}</span>
                 <div class="grammar-rule-title-stack">
-                  <h3 class="grammar-rule-title-ar" dir="rtl" lang="ar">${renderMixedDirection(escapeA2Html(rule.titleAr || ""))}</h3>
                   <div class="grammar-rule-title-de" dir="ltr" lang="de">${escapeA2Html(rule.titleDe || "")}</div>
+                  <h3 class="grammar-rule-title-ar" dir="rtl" lang="ar">${renderMixedDirection(escapeA2Html(rule.titleAr || ""))}</h3>
                 </div>
               </div>
               ${PROGRESS_APP.renderBookmarkBtn(`rule:${ch.id}:${rIdx}`, { type: "rule", chapterId: ch.id, code: ch.code, title: rule.titleDe || rule.titleAr, subtitle: rule.titleAr || "" })}
@@ -4146,7 +4146,7 @@ Antwort: A"
         const nextCh = idx < bookData.length - 1 ? bookData[idx + 1] : null;
 
         return `
-        <article id="chapterRenderRoot_${ch.id}" ${isEditMode ? 'contenteditable="true"' : ""} class="${includePageBreak ? "print-page-break" : ""} space-y-6">
+        <article id="chapterRenderRoot_${ch.id}" ${isEditMode ? 'contenteditable="true"' : ""} class="${includePageBreak ? "print-page-break" : ""} lesson-content-stack">
           <div class="book-page lesson-hero print-lesson-cover rounded-3xl p-6 sm:p-8 shadow-lg">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
               <span class="lesson-hero-kicker text-xs font-extrabold uppercase tracking-wider">${SITE_CONFIG.HERO_LABEL} • ${ch.code}</span>
@@ -5998,6 +5998,51 @@ Antwort: A"
     @media (max-width: 370px) {
       header.no-print > div { gap: 5px !important; }
       header.no-print #globalSearchContainer { min-width: 58px !important; }
+    }
+
+    /* Final print-only sizing: one step smaller, compact tables, and a reliable lesson cover. */
+    @media print {
+      #printContent, #contentViewport { font-size: 9pt !important; }
+      #printContent h1, #contentViewport h1,
+      #printContent .lesson-title-de, #contentViewport .lesson-title-de { font-size: 16pt !important; }
+      #printContent h2, #contentViewport h2,
+      #printContent h3, #contentViewport h3,
+      #printContent .grammar-rule-title-de, #contentViewport .grammar-rule-title-de { font-size: 11pt !important; }
+      #printContent .grammar-rule-title-ar, #contentViewport .grammar-rule-title-ar { font-size: 8.5pt !important; }
+      #printContent p, #contentViewport p,
+      #printContent li, #contentViewport li,
+      #printContent .mixed-content, #contentViewport .mixed-content,
+      #printContent .ar-text, #contentViewport .ar-text,
+      #printContent .de-text, #contentViewport .de-text { font-size: 9pt !important; }
+      #printContent table, #contentViewport table { width:100% !important; max-width:100% !important; table-layout:fixed !important; border-collapse:collapse !important; }
+      #printContent table th, #printContent table td,
+      #contentViewport table th, #contentViewport table td {
+        box-sizing:border-box !important; min-width:0 !important;
+        padding:4px 5px !important; font-size:8pt !important; line-height:1.2 !important;
+        white-space:nowrap !important; word-break:keep-all !important;
+        overflow-wrap:normal !important; hyphens:none !important;
+      }
+      #printContent .print-lesson-cover, #contentViewport .print-lesson-cover {
+        box-sizing:border-box !important; width:100% !important;
+        height:257mm !important; min-height:257mm !important; max-height:257mm !important;
+        display:flex !important; flex-direction:column !important;
+        align-items:center !important; justify-content:center !important;
+        gap:16px !important; overflow:hidden !important;
+        break-after:page !important; page-break-after:always !important;
+      }
+      #printContent .print-lesson-cover > .chapter-description:not(.chapter-curriculum),
+      #contentViewport .print-lesson-cover > .chapter-description:not(.chapter-curriculum) { display:none !important; }
+      #printContent .print-lesson-cover .chapter-curriculum.index-curriculum-banner,
+      #contentViewport .print-lesson-cover .chapter-curriculum.index-curriculum-banner {
+        display:flex !important; flex-direction:column !important; align-items:center !important;
+        justify-content:center !important; width:min(100%,165mm) !important; max-width:100% !important;
+        margin:0 !important; padding:8px 12px !important; text-align:center !important;
+        white-space:normal !important; overflow-wrap:anywhere !important; font-size:8.5pt !important;
+      }
+      #printContent .print-lesson-cover .lesson-title-de,
+      #contentViewport .print-lesson-cover .lesson-title-de { font-size:16pt !important; margin:0 !important; }
+      #printContent .print-lesson-cover .lesson-title-ar,
+      #contentViewport .print-lesson-cover .lesson-title-ar { font-size:11pt !important; margin:0 !important; }
     }
   </style>
 </head>

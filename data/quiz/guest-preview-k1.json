@@ -1,0 +1,374 @@
+{
+  "k1": [
+    {
+      "q": "Was man so macht: Was bedeutet „eine Frage stellen“?",
+      "options": [
+        "إجابة سؤال",
+        "طرح سؤال",
+        "حل مشكلة"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي (طرح سؤال) لأن التعبير eine Frage stellen يعني توجيه أو طرح سؤال، مثل: Ich stelle dem Lehrer eine Frage. أما إجابة سؤال فهي eine Antwort geben، وحل مشكلة هو ein Problem lösen. تذكّر أن stellen هنا تأتي بمعنى «يطرح/يوجّه» مع Frage."
+    },
+    {
+      "q": "Schwierigkeit: easy ___ Kategorie: Redemittel ___ Ich ___ gut kochen und backen.",
+      "options": [
+        "kannst",
+        "kann",
+        "können"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي kann لأن الفعل الناقص können مع الضمير ich في زمن المضارع (Präsens) يأتي بصيغة kann دون أوملاوت ودون نهاية. أما kannst فمع du، وkönnen مع wir أو sie/Sie. تذكّر أن können وmüssen وwollen وdürfen وmögen لا تأخذ أوملاوت مع ich أو er/sie/es في المضارع."
+    },
+    {
+      "q": "Schwierigkeit: easy ___ Kategorie: Grammatik ___ Welches Verb bildet das Perfekt mit „sein“?",
+      "options": [
+        "lernen",
+        "kaufen",
+        "fahren"
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي fahren لأن أفعال تغيّر المكان (Ortsveränderung) مثل fahren وgehen وaufstehen تكوّن زمن Perfekt مع الفعل المساعد sein (ich bin gefahren). أما lernen وkaufen فتكوّنان الماضي التام مع haben (ich habe gelernt / ich habe eingekauft). تذكّر قاعدة «حركة أو تغيّر حالة أو bleiben/werden/sein = sein»."
+    },
+    {
+      "q": "Schwierigkeit: easy ___ Kategorie: Grammatik ___ Wie heißt die richtige Form von „sein“ im Präteritum für „ich“ und „er/sie/es“?",
+      "options": [
+        "war",
+        "warst",
+        "waren"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي war لأن صيغة الماضي البسيط (Präteritum) لفعل sein مع ich ومع er/sie/es هي war. أما warst فمع du، وwaren مع wir وsie/Sie. تذكّر أن مع haben وsein في الماضي يُستخدم غالبًا زمن Präteritum."
+    },
+    {
+      "q": "Schwierigkeit: easy ___ Kategorie: Grammatik ___ Was bedeutet „einen Termin absagen“?",
+      "options": [
+        "حجز أو تحديد موعد",
+        "إلغاء موعد",
+        "نسيان موعد"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي (إلغاء موعد)؛ فالفعل absagen يعني يعتذر عن موعد أو يلغيه (مثل: Der Chef sagt den Termin ab). أما تحديد/ترتيب موعد فهو einen Termin vereinbaren. تذكّر أن absagen فعل قابل للانفصال: ab- + sagen."
+    },
+    {
+      "q": "Schwierigkeit: easy ___ Kategorie: Wortschatz ___ Wo steht das konjugierte Verb im normalen Aussagesatz?",
+      "options": [
+        "an Position 1",
+        "an Position 2",
+        "am Satzende"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي an Position 2 لأن الفعل المُصرّف في الجملة الخبرية (Aussagesatz) يأتي دائمًا في المركز الثاني، مثل: Frau Müller arbeitet als Assistentin. أما نهاية الجملة فتُخصّص للبادئة المنفصلة أو المصدر أو Partizip II. تذكّر قاعدة «الفعل المُصرّف في الخبر دائمًا في المركز الثاني»."
+    },
+    {
+      "q": "Schwierigkeit: easy ___ Kategorie: Satzbau ___ Ergänze: „Ich ___ gestern lange geschlafen und danach gefrühstückt.“",
+      "options": [
+        "bin",
+        "habe",
+        "war"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي habe لأن الفعل schlafen لا يدل على حركة انتقال من مكان لآخر أو تغيّر حالة، لذلك يأخذ haben في زمن Perfekt (ich habe geschlafen). أما bin فمع أفعال الحركة أو sein/werden/bleiben، وwar ماضٍ بسيط لـ sein. تذكّر أن معظم الأفعال تأخذ haben في Perfekt."
+    },
+    {
+      "q": "Schwierigkeit: easy ___ Kategorie: Lückentext ___ Welche Frage passt zur Antwort: „Ich komme aus Ägypten, aus der Hauptstadt Kairo.“?",
+      "options": [
+        "Wo wohnst du?",
+        "Woher kommst du?",
+        "Was machst du beruflich?"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي Woher kommst du? لأنها تسأل عن الموطن أو بلد القدوم، وتقابلها الإجابة Ich komme aus Ägypten. أما Wo wohnst du? فتسأل عن مكان السكن الحالي، وWas machst du beruflich? تسأل عن المهنة. تذكّر ربط Woher (من أين؟) بالإجابة aus + اسم البلد/المدينة."
+    },
+    {
+      "q": "Schwierigkeit: easy ___ Kategorie: Alltagssituationen ___ Wie lautet das Partizip II von „studieren“?",
+      "options": [
+        "gestudiert",
+        "studiert",
+        "studieren"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي studiert لأن الأفعال المنتهية بـ -ieren لا تأخذ البادئة ge- في اسم المفعول (Partizip II)، وتنتهي بـ -t. أما gestudiert فخطأ شائع بسبب إضافة ge-، وstudieren هو المصدر. تذكّر: «الأفعال المنتهية بـ -ieren تأتي في Perfekt بدون ge-»."
+    },
+    {
+      "q": "Schwierigkeit: easy ___ Kategorie: Grammatik ___ Was bedeutet „Das macht mir viel Spaß“?",
+      "options": [
+        "هذا يزعجني كثيرًا",
+        "هذا يمتعني كثيرًا / يسعدني كثيرًا",
+        "هذا يكلفني وقتًا طويلًا"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي (هذا يمتعني كثيرًا / يسعدني كثيرًا)؛ فالتعبير das macht + صفة أو اسم مثل Spaß يُستخدم لوصف أثر نشاط ما على شعور الشخص أو استمتاعه به. تذكّر استخدام das macht mir Spaß عند الحديث عن الهوايات والأنشطة المفضلة."
+    },
+    {
+      "q": "Schwierigkeit: easy ___ Kategorie: Redemittel ___ Auf welcher Silbe liegt der Wortakzent bei trennbaren Verben wie „einkaufen“ oder „aufstehen“?",
+      "options": [
+        "Auf dem trennbaren Präfix (ein- / auf-)",
+        "Auf der Endung -en",
+        "Immer auf dem letzten Buchstaben"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Auf dem trennbaren Präfix (ein- / auf-) لأن النبر الصوتي (Wortakzent) في الأفعال القابلة للانفصال يقع على البادئة المنفصلة في بداية الفعل. أما الأفعال المنتهية بـ -ieren فيقع النبر على -ie-. تذكّر أن البادئة المنفصلة مشددة صوتيًا وواضحة في النطق."
+    },
+    {
+      "q": "Schwierigkeit: easy ___ Kategorie: Grammatik ___ Welches Verb im Präsens ist hier richtig konjugiert?",
+      "options": [
+        "Er fahrt mit dem Auto.",
+        "Er fährt mit dem Auto.",
+        "Er fahrst mit dem Auto."
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي Er fährt mit dem Auto. لأن الفعل غير المنتظم fahren يغيّر حركته في المضارع مع er/sie/es من a إلى ä وتأخذ النهاية -t. أما fahrt فبدون أوملاوت لـ er/sie/es، وfahrst صيغة غير صحيحة. تذكّر تغيّر a إلى ä مع du وer/sie/es في fahren."
+    },
+    {
+      "q": "Schwierigkeit: easy ___ Kategorie: Grammatik ___ Wähle die richtige Satzstellung im Aussagesatz mit Zeitangabe am Anfang:",
+      "options": [
+        "Gestern Abend Frau Müller hat einen Krimi gelesen.",
+        "Gestern Abend hat Frau Müller einen Krimi gelesen.",
+        "Gestern Abend einen Krimi hat Frau Müller gelesen."
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي Gestern Abend hat Frau Müller einen Krimi gelesen. لأنه عندما يبدأ الخبر بظرف الزمان Gestern Abend في Position 1، يجب أن يأتي الفعل المُصرّف hat في Position 2، ثم يليه الفاعل Frau Müller في الوسط (Mittelfeld). تذكّر أن الفعل لا يقع في المركز الثالث أبدًا في الجملة الخبرية."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Satzbau ___ Warum ist „Ich möchte gestern einen Kaffee trinken.“ für die Vergangenheit unpassend?",
+      "options": [
+        "Weil „möchten“ im Präteritum keine eigene Form hat und man stattdessen „wollen“ benutzt.",
+        "Weil „trinken“ am Satzanfang stehen muss.",
+        "Weil „möchte“ mit „ich“ immer „möchtest“ heißt."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Weil „möchten“ im Präteritum keine eigene Form hat und man stattdessen „wollen“ benutzt. ففعل möchten لا يمتلك صيغة ماضٍ (Präteritum) خاصة به في الدرس، وعند التعبير عن الرغبة أو الإرادة في الماضي نستخدم wollen (مثل: Ich wollte einen Kaffee trinken). تذكّر ربط möchten في الماضي بفعل wollen."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Grammatik ___ Welcher Satz enthält einen Fehler bei einem nicht trennbaren Verb?",
+      "options": [
+        "Ich beginne heute mit dem Deutschlernen.",
+        "Frau Müller beantwortet die E-Mail.",
+        "Ich be-zahle die Rechnung sofort."
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي Ich be-zahle die Rechnung sofort. لأن البادئة be- غير قابلة للانفصال (nicht trennbar) ولا تُفصل أبدًا؛ الصحيح هو Ich bezahle die Rechnung. أما beginne وbeantwortet فمُصرّفان بشكل صحيح دون فصل البادئة. تذكّر أن be- وver- لا ينفصلان مطلقًا."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Fehlerkorrektur ___ Ergänze den Satz: „Als Kind ___ ich keine Cola trinken, aber jetzt bin ich erwachsen.“",
+      "options": [
+        "durfte",
+        "darf",
+        "möchte"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي durfte لأن السياق يشير إلى فترة الطفولة (Als Kind) في الماضي وتعبّر عن السماح/الإذن، فالصيغة المناسبة هي dürfen في Präteritum وهي durfte. أما darf فمضارع، وmöchte للرغبة المهذبة في الحاضر. تذكّر أن dürfen في الماضي مع ich تأخذ durfte بدون أوملاوت."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Lückentext ___ Was passt inhaltlich am besten: „Ich habe wenig Zeit und bin sehr beschäftigt, deshalb möchte ich meine Zeit nicht ___.“",
+      "options": [
+        "verschwenden",
+        "ausdrucken",
+        "einlegen"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي verschwenden لأن معنى الجملة أن المتحدث مشغول ولديه وقت قليل ولا يريد إضاعة وقته (seine Zeit nicht verschwenden). أما ausdrucken فتعني يطبع مستندًا، وeinlegen يأتي مع Pause. تذكّر الربط المتلازم meine Zeit nicht verschwenden."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Wortschatz ___ Welche Antwort passt zur Situation: „Entschuldigung, ich habe morgen einen Termin beim Arzt, deshalb kann ich nicht an der Besprechung teilnehmen.“?",
+      "options": [
+        "Der Sprecher erklärt einen Grund für seine Abwesenheit wegen eines Termins.",
+        "Der Sprecher bestellt Essen in der Kantine.",
+        "Der Sprecher fragt nach der Muttersprache."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Der Sprecher erklärt einen Grund für seine Abwesenheit wegen eines Termins. لأن المتحدث يذكر أن لديه موعدًا عند الطبيب غدًا ولهذا لا يستطيع المشاركة في الاجتماع (an einer Besprechung teilnehmen). تذكّر مفردات المواعيد والاجتماعات في الدرس."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Alltagssituationen ___ Wähle die richtige Form im Perfekt: „Vorgestern ___ ich mit meinen Freunden spazieren ___.“",
+      "options": [
+        "habe / gegangen",
+        "bin / gegangen",
+        "war / gehen"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي bin / gegangen لأن الفعل gehen يدل على حركة/انتقال فيأخذ sein في زمن Perfekt (bin)، واسم المفعول من gehen هو gegangen في نهاية الجملة. تذكّر أن gehen من الأفعال التي تأخذ sein دائمًا في الماضي التام."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Grammatik ___ Was bedeutet die Wendung „einen Fehler machen“ im Kontext des Lernens?",
+      "options": [
+        "الحصول على درجة جيدة",
+        "ارتكاب خطأ",
+        "تقديم مشروع"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي (ارتكاب خطأ)؛ فالتعبير einen Fehler machen يعني يقع في خطأ، كما في الجملة: Ich mache oft Fehler beim Schreiben. تذكّر أن فعل machen هنا يشكّل مع Fehler تركيبًا ثابتًا."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Redemittel ___ Wie lautet die richtige Satzstellung bei dieser Ja/Nein-Frage?",
+      "options": [
+        "Gestern hat Frau Müller viele E-Mails geschrieben?",
+        "Hat Frau Müller gestern viele E-Mails geschrieben?",
+        "Frau Müller hat gestern viele E-Mails geschrieben?"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي Hat Frau Müller gestern viele E-Mails geschrieben? لأن سؤال نعم/لا (Ja/Nein-Frage) يبدأ بالفعل المُصرّف في المركز الأول (Position 1)، ويأتي اسم المفعول geschrieben في نهاية الجملة. تذكّر أن سؤال نعم/لا يبدأ بالفعل مباشرة دون أداة استفهام."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Satzbau ___ Welcher Satz ist grammatisch korrekt?",
+      "options": [
+        "Sie druckt jeden Tag viele Dokumente aus.",
+        "Sie ausdruckt jeden Tag viele Dokumente.",
+        "Sie druckt aus jeden Tag viele Dokumente."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Sie druckt jeden Tag viele Dokumente aus. لأن ausdrucken فعل قابل للانفصال؛ في الجملة الخبرية في المضارع يُصرّف الفعل druckt في المركز الثاني وتذهب البادئة aus إلى نهاية الجملة. تذكّر فصل البادئة المنفصلة ووضعها في آخر الجملة الخبرية."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Grammatik ___ Was bedeutet „Ich habe ein Problem mit meinem Handy“?",
+      "options": [
+        "لديّ مشكلة مع هاتفي المحمول",
+        "أريد شراء هاتف محمول جديد",
+        "أبحث عن هاتفي في المكتب"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (لديّ مشكلة مع هاتفي المحمول)؛ فالتعبير ein Problem mit + Dativ يُستخدم للتعبير عن وجود مشكلة متعلقة بشيء ما، وهنا meinem Handy في حالة الجر Dativ. تذكّر أن Problem mit تأتي مع حالة Dativ."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Verständnis ___ Welches Verb passt in die Lücke: „In den letzten Wochen ___ ich wirklich viel zu tun.“",
+      "options": [
+        "hatte",
+        "habe gehabt",
+        "war"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي hatte لأن الجملة تتحدث عن الأسابيع الماضية وتعبر عن كثرة الانشغال والعمل (viel zu tun haben)، وفي الماضي مع haben يُستخدم غالبًا Präteritum وهو hatte مع الضمير ich. تذكّر قاعدة الدرس: مع haben وsein في الماضي يُستخدم غالبًا Präteritum."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Lückentext ___ Welcher Satz korrigiert den Fehler in „Er nimmt an der Konferenz teilnehmen.“ richtig?",
+      "options": [
+        "Er nimmt an der Konferenz teil.",
+        "Er teilnimmt an der Konferenz.",
+        "Er hat an der Konferenz teil."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Er nimmt an der Konferenz teil. لأن الفعل teilnehmen قابل للانفصال وغير منتظم؛ في المضارع مع er يصبح nimmt في المركز الثاني وتنفصل البادئة teil إلى نهاية الجملة، ولا نجمع بين الفعل المُصرّف والمصدر في جملة مضارع بسيطة كهذه. تذكّر: nehmen -> nimmt + teil في آخر الجملة."
+    },
+    {
+      "q": "Schwierigkeit: medium ___ Kategorie: Fehlerkorrektur ___ Lies den Kontext: „Ich konnte gestern nicht kommen, weil ich krank war.“ Was bedeutet das?",
+      "options": [
+        "لم أستطع الحضور بالأمس لأنني كنتُ مريضًا.",
+        "أستطيع الحضور غدًا لأنني بصحة جيدة.",
+        "كان يجب أن أذهب إلى العمل رغم مرضي."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (لم أستطع الحضور بالأمس لأنني كنتُ مريضًا)؛ فالفعل konnte هو صيغة Präteritum من können وتعبر عن عدم القدرة أو الإمكانية في الماضي، وwar هو ماضي sein ويعبر عن الحالة في الماضي. تذكّر الربط بين السبب والنتيجة في الماضي باستخدام konnte وwar."
+    },
+    {
+      "q": "Schwierigkeit: hard ___ Kategorie: Verständnis ___ Welcher Satz kombiniert korrekt einen Modalverb-Satz mit einem Nebensatz mit „weil“?",
+      "options": [
+        "Ich muss jeden Tag lernen, weil ich besser Deutsch sprechen möchte.",
+        "Ich muss jeden Tag lernen, weil ich möchte besser Deutsch sprechen.",
+        "Ich muss jeden Tag lernen, weil ich besser Deutsch möchte sprechen."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Ich muss jeden Tag lernen, weil ich besser Deutsch sprechen möchte. ففي الجملة الأولى (الرئيسية) يأتي الفعل الناقص muss في المركز الثاني والمصدر lernen في النهاية، وفي جملة السبب مع weil يأتي الفعل المُصرّف möchte في نهاية الجملة بعد المصدر sprechen وفق قاعدة الجملة الفرعية. تذكّر أن الفعل الناقص المُصرّف في جملة weil يذهب إلى نهاية الجملة الفرعية."
+    },
+    {
+      "q": "Schwierigkeit: hard ___ Kategorie: Satzbau ___ In welchem Satz ist die Verwendung von „wollte“ statt einer Form von „möchten“ sinnvoll?",
+      "options": [
+        "Er wollte Arzt werden, aber er hat sich umentschieden.",
+        "Ich wollte jetzt einen Kaffee trinken.",
+        "Wir wollten heute Abend ins Kino gehen."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Er wollte Arzt werden, aber er hat sich umentschieden. لأن السياق يتحدث عن رغبة أو نية سابقة في الماضي ثم تغيّر القرار (hat sich umentschieden)، وبما أن möchten ليس له صيغة Präteritum نستخدم wollte. تذكّر أن wollte تعبّر عن رغبة أو خطة في الماضي عندما لا توجد صيغة ماضٍ لـ möchten."
+    },
+    {
+      "q": "Schwierigkeit: hard ___ Kategorie: Grammatik ___ Welcher Satz enthält einen grammatischen oder lexikalischen Fehler?",
+      "options": [
+        "Ich habe gestern im Supermarkt eingekauft und danach gekocht.",
+        "Vorgestern bin ich mit meinen Freunden spazieren gegangen.",
+        "Ich habe vorgestern eine Prüfung bekommen und eine gute Note gemacht."
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي Ich habe vorgestern eine Prüfung bekommen und eine gute Note gemacht. لأن التراكيب الصحيحة في الدرس هي: eine Prüfung haben (لديه امتحان) وeine gute/schlechte Note bekommen (يحصل على درجة جيدة/سيئة)، وليس Note machen. تذكّر التلازمات الصحيحة: Note bekommen وPrüfung haben."
+    },
+    {
+      "q": "Schwierigkeit: hard ___ Kategorie: Fehlerkorrektur ___ Was passt am besten in den Kontext: „Viele möchten mehr reisen, weil sie andere Länder kennenlernen ___. Aber sie wollen weniger Zeit am Handy verbringen.“",
+      "options": [
+        "wollen",
+        "dürfen",
+        "mussten"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي wollen لأن الجملة تعبّر عن رغبة أو إرادة قوية للتعرّف على بلدان وثقافات أخرى في الحاضر وتتكامل مع الجملة التالية التي تستخدم wollen للتعبير عن الرغبة في تقليل وقت الهاتف. تذكّر التناسق الدلالي بين رغبات المتحدث."
+    },
+    {
+      "q": "Schwierigkeit: hard ___ Kategorie: Lückentext ___ Wähle die beste Reaktion in dieser Alltagssituation: Eine Kollegin sagt: „Ich habe heute viel zu tun und muss noch Dokumente ausdrucken.“",
+      "options": [
+        "„Brauchst du Hilfe? Ich kann dir dabei helfen.“",
+        "„Meine Muttersprache ist Griechisch.“",
+        "„Letztes Wochenende war ich am Meer.“"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي „Brauchst du Hilfe? Ich kann dir dabei helfen.“ لأن الزميلة تشير إلى كثرة العمل والحاجة لطباعة مستندات، فالعرض المناسب هو السؤال عن الحاجة للمساعدة (Hilfe brauchen) وإبداء القدرة على المساعدة (können). تذكّر ربط موقف ضغط العمل بعرض المساعدة."
+    },
+    {
+      "q": "Schwierigkeit: hard ___ Kategorie: Alltagssituationen ___ Welcher Satz zeigt den richtigen Gebrauch von „sein“ im Perfekt bei einer Zustandsveränderung?",
+      "options": [
+        "Um 23 Uhr bin ich eingeschlafen.",
+        "Um 23 Uhr habe ich eingeschlafen.",
+        "Um 23 Uhr war ich eingeschlafen."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Um 23 Uhr bin ich eingeschlafen. لأن الفعل einschlafen (يخلد إلى النوم / ينام) يدل على تغيّر الحالة (Zustandsveränderung)، ولذلك يأخذ الفعل المساعد sein في Perfekt (bin) واسم المفعول eingeschlafen في نهاية الجملة. تذكّر قاعدة sein مع أفعال تغيّر الحالة."
+    },
+    {
+      "q": "Schwierigkeit: hard ___ Kategorie: Grammatik ___ In welchem Satz wird ein Verb mit „-ieren“ richtig verwendet?",
+      "options": [
+        "Sie hat an der Universität International Business studiert.",
+        "Sie hat an der Universität International Business gestudiert.",
+        "Sie studiert an der Universität, weil sie hat International Business gelernt."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Sie hat an der Universität International Business studiert. لأن الفعل studieren ينتهي بـ -ieren، فيأخذ haben في زمن Perfekt واسم المفعول studiert دون ge- في نهاية الجملة. تذكّر أن أفعال -ieren لا تأخذ ge- في اسم المفعول."
+    },
+    {
+      "q": "Schwierigkeit: hard ___ Kategorie: Grammatik ___ Was lässt sich aus diesem Satz schließen: „Ich lese gern Bücher, besonders Krimis, und am Abend sehe ich oft fern oder höre Musik.“?",
+      "options": [
+        "Die Person verbringt ihre Freizeit gern mit Lesen, Fernsehen und Musik.",
+        "Die Person arbeitet den ganzen Tag im Büro und macht nie Freizeit.",
+        "Die Person mag keine Krimis und hört nie Musik."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Die Person verbringt ihre Freizeit gern mit Lesen, Fernsehen und Musik. لأن الجملة توضح أن المتحدث يحب قراءة الكتب وخاصة الروايات البوليسية، وفي المساء يشاهد التلفاز كثيرًا أو يستمع إلى الموسيقى. تذكّر قراءة السياق بدقة لاستنتاج الأنشطة المفضلة."
+    },
+    {
+      "q": "Schwierigkeit: hard ___ Kategorie: Verständnis ___ Welcher Satz ist im Hinblick auf den Wortakzent und die Trennbarkeit korrekt erklärt?",
+      "options": [
+        "Bei „beginnen“ ist „be-“ nicht trennbar und unbetont; die Betonung liegt auf dem Stamm.",
+        "Bei „einkaufen“ ist „ein-“ nicht trennbar; die Betonung liegt auf „kauf-“.",
+        "Bei „studieren“ ist „stu-“ ein trennbares Präfix wie bei „aufstehen“."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Bei „beginnen“ ist „be-“ nicht trennbar und unbetont; die Betonung liegt auf dem Stamm. لأن البادئة be- غير قابلة للانفصال ولا يقع عليها النبر، بل يقع النبر على جذر الفعل. أما einkaufen فبادئته ein- منفصلة ومشددة، وstudieren ينتهي بـ -ieren. تذكّر التمييز بين البادئات المنفصلة وغير المنفصلة."
+    },
+    {
+      "q": "Schwierigkeit: hard ___ Kategorie: Grammatik ___ Ergänze sinnvoll im Kontext: „Früher habe ich als Lehrer gearbeitet, aber jetzt ___ ich in Deutschland weiterstudieren.“",
+      "options": [
+        "möchte",
+        "musste",
+        "war"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي möchte لأن الجملة تقارن بين الماضي (Früher habe ich ... gearbeitet) والحاضر/المستقبل القريب مع كلمة jetzt، وتعبر عن رغبة مهذبة ودراسية حالية في مواصلة الدراسة في ألمانيا، وmöchte تأتي في المركز الثاني متبوعة بالمصدر weiterstudieren في نهاية الجملة. تذكّر الانتقال الزمني من الماضي إلى الحاضر باستخدام jetzt + möchte."
+    },
+    {
+      "q": "Schwierigkeit: hard ___ Kategorie: Lückentext ___ Welcher Satz kombiniert richtig „haben“ im Präteritum und eine Freizeitaktivität?",
+      "options": [
+        "Letztes Wochenende war ich am Meer und hatte viel Spaß.",
+        "Letztes Wochenende bin ich am Meer und habe viel Spaß gehabt.",
+        "Letztes Wochenende hatte ich am Meer und war viel Spaß."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Letztes Wochenende war ich am Meer und hatte viel Spaß. لأن السؤال يتحدث عن عطلة نهاية الأسبوع الماضية (Letztes Wochenende)، فنستخدم الماضي البسيط Präteritum مع الفعلين sein وhaben: نقول ich war (كنتُ) وich hatte (كان لديّ/استمتعتُ). أما bin ich am Meer فليست صيغة ماضٍ، وbin ich am Meer und habe viel Spaß gehabt تجمع بين تركيبين غير متناسقين هنا. تذكّر أن war هي صيغة sein مع ich، وhatte هي صيغة haben مع ich في Präteritum."
+    }
+  ]
+}

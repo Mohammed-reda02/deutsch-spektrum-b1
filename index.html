@@ -5739,20 +5739,14 @@ Antwort: A"
       #printContent .print-lesson-cover .lesson-hero-kicker { font-size: 9pt !important; }
       #printContent .print-lesson-cover .chapter-curriculum { font-size: 9pt !important; }
 
-      /* Force the OUTER grammar-rule card to print white.
-         The app stylesheet contains higher-specificity .book-page theme rules;
-         this scoped selector intentionally overrides those rules in the print
-         snapshot only, without changing the live site or inner explanation cards. */
-      html body #contentViewport #printContent .grammar-rule-card.book-page {
+      /* Print only: remove the pale-blue page canvas.
+         The copied theme stylesheet applies --site-bg to #contentViewport
+         with higher specificity than the basic print body background. */
+      html:not(.dark):not([data-theme="dark"]) body #contentViewport,
+      html:not(.dark):not([data-theme="dark"]) body #contentViewport > #printContent {
         background: #FFFFFF !important;
         background-color: #FFFFFF !important;
         background-image: none !important;
-        color: #171717 !important;
-        box-shadow: none !important;
-      }
-      #printContent .grammar-rule-card .grammatikregel-box {
-        background: #FFFFFF !important;
-        color: #171717 !important;
       }
       #printContent .grammar-rule-card,
       #printContent .grammar-rule-card .grammatikregel-box {

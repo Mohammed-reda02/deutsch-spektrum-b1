@@ -503,7 +503,7 @@
       }
     </style>
     <!-- TOP HEADER BAR -->
-      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261208-audit-2" />
+      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261209-quiz-fonts-1" />
       <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261208-audit-1" />
   </head>
 
@@ -545,7 +545,7 @@
                   id="siteTitle"
                   style="
                     font-family:
-                      &quot;Agrozza Demo&quot;, &quot;Inter&quot;, sans-serif;
+                      &quot;Inter&quot;, sans-serif;
                   "
                   class="font-extrabold text-base sm:text-lg tracking-wide de-text"
                   >SPEKTRUM DEUTSCH B1</span
@@ -4888,20 +4888,20 @@ Antwort: A"
             <div class="flex flex-wrap items-center gap-4 sm:gap-6">
               <div>
                 <div class="text-xs text-slate-500 dark:text-slate-400">Beantwortet</div>
-                <div class="text-lg font-extrabold text-slate-800 dark:text-white">${answeredCount} / ${totalQ}</div>
+                <div id="quizAnsweredCount" class="text-lg font-extrabold text-slate-800 dark:text-white">${answeredCount} / ${totalQ}</div>
               </div>
               <div class="h-8 w-px bg-slate-200 dark:bg-slate-700"></div>
               <div>
                 <div class="text-xs text-emerald-600 dark:text-emerald-400 font-bold">Richtig</div>
-                <div class="text-lg font-extrabold text-emerald-600 dark:text-emerald-400">${correctCount}</div>
+                <div id="quizCorrectCount" class="text-lg font-extrabold text-emerald-600 dark:text-emerald-400">${correctCount}</div>
               </div>
               <div>
                 <div class="text-xs text-red-600 dark:text-red-400 font-bold">Falsch</div>
-                <div class="text-lg font-extrabold text-red-600 dark:text-red-400">${wrongCount}</div>
+                <div id="quizWrongCount" class="text-lg font-extrabold text-red-600 dark:text-red-400">${wrongCount}</div>
               </div>
               <div>
                 <div class="text-xs text-brand-700 dark:text-amber-400 font-bold">Ergebnis</div>
-                <div class="text-lg font-extrabold text-brand-700 dark:text-amber-400">${scorePercent}%</div>
+                <div id="quizScorePercent" class="text-lg font-extrabold text-brand-700 dark:text-amber-400">${scorePercent}%</div>
               </div>
             </div>
 

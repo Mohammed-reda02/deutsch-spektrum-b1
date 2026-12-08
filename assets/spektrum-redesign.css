@@ -4074,12 +4074,12 @@ html:not(.dark):not([data-theme="dark"]) .chapter-metric-dialogues {
 html:is(.dark,[data-theme="dark"]) .chapter-metric {
   border:1px solid transparent!important;
 }
-html:is(.dark,[data-theme="dark]) .chapter-metric-grammar {
+html:is(.dark,[data-theme="dark"]) .chapter-metric-grammar {
   background:#132e4f!important;color:#e0f2fe!important;border-color:#3ba7f2!important;
 }
-html:is(.dark,[data-theme="dark]) .chapter-metric-structures {
+html:is(.dark,[data-theme="dark"]) .chapter-metric-structures {
   background:#123324!important;color:#d1fae5!important;border-color:#10b981!important;
 }
-html:is(.dark,[data-theme="dark]) .chapter-metric-dialogues {
+html:is(.dark,[data-theme="dark"]) .chapter-metric-dialogues {
   background:#142b46!important;color:#dbeafe!important;border-color:#5aaee8!important;
 }

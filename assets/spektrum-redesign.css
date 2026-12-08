@@ -4149,7 +4149,7 @@ html:is(.dark,[data-theme="dark"]) .chapter-metric-dialogues {
   #contentViewport .lesson-hero h1,
   #contentViewport .book-page > h1,
   #contentViewport .book-page > h2 {
-    margin-bottom: var(--sp-space-8) !important;
+    margin-bottom: var(--sp-space-6) !important;
   }
   #contentViewport .chapter-hero p + p,
   #contentViewport .lesson-hero p + p { margin-top: var(--sp-space-4) !important; }
@@ -4310,7 +4310,7 @@ html:is(.dark,[data-theme="dark"]) .chapter-metric-dialogues {
   #mainContentArea h2,
   #singleChapterPrintRoot h1,
   #singleChapterPrintRoot h2 {
-    margin-bottom: var(--sp-gap-default) !important;
+    margin-bottom: var(--sp-space-6) !important;
   }
 
   /* Paragraphs, lists, dialogue cards and Redemittel rows */

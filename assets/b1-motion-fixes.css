@@ -269,7 +269,7 @@ html.sp-theme-changing * {
   color:var(--dark-text-main) !important;
 }
 
-/* Keep the chapter heading as the established dark burgundy/gold surface. */
+/* Keep the chapter heading on the project's dark theme surface. */
 .dark #redesignSidebarNav .redesign-chapter-title,
 .dark #redesignMobileMenu .redesign-chapter-title,
 .dark .redesign-chapter-title {
@@ -290,36 +290,36 @@ html.sp-theme-changing * {
 html.dark #sidebarNav .redesign-section-submenu,
 html.dark #redesignMobileMenu,
 html.dark #redesignMobileMenu .redesign-section-submenu {
-  background-color:#211318 !important;
-  color:#F8EDF0 !important;
+  background-color:var(--dark-card-bg) !important;
+  color:var(--dark-text-main) !important;
 }
 html.dark #sidebarNav .redesign-chapter-group,
 html.dark #redesignMobileMenu .redesign-chapter-group {
-  background:#211318 !important;
-  background-color:#211318 !important;
-  border-color:#514044 !important;
+  background:var(--dark-card-bg) !important;
+  background-color:var(--dark-card-bg) !important;
+  border-color:var(--dark-border-color) !important;
 }
 html.dark #sidebarNav .redesign-section-submenu .redesign-index-link,
 html.dark #redesignMobileMenu .redesign-index-link,
 html.dark #sidebarNav .redesign-section-submenu .redesign-index-link-title {
   background-color:transparent !important;
-  color:#F8EDF0 !important;
+  color:var(--dark-text-main) !important;
 }
 html.dark #sidebarNav .redesign-section-submenu .redesign-exam-link,
 html.dark #redesignMobileMenu .redesign-exam-link {
-  background:#211318 !important;
-  background-color:#211318 !important;
-  border-color:#514044 !important;
-  color:#F8EDF0 !important;
+  background:var(--dark-card-bg) !important;
+  background-color:var(--dark-card-bg) !important;
+  border-color:var(--dark-border-color) !important;
+  color:var(--dark-text-main) !important;
 }
 html.dark #sidebarNav .redesign-section-submenu .redesign-index-link:hover,
 html.dark #redesignMobileMenu .redesign-index-link:hover {
-  background:#38232B !important;
-  border-color:#71404A !important;
+  background:var(--dark-accent-soft) !important;
+  border-color:var(--dark-secondary-sky) !important;
   color:#FFFFFF !important;
 }
 
-/* The burgundy panel is an ancestor of the grammar cards; make the actual
+/* The themed panel is an ancestor of the grammar cards; make the actual
    wrapper transparent while preserving each grammar card's own surface. */
 #contentViewport .space-y-6:has(.grammar-rule-card) {
   background:transparent !important;

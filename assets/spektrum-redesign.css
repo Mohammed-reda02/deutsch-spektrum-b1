@@ -6333,3 +6333,16 @@ html.dark #redesignMobileDock {
   border-color: var(--sp-dark-border, var(--sp-border)) !important;
 }
 html.dark #redesignMobileDock .dock-action { color: var(--sp-dark-text, var(--sp-text)) !important; }
+
+
+/* Explicit language-marked German fragments inside bilingual paragraphs. */
+#contentViewport .mixed-content [lang="de"],
+#printContent .mixed-content [lang="de"],
+#singleChapterPrintRoot .mixed-content [lang="de"],
+#contentViewport .ar-text [lang="de"],
+#printContent .ar-text [lang="de"],
+#singleChapterPrintRoot .ar-text [lang="de"] {
+  font-family: "ADLaM Display", cursive !important;
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+}

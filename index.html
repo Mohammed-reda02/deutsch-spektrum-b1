@@ -4172,7 +4172,7 @@ Antwort: A"
             <p class="chapter-description mixed-content text-xs sm:text-sm mt-3 leading-relaxed" lang="ar" dir="rtl">${renderMixedDirection(ch.introAr || "")}</p>
             ${printMode ? `
               <div class="chapter-description chapter-curriculum index-curriculum-banner print-chapter-topics" lang="de" dir="ltr">
-                <strong class="index-curriculum-label" lang="de">Grammatikthemen:</strong>
+                <strong class="index-curriculum-label" lang="de">Grammatikthemen des Kapitels:</strong>
                 ${printTopicsHTML ? `<ol class="print-chapter-topic-list">${printTopicsHTML}</ol>` : `<span class="print-chapter-topics-empty">Keine Grammatikthemen hinterlegt</span>`}
               </div>
             ` : `
@@ -6067,7 +6067,7 @@ Antwort: A"
       ready.then(function () {
         // Fit the lesson title and the index-page curriculum banner together
         // inside the first A4 page without allowing a second cover page.
-        document.querySelectorAll("#printContent .print-lesson-cover").forEach(function (cover) {
+        document.querySelectorAll("#printContent .print-lesson-cover, #contentViewport .print-lesson-cover").forEach(function (cover) {
           var scale = 1;
           cover.style.setProperty("--cover-fit-scale", scale);
           var guard = 0;

@@ -2928,10 +2928,6 @@ header.no-print #siteBadge {
   --structure-text-color:var(--structure-text);
   --badge-pink-bg:var(--badge-red-bg);
   --badge-pink-text:var(--badge-red-text);
-  --site-bg:var(--site-bg);
-  --card-bg:var(--card-bg);
-  --text-main:var(--text-main);
-  --text-muted:var(--text-muted);
   --ui-border:var(--border-color);
 
   --dark-header-bg:var(--dark-primary-ocean);

@@ -3896,7 +3896,7 @@ Antwort: A"
       // ==================== CHAPTER RENDERER ====================
       function buildChapterHTML(ch, includePageBreak = false, printMode = false) {
         const printTopicsHTML = (ch.rules || [])
-          .map((rule, index) => ({ title: String(rule.titleDe || "").trim(), index }))
+          .map((rule, index) => ({ title: String(rule.titleDe || rule.title || "").trim(), index }))
           .filter((item) => item.title)
           .map((item) => `<li class="print-chapter-topic-item"><span class="print-chapter-topic-number">${item.index + 1}.</span><span>${escapeA2Html(item.title)}</span></li>`)
           .join("");
@@ -4183,7 +4183,7 @@ Antwort: A"
             `}
           </div>
 
-          <div class="space-y-6">${rulesHTML}</div>
+          <div class="space-y-2">${rulesHTML}</div>
           ${dialoguesHTML}
           ${structuresHTML}
 
@@ -6057,7 +6057,117 @@ Antwort: A"
       #printContent .print-lesson-cover .lesson-title-ar,
       #contentViewport .print-lesson-cover .lesson-title-ar { font-size:calc(11pt * var(--cover-fit-scale, 1)) !important; margin:0 !important; }
     }
-  </style>
+  
+    /* Final print corrections: white page canvas, compact rules, and natural table wrapping. */
+    @media print {
+      html, body, body > #contentViewport, #mainContentArea, #mainContentShell,
+      #contentViewport, #printContent, .print-document {
+        background:#FFFFFF !important;
+        background-color:#FFFFFF !important;
+        background-image:none !important;
+      }
+      /* Preserve the lesson-cover artwork and the colored explanation/example cards. */
+      #printContent .print-lesson-cover, #contentViewport .print-lesson-cover {
+        gap:8px !important;
+        break-after:page !important;
+        page-break-after:always !important;
+      }
+      #printContent .print-lesson-cover .chapter-curriculum,
+      #contentViewport .print-lesson-cover .chapter-curriculum {
+        margin:0 !important;
+      }
+      #printContent .print-lesson-cover .print-chapter-topic-item,
+      #contentViewport .print-lesson-cover .print-chapter-topic-item {
+        overflow-wrap:normal !important;
+        word-break:normal !important;
+        hyphens:none !important;
+      }
+      #printContent .lesson-content-stack, #contentViewport .lesson-content-stack {
+        gap:8px !important;
+      }
+      #printContent .space-y-2 > :not([hidden]) ~ :not([hidden]),
+      #contentViewport .space-y-2 > :not([hidden]) ~ :not([hidden]) {
+        margin-top:8px !important;
+      }
+      #printContent .grammar-rule-card, #contentViewport .grammar-rule-card {
+        margin-block:8px !important;
+      }
+      #printContent .grammar-rule-heading,
+      #contentViewport .grammar-rule-heading,
+      #printContent .grammar-rule-title-stack,
+      #contentViewport .grammar-rule-title-stack {
+        gap:0 !important;
+        margin:0 !important;
+        padding:0 !important;
+      }
+      #printContent .grammar-rule-title-de,
+      #contentViewport .grammar-rule-title-de,
+      #printContent .grammar-rule-title-ar,
+      #contentViewport .grammar-rule-title-ar {
+        margin:0 !important;
+        padding:0 !important;
+        line-height:1.05 !important;
+      }
+      #printContent, #contentViewport { font-size:8.5pt !important; }
+      #printContent h1, #contentViewport h1,
+      #printContent .lesson-title-de, #contentViewport .lesson-title-de { font-size:15pt !important; }
+      #printContent h2, #contentViewport h2,
+      #printContent h3, #contentViewport h3,
+      #printContent .grammar-rule-title-de, #contentViewport .grammar-rule-title-de { font-size:10pt !important; }
+      #printContent .grammar-rule-title-ar, #contentViewport .grammar-rule-title-ar { font-size:8pt !important; }
+      #printContent p, #contentViewport p,
+      #printContent li, #contentViewport li,
+      #printContent .mixed-content, #contentViewport .mixed-content,
+      #printContent .ar-text, #contentViewport .ar-text,
+      #printContent .de-text, #contentViewport .de-text { font-size:8.5pt !important; }
+      #printContent table, #contentViewport table {
+        width:100% !important;
+        max-width:100% !important;
+        table-layout:fixed !important;
+        border-collapse:collapse !important;
+      }
+      #printContent table th, #printContent table td,
+      #contentViewport table th, #contentViewport table td {
+        box-sizing:border-box !important;
+        min-width:0 !important;
+        padding:3px 4px !important;
+        font-size:7.5pt !important;
+        line-height:1.15 !important;
+        white-space:normal !important;
+        word-break:normal !important;
+        overflow-wrap:normal !important;
+        hyphens:none !important;
+        border-width:0.5pt !important;
+        border-color:#D4D9E0 !important;
+      }
+      #printContent table th, #contentViewport table th {
+        background:#F1F3F5 !important;
+        color:#20252B !important;
+        font-weight:700 !important;
+      }
+      #printContent table td, #contentViewport table td {
+        background:#FFFFFF !important;
+        color:#20252B !important;
+      }
+      #printContent .print-chapter-topics, #contentViewport .print-chapter-topics {
+        font-size:8pt !important;
+        line-height:1.1 !important;
+        padding:5px 8px !important;
+      }
+      #printContent .print-chapter-topics .index-curriculum-label,
+      #contentViewport .print-chapter-topics .index-curriculum-label {
+        font-size:8.5pt !important;
+        margin:0 !important;
+      }
+      #printContent .print-chapter-topic-list, #contentViewport .print-chapter-topic-list {
+        gap:2px 8px !important;
+      }
+      #printContent .print-chapter-topic-item, #contentViewport .print-chapter-topic-item {
+        font-size:7.5pt !important;
+        line-height:1.08 !important;
+      }
+    }
+</style>
 </head>
 <body>
   <main id="contentViewport" class="print-document"><div id="printContent">${printMarkup}</div></main>

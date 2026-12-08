@@ -6171,3 +6171,31 @@ html:is(.dark,[data-theme="dark"]) .chapter-metric-dialogues {
     overflow-wrap:normal !important; word-break:normal !important; hyphens:none !important;
   }
 }
+
+
+/* German fragments inside Arabic/mixed explanations: use the project's Agrozza font. */
+#contentViewport .mixed-content bdi.mixed-ltr,
+#contentViewport .mixed-content .mixed-ltr,
+#contentViewport .mixed-content [lang="de"],
+#contentViewport .mixed-content [dir="ltr"],
+#contentViewport .ar-text bdi.mixed-ltr,
+#contentViewport .ar-text .mixed-ltr,
+#contentViewport .ar-text [lang="de"],
+#contentViewport .ar-text [dir="ltr"],
+#contentViewport [dir="rtl"] bdi.mixed-ltr,
+#contentViewport [dir="rtl"] .mixed-ltr,
+#contentViewport [dir="rtl"] [lang="de"],
+#contentViewport [dir="rtl"] [dir="ltr"],
+#printContent .mixed-content bdi.mixed-ltr,
+#printContent .mixed-content .mixed-ltr,
+#printContent .mixed-content [lang="de"],
+#printContent .mixed-content [dir="ltr"],
+#printContent .ar-text bdi.mixed-ltr,
+#printContent .ar-text .mixed-ltr,
+#printContent .ar-text [lang="de"],
+#printContent .ar-text [dir="ltr"] {
+  font-family: "Agrozza Demo", "Inter", "Segoe UI", sans-serif !important;
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+  font-synthesis: none;
+}

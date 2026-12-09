@@ -2159,14 +2159,14 @@ Antwort: A"
         };
 
         async function fetchDirectJson(path) {
-          const cb = Date.now();
           const urls = [
-            `./${encodePath(path)}?t=${cb}`,
-            `https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${encodePath(path)}?t=${cb}`,
+            `./${encodePath(path)}`,
+            `https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${encodePath(path)}`,
           ];
           for (const u of urls) {
             try {
-              const r = await fetch(u);
+              // Revalidate cached files instead of forcing a unique URL on every load.
+              const r = await fetch(u, { cache: "no-cache" });
               if (!r.ok) continue;
               return await r.json();
             } catch (e) {
@@ -2191,7 +2191,14 @@ Antwort: A"
 
         // 1. تحميل الدروس مباشرةً من data/book/Kapitel.json
         const bookPath = "data/book/Kapitel.json";
-        const bookJson = await fetchDirectJson(bookPath);
+        const quizPath = "data/quiz/Fragen.json";
+        const shortcutsPath = "data/shortcuts/shortcuts.json";
+        // These independent payloads load concurrently to reduce startup wait.
+        const [bookJson, quizJson, directSc] = await Promise.all([
+          fetchDirectJson(bookPath),
+          fetchDirectJson(quizPath),
+          fetchDirectJson(shortcutsPath),
+        ]);
         if (bookJson) {
           const isArr = Array.isArray(bookJson);
           if (isArr) GH_META.bookArrayPath = bookPath;
@@ -2233,8 +2240,6 @@ Antwort: A"
         }
 
         // 2. تحميل الأسئلة مباشرةً من data/quiz/Fragen.json
-        const quizPath = "data/quiz/Fragen.json";
-        const quizJson = await fetchDirectJson(quizPath);
         if (quizJson) {
           GH_META.quizAllPath = quizPath;
           const ingestQuizObj = (obj) => {
@@ -2264,7 +2269,6 @@ Antwort: A"
         }
 
         // 3. تحميل الاختصارات (مباشر + أي ملفات إضافية في data/shortcuts إن أمكن)
-        const directSc = await fetchDirectJson("data/shortcuts/shortcuts.json");
         if (directSc && typeof directSc === "object") {
           GH_META.shortcutsAllPath = "data/shortcuts/shortcuts.json";
           if (Array.isArray(directSc)) {

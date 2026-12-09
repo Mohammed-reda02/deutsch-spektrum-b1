@@ -8773,7 +8773,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             const nb = parseInt(String(b.id || "").replace(/\D/g, ""), 10) || 999;
             return na - nb;
           });
-          bookData = sorted.map((chapter, index) => {
+          const publicBookData = sorted.map((chapter, index) => {
             const indexOnly = {
               id: String(chapter.id || `k${index + 1}`).toLowerCase(),
               code: chapter.code || `K${index + 1}`,
@@ -8818,6 +8818,10 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             }
           }
           // Guests receive only the dedicated K1 preview bank, never the full quiz bank.
+          // If Firebase restored a signed-in session while the public preview was loading,
+          // discard this guest payload instead of overwriting authenticated app data.
+          if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") return;
+          bookData = publicBookData;
           quizBank = { k1: previewQuestions };
           shortcutsBank = { general: [] };
           customChapterHTML = {};

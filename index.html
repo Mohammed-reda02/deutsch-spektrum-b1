@@ -5489,14 +5489,17 @@ Antwort: A"
         };
         let printTitle = "SPEKTRUM DEUTSCH B1";
         let printMarkup = "";
+        let isFullBookPrint = false;
 
         try {
           if (mode === "book") {
             if (isChapterIndexView) {
+              isFullBookPrint = true;
               printTitle += " – Gesamtbuch";
-              printMarkup = bookData.map((chapter) =>
-                buildChapterHTML(chapter, false, true)
-              ).join("");
+              printMarkup = bookData.map((chapter) => {
+                const chapterAnchor = String(chapter.id || chapter.code || "chapter").replace(/[^a-zA-Z0-9_-]/g, "");
+                return `<section class="print-book-chapter" id="print-chapter-${chapterAnchor}">${buildChapterHTML(chapter, false, true)}</section>`;
+              }).join("");
             } else {
               const chapter = bookData.find((item) => item.id === currentChapterId);
               if (!chapter) {
@@ -5556,6 +5559,19 @@ Antwort: A"
           return;
         }
 
+        if (isFullBookPrint) {
+          const tocRows = bookData.map((chapter, index) => {
+            const chapterAnchor = String(chapter.id || chapter.code || "chapter").replace(/[^a-zA-Z0-9_-]/g, "");
+            const chapterCode = String(chapter.code || ("Kapitel " + (index + 1)));
+            const chapterTitle = String(chapter.titleDe || chapter.title || chapterCode);
+            return `<li class="print-book-toc-row"><a href="#print-chapter-${chapterAnchor}"><span class="print-book-toc-code">${escapeA2Html(chapterCode)}</span><span class="print-book-toc-title">${escapeA2Html(chapterTitle)}</span><span class="print-book-toc-page"></span></a></li>`;
+          }).join("");
+          const level = String((window.SITE_CONFIG && window.SITE_CONFIG.LOGO) || "Deutsch");
+          const siteTitle = String((window.SITE_CONFIG && window.SITE_CONFIG.TITLE) || "SPEKTRUM DEUTSCH");
+          const coverMarkup = `<section class="print-book-cover"><div class="print-book-cover-orbit"></div><div class="print-book-cover-content"><div class="print-book-cover-mark">SPEKTRUM <span>DEUTSCH</span></div><div class="print-book-cover-level">${escapeA2Html(level)}</div><div class="print-book-cover-rule"></div><h1>${escapeA2Html(siteTitle)}</h1><p>Grammatik · Wortschatz · Kommunikation</p><div class="print-book-cover-bottom">Lernen. Verstehen. Anwenden.</div></div></section>`;
+          const indexMarkup = `<section class="print-book-index"><div class="print-book-index-brand">SPEKTRUM DEUTSCH <span>${escapeA2Html(level)}</span></div><h1>Inhaltsverzeichnis</h1><p class="print-book-index-subtitle">Kapitelübersicht</p><ol>${tocRows}</ol><div class="print-book-index-footer">Deutsch lernen – Schritt für Schritt</div></section>`;
+          printMarkup = coverMarkup + indexMarkup + printMarkup;
+        }
         // Open synchronously from the button click to avoid popup blockers.
         let printWindow = null;
         try {
@@ -5640,7 +5656,38 @@ Antwort: A"
     }
 
     @media print {
-      @page { size: A4; margin: 20mm 16mm; }
+      @page { size:A4; margin:20mm 16mm; counter-reset:page -2; @bottom-center { content:counter(page); color:#64748B; font:9pt Inter,sans-serif; } }
+      @page book-cover { @bottom-center { content:none; } }
+      @page book-index { @bottom-center { content:none; } }
+      @page book-content { @bottom-center { content:counter(page); color:#64748B; font:9pt Inter,sans-serif; } }
+      .print-book-cover, .print-book-index { break-before:auto!important; page-break-before:auto!important; }
+      .print-book-cover, .print-book-index { break-after:page!important; page-break-after:always!important; }
+      .print-book-chapter { break-before:page; page-break-before:always; }
+    .print-book-cover, .print-book-index { box-sizing:border-box; width:100%; min-height:257mm; position:relative; overflow:hidden; break-after:page; page-break-after:always; -webkit-print-color-adjust:exact!important; print-color-adjust:exact!important; }
+    .print-book-cover { page:book-cover; margin:-20mm -16mm; padding:20mm 16mm; min-height:297mm; display:flex; align-items:center; justify-content:center; color:#fff!important; background:linear-gradient(145deg,#092D69 0%,#0B3D91 58%,#6EA8E8 100%)!important; }
+    .print-book-cover-orbit { position:absolute; width:180mm; height:180mm; right:-75mm; top:-78mm; border:1px solid rgba(255,255,255,.24); border-radius:50%; box-shadow:0 0 0 18mm rgba(255,255,255,.045),0 0 0 38mm rgba(255,255,255,.035); }
+    .print-book-cover-content { position:relative; z-index:1; width:100%; min-height:220mm; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:12mm; }
+    .print-book-cover-mark { font-size:29pt; font-weight:900; letter-spacing:.025em; color:#fff!important; }
+    .print-book-cover-mark span { color:#B9D9FF!important; }
+    .print-book-cover-level { padding:5mm 17mm; border-radius:999px; background:#fff!important; color:#0B3D91!important; font-size:27pt; font-weight:900; letter-spacing:.08em; }
+    .print-book-cover-rule { width:58mm; height:2px; background:#B9D9FF; }
+    .print-book-cover h1 { margin:0; color:#fff!important; font-size:23pt; font-weight:850; text-align:center; }
+    .print-book-cover p { margin:0; color:#E5F1FF!important; font-size:13pt; letter-spacing:.04em; }
+    .print-book-cover-bottom { position:absolute; bottom:8mm; font-size:12pt; color:#E5F1FF!important; letter-spacing:.08em; font-weight:700; }
+    .print-book-index { page:book-index; padding:8mm 0; color:#0F2748!important; background:#fff!important; }
+    .print-book-index-brand { display:flex; justify-content:space-between; align-items:center; color:#0B3D91!important; font-size:11pt; font-weight:900; border-bottom:2px solid #B9D9FF; padding-bottom:5mm; }
+    .print-book-index-brand span { padding:2mm 7mm; border-radius:999px; background:#0B3D91!important; color:#fff!important; font-size:12pt; }
+    .print-book-index h1 { margin:15mm 0 2mm; padding:5mm 7mm; border-radius:5mm; background:#E8F2FF!important; color:#092D69!important; font-size:23pt; font-weight:900; }
+    .print-book-index-subtitle { margin:0 0 9mm; color:#64748B!important; font-size:10pt; }
+    .print-book-index ol { list-style:none; margin:0; padding:0; display:grid; gap:3mm; }
+    .print-book-toc-row { break-inside:avoid; page-break-inside:avoid; }
+    .print-book-toc-row a { display:grid; grid-template-columns:32mm 1fr 18mm; align-items:center; gap:4mm; padding:3.5mm 3mm; border-bottom:1px solid #D9E8FA; color:#0F2748!important; text-decoration:none!important; }
+    .print-book-toc-code { color:#0B3D91!important; font-weight:850; }
+    .print-book-toc-title { font-weight:700; }
+    .print-book-toc-row a::after { content:target-counter(attr(href),page); grid-column:3; grid-row:1; text-align:center; font-weight:900; color:#0B3D91!important; }
+    .print-book-index-footer { position:absolute; bottom:4mm; left:0; right:0; text-align:center; color:#94A3B8!important; font-size:9pt; }
+    .print-book-chapter { page:book-content; }
+
       html, body { height: auto !important; overflow: visible !important; background: #FFFFFF !important; }
       body { display: block !important; padding: 0 !important; }
       *, *::before, *::after {

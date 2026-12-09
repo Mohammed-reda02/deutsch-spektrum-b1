@@ -615,6 +615,9 @@
           >
             <img
               id="userPhoto"
+              width="32"
+              height="32"
+              decoding="async"
               class="w-8 h-8 rounded-full"
               referrerpolicy="no-referrer"
               alt=""
@@ -9230,7 +9233,8 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       let user = null,
         ready = false,
         timer = null,
-        pending = null;
+        pending = null,
+        retryDelay = 3000;
 
       const $ = (id) => document.getElementById(id);
       const setStatus = (t) => {
@@ -9293,10 +9297,26 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         setStatus("جاري الحفظ...");
         try {
           await setDoc(ref(), { ...data, updatedAt: Date.now() }, { merge: true });
-          setStatus("✓ تم الحفظ");
+          retryDelay = 3000;
+          if (pending) {
+            // A newer local change arrived while this write was in flight.
+            setStatus("جاري مزامنة آخر التعديلات...");
+            if (!timer) timer = setTimeout(flush, 250);
+          } else {
+            setStatus("✓ تم الحفظ");
+          }
         } catch (e) {
           console.error(e);
-          setStatus("⚠ تعذر الحفظ");
+          // Keep the latest full progress snapshot locally queued. Never roll
+          // back the student's local-first progress because cloud sync failed.
+          if (!pending) pending = data;
+          setStatus("⚠ تعذر الحفظ — ستتم إعادة المحاولة تلقائيًا");
+          clearTimeout(timer);
+          timer = setTimeout(() => {
+            timer = null;
+            flush();
+          }, retryDelay);
+          retryDelay = Math.min(retryDelay * 2, 30000);
         }
       }
 

@@ -9391,15 +9391,18 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         }
 
         $("userPhoto").src = u.photoURL || "";
+
+        // Firebase has already confirmed the signed-in user. Unlock the app
+        // immediately so cached content and the last page can be restored
+        // without waiting for the separate Firestore progress round-trip.
+        if (typeof window.SPEKTRUM_HANDLE_AUTH_CHANGE === "function") {
+          window.SPEKTRUM_HANDLE_AUTH_CHANGE(true);
+        }
+
         try {
           setStatus("جاري المزامنة...");
           const snap = await getDoc(ref());
           const cloudData = snap.exists() ? snap.data() : {};
-
-          if (typeof window.SPEKTRUM_HANDLE_AUTH_CHANGE === "function") {
-            window.SPEKTRUM_HANDLE_AUTH_CHANGE(true);
-          }
-
           const merged = merge(readLocal(), cloudData);
           localStorage.setItem(LS_KEY, JSON.stringify(merged));
           await setDoc(ref(), { ...merged, updatedAt: Date.now() }, { merge: true });
@@ -9408,12 +9411,11 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           renderMainViewport();
           setStatus("✓ متزامن");
         } catch (e) {
-          console.error(e);
-          if (typeof window.SPEKTRUM_HANDLE_AUTH_CHANGE === "function") {
-            window.SPEKTRUM_HANDLE_AUTH_CHANGE(false);
-          }
-          setStatus("⚠ تعذر التحقق أو المزامنة");
-          showToast("تعذر مزامنة بياناتك. حاول تحديث الصفحة.");
+          // A Firestore/network failure must not turn a valid Firebase session
+          // into a signed-out state or clear the locally cached app content.
+          console.error("Progress cloud sync failed; keeping authenticated local session:", e);
+          ready = true;
+          setStatus("⚠ تعذر مزامنة التقدّم — النسخة المحلية متاحة");
         }
       });
     </script>

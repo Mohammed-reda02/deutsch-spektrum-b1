@@ -7405,9 +7405,23 @@ Antwort: A"
               ? JSON.stringify(
                   [
                     {
-                      title: "Artikel-Trick (-ung, -heit, -keit)",
-                      body: "Nomen mit den Endungen -ung, -heit, -keit, -schaft, -tät sind immer feminin (die).",
-                      ex: "die Wohnung, die Freiheit, die Möglichkeit",
+                      title: "TE-KA-MO-LO – Satzergänzungen",
+                      type: "hybrid",
+                      body: "",
+                      content: [
+                        { type: "text", tone: "info", value: "Die Angaben im Satz werden häufig in dieser Reihenfolge angeordnet: Temporal – Kausal – Modal – Lokal." },
+                        {
+                          type: "sentence_steps",
+                          items: [
+                            { label: "Grundgerüst", explanation: "Wer? Was tut die Person?", parts: [{ role: "Subjekt", text: "Ich" }, { role: "Verb", text: "fahre" }] },
+                            { label: "TE – Temporal", explanation: "Wann? – Zeitangabe", parts: [{ role: "Subjekt", text: "Ich" }, { role: "Verb", text: "fahre" }, { role: "TE", text: "heute" }] },
+                            { label: "KA – Kausal", explanation: "Warum? – Grund / Ursache", parts: [{ role: "Subjekt", text: "Ich" }, { role: "Verb", text: "fahre" }, { role: "TE", text: "heute" }, { role: "KA", text: "wegen des Regens" }] },
+                            { label: "MO – Modal", explanation: "Wie? – Art und Weise", parts: [{ role: "Subjekt", text: "Ich" }, { role: "Verb", text: "fahre" }, { role: "TE", text: "heute" }, { role: "KA", text: "wegen des Regens" }, { role: "MO", text: "mit dem Bus" }] },
+                            { label: "LO – Lokal", explanation: "Wo? Wohin? – Ortsangabe", parts: [{ role: "Subjekt", text: "Ich" }, { role: "Verb", text: "fahre" }, { role: "TE", text: "heute" }, { role: "KA", text: "wegen des Regens" }, { role: "MO", text: "mit dem Bus" }, { role: "LO", text: "zur Arbeit" }] }
+                          ]
+                        },
+                        { type: "text", tone: "success", value: "Ich fahre heute wegen des Regens mit dem Bus zur Arbeit." }
+                      ],
                     },
                   ],
                   null,
@@ -7638,6 +7652,7 @@ Antwort: A"
         reader.onload = function (e) {
           document.getElementById("rawShortcutJsonText").value =
             e.target.result;
+          previewShortcutJson();
           showToast("تمت قراءة ملف الاختصارات بنجاح!");
         };
         reader.readAsText(file);

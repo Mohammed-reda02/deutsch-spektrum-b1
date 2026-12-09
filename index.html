@@ -6252,21 +6252,9 @@ Antwort: A"
       }
     }
 </style>
-  <style>
-    /* The print document reuses the site's theme CSS. Override only the outer
-       paper canvas after those stylesheets; never target lesson cards/children. */
-    html:not(.dark) body > #contentViewport.print-document,
-    html.dark body > #contentViewport.print-document,
-    body > #contentViewport.print-document > #printContent {
-      background: #FFFFFF !important;
-      background-color: #FFFFFF !important;
-      background-image: none !important;
-      box-shadow: none !important;
-    }
-  </style>
 </head>
 <body>
-  <main id="contentViewport" class="print-document"><div id="printContent">${printMarkup}</div></main>
+  <main id="contentViewport" class="print-document" style="background:#FFFFFF!important;background-color:#FFFFFF!important;background-image:none!important;box-shadow:none!important"><div id="printContent" style="background:#FFFFFF!important;background-color:#FFFFFF!important;background-image:none!important">${printMarkup}</div></main>
   <script>
     window.addEventListener("load", function () {
       var ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();

@@ -8848,18 +8848,9 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
-        if (state === "AUTH_CHECKING") {
-          viewport.innerHTML = `
-            <section class="max-w-3xl mx-auto my-10 p-8 rounded-3xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-center">
-              <i class="fa-solid fa-spinner fa-spin text-3xl text-brand-700 mb-4"></i>
-              <h1 class="text-xl font-extrabold mb-2">SPEKTRUM DEUTSCH B1</h1>
-              <p class="text-sm text-slate-500">جاري التحقق من تسجيل الدخول...</p>
-            </section>`;
-          return;
-        }
         viewport.innerHTML = '<div class="p-8 text-center font-bold text-slate-500">جاري تحميل معاينة الموقع والفهرس...</div>';
         loadPublicVisitorContent().then(() => {
-          if (window.SPEKTRUM_AUTH_STATE !== "SIGNED_OUT" || !publicContentLoaded) return;
+          if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED" || !publicContentLoaded) return;
           currentViewMode = "home";
           renderHomeView();
         });
@@ -9246,6 +9237,8 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         signInWithPopup,
         signOut,
         onAuthStateChanged,
+        setPersistence,
+        browserLocalPersistence,
       } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-auth.js";
       import {
         getFirestore,
@@ -9368,8 +9361,15 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             flush();
           }, 1500);
         },
-        login() {
-          signInWithPopup(auth, new GoogleAuthProvider());
+        async login() {
+          try {
+            // Persist the Google session across browser restarts and reloads.
+            await setPersistence(auth, browserLocalPersistence);
+            await signInWithPopup(auth, new GoogleAuthProvider());
+          } catch (error) {
+            console.error("Persistent Google sign-in failed:", error);
+            setStatus("تعذر تثبيت تسجيل الدخول. حاول فتح الموقع في المتصفح مباشرة.");
+          }
         },
         logout() {
           signOut(auth);

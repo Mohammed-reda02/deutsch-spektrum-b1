@@ -2176,6 +2176,21 @@ Antwort: A"
           return null;
         }
 
+        // Keep the currently displayed cache intact while network requests are pending.
+        // Replace it only after all primary payloads have been fetched.
+        // 1. تحميل الدروس مباشرةً من data/book/Kapitel.json
+        const bookPath = "data/book/Kapitel.json";
+        const quizPath = "data/quiz/Fragen.json";
+        const shortcutsPath = "data/shortcuts/shortcuts.json";
+        // These independent payloads load concurrently to reduce startup wait.
+        const [bookJson, quizJson, directSc] = await Promise.all([
+          fetchDirectJson(bookPath),
+          fetchDirectJson(quizPath),
+          fetchDirectJson(shortcutsPath),
+        ]);
+
+        // Start a clean network snapshot only after requests finish, so cached
+        // content remains visible throughout background refresh.
         bookData = [];
         quizBank = {};
         shortcutsBank = { general: [] };
@@ -2189,16 +2204,6 @@ Antwort: A"
         GH_META.shas = {};
         GH_META.originals = {};
 
-        // 1. تحميل الدروس مباشرةً من data/book/Kapitel.json
-        const bookPath = "data/book/Kapitel.json";
-        const quizPath = "data/quiz/Fragen.json";
-        const shortcutsPath = "data/shortcuts/shortcuts.json";
-        // These independent payloads load concurrently to reduce startup wait.
-        const [bookJson, quizJson, directSc] = await Promise.all([
-          fetchDirectJson(bookPath),
-          fetchDirectJson(quizPath),
-          fetchDirectJson(shortcutsPath),
-        ]);
         if (bookJson) {
           const isArr = Array.isArray(bookJson);
           if (isArr) GH_META.bookArrayPath = bookPath;
@@ -8910,8 +8915,22 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
               if (changed && !isEditMode && window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
                 refreshChapterSelectDropdowns();
                 renderSidebarChapters();
-                if (currentViewMode === "home") renderHomeView();
+
+                // Refresh whichever page is currently open (including Shortcuts),
+                // while preserving the reader's scroll position and selected view.
+                const scroller = document.getElementById("mainContentArea");
+                const previousScrollTop = scroller ? scroller.scrollTop : 0;
+                const activeView = currentViewMode;
+                const preserveLesson = activeView === "book" && !isChapterIndexView;
+                switchViewMode(activeView, preserveLesson);
+                requestAnimationFrame(() => {
+                  const refreshedScroller = document.getElementById("mainContentArea");
+                  if (refreshedScroller) refreshedScroller.scrollTop = previousScrollTop;
+                  saveNavigationState();
+                });
               }
+            }).catch((error) => {
+              console.error("Background content refresh failed; cached content remains available:", error);
             });
           } else {
             await loadBookData();

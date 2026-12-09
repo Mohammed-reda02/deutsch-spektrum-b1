@@ -6623,3 +6623,15 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
     border-radius:10px !important;
   }
 }
+
+
+/* The compact Grammatikregel panel is fully German; use ADLaM Display there,
+   so modal verbs and other emphasized German forms match mixed Arabic/German text. */
+#contentViewport .grammatikregel-box,
+#printContent .grammatikregel-box,
+#singleChapterPrintRoot .grammatikregel-box,
+#contentViewport .grammatikregel-box *,
+#printContent .grammatikregel-box *,
+#singleChapterPrintRoot .grammatikregel-box * {
+  font-family:"ADLaM Display","Inter",sans-serif !important;
+}

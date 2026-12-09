@@ -602,7 +602,7 @@
           <button
             id="loginBtn"
             type="button"
-            onclick="window.CLOUD_SYNC?.login()"
+            onclick="window.openLoginPage?.()"
             class="px-3 h-10 rounded-xl bg-white text-slate-900 text-xs font-extrabold flex items-center gap-1.5 shadow"
           >
             <i class="fa-brands fa-google text-red-500"></i
@@ -3294,35 +3294,6 @@ Antwort: A"
       }
 
       function switchViewMode(mode, preserveBookLesson = false) {
-        if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") {
-          if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && publicContentLoaded) {
-            if (mode === "quiz" && Array.isArray(quizBank.k1) && quizBank.k1.length) {
-              currentViewMode = "quiz";
-              selectedQuizChapter = "k1";
-              initQuizSession("k1");
-              renderQuizView();
-              return;
-            }
-            if (mode === "home") {
-              currentViewMode = "home";
-              renderHomeView();
-              return;
-            }
-            if (mode === "progress") {
-              currentViewMode = "progress";
-              renderPublicProgressView();
-              return;
-            }
-            if (mode === "book") {
-              currentViewMode = "book";
-              isChapterIndexView = true;
-              renderChapterIndexPage();
-              return;
-            }
-          }
-          renderPublicRestrictedNotice();
-          return;
-        }
         currentViewMode = mode;
         updateModeButtonsUI();
         renderSidebarChapters();
@@ -3359,7 +3330,7 @@ Antwort: A"
               <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 text-amber-700 dark:text-amber-300 flex items-center justify-center text-2xl"><i class="fa-solid fa-lock"></i></div>
               <h2 class="font-extrabold text-xl mb-2">المحتوى ده متاح للطلاب المسجلين</h2>
               <p class="text-sm leading-7 text-slate-500 dark:text-slate-300 mb-5">كزائر تقدر تتصفح الصفحة الرئيسية وMein Fortschritt والفهرس الكامل، وتشوف معاينة Kapitel 1. باقي الدروس والاختبارات متاحة بعد تسجيل الدخول والتفعيل.</p>
-              <button type="button" onclick="window.CLOUD_SYNC?.login()" class="px-5 py-3 rounded-xl bg-brand-800 text-white font-extrabold"><i class="fa-brands fa-google mr-1"></i> تسجيل الدخول بحساب Google</button>
+              <button type="button" onclick="window.openLoginPage?.()" class="px-5 py-3 rounded-xl bg-brand-800 text-white font-extrabold"><i class="fa-brands fa-google mr-1"></i> تسجيل الدخول بحساب Google</button>
             </section>
           </div>`;
       }
@@ -3546,7 +3517,7 @@ Antwort: A"
       function renderPrivacyPolicyPage() {
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
-        viewport.innerHTML = '<div class="space-y-5"><nav class="book-page rounded-2xl p-3 border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-3"><button type="button" onclick="renderHomeView()" class="px-4 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold"><i class="fa-solid fa-arrow-right ml-1"></i> العودة للرئيسية</button><span class="text-xs font-bold text-slate-500 dark:text-slate-400">Privacy Policy • v1.0</span></nav><section class="max-w-4xl mx-auto book-page rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700"><div class="mb-6 text-center"><div class="w-14 h-14 mx-auto mb-3 rounded-2xl bg-brand-50 dark:bg-slate-900 text-brand-700 dark:text-amber-300 flex items-center justify-center text-2xl"><i class="fa-solid fa-shield-halved"></i></div><h1 class="text-2xl font-extrabold">سياسة الخصوصية</h1><p class="text-sm text-slate-500 mt-1">Spektrum Deutsch B1</p><p class="text-xs text-slate-400 mt-2">آخر تحديث: 6 ديسمبر 2026 • الإصدار 1.0</p></div>' + renderPrivacyPolicyContent() + '</section></div>';
+        viewport.innerHTML = '<div class="space-y-5"><nav class="book-page rounded-2xl p-3 border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-3"><button type="button" onclick="returnFromPrivacyPolicy()" class="px-4 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold"><i class="fa-solid fa-arrow-right ml-1"></i> العودة للرئيسية</button><span class="text-xs font-bold text-slate-500 dark:text-slate-400">Privacy Policy • v1.0</span></nav><section class="max-w-4xl mx-auto book-page rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700"><div class="mb-6 text-center"><div class="w-14 h-14 mx-auto mb-3 rounded-2xl bg-brand-50 dark:bg-slate-900 text-brand-700 dark:text-amber-300 flex items-center justify-center text-2xl"><i class="fa-solid fa-shield-halved"></i></div><h1 class="text-2xl font-extrabold">سياسة الخصوصية</h1><p class="text-sm text-slate-500 mt-1">Spektrum Deutsch B1</p><p class="text-xs text-slate-400 mt-2">آخر تحديث: 6 ديسمبر 2026 • الإصدار 1.0</p></div>' + renderPrivacyPolicyContent() + '</section></div>';
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
       window.renderPrivacyPolicyPage = renderPrivacyPolicyPage;
@@ -4295,10 +4266,6 @@ function normalizeMixedDirectionSubtree(root) {
       }
 
       function renderSingleChapter(chId) {
-        if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && bookData.length && chId !== bookData[0].id) {
-          renderPublicRestrictedNotice();
-          return;
-        }
         if (!bookData.length) {
           document.getElementById("contentViewport").innerHTML =
             '<div class="bg-white dark:bg-slate-800 rounded-2xl p-10 text-center border border-slate-200 dark:border-slate-700"><p class="font-bold">Keine Kapitel vorhanden. Öffnen Sie das Bearbeitungsmenü und fügen Sie ein neues Kapitel hinzu.</p></div>';
@@ -4727,10 +4694,6 @@ function normalizeMixedDirectionSubtree(root) {
 
       // ==================== QUIZ & EXAM ENGINE ====================
       function selectQuizChapter(chId) {
-        if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && chId !== "k1") {
-          renderPublicRestrictedNotice();
-          return;
-        }
         selectedQuizChapter = chId;
         initQuizSession(chId);
         renderSidebarChapters();
@@ -5467,10 +5430,6 @@ function normalizeMixedDirectionSubtree(root) {
 
       // ==================== GLOBAL SEARCH ====================
       function handleGlobalSearch(query) {
-        if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") {
-          renderPublicAuthGate(window.SPEKTRUM_AUTH_STATE || "AUTH_CHECKING");
-          return;
-        }
         const clearBtn = document.getElementById("clearSearchBtn");
         const q = (query || "").trim().toLowerCase();
         if (!q) {
@@ -8800,118 +8759,133 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         if (publicContentLoading || publicContentLoaded) return;
         publicContentLoading = true;
         try {
-          const path = "data/book/Kapitel.json";
-          const urls = [
-            "./" + path,
-            `https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${path}`,
-          ];
-          let source = null;
-          for (const url of urls) {
-            try {
-              const response = await fetch(url + (url.includes("?") ? "&" : "?") + "t=" + Date.now());
-              if (response.ok) {
-                source = await response.json();
-                break;
-              }
-            } catch (error) {
-              console.warn("Public chapter index load failed:", error);
-            }
+          // Guests load the same public learning content as signed-in users.
+          // Authentication is only needed for cloud progress synchronization.
+          const hasCache = hydrateFromCache();
+          const loaded = await loadBookData();
+          if (!loaded && (!hasCache || !Array.isArray(bookData) || !bookData.length)) {
+            throw new Error("Public learning content is unavailable.");
           }
-          if (!Array.isArray(source) || !source.length) {
-            throw new Error("Public chapter index is empty or unavailable.");
-          }
-
-          const sorted = source.filter(Boolean).slice().sort((a, b) => {
-            const na = parseInt(String(a.id || "").replace(/\D/g, ""), 10) || 999;
-            const nb = parseInt(String(b.id || "").replace(/\D/g, ""), 10) || 999;
-            return na - nb;
-          });
-          const publicBookData = sorted.map((chapter, index) => {
-            const indexOnly = {
-              id: String(chapter.id || `k${index + 1}`).toLowerCase(),
-              code: chapter.code || `K${index + 1}`,
-              titleDe: chapter.titleDe || `Kapitel ${index + 1}`,
-              titleAr: chapter.titleAr || "",
-              curriculumTopics: chapter.curriculumTopics || "",
-              rules: (Array.isArray(chapter.rules) ? chapter.rules : []).map((rule, ruleIndex) => ({
-                num: rule.num ?? ruleIndex + 1,
-                titleDe: rule.titleDe || "",
-                titleAr: rule.titleAr || "",
-              })),
-              dialogues: [],
-              structures: [],
-            };
-            return index === 0
-              ? {
-                  ...chapter,
-                  id: indexOnly.id,
-                  code: indexOnly.code,
-                  titleDe: indexOnly.titleDe,
-                  titleAr: indexOnly.titleAr,
-                }
-              : indexOnly;
-          });
-          const previewPath = "data/quiz/guest-preview-k1.json";
-          const previewUrls = [
-            "./" + previewPath,
-            `https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${previewPath}`,
-          ];
-          let previewQuestions = [];
-          for (const url of previewUrls) {
-            try {
-              const response = await fetch(url + (url.includes("?") ? "&" : "?") + "t=" + Date.now());
-              if (!response.ok) continue;
-              const previewData = await response.json();
-              if (previewData && Array.isArray(previewData.k1)) {
-                previewQuestions = previewData.k1;
-                break;
-              }
-            } catch (error) {
-              console.warn("Guest Kapitel 1 preview load failed:", error);
-            }
-          }
-          // Guests receive only the dedicated K1 preview bank, never the full quiz bank.
-          // If Firebase restored a signed-in session while the public preview was loading,
-          // discard this guest payload instead of overwriting authenticated app data.
           if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") return;
-          bookData = publicBookData;
-          quizBank = { k1: previewQuestions };
-          shortcutsBank = { general: [] };
-          customChapterHTML = {};
           currentChapterId = bookData[0]?.id || null;
-          selectedQuizChapter = "k1";
+          selectedQuizChapter = currentChapterId || "k1";
+          refreshChapterSelectDropdowns();
+          restoreNavigationState();
           publicContentLoaded = true;
         } catch (error) {
           console.error("Public visitor content failed to load:", error);
           const viewport = document.getElementById("contentViewport");
           if (viewport) viewport.innerHTML = `
             <section class="max-w-3xl mx-auto my-10 p-6 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-center">
-              <h2 class="font-extrabold text-lg mb-2">تعذر تحميل الفهرس</h2>
-              <p class="text-sm text-slate-500 dark:text-slate-300 mb-4">تأكد من اتصال الإنترنت ثم أعد تحميل الصفحة.</p>
+              <h2 class="font-extrabold text-lg mb-2">تعذر تحميل المحتوى</h2>
+              <p class="text-sm text-slate-500 dark:text-slate-300 mb-4">تأكد من اتصال الإنترنت ثم أعد المحاولة.</p>
               <button onclick="renderPublicAuthGate('SIGNED_OUT')" class="px-4 py-2 rounded-xl bg-brand-800 text-white text-sm font-bold">إعادة المحاولة</button>
             </section>`;
-        } finally {
-          publicContentLoading = false;
-        }
+        } finally { publicContentLoading = false; }
       }
 
       function renderPublicAuthGate(state = "SIGNED_OUT") {
         const sidebar = document.getElementById("sidebarNav");
         const search = document.getElementById("globalSearchInput");
-        // Visitors keep the sidebar so they can reach Login and the Admin entry.
-        // Content permissions are enforced by the guest view guards, not by hiding navigation.
         if (sidebar) sidebar.style.display = "";
-        if (search && search.parentElement) search.parentElement.style.display = "none";
-
+        if (search && search.parentElement) search.parentElement.style.display = "";
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
-        viewport.innerHTML = '<div class="p-8 text-center font-bold text-slate-500">جاري تحميل معاينة الموقع والفهرس...</div>';
+        viewport.innerHTML = '<div class="p-8 text-center font-bold text-slate-500">جاري تحميل محتوى الموقع...</div>';
         loadPublicVisitorContent().then(() => {
           if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED" || !publicContentLoaded) return;
-          currentViewMode = "home";
+          currentViewMode = currentViewMode || "home";
           renderHomeView();
+          showWelcomePromptOnce();
         });
       }
+
+      const WELCOME_CHOICE_KEY = SITE_CONFIG.ID + "_WELCOME_CHOICE";
+      const PRIVACY_CONSENT_KEY = SITE_CONFIG.ID + "_PRIVACY_CONSENT";
+      let privacyPolicyReturnToLogin = false;
+
+      function showWelcomePromptOnce() {
+        try { if (localStorage.getItem(WELCOME_CHOICE_KEY)) return; } catch (error) {}
+        if (document.getElementById("spektrumWelcomeChoice")) return;
+        const overlay = document.createElement("div");
+        overlay.id = "spektrumWelcomeChoice";
+        overlay.className = "fixed inset-0 z-[9999] flex items-center justify-center bg-slate-950/70 p-4";
+        overlay.innerHTML = `
+          <section class="w-full max-w-lg rounded-3xl bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-2xl border border-slate-200 dark:border-slate-700 text-center">
+            <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-brand-50 dark:bg-slate-800 text-brand-700 dark:text-amber-300 flex items-center justify-center text-2xl"><i class="fa-solid fa-book-open"></i></div>
+            <h2 class="text-xl font-extrabold mb-3">أهلاً بيك في Spektrum Deutsch</h2>
+            <p class="text-sm leading-7 text-slate-600 dark:text-slate-300 mb-6">تقدر تستخدم الموقع بدون حساب. سجّل دخولك عشان تقدمك ونتائجك يتحفظوا على حسابك وتقدر تتابعهم من أي جهاز، أو اختار الحفظ محليًا على المتصفح الحالي فقط.</p>
+            <div class="grid gap-3">
+              <button type="button" onclick="chooseCloudSaving()" class="w-full px-5 py-3 rounded-xl bg-brand-800 hover:bg-brand-700 text-white font-extrabold"><i class="fa-brands fa-google ml-1"></i> تسجيل الدخول وحفظ التقدم سحابيًا</button>
+              <button type="button" onclick="chooseLocalSaving()" class="w-full px-5 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-100 font-extrabold">الحفظ محليًا على المتصفح</button>
+            </div>
+            <p class="text-[11px] text-slate-400 mt-4">الحفظ المحلي لا ينتقل تلقائيًا إلى جهاز أو متصفح آخر.</p>
+          </section>`;
+        document.body.appendChild(overlay);
+      }
+      function chooseLocalSaving() {
+        try { localStorage.setItem(WELCOME_CHOICE_KEY, "local"); } catch (error) {}
+        document.getElementById("spektrumWelcomeChoice")?.remove();
+        showToast("هيتم حفظ تقدمك على المتصفح ده فقط.");
+      }
+      function chooseCloudSaving() {
+        try { localStorage.setItem(WELCOME_CHOICE_KEY, "cloud"); } catch (error) {}
+        document.getElementById("spektrumWelcomeChoice")?.remove();
+        renderLoginPage();
+      }
+      function openLoginPage() {
+        try { if (!localStorage.getItem(WELCOME_CHOICE_KEY)) localStorage.setItem(WELCOME_CHOICE_KEY, "cloud"); } catch (error) {}
+        renderLoginPage();
+      }
+      function renderLoginPage() {
+        privacyPolicyReturnToLogin = false;
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport) return;
+        viewport.innerHTML = `
+          <section class="max-w-xl mx-auto my-8 book-page rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700">
+            <div class="text-center mb-6">
+              <div class="w-14 h-14 mx-auto mb-3 rounded-2xl bg-brand-50 dark:bg-slate-900 text-brand-700 dark:text-amber-300 flex items-center justify-center text-2xl"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+              <h2 class="text-2xl font-extrabold mb-2">حفظ تقدمك ومتابعته</h2>
+              <p class="text-sm leading-7 text-slate-500 dark:text-slate-300">سجّل الدخول أو أنشئ حسابًا باستخدام Google لمزامنة تقدمك ونتائجك بين أجهزتك.</p>
+            </div>
+            <label class="flex items-start gap-3 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer mb-4">
+              <input id="privacyConsentCheck" type="checkbox" class="mt-1 w-5 h-5 accent-blue-700" onchange="togglePrivacyConsentButton()">
+              <span class="text-sm leading-7 text-slate-700 dark:text-slate-200">قرأت <button type="button" onclick="openPrivacyPolicyFromLogin()" class="font-extrabold text-brand-700 dark:text-amber-400 underline">سياسة الخصوصية</button> وأوافق على معالجة بيانات الحساب والتقدم الدراسي وفقًا لما هو موضح فيها.</span>
+            </label>
+            <button id="loginWithGoogleBtn" type="button" disabled onclick="submitLoginWithConsent()" class="w-full px-5 py-3 rounded-xl bg-slate-300 text-slate-500 cursor-not-allowed font-extrabold"><i class="fa-brands fa-google ml-1"></i> تسجيل الدخول أو إنشاء حساب باستخدام Google</button>
+            <button type="button" onclick="switchViewMode('home')" class="w-full mt-3 px-5 py-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-bold">العودة للموقع بدون تسجيل</button>
+            <p class="text-xs text-slate-400 text-center mt-4">تقدر تستخدم كل محتوى الموقع حتى لو اخترت عدم تسجيل الدخول.</p>
+          </section>`;
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      function togglePrivacyConsentButton() {
+        const check = document.getElementById("privacyConsentCheck");
+        const button = document.getElementById("loginWithGoogleBtn");
+        if (!check || !button) return;
+        button.disabled = !check.checked;
+        button.className = check.checked
+          ? "w-full px-5 py-3 rounded-xl bg-brand-800 hover:bg-brand-700 text-white font-extrabold"
+          : "w-full px-5 py-3 rounded-xl bg-slate-300 text-slate-500 cursor-not-allowed font-extrabold";
+      }
+      function submitLoginWithConsent() {
+        const check = document.getElementById("privacyConsentCheck");
+        if (!check || !check.checked) { showToast("لازم توافق على سياسة الخصوصية قبل تسجيل الدخول."); return; }
+        const consent = { version: "1.0", acceptedAt: new Date().toISOString() };
+        try { localStorage.setItem(PRIVACY_CONSENT_KEY, JSON.stringify(consent)); } catch (error) {}
+        window.CLOUD_SYNC?.login();
+      }
+      function openPrivacyPolicyFromLogin() { privacyPolicyReturnToLogin = true; renderPrivacyPolicyPage(); }
+      function returnFromPrivacyPolicy() {
+        if (privacyPolicyReturnToLogin) { privacyPolicyReturnToLogin = false; renderLoginPage(); }
+        else renderHomeView();
+      }
+      window.openLoginPage = openLoginPage;
+      window.chooseLocalSaving = chooseLocalSaving;
+      window.chooseCloudSaving = chooseCloudSaving;
+      window.togglePrivacyConsentButton = togglePrivacyConsentButton;
+      window.submitLoginWithConsent = submitLoginWithConsent;
+      window.openPrivacyPolicyFromLogin = openPrivacyPolicyFromLogin;
+      window.returnFromPrivacyPolicy = returnFromPrivacyPolicy;
 
       function renderPublicProgressView() {
         const viewport = document.getElementById("contentViewport");
@@ -9420,6 +9394,10 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         },
         async login() {
           try {
+            if (!localStorage.getItem(SITE_CONFIG.ID + "_PRIVACY_CONSENT")) {
+              window.openLoginPage?.();
+              return;
+            }
             // Persist the Google session across browser restarts and reloads.
             await setPersistence(auth, browserLocalPersistence);
             await signInWithPopup(auth, new GoogleAuthProvider());
@@ -9462,7 +9440,13 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           const cloudData = snap.exists() ? snap.data() : {};
           const merged = merge(readLocal(), cloudData);
           localStorage.setItem(LS_KEY, JSON.stringify(merged));
-          await setDoc(ref(), { ...merged, updatedAt: Date.now() }, { merge: true });
+          let privacyConsent = null;
+          try { privacyConsent = JSON.parse(localStorage.getItem(SITE_CONFIG.ID + "_PRIVACY_CONSENT") || "null"); } catch (error) {}
+          await setDoc(ref(), {
+            ...merged,
+            ...(privacyConsent ? { privacyConsent } : {}),
+            updatedAt: Date.now(),
+          }, { merge: true });
           ready = true;
           renderSidebarChapters();
           renderMainViewport();

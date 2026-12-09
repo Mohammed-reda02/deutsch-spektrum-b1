@@ -6480,3 +6480,274 @@ html:not(.dark):not([data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-c
     print-color-adjust: exact !important;
   }
 }
+
+
+/* =========================================================
+   Unified bilingual grammar typography and spacing
+   German fragments inside Arabic explanations use ADLaM Display.
+   Standalone German titles remain in the existing project font.
+   ========================================================= */
+
+/* German fragments isolated by normalizeMixedDirectionSubtree(). */
+#contentViewport .mixed-content bdi.mixed-ltr,
+#printContent .mixed-content bdi.mixed-ltr,
+#singleChapterPrintRoot .mixed-content bdi.mixed-ltr,
+#contentViewport .mixed-content .mixed-ltr,
+#printContent .mixed-content .mixed-ltr,
+#singleChapterPrintRoot .mixed-content .mixed-ltr,
+#contentViewport .ar-text bdi.mixed-ltr,
+#printContent .ar-text bdi.mixed-ltr,
+#singleChapterPrintRoot .ar-text bdi.mixed-ltr,
+#contentViewport .ar-text .mixed-ltr,
+#printContent .ar-text .mixed-ltr,
+#singleChapterPrintRoot .ar-text .mixed-ltr,
+#contentViewport .mixed-content bdi[dir="ltr"],
+#printContent .mixed-content bdi[dir="ltr"],
+#singleChapterPrintRoot .mixed-content bdi[dir="ltr"],
+#contentViewport .mixed-content [lang="de"],
+#printContent .mixed-content [lang="de"],
+#singleChapterPrintRoot .mixed-content [lang="de"],
+#contentViewport .ar-text [lang="de"],
+#printContent .ar-text [lang="de"],
+#singleChapterPrintRoot .ar-text [lang="de"] {
+  font-family:"ADLaM Display","Inter",sans-serif !important;
+  direction:ltr !important;
+  unicode-bidi:isolate !important;
+  font-synthesis:none;
+  display:inline-block;
+  margin-inline:.18em;
+  padding-inline:.025em;
+}
+
+/* Highlighted German verbs/terms inside the small grammar explanation panel. */
+#contentViewport .grammatikregel-box b,
+#contentViewport .grammatikregel-box strong,
+#contentViewport .grammatikregel-box em,
+#contentViewport .grammatikregel-box mark,
+#contentViewport .grammatikregel-box code,
+#printContent .grammatikregel-box b,
+#printContent .grammatikregel-box strong,
+#printContent .grammatikregel-box em,
+#printContent .grammatikregel-box mark,
+#printContent .grammatikregel-box code,
+#singleChapterPrintRoot .grammatikregel-box b,
+#singleChapterPrintRoot .grammatikregel-box strong,
+#singleChapterPrintRoot .grammatikregel-box em,
+#singleChapterPrintRoot .grammatikregel-box mark,
+#singleChapterPrintRoot .grammatikregel-box code {
+  font-family:"ADLaM Display","Inter",sans-serif !important;
+}
+
+/* Ensure clear breathing room between adjacent Arabic and German inline runs. */
+#contentViewport .mixed-content bdi.mixed-ltr,
+#printContent .mixed-content bdi.mixed-ltr,
+#singleChapterPrintRoot .mixed-content bdi.mixed-ltr,
+#contentViewport .ar-text bdi.mixed-ltr,
+#printContent .ar-text bdi.mixed-ltr,
+#singleChapterPrintRoot .ar-text bdi.mixed-ltr {
+  margin-inline:.2em !important;
+  vertical-align:baseline;
+}
+
+/* Consistent rule title order: German first, Arabic directly underneath. */
+#contentViewport .grammar-rule-title-stack,
+#printContent .grammar-rule-title-stack,
+#singleChapterPrintRoot .grammar-rule-title-stack {
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:flex-start !important;
+  justify-content:center !important;
+  gap:.08em !important;
+  min-width:0 !important;
+}
+#contentViewport .grammar-rule-title-de,
+#printContent .grammar-rule-title-de,
+#singleChapterPrintRoot .grammar-rule-title-de {
+  order:0 !important;
+  display:block !important;
+  direction:ltr !important;
+  text-align:left !important;
+  margin:0 !important;
+}
+#contentViewport .grammar-rule-title-ar,
+#printContent .grammar-rule-title-ar,
+#singleChapterPrintRoot .grammar-rule-title-ar {
+  order:1 !important;
+  display:block !important;
+  direction:rtl !important;
+  text-align:right !important;
+  color:#168B83 !important;
+  margin:0 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-title-ar,
+html:is(.dark,[data-theme="dark"]) #printContent .grammar-rule-title-ar,
+html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-ar {
+  color:#5EEAD4 !important;
+}
+
+/* Rule number badge stretches to the full combined height of both title lines. */
+#contentViewport .grammar-rule-title-group,
+#printContent .grammar-rule-title-group,
+#singleChapterPrintRoot .grammar-rule-title-group {
+  align-items:stretch !important;
+  gap:.65rem !important;
+}
+#contentViewport .grammar-rule-title-group > span:first-child,
+#printContent .grammar-rule-title-group > span:first-child,
+#singleChapterPrintRoot .grammar-rule-title-group > span:first-child {
+  box-sizing:border-box !important;
+  align-self:stretch !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  width:2.8rem !important;
+  min-width:2.8rem !important;
+  height:auto !important;
+  min-height:100% !important;
+  padding:.25rem .35rem !important;
+  border-radius:14px !important;
+  line-height:1.1 !important;
+  font-size:1rem !important;
+  flex:0 0 2.8rem !important;
+}
+@media print {
+  #printContent .grammar-rule-title-group,
+  #singleChapterPrintRoot .grammar-rule-title-group {
+    align-items:stretch !important;
+  }
+  #printContent .grammar-rule-title-group > span:first-child,
+  #singleChapterPrintRoot .grammar-rule-title-group > span:first-child {
+    width:2.5rem !important;
+    min-width:2.5rem !important;
+    flex-basis:2.5rem !important;
+    border-radius:10px !important;
+  }
+}
+
+/* Precise Grammatikregel typography:
+   ordinary German explanation and heading/icon keep Inter;
+   only emphasized German forms/examples use ADLaM Display. */
+#contentViewport .grammatikregel-box,
+#printContent .grammatikregel-box,
+#singleChapterPrintRoot .grammatikregel-box,
+#contentViewport .grammatikregel-box > span,
+#printContent .grammatikregel-box > span,
+#singleChapterPrintRoot .grammatikregel-box > span {
+  font-family:"Inter","Plus Jakarta Sans","Segoe UI",Arial,sans-serif !important;
+}
+#contentViewport .grammatikregel-box b,
+#contentViewport .grammatikregel-box strong,
+#contentViewport .grammatikregel-box em,
+#contentViewport .grammatikregel-box mark,
+#contentViewport .grammatikregel-box code,
+#printContent .grammatikregel-box b,
+#printContent .grammatikregel-box strong,
+#printContent .grammatikregel-box em,
+#printContent .grammatikregel-box mark,
+#printContent .grammatikregel-box code,
+#singleChapterPrintRoot .grammatikregel-box b,
+#singleChapterPrintRoot .grammatikregel-box strong,
+#singleChapterPrintRoot .grammatikregel-box em,
+#singleChapterPrintRoot .grammatikregel-box mark,
+#singleChapterPrintRoot .grammatikregel-box code {
+  font-family:"ADLaM Display","Inter",sans-serif !important;
+}
+/* The Font Awesome information icon must retain its icon font. */
+#contentViewport .grammatikregel-box > span i,
+#printContent .grammatikregel-box > span i,
+#singleChapterPrintRoot .grammatikregel-box > span i {
+  font-family:"Font Awesome 6 Free" !important;
+}
+
+/* LTR runs in ordinary Grammatikregel prose stay Inter; marked examples stay ADLaM. */
+#contentViewport .grammatikregel-box bdi.mixed-ltr,
+#printContent .grammatikregel-box bdi.mixed-ltr,
+#singleChapterPrintRoot .grammatikregel-box bdi.mixed-ltr {
+  font-family:"Inter","Plus Jakarta Sans","Segoe UI",Arial,sans-serif !important;
+}
+#contentViewport .grammatikregel-box b strong bdi.mixed-ltr,
+#contentViewport .grammatikregel-box strong bdi.mixed-ltr,
+#contentViewport .grammatikregel-box em bdi.mixed-ltr,
+#contentViewport .grammatikregel-box mark bdi.mixed-ltr,
+#contentViewport .grammatikregel-box code bdi.mixed-ltr,
+#printContent .grammatikregel-box b strong bdi.mixed-ltr,
+#printContent .grammatikregel-box strong bdi.mixed-ltr,
+#printContent .grammatikregel-box em bdi.mixed-ltr,
+#printContent .grammatikregel-box mark bdi.mixed-ltr,
+#printContent .grammatikregel-box code bdi.mixed-ltr,
+#singleChapterPrintRoot .grammatikregel-box b strong bdi.mixed-ltr,
+#singleChapterPrintRoot .grammatikregel-box strong bdi.mixed-ltr,
+#singleChapterPrintRoot .grammatikregel-box em bdi.mixed-ltr,
+#singleChapterPrintRoot .grammatikregel-box mark bdi.mixed-ltr,
+#singleChapterPrintRoot .grammatikregel-box code bdi.mixed-ltr {
+  font-family:"ADLaM Display","Inter",sans-serif !important;
+}
+
+/* Final typography audit: only German runs inside Arabic explanations use ADLaM. */
+#contentViewport .mixed-content bdi.mixed-ltr,
+#printContent .mixed-content bdi.mixed-ltr,
+#singleChapterPrintRoot .mixed-content bdi.mixed-ltr,
+#contentViewport .ar-text bdi.mixed-ltr,
+#printContent .ar-text bdi.mixed-ltr,
+#singleChapterPrintRoot .ar-text bdi.mixed-ltr,
+#contentViewport .mixed-content .mixed-ltr,
+#printContent .mixed-content .mixed-ltr,
+#singleChapterPrintRoot .mixed-content .mixed-ltr,
+#contentViewport .ar-text .mixed-ltr,
+#printContent .ar-text .mixed-ltr,
+#singleChapterPrintRoot .ar-text .mixed-ltr {
+  font-family:"ADLaM Display",sans-serif !important;
+  direction:ltr !important;
+  unicode-bidi:isolate !important;
+  display:inline-block;
+  margin-inline:.2em !important;
+}
+/* Standalone German remains Inter throughout the rest of the lesson/site. */
+#contentViewport .de-text,
+#printContent .de-text,
+#singleChapterPrintRoot .de-text,
+#contentViewport .grammar-rule-title-de,
+#printContent .grammar-rule-title-de,
+#singleChapterPrintRoot .grammar-rule-title-de,
+#contentViewport [lang="de"]:not(.mixed-ltr):not(.grammar-de-example),
+#printContent [lang="de"]:not(.mixed-ltr):not(.grammar-de-example),
+#singleChapterPrintRoot [lang="de"]:not(.mixed-ltr):not(.grammar-de-example) {
+  font-family:"Inter","Plus Jakarta Sans","Segoe UI",Arial,sans-serif !important;
+}
+/* Grammatikregel ordinary prose and heading stay Inter; wrapped German examples/forms use ADLaM. */
+#contentViewport .grammatikregel-box,
+#printContent .grammatikregel-box,
+#singleChapterPrintRoot .grammatikregel-box,
+#contentViewport .grammatikregel-box > span,
+#printContent .grammatikregel-box > span,
+#singleChapterPrintRoot .grammatikregel-box > span {
+  font-family:"Inter","Plus Jakarta Sans","Segoe UI",Arial,sans-serif !important;
+}
+#contentViewport .grammatikregel-box .grammar-de-example,
+#printContent .grammatikregel-box .grammar-de-example,
+#singleChapterPrintRoot .grammatikregel-box .grammar-de-example {
+  font-family:"ADLaM Display",sans-serif !important;
+  direction:ltr !important;
+  unicode-bidi:isolate !important;
+  display:inline-block;
+  margin-inline:.16em;
+}
+#contentViewport .grammatikregel-box > span i,
+#printContent .grammatikregel-box > span i,
+#singleChapterPrintRoot .grammatikregel-box > span i {
+  font-family:"Font Awesome 6 Free" !important;
+}
+
+
+/* PRINT PAGE CANVAS ONLY: remove the theme-colored page surface, not content cards. */
+@media print {
+  /* The outer lesson wrapper is the paper canvas. Keep every child card,
+     grammar rule, explanation panel, table, and cover background untouched. */
+  #printContent > .space-y-6,
+  #contentViewport > .space-y-6 {
+    background: #FFFFFF !important;
+    background-color: #FFFFFF !important;
+    background-image: none !important;
+    box-shadow: none !important;
+  }
+}

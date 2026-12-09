@@ -3469,7 +3469,7 @@ Antwort: A"
 
       function renderGrammarRuleExplanation(rawText) {
         const escaped = escapeA2Html(String(rawText ?? ""));
-        return escaped.replace(/\\([^()]*[A-Za-zÄÖÜäöüß][^()]*\\)|„[^“]*[A-Za-zÄÖÜäöüß][^“]*“|&quot;[^&]*[A-Za-zÄÖÜäöüß][^&]*&quot;/g, (match) =>
+        return escaped.replace(/\([^()]*[A-Za-zÄÖÜäöüß][^()]*\)|„[^“]*[A-Za-zÄÖÜäöüß][^“]*“|&quot;[^&]*[A-Za-zÄÖÜäöüß][^&]*&quot;/g, (match) =>
           `<span class="grammar-de-example" dir="ltr" lang="de">${match}</span>`
         );
       }

@@ -1707,15 +1707,22 @@ Antwort: A"
               </div>
               <textarea
                 id="rawShortcutJsonText"
-                rows="4"
+                rows="7"
                 dir="ltr"
-                placeholder='[{"title":"Artikel-Trick (-ung, -heit)","body":"Alle Nomen auf -ung, -heit, -keit sind immer feminin (die).","ex":"die Übung, die Freiheit"}]'
+                oninput="previewShortcutJson()"
+                placeholder='[{"title":"TE-KA-MO-LO","type":"hybrid","content":[{"type":"text","value":"ترتيب مكملات الجملة"},{"type":"sentence_steps","items":[{"label":"Subjekt + Verb","parts":[{"text":"Ich","role":"Subjekt"},{"text":"fahre","role":"Verb"}]}]}]}]'
                 class="w-full p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-mono text-xs"
               ></textarea>
-              <p class="text-[11px] text-slate-500 dark:text-slate-400">
-                يمكنك لصق كائن واحد أو مصفوفة اختصارات [ { ... }, { ... } ] ليتم
-                استيرادها دفعة واحدة[cite: 1].
-              </p>
+              <div class="flex items-center justify-between gap-2">
+                <p class="text-[11px] text-slate-500 dark:text-slate-400">
+                  JSON يدعم الآن النصوص والجداول والصور والمخططات التعليمية. الصيغ القديمة تظل مدعومة.
+                </p>
+                <button type="button" onclick="previewShortcutJson()" class="shrink-0 px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-[11px] font-bold">معاينة JSON</button>
+              </div>
+              <div id="shortcutJsonPreview" class="hidden rounded-xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50/60 dark:bg-slate-900 p-3 space-y-2">
+                <div class="text-[11px] font-extrabold text-indigo-700 dark:text-indigo-300">معاينة قبل الحفظ</div>
+                <div id="shortcutJsonPreviewContent"></div>
+              </div>
             </div>
 
             <div
@@ -4466,6 +4473,61 @@ Antwort: A"
           .join("");
       }
 
+      // Rich shortcut renderer. Legacy title/body/ex items remain supported.
+      function renderShortcutRichContent(sc) {
+        const blocks = Array.isArray(sc.content) ? sc.content : [];
+        if (!blocks.length) {
+          return `<div class="mixed-content shortcut-body text-sm text-slate-700 dark:text-slate-200 leading-relaxed">${renderShortcutMixedText(sc.body || "")}</div>
+            ${sc.ex ? `<div class="mixed-content shortcut-example text-xs text-slate-500 dark:text-slate-400 border-r-2 border-purple-400 pr-2.5 pt-1">${renderShortcutMixedText(sc.ex)}</div>` : ""}`;
+        }
+        return blocks.map((block) => {
+          if (!block || typeof block !== "object") return "";
+          if (block.type === "text" || block.type === "note") {
+            const value = block.value || block.text || "";
+            const tone = block.tone === "warning" ? "amber" : block.tone === "success" ? "emerald" : block.tone === "info" ? "sky" : "indigo";
+            return `<div class="rounded-xl border border-${tone}-200 dark:border-${tone}-900 bg-${tone}-50 dark:bg-${tone}-950/30 p-3 text-sm leading-relaxed">${renderShortcutMixedText(value)}</div>`;
+          }
+          if (block.type === "image") {
+            const src = String(block.src || block.url || "");
+            const safeSrc = /^(https?:\/\/|assets\/|\.\/|\/)/i.test(src) ? escapeA2Html(src) : "";
+            if (!safeSrc) return "";
+            return `<figure class="space-y-1.5"><img src="${safeSrc}" alt="${escapeA2Html(block.alt || sc.title || "Shortcut illustration")}" loading="lazy" class="w-full max-h-[620px] object-contain rounded-xl border border-slate-200 dark:border-slate-700 bg-white" />${block.caption ? `<figcaption class="text-xs text-center text-slate-500">${renderShortcutMixedText(block.caption)}</figcaption>` : ""}</figure>`;
+          }
+          if (block.type === "table") {
+            const cols = Array.isArray(block.columns) ? block.columns : [];
+            const rows = Array.isArray(block.rows) ? block.rows : [];
+            if (!cols.length) return "";
+            return `<div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700"><table class="w-full text-sm border-collapse"><thead><tr class="bg-indigo-100 dark:bg-slate-700">${cols.map(c => `<th class="p-2 text-center font-extrabold">${renderShortcutMixedText(typeof c === "string" ? c : c.label || "")}</th>`).join("")}</tr></thead><tbody>${rows.map((row,ri) => `<tr class="${ri % 2 ? "bg-slate-50 dark:bg-slate-800/60" : "bg-white dark:bg-slate-900"}">${(Array.isArray(row) ? row : []).map(cell => `<td class="p-2 border-t border-slate-200 dark:border-slate-700 align-top">${renderShortcutMixedText(String(cell ?? ""))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+          }
+          if (block.type === "sentence_steps") {
+            const steps = Array.isArray(block.items) ? block.items : [];
+            const roleColors = {Subjekt:"bg-rose-100 border-rose-300 text-rose-900",Verb:"bg-emerald-100 border-emerald-300 text-emerald-900",TE:"bg-sky-100 border-sky-300 text-sky-900",KA:"bg-amber-100 border-amber-300 text-amber-900",MO:"bg-violet-100 border-violet-300 text-violet-900",LO:"bg-pink-100 border-pink-300 text-pink-900"};
+            return `<div class="space-y-3">${steps.map((step,i) => `<div class="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(150px,0.65fr)] gap-2 items-center rounded-xl border border-slate-200 dark:border-slate-700 p-3 bg-white dark:bg-slate-900"><div class="flex items-center gap-2 min-w-0"><span class="w-8 h-8 shrink-0 rounded-full bg-indigo-950 text-white flex items-center justify-center font-extrabold">${i+1}</span><div class="flex flex-wrap gap-1.5">${(step.parts || []).map(part => `<div class="rounded-lg border px-3 py-2 text-center font-bold ${roleColors[part.role] || "bg-slate-100 border-slate-300 text-slate-800"}"><div class="text-[10px] opacity-70">${escapeA2Html(part.role || "")}</div><div dir="auto">${renderMixedDirection(escapeA2Html(part.text || ""))}</div></div>`).join("")}</div></div><div class="text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200">${renderShortcutMixedText(step.explanation || step.label || "")}</div></div>`).join("")}</div>`;
+          }
+          return "";
+        }).join("");
+      }
+
+      function previewShortcutJson() {
+        const input = document.getElementById("rawShortcutJsonText");
+        const wrap = document.getElementById("shortcutJsonPreview");
+        const content = document.getElementById("shortcutJsonPreviewContent");
+        if (!input || !wrap || !content) return;
+        try {
+          const parsed = JSON.parse(input.value.trim());
+          const items = Array.isArray(parsed) ? parsed : [parsed];
+          if (!items.length || !items[0] || typeof items[0] !== "object") throw new Error("Invalid shortcut");
+          const item = items[0];
+          if (!item.title && !item.titleDe && !item.titel) throw new Error("Missing title");
+          const normalized = {...item, title:item.title || item.titleDe || item.titel, body:item.body || "", ex:item.ex || "", content:Array.isArray(item.content) ? item.content : []};
+          content.innerHTML = `<div class="font-extrabold text-purple-800 dark:text-purple-300 mb-2">${escapeA2Html(normalized.title)}</div>${renderShortcutRichContent(normalized)}`;
+          wrap.classList.remove("hidden");
+        } catch (error) {
+          wrap.classList.add("hidden");
+          content.innerHTML = "";
+        }
+      }
+
       function renderShortcutsView() {
         const viewport = document.getElementById("contentViewport");
         const generalList = shortcutsBank.general || [];
@@ -4552,8 +4614,7 @@ Antwort: A"
                   ${isEditMode && (isGeneral || sc.deletable) ? `<button onclick="deleteShortcutItem('${targetBucket}', ${targetIdx}, this)" class="text-slate-400 hover:text-red-600 text-xs px-1.5" title="Löschen"><i class="fa-solid fa-trash-can"></i></button>` : ""}
                 </div>
               </div>
-              <div class="mixed-content shortcut-body text-sm text-slate-700 dark:text-slate-200 leading-relaxed">${renderShortcutMixedText(sc.body)}</div>
-              ${sc.ex ? `<div class="mixed-content shortcut-example text-xs text-slate-500 dark:text-slate-400 border-r-2 border-purple-400 pr-2.5 pt-1">${renderShortcutMixedText(sc.ex)}</div>` : ""}
+              ${renderShortcutRichContent(sc)}
             </div>
           `;
                 })
@@ -7424,17 +7485,14 @@ Antwort: A"
           if (kind === "shortcut") {
             return arr
               .map((item) => ({
-                title: (item.title || item.titleDe || item.titel || "").trim(),
-                body: (
-                  item.body ||
-                  item.text ||
-                  item.content ||
-                  item.desc ||
-                  ""
-                ).trim(),
-                ex: (item.ex || item.example || "").trim(),
+                ...item,
+                title: String(item.title || item.titleDe || item.titel || "").trim(),
+                body: typeof item.body === "string" ? item.body.trim() : (typeof item.text === "string" ? item.text.trim() : typeof item.desc === "string" ? item.desc.trim() : ""),
+                ex: String(item.ex || item.example || "").trim(),
+                type: item.type || (Array.isArray(item.content) ? "hybrid" : "text"),
+                content: Array.isArray(item.content) ? item.content : [],
               }))
-              .filter((s) => s.title && s.body);
+              .filter((item) => item.title && (item.body || item.content.length));
           }
           if (kind === "rule") {
             return arr

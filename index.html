@@ -5600,6 +5600,8 @@ Antwort: A"
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${safeTitle}</title>
   ${headAssets}
+  <script>window.PagedConfig = { auto: false };</script>
+  <script src="https://unpkg.com/pagedjs/dist/paged.polyfill.js"></script>
   <style>
     html, body { min-height: 100%; height: auto !important; overflow: visible !important; }
     body {
@@ -6318,7 +6320,15 @@ Antwort: A"
             guard += 1;
           }
         });
-        window.setTimeout(function () { window.focus(); window.print(); }, 600);
+        var pagination = window.PagedPolyfill && typeof window.PagedPolyfill.preview === "function"
+          ? window.PagedPolyfill.preview()
+          : Promise.resolve();
+        Promise.resolve(pagination).then(function () {
+          window.setTimeout(function () { window.focus(); window.print(); }, 300);
+        }).catch(function () {
+          window.focus();
+          window.print();
+        });
       });
     });
     window.addEventListener("afterprint", function () { window.close(); });

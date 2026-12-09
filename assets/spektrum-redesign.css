@@ -6682,3 +6682,58 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
 #singleChapterPrintRoot .grammatikregel-box code bdi.mixed-ltr {
   font-family:"ADLaM Display","Inter",sans-serif !important;
 }
+
+/* Final typography audit: only German runs inside Arabic explanations use ADLaM. */
+#contentViewport .mixed-content bdi.mixed-ltr,
+#printContent .mixed-content bdi.mixed-ltr,
+#singleChapterPrintRoot .mixed-content bdi.mixed-ltr,
+#contentViewport .ar-text bdi.mixed-ltr,
+#printContent .ar-text bdi.mixed-ltr,
+#singleChapterPrintRoot .ar-text bdi.mixed-ltr,
+#contentViewport .mixed-content .mixed-ltr,
+#printContent .mixed-content .mixed-ltr,
+#singleChapterPrintRoot .mixed-content .mixed-ltr,
+#contentViewport .ar-text .mixed-ltr,
+#printContent .ar-text .mixed-ltr,
+#singleChapterPrintRoot .ar-text .mixed-ltr {
+  font-family:"ADLaM Display",sans-serif !important;
+  direction:ltr !important;
+  unicode-bidi:isolate !important;
+  display:inline-block;
+  margin-inline:.2em !important;
+}
+/* Standalone German remains Inter throughout the rest of the lesson/site. */
+#contentViewport .de-text,
+#printContent .de-text,
+#singleChapterPrintRoot .de-text,
+#contentViewport .grammar-rule-title-de,
+#printContent .grammar-rule-title-de,
+#singleChapterPrintRoot .grammar-rule-title-de,
+#contentViewport [lang="de"]:not(.mixed-ltr):not(.grammar-de-example),
+#printContent [lang="de"]:not(.mixed-ltr):not(.grammar-de-example),
+#singleChapterPrintRoot [lang="de"]:not(.mixed-ltr):not(.grammar-de-example) {
+  font-family:"Inter","Plus Jakarta Sans","Segoe UI",Arial,sans-serif !important;
+}
+/* Grammatikregel ordinary prose and heading stay Inter; wrapped German examples/forms use ADLaM. */
+#contentViewport .grammatikregel-box,
+#printContent .grammatikregel-box,
+#singleChapterPrintRoot .grammatikregel-box,
+#contentViewport .grammatikregel-box > span,
+#printContent .grammatikregel-box > span,
+#singleChapterPrintRoot .grammatikregel-box > span {
+  font-family:"Inter","Plus Jakarta Sans","Segoe UI",Arial,sans-serif !important;
+}
+#contentViewport .grammatikregel-box .grammar-de-example,
+#printContent .grammatikregel-box .grammar-de-example,
+#singleChapterPrintRoot .grammatikregel-box .grammar-de-example {
+  font-family:"ADLaM Display",sans-serif !important;
+  direction:ltr !important;
+  unicode-bidi:isolate !important;
+  display:inline-block;
+  margin-inline:.16em;
+}
+#contentViewport .grammatikregel-box > span i,
+#printContent .grammatikregel-box > span i,
+#singleChapterPrintRoot .grammatikregel-box > span i {
+  font-family:"Font Awesome 6 Free" !important;
+}

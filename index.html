@@ -9234,6 +9234,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         ready = false,
         timer = null,
         pending = null,
+        saving = false,
         retryDelay = 3000;
 
       const $ = (id) => document.getElementById(id);
@@ -9291,32 +9292,32 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       }
 
       async function flush() {
-        if (!user || !ready || !pending) return;
+        if (!user || !ready || !pending || saving) return;
+        if (timer) {
+          clearTimeout(timer);
+          timer = null;
+        }
         const data = pending;
         pending = null;
+        saving = true;
         setStatus("جاري الحفظ...");
         try {
           await setDoc(ref(), { ...data, updatedAt: Date.now() }, { merge: true });
           retryDelay = 3000;
-          if (pending) {
-            // A newer local change arrived while this write was in flight.
-            setStatus("جاري مزامنة آخر التعديلات...");
-            if (!timer) timer = setTimeout(flush, 250);
-          } else {
-            setStatus("✓ تم الحفظ");
-          }
+          setStatus(pending ? "جاري مزامنة آخر التعديلات..." : "✓ تم الحفظ");
         } catch (e) {
           console.error(e);
           // Keep the latest full progress snapshot locally queued. Never roll
           // back the student's local-first progress because cloud sync failed.
           if (!pending) pending = data;
           setStatus("⚠ تعذر الحفظ — ستتم إعادة المحاولة تلقائيًا");
-          clearTimeout(timer);
-          timer = setTimeout(() => {
-            timer = null;
-            flush();
-          }, retryDelay);
           retryDelay = Math.min(retryDelay * 2, 30000);
+          timer = setTimeout(flush, retryDelay);
+        } finally {
+          saving = false;
+          if (pending && !timer && user && ready) {
+            timer = setTimeout(flush, 250);
+          }
         }
       }
 

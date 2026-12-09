@@ -399,3 +399,169 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
   border-color: var(--sp-dark-secondary) !important;
   color: var(--sp-dark-text) !important;
 }
+
+
+/* ==========================================================
+   SPEKTRUM RESPONSIVE TYPOGRAPHY & SPACING PASS (2026-12-09)
+   Shared visual cleanup; lesson content/data remain unchanged.
+   ========================================================== */
+
+/* Consistent, compact reading rhythm across every lesson section. */
+#contentViewport .lesson-content-stack {
+  gap: .8rem !important;
+}
+#contentViewport .lesson-content-stack > * {
+  min-width: 0;
+}
+#contentViewport .book-page,
+#contentViewport .grammar-rule-card,
+#contentViewport .grammar-explanation-card,
+#contentViewport .satzbau-card,
+#contentViewport .shortcut-card,
+#contentViewport .rule-shortcut-card {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+}
+#contentViewport .grammar-rule-card,
+#contentViewport .grammar-explanation-card {
+  line-height: 1.7;
+}
+#contentViewport .grammar-rule-card p,
+#contentViewport .grammar-explanation-card p {
+  margin-block: .35em;
+  line-height: 1.7;
+}
+
+/* Grammatikregel: collapse accidental source newlines into natural text flow,
+   while retaining readable paragraph spacing and inline German examples. */
+#contentViewport .grammar-rule-card .grammatikregel-box {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  white-space: normal !important;
+  line-height: 1.68 !important;
+  padding: .9rem 1rem !important;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+#contentViewport .grammar-rule-card .grammatikregel-box > span:first-child {
+  display: block;
+  margin: 0 0 .45rem !important;
+  line-height: 1.45 !important;
+}
+#contentViewport .grammar-rule-card .grammatikregel-box .grammar-de-example {
+  display: inline;
+  white-space: normal;
+  unicode-bidi: isolate;
+  overflow-wrap: break-word;
+}
+
+/* Mixed Arabic/German paragraphs should not inherit oversized empty gaps. */
+#contentViewport .grammar-explanation-card .mixed-content,
+#contentViewport .grammar-rule-card .mixed-content {
+  line-height: 1.75 !important;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+#contentViewport .grammar-explanation-card .grammar-explanation-label {
+  margin-bottom: .4rem !important;
+}
+
+/* Satzbau: all flex children may shrink, wrap and stay inside their card. */
+#contentViewport .satzbau-card,
+#contentViewport .satzbau-card > *,
+#contentViewport .satzbau-card .de-text,
+#contentViewport .satzbau-card .satzbau-example-line,
+#contentViewport .satzbau-card .satzbau-example-line > * {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+}
+#contentViewport .satzbau-card .de-text {
+  white-space: normal !important;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+#contentViewport .satzbau-card .satzbau-example-token {
+  max-width: 100%;
+  min-width: 0;
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  flex: 0 1 auto;
+  text-align: center;
+}
+#contentViewport .satzbau-card .satzbau-part-legend {
+  display: inline-flex;
+  flex: 0 1 auto;
+  flex-wrap: wrap;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+}
+#contentViewport .satzbau-card .satzbau-part-legend > span {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal !important;
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+#contentViewport .satzbau-card .satzbau-sentence-translation {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+/* Long words, links, table cells and embedded content must never widen the page. */
+#contentViewport :where(p, li, td, th, a, code, pre, .mixed-content, .ar-text, .de-text) {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: break-word;
+  word-break: normal;
+}
+#contentViewport table {
+  width: 100%;
+  max-width: 100%;
+  table-layout: fixed;
+}
+#contentViewport img,
+#contentViewport video,
+#contentViewport iframe {
+  max-width: 100%;
+}
+
+@media (max-width: 640px) {
+  #contentViewport .grammar-rule-card .grammatikregel-box {
+    padding: .75rem .8rem !important;
+    font-size: .94rem !important;
+    line-height: 1.62 !important;
+  }
+  #contentViewport .grammar-explanation-card {
+    padding: .8rem .85rem !important;
+    line-height: 1.68 !important;
+  }
+  #contentViewport .satzbau-card {
+    padding: .8rem !important;
+    gap: .65rem !important;
+  }
+  #contentViewport .satzbau-card .satzbau-example-token {
+    padding: .16rem .42rem;
+    font-size: .88rem;
+  }
+  #contentViewport .satzbau-card .satzbau-part-legend {
+    padding-inline: .45rem;
+  }
+}
+
+/* Keep the on-screen typography rules from changing print pagination. */
+@media print {
+  #contentViewport .lesson-content-stack { gap: 8px !important; }
+  #contentViewport .grammar-rule-card .grammatikregel-box {
+    white-space: normal !important;
+    line-height: 1.35 !important;
+  }
+}

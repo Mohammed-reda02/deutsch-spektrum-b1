@@ -669,3 +669,23 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
   font-weight: 700 !important;
   font-synthesis: weight;
 }
+
+
+/* Acknowledge a completed chapter locally without replaying page navigation. */
+.progress-chapter-complete {
+  animation: b1-progress-complete-shake 420ms ease-out both;
+  transform-origin: center;
+}
+
+@keyframes b1-progress-complete-shake {
+  0% { transform: translateX(0) scale(1); }
+  18% { transform: translateX(-2px) scale(1.006); }
+  36% { transform: translateX(2px) scale(1.006); }
+  54% { transform: translateX(-1.5px) scale(1.003); }
+  72% { transform: translateX(1.5px) scale(1.003); }
+  100% { transform: translateX(0) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progress-chapter-complete { animation: none !important; }
+}

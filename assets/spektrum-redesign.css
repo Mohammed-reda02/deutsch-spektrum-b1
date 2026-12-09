@@ -6738,3 +6738,102 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
   font-family:"Font Awesome 6 Free" !important;
 }
 
+/* =========================================================
+   B1 QUIZ OPTIONS — FINAL AUTHORITATIVE COLORS
+   Keep unanswered choices neutral; show green for the correct
+   answer and red only for the user's incorrect selection.
+   This block intentionally comes last to defeat legacy overrides.
+   ========================================================= */
+#contentViewport button[onclick^="answerQuizQuestion("] {
+  background:#F1F4F7 !important;
+  color:#344054 !important;
+  border-color:#D5DDE6 !important;
+  box-shadow:none !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("]:not(:disabled):hover {
+  background:#E7EDF3 !important;
+  border-color:#B8C5D3 !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("] .quiz-option-icon,
+#contentViewport button[onclick^="answerQuizQuestion("] span:first-child {
+  background:#E2E8F0 !important;
+  color:#475467 !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct {
+  background:#15803D !important;
+  color:#FFFFFF !important;
+  border-color:#15803D !important;
+  opacity:1 !important;
+  filter:none !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong {
+  background:#DC2626 !important;
+  color:#FFFFFF !important;
+  border-color:#DC2626 !important;
+  opacity:1 !important;
+  filter:none !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct .quiz-option-icon,
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct span:first-child {
+  background:#FFFFFF !important;
+  color:#15803D !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong .quiz-option-icon,
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong span:first-child {
+  background:#FFFFFF !important;
+  color:#DC2626 !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-muted {
+  background:#F3F5F7 !important;
+  color:#98A2B3 !important;
+  border-color:#E1E6EC !important;
+  opacity:.62 !important;
+  filter:saturate(.65) !important;
+}
+
+/* Dark mode */
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("] {
+  background:#252E39 !important;
+  color:#E4EAF0 !important;
+  border-color:#3C4958 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("]:not(:disabled):hover {
+  background:#303B48 !important;
+  border-color:#566678 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("] .quiz-option-icon,
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("] span:first-child {
+  background:#354252 !important;
+  color:#D7E0EA !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct {
+  background:#15803D !important;
+  color:#FFFFFF !important;
+  border-color:#22A052 !important;
+  opacity:1 !important;
+  filter:none !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong {
+  background:#B91C1C !important;
+  color:#FFFFFF !important;
+  border-color:#DC2626 !important;
+  opacity:1 !important;
+  filter:none !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct .quiz-option-icon,
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct span:first-child {
+  background:#FFFFFF !important;
+  color:#15803D !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong .quiz-option-icon,
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong span:first-child {
+  background:#FFFFFF !important;
+  color:#B91C1C !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-muted {
+  background:#202832 !important;
+  color:#8995A3 !important;
+  border-color:#35414E !important;
+  opacity:.58 !important;
+  filter:saturate(.65) !important;
+}

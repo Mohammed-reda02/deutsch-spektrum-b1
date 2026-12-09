@@ -3306,21 +3306,6 @@ Antwort: A"
         saveNavigationState();
       }
 
-      function renderPublicRestrictedNotice() {
-        const viewport = document.getElementById("contentViewport");
-        if (!viewport) return;
-        viewport.innerHTML = `
-          <div class="space-y-5">
-            ${renderPublicNav()}
-            <section class="max-w-2xl mx-auto my-8 book-page rounded-3xl p-7 border border-slate-200 dark:border-slate-700 text-center">
-              <div class="w-14 h-14 mx-auto mb-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 text-amber-700 dark:text-amber-300 flex items-center justify-center text-2xl"><i class="fa-solid fa-lock"></i></div>
-              <h2 class="font-extrabold text-xl mb-2">المحتوى ده متاح للطلاب المسجلين</h2>
-              <p class="text-sm leading-7 text-slate-500 dark:text-slate-300 mb-5">كزائر تقدر تتصفح الصفحة الرئيسية وMein Fortschritt والفهرس الكامل، وتشوف معاينة Kapitel 1. باقي الدروس والاختبارات متاحة بعد تسجيل الدخول والتفعيل.</p>
-              <button type="button" onclick="window.openLoginPage?.()" class="px-5 py-3 rounded-xl bg-brand-800 text-white font-extrabold"><i class="fa-brands fa-google mr-1"></i> تسجيل الدخول بحساب Google</button>
-            </section>
-          </div>`;
-      }
-
       function renderBookView() {
         if (isChapterIndexView) {
           renderChapterIndexPage();
@@ -8717,18 +8702,6 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       let publicContentLoading = false;
       let publicContentLoaded = false;
 
-      function renderPublicNav() {
-        return `
-          <nav class="book-page flex flex-wrap items-center justify-between gap-2 rounded-2xl p-3 border border-slate-200 dark:border-slate-700">
-            <div class="flex flex-wrap gap-2">
-              <button type="button" onclick="switchViewMode('home')" class="px-3 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold">الرئيسية</button>
-              <button type="button" onclick="switchViewMode('progress')" class="px-3 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold">Mein Fortschritt</button>
-              <button type="button" onclick="switchViewMode('book')" class="px-3 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold">Kapitel</button>
-              <button type="button" onclick="switchViewMode('quiz')" class="px-3 py-2 rounded-xl bg-amber-100 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 text-xs font-extrabold"><i class="fa-solid fa-circle-question mr-1"></i>تجربة اختبار Prüfung K1</button>
-            </div>
-          </nav>`;
-      }
-
       async function loadPublicVisitorContent() {
         if (publicContentLoading || publicContentLoaded) return;
         publicContentLoading = true;
@@ -8858,40 +8831,6 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       window.submitLoginWithConsent = submitLoginWithConsent;
       window.openPrivacyPolicyFromLogin = openPrivacyPolicyFromLogin;
       window.returnFromPrivacyPolicy = returnFromPrivacyPolicy;
-
-      function renderPublicProgressView() {
-        const viewport = document.getElementById("contentViewport");
-        if (!viewport) return;
-
-        // Reuse the full progress dashboard, but make all data-changing controls
-        // unavailable to signed-out visitors. Read-only data remains visible.
-        renderProgressView();
-        viewport.insertAdjacentHTML("afterbegin", renderPublicNav());
-
-        const editOnlySelectors = [
-          'button[onclick*="PROGRESS_APP.resetAll"]',
-          'button[onclick*="PROGRESS_APP.toggleChapterCompleted"]',
-          'button[onclick*="PROGRESS_APP.removeBookmark"]',
-        ];
-        viewport.querySelectorAll(editOnlySelectors.join(",")).forEach((button) => {
-          button.disabled = true;
-          button.removeAttribute("onclick");
-          button.setAttribute("aria-disabled", "true");
-          button.title = "وضع العرض فقط — سجّل الدخول لتعديل بيانات التقدّم";
-          button.classList.add("opacity-50", "cursor-not-allowed");
-        });
-
-        const header = viewport.querySelector(".book-page .flex.flex-wrap.items-center.justify-between");
-        if (header) {
-          const resetButton = header.querySelector('button[disabled][aria-disabled="true"]');
-          if (resetButton) resetButton.innerHTML = '<i class="fa-solid fa-eye"></i><span>Ansicht • عرض فقط</span>';
-        }
-
-        const notice = document.createElement("div");
-        notice.className = "p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-800 text-xs text-amber-900 dark:text-amber-200";
-        notice.innerHTML = '<i class="fa-solid fa-eye mr-1"></i><strong> وضع العرض فقط:</strong> يمكنك مشاهدة التقدّم والنتائج والمحفوّظات، لكن تعديلها أو حذفها متاح بعد تسجيل الدخول.';
-        viewport.querySelector(":scope > div")?.prepend(notice);
-      }
 
       async function loadAuthenticatedAppContent() {
         if (!spektrumAppInitialized || window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED" || authenticatedContentLoading || authenticatedContentLoaded) return;

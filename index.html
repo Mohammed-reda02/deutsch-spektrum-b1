@@ -4621,15 +4621,6 @@ Antwort: A"
                   ${isEditMode && (isGeneral || sc.deletable) ? `<button onclick="deleteShortcutItem('${targetBucket}', ${targetIdx}, this)" class="text-slate-400 hover:text-red-600 text-xs px-1.5" title="Löschen"><i class="fa-solid fa-trash-can"></i></button>` : ""}
                 </div>
               </div>
-              <div class="shortcut-share-actions no-print relative flex justify-end pt-2 border-t border-purple-100 dark:border-slate-700">
-                <button type="button" onclick="toggleShortcutShareMenu(this)" aria-haspopup="true" aria-expanded="false" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm transition">
-                  <i class="fa-solid fa-share-nodes"></i><span>مشاركة</span><i class="fa-solid fa-chevron-down text-[10px]"></i>
-                </button>
-                <div class="shortcut-share-menu hidden absolute left-0 top-full mt-1 z-30 min-w-40 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-xl p-1.5">
-                  <button type="button" onclick="shareShortcutText(this)" class="w-full flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-sky-50 dark:hover:bg-sky-950/40"><i class="fa-solid fa-align-left text-sky-600"></i><span>مشاركة كنص</span></button>
-                  <button type="button" onclick="shareShortcutImage(this)" class="w-full flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-purple-50 dark:hover:bg-purple-950/40"><i class="fa-solid fa-image text-purple-600"></i><span>مشاركة كصورة</span></button>
-                </div>
-              </div>
               ${renderShortcutRichContent(sc)}
             </div>
           `;
@@ -4665,101 +4656,10 @@ Antwort: A"
       // Share shortcut content as readable text.
       function getShortcutShareText(card) {
         const clone = card.cloneNode(true);
-        clone.querySelectorAll(".shortcut-share-actions, button").forEach((el) => el.remove());
+        clone.querySelectorAll("button").forEach((el) => el.remove());
         const title = clone.querySelector("h3")?.innerText?.trim() || "Spektrum Deutsch – Shortcut";
         const content = clone.innerText.replace(title, "").replace(/\n{3,}/g, "\n\n").trim();
         return `${title}\n\n${content}\n\nSpektrum Deutsch`;
-      }
-
-      function toggleShortcutShareMenu(button) {
-        const menu = button.parentElement?.querySelector(".shortcut-share-menu");
-        if (!menu) return;
-        const opening = menu.classList.contains("hidden");
-        document.querySelectorAll(".shortcut-share-menu").forEach((item) => item.classList.add("hidden"));
-        document.querySelectorAll(".shortcut-share-actions > button[aria-expanded]").forEach((item) => item.setAttribute("aria-expanded", "false"));
-        if (opening) {
-          menu.classList.remove("hidden");
-          button.setAttribute("aria-expanded", "true");
-        }
-      }
-
-      document.addEventListener("click", (event) => {
-        if (event.target.closest(".shortcut-share-actions")) return;
-        document.querySelectorAll(".shortcut-share-menu").forEach((item) => item.classList.add("hidden"));
-        document.querySelectorAll(".shortcut-share-actions > button[aria-expanded]").forEach((item) => item.setAttribute("aria-expanded", "false"));
-      });
-
-      async function shareShortcutText(button) {
-        const card = button.closest(".shortcut-card");
-        if (!card) return;
-        const title = card.querySelector("h3")?.innerText?.trim() || "Shortcut";
-        const text = getShortcutShareText(card);
-        try {
-          if (navigator.share) {
-            await navigator.share({ title, text });
-          } else if (navigator.clipboard?.writeText) {
-            await navigator.clipboard.writeText(text);
-            showToast("تم نسخ الاختصار كنص — يمكنك مشاركته الآن.");
-          } else {
-            const area = document.createElement("textarea");
-            area.value = text;
-            document.body.appendChild(area);
-            area.select();
-            document.execCommand("copy");
-            area.remove();
-            showToast("تم نسخ الاختصار كنص.");
-          }
-        } catch (error) {
-          if (error?.name !== "AbortError") {
-            console.error("Shortcut text sharing failed:", error);
-            showToast("تعذرت المشاركة. حاول مرة أخرى.");
-          }
-        }
-      }
-
-      async function shareShortcutImage(button) {
-        const card = button.closest(".shortcut-card");
-        if (!card) return;
-        if (typeof window.html2canvas !== "function") {
-          showToast("أداة إنشاء الصورة لم تُحمّل. تحقق من اتصال الإنترنت وحاول مجددًا.");
-          return;
-        }
-        const label = button.innerHTML;
-        button.disabled = true;
-        button.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i><span>جاري تجهيز الصورة...</span>';
-        try {
-          const canvas = await window.html2canvas(card, {
-            scale: Math.min(2, window.devicePixelRatio || 2),
-            useCORS: true,
-            backgroundColor: getComputedStyle(card).backgroundColor || "#ffffff",
-            ignoreElements: (element) => element.classList?.contains("shortcut-share-actions"),
-          });
-          const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
-          if (!blob) throw new Error("Could not create image");
-          const title = (card.querySelector("h3")?.innerText || "shortcut").replace(/[\\/:*?"<>|]+/g, "-").slice(0, 70);
-          const file = new File([blob], `${title || "shortcut"}.png`, { type: "image/png" });
-          if (navigator.share && navigator.canShare?.({ files: [file] })) {
-            await navigator.share({ title, files: [file] });
-          } else {
-            const url = URL.createObjectURL(blob);
-            const link = document.createElement("a");
-            link.href = url;
-            link.download = `${title || "shortcut"}.png`;
-            document.body.appendChild(link);
-            link.click();
-            link.remove();
-            setTimeout(() => URL.revokeObjectURL(url), 1500);
-            showToast("تم إنشاء الصورة وتنزيلها. يمكنك مشاركتها من جهازك.");
-          }
-        } catch (error) {
-          if (error?.name !== "AbortError") {
-            console.error("Shortcut image sharing failed:", error);
-            showToast("تعذر إنشاء الصورة. تأكد من تحميل الصور داخل الاختصار وحاول مجددًا.");
-          }
-        } finally {
-          button.disabled = false;
-          button.innerHTML = label;
-        }
       }
 
       // ==================== QUIZ & EXAM ENGINE ====================
@@ -9495,6 +9395,5 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
     </script>
     <script src="assets/spektrum-redesign.js"></script>
     <script src="assets/b1-motion-fixes.js?v=20261208-audit-1"></script>
-    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
   </body>
 </html>

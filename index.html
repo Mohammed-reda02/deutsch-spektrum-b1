@@ -497,7 +497,7 @@
       }
     </style>
     <!-- TOP HEADER BAR -->
-      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261209-b1-adlam-mixed-grammar-2" />
+      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261209-b1-typography-audit-3" />
       <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261208-audit-1" />
   </head>
 
@@ -3467,6 +3467,13 @@ Antwort: A"
         );
       }
 
+      function renderGrammarRuleExplanation(rawText) {
+        const escaped = escapeA2Html(String(rawText ?? ""));
+        return escaped.replace(/\\([^()]*[A-Za-zÄÖÜäöüß][^()]*\\)|„[^“]*[A-Za-zÄÖÜäöüß][^“]*“|&quot;[^&]*[A-Za-zÄÖÜäöüß][^&]*&quot;/g, (match) =>
+          `<span class="grammar-de-example" dir="ltr" lang="de">${match}</span>`
+        );
+      }
+
       function escapeA2Attr(str) {
         return String(str).replace(/"/g, "&quot;").replace(/'/g, "&#39;");
       }
@@ -3955,7 +3962,7 @@ Antwort: A"
                 ? `
               <div class="print-keep-together grammatikregel-box p-3.5 rounded-xl bg-blue-50/70 dark:bg-slate-900/80 border-l-4 border-brand-700 de-text text-xs sm:text-sm text-slate-800 dark:text-slate-200 font-medium">
                 <span class="font-extrabold text-brand-800 dark:text-blue-400 block mb-1"><i class="fa-solid fa-circle-info mr-1"></i>Grammatikregel (Deutsch):</span>
-                ${rule.deExplanation}
+                ${renderGrammarRuleExplanation(rule.deExplanation)}
               </div>
             `
                 : ""

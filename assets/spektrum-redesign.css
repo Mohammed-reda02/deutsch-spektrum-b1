@@ -6738,16 +6738,3 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
   font-family:"Font Awesome 6 Free" !important;
 }
 
-
-/* PRINT PAGE CANVAS ONLY: remove the theme-colored page surface, not content cards. */
-@media print {
-  /* The outer lesson wrapper is the paper canvas. Keep every child card,
-     grammar rule, explanation panel, table, and cover background untouched. */
-  #printContent > .space-y-6,
-  #contentViewport > .space-y-6 {
-    background: #FFFFFF !important;
-    background-color: #FFFFFF !important;
-    background-image: none !important;
-    box-shadow: none !important;
-  }
-}

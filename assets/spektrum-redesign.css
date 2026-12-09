@@ -6458,3 +6458,9 @@ html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQ
 #singleChapterPrintRoot [dir="rtl"] .mixed-ltr {
   font-family:"ADLaM Display","Inter",sans-serif !important;
 }
+
+
+/* B1: keep the outer grammar rule card clearly white in light mode. */
+html:not(.dark) #contentViewport .grammar-rule-card {
+  background-color: #ffffff !important;
+}

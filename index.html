@@ -8768,8 +8768,6 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         viewport.innerHTML = '<div class="p-8 text-center font-bold text-slate-500">جاري تحميل محتوى الموقع...</div>';
         loadPublicVisitorContent().then(() => {
           if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED" || !publicContentLoaded) return;
-          currentViewMode = currentViewMode || "home";
-          renderHomeView();
           showWelcomePromptOnce();
         });
       }

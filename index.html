@@ -4621,13 +4621,14 @@ Antwort: A"
                   ${isEditMode && (isGeneral || sc.deletable) ? `<button onclick="deleteShortcutItem('${targetBucket}', ${targetIdx}, this)" class="text-slate-400 hover:text-red-600 text-xs px-1.5" title="Löschen"><i class="fa-solid fa-trash-can"></i></button>` : ""}
                 </div>
               </div>
-              <div class="shortcut-share-actions no-print flex flex-wrap gap-2 pt-2 border-t border-purple-100 dark:border-slate-700">
-                <button type="button" onclick="shareShortcutText(this)" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-sky-50 hover:bg-sky-100 dark:bg-sky-950/40 dark:hover:bg-sky-900/60 text-sky-700 dark:text-sky-300 text-xs font-bold transition">
-                  <i class="fa-solid fa-share-nodes"></i><span>مشاركة كنص</span>
+              <div class="shortcut-share-actions no-print relative flex justify-end pt-2 border-t border-purple-100 dark:border-slate-700">
+                <button type="button" onclick="toggleShortcutShareMenu(this)" aria-haspopup="true" aria-expanded="false" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-sm transition">
+                  <i class="fa-solid fa-share-nodes"></i><span>مشاركة</span><i class="fa-solid fa-chevron-down text-[10px]"></i>
                 </button>
-                <button type="button" onclick="shareShortcutImage(this)" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-purple-50 hover:bg-purple-100 dark:bg-purple-950/40 dark:hover:bg-purple-900/60 text-purple-700 dark:text-purple-300 text-xs font-bold transition">
-                  <i class="fa-solid fa-image"></i><span>مشاركة كصورة</span>
-                </button>
+                <div class="shortcut-share-menu hidden absolute left-0 top-full mt-1 z-30 min-w-40 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-xl p-1.5">
+                  <button type="button" onclick="shareShortcutText(this)" class="w-full flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-sky-50 dark:hover:bg-sky-950/40"><i class="fa-solid fa-align-left text-sky-600"></i><span>مشاركة كنص</span></button>
+                  <button type="button" onclick="shareShortcutImage(this)" class="w-full flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-purple-50 dark:hover:bg-purple-950/40"><i class="fa-solid fa-image text-purple-600"></i><span>مشاركة كصورة</span></button>
+                </div>
               </div>
               ${renderShortcutRichContent(sc)}
             </div>
@@ -4669,6 +4670,24 @@ Antwort: A"
         const content = clone.innerText.replace(title, "").replace(/\n{3,}/g, "\n\n").trim();
         return `${title}\n\n${content}\n\nSpektrum Deutsch`;
       }
+
+      function toggleShortcutShareMenu(button) {
+        const menu = button.parentElement?.querySelector(".shortcut-share-menu");
+        if (!menu) return;
+        const opening = menu.classList.contains("hidden");
+        document.querySelectorAll(".shortcut-share-menu").forEach((item) => item.classList.add("hidden"));
+        document.querySelectorAll(".shortcut-share-actions > button[aria-expanded]").forEach((item) => item.setAttribute("aria-expanded", "false"));
+        if (opening) {
+          menu.classList.remove("hidden");
+          button.setAttribute("aria-expanded", "true");
+        }
+      }
+
+      document.addEventListener("click", (event) => {
+        if (event.target.closest(".shortcut-share-actions")) return;
+        document.querySelectorAll(".shortcut-share-menu").forEach((item) => item.classList.add("hidden"));
+        document.querySelectorAll(".shortcut-share-actions > button[aria-expanded]").forEach((item) => item.setAttribute("aria-expanded", "false"));
+      });
 
       async function shareShortcutText(button) {
         const card = button.closest(".shortcut-card");

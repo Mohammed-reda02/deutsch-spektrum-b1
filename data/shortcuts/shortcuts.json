@@ -1,9 +1,167 @@
 {
   "general": [
     {
-      "title": "قاعدة ترتيب الجملة في الألمانية: TE-KA-MO-LO",
-      "body": "الترتيب القياسي للمكملات في الجملة الألمانية بعد الفاعل والفعل هو (زمان ← سبب ← كيفية ← مكان):\n\n1️⃣ الأساس (Subjekt + Verb):\nIch fahre\n← Grundgerüst des Satzes (Wer? Was tut er?)\n\n2️⃣ TE — Temporal (الزمان - Wann?):\nIch fahre heute\n← Zeitangabe (متى؟)\n\n3️⃣ KA — Kausal (السبب - Warum?):\nIch fahre heute wegen des Regens\n← Grund / Ursache (لماذا؟)\n\n4️⃣ MO — Modal (الكيفية/الوسيلة - Wie?):\nIch fahre heute wegen des Regens mit dem Bus\n← Art und Weise (كيف؟)\n\n5️⃣ LO — Lokal (المكان - Wo? / Wohin?):\nIch fahre heute wegen des Regens mit dem Bus zur Arbeit\n← Ortsangabe (أين / إلى أين؟)\n\n✅ الجملة الكاملة:\nIch fahre heute wegen des Regens mit dem Bus zur Arbeit.",
-      "ex": ""
+      "title": "TE-KA-MO-LO – ترتيب مكملات الجملة",
+      "type": "hybrid",
+      "body": "الترتيب الشائع للمكملات في الجملة الألمانية: الزمان، ثم السبب، ثم الكيفية، ثم المكان.",
+      "ex": "Ich fahre heute wegen des Regens mit dem Bus zur Arbeit.",
+      "content": [
+        {
+          "type": "text",
+          "tone": "info",
+          "value": "ترتيب المكملات في الجملة الألمانية غالبًا: Temporal → Kausal → Modal → Lokal. هذا ترتيب إرشادي شائع، وقد يتغير حسب التركيز والسياق."
+        },
+        {
+          "type": "sentence_steps",
+          "items": [
+            {
+              "label": "الأساس – Subjekt + Verb",
+              "explanation": "Wer? Was tut die Person? – من؟ وماذا يفعل؟",
+              "parts": [
+                {
+                  "role": "Subjekt",
+                  "text": "Ich"
+                },
+                {
+                  "role": "Verb",
+                  "text": "fahre"
+                }
+              ]
+            },
+            {
+              "label": "TE – Temporal",
+              "explanation": "Wann? – متى؟ (الزمان)",
+              "parts": [
+                {
+                  "role": "Subjekt",
+                  "text": "Ich"
+                },
+                {
+                  "role": "Verb",
+                  "text": "fahre"
+                },
+                {
+                  "role": "TE",
+                  "text": "heute"
+                }
+              ]
+            },
+            {
+              "label": "KA – Kausal",
+              "explanation": "Warum? – لماذا؟ (السبب)",
+              "parts": [
+                {
+                  "role": "Subjekt",
+                  "text": "Ich"
+                },
+                {
+                  "role": "Verb",
+                  "text": "fahre"
+                },
+                {
+                  "role": "TE",
+                  "text": "heute"
+                },
+                {
+                  "role": "KA",
+                  "text": "wegen des Regens"
+                }
+              ]
+            },
+            {
+              "label": "MO – Modal",
+              "explanation": "Wie? – كيف؟ وبأي وسيلة؟",
+              "parts": [
+                {
+                  "role": "Subjekt",
+                  "text": "Ich"
+                },
+                {
+                  "role": "Verb",
+                  "text": "fahre"
+                },
+                {
+                  "role": "TE",
+                  "text": "heute"
+                },
+                {
+                  "role": "KA",
+                  "text": "wegen des Regens"
+                },
+                {
+                  "role": "MO",
+                  "text": "mit dem Bus"
+                }
+              ]
+            },
+            {
+              "label": "LO – Lokal",
+              "explanation": "Wo? / Wohin? – أين؟ / إلى أين؟",
+              "parts": [
+                {
+                  "role": "Subjekt",
+                  "text": "Ich"
+                },
+                {
+                  "role": "Verb",
+                  "text": "fahre"
+                },
+                {
+                  "role": "TE",
+                  "text": "heute"
+                },
+                {
+                  "role": "KA",
+                  "text": "wegen des Regens"
+                },
+                {
+                  "role": "MO",
+                  "text": "mit dem Bus"
+                },
+                {
+                  "role": "LO",
+                  "text": "zur Arbeit"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "tone": "success",
+          "value": "الجملة كاملة:\nIch fahre heute wegen des Regens mit dem Bus zur Arbeit."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "الاختصار",
+            "المعنى",
+            "السؤال"
+          ],
+          "rows": [
+            [
+              "TE – Temporal",
+              "الزمان",
+              "Wann?"
+            ],
+            [
+              "KA – Kausal",
+              "السبب",
+              "Warum?"
+            ],
+            [
+              "MO – Modal",
+              "الكيفية / الوسيلة",
+              "Wie?"
+            ],
+            [
+              "LO – Lokal",
+              "المكان / الاتجاه",
+              "Wo? / Wohin?"
+            ]
+          ]
+        }
+      ]
     }
   ],
   "k1": []

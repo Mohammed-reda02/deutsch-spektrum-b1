@@ -66,12 +66,6 @@
     />
 
     <style>
-      @font-face {
-        font-family: "Agrozza Demo";
-        src: url("AgrozzaDemo.ttf") format("truetype");
-        font-display: swap;
-      }
-
       /* Main Page Background */
       body {
         font-family: "Inter", "Cairo", sans-serif;
@@ -503,8 +497,8 @@
       }
     </style>
     <!-- TOP HEADER BAR -->
-      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261208-11" />
-      <link rel="stylesheet" href="assets/a2-motion-fixes.css?v=20261208-4" />
+      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261209-quiz-fonts-1" />
+      <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261208-audit-1" />
   </head>
 
   <body>
@@ -545,7 +539,7 @@
                   id="siteTitle"
                   style="
                     font-family:
-                      &quot;Agrozza Demo&quot;, &quot;Inter&quot;, sans-serif;
+                      &quot;Inter&quot;, sans-serif;
                   "
                   class="font-extrabold text-base sm:text-lg tracking-wide de-text"
                   >SPEKTRUM DEUTSCH B1</span
@@ -2076,8 +2070,8 @@ Antwort: A"
 
       const GH_CONFIG = {
         OWNER: "Mohammed-reda02",
-        REPO: "spektrum-deutsch-a2",
-        BRANCH: "Test",
+        REPO: "deutsch-spektrum-b1",
+        BRANCH: "test",
       };
 
       const GH_META = {
@@ -2361,13 +2355,16 @@ Antwort: A"
       // ==================== GITHUB DIRECT SAVE (GH_SYNC) ====================
       const GH_SYNC = (function () {
         const TOKEN_KEY = SITE_CONFIG.ID + "_GH_TOKEN";
+        let sessionToken = "";
+
+        // Remove any legacy persistent token. GitHub credentials must not survive
+        // a page reload in browser storage.
+        try {
+          localStorage.removeItem(TOKEN_KEY);
+        } catch (e) {}
 
         function getToken() {
-          try {
-            return localStorage.getItem(TOKEN_KEY) || "";
-          } catch (e) {
-            return "";
-          }
+          return sessionToken;
         }
 
         function utf8ToBase64(str) {
@@ -2394,10 +2391,10 @@ Antwort: A"
                 <h3 class="font-extrabold text-base"><i class="fa-brands fa-github mr-1.5"></i> GitHub Token</h3>
                 <button type="button" onclick="GH_SYNC.closeModal()" class="text-slate-400 hover:text-red-500"><i class="fa-solid fa-xmark"></i></button>
               </div>
-              <p class="text-xs text-slate-500 dark:text-slate-300">أدخل مفتاح GitHub (Fine-grained Token) مرة واحدة ليُحفظ في متصفحك فقط ويتم رفع التعديلات مباشرة.</p>
+              <p class="text-xs text-slate-500 dark:text-slate-300">أدخل مفتاح GitHub (Fine-grained Token). سيُستخدم في الجلسة الحالية فقط ولن يُحفظ في تخزين المتصفح.</p>
               <input id="ghTokenInput" type="password" dir="ltr" placeholder="github_pat_..." class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 de-text text-xs">
               <div class="flex gap-2 pt-1">
-                <button type="button" onclick="GH_SYNC.saveTokenAndPush()" class="flex-1 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs">حفظ المفتاح والرفع الآن</button>
+                <button type="button" onclick="GH_SYNC.saveTokenAndPush()" class="flex-1 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs">استخدام المفتاح والرفع الآن</button>
                 <button type="button" onclick="GH_SYNC.clearToken()" class="px-3 py-2 rounded-xl bg-red-100 dark:bg-red-900/40 text-red-700 dark:text-red-300 font-bold text-xs">مسح المفتاح</button>
               </div>
             </div>
@@ -2622,18 +2619,14 @@ Antwort: A"
           saveTokenAndPush: function () {
             const val = document.getElementById("ghTokenInput").value.trim();
             if (!val) return showToast("أدخل الـ Token أولاً!");
-            try {
-              localStorage.setItem(TOKEN_KEY, val);
-            } catch (e) {}
+            sessionToken = val;
             this.closeModal();
             pushChanges();
           },
           clearToken: function () {
-            try {
-              localStorage.removeItem(TOKEN_KEY);
-            } catch (e) {}
+            sessionToken = "";
             this.closeModal();
-            showToast("تم مسح مفتاح GitHub من المتصفح.");
+            showToast("تم مسح مفتاح GitHub من ذاكرة الجلسة.");
           },
         };
       })();
@@ -3894,8 +3887,14 @@ Antwort: A"
       }
 
       // ==================== CHAPTER RENDERER ====================
-      function buildChapterHTML(ch, includePageBreak = false) {
-        if (customChapterHTML[ch.id] && !includePageBreak) {
+      function buildChapterHTML(ch, includePageBreak = false, printMode = false) {
+        const printTopicsHTML = (ch.rules || [])
+          .map((rule, index) => ({ title: String(rule.titleDe || rule.title || "").trim(), index }))
+          .filter((item) => item.title)
+          .map((item) => `<li class="print-chapter-topic-item" dir="ltr" lang="de"><bdi class="print-chapter-topic-number" dir="ltr">${item.index + 1}.</bdi><bdi class="print-chapter-topic-text" dir="ltr" lang="de">${escapeA2Html(item.title)}</bdi></li>`)
+          .join("");
+
+        if (customChapterHTML[ch.id] && !includePageBreak && !printMode) {
           return `<div id="chapterRenderRoot_${ch.id}" ${isEditMode ? 'contenteditable="true"' : ""}>${customChapterHTML[ch.id]}</div>`;
         }
 
@@ -3943,8 +3942,8 @@ Antwort: A"
               <div class="grammar-rule-title-group flex items-center gap-2.5">
                 <span class="w-8 h-8 rounded-xl bg-teal-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0">${rule.num}</span>
                 <div class="grammar-rule-title-stack">
-                  <h3 class="grammar-rule-title-ar" dir="rtl" lang="ar">${renderMixedDirection(escapeA2Html(rule.titleAr || ""))}</h3>
                   <div class="grammar-rule-title-de" dir="ltr" lang="de">${escapeA2Html(rule.titleDe || "")}</div>
+                  <h3 class="grammar-rule-title-ar" dir="rtl" lang="ar">${renderMixedDirection(escapeA2Html(rule.titleAr || ""))}</h3>
                 </div>
               </div>
               ${PROGRESS_APP.renderBookmarkBtn(`rule:${ch.id}:${rIdx}`, { type: "rule", chapterId: ch.id, code: ch.code, title: rule.titleDe || rule.titleAr, subtitle: rule.titleAr || "" })}
@@ -4146,7 +4145,7 @@ Antwort: A"
         const nextCh = idx < bookData.length - 1 ? bookData[idx + 1] : null;
 
         return `
-        <article id="chapterRenderRoot_${ch.id}" ${isEditMode ? 'contenteditable="true"' : ""} class="${includePageBreak ? "print-page-break" : ""} space-y-6">
+        <article id="chapterRenderRoot_${ch.id}" ${isEditMode ? 'contenteditable="true"' : ""} class="${includePageBreak ? "print-page-break" : ""} lesson-content-stack">
           <div class="book-page lesson-hero print-lesson-cover rounded-3xl p-6 sm:p-8 shadow-lg">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
               <span class="lesson-hero-kicker text-xs font-extrabold uppercase tracking-wider">${SITE_CONFIG.HERO_LABEL} • ${ch.code}</span>
@@ -4164,12 +4163,20 @@ Antwort: A"
             <h1 class="lesson-title-de de-text text-2xl sm:text-3xl font-extrabold tracking-tight">${ch.titleDe}</h1>
             <h2 class="lesson-title-ar ar-text text-lg sm:text-xl font-bold mt-1" lang="ar" dir="rtl">${ch.titleAr || ""}</h2>
             <p class="chapter-description mixed-content text-xs sm:text-sm mt-3 leading-relaxed" lang="ar" dir="rtl">${renderMixedDirection(ch.introAr || "")}</p>
-            <div class="chapter-description chapter-curriculum mt-4 pt-3 border-t border-white/15 de-text text-xs" lang="de" dir="ltr">
-              <strong>Grammatik-Übersicht:</strong> ${ch.curriculumTopics || ""}
-            </div>
+            ${printMode ? `
+              <div class="chapter-description chapter-curriculum index-curriculum-banner print-chapter-topics" lang="de" dir="ltr">
+                <strong class="index-curriculum-label" lang="de">Grammatikthemen des Kapitels:</strong>
+                ${printTopicsHTML ? `<ol class="print-chapter-topic-list">${printTopicsHTML}</ol>` : `<span class="print-chapter-topics-empty">Keine Grammatikthemen hinterlegt</span>`}
+              </div>
+            ` : `
+              <div class="chapter-description chapter-curriculum index-curriculum-banner mt-4" lang="de" dir="ltr">
+                <strong class="index-curriculum-label" lang="ar" dir="rtl">موضوعات الفصل:</strong>
+                <span>${ch.curriculumTopics || ""}</span>
+              </div>
+            `}
           </div>
 
-          <div class="space-y-6">${rulesHTML}</div>
+          <div class="space-y-2">${rulesHTML}</div>
           ${dialoguesHTML}
           ${structuresHTML}
 
@@ -4875,20 +4882,20 @@ Antwort: A"
             <div class="flex flex-wrap items-center gap-4 sm:gap-6">
               <div>
                 <div class="text-xs text-slate-500 dark:text-slate-400">Beantwortet</div>
-                <div class="text-lg font-extrabold text-slate-800 dark:text-white">${answeredCount} / ${totalQ}</div>
+                <div id="quizAnsweredCount" class="text-lg font-extrabold text-slate-800 dark:text-white">${answeredCount} / ${totalQ}</div>
               </div>
               <div class="h-8 w-px bg-slate-200 dark:bg-slate-700"></div>
               <div>
                 <div class="text-xs text-emerald-600 dark:text-emerald-400 font-bold">Richtig</div>
-                <div class="text-lg font-extrabold text-emerald-600 dark:text-emerald-400">${correctCount}</div>
+                <div id="quizCorrectCount" class="text-lg font-extrabold text-emerald-600 dark:text-emerald-400">${correctCount}</div>
               </div>
               <div>
                 <div class="text-xs text-red-600 dark:text-red-400 font-bold">Falsch</div>
-                <div class="text-lg font-extrabold text-red-600 dark:text-red-400">${wrongCount}</div>
+                <div id="quizWrongCount" class="text-lg font-extrabold text-red-600 dark:text-red-400">${wrongCount}</div>
               </div>
               <div>
                 <div class="text-xs text-brand-700 dark:text-amber-400 font-bold">Ergebnis</div>
-                <div class="text-lg font-extrabold text-brand-700 dark:text-amber-400">${scorePercent}%</div>
+                <div id="quizScorePercent" class="text-lg font-extrabold text-brand-700 dark:text-amber-400">${scorePercent}%</div>
               </div>
             </div>
 
@@ -5481,7 +5488,7 @@ Antwort: A"
             if (isChapterIndexView) {
               printTitle += " – Gesamtbuch";
               printMarkup = bookData.map((chapter) =>
-                buildChapterHTML(chapter, false)
+                buildChapterHTML(chapter, false, true)
               ).join("");
             } else {
               const chapter = bookData.find((item) => item.id === currentChapterId);
@@ -5490,7 +5497,7 @@ Antwort: A"
                 return;
               }
               printTitle += " – " + (chapter.title || chapter.titleDe || chapter.code || "Kapitel");
-              printMarkup = buildChapterHTML(chapter, false);
+              printMarkup = buildChapterHTML(chapter, false, true);
             }
           } else if (mode === "appendix") {
             appendixFilter = "ALL";
@@ -5626,7 +5633,7 @@ Antwort: A"
     }
 
     @media print {
-      @page { size: auto; margin: 12mm; }
+      @page { size: A4; margin: 20mm 16mm; }
       html, body { height: auto !important; overflow: visible !important; background: #FFFFFF !important; }
       body { display: block !important; padding: 0 !important; }
       *, *::before, *::after {
@@ -5736,10 +5743,85 @@ Antwort: A"
         font-size: 10.5pt !important;
         line-height: 1.7 !important;
       }
-      #printContent .print-lesson-cover .lesson-hero-kicker { font-size: 9pt !important; }
-      #printContent .print-lesson-cover .chapter-curriculum { font-size: 9pt !important; }
+      #printContent .print-lesson-cover {
+        box-sizing: border-box !important;
+        width: 100% !important;
+        height: 257mm !important;
+        min-height: 257mm !important;
+        max-height: 257mm !important;
+        margin: 0 !important;
+        padding: 12mm 8mm !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: calc(8px * var(--cover-fit-scale, 1)) !important;
+        overflow: hidden !important;
+        break-after: page !important;
+        page-break-after: always !important;
+      }
+      #printContent .print-lesson-cover .lesson-title-de {
+        font-size: calc(18pt * var(--cover-fit-scale, 1)) !important;
+        line-height: 1.3 !important;
+        margin: 0 !important;
+        text-align: center !important;
+      }
+      #printContent .print-lesson-cover .lesson-title-ar {
+        font-size: calc(13pt * var(--cover-fit-scale, 1)) !important;
+        line-height: 1.5 !important;
+        margin: 0 !important;
+        text-align: center !important;
+      }
+      #printContent .print-lesson-cover > .chapter-description:not(.chapter-curriculum) {
+        display: none !important;
+      }
+      #printContent .print-lesson-cover .lesson-hero-kicker {
+        font-size: calc(9pt * var(--cover-fit-scale, 1)) !important;
+        margin: 0 !important;
+      }
+      #printContent .print-lesson-cover .chapter-curriculum.index-curriculum-banner {
+        box-sizing: border-box !important;
+        width: min(100%, 165mm) !important;
+        max-width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: calc(8px * var(--cover-fit-scale, 1)) !important;
+        margin: 0 !important;
+        padding: calc(12px * var(--cover-fit-scale, 1)) calc(16px * var(--cover-fit-scale, 1)) !important;
+        border: 1px solid rgba(255,255,255,.32) !important;
+        border-radius: 12px !important;
+        background: rgba(255,255,255,.12) !important;
+        color: #FFFFFF !important;
+        font-size: calc(10pt * var(--cover-fit-scale, 1)) !important;
+        line-height: 1.5 !important;
+        text-align: center !important;
+        white-space: normal !important;
+        overflow-wrap: anywhere !important;
+      }
+      #printContent .print-lesson-cover .index-curriculum-label {
+        display: block !important;
+        width: 100% !important;
+        color: #FFFFFF !important;
+        font-size: calc(10pt * var(--cover-fit-scale, 1)) !important;
+        font-weight: 800 !important;
+        text-align: center !important;
+      }
+      #printContent .print-lesson-cover .chapter-curriculum span {
+        display: block !important;
+        width: 100% !important;
+      }
 
-      /* Rule cards blend into the white page; their content remains grouped. */
+      /* Print only: remove the pale-blue page canvas.
+         The copied theme stylesheet applies --site-bg to #contentViewport
+         with higher specificity than the basic print body background. */
+      html:not(.dark):not([data-theme="dark"]) body #contentViewport,
+      html:not(.dark):not([data-theme="dark"]) body #contentViewport > #printContent {
+        background: #FFFFFF !important;
+        background-color: #FFFFFF !important;
+        background-image: none !important;
+      }
       #printContent .grammar-rule-card,
       #printContent .grammar-rule-card .grammatikregel-box {
         background: #FFFFFF !important;
@@ -5814,7 +5896,91 @@ Antwort: A"
         padding: 1rem 1.1rem !important;
       }
     }
-  </style>
+  
+      /* Stable German grammar index layout: isolate text direction and prevent
+         inherited list/grid styles from moving words or numbering out of place. */
+      #printContent .print-chapter-topics,
+      #contentViewport .print-chapter-topics {
+        display:block !important;
+        direction:ltr !important;
+        unicode-bidi:isolate !important;
+        text-align:left !important;
+        writing-mode:horizontal-tb !important;
+        box-sizing:border-box !important;
+        overflow:visible !important;
+      }
+      #printContent .print-chapter-topic-list,
+      #contentViewport .print-chapter-topic-list {
+        display:flex !important;
+        flex-direction:column !important;
+        align-items:stretch !important;
+        justify-content:flex-start !important;
+        list-style:none !important;
+        list-style-type:none !important;
+        margin:0 !important;
+        padding:0 !important;
+        gap:3px !important;
+        direction:ltr !important;
+        text-align:left !important;
+        width:100% !important;
+      }
+      #printContent .print-chapter-topic-item,
+      #contentViewport .print-chapter-topic-item {
+        display:grid !important;
+        grid-template-columns:16px minmax(0,1fr) !important;
+        align-items:start !important;
+        justify-content:start !important;
+        gap:4px !important;
+        width:100% !important;
+        min-width:0 !important;
+        margin:0 !important;
+        padding:0 !important;
+        direction:ltr !important;
+        unicode-bidi:isolate !important;
+        text-align:left !important;
+        white-space:normal !important;
+        word-break:normal !important;
+        overflow-wrap:normal !important;
+        hyphens:none !important;
+        writing-mode:horizontal-tb !important;
+        line-height:1.2 !important;
+      }
+      #printContent .print-chapter-topic-number,
+      #contentViewport .print-chapter-topic-number {
+        display:block !important;
+        width:auto !important;
+        min-width:0 !important;
+        direction:ltr !important;
+        unicode-bidi:isolate !important;
+        text-align:right !important;
+        white-space:nowrap !important;
+      }
+      #printContent .print-chapter-topic-text,
+      #contentViewport .print-chapter-topic-text {
+        display:block !important;
+        min-width:0 !important;
+        direction:ltr !important;
+        unicode-bidi:isolate !important;
+        text-align:left !important;
+        white-space:normal !important;
+        word-break:normal !important;
+        overflow-wrap:normal !important;
+        hyphens:none !important;
+      }
+
+      /* B1 print page canvas: remove the light-blue app canvas from paper output. */
+      @media print {
+        html, html body, body, body > #contentViewport.print-document,
+        html body #contentViewport, html body #contentViewport > #printContent,
+        html body #mainContentShell, html body #mainContentArea {
+          background:#FFFFFF !important;
+          background-color:#FFFFFF !important;
+          background-image:none !important;
+          box-shadow:none !important;
+        }
+        @page { background:#FFFFFF !important; }
+      }
+</style>
   <style>
     /* Keep the brand on the left; place search directly beside dark mode. */
     header.no-print > div {
@@ -5923,7 +6089,162 @@ Antwort: A"
       header.no-print > div { gap: 5px !important; }
       header.no-print #globalSearchContainer { min-width: 58px !important; }
     }
-  </style>
+
+    /* Final print-only sizing: one step smaller, compact tables, and a reliable lesson cover. */
+    @media print {
+      #printContent, #contentViewport { font-size: 9pt !important; }
+      #printContent h1, #contentViewport h1,
+      #printContent .lesson-title-de, #contentViewport .lesson-title-de { font-size: 16pt !important; }
+      #printContent h2, #contentViewport h2,
+      #printContent h3, #contentViewport h3,
+      #printContent .grammar-rule-title-de, #contentViewport .grammar-rule-title-de { font-size: 11pt !important; }
+      #printContent .grammar-rule-title-ar, #contentViewport .grammar-rule-title-ar { font-size: 8.5pt !important; }
+      #printContent p, #contentViewport p,
+      #printContent li, #contentViewport li,
+      #printContent .mixed-content, #contentViewport .mixed-content,
+      #printContent .ar-text, #contentViewport .ar-text,
+      #printContent .de-text, #contentViewport .de-text { font-size: 9pt !important; }
+      #printContent table, #contentViewport table { width:100% !important; max-width:100% !important; table-layout:fixed !important; border-collapse:collapse !important; }
+      #printContent table th, #printContent table td,
+      #contentViewport table th, #contentViewport table td {
+        box-sizing:border-box !important; min-width:0 !important;
+        padding:4px 5px !important; font-size:8pt !important; line-height:1.2 !important;
+        white-space:nowrap !important; word-break:keep-all !important;
+        overflow-wrap:normal !important; hyphens:none !important;
+      }
+      #printContent .print-lesson-cover, #contentViewport .print-lesson-cover {
+        box-sizing:border-box !important; width:100% !important;
+        height:257mm !important; min-height:257mm !important; max-height:257mm !important;
+        display:flex !important; flex-direction:column !important;
+        align-items:center !important; justify-content:center !important;
+        gap:16px !important; overflow:hidden !important;
+        break-after:page !important; page-break-after:always !important;
+      }
+      #printContent .print-lesson-cover > .chapter-description:not(.chapter-curriculum),
+      #contentViewport .print-lesson-cover > .chapter-description:not(.chapter-curriculum) { display:none !important; }
+      #printContent .print-lesson-cover .chapter-curriculum.index-curriculum-banner,
+      #contentViewport .print-lesson-cover .chapter-curriculum.index-curriculum-banner {
+        display:flex !important; flex-direction:column !important; align-items:center !important;
+        justify-content:center !important; width:min(100%,165mm) !important; max-width:100% !important;
+        margin:0 !important; padding:8px 12px !important; text-align:center !important;
+        white-space:normal !important; overflow-wrap:anywhere !important; font-size:calc(8.5pt * var(--cover-fit-scale, 1)) !important;
+      }
+      #printContent .print-lesson-cover .lesson-title-de,
+      #contentViewport .print-lesson-cover .lesson-title-de { font-size:calc(16pt * var(--cover-fit-scale, 1)) !important; margin:0 !important; }
+      #printContent .print-lesson-cover .lesson-title-ar,
+      #contentViewport .print-lesson-cover .lesson-title-ar { font-size:calc(11pt * var(--cover-fit-scale, 1)) !important; margin:0 !important; }
+    }
+  
+    /* Final print corrections: white page canvas, compact rules, and natural table wrapping. */
+    @media print {
+      html, body, body > #contentViewport, #mainContentArea, #mainContentShell,
+      #contentViewport, #printContent, .print-document {
+        background:#FFFFFF !important;
+        background-color:#FFFFFF !important;
+        background-image:none !important;
+      }
+      /* Preserve the lesson-cover artwork and the colored explanation/example cards. */
+      #printContent .print-lesson-cover, #contentViewport .print-lesson-cover {
+        gap:8px !important;
+        break-after:page !important;
+        page-break-after:always !important;
+      }
+      #printContent .print-lesson-cover .chapter-curriculum,
+      #contentViewport .print-lesson-cover .chapter-curriculum {
+        margin:0 !important;
+      }
+      #printContent .print-lesson-cover .print-chapter-topic-item,
+      #contentViewport .print-lesson-cover .print-chapter-topic-item {
+        overflow-wrap:normal !important;
+        word-break:normal !important;
+        hyphens:none !important;
+      }
+      #printContent .lesson-content-stack, #contentViewport .lesson-content-stack {
+        gap:8px !important;
+      }
+      #printContent .space-y-2 > :not([hidden]) ~ :not([hidden]),
+      #contentViewport .space-y-2 > :not([hidden]) ~ :not([hidden]) {
+        margin-top:8px !important;
+      }
+      #printContent .grammar-rule-card, #contentViewport .grammar-rule-card {
+        margin-block:8px !important;
+      }
+      #printContent .grammar-rule-heading,
+      #contentViewport .grammar-rule-heading,
+      #printContent .grammar-rule-title-stack,
+      #contentViewport .grammar-rule-title-stack {
+        gap:0 !important;
+        margin:0 !important;
+        padding:0 !important;
+      }
+      #printContent .grammar-rule-title-de,
+      #contentViewport .grammar-rule-title-de,
+      #printContent .grammar-rule-title-ar,
+      #contentViewport .grammar-rule-title-ar {
+        margin:0 !important;
+        padding:0 !important;
+        line-height:1.05 !important;
+      }
+      #printContent, #contentViewport { font-size:8.5pt !important; }
+      #printContent h1, #contentViewport h1,
+      #printContent .lesson-title-de, #contentViewport .lesson-title-de { font-size:15pt !important; }
+      #printContent h2, #contentViewport h2,
+      #printContent h3, #contentViewport h3,
+      #printContent .grammar-rule-title-de, #contentViewport .grammar-rule-title-de { font-size:10pt !important; }
+      #printContent .grammar-rule-title-ar, #contentViewport .grammar-rule-title-ar { font-size:8pt !important; }
+      #printContent p, #contentViewport p,
+      #printContent li, #contentViewport li,
+      #printContent .mixed-content, #contentViewport .mixed-content,
+      #printContent .ar-text, #contentViewport .ar-text,
+      #printContent .de-text, #contentViewport .de-text { font-size:8.5pt !important; }
+      #printContent table, #contentViewport table {
+        width:100% !important;
+        max-width:100% !important;
+        table-layout:fixed !important;
+        border-collapse:collapse !important;
+      }
+      #printContent table th, #printContent table td,
+      #contentViewport table th, #contentViewport table td {
+        box-sizing:border-box !important;
+        min-width:0 !important;
+        padding:3px 4px !important;
+        font-size:7.5pt !important;
+        line-height:1.15 !important;
+        white-space:normal !important;
+        word-break:normal !important;
+        overflow-wrap:normal !important;
+        hyphens:none !important;
+        border-width:0.5pt !important;
+        border-color:#D4D9E0 !important;
+      }
+      #printContent table th, #contentViewport table th {
+        background:#F1F3F5 !important;
+        color:#20252B !important;
+        font-weight:700 !important;
+      }
+      #printContent table td, #contentViewport table td {
+        background:#FFFFFF !important;
+        color:#20252B !important;
+      }
+      #printContent .print-chapter-topics, #contentViewport .print-chapter-topics {
+        font-size:8pt !important;
+        line-height:1.1 !important;
+        padding:5px 8px !important;
+      }
+      #printContent .print-chapter-topics .index-curriculum-label,
+      #contentViewport .print-chapter-topics .index-curriculum-label {
+        font-size:8.5pt !important;
+        margin:0 !important;
+      }
+      #printContent .print-chapter-topic-list, #contentViewport .print-chapter-topic-list {
+        gap:2px 8px !important;
+      }
+      #printContent .print-chapter-topic-item, #contentViewport .print-chapter-topic-item {
+        font-size:7.5pt !important;
+        line-height:1.08 !important;
+      }
+    }
+</style>
 </head>
 <body>
   <main id="contentViewport" class="print-document"><div id="printContent">${printMarkup}</div></main>
@@ -5931,6 +6252,18 @@ Antwort: A"
     window.addEventListener("load", function () {
       var ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
       ready.then(function () {
+        // Fit the lesson title and the index-page curriculum banner together
+        // inside the first A4 page without allowing a second cover page.
+        document.querySelectorAll("#printContent .print-lesson-cover, #contentViewport .print-lesson-cover").forEach(function (cover) {
+          var scale = 1;
+          cover.style.setProperty("--cover-fit-scale", scale);
+          var guard = 0;
+          while (cover.scrollHeight > cover.clientHeight + 2 && scale > 0.58 && guard < 12) {
+            scale = Math.max(0.58, scale - 0.035);
+            cover.style.setProperty("--cover-fit-scale", scale.toFixed(3));
+            guard += 1;
+          }
+        });
         window.setTimeout(function () { window.focus(); window.print(); }, 600);
       });
     });
@@ -5971,7 +6304,7 @@ Antwort: A"
       function printFullBookView() {
         const viewport = document.getElementById("contentViewport");
         const allChapsHTML = bookData
-          .map((ch, idx) => buildChapterHTML(ch, idx > 0))
+          .map((ch, idx) => buildChapterHTML(ch, idx > 0, true))
           .join('<hr class="my-10 border-slate-300 dark:border-slate-700" />');
         viewport.innerHTML = `
         <div class="space-y-8">
@@ -6277,7 +6610,7 @@ Antwort: A"
 
         function getKey() {
           try {
-            return localStorage.getItem(LS) || "";
+            return sessionStorage.getItem(LS) || "";
           } catch (e) {
             return "";
           }
@@ -6326,7 +6659,7 @@ Antwort: A"
           saveKey: function () {
             var k = document.getElementById("ownerKeyInput").value.trim();
             try {
-              localStorage.setItem(LS, k);
+              sessionStorage.setItem(LS, k);
               msg("Der Key wurde nur in diesem Browser gespeichert.");
             } catch (e) {
               msg(
@@ -6336,7 +6669,7 @@ Antwort: A"
           },
           forgetKey: function () {
             try {
-              localStorage.removeItem(LS);
+              sessionStorage.removeItem(LS);
             } catch (e) {}
             document.getElementById("ownerKeyInput").value = "";
             msg("Key gelöscht.");
@@ -8093,10 +8426,15 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
       var A1_ADMIN_MENU = (function () {
         var LS_ADMIN = SITE_CONFIG.ID + "_ADMINKEY";
+        // Remove any legacy persistent admin key; the current implementation
+        // keeps this bearer credential in sessionStorage for this tab only.
+        try {
+          localStorage.removeItem(LS_ADMIN);
+        } catch (e) {}
 
         function isAuthorized() {
           try {
-            return Boolean(localStorage.getItem(LS_ADMIN));
+            return Boolean(sessionStorage.getItem(LS_ADMIN));
           } catch (e) {
             return false;
           }
@@ -8171,7 +8509,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             })
             .then(function () {
               try {
-                localStorage.setItem(LS_ADMIN, val);
+                sessionStorage.setItem(LS_ADMIN, val);
               } catch (e) {}
               closeAll();
               var drop = document.getElementById(dropId);
@@ -8185,7 +8523,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
         function lockMenu() {
           try {
-            localStorage.removeItem(LS_ADMIN);
+            sessionStorage.removeItem(LS_ADMIN);
           } catch (e) {}
           closeAll();
           if (typeof showToast === "function")
@@ -8882,6 +9220,6 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       });
     </script>
     <script src="assets/spektrum-redesign.js"></script>
-    <script src="assets/a2-motion-fixes.js?v=20261208-1"></script>
+    <script src="assets/b1-motion-fixes.js?v=20261208-audit-1"></script>
   </body>
 </html>

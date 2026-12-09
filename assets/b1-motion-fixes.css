@@ -1,4 +1,4 @@
-/* A2 motion fixes: one circular theme reveal and local quiz feedback. */
+/* B1 motion fixes: one circular theme reveal and local quiz feedback. */
 
 /* The theme snapshot itself is the only theme transition. Disable legacy
    per-element color transitions while the circular reveal is running. */
@@ -12,15 +12,15 @@ html.sp-theme-changing * {
 }
 
 ::view-transition-new(root) {
-  animation: a2-theme-circle-reveal 720ms cubic-bezier(.2,.72,.22,1) both;
+  animation: b1-theme-circle-reveal 720ms cubic-bezier(.2,.72,.22,1) both;
 }
 
-@keyframes a2-theme-circle-reveal {
+@keyframes b1-theme-circle-reveal {
   from {
-    clip-path: circle(0 at var(--a2-theme-x, 50%) var(--a2-theme-y, 50%));
+    clip-path: circle(0 at var(--b1-theme-x, 50%) var(--b1-theme-y, 50%));
   }
   to {
-    clip-path: circle(var(--a2-theme-radius, 150vmax) at var(--a2-theme-x, 50%) var(--a2-theme-y, 50%));
+    clip-path: circle(var(--b1-theme-radius, 150vmax) at var(--b1-theme-x, 50%) var(--b1-theme-y, 50%));
   }
 }
 
@@ -40,7 +40,7 @@ html.sp-theme-changing * {
   color: #fff !important;
   transform: scale(1.035);
   transform-origin: center;
-  animation: a2-answer-correct-pop 280ms cubic-bezier(.2,.8,.2,1) both;
+  animation: b1-answer-correct-pop 280ms cubic-bezier(.2,.8,.2,1) both;
   box-shadow: 0 7px 22px rgba(21,128,61,.3);
   z-index: 2;
 }
@@ -49,7 +49,7 @@ html.sp-theme-changing * {
   background: #dc2626 !important;
   border-color: #dc2626 !important;
   color: #fff !important;
-  animation: a2-answer-shake 340ms ease-in-out both;
+  animation: b1-answer-shake 340ms ease-in-out both;
 }
 
 .quiz-option-muted {
@@ -97,7 +97,7 @@ html.sp-theme-changing * {
   border-top: 1px solid rgba(148,163,184,.35);
   font-size: 13px;
   line-height: 1.65;
-  animation: a2-feedback-in 220ms ease both;
+  animation: b1-feedback-in 220ms ease both;
 }
 
 .quiz-feedback-correct { color: #166534; }
@@ -107,13 +107,13 @@ html.sp-theme-changing * {
 .dark .quiz-feedback-wrong { color: #fca5a5; }
 .dark .quiz-answer-feedback p { color: #cbd5e1; }
 
-@keyframes a2-answer-correct-pop {
+@keyframes b1-answer-correct-pop {
   0% { transform: scale(1); box-shadow: 0 0 0 rgba(21,128,61,0); }
   58% { transform: scale(1.065); box-shadow: 0 8px 24px rgba(21,128,61,.34); }
   100% { transform: scale(1.035); box-shadow: 0 7px 22px rgba(21,128,61,.3); }
 }
 
-@keyframes a2-answer-shake {
+@keyframes b1-answer-shake {
   0%, 100% { transform: translateX(0); }
   22% { transform: translateX(-3px); }
   44% { transform: translateX(3px); }
@@ -121,7 +121,7 @@ html.sp-theme-changing * {
   82% { transform: translateX(2px); }
 }
 
-@keyframes a2-feedback-in {
+@keyframes b1-feedback-in {
   from { opacity: 0; transform: translateY(4px); }
   to { opacity: 1; transform: translateY(0); }
 }
@@ -190,12 +190,12 @@ html.sp-theme-changing * {
   background-color:#FFFFFF !important;
 }
 .dark #contentViewport .grammar-rule-card.book-page {
-  background:var(--dark-card-bg) !important;
-  background-color:var(--dark-card-bg) !important;
+  background:var(--sp-dark-surface) !important;
+  background-color:var(--sp-dark-surface) !important;
 }
 
 
-/* A2 RESULT STATE SPECIFICITY FIX
+/* B1 RESULT STATE SPECIFICITY FIX
    The existing theme stylesheet gives #contentViewport quiz buttons and
    white cards higher-specificity !important rules. These focused selectors
    ensure the intended feedback colors win without changing unanswered UI. */
@@ -242,7 +242,7 @@ html.sp-theme-changing * {
   border-color:rgba(239,68,68,.65) !important;
 }
 
-/* A2 palette cleanup: remove any inherited wine surface behind the white
+/* B1 palette cleanup: remove any inherited wine surface behind the white
    grammar cards without changing the cards or their educational inner panels. */
 #contentViewport .space-y-6:has(> .grammar-rule-card) {
   background:transparent !important;
@@ -263,13 +263,13 @@ html.sp-theme-changing * {
 .dark #redesignSidebarNav .redesign-exam-link,
 .dark #redesignMobileMenu .redesign-exam-link,
 .dark .redesign-exam-link {
-  background:var(--dark-card-bg) !important;
-  background-color:var(--dark-card-bg) !important;
+  background:var(--sp-dark-surface) !important;
+  background-color:var(--sp-dark-surface) !important;
   border-color:var(--dark-ui-border) !important;
-  color:var(--dark-text-main) !important;
+  color:var(--sp-dark-text) !important;
 }
 
-/* Keep the chapter heading as the established dark burgundy/gold surface. */
+/* Keep the chapter heading on the project's dark theme surface. */
 .dark #redesignSidebarNav .redesign-chapter-title,
 .dark #redesignMobileMenu .redesign-chapter-title,
 .dark .redesign-chapter-title {
@@ -290,36 +290,36 @@ html.sp-theme-changing * {
 html.dark #sidebarNav .redesign-section-submenu,
 html.dark #redesignMobileMenu,
 html.dark #redesignMobileMenu .redesign-section-submenu {
-  background-color:#211318 !important;
-  color:#F8EDF0 !important;
+  background-color:var(--sp-dark-surface) !important;
+  color:var(--sp-dark-text) !important;
 }
 html.dark #sidebarNav .redesign-chapter-group,
 html.dark #redesignMobileMenu .redesign-chapter-group {
-  background:#211318 !important;
-  background-color:#211318 !important;
-  border-color:#514044 !important;
+  background:var(--sp-dark-surface) !important;
+  background-color:var(--sp-dark-surface) !important;
+  border-color:var(--sp-dark-border) !important;
 }
 html.dark #sidebarNav .redesign-section-submenu .redesign-index-link,
 html.dark #redesignMobileMenu .redesign-index-link,
 html.dark #sidebarNav .redesign-section-submenu .redesign-index-link-title {
   background-color:transparent !important;
-  color:#F8EDF0 !important;
+  color:var(--sp-dark-text) !important;
 }
 html.dark #sidebarNav .redesign-section-submenu .redesign-exam-link,
 html.dark #redesignMobileMenu .redesign-exam-link {
-  background:#211318 !important;
-  background-color:#211318 !important;
-  border-color:#514044 !important;
-  color:#F8EDF0 !important;
+  background:var(--sp-dark-surface) !important;
+  background-color:var(--sp-dark-surface) !important;
+  border-color:var(--sp-dark-border) !important;
+  color:var(--sp-dark-text) !important;
 }
 html.dark #sidebarNav .redesign-section-submenu .redesign-index-link:hover,
 html.dark #redesignMobileMenu .redesign-index-link:hover {
-  background:#38232B !important;
-  border-color:#71404A !important;
+  background:var(--sp-dark-accent-soft) !important;
+  border-color:var(--sp-dark-secondary) !important;
   color:#FFFFFF !important;
 }
 
-/* The burgundy panel is an ancestor of the grammar cards; make the actual
+/* The themed panel is an ancestor of the grammar cards; make the actual
    wrapper transparent while preserving each grammar card's own surface. */
 #contentViewport .space-y-6:has(.grammar-rule-card) {
   background:transparent !important;
@@ -357,20 +357,45 @@ html.dark .redesign-chapter-group,
 html.dark #sidebarNav .redesign-exam-link,
 html.dark #redesignMobileMenu .redesign-exam-link,
 html.dark .redesign-exam-link {
-  background:var(--dark-card-bg) !important;
-  background-color:var(--dark-card-bg) !important;
-  border-color:var(--dark-border-color) !important;
-  color:var(--dark-text-main) !important;
+  background:var(--sp-dark-surface) !important;
+  background-color:var(--sp-dark-surface) !important;
+  border-color:var(--sp-dark-border) !important;
+  color:var(--sp-dark-text) !important;
 }
 html.dark #sidebarNav .redesign-section-submenu .redesign-index-link,
 html.dark #redesignMobileMenu .redesign-index-link,
 html.dark #sidebarNav .redesign-section-submenu .redesign-index-link-title {
   background-color:transparent !important;
-  color:var(--dark-text-main) !important;
+  color:var(--sp-dark-text) !important;
 }
 html.dark #sidebarNav .redesign-section-submenu .redesign-exam-link,
 html.dark #redesignMobileMenu .redesign-exam-link {
-  background:var(--dark-card-bg) !important;
-  border-color:var(--dark-border-color) !important;
-  color:var(--dark-text-main) !important;
+  background:var(--sp-dark-surface) !important;
+  border-color:var(--sp-dark-border) !important;
+  color:var(--sp-dark-text) !important;
+}
+
+
+/* Final theme authority for the mobile navigation; avoid legacy burgundy surfaces. */
+html.dark #redesignMobileMenu,
+html.dark #redesignMobileMenu .redesign-section-submenu,
+html.dark #redesignMobileMenu .redesign-chapter-group,
+html.dark #redesignMobileMenu .redesign-exam-link {
+  background: var(--sp-dark-surface) !important;
+  background-color: var(--sp-dark-surface) !important;
+  border-color: var(--sp-dark-border) !important;
+  color: var(--sp-dark-text) !important;
+}
+html.dark #redesignMobileMenu .redesign-index-link,
+html.dark #redesignMobileMenu .redesign-index-link-title,
+html.dark #redesignMobileMenu .redesign-nav-btn {
+  background-color: transparent !important;
+  color: var(--sp-dark-text) !important;
+}
+html.dark #redesignMobileMenu .redesign-index-link:hover,
+html.dark #redesignMobileMenu .redesign-nav-btn:hover,
+html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
+  background: var(--sp-dark-accent-soft) !important;
+  border-color: var(--sp-dark-secondary) !important;
+  color: var(--sp-dark-text) !important;
 }

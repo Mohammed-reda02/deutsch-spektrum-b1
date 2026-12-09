@@ -6460,7 +6460,23 @@ html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQ
 }
 
 
-/* B1: keep the outer grammar rule card clearly white in light mode. */
-html:not(.dark) #contentViewport .grammar-rule-card {
+/* B1: white outer grammar rule card in light-mode display and every print path. */
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-rule-card,
+html:not(.dark):not([data-theme="dark"]) #mainContentArea .grammar-rule-card,
+html:not(.dark):not([data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-card {
   background-color: #ffffff !important;
+  background-image: none !important;
+}
+
+@media print {
+  #printContent .grammar-rule-card,
+  #contentViewport .grammar-rule-card,
+  #mainContentArea .grammar-rule-card,
+  #singleChapterPrintRoot .grammar-rule-card {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    background-image: none !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
 }

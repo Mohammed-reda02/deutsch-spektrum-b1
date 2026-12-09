@@ -6624,14 +6624,37 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
   }
 }
 
-
-/* The compact Grammatikregel panel is fully German; use ADLaM Display there,
-   so modal verbs and other emphasized German forms match mixed Arabic/German text. */
+/* Precise Grammatikregel typography:
+   ordinary German explanation and heading/icon keep Inter;
+   only emphasized German forms/examples use ADLaM Display. */
 #contentViewport .grammatikregel-box,
 #printContent .grammatikregel-box,
 #singleChapterPrintRoot .grammatikregel-box,
-#contentViewport .grammatikregel-box *,
-#printContent .grammatikregel-box *,
-#singleChapterPrintRoot .grammatikregel-box * {
+#contentViewport .grammatikregel-box > span,
+#printContent .grammatikregel-box > span,
+#singleChapterPrintRoot .grammatikregel-box > span {
+  font-family:"Inter","Plus Jakarta Sans","Segoe UI",Arial,sans-serif !important;
+}
+#contentViewport .grammatikregel-box b,
+#contentViewport .grammatikregel-box strong,
+#contentViewport .grammatikregel-box em,
+#contentViewport .grammatikregel-box mark,
+#contentViewport .grammatikregel-box code,
+#printContent .grammatikregel-box b,
+#printContent .grammatikregel-box strong,
+#printContent .grammatikregel-box em,
+#printContent .grammatikregel-box mark,
+#printContent .grammatikregel-box code,
+#singleChapterPrintRoot .grammatikregel-box b,
+#singleChapterPrintRoot .grammatikregel-box strong,
+#singleChapterPrintRoot .grammatikregel-box em,
+#singleChapterPrintRoot .grammatikregel-box mark,
+#singleChapterPrintRoot .grammatikregel-box code {
   font-family:"ADLaM Display","Inter",sans-serif !important;
+}
+/* The Font Awesome information icon must retain its icon font. */
+#contentViewport .grammatikregel-box > span i,
+#printContent .grammatikregel-box > span i,
+#singleChapterPrintRoot .grammatikregel-box > span i {
+  font-family:"Font Awesome 6 Free" !important;
 }

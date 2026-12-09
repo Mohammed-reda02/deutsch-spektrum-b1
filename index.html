@@ -5656,10 +5656,10 @@ Antwort: A"
     }
 
     @media print {
-      @page { size:A4; margin:20mm 16mm; counter-reset:page -2; @bottom-center { content:counter(page); color:#64748B; font:9pt Inter,sans-serif; } }
+      @page { size:A4; margin:20mm 16mm; counter-reset:page 0; @bottom-center { content:counter(page); color:#64748B; font:9pt Inter,sans-serif; } }
       @page book-cover { @bottom-center { content:none; } }
       @page book-index { @bottom-center { content:none; } }
-      @page book-content { @bottom-center { content:counter(page); color:#64748B; font:9pt Inter,sans-serif; } }
+      @page book-content { counter-reset:page -2; @bottom-center { content:counter(page); color:#64748B; font:9pt Inter,sans-serif; } }
       .print-book-cover, .print-book-index { break-before:auto!important; page-break-before:auto!important; }
       .print-book-cover, .print-book-index { break-after:page!important; page-break-after:always!important; }
       .print-book-chapter { break-before:page; page-break-before:always; }

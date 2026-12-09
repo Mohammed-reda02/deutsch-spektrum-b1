@@ -2008,7 +2008,6 @@ Antwort: A"
       const NAV_STATE_KEY = SITE_CONFIG.ID + "_NAVIGATION_STATE";
 
       function saveNavigationState() {
-        if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") return;
         const scroller = document.getElementById("mainContentArea");
         try {
           localStorage.setItem(
@@ -3260,19 +3259,6 @@ Antwort: A"
       }
 
       function selectChapter(chId) {
-        if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") {
-          const firstPublicChapter = bookData[0]?.id;
-          if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && chId === firstPublicChapter) {
-            currentChapterId = chId;
-            currentViewMode = "book";
-            isChapterIndexView = false;
-            renderSingleChapter(chId);
-            window.scrollTo({ top: 0, behavior: "smooth" });
-            return;
-          }
-          renderPublicRestrictedNotice();
-          return;
-        }
         currentChapterId = chId;
         PROGRESS_APP.setLastChapter(chId);
         currentViewMode = "book";
@@ -3405,8 +3391,8 @@ Antwort: A"
               </div>
               <button type="button" onclick="openChapterFromA2Index('${escapeA2Attr(ch.id)}')"
                 class="text-xs font-bold text-brand-700 hover:text-brand-900 dark:text-amber-400 dark:hover:text-amber-300 flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-50 dark:bg-slate-900 transition shrink-0 cursor-pointer">
-                <span>${window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && ch.id !== bookData[0]?.id ? "محتوى مقفول" : "فتح الدرس"}</span>
-                <i class="fa-solid ${window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" && ch.id !== bookData[0]?.id ? "fa-lock" : "fa-arrow-left"} text-[11px]"></i>
+                <span>فتح الدرس</span>
+                <i class="fa-solid fa-arrow-left text-[11px]"></i>
               </button>
             </div>
 
@@ -3430,7 +3416,7 @@ Antwort: A"
 
         container.innerHTML = `
         <section class="space-y-5">
-          ${window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" ? renderPublicNav() : ""}
+          
           <div class="rounded-2xl p-5 sm:p-6 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm flex flex-wrap items-center justify-between gap-3">
             <div>
               <h2 class="sp-gradient-heading font-extrabold text-xl sm:text-2xl">Lektionen – Grammatikübersicht</h2>
@@ -3613,7 +3599,7 @@ Antwort: A"
 
         viewport.innerHTML = `
         <div class="space-y-6">
-          ${window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT" ? renderPublicNav() : ""}
+          
           <div class="book-page chapter-hero rounded-3xl p-6 sm:p-8 shadow-lg">
             <h1 class="home-book-title de-text text-2xl sm:text-3xl font-extrabold">${SITE_CONFIG.TITLE}</h1>
             <p class="text-xs sm:text-sm text-emerald-100 mt-1">${SITE_CONFIG.SUBTITLE}</p>
@@ -4274,9 +4260,6 @@ function normalizeMixedDirectionSubtree(root) {
         const ch = bookData.find((c) => c.id === chId) || bookData[0];
         const chapterViewport = document.getElementById("contentViewport");
         chapterViewport.innerHTML = buildChapterHTML(ch, false);
-        if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT") {
-          chapterViewport.insertAdjacentHTML("afterbegin", renderPublicNav());
-        }
       }
 
       function openChapterQuizDirectly(chId) {
@@ -4910,13 +4893,7 @@ function normalizeMixedDirectionSubtree(root) {
           })
           .join("");
 
-        const chapterButtonsHtml =
-          window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT"
-            ? `<button type="button" disabled class="px-3 py-2 rounded-xl text-xs font-extrabold border bg-brand-700 text-white border-brand-700 shadow">
-                <span>Kapitel 1</span>
-                <span class="px-1.5 py-0.5 rounded-full text-[10px] bg-amber-400 text-slate-950">${(quizBank.k1 || []).length}</span>
-              </button>`
-            : [
+        const chapterButtonsHtml = [
           ...bookData.map((ch) => {
             const cnt = (quizBank[ch.id] || []).length;
             const active = selectedQuizChapter === ch.id;
@@ -5136,9 +5113,6 @@ function normalizeMixedDirectionSubtree(root) {
           </div>
         </div>
       `;
-        if (window.SPEKTRUM_AUTH_STATE === "SIGNED_OUT") {
-          viewport.insertAdjacentHTML("afterbegin", renderPublicNav());
-        }
       }
 
       // ==================== QUIZ MODAL & SMART TEXT IMPORTER ====================

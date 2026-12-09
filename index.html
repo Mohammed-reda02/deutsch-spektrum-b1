@@ -9326,7 +9326,10 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           if (!user || !ready) return;
           pending = data;
           clearTimeout(timer);
-          timer = setTimeout(flush, 1500);
+          timer = setTimeout(() => {
+            timer = null;
+            flush();
+          }, 1500);
         },
         login() {
           signInWithPopup(auth, new GoogleAuthProvider());

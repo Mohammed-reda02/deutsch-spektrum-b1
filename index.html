@@ -5492,8 +5492,8 @@ Antwort: A"
         let isFullBookPrint = false;
 
         try {
-          if (mode === "book") {
-            if (isChapterIndexView) {
+          if (mode === "book" || mode === "home") {
+            if (mode === "home" || isChapterIndexView) {
               isFullBookPrint = true;
               printTitle += " – Gesamtbuch";
               printMarkup = bookData.map((chapter) => {

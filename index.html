@@ -7501,7 +7501,7 @@ Antwort: A"
               .map((item) => ({
                 ...item,
                 title: String(item.title || item.titleDe || item.titel || "").trim(),
-                body: typeof item.body === "string" ? item.body.trim() : (typeof item.text === "string" ? item.text.trim() : typeof item.desc === "string" ? item.desc.trim() : ""),
+                body: typeof item.body === "string" ? item.body.trim() : (typeof item.text === "string" ? item.text.trim() : typeof item.desc === "string" ? item.desc.trim() : typeof item.content === "string" ? item.content.trim() : ""),
                 ex: String(item.ex || item.example || "").trim(),
                 type: item.type || (Array.isArray(item.content) ? "hybrid" : "text"),
                 content: Array.isArray(item.content) ? item.content : [],

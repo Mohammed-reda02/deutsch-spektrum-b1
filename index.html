@@ -3868,9 +3868,60 @@ Antwort: A"
         node.parentNode.replaceChild(fragment, node);
       }
 
-      function normalizeMixedDirectionSubtree(root) {
+      
+      // Render Markdown **bold** markers as semantic, theme-styled emphasis.
+      // Runs on text nodes only, so existing HTML and user content stay intact.
+      function renderMarkdownBoldTextNode(node) {
+        if (!node || node.nodeType !== Node.TEXT_NODE || !node.parentNode)
+          return false;
+        const parent = node.parentElement;
+        if (
+          parent &&
+          parent.closest("bdi, code, pre, script, style, textarea, input, select, option, .sp-markdown-bold")
+        )
+          return false;
+        const value = node.nodeValue || "";
+        if (!value.includes("**")) return false;
+
+        const pattern = /\*\*([\s\S]+?)\*\*/g;
+        let match;
+        let lastIndex = 0;
+        let found = false;
+        const fragment = document.createDocumentFragment();
+        const generatedTextNodes = [];
+
+        while ((match = pattern.exec(value)) !== null) {
+          found = true;
+          if (match.index > lastIndex) {
+            const before = document.createTextNode(value.slice(lastIndex, match.index));
+            fragment.appendChild(before);
+            generatedTextNodes.push(before);
+          }
+          const emphasis = document.createElement("strong");
+          emphasis.className = "sp-markdown-bold";
+          const emphasizedText = document.createTextNode(match[1]);
+          emphasis.appendChild(emphasizedText);
+          fragment.appendChild(emphasis);
+          generatedTextNodes.push(emphasizedText);
+          lastIndex = pattern.lastIndex;
+        }
+
+        if (!found) return false;
+        if (lastIndex < value.length) {
+          const after = document.createTextNode(value.slice(lastIndex));
+          fragment.appendChild(after);
+          generatedTextNodes.push(after);
+        }
+
+        node.parentNode.replaceChild(fragment, node);
+        generatedTextNodes.forEach((textNode) => isolateMixedDirectionTextNode(textNode));
+        return true;
+      }
+
+function normalizeMixedDirectionSubtree(root) {
         if (!root) return;
         if (root.nodeType === Node.TEXT_NODE) {
+          if (renderMarkdownBoldTextNode(root)) return;
           isolateMixedDirectionTextNode(root);
           applyAutomaticTextDirection(root.parentElement);
           return;
@@ -3884,7 +3935,9 @@ Antwort: A"
         const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
         const nodes = [];
         while (walker.nextNode()) nodes.push(walker.currentNode);
-        nodes.forEach(isolateMixedDirectionTextNode);
+        nodes.forEach((node) => {
+          if (!renderMarkdownBoldTextNode(node)) isolateMixedDirectionTextNode(node);
+        });
         applyAutomaticTextDirection(root);
       }
 

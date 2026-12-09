@@ -2189,6 +2189,11 @@ Antwort: A"
           fetchDirectJson(shortcutsPath),
         ]);
 
+        // Never replace a valid cached snapshot with an empty/failed response.
+        if (!bookJson || (Array.isArray(bookJson) && bookJson.length === 0)) {
+          return false;
+        }
+
         // Start a clean network snapshot only after requests finish, so cached
         // content remains visible throughout background refresh.
         bookData = [];

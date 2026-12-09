@@ -497,8 +497,8 @@
       }
     </style>
     <!-- TOP HEADER BAR -->
-      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261210-b1-quiz-colors-1" />
-      <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261209-adlam-bold-1" />
+      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261210-b1-quiz-colors-2" />
+      <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261210-progress-complete-1" />
   </head>
 
   <body>
@@ -2714,7 +2714,35 @@ Antwort: A"
           }
           save(data);
           renderSidebarChapters();
-          renderMainViewport();
+
+          if (currentViewMode === "progress") {
+            // Update the progress page without sending the user back to the top.
+            const mainScroller = document.getElementById("mainContentArea");
+            const previousScrollTop = mainScroller ? mainScroller.scrollTop : 0;
+            const previousWindowScroll = window.scrollY || 0;
+
+            renderProgressView();
+
+            requestAnimationFrame(() => {
+              const refreshedScroller = document.getElementById("mainContentArea");
+              if (refreshedScroller) refreshedScroller.scrollTop = previousScrollTop;
+              window.scrollTo(0, previousWindowScroll);
+
+              if (done) {
+                const chapterRow = Array.from(
+                  document.querySelectorAll("[data-progress-chapter]"),
+                ).find((row) => row.dataset.progressChapter === chId);
+                if (chapterRow) {
+                  chapterRow.classList.remove("progress-chapter-complete");
+                  void chapterRow.offsetWidth;
+                  chapterRow.classList.add("progress-chapter-complete");
+                }
+              }
+            });
+          } else {
+            renderMainViewport();
+          }
+
           showToast(
             done
               ? "Kapitel als erledigt markiert ✓ | تم تحديد الفصل كمكتمل"
@@ -3013,7 +3041,7 @@ Antwort: A"
                 .map((ch) => {
                   const done = validCompleted.includes(ch.id);
                   return `
-                  <div class="p-3.5 rounded-xl border flex items-center justify-between gap-3 transition ${
+                  <div data-progress-chapter="${escapeA2Attr(ch.id)}" class="progress-chapter-item p-3.5 rounded-xl border flex items-center justify-between gap-3 transition ${
                     done
                       ? "bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-400 dark:border-emerald-700"
                       : "bg-slate-50 dark:bg-slate-900/60 border-slate-200 dark:border-slate-700"

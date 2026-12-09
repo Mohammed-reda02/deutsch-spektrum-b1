@@ -3529,26 +3529,6 @@ header.no-print #themeIcon { color:var(--accent-gold) !important; }
   color:#6D28D9 !important; background:#F2EAFE !important; border-color:#7C3AED !important;
 }
 
-/* Exercise choices are coral in the unanswered state; feedback keeps semantic green/red. */
-#contentViewport button[onclick^="answerQuizQuestion("] {
-  background:var(--badge-pink-bg) !important;
-  color:#7B2C2A !important;
-  border-color:#F0BFB4 !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("] span:first-child {
-  background:#FFFFFF !important;
-  color:var(--badge-pink-text) !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("][class*="bg-emerald-600"] {
-  background:#16A34A !important;
-  color:#FFFFFF !important;
-  border-color:#16A34A !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("][class*="bg-red-600"] {
-  background:#DC2626 !important;
-  color:#FFFFFF !important;
-  border-color:#DC2626 !important;
-}
 #contentViewport button[class*="bg-rose-100"],
 #contentViewport button[class*="bg-pink-"] {
   background:var(--badge-pink-bg) !important;
@@ -3711,17 +3691,6 @@ header.no-print #themeIcon { color:var(--accent-gold) !important; }
 .dark #contentViewport .satzbau-card .satzbau-example-token.sb-tok-3 { color:#A9C7FF !important; background:#1D3150 !important; border-color:#60A5FA !important; }
 .dark #contentViewport .satzbau-card .satzbau-example-token.sb-tok-4 { color:#D7C2FF !important; background:#38264E !important; border-color:#B69AEF !important; }
 
-.dark #contentViewport button[onclick^="answerQuizQuestion("] {
-  background:var(--dark-badge-pink-bg) !important;
-  color:var(--dark-badge-pink-text) !important;
-  border-color:#714047 !important;
-}
-.dark #contentViewport button[onclick^="answerQuizQuestion("][class*="bg-emerald-600"] {
-  background:#15803D !important; color:#FFFFFF !important; border-color:#15803D !important;
-}
-.dark #contentViewport button[onclick^="answerQuizQuestion("][class*="bg-red-600"] {
-  background:#B91C1C !important; color:#FFFFFF !important; border-color:#B91C1C !important;
-}
 
 /* Keep print output independent from the screen theme and preserve its established palette. */
 @media print {
@@ -3949,9 +3918,6 @@ html:not(.dark):not([data-theme="dark"]) #contentViewport .satzbau-card {
 html:not(.dark):not([data-theme="dark"]) #contentViewport .satzbau-card .satzbau-part-label,
 html:not(.dark):not([data-theme="dark"]) #contentViewport .satzbau-card .text-brand-700,
 html:not(.dark):not([data-theme="dark"]) #contentViewport .satzbau-card .text-brand-800 { color:var(--structure-text) !important; }
-html:not(.dark):not([data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("] {
-  background:var(--badge-red-bg) !important; color:var(--badge-red-text) !important; border-color:var(--badge-red-border) !important;
-}
 html:not(.dark):not([data-theme="dark"]) #contentViewport button[class*="bg-rose-100"],
 html:not(.dark):not([data-theme="dark"]) #contentViewport button[class*="bg-pink-"] {
   background:var(--badge-red-bg) !important; color:var(--badge-red-text) !important; border-color:var(--badge-red-border) !important;
@@ -4036,9 +4002,6 @@ html:is(.dark,[data-theme="dark"]) #contentViewport .satzbau-card {
 html:is(.dark,[data-theme="dark"]) #contentViewport .satzbau-card .satzbau-part-label,
 html:is(.dark,[data-theme="dark"]) #contentViewport .satzbau-card .text-brand-700,
 html:is(.dark,[data-theme="dark"]) #contentViewport .satzbau-card .text-brand-800 { color:var(--dark-structure-text) !important; }
-html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("] {
-  background:var(--dark-badge-red-bg) !important; color:var(--dark-badge-red-text) !important; border-color:var(--dark-badge-red-border) !important;
-}
 html:is(.dark,[data-theme="dark"]) #contentViewport button[class*="bg-rose-100"],
 html:is(.dark,[data-theme="dark"]) #contentViewport button[class*="bg-pink-"] {
   background:var(--dark-badge-red-bg) !important; color:var(--dark-badge-red-text) !important; border-color:var(--dark-badge-red-border) !important;
@@ -6348,89 +6311,6 @@ html.dark #redesignMobileDock .dock-action { color: var(--sp-dark-text, var(--sp
 }
 
 
-/* Quiz answer feedback: calm, theme-aware semantic colors. */
-#contentViewport button[onclick^="answerQuizQuestion("] {
-  background:#F1F4F7 !important;
-  color:#344054 !important;
-  border-color:#D5DDE6 !important;
-  box-shadow:none !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("]:not(:disabled):hover {
-  background:#E7EDF3 !important;
-  border-color:#B8C5D3 !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("] .quiz-option-icon,
-#contentViewport button[onclick^="answerQuizQuestion("] span:first-child {
-  background:#E2E8F0 !important;
-  color:#475467 !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct,
-#contentViewport button[onclick^="answerQuizQuestion("][class*="bg-emerald-600"] {
-  background:#E4F4E9 !important;
-  color:#176B3A !important;
-  border-color:#79C995 !important;
-  box-shadow:inset 0 0 0 1px rgba(35,135,76,.08) !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong,
-#contentViewport button[onclick^="answerQuizQuestion("][class*="bg-red-600"] {
-  background:#FCE9E8 !important;
-  color:#A83232 !important;
-  border-color:#E6A09A !important;
-  box-shadow:none !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-muted {
-  background:#F3F5F7 !important;
-  color:#98A2B3 !important;
-  border-color:#E1E6EC !important;
-  opacity:.78 !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct .quiz-option-icon,
-#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct span:first-child {
-  background:#CDEBD7 !important;
-  color:#176B3A !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong .quiz-option-icon,
-#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong span:first-child {
-  background:#F7D1CE !important;
-  color:#A83232 !important;
-}
-html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("] {
-  background:#252E39 !important;
-  color:#E4EAF0 !important;
-  border-color:#3C4958 !important;
-}
-html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("]:not(:disabled):hover {
-  background:#303B48 !important;
-  border-color:#566678 !important;
-}
-html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct,
-html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("][class*="bg-emerald-600"] {
-  background:#1D402D !important;
-  color:#C2F0D0 !important;
-  border-color:#4E9E6B !important;
-}
-html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong,
-html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("][class*="bg-red-600"] {
-  background:#48292B !important;
-  color:#FFD0CC !important;
-  border-color:#B96767 !important;
-}
-html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-muted {
-  background:#202832 !important;
-  color:#8995A3 !important;
-  border-color:#35414E !important;
-  opacity:.78 !important;
-}
-html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct .quiz-option-icon,
-html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct span:first-child {
-  background:#28583D !important;
-  color:#C2F0D0 !important;
-}
-html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong .quiz-option-icon,
-html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong span:first-child {
-  background:#633638 !important;
-  color:#FFD0CC !important;
-}
 
 /* German typography: standalone German stays Inter; German fragments in Arabic text use ADLaM Display. */
 #contentViewport .de-text,

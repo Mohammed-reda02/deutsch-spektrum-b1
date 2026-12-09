@@ -6658,3 +6658,27 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
 #singleChapterPrintRoot .grammatikregel-box > span i {
   font-family:"Font Awesome 6 Free" !important;
 }
+
+/* LTR runs in ordinary Grammatikregel prose stay Inter; marked examples stay ADLaM. */
+#contentViewport .grammatikregel-box bdi.mixed-ltr,
+#printContent .grammatikregel-box bdi.mixed-ltr,
+#singleChapterPrintRoot .grammatikregel-box bdi.mixed-ltr {
+  font-family:"Inter","Plus Jakarta Sans","Segoe UI",Arial,sans-serif !important;
+}
+#contentViewport .grammatikregel-box b strong bdi.mixed-ltr,
+#contentViewport .grammatikregel-box strong bdi.mixed-ltr,
+#contentViewport .grammatikregel-box em bdi.mixed-ltr,
+#contentViewport .grammatikregel-box mark bdi.mixed-ltr,
+#contentViewport .grammatikregel-box code bdi.mixed-ltr,
+#printContent .grammatikregel-box b strong bdi.mixed-ltr,
+#printContent .grammatikregel-box strong bdi.mixed-ltr,
+#printContent .grammatikregel-box em bdi.mixed-ltr,
+#printContent .grammatikregel-box mark bdi.mixed-ltr,
+#printContent .grammatikregel-box code bdi.mixed-ltr,
+#singleChapterPrintRoot .grammatikregel-box b strong bdi.mixed-ltr,
+#singleChapterPrintRoot .grammatikregel-box strong bdi.mixed-ltr,
+#singleChapterPrintRoot .grammatikregel-box em bdi.mixed-ltr,
+#singleChapterPrintRoot .grammatikregel-box mark bdi.mixed-ltr,
+#singleChapterPrintRoot .grammatikregel-box code bdi.mixed-ltr {
+  font-family:"ADLaM Display","Inter",sans-serif !important;
+}

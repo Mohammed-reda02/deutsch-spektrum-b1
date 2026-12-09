@@ -585,3 +585,79 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
     padding: 0;
   }
 }
+
+
+/* Dark, theme-matched emphasis. The translucent tint lets the real card surface
+   show through instead of placing a pale sticker behind emphasized text. */
+#contentViewport .sp-markdown-bold {
+  color: #17665F !important;
+  background: rgba(23,102,95,.18) !important;
+  font-weight: 850 !important;
+  border-radius: .2em;
+  padding: 0 .12em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.dark #contentViewport .sp-markdown-bold,
+#contentViewport.dark .sp-markdown-bold {
+  color: color-mix(in srgb, #17665F 45%, white) !important;
+  background: color-mix(in srgb, #17665F 22%, transparent) !important;
+}
+
+/* Every lesson table: adapt type and cell padding to the available viewport.
+   Wrap only between words; never split a word or move a single letter to a
+   separate line. Fixed layout keeps the table inside the phone width. */
+#contentViewport table {
+  width: 100% !important;
+  max-width: 100% !important;
+  table-layout: fixed !important;
+  border-collapse: collapse;
+  font-size: clamp(9px, 2.65vw, 14px) !important;
+}
+#contentViewport table th,
+#contentViewport table td {
+  box-sizing: border-box;
+  min-width: 0 !important;
+  max-width: 100%;
+  padding: clamp(3px, 1.05vw, 10px) !important;
+  font-size: inherit !important;
+  line-height: 1.35 !important;
+  white-space: normal !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  hyphens: none !important;
+  vertical-align: top;
+}
+#contentViewport table th *,
+#contentViewport table td * {
+  max-width: 100%;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  hyphens: none !important;
+}
+#contentViewport table :where(code, .de-text, .ar-text) {
+  font-size: inherit !important;
+  white-space: normal !important;
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  hyphens: none !important;
+}
+@media (max-width: 480px) {
+  #contentViewport table {
+    font-size: clamp(8px, 2.5vw, 11px) !important;
+  }
+  #contentViewport table th,
+  #contentViewport table td {
+    padding: 3px 4px !important;
+    line-height: 1.28 !important;
+  }
+}
+@media print {
+  #contentViewport table {
+    font-size: 10pt !important;
+  }
+  #contentViewport table th,
+  #contentViewport table td {
+    padding: 5pt !important;
+  }
+}

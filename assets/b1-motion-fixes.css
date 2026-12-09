@@ -565,3 +565,23 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
     line-height: 1.35 !important;
   }
 }
+
+
+/* Markdown emphasis: **text** is rendered as bold in the project's theme accent. */
+#contentViewport .sp-markdown-bold {
+  color: var(--tertiary-mint, #4EA99B);
+  background: var(--structure-bg, rgba(78,169,155,.12));
+  font-weight: 850 !important;
+  border-radius: .22em;
+  padding: 0 .12em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+@media print {
+  #contentViewport .sp-markdown-bold {
+    color: inherit !important;
+    background: transparent !important;
+    font-weight: 850 !important;
+    padding: 0;
+  }
+}

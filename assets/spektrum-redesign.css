@@ -6386,7 +6386,13 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-card .d
 
 
 /* B1 Ocean Breeze theme overrides only: shared structure comes from A2. */
-/* Ocean Breeze — exact user-approved palette */
+/* SPEKTRUM THEME 5 — final palette normalization.
+   All general UI uses burgundy / sage / champagne / warm ivory.
+   Grammar explanation, Satzbau and token colors are preserved as teaching exceptions. */
+:root {
+  color-scheme: light;
+
+  /* Ocean Breeze — exact user-approved palette */
   --primary-ocean:#0b3d91;
   --secondary-sky:#3ba7f2;
   --tertiary-mint:#7fe7d6;
@@ -8017,7 +8023,6 @@ html:is(.dark,[data-theme="dark"]) #contentViewport [data-quiz-question].quiz-re
   background:rgba(72,41,43,.28) !important;
   border-color:#B96767 !important;
 }
-
 
 
 

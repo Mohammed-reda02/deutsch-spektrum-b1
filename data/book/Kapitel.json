@@ -1080,7 +1080,7 @@
             "ar": "رحلة سالزبورغ تعجبني أكثر من غيرها (على أفضل نحو)."
           },
           {
-            "de": "Der höchste Berg heißt Berg Sinai und liegt im Süden des Landes.",
+            "de": "Der **höchste** Berg heißt Berg Sinai und liegt im Süden des Landes.",
             "ar": "أعلى جبل يسمى جبل سيناء ويقع في جنوب البلاد."
           },
           {
@@ -1906,7 +1906,7 @@
         "shortcut": "مع أداة المعرفة: لا توجد إلا نهايتان (-e أو -en)، وكل الداتيف والجمع -en. وبدون أداة: تأخذ الصفة نهاية أداة التعريف (er / es / em / e).",
         "examples": [
           {
-            "de": "Heißer Kaffee ist an kalten Tagen ideal.",
+            "de": "**Heißer** Kaffee ist an kalten Tagen ideal.",
             "ar": "القهوة الساخنة مثالية في الأيام الباردة."
           },
           {
@@ -5643,11 +5643,11 @@
         "shortcut": "الخبر وسؤال أداة الاستفهام نغمة نازلة؛ وسؤال نعم/لا نغمة طالعة لفوق.",
         "examples": [
           {
-            "de": "Ich gehe dreimal pro Woche ins Fitnessstudio.",
+            "de": "Ich gehe dreimal pro Woche ins **Fitnessstudio**.",
             "ar": "أذهب ثلاث مرات أسبوعيًا إلى النادي الرياضي (نغمة هابطة)."
           },
           {
-            "de": "Hast du heute Zeit für einen Spaziergang?",
+            "de": "Hast du heute Zeit für einen **Spaziergang**?",
             "ar": "هل لديك اليوم وقت للتنزه؟ (نغمة صاعدة لأعلى)."
           }
         ]

@@ -6209,9 +6209,9 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
 
 /* Final quiz-feedback override (a2): target the actual option data attribute and semantic result classes. */
 #contentViewport button[data-quiz-option] {
-  background:var(--sp-surface) !important;
-  color:var(--sp-text) !important;
-  border-color:var(--sp-border) !important;
+  background:var(--rule-bg) !important;
+  color:var(--rule-text) !important;
+  border-color:var(--rule-border) !important;
   box-shadow:none !important;
   opacity:1 !important;
 }
@@ -6220,8 +6220,8 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
 }
 #contentViewport button[data-quiz-option] .quiz-option-icon,
 #contentViewport button[data-quiz-option] span:first-child {
-  background:var(--sp-primary-soft) !important;
-  color:var(--sp-primary) !important;
+  background:var(--card-bg) !important;
+  color:var(--primary-ocean) !important;
 }
 #contentViewport button[data-quiz-option].quiz-option-correct {
   background:#E8F5EC !important;
@@ -6271,14 +6271,14 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
   padding:10px 12px;
 }
 html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option] {
-  background:var(--sp-dark-surface) !important;
-  color:var(--sp-dark-text) !important;
-  border-color:var(--sp-dark-border) !important;
+  background:var(--dark-rule-bg) !important;
+  color:var(--dark-rule-text) !important;
+  border-color:var(--dark-rule-border) !important;
 }
 html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option] .quiz-option-icon,
 html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option] span:first-child {
-  background:var(--sp-dark-primary-soft) !important;
-  color:var(--sp-dark-primary) !important;
+  background:var(--dark-primary-ocean) !important;
+  color:var(--dark-rule-text) !important;
 }
 html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option].quiz-option-correct {
   background:#1D402D !important;
@@ -6556,13 +6556,13 @@ html:not(.dark):not([data-theme="dark"]) .redesign-chapter-metric { color:var(--
 html:not(.dark):not([data-theme="dark"]) .redesign-chapter-metric strong { color:var(--primary-ocean) !important; }
 html:not(.dark):not([data-theme="dark"]) #contentViewport .book-page,
 html:not(.dark):not([data-theme="dark"]) #contentViewport .bg-white,
-html:not(.dark):not([data-theme="dark"]) #contentViewport .bg-slate-50,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .bg-slate-50:not(button[data-quiz-option]),
 html:not(.dark):not([data-theme="dark"]) #contentViewport .bg-slate-100,
 html:not(.dark):not([data-theme="dark"]) .exam-index-card {
   background:var(--card-bg) !important; color:var(--text-main) !important; border-color:var(--border-color) !important;
 }
 html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-900,
-html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-800,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-800:not(button[data-quiz-option]),
 html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-700 { color:var(--text-main) !important; }
 html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-600,
 html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-500 { color:var(--text-muted) !important; }
@@ -6642,11 +6642,11 @@ html:is(.dark,[data-theme="dark"]) #redesignMobileMenu .redesign-chapter-title {
 }
 html:is(.dark,[data-theme="dark"]) .redesign-chapter-title * { color:var(--dark-text-main) !important; }
 html:is(.dark,[data-theme="dark"]) #contentViewport .book-page, html:is(.dark,[data-theme="dark"]) #contentViewport .bg-white,
-html:is(.dark,[data-theme="dark"]) #contentViewport .bg-slate-50, html:is(.dark,[data-theme="dark"]) #contentViewport .bg-slate-100,
+html:is(.dark,[data-theme="dark"]) #contentViewport .bg-slate-50:not(button[data-quiz-option]), html:is(.dark,[data-theme="dark"]) #contentViewport .bg-slate-100:not(button[data-quiz-option]),
 html:is(.dark,[data-theme="dark"]) #contentViewport .bg-slate-800, html:is(.dark,[data-theme="dark"]) .exam-index-card {
   background:var(--dark-card-bg) !important; color:var(--dark-text-main) !important; border-color:var(--dark-border-color) !important;
 }
-html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-900, html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-800,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-900:not(button[data-quiz-option]), html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-800:not(button[data-quiz-option]),
 html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-700, html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-600 { color:var(--dark-text-main) !important; }
 html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-500, html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-400 { color:var(--dark-text-muted) !important; }
 html:is(.dark,[data-theme="dark"]) #contentViewport input, html:is(.dark,[data-theme="dark"]) #contentViewport textarea, html:is(.dark,[data-theme="dark"]) #contentViewport select {

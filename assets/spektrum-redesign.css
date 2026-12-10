@@ -6620,7 +6620,30 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
 
 
 /* =========================================================
-   B1 QUIZ — SINGLE SOURCE OF TRUTH
+   
+/* Match A2's exact quiz state hooks: state comes from the same Tailwind classes. */
+#contentViewport button[data-quiz-option][class*="bg-emerald-600"] {
+  background:#E8F5EC !important;
+  color:#176B3A !important;
+  border-color:#79C995 !important;
+  opacity:1 !important;
+  filter:none !important;
+}
+#contentViewport button[data-quiz-option][class*="bg-red-600"] {
+  background:#FCE9E8 !important;
+  color:#A83232 !important;
+  border-color:#E6A09A !important;
+  opacity:1 !important;
+  filter:none !important;
+}
+#contentViewport button[data-quiz-option][class*="opacity-75"] {
+  background:#F3F0EF !important;
+  color:#9B8580 !important;
+  border-color:#E8DEDA !important;
+  opacity:.78 !important;
+  filter:none !important;
+}
+B1 QUIZ — SINGLE SOURCE OF TRUTH
    Geometry follows A2+; colors follow B1's warm theme.
    ========================================================= */
 #contentViewport button[data-quiz-option],

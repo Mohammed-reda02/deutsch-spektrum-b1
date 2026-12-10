@@ -8074,15 +8074,3 @@ html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option][cla
 html:is(.dark,[data-theme="dark"]) #contentViewport .quiz-answer-feedback.quiz-feedback-correct { color:#bbf7d0 !important;background:#14532d !important;border-color:#4ade80 !important; }
 html:is(.dark,[data-theme="dark"]) #contentViewport .quiz-answer-feedback.quiz-feedback-wrong { color:#fecaca !important;background:#7f1d1d !important;border-color:#f87171 !important; }
 
-/* Skeleton loading cards replace plain loading text while remote JSON is fetched. */
-.sp-loading-skeleton { display:grid;gap:18px;width:100%;padding:clamp(12px,2vw,24px); }
-.sp-skeleton-hero,.sp-skeleton-card { position:relative;overflow:hidden;border:1px solid var(--sp-border);background:var(--sp-surface);border-radius:20px;padding:20px; }
-.sp-skeleton-hero { min-height:150px;display:flex;flex-direction:column;justify-content:center;gap:14px; }
-.sp-skeleton-grid { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px; }
-.sp-skeleton-card { min-height:142px;display:flex;flex-direction:column;justify-content:space-between;gap:18px; }
-.sp-skeleton-line,.sp-skeleton-dot { position:relative;overflow:hidden;display:block;background:var(--sp-border);opacity:.72;border-radius:999px; }
-.sp-skeleton-line::after,.sp-skeleton-dot::after { content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.62),transparent);animation:sp-skeleton-shimmer 1.35s ease-in-out infinite; }
-.sp-skeleton-line { height:11px; }.sp-skeleton-line.is-title { height:18px;width:42%; }.sp-skeleton-line.is-long { width:78%; }.sp-skeleton-line.is-medium { width:58%; }.sp-skeleton-line.is-short { width:32%; }
-.sp-skeleton-dot { width:38px;height:38px;border-radius:12px; }.sp-skeleton-card-top { display:flex;align-items:center;justify-content:space-between;gap:12px; }.sp-skeleton-card-lines { display:grid;gap:10px; }
-@keyframes sp-skeleton-shimmer { to { transform:translateX(100%); } }
-@media (prefers-reduced-motion:reduce) { .sp-skeleton-line::after,.sp-skeleton-dot::after { animation:none; } }

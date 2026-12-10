@@ -2658,7 +2658,7 @@ Antwort: A"
       let progressBookmarkFilter = "ALL";
 
       const PROGRESS_APP = (function () {
-        const KEY = SITE_CONFIG.ID + "_STUDENT_PROGRESS";
+        const getKey = () => window.SPEKTRUM_PROGRESS_STORAGE_KEY || (SITE_CONFIG.ID + "_STUDENT_PROGRESS_GUEST");
 
         function getDefault() {
           return {
@@ -2666,12 +2666,16 @@ Antwort: A"
             lastChapter: null,
             quizResults: {},
             bookmarks: [],
+            completedChaptersUpdatedAt: 0,
+            bookmarksUpdatedAt: 0,
+            quizResultsResetAt: 0,
+            lastChapterUpdatedAt: 0,
           };
         }
 
         function load() {
           try {
-            const raw = localStorage.getItem(KEY);
+            const raw = localStorage.getItem(getKey());
             if (!raw) return getDefault();
             const parsed = JSON.parse(raw);
             return {
@@ -2686,6 +2690,10 @@ Antwort: A"
               bookmarks: Array.isArray(parsed.bookmarks)
                 ? parsed.bookmarks
                 : [],
+              completedChaptersUpdatedAt: Number(parsed.completedChaptersUpdatedAt) || 0,
+              bookmarksUpdatedAt: Number(parsed.bookmarksUpdatedAt) || 0,
+              quizResultsResetAt: Number(parsed.quizResultsResetAt) || 0,
+              lastChapterUpdatedAt: Number(parsed.lastChapterUpdatedAt) || 0,
             };
           } catch (e) {
             return getDefault();
@@ -2694,7 +2702,7 @@ Antwort: A"
 
         function save(data) {
           try {
-            localStorage.setItem(KEY, JSON.stringify(data));
+            localStorage.setItem(getKey(), JSON.stringify(data));
           } catch (e) {}
           if (window.CLOUD_SYNC) window.CLOUD_SYNC.push(data);
         }
@@ -2712,6 +2720,7 @@ Antwort: A"
             data.completedChapters.push(chId);
             done = true;
           }
+          data.completedChaptersUpdatedAt = Date.now();
           save(data);
           renderSidebarChapters();
 
@@ -2754,6 +2763,7 @@ Antwort: A"
           const ch = bookData.find((c) => c.id === chId);
           if (!ch) return;
           const data = load();
+          data.lastChapterUpdatedAt = Date.now();
           data.lastChapter = {
             id: ch.id,
             code: ch.code,
@@ -2796,6 +2806,7 @@ Antwort: A"
             data.bookmarks.unshift({ ...item, key, savedAt: Date.now() });
             added = true;
           }
+          data.bookmarksUpdatedAt = Date.now();
           save(data);
           renderMainViewport();
           showToast(
@@ -2808,6 +2819,7 @@ Antwort: A"
         function removeBookmark(key) {
           const data = load();
           data.bookmarks = data.bookmarks.filter((b) => b.key !== key);
+          data.bookmarksUpdatedAt = Date.now();
           save(data);
           renderProgressView();
           showToast("Aus Lesezeichen entfernt | تم الحذف من المحفوظات");
@@ -2851,7 +2863,13 @@ Antwort: A"
             )
           )
             return;
-          save(getDefault());
+          const reset = getDefault();
+          const resetAt = Date.now();
+          reset.completedChaptersUpdatedAt = resetAt;
+          reset.bookmarksUpdatedAt = resetAt;
+          reset.quizResultsResetAt = resetAt;
+          reset.lastChapterUpdatedAt = resetAt;
+          save(reset);
           renderSidebarChapters();
           renderProgressView();
           showToast("Fortschritt zurückgesetzt | تم إعادة تعيين التقدم");
@@ -9242,7 +9260,8 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       const app = initializeApp(firebaseConfig);
       const auth = getAuth(app);
       const db = getFirestore(app);
-      const LS_KEY = SITE_CONFIG.ID + "_STUDENT_PROGRESS";
+      const getLSKey = () => window.SPEKTRUM_PROGRESS_STORAGE_KEY || (SITE_CONFIG.ID + "_STUDENT_PROGRESS_GUEST");
+      let inFlight = null;
       let user = null,
         ready = false,
         timer = null,
@@ -9258,7 +9277,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       const ref = () => doc(db, "users", user.uid, "data", "progress");
       const readLocal = () => {
         try {
-          return JSON.parse(localStorage.getItem(LS_KEY) || "{}");
+          return JSON.parse(localStorage.getItem(getLSKey()) || "{}");
         } catch (e) {
           return {};
         }
@@ -9266,72 +9285,176 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       const arr = (x) => (Array.isArray(x) ? x : []);
 
       function merge(a = {}, b = {}) {
-        const bm = new Map();
-        [...arr(a.bookmarks), ...arr(b.bookmarks)].forEach((x) => {
-          if (!bm.has(x.key)) bm.set(x.key, x);
-        });
-        const quiz = { ...(a.quizResults || {}) };
-        for (const [k, r] of Object.entries(b.quizResults || {})) {
-          const p = quiz[k];
-          if (!p) {
-            quiz[k] = r;
-            continue;
+        const arr = (x) => (Array.isArray(x) ? x : []);
+        const time = (x) => Number(x) || 0;
+
+        function mergeSnapshotArray(field, stampField, uniqueByKey = false) {
+          const aTime = time(a[stampField]);
+          const bTime = time(b[stampField]);
+          let values;
+          let updatedAt = Math.max(aTime, bTime);
+
+          if (aTime || bTime) {
+            values = bTime > aTime ? arr(b[field]) : arr(a[field]);
+          } else {
+            // Legacy records have no deletion timestamp. Preserve both sides
+            // once during the transition; all future edits use timestamped snapshots.
+            values = [...arr(a[field]), ...arr(b[field])];
           }
-          const newer = (r.updatedAt || 0) > (p.updatedAt || 0) ? r : p;
-          quiz[k] = {
-            ...newer,
-            bestPercent: Math.max(p.bestPercent || 0, r.bestPercent || 0),
-          };
+
+          if (uniqueByKey) {
+            const map = new Map();
+            values.forEach((item) => {
+              if (item && item.key && !map.has(item.key)) map.set(item.key, item);
+            });
+            values = [...map.values()];
+          } else {
+            values = [...new Set(values)];
+          }
+
+          if (!updatedAt && values.length) updatedAt = Date.now();
+          return { values, updatedAt };
         }
-        const la = a.lastChapter,
-          lb = b.lastChapter;
-        return {
-          completedChapters: [
-            ...new Set([
-              ...arr(a.completedChapters),
-              ...arr(b.completedChapters),
-            ]),
-          ],
-          lastChapter: !la
+
+        const completed = mergeSnapshotArray(
+          "completedChapters",
+          "completedChaptersUpdatedAt",
+        );
+        const bookmarks = mergeSnapshotArray(
+          "bookmarks",
+          "bookmarksUpdatedAt",
+          true,
+        );
+
+        const resetAt = Math.max(
+          time(a.quizResultsResetAt),
+          time(b.quizResultsResetAt),
+        );
+        const quiz = {};
+        for (const source of [a.quizResults || {}, b.quizResults || {}]) {
+          for (const [key, result] of Object.entries(source)) {
+            if (resetAt && time(result?.updatedAt) <= resetAt) continue;
+            const previous = quiz[key];
+            if (!previous) {
+              quiz[key] = result;
+              continue;
+            }
+            const newer =
+              time(result.updatedAt) > time(previous.updatedAt)
+                ? result
+                : previous;
+            quiz[key] = {
+              ...newer,
+              bestPercent: Math.max(
+                previous.bestPercent || 0,
+                result.bestPercent || 0,
+              ),
+            };
+          }
+        }
+
+        const aLastTime =
+          time(a.lastChapterUpdatedAt) || time(a.lastChapter?.updatedAt);
+        const bLastTime =
+          time(b.lastChapterUpdatedAt) || time(b.lastChapter?.updatedAt);
+        let lastChapter;
+        let lastChapterUpdatedAt = Math.max(aLastTime, bLastTime);
+        if (aLastTime || bLastTime) {
+          lastChapter = bLastTime > aLastTime
+            ? (b.lastChapter || null)
+            : (a.lastChapter || null);
+        } else {
+          const la = a.lastChapter;
+          const lb = b.lastChapter;
+          lastChapter = !la
             ? lb || null
             : !lb
               ? la
-              : (lb.updatedAt || 0) > (la.updatedAt || 0)
+              : time(lb.updatedAt) > time(la.updatedAt)
                 ? lb
-                : la,
+                : la;
+          lastChapterUpdatedAt = time(lastChapter?.updatedAt);
+        }
+
+        return {
+          completedChapters: completed.values,
+          completedChaptersUpdatedAt: completed.updatedAt,
+          lastChapter,
+          lastChapterUpdatedAt,
           quizResults: quiz,
-          bookmarks: [...bm.values()],
+          quizResultsResetAt: resetAt,
+          bookmarks: bookmarks.values,
+          bookmarksUpdatedAt: bookmarks.updatedAt,
         };
       }
 
       async function flush() {
-        if (!user || !ready || !pending || saving) return;
+        if (!user || !ready || !pending) return true;
+
+        if (saving) {
+          if (inFlight) await inFlight;
+          return pending ? flush() : true;
+        }
+
         if (timer) {
           clearTimeout(timer);
           timer = null;
         }
+
         const data = pending;
         pending = null;
         saving = true;
         setStatus("جاري الحفظ...");
-        try {
-          await setDoc(ref(), { ...data, updatedAt: Date.now() }, { merge: true });
-          retryDelay = 3000;
-          setStatus(pending ? "جاري مزامنة آخر التعديلات..." : "✓ تم الحفظ");
-        } catch (e) {
-          console.error(e);
-          // Keep the latest full progress snapshot locally queued. Never roll
-          // back the student's local-first progress because cloud sync failed.
-          if (!pending) pending = data;
-          setStatus("⚠ تعذر الحفظ — ستتم إعادة المحاولة تلقائيًا");
-          retryDelay = Math.min(retryDelay * 2, 30000);
-          timer = setTimeout(flush, retryDelay);
-        } finally {
-          saving = false;
-          if (pending && !timer && user && ready) {
-            timer = setTimeout(flush, 250);
+
+        inFlight = (async () => {
+          try {
+            await setDoc(ref(), { ...data, updatedAt: Date.now() }, { merge: true });
+            retryDelay = 3000;
+            return true;
+          } catch (e) {
+            console.error(e);
+            // Retain the latest full snapshot locally if cloud saving fails.
+            if (!pending) pending = data;
+            setStatus("⚠ تعذر الحفظ — ستتم إعادة المحاولة تلقائيًا");
+            retryDelay = Math.min(retryDelay * 2, 30000);
+            return false;
           }
+        })();
+
+        const succeeded = await inFlight;
+        saving = false;
+        inFlight = null;
+
+        if (succeeded) {
+          setStatus(pending ? "جاري مزامنة آخر التعديلات..." : "✓ تم الحفظ");
+          if (pending && !timer) {
+            timer = setTimeout(() => {
+              timer = null;
+              flush();
+            }, 250);
+          }
+        } else if (!timer) {
+          timer = setTimeout(() => {
+            timer = null;
+            flush();
+          }, retryDelay);
         }
+
+        return succeeded;
+      }
+
+      async function flushPendingBeforeLogout() {
+        if (timer) {
+          clearTimeout(timer);
+          timer = null;
+        }
+        while (saving && inFlight) await inFlight;
+        while (pending) {
+          const succeeded = await flush();
+          if (!succeeded) return false;
+          while (saving && inFlight) await inFlight;
+        }
+        return true;
       }
 
       window.CLOUD_SYNC = {
@@ -9358,14 +9481,33 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             setStatus("تعذر تثبيت تسجيل الدخول. حاول فتح الموقع في المتصفح مباشرة.");
           }
         },
-        logout() {
-          signOut(auth);
+        async logout() {
+          try {
+            if (user && ready) {
+              const saved = await flushPendingBeforeLogout();
+              if (!saved) {
+                setStatus("⚠ لم يتم تسجيل الخروج لأن آخر التعديلات لم تُحفظ. تحقق من الاتصال وحاول مرة أخرى.");
+                return;
+              }
+            }
+            await signOut(auth);
+          } catch (error) {
+            console.error("Logout failed:", error);
+            setStatus("تعذر تسجيل الخروج. حاول مرة أخرى.");
+          }
         },
       };
 
       onAuthStateChanged(auth, async (u) => {
+        if (timer) {
+          clearTimeout(timer);
+          timer = null;
+        }
         user = u;
         ready = false;
+        window.SPEKTRUM_PROGRESS_STORAGE_KEY = u
+          ? SITE_CONFIG.ID + "_STUDENT_PROGRESS_USER_" + u.uid
+          : SITE_CONFIG.ID + "_STUDENT_PROGRESS_GUEST";
         $("loginBtn").style.display = u ? "none" : "";
         $("userBox").style.display = u ? "flex" : "none";
 
@@ -9391,7 +9533,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           const snap = await getDoc(ref());
           const cloudData = snap.exists() ? snap.data() : {};
           const merged = merge(readLocal(), cloudData);
-          localStorage.setItem(LS_KEY, JSON.stringify(merged));
+          localStorage.setItem(getLSKey(), JSON.stringify(merged));
           let privacyConsent = null;
           try { privacyConsent = JSON.parse(localStorage.getItem(SITE_CONFIG.ID + "_PRIVACY_CONSENT") || "null"); } catch (error) {}
           await setDoc(ref(), {

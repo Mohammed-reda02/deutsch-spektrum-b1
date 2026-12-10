@@ -7110,3 +7110,47 @@ html:is(.dark,[data-theme="dark"]) #contentViewport .quiz-answer-feedback.quiz-f
   border-color:#B96767 !important;
 }
 
+/* Unified quiz option geometry and result cards — aligned with the A2+ reference. */
+#contentViewport button[data-quiz-option],
+#contentViewport button[data-quiz-option].quiz-option-result {
+  min-height:54px !important;
+  padding:12px 14px !important;
+  border-width:1.5px !important;
+  border-style:solid !important;
+  border-radius:14px !important;
+  display:flex !important;
+  align-items:center !important;
+  gap:10px !important;
+  width:100% !important;
+  text-align:start !important;
+  line-height:1.4 !important;
+  font-weight:600 !important;
+  box-shadow:none !important;
+}
+#contentViewport button[data-quiz-option] .quiz-option-icon,
+#contentViewport button[data-quiz-option] span:first-child {
+  width:28px !important;
+  height:28px !important;
+  min-width:28px !important;
+  border-radius:9px !important;
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  flex-shrink:0 !important;
+}
+#contentViewport [data-quiz-question].quiz-result-correct {
+  background:#E8F5EC !important;
+  border-color:#79C995 !important;
+}
+#contentViewport [data-quiz-question].quiz-result-wrong {
+  background:#FCE9E8 !important;
+  border-color:#E6A09A !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport [data-quiz-question].quiz-result-correct {
+  background:rgba(29,64,45,.24) !important;
+  border-color:#4E9E6B !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport [data-quiz-question].quiz-result-wrong {
+  background:rgba(72,41,43,.28) !important;
+  border-color:#B96767 !important;
+}

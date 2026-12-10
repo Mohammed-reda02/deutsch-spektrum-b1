@@ -66,31 +66,13 @@
     />
 
     <style>
-      /* Main Page Background */
+      /* A2 reference architecture: the external B1 theme stylesheet owns
+         all page, surface, border, and dark-mode colors. */
       body {
         font-family: "Inter", "Cairo", sans-serif;
-        background-color: #faf7f6;
-        color: #1e293b;
         transition:
           background-color 0.3s ease,
           color 0.3s ease;
-      }
-
-      /* Dark Mode Background */
-      .dark body {
-        background-color: #0f172a;
-        color: #e2e8f0;
-      }
-
-      .book-page {
-        background: #ffffff;
-        border-left: 6px solid #007a3d;
-        box-shadow: 0 8px 24px rgba(115, 51, 42, 0.08);
-      }
-
-      .dark .book-page {
-        background: #1e293b;
-        border-left: 6px solid #10b981;
       }
 
       .de-text {

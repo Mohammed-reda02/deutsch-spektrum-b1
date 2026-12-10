@@ -9498,6 +9498,46 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         },
       };
 
+      // Retry the local/cloud reconciliation when connectivity returns.
+      let reconnectSyncRunning = false;
+      let reconnectSyncTimer = null;
+
+      async function syncAfterReconnect() {
+        if (!user || !ready || !navigator.onLine || reconnectSyncRunning) return;
+        reconnectSyncRunning = true;
+        if (reconnectSyncTimer) {
+          clearTimeout(reconnectSyncTimer);
+          reconnectSyncTimer = null;
+        }
+
+        try {
+          setStatus("عاد الاتصال — جاري مزامنة التقدّم...");
+          const snap = await getDoc(ref());
+          const cloudData = snap.exists() ? snap.data() : {};
+          const merged = merge(readLocal(), cloudData);
+
+          // Keep the reconciled snapshot locally before attempting cloud write.
+          localStorage.setItem(getLSKey(), JSON.stringify(merged));
+          pending = merged;
+
+          const saved = await flush();
+          if (saved) setStatus("✓ تم استكمال المزامنة");
+        } catch (error) {
+          console.error("Reconnect progress sync failed:", error);
+          setStatus("⚠ عاد الاتصال لكن تعذرت المزامنة — ستتم إعادة المحاولة");
+          if (navigator.onLine && !reconnectSyncTimer) {
+            reconnectSyncTimer = setTimeout(() => {
+              reconnectSyncTimer = null;
+              syncAfterReconnect();
+            }, 5000);
+          }
+        } finally {
+          reconnectSyncRunning = false;
+        }
+      }
+
+      window.addEventListener("online", syncAfterReconnect);
+
       onAuthStateChanged(auth, async (u) => {
         if (timer) {
           clearTimeout(timer);

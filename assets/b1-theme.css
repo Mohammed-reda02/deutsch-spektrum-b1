@@ -111,3 +111,100 @@
 .dark {
   color-scheme: dark;
 }
+
+
+/* Color-only corrections for hard-coded palette values in the shared A2 base.
+   These rules intentionally change colors only; layout and component geometry
+   remain owned by assets/spektrum-redesign.css. */
+header.no-print {
+  box-shadow: 0 8px 28px rgba(11, 61, 145, .18) !important;
+}
+#globalSearchInput {
+  background: rgba(5, 27, 64, .48) !important;
+  border-color: rgba(127, 231, 214, .36) !important;
+}
+#contentViewport .chapter-hero,
+#contentViewport .lesson-hero,
+#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
+  background: linear-gradient(112deg, #0b3d91 0%, #1768b5 62%, #3ba7f2 100%) !important;
+  border-color: rgba(127, 231, 214, .52) !important;
+}
+#contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
+  background-color: var(--primary-ocean) !important;
+  background-image: linear-gradient(112deg, #0b3d91 0%, #1768b5 58%, #3ba7f2 100%) !important;
+  border-color: rgba(127, 231, 214, .48) !important;
+}
+#contentViewport > .space-y-6 > div[class*="bg-gradient-"] > div > div > span.bg-amber-400,
+#contentViewport > .space-y-6 > div[class*="bg-gradient-"] > span.bg-amber-400 {
+  background: var(--tertiary-mint) !important;
+  color: var(--primary-ocean) !important;
+  -webkit-text-fill-color: var(--primary-ocean) !important;
+}
+#contentViewport > . space-y-6 > div[class*="bg-gradient-"] .bg-amber-400\/20 {
+  background: rgba(127, 231, 214, .17) !important;
+  border-color: rgba(127, 231, 214, .48) !important;
+}
+#contentViewport .chapter-metric-dialogues {
+  background: #e8f6ff !important;
+  color: #164a78 !important;
+  border-color: #7bbce8 !important;
+}
+#contentViewport .chapter-index-action:hover {
+  background: var(--secondary-sky) !important;
+  border-color: var(--secondary-sky) !important;
+}
+
+.dark header.no-print {
+  box-shadow: 0 8px 28px rgba(3, 12, 35, .3) !important;
+}
+.dark #globalSearchInput {
+  background: rgba(5, 19, 43, .55) !important;
+  border-color: rgba(127, 231, 214, .3) !important;
+}
+.dark #contentViewport .chapter-hero,
+.dark #contentViewport .lesson-hero,
+.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
+  background: linear-gradient(112deg, #0b132b 0%, #0f2b5b 62%, #17427d 100%) !important;
+  border-color: rgba(127, 231, 214, .42) !important;
+}
+.dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
+  background-color: var(--dark-primary-ocean) !important;
+  background-image: linear-gradient(112deg, #0b132b 0%, #0f2b5b 58%, #17427d 100%) !important;
+  border-color: rgba(127, 231, 214, .4) !important;
+}
+.dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > div > div > span.bg-amber-400,
+.dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > span.bg-amber-400 {
+  background: var(--dark-tertiary-mint) !important;
+  color: var(--dark-primary-ocean) !important;
+  -webkit-text-fill-color: var(--dark-primary-ocean) !important;
+}
+.dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .bg-amber-400\/20 {
+  background: rgba(127, 231, 214, .14) !important;
+  border-color: rgba(127, 231, 214, .42) !important;
+}
+.dark #contentViewport .lesson-hero .lesson-hero-kicker {
+  background: rgba(15, 43, 91, .35) !important;
+  border-color: rgba(127, 231, 214, .38) !important;
+}
+.dark #contentViewport button[class*="bg-emerald-600"],
+.dark #contentViewport button[class*="bg-teal-600"],
+.dark #contentViewport button[class*="bg-purple-700"] {
+  color: var(--dark-primary-ocean) !important;
+}
+.dark #contentViewport .chapter-index-action:hover {
+  background: var(--dark-rule-bg) !important;
+}
+.dark #contentViewport .chapter-metric-dialogues {
+  background: #142b46 !important;
+  color: #dbeafe !important;
+  border-color: #5aaee8 !important;
+}
+html.dark #mainWorkspace,
+html.dark #mainContentShell,
+html.dark #mainContentArea,
+html.dark #contentViewport,
+html.dark #contentViewport > .space-y-6 {
+  background: var(--dark-site-bg) !important;
+  background-color: var(--dark-site-bg) !important;
+  background-image: none !important;
+}

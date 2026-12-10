@@ -6797,3 +6797,118 @@ html:is(.dark,[data-theme="dark"]) #contentViewport [data-quiz-question].quiz-re
   border-color:#B96767 !important;
 }
 
+
+
+
+/* Shared quiz component system — same geometry in A1/A2/B1; semantic states stay clear. */
+#contentViewport button[data-quiz-option] {
+  min-height:54px !important;
+  padding:12px 14px !important;
+  border:1.5px solid var(--sp-border) !important;
+  border-radius:14px !important;
+  display:flex !important;
+  align-items:center !important;
+  gap:10px !important;
+  width:100% !important;
+  text-align:start !important;
+  line-height:1.4 !important;
+  font-weight:600 !important;
+  background:var(--sp-surface) !important;
+  color:var(--sp-text) !important;
+  box-shadow:none !important;
+}
+#contentViewport button[data-quiz-option] .quiz-option-icon,
+#contentViewport button[data-quiz-option] span:first-child {
+  width:28px !important;height:28px !important;min-width:28px !important;
+  border-radius:9px !important;display:inline-flex !important;
+  align-items:center !important;justify-content:center !important;flex-shrink:0 !important;
+  background:var(--sp-primary-soft) !important;color:var(--sp-primary) !important;
+}
+#contentViewport button[data-quiz-option]:not(:disabled):hover {
+  background:var(--sp-primary-soft) !important;border-color:var(--sp-primary) !important;
+}
+#contentViewport button[data-quiz-option][class*="bg-emerald-600"] {
+  background:#15803d !important;color:#fff !important;border-color:#15803d !important;
+  opacity:1 !important;filter:none !important;
+}
+#contentViewport button[data-quiz-option][class*="bg-red-600"] {
+  background:#dc2626 !important;color:#fff !important;border-color:#dc2626 !important;
+  opacity:1 !important;filter:none !important;
+}
+#contentViewport button[data-quiz-option][class*="bg-emerald-600"] span:first-child,
+#contentViewport button[data-quiz-option][class*="bg-emerald-600"] .quiz-option-icon {
+  background:#fff !important;color:#15803d !important;
+}
+#contentViewport button[data-quiz-option][class*="bg-red-600"] span:first-child,
+#contentViewport button[data-quiz-option][class*="bg-red-600"] .quiz-option-icon {
+  background:#fff !important;color:#dc2626 !important;
+}
+#contentViewport button[data-quiz-option][class*="opacity-75"] {
+  background:var(--sp-page) !important;color:var(--sp-muted,var(--sp-text)) !important;
+  opacity:.65 !important;filter:saturate(.65) !important;
+}
+#contentViewport .quiz-answer-feedback {
+  margin-top:14px !important;padding:12px 14px !important;border-radius:14px !important;line-height:1.65 !important;
+}
+#contentViewport .quiz-answer-feedback.quiz-feedback-correct {
+  color:#166534 !important;background:#ecfdf5 !important;border:1px solid #86efac !important;
+}
+#contentViewport .quiz-answer-feedback.quiz-feedback-wrong {
+  color:#991b1b !important;background:#fef2f2 !important;border:1px solid #fca5a5 !important;
+}
+#contentViewport [data-quiz-question].quiz-result-correct {
+  background:rgba(21,128,61,.06) !important;border-color:#86efac !important;
+}
+#contentViewport [data-quiz-question].quiz-result-wrong {
+  background:rgba(220,38,38,.06) !important;border-color:#fca5a5 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option] {
+  background:var(--sp-dark-surface,var(--sp-dark-page)) !important;
+  color:var(--sp-dark-text) !important;border-color:var(--sp-dark-border) !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option] span:first-child,
+html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option] .quiz-option-icon {
+  background:var(--sp-dark-primary-soft) !important;color:var(--sp-dark-text) !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option][class*="bg-emerald-600"] {
+  background:#166534 !important;color:#fff !important;border-color:#4ade80 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option][class*="bg-red-600"] {
+  background:#991b1b !important;color:#fff !important;border-color:#f87171 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport .quiz-answer-feedback.quiz-feedback-correct {
+  color:#bbf7d0 !important;background:#14532d !important;border-color:#4ade80 !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport .quiz-answer-feedback.quiz-feedback-wrong {
+  color:#fecaca !important;background:#7f1d1d !important;border-color:#f87171 !important;
+}
+
+/* Skeleton loading cards replace plain loading text while remote JSON is fetched. */
+.sp-loading-skeleton { display:grid;gap:18px;width:100%;padding:clamp(12px,2vw,24px); }
+.sp-skeleton-hero,.sp-skeleton-card {
+  position:relative;overflow:hidden;border:1px solid var(--sp-border);
+  background:var(--sp-surface);border-radius:20px;padding:20px;
+}
+.sp-skeleton-hero { min-height:150px;display:flex;flex-direction:column;justify-content:center;gap:14px; }
+.sp-skeleton-grid { display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px; }
+.sp-skeleton-card { min-height:142px;display:flex;flex-direction:column;justify-content:space-between;gap:18px; }
+.sp-skeleton-line,.sp-skeleton-dot {
+  position:relative;overflow:hidden;display:block;background:var(--sp-border);opacity:.72;border-radius:999px;
+}
+.sp-skeleton-line::after,.sp-skeleton-dot::after {
+  content:"";position:absolute;inset:0;transform:translateX(-100%);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.62),transparent);
+  animation:sp-skeleton-shimmer 1.35s ease-in-out infinite;
+}
+.sp-skeleton-line { height:11px; }
+.sp-skeleton-line.is-title { height:18px;width:42%; }
+.sp-skeleton-line.is-long { width:78%; }
+.sp-skeleton-line.is-medium { width:58%; }
+.sp-skeleton-line.is-short { width:32%; }
+.sp-skeleton-dot { width:38px;height:38px;border-radius:12px; }
+.sp-skeleton-card-top { display:flex;align-items:center;justify-content:space-between;gap:12px; }
+.sp-skeleton-card-lines { display:grid;gap:10px; }
+@keyframes sp-skeleton-shimmer { to { transform:translateX(100%); } }
+@media (prefers-reduced-motion:reduce) {
+  .sp-skeleton-line::after,.sp-skeleton-dot::after { animation:none; }
+}

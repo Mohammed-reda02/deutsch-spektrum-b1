@@ -9388,7 +9388,22 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           }, { merge: true });
           ready = true;
           renderSidebarChapters();
-          renderMainViewport();
+
+          // The authenticated app has already rendered from local cache.
+          // Avoid rebuilding the whole page after cloud sync; refresh only
+          // the progress screen if it is currently open.
+          if (currentViewMode === "progress") {
+            const progressScroller = document.getElementById("mainContentArea");
+            const previousProgressScroll = progressScroller ? progressScroller.scrollTop : 0;
+            const previousWindowScroll = window.scrollY;
+            renderProgressView();
+            requestAnimationFrame(() => {
+              const refreshedScroller = document.getElementById("mainContentArea");
+              if (refreshedScroller) refreshedScroller.scrollTop = previousProgressScroll;
+              window.scrollTo(0, previousWindowScroll);
+            });
+          }
+
           setStatus("✓ متزامن");
         } catch (e) {
           // A Firestore/network failure must not turn a valid Firebase session

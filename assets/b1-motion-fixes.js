@@ -1,4 +1,4 @@
-/* SPEKTRUM DEUTSCH B1 — focused motion fixes */
+/* SPEKTRUM DEUTSCH B1+ — focused motion fixes */
 (function () {
   "use strict";
 

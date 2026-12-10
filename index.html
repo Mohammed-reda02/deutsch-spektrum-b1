@@ -66,13 +66,31 @@
     />
 
     <style>
-      /* A2 reference architecture: the external B1 theme stylesheet owns
-         all page, surface, border, and dark-mode colors. */
+      /* Main Page Background */
       body {
         font-family: "Inter", "Cairo", sans-serif;
+        background-color: #faf7f6;
+        color: #1e293b;
         transition:
           background-color 0.3s ease,
           color 0.3s ease;
+      }
+
+      /* Dark Mode Background */
+      .dark body {
+        background-color: #0f172a;
+        color: #e2e8f0;
+      }
+
+      .book-page {
+        background: #ffffff;
+        border-left: 6px solid #007a3d;
+        box-shadow: 0 8px 24px rgba(115, 51, 42, 0.08);
+      }
+
+      .dark .book-page {
+        background: #1e293b;
+        border-left: 6px solid #10b981;
       }
 
       .de-text {
@@ -479,8 +497,9 @@
       }
     </style>
     <!-- TOP HEADER BAR -->
-      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261210-b1-quiz-cascade-fix-r4" />
-      <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261210-shared-motion-b1-r1" />
+      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261210-a2-full-base-b1-r1" />
+      <link rel="stylesheet" href="assets/b1-theme.css?v=20261210-b1-ocean-theme-r1" />
+      <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261210-b1-motion-r1" />
   </head>
 
   <body>
@@ -1695,19 +1714,21 @@ Antwort: A"
                 rows="7"
                 dir="ltr"
                 oninput="previewShortcutJson()"
-                placeholder='[{"title":"TE-KA-MO-LO","type":"hybrid","content":[{"type":"text","value":"ترتيب مكملات الجملة"},{"type":"sentence_steps","items":[{"label":"Subjekt + Verb","parts":[{"text":"Ich","role":"Subjekt"},{"text":"fahre","role":"Verb"}]}]}]}]'
+                placeholder='[{"title":"TE-KA-MO-LO – Satzergänzungen","type":"hybrid","content":[{"type":"text","value":"ترتيب مكملات الجملة"},{"type":"sentence_steps","items":[{"label":"Subjekt + Verb","parts":[{"text":"Ich","role":"Subjekt"},{"text":"fahre","role":"Verb"}]}]}]}]'
                 class="w-full p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-mono text-xs"
               ></textarea>
               <div class="flex items-center justify-between gap-2">
-                <p class="text-[11px] text-slate-500 dark:text-slate-400">
-                  JSON يدعم الآن النصوص والجداول والصور والمخططات التعليمية. الصيغ القديمة تظل مدعومة.
-                </p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400">JSON يدعم الآن النصوص والجداول والصور والمخططات التعليمية. الصيغ القديمة تظل مدعومة.</p>
                 <button type="button" onclick="previewShortcutJson()" class="shrink-0 px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-[11px] font-bold">معاينة JSON</button>
               </div>
               <div id="shortcutJsonPreview" class="hidden rounded-xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50/60 dark:bg-slate-900 p-3 space-y-2">
                 <div class="text-[11px] font-extrabold text-indigo-700 dark:text-indigo-300">معاينة قبل الحفظ</div>
                 <div id="shortcutJsonPreviewContent"></div>
               </div>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">
+                يمكنك لصق كائن واحد أو مصفوفة اختصارات [ { ... }, { ... } ] ليتم
+                استيرادها دفعة واحدة[cite: 1].
+              </p>
             </div>
 
             <div
@@ -2707,7 +2728,7 @@ Antwort: A"
           renderSidebarChapters();
 
           if (currentViewMode === "progress") {
-            // Update the progress page without sending the user back to the top.
+            // Refresh only the progress content and keep the user's scroll position.
             const mainScroller = document.getElementById("mainContentArea");
             const previousScrollTop = mainScroller ? mainScroller.scrollTop : 0;
             const previousWindowScroll = window.scrollY || 0;
@@ -2825,7 +2846,7 @@ Antwort: A"
           window._BM_REGISTRY[key] = itemObj;
           const saved = isBookmarked(key);
           return `
-          <button type="button" onclick="event.stopPropagation(); PROGRESS_APP.toggleBookmark('${escapeA2Attr(key)}')"
+          <button type="button" onclick="event.stopPropagation(); PROGRESS_APP.toggleBookmark('${escapeB1Attr(key)}')"
             class="no-print ${compact ? "px-2 py-1 text-xs" : "px-2.5 py-1.5 text-xs"} rounded-xl font-bold flex items-center gap-1.5 transition border shrink-0 ${
               saved
                 ? "bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-300 border-amber-400"
@@ -3006,8 +3027,8 @@ Antwort: A"
               ${
                 lastCh
                   ? `
-                <div class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white de-text">${lastCh.code} – ${escapeA2Html(lastCh.titleDe)}</div>
-                ${lastCh.titleAr ? `<div class="ar-text text-xs sm:text-sm text-slate-500 dark:text-slate-400">${escapeA2Html(lastCh.titleAr)}</div>` : ""}
+                <div class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white de-text">${lastCh.code} – ${escapeB1Html(lastCh.titleDe)}</div>
+                ${lastCh.titleAr ? `<div class="ar-text text-xs sm:text-sm text-slate-500 dark:text-slate-400">${escapeB1Html(lastCh.titleAr)}</div>` : ""}
               `
                   : `
                 <div class="text-sm text-slate-500 dark:text-slate-400">Noch kein Kapitel geöffnet • لم تفتح أي فصل بعد</div>
@@ -3041,7 +3062,7 @@ Antwort: A"
                 .map((ch) => {
                   const done = validCompleted.includes(ch.id);
                   return `
-                  <div data-progress-chapter="${escapeA2Attr(ch.id)}" class="progress-chapter-item p-3.5 rounded-xl border flex items-center justify-between gap-3 transition ${
+                  <div data-progress-chapter="${escapeB1Attr(ch.id)}" class="progress-chapter-item p-3.5 rounded-xl border flex items-center justify-between gap-3 transition ${
                     done
                       ? "bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-400 dark:border-emerald-700"
                       : "bg-slate-50 dark:bg-slate-900/60 border-slate-200 dark:border-slate-700"
@@ -3049,9 +3070,9 @@ Antwort: A"
                     <button type="button" onclick="selectChapter('${ch.id}')" class="flex-1 min-w-0 text-left">
                       <div class="flex items-center gap-2">
                         <span class="px-2 py-0.5 rounded-lg text-xs font-extrabold ${done ? "bg-emerald-600 text-white" : "bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200"}">${ch.code}</span>
-                        <span class="de-text font-bold text-xs sm:text-sm text-slate-900 dark:text-white truncate">${escapeA2Html(ch.titleDe.replace(/^Kapitel \d+:\s*/i, ""))}</span>
+                        <span class="de-text font-bold text-xs sm:text-sm text-slate-900 dark:text-white truncate">${escapeB1Html(ch.titleDe.replace(/^Kapitel \d+:\s*/i, ""))}</span>
                       </div>
-                      ${ch.titleAr ? `<div class="ar-text text-xs text-slate-500 dark:text-slate-400 truncate mt-1">${escapeA2Html(ch.titleAr)}</div>` : ""}
+                      ${ch.titleAr ? `<div class="ar-text text-xs text-slate-500 dark:text-slate-400 truncate mt-1">${escapeB1Html(ch.titleAr)}</div>` : ""}
                     </button>
                     <button type="button" onclick="PROGRESS_APP.toggleChapterCompleted('${ch.id}')"
                       class="px-3 py-1.5 rounded-xl text-xs font-extrabold shrink-0 transition ${
@@ -3096,7 +3117,7 @@ Antwort: A"
                     return `
                     <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-3">
                       <div class="min-w-0">
-                        <div class="font-bold text-xs sm:text-sm text-slate-900 dark:text-white truncate">${escapeA2Html(quizLabel(k))}</div>
+                        <div class="font-bold text-xs sm:text-sm text-slate-900 dark:text-white truncate">${escapeB1Html(quizLabel(k))}</div>
                         <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">
                           Richtig: <strong>${r.correct}/${r.total}</strong> • Letztes: <strong>${r.lastPercent}%</strong> • Bestes: <strong class="${cls}">${r.bestPercent}%</strong>
                         </div>
@@ -3155,14 +3176,14 @@ Antwort: A"
                       <div class="min-w-0 flex-1 space-y-1">
                         <div class="flex flex-wrap items-center gap-1.5">
                           <span class="px-2 py-0.5 rounded-lg text-[11px] font-extrabold ${meta.cls}"><i class="fa-solid ${meta.icon} mr-1"></i>${meta.label}</span>
-                          ${bm.code ? `<span class="px-2 py-0.5 rounded-lg bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-[11px] font-extrabold">${escapeA2Html(bm.code)}</span>` : ""}
+                          ${bm.code ? `<span class="px-2 py-0.5 rounded-lg bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-[11px] font-extrabold">${escapeB1Html(bm.code)}</span>` : ""}
                         </div>
-                        <div class="font-extrabold text-sm text-slate-900 dark:text-white" dir="auto">${escapeA2Html(bm.title || "")}</div>
-                        ${bm.subtitle ? `<div class="text-xs text-slate-600 dark:text-slate-300" dir="auto">${escapeA2Html(bm.subtitle)}</div>` : ""}
+                        <div class="font-extrabold text-sm text-slate-900 dark:text-white" dir="auto">${escapeB1Html(bm.title || "")}</div>
+                        ${bm.subtitle ? `<div class="text-xs text-slate-600 dark:text-slate-300" dir="auto">${escapeB1Html(bm.subtitle)}</div>` : ""}
                       </div>
                       <div class="flex items-center gap-1.5 shrink-0">
-                        <button type="button" onclick="PROGRESS_APP.openBookmark('${escapeA2Attr(bm.key)}')" class="px-3 py-1.5 rounded-xl bg-brand-700 hover:bg-brand-600 text-white text-xs font-bold">Öffnen • فتح</button>
-                        <button type="button" onclick="PROGRESS_APP.removeBookmark('${escapeA2Attr(bm.key)}')" class="p-2 rounded-xl bg-red-50 dark:bg-red-900/40 text-red-600 dark:text-red-300 hover:bg-red-600 hover:text-white text-xs transition" title="Entfernen / إزالة">
+                        <button type="button" onclick="PROGRESS_APP.openBookmark('${escapeB1Attr(bm.key)}')" class="px-3 py-1.5 rounded-xl bg-brand-700 hover:bg-brand-600 text-white text-xs font-bold">Öffnen • فتح</button>
+                        <button type="button" onclick="PROGRESS_APP.removeBookmark('${escapeB1Attr(bm.key)}')" class="p-2 rounded-xl bg-red-50 dark:bg-red-900/40 text-red-600 dark:text-red-300 hover:bg-red-600 hover:text-white text-xs transition" title="Entfernen / إزالة">
                           <i class="fa-solid fa-trash-can"></i>
                         </button>
                       </div>
@@ -3372,17 +3393,17 @@ Antwort: A"
                     (r, idx) => `
               <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-700/80 text-xs sm:text-sm text-slate-700 dark:text-slate-200 min-w-0">
                 <span class="px-2 py-0.5 rounded-lg bg-brand-100 dark:bg-brand-900/50 text-brand-800 dark:text-amber-300 font-extrabold text-[11px] shrink-0 mt-0.5">
-                  ${escapeA2Html(String(r.num ?? idx + 1))}
+                  ${escapeB1Html(String(r.num ?? idx + 1))}
                 </span>
                 <div class="flex-1 min-w-0 leading-snug">
                   <span class="font-bold de-text text-slate-900 dark:text-white break-words inline-block">
-                    ${escapeA2Html(r.titleDe || "")}
+                    ${escapeB1Html(r.titleDe || "")}
                   </span>
                   ${
                     r.titleAr
                       ? `
                     <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 ar-text break-words mt-1">
-                      • ${escapeA2Html(r.titleAr)}
+                      • ${escapeB1Html(r.titleAr)}
                     </div>
                   `
                       : ""
@@ -3398,12 +3419,12 @@ Antwort: A"
           <div class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 text-right flex flex-col gap-4 w-full overflow-hidden">
             <div class="flex flex-wrap items-center justify-between gap-3">
               <div class="flex flex-wrap items-center gap-2.5 min-w-0">
-                <span class="px-2.5 py-1 rounded-lg bg-brand-800 text-white text-xs font-extrabold shrink-0">${escapeA2Html(ch.code || "")}</span>
-                <h3 class="sp-gradient-heading font-extrabold text-base sm:text-lg de-text">${escapeA2Html(ch.titleDe || "")}</h3>
-                ${ch.titleAr ? `<span class="text-xs sm:text-sm font-bold text-brand-700 dark:text-amber-300 ar-text">(${escapeA2Html(ch.titleAr)})</span>` : ""}
+                <span class="px-2.5 py-1 rounded-lg bg-brand-800 text-white text-xs font-extrabold shrink-0">${escapeB1Html(ch.code || "")}</span>
+                <h3 class="sp-gradient-heading font-extrabold text-base sm:text-lg de-text">${escapeB1Html(ch.titleDe || "")}</h3>
+                ${ch.titleAr ? `<span class="text-xs sm:text-sm font-bold text-brand-700 dark:text-amber-300 ar-text">(${escapeB1Html(ch.titleAr)})</span>` : ""}
               </div>
-              <button type="button" onclick="openChapterFromA2Index('${escapeA2Attr(ch.id)}')"
-                class="text-xs font-bold text-brand-700 hover:text-brand-900 dark:text-amber-400 dark:hover:text-amber-300 flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-brand-50 dark:bg-slate-900 transition shrink-0 cursor-pointer">
+              <button type="button" onclick="openChapterFromB1Index('${escapeB1Attr(ch.id)}')"
+                class="chapter-index-action text-xs font-bold flex items-center gap-1.5 px-3 py-1.5 rounded-xl transition shrink-0 cursor-pointer">
                 <span>فتح الدرس</span>
                 <i class="fa-solid fa-arrow-left text-[11px]"></i>
               </button>
@@ -3412,7 +3433,7 @@ Antwort: A"
             ${ch.curriculumTopics ? `
               <div class="rounded-xl bg-brand-50/70 dark:bg-slate-900/60 border border-brand-100 dark:border-slate-700 p-3 text-xs sm:text-sm leading-7 text-slate-600 dark:text-slate-300">
                 <span class="font-extrabold text-brand-800 dark:text-amber-300">Themen des Kapitels:</span>
-                <span>${escapeA2Html(ch.curriculumTopics)}</span>
+                <span>${escapeB1Html(ch.curriculumTopics)}</span>
               </div>
             ` : ""}
             <div class="flex flex-wrap gap-2 text-[11px] font-extrabold"><span class="chapter-metric chapter-metric-grammar px-2.5 py-1.5 rounded-lg">Grammatik: ${rules.length}</span><span class="chapter-metric chapter-metric-structures px-2.5 py-1.5 rounded-lg">Redemittel: ${structuresCount}</span><span class="chapter-metric chapter-metric-dialogues px-2.5 py-1.5 rounded-lg">Dialoge: ${dialoguesCount}</span></div>
@@ -3435,7 +3456,7 @@ Antwort: A"
               <h2 class="sp-gradient-heading font-extrabold text-xl sm:text-2xl">Lektionen – Grammatikübersicht</h2>
               <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Wählen Sie eine Lektion aus, um Grammatik, Redemittel und Dialoge zu öffnen.</p>
             </div>
-            <span class="chapter-count-badge px-3 py-1.5 rounded-xl text-xs font-extrabold">
+            <span class="chapter-index-action chapter-count-badge px-3 py-1.5 rounded-xl text-xs font-extrabold">
               ${chapters.length} فصول
             </span>
           </div>
@@ -3443,11 +3464,11 @@ Antwort: A"
         </section>
       `;
       }
-      function openChapterFromA2Index(chapterId) {
+      function openChapterFromB1Index(chapterId) {
         selectChapter(chapterId);
       }
 
-      function escapeA2Html(str) {
+      function escapeB1Html(str) {
         return String(str).replace(
           /[&<>"']/g,
           (m) =>
@@ -3462,13 +3483,13 @@ Antwort: A"
       }
 
       function renderGrammarRuleExplanation(rawText) {
-        const escaped = escapeA2Html(String(rawText ?? ""));
+        const escaped = escapeB1Html(String(rawText ?? ""));
         return escaped.replace(/\([^()]*[A-Za-zÄÖÜäöüß][^()]*\)|„[^“]*[A-Za-zÄÖÜäöüß][^“]*“|&quot;[^&]*[A-Za-zÄÖÜäöüß][^&]*&quot;/g, (match) =>
           `<span class="grammar-de-example" dir="ltr" lang="de">${match}</span>`
         );
       }
 
-      function escapeA2Attr(str) {
+      function escapeB1Attr(str) {
         return String(str).replace(/"/g, "&quot;").replace(/'/g, "&#39;");
       }
 
@@ -3945,7 +3966,7 @@ function normalizeMixedDirectionSubtree(root) {
         const printTopicsHTML = (ch.rules || [])
           .map((rule, index) => ({ title: String(rule.titleDe || rule.title || "").trim(), index }))
           .filter((item) => item.title)
-          .map((item) => `<li class="print-chapter-topic-item" dir="ltr" lang="de"><bdi class="print-chapter-topic-number" dir="ltr">${item.index + 1}.</bdi><bdi class="print-chapter-topic-text" dir="ltr" lang="de">${escapeA2Html(item.title)}</bdi></li>`)
+          .map((item) => `<li class="print-chapter-topic-item" dir="ltr" lang="de"><bdi class="print-chapter-topic-number" dir="ltr">${item.index + 1}.</bdi><bdi class="print-chapter-topic-text" dir="ltr" lang="de">${escapeB1Html(item.title)}</bdi></li>`)
           .join("");
 
         if (customChapterHTML[ch.id] && !includePageBreak && !printMode) {
@@ -3996,8 +4017,8 @@ function normalizeMixedDirectionSubtree(root) {
               <div class="grammar-rule-title-group flex items-center gap-2.5">
                 <span class="w-8 h-8 rounded-xl bg-teal-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0">${rule.num}</span>
                 <div class="grammar-rule-title-stack">
-                  <div class="grammar-rule-title-de" dir="ltr" lang="de">${escapeA2Html(rule.titleDe || "")}</div>
-                  <h3 class="grammar-rule-title-ar" dir="rtl" lang="ar">${renderMixedDirection(escapeA2Html(rule.titleAr || ""))}</h3>
+                  <div class="grammar-rule-title-de" dir="ltr" lang="de">${escapeB1Html(rule.titleDe || "")}</div>
+                  <h3 class="grammar-rule-title-ar" dir="rtl" lang="ar">${renderMixedDirection(escapeB1Html(rule.titleAr || ""))}</h3>
                 </div>
               </div>
               ${PROGRESS_APP.renderBookmarkBtn(`rule:${ch.id}:${rIdx}`, { type: "rule", chapterId: ch.id, code: ch.code, title: rule.titleDe || rule.titleAr, subtitle: rule.titleAr || "" })}
@@ -4092,7 +4113,7 @@ function normalizeMixedDirectionSubtree(root) {
               (p) => `
             <span class="satzbau-part-legend inline-flex items-center gap-1.5 text-xs bg-white dark:bg-slate-800 px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700">
               <span class="${p.cls}" dir="ltr" lang="de">${p.de}</span>
-              <span class="satzbau-part-label ar-text text-slate-600 dark:text-slate-300" dir="rtl" lang="ar">= ${escapeA2Html(p.labelAr)}</span>
+              <span class="satzbau-part-label ar-text text-slate-600 dark:text-slate-300" dir="rtl" lang="ar">= ${escapeB1Html(p.labelAr)}</span>
             </span>
           `,
             )
@@ -4501,12 +4522,11 @@ function normalizeMixedDirectionSubtree(root) {
             }
             const direction = firstStrongTextDirection(line);
             const lang = direction === "rtl" ? "ar" : "de";
-            return `<div class="shortcut-line" dir="${direction}" lang="${lang}">${renderMixedDirection(escapeA2Html(line))}</div>`;
+            return `<div class="shortcut-line" dir="${direction}" lang="${lang}">${renderMixedDirection(escapeB1Html(line))}</div>`;
           })
           .join("");
       }
 
-      // Rich shortcut renderer. Legacy title/body/ex items remain supported.
       function renderShortcutRichContent(sc) {
         const blocks = Array.isArray(sc.content) ? sc.content : [];
         if (!blocks.length) {
@@ -4522,9 +4542,9 @@ function normalizeMixedDirectionSubtree(root) {
           }
           if (block.type === "image") {
             const src = String(block.src || block.url || "");
-            const safeSrc = /^(https?:\/\/|assets\/|\.\/|\/)/i.test(src) ? escapeA2Html(src) : "";
+            const safeSrc = /^(https?:\/\/|assets\/|\.\/|\/)/i.test(src) ? escapeB1Html(src) : "";
             if (!safeSrc) return "";
-            return `<figure class="space-y-1.5"><img src="${safeSrc}" alt="${escapeA2Html(block.alt || sc.title || "Shortcut illustration")}" loading="lazy" class="w-full max-h-[620px] object-contain rounded-xl border border-slate-200 dark:border-slate-700 bg-white" />${block.caption ? `<figcaption class="text-xs text-center text-slate-500">${renderShortcutMixedText(block.caption)}</figcaption>` : ""}</figure>`;
+            return `<figure class="space-y-1.5"><img src="${safeSrc}" alt="${escapeB1Html(block.alt || sc.title || "Shortcut illustration")}" loading="lazy" class="w-full max-h-[620px] object-contain rounded-xl border border-slate-200 dark:border-slate-700 bg-white" />${block.caption ? `<figcaption class="text-xs text-center text-slate-500">${renderShortcutMixedText(block.caption)}</figcaption>` : ""}</figure>`;
           }
           if (block.type === "table") {
             const cols = Array.isArray(block.columns) ? block.columns : [];
@@ -4535,7 +4555,7 @@ function normalizeMixedDirectionSubtree(root) {
           if (block.type === "sentence_steps") {
             const steps = Array.isArray(block.items) ? block.items : [];
             const roleColors = {Subjekt:"bg-rose-100 border-rose-300 text-rose-900",Verb:"bg-emerald-100 border-emerald-300 text-emerald-900",TE:"bg-sky-100 border-sky-300 text-sky-900",KA:"bg-amber-100 border-amber-300 text-amber-900",MO:"bg-violet-100 border-violet-300 text-violet-900",LO:"bg-pink-100 border-pink-300 text-pink-900"};
-            return `<div class="space-y-3">${steps.map((step,i) => `<div class="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(150px,0.65fr)] gap-2 items-center rounded-xl border border-slate-200 dark:border-slate-700 p-3 bg-white dark:bg-slate-900"><div class="flex items-center gap-2 min-w-0"><span class="w-8 h-8 shrink-0 rounded-full bg-indigo-950 text-white flex items-center justify-center font-extrabold">${i+1}</span><div class="flex flex-wrap gap-1.5">${(step.parts || []).map(part => `<div class="rounded-lg border px-3 py-2 text-center font-bold ${roleColors[part.role] || "bg-slate-100 border-slate-300 text-slate-800"}"><div class="text-[10px] opacity-70">${escapeA2Html(part.role || "")}</div><div dir="auto">${renderMixedDirection(escapeA2Html(part.text || ""))}</div></div>`).join("")}</div></div><div class="text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200">${renderShortcutMixedText(step.explanation || step.label || "")}</div></div>`).join("")}</div>`;
+            return `<div class="space-y-3">${steps.map((step,i) => `<div class="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(150px,0.65fr)] gap-2 items-center rounded-xl border border-slate-200 dark:border-slate-700 p-3 bg-white dark:bg-slate-900"><div class="flex items-center gap-2 min-w-0"><span class="w-8 h-8 shrink-0 rounded-full bg-indigo-950 text-white flex items-center justify-center font-extrabold">${i+1}</span><div class="flex flex-wrap gap-1.5">${(step.parts || []).map(part => `<div class="rounded-lg border px-3 py-2 text-center font-bold ${roleColors[part.role] || "bg-slate-100 border-slate-300 text-slate-800"}"><div class="text-[10px] opacity-70">${escapeB1Html(part.role || "")}</div><div dir="auto">${renderMixedDirection(escapeB1Html(part.text || ""))}</div></div>`).join("")}</div></div><div class="text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200">${renderShortcutMixedText(step.explanation || step.label || "")}</div></div>`).join("")}</div>`;
           }
           return "";
         }).join("");
@@ -4553,7 +4573,7 @@ function normalizeMixedDirectionSubtree(root) {
           const item = items[0];
           if (!item.title && !item.titleDe && !item.titel) throw new Error("Missing title");
           const normalized = {...item, title:item.title || item.titleDe || item.titel, body:item.body || "", ex:item.ex || "", content:Array.isArray(item.content) ? item.content : []};
-          content.innerHTML = `<div class="font-extrabold text-purple-800 dark:text-purple-300 mb-2">${escapeA2Html(normalized.title)}</div>${renderShortcutRichContent(normalized)}`;
+          content.innerHTML = `<div class="font-extrabold text-purple-800 dark:text-purple-300 mb-2">${escapeB1Html(normalized.title)}</div>${renderShortcutRichContent(normalized)}`;
           wrap.classList.remove("hidden");
         } catch (error) {
           wrap.classList.add("hidden");
@@ -5650,12 +5670,12 @@ function normalizeMixedDirectionSubtree(root) {
             const chapterAnchor = String(chapter.id || chapter.code || "chapter").replace(/[^a-zA-Z0-9_-]/g, "");
             const chapterCode = String(chapter.code || ("Kapitel " + (index + 1)));
             const chapterTitle = String(chapter.titleDe || chapter.title || chapterCode);
-            return `<li class="print-book-toc-row"><a href="#print-chapter-${chapterAnchor}"><span class="print-book-toc-code">${escapeA2Html(chapterCode)}</span><span class="print-book-toc-title">${escapeA2Html(chapterTitle)}</span><span class="print-book-toc-page"></span></a></li>`;
+            return `<li class="print-book-toc-row"><a href="#print-chapter-${chapterAnchor}"><span class="print-book-toc-code">${escapeB1Html(chapterCode)}</span><span class="print-book-toc-title">${escapeB1Html(chapterTitle)}</span><span class="print-book-toc-page"></span></a></li>`;
           }).join("");
           const level = String((window.SITE_CONFIG && window.SITE_CONFIG.LOGO) || "Deutsch");
           const siteTitle = String((window.SITE_CONFIG && window.SITE_CONFIG.TITLE) || "SPEKTRUM DEUTSCH");
-          const coverMarkup = `<section class="print-book-cover"><div class="print-book-cover-orbit"></div><div class="print-book-cover-content"><div class="print-book-cover-mark">SPEKTRUM <span>DEUTSCH</span></div><div class="print-book-cover-level">${escapeA2Html(level)}</div><div class="print-book-cover-rule"></div><h1>${escapeA2Html(siteTitle)}</h1><p>Grammatik · Wortschatz · Kommunikation</p><div class="print-book-cover-bottom">Lernen. Verstehen. Anwenden.</div></div></section>`;
-          const indexMarkup = `<section class="print-book-index"><div class="print-book-index-brand">SPEKTRUM DEUTSCH <span>${escapeA2Html(level)}</span></div><h1>Inhaltsverzeichnis</h1><p class="print-book-index-subtitle">Kapitelübersicht</p><ol>${tocRows}</ol><div class="print-book-index-footer">Deutsch lernen – Schritt für Schritt</div></section>`;
+          const coverMarkup = `<section class="print-book-cover"><div class="print-book-cover-orbit"></div><div class="print-book-cover-content"><div class="print-book-cover-mark">SPEKTRUM <span>DEUTSCH</span></div><div class="print-book-cover-level">${escapeB1Html(level)}</div><div class="print-book-cover-rule"></div><h1>${escapeB1Html(siteTitle)}</h1><p>Grammatik · Wortschatz · Kommunikation</p><div class="print-book-cover-bottom">Lernen. Verstehen. Anwenden.</div></div></section>`;
+          const indexMarkup = `<section class="print-book-index"><div class="print-book-index-brand">SPEKTRUM DEUTSCH <span>${escapeB1Html(level)}</span></div><h1>Inhaltsverzeichnis</h1><p class="print-book-index-subtitle">Kapitelübersicht</p><ol>${tocRows}</ol><div class="print-book-index-footer">Deutsch lernen – Schritt für Schritt</div></section>`;
           printMarkup = coverMarkup + indexMarkup + printMarkup;
         }
         // Open synchronously from the button click to avoid popup blockers.
@@ -5955,15 +5975,7 @@ function normalizeMixedDirectionSubtree(root) {
         width: 100% !important;
       }
 
-      /* Print only: remove the pale-blue page canvas.
-         The copied theme stylesheet applies --site-bg to #contentViewport
-         with higher specificity than the basic print body background. */
-      html:not(.dark):not([data-theme="dark"]) body #contentViewport,
-      html:not(.dark):not([data-theme="dark"]) body #contentViewport > #printContent {
-        background: #FFFFFF !important;
-        background-color: #FFFFFF !important;
-        background-image: none !important;
-      }
+      /* Rule cards blend into the white page; their content remains grouped. */
       #printContent .grammar-rule-card,
       #printContent .grammar-rule-card .grammatikregel-box {
         background: #FFFFFF !important;
@@ -6108,19 +6120,6 @@ function normalizeMixedDirectionSubtree(root) {
         word-break:normal !important;
         overflow-wrap:normal !important;
         hyphens:none !important;
-      }
-
-      /* B1 print page canvas: remove the light-blue app canvas from paper output. */
-      @media print {
-        html, html body, body, body > #contentViewport.print-document,
-        html body #contentViewport, html body #contentViewport > #printContent,
-        html body #mainContentShell, html body #mainContentArea {
-          background:#FFFFFF !important;
-          background-color:#FFFFFF !important;
-          background-image:none !important;
-          box-shadow:none !important;
-        }
-        @page { background:#FFFFFF !important; }
       }
 </style>
   <style>
@@ -6389,7 +6388,7 @@ function normalizeMixedDirectionSubtree(root) {
 </style>
 </head>
 <body>
-  <main id="contentViewport" class="print-document" style="background:#FFFFFF!important;background-color:#FFFFFF!important;background-image:none!important;box-shadow:none!important"><div id="printContent" style="background:#FFFFFF!important;background-color:#FFFFFF!important;background-image:none!important">${printMarkup}</div></main>
+  <main id="contentViewport" class="print-document"><div id="printContent">${printMarkup}</div></main>
   <script>
     window.addEventListener("load", function () {
       var ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
@@ -7677,7 +7676,6 @@ function normalizeMixedDirectionSubtree(root) {
         reader.onload = function (e) {
           document.getElementById("rawShortcutJsonText").value =
             e.target.result;
-          previewShortcutJson();
           showToast("تمت قراءة ملف الاختصارات بنجاح!");
         };
         reader.readAsText(file);
@@ -8762,25 +8760,14 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       function renderContentSkeleton() {
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
-        const cards = Array.from({ length: 6 }, (_, index) => `
+        const cards = Array.from({ length: 6 }, () => `
           <article class="sp-skeleton-card" aria-hidden="true">
-            <div class="sp-skeleton-card-top">
-              <span class="sp-skeleton-dot"></span>
-              <span class="sp-skeleton-line is-short"></span>
-            </div>
-            <div class="sp-skeleton-card-lines">
-              <span class="sp-skeleton-line is-title"></span>
-              <span class="sp-skeleton-line is-long"></span>
-              <span class="sp-skeleton-line is-medium"></span>
-            </div>
+            <div class="sp-skeleton-card-top"><span class="sp-skeleton-dot"></span><span class="sp-skeleton-line is-short"></span></div>
+            <div class="sp-skeleton-card-lines"><span class="sp-skeleton-line is-title"></span><span class="sp-skeleton-line is-long"></span><span class="sp-skeleton-line is-medium"></span></div>
           </article>`).join("");
         viewport.innerHTML = `
           <section class="sp-loading-skeleton" aria-label="Loading content" aria-busy="true">
-            <div class="sp-skeleton-hero">
-              <span class="sp-skeleton-line is-short"></span>
-              <span class="sp-skeleton-line is-title"></span>
-              <span class="sp-skeleton-line is-long"></span>
-            </div>
+            <div class="sp-skeleton-hero"><span class="sp-skeleton-line is-short"></span><span class="sp-skeleton-line is-title"></span><span class="sp-skeleton-line is-long"></span></div>
             <div class="sp-skeleton-grid">${cards}</div>
           </section>`;
       }
@@ -9617,6 +9604,6 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       });
     </script>
     <script src="assets/spektrum-redesign.js"></script>
-    <script src="assets/b1-motion-fixes.js?v=20261210-b1-circular-reveal-r2"></script>
+    <script src="assets/b1-motion-fixes.js?v=20261210-b1-motion-r1"></script>
   </body>
 </html>

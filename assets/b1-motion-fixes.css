@@ -1,4 +1,4 @@
-/* A2 motion fixes: one circular theme reveal and local quiz feedback. */
+/* B1 motion fixes: one circular theme reveal and local quiz feedback. */
 
 /* The theme snapshot itself is the only theme transition. Disable legacy
    per-element color transitions while the circular reveal is running. */
@@ -195,7 +195,7 @@ html.sp-theme-changing * {
 }
 
 
-/* A2 RESULT STATE SPECIFICITY FIX
+/* B1 RESULT STATE SPECIFICITY FIX
    The existing theme stylesheet gives #contentViewport quiz buttons and
    white cards higher-specificity !important rules. These focused selectors
    ensure the intended feedback colors win without changing unanswered UI. */
@@ -242,7 +242,7 @@ html.sp-theme-changing * {
   border-color:rgba(239,68,68,.65) !important;
 }
 
-/* A2 palette cleanup: remove any inherited wine surface behind the white
+/* B1 palette cleanup: remove any inherited wine surface behind the white
    grammar cards without changing the cards or their educational inner panels. */
 #contentViewport .space-y-6:has(> .grammar-rule-card) {
   background:transparent !important;

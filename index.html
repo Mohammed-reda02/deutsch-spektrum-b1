@@ -8877,8 +8877,21 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             selectedQuizChapter = bookData[0].id;
             refreshChapterSelectDropdowns();
             restoreNavigationState();
-            loadBookData().then((changed) => {
-              if (changed && !isEditMode && window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+            const cachedContentSnapshot = JSON.stringify({
+              bookData,
+              quizBank,
+              shortcutsBank,
+              customChapterHTML,
+            });
+            loadBookData().then(() => {
+              const latestContentSnapshot = JSON.stringify({
+                bookData,
+                quizBank,
+                shortcutsBank,
+                customChapterHTML,
+              });
+              const contentChanged = latestContentSnapshot !== cachedContentSnapshot;
+              if (contentChanged && !isEditMode && window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
                 refreshChapterSelectDropdowns();
                 renderSidebarChapters();
 

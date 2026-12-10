@@ -497,7 +497,7 @@
       }
     </style>
     <!-- TOP HEADER BAR -->
-      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261210-b1-quiz-unified-7" />
+      <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261210-a2-reference-sync-b1" />
       <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261210-progress-complete-2" />
   </head>
 
@@ -5109,7 +5109,7 @@ function normalizeMixedDirectionSubtree(root) {
                           data-quiz-option="${oIdx}" data-quiz-question="${qIdx}"
                           onclick="answerQuizQuestion(${qIdx}, ${oIdx}, event)"
                           ${isAnswered ? "disabled" : ""}
-                          class="p-3 rounded-xl border-2 text-left transition flex items-center gap-2.5 text-sm font-semibold ${btnStyle} ${isAnswered ? (oIdx === item.correct ? "quiz-option-correct" : oIdx === userChoice ? "quiz-option-wrong" : "quiz-option-muted") : ""}"
+                          class="p-3 rounded-xl border-2 text-left transition flex items-center gap-2.5 text-sm font-semibold ${btnStyle}"
                         >
                           ${iconHtml}
                           <span class="truncate" dir="auto">${optText}</span>

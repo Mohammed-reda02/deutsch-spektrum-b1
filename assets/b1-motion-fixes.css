@@ -1,4 +1,4 @@
-/* B1 motion fixes: one circular theme reveal and local quiz feedback. */
+/* A2 motion fixes: one circular theme reveal and local quiz feedback. */
 
 /* The theme snapshot itself is the only theme transition. Disable legacy
    per-element color transitions while the circular reveal is running. */
@@ -35,7 +35,10 @@ html.sp-theme-changing * {
 .quiz-option-result:disabled { opacity: 1; }
 
 .quiz-option-correct {
-transform: scale(1.035);
+  background: #15803d !important;
+  border-color: #15803d !important;
+  color: #fff !important;
+  transform: scale(1.035);
   transform-origin: center;
   animation: b1-answer-correct-pop 280ms cubic-bezier(.2,.8,.2,1) both;
   box-shadow: 0 7px 22px rgba(21,128,61,.3);
@@ -43,7 +46,10 @@ transform: scale(1.035);
 }
 
 .quiz-option-wrong {
-animation: b1-answer-shake 340ms ease-in-out both;
+  background: #dc2626 !important;
+  border-color: #dc2626 !important;
+  color: #fff !important;
+  animation: b1-answer-shake 340ms ease-in-out both;
 }
 
 .quiz-option-muted {
@@ -189,10 +195,54 @@ animation: b1-answer-shake 340ms ease-in-out both;
 }
 
 
-/* Quiz colors and geometry are owned exclusively by spektrum-redesign.css.
-   This file must contain motion only; no quiz state color overrides. */
+/* A2 RESULT STATE SPECIFICITY FIX
+   The existing theme stylesheet gives #contentViewport quiz buttons and
+   white cards higher-specificity !important rules. These focused selectors
+   ensure the intended feedback colors win without changing unanswered UI. */
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct {
+  background:#15803D !important;
+  border-color:#15803D !important;
+  color:#FFFFFF !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong {
+  background:#DC2626 !important;
+  border-color:#DC2626 !important;
+  color:#FFFFFF !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct .quiz-option-icon {
+  color:#15803D !important;
+}
+#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong .quiz-option-icon {
+  color:#DC2626 !important;
+}
+#contentViewport [data-quiz-question].quiz-result-correct {
+  background-color:rgba(220,252,231,.42) !important;
+  border-color:rgba(34,197,94,.78) !important;
+}
+#contentViewport [data-quiz-question].quiz-result-wrong {
+  background-color:rgba(254,226,226,.42) !important;
+  border-color:rgba(239,68,68,.78) !important;
+}
+.dark #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct {
+  background:#15803D !important;
+  border-color:#15803D !important;
+  color:#FFFFFF !important;
+}
+.dark #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong {
+  background:#B91C1C !important;
+  border-color:#B91C1C !important;
+  color:#FFFFFF !important;
+}
+.dark #contentViewport [data-quiz-question].quiz-result-correct {
+  background-color:rgba(20,83,45,.2) !important;
+  border-color:rgba(34,197,94,.65) !important;
+}
+.dark #contentViewport [data-quiz-question].quiz-result-wrong {
+  background-color:rgba(127,29,29,.2) !important;
+  border-color:rgba(239,68,68,.65) !important;
+}
 
-/* B1 palette cleanup: remove any inherited wine surface behind the white
+/* A2 palette cleanup: remove any inherited wine surface behind the white
    grammar cards without changing the cards or their educational inner panels. */
 #contentViewport .space-y-6:has(> .grammar-rule-card) {
   background:transparent !important;
@@ -294,35 +344,6 @@ html.dark #redesignMobileMenu .redesign-index-link:hover {
   background:transparent !important;
   background-color:transparent !important;
   background-image:none !important;
-}
-
-
-/* Ocean Breeze final motion-layer compatibility: no independent palette. */
-html.dark #sidebarNav .redesign-section-submenu,
-html.dark #redesignMobileMenu .redesign-section-submenu,
-html.dark .redesign-section-submenu,
-html.dark #sidebarNav .redesign-chapter-group,
-html.dark #redesignMobileMenu .redesign-chapter-group,
-html.dark .redesign-chapter-group,
-html.dark #sidebarNav .redesign-exam-link,
-html.dark #redesignMobileMenu .redesign-exam-link,
-html.dark .redesign-exam-link {
-  background:var(--sp-dark-surface) !important;
-  background-color:var(--sp-dark-surface) !important;
-  border-color:var(--sp-dark-border) !important;
-  color:var(--sp-dark-text) !important;
-}
-html.dark #sidebarNav .redesign-section-submenu .redesign-index-link,
-html.dark #redesignMobileMenu .redesign-index-link,
-html.dark #sidebarNav .redesign-section-submenu .redesign-index-link-title {
-  background-color:transparent !important;
-  color:var(--sp-dark-text) !important;
-}
-html.dark #sidebarNav .redesign-section-submenu .redesign-exam-link,
-html.dark #redesignMobileMenu .redesign-exam-link {
-  background:var(--sp-dark-surface) !important;
-  border-color:var(--sp-dark-border) !important;
-  color:var(--sp-dark-text) !important;
 }
 
 
@@ -519,8 +540,8 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
 
 /* Markdown emphasis: **text** is rendered as bold in the project's theme accent. */
 #contentViewport .sp-markdown-bold {
-  color: var(--tertiary-mint, #4EA99B);
-  background: var(--structure-bg, rgba(78,169,155,.12));
+  color: var(--accent-gold, #D6A64B);
+  background: var(--accent-gold-soft, rgba(226,178,91,.14));
   font-weight: 850 !important;
   border-radius: .22em;
   padding: 0 .12em;
@@ -540,8 +561,8 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
 /* Dark, theme-matched emphasis. The translucent tint lets the real card surface
    show through instead of placing a pale sticker behind emphasized text. */
 #contentViewport .sp-markdown-bold {
-  color: #17665F !important;
-  background: rgba(23,102,95,.18) !important;
+  color: #89551A !important;
+  background: rgba(137,85,26,.18) !important;
   font-weight: 850 !important;
   border-radius: .2em;
   padding: 0 .12em;
@@ -550,8 +571,8 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
 }
 .dark #contentViewport .sp-markdown-bold,
 #contentViewport.dark .sp-markdown-bold {
-  color: color-mix(in srgb, #17665F 45%, white) !important;
-  background: color-mix(in srgb, #17665F 22%, transparent) !important;
+  color: color-mix(in srgb, #89551A 45%, white) !important;
+  background: color-mix(in srgb, #89551A 22%, transparent) !important;
 }
 
 /* Every lesson table: adapt type and cell padding to the available viewport.
@@ -621,13 +642,13 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
 }
 
 
-/* Acknowledge a completed chapter locally without replaying page navigation. */
+/* Subtle completion feedback on the progress chapter card. */
 .progress-chapter-complete {
-  animation: b1-progress-complete-shake 420ms ease-out both;
+  animation: spektrum-progress-complete-shake 420ms ease-out both;
   transform-origin: center;
 }
 
-@keyframes b1-progress-complete-shake {
+@keyframes spektrum-progress-complete-shake {
   0% { transform: translateX(0) scale(1); }
   18% { transform: translateX(-2px) scale(1.006); }
   36% { transform: translateX(2px) scale(1.006); }

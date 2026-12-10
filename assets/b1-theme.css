@@ -140,7 +140,7 @@ header.no-print {
   color: var(--primary-ocean) !important;
   -webkit-text-fill-color: var(--primary-ocean) !important;
 }
-#contentViewport > . space-y-6 > div[class*="bg-gradient-"] .bg-amber-400\/20 {
+#contentViewport > .space-y-6 > div[class*="bg-gradient-"] .bg-amber-400\/20 {
   background: rgba(127, 231, 214, .17) !important;
   border-color: rgba(127, 231, 214, .48) !important;
 }
@@ -160,6 +160,11 @@ header.no-print {
 .dark #globalSearchInput {
   background: rgba(5, 19, 43, .55) !important;
   border-color: rgba(127, 231, 214, .3) !important;
+}
+.dark #contentViewport .book-page.chapter-hero,
+.dark #contentViewport .book-page.lesson-hero {
+  background: linear-gradient(112deg, #0b132b 0%, #0f2b5b 54%, #17427d 100%) !important;
+  border-color: rgba(127, 231, 214, .38) !important;
 }
 .dark #contentViewport .chapter-hero,
 .dark #contentViewport .lesson-hero,

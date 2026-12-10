@@ -1,6 +1,5 @@
-/* SPEKTRUM THEME 5 — final palette normalization.
-   All general UI uses burgundy / sage / champagne / warm ivory.
-   Grammar explanation, Satzbau and token colors are preserved as teaching exceptions. */
+/* B1 Ocean Breeze — color-only theme layer.
+   A2 supplies the shared layout and component geometry; B1 supplies this palette. */
 :root {
   color-scheme: light;
   --primary-ocean:#0b3d91;
@@ -233,19 +232,19 @@ header.no-print #visitCounterBadge {
   outline:2px solid var(--sp-premium);
 }
 #redesignMobileDock {
-  background:rgba(94,29,36,.97)!important;
-  border-color:rgba(197,160,89,.35)!important;
+  background:rgba(11,61,145,.97)!important;
+  border-color:rgba(127,231,214,.35)!important;
 }
 .dock-action {
-  color:#F5F0EB!important;
+  color:#f1f5f9!important;
 }
 .dock-action:hover,.dock-action[aria-expanded="true"],.dock-action.dock-active {
   background:var(--sp-accent)!important;
   color:#fff!important;
 }
 #redesignMobileMenu {
-  background:rgba(34,18,22,.98)!important;
-  border-color:rgba(197,160,89,.28)!important;
+  background:rgba(11,43,91,.98)!important;
+  border-color:rgba(127,231,214,.28)!important;
 }
 .dark html,.dark body,.dark #mainWorkspace,.dark #mainContentShell,.dark #mainContentArea {
   background:var(--sp-dark-page)!important;
@@ -334,7 +333,7 @@ header.no-print #visitCounterBadge {
   background:rgba(20,10,12,.98)!important;
 }
 .dark #redesignMobileMenu {
-  background:rgba(34,18,22,.98)!important;
+  background:rgba(11,43,91,.98)!important;
   border-color:var(--sp-dark-border)!important;
 }
 /* Educational exceptions: keep the dedicated grammar explanation and Satzbau palettes. */
@@ -398,14 +397,14 @@ header.no-print #visitCounterBadge {
 #contentViewport .chapter-hero .chapter-description,
 #contentViewport .lesson-hero .lesson-title-ar,
 #contentViewport .lesson-hero .chapter-description {
-  color:#F5F0EB !important;
+  color:#f1f5f9 !important;
 }
 #contentViewport .chapter-hero .chapter-curriculum,
 #contentViewport .lesson-hero .chapter-curriculum {
   border-color:rgba(245,240,235,.28) !important;
 }
 #contentViewport .lesson-hero .lesson-hero-kicker {
-  color:#F5F0EB !important;
+  color:#f1f5f9 !important;
   background:rgba(20,10,12,.2) !important;
   border:1px solid rgba(197,160,89,.5) !important;
 }
@@ -545,7 +544,7 @@ header.no-print #visitCounterBadge {
 .dark #contentViewport button[class*="bg-teal-600"],
 .dark #contentViewport button[class*="bg-purple-700"] {
   background:var(--sp-dark-secondary) !important;
-  color:#140A0C !important;
+  color:#0b132b !important;
   border-color:var(--sp-dark-secondary) !important;
 }
 .dark #contentViewport button[class*="bg-amber-500"],
@@ -635,7 +634,7 @@ body {
 header.no-print {
   background:var(--header-bg) !important;
   background-image:none !important;
-  border-color:rgba(226,178,91,.42) !important;
+  border-color:rgba(127,231,214,.42) !important;
   color:#FFFFFF !important;
 }
 header.no-print #siteLogo,
@@ -738,7 +737,7 @@ header.no-print #themeIcon {
 #contentViewport .chapter-hero,
 #contentViewport .lesson-hero,
 #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
-  background:linear-gradient(112deg,#4A1521 0%,#642333 62%,#7A3940 100%) !important;
+  background:linear-gradient(112deg,#0b3d91 0%,#642333 62%,#7A3940 100%) !important;
   color:#FFFFFF !important;
   border-color:rgba(226,178,91,.52) !important;
 }
@@ -953,9 +952,9 @@ header.no-print #themeIcon {
 .dark #contentViewport .chapter-hero,
 .dark #contentViewport .lesson-hero,
 .dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
-  background:linear-gradient(112deg,#210D13 0%,#4A1D2A 62%,#65323B 100%) !important;
+  background:linear-gradient(112deg,#0f2b5b 0%,#4A1D2A 62%,#65323B 100%) !important;
   color:#FFFFFF !important;
-  border-color:rgba(226,178,91,.42) !important;
+  border-color:rgba(127,231,214,.42) !important;
 }
 .dark #contentViewport .chapter-hero *,
 .dark #contentViewport .lesson-hero * {
@@ -1078,9 +1077,9 @@ header.no-print #themeIcon {
    ========================================================= */
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
   background-color:var(--header-bg) !important;
-  background-image:linear-gradient(112deg,#4A1521 0%,#5B202D 58%,#71313A 100%) !important;
+  background-image:linear-gradient(112deg,#0b3d91 0%,#5B202D 58%,#71313A 100%) !important;
   color:#FFFFFF !important;
-  border:1px solid rgba(226,178,91,.48) !important;
+  border:1px solid rgba(127,231,214,.48) !important;
 }
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] h1,
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] h2,
@@ -1088,7 +1087,7 @@ header.no-print #themeIcon {
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] p,
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > span,
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .ar-text {
-  color:#FFF9F5 !important;
+  color:#e8f6ff !important;
 }
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] h1,
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] h2,
@@ -1103,17 +1102,17 @@ header.no-print #themeIcon {
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .text-emerald-100,
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .text-purple-100,
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .text-blue-100 {
-  color:#F2C978 !important;
+  color:#b7f3ea !important;
 }
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > div > div > span.bg-amber-400,
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > span.bg-amber-400 {
-  background:#E2B25B !important;
-  color:#4A1521 !important;
+  background:#7fe7d6 !important;
+  color:#0b3d91 !important;
 }
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .bg-amber-400\/20 {
-  background:rgba(226,178,91,.17) !important;
-  border-color:rgba(226,178,91,.48) !important;
-  color:#F2C978 !important;
+  background:rgba(127,231,214,.17) !important;
+  border-color:rgba(127,231,214,.48) !important;
+  color:#b7f3ea !important;
 }
 #contentViewport > .space-y-6 > div[class*="bg-gradient-"] button {
   background:rgba(255,255,255,.13) !important;
@@ -1126,7 +1125,7 @@ header.no-print #themeIcon {
 /* Matching banner treatment in Dark Mode: deep burgundy, restrained gold. */
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
   background-color:var(--dark-header-bg) !important;
-  background-image:linear-gradient(112deg,#210D13 0%,#351722 58%,#4A2430 100%) !important;
+  background-image:linear-gradient(112deg,#0f2b5b 0%,#351722 58%,#4A2430 100%) !important;
   color:var(--dark-text-main) !important;
   border-color:rgba(226,178,91,.4) !important;
 }
@@ -1134,7 +1133,7 @@ header.no-print #themeIcon {
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] h2,
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] h3,
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > span {
-  color:#FFF9F5 !important;
+  color:#e8f6ff !important;
 }
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] p {
   color:#E8DADD !important;
@@ -1144,17 +1143,17 @@ header.no-print #themeIcon {
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .text-emerald-100,
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .text-purple-100,
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .text-blue-100 {
-  color:#F2C978 !important;
+  color:#b7f3ea !important;
 }
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > div > div > span.bg-amber-400,
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > span.bg-amber-400 {
-  background:#E2B25B !important;
-  color:#210D13 !important;
+  background:#7fe7d6 !important;
+  color:#0f2b5b !important;
 }
 .dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .bg-amber-400\/20 {
-  background:rgba(226,178,91,.14) !important;
-  border-color:rgba(226,178,91,.42) !important;
-  color:#F2C978 !important;
+  background:rgba(127,231,214,.14) !important;
+  border-color:rgba(127,231,214,.42) !important;
+  color:#b7f3ea !important;
 }
 /* Dark home canvas fix:
    The burgundy slab is painted by the main content-area ancestor, not by
@@ -1165,8 +1164,8 @@ html.dark #mainContentShell,
 html.dark #mainContentArea,
 html.dark #contentViewport,
 html.dark #contentViewport > .space-y-6 {
-  background: #140A0C !important;
-  background-color: #140A0C !important;
+  background: #0b132b !important;
+  background-color: #0b132b !important;
   background-image: none !important;
   box-shadow: none !important;
 }
@@ -1721,7 +1720,7 @@ html.dark #redesignMobileDock .dock-action {
 /* Explicit language-marked German fragments inside bilingual paragraphs. */
 /* German typography: standalone German stays Inter; German fragments in Arabic text use ADLaM Display. */
 
-/* B1 palette for the A2-shared inline page primitives. */
+/* B1 palette for shared page primitives. */
 body { background-color:var(--site-bg) !important; color:var(--text-main) !important; }
 .book-page { background:var(--card-bg) !important; border-left-color:var(--primary-ocean) !important; }
 .dark .book-page { background:var(--dark-card-bg) !important; border-left-color:var(--dark-secondary-sky) !important; }

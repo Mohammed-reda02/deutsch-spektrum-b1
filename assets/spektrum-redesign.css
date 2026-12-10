@@ -6209,9 +6209,9 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
 
 /* Final quiz-feedback override (a2): target the actual option data attribute and semantic result classes. */
 #contentViewport button[data-quiz-option] {
-  background:#FBF6F5 !important;
-  color:#5B342F !important;
-  border-color:#E8D5D1 !important;
+  background:var(--sp-surface) !important;
+  color:var(--sp-text) !important;
+  border-color:var(--sp-border) !important;
   box-shadow:none !important;
   opacity:1 !important;
 }
@@ -6220,8 +6220,8 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
 }
 #contentViewport button[data-quiz-option] .quiz-option-icon,
 #contentViewport button[data-quiz-option] span:first-child {
-  background:#F5E6E3 !important;
-  color:#8F4338 !important;
+  background:var(--sp-primary-soft) !important;
+  color:var(--sp-primary) !important;
 }
 #contentViewport button[data-quiz-option].quiz-option-correct {
   background:#E8F5EC !important;
@@ -6271,14 +6271,14 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
   padding:10px 12px;
 }
 html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option] {
-  background:#302321 !important;
-  color:#F5E9E6 !important;
-  border-color:#59413D !important;
+  background:var(--sp-dark-surface) !important;
+  color:var(--sp-dark-text) !important;
+  border-color:var(--sp-dark-border) !important;
 }
 html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option] .quiz-option-icon,
 html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option] span:first-child {
-  background:#49302C !important;
-  color:#F0C9C1 !important;
+  background:var(--sp-dark-primary-soft) !important;
+  color:var(--sp-dark-primary) !important;
 }
 html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option].quiz-option-correct {
   background:#1D402D !important;
@@ -6295,9 +6295,9 @@ html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option].qui
   filter:none !important;
 }
 html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option].quiz-option-muted {
-  background:#292729 !important;
-  color:#A99A97 !important;
-  border-color:#514543 !important;
+  background:var(--sp-dark-surface) !important;
+  color:var(--sp-dark-text) !important;
+  border-color:var(--sp-dark-border) !important;
   opacity:.78 !important;
 }
 html:is(.dark,[data-theme="dark"]) #contentViewport button[data-quiz-option].quiz-option-correct .quiz-option-icon,

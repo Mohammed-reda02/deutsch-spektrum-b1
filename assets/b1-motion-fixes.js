@@ -4,7 +4,7 @@
 
   function installCircularThemeReveal() {
     const original = window.toggleDarkMode;
-    if (typeof original !== "function" || original.__a2CircularReveal) return;
+    if (typeof original !== "function" || original.__b1CircularReveal) return;
 
     const wrapped = function () {
       const root = document.documentElement;
@@ -51,7 +51,7 @@
       if (typeof window.updateThemeIcons === "function") window.updateThemeIcons();
     };
 
-    wrapped.__a2CircularReveal = true;
+    wrapped.__b1CircularReveal = true;
     // Prevent the older redesign layer from wrapping this handler again.
     wrapped.__spektrumTransition = true;
     window.toggleDarkMode = wrapped;

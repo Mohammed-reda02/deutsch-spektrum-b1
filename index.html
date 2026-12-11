@@ -9558,61 +9558,85 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         if (el) el.textContent = t;
       };
       const ref = () => doc(db, "users", user.uid, "data", "progress");
+
       window.SPEKTRUM_SAVE_EXAM_ATTEMPT = async (attempt) => {
-        if (!user) return false;
-        await setDoc(doc(db, "users", user.uid, "examAttempts", String(attempt.id)), { ...attempt, syncedAt: Date.now() }, { merge: true });
+        if (!user || !attempt?.id) return false;
+        await setDoc(doc(db, "users", user.uid, "examAttempts", String(attempt.id)), { ...attempt, updatedAt: Date.now() }, { merge: true });
         return true;
       };
-      window.SPEKTRUM_SYNC_EXAM_ATTEMPTS = async () => {
-        if (!user) return;
-        const baseKey = SITE_CONFIG.ID + "_EXAM_ATTEMPTS_V1";
-        const userKey = baseKey + "_" + user.uid;
-        const guestKey = baseKey + "_GUEST";
-        const legacyKey = baseKey;
-        const readAttempts = (storageKey) => {
-          try { return JSON.parse(localStorage.getItem(storageKey) || "{}") || {}; } catch (error) { return {}; }
-        };
-        const local = {};
-        const legacyMarker = baseKey + "_LEGACY_MIGRATED";
-        const sources = [readAttempts(userKey), readAttempts(guestKey)];
-        if (!localStorage.getItem(legacyMarker)) sources.push(readAttempts(legacyKey));
-        sources.forEach((source) => Object.entries(source).forEach(([examKey, list]) => {
-          if (!Array.isArray(local[examKey])) local[examKey] = [];
-          const ids = new Set(local[examKey].map((item) => String(item.id)));
-          (Array.isArray(list) ? list : []).forEach((attempt) => {
-            if (attempt && attempt.id && !ids.has(String(attempt.id))) {
-              local[examKey].push(attempt);
-              ids.add(String(attempt.id));
-            }
-          });
-        }));
-        const snap = await getDocs(collection(db, "users", user.uid, "examAttempts"));
-        const merged = {};
-        snap.forEach((entry) => {
-          const attempt = entry.data();
-          if (attempt && attempt.examKey) {
-            if (!Array.isArray(merged[attempt.examKey])) merged[attempt.examKey] = [];
-            merged[attempt.examKey].push(attempt);
-          }
-        });
-        for (const [examKey, localList] of Object.entries(local)) {
-          const cloudList = Array.isArray(merged[examKey]) ? merged[examKey] : [];
-          const known = new Set(cloudList.map((item) => String(item.id)));
-          for (const attempt of localList) {
-            if (!attempt || !attempt.id) continue;
-            if (!known.has(String(attempt.id))) {
-              await setDoc(doc(db, "users", user.uid, "examAttempts", String(attempt.id)), { ...attempt, syncedAt: Date.now() }, { merge: true });
-              cloudList.push(attempt);
-              known.add(String(attempt.id));
-            }
-          }
-          merged[examKey] = cloudList;
-        }
-        Object.values(merged).forEach((list) => list.sort((a,b) => Number(b.finishedAt || b.startedAt || 0) - Number(a.finishedAt || a.startedAt || 0)));
-        localStorage.setItem(userKey, JSON.stringify(merged));
-        if (!localStorage.getItem(legacyMarker)) localStorage.setItem(legacyMarker, user.uid);
-        return merged;
+      window.SPEKTRUM_SAVE_ACTIVE_EXAM = async (attempt) => {
+        if (!user || !attempt?.examKey) return false;
+        const key = encodeURIComponent(String(attempt.examKey));
+        await setDoc(doc(db, "users", user.uid, "activeExams", key), { ...attempt, status:"in_progress", updatedAt:Date.now() }, { merge:true });
+        return true;
       };
+      window.SPEKTRUM_CLEAR_ACTIVE_EXAM = async (examKey) => {
+        if (!user || !examKey) return false;
+        await setDoc(doc(db, "users", user.uid, "activeExams", encodeURIComponent(String(examKey))), { examKey:String(examKey), status:"completed", updatedAt:Date.now() }, { merge:true });
+        return true;
+      };
+      window.SPEKTRUM_SYNC_EXAM_DATA = async () => {
+        if (!user) return;
+        const activeKey = window.SPEKTRUM_EXAM_ACTIVE_STORAGE_KEY;
+        const attemptsKey = typeof window.SPEKTRUM_GET_EXAM_ATTEMPTS_STORAGE_KEY === "function"
+          ? window.SPEKTRUM_GET_EXAM_ATTEMPTS_STORAGE_KEY()
+          : window.SPEKTRUM_EXAM_ATTEMPTS_STORAGE_KEY;
+        if (!activeKey || !attemptsKey) return;
+        const readObject = (key) => {
+          try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (error) { return {}; }
+        };
+        const localActive = readObject(activeKey);
+        const activeSnap = await getDocs(collection(db, "users", user.uid, "activeExams"));
+        const cloudActive = {};
+        activeSnap.forEach((entry) => {
+          const item = entry.data();
+          if (item?.examKey) cloudActive[String(item.examKey)] = item;
+        });
+        const activeMerged = { ...localActive };
+        const stamp = (item) => Math.max(Number(item?.updatedAt)||0, Number(item?.savedAt)||0, Number(item?.startedAt)||0);
+        const activeKeys = new Set([...Object.keys(localActive), ...Object.keys(cloudActive)]);
+        for (const key of activeKeys) {
+          const localItem = localActive[key];
+          const cloudItem = cloudActive[key];
+          if (cloudItem?.status === "in_progress" && (!localItem || stamp(cloudItem) > stamp(localItem))) {
+            activeMerged[key] = cloudItem;
+          } else if (localItem && localItem.status === "in_progress" && (!cloudItem || stamp(localItem) > stamp(cloudItem))) {
+            await setDoc(doc(db, "users", user.uid, "activeExams", encodeURIComponent(String(key))), { ...localItem, examKey:String(key), updatedAt:stamp(localItem) || Date.now() }, { merge:true });
+          } else if (cloudItem?.status === "completed" && (!localItem || stamp(cloudItem) >= stamp(localItem))) {
+            delete activeMerged[key];
+          }
+        }
+        localStorage.setItem(activeKey, JSON.stringify(activeMerged));
+
+        const localAttempts = readObject(attemptsKey);
+        const cloudAttemptsSnap = await getDocs(collection(db, "users", user.uid, "examAttempts"));
+        const attemptsById = new Map();
+        cloudAttemptsSnap.forEach((entry) => {
+          const item = entry.data();
+          if (item?.id) attemptsById.set(String(item.id), item);
+        });
+        for (const [examKey, list] of Object.entries(localAttempts)) {
+          if (!Array.isArray(list)) continue;
+          for (const item of list) {
+            if (!item?.id) continue;
+            const previous = attemptsById.get(String(item.id));
+            if (!previous || stamp(item) > stamp(previous)) {
+              const cloudItem = { ...item, examKey:String(item.examKey || examKey), updatedAt:stamp(item) || Date.now() };
+              await setDoc(doc(db, "users", user.uid, "examAttempts", String(item.id)), cloudItem, { merge:true });
+              attemptsById.set(String(item.id), cloudItem);
+            }
+          }
+        }
+        const attemptsMerged = {};
+        for (const item of attemptsById.values()) {
+          const key = String(item.examKey || "unknown");
+          if (!Array.isArray(attemptsMerged[key])) attemptsMerged[key] = [];
+          attemptsMerged[key].push(item);
+        }
+        Object.values(attemptsMerged).forEach((list) => list.sort((a,b) => Number(b.finishedAt||b.startedAt||0)-Number(a.finishedAt||a.startedAt||0)));
+        localStorage.setItem(attemptsKey, JSON.stringify(attemptsMerged));
+      };
+
       const readLocal = () => {
         try {
           return JSON.parse(localStorage.getItem(getLSKey()) || "{}");
@@ -9937,9 +9961,9 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             updatedAt: Date.now(),
           });
           try {
-            await window.SPEKTRUM_SYNC_EXAM_ATTEMPTS?.();
+            await window.SPEKTRUM_SYNC_EXAM_DATA?.();
           } catch (examSyncError) {
-            console.error("Exam attempts cloud sync failed; keeping local history:", examSyncError);
+            console.error("Exam data cloud sync failed; keeping local history:", examSyncError);
           }
           ready = true;
           renderSidebarChapters();

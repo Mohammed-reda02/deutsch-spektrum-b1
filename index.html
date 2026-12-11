@@ -4735,6 +4735,11 @@ function normalizeMixedDirectionSubtree(root) {
       const EXAM_LAST_KEY = SITE_CONFIG.ID + "_EXAM_LAST_EXAM_V1";
       const EXAM_ATTEMPTS_KEY = SITE_CONFIG.ID + "_EXAM_ATTEMPTS_V1";
       let currentExamAttempt = null;
+      function examAttemptsStorageKey() {
+        const progressKey = String(window.SPEKTRUM_PROGRESS_STORAGE_KEY || "");
+        const userMatch = progressKey.match(/_STUDENT_PROGRESS_USER_(.+)$/);
+        return EXAM_ATTEMPTS_KEY + "_" + (userMatch ? userMatch[1] : "GUEST");
+      }
       function examRead(key) { try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) { return {}; } }
       function examLabel(key) {
         if (key === "ALL") return "Alle Fragen • كل الأسئلة";
@@ -4758,10 +4763,10 @@ function normalizeMixedDirectionSubtree(root) {
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(all)); } catch(e) { console.error(e); }
       }
       function examArchive(attempt) {
-        const all = examRead(EXAM_ATTEMPTS_KEY), list = Array.isArray(all[attempt.examKey]) ? all[attempt.examKey] : [];
+        const all = examRead(examAttemptsStorageKey()), list = Array.isArray(all[attempt.examKey]) ? all[attempt.examKey] : [];
         if (!list.some((x) => x.id === attempt.id)) list.unshift(attempt);
         all[attempt.examKey] = list;
-        try { localStorage.setItem(EXAM_ATTEMPTS_KEY, JSON.stringify(all)); } catch(e) { console.error(e); }
+        try { localStorage.setItem(examAttemptsStorageKey(), JSON.stringify(all)); } catch(e) { console.error(e); }
         if (window.SPEKTRUM_SAVE_EXAM_ATTEMPT) window.SPEKTRUM_SAVE_EXAM_ATTEMPT(attempt).catch((error) => console.error("Exam attempt cloud save failed:", error));
       }
       function examFinish() {
@@ -4778,7 +4783,7 @@ function normalizeMixedDirectionSubtree(root) {
         if (saved && saved.questions && saved.questions.length === activeQuizQuestions.length) {
           userQuizAnswers = { ...(saved.answers || {}) }; currentExamAttempt = saved;
         } else {
-          const history = examRead(EXAM_ATTEMPTS_KEY), list = history[key] || [], latest = list[0];
+          const history = examRead(examAttemptsStorageKey()), list = history[key] || [], latest = list[0];
           if (latest && latest.questions && latest.questions.length === activeQuizQuestions.length) {
             userQuizAnswers = { ...(latest.answers || {}) }; currentExamAttempt = latest;
           } else {
@@ -4807,7 +4812,7 @@ function normalizeMixedDirectionSubtree(root) {
         return '<section class="exam-chart-wrap rounded-xl border border-slate-200 dark:border-slate-700 p-3 sm:p-4 space-y-2"><div class="flex flex-wrap justify-between gap-2"><strong class="text-sm">نتائج لوحة متابعة الامتحانات</strong><span class="text-xs text-slate-500">كل نقطة محاولة مستقلة • اضغط لعرض التصحيح</span></div>'+(points.length?'<div class="w-full overflow-x-auto"><svg class="exam-attempts-chart" viewBox="0 0 '+width+' '+height+'" role="group" aria-label="درجات جميع المحاولات">'+grid+line+dots+labels+'</svg></div><div class="text-xs text-slate-500">الرأسي: الدرجة من 0 إلى 100% • الأفقي: الدروس والاختبارات</div>':'<p class="text-center text-sm text-slate-500 py-8">سيظهر الرسم بعد إكمال أول اختبار.</p>')+'</section>';
       }
       function renderExamDashboardHTML() {
-        const rawAttempts = examRead(EXAM_ATTEMPTS_KEY);
+        const rawAttempts = examRead(examAttemptsStorageKey());
         const all = rawAttempts && typeof rawAttempts === "object" && !Array.isArray(rawAttempts)
           ? rawAttempts
           : {};
@@ -4835,7 +4840,7 @@ function normalizeMixedDirectionSubtree(root) {
         return html+'</section>';
       }
       function showExamAttemptDetails(key,id) {
-        const list = examRead(EXAM_ATTEMPTS_KEY)[key] || [], a = list.find((x)=>x.id===id); if(!a) return;
+        const list = examRead(examAttemptsStorageKey())[key] || [], a = list.find((x)=>x.id===id); if(!a) return;
         const overlay = document.createElement("div"); overlay.id="examAttemptDetailsOverlay"; overlay.className="fixed inset-0 z-[10000] bg-slate-950/70 p-3 flex items-center justify-center";
         let html='<section class="w-full max-w-4xl max-h-[90dvh] overflow-y-auto rounded-2xl bg-white dark:bg-slate-900 p-5"><div class="flex justify-between gap-2 mb-4"><h2 class="font-extrabold">تفاصيل المحاولة — '+a.percent+'%</h2><button onclick="document.getElementById(\'examAttemptDetailsOverlay\')?.remove()" class="px-3 py-2 bg-slate-200 rounded-lg">إغلاق ✕</button></div>';
         (a.questions||[]).forEach((q,i)=>{ const ans=a.answers&&a.answers[i], has=ans!==undefined, ok=has&&Number(ans)===Number(q.correct);
@@ -9480,9 +9485,27 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       };
       window.SPEKTRUM_SYNC_EXAM_ATTEMPTS = async () => {
         if (!user) return;
-        const key = SITE_CONFIG.ID + "_EXAM_ATTEMPTS_V1";
-        let local = {};
-        try { local = JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (error) {}
+        const baseKey = SITE_CONFIG.ID + "_EXAM_ATTEMPTS_V1";
+        const userKey = baseKey + "_" + user.uid;
+        const guestKey = baseKey + "_GUEST";
+        const legacyKey = baseKey;
+        const readAttempts = (storageKey) => {
+          try { return JSON.parse(localStorage.getItem(storageKey) || "{}") || {}; } catch (error) { return {}; }
+        };
+        const local = {};
+        const legacyMarker = baseKey + "_LEGACY_MIGRATED";
+        const sources = [readAttempts(userKey), readAttempts(guestKey)];
+        if (!localStorage.getItem(legacyMarker)) sources.push(readAttempts(legacyKey));
+        sources.forEach((source) => Object.entries(source).forEach(([examKey, list]) => {
+          if (!Array.isArray(local[examKey])) local[examKey] = [];
+          const ids = new Set(local[examKey].map((item) => String(item.id)));
+          (Array.isArray(list) ? list : []).forEach((attempt) => {
+            if (attempt && attempt.id && !ids.has(String(attempt.id))) {
+              local[examKey].push(attempt);
+              ids.add(String(attempt.id));
+            }
+          });
+        }));
         const snap = await getDocs(collection(db, "users", user.uid, "examAttempts"));
         const merged = {};
         snap.forEach((entry) => {
@@ -9495,7 +9518,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         for (const [examKey, localList] of Object.entries(local)) {
           const cloudList = Array.isArray(merged[examKey]) ? merged[examKey] : [];
           const known = new Set(cloudList.map((item) => String(item.id)));
-          for (const attempt of (Array.isArray(localList) ? localList : [])) {
+          for (const attempt of localList) {
             if (!attempt || !attempt.id) continue;
             if (!known.has(String(attempt.id))) {
               await setDoc(doc(db, "users", user.uid, "examAttempts", String(attempt.id)), { ...attempt, syncedAt: Date.now() }, { merge: true });
@@ -9506,7 +9529,9 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           merged[examKey] = cloudList;
         }
         Object.values(merged).forEach((list) => list.sort((a,b) => Number(b.finishedAt || b.startedAt || 0) - Number(a.finishedAt || a.startedAt || 0)));
-        localStorage.setItem(key, JSON.stringify(merged));
+        localStorage.setItem(userKey, JSON.stringify(merged));
+        localStorage.setItem(guestKey, "{}");
+        if (!localStorage.getItem(legacyMarker)) localStorage.setItem(legacyMarker, user.uid);
         return merged;
       };
       const readLocal = () => {

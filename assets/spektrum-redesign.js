@@ -227,6 +227,11 @@
       } else {
         submenu.classList.remove("is-open");
         submenu.hidden = true;
+        if (submenu.__redesignHomePlaceholder?.parentNode) {
+          submenu.__redesignHomePlaceholder.parentNode.insertBefore(
+            submenu, submenu.__redesignHomePlaceholder.nextSibling
+          );
+        }
       }
       main.setAttribute("aria-expanded", String(open));
       arrow.setAttribute("aria-expanded", String(open));

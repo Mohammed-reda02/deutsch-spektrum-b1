@@ -717,3 +717,25 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
     font-weight: 400 !important;
   }
 }
+
+
+/* Restore the original ADLaM Display assignments; standalone German remains Inter. */
+#contentViewport .grammar-rule-card .grammatikregel-box .grammar-de-example,
+#printContent .grammar-rule-card .grammatikregel-box .grammar-de-example,
+#singleChapterPrintRoot .grammar-rule-card .grammatikregel-box .grammar-de-example,
+#contentViewport .grammar-rule-card .mixed-content .mixed-ltr,
+#printContent .grammar-rule-card .mixed-content .mixed-ltr,
+#singleChapterPrintRoot .grammar-rule-card .mixed-content .mixed-ltr,
+#contentViewport .grammar-rule-card .mixed-content bdi[dir="ltr"],
+#printContent .grammar-rule-card .mixed-content bdi[dir="ltr"],
+#singleChapterPrintRoot .grammar-rule-card .mixed-content bdi[dir="ltr"],
+#contentViewport .grammar-rule-card .ar-text .mixed-ltr,
+#printContent .grammar-rule-card .ar-text .mixed-ltr,
+#singleChapterPrintRoot .grammar-rule-card .ar-text .mixed-ltr,
+#contentViewport .grammar-rule-card .ar-text [lang="de"],
+#printContent .grammar-rule-card .ar-text [lang="de"],
+#singleChapterPrintRoot .grammar-rule-card .ar-text [lang="de"] {
+  font-family: "ADLaM Display", cursive !important;
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
+}

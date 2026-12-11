@@ -4774,7 +4774,7 @@ function normalizeMixedDirectionSubtree(root) {
       }
       function renderExamDashboardHTML() {
         const all = examRead(EXAM_ATTEMPTS_KEY), keys = [...bookData.map((ch) => String(ch.id)), "MODEL_1", "MODEL_2", "MODEL_3", "MODEL_4", "MODEL_5", "ALL"];
-        const total = keys.reduce((n,k) => n+all[k].length,0);
+        const total = keys.reduce((n,k) => n + (Array.isArray(all[k]) ? all[k].length : 0), 0);
         const scores = keys.flatMap((k) => all[k].map((a) => Number(a.percent)||0));
         const avg = scores.length ? Math.round(scores.reduce((a,b)=>a+b,0)/scores.length) : 0;
         let html = '<section class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 space-y-4"><div class="flex justify-between flex-wrap gap-2"><h2 class="font-extrabold text-lg">📈 Exam Dashboard • لوحة متابعة الامتحانات</h2><span class="text-xs font-bold">المحاولات: '+total+' • المتوسط: '+avg+'%</span></div>';

@@ -4402,13 +4402,13 @@ function normalizeMixedDirectionSubtree(root) {
 
       function renderDialogueSpeakerText(rawText) {
         return String(rawText ?? "")
-          .split(/(\\r?\\n)/)
+          .split(/(\r?\n)/)
           .map((line) => {
-            if (/^\\r?\\n$/.test(line)) return line;
-            const match = line.match(/^(\\s*)([^:\\n]{1,32}:)(.*)$/);
+            if (/^\r?\n$/.test(line)) return line;
+            const match = line.match(/^(\s*)([^:\n]{1,32}:)(.*)$/);
             if (!match) return escapeB1Html(line);
             return escapeB1Html(match[1]) +
-              '<span class="dialogue-speaker font-extrabold text-amber-700 dark:text-amber-300" style="font-family: \\'ADLaM Display\\', cursive;">' +
+              '<span class="dialogue-speaker font-extrabold text-amber-700 dark:text-amber-300" style="font-family: &quot;ADLaM Display&quot;, cursive;">' +
               escapeB1Html(match[2]) +
               '</span>' +
               escapeB1Html(match[3]);

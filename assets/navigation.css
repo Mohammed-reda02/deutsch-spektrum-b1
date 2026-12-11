@@ -70,7 +70,7 @@
   bottom: auto !important;
   width: min(var(--submenu-width, 340px), calc(100vw - 24px)) !important;
   max-width: calc(100vw - 24px) !important;
-  max-height: min(72vh, 620px) !important;
+  max-height: var(--submenu-max-height, calc(100dvh - 24px)) !important;
   margin: 0 !important;
   padding: 12px !important;
   display: flex;
@@ -137,7 +137,7 @@
 
 .redesign-section-submenu .redesign-chapter-title,
 .redesign-section-submenu .redesign-chapter-title * {
-  color: #fff !important;
+  color: var(--sp-text, var(--text-main)) !important;
 }
 
 .redesign-section-submenu .redesign-chapter-metrics {
@@ -239,12 +239,12 @@ html[data-theme="dark"] .redesign-section-submenu .redesign-index-empty {
 @media (max-width: 767px) {
   .redesign-section-submenu {
     left: 12px !important;
-    top: 72px !important;
+    top: var(--submenu-top, 12px) !important;
     right: auto !important;
-    bottom: 12px !important;
+    bottom: auto !important;
     width: calc(100vw - 24px) !important;
     max-width: calc(100vw - 24px) !important;
-    max-height: calc(100dvh - 96px) !important;
+    max-height: calc(100dvh - 24px) !important;
     transform: translateY(8px) scale(.985);
     transform-origin: center bottom;
   }

@@ -9610,7 +9610,6 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         }
         Object.values(merged).forEach((list) => list.sort((a,b) => Number(b.finishedAt || b.startedAt || 0) - Number(a.finishedAt || a.startedAt || 0)));
         localStorage.setItem(userKey, JSON.stringify(merged));
-        localStorage.setItem(guestKey, "{}");
         if (!localStorage.getItem(legacyMarker)) localStorage.setItem(legacyMarker, user.uid);
         return merged;
       };
@@ -9904,12 +9903,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
         $("userPhoto").src = u.photoURL || "";
 
-        // Firebase has already confirmed the signed-in user. Unlock the app
-        // immediately so cached content and the last page can be restored
-        // without waiting for the separate Firestore progress round-trip.
-        if (typeof window.SPEKTRUM_HANDLE_AUTH_CHANGE === "function") {
-          window.SPEKTRUM_HANDLE_AUTH_CHANGE(true);
-        }
+        // Load the reconciled local/cloud snapshot before initializing authenticated content.
 
         try {
           setStatus("جاري المزامنة...");
@@ -9941,7 +9935,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             ...merged,
             ...(privacyConsent ? { privacyConsent } : {}),
             updatedAt: Date.now(),
-          }, { merge: true });
+          });
           try {
             await window.SPEKTRUM_SYNC_EXAM_ATTEMPTS?.();
           } catch (examSyncError) {
@@ -9970,8 +9964,15 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           // A Firestore/network failure must not turn a valid Firebase session
           // into a signed-out state or clear the locally cached app content.
           console.error("Progress cloud sync failed; keeping authenticated local session:", e);
+          // If the cloud is unavailable, keep the guest snapshot available under the signed-in cache too.
+          if (hasProgressData(guestProgressData) && !hasProgressData(userProgressData)) {
+            try { localStorage.setItem(userProgressKey, JSON.stringify(guestProgressData)); } catch (storageError) {}
+          }
           ready = true;
           setStatus("⚠ تعذر مزامنة التقدّم — النسخة المحلية متاحة");
+        }
+        if (typeof window.SPEKTRUM_HANDLE_AUTH_CHANGE === "function") {
+          window.SPEKTRUM_HANDLE_AUTH_CHANGE(true);
         }
       });
     </script>

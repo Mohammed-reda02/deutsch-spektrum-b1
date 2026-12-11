@@ -39,9 +39,14 @@
       submenu.classList.remove("is-open");
       submenu.hidden = true;
       submenu.style.removeProperty("display");
-      const group = submenu.closest(".redesign-section-group");
+      const group = submenu.__redesignHomeGroup || submenu.closest(".redesign-section-group");
       group?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow")
         .forEach((control) => control.setAttribute("aria-expanded", "false"));
+      if (submenu.__redesignHomePlaceholder?.parentNode) {
+        submenu.__redesignHomePlaceholder.parentNode.insertBefore(
+          submenu, submenu.__redesignHomePlaceholder.nextSibling
+        );
+      }
     });
     const mobile = $("redesignMobileMenu");
     const dockContent = $("dockContentBtn");
@@ -197,13 +202,26 @@
           if (other !== submenu) {
             other.hidden = true;
             other.classList.remove("is-open");
-            const otherGroup = other.closest(".redesign-section-group");
+            const otherGroup = other.__redesignHomeGroup || other.closest(".redesign-section-group");
             otherGroup?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow")
               .forEach((control) => control.setAttribute("aria-expanded", "false"));
+            if (other.__redesignHomePlaceholder?.parentNode) {
+              other.__redesignHomePlaceholder.parentNode.insertBefore(
+                other, other.__redesignHomePlaceholder.nextSibling
+              );
+            }
           }
         });
         makeIndex(submenu);
         positionSubmenu();
+        // Render the floating index directly under <body> so sidebar overflow,
+        // transforms and stacking contexts cannot crop or cover the popup.
+        submenu.__redesignHomeGroup = group;
+        if (!submenu.__redesignHomePlaceholder) {
+          submenu.__redesignHomePlaceholder = document.createComment("submenu-home");
+          group.insertBefore(submenu.__redesignHomePlaceholder, submenu);
+        }
+        document.body.appendChild(submenu);
         submenu.hidden = false;
         requestAnimationFrame(() => submenu.classList.add("is-open"));
       } else {

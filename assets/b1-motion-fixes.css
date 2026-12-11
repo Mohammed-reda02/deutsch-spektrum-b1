@@ -575,33 +575,31 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
   background: color-mix(in srgb, #89551A 22%, transparent) !important;
 }
 
-/* Every lesson table: adapt type and cell padding to the available viewport.
-   Wrap only between words; never split a word or move a single letter to a
-   separate line. Fixed layout keeps the table inside the phone width. */
+/* Mobile lesson tables: let column widths follow their actual content.
+   Keep German words intact; wrap only at normal word boundaries. */
 #contentViewport table {
   width: 100% !important;
   max-width: 100% !important;
-  table-layout: fixed !important;
-  border-collapse: collapse;
-  font-size: clamp(9px, 2.65vw, 14px) !important;
+  table-layout: auto !important;
+  border-collapse: collapse !important;
+  font-size: clamp(9px, 2.5vw, 13px) !important;
 }
 #contentViewport table th,
 #contentViewport table td {
-  box-sizing: border-box;
+  box-sizing: border-box !important;
   min-width: 0 !important;
-  max-width: 100%;
-  padding: clamp(3px, 1.05vw, 10px) !important;
+  padding: clamp(3px, .8vw, 7px) !important;
   font-size: inherit !important;
-  line-height: 1.35 !important;
+  line-height: 1.25 !important;
   white-space: normal !important;
   word-break: normal !important;
   overflow-wrap: normal !important;
   hyphens: none !important;
-  vertical-align: top;
+  vertical-align: top !important;
 }
 #contentViewport table th *,
 #contentViewport table td * {
-  max-width: 100%;
+  max-width: 100% !important;
   word-break: normal !important;
   overflow-wrap: normal !important;
   hyphens: none !important;
@@ -615,49 +613,43 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
 }
 @media (max-width: 480px) {
   #contentViewport table {
-    /* Keep complete words on one line; use a smaller phone-sized type scale. */
-    font-size: clamp(7px, 2.1vw, 9px) !important;
+    font-size: 8px !important;
   }
   #contentViewport table th,
   #contentViewport table td {
-    padding: 3px 4px !important;
-    line-height: 1.28 !important;
+    padding: 2px 3px !important;
+    line-height: 1.2 !important;
   }
 }
+
+/* Print pagination: keep a section heading with the first content block
+   that follows it, without forcing the whole section onto one page. */
 @media print {
-  #contentViewport table {
-    font-size: 10pt !important;
+  #printContent h1,
+  #printContent h2,
+  #printContent h3,
+  #printContent h4,
+  #printContent h5,
+  #printContent h6,
+  #contentViewport h1,
+  #contentViewport h2,
+  #contentViewport h3,
+  #contentViewport h4,
+  #contentViewport h5,
+  #contentViewport h6,
+  #singleChapterPrintRoot h1,
+  #singleChapterPrintRoot h2,
+  #singleChapterPrintRoot h3,
+  #singleChapterPrintRoot h4,
+  #singleChapterPrintRoot h5,
+  #singleChapterPrintRoot h6 {
+    break-after: avoid-page !important;
+    page-break-after: avoid !important;
   }
-  #contentViewport table th,
-  #contentViewport table td {
-    padding: 5pt !important;
+  #printContent h4,
+  #contentViewport h4,
+  #singleChapterPrintRoot h4 {
+    orphans: 2 !important;
+    widows: 2 !important;
   }
-}
-
-
-/* Use the already-loaded ADLaM Display font for all Markdown-bold emphasis. */
-#contentViewport .sp-markdown-bold {
-  font-family: "ADLaM Display", "Cairo", sans-serif !important;
-  font-weight: 700 !important;
-  font-synthesis: weight;
-}
-
-
-/* Subtle completion feedback on the progress chapter card. */
-.progress-chapter-complete {
-  animation: spektrum-progress-complete-shake 420ms ease-out both;
-  transform-origin: center;
-}
-
-@keyframes spektrum-progress-complete-shake {
-  0% { transform: translateX(0) scale(1); }
-  18% { transform: translateX(-2px) scale(1.006); }
-  36% { transform: translateX(2px) scale(1.006); }
-  54% { transform: translateX(-1.5px) scale(1.003); }
-  72% { transform: translateX(1.5px) scale(1.003); }
-  100% { transform: translateX(0) scale(1); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .progress-chapter-complete { animation: none !important; }
 }

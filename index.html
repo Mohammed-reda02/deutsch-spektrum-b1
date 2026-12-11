@@ -8943,6 +8943,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           renderSidebarChapters();
           restoreNavigationState();
           switchViewMode(currentViewMode, true);
+          finishAccessAtHome();
           publicContentLoaded = true;
         } catch (error) {
           console.error("Public visitor content failed to load:", error);
@@ -9002,12 +9003,25 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           </section>`;
         document.body.appendChild(overlay);
       }
+      function finishAccessAtHome() {
+        if (!window.SPEKTRUM_OPEN_HOME_AFTER_ACCESS) return;
+        if (!Array.isArray(bookData) || !bookData.length) return;
+        window.SPEKTRUM_OPEN_HOME_AFTER_ACCESS = false;
+        currentChapterId = bookData[0]?.id || currentChapterId;
+        selectedQuizChapter = currentChapterId || "k1";
+        if (typeof window.switchViewMode === "function") window.switchViewMode("home");
+        else switchViewMode("home");
+        window.scrollTo({ top: 0, behavior: "auto" });
+      }
+
       function chooseLocalSaving() {
         try { localStorage.setItem(WELCOME_CHOICE_KEY, "local"); } catch (error) {}
         document.getElementById("spektrumWelcomeChoice")?.remove();
+        window.SPEKTRUM_OPEN_HOME_AFTER_ACCESS = true;
         showToast("هيتم حفظ تقدمك على المتصفح ده فقط.");
         if (spektrumAppInitialized && window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") {
-          loadPublicVisitorContent();
+          if (publicContentLoaded) finishAccessAtHome();
+          else loadPublicVisitorContent();
         }
       }
       function chooseCloudSaving() {
@@ -9061,6 +9075,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         if (!check || !check.checked) { showToast("لازم توافق على سياسة الخصوصية قبل تسجيل الدخول."); return; }
         const consent = { version: "1.0", acceptedAt: new Date().toISOString() };
         try { localStorage.setItem(PRIVACY_CONSENT_KEY, JSON.stringify(consent)); } catch (error) {}
+        window.SPEKTRUM_OPEN_HOME_AFTER_ACCESS = true;
         window.CLOUD_SYNC?.login();
       }
       function openPrivacyPolicyFromLogin() { privacyPolicyReturnToLogin = true; renderPrivacyPolicyPage(); }
@@ -9136,6 +9151,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             refreshChapterSelectDropdowns();
             restoreNavigationState();
           }
+          finishAccessAtHome();
           authenticatedContentLoaded = true;
         } catch (error) {
           console.error("Authenticated content loading failed:", error);

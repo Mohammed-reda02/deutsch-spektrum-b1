@@ -615,7 +615,8 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
 }
 @media (max-width: 480px) {
   #contentViewport table {
-    font-size: clamp(8px, 2.5vw, 11px) !important;
+    /* Keep complete words on one line; use a smaller phone-sized type scale. */
+    font-size: clamp(7px, 2.1vw, 9px) !important;
   }
   #contentViewport table th,
   #contentViewport table td {
@@ -659,89 +660,4 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
 
 @media (prefers-reduced-motion: reduce) {
   .progress-chapter-complete { animation: none !important; }
-}
-
-
-/* =========================================================
-   TABLE CELL CONTAINMENT — 2026-12-10
-   Long German compounds and unbroken strings must wrap INSIDE
-   their own cells instead of widening/overlapping adjacent cells.
-   ========================================================= */
-#contentViewport table {
-  width: 100% !important;
-  max-width: 100% !important;
-  table-layout: fixed !important;
-  border-collapse: collapse !important;
-  font-size: clamp(8px, 2.4vw, 12px) !important;
-}
-#contentViewport table th,
-#contentViewport table td {
-  box-sizing: border-box !important;
-  min-width: 0 !important;
-  max-width: 100% !important;
-  padding: clamp(3px, .85vw, 8px) !important;
-  font-size: inherit !important;
-  line-height: 1.3 !important;
-  white-space: pre-line !important;
-  overflow-wrap: anywhere !important;
-  word-break: normal !important;
-  hyphens: auto !important;
-  vertical-align: top !important;
-}
-#contentViewport table th *,
-#contentViewport table td * {
-  box-sizing: border-box !important;
-  min-width: 0 !important;
-  max-width: 100% !important;
-  white-space: inherit !important;
-  overflow-wrap: anywhere !important;
-  word-break: normal !important;
-  hyphens: auto !important;
-}
-#contentViewport table td .flex,
-#contentViewport table th .flex {
-  flex-wrap: wrap !important;
-}
-
-/* Print tables use the same containment rules; no nowrap/keep-all overrides. */
-@media print {
-  #printContent table,
-  #contentViewport table,
-  #singleChapterPrintRoot table {
-    width: 100% !important;
-    max-width: 100% !important;
-    table-layout: fixed !important;
-    border-collapse: collapse !important;
-  }
-  #printContent table th,
-  #printContent table td,
-  #contentViewport table th,
-  #contentViewport table td,
-  #singleChapterPrintRoot table th,
-  #singleChapterPrintRoot table td {
-    box-sizing: border-box !important;
-    min-width: 0 !important;
-    max-width: 100% !important;
-    padding: 3px 4px !important;
-    font-size: 7.5pt !important;
-    line-height: 1.2 !important;
-    white-space: pre-line !important;
-    overflow-wrap: anywhere !important;
-    word-break: normal !important;
-    hyphens: auto !important;
-    vertical-align: top !important;
-  }
-  #printContent table th *,
-  #printContent table td *,
-  #contentViewport table th *,
-  #contentViewport table td *,
-  #singleChapterPrintRoot table th *,
-  #singleChapterPrintRoot table td * {
-    min-width: 0 !important;
-    max-width: 100% !important;
-    white-space: inherit !important;
-    overflow-wrap: anywhere !important;
-    word-break: normal !important;
-    hyphens: auto !important;
-  }
 }

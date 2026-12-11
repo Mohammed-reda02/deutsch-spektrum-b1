@@ -189,11 +189,14 @@
     function positionSubmenu() {
       const bounds = row.getBoundingClientRect();
       const width = Math.min(340, window.innerWidth - 24);
-      const left = Math.min(bounds.right + 10, window.innerWidth - width - 12);
-      const top = Math.max(12, Math.min(bounds.top, window.innerHeight - 180));
+      const left = Math.max(12, Math.min(bounds.right + 10, window.innerWidth - width - 12));
+      const availableHeight = Math.max(160, window.innerHeight - 24);
+      const panelHeight = Math.min(submenu.scrollHeight || 0, availableHeight);
+      const top = Math.max(12, Math.min(bounds.top, window.innerHeight - panelHeight - 12));
       submenu.style.setProperty("--submenu-left", left + "px");
       submenu.style.setProperty("--submenu-top", top + "px");
       submenu.style.setProperty("--submenu-width", width + "px");
+      submenu.style.setProperty("--submenu-max-height", availableHeight + "px");
     }
 
     function setOpen(open) {
@@ -213,7 +216,6 @@
           }
         });
         makeIndex(submenu);
-        positionSubmenu();
         // Render the floating index directly under <body> so sidebar overflow,
         // transforms and stacking contexts cannot crop or cover the popup.
         submenu.__redesignHomeGroup = group;
@@ -223,6 +225,7 @@
         }
         document.body.appendChild(submenu);
         submenu.hidden = false;
+        positionSubmenu();
         requestAnimationFrame(() => submenu.classList.add("is-open"));
       } else {
         submenu.classList.remove("is-open");

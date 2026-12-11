@@ -2034,7 +2034,7 @@ Antwort: A"
         try {
           const lastExamKey = localStorage.getItem(EXAM_LAST_KEY);
           const validExamKey = lastExamKey === "ALL" || /^MODEL_[1-5]$/.test(lastExamKey || "") || (Array.isArray(bookData) && bookData.some((chapter) => String(chapter.id) === String(lastExamKey)));
-          if (validExamKey) saved = { ...(saved || {}), view: "quiz", quizChapter: lastExamKey };
+          if (validExamKey && (!saved || saved.view !== "progress")) saved = { ...(saved || {}), view: "quiz", quizChapter: lastExamKey };
         } catch (e) {}
 
         const allowedViews = [
@@ -4774,14 +4774,14 @@ function normalizeMixedDirectionSubtree(root) {
         quizFilterWrongOnly = false;
       }
       function renderExamDashboardHTML() {
-        const all = examRead(EXAM_ATTEMPTS_KEY), keys = Object.keys(all).filter((k) => Array.isArray(all[k]) && all[k].length);
+        const all = examRead(EXAM_ATTEMPTS_KEY), keys = [...bookData.map((ch) => String(ch.id)), "MODEL_1", "MODEL_2", "MODEL_3", "MODEL_4", "MODEL_5", "ALL"];
         const total = keys.reduce((n,k) => n+all[k].length,0);
         const scores = keys.flatMap((k) => all[k].map((a) => Number(a.percent)||0));
         const avg = scores.length ? Math.round(scores.reduce((a,b)=>a+b,0)/scores.length) : 0;
         let html = '<section class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 space-y-4"><div class="flex justify-between flex-wrap gap-2"><h2 class="font-extrabold text-lg">📈 Exam Dashboard • لوحة متابعة الامتحانات</h2><span class="text-xs font-bold">المحاولات: '+total+' • المتوسط: '+avg+'%</span></div>';
         if (!total) html += '<p class="text-center text-sm text-slate-500 p-5">لا توجد محاولات مكتملة حتى الآن.</p>';
         keys.forEach((k) => {
-          const list = all[k], best = Math.max(...list.map((a)=>Number(a.percent)||0));
+          const list = Array.isArray(all[k]) ? all[k] : [], best = list.length ? Math.max(...list.map((a)=>Number(a.percent)||0)) : 0;
           html += '<div class="border rounded-xl p-3 space-y-2"><div class="font-bold text-sm">'+escapeB1Html(examLabel(k))+' <span class="text-xs text-slate-500">• '+list.length+' محاولات • أفضل درجة '+best+'%</span></div>';
           list.forEach((a,i) => { html += '<button class="w-full p-3 rounded-lg bg-slate-50 dark:bg-slate-800 flex justify-between gap-2 text-left text-xs" onclick="showExamAttemptDetails(\''+escapeB1Attr(k)+'\',\''+escapeB1Attr(a.id)+'\')"><span>المحاولة '+(list.length-i)+' • '+escapeB1Html(new Date(a.finishedAt||a.startedAt).toLocaleString())+'</span><strong>'+a.percent+'% ('+a.correct+'/'+a.total+')</strong></button>'; });
           html += '</div>';

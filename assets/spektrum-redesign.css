@@ -6437,3 +6437,23 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-card .d
     color: #E6EDF8 !important;
   }
 }
+
+
+/* Exam history chart — theme-aware, touch-friendly, and scrollable on small screens. */
+.exam-attempts-chart { display:block; width:100%; min-width:760px; height:auto; overflow:visible; color:var(--sp-text); }
+.exam-chart-point { cursor:pointer; transition:r .14s ease,stroke-width .14s ease; }
+.exam-chart-point:hover,.exam-chart-point:focus-visible { r:10px; stroke-width:4px; outline:none; }
+.exam-chart-wrap { background:var(--sp-surface); color:var(--sp-text); }
+.dark .exam-chart-wrap { background:var(--sp-dark-surface); color:var(--sp-dark-text); }
+html:not(.dark) #redesignSidebarNav .redesign-nav-btn.is-active,
+html:not(.dark) #redesignMobileMenu .redesign-nav-btn.is-active {
+  background:var(--sp-primary-soft)!important;
+  border-color:var(--sp-accent)!important;
+  color:var(--sp-primary)!important;
+}
+html.dark #redesignSidebarNav .redesign-nav-btn.is-active,
+html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
+  background:var(--sp-dark-primary-soft)!important;
+  border-color:var(--sp-dark-secondary)!important;
+  color:var(--sp-dark-text)!important;
+}

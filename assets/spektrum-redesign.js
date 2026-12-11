@@ -543,6 +543,13 @@
     document.body.classList.toggle("spektrum-embedded", window.self !== window.top);
     moveAccountControlsToSidebar();
     buildDesktopNav();
+    // Close the floating index whenever the user interacts outside it or its triggers.
+    document.addEventListener("pointerdown", (event) => {
+      const activePopup = document.querySelector(".redesign-section-submenu.is-open");
+      if (!activePopup || activePopup.contains(event.target)) return;
+      if (event.target.closest(".redesign-section-main, .redesign-nav-arrow")) return;
+      closeMenus();
+    }, true);
     // Mobile navigation reuses the desktop sidebar drawer; no separate bottom dock.
     addExamIndex();
     installThemeTransition();

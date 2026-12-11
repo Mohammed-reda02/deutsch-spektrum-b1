@@ -2031,6 +2031,11 @@ Antwort: A"
         try {
           saved = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
         } catch (e) {}
+        try {
+          const lastExamKey = localStorage.getItem(EXAM_LAST_KEY);
+          const validExamKey = lastExamKey === "ALL" || /^MODEL_[1-5]$/.test(lastExamKey || "") || (Array.isArray(bookData) && bookData.some((chapter) => String(chapter.id) === String(lastExamKey)));
+          if (validExamKey) saved = { ...(saved || {}), view: "quiz", quizChapter: lastExamKey };
+        } catch (e) {}
 
         const allowedViews = [
           "home",
@@ -4712,6 +4717,7 @@ function normalizeMixedDirectionSubtree(root) {
 
 
       const EXAM_ACTIVE_KEY = SITE_CONFIG.ID + "_EXAM_ACTIVE_V1";
+      const EXAM_LAST_KEY = SITE_CONFIG.ID + "_EXAM_LAST_EXAM_V1";
       const EXAM_ATTEMPTS_KEY = SITE_CONFIG.ID + "_EXAM_ATTEMPTS_V1";
       let currentExamAttempt = null;
       function examRead(key) { try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) { return {}; } }
@@ -4752,6 +4758,7 @@ function normalizeMixedDirectionSubtree(root) {
       }
       function examRestore(key) {
         const active = examRead(EXAM_ACTIVE_KEY), saved = active[key];
+        try { localStorage.setItem(EXAM_LAST_KEY, String(key)); } catch(e) {}
         if (saved && saved.questions && saved.questions.length === activeQuizQuestions.length) {
           userQuizAnswers = { ...(saved.answers || {}) }; currentExamAttempt = saved;
         } else {
@@ -5113,7 +5120,7 @@ function normalizeMixedDirectionSubtree(root) {
                   : ""
               }
               <button onclick="resetCurrentQuiz()" class="px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 text-slate-700 dark:text-slate-200 text-xs font-bold transition">
-                <i class="fa-solid fa-rotate-right mr-1"></i>Neu starten
+                <i class="fa-solid fa-rotate-right mr-1"></i>إعادة الامتحان • Neu starten
               </button>
             </div>
           </div>

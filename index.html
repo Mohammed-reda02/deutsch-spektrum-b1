@@ -6526,7 +6526,9 @@ function normalizeMixedDirectionSubtree(root) {
   <script>
     window.addEventListener("load", function () {
       var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
-      var imagesReady = Promise.all(Array.from(document.querySelectorAll("#printContent img")).map(function (img) {
+      var printImages = Array.from(document.querySelectorAll("#printContent img"));
+      printImages.forEach(function (img) { img.loading = "eager"; });
+      var imagesReady = Promise.all(printImages.map(function (img) {
         if (img.complete) return Promise.resolve();
         return new Promise(function (resolve) {
           img.addEventListener("load", resolve, { once: true });

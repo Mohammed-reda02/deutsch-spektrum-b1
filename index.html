@@ -6572,6 +6572,7 @@ function normalizeMixedDirectionSubtree(root) {
   <main id="contentViewport" class="print-document"><div id="printContent">${printMarkup}</div></main>
   <script>
     window.addEventListener("load", function () {
+      var printStartedAt = performance.now();
       var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
       var printImages = Array.from(document.querySelectorAll("#printContent img"));
       printImages.forEach(function (img) { img.loading = "eager"; });
@@ -6584,6 +6585,7 @@ function normalizeMixedDirectionSubtree(root) {
       }));
 
       Promise.all([fontsReady, imagesReady]).then(function () {
+        console.info("Spektrum print assets ready:", Math.round(performance.now() - printStartedAt) + "ms");
         // Fit lesson covers before pagination so Paged.js measures their final height.
         document.querySelectorAll("#printContent .print-lesson-cover, #contentViewport .print-lesson-cover").forEach(function (cover) {
           var scale = 1;
@@ -6599,6 +6601,7 @@ function normalizeMixedDirectionSubtree(root) {
         var pagination = ${isFullBookPrint ? '(window.PagedPolyfill && typeof window.PagedPolyfill.preview === "function" ? window.PagedPolyfill.preview() : Promise.resolve())' : 'Promise.resolve()'};
 
         return Promise.resolve(pagination).then(function () {
+          console.info("Spektrum print pagination ready:", Math.round(performance.now() - printStartedAt) + "ms");
           // Let the final paginated layout paint before opening the print dialog.
           return new Promise(function (resolve) {
             requestAnimationFrame(function () {
@@ -9752,6 +9755,8 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           pending = merged;
 
           const saved = await flush();
+          try { await window.SPEKTRUM_SYNC_EXAM_ATTEMPTS?.(); }
+          catch (examSyncError) { console.error("Reconnect exam history sync failed:", examSyncError); }
           if (saved) setStatus("✓ تم استكمال المزامنة");
         } catch (error) {
           console.error("Reconnect progress sync failed:", error);

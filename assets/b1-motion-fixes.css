@@ -653,3 +653,67 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
     widows: 2 !important;
   }
 }
+
+
+/* Unified lesson typography: keep the existing layout and table styling intact. */
+#contentViewport .grammar-rule-card .grammatikregel-box,
+#contentViewport .grammar-rule-card .grammar-explanation-card,
+#contentViewport .grammar-rule-card .grammar-explanation-card .mixed-content,
+#contentViewport .grammar-rule-card > .rule-shortcut-card,
+#contentViewport .grammar-rule-card > .rule-shortcut-card > div:last-child,
+#contentViewport .shortcut-card {
+  font-size: 1rem !important;
+  font-weight: 400 !important;
+}
+#contentViewport .grammar-rule-card .grammatikregel-box > span:first-child,
+#contentViewport .grammar-rule-card .grammar-explanation-card .grammar-explanation-label,
+#contentViewport .grammar-rule-card > .rule-shortcut-card > div:first-child {
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+}
+#contentViewport .grammar-rule-card .grammatikregel-box .grammar-de-example {
+  font-weight: 600 !important;
+}
+#contentViewport .grammar-example-pair .grammar-example-de,
+#contentViewport .grammar-example-pair .grammar-example-ar {
+  font-size: 1rem !important;
+  line-height: 1.6 !important;
+}
+
+/* Print typography is deliberately scoped to print roots only. */
+@media print {
+  #printContent .grammar-rule-card .grammatikregel-box,
+  #singleChapterPrintRoot .grammar-rule-card .grammatikregel-box,
+  #printContent .grammar-rule-card .grammatikregel-box > span:first-child,
+  #singleChapterPrintRoot .grammar-rule-card .grammatikregel-box > span:first-child {
+    font-size: 10pt !important;
+  }
+  #printContent .grammar-example-pair,
+  #singleChapterPrintRoot .grammar-example-pair {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: flex-start !important;
+    gap: 10pt !important;
+  }
+  #printContent .grammar-example-pair > .grammar-example-de,
+  #printContent .grammar-example-pair > .grammar-example-ar,
+  #singleChapterPrintRoot .grammar-example-pair > .grammar-example-de,
+  #singleChapterPrintRoot .grammar-example-pair > .grammar-example-ar {
+    box-sizing: border-box !important;
+    flex: 1 1 45% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    font-size: 10pt !important;
+    line-height: 1.45 !important;
+    overflow-wrap: break-word !important;
+  }
+  #printContent .grammar-example-pair > .grammar-example-de,
+  #singleChapterPrintRoot .grammar-example-pair > .grammar-example-de {
+    font-weight: 600 !important;
+  }
+  #printContent .grammar-example-pair > .grammar-example-ar,
+  #singleChapterPrintRoot .grammar-example-pair > .grammar-example-ar {
+    font-weight: 400 !important;
+  }
+}

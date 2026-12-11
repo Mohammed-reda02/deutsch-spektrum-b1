@@ -240,11 +240,11 @@ html[data-theme="dark"] #redesignSidebarNav .redesign-index-empty {
   #redesignSidebarNav .redesign-section-submenu {
     left: 12px !important;
     top: auto !important;
-    right: 12px !important;
-    bottom: max(12px, env(safe-area-inset-bottom)) !important;
-    width: auto !important;
-    max-width: none !important;
-    max-height: calc(100dvh - 112px) !important;
+    right: auto !important;
+    bottom: 84px !important;
+    width: calc(100vw - 24px) !important;
+    max-width: calc(100vw - 24px) !important;
+    max-height: calc(100dvh - 120px) !important;
     transform: translateY(8px) scale(.985);
     transform-origin: center bottom;
   }

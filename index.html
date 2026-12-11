@@ -2959,6 +2959,7 @@ Antwort: A"
 
         viewport.innerHTML = `
         <div class="space-y-6">
+          ${renderExamDashboardHTML()}
           <!-- Header -->
           <div class="book-page bg-gradient-to-r from-brand-800 via-emerald-700 to-teal-700 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
             <div class="flex flex-wrap items-center justify-between gap-3">
@@ -3329,6 +3330,7 @@ Antwort: A"
       }
 
       function switchViewMode(mode, preserveBookLesson = false) {
+        if (currentViewMode === "quiz" && mode !== "quiz") examSaveActive();
         currentViewMode = mode;
         updateModeButtonsUI();
         renderSidebarChapters();
@@ -4708,6 +4710,89 @@ function normalizeMixedDirectionSubtree(root) {
         return `${title}\n\n${content}\n\nSpektrum Deutsch`;
       }
 
+
+      const EXAM_ACTIVE_KEY = SITE_CONFIG.ID + "_EXAM_ACTIVE_V1";
+      const EXAM_ATTEMPTS_KEY = SITE_CONFIG.ID + "_EXAM_ATTEMPTS_V1";
+      let currentExamAttempt = null;
+      function examRead(key) { try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) { return {}; } }
+      function examLabel(key) {
+        if (key === "ALL") return "Alle Fragen • كل الأسئلة";
+        if (String(key).startsWith("MODEL_")) return "Modelltest " + String(key).split("_")[1];
+        const ch = bookData.find((x) => String(x.id) === String(key));
+        return ch ? ch.code + " – " + ch.titleDe : String(key);
+      }
+      function examSnapshot() {
+        return activeQuizQuestions.map((q, i) => ({ index:i, question:String(q.q || q.question || ""), options:(q.options || []).map(String), correct:Number(q.correct), explanation:String(q.explain || q.explanation || ""), chapterCode:String(q.chapterCode || "") }));
+      }
+      function examMake(status) {
+        const questions = examSnapshot(), answers = { ...userQuizAnswers };
+        let correct = 0;
+        Object.keys(answers).forEach((i) => { if (questions[Number(i)] && Number(answers[i]) === questions[Number(i)].correct) correct++; });
+        return { id:currentExamAttempt.id, examKey:String(selectedQuizChapter), examLabel:examLabel(selectedQuizChapter), status, startedAt:currentExamAttempt.startedAt, finishedAt:Date.now(), total:questions.length, answered:Object.keys(answers).length, correct, wrong:Object.keys(answers).length-correct, percent:questions.length ? Math.round(correct/questions.length*100) : 0, answers, questions };
+      }
+      function examSaveActive() {
+        if (!currentExamAttempt || currentExamAttempt.status === "completed") return;
+        const all = examRead(EXAM_ACTIVE_KEY);
+        all[selectedQuizChapter] = { ...currentExamAttempt, status:"in_progress", answers:{...userQuizAnswers}, questions:examSnapshot() };
+        try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(all)); } catch(e) { console.error(e); }
+      }
+      function examArchive(attempt) {
+        const all = examRead(EXAM_ATTEMPTS_KEY), list = Array.isArray(all[attempt.examKey]) ? all[attempt.examKey] : [];
+        if (!list.some((x) => x.id === attempt.id)) list.unshift(attempt);
+        all[attempt.examKey] = list;
+        try { localStorage.setItem(EXAM_ATTEMPTS_KEY, JSON.stringify(all)); } catch(e) { console.error(e); }
+      }
+      function examFinish() {
+        if (!currentExamAttempt || currentExamAttempt.status === "completed") return;
+        const attempt = examMake("completed"); examArchive(attempt);
+        const active = examRead(EXAM_ACTIVE_KEY); delete active[selectedQuizChapter];
+        try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
+        currentExamAttempt = attempt;
+        if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") PROGRESS_APP.recordQuizProgress(selectedQuizChapter, attempt.correct, attempt.answered, attempt.total);
+      }
+      function examRestore(key) {
+        const active = examRead(EXAM_ACTIVE_KEY), saved = active[key];
+        if (saved && saved.questions && saved.questions.length === activeQuizQuestions.length) {
+          userQuizAnswers = { ...(saved.answers || {}) }; currentExamAttempt = saved;
+        } else {
+          const history = examRead(EXAM_ATTEMPTS_KEY), list = history[key] || [], latest = list[0];
+          if (latest && latest.questions && latest.questions.length === activeQuizQuestions.length) {
+            userQuizAnswers = { ...(latest.answers || {}) }; currentExamAttempt = latest;
+          } else {
+            userQuizAnswers = {};
+            currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(key), examLabel:examLabel(key), startedAt:Date.now(), status:"in_progress" };
+            examSaveActive();
+          }
+        }
+        quizFilterWrongOnly = false;
+      }
+      function renderExamDashboardHTML() {
+        const all = examRead(EXAM_ATTEMPTS_KEY), keys = Object.keys(all).filter((k) => Array.isArray(all[k]) && all[k].length);
+        const total = keys.reduce((n,k) => n+all[k].length,0);
+        const scores = keys.flatMap((k) => all[k].map((a) => Number(a.percent)||0));
+        const avg = scores.length ? Math.round(scores.reduce((a,b)=>a+b,0)/scores.length) : 0;
+        let html = '<section class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 space-y-4"><div class="flex justify-between flex-wrap gap-2"><h2 class="font-extrabold text-lg">📈 Exam Dashboard • لوحة متابعة الامتحانات</h2><span class="text-xs font-bold">المحاولات: '+total+' • المتوسط: '+avg+'%</span></div>';
+        if (!total) html += '<p class="text-center text-sm text-slate-500 p-5">لا توجد محاولات مكتملة حتى الآن.</p>';
+        keys.forEach((k) => {
+          const list = all[k], best = Math.max(...list.map((a)=>Number(a.percent)||0));
+          html += '<div class="border rounded-xl p-3 space-y-2"><div class="font-bold text-sm">'+escapeB1Html(examLabel(k))+' <span class="text-xs text-slate-500">• '+list.length+' محاولات • أفضل درجة '+best+'%</span></div>';
+          list.forEach((a,i) => { html += '<button class="w-full p-3 rounded-lg bg-slate-50 dark:bg-slate-800 flex justify-between gap-2 text-left text-xs" onclick="showExamAttemptDetails('+JSON.stringify(k)+','+JSON.stringify(a.id)+')"><span>المحاولة '+(list.length-i)+' • '+escapeB1Html(new Date(a.finishedAt||a.startedAt).toLocaleString())+'</span><strong>'+a.percent+'% ('+a.correct+'/'+a.total+')</strong></button>'; });
+          html += '</div>';
+        });
+        return html+'</section>';
+      }
+      function showExamAttemptDetails(key,id) {
+        const list = examRead(EXAM_ATTEMPTS_KEY)[key] || [], a = list.find((x)=>x.id===id); if(!a) return;
+        const overlay = document.createElement("div"); overlay.id="examAttemptDetailsOverlay"; overlay.className="fixed inset-0 z-[10000] bg-slate-950/70 p-3 flex items-center justify-center";
+        let html='<section class="w-full max-w-4xl max-h-[90dvh] overflow-y-auto rounded-2xl bg-white dark:bg-slate-900 p-5"><div class="flex justify-between gap-2 mb-4"><h2 class="font-extrabold">تفاصيل المحاولة — '+a.percent+'%</h2><button onclick="document.getElementById(\\'examAttemptDetailsOverlay\\')?.remove()" class="px-3 py-2 bg-slate-200 rounded-lg">إغلاق ✕</button></div>';
+        (a.questions||[]).forEach((q,i)=>{ const ans=a.answers&&a.answers[i], has=ans!==undefined, ok=has&&Number(ans)===Number(q.correct);
+          html+='<article class="p-4 mb-3 rounded-xl border '+(!has?'border-amber-300':ok?'border-emerald-300':'border-red-300')+'"><p class="font-bold text-sm">'+(i+1)+'. '+escapeB1Html(q.question)+'</p>';
+          (q.options||[]).forEach((op,j)=>{html+='<p class="mt-2 p-2 rounded '+(j===Number(q.correct)?'bg-emerald-100':has&&j===Number(ans)?'bg-red-100':'bg-slate-100 dark:bg-slate-800')+'">'+String.fromCharCode(65+j)+') '+escapeB1Html(op)+(j===Number(q.correct)?' ✓ الإجابة الصحيحة':has&&j===Number(ans)?' ✕ إجابتك':'')+'</p>';});
+          html+='<p class="mt-2 text-xs font-bold">'+(!has?'لم تتم الإجابة':ok?'إجابة صحيحة':'إجابة خاطئة')+'</p>'+(q.explanation?'<p class="text-xs mt-1">'+escapeB1Html(q.explanation)+'</p>':'')+'</article>';
+        });
+        overlay.innerHTML=html+'</section>'; document.body.appendChild(overlay); overlay.addEventListener("click",(e)=>{if(e.target===overlay)overlay.remove();});
+      }
+
       // ==================== QUIZ & EXAM ENGINE ====================
       function selectQuizChapter(chId) {
         selectedQuizChapter = chId;
@@ -4748,34 +4833,21 @@ function normalizeMixedDirectionSubtree(root) {
 
       function initQuizSession(chId) {
         selectedQuizChapter = chId;
-        userQuizAnswers = {};
-        quizFilterWrongOnly = false;
-
-        if (chId === "ALL") {
-          activeQuizQuestions = getAllOrderedQuestions();
-        } else if (chId.startsWith("MODEL_")) {
+        if (chId === "ALL") activeQuizQuestions = getAllOrderedQuestions();
+        else if (chId.startsWith("MODEL_")) {
           const modelIndex = parseInt(chId.split("_")[1], 10) - 1;
-          const totalModels = 5;
           const allQ = getAllOrderedQuestions();
-          activeQuizQuestions = allQ.filter(
-            (_, idx) => idx % totalModels === modelIndex,
-          );
+          activeQuizQuestions = allQ.filter((_, idx) => idx % 5 === modelIndex);
         } else {
-          const chObj = bookData.find((c) => c.id === chId);
-          const list = quizBank[chId] || [];
+          const chObj = bookData.find((c) => c.id === chId), list = quizBank[chId] || [];
           activeQuizQuestions = list.map((item, idx) => ({
-            ...item,
-            q: item.q || item.question || "",
-            explain: item.explain || item.explanation || "",
-            options: (item.options || []).map((opt) =>
-              String(opt).replace(/^[A-Da-d]\)\s*/, ""),
-            ),
-            chapterCode: chObj ? chObj.code : chId.toUpperCase(),
-            chapterTitle: chObj ? chObj.titleDe : chId,
-            origChapterId: chId,
-            origIdx: idx,
+            ...item, q:item.q || item.question || "", explain:item.explain || item.explanation || "",
+            options:(item.options || []).map((opt) => String(opt).replace(/^[A-Da-d]\\)\\s*/, "")),
+            chapterCode:chObj ? chObj.code : chId.toUpperCase(), chapterTitle:chObj ? chObj.titleDe : chId,
+            origChapterId:chId, origIdx:idx
           }));
         }
+        examRestore(chId);
       }
 
       function answerQuizQuestion(qIndex, optIndex, event) {
@@ -4789,6 +4861,7 @@ function normalizeMixedDirectionSubtree(root) {
         if (!question || userQuizAnswers[qIndex] !== undefined) return;
 
         userQuizAnswers[qIndex] = optIndex;
+        examSaveActive();
         const totalQ = activeQuizQuestions.length;
         const answeredCount = Object.keys(userQuizAnswers).length;
         let correctCount = 0;
@@ -4862,17 +4935,23 @@ function normalizeMixedDirectionSubtree(root) {
         }
         const options = card.querySelector(".grid.grid-cols-1");
         if (options) options.insertAdjacentElement("afterend", feedback);
+        if (Object.keys(userQuizAnswers).length >= activeQuizQuestions.length && activeQuizQuestions.length) examFinish();
       }
 
       function resetCurrentQuiz() {
-        userQuizAnswers = {};
-        quizFilterWrongOnly = false;
-        renderQuizView();
-        showToast("Die Antworten für diesen Test wurden zurückgesetzt.");
+        if (!confirm("هل تريد إعادة الامتحان؟ سيتم الاحتفاظ بالمحاولة الحالية في سجل النتائج وبدء محاولة جديدة.")) return;
+        if (currentExamAttempt && currentExamAttempt.status !== "completed" && Object.keys(userQuizAnswers).length) examArchive(examMake("abandoned"));
+        const active = examRead(EXAM_ACTIVE_KEY); delete active[selectedQuizChapter];
+        try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
+        userQuizAnswers = {}; quizFilterWrongOnly = false;
+        currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(selectedQuizChapter), examLabel:examLabel(selectedQuizChapter), startedAt:Date.now(), status:"in_progress" };
+        examSaveActive(); renderQuizView();
+        showToast("تم بدء محاولة امتحان جديدة. المحاولات السابقة محفوظة في لوحة التقدم.");
       }
 
       function toggleWrongAnswersFilter() {
         quizFilterWrongOnly = !quizFilterWrongOnly;
+        examSaveActive();
         renderQuizView();
       }
 

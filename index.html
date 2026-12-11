@@ -2915,14 +2915,11 @@ Antwort: A"
             ? Math.round((completedCount / totalChapters) * 100)
             : 0;
 
-        const quizKeys = Object.keys(state.quizResults || {});
-        const avgQuiz = quizKeys.length
-          ? Math.round(
-              quizKeys.reduce(
-                (sum, k) => sum + (Number(state.quizResults[k]?.bestPercent) || 0),
-                0,
-              ) / quizKeys.length,
-            )
+        const quizResultKeys = Object.keys(state.quizResults || {});
+        const examAttemptLists = getExamAttemptLists();
+        const quizKeys = [...new Set([...quizResultKeys, ...Object.keys(examAttemptLists).filter((key) => examAttemptLists[key].length)])];
+        const avgQuiz = quizResultKeys.length
+          ? Math.round(quizResultKeys.reduce((sum, k) => sum + (Number(state.quizResults[k]?.bestPercent) || 0), 0) / quizResultKeys.length)
           : 0;
 
         const lastCh =
@@ -2963,7 +2960,6 @@ Antwort: A"
 
         viewport.innerHTML = `
         <div class="space-y-6">
-          ${renderExamDashboardHTML()}
           <!-- Header -->
           <div class="book-page bg-gradient-to-r from-brand-800 via-emerald-700 to-teal-700 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
             <div class="flex flex-wrap items-center justify-between gap-3">
@@ -3100,6 +3096,7 @@ Antwort: A"
               <h2 class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white">📝 Testergebnisse • نتائج الاختبارات</h2>
               <button type="button" onclick="switchViewMode('quiz')" class="text-xs font-bold text-brand-700 dark:text-amber-400 hover:underline">Zu den Übungen • الذهاب للاختبارات</button>
             </div>
+            ${renderExamDashboardHTML()}
             ${
               quizKeys.length === 0
                 ? `
@@ -3112,7 +3109,11 @@ Antwort: A"
               <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
                 ${quizKeys
                   .map((k) => {
-                    const r = state.quizResults[k];
+                    const attempts = examAttemptLists[k] || [];
+                    const latestAttempt = attempts[0];
+                    const bestAttemptPercent = attempts.length ? Math.max(...attempts.map((attempt) => Number(attempt.percent) || 0)) : 0;
+                    const r = state.quizResults[k] || { correct:latestAttempt?.correct || 0, total:latestAttempt?.total || 0, lastPercent:latestAttempt?.percent || 0, bestPercent:bestAttemptPercent };
+                    const attemptCount = attempts.length;
                     const cls =
                       r.bestPercent >= 80
                         ? "text-emerald-600 dark:text-emerald-400"
@@ -3124,7 +3125,7 @@ Antwort: A"
                       <div class="min-w-0">
                         <div class="font-bold text-xs sm:text-sm text-slate-900 dark:text-white truncate">${escapeB1Html(quizLabel(k))}</div>
                         <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">
-                          Richtig: <strong>${r.correct}/${r.total}</strong> • Letztes: <strong>${r.lastPercent}%</strong> • Bestes: <strong class="${cls}">${r.bestPercent}%</strong>
+                          Richtig: <strong>${r.correct}/${r.total}</strong> • Letztes: <strong>${r.lastPercent}%</strong> • Bestes: <strong class="${cls}">${r.bestPercent}%</strong> • Anzahl der Versuche: <strong>${attemptCount}</strong>
                         </div>
                       </div>
                       <button type="button" onclick="openChapterQuizDirectly('${k}')" class="px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold shrink-0">
@@ -4811,33 +4812,15 @@ function normalizeMixedDirectionSubtree(root) {
         const labels=keys.map((key,i)=>{const label=bookData.find(ch=>String(ch.id)===String(key))?.code||(key.startsWith("MODEL_")?"M"+key.split("_")[1]:key==="ALL"?"ALL":key);return '<text x="'+xFor(i)+'" y="'+(height-34)+'" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">'+escapeB1Html(label)+'</text>';}).join("");
         return '<section class="exam-chart-wrap rounded-xl border border-slate-200 dark:border-slate-700 p-3 sm:p-4 space-y-2"><div class="flex flex-wrap justify-between gap-2"><strong class="text-sm">نتائج لوحة متابعة الامتحانات</strong><span class="text-xs text-slate-500">كل نقطة محاولة مستقلة • اضغط لعرض التصحيح</span></div>'+(points.length?'<div class="w-full overflow-x-auto"><svg class="exam-attempts-chart" viewBox="0 0 '+width+' '+height+'" role="group" aria-label="درجات جميع المحاولات">'+grid+line+dots+labels+'</svg></div><div class="text-xs text-slate-500">الرأسي: الدرجة من 0 إلى 100% • الأفقي: الدروس والاختبارات</div>':'<p class="text-center text-sm text-slate-500 py-8">سيظهر الرسم بعد إكمال أول اختبار.</p>')+'</section>';
       }
-      function renderExamDashboardHTML() {
+      function getExamAttemptLists() {
         const rawAttempts = examRead(examAttemptsStorageKey());
-        const all = rawAttempts && typeof rawAttempts === "object" && !Array.isArray(rawAttempts)
-          ? rawAttempts
-          : {};
-        const keys = [...bookData.map((ch) => String(ch.id)), "MODEL_1", "MODEL_2", "MODEL_3", "MODEL_4", "MODEL_5", "ALL"];
-        const lists = Object.fromEntries(
-          keys.map((k) => [
-            k,
-            Array.isArray(all[k])
-              ? all[k].filter((attempt) => attempt && typeof attempt === "object")
-              : [],
-          ]),
-        );
-        const total = keys.reduce((n, k) => n + lists[k].length, 0);
-        const scores = keys.flatMap((k) => lists[k].map((a) => Number(a.percent) || 0));
-        const avg = scores.length ? Math.round(scores.reduce((a, b) => a + b, 0) / scores.length) : 0;
-        let html = '<section class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 space-y-4"><div class="flex justify-between flex-wrap gap-2"><h2 class="font-extrabold text-lg">📈 Exam Dashboard • لوحة متابعة الامتحانات</h2><span class="text-xs font-bold">المحاولات: '+total+' • المتوسط: '+avg+'%</span></div>';
-        html += renderExamAttemptsChart(lists, keys);
-        if (!total) html += '<p class="text-center text-sm text-slate-500 p-5">لا توجد محاولات مكتملة حتى الآن.</p>';
-        keys.forEach((k) => {
-          const list = lists[k], best = list.length ? Math.max(...list.map((a) => Number(a.percent) || 0)) : 0;
-          html += '<div class="border rounded-xl p-3 space-y-2"><div class="font-bold text-sm">'+escapeB1Html(examLabel(k))+' <span class="text-xs text-slate-500">• '+list.length+' محاولات • أفضل درجة '+best+'%</span></div>';
-          list.forEach((a, i) => { html += '<button class="w-full p-3 rounded-lg bg-slate-50 dark:bg-slate-800 flex justify-between gap-2 text-left text-xs" onclick="showExamAttemptDetails(\''+escapeB1Attr(k)+'\',\''+escapeB1Attr(a.id)+'\')"><span>المحاولة '+(list.length-i)+' • '+escapeB1Html(new Date(a.finishedAt || a.startedAt).toLocaleString())+'</span><strong>'+a.percent+'% ('+a.correct+'/'+a.total+')</strong></button>'; });
-          html += '</div>';
-        });
-        return html+'</section>';
+        const all = rawAttempts && typeof rawAttempts === "object" && !Array.isArray(rawAttempts) ? rawAttempts : {};
+        const keys = [...bookData.map((chapter) => String(chapter.id)), "MODEL_1", "MODEL_2", "MODEL_3", "MODEL_4", "MODEL_5", "ALL"];
+        return Object.fromEntries(keys.map((key) => [key, Array.isArray(all[key]) ? all[key].filter((attempt) => attempt && typeof attempt === "object" && attempt.status !== "abandoned") : []]));
+      }
+      function renderExamDashboardHTML() {
+        const lists = getExamAttemptLists();
+        return renderExamAttemptsChart(lists, Object.keys(lists));
       }
       function showExamAttemptDetails(key,id) {
         const list = examRead(examAttemptsStorageKey())[key] || [], a = list.find((x)=>x.id===id); if(!a) return;

@@ -4742,6 +4742,9 @@ function normalizeMixedDirectionSubtree(root) {
       const EXAM_LAST_KEY = SITE_CONFIG.ID + "_EXAM_LAST_EXAM_V1";
       const EXAM_ATTEMPTS_KEY = SITE_CONFIG.ID + "_EXAM_ATTEMPTS_V1";
       let currentExamAttempt = null;
+      window.SPEKTRUM_EXAM_ACTIVE_STORAGE_KEY = EXAM_ACTIVE_KEY;
+      window.SPEKTRUM_GET_EXAM_ATTEMPTS_STORAGE_KEY = examAttemptsStorageKey;
+
       function examAttemptsStorageKey() {
         const progressKey = String(window.SPEKTRUM_PROGRESS_STORAGE_KEY || "");
         const userMatch = progressKey.match(/_STUDENT_PROGRESS_USER_(.+)$/);
@@ -4766,8 +4769,9 @@ function normalizeMixedDirectionSubtree(root) {
       function examSaveActive() {
         if (!currentExamAttempt || currentExamAttempt.status === "completed") return;
         const all = examRead(EXAM_ACTIVE_KEY);
-        all[selectedQuizChapter] = { ...currentExamAttempt, status:"in_progress", answers:{...userQuizAnswers}, questions:examSnapshot() };
+        all[selectedQuizChapter] = { ...currentExamAttempt, status:"in_progress", answers:{...userQuizAnswers}, questions:examSnapshot(), updatedAt:Date.now() };
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(all)); } catch(e) { console.error(e); }
+        if (window.SPEKTRUM_SAVE_ACTIVE_EXAM) window.SPEKTRUM_SAVE_ACTIVE_EXAM(all[selectedQuizChapter]).catch((error) => console.error("Active exam cloud save failed:", error));
       }
       function examArchive(attempt) {
         const all = examRead(examAttemptsStorageKey()), list = Array.isArray(all[attempt.examKey]) ? all[attempt.examKey] : [];
@@ -4781,6 +4785,7 @@ function normalizeMixedDirectionSubtree(root) {
         const attempt = examMake("completed"); examArchive(attempt);
         const active = examRead(EXAM_ACTIVE_KEY); delete active[selectedQuizChapter];
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
+        if (window.SPEKTRUM_CLEAR_ACTIVE_EXAM) window.SPEKTRUM_CLEAR_ACTIVE_EXAM(selectedQuizChapter).catch((error) => console.error("Active exam cloud cleanup failed:", error));
         currentExamAttempt = attempt;
         if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") PROGRESS_APP.recordQuizProgress(selectedQuizChapter, attempt.correct, attempt.answered, attempt.total);
       }

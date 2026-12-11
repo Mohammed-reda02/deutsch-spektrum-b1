@@ -263,3 +263,13 @@ html[data-theme="dark"] #redesignSidebarNav .redesign-index-empty {
     transition: none !important;
   }
 }
+ 
+/* Keep the floating lesson/exam index above the page surface.
+   The submenu lives inside the sidebar, so its parent stacking layer
+   must also be raised while the submenu is open. */
+#sidebarNav:has(#redesignSidebarNav .redesign-section-submenu.is-open) {
+  z-index: 10001 !important;
+}
+#redesignSidebarNav .redesign-section-submenu.is-open {
+  z-index: 10002 !important;
+}

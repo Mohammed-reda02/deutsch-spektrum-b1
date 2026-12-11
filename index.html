@@ -7,16 +7,16 @@
       // ===== Site-Einstellungen: nur hier ändern, wenn eine neue Seite erstellt wird =====
       window.SITE_CONFIG = {
         ID: "b1v1",
-        TITLE: "SPEKTRUM DEUTSCH B1",
+        TITLE: "SPEKTRUM DEUTSCH B1+",
         BADGE: "Integriertes Kurs- & Arbeitsbuch",
-        LOGO: "B1",
+        LOGO: "B1+",
         SUBTITLE: "Interaktives B1-Lernbuch – Kapitel, Redemittel, Dialoge & Übungen",
-        HERO_LABEL: "Spektrum Deutsch B1",
+        HERO_LABEL: "Spektrum Deutsch B1+",
         COUNTER_NS: "Spektrum-deutsch-b1-reda",
         COUNTER_KEY: "visits-b1v1",
       };
     </script>
-    <title>SPEKTRUM DEUTSCH B1</title>
+    <title>SPEKTRUM DEUTSCH B1+</title>
     <link rel="icon" type="image/png" href="/icon-B1%2B.png?v=1" />
     <!-- Tailwind CSS -->
     <script>
@@ -532,7 +532,7 @@
               id="siteLogo"
               class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 font-extrabold flex items-center justify-center text-lg shadow"
             >
-              B1
+              B1+
             </div>
             <div>
               <div class="flex items-center gap-2">
@@ -543,7 +543,7 @@
                       &quot;Inter&quot;, sans-serif;
                   "
                   class="font-extrabold text-base sm:text-lg tracking-wide de-text"
-                  >SPEKTRUM DEUTSCH B1</span
+                  >SPEKTRUM DEUTSCH B1+</span
                 >
                 <span
                   id="siteBadge"
@@ -5678,7 +5678,7 @@ function normalizeMixedDirectionSubtree(root) {
           shortcuts: shortcutsChapterFilter,
           shortcutsTab: shortcutsTab
         };
-        let printTitle = "SPEKTRUM DEUTSCH B1";
+        let printTitle = "SPEKTRUM DEUTSCH B1+";
         let printMarkup = "";
         let isFullBookPrint = false;
 
@@ -5867,18 +5867,18 @@ function normalizeMixedDirectionSubtree(root) {
     .print-book-cover h1 { margin:0; color:#fff!important; font-size:23pt; font-weight:850; text-align:center; }
     .print-book-cover p { margin:0; color:#E5F1FF!important; font-size:13pt; letter-spacing:.04em; }
     .print-book-cover-bottom { position:absolute; bottom:8mm; font-size:12pt; color:#E5F1FF!important; letter-spacing:.08em; font-weight:700; }
-    .print-book-index { page:book-index; padding:8mm 0; color:#0F2748!important; background:#fff!important; }
-    .print-book-index-brand { display:flex; justify-content:space-between; align-items:center; color:#0B3D91!important; font-size:11pt; font-weight:900; border-bottom:2px solid #B9D9FF; padding-bottom:5mm; }
-    .print-book-index-brand span { padding:2mm 7mm; border-radius:999px; background:#0B3D91!important; color:#fff!important; font-size:12pt; }
-    .print-book-index h1 { margin:15mm 0 2mm; padding:5mm 7mm; border-radius:5mm; background:#E8F2FF!important; color:#092D69!important; font-size:23pt; font-weight:900; }
-    .print-book-index-subtitle { margin:0 0 9mm; color:#64748B!important; font-size:10pt; }
-    .print-book-index ol { list-style:none; margin:0; padding:0; display:grid; gap:3mm; }
-    .print-book-toc-row { break-inside:avoid; page-break-inside:avoid; }
-    .print-book-toc-row a { display:grid; grid-template-columns:32mm 1fr 18mm; align-items:center; gap:4mm; padding:3.5mm 3mm; border-bottom:1px solid #D9E8FA; color:#0F2748!important; text-decoration:none!important; }
+    .print-book-index { page:book-index; box-sizing:border-box; height:257mm; min-height:257mm; max-height:257mm; padding:5mm 0 8mm; overflow:hidden; color:#0F2748!important; background:#fff!important; }
+    .print-book-index-brand { display:flex; justify-content:space-between; align-items:center; color:#0B3D91!important; font-size:10pt; font-weight:900; border-bottom:2px solid #B9D9FF; padding-bottom:2mm; }
+    .print-book-index-brand span { padding:1mm 4mm; border-radius:999px; background:#0B3D91!important; color:#fff!important; font-size:10pt; }
+    .print-book-index h1 { margin:4mm 0 1mm; padding:2.5mm 4mm; border-radius:3mm; background:#E8F2FF!important; color:#092D69!important; font-size:17pt; line-height:1.2; font-weight:900; }
+    .print-book-index-subtitle { margin:0 0 4mm; color:#64748B!important; font-size:9pt; }
+    .print-book-index ol { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:1mm; }
+    .print-book-toc-row { margin:0; break-inside:avoid; page-break-inside:avoid; }
+    .print-book-toc-row a { display:grid; grid-template-columns:25mm minmax(0,1fr) 12mm; align-items:center; gap:2mm; padding:1.5mm 2mm; line-height:1.15; font-size:9pt; border-bottom:1px solid #D9E8FA; color:#0F2748!important; text-decoration:none!important; }
     .print-book-toc-code { color:#0B3D91!important; font-weight:850; }
     .print-book-toc-title { font-weight:700; }
     .print-book-toc-row a::after { content:target-counter(attr(href),page); grid-column:3; grid-row:1; text-align:center; font-weight:900; color:#0B3D91!important; }
-    .print-book-index-footer { position:absolute; bottom:4mm; left:0; right:0; text-align:center; color:#94A3B8!important; font-size:9pt; }
+    .print-book-index-footer { position:absolute; bottom:2mm; left:0; right:0; text-align:center; color:#94A3B8!important; font-size:8pt; }
     .print-book-chapter { page:book-content; }
 
       html, body { height: auto !important; overflow: visible !important; background: #FFFFFF !important; }
@@ -5909,11 +5909,16 @@ function normalizeMixedDirectionSubtree(root) {
       #printContent .rule-shortcut-card,
       #printContent .shortcut-card,
       #printContent .stats-bar,
-      #printContent .print-table-block,
-      #printContent table,
       #printContent tr {
         break-inside: avoid-page !important;
         page-break-inside: avoid !important;
+      }
+      /* Long tables and their wrappers must be allowed to continue on the next page.
+         Keep individual rows intact, not the entire table as one unbreakable block. */
+      #printContent .print-table-block,
+      #printContent table {
+        break-inside: auto !important;
+        page-break-inside: auto !important;
       }
       #printContent table {
         width: 100% !important; max-width: 100% !important;
@@ -6514,10 +6519,17 @@ function normalizeMixedDirectionSubtree(root) {
   <main id="contentViewport" class="print-document"><div id="printContent">${printMarkup}</div></main>
   <script>
     window.addEventListener("load", function () {
-      var ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
-      ready.then(function () {
-        // Fit the lesson title and the index-page curriculum banner together
-        // inside the first A4 page without allowing a second cover page.
+      var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+      var imagesReady = Promise.all(Array.from(document.querySelectorAll("#printContent img")).map(function (img) {
+        if (img.complete) return Promise.resolve();
+        return new Promise(function (resolve) {
+          img.addEventListener("load", resolve, { once: true });
+          img.addEventListener("error", resolve, { once: true });
+        });
+      }));
+
+      Promise.all([fontsReady, imagesReady]).then(function () {
+        // Fit lesson covers before pagination so Paged.js measures their final height.
         document.querySelectorAll("#printContent .print-lesson-cover, #contentViewport .print-lesson-cover").forEach(function (cover) {
           var scale = 1;
           cover.style.setProperty("--cover-fit-scale", scale);
@@ -6528,15 +6540,26 @@ function normalizeMixedDirectionSubtree(root) {
             guard += 1;
           }
         });
+
         var pagination = window.PagedPolyfill && typeof window.PagedPolyfill.preview === "function"
           ? window.PagedPolyfill.preview()
           : Promise.resolve();
-        Promise.resolve(pagination).then(function () {
-          window.setTimeout(function () { window.focus(); window.print(); }, 300);
-        }).catch(function () {
-          window.focus();
-          window.print();
+
+        return Promise.resolve(pagination).then(function () {
+          // Let the final paginated layout paint before opening the print dialog.
+          return new Promise(function (resolve) {
+            requestAnimationFrame(function () {
+              requestAnimationFrame(resolve);
+            });
+          });
         });
+      }).then(function () {
+        window.focus();
+        window.print();
+      }).catch(function (error) {
+        console.error("Print pagination did not finish cleanly:", error);
+        window.focus();
+        window.print();
       });
     });
     window.addEventListener("afterprint", function () { window.close(); });

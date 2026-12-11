@@ -4810,7 +4810,7 @@ function normalizeMixedDirectionSubtree(root) {
         keys.forEach((k) => {
           const list = lists[k], best = list.length ? Math.max(...list.map((a) => Number(a.percent) || 0)) : 0;
           html += '<div class="border rounded-xl p-3 space-y-2"><div class="font-bold text-sm">'+escapeB1Html(examLabel(k))+' <span class="text-xs text-slate-500">• '+list.length+' محاولات • أفضل درجة '+best+'%</span></div>';
-          list.forEach((a, i) => { html += '<button class="w-full p-3 rounded-lg bg-slate-50 dark:bg-slate-800 flex justify-between gap-2 text-left text-xs" onclick="showExamAttemptDetails(\\''+escapeB1Attr(k)+'\\',\\''+escapeB1Attr(a.id)+'\\')"><span>المحاولة '+(list.length-i)+' • '+escapeB1Html(new Date(a.finishedAt || a.startedAt).toLocaleString())+'</span><strong>'+a.percent+'% ('+a.correct+'/'+a.total+')</strong></button>'; });
+          list.forEach((a, i) => { html += '<button class="w-full p-3 rounded-lg bg-slate-50 dark:bg-slate-800 flex justify-between gap-2 text-left text-xs" onclick="showExamAttemptDetails(\''+escapeB1Attr(k)+'\',\''+escapeB1Attr(a.id)+'\')"><span>المحاولة '+(list.length-i)+' • '+escapeB1Html(new Date(a.finishedAt || a.startedAt).toLocaleString())+'</span><strong>'+a.percent+'% ('+a.correct+'/'+a.total+')</strong></button>'; });
           html += '</div>';
         });
         return html+'</section>';

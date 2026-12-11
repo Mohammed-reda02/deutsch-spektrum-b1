@@ -6457,3 +6457,6 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
   border-color:var(--sp-dark-secondary)!important;
   color:var(--sp-dark-text)!important;
 }
+
+html.dark .exam-chart-point { fill:var(--sp-dark-secondary,#3ba7f2); }
+html.dark .exam-attempts-chart polyline { stroke:var(--sp-dark-secondary,#3ba7f2); }

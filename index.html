@@ -2918,8 +2918,13 @@ Antwort: A"
         const quizResultKeys = Object.keys(state.quizResults || {});
         const examAttemptLists = getExamAttemptLists();
         const quizKeys = [...new Set([...quizResultKeys, ...Object.keys(examAttemptLists).filter((key) => examAttemptLists[key].length)])];
-        const avgQuiz = quizResultKeys.length
-          ? Math.round(quizResultKeys.reduce((sum, k) => sum + (Number(state.quizResults[k]?.bestPercent) || 0), 0) / quizResultKeys.length)
+        const avgQuiz = quizKeys.length
+          ? Math.round(quizKeys.reduce((sum, key) => {
+              const savedBest = Number(state.quizResults[key]?.bestPercent);
+              const attempts = examAttemptLists[key] || [];
+              const attemptBest = attempts.length ? Math.max(...attempts.map((attempt) => Number(attempt.percent) || 0)) : 0;
+              return sum + (Number.isFinite(savedBest) ? savedBest : attemptBest);
+            }, 0) / quizKeys.length)
           : 0;
 
         const lastCh =

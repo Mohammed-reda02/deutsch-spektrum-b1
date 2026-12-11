@@ -9469,6 +9469,80 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       const app = initializeApp(firebaseConfig);
       const auth = getAuth(app);
       const db = getFirestore(app);
+
+      const readStorageKey = (key) => {
+        try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; }
+        catch (error) { return {}; }
+      };
+      const hasProgressData = (data) => !!(data && (
+        (Array.isArray(data.completedChapters) && data.completedChapters.length) ||
+        Object.keys(data.quizResults || {}).length ||
+        (Array.isArray(data.bookmarks) && data.bookmarks.length) ||
+        data.lastChapter
+      ));
+      const progressStamp = (data) => Math.max(
+        Number(data?.updatedAt) || 0,
+        Number(data?.completedChaptersUpdatedAt) || 0,
+        Number(data?.bookmarksUpdatedAt) || 0,
+        Number(data?.lastChapterUpdatedAt) || 0,
+        ...Object.values(data?.quizResults || {}).map((item) => Number(item?.updatedAt) || 0)
+      );
+      const progressSummary = (data) => {
+        const last = data?.lastChapter;
+        const quizCount = Object.keys(data?.quizResults || {}).length;
+        return {
+          completed: Array.isArray(data?.completedChapters) ? data.completedChapters.length : 0,
+          last: last ? (last.title || last.titleDe || last.id || "درس محفوظ") : "لا يوجد",
+          quizzes: quizCount
+        };
+      };
+      const formatSyncDate = (stamp) => stamp
+        ? new Date(stamp).toLocaleString("ar-EG", { dateStyle:"medium", timeStyle:"short" })
+        : "وقت التحديث غير متاح";
+      async function chooseProgressSource(localData, cloudData) {
+        const localStamp = progressStamp(localData);
+        const cloudStamp = progressStamp(cloudData);
+        const localSummary = progressSummary(localData);
+        const cloudSummary = progressSummary(cloudData);
+        const overlay = document.createElement("div");
+        overlay.id = "spektrumSyncConflict";
+        overlay.dir = "rtl";
+        overlay.style.cssText = "position:fixed;inset:0;z-index:2147483000;background:rgba(2,6,23,.72);display:flex;align-items:center;justify-content:center;padding:16px";
+        const panel = document.createElement("div");
+        panel.style.cssText = "width:min(720px,100%);max-height:90dvh;overflow:auto;background:var(--sp-card,#fff);color:var(--sp-text,inherit);border:1px solid var(--sp-border,#ddd);border-radius:18px;padding:20px;box-shadow:0 24px 80px #0005;font-family:inherit";
+        const safe = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[char]));
+        panel.innerHTML = `
+          <h2 style="font-size:19px;font-weight:800;margin:0 0 8px">وجدنا نسختين مختلفتين من تقدمك</h2>
+          <p style="margin:0 0 16px;opacity:.78;line-height:1.7">بيانات محفوظة على هذا الجهاز وبيانات مرتبطة بحسابك. اختار النسخة التي تريد اعتمادها. لن نحذف النسخة الأخرى من الجهاز.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+            <section style="border:1px solid var(--sp-border,#ddd);border-radius:12px;padding:13px">
+              <b>بيانات هذا الجهاز</b>
+              <p style="font-size:12px;opacity:.7;margin:6px 0 10px">آخر تحديث: ${safe(formatSyncDate(localStamp))}</p>
+              <div style="line-height:1.9;font-size:14px">الدروس المكتملة: <b>${localSummary.completed}</b><br>آخر درس: <b>${safe(localSummary.last)}</b><br>اختبارات مسجلة: <b>${localSummary.quizzes}</b></div>
+              <button type="button" data-sync-choice="local" style="margin-top:12px;width:100%;padding:11px;border-radius:10px;background:#2563eb;color:white;font-weight:700">اعتماد بيانات الجهاز</button>
+            </section>
+            <section style="border:1px solid var(--sp-border,#ddd);border-radius:12px;padding:13px">
+              <b>بيانات حسابك</b>
+              <p style="font-size:12px;opacity:.7;margin:6px 0 10px">آخر تحديث: ${safe(formatSyncDate(cloudStamp))}</p>
+              <div style="line-height:1.9;font-size:14px">الدروس المكتملة: <b>${cloudSummary.completed}</b><br>آخر درس: <b>${safe(cloudSummary.last)}</b><br>اختبارات مسجلة: <b>${cloudSummary.quizzes}</b></div>
+              <button type="button" data-sync-choice="cloud" style="margin-top:12px;width:100%;padding:11px;border-radius:10px;background:#0f766e;color:white;font-weight:700">اعتماد بيانات الحساب</button>
+            </section>
+          </div>
+          <button type="button" data-sync-choice="merge" style="margin-top:12px;width:100%;padding:11px;border-radius:10px;border:1px solid var(--sp-border,#ddd);background:transparent;color:inherit;font-weight:700">دمج البيانات من النسختين</button>
+        `;
+        overlay.appendChild(panel);
+        document.body.appendChild(overlay);
+        return await new Promise((resolve) => {
+          panel.querySelectorAll("[data-sync-choice]").forEach((button) => {
+            button.addEventListener("click", () => {
+              const choice = button.dataset.syncChoice;
+              overlay.remove();
+              resolve(choice);
+            }, { once:true });
+          });
+        });
+      }
+
       const getLSKey = () => window.SPEKTRUM_PROGRESS_STORAGE_KEY || (SITE_CONFIG.ID + "_STUDENT_PROGRESS_GUEST");
       let inFlight = null;
       let user = null,
@@ -9812,9 +9886,11 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         }
         user = u;
         ready = false;
-        window.SPEKTRUM_PROGRESS_STORAGE_KEY = u
-          ? SITE_CONFIG.ID + "_STUDENT_PROGRESS_USER_" + u.uid
-          : SITE_CONFIG.ID + "_STUDENT_PROGRESS_GUEST";
+        const guestProgressKey = SITE_CONFIG.ID + "_STUDENT_PROGRESS_GUEST";
+        const userProgressKey = u ? SITE_CONFIG.ID + "_STUDENT_PROGRESS_USER_" + u.uid : guestProgressKey;
+        const guestProgressData = u ? readStorageKey(guestProgressKey) : {};
+        const userProgressData = u ? readStorageKey(userProgressKey) : {};
+        window.SPEKTRUM_PROGRESS_STORAGE_KEY = userProgressKey;
         $("loginBtn").style.display = u ? "none" : "";
         $("userBox").style.display = u ? "flex" : "none";
 
@@ -9839,7 +9915,25 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           setStatus("جاري المزامنة...");
           const snap = await getDoc(ref());
           const cloudData = snap.exists() ? snap.data() : {};
-          const merged = merge(readLocal(), cloudData);
+          const localData = hasProgressData(userProgressData)
+            ? merge(guestProgressData, userProgressData)
+            : guestProgressData;
+          let merged;
+          const localMeaningful = hasProgressData(localData);
+          const cloudMeaningful = hasProgressData(cloudData);
+          const localComparable = { ...localData }; delete localComparable.updatedAt;
+          const cloudComparable = { ...cloudData }; delete cloudComparable.updatedAt;
+          const hasConflict = localMeaningful && cloudMeaningful &&
+            JSON.stringify(localComparable) !== JSON.stringify(cloudComparable);
+          if (hasConflict) {
+            const choice = await chooseProgressSource(localData, cloudData);
+            merged = choice === "local" ? localData : choice === "cloud" ? cloudData : merge(localData, cloudData);
+          } else {
+            merged = localMeaningful ? merge(localData, cloudData) : cloudData;
+          }
+          merged = { ...merged, updatedAt: Date.now() };
+          // Keep the guest copy as a recoverable backup; never clear it on sign-in.
+          localStorage.setItem(userProgressKey, JSON.stringify(merged));
           localStorage.setItem(getLSKey(), JSON.stringify(merged));
           let privacyConsent = null;
           try { privacyConsent = JSON.parse(localStorage.getItem(SITE_CONFIG.ID + "_PRIVACY_CONSENT") || "null"); } catch (error) {}

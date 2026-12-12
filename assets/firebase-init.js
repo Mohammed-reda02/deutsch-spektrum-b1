@@ -1,0 +1,577 @@
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+      import {
+        getAuth,
+        GoogleAuthProvider,
+        signInWithPopup,
+        signOut,
+        onAuthStateChanged,
+        setPersistence,
+        browserLocalPersistence,
+      } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
+      import {
+        getFirestore,
+        doc,
+        getDoc,
+        setDoc,
+        collection,
+        getDocs,
+      } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+
+      const firebaseConfig = {
+        apiKey: "AIzaSyCoRm0rv_jhVD3Ztsi3yPVpZDifL13hNCQ",
+        authDomain: "deutsche-spektrum-b1.firebaseapp.com",
+        projectId: "deutsche-spektrum-b1",
+        storageBucket: "deutsche-spektrum-b1.firebasestorage.app",
+        messagingSenderId: "566127443159",
+        appId: "1:566127443159:web:78512e7c02a9b4c45f0492",
+        measurementId: "G-CDHRTCN68T",
+      };
+      const app = initializeApp(firebaseConfig);
+      const auth = getAuth(app);
+      const db = getFirestore(app);
+
+      const readStorageKey = (key) => {
+        try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; }
+        catch (error) { return {}; }
+      };
+      const hasProgressData = (data) => !!(data && (
+        (Array.isArray(data.completedChapters) && data.completedChapters.length) ||
+        Object.keys(data.quizResults || {}).length ||
+        (Array.isArray(data.bookmarks) && data.bookmarks.length) ||
+        data.lastChapter
+      ));
+      const progressStamp = (data) => Math.max(
+        Number(data?.updatedAt) || 0,
+        Number(data?.completedChaptersUpdatedAt) || 0,
+        Number(data?.bookmarksUpdatedAt) || 0,
+        Number(data?.lastChapterUpdatedAt) || 0,
+        ...Object.values(data?.quizResults || {}).map((item) => Number(item?.updatedAt) || 0)
+      );
+      const progressSummary = (data) => {
+        const last = data?.lastChapter;
+        const quizCount = Object.keys(data?.quizResults || {}).length;
+        return {
+          completed: Array.isArray(data?.completedChapters) ? data.completedChapters.length : 0,
+          last: last ? (last.title || last.titleDe || last.id || "درس محفوظ") : "لا يوجد",
+          quizzes: quizCount
+        };
+      };
+      const formatSyncDate = (stamp) => stamp
+        ? new Date(stamp).toLocaleString("ar-EG", { dateStyle:"medium", timeStyle:"short" })
+        : "وقت التحديث غير متاح";
+      async function chooseProgressSource(localData, cloudData) {
+        const localStamp = progressStamp(localData);
+        const cloudStamp = progressStamp(cloudData);
+        const localSummary = progressSummary(localData);
+        const cloudSummary = progressSummary(cloudData);
+        const overlay = document.createElement("div");
+        overlay.id = "spektrumSyncConflict";
+        overlay.dir = "rtl";
+        overlay.style.cssText = "position:fixed;inset:0;z-index:2147483000;background:rgba(2,6,23,.72);display:flex;align-items:center;justify-content:center;padding:16px";
+        const panel = document.createElement("div");
+        panel.style.cssText = "width:min(720px,100%);max-height:90dvh;overflow:auto;background:var(--sp-card,#fff);color:var(--sp-text,inherit);border:1px solid var(--sp-border,#ddd);border-radius:18px;padding:20px;box-shadow:0 24px 80px #0005;font-family:inherit";
+        const safe = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[char]));
+        panel.innerHTML = `
+          <h2 style="font-size:19px;font-weight:800;margin:0 0 8px">وجدنا نسختين مختلفتين من تقدمك</h2>
+          <p style="margin:0 0 16px;opacity:.78;line-height:1.7">بيانات محفوظة على هذا الجهاز وبيانات مرتبطة بحسابك. اختار النسخة التي تريد اعتمادها. لن نحذف النسخة الأخرى من الجهاز.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+            <section style="border:1px solid var(--sp-border,#ddd);border-radius:12px;padding:13px">
+              <b>بيانات هذا الجهاز</b>
+              <p style="font-size:12px;opacity:.7;margin:6px 0 10px">آخر تحديث: ${safe(formatSyncDate(localStamp))}</p>
+              <div style="line-height:1.9;font-size:14px">الدروس المكتملة: <b>${localSummary.completed}</b><br>آخر درس: <b>${safe(localSummary.last)}</b><br>اختبارات مسجلة: <b>${localSummary.quizzes}</b></div>
+              <button type="button" data-sync-choice="local" style="margin-top:12px;width:100%;padding:11px;border-radius:10px;background:#2563eb;color:white;font-weight:700">اعتماد بيانات الجهاز</button>
+            </section>
+            <section style="border:1px solid var(--sp-border,#ddd);border-radius:12px;padding:13px">
+              <b>بيانات حسابك</b>
+              <p style="font-size:12px;opacity:.7;margin:6px 0 10px">آخر تحديث: ${safe(formatSyncDate(cloudStamp))}</p>
+              <div style="line-height:1.9;font-size:14px">الدروس المكتملة: <b>${cloudSummary.completed}</b><br>آخر درس: <b>${safe(cloudSummary.last)}</b><br>اختبارات مسجلة: <b>${cloudSummary.quizzes}</b></div>
+              <button type="button" data-sync-choice="cloud" style="margin-top:12px;width:100%;padding:11px;border-radius:10px;background:#0f766e;color:white;font-weight:700">اعتماد بيانات الحساب</button>
+            </section>
+          </div>
+          <button type="button" data-sync-choice="merge" style="margin-top:12px;width:100%;padding:11px;border-radius:10px;border:1px solid var(--sp-border,#ddd);background:transparent;color:inherit;font-weight:700">دمج البيانات من النسختين</button>
+        `;
+        overlay.appendChild(panel);
+        document.body.appendChild(overlay);
+        return await new Promise((resolve) => {
+          panel.querySelectorAll("[data-sync-choice]").forEach((button) => {
+            button.addEventListener("click", () => {
+              const choice = button.dataset.syncChoice;
+              overlay.remove();
+              resolve(choice);
+            }, { once:true });
+          });
+        });
+      }
+
+      const getLSKey = () => window.SPEKTRUM_PROGRESS_STORAGE_KEY || (SITE_CONFIG.ID + "_STUDENT_PROGRESS_GUEST");
+      let inFlight = null;
+      let user = null,
+        ready = false,
+        timer = null,
+        pending = null,
+        saving = false,
+        retryDelay = 3000;
+
+      const $ = (id) => document.getElementById(id);
+      const setStatus = (t) => {
+        const el = $("syncStatus");
+        if (el) el.textContent = t;
+      };
+      const ref = () => doc(db, "users", user.uid, "data", "progress");
+
+      window.SPEKTRUM_SAVE_EXAM_ATTEMPT = async (attempt) => {
+        if (!user || !attempt?.id) return false;
+        await setDoc(doc(db, "users", user.uid, "examAttempts", String(attempt.id)), { ...attempt, updatedAt: Date.now() }, { merge: true });
+        return true;
+      };
+      window.SPEKTRUM_SAVE_ACTIVE_EXAM = async (attempt) => {
+        if (!user || !attempt?.examKey) return false;
+        const key = encodeURIComponent(String(attempt.examKey));
+        await setDoc(doc(db, "users", user.uid, "activeExams", key), { ...attempt, status:"in_progress", updatedAt:Date.now() }, { merge:true });
+        return true;
+      };
+      window.SPEKTRUM_CLEAR_ACTIVE_EXAM = async (examKey) => {
+        if (!user || !examKey) return false;
+        await setDoc(doc(db, "users", user.uid, "activeExams", encodeURIComponent(String(examKey))), { examKey:String(examKey), status:"completed", updatedAt:Date.now() }, { merge:true });
+        return true;
+      };
+      window.SPEKTRUM_SYNC_EXAM_DATA = async () => {
+        if (!user) return;
+        const activeKey = window.SPEKTRUM_EXAM_ACTIVE_STORAGE_KEY;
+        const attemptsKey = typeof window.SPEKTRUM_GET_EXAM_ATTEMPTS_STORAGE_KEY === "function"
+          ? window.SPEKTRUM_GET_EXAM_ATTEMPTS_STORAGE_KEY()
+          : window.SPEKTRUM_EXAM_ATTEMPTS_STORAGE_KEY;
+        if (!activeKey || !attemptsKey) return;
+        const readObject = (key) => {
+          try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (error) { return {}; }
+        };
+        const localActive = readObject(activeKey);
+        const activeSnap = await getDocs(collection(db, "users", user.uid, "activeExams"));
+        const cloudActive = {};
+        activeSnap.forEach((entry) => {
+          const item = entry.data();
+          if (item?.examKey) cloudActive[String(item.examKey)] = item;
+        });
+        const activeMerged = { ...localActive };
+        const stamp = (item) => Math.max(Number(item?.updatedAt)||0, Number(item?.savedAt)||0, Number(item?.startedAt)||0);
+        const activeKeys = new Set([...Object.keys(localActive), ...Object.keys(cloudActive)]);
+        for (const key of activeKeys) {
+          const localItem = localActive[key];
+          const cloudItem = cloudActive[key];
+          if (cloudItem?.status === "in_progress" && (!localItem || stamp(cloudItem) > stamp(localItem))) {
+            activeMerged[key] = cloudItem;
+          } else if (localItem && localItem.status === "in_progress" && (!cloudItem || stamp(localItem) > stamp(cloudItem))) {
+            await setDoc(doc(db, "users", user.uid, "activeExams", encodeURIComponent(String(key))), { ...localItem, examKey:String(key), updatedAt:stamp(localItem) || Date.now() }, { merge:true });
+          } else if (cloudItem?.status === "completed" && (!localItem || stamp(cloudItem) >= stamp(localItem))) {
+            delete activeMerged[key];
+          }
+        }
+        localStorage.setItem(activeKey, JSON.stringify(activeMerged));
+
+        const localAttempts = readObject(attemptsKey);
+        const guestAttemptsKey = typeof window.SPEKTRUM_GET_GUEST_EXAM_ATTEMPTS_KEY === "function" ? window.SPEKTRUM_GET_GUEST_EXAM_ATTEMPTS_KEY() : null;
+        const legacyAttemptsKey = typeof window.SPEKTRUM_GET_LEGACY_EXAM_ATTEMPTS_KEY === "function" ? window.SPEKTRUM_GET_LEGACY_EXAM_ATTEMPTS_KEY() : null;
+        for (const sourceKey of [guestAttemptsKey, legacyAttemptsKey]) {
+          if (!sourceKey || sourceKey === attemptsKey) continue;
+          const source = readObject(sourceKey);
+          for (const [examKey, list] of Object.entries(source)) {
+            if (!Array.isArray(localAttempts[examKey])) localAttempts[examKey] = [];
+            const ids = new Set(localAttempts[examKey].map((item) => String(item?.id)));
+            for (const item of (Array.isArray(list) ? list : [])) {
+              if (item?.id && !ids.has(String(item.id))) {
+                localAttempts[examKey].push(item);
+                ids.add(String(item.id));
+              }
+            }
+          }
+        }
+        const cloudAttemptsSnap = await getDocs(collection(db, "users", user.uid, "examAttempts"));
+        const attemptsById = new Map();
+        cloudAttemptsSnap.forEach((entry) => {
+          const item = entry.data();
+          if (item?.id) attemptsById.set(String(item.id), item);
+        });
+        for (const [examKey, list] of Object.entries(localAttempts)) {
+          if (!Array.isArray(list)) continue;
+          for (const item of list) {
+            if (!item?.id) continue;
+            const previous = attemptsById.get(String(item.id));
+            if (!previous || stamp(item) > stamp(previous)) {
+              const cloudItem = { ...item, examKey:String(item.examKey || examKey), updatedAt:stamp(item) || Date.now() };
+              await setDoc(doc(db, "users", user.uid, "examAttempts", String(item.id)), cloudItem, { merge:true });
+              attemptsById.set(String(item.id), cloudItem);
+            }
+          }
+        }
+        const attemptsMerged = {};
+        for (const item of attemptsById.values()) {
+          const key = String(item.examKey || "unknown");
+          if (!Array.isArray(attemptsMerged[key])) attemptsMerged[key] = [];
+          attemptsMerged[key].push(item);
+        }
+        Object.values(attemptsMerged).forEach((list) => list.sort((a,b) => Number(b.finishedAt||b.startedAt||0)-Number(a.finishedAt||a.startedAt||0)));
+        localStorage.setItem(attemptsKey, JSON.stringify(attemptsMerged));
+      };
+
+      const readLocal = () => {
+        try {
+          return JSON.parse(localStorage.getItem(getLSKey()) || "{}");
+        } catch (e) {
+          return {};
+        }
+      };
+      const arr = (x) => (Array.isArray(x) ? x : []);
+
+      function merge(a = {}, b = {}) {
+        const arr = (x) => (Array.isArray(x) ? x : []);
+        const time = (x) => Number(x) || 0;
+
+        function mergeSnapshotArray(field, stampField, uniqueByKey = false) {
+          const aTime = time(a[stampField]);
+          const bTime = time(b[stampField]);
+          let values;
+          let updatedAt = Math.max(aTime, bTime);
+
+          if (aTime || bTime) {
+            values = bTime > aTime ? arr(b[field]) : arr(a[field]);
+          } else {
+            // Legacy records have no deletion timestamp. Preserve both sides
+            // once during the transition; all future edits use timestamped snapshots.
+            values = [...arr(a[field]), ...arr(b[field])];
+          }
+
+          if (uniqueByKey) {
+            const map = new Map();
+            values.forEach((item) => {
+              if (item && item.key && !map.has(item.key)) map.set(item.key, item);
+            });
+            values = [...map.values()];
+          } else {
+            values = [...new Set(values)];
+          }
+
+          if (!updatedAt && values.length) updatedAt = Date.now();
+          return { values, updatedAt };
+        }
+
+        const completed = mergeSnapshotArray(
+          "completedChapters",
+          "completedChaptersUpdatedAt",
+        );
+        const bookmarks = mergeSnapshotArray(
+          "bookmarks",
+          "bookmarksUpdatedAt",
+          true,
+        );
+
+        const resetAt = Math.max(
+          time(a.quizResultsResetAt),
+          time(b.quizResultsResetAt),
+        );
+        const quiz = {};
+        for (const source of [a.quizResults || {}, b.quizResults || {}]) {
+          for (const [key, result] of Object.entries(source)) {
+            if (resetAt && time(result?.updatedAt) <= resetAt) continue;
+            const previous = quiz[key];
+            if (!previous) {
+              quiz[key] = result;
+              continue;
+            }
+            const newer =
+              time(result.updatedAt) > time(previous.updatedAt)
+                ? result
+                : previous;
+            quiz[key] = {
+              ...newer,
+              bestPercent: Math.max(
+                previous.bestPercent || 0,
+                result.bestPercent || 0,
+              ),
+            };
+          }
+        }
+
+        const aLastTime =
+          time(a.lastChapterUpdatedAt) || time(a.lastChapter?.updatedAt);
+        const bLastTime =
+          time(b.lastChapterUpdatedAt) || time(b.lastChapter?.updatedAt);
+        let lastChapter;
+        let lastChapterUpdatedAt = Math.max(aLastTime, bLastTime);
+        if (aLastTime || bLastTime) {
+          lastChapter = bLastTime > aLastTime
+            ? (b.lastChapter || null)
+            : (a.lastChapter || null);
+        } else {
+          const la = a.lastChapter;
+          const lb = b.lastChapter;
+          lastChapter = !la
+            ? lb || null
+            : !lb
+              ? la
+              : time(lb.updatedAt) > time(la.updatedAt)
+                ? lb
+                : la;
+          lastChapterUpdatedAt = time(lastChapter?.updatedAt);
+        }
+
+        return {
+          completedChapters: completed.values,
+          completedChaptersUpdatedAt: completed.updatedAt,
+          lastChapter,
+          lastChapterUpdatedAt,
+          quizResults: quiz,
+          quizResultsResetAt: resetAt,
+          bookmarks: bookmarks.values,
+          bookmarksUpdatedAt: bookmarks.updatedAt,
+        };
+      }
+
+      async function flush() {
+        if (!user || !ready || !pending) return true;
+
+        if (saving) {
+          if (inFlight) await inFlight;
+          return pending ? flush() : true;
+        }
+
+        if (timer) {
+          clearTimeout(timer);
+          timer = null;
+        }
+
+        const data = pending;
+        pending = null;
+        saving = true;
+        setStatus("جاري الحفظ...");
+
+        inFlight = (async () => {
+          try {
+            await setDoc(ref(), { ...data, updatedAt: Date.now() }, { merge: true });
+            retryDelay = 3000;
+            return true;
+          } catch (e) {
+            console.error(e);
+            // Retain the latest full snapshot locally if cloud saving fails.
+            if (!pending) pending = data;
+            setStatus("⚠ تعذر الحفظ — ستتم إعادة المحاولة تلقائيًا");
+            retryDelay = Math.min(retryDelay * 2, 30000);
+            return false;
+          }
+        })();
+
+        const succeeded = await inFlight;
+        saving = false;
+        inFlight = null;
+
+        if (succeeded) {
+          setStatus(pending ? "جاري مزامنة آخر التعديلات..." : "✓ تم الحفظ");
+          if (pending && !timer) {
+            timer = setTimeout(() => {
+              timer = null;
+              flush();
+            }, 250);
+          }
+        } else if (!timer) {
+          timer = setTimeout(() => {
+            timer = null;
+            flush();
+          }, retryDelay);
+        }
+
+        return succeeded;
+      }
+
+      async function flushPendingBeforeLogout() {
+        if (timer) {
+          clearTimeout(timer);
+          timer = null;
+        }
+        while (saving && inFlight) await inFlight;
+        while (pending) {
+          const succeeded = await flush();
+          if (!succeeded) return false;
+          while (saving && inFlight) await inFlight;
+        }
+        return true;
+      }
+
+      window.CLOUD_SYNC = {
+        push(data) {
+          if (!user || !ready) return;
+          pending = data;
+          clearTimeout(timer);
+          timer = setTimeout(() => {
+            timer = null;
+            flush();
+          }, 1500);
+        },
+        async login() {
+          try {
+            if (!localStorage.getItem(SITE_CONFIG.ID + "_PRIVACY_CONSENT")) {
+              window.openLoginPage?.();
+              return;
+            }
+            // Persist the Google session across browser restarts and reloads.
+            await setPersistence(auth, browserLocalPersistence);
+            await signInWithPopup(auth, new GoogleAuthProvider());
+          } catch (error) {
+            console.error("Persistent Google sign-in failed:", error);
+            setStatus("تعذر تثبيت تسجيل الدخول. حاول فتح الموقع في المتصفح مباشرة.");
+          }
+        },
+        async logout() {
+          try {
+            if (user && ready) {
+              const saved = await flushPendingBeforeLogout();
+              if (!saved) {
+                setStatus("⚠ لم يتم تسجيل الخروج لأن آخر التعديلات لم تُحفظ. تحقق من الاتصال وحاول مرة أخرى.");
+                return;
+              }
+            }
+            await signOut(auth);
+          } catch (error) {
+            console.error("Logout failed:", error);
+            setStatus("تعذر تسجيل الخروج. حاول مرة أخرى.");
+          }
+        },
+      };
+
+      // Retry the local/cloud reconciliation when connectivity returns.
+      let reconnectSyncRunning = false;
+      let reconnectSyncTimer = null;
+
+      async function syncAfterReconnect() {
+        if (!user || !ready || !navigator.onLine || reconnectSyncRunning) return;
+        reconnectSyncRunning = true;
+        if (reconnectSyncTimer) {
+          clearTimeout(reconnectSyncTimer);
+          reconnectSyncTimer = null;
+        }
+
+        try {
+          setStatus("عاد الاتصال — جاري مزامنة التقدّم...");
+          const snap = await getDoc(ref());
+          const cloudData = snap.exists() ? snap.data() : {};
+          const merged = merge(readLocal(), cloudData);
+
+          // Keep the reconciled snapshot locally before attempting cloud write.
+          localStorage.setItem(getLSKey(), JSON.stringify(merged));
+          pending = merged;
+
+          const saved = await flush();
+          try { await window.SPEKTRUM_SYNC_EXAM_ATTEMPTS?.(); }
+          catch (examSyncError) { console.error("Reconnect exam history sync failed:", examSyncError); }
+          if (saved) setStatus("✓ تم استكمال المزامنة");
+        } catch (error) {
+          console.error("Reconnect progress sync failed:", error);
+          setStatus("⚠ عاد الاتصال لكن تعذرت المزامنة — ستتم إعادة المحاولة");
+          if (navigator.onLine && !reconnectSyncTimer) {
+            reconnectSyncTimer = setTimeout(() => {
+              reconnectSyncTimer = null;
+              syncAfterReconnect();
+            }, 5000);
+          }
+        } finally {
+          reconnectSyncRunning = false;
+        }
+      }
+
+      window.addEventListener("online", syncAfterReconnect);
+
+      onAuthStateChanged(auth, async (u) => {
+        if (timer) {
+          clearTimeout(timer);
+          timer = null;
+        }
+        user = u;
+        ready = false;
+        const guestProgressKey = SITE_CONFIG.ID + "_STUDENT_PROGRESS_GUEST";
+        const userProgressKey = u ? SITE_CONFIG.ID + "_STUDENT_PROGRESS_USER_" + u.uid : guestProgressKey;
+        const guestProgressData = u ? readStorageKey(guestProgressKey) : {};
+        const userProgressData = u ? readStorageKey(userProgressKey) : {};
+        window.SPEKTRUM_PROGRESS_STORAGE_KEY = userProgressKey;
+        $("loginBtn").style.display = u ? "none" : "";
+        $("userBox").style.display = u ? "flex" : "none";
+
+        if (!u) {
+          if (typeof window.SPEKTRUM_HANDLE_AUTH_CHANGE === "function") {
+            window.SPEKTRUM_HANDLE_AUTH_CHANGE(false);
+          }
+          setStatus("");
+          return;
+        }
+
+        $("userPhoto").src = u.photoURL || "";
+
+        // Load the reconciled local/cloud snapshot before initializing authenticated content.
+
+        try {
+          setStatus("جاري المزامنة...");
+          const snap = await getDoc(ref());
+          const cloudData = snap.exists() ? snap.data() : {};
+          const localData = hasProgressData(userProgressData)
+            ? merge(guestProgressData, userProgressData)
+            : guestProgressData;
+          let merged;
+          const localMeaningful = hasProgressData(localData);
+          const cloudMeaningful = hasProgressData(cloudData);
+          const localComparable = { ...localData }; delete localComparable.updatedAt;
+          const cloudComparable = { ...cloudData }; delete cloudComparable.updatedAt;
+          const hasConflict = localMeaningful && cloudMeaningful &&
+            JSON.stringify(localComparable) !== JSON.stringify(cloudComparable);
+          if (hasConflict) {
+            const choice = await chooseProgressSource(localData, cloudData);
+            merged = choice === "local" ? localData : choice === "cloud" ? cloudData : merge(localData, cloudData);
+          } else {
+            merged = localMeaningful ? merge(localData, cloudData) : cloudData;
+          }
+          merged = { ...merged, updatedAt: Date.now() };
+          // Keep the guest copy as a recoverable backup; never clear it on sign-in.
+          localStorage.setItem(userProgressKey, JSON.stringify(merged));
+          localStorage.setItem(getLSKey(), JSON.stringify(merged));
+          let privacyConsent = null;
+          try { privacyConsent = JSON.parse(localStorage.getItem(SITE_CONFIG.ID + "_PRIVACY_CONSENT") || "null"); } catch (error) {}
+          await setDoc(ref(), {
+            ...merged,
+            ...(privacyConsent ? { privacyConsent } : {}),
+            updatedAt: Date.now(),
+          });
+          try {
+            await window.SPEKTRUM_SYNC_EXAM_DATA?.();
+          } catch (examSyncError) {
+            console.error("Exam data cloud sync failed; keeping local history:", examSyncError);
+          }
+          ready = true;
+          renderSidebarChapters();
+
+          // The authenticated app has already rendered from local cache.
+          // Avoid rebuilding the whole page after cloud sync; refresh only
+          // the progress screen if it is currently open.
+          if (currentViewMode === "progress") {
+            const progressScroller = document.getElementById("mainContentArea");
+            const previousProgressScroll = progressScroller ? progressScroller.scrollTop : 0;
+            const previousWindowScroll = window.scrollY;
+            renderProgressView();
+            requestAnimationFrame(() => {
+              const refreshedScroller = document.getElementById("mainContentArea");
+              if (refreshedScroller) refreshedScroller.scrollTop = previousProgressScroll;
+              window.scrollTo(0, previousWindowScroll);
+            });
+          }
+
+          setStatus("✓ متزامن");
+        } catch (e) {
+          // A Firestore/network failure must not turn a valid Firebase session
+          // into a signed-out state or clear the locally cached app content.
+          console.error("Progress cloud sync failed; keeping authenticated local session:", e);
+          // If the cloud is unavailable, keep the guest snapshot available under the signed-in cache too.
+          if (hasProgressData(guestProgressData) && !hasProgressData(userProgressData)) {
+            try { localStorage.setItem(userProgressKey, JSON.stringify(guestProgressData)); } catch (storageError) {}
+          }
+          ready = true;
+          setStatus("⚠ تعذر مزامنة التقدّم — النسخة المحلية متاحة");
+        }
+        if (typeof window.SPEKTRUM_HANDLE_AUTH_CHANGE === "function") {
+          window.SPEKTRUM_HANDLE_AUTH_CHANGE(true);
+        }
+      });

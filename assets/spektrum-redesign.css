@@ -134,7 +134,7 @@ body.redesign-sidebar-collapsed #sidebarNav {
 @media (max-width:767px) {
   header.no-print button[onclick="toggleDarkMode()"] { display:none !important; }
   #sidebarNav, #sidebarBackdrop { display:none !important; }
-  #desktopSidebarToggle { display:none !important; }
+  
   header.no-print > div { padding:10px 14px !important; }
   #globalSearchContainer { max-width:none !important; order:3; flex-basis:100%; margin:0 !important; }
   #visitCounterBadge { display:none !important; }
@@ -175,7 +175,7 @@ body.redesign-sidebar-collapsed #sidebarNav {
   #contentViewport { padding-bottom:12px; }
 }
 @media (min-width:768px) {
-  #redesignMobileDock, #redesignMobileMenu { display:none !important; }
+  
 }
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; }
@@ -521,17 +521,13 @@ body { background:#FFFFFF !important; color:#171717 !important; }
 #contentViewport .text-brand-800 { color:#8F2630; }
 
 /* Dark mode stays genuinely dark, with the original wine/red accents. */
-.dark body { background:#101010 !important; color:#F5F5F5 !important; }
-.dark header.no-print { background:#171012 !important; border-color:#492027 !important; }
+
+
 .dark #siteLogo, .dark #siteBadge { background:#FFFFFF !important; color:#351016 !important; }
-.dark #sidebarNav, .dark #sidebarAccountActions, .dark #sidebarFooter {
-  background:#181818 !important; border-color:#333333 !important;
-}
+
 .dark .redesign-nav-btn { color:#F0F0F0 !important; }
 .dark .redesign-nav-btn i { color:#FF806A !important; }
-.dark .redesign-nav-btn:hover, .dark .redesign-nav-btn.is-active {
-  background:#3A171D !important; color:#FFFFFF !important; border-color:#64232D !important;
-}
+
 .dark .redesign-index-link { color:#F0F0F0 !important; }
 .dark .redesign-index-link:hover,
 .dark .redesign-chapter-title { background:#3A171D !important; color:#FFFFFF !important; border-color:#64232D !important; }
@@ -706,8 +702,7 @@ header.no-print {
   color:#FFFFFF !important;
   box-shadow:0 3px 9px rgba(53,16,22,.12);
 }
-#redesignSidebarNav .redesign-chapter-title *,
-#redesignMobileMenu .redesign-chapter-title * { color:#FFFFFF !important; }
+
 #redesignSidebarNav .redesign-chapter-title:hover,
 #redesignMobileMenu .redesign-chapter-title:hover {
   background:var(--sp-crimson) !important;
@@ -1321,7 +1316,7 @@ header #themeIcon { color:#FCD34D !important; }
 }
 #contentViewport .grammar-rule-card .sb-tok-1 { color: #8F4338 !important; font-weight: 800; }
 #contentViewport .grammar-rule-card .sb-tok-2 { color: #0F766E !important; font-weight: 800; }
-#contentViewport .grammar-rule-card .sb-tok-3 { color: #2563EB !important; font-weight: 800; }
+
 #contentViewport .grammar-rule-card .sb-tok-4 { color: #7C3AED !important; font-weight: 800; }
 .dark #contentViewport .grammar-rule-card .grammar-rule-title-ar,
 .dark #contentViewport .grammar-rule-card .text-brand-800 { color: #FBBF24 !important; }
@@ -1332,7 +1327,7 @@ header #themeIcon { color:#FCD34D !important; }
 .dark #contentViewport .grammar-rule-card .text-teal-800 { color: #5EEAD4 !important; }
 .dark #contentViewport .grammar-rule-card .sb-tok-1 { color: #FDBA74 !important; }
 .dark #contentViewport .grammar-rule-card .sb-tok-2 { color: #5EEAD4 !important; }
-.dark #contentViewport .grammar-rule-card .sb-tok-3 { color: #93C5FD !important; }
+
 .dark #contentViewport .grammar-rule-card .sb-tok-4 { color: #C4B5FD !important; }
 
 
@@ -1440,7 +1435,7 @@ header.no-print #siteBadge {
 
 /* Mobile dock v2: seven icon-only destinations, with Home centered. */
 @media (max-width:767px) {
-  header.no-print { position:relative !important; }
+  
   header.no-print button:has(#themeIcon) {
     position:absolute !important;
     left:50% !important;
@@ -1702,7 +1697,7 @@ header.no-print #themeIcon { color:#FFFFFF !important; }
   border-color:var(--sp-dark-border) !important;
   color:var(--sp-dark-secondary) !important;
 }
-.dark .redesign-section-submenu { border-left-color:var(--sp-dark-secondary) !important; }
+
 .dark .redesign-index-link,
 .dark .redesign-index-link-meta,
 .dark .redesign-index-empty { color:var(--sp-dark-text) !important; }
@@ -5466,10 +5461,7 @@ html.dark #contentViewport > .space-y-6 {
   #printContent .mixed-content, #contentViewport .mixed-content,
   #printContent .ar-text, #contentViewport .ar-text,
   #printContent .de-text, #contentViewport .de-text { font-size:9pt !important; }
-  #printContent table, #contentViewport table {
-    width:100% !important; max-width:100% !important;
-    table-layout:fixed !important; border-collapse:collapse !important;
-  }
+  
   #printContent table th, #printContent table td,
   #contentViewport table th, #contentViewport table td {
     box-sizing:border-box !important; min-width:0 !important;
@@ -5988,23 +5980,7 @@ html:is(.dark,[data-theme="dark"]) #contentViewport button[onclick^="answerQuizQ
 }
 
 /* Highlighted German verbs/terms inside the small grammar explanation panel. */
-#contentViewport .grammatikregel-box b,
-#contentViewport .grammatikregel-box strong,
-#contentViewport .grammatikregel-box em,
-#contentViewport .grammatikregel-box mark,
-#contentViewport .grammatikregel-box code,
-#printContent .grammatikregel-box b,
-#printContent .grammatikregel-box strong,
-#printContent .grammatikregel-box em,
-#printContent .grammatikregel-box mark,
-#printContent .grammatikregel-box code,
-#singleChapterPrintRoot .grammatikregel-box b,
-#singleChapterPrintRoot .grammatikregel-box strong,
-#singleChapterPrintRoot .grammatikregel-box em,
-#singleChapterPrintRoot .grammatikregel-box mark,
-#singleChapterPrintRoot .grammatikregel-box code {
-  font-family:"ADLaM Display","Inter",sans-serif !important;
-}
+
 
 /* Ensure clear breathing room between adjacent Arabic and German inline runs. */
 #contentViewport .mixed-content bdi.mixed-ltr,
@@ -6095,14 +6071,7 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
 /* Precise Grammatikregel typography:
    ordinary German explanation and heading/icon keep Inter;
    only emphasized German forms/examples use ADLaM Display. */
-#contentViewport .grammatikregel-box,
-#printContent .grammatikregel-box,
-#singleChapterPrintRoot .grammatikregel-box,
-#contentViewport .grammatikregel-box > span,
-#printContent .grammatikregel-box > span,
-#singleChapterPrintRoot .grammatikregel-box > span {
-  font-family:"Inter","Plus Jakarta Sans","Segoe UI",Arial,sans-serif !important;
-}
+
 #contentViewport .grammatikregel-box b,
 #contentViewport .grammatikregel-box strong,
 #contentViewport .grammatikregel-box em,
@@ -6121,11 +6090,7 @@ html:is(.dark,[data-theme="dark"]) #singleChapterPrintRoot .grammar-rule-title-a
   font-family:"ADLaM Display","Inter",sans-serif !important;
 }
 /* The Font Awesome information icon must retain its icon font. */
-#contentViewport .grammatikregel-box > span i,
-#printContent .grammatikregel-box > span i,
-#singleChapterPrintRoot .grammatikregel-box > span i {
-  font-family:"Font Awesome 6 Free" !important;
-}
+
 
 /* LTR runs in ordinary Grammatikregel prose stay Inter; marked examples stay ADLaM. */
 #contentViewport .grammatikregel-box bdi.mixed-ltr,

@@ -59,6 +59,37 @@
       const formatSyncDate = (stamp) => stamp
         ? new Date(stamp).toLocaleString("ar-EG", { dateStyle:"medium", timeStyle:"short" })
         : "وقت التحديث غير متاح";
+      const stableProgressValue = (value) => {
+        if (Array.isArray(value)) return value.map(stableProgressValue);
+        if (value && typeof value === "object") {
+          return Object.keys(value).sort().reduce((result, key) => {
+            if (value[key] !== undefined) result[key] = stableProgressValue(value[key]);
+            return result;
+          }, {});
+        }
+        return value;
+      };
+      const progressComparable = (data = {}) => {
+        const completedChapters = [...new Set(
+          (Array.isArray(data.completedChapters) ? data.completedChapters : []).map(String)
+        )].sort();
+        const bookmarks = (Array.isArray(data.bookmarks) ? data.bookmarks : [])
+          .map(stableProgressValue)
+          .sort((a, b) => String(a?.key || JSON.stringify(a)).localeCompare(String(b?.key || JSON.stringify(b))));
+        const quizResults = Object.fromEntries(
+          Object.entries(data.quizResults || {}).sort(([a], [b]) => a.localeCompare(b))
+        );
+        return stableProgressValue({
+          completedChapters,
+          completedChaptersUpdatedAt: Number(data.completedChaptersUpdatedAt) || 0,
+          lastChapter: data.lastChapter || null,
+          lastChapterUpdatedAt: Number(data.lastChapterUpdatedAt) || 0,
+          quizResults,
+          quizResultsResetAt: Number(data.quizResultsResetAt) || 0,
+          bookmarks,
+          bookmarksUpdatedAt: Number(data.bookmarksUpdatedAt) || 0,
+        });
+      };
       async function chooseProgressSource(localData, cloudData) {
         const localStamp = progressStamp(localData);
         const cloudStamp = progressStamp(cloudData);
@@ -515,10 +546,10 @@
           let merged;
           const localMeaningful = hasProgressData(localData);
           const cloudMeaningful = hasProgressData(cloudData);
-          const localComparable = { ...localData }; delete localComparable.updatedAt;
-          const cloudComparable = { ...cloudData }; delete cloudComparable.updatedAt;
+          // Compare only student progress fields. Firestore metadata such as
+          // privacyConsent/updatedAt must not trigger a false conflict on every reload.
           const hasConflict = localMeaningful && cloudMeaningful &&
-            JSON.stringify(localComparable) !== JSON.stringify(cloudComparable);
+            JSON.stringify(progressComparable(localData)) !== JSON.stringify(progressComparable(cloudData));
           if (hasConflict) {
             const choice = await chooseProgressSource(localData, cloudData);
             merged = choice === "local" ? localData : choice === "cloud" ? cloudData : merge(localData, cloudData);

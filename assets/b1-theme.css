@@ -1,6 +1,6 @@
-/* B1 Ocean Breeze — palette tokens only.
-   Shared layout, components and states come from the A2 reference stylesheet.
-   Do not add component selectors or layout overrides to this file. */
+/* B1 Ocean Breeze — palette tokens plus color-only component corrections.
+   Shared layout, component geometry and states come from the A2 reference stylesheet.
+   Keep this file free of layout and spacing overrides. */
 :root {
   color-scheme: light;
 

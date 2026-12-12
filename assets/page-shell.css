@@ -410,6 +410,7 @@
         appearance: none;
       }
 
+@media print {
 /* Extracted from index.html head style block 3; original order preserved. */
 html, body { min-height: 100%; height: auto !important; overflow: visible !important; }
     body {
@@ -464,6 +465,8 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
       font-family: Cairo, sans-serif; font-size: 23pt;
       line-height: 1.6; font-weight: 800; text-align: center;
     }
+
+}
 
     @media print {
       @page { size:A4; margin:20mm 16mm;  @bottom-center { content:counter(page); color:#64748B; font:9pt Inter,sans-serif; } }
@@ -1063,3 +1066,78 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
         line-height:1.08 !important;
       }
     }
+
+
+/* Dialogue speaker rows: keep the speaker label in its own fixed column. */
+.dialogue-speaker-row {
+  display: grid;
+  grid-template-columns: minmax(6rem, 9rem) minmax(0, 1fr);
+  align-items: start;
+  column-gap: .75rem;
+  padding: .2rem 0;
+  min-width: 0;
+}
+.dialogue-speaker-label {
+  display: block;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-weight: 800;
+}
+.dialogue-speaker-line {
+  display: block;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  white-space: pre-wrap;
+}
+.dialogue-speaker-continuation {
+  grid-column: 2;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+@media (max-width: 480px) {
+  .dialogue-speaker-row {
+    grid-template-columns: minmax(4.5rem, 6rem) minmax(0, 1fr);
+    column-gap: .5rem;
+  }
+}
+@media print {
+  .dialogue-speaker-row {
+    grid-template-columns: 22mm minmax(0, 1fr);
+    column-gap: 3mm;
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+  .dialogue-speaker-label,
+  .dialogue-speaker-line {
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+  #contentViewport h2,
+  #contentViewport h3,
+  #printContent h2,
+  #printContent h3,
+  .print-section-heading,
+  .grammar-rule-title-de,
+  .grammar-rule-title-ar {
+    break-after: avoid-page !important;
+    page-break-after: avoid !important;
+  }
+  #contentViewport table,
+  #printContent table {
+    width: 100% !important;
+    max-width: 100% !important;
+    table-layout: auto !important;
+    border-collapse: collapse;
+  }
+  #contentViewport th,
+  #contentViewport td,
+  #printContent th,
+  #printContent td {
+    overflow-wrap: anywhere;
+    word-break: normal;
+    vertical-align: top;
+  }
+}

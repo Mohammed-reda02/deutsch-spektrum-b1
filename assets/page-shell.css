@@ -1167,3 +1167,31 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   overflow-wrap: anywhere;
   vertical-align: top;
 }
+
+
+/* Keep section headings attached to the first item that follows in print. */
+@media print {
+  #printContent h1,
+  #printContent h2,
+  #printContent h3,
+  #printContent .print-section-heading,
+  #printContent .grammar-rule-heading,
+  #printContent .grammar-rule-title-de,
+  #printContent .grammar-rule-title-ar,
+  #printContent .dialogue-section-title,
+  #printContent .chapter-section-title {
+    break-after: avoid-page !important;
+    page-break-after: avoid !important;
+  }
+  #printContent .print-section-heading + *,
+  #printContent .grammar-rule-heading + *,
+  #printContent .dialogue-section-title + *,
+  #printContent .chapter-section-title + * {
+    break-before: avoid-page !important;
+    page-break-before: avoid !important;
+  }
+  #printContent .dialogue-speaker-row {
+    break-inside: avoid-page !important;
+    page-break-inside: avoid !important;
+  }
+}

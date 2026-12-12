@@ -15,6 +15,7 @@
         setDoc,
         collection,
         getDocs,
+        onSnapshot,
       } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
 
       const firebaseConfig = {
@@ -142,6 +143,9 @@
         pending = null,
         saving = false,
         retryDelay = 3000;
+      let unsubscribeProgressSnapshot = null;
+      let unsubscribeExamAttemptsSnapshot = null;
+      let unsubscribeActiveExamsSnapshot = null;
 
       const $ = (id) => document.getElementById(id);
       const setStatus = (t) => {
@@ -243,6 +247,81 @@
         Object.values(attemptsMerged).forEach((list) => list.sort((a,b) => Number(b.finishedAt||b.startedAt||0)-Number(a.finishedAt||a.startedAt||0)));
         localStorage.setItem(attemptsKey, JSON.stringify(attemptsMerged));
       };
+
+      function refreshProgressIfVisible() {
+        window.renderSidebarChapters?.();
+        if (document.querySelector(".exam-chart-wrap")) window.renderProgressView?.();
+      }
+      function startCloudListeners(uid, userProgressKey) {
+        unsubscribeProgressSnapshot?.();
+        unsubscribeExamAttemptsSnapshot?.();
+        unsubscribeActiveExamsSnapshot?.();
+        const userProgressRef = doc(db, "users", uid, "data", "progress");
+        unsubscribeProgressSnapshot = onSnapshot(userProgressRef, (snapshot) => {
+          if (!user || user.uid !== uid || !snapshot.exists()) return;
+          const cloudData = snapshot.data(), localData = readLocal(), hasPendingLocal = !!pending || saving;
+          const next = hasPendingLocal ? { ...cloudData, ...merge(localData, cloudData) } : cloudData;
+          if (JSON.stringify(progressComparable(next)) === JSON.stringify(progressComparable(localData))) return;
+          try {
+            localStorage.setItem(userProgressKey, JSON.stringify(next));
+            localStorage.setItem(getLSKey(), JSON.stringify(next));
+          } catch (error) { console.error("Could not cache cloud progress update:", error); }
+          if (hasPendingLocal) window.CLOUD_SYNC?.push(next);
+          refreshProgressIfVisible();
+        }, (error) => console.error("Live progress sync failed:", error));
+        const attemptsKey = typeof window.SPEKTRUM_GET_EXAM_ATTEMPTS_STORAGE_KEY === "function"
+          ? window.SPEKTRUM_GET_EXAM_ATTEMPTS_STORAGE_KEY() : window.SPEKTRUM_EXAM_ATTEMPTS_STORAGE_KEY;
+        const activeKey = window.SPEKTRUM_EXAM_ACTIVE_STORAGE_KEY;
+        if (attemptsKey) {
+          unsubscribeExamAttemptsSnapshot = onSnapshot(collection(db, "users", uid, "examAttempts"), (snapshot) => {
+            if (!user || user.uid !== uid) return;
+            let local = {};
+            try { local = JSON.parse(localStorage.getItem(attemptsKey) || "{}") || {}; } catch (error) {}
+            const byId = new Map();
+            const stamp = (item) => Math.max(Number(item?.updatedAt)||0, Number(item?.finishedAt)||0, Number(item?.startedAt)||0);
+            for (const [examKey, list] of Object.entries(local)) {
+              if (!Array.isArray(list)) continue;
+              for (const item of list) if (item?.id) byId.set(String(item.id), { ...item, examKey:String(item.examKey || examKey) });
+            }
+            snapshot.forEach((entry) => {
+              const item = entry.data();
+              if (!item?.id) return;
+              const id = String(item.id), previous = byId.get(id);
+              if (!previous || stamp(item) >= stamp(previous)) byId.set(id, item);
+            });
+            const grouped = {};
+            for (const item of byId.values()) {
+              const key = String(item.examKey || "unknown");
+              if (!Array.isArray(grouped[key])) grouped[key] = [];
+              grouped[key].push(item);
+            }
+            Object.values(grouped).forEach((list) => list.sort((a,b) => Number(b.finishedAt||b.startedAt||0)-Number(a.finishedAt||a.startedAt||0)));
+            const nextRaw = JSON.stringify(grouped);
+            if (nextRaw !== JSON.stringify(local)) {
+              try { localStorage.setItem(attemptsKey, nextRaw); }
+              catch (error) { console.error("Could not cache cloud exam history:", error); }
+              refreshProgressIfVisible();
+            }
+          }, (error) => console.error("Live exam-history sync failed:", error));
+        }
+        if (activeKey) {
+          unsubscribeActiveExamsSnapshot = onSnapshot(collection(db, "users", uid, "activeExams"), (snapshot) => {
+            if (!user || user.uid !== uid) return;
+            let local = {};
+            try { local = JSON.parse(localStorage.getItem(activeKey) || "{}") || {}; } catch (error) {}
+            const next = { ...local };
+            const stamp = (item) => Math.max(Number(item?.updatedAt)||0, Number(item?.savedAt)||0, Number(item?.startedAt)||0);
+            snapshot.forEach((entry) => {
+              const item = entry.data(), key = String(item?.examKey || entry.id), previous = next[key];
+              if (item?.status === "completed") {
+                if (!previous || stamp(item) >= stamp(previous)) delete next[key];
+              } else if (item?.status === "in_progress" && (!previous || stamp(item) >= stamp(previous))) next[key] = item;
+            });
+            try { localStorage.setItem(activeKey, JSON.stringify(next)); }
+            catch (error) { console.error("Could not cache cloud active exam:", error); }
+          }, (error) => console.error("Live active-exam sync failed:", error));
+        }
+      }
 
       const readLocal = () => {
         try {
@@ -490,7 +569,7 @@
           pending = merged;
 
           const saved = await flush();
-          try { await window.SPEKTRUM_SYNC_EXAM_ATTEMPTS?.(); }
+          try { await window.SPEKTRUM_SYNC_EXAM_DATA?.(); }
           catch (examSyncError) { console.error("Reconnect exam history sync failed:", examSyncError); }
           if (saved) setStatus("✓ تم استكمال المزامنة");
         } catch (error) {
@@ -510,6 +589,12 @@
       window.addEventListener("online", syncAfterReconnect);
 
       onAuthStateChanged(auth, async (u) => {
+        unsubscribeProgressSnapshot?.();
+        unsubscribeExamAttemptsSnapshot?.();
+        unsubscribeActiveExamsSnapshot?.();
+        unsubscribeProgressSnapshot = null;
+        unsubscribeExamAttemptsSnapshot = null;
+        unsubscribeActiveExamsSnapshot = null;
         if (timer) {
           clearTimeout(timer);
           timer = null;
@@ -541,7 +626,7 @@
           const snap = await getDoc(ref());
           const cloudData = snap.exists() ? snap.data() : {};
           const localData = hasProgressData(userProgressData)
-            ? merge(guestProgressData, userProgressData)
+            ? userProgressData
             : guestProgressData;
           let merged;
           const localMeaningful = hasProgressData(localData);
@@ -573,6 +658,7 @@
             console.error("Exam data cloud sync failed; keeping local history:", examSyncError);
           }
           ready = true;
+          startCloudListeners(u.uid, userProgressKey);
           renderSidebarChapters();
 
           // The authenticated app has already rendered from local cache.
@@ -600,6 +686,7 @@
             try { localStorage.setItem(userProgressKey, JSON.stringify(guestProgressData)); } catch (storageError) {}
           }
           ready = true;
+          startCloudListeners(u.uid, userProgressKey);
           setStatus("⚠ تعذر مزامنة التقدّم — النسخة المحلية متاحة");
         }
         if (typeof window.SPEKTRUM_HANDLE_AUTH_CHANGE === "function") {

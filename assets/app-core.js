@@ -2432,7 +2432,10 @@ function normalizeMixedDirectionSubtree(root) {
         const rows = [];
         parsed.forEach((line) => {
           if (line.speaker) {
-            rows.push({ speaker: line.speaker, text: line.text });
+            const rawSpeaker = line.speaker.trim();
+            const displaySpeaker = /^A:$/i.test(rawSpeaker) ? "Anna:" :
+              /^B:$/i.test(rawSpeaker) ? "Peter:" : line.speaker;
+            rows.push({ speaker: displaySpeaker, text: line.text });
           } else if (rows.length && line.text.trim()) {
             rows[rows.length - 1].text += (rows[rows.length - 1].text ? "\\n" : "") + line.text;
           } else if (!rows.length && line.text.trim()) {

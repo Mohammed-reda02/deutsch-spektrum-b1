@@ -1141,3 +1141,29 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
     vertical-align: top;
   }
 }
+
+
+/* Responsive tables: fit the available content width and wrap long cell text. */
+#mainContentArea .overflow-x-auto,
+#contentViewport .overflow-x-auto {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+}
+#mainContentArea table,
+#contentViewport table {
+  width: 100%;
+  max-width: 100%;
+  table-layout: auto;
+}
+#mainContentArea th,
+#mainContentArea td,
+#contentViewport th,
+#contentViewport td {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  vertical-align: top;
+}

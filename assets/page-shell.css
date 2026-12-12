@@ -1195,3 +1195,42 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
     page-break-inside: avoid !important;
   }
 }
+
+
+/* Tighten dialogue columns: speaker labels sit close to their own text. */
+.dialogue-speaker-row {
+  grid-template-columns: 4.25rem minmax(0, 1fr) !important;
+  column-gap: .35rem !important;
+}
+@media (max-width: 480px) {
+  .dialogue-speaker-row {
+    grid-template-columns: 3.8rem minmax(0, 1fr) !important;
+    column-gap: .25rem !important;
+  }
+}
+@media print {
+  .dialogue-speaker-row {
+    grid-template-columns: 17mm minmax(0, 1fr) !important;
+    column-gap: 1.5mm !important;
+  }
+}
+
+/* German-Arabic examples share one row when there is room, then wrap naturally. */
+.grammar-example-pair {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: baseline !important;
+  column-gap: 1rem !important;
+  row-gap: .35rem !important;
+}
+.grammar-example-pair > .grammar-example-de,
+.grammar-example-pair > .grammar-example-ar {
+  flex: 1 1 calc(50% - .5rem) !important;
+  min-width: min(100%, 16rem) !important;
+  margin-top: 0 !important;
+}
+.grammar-example-pair > .grammar-example-de { text-align: left; }
+.grammar-example-pair > .grammar-example-ar { text-align: right; }
+
+/* Keep the printed A1 sheet itself white in both Paged.js preview and print output. */
+

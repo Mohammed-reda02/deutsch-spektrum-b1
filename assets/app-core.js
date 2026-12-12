@@ -2425,12 +2425,13 @@ function normalizeMixedDirectionSubtree(root) {
         const speakerPattern = /^\s*(?:(?:Person\s+)?([AB]))(?:\s*\(([^)]*)\))?\s*:\s*(.*)$/i;
         const names = { A: "Anna", B: "Peter" };
 
-        // Use a supplied name/role consistently for all later turns.
+        // Capture a real name or role once and keep it for every later A/B turn.
         lines.forEach((line) => {
           const match = line.match(speakerPattern);
           if (!match || !match[2]) return;
           const detail = match[2].trim();
-          if (/^[\p{L}][\p{L} .'-]{0,30}$/u.test(detail)) {
+          if (/^[\p{L}][\p{L} .'-]{0,30}$/u.test(detail) &&
+              !/^person\s*[ab]$/i.test(detail)) {
             names[match[1].toUpperCase()] = detail;
           }
         });
@@ -2448,7 +2449,9 @@ function normalizeMixedDirectionSubtree(root) {
           if (line.speaker) rows.push({ speaker: line.speaker, text: line.text });
           else if (rows.length && line.text.trim()) {
             rows[rows.length - 1].text += (rows[rows.length - 1].text ? "\n" : "") + line.text;
-          } else if (!rows.length && line.text.trim()) rows.push({ speaker: "", text: line.text });
+          } else if (!rows.length && line.text.trim()) {
+            rows.push({ speaker: "", text: line.text });
+          }
         });
 
         return rows.map((row) => row.speaker

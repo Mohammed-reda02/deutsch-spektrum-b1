@@ -2422,41 +2422,37 @@ function normalizeMixedDirectionSubtree(root) {
       function renderDialogueSpeakerText(rawText) {
         const source = String(rawText ?? "");
         const lines = source.split(/\r?\n/);
-        const speakerPattern = /^\s*(?:(Person\s+)?([AB]))(?:\s*\(([^)]*)\))?\s*:\s*(.*)$/i;
-        const aliases = { A: "Anna", B: "Peter" };
+        const speakerPattern = /^\s*(?:(?:Person\s+)?([AB]))(?:\s*\(([^)]*)\))?\s*:\s*(.*)$/i;
+        const names = { A: "Anna", B: "Peter" };
 
-        // Learn explicit names/roles from the first labeled lines, then reuse
-        // them for every later A:/B: turn in the same dialogue.
+        // Use a supplied name/role consistently for all later turns.
         lines.forEach((line) => {
           const match = line.match(speakerPattern);
-          if (!match || !match[3]) return;
-          const key = match[2].toUpperCase();
-          const detail = match[3].trim();
-          if (/^[\p{L}][\p{L} .'-]{0,30}$/u.test(detail)) aliases[key] = detail;
+          if (!match || !match[2]) return;
+          const detail = match[2].trim();
+          if (/^[\p{L}][\p{L} .'-]{0,30}$/u.test(detail)) {
+            names[match[1].toUpperCase()] = detail;
+          }
         });
 
         const parsed = lines.map((line) => {
           const match = line.match(speakerPattern);
           if (!match) return { speaker: "", text: line };
-          const key = match[2].toUpperCase();
-          return { speaker: aliases[key] + ":", text: match[4] };
+          const key = match[1].toUpperCase();
+          return { speaker: names[key] + ":", text: match[3] };
         });
-        const labeledCount = parsed.filter((line) => line.speaker).length;
-        if (labeledCount < 2) return escapeB1Html(source);
+        if (parsed.filter((line) => line.speaker).length < 2) return escapeB1Html(source);
 
         const rows = [];
         parsed.forEach((line) => {
-          if (line.speaker) {
-            rows.push({ speaker: line.speaker, text: line.text });
-          } else if (rows.length && line.text.trim()) {
-            rows[rows.length - 1].text += (rows[rows.length - 1].text ? "\\n" : "") + line.text;
-          } else if (!rows.length && line.text.trim()) {
-            rows.push({ speaker: "", text: line.text });
-          }
+          if (line.speaker) rows.push({ speaker: line.speaker, text: line.text });
+          else if (rows.length && line.text.trim()) {
+            rows[rows.length - 1].text += (rows[rows.length - 1].text ? "\n" : "") + line.text;
+          } else if (!rows.length && line.text.trim()) rows.push({ speaker: "", text: line.text });
         });
 
         return rows.map((row) => row.speaker
-          ? '<div class="dialogue-speaker-row"><span class="dialogue-speaker-label font-extrabold text-amber-700 dark:text-amber-300" style="font-family: &quot;ADLaM Display&quot;, cursive;">' +
+          ? '<div class="dialogue-speaker-row"><span class="dialogue-speaker-label font-extrabold text-amber-700 dark:text-amber-300">' +
             escapeB1Html(row.speaker) +
             '</span><span class="dialogue-speaker-line">' + escapeB1Html(row.text) + '</span></div>'
           : '<div class="dialogue-speaker-plain">' + escapeB1Html(row.text) + '</div>'

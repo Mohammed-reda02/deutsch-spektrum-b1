@@ -1071,12 +1071,21 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 /* Dialogue speaker rows: keep the speaker label in its own fixed column. */
 .dialogue-speaker-row {
   display: grid;
-  grid-template-columns: minmax(6rem, 9rem) minmax(0, 1fr);
+  grid-template-columns: max-content minmax(0, 1fr);
   align-items: start;
-  column-gap: .75rem;
-  padding: .2rem 0;
+  column-gap: .65rem;
+  padding: .35rem 0;
   min-width: 0;
 }
+.dialogue-speaker-label {
+  display: block;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-weight: 800;
+}
+.dialogue-speaker-a { color: #b45309; font-family: "ADLaM Display", sans-serif; }
+.dialogue-speaker-b { color: #2563eb; font-family: "ADLaM Display", sans-serif; }
 .dialogue-speaker-label {
   display: block;
   min-width: 0;
@@ -1098,15 +1107,15 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   white-space: pre-wrap;
 }
 @media (max-width: 480px) {
-  .dialogue-speaker-row {
-    grid-template-columns: minmax(4.5rem, 6rem) minmax(0, 1fr);
-    column-gap: .5rem;
+   .dialogue-speaker-row {
+    grid-template-columns: max-content minmax(0, 1fr);
+    column-gap: .45rem;
   }
 }
 @media print {
-  .dialogue-speaker-row {
-    grid-template-columns: 22mm minmax(0, 1fr);
-    column-gap: 3mm;
+   .dialogue-speaker-row {
+    grid-template-columns: max-content minmax(0, 1fr);
+    column-gap: 2.5mm;
     break-inside: avoid-page;
     page-break-inside: avoid;
   }

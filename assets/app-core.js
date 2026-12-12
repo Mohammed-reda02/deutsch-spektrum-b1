@@ -2454,8 +2454,8 @@ function normalizeMixedDirectionSubtree(root) {
           }
         });
 
-        return rows.map((row) => row.speaker
-          ? '<div class="dialogue-speaker-row"><span class="dialogue-speaker-label font-extrabold text-amber-700 dark:text-amber-300">' +
+        return rows.map((row, index) => row.speaker
+          ? '<div class="dialogue-speaker-row"><span class="dialogue-speaker-label dialogue-speaker-' + (index % 2 === 0 ? "a" : "b") + ' font-extrabold">' +
             escapeB1Html(row.speaker) +
             '</span><span class="dialogue-speaker-line">' + escapeB1Html(row.text) + '</span></div>'
           : '<div class="dialogue-speaker-plain">' + escapeB1Html(row.text) + '</div>'

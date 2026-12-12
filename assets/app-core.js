@@ -2422,9 +2422,24 @@ function normalizeMixedDirectionSubtree(root) {
       function renderDialogueSpeakerText(rawText) {
         const source = String(rawText ?? "");
         const lines = source.split(/\r?\n/);
+        const speakerPattern = /^\s*(?:(Person\s+)?([AB]))(?:\s*\(([^)]*)\))?\s*:\s*(.*)$/i;
+        const aliases = { A: "Anna", B: "Peter" };
+
+        // Learn explicit names/roles from the first labeled lines, then reuse
+        // them for every later A:/B: turn in the same dialogue.
+        lines.forEach((line) => {
+          const match = line.match(speakerPattern);
+          if (!match || !match[3]) return;
+          const key = match[2].toUpperCase();
+          const detail = match[3].trim();
+          if (/^[\p{L}][\p{L} .'-]{0,30}$/u.test(detail)) aliases[key] = detail;
+        });
+
         const parsed = lines.map((line) => {
-          const match = line.match(/^\s*([^:\n]{1,48}:)\s*(.*)$/);
-          return match ? { speaker: match[1], text: match[2] } : { speaker: "", text: line };
+          const match = line.match(speakerPattern);
+          if (!match) return { speaker: "", text: line };
+          const key = match[2].toUpperCase();
+          return { speaker: aliases[key] + ":", text: match[4] };
         });
         const labeledCount = parsed.filter((line) => line.speaker).length;
         if (labeledCount < 2) return escapeB1Html(source);
@@ -2432,10 +2447,7 @@ function normalizeMixedDirectionSubtree(root) {
         const rows = [];
         parsed.forEach((line) => {
           if (line.speaker) {
-            const rawSpeaker = line.speaker.trim();
-            const displaySpeaker = /^A:$/i.test(rawSpeaker) ? "Anna:" :
-              /^B:$/i.test(rawSpeaker) ? "Peter:" : line.speaker;
-            rows.push({ speaker: displaySpeaker, text: line.text });
+            rows.push({ speaker: line.speaker, text: line.text });
           } else if (rows.length && line.text.trim()) {
             rows[rows.length - 1].text += (rows[rows.length - 1].text ? "\\n" : "") + line.text;
           } else if (!rows.length && line.text.trim()) {

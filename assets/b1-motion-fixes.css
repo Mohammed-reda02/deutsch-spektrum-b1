@@ -195,52 +195,9 @@ html.sp-theme-changing * {
 }
 
 
-/* B1 RESULT STATE SPECIFICITY FIX
-   The existing theme stylesheet gives #contentViewport quiz buttons and
-   white cards higher-specificity !important rules. These focused selectors
-   ensure the intended feedback colors win without changing unanswered UI. */
-#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct {
-  background:#15803D !important;
-  border-color:#15803D !important;
-  color:#FFFFFF !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong {
-  background:#DC2626 !important;
-  border-color:#DC2626 !important;
-  color:#FFFFFF !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct .quiz-option-icon {
-  color:#15803D !important;
-}
-#contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong .quiz-option-icon {
-  color:#DC2626 !important;
-}
-#contentViewport [data-quiz-question].quiz-result-correct {
-  background-color:rgba(220,252,231,.42) !important;
-  border-color:rgba(34,197,94,.78) !important;
-}
-#contentViewport [data-quiz-question].quiz-result-wrong {
-  background-color:rgba(254,226,226,.42) !important;
-  border-color:rgba(239,68,68,.78) !important;
-}
-.dark #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-correct {
-  background:#15803D !important;
-  border-color:#15803D !important;
-  color:#FFFFFF !important;
-}
-.dark #contentViewport button[onclick^="answerQuizQuestion("].quiz-option-wrong {
-  background:#B91C1C !important;
-  border-color:#B91C1C !important;
-  color:#FFFFFF !important;
-}
-.dark #contentViewport [data-quiz-question].quiz-result-correct {
-  background-color:rgba(20,83,45,.2) !important;
-  border-color:rgba(34,197,94,.65) !important;
-}
-.dark #contentViewport [data-quiz-question].quiz-result-wrong {
-  background-color:rgba(127,29,29,.2) !important;
-  border-color:rgba(239,68,68,.65) !important;
-}
+/* Quiz result colors and surfaces are owned by spektrum-redesign.css.
+   Keep this file limited to animation and transition behavior. */
+
 
 /* B1 palette cleanup: remove any inherited wine surface behind the white
    grammar cards without changing the cards or their educational inner panels. */

@@ -1234,3 +1234,75 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 
 /* Keep the printed A1 sheet itself white in both Paged.js preview and print output. */
 
+
+
+/* Final responsive sizing: allocate only the width each language line needs. */
+.grammar-example-pair {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: baseline !important;
+  justify-content: space-between;
+  column-gap: 1rem !important;
+  row-gap: .35rem !important;
+}
+.grammar-example-pair > .grammar-example-de,
+.grammar-example-pair > .grammar-example-ar {
+  flex: 0 1 auto !important;
+  width: fit-content !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  white-space: normal !important;
+  margin-top: 0 !important;
+}
+.grammar-example-pair > .grammar-example-de {
+  text-align: left;
+}
+.grammar-example-pair > .grammar-example-ar {
+  text-align: right;
+}
+
+/* Speaker column follows the actual label width instead of reserving a wide blank column. */
+.dialogue-speaker-row {
+  grid-template-columns: fit-content(7rem) minmax(0, 1fr) !important;
+  column-gap: .4rem !important;
+}
+.dialogue-speaker-label {
+  max-width: 7rem;
+}
+@media (max-width: 480px) {
+  .dialogue-speaker-row {
+    grid-template-columns: fit-content(5.25rem) minmax(0, 1fr) !important;
+    column-gap: .3rem !important;
+  }
+}
+@media print {
+  .dialogue-speaker-row {
+    grid-template-columns: fit-content(17mm) minmax(0, 1fr) !important;
+    column-gap: 1.5mm !important;
+  }
+}
+
+/* Keep each Redemittel heading, translation and example together on one printed page. */
+@media print {
+  #printContent .chapter-redemittel-section-heading,
+  #printContent .chapter-redemittel-item,
+  #printContent .chapter-redemittel-item > .flex,
+  #printContent .chapter-redemittel-title,
+  #printContent .chapter-redemittel-translation,
+  #printContent .chapter-redemittel-example {
+    break-inside: avoid-page !important;
+    page-break-inside: avoid !important;
+  }
+  #printContent .chapter-redemittel-section-heading {
+    break-after: avoid-page !important;
+    page-break-after: avoid !important;
+  }
+  #printContent .chapter-redemittel-section-heading + .grid,
+  #printContent .chapter-redemittel-section-heading + .grid > .chapter-redemittel-item:first-child {
+    break-before: avoid-page !important;
+    page-break-before: avoid !important;
+  }
+  #printContent .chapter-redemittel-item {
+    display: block !important;
+  }
+}

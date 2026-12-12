@@ -634,6 +634,7 @@
           // Compare only student progress fields. Firestore metadata such as
           // privacyConsent/updatedAt must not trigger a false conflict on every reload.
           const hasConflict = localMeaningful && cloudMeaningful &&
+            progressStamp(localData) >= progressStamp(cloudData) &&
             JSON.stringify(progressComparable(localData)) !== JSON.stringify(progressComparable(cloudData));
           if (hasConflict) {
             const choice = await chooseProgressSource(localData, cloudData);

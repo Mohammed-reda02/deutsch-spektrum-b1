@@ -35,7 +35,10 @@ html.sp-theme-changing * {
 .quiz-option-result:disabled { opacity: 1; }
 
 .quiz-option-correct {
-transform: scale(1.035);
+  background: #15803d !important;
+  border-color: #15803d !important;
+  color: #fff !important;
+  transform: scale(1.035);
   transform-origin: center;
   animation: b1-answer-correct-pop 280ms cubic-bezier(.2,.8,.2,1) both;
   box-shadow: 0 7px 22px rgba(21,128,61,.3);
@@ -43,7 +46,10 @@ transform: scale(1.035);
 }
 
 .quiz-option-wrong {
-animation: b1-answer-shake 340ms ease-in-out both;
+  background: #dc2626 !important;
+  border-color: #dc2626 !important;
+  color: #fff !important;
+  animation: b1-answer-shake 340ms ease-in-out both;
 }
 
 .quiz-option-muted {
@@ -189,8 +195,9 @@ animation: b1-answer-shake 340ms ease-in-out both;
 }
 
 
-/* Quiz colors and geometry are owned exclusively by spektrum-redesign.css.
-   This file must contain motion only; no quiz state color overrides. */
+/* Quiz result colors and surfaces are owned by spektrum-redesign.css.
+   Keep this file limited to animation and transition behavior. */
+
 
 /* B1 palette cleanup: remove any inherited wine surface behind the white
    grammar cards without changing the cards or their educational inner panels. */
@@ -294,35 +301,6 @@ html.dark #redesignMobileMenu .redesign-index-link:hover {
   background:transparent !important;
   background-color:transparent !important;
   background-image:none !important;
-}
-
-
-/* Ocean Breeze final motion-layer compatibility: no independent palette. */
-html.dark #sidebarNav .redesign-section-submenu,
-html.dark #redesignMobileMenu .redesign-section-submenu,
-html.dark .redesign-section-submenu,
-html.dark #sidebarNav .redesign-chapter-group,
-html.dark #redesignMobileMenu .redesign-chapter-group,
-html.dark .redesign-chapter-group,
-html.dark #sidebarNav .redesign-exam-link,
-html.dark #redesignMobileMenu .redesign-exam-link,
-html.dark .redesign-exam-link {
-  background:var(--sp-dark-surface) !important;
-  background-color:var(--sp-dark-surface) !important;
-  border-color:var(--sp-dark-border) !important;
-  color:var(--sp-dark-text) !important;
-}
-html.dark #sidebarNav .redesign-section-submenu .redesign-index-link,
-html.dark #redesignMobileMenu .redesign-index-link,
-html.dark #sidebarNav .redesign-section-submenu .redesign-index-link-title {
-  background-color:transparent !important;
-  color:var(--sp-dark-text) !important;
-}
-html.dark #sidebarNav .redesign-section-submenu .redesign-exam-link,
-html.dark #redesignMobileMenu .redesign-exam-link {
-  background:var(--sp-dark-surface) !important;
-  border-color:var(--sp-dark-border) !important;
-  color:var(--sp-dark-text) !important;
 }
 
 
@@ -519,8 +497,8 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
 
 /* Markdown emphasis: **text** is rendered as bold in the project's theme accent. */
 #contentViewport .sp-markdown-bold {
-  color: var(--tertiary-mint, #4EA99B);
-  background: var(--structure-bg, rgba(78,169,155,.12));
+  color: var(--accent-gold, #D6A64B);
+  background: var(--accent-gold-soft, rgba(226,178,91,.14));
   font-weight: 850 !important;
   border-radius: .22em;
   padding: 0 .12em;
@@ -540,8 +518,8 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
 /* Dark, theme-matched emphasis. The translucent tint lets the real card surface
    show through instead of placing a pale sticker behind emphasized text. */
 #contentViewport .sp-markdown-bold {
-  color: #17665F !important;
-  background: rgba(23,102,95,.18) !important;
+  color: #89551A !important;
+  background: rgba(137,85,26,.18) !important;
   font-weight: 850 !important;
   border-radius: .2em;
   padding: 0 .12em;
@@ -550,37 +528,35 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
 }
 .dark #contentViewport .sp-markdown-bold,
 #contentViewport.dark .sp-markdown-bold {
-  color: color-mix(in srgb, #17665F 45%, white) !important;
-  background: color-mix(in srgb, #17665F 22%, transparent) !important;
+  color: color-mix(in srgb, #89551A 45%, white) !important;
+  background: color-mix(in srgb, #89551A 22%, transparent) !important;
 }
 
-/* Every lesson table: adapt type and cell padding to the available viewport.
-   Wrap only between words; never split a word or move a single letter to a
-   separate line. Fixed layout keeps the table inside the phone width. */
+/* Mobile lesson tables: let column widths follow their actual content.
+   Keep German words intact; wrap only at normal word boundaries. */
 #contentViewport table {
   width: 100% !important;
   max-width: 100% !important;
-  table-layout: fixed !important;
-  border-collapse: collapse;
-  font-size: clamp(9px, 2.65vw, 14px) !important;
+  table-layout: auto !important;
+  border-collapse: collapse !important;
+  font-size: clamp(9px, 2.5vw, 13px) !important;
 }
 #contentViewport table th,
 #contentViewport table td {
-  box-sizing: border-box;
+  box-sizing: border-box !important;
   min-width: 0 !important;
-  max-width: 100%;
-  padding: clamp(3px, 1.05vw, 10px) !important;
+  padding: clamp(3px, .8vw, 7px) !important;
   font-size: inherit !important;
-  line-height: 1.35 !important;
+  line-height: 1.25 !important;
   white-space: normal !important;
   word-break: normal !important;
   overflow-wrap: normal !important;
   hyphens: none !important;
-  vertical-align: top;
+  vertical-align: top !important;
 }
 #contentViewport table th *,
 #contentViewport table td * {
-  max-width: 100%;
+  max-width: 100% !important;
   word-break: normal !important;
   overflow-wrap: normal !important;
   hyphens: none !important;
@@ -594,48 +570,129 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
 }
 @media (max-width: 480px) {
   #contentViewport table {
-    font-size: clamp(8px, 2.5vw, 11px) !important;
+    font-size: 8px !important;
   }
   #contentViewport table th,
   #contentViewport table td {
-    padding: 3px 4px !important;
-    line-height: 1.28 !important;
+    padding: 2px 3px !important;
+    line-height: 1.2 !important;
   }
 }
+
+/* Print pagination: keep a section heading with the first content block
+   that follows it, without forcing the whole section onto one page. */
 @media print {
-  #contentViewport table {
+  #printContent h1,
+  #printContent h2,
+  #printContent h3,
+  #printContent h4,
+  #printContent h5,
+  #printContent h6,
+  #contentViewport h1,
+  #contentViewport h2,
+  #contentViewport h3,
+  #contentViewport h4,
+  #contentViewport h5,
+  #contentViewport h6,
+  #singleChapterPrintRoot h1,
+  #singleChapterPrintRoot h2,
+  #singleChapterPrintRoot h3,
+  #singleChapterPrintRoot h4,
+  #singleChapterPrintRoot h5,
+  #singleChapterPrintRoot h6 {
+    break-after: avoid-page !important;
+    page-break-after: avoid !important;
+  }
+  #printContent h4,
+  #contentViewport h4,
+  #singleChapterPrintRoot h4 {
+    orphans: 2 !important;
+    widows: 2 !important;
+  }
+}
+
+
+/* Unified lesson typography: keep the existing layout and table styling intact. */
+#contentViewport .grammar-rule-card .grammatikregel-box,
+#contentViewport .grammar-rule-card .grammar-explanation-card,
+#contentViewport .grammar-rule-card .grammar-explanation-card .mixed-content,
+#contentViewport .grammar-rule-card > .rule-shortcut-card,
+#contentViewport .grammar-rule-card > .rule-shortcut-card > div:last-child,
+#contentViewport .shortcut-card {
+  font-size: 1rem !important;
+  font-weight: 400 !important;
+}
+#contentViewport .grammar-rule-card .grammatikregel-box > span:first-child,
+#contentViewport .grammar-rule-card .grammar-explanation-card .grammar-explanation-label,
+#contentViewport .grammar-rule-card > .rule-shortcut-card > div:first-child {
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+}
+#contentViewport .grammar-rule-card .grammatikregel-box .grammar-de-example {
+  font-weight: 600 !important;
+}
+#contentViewport .grammar-example-pair .grammar-example-de,
+#contentViewport .grammar-example-pair .grammar-example-ar {
+  font-size: 1rem !important;
+  line-height: 1.6 !important;
+}
+
+/* Print typography is deliberately scoped to print roots only. */
+@media print {
+  #printContent .grammar-rule-card .grammatikregel-box,
+  #singleChapterPrintRoot .grammar-rule-card .grammatikregel-box,
+  #printContent .grammar-rule-card .grammatikregel-box > span:first-child,
+  #singleChapterPrintRoot .grammar-rule-card .grammatikregel-box > span:first-child {
     font-size: 10pt !important;
   }
-  #contentViewport table th,
-  #contentViewport table td {
-    padding: 5pt !important;
+  #printContent .grammar-example-pair,
+  #singleChapterPrintRoot .grammar-example-pair {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: flex-start !important;
+    gap: 10pt !important;
+  }
+  #printContent .grammar-example-pair > .grammar-example-de,
+  #printContent .grammar-example-pair > .grammar-example-ar,
+  #singleChapterPrintRoot .grammar-example-pair > .grammar-example-de,
+  #singleChapterPrintRoot .grammar-example-pair > .grammar-example-ar {
+    box-sizing: border-box !important;
+    flex: 1 1 45% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    font-size: 10pt !important;
+    line-height: 1.45 !important;
+    overflow-wrap: break-word !important;
+  }
+  #printContent .grammar-example-pair > .grammar-example-de,
+  #singleChapterPrintRoot .grammar-example-pair > .grammar-example-de {
+    font-weight: 600 !important;
+  }
+  #printContent .grammar-example-pair > .grammar-example-ar,
+  #singleChapterPrintRoot .grammar-example-pair > .grammar-example-ar {
+    font-weight: 400 !important;
   }
 }
 
 
-/* Use the already-loaded ADLaM Display font for all Markdown-bold emphasis. */
-#contentViewport .sp-markdown-bold {
-  font-family: "ADLaM Display", "Cairo", sans-serif !important;
-  font-weight: 700 !important;
-  font-synthesis: weight;
-}
-
-
-/* Acknowledge a completed chapter locally without replaying page navigation. */
-.progress-chapter-complete {
-  animation: b1-progress-complete-shake 420ms ease-out both;
-  transform-origin: center;
-}
-
-@keyframes b1-progress-complete-shake {
-  0% { transform: translateX(0) scale(1); }
-  18% { transform: translateX(-2px) scale(1.006); }
-  36% { transform: translateX(2px) scale(1.006); }
-  54% { transform: translateX(-1.5px) scale(1.003); }
-  72% { transform: translateX(1.5px) scale(1.003); }
-  100% { transform: translateX(0) scale(1); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .progress-chapter-complete { animation: none !important; }
+/* Restore the original ADLaM Display assignments; standalone German remains Inter. */
+#contentViewport .grammar-rule-card .grammatikregel-box .grammar-de-example,
+#printContent .grammar-rule-card .grammatikregel-box .grammar-de-example,
+#singleChapterPrintRoot .grammar-rule-card .grammatikregel-box .grammar-de-example,
+#contentViewport .grammar-rule-card .mixed-content .mixed-ltr,
+#printContent .grammar-rule-card .mixed-content .mixed-ltr,
+#singleChapterPrintRoot .grammar-rule-card .mixed-content .mixed-ltr,
+#contentViewport .grammar-rule-card .mixed-content bdi[dir="ltr"],
+#printContent .grammar-rule-card .mixed-content bdi[dir="ltr"],
+#singleChapterPrintRoot .grammar-rule-card .mixed-content bdi[dir="ltr"],
+#contentViewport .grammar-rule-card .ar-text .mixed-ltr,
+#printContent .grammar-rule-card .ar-text .mixed-ltr,
+#singleChapterPrintRoot .grammar-rule-card .ar-text .mixed-ltr,
+#contentViewport .grammar-rule-card .ar-text [lang="de"],
+#printContent .grammar-rule-card .ar-text [lang="de"],
+#singleChapterPrintRoot .grammar-rule-card .ar-text [lang="de"] {
+  font-family: "ADLaM Display", cursive !important;
+  direction: ltr !important;
+  unicode-bidi: isolate !important;
 }

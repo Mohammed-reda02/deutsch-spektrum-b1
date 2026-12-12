@@ -1,0 +1,215 @@
+/* B1 Ocean Breeze — palette tokens plus color-only component corrections.
+   Shared layout, component geometry and states come from the A2 reference stylesheet.
+   Keep this file free of layout and spacing overrides. */
+:root {
+  color-scheme: light;
+
+  --primary-ocean: #0b3d91;
+  --secondary-sky: #3ba7f2;
+  --tertiary-mint: #7fe7d6;
+  --site-bg: #e8f6ff;
+  --card-bg: #ffffff;
+  --border-color: #d1e5f7;
+
+  --rule-bg: #e3f2fd;
+  --rule-border: #3ba7f2;
+  --rule-text: #0b3d91;
+  --explain-bg: #fff9c4;
+  --explain-border: #f59e0b;
+  --explain-text: #78350f;
+  --structure-bg: #e6f4ea;
+  --structure-border: #10b981;
+  --structure-text: #064e3b;
+  --badge-red-bg: #ffeeea;
+  --badge-red-border: #ef4444;
+  --badge-red-text: #991b1b;
+
+  --text-main: #051b40;
+  --text-muted: #5c7ca6;
+  --dark-primary-ocean: #0f2b5b;
+  --dark-secondary-sky: #3ba7f2;
+  --dark-tertiary-mint: #7fe7d6;
+  --dark-site-bg: #0b132b;
+  --dark-card-bg: #1c2541;
+  --dark-border-color: #2a3759;
+  --dark-rule-bg: #132e4f;
+  --dark-rule-border: #3ba7f2;
+  --dark-rule-text: #e0f2fe;
+  --dark-explain-bg: #332a15;
+  --dark-explain-border: #f59e0b;
+  --dark-explain-text: #fef3c7;
+  --dark-structure-bg: #123324;
+  --dark-structure-border: #10b981;
+  --dark-structure-text: #d1fae5;
+  --dark-badge-red-bg: #3b181a;
+  --dark-badge-red-border: #f87171;
+  --dark-badge-red-text: #fecaca;
+  --dark-text-main: #f1f5f9;
+  --dark-text-muted: #94a3b8;
+
+  /* Semantic aliases consumed by the shared A2 stylesheet. */
+  --header-bg: var(--primary-ocean);
+  --banner-bg: var(--primary-ocean);
+  --accent-gold: var(--tertiary-mint);
+  --accent-gold-hover: var(--secondary-sky);
+  --rule-text-color: var(--rule-text);
+  --explain-text-color: var(--explain-text);
+  --structure-text-color: var(--structure-text);
+  --badge-pink-bg: var(--badge-red-bg);
+  --badge-pink-text: var(--badge-red-text);
+  --ui-border: var(--border-color);
+
+  --dark-header-bg: var(--dark-primary-ocean);
+  --dark-banner-bg: var(--dark-primary-ocean);
+  --dark-accent-gold: var(--dark-tertiary-mint);
+  --dark-accent-gold-hover: var(--dark-secondary-sky);
+  --dark-badge-pink-bg: var(--dark-badge-red-bg);
+  --dark-badge-pink-text: var(--dark-badge-red-text);
+  --dark-ui-border: var(--dark-border-color);
+
+  /* Backwards-compatible aliases used by the shared redesign layer. */
+  --sp-primary: var(--primary-ocean);
+  --sp-secondary: var(--secondary-sky);
+  --sp-accent: var(--tertiary-mint);
+  --sp-premium: var(--tertiary-mint);
+  --sp-page: var(--site-bg);
+  --sp-surface: var(--card-bg);
+  --sp-text: var(--text-main);
+  --sp-primary-soft: var(--rule-bg);
+  --sp-secondary-soft: var(--structure-bg);
+  --sp-accent-soft: var(--badge-red-bg);
+  --sp-border: var(--border-color);
+  --sp-dark-primary: var(--dark-primary-ocean);
+  --sp-dark-secondary: var(--dark-secondary-sky);
+  --sp-dark-accent: var(--dark-tertiary-mint);
+  --sp-dark-premium: var(--dark-tertiary-mint);
+  --sp-dark-page: var(--dark-site-bg);
+  --sp-dark-surface: var(--dark-card-bg);
+  --sp-dark-text: var(--dark-text-main);
+  --sp-dark-primary-soft: var(--dark-rule-bg);
+  --sp-dark-secondary-soft: var(--dark-structure-bg);
+  --sp-dark-accent-soft: var(--dark-badge-red-bg);
+  --sp-dark-border: var(--dark-border-color);
+  --sp-wine: var(--primary-ocean);
+  --sp-crimson: var(--secondary-sky);
+  --sp-coral: var(--badge-red-text);
+  --sp-bright: var(--dark-primary-ocean);
+  --sp-light: #ffffff;
+  --sp-pink: var(--badge-red-bg);
+  --sp-paper: var(--site-bg);
+  --sp-ink: var(--text-main);
+  --sp-dark-bg: var(--dark-site-bg);
+  --sp-dark-surface-raised: #263454;
+  --sp-reading-ivory: var(--site-bg);
+  --sp-reading-white: var(--card-bg);
+  --sp-reading-ink: var(--text-main);
+  --sp-accent-green: var(--structure-border);
+  --sp-accent-green-soft: var(--structure-bg);
+  --sp-accent-green-border: var(--border-color);
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+
+/* Color-only corrections for hard-coded palette values in the shared A2 base.
+   These rules intentionally change colors only; layout and component geometry
+   remain owned by assets/spektrum-redesign.css. */
+header.no-print {
+  box-shadow: 0 8px 28px rgba(11, 61, 145, .18) !important;
+}
+#globalSearchInput {
+  background: rgba(5, 27, 64, .48) !important;
+  border-color: rgba(127, 231, 214, .36) !important;
+}
+#contentViewport .chapter-hero,
+#contentViewport .lesson-hero,
+#contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
+  background: linear-gradient(112deg, #0b3d91 0%, #1768b5 62%, #3ba7f2 100%) !important;
+  border-color: rgba(127, 231, 214, .52) !important;
+}
+#contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
+  background-color: var(--primary-ocean) !important;
+  background-image: linear-gradient(112deg, #0b3d91 0%, #1768b5 58%, #3ba7f2 100%) !important;
+  border-color: rgba(127, 231, 214, .48) !important;
+}
+#contentViewport > .space-y-6 > div[class*="bg-gradient-"] > div > div > span.bg-amber-400,
+#contentViewport > .space-y-6 > div[class*="bg-gradient-"] > span.bg-amber-400 {
+  background: var(--tertiary-mint) !important;
+  color: var(--primary-ocean) !important;
+  -webkit-text-fill-color: var(--primary-ocean) !important;
+}
+#contentViewport > .space-y-6 > div[class*="bg-gradient-"] .bg-amber-400\/20 {
+  background: rgba(127, 231, 214, .17) !important;
+  border-color: rgba(127, 231, 214, .48) !important;
+}
+#contentViewport .chapter-metric-dialogues {
+  background: #e8f6ff !important;
+  color: #164a78 !important;
+  border-color: #7bbce8 !important;
+}
+#contentViewport .chapter-index-action:hover {
+  background: var(--secondary-sky) !important;
+  border-color: var(--secondary-sky) !important;
+}
+
+.dark header.no-print {
+  box-shadow: 0 8px 28px rgba(3, 12, 35, .3) !important;
+}
+.dark #globalSearchInput {
+  background: rgba(5, 19, 43, .55) !important;
+  border-color: rgba(127, 231, 214, .3) !important;
+}
+.dark #contentViewport .book-page.chapter-hero,
+.dark #contentViewport .book-page.lesson-hero {
+  background: linear-gradient(112deg, #0b132b 0%, #0f2b5b 54%, #17427d 100%) !important;
+  border-color: rgba(127, 231, 214, .38) !important;
+}
+.dark #contentViewport .chapter-hero,
+.dark #contentViewport .lesson-hero,
+.dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
+  background: linear-gradient(112deg, #0b132b 0%, #0f2b5b 62%, #17427d 100%) !important;
+  border-color: rgba(127, 231, 214, .42) !important;
+}
+.dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] {
+  background-color: var(--dark-primary-ocean) !important;
+  background-image: linear-gradient(112deg, #0b132b 0%, #0f2b5b 58%, #17427d 100%) !important;
+  border-color: rgba(127, 231, 214, .4) !important;
+}
+.dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > div > div > span.bg-amber-400,
+.dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] > span.bg-amber-400 {
+  background: var(--dark-tertiary-mint) !important;
+  color: var(--dark-primary-ocean) !important;
+  -webkit-text-fill-color: var(--dark-primary-ocean) !important;
+}
+.dark #contentViewport > .space-y-6 > div[class*="bg-gradient-"] .bg-amber-400\/20 {
+  background: rgba(127, 231, 214, .14) !important;
+  border-color: rgba(127, 231, 214, .42) !important;
+}
+.dark #contentViewport .lesson-hero .lesson-hero-kicker {
+  background: rgba(15, 43, 91, .35) !important;
+  border-color: rgba(127, 231, 214, .38) !important;
+}
+.dark #contentViewport button[class*="bg-emerald-600"],
+.dark #contentViewport button[class*="bg-teal-600"],
+.dark #contentViewport button[class*="bg-purple-700"] {
+  color: var(--dark-primary-ocean) !important;
+}
+.dark #contentViewport .chapter-index-action:hover {
+  background: var(--dark-rule-bg) !important;
+}
+.dark #contentViewport .chapter-metric-dialogues {
+  background: #142b46 !important;
+  color: #dbeafe !important;
+  border-color: #5aaee8 !important;
+}
+html.dark #mainWorkspace,
+html.dark #mainContentShell,
+html.dark #mainContentArea,
+html.dark #contentViewport,
+html.dark #contentViewport > .space-y-6 {
+  background: var(--dark-site-bg) !important;
+  background-color: var(--dark-site-bg) !important;
+  background-image: none !important;
+}

@@ -1,0 +1,4194 @@
+      const STORAGE_KEY = SITE_CONFIG.ID + "_BOOK";
+      const EDITED_HTML_CHAPS_KEY = SITE_CONFIG.ID + "_HTML";
+      const QUIZ_STORAGE_KEY = SITE_CONFIG.ID + "_QUIZ";
+      const SHORTCUTS_STORAGE_KEY = SITE_CONFIG.ID + "_SHORTCUTS";
+      const INITIAL_SHORTCUTS_BANK = /*SHORTCUTS_START*/ {
+        general: [],
+      }; /*SHORTCUTS_END*/
+      let shortcutsBank = { general: [] };
+      let shortcutsTab = "general";
+      let shortcutsChapterFilter = "ALL";
+
+      const INITIAL_BOOK_DATA = /*BOOK_START*/ []; /*BOOK_END*/
+      const INITIAL_QUIZ_BANK = /*QUIZ_START*/ {}; /*QUIZ_END*/
+
+      let bookData = [];
+      let customChapterHTML = {};
+      let quizBank = {};
+      let currentViewMode = "home";
+      let currentChapterId = "k1";
+      let isChapterIndexView = true;
+      let appendixFilter = "ALL";
+
+      // Persist the authenticated student's current page and reading position.
+      const NAV_STATE_KEY = SITE_CONFIG.ID + "_NAVIGATION_STATE";
+
+      function saveNavigationState() {
+        const scroller = document.getElementById("mainContentArea");
+        try {
+          localStorage.setItem(
+            NAV_STATE_KEY,
+            JSON.stringify({
+              view: currentViewMode,
+              chapter: currentChapterId,
+              chapterIndex: !!isChapterIndexView,
+              quizChapter: selectedQuizChapter,
+              scrollTop: scroller ? scroller.scrollTop : 0,
+            }),
+          );
+        } catch (e) {}
+      }
+
+      function restoreNavigationState() {
+        let saved = null;
+        try {
+          saved = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
+        } catch (e) {}
+        try {
+          const lastExamKey = localStorage.getItem(EXAM_LAST_KEY);
+          const validExamKey = lastExamKey === "ALL" || /^MODEL_[1-5]$/.test(lastExamKey || "") || (Array.isArray(bookData) && bookData.some((chapter) => String(chapter.id) === String(lastExamKey)));
+          if (validExamKey && (!saved || saved.view !== "progress")) saved = { ...(saved || {}), view: "quiz", quizChapter: lastExamKey };
+        } catch (e) {}
+
+        const allowedViews = [
+          "home",
+          "book",
+          "appendix",
+          "dialogues",
+          "quiz",
+          "shortcuts",
+          "progress",
+        ];
+        if (!saved || !allowedViews.includes(saved.view)) {
+          switchViewMode("home");
+          return;
+        }
+
+        const chapterExists = (id) =>
+          Array.isArray(bookData) &&
+          bookData.some((chapter) => String(chapter.id) === String(id));
+
+        currentChapterId = chapterExists(saved.chapter)
+          ? saved.chapter
+          : bookData[0]?.id || "k1";
+        const quizExists = (id) => id === "ALL" || /^MODEL_[1-5]$/.test(String(id || "")) || chapterExists(id);
+        selectedQuizChapter = quizExists(saved.quizChapter) ? saved.quizChapter : currentChapterId;
+        isChapterIndexView = saved.chapterIndex !== false;
+
+        switchViewMode(
+          saved.view,
+          saved.view === "book" && !isChapterIndexView,
+        );
+
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            const scroller = document.getElementById("mainContentArea");
+            if (scroller) {
+              scroller.scrollTop = Math.max(0, Number(saved.scrollTop) || 0);
+            }
+          });
+        });
+      }
+      let isEditMode = false;
+      let editingContentTarget = null;
+
+      let selectedQuizChapter = "k1";
+      let activeQuizQuestions = [];
+      let userQuizAnswers = {};
+      let quizFilterWrongOnly = false;
+
+      const GH_CONFIG = {
+        OWNER: "Mohammed-reda02",
+        REPO: "deutsch-spektrum-b1",
+        BRANCH: "v2",
+      };
+
+      const GH_META = {
+        book: {},
+        bookArrayPath: null,
+        quiz: {},
+        quizAllPath: null,
+        shortcuts: {},
+        shortcutsAllPath: null,
+        shas: {},
+        originals: {},
+      };
+
+      function ghFormatChapterPayload(ch) {
+        const obj = { ...ch };
+        if (customChapterHTML[ch.id]) obj.customHtml = customChapterHTML[ch.id];
+        else delete obj.customHtml;
+        return obj;
+      }
+
+      function ghFormatQuizPayload(chId) {
+        const list = quizBank[chId] || [];
+        const meta = GH_META.quiz[chId];
+        if (meta && meta.format === "object_questions") {
+          return {
+            ...(meta.extra || {}),
+            id: meta.origId || chId,
+            questions: list,
+          };
+        }
+        if (meta && meta.format === "map") {
+          return { [meta.origKey || chId]: list };
+        }
+        return list;
+      }
+
+      const GH_CACHE_KEY = SITE_CONFIG.ID + "_GH_FAST_CACHE";
+
+      function hydrateFromCache() {
+        try {
+          const raw = localStorage.getItem(GH_CACHE_KEY);
+          if (!raw) return false;
+          const cache = JSON.parse(raw);
+          if (
+            !cache ||
+            !Array.isArray(cache.bookData) ||
+            cache.bookData.length === 0
+          )
+            return false;
+          bookData = cache.bookData;
+          quizBank = cache.quizBank || {};
+          shortcutsBank = cache.shortcutsBank || { general: [] };
+          if (!Array.isArray(shortcutsBank.general)) shortcutsBank.general = [];
+          customChapterHTML = cache.customChapterHTML || {};
+          if (cache.meta) Object.assign(GH_META, cache.meta);
+          return true;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      async function loadBookData() {
+        const encodePath = (p) =>
+          p.split("/").map(encodeURIComponent).join("/");
+        const extractChapId = (filename) => {
+          const m = filename.match(/k\s*(\d+)/i);
+          return m ? "k" + parseInt(m[1], 10) : null;
+        };
+        const sortChapters = (arr) => {
+          arr.sort((a, b) => {
+            const na = parseInt((a.id || "").replace(/\D/g, ""), 10) || 999;
+            const nb = parseInt((b.id || "").replace(/\D/g, ""), 10) || 999;
+            return na - nb;
+          });
+        };
+
+        async function fetchDirectJson(path) {
+          const urls = [
+            `./${encodePath(path)}`,
+            `https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${encodePath(path)}`,
+          ];
+          for (const u of urls) {
+            try {
+              // Revalidate cached files instead of forcing a unique URL on every load.
+              const r = await fetch(u, { cache: "no-cache" });
+              if (!r.ok) continue;
+              return await r.json();
+            } catch (e) {
+              console.error("Error loading/parsing", path, e);
+            }
+          }
+          return null;
+        }
+
+        // Keep the currently displayed cache intact while network requests are pending.
+        // Replace it only after all primary payloads have been fetched.
+        // 1. تحميل الدروس مباشرةً من data/book/Kapitel.json
+        const bookPath = "data/book/Kapitel.json";
+        const quizPath = "data/quiz/Fragen.json";
+        const shortcutsPath = "data/shortcuts/shortcuts.json";
+        // These independent payloads load concurrently to reduce startup wait.
+        const [bookJson, quizJson, directSc] = await Promise.all([
+          fetchDirectJson(bookPath),
+          fetchDirectJson(quizPath),
+          fetchDirectJson(shortcutsPath),
+        ]);
+
+        // Never replace a valid cached snapshot with an empty/failed response.
+        if (!bookJson || (Array.isArray(bookJson) && bookJson.length === 0)) {
+          return false;
+        }
+
+        // Start a clean network snapshot only after requests finish, so cached
+        // content remains visible throughout background refresh.
+        bookData = [];
+        quizBank = {};
+        shortcutsBank = { general: [] };
+        customChapterHTML = {};
+        GH_META.book = {};
+        GH_META.bookArrayPath = null;
+        GH_META.quiz = {};
+        GH_META.quizAllPath = null;
+        GH_META.shortcuts = {};
+        GH_META.shortcutsAllPath = null;
+        GH_META.shas = {};
+        GH_META.originals = {};
+
+        if (bookJson) {
+          const isArr = Array.isArray(bookJson);
+          if (isArr) GH_META.bookArrayPath = bookPath;
+          const items = isArr ? bookJson : [bookJson];
+          items.forEach((item, idx) => {
+            if (!item || typeof item !== "object") return;
+            const chapId = (item.id || `k${idx + 1}`).toLowerCase();
+            const chapNum = parseInt(chapId.replace(/\D/g, ""), 10) || idx + 1;
+            const newChap = {
+              id: chapId,
+              code: item.code || `K${chapNum}`,
+              titleDe: item.titleDe || `Kapitel ${chapNum}`,
+              titleAr: item.titleAr || "",
+              curriculumTopics: item.curriculumTopics || "",
+              introAr: item.introAr || "",
+              rules: Array.isArray(item.rules) ? item.rules : [],
+              dialogues: Array.isArray(item.dialogues) ? item.dialogues : [],
+              structures: Array.isArray(item.structures) ? item.structures : [],
+            };
+            if (item.customHtml) customChapterHTML[chapId] = item.customHtml;
+            const existingIdx = bookData.findIndex((c) => c.id === chapId);
+            if (existingIdx > -1) bookData[existingIdx] = newChap;
+            else bookData.push(newChap);
+
+            const incomingQ = item.questions || item.quiz || [];
+            if (Array.isArray(incomingQ) && incomingQ.length > 0) {
+              if (!quizBank[chapId]) quizBank[chapId] = [];
+              quizBank[chapId].push(...incomingQ);
+            }
+          });
+          sortChapters(bookData);
+          if (GH_META.bookArrayPath) {
+            GH_META.originals[GH_META.bookArrayPath] = JSON.stringify(
+              bookData.map(ghFormatChapterPayload),
+              null,
+              2,
+            );
+          }
+        }
+
+        // 2. تحميل الأسئلة مباشرةً من data/quiz/Fragen.json
+        if (quizJson) {
+          GH_META.quizAllPath = quizPath;
+          const ingestQuizObj = (obj) => {
+            if (!obj || typeof obj !== "object") return;
+            if (Array.isArray(obj.questions)) {
+              const targetId = (obj.id || obj.code || "k1")
+                .toString()
+                .toLowerCase();
+              if (!quizBank[targetId]) quizBank[targetId] = [];
+              quizBank[targetId].push(...obj.questions);
+              return;
+            }
+            Object.keys(obj).forEach((k) => {
+              if (Array.isArray(obj[k])) {
+                const keyLower = k.toLowerCase();
+                if (!quizBank[keyLower]) quizBank[keyLower] = [];
+                quizBank[keyLower].push(...obj[k]);
+              }
+            });
+          };
+          if (Array.isArray(quizJson)) {
+            quizJson.forEach(ingestQuizObj);
+          } else if (typeof quizJson === "object") {
+            ingestQuizObj(quizJson);
+          }
+          GH_META.originals[quizPath] = JSON.stringify(quizBank, null, 2);
+        }
+
+        // 3. تحميل الاختصارات (مباشر + أي ملفات إضافية في data/shortcuts إن أمكن)
+        if (directSc && typeof directSc === "object") {
+          GH_META.shortcutsAllPath = "data/shortcuts/shortcuts.json";
+          if (Array.isArray(directSc)) {
+            shortcutsBank.general.push(...directSc);
+          } else {
+            Object.keys(directSc).forEach((k) => {
+              if (Array.isArray(directSc[k])) {
+                const kl = k.toLowerCase();
+                if (!Array.isArray(shortcutsBank[kl])) shortcutsBank[kl] = [];
+                shortcutsBank[kl].push(...directSc[k]);
+              }
+            });
+          }
+          GH_META.originals[GH_META.shortcutsAllPath] = JSON.stringify(
+            shortcutsBank,
+            null,
+            2,
+          );
+        } else {
+          try {
+            const scRes = await fetch(
+              `https://api.github.com/repos/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/contents/data/shortcuts?ref=${GH_CONFIG.BRANCH}`,
+            );
+            if (scRes.ok) {
+              const files = await scRes.json();
+              if (Array.isArray(files)) {
+                const jsonFiles = files.filter(
+                  (f) =>
+                    f.type === "file" && f.name.toLowerCase().endsWith(".json"),
+                );
+                for (const f of jsonFiles) {
+                  const scData = await fetchDirectJson(f.path);
+                  if (!scData) continue;
+                  GH_META.shas[f.path] = f.sha;
+                  const fileChapId = extractChapId(f.name) || "general";
+                  if (Array.isArray(scData)) {
+                    if (!Array.isArray(shortcutsBank[fileChapId]))
+                      shortcutsBank[fileChapId] = [];
+                    shortcutsBank[fileChapId].push(...scData);
+                    GH_META.shortcuts[fileChapId] = { path: f.path };
+                    GH_META.originals[f.path] = JSON.stringify(
+                      shortcutsBank[fileChapId],
+                      null,
+                      2,
+                    );
+                  } else if (scData && typeof scData === "object") {
+                    if (scData.title && scData.body) {
+                      if (!Array.isArray(shortcutsBank[fileChapId]))
+                        shortcutsBank[fileChapId] = [];
+                      shortcutsBank[fileChapId].push(scData);
+                      GH_META.shortcuts[fileChapId] = { path: f.path };
+                      GH_META.originals[f.path] = JSON.stringify(
+                        shortcutsBank[fileChapId],
+                        null,
+                        2,
+                      );
+                    } else {
+                      GH_META.shortcutsAllPath = f.path;
+                      Object.keys(scData).forEach((k) => {
+                        if (Array.isArray(scData[k])) {
+                          const kl = k.toLowerCase();
+                          if (!Array.isArray(shortcutsBank[kl]))
+                            shortcutsBank[kl] = [];
+                          shortcutsBank[kl].push(...scData[k]);
+                        }
+                      });
+                      GH_META.originals[f.path] = JSON.stringify(
+                        shortcutsBank,
+                        null,
+                        2,
+                      );
+                    }
+                  }
+                }
+              }
+            }
+          } catch (e) {}
+        }
+
+        // حفظ الكاش السريع
+        if (bookData.length > 0) {
+          try {
+            localStorage.setItem(
+              GH_CACHE_KEY,
+              JSON.stringify({
+                bookData,
+                quizBank,
+                shortcutsBank,
+                customChapterHTML,
+                meta: GH_META,
+              }),
+            );
+          } catch (e) {}
+          return true;
+        }
+        return false;
+      }
+      // ==================== GITHUB DIRECT SAVE (GH_SYNC) ====================
+      const GH_SYNC = (function () {
+        const TOKEN_KEY = SITE_CONFIG.ID + "_GH_TOKEN";
+        let sessionToken = "";
+
+        // Remove any legacy persistent token. GitHub credentials must not survive
+        // a page reload in browser storage.
+        try {
+          localStorage.removeItem(TOKEN_KEY);
+        } catch (e) {}
+
+        function getToken() {
+          return sessionToken;
+        }
+
+        function utf8ToBase64(str) {
+          const bytes = new TextEncoder().encode(str);
+          let bin = "";
+          bytes.forEach((b) => {
+            bin += String.fromCharCode(b);
+          });
+          return btoa(bin);
+        }
+
+        function encodePath(p) {
+          return p.split("/").map(encodeURIComponent).join("/");
+        }
+
+        function ensureModal() {
+          if (document.getElementById("ghTokenModal")) return;
+          document.body.insertAdjacentHTML(
+            "beforeend",
+            `
+          <div id="ghTokenModal" class="no-print fixed inset-0 z-[70] bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4">
+            <div class="bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 rounded-2xl shadow-2xl w-full max-w-md p-5 space-y-3 text-sm border border-slate-200 dark:border-slate-700">
+              <div class="flex items-center justify-between">
+                <h3 class="font-extrabold text-base"><i class="fa-brands fa-github mr-1.5"></i> GitHub Token</h3>
+                <button type="button" onclick="GH_SYNC.closeModal()" class="text-slate-400 hover:text-red-500"><i class="fa-solid fa-xmark"></i></button>
+              </div>
+              <p class="text-xs text-slate-500 dark:text-slate-300">أدخل مفتاح GitHub (Fine-grained Token). سيُستخدم في الجلسة الحالية فقط ولن يُحفظ في تخزين المتصفح.</p>
+              <input id="ghTokenInput" type="password" dir="ltr" placeholder="github_pat_..." class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 de-text text-xs">
+              <div class="flex gap-2 pt-1">
+                <button type="button" onclick="GH_SYNC.saveTokenAndPush()" class="flex-1 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs">استخدام المفتاح والرفع الآن</button>
+                <button type="button" onclick="GH_SYNC.clearToken()" class="px-3 py-2 rounded-xl bg-red-100 dark:bg-red-900/40 text-red-700 dark:text-red-300 font-bold text-xs">مسح المفتاح</button>
+              </div>
+            </div>
+          </div>
+        `,
+          );
+        }
+
+        async function putFile(path, contentStr, token) {
+          const url = `https://api.github.com/repos/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/contents/${encodePath(path)}`;
+          if (!GH_META.shas[path]) {
+            try {
+              const metaRes = await fetch(`${url}?ref=${GH_CONFIG.BRANCH}`, {
+                headers: {
+                  Authorization: "Bearer " + token,
+                  Accept: "application/vnd.github+json",
+                },
+              });
+              if (metaRes.ok) {
+                const metaJson = await metaRes.json();
+                if (metaJson && metaJson.sha) GH_META.shas[path] = metaJson.sha;
+              }
+            } catch (e) {}
+          }
+          const body = {
+            message: `Update ${path}`,
+            content: utf8ToBase64(contentStr),
+            branch: GH_CONFIG.BRANCH,
+          };
+          if (GH_META.shas[path]) body.sha = GH_META.shas[path];
+
+          const res = await fetch(url, {
+            method: "PUT",
+            headers: {
+              Authorization: "Bearer " + token,
+              Accept: "application/vnd.github+json",
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify(body),
+          });
+          if (!res.ok) {
+            const err = await res.json().catch(() => ({}));
+            throw new Error(err.message || `HTTP ${res.status}`);
+          }
+          const data = await res.json();
+          if (data && data.content && data.content.sha)
+            GH_META.shas[path] = data.content.sha;
+          GH_META.originals[path] = contentStr;
+        }
+
+        async function deleteFile(path, token) {
+          if (!GH_META.shas[path]) return;
+          const url = `https://api.github.com/repos/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/contents/${encodePath(path)}`;
+          const res = await fetch(url, {
+            method: "DELETE",
+            headers: {
+              Authorization: "Bearer " + token,
+              Accept: "application/vnd.github+json",
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({
+              message: `Delete ${path}`,
+              sha: GH_META.shas[path],
+              branch: GH_CONFIG.BRANCH,
+            }),
+          });
+          if (res.ok) {
+            delete GH_META.shas[path];
+            delete GH_META.originals[path];
+          }
+        }
+
+        async function pushChanges() {
+          const token = getToken();
+          if (!token) {
+            ensureModal();
+            document.getElementById("ghTokenInput").value = "";
+            document.getElementById("ghTokenModal").classList.remove("hidden");
+            return;
+          }
+
+          if (isEditMode && typeof saveInlineEdits === "function") {
+            saveInlineEdits();
+          }
+
+          const toUpload = [];
+          const toDelete = [];
+
+          // 1. فحص تعديلات الدروس (book)
+          if (GH_META.bookArrayPath) {
+            const str = JSON.stringify(
+              bookData.map(ghFormatChapterPayload),
+              null,
+              2,
+            );
+            if (GH_META.originals[GH_META.bookArrayPath] !== str) {
+              toUpload.push({ path: GH_META.bookArrayPath, content: str });
+            }
+          } else {
+            const currentIds = new Set(bookData.map((c) => c.id));
+            Object.keys(GH_META.book).forEach((oldId) => {
+              if (!currentIds.has(oldId))
+                toDelete.push(GH_META.book[oldId].path);
+            });
+            bookData.forEach((ch) => {
+              const path =
+                (GH_META.book[ch.id] && GH_META.book[ch.id].path) ||
+                `data/book/${ch.id}.json`;
+              const str = JSON.stringify(ghFormatChapterPayload(ch), null, 2);
+              if (GH_META.originals[path] !== str) {
+                GH_META.book[ch.id] = { path };
+                toUpload.push({ path, content: str });
+              }
+            });
+          }
+
+          // 2. فحص تعديلات الأسئلة (quiz)
+          if (GH_META.quizAllPath) {
+            const str = JSON.stringify(quizBank, null, 2);
+            if (GH_META.originals[GH_META.quizAllPath] !== str) {
+              toUpload.push({ path: GH_META.quizAllPath, content: str });
+            }
+          } else {
+            const allQuizIds = new Set([
+              ...Object.keys(quizBank),
+              ...Object.keys(GH_META.quiz),
+            ]);
+            allQuizIds.forEach((chId) => {
+              const list = quizBank[chId];
+              if (
+                (!list || list.length === 0) &&
+                GH_META.quiz[chId] &&
+                !bookData.some((c) => c.id === chId)
+              ) {
+                toDelete.push(GH_META.quiz[chId].path);
+                return;
+              }
+              if (!Array.isArray(list)) return;
+              const path =
+                (GH_META.quiz[chId] && GH_META.quiz[chId].path) ||
+                `data/quiz/${chId}.json`;
+              const str = JSON.stringify(ghFormatQuizPayload(chId), null, 2);
+              if (GH_META.originals[path] !== str) {
+                if (!GH_META.quiz[chId])
+                  GH_META.quiz[chId] = { path, format: "array" };
+                toUpload.push({ path, content: str });
+              }
+            });
+          }
+          // 3. فحص تعديلات الاختصارات (shortcuts)
+          if (GH_META.shortcutsAllPath) {
+            const str = JSON.stringify(shortcutsBank, null, 2);
+            if (GH_META.originals[GH_META.shortcutsAllPath] !== str) {
+              toUpload.push({ path: GH_META.shortcutsAllPath, content: str });
+            }
+          } else if (Object.keys(GH_META.shortcuts).length > 0) {
+            Object.keys(shortcutsBank).forEach((bucket) => {
+              const list = shortcutsBank[bucket];
+              if (!Array.isArray(list)) return;
+              const path =
+                (GH_META.shortcuts[bucket] && GH_META.shortcuts[bucket].path) ||
+                `data/shortcuts/${bucket}.json`;
+              const str = JSON.stringify(list, null, 2);
+              if (
+                GH_META.originals[path] !== str &&
+                (list.length > 0 || GH_META.shas[path])
+              ) {
+                GH_META.shortcuts[bucket] = { path };
+                toUpload.push({ path, content: str });
+              }
+            });
+          } else {
+            const hasAnySc = Object.values(shortcutsBank).some(
+              (a) => Array.isArray(a) && a.length > 0,
+            );
+            if (hasAnySc) {
+              const path = "data/shortcuts/shortcuts.json";
+              const str = JSON.stringify(shortcutsBank, null, 2);
+              if (GH_META.originals[path] !== str) {
+                GH_META.shortcutsAllPath = path;
+                toUpload.push({ path, content: str });
+              }
+            }
+          }
+
+          if (toUpload.length === 0 && toDelete.length === 0) {
+            showToast("لا توجد تعديلات جديدة لرفعها على GitHub.");
+            return;
+          }
+
+          showToast(
+            `جاري الحفظ على GitHub (${toUpload.length + toDelete.length} ملف)...`,
+          );
+          try {
+            for (const item of toUpload)
+              await putFile(item.path, item.content, token);
+            for (const delPath of toDelete) await deleteFile(delPath, token);
+            showToast(
+              "تم حفظ التعديلات على GitHub بنجاح ✔ (تظهر للزوار خلال دقيقة)",
+            );
+          } catch (e) {
+            console.error(e);
+            showToast("فشل الحفظ على GitHub: " + e.message);
+            if (
+              String(e.message).includes("401") ||
+              String(e.message).includes("Bad credentials")
+            ) {
+              ensureModal();
+              document
+                .getElementById("ghTokenModal")
+                .classList.remove("hidden");
+            }
+          }
+        }
+
+        return {
+          pushChanges,
+          closeModal: function () {
+            const m = document.getElementById("ghTokenModal");
+            if (m) m.classList.add("hidden");
+          },
+          saveTokenAndPush: function () {
+            const val = document.getElementById("ghTokenInput").value.trim();
+            if (!val) return showToast("أدخل الـ Token أولاً!");
+            sessionToken = val;
+            this.closeModal();
+            pushChanges();
+          },
+          clearToken: function () {
+            sessionToken = "";
+            this.closeModal();
+            showToast("تم مسح مفتاح GitHub من ذاكرة الجلسة.");
+          },
+        };
+      })();
+      // ==================== MEIN FORTSCHRITT & LESEZEICHEN ====================
+      window._BM_REGISTRY = {};
+      let progressBookmarkFilter = "ALL";
+
+      const PROGRESS_APP = (function () {
+        const getKey = () => window.SPEKTRUM_PROGRESS_STORAGE_KEY || (SITE_CONFIG.ID + "_STUDENT_PROGRESS_GUEST");
+
+        function getDefault() {
+          return {
+            completedChapters: [],
+            lastChapter: null,
+            quizResults: {},
+            bookmarks: [],
+            completedChaptersUpdatedAt: 0,
+            bookmarksUpdatedAt: 0,
+            quizResultsResetAt: 0,
+            lastChapterUpdatedAt: 0,
+          };
+        }
+
+        function load() {
+          try {
+            const raw = localStorage.getItem(getKey());
+            if (!raw) return getDefault();
+            const parsed = JSON.parse(raw);
+            return {
+              completedChapters: Array.isArray(parsed.completedChapters)
+                ? parsed.completedChapters
+                : [],
+              lastChapter: parsed.lastChapter || null,
+              quizResults:
+                parsed.quizResults && typeof parsed.quizResults === "object"
+                  ? parsed.quizResults
+                  : {},
+              bookmarks: Array.isArray(parsed.bookmarks)
+                ? parsed.bookmarks
+                : [],
+              completedChaptersUpdatedAt: Number(parsed.completedChaptersUpdatedAt) || 0,
+              bookmarksUpdatedAt: Number(parsed.bookmarksUpdatedAt) || 0,
+              quizResultsResetAt: Number(parsed.quizResultsResetAt) || 0,
+              lastChapterUpdatedAt: Number(parsed.lastChapterUpdatedAt) || 0,
+            };
+          } catch (e) {
+            return getDefault();
+          }
+        }
+
+        function save(data) {
+          try {
+            localStorage.setItem(getKey(), JSON.stringify(data));
+          } catch (e) {}
+          if (window.CLOUD_SYNC) window.CLOUD_SYNC.push(data);
+        }
+        function isChapterCompleted(chId) {
+          return load().completedChapters.includes(chId);
+        }
+
+        function toggleChapterCompleted(chId) {
+          const data = load();
+          const idx = data.completedChapters.indexOf(chId);
+          let done = false;
+          if (idx > -1) {
+            data.completedChapters.splice(idx, 1);
+          } else {
+            data.completedChapters.push(chId);
+            done = true;
+          }
+          data.completedChaptersUpdatedAt = Date.now();
+          save(data);
+          renderSidebarChapters();
+
+          if (currentViewMode === "progress") {
+            // Refresh only the progress content and keep the user's scroll position.
+            const mainScroller = document.getElementById("mainContentArea");
+            const previousScrollTop = mainScroller ? mainScroller.scrollTop : 0;
+            const previousWindowScroll = window.scrollY || 0;
+
+            renderProgressView();
+
+            requestAnimationFrame(() => {
+              const refreshedScroller = document.getElementById("mainContentArea");
+              if (refreshedScroller) refreshedScroller.scrollTop = previousScrollTop;
+              window.scrollTo(0, previousWindowScroll);
+
+              if (done) {
+                const chapterRow = Array.from(
+                  document.querySelectorAll("[data-progress-chapter]"),
+                ).find((row) => row.dataset.progressChapter === chId);
+                if (chapterRow) {
+                  chapterRow.classList.remove("progress-chapter-complete");
+                  void chapterRow.offsetWidth;
+                  chapterRow.classList.add("progress-chapter-complete");
+                }
+              }
+            });
+          } else {
+            renderMainViewport();
+          }
+
+          showToast(
+            done
+              ? "Kapitel als erledigt markiert ✓ | تم تحديد الفصل كمكتمل"
+              : "Markierung entfernt | تم إلغاء اكتمال الفصل",
+          );
+        }
+
+        function setLastChapter(chId) {
+          const ch = bookData.find((c) => c.id === chId);
+          if (!ch) return;
+          const data = load();
+          data.lastChapterUpdatedAt = Date.now();
+          data.lastChapter = {
+            id: ch.id,
+            code: ch.code,
+            titleDe: ch.titleDe,
+            titleAr: ch.titleAr || "",
+            updatedAt: Date.now(),
+          };
+          save(data);
+        }
+
+        function recordQuizProgress(quizKey, correct, answered, total) {
+          if (!total) return;
+          const data = load();
+          const percent = Math.round((correct / total) * 100);
+          const prev = data.quizResults[quizKey] || {};
+          data.quizResults[quizKey] = {
+            correct,
+            answered,
+            total,
+            lastPercent: percent,
+            bestPercent: Math.max(percent, prev.bestPercent || 0),
+            updatedAt: Date.now(),
+          };
+          save(data);
+        }
+
+        function isBookmarked(key) {
+          return load().bookmarks.some((b) => b.key === key);
+        }
+
+        function toggleBookmark(key) {
+          const data = load();
+          const idx = data.bookmarks.findIndex((b) => b.key === key);
+          let added = false;
+          if (idx > -1) {
+            data.bookmarks.splice(idx, 1);
+          } else {
+            const item = window._BM_REGISTRY[key];
+            if (!item) return;
+            data.bookmarks.unshift({ ...item, key, savedAt: Date.now() });
+            added = true;
+          }
+          data.bookmarksUpdatedAt = Date.now();
+          save(data);
+          renderMainViewport();
+          showToast(
+            added
+              ? "In Lesezeichen gespeichert 🔖 | تم الحفظ في المحفوظات"
+              : "Aus Lesezeichen entfernt | تم الحذف من المحفوظات",
+          );
+        }
+
+        function removeBookmark(key) {
+          const data = load();
+          data.bookmarks = data.bookmarks.filter((b) => b.key !== key);
+          data.bookmarksUpdatedAt = Date.now();
+          save(data);
+          renderProgressView();
+          showToast("Aus Lesezeichen entfernt | تم الحذف من المحفوظات");
+        }
+
+        function openBookmark(key) {
+          const item = load().bookmarks.find((b) => b.key === key);
+          if (!item) return;
+          if (item.type === "shortcut") {
+            shortcutsTab =
+              item.chapterId === "general" ? "general" : "chapters";
+            if (item.chapterId !== "general" && item.code)
+              shortcutsChapterFilter = item.code;
+            switchViewMode("shortcuts");
+          } else if (item.chapterId) {
+            selectChapter(item.chapterId);
+          }
+        }
+
+        function renderBookmarkBtn(key, itemObj, compact = false) {
+          window._BM_REGISTRY[key] = itemObj;
+          const saved = isBookmarked(key);
+          return `
+          <button type="button" onclick="event.stopPropagation(); PROGRESS_APP.toggleBookmark('${escapeB1Attr(key)}')"
+            class="no-print ${compact ? "px-2 py-1 text-xs" : "px-2.5 py-1.5 text-xs"} rounded-xl font-bold flex items-center gap-1.5 transition border shrink-0 ${
+              saved
+                ? "bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-300 border-amber-400"
+                : "bg-slate-100 dark:bg-slate-700/70 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-600 hover:bg-amber-50 dark:hover:bg-amber-900/30"
+            }"
+            title="${saved ? "Aus Lesezeichen entfernen / إزالة من المحفوظات" : "In Lesezeichen speichern / حفظ في المحفوظات"}">
+            <i class="${saved ? "fa-solid" : "fa-regular"} fa-bookmark text-amber-500"></i>
+            ${compact ? "" : `<span>${saved ? "Gespeichert" : "Lesezeichen"}</span>`}
+          </button>
+        `;
+        }
+
+        function resetAll() {
+          if (
+            !confirm(
+              "Möchtest du deinen gesamten Fortschritt wirklich zurücksetzen?\nهل تريد بالتأكيد مسح كل التقدم والنتائج والمحفوظات؟",
+            )
+          )
+            return;
+          const reset = getDefault();
+          const resetAt = Date.now();
+          reset.completedChaptersUpdatedAt = resetAt;
+          reset.bookmarksUpdatedAt = resetAt;
+          reset.quizResultsResetAt = resetAt;
+          reset.lastChapterUpdatedAt = resetAt;
+          save(reset);
+          renderSidebarChapters();
+          renderProgressView();
+          showToast("Fortschritt zurückgesetzt | تم إعادة تعيين التقدم");
+        }
+
+        return {
+          load,
+          isChapterCompleted,
+          toggleChapterCompleted,
+          setLastChapter,
+          recordQuizProgress,
+          isBookmarked,
+          toggleBookmark,
+          removeBookmark,
+          openBookmark,
+          renderBookmarkBtn,
+          resetAll,
+        };
+      })();
+
+      function filterProgressBookmarks(type) {
+        progressBookmarkFilter = type;
+        renderProgressView();
+      }
+
+      function renderProgressView() {
+        const viewport = document.getElementById("contentViewport");
+        const state = PROGRESS_APP.load();
+        const totalChapters = bookData.length;
+        const validCompleted = state.completedChapters.filter((id) =>
+          bookData.some((c) => c.id === id),
+        );
+        const completedCount = validCompleted.length;
+        const percent =
+          totalChapters > 0
+            ? Math.round((completedCount / totalChapters) * 100)
+            : 0;
+
+        const quizResultKeys = Object.keys(state.quizResults || {});
+        const examAttemptLists = getExamAttemptLists();
+        const quizKeys = [...new Set([...quizResultKeys, ...Object.keys(examAttemptLists).filter((key) => examAttemptLists[key].length)])];
+        const avgQuiz = quizKeys.length
+          ? Math.round(quizKeys.reduce((sum, key) => {
+              const savedBest = Number(state.quizResults[key]?.bestPercent);
+              const attempts = examAttemptLists[key] || [];
+              const attemptBest = attempts.length ? Math.max(...attempts.map((attempt) => Number(attempt.percent) || 0)) : 0;
+              return sum + (Number.isFinite(savedBest) ? savedBest : attemptBest);
+            }, 0) / quizKeys.length)
+          : 0;
+
+        const lastCh =
+          state.lastChapter &&
+          bookData.find((c) => c.id === state.lastChapter.id);
+
+        const typeMeta = {
+          rule: {
+            label: "Regel • قاعدة",
+            cls: "bg-teal-100 text-teal-800 dark:bg-teal-900/50 dark:text-teal-300",
+            icon: "fa-scale-balanced",
+          },
+          structure: {
+            label: "Redemittel • تعبير",
+            cls: "bg-orange-100 text-orange-800 dark:bg-orange-900/50 dark:text-orange-300",
+            icon: "fa-star",
+          },
+          shortcut: {
+            label: "Lerntipp • اختصار",
+            cls: "bg-purple-100 text-purple-800 dark:bg-purple-900/50 dark:text-purple-300",
+            icon: "fa-bolt",
+          },
+        };
+
+        const filteredBookmarks = (state.bookmarks || []).filter(
+          (b) =>
+            progressBookmarkFilter === "ALL" ||
+            b.type === progressBookmarkFilter,
+        );
+
+        const quizLabel = (k) => {
+          if (k === "ALL") return "Alle Fragen • كل الأسئلة";
+          if (k.startsWith("MODEL_"))
+            return `Modelltest ${k.split("_")[1]} • نموذج اختبار ${k.split("_")[1]}`;
+          const ch = bookData.find((c) => c.id === k);
+          return ch ? `${ch.code} – ${ch.titleDe}` : k.toUpperCase();
+        };
+
+        viewport.innerHTML = `
+        <div class="space-y-6">
+          <!-- Header -->
+          <div class="book-page bg-gradient-to-r from-brand-800 via-emerald-700 to-teal-700 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <span class="px-3 py-1 rounded-full bg-amber-400 text-slate-950 font-extrabold text-xs">Lernübersicht • متابعة التقدّم</span>
+                <h1 class="text-2xl sm:text-3xl font-extrabold mt-2">Mein Fortschritt <span class="ar-text text-amber-300 text-xl sm:text-2xl mr-2">• تقدّمي في الكورس</span></h1>
+                <p class="text-xs sm:text-sm text-emerald-100 mt-1">Verfolge deine erledigten Kapitel, Testergebnisse und Lesezeichen.</p>
+                <p class="ar-text text-xs sm:text-sm text-emerald-100 mt-0.5">تابع الفصول المكتملة، نسبة الإنجاز، درجات الاختبارات، والمحفوظات في مكان واحد.</p>
+              </div>
+              <button type="button" onclick="PROGRESS_APP.resetAll()" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-red-600 text-white text-xs font-bold transition flex items-center gap-1.5">
+                <i class="fa-solid fa-rotate-left"></i>
+                <span>Zurücksetzen • تصفير التقدّم</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Stats & Progress Bar -->
+          <div class="stats-bar print-keep-together grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 space-y-2">
+              <div class="stats-label-row flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
+                <span>📊 Kursfortschritt</span>
+                <span class="ar-text">نسبة الإنجاز</span>
+              </div>
+              <div class="text-3xl font-extrabold text-brand-700 dark:text-amber-400">${percent}%</div>
+              <div class="w-full h-2.5 bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+                <div class="h-full bg-emerald-600 dark:bg-amber-400 rounded-full transition-all duration-500" style="width:${percent}%"></div>
+              </div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 flex justify-between">
+                <span>${completedCount} / ${totalChapters} Kapitel</span>
+                <span class="ar-text">${completedCount} من ${totalChapters} فصول</span>
+              </div>
+            </div>
+
+            <div class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 space-y-2">
+              <div class="stats-label-row flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
+                <span>📝 Quiz-Durchschnitt</span>
+                <span class="ar-text">متوسط الاختبارات</span>
+              </div>
+              <div class="text-3xl font-extrabold text-amber-600 dark:text-amber-400">${quizKeys.length ? avgQuiz + "%" : "—"}</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 flex justify-between">
+                <span>${quizKeys.length} Tests bearbeitet</span>
+                <span class="ar-text">${quizKeys.length} اختبار تم حلّه</span>
+              </div>
+            </div>
+
+            <div class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 space-y-2">
+              <div class="stats-label-row flex items-center justify-between text-xs font-bold text-slate-500 dark:text-slate-400">
+                <span>🔖 Lesezeichen</span>
+                <span class="ar-text">المحفوظات</span>
+              </div>
+              <div class="text-3xl font-extrabold text-purple-700 dark:text-purple-400">${state.bookmarks.length}</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 flex justify-between">
+                <span>Gespeicherte Einträge</span>
+                <span class="ar-text">عناصر محفوظة للمراجعة</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Last Visited Chapter -->
+          <div class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between gap-4">
+            <div class="space-y-1">
+              <div class="text-xs font-extrabold text-brand-700 dark:text-amber-400 flex items-center gap-1.5">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Zuletzt gelernt • آخر مكان وصلت له</span>
+              </div>
+              ${
+                lastCh
+                  ? `
+                <div class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white de-text">${lastCh.code} – ${escapeB1Html(lastCh.titleDe)}</div>
+                ${lastCh.titleAr ? `<div class="ar-text text-xs sm:text-sm text-slate-500 dark:text-slate-400">${escapeB1Html(lastCh.titleAr)}</div>` : ""}
+              `
+                  : `
+                <div class="text-sm text-slate-500 dark:text-slate-400">Noch kein Kapitel geöffnet • لم تفتح أي فصل بعد</div>
+              `
+              }
+            </div>
+            ${
+              lastCh
+                ? `
+              <button type="button" onclick="selectChapter('${lastCh.id}')" class="px-4 py-2.5 rounded-xl bg-brand-700 hover:bg-brand-600 text-white text-xs sm:text-sm font-extrabold shadow flex items-center gap-2 transition">
+                <i class="fa-solid fa-play"></i>
+                <span>Weiterlernen • متابعة الدراسة</span>
+              </button>
+            `
+                : `
+              <button type="button" onclick="switchViewMode('book')" class="px-4 py-2.5 rounded-xl bg-brand-700 hover:bg-brand-600 text-white text-xs sm:text-sm font-extrabold shadow transition">
+                Kapitel öffnen • ابدأ الدراسة
+              </button>
+            `
+            }
+          </div>
+
+          <!-- Chapters Completion List -->
+          <section class="book-page rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-700 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
+              <h2 class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white">✅ Abgeschlossene Kapitel • الفصول المكتملة</h2>
+              <span class="text-xs font-bold text-emerald-700 dark:text-emerald-400">${completedCount} / ${totalChapters}</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+              ${bookData
+                .map((ch) => {
+                  const done = validCompleted.includes(ch.id);
+                  return `
+                  <div data-progress-chapter="${escapeB1Attr(ch.id)}" class="progress-chapter-item p-3.5 rounded-xl border flex items-center justify-between gap-3 transition ${
+                    done
+                      ? "bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-400 dark:border-emerald-700"
+                      : "bg-slate-50 dark:bg-slate-900/60 border-slate-200 dark:border-slate-700"
+                  }">
+                    <button type="button" onclick="selectChapter('${ch.id}')" class="flex-1 min-w-0 text-left">
+                      <div class="flex items-center gap-2">
+                        <span class="px-2 py-0.5 rounded-lg text-xs font-extrabold ${done ? "bg-emerald-600 text-white" : "bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200"}">${ch.code}</span>
+                        <span class="de-text font-bold text-xs sm:text-sm text-slate-900 dark:text-white truncate">${escapeB1Html(ch.titleDe.replace(/^Kapitel \d+:\s*/i, ""))}</span>
+                      </div>
+                      ${ch.titleAr ? `<div class="ar-text text-xs text-slate-500 dark:text-slate-400 truncate mt-1">${escapeB1Html(ch.titleAr)}</div>` : ""}
+                    </button>
+                    <button type="button" onclick="PROGRESS_APP.toggleChapterCompleted('${ch.id}')"
+                      class="px-3 py-1.5 rounded-xl text-xs font-extrabold shrink-0 transition ${
+                        done
+                          ? "bg-emerald-600 text-white hover:bg-emerald-700"
+                          : "bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 text-slate-600 dark:text-slate-300 hover:border-emerald-500"
+                      }">
+                      ${done ? '<i class="fa-solid fa-check mr-1"></i>Erledigt • تم' : "Offen • لم يكتمل"}
+                    </button>
+                  </div>
+                `;
+                })
+                .join("")}
+            </div>
+          </section>
+
+          <!-- Quiz Results -->
+          <section class="book-page rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-700 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
+              <h2 class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white">📝 Testergebnisse • نتائج الاختبارات</h2>
+              <button type="button" onclick="switchViewMode('quiz')" class="text-xs font-bold text-brand-700 dark:text-amber-400 hover:underline">Zu den Übungen • الذهاب للاختبارات</button>
+            </div>
+            ${renderExamDashboardHTML()}
+            ${
+              quizKeys.length === 0
+                ? `
+              <div class="p-6 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-semibold">
+                Noch keine Testergebnisse gespeichert. Starte eine Übung im Bereich „Übungen“.<br>
+                <span class="ar-text block mt-1">لا توجد نتائج اختبارات بعد. ابدأ بحل أي اختبار وستُحفظ درجتك هنا تلقائياً.</span>
+              </div>
+            `
+                : `
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                ${quizKeys
+                  .map((k) => {
+                    const attempts = examAttemptLists[k] || [];
+                    const latestAttempt = attempts[0];
+                    const bestAttemptPercent = attempts.length ? Math.max(...attempts.map((attempt) => Number(attempt.percent) || 0)) : 0;
+                    const r = state.quizResults[k] || { correct:latestAttempt?.correct || 0, total:latestAttempt?.total || 0, lastPercent:latestAttempt?.percent || 0, bestPercent:bestAttemptPercent };
+                    const attemptCount = attempts.length;
+                    const cls =
+                      r.bestPercent >= 80
+                        ? "text-emerald-600 dark:text-emerald-400"
+                        : r.bestPercent >= 50
+                          ? "text-amber-600 dark:text-amber-400"
+                          : "text-red-600 dark:text-red-400";
+                    return `
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-3">
+                      <div class="min-w-0">
+                        <div class="font-bold text-xs sm:text-sm text-slate-900 dark:text-white truncate">${escapeB1Html(quizLabel(k))}</div>
+                        <div class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                          Richtig: <strong>${r.correct}/${r.total}</strong> • Letztes: <strong>${r.lastPercent}%</strong> • Bestes: <strong class="${cls}">${r.bestPercent}%</strong> • Anzahl der Versuche: <strong>${attemptCount}</strong>
+                        </div>
+                      </div>
+                      <button type="button" onclick="openChapterQuizDirectly('${k}')" class="px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-extrabold shrink-0">
+                        Üben • تدريب
+                      </button>
+                    </div>
+                  `;
+                  })
+                  .join("")}
+              </div>
+            `
+            }
+          </section>
+
+          <!-- Bookmarks (Lesezeichen) -->
+          <section class="book-page rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-700 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 dark:border-slate-700 pb-3">
+              <h2 class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white">🔖 Lesezeichen • المحفوظات (${state.bookmarks.length})</h2>
+              <div class="flex flex-wrap gap-1.5 text-xs font-bold">
+                ${[
+                  { id: "ALL", label: "Alle • الكل" },
+                  { id: "rule", label: "Regeln • القواعد" },
+                  { id: "structure", label: "Redemittel • التعبيرات" },
+                  { id: "shortcut", label: "Lerntipps • الاختصارات" },
+                ]
+                  .map(
+                    (t) => `
+                  <button type="button" onclick="filterProgressBookmarks('${t.id}')" class="px-3 py-1.5 rounded-xl transition ${
+                    progressBookmarkFilter === t.id
+                      ? "bg-brand-700 text-white shadow"
+                      : "bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200"
+                  }">${t.label}</button>
+                `,
+                  )
+                  .join("")}
+              </div>
+            </div>
+
+            ${
+              filteredBookmarks.length === 0
+                ? `
+              <div class="p-6 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400 font-semibold">
+                Keine Lesezeichen in dieser Kategorie. Klicke auf das 🔖-Symbol neben Regeln, Redemitteln oder Lerntipps.<br>
+                <span class="ar-text block mt-1">لا توجد عناصر محفوظة هنا. اضغط على زر 🔖 بجانب أي قاعدة أو تعبير أو اختصار لحفظه.</span>
+              </div>
+            `
+                : `
+              <div class="space-y-2.5">
+                ${filteredBookmarks
+                  .map((bm) => {
+                    const meta = typeMeta[bm.type] || typeMeta.rule;
+                    return `
+                    <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900/60 border border-slate-200 dark:border-slate-700 flex items-start justify-between gap-3">
+                      <div class="min-w-0 flex-1 space-y-1">
+                        <div class="flex flex-wrap items-center gap-1.5">
+                          <span class="px-2 py-0.5 rounded-lg text-[11px] font-extrabold ${meta.cls}"><i class="fa-solid ${meta.icon} mr-1"></i>${meta.label}</span>
+                          ${bm.code ? `<span class="px-2 py-0.5 rounded-lg bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-[11px] font-extrabold">${escapeB1Html(bm.code)}</span>` : ""}
+                        </div>
+                        <div class="font-extrabold text-sm text-slate-900 dark:text-white" dir="auto">${escapeB1Html(bm.title || "")}</div>
+                        ${bm.subtitle ? `<div class="text-xs text-slate-600 dark:text-slate-300" dir="auto">${escapeB1Html(bm.subtitle)}</div>` : ""}
+                      </div>
+                      <div class="flex items-center gap-1.5 shrink-0">
+                        <button type="button" onclick="PROGRESS_APP.openBookmark('${escapeB1Attr(bm.key)}')" class="px-3 py-1.5 rounded-xl bg-brand-700 hover:bg-brand-600 text-white text-xs font-bold">Öffnen • فتح</button>
+                        <button type="button" onclick="PROGRESS_APP.removeBookmark('${escapeB1Attr(bm.key)}')" class="p-2 rounded-xl bg-red-50 dark:bg-red-900/40 text-red-600 dark:text-red-300 hover:bg-red-600 hover:text-white text-xs transition" title="Entfernen / إزالة">
+                          <i class="fa-solid fa-trash-can"></i>
+                        </button>
+                      </div>
+                    </div>
+                  `;
+                  })
+                  .join("")}
+              </div>
+            `
+            }
+          </section>
+
+          <!-- LocalStorage Notice -->
+          <div class="p-4 rounded-2xl bg-blue-50 dark:bg-slate-800/80 border border-blue-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300 space-y-1">
+            <div><i class="fa-solid fa-circle-info text-brand-600 mr-1"></i><strong>Hinweis:</strong> Dein Fortschritt wird lokal in diesem Browser (LocalStorage) ohne Konto gespeichert. Auf einem anderen Gerät ist er nicht automatisch verfügbar.</div>
+            <div class="ar-text"><strong>ملاحظة:</strong> يتم حفظ تقدّمك ودرجاتك ومحفوظاتك محلياً في هذا المتصفح فقط بدون الحاجة لتسجيل دخول، ولن يظهر تلقائياً عند فتح الموقع من جهاز آخر.</div>
+          </div>
+        </div>
+      `;
+      }
+      function saveBookData() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(bookData));
+          updateStatsBadges();
+        } catch (e) {}
+      }
+
+      function saveQuizBank() {
+        try {
+          localStorage.setItem(QUIZ_STORAGE_KEY, JSON.stringify(quizBank));
+          updateStatsBadges();
+        } catch (e) {}
+      }
+
+      function saveShortcutsBank() {
+        try {
+          localStorage.setItem(
+            SHORTCUTS_STORAGE_KEY,
+            JSON.stringify(shortcutsBank),
+          );
+        } catch (e) {}
+      }
+
+      function getTotalQuizCount() {
+        let total = 0;
+        Object.keys(quizBank).forEach((k) => {
+          if (Array.isArray(quizBank[k])) total += quizBank[k].length;
+        });
+        return total;
+      }
+
+      function updateStatsBadges() {
+        const chBadge = document.getElementById("totalChaptersBadge");
+        const stBadge = document.getElementById("totalStrukturenBadge");
+        const qzBadge = document.getElementById("totalQuizBadge");
+        if (chBadge) chBadge.textContent = bookData.length;
+        let totalS = 0;
+        bookData.forEach((c) => {
+          if (c.structures) totalS += c.structures.length;
+        });
+        if (stBadge) stBadge.textContent = totalS;
+        if (qzBadge) qzBadge.textContent = getTotalQuizCount();
+      }
+
+      // ==================== SIDEBAR & NAVIGATION ====================
+      function renderSidebarChapters() {
+        const container = document.getElementById("chapterListContainer");
+        if (!container) return;
+
+        container.innerHTML = bookData
+          .map((ch) => {
+            const isActive =
+              (currentViewMode === "book" &&
+                !isChapterIndexView &&
+                currentChapterId === ch.id) ||
+              (currentViewMode === "quiz" && selectedQuizChapter === ch.id);
+            const rulesCount = ch.rules ? ch.rules.length : 0;
+            const struktCount = ch.structures ? ch.structures.length : 0;
+            const qCount = (quizBank[ch.id] || []).length;
+
+            return `
+          <button
+            onclick="handleSidebarChapterClick('${ch.id}')"
+            class="w-full text-left p-3 rounded-xl transition flex items-start gap-3 border ${
+              isActive
+                ? "bg-brand-50 dark:bg-brand-900/40 border-brand-600 dark:border-amber-400 shadow-sm"
+                : "bg-white dark:bg-slate-800/40 border-slate-100 dark:border-slate-700/60 hover:bg-slate-100 dark:hover:bg-slate-700/50"
+            }"
+          >
+            <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold shrink-0 ${
+              isActive
+                ? "bg-brand-700 dark:bg-amber-500 text-white dark:text-slate-950"
+                : "bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200"
+            }">
+              ${ch.code}${PROGRESS_APP.isChapterCompleted(ch.id) ? " ✓" : ""}
+            </span>
+            <div class="flex-1 min-w-0">
+              <div class="de-text font-bold text-xs text-slate-900 dark:text-white truncate">${ch.titleDe.replace(/^Kapitel \d+:\s*/i, "")}</div>
+              <div class="text-xs text-slate-500 dark:text-slate-400 truncate mt-0.5">${ch.titleAr ? ch.titleAr.replace(/^(?:الفصل|Kapitel)\s*\d*\s*:?\s*/i, "") : ch.titleDe}</div>
+              <div class="flex items-center gap-2 mt-1.5 text-[11px] text-teal-700 dark:text-teal-400 font-semibold">
+                <span><i class="fa-solid fa-scale-balanced mr-0.5"></i>${rulesCount} Regeln</span>
+                <span>•</span>
+                <span><i class="fa-solid fa-star mr-0.5"></i>${struktCount} Redemittel</span>
+                <span>•</span>
+                <span class="text-amber-600 dark:text-amber-400"><i class="fa-solid fa-circle-question mr-0.5"></i>${qCount}</span>
+              </div>
+            </div>
+          </button>
+        `;
+          })
+          .join("");
+
+        updateStatsBadges();
+      }
+
+      function handleSidebarChapterClick(chId) {
+        if (currentViewMode === "quiz") {
+          selectQuizChapter(chId);
+        } else {
+          selectChapter(chId);
+        }
+      }
+
+      function selectChapter(chId) {
+        currentChapterId = chId;
+        PROGRESS_APP.setLastChapter(chId);
+        currentViewMode = "book";
+        isChapterIndexView = false;
+        updateModeButtonsUI();
+        renderSidebarChapters();
+        renderSingleChapter(chId);
+        const mainScroller = document.getElementById("mainContentArea");
+        if (mainScroller) mainScroller.scrollTop = 0;
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        saveNavigationState();
+        const sidebar = document.getElementById("sidebarNav");
+        if (
+          window.innerWidth < 1024 &&
+          !sidebar.classList.contains("-translate-x-full")
+        ) {
+          toggleSidebar();
+        }
+      }
+
+      function switchViewMode(mode, preserveBookLesson = false) {
+        if (currentViewMode === "quiz" && mode !== "quiz") examSaveActive();
+        currentViewMode = mode;
+        updateModeButtonsUI();
+        renderSidebarChapters();
+        if (mode === "home") {
+          renderHomeView();
+        } else if (mode === "book") {
+          if (!preserveBookLesson) isChapterIndexView = true;
+          renderBookView();
+        } else if (mode === "appendix") {
+          renderAppendixView();
+        } else if (mode === "dialogues") {
+          renderDialoguesView();
+        } else if (mode === "quiz") {
+          initQuizSession(selectedQuizChapter);
+          renderQuizView();
+        } else if (mode === "shortcuts") {
+          renderShortcutsView();
+        } else if (mode === "progress") {
+          renderProgressView();
+        }
+        const mainScroller = document.getElementById("mainContentArea");
+        if (mainScroller) mainScroller.scrollTop = 0;
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        saveNavigationState();
+      }
+
+      function renderBookView() {
+        if (isChapterIndexView) {
+          renderChapterIndexPage();
+        } else {
+          renderSingleChapter(currentChapterId);
+        }
+      }
+
+      // ===== Kapitel-Index: مربعات متقسمة كل اثنين جنب بعض بدون خروج للنص =====
+      function renderChapterIndexPage() {
+        const container = document.getElementById("contentViewport");
+        if (!container) return;
+
+        const chapters =
+          typeof bookData !== "undefined" && Array.isArray(bookData)
+            ? bookData
+            : typeof INITIAL_BOOK_DATA !== "undefined" &&
+                Array.isArray(INITIAL_BOOK_DATA)
+              ? INITIAL_BOOK_DATA
+              : [];
+
+        if (!chapters.length) {
+          container.innerHTML =
+            '<div class="bg-white dark:bg-slate-800 rounded-2xl p-10 text-center border border-slate-200 dark:border-slate-700"><p class="font-bold">Keine Kapitel vorhanden. Öffnen Sie das Bearbeitungsmenü und fügen Sie ein neues Kapitel hinzu.</p></div>';
+          return;
+        }
+
+        const cardsHtml = chapters
+          .map((ch) => {
+            const rules = Array.isArray(ch.rules) ? ch.rules : [];
+            const structuresCount = Array.isArray(ch.structures) ? ch.structures.length : 0;
+            const dialoguesCount = Array.isArray(ch.dialogues) ? ch.dialogues.length : 0;
+            const rulesListHtml = rules.length
+              ? rules
+                  .map(
+                    (r, idx) => `
+              <div class="flex items-start gap-2.5 p-3 rounded-xl bg-slate-50 dark:bg-slate-900/70 border border-slate-200/80 dark:border-slate-700/80 text-xs sm:text-sm text-slate-700 dark:text-slate-200 min-w-0">
+                <span class="px-2 py-0.5 rounded-lg bg-brand-100 dark:bg-brand-900/50 text-brand-800 dark:text-amber-300 font-extrabold text-[11px] shrink-0 mt-0.5">
+                  ${escapeB1Html(String(r.num ?? idx + 1))}
+                </span>
+                <div class="flex-1 min-w-0 leading-snug">
+                  <span class="font-bold de-text text-slate-900 dark:text-white break-words inline-block">
+                    ${escapeB1Html(r.titleDe || "")}
+                  </span>
+                  ${
+                    r.titleAr
+                      ? `
+                    <div class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 ar-text break-words mt-1">
+                      • ${escapeB1Html(r.titleAr)}
+                    </div>
+                  `
+                      : ""
+                  }
+                </div>
+              </div>
+            `,
+                  )
+                  .join("")
+              : '<div class="text-xs text-slate-400 py-1 col-span-2">لا توجد قواعد مسجلة لهذا الفصل.</div>';
+
+            return `
+          <div class="book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 text-right flex flex-col gap-4 w-full overflow-hidden">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex flex-wrap items-center gap-2.5 min-w-0">
+                <span class="px-2.5 py-1 rounded-lg bg-brand-800 text-white text-xs font-extrabold shrink-0">${escapeB1Html(ch.code || "")}</span>
+                <h3 class="sp-gradient-heading font-extrabold text-base sm:text-lg de-text">${escapeB1Html(ch.titleDe || "")}</h3>
+                ${ch.titleAr ? `<span class="text-xs sm:text-sm font-bold text-brand-700 dark:text-amber-300 ar-text">(${escapeB1Html(ch.titleAr)})</span>` : ""}
+              </div>
+              <button type="button" onclick="openChapterFromB1Index('${escapeB1Attr(ch.id)}')"
+                class="chapter-index-action text-xs font-bold flex items-center gap-1.5 px-3 py-1.5 rounded-xl transition shrink-0 cursor-pointer">
+                <span>فتح الدرس</span>
+                <i class="fa-solid fa-arrow-left text-[11px]"></i>
+              </button>
+            </div>
+
+            ${ch.curriculumTopics ? `
+              <div class="rounded-xl bg-brand-50/70 dark:bg-slate-900/60 border border-brand-100 dark:border-slate-700 p-3 text-xs sm:text-sm leading-7 text-slate-600 dark:text-slate-300">
+                <span class="font-extrabold text-brand-800 dark:text-amber-300">Themen des Kapitels:</span>
+                <span>${escapeB1Html(ch.curriculumTopics)}</span>
+              </div>
+            ` : ""}
+            <div class="flex flex-wrap gap-2 text-[11px] font-extrabold"><span class="chapter-metric chapter-metric-grammar px-2.5 py-1.5 rounded-lg">Grammatik: ${rules.length}</span><span class="chapter-metric chapter-metric-structures px-2.5 py-1.5 rounded-lg">Redemittel: ${structuresCount}</span><span class="chapter-metric chapter-metric-dialogues px-2.5 py-1.5 rounded-lg">Dialoge: ${dialoguesCount}</span></div>
+            <div class="pt-3 border-t border-slate-100 dark:border-slate-700/70 space-y-2.5">
+              <div class="text-xs font-extrabold text-slate-500 dark:text-slate-400">القواعد المشروحة (${rules.length}):</div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5 w-full">
+                ${rulesListHtml}
+              </div>
+            </div>
+          </div>
+        `;
+          })
+          .join("");
+
+        container.innerHTML = `
+        <section class="space-y-5">
+          
+          <div class="rounded-2xl p-5 sm:p-6 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 class="sp-gradient-heading font-extrabold text-xl sm:text-2xl">Lektionen – Grammatikübersicht</h2>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Wählen Sie eine Lektion aus, um Grammatik, Redemittel und Dialoge zu öffnen.</p>
+            </div>
+            <span class="chapter-index-action chapter-count-badge px-3 py-1.5 rounded-xl text-xs font-extrabold">
+              ${chapters.length} فصول
+            </span>
+          </div>
+          <div class="flex flex-col gap-4">${cardsHtml}</div>
+        </section>
+      `;
+      }
+      function openChapterFromB1Index(chapterId) {
+        selectChapter(chapterId);
+      }
+
+      function escapeB1Html(str) {
+        return String(str).replace(
+          /[&<>"']/g,
+          (m) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[m],
+        );
+      }
+
+      function renderGrammarRuleExplanation(rawText) {
+        const escaped = escapeB1Html(String(rawText ?? ""));
+        return escaped.replace(/\([^()]*[A-Za-zÄÖÜäöüß][^()]*\)|„[^“]*[A-Za-zÄÖÜäöüß][^“]*“|&quot;[^&]*[A-Za-zÄÖÜäöüß][^&]*&quot;/g, (match) =>
+          `<span class="grammar-de-example" dir="ltr" lang="de">${match}</span>`
+        );
+      }
+
+      function escapeB1Attr(str) {
+        return String(str).replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+      }
+
+      function updateModeButtonsUI() {
+        const modes = {
+          book: document.getElementById("modeBookBtn"),
+          appendix: document.getElementById("modeAppendixBtn"),
+          dialogues: document.getElementById("modeDialoguesBtn"),
+          quiz: document.getElementById("modeQuizBtn"),
+          shortcuts: document.getElementById("modeShortcutsBtn"),
+          progress: document.getElementById("modeProgressBtn"),
+        };
+        Object.keys(modes).forEach((k) => {
+          if (!modes[k]) return;
+          const span = k === "quiz" || k === "progress" ? "col-span-2 " : "";
+          if (k === currentViewMode) {
+            modes[k].className =
+              span +
+              "py-2 px-2 rounded-lg bg-white dark:bg-brand-600 text-brand-800 dark:text-white shadow-sm transition flex items-center justify-center gap-1";
+          } else {
+            modes[k].className =
+              span +
+              "py-2 px-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-white/60 transition flex items-center justify-center gap-1";
+          }
+        });
+      }
+
+
+      // ==================== PRIVACY POLICY ====================
+      function renderPrivacyPolicyContent() {
+        return '<div class="space-y-5 text-sm leading-8 text-slate-700 dark:text-slate-200 ar-text">' +
+          '<div><h2 class="font-extrabold text-lg mb-2">1. البيانات التي نجمعها</h2><p>قد نجمع بيانات الحساب الأساسية مثل الاسم والبريد الإلكتروني والصورة الشخصية ومعرّف الحساب المرتبط بتسجيل الدخول باستخدام Google.</p><p class="mt-2">وقد نعالج بيانات التعلم، مثل الدروس المكتملة، وآخر درس وصلت إليه، ونتائج الاختبارات، والإجابات اللازمة لتصحيحها، والقواعد المحفوظة في المفضلة أو الإشارات المرجعية.</p><p class="mt-2">وقد تُعالج معلومات تقنية أساسية عن الجهاز والمتصفح وبيانات تشغيل الموقع وحمايته عند توفرها.</p></div>' +
+          '<div><h2 class="font-extrabold text-lg mb-2">2. كيفية استخدام بياناتك</h2><ul class="list-disc pr-6 space-y-1"><li>إنشاء حسابك والتحقق من هويتك.</li><li>حفظ تقدمك الدراسي ومزامنته بين أجهزتك.</li><li>حفظ نتائج الاختبارات والإشارات المرجعية.</li><li>إدارة صلاحيات الوصول ومفاتيح الدخول الخاصة بالموقع.</li><li>تحسين تجربة التعلم وتشخيص المشكلات التقنية وحماية المنصة.</li></ul></div>' +
+          '<div><h2 class="font-extrabold text-lg mb-2">3. تخزين البيانات وحمايتها</h2><p>يستخدم الموقع خدمات Google Firebase للمصادقة وتسجيل الدخول وحفظ بيانات التقدم الدراسي. تُخزّن البيانات المرتبطة بحسابك في خدمات Firebase المرتبطة بالمشروع، وتُتخذ إجراءات تقنية معقولة لحمايتها من الوصول أو التعديل غير المصرح بهما. ومع ذلك، لا يمكن ضمان أمان أي خدمة إلكترونية بنسبة 100%.</p></div>' +
+          '<div><h2 class="font-extrabold text-lg mb-2">4. الخدمات الخارجية</h2><p>قد يعتمد الموقع على خدمات خارجية لتشغيل وظائفه، ومنها Google Authentication وFirebase Authentication وCloud Firestore وVercel للاستضافة إذا كان النشر يتم من خلالها. وتخضع معالجة البيانات لدى هذه الجهات لسياساتها وشروطها الخاصة:</p><ul class="list-disc pr-6 space-y-1 mt-2 de-text"><li><a class="text-brand-700 dark:text-amber-400 underline" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li><li><a class="text-brand-700 dark:text-amber-400 underline" href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a></li><li><a class="text-brand-700 dark:text-amber-400 underline" href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Vercel Privacy Policy</a></li></ul></div>' +
+          '<div><h2 class="font-extrabold text-lg mb-2">5. مشاركة البيانات</h2><p>لا نبيع بيانات المستخدمين الشخصية ولا نتاجر بها. ولا تتم مشاركة البيانات إلا بالقدر اللازم لتشغيل الموقع وتقديم خدماته عبر مزودي الخدمات المذكورين، أو عند وجود التزام قانوني يستوجب ذلك.</p></div>' +
+          '<div><h2 class="font-extrabold text-lg mb-2">6. الاحتفاظ بالبيانات وحذف الحساب</h2><p>نحتفظ بالبيانات ما دامت هناك حاجة إليها لتقديم خدمات الموقع وتحقيق الأغراض الموضحة في هذه السياسة، مع مراعاة الالتزامات القانونية المعمول بها. لطلب حذف الحساب أو البيانات الشخصية، يُرجى التواصل مع إدارة الموقع من خلال وسيلة التواصل الرسمية المتاحة عند توفيرها. وقد يتطلب الحذف اتخاذ إجراءات منفصلة في خدمات Google أو Firebase بحسب مكان تخزين البيانات.</p></div>' +
+          '<div><h2 class="font-extrabold text-lg mb-2">7. مسؤولية المستخدم</h2><ul class="list-disc pr-6 space-y-1"><li>الحفاظ على أمان حساب Google وعدم مشاركة بيانات الدخول.</li><li>استخدام الموقع للأغراض التعليمية المشروعة.</li><li>عدم محاولة الوصول إلى حسابات أو بيانات مستخدمين آخرين.</li></ul></div>' +
+          '<div><h2 class="font-extrabold text-lg mb-2">8. خصوصية الطلاب</h2><p>تُستخدم البيانات المرتبطة بالتعلم في الحدود التعليمية والتشغيلية الموضحة في هذه السياسة. وإذا كان المستخدم دون السن القانوني المعمول به، فيجب مراعاة متطلبات موافقة ولي الأمر والضوابط القانونية ذات الصلة.</p></div>' +
+          '<div><h2 class="font-extrabold text-lg mb-2">9. تحديث سياسة الخصوصية</h2><p>قد نحدّث هذه السياسة عند تطوير الموقع أو تغيير الخدمات المستخدمة أو المتطلبات القانونية. عند إجراء تغيير جوهري، قد نطلب منك مراجعة الإصدار الجديد والموافقة عليه قبل مواصلة استخدام المحتوى والخدمات التي تتطلب تسجيل الدخول.</p><p class="mt-2 font-bold">رقم إصدار السياسة: <bdi dir="ltr">1.0</bdi></p><p class="font-bold">تاريخ آخر تحديث: 6 ديسمبر 2026</p></div>' +
+          '<div><h2 class="font-extrabold text-lg mb-2">10. التواصل معنا</h2><p>إذا كانت لديك أسئلة أو طلبات متعلقة ببياناتك الشخصية أو بهذه السياسة، يمكنك التواصل مع إدارة Spektrum Deutsch B1+ من خلال وسيلة التواصل الرسمية التي ستُضاف إلى الموقع لاحقًا.</p></div>' +
+          '<p class="pt-4 border-t border-slate-200 dark:border-slate-700 font-bold">باستخدامك لمنصة Spektrum Deutsch B1+، فإنك تقر بأنك قرأت سياسة الخصوصية وفهمت كيفية التعامل مع بياناتك، وتوافق عليها وفقًا لما هو موضح أعلاه.</p></div>';
+      }
+
+      function renderPrivacyPolicyPage() {
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport) return;
+        viewport.innerHTML = '<div class="space-y-5"><nav class="book-page rounded-2xl p-3 border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-3"><button type="button" onclick="returnFromPrivacyPolicy()" class="px-4 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 text-xs font-extrabold"><i class="fa-solid fa-arrow-right ml-1"></i> العودة للرئيسية</button><span class="text-xs font-bold text-slate-500 dark:text-slate-400">Privacy Policy • v1.0</span></nav><section class="max-w-4xl mx-auto book-page rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700"><div class="mb-6 text-center"><div class="w-14 h-14 mx-auto mb-3 rounded-2xl bg-brand-50 dark:bg-slate-900 text-brand-700 dark:text-amber-300 flex items-center justify-center text-2xl"><i class="fa-solid fa-shield-halved"></i></div><h1 class="text-2xl font-extrabold">سياسة الخصوصية</h1><p class="text-sm text-slate-500 mt-1">Spektrum Deutsch B1+</p><p class="text-xs text-slate-400 mt-2">آخر تحديث: 6 ديسمبر 2026 • الإصدار 1.0</p></div>' + renderPrivacyPolicyContent() + '</section></div>';
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      window.renderPrivacyPolicyPage = renderPrivacyPolicyPage;
+
+      // ==================== HOME VIEW ====================
+      function renderHomeView() {
+        const viewport = document.getElementById("contentViewport");
+        const totalChapters = bookData.length;
+        const totalStructures = bookData.reduce(
+          (s, c) => s + (c.structures ? c.structures.length : 0),
+          0,
+        );
+        const totalDialogues = bookData.reduce(
+          (s, c) => s + (c.dialogues ? c.dialogues.length : 0),
+          0,
+        );
+        const totalShortcuts =
+          Object.values(shortcutsBank || {}).reduce(
+            (s, a) => s + (Array.isArray(a) ? a.length : 0),
+            0,
+          ) +
+          bookData.reduce(
+            (s, c) => s + (c.rules || []).filter((r) => r.shortcut).length,
+            0,
+          );
+        const totalQuiz = getTotalQuizCount();
+
+        const cards = [
+          {
+            mode: "book",
+            icon: "fa-book-open",
+            color: "brand",
+            title: "Kapitel",
+            desc: "Alle Grammatikregeln, Tabellen und Beispiele.",
+            count: `${totalChapters} Kapitel`,
+          },
+          {
+            mode: "appendix",
+            icon: "fa-star",
+            color: "orange",
+            title: "Redemittel",
+            desc: "Wichtige Strukturen und Wendungen im Überblick.",
+            count: `${totalStructures} Redemittel`,
+          },
+          {
+            mode: "dialogues",
+            icon: "fa-comments",
+            color: "dialogues",
+            title: "Dialoge",
+            desc: "Alltagsdialoge zum Lesen und Üben.",
+            count: `${totalDialogues} Dialoge`,
+          },
+          {
+            mode: "shortcuts",
+            icon: "fa-bolt",
+            color: "purple",
+            title: "Lerntipps & Tricks",
+            desc: "Eselsbrücken und schnelle Merkhilfen.",
+            count: `${totalShortcuts} Tipps`,
+          },
+          {
+            mode: "quiz",
+            icon: "fa-circle-question",
+            color: "amber",
+            title: "Übungen",
+            desc: "Interaktive Tests nach Kapitel oder Modelltests.",
+            count: `${totalQuiz} Fragen`,
+          },
+          {
+            mode: "progress",
+            icon: "fa-chart-line",
+            color: "emerald",
+            title: "Mein Fortschritt • تقدّمي",
+            desc: "Erledigte Kapitel, Quiz-Ergebnisse & Lesezeichen.",
+            count: `${totalChapters ? Math.round((PROGRESS_APP.load().completedChapters.filter((id) => bookData.some((c) => c.id === id)).length / totalChapters) * 100) : 0}%`,
+          },
+        ];
+
+        const badgeCls = {
+          brand:
+            "bg-brand-100 text-brand-800 dark:bg-transparent dark:text-emerald-300",
+          orange:
+            "bg-orange-100 text-orange-800 dark:bg-transparent dark:text-orange-300",
+          emerald:
+            "bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300",
+          dialogues:
+            "bg-emerald-100 text-emerald-800 dark:bg-transparent dark:text-emerald-300",
+          purple:
+            "bg-purple-100 text-purple-800 dark:bg-purple-950/60 dark:text-purple-300",
+          amber:
+            "bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300",
+        };
+
+        viewport.innerHTML = `
+        <div class="space-y-6">
+          
+          <div class="book-page chapter-hero rounded-3xl p-6 sm:p-8 shadow-lg">
+            <h1 class="home-book-title de-text text-2xl sm:text-3xl font-extrabold">${SITE_CONFIG.TITLE}</h1>
+            <p class="text-xs sm:text-sm text-emerald-100 mt-1">${SITE_CONFIG.SUBTITLE}</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            ${cards
+              .map(
+                (c) => `
+              <button onclick="switchViewMode('${c.mode}')" class="${c.wide ? "sm:col-span-2" : ""} text-left book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 hover:border-brand-600 dark:hover:border-amber-400 hover:-translate-y-0.5 transition flex items-start justify-between gap-4">
+                <div class="flex items-start gap-3.5">
+                  <div class="w-11 h-11 rounded-xl ${badgeCls[c.color]} flex items-center justify-center text-lg shrink-0">
+                    <i class="fa-solid ${c.icon}"></i>
+                  </div>
+                  <div>
+                    <h2 class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white">${c.title}</h2>
+                    <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">${c.desc}</p>
+                  </div>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-xs font-extrabold shrink-0 ${badgeCls[c.color]}">${c.count}</span>
+              </button>
+            `,
+              )
+              .join("")}
+          </div>
+          <footer class="book-page rounded-2xl border border-slate-200 dark:border-slate-700 p-5 text-center space-y-2">
+            <button type="button" onclick="renderPrivacyPolicyPage()" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-brand-50 dark:bg-slate-900 text-brand-800 dark:text-amber-300 hover:bg-brand-100 dark:hover:bg-slate-700 text-sm font-extrabold transition">
+              <i class="fa-solid fa-shield-halved"></i> سياسة الخصوصية
+            </button>
+            <p class="text-[11px] text-slate-400">Spektrum Deutsch B1+ • Privacy Policy v1.0</p>
+          </footer>
+        </div>
+      `;
+      }
+
+      // Isolate Arabic and Latin runs in mixed-language text without
+      // changing, translating, correcting, or reordering the stored wording.
+      function getStrongTextDirection(char) {
+        if (/\p{Script=Arabic}/u.test(char)) return "rtl";
+        if (/\p{Script=Latin}/u.test(char)) return "ltr";
+        return null;
+      }
+
+      function firstStrongTextDirection(value) {
+        for (const char of String(value || "")) {
+          const direction = getStrongTextDirection(char);
+          if (direction) return direction;
+        }
+        return "ltr";
+      }
+
+      // Assign a base direction to text blocks that do not already declare one.
+      // This also covers Arabic-only or German-only text, not just mixed text nodes.
+      function applyAutomaticTextDirection(root) {
+        if (!root) return;
+        const selector = [
+          "p", "h1", "h2", "h3", "h4", "h5", "h6", "li", "td", "th",
+          "label", "blockquote", "dd", "dt", "figcaption",
+          "span", "b", "strong", "em", "a", "small",
+          ".grammar-explanation-card", ".shortcut-card", ".rule-shortcut-card",
+          ".chapter-redemittel-title", ".chapter-redemittel-translation",
+          ".chapter-redemittel-example", "div"
+        ].join(",");
+        const elements = [];
+        if (root.nodeType === Node.ELEMENT_NODE && root.matches(selector))
+          elements.push(root);
+        if (root.querySelectorAll)
+          elements.push(...root.querySelectorAll(selector));
+
+        elements.forEach((el) => {
+          if (el.hasAttribute("dir") ||
+              el.matches("bdi, code, pre, script, style, textarea, input, select, option, .de-text, .ar-text, .mixed-content, .struktur-highlight, [contenteditable='true']"))
+            return;
+          // A wrapper containing other block elements should not receive its own
+          // direction; its actual text blocks will be handled individually.
+          if (el.tagName === "DIV" &&
+              el.querySelector("p,h1,h2,h3,h4,h5,h6,li,td,th,blockquote,dd,dt,figcaption,div"))
+            return;
+          const value = el.textContent || "";
+          if (!/[\p{Script=Arabic}\p{Script=Latin}]/u.test(value)) return;
+          el.setAttribute("dir", firstStrongTextDirection(value));
+        });
+      }
+
+      function isolateMixedDirectionTextNode(node) {
+        if (!node || node.nodeType !== Node.TEXT_NODE || !node.parentNode)
+          return;
+        const parent = node.parentElement;
+        if (
+          parent &&
+          parent.closest("bdi, code, pre, script, style, textarea, input, select, option")
+        )
+          return;
+
+        const value = node.nodeValue || "";
+        const hasArabic = /\p{Script=Arabic}/u.test(value);
+        const hasLatin = /\p{Script=Latin}/u.test(value);
+        if (!hasArabic || !hasLatin) return;
+
+        const explicit = parent
+          ? parent.closest('[dir="rtl"], [dir="ltr"], [dir="auto"]')
+          : null;
+        let baseDirection = null;
+        if (explicit) {
+          baseDirection =
+            explicit.getAttribute("dir") === "auto"
+              ? firstStrongTextDirection(explicit.textContent || value)
+              : explicit.getAttribute("dir");
+          if (explicit.getAttribute("dir") === "auto")
+            explicit.setAttribute("dir", baseDirection);
+        }
+
+        if (!baseDirection && parent) {
+          const context = parent.closest(".mixed-content, .ar-text, .de-text");
+          if (context) {
+            baseDirection = context.classList.contains("de-text")
+              ? firstStrongTextDirection(context.textContent || value)
+              : "rtl";
+            if (!context.hasAttribute("dir"))
+              context.setAttribute("dir", baseDirection);
+          } else {
+            const textBlock =
+              parent.closest(
+                "p, h1, h2, h3, h4, h5, h6, li, td, th, label, .chapter-redemittel-title, .chapter-redemittel-translation, .chapter-redemittel-example, .struktur-highlight",
+              ) || (parent.children.length === 0 ? parent : null);
+            baseDirection = firstStrongTextDirection(
+              textBlock ? textBlock.textContent : value,
+            );
+            if (textBlock && !textBlock.hasAttribute("dir"))
+              textBlock.setAttribute("dir", baseDirection);
+          }
+        }
+        if (!baseDirection) baseDirection = firstStrongTextDirection(value);
+
+        // Keep punctuation with the language it encloses. Neutral characters
+        // are buffered until the next strong character tells us whether they
+        // are opening punctuation (belongs to the next run) or closing
+        // punctuation (belongs to the previous run).
+        const groups = [];
+        let currentDirection = null;
+        let currentText = "";
+        let pendingNeutral = "";
+
+        const openingPunctuation = /[([{«‹“‘„「『【〔〈《]/u;
+        const closingPunctuation = /[)\]}»›”’」』】〕〉》]/u;
+        const quotePunctuation = /["'“”‘’«»‹›„]/u;
+
+        function flushRun() {
+          if (currentDirection && currentText) {
+            groups.push({ direction: currentDirection, text: currentText });
+          }
+        }
+
+        for (const char of value) {
+          const direction = getStrongTextDirection(char);
+
+          if (!direction) {
+            if (currentDirection) pendingNeutral += char;
+            else currentText += char;
+            continue;
+          }
+
+          if (!currentDirection) {
+            currentDirection = direction;
+            currentText += char;
+            continue;
+          }
+
+          if (direction === currentDirection) {
+            currentText += pendingNeutral + char;
+            pendingNeutral = "";
+            continue;
+          }
+
+          const neutralHasOpening = openingPunctuation.test(pendingNeutral);
+          const neutralHasClosing = closingPunctuation.test(pendingNeutral);
+          const neutralHasQuote = quotePunctuation.test(pendingNeutral);
+
+          if (
+            (neutralHasOpening && !neutralHasClosing) ||
+            (neutralHasQuote && currentDirection === "rtl")
+          ) {
+            // Example: Arabic (GermanWord — move the opening bracket to LTR.
+            flushRun();
+            currentDirection = direction;
+            currentText = pendingNeutral + char;
+          } else if (
+            neutralHasClosing ||
+            (neutralHasQuote && currentDirection === "ltr")
+          ) {
+            // Example: GermanWord) Arabic — keep the closing bracket with LTR.
+            currentText += pendingNeutral;
+            flushRun();
+            currentDirection = direction;
+            currentText = char;
+          } else {
+            // Plain spaces and other neutral separators stay with the preceding
+            // run; the next language run starts cleanly.
+            currentText += pendingNeutral;
+            flushRun();
+            currentDirection = direction;
+            currentText = char;
+          }
+          pendingNeutral = "";
+        }
+
+        currentText += pendingNeutral;
+        flushRun();
+        if (!groups.length) return;
+
+        const fragment = document.createDocumentFragment();
+        groups.forEach((group) => {
+          if (group.direction === baseDirection) {
+            fragment.appendChild(document.createTextNode(group.text));
+          } else {
+            const bdi = document.createElement("bdi");
+            bdi.setAttribute("dir", group.direction);
+            bdi.className = group.direction === "rtl" ? "mixed-rtl" : "mixed-ltr";
+            bdi.textContent = group.text;
+            fragment.appendChild(bdi);
+          }
+        });
+        node.parentNode.replaceChild(fragment, node);
+      }
+
+      
+      // Render Markdown **bold** markers as semantic, theme-styled emphasis.
+      // Runs on text nodes only, so existing HTML and user content stay intact.
+      function renderMarkdownBoldTextNode(node) {
+        if (!node || node.nodeType !== Node.TEXT_NODE || !node.parentNode)
+          return false;
+        const parent = node.parentElement;
+        if (
+          parent &&
+          parent.closest("bdi, code, pre, script, style, textarea, input, select, option, .sp-markdown-bold")
+        )
+          return false;
+        const value = node.nodeValue || "";
+        if (!value.includes("**")) return false;
+
+        const pattern = /\*\*([\s\S]+?)\*\*/g;
+        let match;
+        let lastIndex = 0;
+        let found = false;
+        const fragment = document.createDocumentFragment();
+        const generatedTextNodes = [];
+
+        while ((match = pattern.exec(value)) !== null) {
+          found = true;
+          if (match.index > lastIndex) {
+            const before = document.createTextNode(value.slice(lastIndex, match.index));
+            fragment.appendChild(before);
+            generatedTextNodes.push(before);
+          }
+          const emphasis = document.createElement("strong");
+          emphasis.className = "sp-markdown-bold";
+          const emphasizedText = document.createTextNode(match[1]);
+          emphasis.appendChild(emphasizedText);
+          fragment.appendChild(emphasis);
+          generatedTextNodes.push(emphasizedText);
+          lastIndex = pattern.lastIndex;
+        }
+
+        if (!found) return false;
+        if (lastIndex < value.length) {
+          const after = document.createTextNode(value.slice(lastIndex));
+          fragment.appendChild(after);
+          generatedTextNodes.push(after);
+        }
+
+        node.parentNode.replaceChild(fragment, node);
+        generatedTextNodes.forEach((textNode) => isolateMixedDirectionTextNode(textNode));
+        return true;
+      }
+
+function normalizeMixedDirectionSubtree(root) {
+        if (!root) return;
+        if (root.nodeType === Node.TEXT_NODE) {
+          if (renderMarkdownBoldTextNode(root)) return;
+          isolateMixedDirectionTextNode(root);
+          applyAutomaticTextDirection(root.parentElement);
+          return;
+        }
+        if (
+          root.nodeType === Node.ELEMENT_NODE &&
+          root.matches &&
+          root.matches("bdi, code, pre, script, style, textarea, input, select, option")
+        )
+          return;
+        const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+        const nodes = [];
+        while (walker.nextNode()) nodes.push(walker.currentNode);
+        nodes.forEach((node) => {
+          if (!renderMarkdownBoldTextNode(node)) isolateMixedDirectionTextNode(node);
+        });
+        applyAutomaticTextDirection(root);
+      }
+
+      let mixedDirectionObserverInstalled = false;
+      function installMixedDirectionObserver() {
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport || mixedDirectionObserverInstalled) return;
+        mixedDirectionObserverInstalled = true;
+        normalizeMixedDirectionSubtree(viewport);
+        const observer = new MutationObserver((records) => {
+          records.forEach((record) => {
+            if (record.type === "characterData") {
+              isolateMixedDirectionTextNode(record.target);
+              applyAutomaticTextDirection(record.target.parentElement);
+            }
+            record.addedNodes.forEach((node) => normalizeMixedDirectionSubtree(node));
+          });
+        });
+        observer.observe(viewport, {
+          childList: true,
+          subtree: true,
+          characterData: true,
+        });
+      }
+
+      function renderMixedDirection(rawHtml) {
+        const template = document.createElement("template");
+        template.innerHTML = String(rawHtml ?? "");
+        normalizeMixedDirectionSubtree(template.content);
+        return template.innerHTML;
+      }
+
+      // ==================== CHAPTER RENDERER ====================
+      function buildChapterHTML(ch, includePageBreak = false, printMode = false) {
+        const printTopicsHTML = (ch.rules || [])
+          .map((rule, index) => ({ title: String(rule.titleDe || rule.title || "").trim(), index }))
+          .filter((item) => item.title)
+          .map((item) => `<li class="print-chapter-topic-item" dir="ltr" lang="de"><bdi class="print-chapter-topic-number" dir="ltr">${item.index + 1}.</bdi><bdi class="print-chapter-topic-text" dir="ltr" lang="de">${escapeB1Html(item.title)}</bdi></li>`)
+          .join("");
+
+        if (customChapterHTML[ch.id] && !includePageBreak && !printMode) {
+          return `<div id="chapterRenderRoot_${ch.id}" ${isEditMode ? 'contenteditable="true"' : ""}>${customChapterHTML[ch.id]}</div>`;
+        }
+
+        const rulesHTML = (ch.rules || [])
+          .map((rule, rIdx) => {
+            const tableHTML = rule.table
+              ? `
+          <div class="print-table-block print-keep-together my-4 overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+            <table class="w-full text-xs sm:text-sm de-text border-collapse">
+              <thead>
+                <tr class="bg-brand-800 text-white">
+                  ${rule.table.headers.map((h) => `<th class="p-3 font-bold border border-brand-700">${h}</th>`).join("")}
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+                ${rule.table.rows
+                  .map(
+                    (r, rIdx) => `
+                  <tr class="${rIdx % 2 === 0 ? "bg-white dark:bg-slate-800" : "bg-slate-50 dark:bg-slate-800/60"}">
+                    ${r.map((cell, cIdx) => `<td class="p-3 border border-slate-200 dark:border-slate-700 whitespace-pre-line ${cIdx === 0 ? "font-bold text-brand-800 dark:text-amber-400" : ""}">${cell}</td>`).join("")}
+                  </tr>
+                `,
+                  )
+                  .join("")}
+              </tbody>
+            </table>
+          </div>
+        `
+              : "";
+
+            const examplesHTML = (rule.examples || [])
+              .map(
+                (ex) => `
+          <div class="grammar-example-pair print-keep-together my-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 p-3.5 border border-slate-200/80 dark:border-slate-700/80">
+            <div class="grammar-example-de de-text font-bold text-slate-900 dark:text-white text-sm sm:text-base border-l-4 border-brand-600 pl-3 py-0.5">${ex.de}</div>
+            <div class="grammar-example-ar ar-text text-slate-600 dark:text-slate-300 text-xs sm:text-sm border-r-2 border-teal-500 pr-3 mt-2">${ex.ar}</div>
+          </div>
+        `,
+              )
+              .join("");
+
+            return `
+          <section class="grammar-rule-card book-page print-keep-together rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
+            <div class="grammar-rule-heading flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
+              <div class="grammar-rule-title-group flex items-center gap-2.5">
+                <span class="w-8 h-8 rounded-xl bg-teal-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0">${rule.num}</span>
+                <div class="grammar-rule-title-stack">
+                  <div class="grammar-rule-title-de" dir="ltr" lang="de">${escapeB1Html(rule.titleDe || "")}</div>
+                  <h3 class="grammar-rule-title-ar" dir="rtl" lang="ar">${renderMixedDirection(escapeB1Html(rule.titleAr || ""))}</h3>
+                </div>
+              </div>
+              ${PROGRESS_APP.renderBookmarkBtn(`rule:${ch.id}:${rIdx}`, { type: "rule", chapterId: ch.id, code: ch.code, title: rule.titleDe || rule.titleAr, subtitle: rule.titleAr || "" })}
+              ${isEditMode ? '<div class="no-print flex items-center gap-1"><button type="button" onclick="openEditContentModal(\'rule\',\'' + ch.id + '\',' + rIdx + ')" class="px-2 py-1 rounded-lg bg-blue-100 text-blue-700 text-xs font-bold"><i class="fa-solid fa-pen"></i> تعديل</button><button type="button" onclick="openDeleteSpecificContent(\'rule\',\'' + ch.id + '\',' + rIdx + ')" class="px-2 py-1 rounded-lg bg-red-100 text-red-700 text-xs font-bold"><i class="fa-solid fa-trash"></i> حذف</button></div>' : ""}
+            </div>
+
+            ${
+              rule.deExplanation
+                ? `
+              <div class="print-keep-together grammatikregel-box p-3.5 rounded-xl bg-blue-50/70 dark:bg-slate-900/80 border-l-4 border-brand-700 de-text text-xs sm:text-sm text-slate-800 dark:text-slate-200 font-medium">
+                <span class="font-extrabold text-brand-800 dark:text-blue-400 block mb-1"><i class="fa-solid fa-circle-info mr-1"></i>Grammatikregel (Deutsch):</span>
+                ${renderGrammarRuleExplanation(rule.deExplanation)}
+              </div>
+            `
+                : ""
+            }
+
+            <div class="print-keep-together grammar-explanation-card text-sm sm:text-base leading-relaxed" dir="rtl" lang="ar">
+              <strong class="grammar-explanation-label text-teal-700 dark:text-teal-400 block mb-1" dir="ltr" lang="de"><i class="fa-solid fa-lightbulb mr-1"></i>Erklärung:</strong><div class="mixed-content whitespace-pre-line" dir="rtl" lang="ar">${renderMixedDirection(rule.arExplanation)}</div>
+            </div>
+
+            ${
+              rule.satzbau
+                ? (() => {
+                    const defaultDemo = {
+                      parts: [
+                        {
+                          cls: "sb-tok-1",
+                          de: "Wir",
+                          labelAr: "الفاعل / الضمير (Subjekt)",
+                        },
+                        {
+                          cls: "sb-tok-2",
+                          de: "lernen",
+                          labelAr:
+                            "الفعل المصرف في الموضع الثاني (Verb Pos. 2)",
+                        },
+                        {
+                          cls: "sb-tok-3",
+                          de: "jeden Tag",
+                          labelAr: "ظرف الزمان / التكملة (Rest / Zeit)",
+                        },
+                        {
+                          cls: "sb-tok-4",
+                          de: "Deutsch.",
+                          labelAr: "المفعول / بقية الجملة (Ende / Objekt)",
+                        },
+                      ],
+                      ar: "نحن نتعلم الألمانية كل يوم.",
+                    };
+                    const roleToCls = {
+                      subjekt: "sb-tok-1",
+                      verb: "sb-tok-2",
+                      rest: "sb-tok-3",
+                      extra: "sb-tok-4",
+                      "verb-final": "sb-tok-4",
+                    };
+                    const demo =
+                      rule.satzbauDemo &&
+                      Array.isArray(rule.satzbauDemo.parts) &&
+                      rule.satzbauDemo.parts.length
+                        ? {
+                            parts: rule.satzbauDemo.parts.map((p, idx) => ({
+                              cls:
+                                p.cls ||
+                                roleToCls[p.role] ||
+                                `sb-tok-${(idx % 4) + 1}`,
+                              de: p.de,
+                              labelAr: p.labelAr || p.role,
+                            })),
+                            ar: rule.satzbauDemo.ar || "",
+                          }
+                        : defaultDemo;
+
+                    return `
+    <div class="print-keep-together satzbau-card p-4 rounded-xl bg-slate-100 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 space-y-3">
+      <div class="de-text text-xs sm:text-sm">
+        <span class="font-extrabold text-brand-700 dark:text-amber-400 uppercase tracking-wider"><i class="fa-solid fa-sitemap mr-1.5"></i>Satzbau (Satzstruktur): </span>
+        <span class="font-mono font-bold text-slate-900 dark:text-white">${rule.satzbau}</span>
+      </div>
+      <div class="pt-3 border-t border-slate-200 dark:border-slate-700 space-y-2.5">
+        
+        <div class="satzbau-example-line flex flex-wrap items-center gap-x-3 gap-y-2">
+          <div class="de-text text-sm sm:text-base flex flex-wrap items-center gap-1.5">
+            ${demo.parts.map((p) => `<span class="${p.cls} satzbau-example-token">${p.de}</span>`).join(" ")}
+          </div>
+          ${demo.ar ? `<span class="satzbau-sentence-translation ar-text text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200" dir="rtl" lang="ar">${demo.ar}</span>` : ""}
+        </div>
+        <div class="flex flex-wrap gap-2 pt-1">
+          ${demo.parts
+            .map(
+              (p) => `
+            <span class="satzbau-part-legend inline-flex items-center gap-1.5 text-xs bg-white dark:bg-slate-800 px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700">
+              <span class="${p.cls}" dir="ltr" lang="de">${p.de}</span>
+              <span class="satzbau-part-label ar-text text-slate-600 dark:text-slate-300" dir="rtl" lang="ar">= ${escapeB1Html(p.labelAr)}</span>
+            </span>
+          `,
+            )
+            .join("")}
+        </div>
+      </div>
+    </div>
+  `;
+                  })()
+                : ""
+            }
+
+            ${tableHTML}
+
+            ${
+              rule.shortcut
+                ? `
+              <div class="print-keep-together rule-shortcut-card p-4 rounded-xl bg-teal-50 dark:bg-teal-950/40 border border-teal-500/40 border-l-4 border-l-teal-600 text-xs sm:text-sm">
+                <div class="font-extrabold text-teal-800 dark:text-teal-300 mb-1 flex items-center gap-1.5">
+                  <i class="fa-solid fa-wand-magic-sparkles"></i>
+                  <span>Shortcut / Merktipp (Merkhilfe für Prüfungen):</span>
+                </div>
+                <div class="mixed-content whitespace-pre-line text-slate-700 dark:text-slate-200 leading-relaxed" dir="rtl" lang="ar">${renderMixedDirection(rule.shortcut)}</div>
+              </div>
+            `
+                : ""
+            }
+
+            <div class="pt-2">
+              <h4 class="font-bold text-xs sm:text-sm text-brand-800 dark:text-blue-300 mb-2 flex items-center gap-1.5">
+                <i class="fa-solid fa-list-check"></i>
+                <span>Beispiele</span>
+              </h4>
+              ${examplesHTML}
+            </div>
+          </section>
+        `;
+          })
+          .join("");
+
+        const dialoguesHTML =
+          ch.dialogues && ch.dialogues.length > 0
+            ? `
+        <section class="chapter-dialogues-section book-page rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
+          <div class="flex items-center gap-2.5 border-b border-slate-200 dark:border-slate-700 pb-3">
+            <span class="w-8 h-8 rounded-xl bg-emerald-600 text-white flex items-center justify-center"><i class="fa-solid fa-comments"></i></span>
+            <div>
+              <h3 class="font-extrabold text-base sm:text-lg text-emerald-900 dark:text-emerald-300">Dialoge & Themen</h3>
+            </div>
+          </div>
+          <div class="space-y-4">
+            ${ch.dialogues
+              .map(
+                (dlg) => `
+              <div class="chapter-dialogue-item print-keep-together p-4 rounded-xl bg-indigo-50/40 dark:bg-slate-900/60 border border-indigo-200/60 dark:border-slate-700 space-y-3">
+                <div class="flex items-center justify-between gap-2"><h4 class="font-extrabold text-sm text-indigo-800 dark:text-indigo-300">${dlg.title}</h4>${isEditMode ? '<div class="no-print flex items-center gap-1"><button type="button" onclick="openEditContentModal(\'dialogue\',\'' + ch.id + '\',' + ch.dialogues.indexOf(dlg) + ')" class="px-2 py-1 rounded-lg bg-blue-100 text-blue-700 text-xs font-bold"><i class="fa-solid fa-pen"></i> تعديل</button><button type="button" onclick="openDeleteSpecificContent(\'dialogue\',\'' + ch.id + '\',' + ch.dialogues.indexOf(dlg) + ')" class="px-2 py-1 rounded-lg bg-red-100 text-red-700 text-xs font-bold"><i class="fa-solid fa-trash"></i> حذف</button></div>' : ""}</div>
+                <div class="de-text text-xs sm:text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-indigo-600 pl-3 leading-relaxed" dir="ltr" lang="de">${renderDialogueSpeakerText(dlg.de)}</div>
+                <div class="ar-text text-xs sm:text-sm text-slate-600 dark:text-slate-300 whitespace-pre-line border-r-2 border-indigo-400 pr-3 leading-relaxed" dir="rtl" lang="ar">${dlg.ar}</div>
+              </div>
+            `,
+              )
+              .join("")}
+          </div>
+        </section>
+      `
+            : "";
+
+        const structuresHTML =
+          ch.structures && ch.structures.length > 0
+            ? `
+        <section class="chapter-redemittel-section book-page rounded-2xl p-5 sm:p-6 shadow-sm border-2 border-orange-500/30 space-y-4">
+          <div class="chapter-redemittel-section-heading flex items-center justify-between border-b border-slate-200 dark:border-slate-700 pb-3">
+            <div class="flex items-center gap-2.5">
+              <span class="w-8 h-8 rounded-xl bg-orange-600 text-white flex items-center justify-center"><i class="fa-solid fa-star"></i></span>
+              <div>
+                <h3 class="font-extrabold text-base sm:text-lg text-orange-900 dark:text-orange-300">Wichtige Redemittel & Strukturen</h3>
+              </div>
+            </div>
+            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-orange-100 dark:bg-orange-950 text-orange-800 dark:text-orange-300">${ch.structures.length} Redemittel</span>
+          </div>
+          <div class="grid grid-cols-1 gap-3">
+            ${ch.structures
+              .map(
+                (st, sIdx) => `
+              <div class="chapter-redemittel-item print-keep-together p-3.5 rounded-xl bg-orange-50/40 dark:bg-slate-900/60 border border-orange-200/70 dark:border-slate-700">
+                <div class="flex items-start justify-between gap-2">
+                  <div class="chapter-redemittel-title struktur-highlight text-sm sm:text-base" dir="ltr" lang="de">${st.de}</div>
+                  ${PROGRESS_APP.renderBookmarkBtn(`struct:${ch.id}:${sIdx}`, { type: "structure", chapterId: ch.id, code: ch.code, title: st.de, subtitle: st.ar || "" }, true)}
+                  ${isEditMode ? '<div class="no-print flex items-center gap-1"><button type="button" onclick="openEditContentModal(\'structure\',\'' + ch.id + '\',' + sIdx + ')" class="px-2 py-1 rounded-lg bg-blue-100 text-blue-700 text-xs font-bold"><i class="fa-solid fa-pen"></i> تعديل</button><button type="button" onclick="openDeleteSpecificContent(\'structure\',\'' + ch.id + '\',' + sIdx + ')" class="px-2 py-1 rounded-lg bg-red-100 text-red-700 text-xs font-bold"><i class="fa-solid fa-trash"></i> حذف</button></div>' : ""}
+                </div>
+                <div class="chapter-redemittel-translation text-xs sm:text-sm font-bold text-slate-700 dark:text-slate-200 mt-1" dir="rtl" lang="ar"><bdi dir="ltr" lang="de">Übersetzung &amp; Verwendung:</bdi> <span class="font-normal" dir="rtl" lang="ar">${st.ar}</span></div>
+                ${st.ex ? `<div class="chapter-redemittel-example mt-1.5 text-xs text-slate-500 dark:text-slate-400 border-r-2 border-orange-400 pr-2.5" dir="auto">${st.ex}</div>` : ""}
+              </div>
+            `,
+              )
+              .join("")}
+          </div>
+        </section>
+      `
+            : "";
+
+        const idx = bookData.findIndex((c) => c.id === ch.id);
+        const prevCh = idx > 0 ? bookData[idx - 1] : null;
+        const nextCh = idx < bookData.length - 1 ? bookData[idx + 1] : null;
+
+        return `
+        <article id="chapterRenderRoot_${ch.id}" ${isEditMode ? 'contenteditable="true"' : ""} class="${includePageBreak ? "print-page-break" : ""} lesson-content-stack">
+          <div class="book-page lesson-hero print-lesson-cover rounded-3xl p-6 sm:p-8 shadow-lg">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span class="lesson-hero-kicker text-xs font-extrabold uppercase tracking-wider">${SITE_CONFIG.HERO_LABEL} • ${ch.code}</span>
+              <div class="flex items-center gap-2">
+                <button onclick="openChapterQuizDirectly('${ch.id}')" class="no-print px-3.5 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-extrabold text-amber-300 flex items-center gap-1.5 transition">
+                  <i class="fa-solid fa-circle-question"></i>
+                  <span>Übungen zu ${ch.code} starten</span>
+                </button>
+                <button type="button" onclick="PROGRESS_APP.toggleChapterCompleted('${ch.id}')" class="no-print px-3.5 py-1.5 rounded-xl text-xs font-extrabold flex items-center gap-1.5 transition ${PROGRESS_APP.isChapterCompleted(ch.id) ? "bg-emerald-500 text-white shadow" : "bg-white/15 hover:bg-white/25 text-white"}">
+                  <i class="fa-solid ${PROGRESS_APP.isChapterCompleted(ch.id) ? "fa-circle-check" : "fa-regular fa-circle"}"></i>
+                  <span>${PROGRESS_APP.isChapterCompleted(ch.id) ? "Erledigt ✓ • مكتمل" : "Als erledigt • إنهاء الفصل"}</span>
+                </button>
+              </div>
+            </div>
+            <h1 class="lesson-title-de de-text text-2xl sm:text-3xl font-extrabold tracking-tight">${ch.titleDe}</h1>
+            <h2 class="lesson-title-ar ar-text text-lg sm:text-xl font-bold mt-1" lang="ar" dir="rtl">${ch.titleAr || ""}</h2>
+            <p class="chapter-description mixed-content text-xs sm:text-sm mt-3 leading-relaxed" lang="ar" dir="rtl">${renderMixedDirection(ch.introAr || "")}</p>
+            ${printMode ? `
+              <div class="chapter-description chapter-curriculum index-curriculum-banner print-chapter-topics" lang="de" dir="ltr">
+                <strong class="index-curriculum-label" lang="de">Grammatikthemen des Kapitels:</strong>
+                ${printTopicsHTML ? `<ol class="print-chapter-topic-list">${printTopicsHTML}</ol>` : `<span class="print-chapter-topics-empty">Keine Grammatikthemen hinterlegt</span>`}
+              </div>
+            ` : `
+              <div class="chapter-description chapter-curriculum index-curriculum-banner mt-4" lang="de" dir="ltr">
+                <strong class="index-curriculum-label" lang="ar" dir="rtl">Themen des Kapitels:</strong>
+                <span>${ch.curriculumTopics || ""}</span>
+              </div>
+            `}
+          </div>
+
+          <div class="space-y-2">${rulesHTML}</div>
+          ${dialoguesHTML}
+          ${structuresHTML}
+
+          <div class="no-print pt-4 flex flex-wrap items-center justify-between gap-3">
+            ${
+              prevCh
+                ? `
+              <button onclick="selectChapter('${prevCh.id}')" class="px-4 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-brand-600 text-xs sm:text-sm font-bold flex items-center gap-2 shadow-sm transition">
+                <i class="fa-solid fa-arrow-left text-brand-600"></i>
+                <span>Zurück: ${prevCh.titleDe}</span>
+              </button>
+            `
+                : "<div></div>"
+            }
+            <button onclick="openChapterQuizDirectly('${ch.id}')" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold text-xs sm:text-sm shadow flex items-center gap-2 transition">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <span>Übungen zu ${ch.code} starten</span>
+            </button>
+            ${
+              nextCh
+                ? `
+              <button onclick="selectChapter('${nextCh.id}')" class="px-4 py-2.5 rounded-xl bg-brand-700 hover:bg-brand-600 text-white text-xs sm:text-sm font-bold flex items-center gap-2 shadow transition">
+                <span>Weiter: ${nextCh.titleDe}</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            `
+                : "<div></div>"
+            }
+          </div>
+        </article>
+      `;
+      }
+
+      function renderSingleChapter(chId) {
+        if (!bookData.length) {
+          document.getElementById("contentViewport").innerHTML =
+            '<div class="bg-white dark:bg-slate-800 rounded-2xl p-10 text-center border border-slate-200 dark:border-slate-700"><p class="font-bold">Keine Kapitel vorhanden. Öffnen Sie das Bearbeitungsmenü und fügen Sie ein neues Kapitel hinzu.</p></div>';
+          return;
+        }
+        const ch = bookData.find((c) => c.id === chId) || bookData[0];
+        const chapterViewport = document.getElementById("contentViewport");
+        chapterViewport.innerHTML = buildChapterHTML(ch, false);
+      }
+
+      function openChapterQuizDirectly(chId) {
+        selectedQuizChapter = chId;
+        switchViewMode("quiz");
+      }
+
+      // ==================== APPENDIX VIEW ====================
+      function filterAppendix(code) {
+        appendixFilter = code;
+        renderAppendixView();
+      }
+
+      function renderAppendixView() {
+        const viewport = document.getElementById("contentViewport");
+        let allItems = [];
+        bookData.forEach((ch) => {
+          (ch.structures || []).forEach((st, sIdx) => {
+            if (appendixFilter === "ALL" || appendixFilter === ch.code) {
+              allItems.push({
+                chId: ch.id,
+                sIdx,
+                code: ch.code,
+                titleDe: ch.titleDe,
+                ...st,
+              });
+            }
+          });
+        });
+
+        const filterBtns = ["ALL", ...bookData.map((c) => c.code)]
+          .map(
+            (code) => `
+        <button onclick="filterAppendix('${code}')" class="px-3 py-1.5 rounded-xl text-xs font-extrabold transition ${
+          appendixFilter === code
+            ? "bg-brand-700 text-white shadow"
+            : "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-slate-100"
+        }">
+          ${code === "ALL" ? "Alle (K1–K12)" : code}
+        </button>
+      `,
+          )
+          .join("");
+
+        viewport.innerHTML = `
+        <div class="space-y-6">
+          <div class="bg-gradient-to-l from-orange-800 via-amber-700 to-brand-900 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
+            <span class="px-3 py-1 rounded-full bg-white/20 text-xs font-bold">Schnellreferenz vor der Prüfung</span>
+            <h1 class="de-text text-2xl sm:text-3xl font-extrabold mt-2">Gesamte Übersicht – Wichtige Strukturen (K1 bis K12)</h1>
+            <p class="text-xs sm:text-sm text-amber-100 mt-1">Alle wichtigen Redemittel, Strukturen und Wendungen von Kapitel 1 bis Kapitel 12 übersichtlich zusammengefasst.</p>
+          </div>
+
+          <div class="no-print flex flex-wrap gap-2">${filterBtns}</div>
+
+          <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden">
+            <div class="overflow-x-auto">
+              <table class="w-full text-xs sm:text-sm border-collapse">
+                <thead>
+                  <tr class="bg-brand-800 text-white">
+                    <th class="p-3 text-left w-20">Kapitel</th>
+                    <th class="p-3 text-left de-text w-2/5">Struktur / Redemittel</th>
+                    <th class="p-3 text-left">Übersetzung & Beispielsatz</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+                  ${allItems
+                    .map(
+                      (item, i) => `
+                    <tr class="redemittel-print-row ${i % 2 === 0 ? "bg-white dark:bg-slate-800" : "bg-slate-50 dark:bg-slate-800/50"}">
+                      <td class="p-3 font-extrabold text-brand-700 dark:text-amber-400">${item.code}</td>
+                      <td class="p-3">
+                        <div class="flex items-start justify-between gap-2">
+                          <span class="struktur-highlight" dir="ltr" lang="de">${item.de}</span>
+                          ${PROGRESS_APP.renderBookmarkBtn(`struct:${item.chId}:${item.sIdx}`, { type: "structure", chapterId: item.chId, code: item.code, title: item.de, subtitle: item.ar || "" }, true)}
+                        </div>
+                      </td>
+                      <td class="p-3">
+                        <div class="font-bold text-slate-800 dark:text-slate-100" dir="rtl" lang="ar">${item.ar}</div>
+                        ${item.ex ? `<div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5" dir="auto">${item.ex}</div>` : ""}
+                      </td>
+                    </tr>
+                  `,
+                    )
+                    .join("")}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      `;
+      }
+
+      // ==================== DIALOGUES VIEW ====================
+      let dialoguesFilter = "ALL";
+
+      function filterDialogues(code) {
+        dialoguesFilter = code;
+        renderDialoguesView();
+      }
+
+      function renderDialogueSpeakerText(rawText) {
+        const source = String(rawText ?? "");
+        const lines = source.split(/\r?\n/);
+        const speakerPattern = /^\s*(?:(?:Person\s+)?([AB]))(?:\s*\(([^)]*)\))?\s*:\s*(.*)$/i;
+        const names = { A: "Anna", B: "Peter" };
+
+        // Capture a real name or role once and keep it for every later A/B turn.
+        lines.forEach((line) => {
+          const match = line.match(speakerPattern);
+          if (!match || !match[2]) return;
+          const detail = match[2].trim();
+          if (/^[\p{L}][\p{L} .'-]{0,30}$/u.test(detail) &&
+              !/^person\s*[ab]$/i.test(detail)) {
+            names[match[1].toUpperCase()] = detail;
+          }
+        });
+
+        const parsed = lines.map((line) => {
+          const match = line.match(speakerPattern);
+          if (!match) return { speaker: "", text: line };
+          const key = match[1].toUpperCase();
+          return { speaker: names[key] + ":", text: match[3] };
+        });
+        if (parsed.filter((line) => line.speaker).length < 2) return escapeB1Html(source);
+
+        const rows = [];
+        parsed.forEach((line) => {
+          if (line.speaker) rows.push({ speaker: line.speaker, text: line.text });
+          else if (rows.length && line.text.trim()) {
+            rows[rows.length - 1].text += (rows[rows.length - 1].text ? "\n" : "") + line.text;
+          } else if (!rows.length && line.text.trim()) {
+            rows.push({ speaker: "", text: line.text });
+          }
+        });
+
+        return rows.map((row, index) => row.speaker
+          ? '<div class="dialogue-speaker-row"><span class="dialogue-speaker-label dialogue-speaker-' + (index % 2 === 0 ? "a" : "b") + ' font-extrabold">' +
+            escapeB1Html(row.speaker) +
+            '</span><span class="dialogue-speaker-line">' + escapeB1Html(row.text) + '</span></div>'
+          : '<div class="dialogue-speaker-plain">' + escapeB1Html(row.text) + '</div>'
+        ).join("");
+      }
+
+      function renderDialoguesView() {
+        const viewport = document.getElementById("contentViewport");
+        let allDialogues = [];
+        bookData.forEach((ch) => {
+          (ch.dialogues || []).forEach((dlg) => {
+            if (dialoguesFilter === "ALL" || dialoguesFilter === ch.code) {
+              allDialogues.push({ code: ch.code, titleDe: ch.titleDe, ...dlg });
+            }
+          });
+        });
+
+        const filterBtns = ["ALL", ...bookData.map((c) => c.code)]
+          .map(
+            (code) => `
+        <button onclick="filterDialogues('${code}')" class="px-3 py-1.5 rounded-xl text-xs font-extrabold transition ${
+          dialoguesFilter === code
+            ? "bg-brand-800 text-white shadow"
+            : "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:bg-brand-50"
+        }">
+          ${code === "ALL" ? "Alle Kapitel" : code}
+        </button>
+      `,
+          )
+          .join("");
+
+        viewport.innerHTML = `
+        <div class="space-y-6">
+          <div class="bg-gradient-to-r from-brand-800 to-emerald-600 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
+            <span class="px-3 py-1 rounded-full bg-white/20 text-xs font-bold">Hören & Sprechen</span>
+            <h1 class="text-2xl sm:text-3xl font-extrabold mt-2">Dialoge & Themen</h1>
+            <p class="text-xs sm:text-sm text-emerald-100 mt-1">Alle wichtigen Alltagsdialoge aus den Kapiteln im Überblick.</p>
+          </div>
+
+          <div class="no-print flex flex-wrap gap-2">${filterBtns}</div>
+
+          <div class="space-y-4">
+            ${
+              allDialogues.length === 0
+                ? `
+              <div class="book-page rounded-2xl p-8 text-center text-slate-500 font-bold">
+                Noch keine Dialoge in diesem Bereich vorhanden.
+              </div>
+            `
+                : allDialogues
+                    .map(
+                      (dlg) => `
+              <div class="book-page dialogue-print-card print-keep-together rounded-2xl p-5 sm:p-6 space-y-3">
+                <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-700 pb-2">
+                  <h3 class="font-extrabold text-base text-brand-800 dark:text-emerald-400">${dlg.title}</h3>
+                  <span class="px-2.5 py-0.5 rounded-lg bg-brand-100 dark:bg-slate-700 text-brand-800 dark:text-emerald-300 text-xs font-extrabold">${dlg.code}</span>
+                </div>
+                <div class="de-text text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-brand-600 pl-3 leading-relaxed" dir="ltr" lang="de">${renderDialogueSpeakerText(dlg.de)}</div>
+                ${dlg.ar ? `<div class="ar-text text-xs sm:text-sm text-slate-500 dark:text-slate-400 whitespace-pre-line border-r-2 border-orange-400 pr-3 pt-1 leading-relaxed" dir="rtl" lang="ar">${dlg.ar}</div>` : ""}
+              </div>
+            `,
+                    )
+                    .join("")
+            }
+          </div>
+        </div>
+      `;
+      }
+
+      // ==================== SHORTCUTS & HACKS VIEW + REORDER ====================
+      function switchShortcutsTab(tab) {
+        shortcutsTab = tab;
+        renderShortcutsView();
+      }
+
+      function filterChapterShortcuts(code) {
+        shortcutsChapterFilter = code;
+        renderShortcutsView();
+      }
+
+      let armedShortcutDel = null;
+
+      function moveShortcutItem(bucket, idx, dir) {
+        if (!Array.isArray(shortcutsBank[bucket])) return;
+        const targetIdx = idx + dir;
+        if (targetIdx < 0 || targetIdx >= shortcutsBank[bucket].length) return;
+        const list = shortcutsBank[bucket];
+        const temp = list[idx];
+        list[idx] = list[targetIdx];
+        list[targetIdx] = temp;
+        saveShortcutsBank();
+        renderShortcutsView();
+        showToast(
+          dir < 0 ? "تم تحريك الإضافة لأعلى ↑" : "تم تحريك الإضافة لأسفل ↓",
+        );
+      }
+
+      function deleteShortcutItem(bucket, idx, btn) {
+        const key = bucket + ":" + idx;
+        if (armedShortcutDel !== key) {
+          armedShortcutDel = key;
+          if (btn) {
+            btn.innerHTML = '<i class="fa-solid fa-check mr-1"></i>Sicher?';
+            btn.className =
+              "px-2 py-0.5 rounded-lg bg-red-600 text-white text-[11px] font-bold transition";
+          }
+          setTimeout(() => {
+            if (armedShortcutDel === key) {
+              armedShortcutDel = null;
+              renderShortcutsView();
+            }
+          }, 3000);
+          return;
+        }
+        armedShortcutDel = null;
+        if (!shortcutsBank[bucket]) return;
+        shortcutsBank[bucket].splice(idx, 1);
+        saveShortcutsBank();
+        renderShortcutsView();
+        showToast("Lerntipp gelöscht.");
+      }
+
+      // Render shortcut content one line at a time so Arabic and German
+      // lines get independent writing directions. Mixed-language lines are
+      // then isolated by renderMixedDirection without changing their wording.
+      function renderShortcutMixedText(rawText) {
+        return String(rawText ?? "")
+          .split(/\r?\n/)
+          .map((line) => {
+            if (!line.trim()) {
+              return '<div class="shortcut-line shortcut-line-spacer" aria-hidden="true">&nbsp;</div>';
+            }
+            const direction = firstStrongTextDirection(line);
+            const lang = direction === "rtl" ? "ar" : "de";
+            return `<div class="shortcut-line" dir="${direction}" lang="${lang}">${renderMixedDirection(escapeB1Html(line))}</div>`;
+          })
+          .join("");
+      }
+
+      function renderShortcutRichContent(sc) {
+        const blocks = Array.isArray(sc.content) ? sc.content : [];
+        if (!blocks.length) {
+          return `<div class="mixed-content shortcut-body text-sm text-slate-700 dark:text-slate-200 leading-relaxed">${renderShortcutMixedText(sc.body || "")}</div>
+            ${sc.ex ? `<div class="mixed-content shortcut-example text-xs text-slate-500 dark:text-slate-400 border-r-2 border-purple-400 pr-2.5 pt-1">${renderShortcutMixedText(sc.ex)}</div>` : ""}`;
+        }
+        return blocks.map((block) => {
+          if (!block || typeof block !== "object") return "";
+          if (block.type === "text" || block.type === "note") {
+            const value = block.value || block.text || "";
+            const tone = block.tone === "warning" ? "amber" : block.tone === "success" ? "emerald" : block.tone === "info" ? "sky" : "indigo";
+            return `<div class="rounded-xl border border-${tone}-200 dark:border-${tone}-900 bg-${tone}-50 dark:bg-${tone}-950/30 p-3 text-sm leading-relaxed">${renderShortcutMixedText(value)}</div>`;
+          }
+          if (block.type === "image") {
+            const src = String(block.src || block.url || "");
+            const safeSrc = /^(https?:\/\/|assets\/|\.\/|\/)/i.test(src) ? escapeB1Html(src) : "";
+            if (!safeSrc) return "";
+            return `<figure class="space-y-1.5"><img src="${safeSrc}" alt="${escapeB1Html(block.alt || sc.title || "Shortcut illustration")}" loading="lazy" class="w-full max-h-[620px] object-contain rounded-xl border border-slate-200 dark:border-slate-700 bg-white" />${block.caption ? `<figcaption class="text-xs text-center text-slate-500">${renderShortcutMixedText(block.caption)}</figcaption>` : ""}</figure>`;
+          }
+          if (block.type === "table") {
+            const cols = Array.isArray(block.columns) ? block.columns : [];
+            const rows = Array.isArray(block.rows) ? block.rows : [];
+            if (!cols.length) return "";
+            return `<div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700"><table class="w-full text-sm border-collapse"><thead><tr class="bg-indigo-100 dark:bg-slate-700">${cols.map(c => `<th class="p-2 text-center font-extrabold">${renderShortcutMixedText(typeof c === "string" ? c : c.label || "")}</th>`).join("")}</tr></thead><tbody>${rows.map((row,ri) => `<tr class="${ri % 2 ? "bg-slate-50 dark:bg-slate-800/60" : "bg-white dark:bg-slate-900"}">${(Array.isArray(row) ? row : []).map(cell => `<td class="p-2 border-t border-slate-200 dark:border-slate-700 align-top">${renderShortcutMixedText(String(cell ?? ""))}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+          }
+          if (block.type === "sentence_steps") {
+            const steps = Array.isArray(block.items) ? block.items : [];
+            const roleColors = {Subjekt:"bg-rose-100 border-rose-300 text-rose-900",Verb:"bg-emerald-100 border-emerald-300 text-emerald-900",TE:"bg-sky-100 border-sky-300 text-sky-900",KA:"bg-amber-100 border-amber-300 text-amber-900",MO:"bg-violet-100 border-violet-300 text-violet-900",LO:"bg-pink-100 border-pink-300 text-pink-900"};
+            return `<div class="space-y-3">${steps.map((step,i) => `<div class="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(150px,0.65fr)] gap-2 items-center rounded-xl border border-slate-200 dark:border-slate-700 p-3 bg-white dark:bg-slate-900"><div class="flex items-center gap-2 min-w-0"><span class="w-8 h-8 shrink-0 rounded-full bg-indigo-950 text-white flex items-center justify-center font-extrabold">${i+1}</span><div class="flex flex-wrap gap-1.5">${(step.parts || []).map(part => `<div class="rounded-lg border px-3 py-2 text-center font-bold ${roleColors[part.role] || "bg-slate-100 border-slate-300 text-slate-800"}"><div class="text-[10px] opacity-70">${escapeB1Html(part.role || "")}</div><div dir="auto">${renderMixedDirection(escapeB1Html(part.text || ""))}</div></div>`).join("")}</div></div><div class="text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200">${renderShortcutMixedText(step.explanation || step.label || "")}</div></div>`).join("")}</div>`;
+          }
+          return "";
+        }).join("");
+      }
+
+      function previewShortcutJson() {
+        const input = document.getElementById("rawShortcutJsonText");
+        const wrap = document.getElementById("shortcutJsonPreview");
+        const content = document.getElementById("shortcutJsonPreviewContent");
+        if (!input || !wrap || !content) return;
+        try {
+          const parsed = JSON.parse(input.value.trim());
+          const items = Array.isArray(parsed) ? parsed : [parsed];
+          if (!items.length || !items[0] || typeof items[0] !== "object") throw new Error("Invalid shortcut");
+          const item = items[0];
+          if (!item.title && !item.titleDe && !item.titel) throw new Error("Missing title");
+          const normalized = {...item, title:item.title || item.titleDe || item.titel, body:item.body || "", ex:item.ex || "", content:Array.isArray(item.content) ? item.content : []};
+          content.innerHTML = `<div class="font-extrabold text-purple-800 dark:text-purple-300 mb-2">${escapeB1Html(normalized.title)}</div>${renderShortcutRichContent(normalized)}`;
+          wrap.classList.remove("hidden");
+        } catch (error) {
+          wrap.classList.add("hidden");
+          content.innerHTML = "";
+        }
+      }
+
+      function renderShortcutsView() {
+        const viewport = document.getElementById("contentViewport");
+        const generalList = shortcutsBank.general || [];
+
+        let chapterItems = [];
+        bookData.forEach((ch) => {
+          if (
+            shortcutsChapterFilter !== "ALL" &&
+            shortcutsChapterFilter !== ch.code
+          )
+            return;
+          const chBucketList = shortcutsBank[ch.id] || [];
+          chBucketList.forEach((sc, idx) => {
+            chapterItems.push({
+              ...sc,
+              code: ch.code,
+              bucket: ch.id,
+              idx,
+              bucketLen: chBucketList.length,
+              deletable: true,
+              reorderable: true,
+            });
+          });
+          (ch.rules || []).forEach((r) => {
+            if (r.shortcut) {
+              chapterItems.push({
+                title: r.titleDe || r.titleAr,
+                body: r.shortcut,
+                ex: "",
+                code: ch.code,
+                deletable: false,
+                reorderable: false,
+              });
+            }
+          });
+        });
+
+        const filterBtns = ["ALL", ...bookData.map((c) => c.code)]
+          .map(
+            (code) => `
+        <button onclick="filterChapterShortcuts('${code}')" class="px-3 py-1.5 rounded-xl text-xs font-extrabold transition ${
+          shortcutsChapterFilter === code
+            ? "bg-purple-700 text-white shadow"
+            : "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700"
+        }">${code === "ALL" ? "Alle Kapitel" : code}</button>
+      `,
+          )
+          .join("");
+
+        const renderCards = (items, isGeneral) =>
+          items.length === 0
+            ? `<div class="book-page rounded-2xl p-8 text-center text-slate-500 font-bold">Noch keine Shortcuts hier. Über das Admin-Menü → "Inhalt hinzufügen" → "Shortcut" ergänzen.</div>`
+            : items
+                .map((sc, i) => {
+                  const canMoveUp = isGeneral
+                    ? i > 0
+                    : sc.reorderable && sc.idx > 0;
+                  const canMoveDown = isGeneral
+                    ? i < items.length - 1
+                    : sc.reorderable && sc.idx < sc.bucketLen - 1;
+                  const targetBucket = isGeneral ? "general" : sc.bucket;
+                  const targetIdx = isGeneral ? i : sc.idx;
+
+                  return `
+            <div class="book-page shortcut-card print-keep-together rounded-2xl p-5 space-y-2 border border-purple-200/70 dark:border-slate-700">
+              <div class="flex items-center justify-between gap-2">
+                <h3 class="font-extrabold text-base text-purple-800 dark:text-purple-300" dir="auto"><i class="fa-solid fa-bolt text-amber-500 mr-1.5"></i>${sc.title}</h3>
+                <div class="flex items-center gap-1.5">
+                  ${!isGeneral ? `<span class="px-2 py-0.5 rounded-lg bg-purple-100 dark:bg-slate-700 text-purple-800 dark:text-purple-300 text-xs font-extrabold">${sc.code}</span>` : ""}
+                  ${PROGRESS_APP.renderBookmarkBtn(`sc:${targetBucket || "ch"}:${isGeneral ? i : sc.code + "_" + i}`, { type: "shortcut", chapterId: isGeneral ? "general" : sc.bucket || "", code: isGeneral ? "Allgemein" : sc.code, title: sc.title || "", subtitle: (sc.body || "").slice(0, 120) }, true)}
+                  ${isEditMode && (isGeneral || sc.reorderable) ? '<button type="button" onclick="openEditContentModal(\'shortcut\',\'' + targetBucket + '\',' + targetIdx + ')" class="px-2 py-1 rounded-lg bg-blue-100 text-blue-700 text-xs font-bold" title="Bearbeiten"><i class="fa-solid fa-pen"></i></button><button type="button" onclick="openDeleteSpecificContent(\'shortcut\',\'' + targetBucket + '\',' + targetIdx + ')" class="px-2 py-1 rounded-lg bg-red-100 text-red-700 text-xs font-bold" title="Löschen"><i class="fa-solid fa-trash"></i></button>' : ""}
+                  ${
+                    isEditMode && (isGeneral || sc.reorderable)
+                      ? `
+                    <button type="button" onclick="moveShortcutItem('${targetBucket}', ${targetIdx}, -1)" ${!canMoveUp ? "disabled" : ""} class="px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 hover:bg-purple-100 dark:hover:bg-purple-900/50 text-slate-700 dark:text-slate-200 text-xs font-bold disabled:opacity-30 transition" title="Nach oben">
+                      <i class="fa-solid fa-arrow-up"></i>
+                    </button>
+                    <button type="button" onclick="moveShortcutItem('${targetBucket}', ${targetIdx}, 1)" ${!canMoveDown ? "disabled" : ""} class="px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 hover:bg-purple-100 dark:hover:bg-purple-900/50 text-slate-700 dark:text-slate-200 text-xs font-bold disabled:opacity-30 transition" title="Nach unten">
+                      <i class="fa-solid fa-arrow-down"></i>
+                    </button>
+                  `
+                      : ""
+                  }
+                  ${isEditMode && (isGeneral || sc.deletable) ? `<button onclick="deleteShortcutItem('${targetBucket}', ${targetIdx}, this)" class="text-slate-400 hover:text-red-600 text-xs px-1.5" title="Löschen"><i class="fa-solid fa-trash-can"></i></button>` : ""}
+                </div>
+              </div>
+              ${renderShortcutRichContent(sc)}
+            </div>
+          `;
+                })
+                .join("");
+
+        viewport.innerHTML = `
+        <div class="space-y-6">
+          <div class="bg-gradient-to-r from-purple-800 via-indigo-700 to-brand-800 text-white rounded-3xl p-6 sm:p-8 shadow-lg">
+            <span class="px-3 py-1 rounded-full bg-white/20 text-xs font-bold">Eselsbrücken &amp; Merkhilfen</span>
+            <h1 class="text-2xl sm:text-3xl font-extrabold mt-2">Lerntipps &amp; Tricks</h1>
+            <p class="text-xs sm:text-sm text-purple-100 mt-1">Schnelle Regeln, Eselsbrücken und Merkhilfen – allgemein oder nach Kapitel sortiert.</p>
+          </div>
+
+          <div class="flex gap-2 p-1.5 bg-slate-200 dark:bg-slate-800 rounded-xl w-fit text-xs sm:text-sm font-extrabold">
+            <button onclick="switchShortcutsTab('general')" class="px-4 py-2 rounded-lg transition ${shortcutsTab === "general" ? "bg-white dark:bg-purple-700 text-purple-800 dark:text-white shadow" : "text-slate-600 dark:text-slate-300"}">
+              <i class="fa-solid fa-globe mr-1"></i>Allgemeine Tipps (${generalList.length})
+            </button>
+            <button onclick="switchShortcutsTab('chapters')" class="px-4 py-2 rounded-lg transition ${shortcutsTab === "chapters" ? "bg-white dark:bg-purple-700 text-purple-800 dark:text-white shadow" : "text-slate-600 dark:text-slate-300"}">
+              <i class="fa-solid fa-book mr-1"></i>Kapitel-Tipps (${chapterItems.length})
+            </button>
+          </div>
+
+          ${shortcutsTab === "chapters" ? `<div class="no-print flex flex-wrap gap-2">${filterBtns}</div>` : ""}
+
+          <div class="space-y-4">
+            ${shortcutsTab === "general" ? renderCards(generalList, true) : renderCards(chapterItems, false)}
+          </div>
+        </div>
+      `;
+      }
+
+      // Share shortcut content as readable text.
+      function getShortcutShareText(card) {
+        const clone = card.cloneNode(true);
+        clone.querySelectorAll("button").forEach((el) => el.remove());
+        const title = clone.querySelector("h3")?.innerText?.trim() || "Spektrum Deutsch – Shortcut";
+        const content = clone.innerText.replace(title, "").replace(/\n{3,}/g, "\n\n").trim();
+        return `${title}\n\n${content}\n\nSpektrum Deutsch`;
+      }
+
+
+      const EXAM_ACTIVE_KEY = SITE_CONFIG.ID + "_EXAM_ACTIVE_V1";
+      const EXAM_LAST_KEY = SITE_CONFIG.ID + "_EXAM_LAST_EXAM_V1";
+      const EXAM_ATTEMPTS_KEY = SITE_CONFIG.ID + "_EXAM_ATTEMPTS_V1";
+      let currentExamAttempt = null;
+      window.SPEKTRUM_EXAM_ACTIVE_STORAGE_KEY = EXAM_ACTIVE_KEY;
+      window.SPEKTRUM_GET_EXAM_ATTEMPTS_STORAGE_KEY = examAttemptsStorageKey;
+      window.SPEKTRUM_GET_GUEST_EXAM_ATTEMPTS_KEY = () => EXAM_ATTEMPTS_KEY + "_GUEST";
+      window.SPEKTRUM_GET_LEGACY_EXAM_ATTEMPTS_KEY = () => EXAM_ATTEMPTS_KEY;
+
+      function examAttemptsStorageKey() {
+        const progressKey = String(window.SPEKTRUM_PROGRESS_STORAGE_KEY || "");
+        const userMatch = progressKey.match(/_STUDENT_PROGRESS_USER_(.+)$/);
+        return EXAM_ATTEMPTS_KEY + "_" + (userMatch ? userMatch[1] : "GUEST");
+      }
+      function examRead(key) { try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) { return {}; } }
+      function examLabel(key) {
+        if (key === "ALL") return "Alle Fragen • كل الأسئلة";
+        if (String(key).startsWith("MODEL_")) return "Modelltest " + String(key).split("_")[1];
+        const ch = bookData.find((x) => String(x.id) === String(key));
+        return ch ? ch.code + " – " + ch.titleDe : String(key);
+      }
+      function examSnapshot() {
+        return activeQuizQuestions.map((q, i) => ({ index:i, question:String(q.q || q.question || ""), options:(q.options || []).map(String), correct:Number(q.correct), explanation:String(q.explain || q.explanation || ""), chapterCode:String(q.chapterCode || "") }));
+      }
+      function examMake(status) {
+        const questions = examSnapshot(), answers = { ...userQuizAnswers };
+        let correct = 0;
+        Object.keys(answers).forEach((i) => { if (questions[Number(i)] && Number(answers[i]) === questions[Number(i)].correct) correct++; });
+        return { id:currentExamAttempt.id, examKey:String(selectedQuizChapter), examLabel:examLabel(selectedQuizChapter), status, startedAt:currentExamAttempt.startedAt, finishedAt:Date.now(), total:questions.length, answered:Object.keys(answers).length, correct, wrong:Object.keys(answers).length-correct, percent:questions.length ? Math.round(correct/questions.length*100) : 0, answers, questions };
+      }
+      function examSaveActive() {
+        if (!currentExamAttempt || currentExamAttempt.status === "completed") return;
+        const all = examRead(EXAM_ACTIVE_KEY);
+        all[selectedQuizChapter] = { ...currentExamAttempt, status:"in_progress", answers:{...userQuizAnswers}, questions:examSnapshot(), updatedAt:Date.now() };
+        try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(all)); } catch(e) { console.error(e); }
+        if (window.SPEKTRUM_SAVE_ACTIVE_EXAM) window.SPEKTRUM_SAVE_ACTIVE_EXAM(all[selectedQuizChapter]).catch((error) => console.error("Active exam cloud save failed:", error));
+      }
+      function examArchive(attempt) {
+        const all = examRead(examAttemptsStorageKey()), list = Array.isArray(all[attempt.examKey]) ? all[attempt.examKey] : [];
+        if (!list.some((x) => x.id === attempt.id)) list.unshift(attempt);
+        all[attempt.examKey] = list;
+        try { localStorage.setItem(examAttemptsStorageKey(), JSON.stringify(all)); } catch(e) { console.error(e); }
+        if (window.SPEKTRUM_SAVE_EXAM_ATTEMPT) window.SPEKTRUM_SAVE_EXAM_ATTEMPT(attempt).catch((error) => console.error("Exam attempt cloud save failed:", error));
+      }
+      function examFinish() {
+        if (!currentExamAttempt || currentExamAttempt.status === "completed") return;
+        const attempt = examMake("completed"); examArchive(attempt);
+        const active = examRead(EXAM_ACTIVE_KEY); delete active[selectedQuizChapter];
+        try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
+        if (window.SPEKTRUM_CLEAR_ACTIVE_EXAM) window.SPEKTRUM_CLEAR_ACTIVE_EXAM(selectedQuizChapter).catch((error) => console.error("Active exam cloud cleanup failed:", error));
+        currentExamAttempt = attempt;
+        if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") PROGRESS_APP.recordQuizProgress(selectedQuizChapter, attempt.correct, attempt.answered, attempt.total);
+      }
+      function examRestore(key) {
+        const active = examRead(EXAM_ACTIVE_KEY), saved = active[key];
+        try { localStorage.setItem(EXAM_LAST_KEY, String(key)); } catch(e) {}
+        if (saved && saved.questions && saved.questions.length === activeQuizQuestions.length) {
+          userQuizAnswers = { ...(saved.answers || {}) }; currentExamAttempt = saved;
+        } else {
+          const history = examRead(examAttemptsStorageKey()), list = history[key] || [], latest = list[0];
+          if (latest && latest.questions && latest.questions.length === activeQuizQuestions.length) {
+            userQuizAnswers = { ...(latest.answers || {}) }; currentExamAttempt = latest;
+          } else {
+            userQuizAnswers = {};
+            currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(key), examLabel:examLabel(key), startedAt:Date.now(), status:"in_progress" };
+            examSaveActive();
+          }
+        }
+        quizFilterWrongOnly = false;
+      }
+      function renderExamAttemptsChart(lists, keys) {
+        const width=1000,height=360,left=58,right=28,top=26,bottom=76,plotWidth=width-left-right,plotHeight=height-top-bottom;
+        const xFor=(i)=>left+(keys.length<=1?plotWidth/2:i*plotWidth/(keys.length-1));
+        const yFor=(v)=>top+plotHeight-(Math.max(0,Math.min(100,Number(v)||0))/100)*plotHeight;
+        const points=[];
+        keys.forEach((key,gi)=>{
+          const list=[...(lists[key]||[])].sort((a,b)=>Number(a.finishedAt||a.startedAt||0)-Number(b.finishedAt||b.startedAt||0));
+          const spread=Math.min(12,76/Math.max(1,list.length-1));
+          list.forEach((a,i)=>points.push({key,a,x:xFor(gi)+(i-(list.length-1)/2)*spread,y:yFor(a.percent)}));
+        });
+        const chronological=[...points].sort((a,b)=>Number(a.a.finishedAt||a.a.startedAt||0)-Number(b.a.finishedAt||b.a.startedAt||0));
+        const grid=[0,25,50,75,100].map(v=>{const y=yFor(v);return '<line x1="'+left+'" y1="'+y+'" x2="'+(width-right)+'" y2="'+y+'" stroke="currentColor" opacity=".13" stroke-dasharray="4 6"/><text x="'+(left-12)+'" y="'+(y+4)+'" text-anchor="end" font-size="13" fill="currentColor" opacity=".7">'+v+'%</text>';}).join("");
+        const line=chronological.length>1?'<polyline points="'+chronological.map(p=>p.x.toFixed(1)+','+p.y.toFixed(1)).join(" ")+'" fill="none" stroke="var(--sp-secondary,#3ba7f2)" stroke-width="2.5" opacity=".38" stroke-linecap="round" stroke-linejoin="round"/>':"";
+        const dots=chronological.map(p=>{const a=p.a,d=new Date(a.finishedAt||a.startedAt),tip=d.toLocaleString()+" • "+a.percent+"% • "+a.correct+"/"+a.total;return '<circle class="exam-chart-point" cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="7" fill="var(--sp-primary,#0b3d91)" stroke="var(--sp-surface,#fff)" stroke-width="3" tabindex="0" role="button" aria-label="'+escapeB1Attr(tip)+'" onclick="showExamAttemptDetails(\''+escapeB1Attr(p.key)+'\',\''+escapeB1Attr(a.id)+'\')"><title>'+escapeB1Html(tip)+'</title></circle>';}).join("");
+        const labels=keys.map((key,i)=>{const label=bookData.find(ch=>String(ch.id)===String(key))?.code||(key.startsWith("MODEL_")?"M"+key.split("_")[1]:key==="ALL"?"ALL":key);return '<text x="'+xFor(i)+'" y="'+(height-34)+'" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">'+escapeB1Html(label)+'</text>';}).join("");
+        return '<section class="exam-chart-wrap rounded-xl border border-slate-200 dark:border-slate-700 p-3 sm:p-4 space-y-2"><div class="flex flex-wrap justify-between gap-2"><strong class="text-sm">Prüfungsverlauf</strong><span class="text-xs text-slate-500">Jeder Punkt steht für einen Versuch • Anklicken für die Korrektur</span></div>'+(points.length?'<div class="w-full overflow-x-auto"><svg class="exam-attempts-chart" viewBox="0 0 '+width+' '+height+'" role="group" aria-label="Ergebnisse aller Versuche">'+grid+line+dots+labels+'</svg></div><div class="text-xs text-slate-500">Vertikal: Ergebnis von 0 bis 100% • Horizontal: Lektionen und Tests</div>':'<p class="text-center text-sm text-slate-500 py-8">Das Diagramm erscheint nach dem ersten abgeschlossenen Test.</p>')+'</section>';
+      }
+      function getExamAttemptLists() {
+        const rawAttempts = examRead(examAttemptsStorageKey());
+        const all = rawAttempts && typeof rawAttempts === "object" && !Array.isArray(rawAttempts) ? rawAttempts : {};
+        const keys = [...bookData.map((chapter) => String(chapter.id)), "MODEL_1", "MODEL_2", "MODEL_3", "MODEL_4", "MODEL_5", "ALL"];
+        return Object.fromEntries(keys.map((key) => [key, Array.isArray(all[key]) ? all[key].filter((attempt) => attempt && typeof attempt === "object" && attempt.status !== "abandoned") : []]));
+      }
+      function renderExamDashboardHTML() {
+        const lists = getExamAttemptLists();
+        return renderExamAttemptsChart(lists, Object.keys(lists));
+      }
+      function showExamAttemptDetails(key,id) {
+        const list = examRead(examAttemptsStorageKey())[key] || [], a = list.find((x)=>x.id===id); if(!a) return;
+        const overlay = document.createElement("div"); overlay.id="examAttemptDetailsOverlay"; overlay.className="fixed inset-0 z-[10000] bg-slate-950/70 p-3 flex items-center justify-center";
+        const attemptDate = new Date(a.finishedAt || a.startedAt).toLocaleString();
+        let html='<section class="w-full max-w-4xl max-h-[90dvh] overflow-y-auto rounded-2xl bg-white dark:bg-slate-900 p-5"><div class="flex flex-wrap justify-between items-start gap-3 mb-4"><div><h2 class="font-extrabold">تفاصيل المحاولة — '+a.percent+'%</h2><p class="text-xs text-slate-500 mt-1">'+escapeB1Html(attemptDate)+' • '+a.correct+'/'+a.total+' إجابة صحيحة</p></div><button onclick="document.getElementById(\'examAttemptDetailsOverlay\')?.remove()" class="px-3 py-2 bg-slate-200 rounded-lg">إغلاق ✕</button></div>';
+        (a.questions||[]).forEach((q,i)=>{ const ans=a.answers&&a.answers[i], has=ans!==undefined, ok=has&&Number(ans)===Number(q.correct);
+          html+='<article class="p-4 mb-3 rounded-xl border '+(!has?'border-amber-300':ok?'border-emerald-300':'border-red-300')+'"><p class="font-bold text-sm">'+(i+1)+'. '+escapeB1Html(q.question)+'</p>';
+          (q.options||[]).forEach((op,j)=>{html+='<p class="mt-2 p-2 rounded '+(j===Number(q.correct)?'bg-emerald-100':has&&j===Number(ans)?'bg-red-100':'bg-slate-100 dark:bg-slate-800')+'">'+String.fromCharCode(65+j)+') '+escapeB1Html(op)+(j===Number(q.correct)?' ✓ الإجابة الصحيحة':has&&j===Number(ans)?' ✕ إجابتك':'')+'</p>';});
+          html+='<p class="mt-2 text-xs font-bold">'+(!has?'لم تتم الإجابة':ok?'إجابة صحيحة':'إجابة خاطئة')+'</p>'+(q.explanation?'<p class="text-xs mt-1">'+escapeB1Html(q.explanation)+'</p>':'')+'</article>';
+        });
+        overlay.innerHTML=html+'</section>'; document.body.appendChild(overlay); overlay.addEventListener("click",(e)=>{if(e.target===overlay)overlay.remove();});
+      }
+
+      // ==================== QUIZ & EXAM ENGINE ====================
+      function selectQuizChapter(chId) {
+        selectedQuizChapter = chId;
+        initQuizSession(chId);
+        renderSidebarChapters();
+        renderQuizView();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        const sidebar = document.getElementById("sidebarNav");
+        if (
+          window.innerWidth < 1024 &&
+          !sidebar.classList.contains("-translate-x-full")
+        ) {
+          toggleSidebar();
+        }
+      }
+
+      function getAllOrderedQuestions() {
+        let allQ = [];
+        bookData.forEach((ch) => {
+          const list = quizBank[ch.id] || [];
+          list.forEach((item, idx) => {
+            allQ.push({
+              ...item,
+              q: item.q || item.question || "",
+              explain: item.explain || item.explanation || "",
+              options: (item.options || []).map((opt) =>
+                String(opt).replace(/^[A-Da-d]\)\s*/, ""),
+              ),
+              chapterCode: ch.code,
+              chapterTitle: ch.titleDe,
+              origChapterId: ch.id,
+              origIdx: idx,
+            });
+          });
+        });
+        return allQ;
+      }
+
+      function initQuizSession(chId) {
+        selectedQuizChapter = chId;
+        if (chId === "ALL") activeQuizQuestions = getAllOrderedQuestions();
+        else if (chId.startsWith("MODEL_")) {
+          const modelIndex = parseInt(chId.split("_")[1], 10) - 1;
+          const allQ = getAllOrderedQuestions();
+          activeQuizQuestions = allQ.filter((_, idx) => idx % 5 === modelIndex);
+        } else {
+          const chObj = bookData.find((c) => c.id === chId), list = quizBank[chId] || [];
+          activeQuizQuestions = list.map((item, idx) => ({
+            ...item, q:item.q || item.question || "", explain:item.explain || item.explanation || "",
+            options:(item.options || []).map((opt) => String(opt).replace(/^[A-Da-d]\)\s*/, "")),
+            chapterCode:chObj ? chObj.code : chId.toUpperCase(), chapterTitle:chObj ? chObj.titleDe : chId,
+            origChapterId:chId, origIdx:idx
+          }));
+        }
+        examRestore(chId);
+      }
+
+      function answerQuizQuestion(qIndex, optIndex, event) {
+        // Keep answer clicks local to the option; do not let parent click handlers
+        // trigger navigation or replay the full-page entrance transition.
+        if (event) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+        const question = activeQuizQuestions[qIndex];
+        if (!question || userQuizAnswers[qIndex] !== undefined) return;
+
+        userQuizAnswers[qIndex] = optIndex;
+        examSaveActive();
+        const totalQ = activeQuizQuestions.length;
+        const answeredCount = Object.keys(userQuizAnswers).length;
+        let correctCount = 0;
+        Object.keys(userQuizAnswers).forEach((idx) => {
+          const q = activeQuizQuestions[idx];
+          if (q && userQuizAnswers[idx] === q.correct) correctCount++;
+        });
+        if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+          PROGRESS_APP.recordQuizProgress(
+            selectedQuizChapter, correctCount, answeredCount, totalQ,
+          );
+        }
+        const wrongCount = answeredCount - correctCount;
+        const scorePercent = totalQ > 0 ? Math.round((correctCount / totalQ) * 100) : 0;
+        const answeredMetric = document.getElementById("quizAnsweredCount");
+        const correctMetric = document.getElementById("quizCorrectCount");
+        const wrongMetric = document.getElementById("quizWrongCount");
+        const scoreMetric = document.getElementById("quizScorePercent");
+        if (answeredMetric) answeredMetric.textContent = answeredCount + " / " + totalQ;
+        if (correctMetric) correctMetric.textContent = correctCount;
+        if (wrongMetric) wrongMetric.textContent = wrongCount;
+        if (scoreMetric) scoreMetric.textContent = scorePercent + "%";
+
+        // Update this question only. Rebuilding #contentViewport after every
+        // answer caused a full-page flash and replayed the page transition.
+        const card = document.querySelector(
+          '#contentViewport [data-quiz-question="' + qIndex + '"]'
+        );
+        if (!card) return;
+        const isCorrect = optIndex === question.correct;
+        card.classList.add(isCorrect ? "quiz-result-correct" : "quiz-result-wrong");
+        card.classList.remove("border-slate-200", "dark:border-slate-700");
+        card.classList.add(isCorrect ? "border-emerald-500" : "border-red-500");
+
+        card.querySelectorAll("[data-quiz-option]").forEach((button) => {
+          const optionIndex = Number(button.dataset.quizOption);
+          button.disabled = true;
+          button.classList.add("quiz-option-result");
+          if (optionIndex === question.correct) {
+            button.classList.add("quiz-option-correct");
+            button.innerHTML =
+              '<span class="quiz-option-icon quiz-icon-correct"><i class="fa-solid fa-check"></i></span>' +
+              '<span dir="auto"></span>';
+            button.lastElementChild.textContent = question.options[optionIndex];
+          } else if (optionIndex === optIndex) {
+            button.classList.add("quiz-option-wrong");
+            button.innerHTML =
+              '<span class="quiz-option-icon quiz-icon-wrong"><i class="fa-solid fa-xmark"></i></span>' +
+              '<span dir="auto"></span>';
+            button.lastElementChild.textContent = question.options[optionIndex];
+          } else {
+            button.classList.add("quiz-option-muted");
+          }
+        });
+
+        const feedback = document.createElement("div");
+        feedback.className = "quiz-answer-feedback " +
+          (isCorrect ? "quiz-feedback-correct" : "quiz-feedback-wrong");
+        const message = document.createElement("strong");
+        message.textContent = isCorrect
+          ? "Richtig, sehr gut!"
+          : "Falsch — die richtige Antwort ist (" +
+            ["A", "B", "C", "D"][question.correct] + "): " +
+            question.options[question.correct];
+        feedback.appendChild(message);
+        const explanation = question.explain || question.explanation || "";
+        if (explanation) {
+          const detail = document.createElement("p");
+          detail.textContent = explanation;
+          feedback.appendChild(detail);
+        }
+        const options = card.querySelector(".grid.grid-cols-1");
+        if (options) options.insertAdjacentElement("afterend", feedback);
+        if (Object.keys(userQuizAnswers).length >= activeQuizQuestions.length && activeQuizQuestions.length) examFinish();
+      }
+
+      function resetCurrentQuiz() {
+        if (!confirm("هل تريد إعادة الامتحان؟ سيتم الاحتفاظ بالمحاولة الحالية في سجل النتائج وبدء محاولة جديدة.")) return;
+        if (currentExamAttempt && currentExamAttempt.status !== "completed" && Object.keys(userQuizAnswers).length) examArchive(examMake("abandoned"));
+        const active = examRead(EXAM_ACTIVE_KEY); delete active[selectedQuizChapter];
+        try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
+        userQuizAnswers = {}; quizFilterWrongOnly = false;
+        currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(selectedQuizChapter), examLabel:examLabel(selectedQuizChapter), startedAt:Date.now(), status:"in_progress" };
+        examSaveActive(); renderQuizView();
+        showToast("تم بدء محاولة امتحان جديدة. المحاولات السابقة محفوظة في لوحة التقدم.");
+      }
+
+      function toggleWrongAnswersFilter() {
+        quizFilterWrongOnly = !quizFilterWrongOnly;
+        examSaveActive();
+        renderQuizView();
+      }
+
+      function deleteQuizQuestion(chId, qIdx) {
+        if (!quizBank[chId]) return;
+        quizBank[chId].splice(qIdx, 1);
+        saveQuizBank();
+        initQuizSession(selectedQuizChapter);
+        renderQuizView();
+        showToast("Frage erfolgreich gelöscht.");
+      }
+
+      function renderQuizView() {
+        const viewport = document.getElementById("contentViewport");
+        const totalQ = activeQuizQuestions.length;
+        const answeredCount = Object.keys(userQuizAnswers).length;
+        let correctCount = 0;
+        let wrongCount = 0;
+
+        Object.keys(userQuizAnswers).forEach((qIdx) => {
+          const q = activeQuizQuestions[qIdx];
+          if (q && userQuizAnswers[qIdx] === q.correct) {
+            correctCount++;
+          } else {
+            wrongCount++;
+          }
+        });
+
+        const scorePercent =
+          totalQ > 0 ? Math.round((correctCount / totalQ) * 100) : 0;
+        const allOrdered = getAllOrderedQuestions();
+
+        const modelsButtonsHtml = [1, 2, 3, 4, 5]
+          .map((num) => {
+            const mId = `MODEL_${num}`;
+            const mCount = allOrdered.filter(
+              (_, idx) => idx % 5 === num - 1,
+            ).length;
+            const active = selectedQuizChapter === mId;
+            return `
+          <button onclick="selectQuizChapter('${mId}')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold transition flex items-center gap-1.5 border ${
+            active
+              ? "bg-teal-700 text-white border-teal-700 shadow"
+              : "bg-teal-50 dark:bg-teal-950/50 text-teal-800 dark:text-teal-300 border-teal-300 dark:border-teal-800 hover:bg-teal-100"
+          }">
+            <i class="fa-solid fa-award"></i>
+            <span>Modelltest ${num}</span>
+            <span class="px-1.5 py-0.5 rounded-full text-[10px] bg-amber-400 text-slate-950">${mCount}</span>
+          </button>
+        `;
+          })
+          .join("");
+
+        const chapterButtonsHtml = [
+          ...bookData.map((ch) => {
+            const cnt = (quizBank[ch.id] || []).length;
+            const active = selectedQuizChapter === ch.id;
+            return `
+            <button onclick="selectQuizChapter('${ch.id}')" class="px-3 py-2 rounded-xl text-xs font-extrabold transition flex items-center gap-1.5 border ${
+              active
+                ? "bg-brand-700 text-white border-brand-700 shadow"
+                : "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:bg-slate-100"
+            }">
+              <span>${ch.code}</span>
+              <span class="px-1.5 py-0.5 rounded-full text-[10px] ${active ? "bg-amber-400 text-slate-950" : "bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300"}">${cnt}</span>
+            </button>
+          `;
+          }),
+          modelsButtonsHtml,
+          `<button onclick="selectQuizChapter('ALL')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold transition flex items-center gap-1.5 border ${
+            selectedQuizChapter === "ALL"
+              ? "bg-indigo-700 text-white border-indigo-700 shadow"
+              : "bg-indigo-50 dark:bg-indigo-950/50 text-indigo-800 dark:text-indigo-300 border-indigo-300 dark:border-indigo-800 hover:bg-indigo-100"
+          }">
+          <i class="fa-solid fa-layer-group"></i>
+          <span>Alle Fragen (K1–K12)</span>
+          <span class="px-1.5 py-0.5 rounded-full text-[10px] bg-amber-400 text-slate-950">${getTotalQuizCount()}</span>
+        </button>`,
+        ].join("");
+
+        const activeChObj = bookData.find((c) => c.id === selectedQuizChapter);
+        let currentHeaderTitle = "";
+        if (selectedQuizChapter === "ALL") {
+          currentHeaderTitle = "Gesamtfragenbank aller Kapitel (K1 bis K12)";
+        } else if (selectedQuizChapter.startsWith("MODEL_")) {
+          const mNum = selectedQuizChapter.split("_")[1];
+          currentHeaderTitle = `Gesamttest — Modell ${mNum} (gleichmäßig aus K1 bis K12 verteilt)`;
+        } else {
+          currentHeaderTitle = `${activeChObj ? activeChObj.titleDe + (activeChObj.titleAr ? " — " + activeChObj.titleAr : "") : selectedQuizChapter}`;
+        }
+
+        const questionsToDisplay = activeQuizQuestions
+          .map((q, idx) => ({ ...q, displayIndex: idx }))
+          .filter((item) => {
+            if (!quizFilterWrongOnly) return true;
+            const uAns = userQuizAnswers[item.displayIndex];
+            return uAns !== undefined && uAns !== item.correct;
+          });
+
+        viewport.innerHTML = `
+        <div class="space-y-6">
+          <div class="bg-gradient-to-l from-brand-900 via-brand-800 to-teal-900 text-white rounded-3xl p-6 sm:p-8 shadow-xl relative overflow-visible">
+            <div class="relative z-20 flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-300 text-xs font-bold mb-2">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                  <span>Interaktiver Übungs- und Fragenbereich (B1 Grammatik & Strukturen)</span>
+                </div>
+                <h2 class="text-xl sm:text-2xl font-extrabold">${currentHeaderTitle}</h2>
+                <p class="text-blue-100 text-xs sm:text-sm mt-1">Wählen Sie ein Kapitel oder einen Modelltest (1–5), oder geben Sie Ihre eigenen Fragen per Text oder JSON ein.</p>
+              </div>
+
+
+
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm">
+            <div class="text-xs font-bold text-slate-500 dark:text-slate-400 mb-2.5 flex items-center justify-between">
+              <span><i class="fa-solid fa-layer-group mr-1 text-brand-600"></i>Kapitel oder Modelltest auswählen:</span>
+              <span>Gesamte Fragen in diesem Bereich: <strong class="text-brand-700 dark:text-amber-400">${totalQ} Fragen</strong></span>
+            </div>
+            <div class="flex flex-wrap gap-2">${chapterButtonsHtml}</div>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-4 sm:p-5 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm flex flex-wrap items-center justify-between gap-4">
+            <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+              <div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">Beantwortet</div>
+                <div id="quizAnsweredCount" class="text-lg font-extrabold text-slate-800 dark:text-white">${answeredCount} / ${totalQ}</div>
+              </div>
+              <div class="h-8 w-px bg-slate-200 dark:bg-slate-700"></div>
+              <div>
+                <div class="text-xs text-emerald-600 dark:text-emerald-400 font-bold">Richtig</div>
+                <div id="quizCorrectCount" class="text-lg font-extrabold text-emerald-600 dark:text-emerald-400">${correctCount}</div>
+              </div>
+              <div>
+                <div class="text-xs text-red-600 dark:text-red-400 font-bold">Falsch</div>
+                <div id="quizWrongCount" class="text-lg font-extrabold text-red-600 dark:text-red-400">${wrongCount}</div>
+              </div>
+              <div>
+                <div class="text-xs text-brand-700 dark:text-amber-400 font-bold">Ergebnis</div>
+                <div id="quizScorePercent" class="text-lg font-extrabold text-brand-700 dark:text-amber-400">${scorePercent}%</div>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2">
+              ${
+                wrongCount > 0
+                  ? `
+                <button onclick="toggleWrongAnswersFilter()" class="px-3 py-2 rounded-xl text-xs font-bold transition ${
+                  quizFilterWrongOnly
+                    ? "bg-red-600 text-white"
+                    : "bg-red-50 dark:bg-red-950/50 text-red-700 dark:text-red-300 border border-red-200 dark:border-red-800"
+                }">
+                  <i class="fa-solid fa-filter mr-1"></i>${quizFilterWrongOnly ? "Alle Fragen anzeigen" : "Nur Fehler anzeigen (" + wrongCount + ")"}
+                </button>
+              `
+                  : ""
+              }
+              <button onclick="resetCurrentQuiz()" class="px-3.5 py-2 rounded-xl bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 text-slate-700 dark:text-slate-200 text-xs font-bold transition">
+                <i class="fa-solid fa-rotate-right mr-1"></i>إعادة الامتحان • Neu starten
+              </button>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            ${
+              questionsToDisplay.length === 0
+                ? `
+              <div class="bg-white dark:bg-slate-800 rounded-2xl p-10 text-center border border-slate-200 dark:border-slate-700">
+                <i class="fa-solid fa-clipboard-question text-4xl text-slate-400 mb-3"></i>
+                <p class="font-bold text-slate-700 dark:text-slate-200">Keine Fragen in diesem Bereich vorhanden.</p>
+                <button onclick="openQuizModal('bulk')" class="mt-4 px-4 py-2 rounded-xl bg-brand-700 text-white text-xs font-bold">Fragen direkt aus Text hinzufügen</button>
+              </div>
+            `
+                : questionsToDisplay
+                    .map((item) => {
+                      const qIdx = item.displayIndex;
+                      const userChoice = userQuizAnswers[qIdx];
+                      const isAnswered = userChoice !== undefined;
+                      const isCorrect =
+                        isAnswered && userChoice === item.correct;
+                      const letters = ["A", "B", "C", "D"];
+                      const questionText = item.q || item.question || "";
+                      const explainText =
+                        item.explain || item.explanation || "";
+
+                      return `
+                <div data-quiz-question="${qIdx}" data-correct-index="${item.correct}" class="bg-white dark:bg-slate-800 rounded-2xl p-5 border-2 transition shadow-sm ${
+                  !isAnswered
+                    ? "border-slate-200 dark:border-slate-700"
+                    : isCorrect
+                      ? "border-emerald-500/70 bg-emerald-50/20 dark:bg-emerald-950/10"
+                      : "border-red-500/70 bg-red-50/20 dark:bg-red-950/10"
+                }">
+                  <div class="flex items-start gap-3 mb-4">
+                    <span class="w-8 h-8 rounded-xl bg-brand-800 dark:bg-amber-500 text-white dark:text-slate-950 font-extrabold text-xs flex items-center justify-center shrink-0 mt-0.5">
+                      ${qIdx + 1}
+                    </span>
+                    <div>
+                      <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 mb-1">
+                        ${item.chapterCode}
+                      </span>
+                      <h4 class="de-text font-bold text-base sm:text-lg text-slate-900 dark:text-white leading-snug" dir="auto">${questionText}</h4>
+                    </div>
+                  </div>
+
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 de-text">
+                    ${(item.options || [])
+                      .map((optText, oIdx) => {
+                        let btnStyle =
+                          "bg-slate-50 dark:bg-slate-900/70 hover:bg-brand-50 dark:hover:bg-slate-700 border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100";
+                        let iconHtml = `<span class="w-6 h-6 rounded-lg bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 font-extrabold text-xs flex items-center justify-center shrink-0">${letters[oIdx]}</span>`;
+
+                        if (isAnswered) {
+                          if (oIdx === item.correct) {
+                            btnStyle =
+                              "bg-emerald-600 text-white border-emerald-600 font-extrabold shadow";
+                            iconHtml = `<span class="w-6 h-6 rounded-lg bg-white text-emerald-700 font-extrabold text-xs flex items-center justify-center shrink-0"><i class="fa-solid fa-check"></i></span>`;
+                          } else if (
+                            oIdx === userChoice &&
+                            userChoice !== item.correct
+                          ) {
+                            btnStyle =
+                              "bg-red-600 text-white border-red-600 font-bold";
+                            iconHtml = `<span class="w-6 h-6 rounded-lg bg-white text-red-700 font-extrabold text-xs flex items-center justify-center shrink-0"><i class="fa-solid fa-xmark"></i></span>`;
+                          } else {
+                            btnStyle =
+                              "bg-slate-50 dark:bg-slate-900/40 border-slate-200 dark:border-slate-800 text-slate-400 dark:text-slate-500 opacity-75";
+                          }
+                        }
+
+                        return `
+                        <button
+                          data-quiz-option="${oIdx}" data-quiz-question="${qIdx}"
+                          onclick="answerQuizQuestion(${qIdx}, ${oIdx}, event)"
+                          ${isAnswered ? "disabled" : ""}
+                          class="p-3 rounded-xl border-2 text-left transition flex items-center gap-2.5 text-sm font-semibold ${btnStyle}"
+                        >
+                          ${iconHtml}
+                          <span class="truncate" dir="auto">${optText}</span>
+                        </button>
+                      `;
+                      })
+                      .join("")}
+                  </div>
+
+                  ${
+                    isAnswered
+                      ? `
+                    <div class="mt-3.5 pt-3 border-t border-slate-200/80 dark:border-slate-700/80 flex items-start gap-2 text-xs sm:text-sm ${
+                      isCorrect
+                        ? "text-emerald-800 dark:text-emerald-300"
+                        : "text-red-800 dark:text-red-300"
+                    }">
+                      <i class="fa-solid ${isCorrect ? "fa-circle-check text-emerald-600" : "fa-circle-info text-red-600"} mt-1 shrink-0"></i>
+                      <div>
+                        <span class="font-extrabold">${isCorrect ? "Richtig, sehr gut!" : `Falsch — die richtige Antwort ist (${letters[item.correct]}): ${item.options[item.correct]}`}</span>
+                        ${explainText ? `<p class="text-slate-600 dark:text-slate-300 mt-0.5">${explainText}</p>` : ""}
+                      </div>
+                    </div>
+                  `
+                      : ""
+                  }
+                </div>
+              `;
+                    })
+                    .join("")
+            }
+          </div>
+        </div>
+      `;
+      }
+
+      // ==================== QUIZ MODAL & SMART TEXT IMPORTER ====================
+      
+      function openQuizModal(tab = "single") {
+        refreshChapterSelectDropdowns();
+        const backdrop = document.getElementById("quizModalBackdrop");
+        const select = document.getElementById("qModalChapterSelect");
+        if (selectedQuizChapter && selectedQuizChapter !== "ALL") {
+          select.value = selectedQuizChapter;
+        }
+        backdrop.classList.remove("hidden");
+        switchQuizModalTab(tab);
+      }
+
+      function closeQuizModal() {
+        document.getElementById("quizModalBackdrop").classList.add("hidden");
+      }
+
+      function switchQuizModalTab(tab) {
+        const singlePane = document.getElementById("quizModalSinglePane");
+        const bulkPane = document.getElementById("quizModalBulkPane");
+        const btnSingle = document.getElementById("tabSingleQBtn");
+        const btnBulk = document.getElementById("tabBulkQBtn");
+
+        if (tab === "single") {
+          singlePane.classList.remove("hidden");
+          bulkPane.classList.add("hidden");
+          btnSingle.className =
+            "py-2.5 px-4 rounded-t-xl bg-white dark:bg-slate-800 text-brand-700 dark:text-amber-400 border-t border-x border-slate-200 dark:border-slate-700";
+          btnBulk.className =
+            "py-2.5 px-4 rounded-t-xl text-slate-600 dark:text-slate-400 hover:text-brand-700";
+        } else {
+          singlePane.classList.add("hidden");
+          bulkPane.classList.remove("hidden");
+          btnBulk.className =
+            "py-2.5 px-4 rounded-t-xl bg-white dark:bg-slate-800 text-brand-700 dark:text-amber-400 border-t border-x border-slate-200 dark:border-slate-700";
+          btnSingle.className =
+            "py-2.5 px-4 rounded-t-xl text-slate-600 dark:text-slate-400 hover:text-brand-700";
+        }
+      }
+
+      function addSingleQuestionFromModal() {
+        const chId = document.getElementById("qModalChapterSelect").value;
+        const qText = document.getElementById("singleQText").value.trim();
+        const optA = document.getElementById("singleQOptA").value.trim();
+        const optB = document.getElementById("singleQOptB").value.trim();
+        const optC = document.getElementById("singleQOptC").value.trim();
+        const correctIdx = parseInt(
+          document.getElementById("singleQCorrect").value,
+          10,
+        );
+        const explain = document.getElementById("singleQExplain").value.trim();
+
+        if (!qText || !optA || !optB) {
+          showToast("Bitte Fragetext und Antwortoptionen eingeben!");
+          return;
+        }
+
+        if (!quizBank[chId]) quizBank[chId] = [];
+        quizBank[chId].push({
+          q: qText,
+          options: optC ? [optA, optB, optC] : [optA, optB],
+          correct: correctIdx,
+          explain: explain,
+        });
+
+        saveQuizBank();
+        document.getElementById("singleQText").value = "";
+        document.getElementById("singleQOptA").value = "";
+        document.getElementById("singleQOptB").value = "";
+        document.getElementById("singleQOptC").value = "";
+        document.getElementById("singleQExplain").value = "";
+
+        closeQuizModal();
+        selectedQuizChapter = chId;
+        switchViewMode("quiz");
+        showToast(
+          "Frage erfolgreich zu " + chId.toUpperCase() + " hinzugefügt.",
+        );
+      }
+
+      function parseAndImportBulkQuestions() {
+        const chId = document.getElementById("qModalChapterSelect").value;
+        let rawText = document
+          .getElementById("bulkQuestionsInput")
+          .value.trim();
+        const rawKey = document
+          .getElementById("bulkAnswersKeyInput")
+          .value.trim();
+        const replaceExisting = document.getElementById(
+          "replaceExistingChapterQ",
+        ).checked;
+
+        if (!rawText) {
+          showToast("Bitte zuerst den Fragen-Text oder JSON-Code einfügen!");
+          return;
+        }
+
+        rawText = rawText
+          .replace(/^```(?:json|js|javascript)?\s*/i, "")
+          .replace(/\s*```$/, "")
+          .trim();
+
+        if (rawText.startsWith("[") || rawText.startsWith("{")) {
+          try {
+            const parsed = JSON.parse(rawText);
+
+            if (
+              parsed &&
+              !Array.isArray(parsed) &&
+              typeof parsed === "object" &&
+              Array.isArray(parsed.questions)
+            ) {
+              const rawTarget = (parsed.id || parsed.code || chId || "")
+                .toString()
+                .trim()
+                .toLowerCase();
+              const matchedChap = bookData.find(
+                (c) =>
+                  c.id.toLowerCase() === rawTarget ||
+                  (c.code || "").toLowerCase() === rawTarget,
+              );
+              const targetKey = matchedChap
+                ? matchedChap.id
+                : rawTarget || chId;
+
+              if (replaceExisting) quizBank[targetKey] = [];
+              if (!quizBank[targetKey]) quizBank[targetKey] = [];
+              quizBank[targetKey].push(...parsed.questions);
+              saveQuizBank();
+              closeQuizModal();
+              selectedQuizChapter = targetKey;
+              switchViewMode("quiz");
+              showToast(
+                `${parsed.questions.length} Fragen erfolgreich zu ${targetKey.toUpperCase()} hinzugefügt!`,
+              );
+              return;
+            }
+
+            if (Array.isArray(parsed)) {
+              if (replaceExisting) quizBank[chId] = [];
+              if (!quizBank[chId]) quizBank[chId] = [];
+              quizBank[chId].push(...parsed);
+              saveQuizBank();
+              closeQuizModal();
+              selectedQuizChapter = chId;
+              switchViewMode("quiz");
+              showToast(
+                `${parsed.length} Fragen erfolgreich zu ${chId.toUpperCase()} importiert!`,
+              );
+              return;
+            } else if (typeof parsed === "object" && parsed !== null) {
+              let totalAdded = 0;
+              let lastKey = chId;
+              Object.keys(parsed).forEach((k) => {
+                const keyLower = k.toLowerCase();
+                if (Array.isArray(parsed[k])) {
+                  if (replaceExisting) quizBank[keyLower] = [];
+                  if (!quizBank[keyLower]) quizBank[keyLower] = [];
+                  quizBank[keyLower].push(...parsed[k]);
+                  totalAdded += parsed[k].length;
+                  lastKey = keyLower;
+                }
+              });
+              saveQuizBank();
+              closeQuizModal();
+              selectedQuizChapter = lastKey;
+              switchViewMode("quiz");
+              showToast(
+                `${totalAdded} Fragen erfolgreich auf die Kapitel verteilt!`,
+              );
+              return;
+            }
+          } catch (err) {
+            console.warn(
+              "Not valid JSON, falling back to Smart Text Parser...",
+            );
+          }
+        }
+
+        const externalKeyMap = {};
+        if (rawKey) {
+          const keyLines = rawKey.split(/\r?\n/);
+          keyLines.forEach((line) => {
+            const m = line.match(/(\d+)\s*[-–.)\s]*([ABCabc])/);
+            if (m) {
+              const qNum = parseInt(m[1], 10);
+              const letter = m[2].toUpperCase();
+              externalKeyMap[qNum] =
+                letter === "A" ? 0 : letter === "B" ? 1 : 2;
+            }
+          });
+        }
+
+        const lines = rawText
+          .split(/\r?\n/)
+          .map((l) => l.trim())
+          .filter(Boolean);
+        const imported = [];
+        let currentQ = null;
+
+        lines.forEach((line) => {
+          const optMatch = line.match(/^([ABCabc])\s*[).:-]\s*(.+)$/);
+          const ansLineMatch = line.match(
+            /^(?:Antwort|Answer|Lösung|الإجابة|الحل)\s*[:=-]?\s*([ABCabc])/i,
+          );
+          const explainMatch = line.match(
+            /^(?:Erklärung|Hinweis|التوضيح|الشرح)\s*[:=-]?\s*(.+)$/i,
+          );
+
+          if (optMatch && currentQ) {
+            let optText = optMatch[2].trim();
+            const letter = optMatch[1].toUpperCase();
+            const idx = letter === "A" ? 0 : letter === "B" ? 1 : 2;
+            if (
+              optText.endsWith("*") ||
+              optText.includes("✓") ||
+              optText.includes("✔")
+            ) {
+              optText = optText.replace(/[*✓✔]/g, "").trim();
+              currentQ.correct = idx;
+            }
+            currentQ.options[idx] = optText;
+          } else if (ansLineMatch && currentQ) {
+            const letter = ansLineMatch[1].toUpperCase();
+            currentQ.correct = letter === "A" ? 0 : letter === "B" ? 1 : 2;
+          } else if (explainMatch && currentQ) {
+            currentQ.explain = explainMatch[1].trim();
+          } else {
+            const qNumMatch = line.match(/^(\d+)\s*[.)-]\s*(.+)$/);
+            if (
+              qNumMatch ||
+              !currentQ ||
+              (currentQ && currentQ.options.length >= 2)
+            ) {
+              if (currentQ && currentQ.options.length >= 2) {
+                imported.push(currentQ);
+              }
+              const qNum = qNumMatch
+                ? parseInt(qNumMatch[1], 10)
+                : imported.length + 1;
+              currentQ = {
+                qNum: qNum,
+                q: line,
+                options: [],
+                correct:
+                  externalKeyMap[qNum] !== undefined ? externalKeyMap[qNum] : 0,
+                explain: "",
+              };
+            } else if (currentQ && currentQ.options.length === 0) {
+              currentQ.q += " ___ " + line;
+            }
+          }
+        });
+
+        if (currentQ && currentQ.options.length >= 2) {
+          imported.push(currentQ);
+        }
+
+        if (imported.length === 0) {
+          showToast(
+            "Fragenformat nicht erkannt. Achten Sie darauf, dass unter jeder Frage A) B) und C) stehen.",
+          );
+          return;
+        }
+
+        if (replaceExisting) quizBank[chId] = [];
+        if (!quizBank[chId]) quizBank[chId] = [];
+        imported.forEach((item) => {
+          quizBank[chId].push({
+            q: item.q,
+            options: item.options,
+            correct: item.correct,
+            explain: item.explain,
+          });
+        });
+
+        saveQuizBank();
+        document.getElementById("bulkQuestionsInput").value = "";
+        document.getElementById("bulkAnswersKeyInput").value = "";
+        closeQuizModal();
+        selectedQuizChapter = chId;
+        switchViewMode("quiz");
+        showToast(
+          `${imported.length} Fragen erfolgreich zu ${chId.toUpperCase()} hinzugefügt!`,
+        );
+      }
+
+      // ==================== GLOBAL SEARCH ====================
+      function handleGlobalSearch(query) {
+        const clearBtn = document.getElementById("clearSearchBtn");
+        const q = (query || "").trim().toLowerCase();
+        if (!q) {
+          clearBtn.classList.add("hidden");
+          switchViewMode(currentViewMode, true);
+          return;
+        }
+        clearBtn.classList.remove("hidden");
+
+        const viewport = document.getElementById("contentViewport");
+        let matchedRules = [];
+        let matchedStructures = [];
+        let matchedShortcuts = [];
+
+        Object.keys(shortcutsBank || {}).forEach((bucket) => {
+          const ch = bookData.find((c) => c.id === bucket);
+          const label =
+            bucket === "general"
+              ? "Allgemein"
+              : ch
+                ? ch.code
+                : bucket.toUpperCase();
+          (shortcutsBank[bucket] || []).forEach((sc) => {
+            const hay =
+              `${sc.title || ""} ${sc.body || ""} ${sc.ex || ""}`.toLowerCase();
+            if (hay.includes(q)) matchedShortcuts.push({ bucket, label, sc });
+          });
+        });
+
+        bookData.forEach((ch) => {
+          (ch.rules || []).forEach((r) => {
+            const hay =
+              `${r.titleDe} ${r.titleAr} ${r.deExplanation} ${r.arExplanation} ${r.shortcut} ${(r.examples || []).map((e) => e.de + " " + e.ar).join(" ")}`.toLowerCase();
+            if (hay.includes(q)) matchedRules.push({ ch, r });
+          });
+          (ch.structures || []).forEach((st) => {
+            const hay = `${st.de} ${st.ar} ${st.ex || ""}`.toLowerCase();
+            if (hay.includes(q)) matchedStructures.push({ ch, st });
+          });
+        });
+
+        viewport.innerHTML = `
+        <div class="space-y-6">
+          <div class="bg-brand-800 text-white rounded-2xl p-5 flex items-center justify-between">
+            <div>
+              <h2 class="font-extrabold text-lg">Suchergebnisse für: "${query}"</h2>
+              <p class="text-xs text-blue-200 mt-0.5">${matchedRules.length} Regeln, ${matchedStructures.length} Redemittel und ${matchedShortcuts.length} Shortcuts gefunden</p>
+            </div>
+            <button onclick="clearGlobalSearch()" class="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold">Suche schließen</button>
+          </div>
+
+          ${
+            matchedRules.length > 0
+              ? `
+            <div class="space-y-3">
+              <h3 class="font-extrabold text-base text-brand-800 dark:text-amber-400">Passende Regeln (${matchedRules.length}):</h3>
+              ${matchedRules
+                .map(
+                  ({ ch, r }) => `
+                <div class="bg-white dark:bg-slate-800 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 flex items-center justify-between gap-4">
+                  <div>
+                    <span class="text-xs font-extrabold px-2 py-0.5 rounded bg-brand-100 dark:bg-slate-700 text-brand-800 dark:text-amber-400">${ch.code}</span>
+                    <h4 class="font-extrabold text-sm sm:text-base mt-1">${r.titleAr ? r.titleAr + " — " : ""}<span class="de-text text-teal-700 dark:text-teal-400">${r.titleDe}</span></h4>
+                    <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 line-clamp-2">${r.arExplanation || ""}</p>
+                  </div>
+                  <button onclick="clearGlobalSearch(); selectChapter('${ch.id}')" class="px-3.5 py-2 rounded-xl bg-brand-700 text-white text-xs font-bold shrink-0">Kapitel öffnen</button>
+                </div>
+              `,
+                )
+                .join("")}
+            </div>
+          `
+              : ""
+          }
+
+          ${
+            matchedStructures.length > 0
+              ? `
+            <div class="space-y-3">
+              <h3 class="font-extrabold text-base text-orange-800 dark:text-orange-300">Passende Redemittel (${matchedStructures.length}):</h3>
+              <div class="grid grid-cols-1 gap-3">
+                ${matchedStructures
+                  .map(
+                    ({ ch, st }) => `
+                  <div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-orange-200 dark:border-slate-700">
+                    <div class="flex items-center justify-between">
+                      <span class="struktur-highlight text-sm sm:text-base">${st.de}</span>
+                      <span class="text-xs font-bold px-2 py-0.5 rounded bg-orange-100 dark:bg-slate-700 text-orange-800 dark:text-orange-300">${ch.code}</span>
+                    </div>
+                    <div class="text-xs sm:text-sm font-bold mt-1">${st.ar || ""}</div>
+                    ${st.ex ? `<div class="text-xs text-slate-500 mt-1">${st.ex}</div>` : ""}
+                  </div>
+                `,
+                  )
+                  .join("")}
+              </div>
+            </div>
+          `
+              : ""
+          }
+
+          ${
+            matchedShortcuts.length > 0
+              ? `
+            <div class="space-y-3">
+              <h3 class="font-extrabold text-base text-purple-800 dark:text-purple-300">Passende Shortcuts (${matchedShortcuts.length}):</h3>
+              <div class="grid grid-cols-1 gap-3">
+                ${matchedShortcuts
+                  .map(
+                    ({ bucket, label, sc }) => `
+                  <div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-purple-200 dark:border-slate-700 flex items-start justify-between gap-4">
+                    <div>
+                      <span class="text-xs font-bold px-2 py-0.5 rounded bg-purple-100 dark:bg-slate-700 text-purple-800 dark:text-purple-300">${label}</span>
+                      <h4 class="font-extrabold text-sm sm:text-base mt-1" dir="auto">${sc.title || ""}</h4>
+                      <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 line-clamp-2" dir="auto">${sc.body || ""}</p>
+                    </div>
+                    <button onclick="shortcutsTab='${bucket === "general" ? "general" : "chapters"}'; currentViewMode='shortcuts'; clearGlobalSearch();" class="px-3.5 py-2 rounded-xl bg-purple-700 text-white text-xs font-bold shrink-0">Öffnen</button>
+                  </div>
+                `,
+                  )
+                  .join("")}
+              </div>
+            </div>
+          `
+              : ""
+          }
+        </div>
+      `;
+      }
+
+      function clearGlobalSearch() {
+        const input = document.getElementById("globalSearchInput");
+        if (input) input.value = "";
+        document.getElementById("clearSearchBtn")?.classList.add("hidden");
+        switchViewMode(currentViewMode, true);
+      }
+
+      // ==================== SINGLE CHAPTER PDF PRINT ====================
+      function printCurrentChapter() {
+        printCurrentViewAsPDF();
+      }
+
+      // Print the complete content represented by the currently selected section.
+      // The temporary filters are reset only while building the print snapshot and
+      // are restored immediately, so the student's screen state is not changed.
+      function printCurrentViewAsPDF() {
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport) return;
+
+        const mode = currentViewMode;
+        const previous = {
+          appendix: appendixFilter,
+          dialogues: dialoguesFilter,
+          shortcuts: shortcutsChapterFilter,
+          shortcutsTab: shortcutsTab
+        };
+        let printTitle = "SPEKTRUM DEUTSCH B1+";
+        let printMarkup = "";
+        let isFullBookPrint = false;
+
+        try {
+          if (mode === "book" || mode === "home") {
+            if (mode === "home" || isChapterIndexView) {
+              isFullBookPrint = true;
+              printTitle += " – Gesamtbuch";
+              printMarkup = bookData.map((chapter) => {
+                const chapterAnchor = String(chapter.id || chapter.code || "chapter").replace(/[^a-zA-Z0-9_-]/g, "");
+                return `<section class="print-book-chapter" id="print-chapter-${chapterAnchor}">${buildChapterHTML(chapter, false, true)}</section>`;
+              }).join("");
+            } else {
+              const chapter = bookData.find((item) => item.id === currentChapterId);
+              if (!chapter) {
+                showToast("Das aktuelle Kapitel konnte nicht gefunden werden.");
+                return;
+              }
+              printTitle += " – " + (chapter.title || chapter.titleDe || chapter.code || "Kapitel");
+              printMarkup = buildChapterHTML(chapter, false, true);
+            }
+          } else if (mode === "appendix") {
+            appendixFilter = "ALL";
+            renderAppendixView();
+            printTitle += " – Redemittel";
+            printMarkup = viewport.innerHTML;
+          } else if (mode === "dialogues") {
+            dialoguesFilter = "ALL";
+            renderDialoguesView();
+            printTitle += " – Dialoge";
+            printMarkup = viewport.innerHTML;
+          } else if (mode === "shortcuts") {
+            shortcutsChapterFilter = "ALL";
+            shortcutsTab = "general";
+            renderShortcutsView();
+            const generalShortcutsHTML = viewport.innerHTML;
+            shortcutsTab = "chapters";
+            renderShortcutsView();
+            const chapterShortcutsHTML = viewport.innerHTML;
+            printTitle += " – Shortcuts";
+            printMarkup = generalShortcutsHTML + '<div class="print-page-break"></div>' + chapterShortcutsHTML;
+          } else {
+            showToast("Bitte öffnen Sie zuerst Inhaltsverzeichnis, Redemittel, Dialoge oder Shortcuts.");
+            return;
+          }
+        } catch (error) {
+          console.error("Unable to build print content:", error);
+          showToast("تعذر تجهيز المحتوى للطباعة. حاول مرة أخرى.");
+          return;
+        } finally {
+          appendixFilter = previous.appendix;
+          dialoguesFilter = previous.dialogues;
+          shortcutsChapterFilter = previous.shortcuts;
+          shortcutsTab = previous.shortcutsTab;
+          if (mode === "appendix") renderAppendixView();
+          else if (mode === "dialogues") renderDialoguesView();
+          else if (mode === "shortcuts") renderShortcutsView();
+        }
+
+        // Normalize the exact print snapshot independently from the live page.
+        // This keeps Arabic/German direction correct for every section and future edits.
+        const printNormalizer = document.createElement("div");
+        printNormalizer.innerHTML = printMarkup;
+        normalizeMixedDirectionSubtree(printNormalizer);
+        printMarkup = printNormalizer.innerHTML;
+
+        if (!printMarkup.trim()) {
+          showToast("لا يوجد محتوى متاح للطباعة في هذا القسم.");
+          return;
+        }
+
+        if (isFullBookPrint) {
+          const tocRows = bookData.map((chapter, index) => {
+            const chapterAnchor = String(chapter.id || chapter.code || "chapter").replace(/[^a-zA-Z0-9_-]/g, "");
+            const chapterCode = String(chapter.code || ("Kapitel " + (index + 1)));
+            const chapterTitle = String(chapter.titleDe || chapter.title || chapterCode);
+            return `<li class="print-book-toc-row"><a href="#print-chapter-${chapterAnchor}"><span class="print-book-toc-code">${escapeB1Html(chapterCode)}</span><span class="print-book-toc-title">${escapeB1Html(chapterTitle)}</span><span class="print-book-toc-page"></span></a></li>`;
+          }).join("");
+          const level = String((window.SITE_CONFIG && window.SITE_CONFIG.LOGO) || "Deutsch");
+          const siteTitle = String((window.SITE_CONFIG && window.SITE_CONFIG.TITLE) || "SPEKTRUM DEUTSCH");
+          const coverTheme = getComputedStyle(document.documentElement);
+          const isDarkCover = document.documentElement.classList.contains("dark");
+          const coverPrimary = coverTheme.getPropertyValue(isDarkCover ? "--sp-dark-primary" : "--sp-primary").trim() || "#0b3d91";
+          const coverAccent = coverTheme.getPropertyValue(isDarkCover ? "--sp-dark-secondary" : "--sp-secondary").trim() || "#3ba7f2";
+          const coverLight = coverTheme.getPropertyValue(isDarkCover ? "--sp-dark-accent" : "--sp-accent").trim() || "#7fe7d6";
+          const coverVars = `--print-cover-primary:${coverPrimary};--print-cover-accent:${coverAccent};--print-cover-light:${coverLight}`;
+          const coverMarkup = `<section class="print-book-cover" style="${coverVars}"><div class="print-book-cover-orbit"></div><div class="print-book-cover-content"><div class="print-book-cover-mark">SPEKTRUM <span>DEUTSCH</span></div><div class="print-book-cover-level">${escapeB1Html(level)}</div><div class="print-book-cover-rule"></div><h1>${escapeB1Html(siteTitle)}</h1><p>Grammatik · Wortschatz · Kommunikation</p><div class="print-book-cover-bottom"><span>Lernen. Verstehen. Anwenden.</span><span class="print-book-cover-credit">Designed by Dr. Mohammed Reda</span></div></div></section>`;
+          const indexMarkup = `<section class="print-book-index" style="${coverVars}"><div class="print-book-index-brand">SPEKTRUM DEUTSCH <span>${escapeB1Html(level)}</span></div><h1>Inhaltsverzeichnis</h1><p class="print-book-index-subtitle">Kapitelübersicht</p><ol>${tocRows}</ol><div class="print-book-index-footer">Deutsch lernen – Schritt für Schritt</div></section>`;
+          printMarkup = coverMarkup + indexMarkup + printMarkup;
+        }
+        // Open synchronously from the button click to avoid popup blockers.
+        let printWindow = null;
+        try {
+          printWindow = window.open("", "_blank");
+        } catch (error) {
+          console.error("Unable to open print window:", error);
+        }
+        if (!printWindow) {
+          showToast("لم يتم فتح نافذة الطباعة. اسمح بالنوافذ المنبثقة للموقع ثم حاول مرة أخرى.");
+          return;
+        }
+
+        const safeTitle = String(printTitle).replace(/[&<>"]/g, (ch) => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"
+        })[ch]);
+
+        // Reuse the app's loaded stylesheets and inline styles so the print
+        // snapshot keeps the same typography, layout, and custom theme.
+        const headAssets = Array.from(document.head.querySelectorAll('link[rel="stylesheet"], style'))
+          .map((node) => node.outerHTML).join("\n");
+
+        const printDocument = `<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${safeTitle}</title>
+  ${headAssets}
+  ${isFullBookPrint ? '<script>window.PagedConfig = { auto: false };<\/script><script src="https://unpkg.com/pagedjs/dist/paged.polyfill.js"><\/script>' : ''}
+
+
+</head>
+<body>
+  <main id="contentViewport" class="print-document"><div id="printContent">${printMarkup}</div></main>
+  <script>
+    window.addEventListener("load", function () {
+      var printStartedAt = performance.now();
+      var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+      var printImages = Array.from(document.querySelectorAll("#printContent img"));
+      printImages.forEach(function (img) { img.loading = "eager"; });
+      var imagesReady = Promise.all(printImages.map(function (img) {
+        if (img.complete) return Promise.resolve();
+        return new Promise(function (resolve) {
+          img.addEventListener("load", resolve, { once: true });
+          img.addEventListener("error", resolve, { once: true });
+        });
+      }));
+
+      Promise.all([fontsReady, imagesReady]).then(function () {
+        console.info("Spektrum print assets ready:", Math.round(performance.now() - printStartedAt) + "ms");
+        // Fit lesson covers before pagination so Paged.js measures their final height.
+        document.querySelectorAll("#printContent .print-lesson-cover, #contentViewport .print-lesson-cover").forEach(function (cover) {
+          var scale = 1;
+          cover.style.setProperty("--cover-fit-scale", scale);
+          var guard = 0;
+          while (cover.scrollHeight > cover.clientHeight + 2 && scale > 0.58 && guard < 12) {
+            scale = Math.max(0.58, scale - 0.035);
+            cover.style.setProperty("--cover-fit-scale", scale.toFixed(3));
+            guard += 1;
+          }
+        });
+
+        var pagination = ${isFullBookPrint ? '(window.PagedPolyfill && typeof window.PagedPolyfill.preview === "function" ? window.PagedPolyfill.preview() : Promise.resolve())' : 'Promise.resolve()'};
+
+        return Promise.resolve(pagination).then(function () {
+          console.info("Spektrum print pagination ready:", Math.round(performance.now() - printStartedAt) + "ms");
+          // Let the final paginated layout paint before opening the print dialog.
+          return new Promise(function (resolve) {
+            requestAnimationFrame(function () {
+              requestAnimationFrame(resolve);
+            });
+          });
+        });
+      }).then(function () {
+        window.focus();
+        window.print();
+      }).catch(function (error) {
+        console.error("Print pagination did not finish cleanly:", error);
+        window.focus();
+        window.print();
+      });
+    });
+    window.addEventListener("afterprint", function () { window.close(); });
+  <\/script>
+   </body>
+</html>`;
+
+        try {
+          printWindow.document.open();
+          printWindow.document.write(printDocument);
+          printWindow.document.close();
+        } catch (error) {
+          console.error("Unable to prepare print page:", error);
+          printWindow.close();
+          showToast("تعذر تجهيز صفحة الطباعة. حاول مرة أخرى.");
+        }
+      }
+
+      function prepareAppendixAndDialoguePrint() {
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport) return;
+        viewport.querySelectorAll(".redemittel-print-row > td").forEach((cell) => {
+          cell.style.overflowWrap = "anywhere";
+        });
+        viewport.querySelectorAll("table").forEach((table) => {
+          table.style.width = "100%";
+          table.style.tableLayout = "fixed";
+          table.querySelectorAll("th, td").forEach((cell) => {
+            cell.style.whiteSpace = "normal";
+          });
+        });
+      }
+
+      window.addEventListener("beforeprint", prepareAppendixAndDialoguePrint);
+
+      // ==================== FULL BOOK PRINT VIEW ====================
+      function printFullBookView() {
+        const viewport = document.getElementById("contentViewport");
+        const allChapsHTML = bookData
+          .map((ch, idx) => buildChapterHTML(ch, idx > 0, true))
+          .join('<hr class="my-10 border-slate-300 dark:border-slate-700" />');
+        viewport.innerHTML = `
+        <div class="space-y-8">
+          <div class="no-print bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-400 p-4 rounded-2xl flex items-center justify-between">
+            <div class="text-xs sm:text-sm font-bold text-emerald-900 dark:text-emerald-200">
+              <i class="fa-solid fa-check-circle mr-1"></i>Alle zwölf Kapitel (K1–K12) sind auf einer Seite zum Drucken oder Speichern als PDF vorbereitet.
+            </div>
+            <button onclick="window.print()" class="px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-extrabold shadow">Jetzt drucken / Als PDF speichern</button>
+          </div>
+          ${allChapsHTML}
+        </div>
+      `;
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      // ==================== LIVE EDIT MODE & STANDALONE HTML EXPORT ====================
+      function toggleEditMode() {
+        isEditMode = !isEditMode;
+        const banner = document.getElementById("editModeBanner");
+        const btn = document.getElementById("editModeBtn");
+        if (isEditMode) {
+          banner.classList.remove("hidden");
+          btn.classList.add("ring-4", "ring-white");
+          showToast(
+            "Direktbearbeitung aktiviert! Klicken Sie auf einen beliebigen Text, um ihn zu bearbeiten.",
+          );
+        } else {
+          saveInlineEdits();
+          banner.classList.add("hidden");
+          btn.classList.remove("ring-4", "ring-white");
+        }
+        if (currentViewMode === "book") {
+          renderBookView();
+        } else if (currentViewMode === "quiz") {
+          renderQuizView();
+        } else if (currentViewMode === "shortcuts") {
+          renderShortcutsView();
+        }
+      }
+
+      function saveInlineEdits() {
+        if (currentViewMode === "book") {
+          const root = document.getElementById(
+            `chapterRenderRoot_${currentChapterId}`,
+          );
+          if (root) {
+            customChapterHTML[currentChapterId] = root.innerHTML;
+            try {
+              localStorage.setItem(
+                EDITED_HTML_CHAPS_KEY,
+                JSON.stringify(customChapterHTML),
+              );
+            } catch (e) {}
+          }
+        }
+        saveBookData();
+        saveQuizBank();
+        showToast(
+          "Alle Änderungen und Fragen erfolgreich im Browser gespeichert!",
+        );
+      }
+
+      function downloadUpdatedHTMLFile() {
+        const clone = document.documentElement.cloneNode(true);
+        clone.classList.remove("dark");
+        clone.querySelectorAll("base").forEach((el) => el.remove());
+
+        const OWN_SCRIPT_MARKERS = [
+          "window.SITE_CONFIG",
+          "function applyTailwindConfig",
+          "tailwind.config =",
+          "const STORAGE_KEY",
+          "var A1_COUNTER",
+        ];
+        const SANDBOX_SCRIPT_MARKERS = [
+          "__atariInitRender",
+          "guardsInstalled",
+          "LOCAL_DOWNLOAD_URL_RE",
+        ];
+        clone.querySelectorAll("script").forEach((sc) => {
+          const src = sc.getAttribute("src") || "";
+          const txt = sc.textContent || "";
+          if (src) {
+            if (!src.includes("cdn.tailwindcss.com")) sc.remove();
+            return;
+          }
+          const isSandbox = SANDBOX_SCRIPT_MARKERS.some((m) => txt.includes(m));
+          const isOurs = OWN_SCRIPT_MARKERS.some((m) => txt.includes(m));
+          if (isSandbox && !isOurs) sc.remove();
+        });
+
+        ["contentViewport", "chapterListContainer"].forEach((id) => {
+          const el = clone.querySelector("#" + id);
+          if (el) el.innerHTML = "";
+        });
+        [
+          "adminDropdownMenu",
+          "adminPasscodeBox",
+          "editModeBanner",
+          "toastBox",
+          "sidebarBackdrop",
+          "ownerPanel",
+          "clearSearchBtn",
+          "quizModalBackdrop",
+          "addLessonModalBackdrop",
+          "deleteChapterModalBackdrop",
+          "deleteQuestionsModalBackdrop",
+        ].forEach((id) => {
+          const el = clone.querySelector("#" + id);
+          if (el) el.classList.add("hidden");
+        });
+        const editBtn = clone.querySelector("#editModeBtn");
+        if (editBtn) editBtn.classList.remove("ring-4", "ring-white");
+        const sidebar = clone.querySelector("#sidebarNav");
+        if (sidebar) sidebar.classList.add("-translate-x-full");
+        const searchInp = clone.querySelector("#globalSearchInput");
+        if (searchInp) searchInp.setAttribute("value", "");
+
+        let html = "<!DOCTYPE html>\n" + clone.outerHTML;
+        const put = (tag, data) => {
+          const re = new RegExp(
+            "/\\*" + tag + "_START\\*/[\\s\\S]*?/\\*" + tag + "_END\\*/",
+          );
+          const json = JSON.stringify(data, null, 2).replace(/<\//g, "<\\/");
+          html = html.replace(
+            re,
+            () => "/*" + tag + "_START*/" + json + "/*" + tag + "_END*/",
+          );
+        };
+        put("BOOK", bookData);
+        put("QUIZ", quizBank);
+        put("SHORTCUTS", shortcutsBank);
+        const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = SITE_CONFIG.ID + "_updated.html";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast(
+          "Aktualisierte HTML-Datei inklusive Kapitel und Fragen heruntergeladen!",
+        );
+      }
+
+      async function resetToDefaultData() {
+        try {
+          localStorage.removeItem(STORAGE_KEY);
+          localStorage.removeItem(EDITED_HTML_CHAPS_KEY);
+          localStorage.removeItem(QUIZ_STORAGE_KEY);
+          localStorage.removeItem(SHORTCUTS_STORAGE_KEY);
+        } catch (e) {}
+        customChapterHTML = {};
+        await loadBookData();
+        renderSidebarChapters();
+        switchViewMode(currentViewMode, true);
+        showToast("Originalversion erfolgreich wiederhergestellt.");
+      }
+
+      function toggleSidebar() {
+        const sidebar = document.getElementById("sidebarNav");
+        const backdrop = document.getElementById("sidebarBackdrop");
+        const header = document.querySelector("header.no-print");
+        const sidebarFooter = document.getElementById("sidebarFooter");
+
+        // On desktop, the original header menu button collapses/expands
+        // the sidebar. On mobile, the same button opens/closes the drawer.
+        if (window.matchMedia("(min-width: 1024px)").matches) {
+          const collapsed = document.body.classList.toggle("redesign-sidebar-collapsed");
+          const menuButton = document.querySelector('header.no-print button[onclick="toggleSidebar()"]');
+          if (menuButton) menuButton.setAttribute("aria-expanded", String(!collapsed));
+          backdrop.classList.add("hidden");
+          if (header) header.classList.remove("header-hidden");
+          if (sidebarFooter) sidebarFooter.classList.remove("sidebar-footer-hidden");
+          return;
+        }
+
+        // When opening the mobile drawer, restore the header and footer first.
+        // They may have been collapsed by the reader's previous scroll position.
+        const isOpening = sidebar.classList.contains("-translate-x-full");
+        if (isOpening) {
+          if (header) header.classList.remove("header-hidden");
+          if (sidebarFooter) sidebarFooter.classList.remove("sidebar-footer-hidden");
+          sidebar.classList.remove("sidebar-shifted");
+        }
+
+        sidebar.classList.toggle("-translate-x-full");
+        backdrop.classList.toggle("hidden");
+      }
+
+      function toggleDarkMode() {
+        const html = document.documentElement;
+        const icon = document.getElementById("themeIcon");
+        html.classList.toggle("dark");
+        try {
+          if (html.classList.contains("dark")) {
+            icon.className = "fa-solid fa-sun";
+            localStorage.setItem(SITE_CONFIG.ID + "_THEME", "dark");
+          } else {
+            icon.className = "fa-solid fa-moon";
+            localStorage.setItem(SITE_CONFIG.ID + "_THEME", "light");
+          }
+        } catch (e) {}
+      }
+
+      function showToast(msg) {
+        const box = document.getElementById("toastBox");
+        const text = document.getElementById("toastMessage");
+        text.textContent = msg;
+        box.classList.remove("hidden");
+        setTimeout(() => {
+          box.classList.add("hidden");
+        }, 3500);
+      }

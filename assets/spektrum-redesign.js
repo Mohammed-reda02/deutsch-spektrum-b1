@@ -36,11 +36,17 @@
 
   function closeMenus() {
     document.querySelectorAll(".redesign-section-submenu").forEach((submenu) => {
+      submenu.classList.remove("is-open");
       submenu.hidden = true;
       submenu.style.removeProperty("display");
-      const group = submenu.closest(".redesign-section-group");
+      const group = submenu.__redesignHomeGroup || submenu.closest(".redesign-section-group");
       group?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow")
         .forEach((control) => control.setAttribute("aria-expanded", "false"));
+      if (submenu.__redesignHomePlaceholder?.parentNode) {
+        submenu.__redesignHomePlaceholder.parentNode.insertBefore(
+          submenu, submenu.__redesignHomePlaceholder.nextSibling
+        );
+      }
     });
     const mobile = $("redesignMobileMenu");
     const dockContent = $("dockContentBtn");
@@ -171,31 +177,64 @@
     arrow.setAttribute("aria-label", "Inhaltsverzeichnis " + label + " öffnen");
     arrow.setAttribute("aria-controls", id + "Index");
     arrow.setAttribute("aria-expanded", "false");
-    arrow.innerHTML = '<i class="fa-solid fa-chevron-down"></i>';
+    arrow.innerHTML = '<i class="fa-solid fa-chevron-right"></i>';
 
     const submenu = document.createElement("div");
     submenu.className = "redesign-section-submenu";
     submenu.id = id + "Index";
     submenu.hidden = true;
     submenu.setAttribute("aria-label", label);
+    submenu.setAttribute("role", "menu");
+
+    function positionSubmenu() {
+      const bounds = row.getBoundingClientRect();
+      const width = Math.min(340, window.innerWidth - 24);
+      const left = Math.max(12, Math.min(bounds.right + 10, window.innerWidth - width - 12));
+      const availableHeight = Math.max(160, window.innerHeight - 24);
+      const panelHeight = Math.min(submenu.scrollHeight || 0, availableHeight);
+      const top = Math.max(12, Math.min(bounds.top, window.innerHeight - panelHeight - 12));
+      submenu.style.setProperty("--submenu-left", left + "px");
+      submenu.style.setProperty("--submenu-top", top + "px");
+      submenu.style.setProperty("--submenu-width", width + "px");
+      submenu.style.setProperty("--submenu-max-height", availableHeight + "px");
+    }
 
     function setOpen(open) {
       if (open) {
         document.querySelectorAll(".redesign-section-submenu").forEach((other) => {
           if (other !== submenu) {
             other.hidden = true;
-            other.style.removeProperty("display");
-            const otherGroup = other.closest(".redesign-section-group");
+            other.classList.remove("is-open");
+            const otherGroup = other.__redesignHomeGroup || other.closest(".redesign-section-group");
             otherGroup?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow")
               .forEach((control) => control.setAttribute("aria-expanded", "false"));
+            if (other.__redesignHomePlaceholder?.parentNode) {
+              other.__redesignHomePlaceholder.parentNode.insertBefore(
+                other, other.__redesignHomePlaceholder.nextSibling
+              );
+            }
           }
         });
         makeIndex(submenu);
+        // Render the floating index directly under <body> so sidebar overflow,
+        // transforms and stacking contexts cannot crop or cover the popup.
+        submenu.__redesignHomeGroup = group;
+        if (!submenu.__redesignHomePlaceholder) {
+          submenu.__redesignHomePlaceholder = document.createComment("submenu-home");
+          group.insertBefore(submenu.__redesignHomePlaceholder, submenu);
+        }
+        document.body.appendChild(submenu);
         submenu.hidden = false;
-        submenu.style.setProperty("display", "flex", "important");
+        positionSubmenu();
+        requestAnimationFrame(() => submenu.classList.add("is-open"));
       } else {
+        submenu.classList.remove("is-open");
         submenu.hidden = true;
-        submenu.style.removeProperty("display");
+        if (submenu.__redesignHomePlaceholder?.parentNode) {
+          submenu.__redesignHomePlaceholder.parentNode.insertBefore(
+            submenu, submenu.__redesignHomePlaceholder.nextSibling
+          );
+        }
       }
       main.setAttribute("aria-expanded", String(open));
       arrow.setAttribute("aria-expanded", String(open));
@@ -234,7 +273,7 @@
     nav.innerHTML = '<span class="redesign-nav-label">Navigation</span>';
     nav.appendChild(navButton("Startseite", "fa-house", () => go("home")));
     nav.appendChild(expandableNavItem("Lektionen", "fa-book-open", () => go("book"), buildLessonIndex, "desktopLessons"));
-    nav.appendChild(expandableNavItem("Prüfungen", "fa-clipboard-check", () => {
+    nav.appendChild(expandableNavItem("Übungen", "fa-clipboard-check", () => {
       if (typeof window.renderExamIndexPage === "function") window.renderExamIndexPage();
       closeMenus();
     }, buildExamIndex, "desktopExams"));
@@ -504,6 +543,13 @@
     document.body.classList.toggle("spektrum-embedded", window.self !== window.top);
     moveAccountControlsToSidebar();
     buildDesktopNav();
+    // Close the floating index whenever the user interacts outside it or its triggers.
+    document.addEventListener("pointerdown", (event) => {
+      const activePopup = document.querySelector(".redesign-section-submenu.is-open");
+      if (!activePopup || activePopup.contains(event.target)) return;
+      if (event.target.closest(".redesign-section-main, .redesign-nav-arrow")) return;
+      closeMenus();
+    }, true);
     // Mobile navigation reuses the desktop sidebar drawer; no separate bottom dock.
     addExamIndex();
     installThemeTransition();

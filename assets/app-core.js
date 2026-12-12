@@ -2420,19 +2420,32 @@ function normalizeMixedDirectionSubtree(root) {
       }
 
       function renderDialogueSpeakerText(rawText) {
-        return String(rawText ?? "")
-          .split(/(\r?\n)/)
-          .map((line) => {
-            if (/^\r?\n$/.test(line)) return line;
-            const match = line.match(/^(\s*)([^:\n]{1,32}:)(.*)$/);
-            if (!match) return escapeB1Html(line);
-            return escapeB1Html(match[1]) +
-              '<span class="dialogue-speaker font-extrabold text-amber-700 dark:text-amber-300" style="font-family: &quot;ADLaM Display&quot;, cursive;">' +
-              escapeB1Html(match[2]) +
-              '</span>' +
-              escapeB1Html(match[3]);
-          })
-          .join("");
+        const source = String(rawText ?? "");
+        const lines = source.split(/\r?\n/);
+        const parsed = lines.map((line) => {
+          const match = line.match(/^\s*([^:\n]{1,48}:)\s*(.*)$/);
+          return match ? { speaker: match[1], text: match[2] } : { speaker: "", text: line };
+        });
+        const labeledCount = parsed.filter((line) => line.speaker).length;
+        if (labeledCount < 2) return escapeB1Html(source);
+
+        const rows = [];
+        parsed.forEach((line) => {
+          if (line.speaker) {
+            rows.push({ speaker: line.speaker, text: line.text });
+          } else if (rows.length && line.text.trim()) {
+            rows[rows.length - 1].text += (rows[rows.length - 1].text ? "\\n" : "") + line.text;
+          } else if (!rows.length && line.text.trim()) {
+            rows.push({ speaker: "", text: line.text });
+          }
+        });
+
+        return rows.map((row) => row.speaker
+          ? '<div class="dialogue-speaker-row"><span class="dialogue-speaker-label font-extrabold text-amber-700 dark:text-amber-300" style="font-family: &quot;ADLaM Display&quot;, cursive;">' +
+            escapeB1Html(row.speaker) +
+            '</span><span class="dialogue-speaker-line">' + escapeB1Html(row.text) + '</span></div>'
+          : '<div class="dialogue-speaker-plain">' + escapeB1Html(row.text) + '</div>'
+        ).join("");
       }
 
       function renderDialoguesView() {
@@ -2486,7 +2499,7 @@ function normalizeMixedDirectionSubtree(root) {
                   <h3 class="font-extrabold text-base text-brand-800 dark:text-emerald-400">${dlg.title}</h3>
                   <span class="px-2.5 py-0.5 rounded-lg bg-brand-100 dark:bg-slate-700 text-brand-800 dark:text-emerald-300 text-xs font-extrabold">${dlg.code}</span>
                 </div>
-                <div class="de-text text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-brand-600 pl-3 leading-relaxed" dir="ltr" lang="de">${dlg.de}</div>
+                <div class="de-text text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-brand-600 pl-3 leading-relaxed" dir="ltr" lang="de">${renderDialogueSpeakerText(dlg.de)}</div>
                 ${dlg.ar ? `<div class="ar-text text-xs sm:text-sm text-slate-500 dark:text-slate-400 whitespace-pre-line border-r-2 border-orange-400 pr-3 pt-1 leading-relaxed" dir="rtl" lang="ar">${dlg.ar}</div>` : ""}
               </div>
             `,

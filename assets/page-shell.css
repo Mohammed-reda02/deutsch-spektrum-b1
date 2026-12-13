@@ -1317,10 +1317,10 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 }
 
 
-/* PWA system-bar integration: keep the bottom safe area on the app canvas. */
+/* PWA edge-to-edge: keep the document canvas behind Android's gesture navigation area.
+   Do not reserve the bottom safe area on body; that creates a blank strip and can
+   prevent Chrome's dynamic bottom inset from moving out of the way. */
 html {
   background-color: var(--site-bg, #FBF9F5);
 }
-body {
-  padding-bottom: env(safe-area-inset-bottom, 0px);
-}
+

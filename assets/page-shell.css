@@ -1317,10 +1317,10 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 }
 
 
-/* PWA edge-to-edge: keep the document canvas behind Android's gesture navigation area.
-   Do not reserve the bottom safe area on body; that creates a blank strip and can
-   prevent Chrome's dynamic bottom inset from moving out of the way. */
+/* Android PWA system areas: neutral readable status area + brand-colored gesture area. */
 html {
-  background-color: var(--site-bg, #FBF9F5);
+  background-color: var(--header-bg, var(--sp-primary, var(--brand-primary, var(--primary-ocean, #1C355E))));
 }
-
+.dark html {
+  background-color: var(--dark-header-bg, var(--sp-dark-primary, var(--dark-primary-ocean, #163832)));
+}

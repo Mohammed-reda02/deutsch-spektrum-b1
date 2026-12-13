@@ -2955,10 +2955,7 @@ header.no-print #siteBadge {
   --sp-accent-green-border:#B7DCC2;
 }
 
-.dark {
-  color-scheme: dark;
-}
-.dark { color-scheme:dark; }
+.dark { color-scheme: dark; }
 html,body,#mainWorkspace,#mainContentShell,#mainContentArea { background:var(--sp-page)!important; color:var(--sp-text)!important; }
 header.no-print { background:var(--sp-primary)!important; color:#fff!important; border-color:rgba(255,255,255,.16)!important; box-shadow:0 8px 26px rgba(94,29,36,.16)!important; }
 header.no-print #siteLogo,header.no-print #siteBadge { background:var(--sp-premium)!important; color:var(--sp-primary)!important; border-color:var(--sp-premium)!important; }
@@ -2991,10 +2988,8 @@ header.no-print #visitCounterBadge { background:rgba(255,255,255,.12)!important;
 #contentViewport .bg-brand-800,#contentViewport .bg-brand-700 { background-color:var(--sp-primary)!important; }
 #contentViewport .text-brand-800,#contentViewport .text-brand-700 { color:var(--sp-primary)!important; }
 #contentViewport button:focus-visible,#sidebarNav button:focus-visible,header.no-print button:focus-visible { outline:2px solid var(--sp-premium); outline-offset:2px; }
-#redesignMobileDock { background:rgba(94,29,36,.97)!important; border-color:rgba(197,160,89,.35)!important; }
 .dock-action { color:#F5F0EB!important; }
 .dock-action:hover,.dock-action[aria-expanded="true"],.dock-action.dock-active { background:var(--sp-accent)!important; color:#fff!important; }
-#redesignMobileMenu { background:rgba(34,18,22,.98)!important; border-color:rgba(197,160,89,.28)!important; }
 .dark html,.dark body,.dark #mainWorkspace,.dark #mainContentShell,.dark #mainContentArea { background:var(--sp-dark-page)!important; color:var(--sp-dark-text)!important; }
 .dark header.no-print { background:var(--sp-dark-page)!important; border-color:var(--sp-dark-border)!important; }
 .dark header.no-print #siteLogo,.dark header.no-print #siteBadge { background:var(--sp-dark-premium)!important; color:var(--sp-dark-page)!important; border-color:var(--sp-dark-premium)!important; }
@@ -3017,8 +3012,6 @@ header.no-print #visitCounterBadge { background:rgba(255,255,255,.12)!important;
 .dark #contentViewport .bg-slate-900,.dark #contentViewport .bg-slate-800 { background-color:var(--sp-dark-surface)!important; }
 .dark #contentViewport .bg-brand-800,.dark #contentViewport .bg-brand-700 { background-color:var(--sp-dark-primary-soft)!important; }
 .dark #contentViewport .text-brand-800,.dark #contentViewport .text-brand-700 { color:var(--sp-dark-primary)!important; }
-.dark #redesignMobileDock { background:rgba(20,10,12,.98)!important; }
-.dark #redesignMobileMenu { background:rgba(34,18,22,.98)!important; border-color:var(--sp-dark-border)!important; }
 /* Educational exceptions: keep the dedicated grammar explanation and Satzbau palettes. */
 #contentViewport .grammar-explanation-card { background:#EAF3EF!important; color:#203A32!important; border-color:#B9D2C8!important; border-right-color:#397565!important; }
 #contentViewport .grammar-explanation-card .grammar-explanation-label { color:#286251!important; }

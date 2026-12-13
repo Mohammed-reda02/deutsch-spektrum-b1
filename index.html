@@ -17,7 +17,22 @@
           }
           meta.setAttribute("content", color);
         };
-        updateSystemThemeColor();
+        const applySavedTheme = () => {
+          try {
+            const themeKey = window.SITE_CONFIG?.ID + "_THEME";
+            if (themeKey && localStorage.getItem(themeKey) === "dark") {
+              document.documentElement.classList.add("dark");
+            } else {
+              document.documentElement.classList.remove("dark");
+            }
+          } catch (_) {}
+          updateSystemThemeColor();
+        };
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", applySavedTheme, { once: true });
+        } else {
+          applySavedTheme();
+        }
         new MutationObserver(updateSystemThemeColor).observe(document.documentElement, {
           attributes: true,
           attributeFilter: ["class"]

@@ -10,7 +10,7 @@
   "display": "standalone",
   "orientation": "any",
   "background_color": "#FBF9F5",
-  "theme_color": "#FBF9F5",
+  "theme_color": "#D9DEE1",
   "icons": [
     {
       "src": "./icon-pwa.svg",

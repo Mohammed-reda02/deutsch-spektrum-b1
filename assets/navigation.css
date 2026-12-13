@@ -270,3 +270,14 @@ html[data-theme="dark"] .redesign-section-submenu .redesign-index-empty {
 .redesign-section-submenu.is-open {
   z-index: 10002 !important;
 }
+
+
+/* System-bar canvas follows the exact colors used by this project's header. */
+html,
+body {
+  background-color: var(--header-bg, #0B3D91) !important;
+}
+html.dark,
+html.dark body {
+  background-color: var(--dark-header-bg, #0F2B5B) !important;
+}

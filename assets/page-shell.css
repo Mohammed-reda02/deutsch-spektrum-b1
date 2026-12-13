@@ -1317,10 +1317,10 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 }
 
 
-/* Android PWA system areas: neutral readable status area + brand-colored gesture area. */
+/* Android edge-to-edge system areas follow this project's actual brand palette. */
 html {
-  background-color: var(--header-bg, var(--sp-primary, var(--brand-primary, var(--primary-ocean, #1C355E))));
+  background-color: var(--sp-primary, #0B3D91) !important;
 }
 .dark html {
-  background-color: var(--dark-header-bg, var(--sp-dark-primary, var(--dark-primary-ocean, #163832)));
+  background-color: var(--sp-dark-primary, #0F2B5B) !important;
 }

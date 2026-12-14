@@ -3774,6 +3774,9 @@ function normalizeMixedDirectionSubtree(root) {
         const mode = currentViewMode;
         const isFullBookRequest = mode === "home" || (mode === "book" && isChapterIndexView);
         let printWindow = null;
+        if (isFullBookRequest && "Notification" in window && Notification.permission === "default") {
+          try { Notification.requestPermission().catch(function () {}); } catch (_) {}
+        }
         if (isFullBookRequest) {
           try { printWindow = window.open("", "_blank"); } catch (error) { console.error("Unable to open print window:", error); }
           if (!printWindow) {
@@ -3806,7 +3809,7 @@ function normalizeMixedDirectionSubtree(root) {
                 const chapter = bookData[chapterIndex];
                 const chapterAnchor = String(chapter.id || chapter.code || "chapter").replace(/[^a-zA-Z0-9_-]/g, "");
                 chapterPrintParts.push(`<section class="print-book-chapter" id="print-chapter-${chapterAnchor}">${buildChapterHTML(chapter, false, true)}</section>`);
-                if ((chapterIndex + 1) % 3 === 0 && chapterIndex + 1 < bookData.length) {
+                if ((chapterIndex + 1) % 6 === 0 && chapterIndex + 1 < bookData.length) {
                   const progress = "تم تجهيز " + (chapterIndex + 1) + " من " + bookData.length + " فصلًا...";
                   if (printWindow && !printWindow.closed) {
                     const progressNode = printWindow.document.getElementById("printBuildProgress");

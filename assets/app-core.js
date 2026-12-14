@@ -3759,6 +3759,18 @@ function normalizeMixedDirectionSubtree(root) {
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
 
+        if (!window.__spektrumPrintStatusListener) {
+          window.addEventListener("message", function (event) {
+            if (event.origin !== window.location.origin) return;
+            const data = event.data;
+            if (!data || data.source !== "spektrum-print") return;
+            if (data.message && typeof showToast === "function") showToast(data.message);
+            if (data.type === "done" && document.hidden && "Notification" in window && Notification.permission === "granted") {
+              try { new Notification("Spektrum Deutsch", { body: data.message || "Der Druck ist bereit." }); } catch (_) {}
+            }
+          });
+          window.__spektrumPrintStatusListener = true;
+        }
         const mode = currentViewMode;
         const previous = {
           appendix: appendixFilter,
@@ -3890,9 +3902,23 @@ function normalizeMixedDirectionSubtree(root) {
 
 </head>
 <body>
+  <div id="printStatus" class="no-print" style="position:sticky;top:0;z-index:99999;padding:12px 18px;background:#173f36;color:#fff;font:700 14px/1.5 Inter,Arial,sans-serif;text-align:center">جارٍ تجهيز ملف الطباعة...</div>
   <main id="contentViewport" class="print-document"><div id="printContent">${printMarkup}</div></main>
   <script>
+    function notifyOpener(type, message) {
+      try {
+        if (window.opener && !window.opener.closed) {
+          window.opener.postMessage({ source: "spektrum-print", type: type, message: message }, window.location.origin);
+        }
+      } catch (error) { console.warn("Print status notification failed:", error); }
+    }
+    function updatePrintStatus(message, type) {
+      var status = document.getElementById("printStatus");
+      if (status) status.textContent = message;
+      if (type) notifyOpener(type, message);
+    }
     window.addEventListener("load", function () {
+      updatePrintStatus("بدأ تجهيز محتوى الطباعة وتحميل الخطوط والصور...", "progress");
       var printStartedAt = performance.now();
       var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
       var printImages = Array.from(document.querySelectorAll("#printContent img"));
@@ -3906,6 +3932,7 @@ function normalizeMixedDirectionSubtree(root) {
       }));
 
       Promise.all([fontsReady, imagesReady]).then(function () {
+        updatePrintStatus("تم تحميل الموارد؛ جاري تنسيق صفحات الطباعة...");
         console.info("Spektrum print assets ready:", Math.round(performance.now() - printStartedAt) + "ms");
         // Fit lesson covers before pagination so Paged.js measures their final height.
         document.querySelectorAll("#printContent .print-lesson-cover, #contentViewport .print-lesson-cover").forEach(function (cover) {
@@ -3931,10 +3958,16 @@ function normalizeMixedDirectionSubtree(root) {
           });
         });
       }).then(function () {
+        updatePrintStatus("اكتمل تجهيز الملف؛ جاري فتح نافذة الطباعة...", "done");
+        var statusBanner = document.getElementById("printStatus");
+        if (statusBanner) statusBanner.remove();
         window.focus();
         window.print();
       }).catch(function (error) {
         console.error("Print pagination did not finish cleanly:", error);
+        updatePrintStatus("تعذر إكمال تنسيق بعض الصفحات؛ سيتم فتح الطباعة بالمحتوى المتاح.", "warning");
+        var statusBanner = document.getElementById("printStatus");
+        if (statusBanner) statusBanner.remove();
         window.focus();
         window.print();
       });

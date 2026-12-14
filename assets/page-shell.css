@@ -81,12 +81,14 @@
       }
 
       ::-webkit-scrollbar-track {
-        background: rgba(148, 163, 184, 0.1);
+        background: var(--sp-border, rgba(148, 163, 184, 0.10));
+        opacity: .18;
       }
 
       ::-webkit-scrollbar-thumb {
-        background: rgba(30, 58, 138, 0.35);
+        background: var(--sp-secondary, rgba(30, 58, 138, 0.35));
         border-radius: 9999px;
+        opacity: .65;
       }
 
       .dark ::-webkit-scrollbar-thumb {
@@ -94,7 +96,7 @@
       }
 
       [contenteditable="true"] {
-        outline: 2px dashed #f59e0b;
+        outline: 2px dashed var(--sp-accent, #F59E0B);
         outline-offset: 4px;
         border-radius: 6px;
       }

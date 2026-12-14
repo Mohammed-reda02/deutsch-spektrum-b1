@@ -84,7 +84,7 @@
   border-radius: 18px !important;
   background: var(--sp-surface, var(--bg-card)) !important;
   color: var(--sp-text, var(--text-main)) !important;
-  box-shadow: 0 18px 48px rgba(35, 18, 22, .22) !important;
+  box-shadow: 0 18px 48px color-mix(in srgb, var(--sp-primary) 22%, transparent) !important;
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
@@ -114,7 +114,7 @@
   padding: 9px !important;
   border: 1px solid var(--sp-border, var(--border-color)) !important;
   border-radius: 14px !important;
-  background: var(--sp-surface-raised, var(--bg-card)) !important;
+  background: var(--sp-surface-raised, var(--sp-surface)) !important;
   box-shadow: none !important;
 }
 
@@ -137,7 +137,7 @@
 
 .redesign-section-submenu .redesign-chapter-title,
 .redesign-section-submenu .redesign-chapter-title * {
-  color: var(--sp-text, var(--text-main)) !important;
+  color: #fff !important;
 }
 
 .redesign-section-submenu .redesign-chapter-metrics {

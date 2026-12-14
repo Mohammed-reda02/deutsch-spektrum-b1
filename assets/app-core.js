@@ -3926,7 +3926,7 @@ function normalizeMixedDirectionSubtree(root) {
 
 </head>
 <body>
-  <div id="printStatus" class="no-print" style="position:sticky;top:0;z-index:99999;padding:12px 18px;background:#173f36;color:#fff;font:700 14px/1.5 Inter,Arial,sans-serif;text-align:center">جارٍ تجهيز ملف الطباعة...</div>
+  <div id="printStatus" class="no-print" style="position:sticky;top:0;z-index:99999;padding:12px 18px;background:var(--sp-primary,#173f36);color:#fff;font:700 14px/1.5 Inter,Arial,sans-serif;text-align:center">جارٍ تجهيز ملف الطباعة...</div>
   <main id="contentViewport" class="print-document"><div id="printContent">${printMarkup}</div></main>
   <script>
     function notifyOpener(type, message) {

@@ -3755,7 +3755,7 @@ function normalizeMixedDirectionSubtree(root) {
       // Print the complete content represented by the currently selected section.
       // The temporary filters are reset only while building the print snapshot and
       // are restored immediately, so the student's screen state is not changed.
-      function printCurrentViewAsPDF() {
+      async function printCurrentViewAsPDF() {
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
 
@@ -3772,6 +3772,20 @@ function normalizeMixedDirectionSubtree(root) {
           window.__spektrumPrintStatusListener = true;
         }
         const mode = currentViewMode;
+        const isFullBookRequest = mode === "home" || (mode === "book" && isChapterIndexView);
+        let printWindow = null;
+        if (isFullBookRequest) {
+          try { printWindow = window.open("", "_blank"); } catch (error) { console.error("Unable to open print window:", error); }
+          if (!printWindow) {
+            showToast("لم يتم فتح نافذة الطباعة. اسمح بالنوافذ المنبثقة للموقع ثم حاول مرة أخرى.");
+            return;
+          }
+          printWindow.document.open();
+          printWindow.document.write('<!doctype html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تجهيز الكتاب</title></head><body style="margin:0;padding:32px;background:#f4f7f5;color:#173f36;font:700 16px/1.8 Arial,sans-serif;text-align:center"><main><div style="font-size:28px;margin-bottom:12px">SPEKTRUM DEUTSCH</div><div id="printBuildProgress">جاري تجهيز الكتاب الكامل...</div><div style="height:6px;max-width:360px;margin:22px auto;background:#dce8e2;border-radius:9px;overflow:hidden"><div style="height:100%;width:35%;background:#25866a;border-radius:9px;animation:printPulse 1.2s ease-in-out infinite alternate"></div></div><style>@keyframes printPulse{from{width:18%}to{width:92%}}</style></main></body></html>');
+          printWindow.document.close();
+          showToast("بدأ تجهيز الكتاب الكامل في نافذة منفصلة...");
+        }
+
         const previous = {
           appendix: appendixFilter,
           dialogues: dialoguesFilter,
@@ -3787,10 +3801,21 @@ function normalizeMixedDirectionSubtree(root) {
             if (mode === "home" || isChapterIndexView) {
               isFullBookPrint = true;
               printTitle += " – Gesamtbuch";
-              printMarkup = bookData.map((chapter) => {
+              const chapterPrintParts = [];
+              for (let chapterIndex = 0; chapterIndex < bookData.length; chapterIndex += 1) {
+                const chapter = bookData[chapterIndex];
                 const chapterAnchor = String(chapter.id || chapter.code || "chapter").replace(/[^a-zA-Z0-9_-]/g, "");
-                return `<section class="print-book-chapter" id="print-chapter-${chapterAnchor}">${buildChapterHTML(chapter, false, true)}</section>`;
-              }).join("");
+                chapterPrintParts.push(`<section class="print-book-chapter" id="print-chapter-${chapterAnchor}">${buildChapterHTML(chapter, false, true)}</section>`);
+                if ((chapterIndex + 1) % 3 === 0 && chapterIndex + 1 < bookData.length) {
+                  const progress = "تم تجهيز " + (chapterIndex + 1) + " من " + bookData.length + " فصلًا...";
+                  if (printWindow && !printWindow.closed) {
+                    const progressNode = printWindow.document.getElementById("printBuildProgress");
+                    if (progressNode) progressNode.textContent = progress;
+                  }
+                  await new Promise((resolve) => setTimeout(resolve, 0));
+                }
+              }
+              printMarkup = chapterPrintParts.join("");
             } else {
               const chapter = bookData.find((item) => item.id === currentChapterId);
               if (!chapter) {
@@ -3826,6 +3851,7 @@ function normalizeMixedDirectionSubtree(root) {
           }
         } catch (error) {
           console.error("Unable to build print content:", error);
+          if (printWindow && !printWindow.closed) printWindow.close();
           showToast("تعذر تجهيز المحتوى للطباعة. حاول مرة أخرى.");
           return;
         } finally {
@@ -3846,6 +3872,7 @@ function normalizeMixedDirectionSubtree(root) {
         printMarkup = printNormalizer.innerHTML;
 
         if (!printMarkup.trim()) {
+          if (printWindow && !printWindow.closed) printWindow.close();
           showToast("لا يوجد محتوى متاح للطباعة في هذا القسم.");
           return;
         }
@@ -3870,11 +3897,8 @@ function normalizeMixedDirectionSubtree(root) {
           printMarkup = coverMarkup + indexMarkup + printMarkup;
         }
         // Open synchronously from the button click to avoid popup blockers.
-        let printWindow = null;
-        try {
-          printWindow = window.open("", "_blank");
-        } catch (error) {
-          console.error("Unable to open print window:", error);
+        if (!printWindow) {
+          try { printWindow = window.open("", "_blank"); } catch (error) { console.error("Unable to open print window:", error); }
         }
         if (!printWindow) {
           showToast("لم يتم فتح نافذة الطباعة. اسمح بالنوافذ المنبثقة للموقع ثم حاول مرة أخرى.");

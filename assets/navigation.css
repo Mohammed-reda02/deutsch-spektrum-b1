@@ -135,11 +135,6 @@
   box-shadow: none !important;
 }
 
-.redesign-section-submenu .redesign-chapter-title,
-.redesign-section-submenu .redesign-chapter-title * {
-  color: var(--sp-text, var(--text-main)) !important;
-}
-
 .redesign-section-submenu .redesign-chapter-metrics {
   display: flex;
   flex-wrap: wrap;

@@ -2459,12 +2459,12 @@ function normalizeMixedDirectionSubtree(root) {
         });
         germanTurns.forEach((turn) => {
           if (!turn || !turn.alias || aliasNames.has(turn.alias)) return;
-          const selfIntro = turn.text.match(/\b(?:ich heiße|mein name ist|ich bin)\s+([A-ZÄÖÜ][\p{L}'’-]{1,30})/u);
-          if (selfIntro) aliasNames.set(turn.alias, selfIntro[1]);
+          const selfIntro = turn.text.match(/\b(?:ich heiße|mein name ist|ich bin)\s+([A-ZÄÖÜ][\p{L}'’-]{1,30})/iu);
+          if (selfIntro && !isRole(selfIntro[1])) aliasNames.set(turn.alias, selfIntro[1]);
         });
         germanTurns.forEach((turn) => {
           if (!turn || !turn.alias) return;
-          const greeting = turn.text.match(/\b(?:hallo|hi|guten tag)\s+([A-ZÄÖÜ][\p{L}'’-]{1,30})/iu);
+          const greeting = turn.text.match(/\b(?:Hallo|Hi|Guten Tag)\s+([A-ZÄÖÜ][\p{L}'’-]{1,30})/u);
           if (!greeting) return;
           const other = turn.alias === "A" ? "B" : "A";
           if (!aliasNames.has(other)) aliasNames.set(other, greeting[1]);

@@ -2890,6 +2890,9 @@ function normalizeMixedDirectionSubtree(root) {
         initQuizSession(chId);
         renderSidebarChapters();
         renderQuizView();
+        // Persist the selected exam immediately; otherwise reload falls back
+        // to the previously saved chapter (often the first lesson).
+        saveNavigationState();
         window.scrollTo({ top: 0, behavior: "smooth" });
         const sidebar = document.getElementById("sidebarNav");
         if (

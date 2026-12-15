@@ -1299,3 +1299,63 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 }
 
 
+
+/* Print pagination and true edge-to-edge book artwork.
+   Chromium's @page margin boxes provide real page counters (not repeated fixed footers). */
+@media print {
+  @page {
+    size: A4;
+    margin: 20mm 16mm;
+    @bottom-center {
+      content: counter(page);
+      font-family: Inter, Arial, sans-serif;
+      font-size: 9pt;
+      font-weight: 700;
+      color: #475569;
+    }
+  }
+
+  /* The cover and contents page are deliberately unnumbered. */
+  @page book-cover {
+    size: A4;
+    margin: 0;
+    @bottom-center { content: none; }
+  }
+  @page book-index {
+    size: A4;
+    margin: 20mm 16mm;
+    @bottom-center { content: none; }
+  }
+
+  .print-book-cover {
+    page: book-cover !important;
+    box-sizing: border-box !important;
+    width: 210mm !important;
+    height: 297mm !important;
+    min-height: 297mm !important;
+    max-height: 297mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    break-before: auto !important;
+    page-break-before: auto !important;
+    break-after: page !important;
+    page-break-after: always !important;
+  }
+  .print-book-cover img {
+    display: block !important;
+    width: 210mm !important;
+    height: 297mm !important;
+    max-width: none !important;
+    max-height: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+  }
+  .print-book-index {
+    page: book-index !important;
+    break-before: auto !important;
+    page-break-before: auto !important;
+  }
+}

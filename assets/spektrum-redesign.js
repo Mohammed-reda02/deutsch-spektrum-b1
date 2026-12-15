@@ -112,15 +112,15 @@
       const structures = Array.isArray(chapter.structures) ? chapter.structures.length : 0;
       const dialogues = Array.isArray(chapter.dialogues) ? chapter.dialogues.length : 0;
       [
-        ["G" + rules, "fa-scale-balanced", "Grammatik: " + rules],
-        ["R" + structures, "fa-comments", "Redemittel: " + structures],
-        ["D" + dialogues, "fa-message", "Dialoge: " + dialogues]
-      ].forEach(([label, icon, description]) => {
+        ["Grammatik", rules, "fa-scale-balanced"],
+        ["Redemittel", structures, "fa-comments"],
+        ["Dialoge", dialogues, "fa-message"]
+      ].forEach(([label, count, icon]) => {
         const metric = document.createElement("span");
         metric.className = "redesign-chapter-metric";
-        metric.setAttribute("aria-label", description);
-        metric.title = description;
-        metric.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><strong>' + label + '</strong>';
+        metric.setAttribute("aria-label", label + ": " + count);
+        metric.title = label + ": " + count;
+        metric.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><span>' + label + '</span><strong>' + count + '</strong>';
         topics.appendChild(metric);
       });
       card.appendChild(topics);

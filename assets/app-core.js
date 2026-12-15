@@ -3976,6 +3976,25 @@ function normalizeMixedDirectionSubtree(root) {
         var pagination = ${isFullBookPrint ? '(window.PagedPolyfill && typeof window.PagedPolyfill.preview === "function" ? window.PagedPolyfill.preview() : Promise.resolve())' : 'Promise.resolve()'};
 
         return Promise.resolve(pagination).then(function () {
+          // Resolve TOC page numbers after pagination instead of using CSS target-counter.
+          // Paged.js can otherwise repeat expensive cross-reference layout passes.
+          if (isFullBookPrint) {
+            var pagedPages = Array.prototype.slice.call(document.querySelectorAll(".pagedjs_page"));
+            var tocLinks = document.querySelectorAll(".print-book-toc-row a[href^='#print-chapter-']");
+            tocLinks.forEach(function (link) {
+              var targetId = link.getAttribute("href").slice(1);
+              var target = document.getElementById(targetId);
+              var targetPage = target && target.closest ? target.closest(".pagedjs_page") : null;
+              if (!targetPage) {
+                targetPage = pagedPages.find(function (page) {
+                  return page.querySelector('[id="' + targetId + '"]');
+                });
+              }
+              var pageNumber = targetPage ? pagedPages.indexOf(targetPage) + 1 : "";
+              var pageNumberNode = link.querySelector(".print-book-toc-page");
+              if (pageNumberNode) pageNumberNode.textContent = pageNumber ? String(pageNumber) : "—";
+            });
+          }
           console.info("Spektrum print pagination ready:", Math.round(performance.now() - printStartedAt) + "ms");
           // Let the final paginated layout paint before opening the print dialog.
           return new Promise(function (resolve) {

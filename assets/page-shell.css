@@ -1251,7 +1251,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 @media (max-width: 480px) {
   .dialogue-speaker-row {
     grid-template-columns: 3.8rem minmax(0, 1fr) !important;
-    column-gap: .25rem !important;
+    column-gap: 0 !important;
   }
 }
 @media print {
@@ -1488,6 +1488,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   max-width: none !important;
   min-width: 0 !important;
   margin: 0 !important;
+  margin-inline-end: 6px !important;
   padding: 0 !important;
   white-space: nowrap !important;
   text-align: start !important;

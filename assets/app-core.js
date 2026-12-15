@@ -2441,29 +2441,53 @@ function normalizeMixedDirectionSubtree(root) {
           if (!turn) return null;
           const normalized = normalize(turn.label);
           const alias = normalized.match(/^(?:person\s+)?([ab])(?:\s*\(([^)]*)\))?$/i);
-          const key = alias
-            ? "alias:" + alias[1].toUpperCase()
-            : (aliasByName.get(normalized) || "label:" + normalized);
+          const key = alias ? "alias:" + alias[1].toUpperCase() : (aliasByName.get(normalized) || "label:" + normalized);
           return { ...turn, key, alias: alias ? alias[1].toUpperCase() : "" };
         });
         const distinctSpeakers = [...new Set(germanTurns.filter(Boolean).map((turn) => turn.key))];
         if (distinctSpeakers.length < 2) return escapeB1Html(source);
 
-        const speakerColors = new Map();
-        distinctSpeakers.forEach((key) => speakerColors.set(key, speakerColors.size % 8));
-
+        const aliasNames = new Map();
+        const isRole = (value) => /^(?:lehrerin|schülerin|lehrer|schüler|kellner(?:in)?|gast|verkäufer(?:in)?|patient(?:in)?|interviewer|teilnehmer(?:\s+\d+)?|sekretärin|anrufer|arzt|arzthelferin)$/i.test(String(value).trim());
+        germanTurns.forEach((turn) => {
+          if (!turn || !turn.alias) return;
+          const alias = normalize(turn.label).match(/^(?:person\s+)?([ab])\s*\(([^)]*)\)$/i);
+          if (alias && !isRole(alias[2])) aliasNames.set(turn.alias, alias[2].trim());
+        });
+        germanTurns.forEach((turn) => {
+          if (!turn || !turn.alias || aliasNames.has(turn.alias)) return;
+          const selfIntro = turn.text.match(/\b(?:ich heiße|mein name ist|ich bin)\s+([A-ZÄÖÜ][\p{L}'’-]{1,30})/u);
+          if (selfIntro) aliasNames.set(turn.alias, selfIntro[1]);
+        });
+        germanTurns.forEach((turn) => {
+          if (!turn || !turn.alias) return;
+          const greeting = turn.text.match(/\b(?:hallo|hi|guten tag)\s+([A-ZÄÖÜ][\p{L}'’-]{1,30})/iu);
+          if (!greeting) return;
+          const other = turn.alias === "A" ? "B" : "A";
+          if (!aliasNames.has(other)) aliasNames.set(other, greeting[1]);
+        });
+        const cleanName = (value) => {
+          const name = String(value || "").trim();
+          if (/^anna$/i.test(name)) return "Mira";
+          if (/^peter$/i.test(name)) return "Youssef";
+          return name;
+        };
+        const aliasDisplayName = (alias) => cleanName(aliasNames.get(alias) || (alias === "A" ? "Mira" : "Youssef"));
+        const toArabicName = (name) => {
+          if (/^(?:mira|anna)$/i.test(name)) return "ميرا";
+          if (/^(?:youssef|peter)$/i.test(name)) return "يوسف";
+          return name;
+        };
         const arabicAliasPattern = /^(?:المتحدث\s*)?([أب])(?:\s*\(([^)]*)\))?$/u;
-        const displayLabel = (rawLabel, key, alias, arabic) => {
+        const displayLabel = (rawLabel, key, arabic) => {
           const label = String(rawLabel).trim();
           const normalized = normalize(label);
           if (!arabic) {
             const personAlias = normalized.match(/^(?:person\s+)?([ab])(?:\s*\(([^)]*)\))?$/i);
             if (personAlias) {
               const detail = personAlias[2] ? personAlias[2].trim() : "";
-              if (/^anna$/i.test(detail)) return "Mira";
-              if (/^peter$/i.test(detail)) return "Youssef";
-              if (detail) return detail;
-              return personAlias[1].toUpperCase() === "A" ? "Mira" : "Youssef";
+              if (detail && isRole(detail)) return detail;
+              return aliasDisplayName(personAlias[1].toUpperCase());
             }
             if (/^anna$/i.test(label)) return "Mira";
             if (/^peter$/i.test(label)) return "Youssef";
@@ -2472,10 +2496,9 @@ function normalizeMixedDirectionSubtree(root) {
           const arabicAlias = label.match(arabicAliasPattern);
           if (arabicAlias) {
             const detail = arabicAlias[2] ? arabicAlias[2].trim() : "";
-            if (/^(?:آنا|انا|anna)$/i.test(detail)) return "ميرا";
-            if (/^بيتر$/i.test(detail) || /^peter$/i.test(detail)) return "يوسف";
-            if (detail) return detail;
-            return arabicAlias[1] === "أ" ? "ميرا" : "يوسف";
+            if (detail && !/^(?:آنا|انا|anna|بيتر|peter)$/i.test(detail)) return detail;
+            const aliasKey = key.startsWith("alias:") ? key.slice(-1) : arabicAlias[1] === "أ" ? "A" : "B";
+            return toArabicName(aliasDisplayName(aliasKey));
           }
           if (/^(?:آنا|انا|anna)$/i.test(label)) return "ميرا";
           if (/^(?:بيتر|peter)$/i.test(label)) return "يوسف";
@@ -2490,19 +2513,13 @@ function normalizeMixedDirectionSubtree(root) {
               : '<div class="dialogue-speaker-spacer" aria-hidden="true"></div>';
           }
           const germanTurn = germanTurns[index];
-          const alias = germanTurn && germanTurn.key
-            ? germanTurn.alias
-            : "";
-          let key = germanTurn && germanTurn.key;
-          if (!key && isArabic) {
-            const arabicAlias = turn.label.match(arabicAliasPattern);
-            key = arabicAlias ? "alias:" + (arabicAlias[1] === "أ" ? "A" : "B") : "label:" + normalize(turn.label);
-          }
-          if (!key) {
-            return '<div class="dialogue-speaker-plain" dir="' + (isArabic ? "rtl" : "ltr") + '">' + escapeB1Html(line) + '</div>';
-          }
+          const key = germanTurn && germanTurn.key
+            ? germanTurn.key
+            : (isArabic && turn.label.match(arabicAliasPattern)
+              ? "alias:" + (turn.label.match(arabicAliasPattern)[1] === "أ" ? "A" : "B")
+              : "label:" + normalize(turn.label));
           const color = speakerColors.has(key) ? speakerColors.get(key) : 0;
-          const shownLabel = displayLabel(turn.label, key, alias, isArabic);
+          const shownLabel = displayLabel(turn.label, key, isArabic);
           const direction = isArabic ? "rtl" : "ltr";
           return '<div class="dialogue-speaker-row" dir="' + direction + '"><span dir="' + direction + '" class="dialogue-speaker-label dialogue-speaker-color-' + color + '">' +
             escapeB1Html(shownLabel + ":") +
@@ -2510,7 +2527,7 @@ function normalizeMixedDirectionSubtree(root) {
         }).join("");
       }
 
-            function renderDialoguesView() {
+      function renderDialoguesView() {
         const viewport = document.getElementById("contentViewport");
         let allDialogues = [];
         bookData.forEach((ch) => {

@@ -2419,43 +2419,46 @@ function normalizeMixedDirectionSubtree(root) {
       function renderDialogueSpeakerText(rawText) {
         const source = String(rawText ?? "");
         const lines = source.split(/\r?\n/);
-        const speakerPattern = /^\s*(?:(?:Person\s+)?([AB]))(?:\s*\(([^)]*)\))?\s*:\s*(.*)$/i;
-        const names = { A: "Anna", B: "Peter" };
-
-        // Capture a real name or role once and keep it for every later A/B turn.
-        lines.forEach((line) => {
-          const match = line.match(speakerPattern);
-          if (!match || !match[2]) return;
-          const detail = match[2].trim();
-          if (/^[\p{L}][\p{L} .'-]{0,30}$/u.test(detail) &&
-              !/^person\s*[ab]$/i.test(detail)) {
-            names[match[1].toUpperCase()] = detail;
-          }
-        });
-
+        const speakerPattern = /^\s*([\p{L}][\p{L}\p{N} .&/'’()_-]{0,39})\s*:\s*(.*)$/u;
         const parsed = lines.map((line) => {
           const match = line.match(speakerPattern);
-          if (!match) return { speaker: "", text: line };
-          const key = match[1].toUpperCase();
-          return { speaker: names[key] + ":", text: match[3] };
+          if (!match) return { key: "", speaker: "", text: line };
+          const rawLabel = match[1].trim();
+          const alias = rawLabel.match(/^(?:Person\s+)?([AB])(?:\s*\(([^)]*)\))?$/i);
+          const key = alias ? alias[1].toUpperCase() : rawLabel.toLocaleLowerCase("de");
+          const display = alias && alias[2] ? alias[2].trim() : rawLabel;
+          return { key, speaker: display, text: match[2] };
         });
-        if (parsed.filter((line) => line.speaker).length < 2) return escapeB1Html(source);
+
+        const speakerTurns = parsed.filter((line) => line.key);
+        const distinctSpeakers = [...new Set(speakerTurns.map((line) => line.key))];
+        if (speakerTurns.length < 2 || distinctSpeakers.length < 2) {
+          return escapeB1Html(source);
+        }
+
+        const speakerColors = new Map();
+        distinctSpeakers.forEach((key) => speakerColors.set(key, speakerColors.size % 8));
 
         const rows = [];
         parsed.forEach((line) => {
-          if (line.speaker) rows.push({ speaker: line.speaker, text: line.text });
-          else if (rows.length && line.text.trim()) {
+          if (line.key) {
+            rows.push({
+              key: line.key,
+              speaker: line.speaker + ":",
+              text: line.text
+            });
+          } else if (rows.length && line.text.trim()) {
             rows[rows.length - 1].text += (rows[rows.length - 1].text ? "\n" : "") + line.text;
           } else if (!rows.length && line.text.trim()) {
-            rows.push({ speaker: "", text: line.text });
+            rows.push({ key: "", speaker: "", text: line.text });
           }
         });
 
-        return rows.map((row, index) => row.speaker
-          ? '<div class="dialogue-speaker-row"><span class="dialogue-speaker-label dialogue-speaker-' + (index % 2 === 0 ? "a" : "b") + ' font-extrabold">' +
+        return rows.map((row) => row.speaker
+          ? '<div class="dialogue-speaker-row" dir="ltr"><span dir="ltr" class="dialogue-speaker-label dialogue-speaker-color-' + speakerColors.get(row.key) + ' font-extrabold">' +
             escapeB1Html(row.speaker) +
-            '</span><span class="dialogue-speaker-line">' + escapeB1Html(row.text) + '</span></div>'
-          : '<div class="dialogue-speaker-plain">' + escapeB1Html(row.text) + '</div>'
+            '</span><span dir="ltr" class="dialogue-speaker-line">' + escapeB1Html(row.text) + '</span></div>'
+          : '<div class="dialogue-speaker-plain" dir="ltr">' + escapeB1Html(row.text) + '</div>'
         ).join("");
       }
 

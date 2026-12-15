@@ -44,11 +44,8 @@
         try {
           saved = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
         } catch (e) {}
-        try {
-          const lastExamKey = localStorage.getItem(EXAM_LAST_KEY);
-          const validExamKey = lastExamKey === "ALL" || /^MODEL_[1-5]$/.test(lastExamKey || "") || (Array.isArray(bookData) && bookData.some((chapter) => String(chapter.id) === String(lastExamKey)));
-          if (validExamKey && (!saved || saved.view !== "progress")) saved = { ...(saved || {}), view: "quiz", quizChapter: lastExamKey };
-        } catch (e) {}
+        // The last opened view is authoritative. EXAM_LAST_KEY only tracks the
+        // selected exam and must never force navigation back to the quiz page.
 
         const allowedViews = [
           "home",
@@ -2195,8 +2192,8 @@ function normalizeMixedDirectionSubtree(root) {
                 (dlg) => `
               <div class="chapter-dialogue-item print-keep-together p-4 rounded-xl bg-indigo-50/40 dark:bg-slate-900/60 border border-indigo-200/60 dark:border-slate-700 space-y-3">
                 <div class="flex items-center justify-between gap-2"><h4 class="font-extrabold text-sm text-indigo-800 dark:text-indigo-300">${dlg.title}</h4>${isEditMode ? '<div class="no-print flex items-center gap-1"><button type="button" onclick="openEditContentModal(\'dialogue\',\'' + ch.id + '\',' + ch.dialogues.indexOf(dlg) + ')" class="px-2 py-1 rounded-lg bg-blue-100 text-blue-700 text-xs font-bold"><i class="fa-solid fa-pen"></i> تعديل</button><button type="button" onclick="openDeleteSpecificContent(\'dialogue\',\'' + ch.id + '\',' + ch.dialogues.indexOf(dlg) + ')" class="px-2 py-1 rounded-lg bg-red-100 text-red-700 text-xs font-bold"><i class="fa-solid fa-trash"></i> حذف</button></div>' : ""}</div>
-                <div class="de-text text-xs sm:text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-indigo-600 pl-3 leading-relaxed" dir="ltr" lang="de">${renderDialogueSpeakerText(dlg.de)}</div>
-                <div class="ar-text text-xs sm:text-sm text-slate-600 dark:text-slate-300 whitespace-pre-line border-r-2 border-indigo-400 pr-3 leading-relaxed" dir="rtl" lang="ar">${dlg.ar}</div>
+                <div class="de-text text-xs sm:text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-indigo-600 pl-3 leading-relaxed" dir="ltr" lang="de">${renderDialogueSpeakerText(dlg.de, dlg.de, false)}</div>
+                <div class="ar-text text-xs sm:text-sm text-slate-600 dark:text-slate-300 whitespace-pre-line border-r-2 border-indigo-400 pr-3 leading-relaxed" dir="rtl" lang="ar">${renderDialogueSpeakerText(dlg.ar, dlg.de, true)}</div>
               </div>
             `,
               )
@@ -2419,47 +2416,128 @@ function normalizeMixedDirectionSubtree(root) {
         renderDialoguesView();
       }
 
-      function renderDialogueSpeakerText(rawText) {
+      function renderDialogueSpeakerText(rawText, germanSource, isArabic = false) {
         const source = String(rawText ?? "");
         const lines = source.split(/\r?\n/);
-        const speakerPattern = /^\s*(?:(?:Person\s+)?([AB]))(?:\s*\(([^)]*)\))?\s*:\s*(.*)$/i;
-        const names = { A: "Anna", B: "Peter" };
+        const germanLines = String(germanSource ?? rawText ?? "").split(/\r?\n/);
+        const labelPattern = /^\s*([^:\n]{1,40})\s*:\s*(\S.*)$/u;
+        const parseTurn = (line) => {
+          const match = String(line).match(labelPattern);
+          if (!match) return null;
+          const label = match[1].trim();
+          if (!/^[\p{L}\p{N}][\p{L}\p{N} .&/'’()_-]*$/u.test(label)) return null;
+          return { label, text: match[2] };
+        };
+        const normalize = (value) => String(value).trim().replace(/\s+/g, " ").toLocaleLowerCase("de");
+        const aliasByName = new Map();
+        germanLines.forEach((line) => {
+          const turn = parseTurn(line);
+          if (!turn) return;
+          const alias = normalize(turn.label).match(/^(?:person\s+)?([ab])(?:\s*\(([^)]*)\))?$/i);
+          if (alias && alias[2]) aliasByName.set(normalize(alias[2]), "alias:" + alias[1].toUpperCase());
+        });
+        const germanTurns = germanLines.map((line) => {
+          const turn = parseTurn(line);
+          if (!turn) return null;
+          const normalized = normalize(turn.label);
+          const alias = normalized.match(/^(?:person\s+)?([ab])(?:\s*\(([^)]*)\))?$/i);
+          const key = alias ? "alias:" + alias[1].toUpperCase() : (aliasByName.get(normalized) || "label:" + normalized);
+          return { ...turn, key, alias: alias ? alias[1].toUpperCase() : "" };
+        });
+        const distinctSpeakers = [...new Set(germanTurns.filter(Boolean).map((turn) => turn.key))];
+        if (!germanTurns.some(Boolean)) return escapeB1Html(source);
 
-        // Capture a real name or role once and keep it for every later A/B turn.
-        lines.forEach((line) => {
-          const match = line.match(speakerPattern);
-          if (!match || !match[2]) return;
-          const detail = match[2].trim();
-          if (/^[\p{L}][\p{L} .'-]{0,30}$/u.test(detail) &&
-              !/^person\s*[ab]$/i.test(detail)) {
-            names[match[1].toUpperCase()] = detail;
+        const speakerColors = new Map();
+        distinctSpeakers.forEach((key) => speakerColors.set(key, speakerColors.size % 8));
+
+        const aliasNames = new Map();
+        const isRole = (value) => /^(?:lehrerin|schülerin|lehrer|schüler|kellner(?:in)?|gast|verkäufer(?:in)?|patient(?:in)?|interviewer|teilnehmer(?:\s+\d+)?|sekretärin|anrufer|arzt|arzthelferin)$/i.test(String(value).trim());
+        germanTurns.forEach((turn) => {
+          if (!turn || !turn.alias) return;
+          const alias = turn.label.match(/^(?:person\s+)?([ab])\s*\(([^)]*)\)$/i);
+          if (alias && !isRole(alias[2])) aliasNames.set(turn.alias, alias[2].trim());
+        });
+        germanTurns.forEach((turn) => {
+          if (!turn || !turn.alias || aliasNames.has(turn.alias)) return;
+          const selfIntro = turn.text.match(/\b(?:ich heiße|mein name ist|ich bin)\s+([A-ZÄÖÜ][\p{L}'’-]{1,30})/iu);
+          if (selfIntro && !isRole(selfIntro[1])) aliasNames.set(turn.alias, selfIntro[1]);
+        });
+        germanTurns.forEach((turn) => {
+          if (!turn || !turn.alias) return;
+          const greeting = turn.text.match(/\b(?:Hallo|Hi|Guten Tag)\s+([A-ZÄÖÜ][\p{L}'’-]{1,30})/u);
+          if (!greeting) return;
+          const other = turn.alias === "A" ? "B" : "A";
+          if (!aliasNames.has(other)) aliasNames.set(other, greeting[1]);
+        });
+        const cleanName = (value) => {
+          const name = String(value || "").trim();
+          if (/^anna$/i.test(name)) return "Mira";
+          if (/^peter$/i.test(name)) return "Youssef";
+          return name;
+        };
+        const aliasDisplayName = (alias) => cleanName(aliasNames.get(alias) || (alias === "A" ? "Mira" : "Youssef"));
+        const toArabicName = (name) => {
+          const knownNames = {
+            mira: "ميرا", anna: "ميرا", youssef: "يوسف", peter: "يوسف",
+            lena: "لينا", mario: "ماريو", ahmed: "أحمد", andreas: "أندرياس",
+            petra: "بيترا", thomas: "توماس", klaus: "كلاوس", lisa: "ليزا",
+            david: "ديفيد", sabine: "سابينه", max: "ماكس", ben: "بن",
+            ali: "علي", hany: "هاني", erik: "إريك", paola: "باولا",
+            martina: "مارتينا", jonas: "يوناس", marie: "ماري", birgit: "بيرغيت",
+            "otto gruber": "أوتو جروبر", "frau schmidt": "السيدة شميت",
+            "herr gruber": "السيد جروبر", "frau müller": "السيدة مولر",
+            "herr becker": "السيد بيكر", schneider: "شنايدر", müller: "مولر"
+          };
+          return knownNames[normalize(name)] || name;
+        };
+        const arabicAliasPattern = /^(?:المتحدث\s*)?([أب])(?:\s*\(([^)]*)\))?$/u;
+        const displayLabel = (rawLabel, key, arabic) => {
+          const label = String(rawLabel).trim();
+          const normalized = normalize(label);
+          if (!arabic) {
+            const personAlias = normalized.match(/^(?:person\s+)?([ab])(?:\s*\(([^)]*)\))?$/i);
+            if (personAlias) {
+              const detail = personAlias[2] ? personAlias[2].trim() : "";
+              if (detail && isRole(detail)) return detail;
+              return aliasDisplayName(personAlias[1].toUpperCase());
+            }
+            if (/^anna$/i.test(label)) return "Mira";
+            if (/^peter$/i.test(label)) return "Youssef";
+            return label;
           }
-        });
-
-        const parsed = lines.map((line) => {
-          const match = line.match(speakerPattern);
-          if (!match) return { speaker: "", text: line };
-          const key = match[1].toUpperCase();
-          return { speaker: names[key] + ":", text: match[3] };
-        });
-        if (parsed.filter((line) => line.speaker).length < 2) return escapeB1Html(source);
-
-        const rows = [];
-        parsed.forEach((line) => {
-          if (line.speaker) rows.push({ speaker: line.speaker, text: line.text });
-          else if (rows.length && line.text.trim()) {
-            rows[rows.length - 1].text += (rows[rows.length - 1].text ? "\n" : "") + line.text;
-          } else if (!rows.length && line.text.trim()) {
-            rows.push({ speaker: "", text: line.text });
+          const arabicAlias = label.match(arabicAliasPattern);
+          if (arabicAlias) {
+            const detail = arabicAlias[2] ? arabicAlias[2].trim() : "";
+            if (detail && !/^(?:آنا|انا|anna|بيتر|peter)$/i.test(detail)) return detail;
+            const aliasKey = key.startsWith("alias:") ? key.slice(-1) : arabicAlias[1] === "أ" ? "A" : "B";
+            return toArabicName(aliasDisplayName(aliasKey));
           }
-        });
+          if (/^(?:آنا|انا|anna)$/i.test(label)) return "ميرا";
+          if (/^(?:بيتر|peter)$/i.test(label)) return "يوسف";
+          return toArabicName(label);
+        };
 
-        return rows.map((row, index) => row.speaker
-          ? '<div class="dialogue-speaker-row"><span class="dialogue-speaker-label dialogue-speaker-' + (index % 2 === 0 ? "a" : "b") + ' font-extrabold">' +
-            escapeB1Html(row.speaker) +
-            '</span><span class="dialogue-speaker-line">' + escapeB1Html(row.text) + '</span></div>'
-          : '<div class="dialogue-speaker-plain">' + escapeB1Html(row.text) + '</div>'
-        ).join("");
+        const renderedLines = lines.map((line, index) => {
+          const turn = parseTurn(line);
+          if (!turn) {
+            return line.trim()
+              ? '<div class="dialogue-speaker-plain" dir="' + (isArabic ? "rtl" : "ltr") + '">' + escapeB1Html(line) + '</div>'
+              : '<div class="dialogue-speaker-spacer" aria-hidden="true"></div>';
+          }
+          const germanTurn = germanTurns[index];
+          const key = germanTurn && germanTurn.key
+            ? germanTurn.key
+            : (isArabic && turn.label.match(arabicAliasPattern)
+              ? "alias:" + (turn.label.match(arabicAliasPattern)[1] === "أ" ? "A" : "B")
+              : "label:" + normalize(turn.label));
+          const color = speakerColors.has(key) ? speakerColors.get(key) : 0;
+          const shownLabel = displayLabel(turn.label, key, isArabic);
+          const direction = isArabic ? "rtl" : "ltr";
+          return '<div class="dialogue-speaker-row" dir="' + direction + '"><span dir="' + direction + '" class="dialogue-speaker-label dialogue-speaker-color-' + color + '">' +
+            escapeB1Html(shownLabel + ":") +
+            '</span><span dir="' + direction + '" class="dialogue-speaker-line">' + escapeB1Html(turn.text) + '</span></div>';
+        }).join("");
+        return '<div class="dialogue-speaker-transcript" dir="' + (isArabic ? "rtl" : "ltr") + '">' + renderedLines + '</div>';
       }
 
       function renderDialoguesView() {
@@ -2513,8 +2591,8 @@ function normalizeMixedDirectionSubtree(root) {
                   <h3 class="font-extrabold text-base text-brand-800 dark:text-emerald-400">${dlg.title}</h3>
                   <span class="px-2.5 py-0.5 rounded-lg bg-brand-100 dark:bg-slate-700 text-brand-800 dark:text-emerald-300 text-xs font-extrabold">${dlg.code}</span>
                 </div>
-                <div class="de-text text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-brand-600 pl-3 leading-relaxed" dir="ltr" lang="de">${renderDialogueSpeakerText(dlg.de)}</div>
-                ${dlg.ar ? `<div class="ar-text text-xs sm:text-sm text-slate-500 dark:text-slate-400 whitespace-pre-line border-r-2 border-orange-400 pr-3 pt-1 leading-relaxed" dir="rtl" lang="ar">${dlg.ar}</div>` : ""}
+                <div class="de-text text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-brand-600 pl-3 leading-relaxed" dir="ltr" lang="de">${renderDialogueSpeakerText(dlg.de, dlg.de, false)}</div>
+                ${dlg.ar ? `<div class="ar-text text-xs sm:text-sm text-slate-500 dark:text-slate-400 whitespace-pre-line border-r-2 border-orange-400 pr-3 pt-1 leading-relaxed" dir="rtl" lang="ar">${renderDialogueSpeakerText(dlg.ar, dlg.de, true)}</div>` : ""}
               </div>
             `,
                     )
@@ -2893,6 +2971,9 @@ function normalizeMixedDirectionSubtree(root) {
         initQuizSession(chId);
         renderSidebarChapters();
         renderQuizView();
+        // Persist the selected exam immediately; otherwise reload falls back
+        // to the previously saved chapter (often the first lesson).
+        saveNavigationState();
         window.scrollTo({ top: 0, behavior: "smooth" });
         const sidebar = document.getElementById("sidebarNav");
         if (
@@ -3755,11 +3836,37 @@ function normalizeMixedDirectionSubtree(root) {
       // Print the complete content represented by the currently selected section.
       // The temporary filters are reset only while building the print snapshot and
       // are restored immediately, so the student's screen state is not changed.
-      function printCurrentViewAsPDF() {
+      async function printCurrentViewAsPDF() {
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
 
+        if (!window.__spektrumPrintStatusListener) {
+          window.addEventListener("message", function (event) {
+            if (event.origin !== window.location.origin) return;
+            const data = event.data;
+            if (!data || data.source !== "spektrum-print") return;
+            if (data.message && data.type !== "done" && typeof showToast === "function" && !document.hidden) showToast(data.message);
+          });
+          window.__spektrumPrintStatusListener = true;
+        }
         const mode = currentViewMode;
+        const isFullBookRequest = mode === "home" || (mode === "book" && isChapterIndexView);
+        let printWindow = null;
+        if (isFullBookRequest && "Notification" in window && Notification.permission === "default") {
+          try { Notification.requestPermission().catch(function () {}); } catch (_) {}
+        }
+        if (isFullBookRequest) {
+          try { printWindow = window.open("", "_blank"); } catch (error) { console.error("Unable to open print window:", error); }
+          if (!printWindow) {
+            showToast("لم يتم فتح نافذة الطباعة. اسمح بالنوافذ المنبثقة للموقع ثم حاول مرة أخرى.");
+            return;
+          }
+          printWindow.document.open();
+          printWindow.document.write('<!doctype html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>تجهيز الكتاب</title></head><body style="margin:0;padding:32px;background:#f4f7f5;color:#173f36;font:700 16px/1.8 Arial,sans-serif;text-align:center"><main><div style="font-size:28px;margin-bottom:12px">SPEKTRUM DEUTSCH</div><div id="printBuildProgress">جاري تجهيز الكتاب الكامل...</div><div style="height:6px;max-width:360px;margin:22px auto;background:#dce8e2;border-radius:9px;overflow:hidden"><div style="height:100%;width:35%;background:#25866a;border-radius:9px;animation:printPulse 1.2s ease-in-out infinite alternate"></div></div><style>@keyframes printPulse{from{width:18%}to{width:92%}}</style></main></body></html>');
+          printWindow.document.close();
+          showToast("بدأ تجهيز الكتاب الكامل في نافذة منفصلة...");
+        }
+
         const previous = {
           appendix: appendixFilter,
           dialogues: dialoguesFilter,
@@ -3775,10 +3882,21 @@ function normalizeMixedDirectionSubtree(root) {
             if (mode === "home" || isChapterIndexView) {
               isFullBookPrint = true;
               printTitle += " – Gesamtbuch";
-              printMarkup = bookData.map((chapter) => {
+              const chapterPrintParts = [];
+              for (let chapterIndex = 0; chapterIndex < bookData.length; chapterIndex += 1) {
+                const chapter = bookData[chapterIndex];
                 const chapterAnchor = String(chapter.id || chapter.code || "chapter").replace(/[^a-zA-Z0-9_-]/g, "");
-                return `<section class="print-book-chapter" id="print-chapter-${chapterAnchor}">${buildChapterHTML(chapter, false, true)}</section>`;
-              }).join("");
+                chapterPrintParts.push(`<section class="print-book-chapter" id="print-chapter-${chapterAnchor}">${buildChapterHTML(chapter, false, true)}</section>`);
+                if ((chapterIndex + 1) % 6 === 0 && chapterIndex + 1 < bookData.length) {
+                  const progress = "تم تجهيز " + (chapterIndex + 1) + " من " + bookData.length + " فصلًا...";
+                  if (printWindow && !printWindow.closed) {
+                    const progressNode = printWindow.document.getElementById("printBuildProgress");
+                    if (progressNode) progressNode.textContent = progress;
+                  }
+                  await new Promise((resolve) => setTimeout(resolve, 0));
+                }
+              }
+              printMarkup = chapterPrintParts.join("");
             } else {
               const chapter = bookData.find((item) => item.id === currentChapterId);
               if (!chapter) {
@@ -3814,6 +3932,7 @@ function normalizeMixedDirectionSubtree(root) {
           }
         } catch (error) {
           console.error("Unable to build print content:", error);
+          if (printWindow && !printWindow.closed) printWindow.close();
           showToast("تعذر تجهيز المحتوى للطباعة. حاول مرة أخرى.");
           return;
         } finally {
@@ -3834,6 +3953,7 @@ function normalizeMixedDirectionSubtree(root) {
         printMarkup = printNormalizer.innerHTML;
 
         if (!printMarkup.trim()) {
+          if (printWindow && !printWindow.closed) printWindow.close();
           showToast("لا يوجد محتوى متاح للطباعة في هذا القسم.");
           return;
         }
@@ -3843,26 +3963,23 @@ function normalizeMixedDirectionSubtree(root) {
             const chapterAnchor = String(chapter.id || chapter.code || "chapter").replace(/[^a-zA-Z0-9_-]/g, "");
             const chapterCode = String(chapter.code || ("Kapitel " + (index + 1)));
             const chapterTitle = String(chapter.titleDe || chapter.title || chapterCode);
-            return `<li class="print-book-toc-row"><a href="#print-chapter-${chapterAnchor}"><span class="print-book-toc-code">${escapeB1Html(chapterCode)}</span><span class="print-book-toc-title">${escapeB1Html(chapterTitle)}</span><span class="print-book-toc-page"></span></a></li>`;
+            return `<li class="print-book-toc-row"><a href="#print-chapter-${chapterAnchor}"><span class="print-book-toc-code">${escapeB1Html(chapterCode)}</span><span class="print-book-toc-title">${escapeB1Html(chapterTitle)}</span></a></li>`;
           }).join("");
           const level = String((window.SITE_CONFIG && window.SITE_CONFIG.LOGO) || "Deutsch");
-          const siteTitle = String((window.SITE_CONFIG && window.SITE_CONFIG.TITLE) || "SPEKTRUM DEUTSCH");
           const coverTheme = getComputedStyle(document.documentElement);
           const isDarkCover = document.documentElement.classList.contains("dark");
           const coverPrimary = coverTheme.getPropertyValue(isDarkCover ? "--sp-dark-primary" : "--sp-primary").trim() || "#0b3d91";
           const coverAccent = coverTheme.getPropertyValue(isDarkCover ? "--sp-dark-secondary" : "--sp-secondary").trim() || "#3ba7f2";
           const coverLight = coverTheme.getPropertyValue(isDarkCover ? "--sp-dark-accent" : "--sp-accent").trim() || "#7fe7d6";
           const coverVars = `--print-cover-primary:${coverPrimary};--print-cover-accent:${coverAccent};--print-cover-light:${coverLight}`;
-          const coverMarkup = `<section class="print-book-cover" style="${coverVars}"><div class="print-book-cover-orbit"></div><div class="print-book-cover-content"><div class="print-book-cover-mark">SPEKTRUM <span>DEUTSCH</span></div><div class="print-book-cover-level">${escapeB1Html(level)}</div><div class="print-book-cover-rule"></div><h1>${escapeB1Html(siteTitle)}</h1><p>Grammatik · Wortschatz · Kommunikation</p><div class="print-book-cover-bottom"><span>Lernen. Verstehen. Anwenden.</span><span class="print-book-cover-credit">Designed by Dr. Mohammed Reda</span></div></div></section>`;
           const indexMarkup = `<section class="print-book-index" style="${coverVars}"><div class="print-book-index-brand">SPEKTRUM DEUTSCH <span>${escapeB1Html(level)}</span></div><h1>Inhaltsverzeichnis</h1><p class="print-book-index-subtitle">Kapitelübersicht</p><ol>${tocRows}</ol><div class="print-book-index-footer">Deutsch lernen – Schritt für Schritt</div></section>`;
+          const coverImageUrl = new URL("SPEKTRUM DEUTSCH B1+ v2.jpeg", window.location.href).href;
+          const coverMarkup = `<section class="print-book-cover"><img src="${escapeB1Html(coverImageUrl)}" alt="SPEKTRUM DEUTSCH B1+"></section>`;
           printMarkup = coverMarkup + indexMarkup + printMarkup;
         }
         // Open synchronously from the button click to avoid popup blockers.
-        let printWindow = null;
-        try {
-          printWindow = window.open("", "_blank");
-        } catch (error) {
-          console.error("Unable to open print window:", error);
+        if (!printWindow) {
+          try { printWindow = window.open("", "_blank"); } catch (error) { console.error("Unable to open print window:", error); }
         }
         if (!printWindow) {
           showToast("لم يتم فتح نافذة الطباعة. اسمح بالنوافذ المنبثقة للموقع ثم حاول مرة أخرى.");
@@ -3885,14 +4002,44 @@ function normalizeMixedDirectionSubtree(root) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${safeTitle}</title>
   ${headAssets}
-  ${isFullBookPrint ? '<script>window.PagedConfig = { auto: false };<\/script><script src="https://unpkg.com/pagedjs/dist/paged.polyfill.js"><\/script>' : ''}
+
 
 
 </head>
-<body>
+<body class="${isFullBookPrint ? "full-book-print" : "single-section-print"}">
+  <div id="printStatus" class="no-print" style="position:sticky;top:0;z-index:99999;padding:12px 18px;background:var(--sp-primary,#173f36);color:#fff;font:700 14px/1.5 Inter,Arial,sans-serif;text-align:center">جارٍ تجهيز ملف الطباعة...</div>
   <main id="contentViewport" class="print-document"><div id="printContent">${printMarkup}</div></main>
   <script>
+    function notifyOpener(type, message) {
+      try {
+        if (window.opener && !window.opener.closed) {
+          window.opener.postMessage({ source: "spektrum-print", type: type, message: message }, window.location.origin);
+        }
+      } catch (error) { console.warn("Print status notification failed:", error); }
+    }
+    function fitLongDialoguesForPrint() {
+      var availableHeight = Math.max(760, Math.floor((document.documentElement.clientHeight || window.innerHeight || 1050) * 0.88));
+      document.querySelectorAll("#printContent .dialogue-print-card, #printContent .chapter-dialogue-item, #printContent .dialogue-section").forEach(function (dialogue) {
+        var current = 1;
+        var steps = 0;
+        dialogue.style.setProperty("font-size", "inherit", "important");
+        while (dialogue.scrollHeight > availableHeight && current > 0.82 && steps < 4) {
+          current = Math.max(0.82, current - 0.045);
+          dialogue.style.setProperty("font-size", (current * 8.5) + "pt", "important");
+          dialogue.querySelectorAll(".dialogue-speaker-row, .dialogue-speaker-label, .dialogue-speaker-line").forEach(function (part) {
+            part.style.setProperty("font-size", "inherit", "important");
+          });
+          steps += 1;
+        }
+      });
+    }
+    function updatePrintStatus(message, type) {
+      var status = document.getElementById("printStatus");
+      if (status) status.textContent = message;
+      if (type) notifyOpener(type, message);
+    }
     window.addEventListener("load", function () {
+      updatePrintStatus("بدأ تجهيز محتوى الطباعة وتحميل الخطوط والصور...", "progress");
       var printStartedAt = performance.now();
       var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
       var printImages = Array.from(document.querySelectorAll("#printContent img"));
@@ -3906,6 +4053,7 @@ function normalizeMixedDirectionSubtree(root) {
       }));
 
       Promise.all([fontsReady, imagesReady]).then(function () {
+        updatePrintStatus("تم تحميل الموارد؛ جاري تنسيق صفحات الطباعة...");
         console.info("Spektrum print assets ready:", Math.round(performance.now() - printStartedAt) + "ms");
         // Fit lesson covers before pagination so Paged.js measures their final height.
         document.querySelectorAll("#printContent .print-lesson-cover, #contentViewport .print-lesson-cover").forEach(function (cover) {
@@ -3919,24 +4067,39 @@ function normalizeMixedDirectionSubtree(root) {
           }
         });
 
-        var pagination = ${isFullBookPrint ? '(window.PagedPolyfill && typeof window.PagedPolyfill.preview === "function" ? window.PagedPolyfill.preview() : Promise.resolve())' : 'Promise.resolve()'};
-
-        return Promise.resolve(pagination).then(function () {
-          console.info("Spektrum print pagination ready:", Math.round(performance.now() - printStartedAt) + "ms");
-          // Let the final paginated layout paint before opening the print dialog.
-          return new Promise(function (resolve) {
-            requestAnimationFrame(function () {
-              requestAnimationFrame(resolve);
-            });
+        console.info("Spektrum native print layout ready:", Math.round(performance.now() - printStartedAt) + "ms");
+        // Let the browser's native print layout finish painting before opening the dialog.
+        return new Promise(function (resolve) {
+          requestAnimationFrame(function () {
+            requestAnimationFrame(resolve);
           });
         });
       }).then(function () {
+        var readyMessage = "اكتمل تجهيز الملف بنجاح؛ سيتم فتح نافذة الطباعة الآن.";
+        updatePrintStatus(readyMessage, "done");
+        if ("Notification" in window && Notification.permission === "granted") {
+          try { new Notification("Spektrum Deutsch", { body: readyMessage }); } catch (_) {}
+        }
         window.focus();
-        window.print();
+        // Keep the ready status visible briefly before the browser print dialog takes focus.
+        setTimeout(function () {
+          var statusBanner = document.getElementById("printStatus");
+          if (statusBanner) statusBanner.remove();
+          window.focus();
+          fitLongDialoguesForPrint();
+          window.print();
+        }, 700);
       }).catch(function (error) {
         console.error("Print pagination did not finish cleanly:", error);
+        updatePrintStatus("تعذر إكمال تنسيق بعض الصفحات؛ سيتم فتح الطباعة بالمحتوى المتاح.", "warning");
         window.focus();
-        window.print();
+        setTimeout(function () {
+          var statusBanner = document.getElementById("printStatus");
+          if (statusBanner) statusBanner.remove();
+          window.focus();
+          fitLongDialoguesForPrint();
+          window.print();
+        }, 900);
       });
     });
     window.addEventListener("afterprint", function () { window.close(); });

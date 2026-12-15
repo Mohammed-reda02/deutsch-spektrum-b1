@@ -3764,10 +3764,7 @@ function normalizeMixedDirectionSubtree(root) {
             if (event.origin !== window.location.origin) return;
             const data = event.data;
             if (!data || data.source !== "spektrum-print") return;
-            if (data.message && typeof showToast === "function") showToast(data.message);
-            if (data.type === "done" && document.hidden && "Notification" in window && Notification.permission === "granted") {
-              try { new Notification("Spektrum Deutsch", { body: data.message || "Der Druck ist bereit." }); } catch (_) {}
-            }
+            if (data.message && data.type !== "done" && typeof showToast === "function" && !document.hidden) showToast(data.message);
           });
           window.__spektrumPrintStatusListener = true;
         }
@@ -3981,18 +3978,29 @@ function normalizeMixedDirectionSubtree(root) {
           });
         });
       }).then(function () {
-        updatePrintStatus("اكتمل تجهيز الملف؛ جاري فتح نافذة الطباعة...", "done");
-        var statusBanner = document.getElementById("printStatus");
-        if (statusBanner) statusBanner.remove();
+        var readyMessage = "اكتمل تجهيز الملف بنجاح؛ سيتم فتح نافذة الطباعة الآن.";
+        updatePrintStatus(readyMessage, "done");
+        if ("Notification" in window && Notification.permission === "granted") {
+          try { new Notification("Spektrum Deutsch", { body: readyMessage }); } catch (_) {}
+        }
         window.focus();
-        window.print();
+        // Keep the ready status visible briefly before the browser print dialog takes focus.
+        setTimeout(function () {
+          var statusBanner = document.getElementById("printStatus");
+          if (statusBanner) statusBanner.remove();
+          window.focus();
+          window.print();
+        }, 700);
       }).catch(function (error) {
         console.error("Print pagination did not finish cleanly:", error);
         updatePrintStatus("تعذر إكمال تنسيق بعض الصفحات؛ سيتم فتح الطباعة بالمحتوى المتاح.", "warning");
-        var statusBanner = document.getElementById("printStatus");
-        if (statusBanner) statusBanner.remove();
         window.focus();
-        window.print();
+        setTimeout(function () {
+          var statusBanner = document.getElementById("printStatus");
+          if (statusBanner) statusBanner.remove();
+          window.focus();
+          window.print();
+        }, 900);
       });
     });
     window.addEventListener("afterprint", function () { window.close(); });

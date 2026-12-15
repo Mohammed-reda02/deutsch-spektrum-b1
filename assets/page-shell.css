@@ -1468,73 +1468,48 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 }
 
 
-/* Structural speaker transcript: reserve one consistent name column for every turn. */
+/* Compact shared speaker column: one intrinsic name track for the whole transcript. */
 .dialogue-speaker-transcript {
-  display: block !important;
+  display: grid !important;
+  grid-template-columns: max-content minmax(0, 1fr) !important;
+  column-gap: .25rem !important;
+  row-gap: .12rem !important;
+  align-items: start !important;
   width: 100% !important;
   min-width: 0 !important;
 }
 .dialogue-speaker-transcript > .dialogue-speaker-row {
-  display: grid !important;
-  grid-template-columns: 7rem minmax(0, 1fr) !important;
-  column-gap: .55rem !important;
-  align-items: start !important;
-  width: 100% !important;
-  min-width: 0 !important;
-  direction: ltr !important;
-}
-.dialogue-speaker-transcript > .dialogue-speaker-row[dir="rtl"] {
-  direction: rtl !important;
-  text-align: right !important;
-}
-.dialogue-speaker-transcript > .dialogue-speaker-row[dir="ltr"] {
-  direction: ltr !important;
-  text-align: left !important;
+  display: contents !important;
 }
 .dialogue-speaker-transcript > .dialogue-speaker-row > .dialogue-speaker-label {
   grid-column: 1 !important;
   display: block !important;
-  width: 100% !important;
+  width: auto !important;
   max-width: none !important;
   min-width: 0 !important;
-  white-space: normal !important;
-  overflow-wrap: anywhere !important;
-  text-align: inherit !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  white-space: nowrap !important;
+  text-align: start !important;
 }
 .dialogue-speaker-transcript > .dialogue-speaker-row > .dialogue-speaker-line {
   grid-column: 2 !important;
   display: block !important;
-  width: 100% !important;
+  width: auto !important;
   min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
   white-space: pre-wrap !important;
   overflow-wrap: anywhere !important;
 }
 .dialogue-speaker-transcript > .dialogue-speaker-plain,
 .dialogue-speaker-transcript > .dialogue-speaker-spacer {
-  display: block !important;
-  width: 100% !important;
   grid-column: 1 / -1 !important;
-}
-@media (max-width: 480px) {
-  .dialogue-speaker-transcript > .dialogue-speaker-row {
-    grid-template-columns: 5.75rem minmax(0, 1fr) !important;
-    column-gap: .35rem !important;
-  }
+  width: 100% !important;
 }
 @media print {
-  #printContent .dialogue-speaker-transcript > .dialogue-speaker-row,
-  #singleChapterPrintRoot .dialogue-speaker-transcript > .dialogue-speaker-row {
-    display: grid !important;
-    grid-template-columns: 20mm minmax(0, 1fr) !important;
-    column-gap: 2mm !important;
-    width: 100% !important;
-  }
-  #printContent .dialogue-speaker-transcript > .dialogue-speaker-row > .dialogue-speaker-label,
-  #singleChapterPrintRoot .dialogue-speaker-transcript > .dialogue-speaker-row > .dialogue-speaker-label {
-    grid-column: 1 !important;
-  }
-  #printContent .dialogue-speaker-transcript > .dialogue-speaker-row > .dialogue-speaker-line,
-  #singleChapterPrintRoot .dialogue-speaker-transcript > .dialogue-speaker-row > .dialogue-speaker-line {
-    grid-column: 2 !important;
+  .dialogue-speaker-transcript {
+    column-gap: 1mm !important;
+    row-gap: .6mm !important;
   }
 }

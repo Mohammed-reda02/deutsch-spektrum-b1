@@ -149,7 +149,7 @@
         }
         #mainContentArea table {
           width: 100% !important;
-          table-layout: fixed !important;
+          table-layout: auto !important;
           border-collapse: collapse !important;
         }
         #mainContentArea thead {
@@ -1130,13 +1130,9 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   #printContent .dialogue-speaker-color-6, #singleChapterPrintRoot .dialogue-speaker-color-6 { color: var(--dialogue-speaker-7, #c2410c) !important; }
   #printContent .dialogue-speaker-color-7, #singleChapterPrintRoot .dialogue-speaker-color-7 { color: var(--dialogue-speaker-8, #0369a1) !important; }
 @media print {
-  #printContent .dialogue-speaker-row,
-  #singleChapterPrintRoot .dialogue-speaker-row {
-    display: grid;
-    grid-template-columns: max-content minmax(0, 1fr);
-    direction: ltr;
-    unicode-bidi: isolate;
-    text-align: left;
+  #printContent .dialogue-speaker-transcript > .dialogue-speaker-row,
+  #singleChapterPrintRoot .dialogue-speaker-transcript > .dialogue-speaker-row {
+    display: contents !important;
   }
   #printContent .dialogue-speaker-label,
   #singleChapterPrintRoot .dialogue-speaker-label {
@@ -1452,14 +1448,16 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   #printContent h3, #contentViewport h3,
   #printContent .grammar-rule-title-de, #contentViewport .grammar-rule-title-de { font-size: 10pt !important; }
   #printContent .grammar-rule-title-ar, #contentViewport .grammar-rule-title-ar { font-size: 8pt !important; }
-  #printContent .dialogue-speaker-row,
-  #singleChapterPrintRoot .dialogue-speaker-row {
-    display: grid !important;
-    grid-template-columns: 18mm minmax(0, 1fr) !important;
-    column-gap: 2mm !important;
-    align-items: baseline !important;
-    break-inside: avoid-page;
-    page-break-inside: avoid;
+  #printContent .dialogue-speaker-transcript > .dialogue-speaker-row,
+  #singleChapterPrintRoot .dialogue-speaker-transcript > .dialogue-speaker-row {
+    display: contents !important;
+  }
+  #printContent .dialogue-speaker-label,
+  #printContent .dialogue-speaker-line,
+  #singleChapterPrintRoot .dialogue-speaker-label,
+  #singleChapterPrintRoot .dialogue-speaker-line {
+    break-inside: avoid-page !important;
+    page-break-inside: avoid !important;
   }
   #printContent .dialogue-speaker-label,
   #singleChapterPrintRoot .dialogue-speaker-label { width:100% !important; max-width:none !important; }

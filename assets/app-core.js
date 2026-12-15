@@ -2477,9 +2477,18 @@ function normalizeMixedDirectionSubtree(root) {
         };
         const aliasDisplayName = (alias) => cleanName(aliasNames.get(alias) || (alias === "A" ? "Mira" : "Youssef"));
         const toArabicName = (name) => {
-          if (/^(?:mira|anna)$/i.test(name)) return "ميرا";
-          if (/^(?:youssef|peter)$/i.test(name)) return "يوسف";
-          return name;
+          const knownNames = {
+            mira: "ميرا", anna: "ميرا", youssef: "يوسف", peter: "يوسف",
+            lena: "لينا", mario: "ماريو", ahmed: "أحمد", andreas: "أندرياس",
+            petra: "بيترا", thomas: "توماس", klaus: "كلاوس", lisa: "ليزا",
+            david: "ديفيد", sabine: "سابينه", max: "ماكس", ben: "بن",
+            ali: "علي", hany: "هاني", erik: "إريك", paola: "باولا",
+            martina: "مارتينا", jonas: "يوناس", marie: "ماري", birgit: "بيرغيت",
+            "otto gruber": "أوتو جروبر", "frau schmidt": "السيدة شميت",
+            "herr gruber": "السيد جروبر", "frau müller": "السيدة مولر",
+            "herr becker": "السيد بيكر", schneider: "شنايدر", müller: "مولر"
+          };
+          return knownNames[normalize(name)] || name;
         };
         const arabicAliasPattern = /^(?:المتحدث\s*)?([أب])(?:\s*\(([^)]*)\))?$/u;
         const displayLabel = (rawLabel, key, arabic) => {
@@ -2505,7 +2514,7 @@ function normalizeMixedDirectionSubtree(root) {
           }
           if (/^(?:آنا|انا|anna)$/i.test(label)) return "ميرا";
           if (/^(?:بيتر|peter)$/i.test(label)) return "يوسف";
-          return label;
+          return toArabicName(label);
         };
 
         return lines.map((line, index) => {

@@ -2454,7 +2454,7 @@ function normalizeMixedDirectionSubtree(root) {
         const isRole = (value) => /^(?:lehrerin|schülerin|lehrer|schüler|kellner(?:in)?|gast|verkäufer(?:in)?|patient(?:in)?|interviewer|teilnehmer(?:\s+\d+)?|sekretärin|anrufer|arzt|arzthelferin)$/i.test(String(value).trim());
         germanTurns.forEach((turn) => {
           if (!turn || !turn.alias) return;
-          const alias = normalize(turn.label).match(/^(?:person\s+)?([ab])\s*\(([^)]*)\)$/i);
+          const alias = turn.label.match(/^(?:person\s+)?([ab])\s*\(([^)]*)\)$/i);
           if (alias && !isRole(alias[2])) aliasNames.set(turn.alias, alias[2].trim());
         });
         germanTurns.forEach((turn) => {

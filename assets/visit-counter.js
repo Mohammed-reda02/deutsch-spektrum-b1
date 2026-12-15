@@ -2202,6 +2202,9 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             refreshChapterSelectDropdowns();
             restoreNavigationState();
           }
+          // Build the chapter navigation as soon as local/public content is ready.
+          // Do not depend on Firebase cloud-sync finishing before showing the sidebar.
+          renderSidebarChapters();
           finishAccessAtHome();
           authenticatedContentLoaded = true;
         } catch (error) {

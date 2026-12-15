@@ -120,44 +120,50 @@
 
 .redesign-section-submenu .redesign-chapter-title {
   width: 100%;
-  min-height: 42px;
+  min-height: 36px;
   display: flex;
   align-items: center;
-  gap: 9px;
-  padding: 9px 12px !important;
-  border: 1px solid var(--sp-primary, var(--brand-primary)) !important;
-  border-radius: 11px !important;
-  background: var(--sp-primary, var(--brand-primary)) !important;
+  gap: 8px;
+  padding: 7px 10px !important;
+  border: 1px solid var(--sp-border, var(--border-color)) !important;
+  border-radius: 9px !important;
+  background: var(--sp-primary-soft, var(--banner-end)) !important;
   background-image: none !important;
-  color: #fff !important;
+  color: var(--sp-primary, var(--brand-primary)) !important;
   text-align: start;
+  font-size: 12px;
   font-weight: 800;
   box-shadow: none !important;
 }
 
-.redesign-section-submenu .redesign-chapter-title,
 .redesign-section-submenu .redesign-chapter-title * {
-  color: #fff !important;
+  color: inherit !important;
 }
 
 .redesign-section-submenu .redesign-chapter-metrics {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 26px;
+  padding: 4px 8px !important;
+  border: 1px solid var(--sp-border, var(--border-color)) !important;
+  border-radius: 8px;
+  background: var(--sp-surface, var(--bg-card)) !important;
+  color: var(--sp-muted, var(--text-muted)) !important;
 }
 
 .redesign-section-submenu .redesign-chapter-metric {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  min-height: 25px;
-  padding: 3px 7px !important;
-  border: 1px solid var(--sp-border, var(--border-color)) !important;
-  border-radius: 8px;
-  background: var(--sp-surface, var(--bg-card)) !important;
+  gap: 4px;
   color: var(--sp-text, var(--text-main)) !important;
-  font-size: 11px;
+  font-size: 10px;
+  line-height: 1.3;
   font-weight: 700;
+  white-space: nowrap;
 }
 
 .redesign-section-submenu .redesign-index-link,

@@ -3885,19 +3885,17 @@ function normalizeMixedDirectionSubtree(root) {
             const chapterAnchor = String(chapter.id || chapter.code || "chapter").replace(/[^a-zA-Z0-9_-]/g, "");
             const chapterCode = String(chapter.code || ("Kapitel " + (index + 1)));
             const chapterTitle = String(chapter.titleDe || chapter.title || chapterCode);
-            return `<li class="print-book-toc-row"><a href="#print-chapter-${chapterAnchor}"><span class="print-book-toc-code">${escapeB1Html(chapterCode)}</span><span class="print-book-toc-title">${escapeB1Html(chapterTitle)}</span><span class="print-book-toc-page"></span></a></li>`;
+            return `<li class="print-book-toc-row"><a href="#print-chapter-${chapterAnchor}"><span class="print-book-toc-code">${escapeB1Html(chapterCode)}</span><span class="print-book-toc-title">${escapeB1Html(chapterTitle)}</span></a></li>`;
           }).join("");
           const level = String((window.SITE_CONFIG && window.SITE_CONFIG.LOGO) || "Deutsch");
-          const siteTitle = String((window.SITE_CONFIG && window.SITE_CONFIG.TITLE) || "SPEKTRUM DEUTSCH");
           const coverTheme = getComputedStyle(document.documentElement);
           const isDarkCover = document.documentElement.classList.contains("dark");
           const coverPrimary = coverTheme.getPropertyValue(isDarkCover ? "--sp-dark-primary" : "--sp-primary").trim() || "#0b3d91";
           const coverAccent = coverTheme.getPropertyValue(isDarkCover ? "--sp-dark-secondary" : "--sp-secondary").trim() || "#3ba7f2";
           const coverLight = coverTheme.getPropertyValue(isDarkCover ? "--sp-dark-accent" : "--sp-accent").trim() || "#7fe7d6";
           const coverVars = `--print-cover-primary:${coverPrimary};--print-cover-accent:${coverAccent};--print-cover-light:${coverLight}`;
-          const coverMarkup = `<section class="print-book-cover" style="${coverVars}"><div class="print-book-cover-orbit"></div><div class="print-book-cover-content"><div class="print-book-cover-mark">SPEKTRUM <span>DEUTSCH</span></div><div class="print-book-cover-level">${escapeB1Html(level)}</div><div class="print-book-cover-rule"></div><h1>${escapeB1Html(siteTitle)}</h1><p>Grammatik · Wortschatz · Kommunikation</p><div class="print-book-cover-bottom"><span>Lernen. Verstehen. Anwenden.</span><span class="print-book-cover-credit">Designed by Dr. Mohammed Reda</span></div></div></section>`;
           const indexMarkup = `<section class="print-book-index" style="${coverVars}"><div class="print-book-index-brand">SPEKTRUM DEUTSCH <span>${escapeB1Html(level)}</span></div><h1>Inhaltsverzeichnis</h1><p class="print-book-index-subtitle">Kapitelübersicht</p><ol>${tocRows}</ol><div class="print-book-index-footer">Deutsch lernen – Schritt für Schritt</div></section>`;
-          printMarkup = coverMarkup + indexMarkup + printMarkup;
+          printMarkup = indexMarkup + printMarkup;
         }
         // Open synchronously from the button click to avoid popup blockers.
         if (!printWindow) {
@@ -3976,25 +3974,6 @@ function normalizeMixedDirectionSubtree(root) {
         var pagination = ${isFullBookPrint ? '(window.PagedPolyfill && typeof window.PagedPolyfill.preview === "function" ? window.PagedPolyfill.preview() : Promise.resolve())' : 'Promise.resolve()'};
 
         return Promise.resolve(pagination).then(function () {
-          // Resolve TOC page numbers after pagination instead of using CSS target-counter.
-          // Paged.js can otherwise repeat expensive cross-reference layout passes.
-          if (isFullBookPrint) {
-            var pagedPages = Array.prototype.slice.call(document.querySelectorAll(".pagedjs_page"));
-            var tocLinks = document.querySelectorAll(".print-book-toc-row a[href^='#print-chapter-']");
-            tocLinks.forEach(function (link) {
-              var targetId = link.getAttribute("href").slice(1);
-              var target = document.getElementById(targetId);
-              var targetPage = target && target.closest ? target.closest(".pagedjs_page") : null;
-              if (!targetPage) {
-                targetPage = pagedPages.find(function (page) {
-                  return page.querySelector('[id="' + targetId + '"]');
-                });
-              }
-              var pageNumber = targetPage ? pagedPages.indexOf(targetPage) + 1 : "";
-              var pageNumberNode = link.querySelector(".print-book-toc-page");
-              if (pageNumberNode) pageNumberNode.textContent = pageNumber ? String(pageNumber) : "—";
-            });
-          }
           console.info("Spektrum print pagination ready:", Math.round(performance.now() - printStartedAt) + "ms");
           // Let the final paginated layout paint before opening the print dialog.
           return new Promise(function (resolve) {

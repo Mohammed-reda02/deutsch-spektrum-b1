@@ -1319,7 +1319,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   @page book-cover {
     size: A4;
     /* Keep the same page area as normal pages; the cover bleeds through it. */
-    margin: 20mm 16mm;
+    margin: 0;
     @bottom-center { content: none; }
   }
   @page book-index {
@@ -1335,8 +1335,8 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
     height: 297mm !important;
     min-height: 297mm !important;
     max-height: 297mm !important;
-    /* Extend across the page margins to remove the white frame around the cover. */
-    margin: -20mm -16mm !important;
+    /* The named cover page has zero margins, so the image fills the A4 sheet directly. */
+    margin: 0 !important;
     padding: 0 !important;
     overflow: hidden !important;
     break-before: auto !important;

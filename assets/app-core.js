@@ -2422,7 +2422,7 @@ function normalizeMixedDirectionSubtree(root) {
         const speakerPattern = /^\s*([\p{L}][\p{L}\p{N} .&/'’()_-]{0,39})\s*:\s*(.*)$/u;
         const parsed = lines.map((line) => {
           const match = line.match(speakerPattern);
-          if (!match) return { key: "", speaker: "", text: line };
+          if (!match || !match[2].trim()) return { key: "", speaker: "", text: line };
           const rawLabel = match[1].trim();
           const alias = rawLabel.match(/^(?:Person\s+)?([AB])(?:\s*\(([^)]*)\))?$/i);
           const key = alias ? alias[1].toUpperCase() : rawLabel.toLocaleLowerCase("de");

@@ -44,11 +44,8 @@
         try {
           saved = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
         } catch (e) {}
-        try {
-          const lastExamKey = localStorage.getItem(EXAM_LAST_KEY);
-          const validExamKey = lastExamKey === "ALL" || /^MODEL_[1-5]$/.test(lastExamKey || "") || (Array.isArray(bookData) && bookData.some((chapter) => String(chapter.id) === String(lastExamKey)));
-          if (validExamKey && (!saved || saved.view !== "progress")) saved = { ...(saved || {}), view: "quiz", quizChapter: lastExamKey };
-        } catch (e) {}
+        // The last opened view is authoritative. EXAM_LAST_KEY only tracks the
+        // selected exam and must never force navigation back to the quiz page.
 
         const allowedViews = [
           "home",

@@ -1069,6 +1069,9 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 
 /* Dialogue speaker rows: keep the speaker label in its own fixed column. */
 .dialogue-speaker-row {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);
   align-items: start;
@@ -1083,8 +1086,14 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   overflow-wrap: anywhere;
   font-weight: 800;
 }
-.dialogue-speaker-a { color: #b45309; font-family: "ADLaM Display", sans-serif; }
-.dialogue-speaker-b { color: #2563eb; font-family: "ADLaM Display", sans-serif; }
+.dialogue-speaker-color-0 { color: var(--dialogue-speaker-1, #b45309); font-family: "ADLaM Display", sans-serif; }
+.dialogue-speaker-color-1 { color: var(--dialogue-speaker-2, #2563eb); font-family: "ADLaM Display", sans-serif; }
+.dialogue-speaker-color-2 { color: var(--dialogue-speaker-3, #0f766e); font-family: "ADLaM Display", sans-serif; }
+.dialogue-speaker-color-3 { color: var(--dialogue-speaker-4, #9333ea); font-family: "ADLaM Display", sans-serif; }
+.dialogue-speaker-color-4 { color: var(--dialogue-speaker-5, #be123c); font-family: "ADLaM Display", sans-serif; }
+.dialogue-speaker-color-5 { color: var(--dialogue-speaker-6, #4d7c0f); font-family: "ADLaM Display", sans-serif; }
+.dialogue-speaker-color-6 { color: var(--dialogue-speaker-7, #c2410c); font-family: "ADLaM Display", sans-serif; }
+.dialogue-speaker-color-7 { color: var(--dialogue-speaker-8, #0369a1); font-family: "ADLaM Display", sans-serif; }
 .dialogue-speaker-label {
   display: block;
   min-width: 0;
@@ -1112,6 +1121,26 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   }
 }
 @media print {
+  #printContent .dialogue-speaker-row,
+  #singleChapterPrintRoot .dialogue-speaker-row {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    direction: ltr;
+    unicode-bidi: isolate;
+    text-align: left;
+  }
+  #printContent .dialogue-speaker-label,
+  #singleChapterPrintRoot .dialogue-speaker-label {
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+  #printContent .dialogue-speaker-line,
+  #singleChapterPrintRoot .dialogue-speaker-line {
+    direction: ltr;
+    unicode-bidi: plaintext;
+    text-align: left;
+  }
+
    .dialogue-speaker-row {
     grid-template-columns: max-content minmax(0, 1fr);
     column-gap: 2.5mm;

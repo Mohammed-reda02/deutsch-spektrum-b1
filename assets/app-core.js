@@ -2426,8 +2426,8 @@ function normalizeMixedDirectionSubtree(root) {
           const rawLabel = match[1].trim();
           const alias = rawLabel.match(/^(?:Person\s+)?([AB])(?:\s*\(([^)]*)\))?$/i);
           const key = alias ? alias[1].toUpperCase() : rawLabel.toLocaleLowerCase("de");
-          const display = alias && alias[2] ? alias[2].trim() : rawLabel;
-          return { key, speaker: display, text: match[2] };
+          const detail = alias && alias[2] ? alias[2].trim() : "";
+          return { key, rawLabel, detail, text: match[2] };
         });
 
         const speakerTurns = parsed.filter((line) => line.key);
@@ -2436,6 +2436,10 @@ function normalizeMixedDirectionSubtree(root) {
           return escapeB1Html(source);
         }
 
+        const displayNames = new Map();
+        speakerTurns.forEach((line) => {
+          if (line.detail && !displayNames.has(line.key)) displayNames.set(line.key, line.detail);
+        });
         const speakerColors = new Map();
         distinctSpeakers.forEach((key) => speakerColors.set(key, speakerColors.size % 8));
 
@@ -2444,7 +2448,7 @@ function normalizeMixedDirectionSubtree(root) {
           if (line.key) {
             rows.push({
               key: line.key,
-              speaker: line.speaker + ":",
+              speaker: (displayNames.get(line.key) || line.rawLabel) + ":",
               text: line.text
             });
           } else if (rows.length && line.text.trim()) {

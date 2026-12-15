@@ -65,14 +65,10 @@
         text-align: left;
         font-weight: 800;
         color: #9a3412;
-        text-decoration: underline;
-        text-decoration-color: #ea580c;
-        text-underline-offset: 4px;
       }
 
       .dark .struktur-highlight {
         color: #fdba74;
-        text-decoration-color: #fb923c;
       }
 
       ::-webkit-scrollbar {

@@ -510,7 +510,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
     .print-book-toc-row a { display:grid; grid-template-columns:25mm minmax(0,1fr) 12mm; align-items:center; gap:2mm; padding:1.5mm 2mm; line-height:1.15; font-size:9pt; border-bottom:1px solid color-mix(in srgb,var(--print-cover-accent,#D9E8FA) 55%,white); color:#0F2748!important; text-decoration:none!important; }
     .print-book-toc-code { color:var(--print-cover-primary,#0B3D91)!important; font-weight:850; }
     .print-book-toc-title { font-weight:700; }
-    .print-book-toc-row a::after { content:target-counter(attr(href),page); grid-column:3; grid-row:1; text-align:center; font-weight:900; color:var(--print-cover-primary,#0B3D91)!important; }
+    .print-book-toc-page { grid-column:3; grid-row:1; text-align:center; font-weight:900; color:var(--print-cover-primary,#0B3D91)!important; }
     .print-book-index-footer { position:absolute; bottom:2mm; left:0; right:0; text-align:center; color:#94A3B8!important; font-size:8pt; }
 
 

@@ -2375,8 +2375,8 @@ function normalizeMixedDirectionSubtree(root) {
               <table class="w-full text-xs sm:text-sm border-collapse">
                 <thead>
                   <tr class="bg-brand-800 text-white">
-                    <th class="p-3 text-left w-20">Kapitel</th>
-                    <th class="p-3 text-left de-text w-2/5">Struktur / Redemittel</th>
+                    <th class="p-3 text-left">Kapitel</th>
+                    <th class="p-3 text-left de-text">Struktur / Redemittel</th>
                     <th class="p-3 text-left">Übersetzung & Beispielsatz</th>
                   </tr>
                 </thead>

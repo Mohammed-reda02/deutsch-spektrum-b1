@@ -98,3 +98,1556 @@
             role="button"
             tabindex="0"
             title="Zur Startseite"
+            class="flex items-center gap-2.5 cursor-pointer hover:opacity-90 transition"
+          >
+            <div
+              id="siteLogo"
+              class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 font-extrabold flex items-center justify-center text-lg shadow"
+            >
+              B1+
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <span
+                  id="siteTitle"
+                  style="
+                    font-family:
+                      &quot;Inter&quot;, sans-serif;
+                  "
+                  class="font-extrabold text-base sm:text-lg tracking-wide de-text"
+                  >SPEKTRUM DEUTSCH B1+</span
+                >
+                <span
+                  id="siteBadge"
+                  class="hidden sm:inline-block text-xs bg-teal-600 text-white px-2 py-0.5 rounded-full font-semibold"
+                  >Integriertes Kurs- &amp; Arbeitsbuch</span
+                >
+              </div>
+              <p
+                id="siteSubtitle"
+                class="text-xs text-blue-200 hidden sm:block"
+              >
+                Interaktives Buch – Kapitel, Redemittel, Dialoge &amp; Übungen
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="flex items-center gap-2">
+          <div
+            id="visitCounterBadge"
+            class="no-print flex items-center gap-1.5 px-3 py-2 rounded-xl bg-brand-700 text-white text-xs sm:text-sm font-bold shadow cursor-pointer"
+            title="Besuche"
+          >
+            <i class="fa-solid fa-eye text-amber-300"></i>
+            <span class="hidden sm:inline">Besuche:</span>
+            <span id="visitCounterValue" class="de-text tabular-nums">38</span>
+          </div>
+          <button
+            type="button"
+            onclick="toggleDarkMode()"
+            class="w-10 h-10 rounded-xl bg-brand-700 hover:bg-brand-600 text-amber-300 flex items-center justify-center shadow transition"
+            title="Dunkelmodus umschalten"
+          >
+            <i id="themeIcon" class="fa-solid fa-moon"></i>
+          </button>
+                  <div id="globalSearchContainer" class="relative flex-1 max-w-md mx-2">
+                    <i
+                      class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-300 text-sm"
+                    ></i>
+                    <input
+                      id="globalSearchInput"
+                      type="search"
+                      oninput="handleGlobalSearch(this.value)"
+                      placeholder="Nach Grammatik, Redemitteln oder Dialogen suchen..."
+                      class="w-full pl-10 pr-8 py-2 rounded-xl bg-brand-900/80 dark:bg-slate-900 border border-brand-600 dark:border-slate-700 text-sm text-white placeholder-blue-200/70 focus:outline-none focus:ring-2 focus:ring-amber-400"
+                      value=""
+                    />
+                    <button
+                      id="clearSearchBtn"
+                      onclick="clearGlobalSearch()"
+                      class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-blue-200 hover:text-white text-xs"
+                    >
+                      <i class="fa-solid fa-xmark"></i>
+                    </button>
+                  </div>
+          <button
+            id="loginBtn"
+            type="button"
+            onclick="window.openLoginPage?.()"
+            class="px-3 h-10 rounded-xl bg-white text-slate-900 text-xs font-extrabold flex items-center gap-1.5 shadow"
+          >
+            <i class="fa-brands fa-google text-red-500"></i
+            ><span class="hidden sm:inline">دخول بجوجل</span>
+          </button>
+          <div
+            id="userBox"
+            style="display: none"
+            class="items-center gap-2 text-xs"
+          >
+            <img
+              id="userPhoto"
+              width="32"
+              height="32"
+              decoding="async"
+              class="w-8 h-8 rounded-full"
+              referrerpolicy="no-referrer"
+              alt=""
+            />
+            <span id="syncStatus" class="hidden sm:inline text-blue-200"></span>
+            <button
+              type="button"
+              onclick="window.CLOUD_SYNC?.logout()"
+              class="px-2.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 font-bold"
+            >
+              خروج
+            </button>
+          </div>
+          <div class="relative" id="adminMenuContainer">
+            <button
+              type="button"
+              onclick="A1_ADMIN_MENU.handlePenClick(event)"
+              id="penAdminBtn"
+              class="w-10 h-10 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-sm font-extrabold flex items-center justify-center shadow transition"
+              title="Admin-Menü"
+            >
+              <i class="fa-solid fa-pen"></i>
+            </button>
+
+            <div
+              id="adminPasscodeBox"
+              onclick="event.stopPropagation()"
+              class="absolute right-0 mt-2 w-72 rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 p-4 z-50 text-slate-800 dark:text-slate-100 text-xs space-y-3 hidden"
+            >
+              <div
+                class="font-extrabold text-sm flex items-center justify-between"
+              >
+                <span
+                  ><i class="fa-solid fa-lock text-amber-500 mr-1"></i>
+                  Admin-Menü öffnen</span
+                >
+                <button
+                  type="button"
+                  onclick="A1_ADMIN_MENU.closeAll()"
+                  class="text-slate-400 hover:text-red-500"
+                >
+                  <i class="fa-solid fa-xmark"></i>
+                </button>
+              </div>
+              <input
+                id="adminPassInput"
+                type="password"
+                dir="ltr"
+                placeholder="Passwort / Admin Key"
+                onkeydown="
+                  if (event.key === 'Enter') A1_ADMIN_MENU.verifyPass();
+                "
+                class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-white de-text focus:outline-none focus:ring-2 focus:ring-amber-400"
+              />
+              <div
+                id="adminPassError"
+                class="hidden text-red-600 dark:text-red-400 font-bold text-[11px]"
+              >
+                Falsches Passwort ❌
+              </div>
+              <button
+                type="button"
+                onclick="A1_ADMIN_MENU.verifyPass()"
+                class="w-full py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold shadow transition"
+              >
+                Anmelden &amp; Menü aktivieren
+              </button>
+            </div>
+
+            <div
+              id="adminDropdownMenu"
+              onclick="event.stopPropagation()"
+              class="absolute right-0 mt-2 w-72 rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 py-2 z-50 text-slate-800 dark:text-slate-100 text-xs sm:text-sm font-bold divide-y divide-slate-100 dark:divide-slate-700/60 hidden"
+            >
+              <div class="p-1.5">
+                <button
+                  type="button"
+                  onclick="
+                    toggleEditMode();
+                    A1_ADMIN_MENU.closeAll();
+                  "
+                  id="editModeBtn"
+                  class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition"
+                >
+                  <i
+                    class="fa-solid fa-pen-to-square text-amber-500 text-base w-5 text-center"
+                  ></i>
+                  <div>
+                    <div class="font-extrabold">
+                      Direktbearbeitung (Live Edit)
+                    </div>
+                    <div class="text-[10px] text-slate-400 font-normal">
+                      Texte direkt auf der Seite bearbeiten
+                    </div>
+                  </div>
+                </button>
+              </div>
+
+              <div class="p-1.5">
+                <button
+                  type="button"
+                  onclick="
+                    openAddLessonModal();
+                    A1_ADMIN_MENU.closeAll();
+                  "
+                  class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-emerald-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition"
+                >
+                  <i
+                    class="fa-solid fa-folder-plus text-emerald-600 text-base w-5 text-center"
+                  ></i>
+                  <div>
+                    <div
+                      class="font-extrabold text-emerald-700 dark:text-emerald-400"
+                    >
+                      Inhalt hinzufügen
+                    </div>
+                    <div class="text-[10px] text-slate-400 font-normal">
+                      Kapitel, Regel, Redemittel, Dialog, Frage, Shortcut
+                    </div>
+                  </div>
+                </button>
+              </div>
+
+              <div class="p-1.5">
+                <button
+                  type="button"
+                  onclick="
+                    openDeleteChapterModal();
+                    A1_ADMIN_MENU.closeAll();
+                  "
+                  class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-red-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition"
+                >
+                  <i
+                    class="fa-solid fa-trash-can text-red-600 text-base w-5 text-center"
+                  ></i>
+                  <div>
+                    <div class="font-extrabold text-red-600 dark:text-red-400">
+                      Inhalt löschen
+                    </div>
+                    <div class="text-[10px] text-slate-400 font-normal">
+                      Kapitel, Regel, Redemittel, Dialog, Frage, Shortcut
+                    </div>
+                  </div>
+                </button>
+              </div>
+
+              <div class="p-1.5 border-t border-slate-100 dark:border-slate-700/60">
+                <div class="px-3 pt-2 pb-1 text-[11px] uppercase tracking-wide font-extrabold text-slate-400">Fragenverwaltung</div>
+                <button type="button" onclick="openQuizModal('single'); A1_ADMIN_MENU.closeAll();" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition">
+                  <i class="fa-solid fa-plus-circle text-amber-500 text-base w-5 text-center"></i>
+                  <div><div class="font-extrabold">Neue Frage hinzufügen</div><div class="text-[10px] text-slate-400 font-normal">Einzelne Frage mit Optionen &amp; Erklärung</div></div>
+                </button>
+                <button type="button" onclick="openQuizModal('bulk'); A1_ADMIN_MENU.closeAll();" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-emerald-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition">
+                  <i class="fa-solid fa-file-import text-emerald-600 text-base w-5 text-center"></i>
+                  <div><div class="font-extrabold text-emerald-700 dark:text-emerald-400">Fragen aus Text / JSON</div><div class="text-[10px] text-slate-400 font-normal">Mehrere Fragen auf einmal importieren</div></div>
+                </button>
+                <button type="button" onclick="openDeleteQuestionsModal(); A1_ADMIN_MENU.closeAll();" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-red-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition">
+                  <i class="fa-solid fa-trash-can text-red-600 text-base w-5 text-center"></i>
+                  <div><div class="font-extrabold text-red-600 dark:text-red-400">Fragen löschen</div><div class="text-[10px] text-slate-400 font-normal">Einzelne oder mehrere Fragen löschen</div></div>
+                </button>
+              </div>
+
+              <div class="p-1.5 bg-emerald-50/80 dark:bg-emerald-950/30">
+                <button
+                  type="button"
+                  onclick="
+                    GH_SYNC.pushChanges();
+                    A1_ADMIN_MENU.closeAll();
+                  "
+                  class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-emerald-100 dark:hover:bg-slate-700/60 flex items-center gap-2.5 text-emerald-700 dark:text-emerald-400 transition"
+                >
+                  <i class="fa-brands fa-github text-base w-5 text-center"></i>
+                  <div>
+                    <div class="font-extrabold">
+                      Auf GitHub speichern (للكل)
+                    </div>
+                    <div class="text-[10px] text-slate-400 font-normal">
+                      حفظ التعديلات على الموقع مباشرة
+                    </div>
+                  </div>
+                </button>
+              </div>
+
+              <div class="p-1.5">
+                <button
+                  type="button"
+                  onclick="A1_ADMIN_MENU.lockMenu()"
+                  class="w-full text-left px-3 py-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-700/60 flex items-center gap-2.5 text-slate-500 dark:text-slate-400 transition"
+                >
+                  <i class="fa-solid fa-lock text-sm w-5 text-center"></i>
+                  <span>Admin-Modus sperren</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN WORKSPACE -->
+    <div id="mainWorkspace" class="flex-1 min-h-0 w-full max-w-none mx-0 flex relative overflow-hidden">
+      <!-- SIDEBAR NAVIGATION -->
+      <aside
+        id="sidebarNav"
+        class="no-print fixed lg:sticky top-0 lg:top-0 left-0 z-50 lg:z-30 w-80 h-[100dvh] lg:h-full bg-white dark:bg-slate-800 border-r border-slate-200 dark:border-slate-700 flex flex-col transform -translate-x-full lg:translate-x-0 transition-[transform,top,height] duration-300 shadow-xl lg:shadow-none"
+      >
+        <div
+          class="lg:hidden flex items-center justify-between px-4 py-3 bg-brand-800 text-white"
+        >
+          <span class="font-extrabold text-sm">Menü</span>
+          <button
+            onclick="toggleSidebar()"
+            class="w-8 h-8 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div
+          id="sidebarAccountActions"
+          class="no-print flex items-center justify-between gap-2 px-3 py-2 border-b border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800"
+        ></div>
+        <div
+          class="p-3 border-b border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60"
+        >
+          <div
+            class="grid grid-cols-2 gap-1.5 p-1.5 bg-slate-200 dark:bg-slate-900 rounded-xl text-xs font-bold"
+          >
+            <button
+              id="modeBookBtn"
+              onclick="switchViewMode('book')"
+              class="py-2 px-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-white/60 transition flex items-center justify-center gap-1"
+            >
+              <i class="fa-solid fa-book-open"></i><span>Kapitel</span>
+            </button>
+            <button
+              id="modeAppendixBtn"
+              onclick="switchViewMode('appendix')"
+              class="py-2 px-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-white/60 transition flex items-center justify-center gap-1"
+            >
+              <i class="fa-solid fa-star text-orange-500"></i
+              ><span>Redemittel</span>
+            </button>
+            <button
+              id="modeDialoguesBtn"
+              onclick="switchViewMode('dialogues')"
+              class="py-2 px-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-white/60 transition flex items-center justify-center gap-1"
+            >
+              <i class="fa-solid fa-comments text-emerald-600"></i
+              ><span>Dialoge</span>
+            </button>
+            <button
+              id="modeShortcutsBtn"
+              onclick="switchViewMode('shortcuts')"
+              class="py-2 px-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-white/60 transition flex items-center justify-center gap-1"
+            >
+              <i class="fa-solid fa-bolt text-purple-500"></i
+              ><span>Lerntipps</span>
+            </button>
+            <button
+              id="modeQuizBtn"
+              onclick="switchViewMode('quiz')"
+              class="col-span-2 py-2 px-2 rounded-lg bg-white dark:bg-brand-600 text-brand-800 dark:text-white shadow-sm transition flex items-center justify-center gap-1"
+            >
+              <i class="fa-solid fa-circle-question text-amber-500"></i
+              ><span>Übungen</span>
+            </button>
+            <button
+              id="modeProgressBtn"
+              onclick="switchViewMode('progress')"
+              class="col-span-2 py-2 px-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-white/60 transition flex items-center justify-center gap-1.5"
+            >
+              <i class="fa-solid fa-chart-line text-emerald-600"></i
+              ><span>Mein Fortschritt • تقدّمي</span>
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="flex-1 min-h-0 overflow-y-auto p-3 space-y-1.5"
+          id="chapterListContainer"
+        ></div>
+
+        <div
+          id="sidebarFooter"
+          class="p-3 border-t border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 space-y-2 text-xs"
+        >
+          <div
+            class="flex items-center justify-between text-slate-500 dark:text-slate-400"
+          >
+            <span
+              >Kapitel:
+              <strong
+                id="totalChaptersBadge"
+                class="text-brand-700 dark:text-amber-400"
+                >0</strong
+              ></span
+            >
+            <span
+              >Redemittel:
+              <strong
+                id="totalStrukturenBadge"
+                class="text-teal-700 dark:text-teal-400"
+                >0</strong
+              ></span
+            >
+            <span
+              >Fragen:
+              <strong
+                id="totalQuizBadge"
+                class="text-amber-600 dark:text-amber-400"
+                >0</strong
+              ></span
+            >
+          </div>
+          <div class="grid grid-cols-1 gap-2">
+            <button
+              onclick="printCurrentChapter()"
+              class="py-1.5 px-2 rounded-lg bg-brand-100 dark:bg-brand-900/50 hover:bg-brand-200 text-brand-800 dark:text-blue-200 font-semibold flex items-center justify-center gap-1 transition"
+            >
+              <i class="fa-solid fa-file-pdf"></i> Aktuellen Bereich als PDF speichern
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      <div
+        id="sidebarBackdrop"
+        onclick="toggleSidebar()"
+        class="no-print fixed inset-0 bg-black/50 z-40 hidden lg:hidden"
+      ></div>
+
+      <!-- MAIN CONTENT AREA -->
+      <main
+        id="mainContentShell"
+        class="flex-1 min-w-0 min-h-0 h-full overflow-hidden"
+      >
+        <div
+          id="mainContentArea"
+          class="w-full h-full min-h-0 p-4 sm:p-6 lg:p-8 overflow-y-auto overscroll-contain"
+        >
+        <div
+          id="editModeBanner"
+          class="no-print hidden mb-6 p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/70 border-2 border-amber-400 text-amber-950 dark:text-amber-100 flex flex-wrap items-center justify-between gap-4 shadow-md"
+        >
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center font-bold text-lg shrink-0"
+            >
+              <i class="fa-solid fa-pen-nib"></i>
+            </div>
+            <div>
+              <h4 class="font-extrabold text-sm">
+                Direktbearbeitung aktiv (Live Edit Mode)
+              </h4>
+              <p class="text-xs text-amber-800 dark:text-amber-200">
+                Klicken Sie auf einen Text, eine Erklärung, ein Beispiel oder
+                eine Übersetzung, um sie direkt zu bearbeiten. Dann klicken Sie
+                auf "Änderungen speichern" oder laden Sie die aktualisierte
+                HTML-Datei herunter.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              onclick="saveInlineEdits()"
+              class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-extrabold shadow flex items-center gap-1.5 transition"
+            >
+              <i class="fa-solid fa-floppy-disk"></i> Änderungen speichern
+            </button>
+            <button
+              onclick="GH_SYNC.pushChanges()"
+              class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-extrabold shadow flex items-center gap-1.5 transition"
+            >
+              <i class="fa-brands fa-github"></i> Auf GitHub speichern (حفظ
+              للكل)
+            </button>
+            <button
+              onclick="resetToDefaultData()"
+              class="px-3.5 py-2 rounded-xl bg-red-100 dark:bg-red-900/50 text-red-700 dark:text-red-200 text-xs font-bold hover:bg-red-200 transition"
+            >
+              <i class="fa-solid fa-rotate-left mr-1"></i>Original
+              wiederherstellen
+            </button>
+          </div>
+        </div>
+
+        <div id="contentViewport"></div>
+        <footer
+          class="no-print mt-8 py-4 text-center text-sm text-slate-600 dark:text-slate-400 border-t border-slate-200/80 dark:border-slate-800"
+        >
+          Designed by,
+          <span
+            style="font-family: &quot;ADLaM Display&quot;, cursive"
+            class="text-brand-800 dark:text-amber-400 text-base"
+            >Dr: Mohammed Reda</span
+          >
+        </footer>
+        </div>
+      </main>
+    </div>
+
+    <!-- MODAL: ADD / IMPORT QUESTIONS -->
+    <div
+      id="quizModalBackdrop"
+      class="no-print fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden"
+    >
+      <div
+        class="bg-white dark:bg-slate-800 rounded-2xl max-w-3xl w-full max-h-[90vh] flex flex-col shadow-2xl border border-slate-200 dark:border-slate-700 overflow-hidden"
+      >
+        <div
+          class="px-6 py-4 bg-brand-800 dark:bg-slate-950 text-white flex items-center justify-between"
+        >
+          <div class="flex items-center gap-2.5">
+            <i class="fa-solid fa-layer-plus text-amber-400 text-xl"></i>
+            <h3 class="font-extrabold text-base sm:text-lg">
+              Neue Fragen hinzufügen (manuell oder per Text/Code)
+            </h3>
+          </div>
+          <button
+            onclick="closeQuizModal()"
+            class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div
+          class="px-6 pt-3 bg-slate-100 dark:bg-slate-900 border-b border-slate-200 dark:border-slate-700 flex gap-2 text-xs sm:text-sm font-bold"
+        >
+          <button
+            id="tabSingleQBtn"
+            onclick="switchQuizModalTab('single')"
+            class="py-2.5 px-4 rounded-t-xl text-slate-600 dark:text-slate-400 hover:text-brand-700"
+          >
+            <i class="fa-solid fa-plus-circle mr-1"></i>Einzelne Frage
+          </button>
+          <button
+            id="tabBulkQBtn"
+            onclick="switchQuizModalTab('bulk')"
+            class="py-2.5 px-4 rounded-t-xl bg-white dark:bg-slate-800 text-brand-700 dark:text-amber-400 border-t border-x border-slate-200 dark:border-slate-700"
+          >
+            <i class="fa-solid fa-file-import mr-1"></i>Fragen aus Text/JSON
+          </button>
+        </div>
+
+        <div class="p-6 overflow-y-auto flex-1 space-y-4 text-sm">
+          <div>
+            <label
+              class="block font-bold mb-1.5 text-slate-700 dark:text-slate-200"
+              >Kapitel auswählen, dem die Fragen hinzugefügt werden:</label
+            >
+            <select
+              id="qModalChapterSelect"
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold text-slate-800 dark:text-slate-100"
+            ></select>
+          </div>
+
+          <div id="quizModalSinglePane" class="space-y-4 hidden">
+            <div>
+              <label
+                class="block font-bold mb-1 text-slate-700 dark:text-slate-200"
+                >Fragetext (Deutsch oder Arabisch):</label
+              >
+              <input
+                id="singleQText"
+                type="text"
+                dir="auto"
+                placeholder="Beispiel: 1. Mein neues Handy ist ___ als mein altes."
+                class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+              />
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div>
+                <label
+                  class="block font-bold mb-1 text-slate-700 dark:text-slate-200"
+                  >Antwort A:</label
+                >
+                <input
+                  id="singleQOptA"
+                  type="text"
+                  dir="auto"
+                  placeholder="schnell"
+                  class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+                />
+              </div>
+              <div>
+                <label
+                  class="block font-bold mb-1 text-slate-700 dark:text-slate-200"
+                  >Antwort B:</label
+                >
+                <input
+                  id="singleQOptB"
+                  type="text"
+                  dir="auto"
+                  placeholder="schneller"
+                  class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+                />
+              </div>
+              <div>
+                <label
+                  class="block font-bold mb-1 text-slate-700 dark:text-slate-200"
+                  >Antwort C:</label
+                >
+                <input
+                  id="singleQOptC"
+                  type="text"
+                  dir="auto"
+                  placeholder="am schnellsten"
+                  class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+                />
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label
+                  class="block font-bold mb-1 text-slate-700 dark:text-slate-200"
+                  >Richtige Antwort:</label
+                >
+                <select
+                  id="singleQCorrect"
+                  class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold"
+                >
+                  <option value="0">A</option>
+                  <option value="1">B</option>
+                  <option value="2">C</option>
+                </select>
+              </div>
+              <div>
+                <label
+                  class="block font-bold mb-1 text-slate-700 dark:text-slate-200"
+                  >Erklärung / Begründung (optional):</label
+                >
+                <input
+                  id="singleQExplain"
+                  type="text"
+                  placeholder="Beispiel: Das Wort als erfordert Komparativ (-er)"
+                  class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+                />
+              </div>
+            </div>
+            <div class="pt-2 flex justify-end gap-2">
+              <button
+                onclick="addSingleQuestionFromModal()"
+                class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold shadow flex items-center gap-2 transition"
+              >
+                <i class="fa-solid fa-check"></i> Speichern &amp; Frage
+                hinzufügen
+              </button>
+            </div>
+          </div>
+
+          <div id="quizModalBulkPane" class="space-y-4">
+            <div
+              class="p-3.5 rounded-xl bg-blue-50 dark:bg-slate-900/90 border border-blue-200 dark:border-slate-700 text-xs leading-relaxed space-y-1.5"
+            >
+              <p class="font-extrabold text-brand-800 dark:text-amber-400">
+                <i class="fa-solid fa-wand-magic-sparkles mr-1"></i>Wie Sie
+                dutzende Fragen auf einmal aus Text oder Code hinzufügen
+              </p>
+              <p>
+                • <strong>Methode 1 (aus normalem Text):</strong> Fügen Sie
+                Fragen im Format
+                <code>1. Frage ... A) ... B) ... C) ...</code> ein, markieren
+                Sie die richtige Antwort mit <code>*</code>, oder schreiben Sie
+                am Ende <code>Antwort: B</code>.
+              </p>
+              <p>
+                • <strong>Methode 2 (JSON-Code):</strong> Fügen Sie direkt ein
+                JSON-Array ein (oder ein Objekt mit Kapiteln
+                <code>{"k1": [...], "k2": [...]}</code>) für automatische
+                Verteilung!
+              </p>
+            </div>
+
+            <div>
+              <label
+                class="block font-bold mb-1 text-slate-700 dark:text-slate-200"
+                >Fragen-Text (oder JSON) hier einfügen:</label
+              >
+              <textarea
+                id="bulkQuestionsInput"
+                rows="7"
+                dir="ltr"
+                placeholder="1. Mein neues Handy ist ___ als mein altes.
+A) schnell
+B) schneller *
+C) am schnellsten
+Erklärung: Das Wort als erfordert Komparativ
+
+2. Das ist ___ Restaurant in der Stadt.
+A) das beste
+B) besser
+C) am besser
+Antwort: A"
+                class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-mono text-xs"
+              ></textarea>
+            </div>
+
+            <div>
+              <label
+                class="block font-bold mb-1 text-slate-700 dark:text-slate-200"
+                >Separater Antwortschlüssel (optional - wenn Sie Fragen aus PDF
+                kopieren ohne Antwortmarkierung):</label
+              >
+              <textarea
+                id="bulkAnswersKeyInput"
+                rows="3"
+                dir="ltr"
+                placeholder="1 B
+2 A
+3 A
+4 B"
+                class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-mono text-xs"
+              ></textarea>
+            </div>
+
+            <div class="pt-2 flex flex-wrap items-center justify-between gap-2">
+              <label
+                class="flex items-center gap-2 text-xs font-bold cursor-pointer"
+              >
+                <input
+                  id="replaceExistingChapterQ"
+                  type="checkbox"
+                  class="w-4 h-4 rounded text-brand-600"
+                />
+                <span
+                  >Bestehende Fragen in diesem Kapitel ersetzen statt
+                  hinzuzufügen</span
+                >
+              </label>
+              <button
+                onclick="parseAndImportBulkQuestions()"
+                class="px-5 py-2.5 rounded-xl bg-brand-700 hover:bg-brand-600 text-white font-extrabold shadow flex items-center gap-2 transition"
+              >
+                <i class="fa-solid fa-bolt"></i> Text analysieren &amp; Fragen
+                sofort hinzufügen
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== 1. Unified Add Content Modal ==================== -->
+    <div
+      id="addLessonModalBackdrop"
+      class="no-print fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden"
+    >
+      <div
+        class="bg-white dark:bg-slate-800 rounded-2xl max-w-3xl w-full max-h-[90vh] flex flex-col shadow-2xl border border-slate-200 dark:border-slate-700 overflow-hidden"
+      >
+        <div
+          class="px-6 py-4 bg-emerald-700 text-white flex items-center justify-between"
+        >
+          <div class="flex items-center gap-2.5">
+            <i class="fa-solid fa-folder-plus text-amber-300 text-xl"></i>
+            <h3 class="font-extrabold text-base sm:text-lg">
+              Neuen Inhalt hinzufügen
+            </h3>
+          </div>
+          <button
+            onclick="closeAddLessonModal()"
+            class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="p-6 overflow-y-auto flex-1 space-y-4 text-sm">
+          <!-- Auswahl Art des Inhalts + Ziel/Position -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div>
+              <label
+                class="block font-bold mb-1 text-xs text-slate-600 dark:text-slate-300"
+                >Was möchten Sie hinzufügen?</label
+              >
+              <select
+                id="addContentType"
+                onchange="toggleAddContentType()"
+                class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold"
+              >
+                <option value="chapter">
+                  📚 Komplettes Kapitel (JSON / Text)
+                </option>
+                <option value="rule">⚖️ Grammatikregel</option>
+                <option value="structure">⭐ Redemittel / Struktur</option>
+                <option value="dialogue">💬 Dialog</option>
+                <option value="shortcut">⚡ Shortcut / Lern-Hack</option>
+              </select>
+            </div>
+
+            <div id="addTargetChapterWrap" class="hidden">
+              <label
+                id="addTargetChapterLabel"
+                class="block font-bold mb-1 text-xs text-slate-600 dark:text-slate-300"
+                >الدرس المستهدف (Ziel-Kapitel):</label
+              >
+              <select
+                id="addTargetChapterSelect"
+                onchange="refreshAddPositionOptions()"
+                class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold text-slate-800 dark:text-slate-100"
+              >
+                <option value="k1">K1 – Kapitel 1: Hallo und guten Tag</option>
+                <option value="k2">K2 – Kapitel 2: Beruf und Familie</option>
+                <option value="k3">K3 – Kapitel 3: In der Stadt</option>
+                <option value="k4">
+                  K4 – Kapitel 4: Von morgens bis abends
+                </option>
+                <option value="k5">K5 – Kapitel 5: Essen und Trinken</option>
+                <option value="k6">K6 – Kapitel 6: Gestern und heute</option>
+                <option value="k7">K7 – Kapitel 7: Unterwegs</option>
+                <option value="k8">K8 – Kapitel 8: Was man so braucht</option>
+                <option value="k9">
+                  K9 – Kapitel 9: Arbeit, Probleme und Termine
+                </option>
+                <option value="k10">
+                  K10 – Kapitel 10: Freizeit und Gesundheit
+                </option>
+                <option value="k11">K11 – Kapitel 11: Wohnen</option>
+              </select>
+            </div>
+
+            <div id="addPositionWrap" class="hidden">
+              <label
+                class="block font-bold mb-1 text-xs text-slate-600 dark:text-slate-300"
+                >الترتيب / الموضع (Position):</label
+              >
+              <select
+                id="addInsertPositionSelect"
+                class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold"
+              >
+                <option value="END">في النهاية (بعد 0)</option>
+                <option value="START">في البداية (قبل الجميع - #1)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- 1. Lektion komplett -->
+          <div id="addPane_chapter" class="space-y-4">
+            <div
+              class="grid grid-cols-1 sm:grid-cols-2 gap-3 p-4 rounded-xl bg-emerald-50 dark:bg-slate-900 border border-emerald-200 dark:border-slate-700"
+            >
+              <div>
+                <label
+                  class="block font-bold mb-1 text-xs text-emerald-900 dark:text-emerald-300"
+                  >اختيار رقم الدرس (1 – 12):</label
+                >
+                <select
+                  id="addChapterSlotSelect"
+                  onchange="syncChapterSlotSelection()"
+                  class="w-full p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-bold text-xs"
+                >
+                  <option value="1">Kapitel 1 (k1)</option>
+                  <option value="2">Kapitel 2 (k2)</option>
+                  <option value="3">Kapitel 3 (k3)</option>
+                  <option value="4">Kapitel 4 (k4)</option>
+                  <option value="5">Kapitel 5 (k5)</option>
+                  <option value="6">Kapitel 6 (k6)</option>
+                  <option value="7">Kapitel 7 (k7)</option>
+                  <option value="8">Kapitel 8 (k8)</option>
+                  <option value="9">Kapitel 9 (k9)</option>
+                  <option value="10">Kapitel 10 (k10)</option>
+                  <option value="11">Kapitel 11 (k11)</option>
+                  <option value="12">Kapitel 12 (k12)</option>
+                </select>
+              </div>
+              <div class="flex items-end justify-between gap-2">
+                <label
+                  class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs cursor-pointer shadow transition flex items-center gap-1.5"
+                >
+                  <i class="fa-solid fa-upload"></i
+                  ><span>ملف .json / .txt</span>
+                  <input
+                    type="file"
+                    accept=".json,.txt"
+                    onchange="handleLessonFileUpload(event)"
+                    class="hidden"
+                  />
+                </label>
+              </div>
+            </div>
+            <div
+              class="flex flex-wrap items-center justify-between gap-2 text-xs"
+            >
+              <span class="font-bold text-slate-600 dark:text-slate-300"
+                >أو الصق محتوى الدرس (JSON أو نص منظم):</span
+              >
+              <div class="flex gap-2">
+                <button
+                  type="button"
+                  onclick="insertLessonTemplate('json')"
+                  class="px-2.5 py-1 rounded-lg bg-slate-200 dark:bg-slate-700 font-bold"
+                >
+                  JSON-Vorlage
+                </button>
+                <button
+                  type="button"
+                  onclick="insertLessonTemplate('text')"
+                  class="px-2.5 py-1 rounded-lg bg-slate-200 dark:bg-slate-700 font-bold"
+                >
+                  Text-Vorlage
+                </button>
+              </div>
+            </div>
+            <textarea
+              id="newLessonDataInput"
+              rows="10"
+              dir="ltr"
+              placeholder="Hier JSON-Code oder strukturierten Text einfügen..."
+              class="w-full p-3.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-mono text-xs"
+            ></textarea>
+          </div>
+
+          <!-- 2. Regel (+ JSON / Text Import) -->
+          <div id="addPane_rule" class="hidden space-y-3">
+            <p class="edit-json-hint hidden text-xs font-bold text-blue-700 bg-blue-50 border border-blue-200 rounded-lg p-2">وضع التعديل: عدّل الحقول مباشرة، أو عدّل JSON بالأسفل للحقول المتقدمة. عند تعديل JSON سيُعتمد محتواه.</p>
+            <div
+              class="p-3 rounded-xl bg-slate-100 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700 space-y-2"
+            >
+              <div
+                class="flex flex-wrap items-center justify-between gap-2 text-xs"
+              >
+                <span class="font-extrabold text-brand-800 dark:text-amber-400"
+                  ><i class="fa-solid fa-code mr-1"></i>إضافة سريعة عبر JSON أو
+                  Text (اختياري):</span
+                >
+                <div class="flex gap-1.5">
+                  <button
+                    type="button"
+                    onclick="insertSubItemTemplate('rule', 'json')"
+                    class="px-2.5 py-1 rounded-lg bg-brand-100 dark:bg-slate-700 text-brand-800 dark:text-amber-300 font-bold text-[11px]"
+                  >
+                    قالب JSON
+                  </button>
+                  <button
+                    type="button"
+                    onclick="insertSubItemTemplate('rule', 'text')"
+                    class="px-2.5 py-1 rounded-lg bg-teal-100 dark:bg-slate-700 text-teal-800 dark:text-teal-300 font-bold text-[11px]"
+                  >
+                    قالب Text
+                  </button>
+                  <button
+                    type="button"
+                    onclick="applyRawSubItemToForm('rule')"
+                    class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[11px]"
+                  >
+                    تطبيق على الحقول
+                  </button>
+                </div>
+              </div>
+              <textarea
+                id="rawRuleJsonText"
+                rows="4"
+                dir="ltr"
+                placeholder='{"titleDe":"Verben mit Präpositionen","titleAr":"الأفعال بحروف الجر","arExplanation":"...","shortcut":"...","exDe":"Ich warte auf dich.","exAr":"أنتظرك."}'
+                class="w-full p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-mono text-xs"
+              ></textarea>
+            </div>
+
+            <input
+              id="addRuleTitleDe"
+              type="text"
+              placeholder="Regel-Titel (Deutsch)"
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+            />
+            <input
+              id="addRuleTitleAr"
+              type="text"
+              dir="auto"
+              placeholder="Titel / Übersetzung (optional)"
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+            />
+            <textarea
+              id="addRuleExp"
+              rows="3"
+              dir="auto"
+              placeholder="Erklärung der Regel..."
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+            ></textarea>
+            <input
+              id="addRuleShortcut"
+              type="text"
+              dir="auto"
+              placeholder="Shortcut / Merktipp (optional)"
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+            />
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <input
+                id="addRuleExDe"
+                type="text"
+                placeholder="Beispiel (Deutsch)"
+                class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+              />
+              <input
+                id="addRuleExAr"
+                type="text"
+                dir="auto"
+                placeholder="Übersetzung (optional)"
+                class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+              />
+            </div>
+          </div>
+
+          <!-- 3. Redemittel (+ JSON / Text Import) -->
+          <div id="addPane_structure" class="hidden space-y-3">
+            <p class="edit-json-hint hidden text-xs font-bold text-blue-700 bg-blue-50 border border-blue-200 rounded-lg p-2">وضع التعديل: عدّل الحقول مباشرة، أو عدّل JSON بالأسفل للحقول المتقدمة. عند تعديل JSON سيُعتمد محتواه.</p>
+            <div
+              class="p-3 rounded-xl bg-slate-100 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700 space-y-2"
+            >
+              <div
+                class="flex flex-wrap items-center justify-between gap-2 text-xs"
+              >
+                <span
+                  class="font-extrabold text-orange-800 dark:text-orange-300"
+                  ><i class="fa-solid fa-code mr-1"></i>إضافة سريعة عبر JSON أو
+                  Text (اختياري):</span
+                >
+                <div class="flex gap-1.5">
+                  <button
+                    type="button"
+                    onclick="insertSubItemTemplate('structure', 'json')"
+                    class="px-2.5 py-1 rounded-lg bg-orange-100 dark:bg-slate-700 text-orange-800 dark:text-orange-300 font-bold text-[11px]"
+                  >
+                    قالب JSON
+                  </button>
+                  <button
+                    type="button"
+                    onclick="insertSubItemTemplate('structure', 'text')"
+                    class="px-2.5 py-1 rounded-lg bg-teal-100 dark:bg-slate-700 text-teal-800 dark:text-teal-300 font-bold text-[11px]"
+                  >
+                    قالب Text
+                  </button>
+                  <button
+                    type="button"
+                    onclick="applyRawSubItemToForm('structure')"
+                    class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[11px]"
+                  >
+                    تطبيق على الحقول
+                  </button>
+                </div>
+              </div>
+              <textarea
+                id="rawStructureJsonText"
+                rows="3"
+                dir="ltr"
+                placeholder='[{"de":"einen Vorschlag machen","ar":"تقديم اقتراح","ex":"Ich möchte einen Vorschlag machen."}]'
+                class="w-full p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-mono text-xs"
+              ></textarea>
+            </div>
+
+            <input
+              id="addStructDe"
+              type="text"
+              placeholder="Redemittel / Struktur (Deutsch)"
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+            />
+            <input
+              id="addStructAr"
+              type="text"
+              dir="auto"
+              placeholder="Übersetzung &amp; Verwendung"
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+            />
+            <input
+              id="addStructEx"
+              type="text"
+              placeholder="Beispielsatz (optional)"
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+            />
+          </div>
+
+          <!-- 4. Dialog (+ JSON / Text Import) -->
+          <div id="addPane_dialogue" class="hidden space-y-3">
+            <p class="edit-json-hint hidden text-xs font-bold text-blue-700 bg-blue-50 border border-blue-200 rounded-lg p-2">وضع التعديل: عدّل الحقول مباشرة، أو عدّل JSON بالأسفل للحقول المتقدمة. عند تعديل JSON سيُعتمد محتواه.</p>
+            <div
+              class="p-3 rounded-xl bg-slate-100 dark:bg-slate-900/90 border border-slate-200 dark:border-slate-700 space-y-2"
+            >
+              <div
+                class="flex flex-wrap items-center justify-between gap-2 text-xs"
+              >
+                <span
+                  class="font-extrabold text-emerald-800 dark:text-emerald-300"
+                  ><i class="fa-solid fa-code mr-1"></i>إضافة سريعة عبر JSON أو
+                  Text (اختياري):</span
+                >
+                <div class="flex gap-1.5">
+                  <button
+                    type="button"
+                    onclick="insertSubItemTemplate('dialogue', 'json')"
+                    class="px-2.5 py-1 rounded-lg bg-emerald-100 dark:bg-slate-700 text-emerald-800 dark:text-emerald-300 font-bold text-[11px]"
+                  >
+                    قالب JSON
+                  </button>
+                  <button
+                    type="button"
+                    onclick="insertSubItemTemplate('dialogue', 'text')"
+                    class="px-2.5 py-1 rounded-lg bg-teal-100 dark:bg-slate-700 text-teal-800 dark:text-teal-300 font-bold text-[11px]"
+                  >
+                    قالب Text
+                  </button>
+                  <button
+                    type="button"
+                    onclick="applyRawSubItemToForm('dialogue')"
+                    class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[11px]"
+                  >
+                    تطبيق على الحقول
+                  </button>
+                </div>
+              </div>
+              <textarea
+                id="rawDialogueJsonText"
+                rows="4"
+                dir="ltr"
+                placeholder='{"title":"Im Café","de":"A: Hallo!\nB: Was darf es sein?","ar":"أ: مرحباً!\nب: ماذا تحب؟"}'
+                class="w-full p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-mono text-xs"
+              ></textarea>
+            </div>
+
+            <input
+              id="addDlgTitle"
+              type="text"
+              dir="auto"
+              placeholder="Titel des Dialogs"
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+            />
+            <textarea
+              id="addDlgDe"
+              rows="4"
+              placeholder="Dialog auf Deutsch..."
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+            ></textarea>
+            <textarea
+              id="addDlgAr"
+              rows="3"
+              dir="auto"
+              placeholder="Übersetzung (optional)..."
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+            ></textarea>
+          </div>
+
+          <!-- 5. Shortcut / Lern-Hack (+ JSON / Text Import & File Upload) -->
+          <div id="addPane_shortcut" class="hidden space-y-3">
+            <p class="edit-json-hint hidden text-xs font-bold text-blue-700 bg-blue-50 border border-blue-200 rounded-lg p-2">وضع التعديل: عدّل الحقول مباشرة، أو عدّل JSON بالأسفل للحقول المتقدمة. عند تعديل JSON سيُعتمد محتواه.</p>
+            <div
+              class="p-3.5 rounded-xl bg-purple-50 dark:bg-slate-900 border border-purple-200 dark:border-slate-700 space-y-2.5"
+            >
+              <div
+                class="flex flex-wrap items-center justify-between gap-2 text-xs"
+              >
+                <span
+                  class="font-extrabold text-purple-900 dark:text-purple-300"
+                  ><i class="fa-solid fa-file-code mr-1"></i>استيراد من ملف أو
+                  لصق JSON / Text:</span
+                >
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <label
+                    class="px-2.5 py-1 rounded-lg bg-purple-600 hover:bg-purple-500 text-white font-bold text-[11px] cursor-pointer shadow transition flex items-center gap-1"
+                  >
+                    <i class="fa-solid fa-upload"></i
+                    ><span>رفع ملف .json / .txt</span>
+                    <input
+                      type="file"
+                      accept=".json,.txt"
+                      onchange="handleShortcutFileUpload(event)"
+                      class="hidden"
+                    />
+                  </label>
+                  <button
+                    type="button"
+                    onclick="insertSubItemTemplate('shortcut', 'json')"
+                    class="px-2 py-1 rounded-lg bg-white dark:bg-slate-800 text-purple-800 dark:text-purple-300 border border-purple-300 dark:border-slate-600 font-bold text-[11px]"
+                  >
+                    قالب JSON
+                  </button>
+                  <button
+                    type="button"
+                    onclick="insertSubItemTemplate('shortcut', 'text')"
+                    class="px-2 py-1 rounded-lg bg-white dark:bg-slate-800 text-purple-800 dark:text-purple-300 border border-purple-300 dark:border-slate-600 font-bold text-[11px]"
+                  >
+                    قالب Text
+                  </button>
+                  <button
+                    type="button"
+                    onclick="applyRawSubItemToForm('shortcut')"
+                    class="px-2 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[11px]"
+                  >
+                    تعبئة الحقول
+                  </button>
+                </div>
+              </div>
+              <textarea
+                id="rawShortcutJsonText"
+                rows="7"
+                dir="ltr"
+                oninput="previewShortcutJson()"
+                placeholder='[{"title":"TE-KA-MO-LO – Satzergänzungen","type":"hybrid","content":[{"type":"text","value":"ترتيب مكملات الجملة"},{"type":"sentence_steps","items":[{"label":"Subjekt + Verb","parts":[{"text":"Ich","role":"Subjekt"},{"text":"fahre","role":"Verb"}]}]}]}]'
+                class="w-full p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-mono text-xs"
+              ></textarea>
+              <div class="flex items-center justify-between gap-2">
+                <p class="text-[11px] text-slate-500 dark:text-slate-400">JSON يدعم الآن النصوص والجداول والصور والمخططات التعليمية. الصيغ القديمة تظل مدعومة.</p>
+                <button type="button" onclick="previewShortcutJson()" class="shrink-0 px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-[11px] font-bold">معاينة JSON</button>
+              </div>
+              <div id="shortcutJsonPreview" class="hidden rounded-xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50/60 dark:bg-slate-900 p-3 space-y-2">
+                <div class="text-[11px] font-extrabold text-indigo-700 dark:text-indigo-300">معاينة قبل الحفظ</div>
+                <div id="shortcutJsonPreviewContent"></div>
+              </div>
+              <p class="text-[11px] text-slate-500 dark:text-slate-400">
+                يمكنك لصق كائن واحد أو مصفوفة اختصارات [ { ... }, { ... } ] ليتم
+                استيرادها دفعة واحدة[cite: 1].
+              </p>
+            </div>
+
+            <div
+              class="border-t border-slate-200 dark:border-slate-700 pt-2 space-y-2"
+            >
+              <div class="text-xs font-bold text-slate-600 dark:text-slate-300">
+                أو الإدخال اليدوي المباشر:
+              </div>
+              <input
+                id="addScTitle"
+                type="text"
+                dir="auto"
+                placeholder="Titel des Shortcuts / Hacks (z.B. Artikel-Trick)"
+                class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+              />
+              <textarea
+                id="addScBody"
+                rows="3"
+                dir="auto"
+                placeholder="Der Hack / die Merkhilfe..."
+                class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+              ></textarea>
+              <input
+                id="addScEx"
+                type="text"
+                dir="auto"
+                placeholder="Beispiel (optional)"
+                class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
+              />
+            </div>
+          </div>
+
+          <div class="pt-2 flex justify-end gap-2">
+            <button
+              onclick="closeAddLessonModal()"
+              class="px-4 py-2.5 rounded-xl bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold text-xs"
+            >
+              Abbrechen
+            </button>
+            <button
+              onclick="submitAddContent()"
+              class="px-5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold shadow flex items-center gap-2 transition"
+            >
+              <i class="fa-solid fa-check-double"></i> Speichern &amp;
+              hinzufügen
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== 2. Unified Delete Content Modal ==================== -->
+    <div
+      id="deleteChapterModalBackdrop"
+      class="no-print fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden"
+    >
+      <div
+        class="bg-white dark:bg-slate-800 rounded-2xl max-w-lg w-full flex flex-col shadow-2xl border border-slate-200 dark:border-slate-700 overflow-hidden"
+      >
+        <div
+          class="px-6 py-4 bg-red-600 text-white flex items-center justify-between"
+        >
+          <div class="flex items-center gap-2">
+            <i
+              class="fa-solid fa-triangle-exclamation text-amber-300 text-lg"
+            ></i>
+            <h3 class="font-extrabold text-base">Inhalt löschen</h3>
+          </div>
+          <button
+            onclick="closeDeleteChapterModal()"
+            class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="p-6 space-y-4 text-sm">
+          <div>
+            <label
+              class="block font-bold mb-1 text-xs text-slate-600 dark:text-slate-300"
+              >Was möchten Sie löschen?</label
+            >
+            <select
+              id="deleteContentType"
+              onchange="onDeleteTypeChange()"
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold"
+            >
+              <option value="chapter">
+                📚 Komplettes Kapitel (inkl. Regeln, Fragen &amp; Shortcuts)
+              </option>
+              <option value="rule">⚖️ Grammatikregel</option>
+              <option value="structure">⭐ Redemittel / Struktur</option>
+              <option value="dialogue">💬 Dialog</option>
+              <option value="shortcut">⚡ Shortcut / Lern-Hack</option>
+            </select>
+          </div>
+
+          <div>
+            <label
+              class="block font-bold mb-1 text-xs text-slate-600 dark:text-slate-300"
+              >Kapitel / Bereich:</label
+            >
+            <select
+              id="deleteChapterSelect"
+              onchange="
+                renderDeleteItemOptions();
+                resetDeleteConfirm();
+              "
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold text-slate-800 dark:text-slate-100"
+            ></select>
+          </div>
+
+          <div id="deleteItemSelectWrap" class="hidden">
+            <label
+              class="block font-bold mb-1 text-xs text-slate-600 dark:text-slate-300"
+              >Element auswählen:</label
+            >
+            <select
+              id="deleteItemSelect"
+              onchange="resetDeleteConfirm()"
+              class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold text-slate-800 dark:text-slate-100"
+            ></select>
+          </div>
+
+          <div
+            id="deleteConfirmBox"
+            class="p-3.5 rounded-xl bg-red-50 dark:bg-red-950/60 border-2 border-red-400 text-red-800 dark:text-red-200 text-xs font-bold leading-relaxed hidden"
+          >
+            <i class="fa-solid fa-circle-exclamation mr-1"></i>
+            <span id="deleteConfirmText"
+              >Möchten Sie das komplette Kapitel „K12 - Kapitel 12: Ein
+              Wochenende in Berlin“ inkl. aller Regeln, Fragen und Shortcuts
+              wirklich endgültig löschen?</span
+            >
+          </div>
+
+          <div class="pt-3 flex justify-end gap-2">
+            <button
+              onclick="closeDeleteChapterModal()"
+              class="px-4 py-2 rounded-xl bg-slate-200 dark:bg-slate-700 font-bold text-xs"
+            >
+              Abbrechen
+            </button>
+            <button
+              id="confirmDeleteBtn"
+              onclick="confirmDeleteContent()"
+              class="px-5 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white font-extrabold text-xs shadow flex items-center gap-1.5"
+            >
+              <i class="fa-solid fa-trash-can"></i>
+              <span id="confirmDeleteBtnLabel">Löschen</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== 3. Delete Questions Modal ==================== -->
+    <div
+      id="deleteQuestionsModalBackdrop"
+      class="no-print fixed inset-0 bg-black/60 backdrop-blur-sm z-50 flex items-center justify-center p-4 hidden"
+    >
+      <div
+        class="bg-white dark:bg-slate-800 rounded-2xl max-w-3xl w-full max-h-[90vh] flex flex-col shadow-2xl border border-slate-200 dark:border-slate-700 overflow-hidden"
+      >
+        <div
+          class="px-6 py-4 bg-orange-600 text-white flex items-center justify-between"
+        >
+          <div class="flex items-center gap-2">
+            <i class="fa-solid fa-list-check text-white text-lg"></i>
+            <h3 class="font-extrabold text-base sm:text-lg">
+              Fragen verwalten &amp; löschen (einzelne oder mehrere)
+            </h3>
+          </div>
+          <button
+            onclick="closeDeleteQuestionsModal()"
+            class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center text-white"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="p-6 overflow-y-auto flex-1 space-y-4 text-sm">
+          <div
+            class="flex flex-wrap items-center justify-between gap-3 bg-slate-50 dark:bg-slate-900 p-3.5 rounded-xl border border-slate-200 dark:border-slate-700"
+          >
+            <div class="flex items-center gap-2 flex-1 min-w-[200px]">
+              <label class="font-bold whitespace-nowrap">Kapitel wählen:</label>
+              <select
+                id="delQChapterSelect"
+                onchange="renderDeleteQuestionsList()"
+                class="w-full p-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-bold text-xs"
+              ></select>
+            </div>
+            <div class="flex items-center gap-2">
+              <button
+                onclick="toggleSelectAllQuestionsForDelete(true)"
+                class="px-3 py-1.5 rounded-lg bg-slate-200 dark:bg-slate-700 hover:bg-slate-300 text-xs font-bold"
+              >
+                Alle auswählen
+              </button>
+              <button
+                onclick="toggleSelectAllQuestionsForDelete(false)"
+                class="px-3 py-1.5 rounded-lg bg-slate-200 dark:bg-slate-700 hover:bg-slate-300 text-xs font-bold"
+              >
+                Auswahl aufheben
+              </button>
+            </div>
+          </div>
+
+          <div
+            id="deleteQuestionsListContainer"
+            class="space-y-2 max-h-[50vh] overflow-y-auto pr-1"
+          >
+            <div class="p-6 text-center text-slate-400 font-bold">
+              In diesem Kapitel gibt es derzeit keine Fragen.
+            </div>
+          </div>
+
+          <div
+            class="pt-3 border-t border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2"
+          >
+            <span
+              id="selectedQCountBadge"
+              class="text-xs font-bold text-orange-600 dark:text-orange-400"
+              >Ausgewählt: 0 Fragen</span
+            >
+            <div class="flex gap-2">
+              <button
+                onclick="closeDeleteQuestionsModal()"
+                class="px-4 py-2 rounded-xl bg-slate-200 dark:bg-slate-700 font-bold text-xs"
+              >
+                Schließen
+              </button>
+              <button
+                onclick="confirmDeleteSelectedQuestions()"
+                class="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-extrabold text-xs shadow flex items-center gap-1.5"
+              >
+                <i class="fa-solid fa-trash-can"></i> Ausgewählte Fragen löschen
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="toastBox"
+      class="no-print fixed bottom-5 left-5 z-50 bg-slate-900 text-white px-4 py-3 rounded-xl shadow-2xl border border-slate-700 flex items-center gap-3 text-sm font-semibold hidden"
+    >
+      <i class="fa-solid fa-circle-check text-emerald-400 text-lg"></i>
+      <span id="toastMessage"
+        >Kapitel inkl. Fragen und Shortcuts vollständig gelöscht!</span
+      >
+    </div>
+
+    <!-- APPLICATION DATA & LOGIC -->
+    <script src="assets/app-core.js?v=20261214-audit-v5-print-r4"></script>
+
+    <!-- Owner panel for the visitor counter -->
+    <div
+      id="ownerPanel"
+      class="no-print hidden fixed inset-0 z-[60] bg-black/60 flex items-center justify-center p-4"
+    >
+      <div
+        class="bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 rounded-2xl shadow-2xl w-full max-w-sm p-5 space-y-3 text-sm"
+      >
+        <div class="flex items-center justify-between">
+          <h3 class="font-extrabold text-base">
+            <i class="fa-solid fa-lock text-amber-500"></i> Zähler verwalten
+          </h3>
+          <button
+            onclick="ownerClose()"
+            class="text-slate-400 hover:text-slate-700"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <p class="text-xs text-slate-500 dark:text-slate-300">
+          Aktueller Wert: <b id="ownerCurrent" class="de-text">38</b>
+        </p>
+        <input
+          id="ownerKeyInput"
+          type="password"
+          dir="ltr"
+          placeholder="Geheimer Admin-Key"
+          class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 dark:bg-slate-900 de-text"
+        />
+        <div class="flex gap-2">
+          <button
+            onclick="ownerSaveKey()"
+            class="flex-1 py-2 rounded-lg bg-teal-600 text-white font-bold"
+          >
+            Key speichern
+          </button>
+          <button
+            onclick="ownerForgetKey()"
+            class="flex-1 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 font-bold"
+          >
+            Key löschen
+          </button>
+        </div>
+        <input
+          id="ownerValueInput"
+          type="number"
+          dir="ltr"
+          placeholder="Zahl"
+          class="w-full px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-600 dark:bg-slate-900 de-text"
+        />
+        <div class="grid grid-cols-3 gap-2">
+          <button
+            onclick="ownerAction('set')"
+            class="py-2 rounded-lg bg-brand-700 text-white font-bold"
+          >
+            Setzen
+          </button>
+          <button
+            onclick="ownerAction('update')"
+            class="py-2 rounded-lg bg-amber-500 text-slate-950 font-bold"
+          >
+            Erhöhen/Senken
+          </button>
+          <button
+            onclick="ownerAction('reset')"
+            class="py-2 rounded-lg bg-red-600 text-white font-bold"
+          >
+            Zurücksetzen
+          </button>
+        </div>
+        <p
+          id="ownerMsg"
+          class="text-xs text-slate-500 dark:text-slate-300 min-h-[1rem]"
+        ></p>
+      </div>
+    </div>
+
+    <!-- Visitor counter & Admin logic -->
+    <script src="assets/visit-counter.js"></script>
+    <script type="module" src="assets/firebase-init.js?v=20261212-cloud-live-sync-r1"></script>
+    <script src="assets/spektrum-redesign.js?v=20261211-popup-dismiss-home-r5"></script>
+    <script src="assets/b1-motion-fixes.js?v=20261210-b1-motion-r1"></script>
+    <script>
+    if ("serviceWorker" in navigator && location.protocol === "https:") {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch((error) => {
+          console.error("PWA service worker registration failed:", error);
+        });
+      });
+    }
+  </script>
+</body>
+</html>

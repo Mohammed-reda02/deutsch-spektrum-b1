@@ -3895,7 +3895,9 @@ function normalizeMixedDirectionSubtree(root) {
           const coverLight = coverTheme.getPropertyValue(isDarkCover ? "--sp-dark-accent" : "--sp-accent").trim() || "#7fe7d6";
           const coverVars = `--print-cover-primary:${coverPrimary};--print-cover-accent:${coverAccent};--print-cover-light:${coverLight}`;
           const indexMarkup = `<section class="print-book-index" style="${coverVars}"><div class="print-book-index-brand">SPEKTRUM DEUTSCH <span>${escapeB1Html(level)}</span></div><h1>Inhaltsverzeichnis</h1><p class="print-book-index-subtitle">Kapitelübersicht</p><ol>${tocRows}</ol><div class="print-book-index-footer">Deutsch lernen – Schritt für Schritt</div></section>`;
-          printMarkup = indexMarkup + printMarkup;
+          const coverImageUrl = new URL("SPEKTRUM DEUTSCH B1+ v2.jpeg", window.location.href).href;
+          const coverMarkup = `<section class="print-book-cover"><img src="${escapeB1Html(coverImageUrl)}" alt="SPEKTRUM DEUTSCH B1+"></section>`;
+          printMarkup = coverMarkup + indexMarkup + printMarkup;
         }
         // Open synchronously from the button click to avoid popup blockers.
         if (!printWindow) {
@@ -3922,7 +3924,7 @@ function normalizeMixedDirectionSubtree(root) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${safeTitle}</title>
   ${headAssets}
-  ${isFullBookPrint ? '<script>window.PagedConfig = { auto: false };<\/script><script defer src="https://unpkg.com/pagedjs/dist/paged.polyfill.js"><\/script>' : ''}
+
 
 
 </head>
@@ -3971,15 +3973,11 @@ function normalizeMixedDirectionSubtree(root) {
           }
         });
 
-        var pagination = ${isFullBookPrint ? '(window.PagedPolyfill && typeof window.PagedPolyfill.preview === "function" ? window.PagedPolyfill.preview() : Promise.resolve())' : 'Promise.resolve()'};
-
-        return Promise.resolve(pagination).then(function () {
-          console.info("Spektrum print pagination ready:", Math.round(performance.now() - printStartedAt) + "ms");
-          // Let the final paginated layout paint before opening the print dialog.
-          return new Promise(function (resolve) {
-            requestAnimationFrame(function () {
-              requestAnimationFrame(resolve);
-            });
+        console.info("Spektrum native print layout ready:", Math.round(performance.now() - printStartedAt) + "ms");
+        // Let the browser's native print layout finish painting before opening the dialog.
+        return new Promise(function (resolve) {
+          requestAnimationFrame(function () {
+            requestAnimationFrame(resolve);
           });
         });
       }).then(function () {

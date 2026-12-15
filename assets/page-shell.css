@@ -1399,3 +1399,49 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
     page-break-before: auto !important;
   }
 }
+
+
+/* Final dialogue layout: keep speaker labels directly beside their own text in both languages and print. */
+.dialogue-speaker-row {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: baseline !important;
+  gap: .35rem !important;
+  grid-template-columns: none !important;
+  padding: .12rem 0 !important;
+  min-width: 0;
+}
+.dialogue-speaker-row[dir="rtl"] { direction: rtl !important; text-align: right !important; }
+.dialogue-speaker-row[dir="ltr"] { direction: ltr !important; text-align: left !important; }
+.dialogue-speaker-label {
+  flex: 0 1 auto !important;
+  max-width: 42% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+}
+.dialogue-speaker-line {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.dialogue-speaker-plain { white-space: pre-wrap; }
+.dialogue-speaker-spacer { display: none !important; }
+@media print {
+  #printContent .dialogue-speaker-row,
+  #singleChapterPrintRoot .dialogue-speaker-row {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: baseline !important;
+    gap: .35rem !important;
+    grid-template-columns: none !important;
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+  #printContent .dialogue-speaker-label,
+  #singleChapterPrintRoot .dialogue-speaker-label { flex: 0 1 auto !important; }
+  #printContent .dialogue-speaker-line,
+  #singleChapterPrintRoot .dialogue-speaker-line { flex: 1 1 auto !important; min-width: 0 !important; }
+}

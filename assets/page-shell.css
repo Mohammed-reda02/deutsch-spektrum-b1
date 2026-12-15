@@ -1121,6 +1121,15 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   }
 }
 @media print {
+  #printContent .dialogue-speaker-color-0, #singleChapterPrintRoot .dialogue-speaker-color-0 { color: var(--dialogue-speaker-1, #b45309) !important; }
+  #printContent .dialogue-speaker-color-1, #singleChapterPrintRoot .dialogue-speaker-color-1 { color: var(--dialogue-speaker-2, #2563eb) !important; }
+  #printContent .dialogue-speaker-color-2, #singleChapterPrintRoot .dialogue-speaker-color-2 { color: var(--dialogue-speaker-3, #0f766e) !important; }
+  #printContent .dialogue-speaker-color-3, #singleChapterPrintRoot .dialogue-speaker-color-3 { color: var(--dialogue-speaker-4, #9333ea) !important; }
+  #printContent .dialogue-speaker-color-4, #singleChapterPrintRoot .dialogue-speaker-color-4 { color: var(--dialogue-speaker-5, #be123c) !important; }
+  #printContent .dialogue-speaker-color-5, #singleChapterPrintRoot .dialogue-speaker-color-5 { color: var(--dialogue-speaker-6, #4d7c0f) !important; }
+  #printContent .dialogue-speaker-color-6, #singleChapterPrintRoot .dialogue-speaker-color-6 { color: var(--dialogue-speaker-7, #c2410c) !important; }
+  #printContent .dialogue-speaker-color-7, #singleChapterPrintRoot .dialogue-speaker-color-7 { color: var(--dialogue-speaker-8, #0369a1) !important; }
+@media print {
   #printContent .dialogue-speaker-row,
   #singleChapterPrintRoot .dialogue-speaker-row {
     display: grid;

@@ -2192,8 +2192,8 @@ function normalizeMixedDirectionSubtree(root) {
                 (dlg) => `
               <div class="chapter-dialogue-item print-keep-together p-4 rounded-xl bg-indigo-50/40 dark:bg-slate-900/60 border border-indigo-200/60 dark:border-slate-700 space-y-3">
                 <div class="flex items-center justify-between gap-2"><h4 class="font-extrabold text-sm text-indigo-800 dark:text-indigo-300">${dlg.title}</h4>${isEditMode ? '<div class="no-print flex items-center gap-1"><button type="button" onclick="openEditContentModal(\'dialogue\',\'' + ch.id + '\',' + ch.dialogues.indexOf(dlg) + ')" class="px-2 py-1 rounded-lg bg-blue-100 text-blue-700 text-xs font-bold"><i class="fa-solid fa-pen"></i> تعديل</button><button type="button" onclick="openDeleteSpecificContent(\'dialogue\',\'' + ch.id + '\',' + ch.dialogues.indexOf(dlg) + ')" class="px-2 py-1 rounded-lg bg-red-100 text-red-700 text-xs font-bold"><i class="fa-solid fa-trash"></i> حذف</button></div>' : ""}</div>
-                <div class="de-text text-xs sm:text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-indigo-600 pl-3 leading-relaxed" dir="ltr" lang="de">${renderDialogueSpeakerText(dlg.de)}</div>
-                <div class="ar-text text-xs sm:text-sm text-slate-600 dark:text-slate-300 whitespace-pre-line border-r-2 border-indigo-400 pr-3 leading-relaxed" dir="rtl" lang="ar">${dlg.ar}</div>
+                <div class="de-text text-xs sm:text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-indigo-600 pl-3 leading-relaxed" dir="ltr" lang="de">${renderDialogueSpeakerText(dlg.de, dlg.de, false)}</div>
+                <div class="ar-text text-xs sm:text-sm text-slate-600 dark:text-slate-300 whitespace-pre-line border-r-2 border-indigo-400 pr-3 leading-relaxed" dir="rtl" lang="ar">${renderDialogueSpeakerText(dlg.ar, dlg.de, true)}</div>
               </div>
             `,
               )
@@ -2416,57 +2416,101 @@ function normalizeMixedDirectionSubtree(root) {
         renderDialoguesView();
       }
 
-      function renderDialogueSpeakerText(rawText) {
+      function renderDialogueSpeakerText(rawText, germanSource, isArabic = false) {
         const source = String(rawText ?? "");
         const lines = source.split(/\r?\n/);
-        const speakerPattern = /^\s*([\p{L}][\p{L}\p{N} .&/'’()_-]{0,39})\s*:\s*(.*)$/u;
-        const parsed = lines.map((line) => {
-          const match = line.match(speakerPattern);
-          if (!match || !match[2].trim()) return { key: "", speaker: "", text: line };
-          const rawLabel = match[1].trim();
-          const alias = rawLabel.match(/^(?:Person\s+)?([AB])(?:\s*\(([^)]*)\))?$/i);
-          const key = alias ? alias[1].toUpperCase() : rawLabel.toLocaleLowerCase("de");
-          const detail = alias && alias[2] ? alias[2].trim() : "";
-          return { key, rawLabel, detail, text: match[2] };
+        const germanLines = String(germanSource ?? rawText ?? "").split(/\r?\n/);
+        const labelPattern = /^\s*([^:\n]{1,40})\s*:\s*(\S.*)$/u;
+        const parseTurn = (line) => {
+          const match = String(line).match(labelPattern);
+          if (!match) return null;
+          const label = match[1].trim();
+          if (!/^[\p{L}\p{N}][\p{L}\p{N} .&/'’()_-]*$/u.test(label)) return null;
+          return { label, text: match[2] };
+        };
+        const normalize = (value) => String(value).trim().replace(/\s+/g, " ").toLocaleLowerCase("de");
+        const aliasByName = new Map();
+        germanLines.forEach((line) => {
+          const turn = parseTurn(line);
+          if (!turn) return;
+          const alias = normalize(turn.label).match(/^(?:person\s+)?([ab])(?:\s*\(([^)]*)\))?$/i);
+          if (alias && alias[2]) aliasByName.set(normalize(alias[2]), "alias:" + alias[1].toUpperCase());
         });
-
-        const speakerTurns = parsed.filter((line) => line.key);
-        const distinctSpeakers = [...new Set(speakerTurns.map((line) => line.key))];
-        if (speakerTurns.length < 2 || distinctSpeakers.length < 2) {
-          return escapeB1Html(source);
-        }
-
-        const displayNames = new Map();
-        speakerTurns.forEach((line) => {
-          if (line.detail && !displayNames.has(line.key)) displayNames.set(line.key, line.detail);
+        const germanTurns = germanLines.map((line) => {
+          const turn = parseTurn(line);
+          if (!turn) return null;
+          const normalized = normalize(turn.label);
+          const alias = normalized.match(/^(?:person\s+)?([ab])(?:\s*\(([^)]*)\))?$/i);
+          const key = alias
+            ? "alias:" + alias[1].toUpperCase()
+            : (aliasByName.get(normalized) || "label:" + normalized);
+          return { ...turn, key, alias: alias ? alias[1].toUpperCase() : "" };
         });
+        const distinctSpeakers = [...new Set(germanTurns.filter(Boolean).map((turn) => turn.key))];
+        if (distinctSpeakers.length < 2) return escapeB1Html(source);
+
         const speakerColors = new Map();
         distinctSpeakers.forEach((key) => speakerColors.set(key, speakerColors.size % 8));
 
-        const rows = [];
-        parsed.forEach((line) => {
-          if (line.key) {
-            rows.push({
-              key: line.key,
-              speaker: (displayNames.get(line.key) || line.rawLabel) + ":",
-              text: line.text
-            });
-          } else if (rows.length && line.text.trim()) {
-            rows[rows.length - 1].text += (rows[rows.length - 1].text ? "\n" : "") + line.text;
-          } else if (!rows.length && line.text.trim()) {
-            rows.push({ key: "", speaker: "", text: line.text });
+        const arabicAliasPattern = /^(?:المتحدث\s*)?([أب])(?:\s*\(([^)]*)\))?$/u;
+        const displayLabel = (rawLabel, key, alias, arabic) => {
+          const label = String(rawLabel).trim();
+          const normalized = normalize(label);
+          if (!arabic) {
+            const personAlias = normalized.match(/^(?:person\s+)?([ab])(?:\s*\(([^)]*)\))?$/i);
+            if (personAlias) {
+              const detail = personAlias[2] ? personAlias[2].trim() : "";
+              if (/^anna$/i.test(detail)) return "Mira";
+              if (/^peter$/i.test(detail)) return "Youssef";
+              if (detail) return detail;
+              return personAlias[1].toUpperCase() === "A" ? "Mira" : "Youssef";
+            }
+            if (/^anna$/i.test(label)) return "Mira";
+            if (/^peter$/i.test(label)) return "Youssef";
+            return label;
           }
-        });
+          const arabicAlias = label.match(arabicAliasPattern);
+          if (arabicAlias) {
+            const detail = arabicAlias[2] ? arabicAlias[2].trim() : "";
+            if (/^(?:آنا|انا|anna)$/i.test(detail)) return "ميرا";
+            if (/^بيتر$/i.test(detail) || /^peter$/i.test(detail)) return "يوسف";
+            if (detail) return detail;
+            return arabicAlias[1] === "أ" ? "ميرا" : "يوسف";
+          }
+          if (/^(?:آنا|انا|anna)$/i.test(label)) return "ميرا";
+          if (/^(?:بيتر|peter)$/i.test(label)) return "يوسف";
+          return label;
+        };
 
-        return rows.map((row) => row.speaker
-          ? '<div class="dialogue-speaker-row" dir="ltr"><span dir="ltr" class="dialogue-speaker-label dialogue-speaker-color-' + speakerColors.get(row.key) + ' font-extrabold">' +
-            escapeB1Html(row.speaker) +
-            '</span><span dir="ltr" class="dialogue-speaker-line">' + escapeB1Html(row.text) + '</span></div>'
-          : '<div class="dialogue-speaker-plain" dir="ltr">' + escapeB1Html(row.text) + '</div>'
-        ).join("");
+        return lines.map((line, index) => {
+          const turn = parseTurn(line);
+          if (!turn) {
+            return line.trim()
+              ? '<div class="dialogue-speaker-plain" dir="' + (isArabic ? "rtl" : "ltr") + '">' + escapeB1Html(line) + '</div>'
+              : '<div class="dialogue-speaker-spacer" aria-hidden="true"></div>';
+          }
+          const germanTurn = germanTurns[index];
+          const alias = germanTurn && germanTurn.key
+            ? germanTurn.alias
+            : "";
+          let key = germanTurn && germanTurn.key;
+          if (!key && isArabic) {
+            const arabicAlias = turn.label.match(arabicAliasPattern);
+            key = arabicAlias ? "alias:" + (arabicAlias[1] === "أ" ? "A" : "B") : "label:" + normalize(turn.label);
+          }
+          if (!key) {
+            return '<div class="dialogue-speaker-plain" dir="' + (isArabic ? "rtl" : "ltr") + '">' + escapeB1Html(line) + '</div>';
+          }
+          const color = speakerColors.has(key) ? speakerColors.get(key) : 0;
+          const shownLabel = displayLabel(turn.label, key, alias, isArabic);
+          const direction = isArabic ? "rtl" : "ltr";
+          return '<div class="dialogue-speaker-row" dir="' + direction + '"><span dir="' + direction + '" class="dialogue-speaker-label dialogue-speaker-color-' + color + '">' +
+            escapeB1Html(shownLabel + ":") +
+            '</span><span dir="' + direction + '" class="dialogue-speaker-line">' + escapeB1Html(turn.text) + '</span></div>';
+        }).join("");
       }
 
-      function renderDialoguesView() {
+            function renderDialoguesView() {
         const viewport = document.getElementById("contentViewport");
         let allDialogues = [];
         bookData.forEach((ch) => {
@@ -2517,8 +2561,8 @@ function normalizeMixedDirectionSubtree(root) {
                   <h3 class="font-extrabold text-base text-brand-800 dark:text-emerald-400">${dlg.title}</h3>
                   <span class="px-2.5 py-0.5 rounded-lg bg-brand-100 dark:bg-slate-700 text-brand-800 dark:text-emerald-300 text-xs font-extrabold">${dlg.code}</span>
                 </div>
-                <div class="de-text text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-brand-600 pl-3 leading-relaxed" dir="ltr" lang="de">${renderDialogueSpeakerText(dlg.de)}</div>
-                ${dlg.ar ? `<div class="ar-text text-xs sm:text-sm text-slate-500 dark:text-slate-400 whitespace-pre-line border-r-2 border-orange-400 pr-3 pt-1 leading-relaxed" dir="rtl" lang="ar">${dlg.ar}</div>` : ""}
+                <div class="de-text text-sm font-semibold text-slate-900 dark:text-slate-100 whitespace-pre-line border-l-4 border-brand-600 pl-3 leading-relaxed" dir="ltr" lang="de">${renderDialogueSpeakerText(dlg.de, dlg.de, false)}</div>
+                ${dlg.ar ? `<div class="ar-text text-xs sm:text-sm text-slate-500 dark:text-slate-400 whitespace-pre-line border-r-2 border-orange-400 pr-3 pt-1 leading-relaxed" dir="rtl" lang="ar">${renderDialogueSpeakerText(dlg.ar, dlg.de, true)}</div>` : ""}
               </div>
             `,
                     )

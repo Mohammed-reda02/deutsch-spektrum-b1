@@ -4016,6 +4016,22 @@ function normalizeMixedDirectionSubtree(root) {
         }
       } catch (error) { console.warn("Print status notification failed:", error); }
     }
+    function fitLongDialoguesForPrint() {
+      var availableHeight = Math.max(760, Math.floor((document.documentElement.clientHeight || window.innerHeight || 1050) * 0.88));
+      document.querySelectorAll("#printContent .dialogue-print-card, #printContent .chapter-dialogue-item, #printContent .dialogue-section").forEach(function (dialogue) {
+        var current = 1;
+        var steps = 0;
+        dialogue.style.setProperty("font-size", "inherit", "important");
+        while (dialogue.scrollHeight > availableHeight && current > 0.82 && steps < 4) {
+          current = Math.max(0.82, current - 0.045);
+          dialogue.style.setProperty("font-size", (current * 8.5) + "pt", "important");
+          dialogue.querySelectorAll(".dialogue-speaker-row, .dialogue-speaker-label, .dialogue-speaker-line").forEach(function (part) {
+            part.style.setProperty("font-size", "inherit", "important");
+          });
+          steps += 1;
+        }
+      });
+    }
     function updatePrintStatus(message, type) {
       var status = document.getElementById("printStatus");
       if (status) status.textContent = message;
@@ -4069,6 +4085,7 @@ function normalizeMixedDirectionSubtree(root) {
           var statusBanner = document.getElementById("printStatus");
           if (statusBanner) statusBanner.remove();
           window.focus();
+          fitLongDialoguesForPrint();
           window.print();
         }, 700);
       }).catch(function (error) {
@@ -4079,6 +4096,7 @@ function normalizeMixedDirectionSubtree(root) {
           var statusBanner = document.getElementById("printStatus");
           if (statusBanner) statusBanner.remove();
           window.focus();
+          fitLongDialoguesForPrint();
           window.print();
         }, 900);
       });

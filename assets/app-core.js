@@ -3420,14 +3420,14 @@ function normalizeMixedDirectionSubtree(root) {
                         if (isAnswered) {
                           if (oIdx === item.correct) {
                             btnStyle =
-                              "bg-emerald-600 text-white border-emerald-600 font-extrabold shadow";
+                              "quiz-option-correct font-extrabold shadow";
                             iconHtml = `<span class="w-6 h-6 rounded-lg bg-white text-emerald-700 font-extrabold text-xs flex items-center justify-center shrink-0"><i class="fa-solid fa-check"></i></span>`;
                           } else if (
                             oIdx === userChoice &&
                             userChoice !== item.correct
                           ) {
                             btnStyle =
-                              "bg-red-600 text-white border-red-600 font-bold";
+                              "quiz-option-wrong font-bold";
                             iconHtml = `<span class="w-6 h-6 rounded-lg bg-white text-red-700 font-extrabold text-xs flex items-center justify-center shrink-0"><i class="fa-solid fa-xmark"></i></span>`;
                           } else {
                             btnStyle =

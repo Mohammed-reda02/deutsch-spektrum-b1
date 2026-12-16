@@ -67,7 +67,7 @@
     })).filter((item) => item.text);
     if (!items.length) return;
     const buttons = [...document.querySelectorAll(".share-image-single,.share-image-batch")];
-    buttons.forEach((button) => { button.disabled = true; button.dataset.oldText = button.innerText; button.innerText = "جارٍ تجهيز الصورة…"; });
+    buttons.forEach((button) => { button.disabled = true; button.dataset.oldHtml = button.innerHTML; button.innerText = "جارٍ تجهيز الصورة…"; });
     try {
       const response = await fetch(ROOT, {
         method: "POST",
@@ -98,7 +98,7 @@
       console.error("Image sharing failed:", error);
       alert(error.message || "تعذر تجهيز الصورة الآن. حاول مرة أخرى بعد قليل.");
     } finally {
-      buttons.forEach((button) => { button.disabled = false; if (button.dataset.oldText) { button.innerText = button.dataset.oldText; delete button.dataset.oldText; } });
+      buttons.forEach((button) => { button.disabled = false; if (button.dataset.oldHtml) { button.innerHTML = button.dataset.oldHtml; delete button.dataset.oldHtml; } });
     }
   }
 

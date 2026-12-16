@@ -1423,7 +1423,9 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 .dialogue-speaker-spacer { display: none !important; }
 
 @media (max-width: 480px) {
-  .dialogue-speaker-row { grid-template-columns: 4.75rem minmax(0, 1fr) !important; column-gap: .3rem !important; }
+  .dialogue-speaker-row { grid-template-columns: fit-content(3.8rem) minmax(0, 1fr) !important; column-gap: .05rem !important; }
+  .dialogue-speaker-transcript { grid-template-columns: fit-content(3.8rem) minmax(0, 1fr) !important; column-gap: .05rem !important; }
+  .dialogue-speaker-transcript > .dialogue-speaker-row > .dialogue-speaker-label { margin-inline-end: 0 !important; }
 }
 @media print {
   #printContent, #contentViewport, .print-document { font-size: 8.5pt !important; }

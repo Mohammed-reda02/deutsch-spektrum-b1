@@ -3911,7 +3911,48 @@ function normalizeMixedDirectionSubtree(root) {
       // Print the complete content represented by the currently selected section.
       // The temporary filters are reset only while building the print snapshot and
       // are restored immediately, so the student's screen state is not changed.
-      async function printCurrentViewAsPDF() {
+      async 
+      function collectShortcutPrintSelectionItems() {
+        const viewport=document.getElementById("contentViewport");if(!viewport)return [];
+        const previousTab=shortcutsTab,previousFilter=shortcutsChapterFilter,previousMarkup=viewport.innerHTML,items=[];
+        try{
+          shortcutsTab="general";shortcutsChapterFilter="ALL";renderShortcutsView();
+          Array.from(viewport.querySelectorAll(".shortcut-card")).forEach((card,index)=>items.push({key:"general:"+index,category:"general",chapter:"Allgemein",title:card.querySelector("h3")?.textContent?.trim()||("Shortcut "+(index+1)),html:card.outerHTML}));
+          shortcutsTab="chapters";
+          bookData.forEach(chapter=>{shortcutsChapterFilter=chapter.code;renderShortcutsView();Array.from(viewport.querySelectorAll(".shortcut-card")).forEach((card,index)=>items.push({key:"chapter:"+String(chapter.id)+":"+index,category:"chapter",chapter:String(chapter.code||"Kapitel"),title:card.querySelector("h3")?.textContent?.trim()||("Shortcut "+(index+1)),html:card.outerHTML}));});
+        }finally{shortcutsTab=previousTab;shortcutsChapterFilter=previousFilter;viewport.innerHTML=previousMarkup;}
+        return items;
+      }
+      function openShortcutPrintSelection(){
+        const items=collectShortcutPrintSelectionItems();if(!items.length){showToast("لا توجد اختصارات متاحة للطباعة.");return;}
+        document.getElementById("shortcutPrintSelectionDialog")?.remove();const selected=new Set(items.map(item=>item.key));
+        const overlay=document.createElement("div");overlay.id="shortcutPrintSelectionDialog";overlay.className="fixed inset-0 z-[100000] flex items-center justify-center bg-slate-950/60 p-3 sm:p-5";
+        overlay.innerHTML=`
+          <section role="dialog" aria-modal="true" aria-labelledby="shortcutPrintSelectionTitle" class="w-full max-w-2xl max-h-[92vh] overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 text-slate-800 dark:text-slate-100 shadow-2xl flex flex-col">
+            <header class="p-4 sm:p-5 border-b border-slate-200 dark:border-slate-700">
+              <div class="flex items-start justify-between gap-3"><div><h2 id="shortcutPrintSelectionTitle" class="text-lg sm:text-xl font-extrabold">اختيار الاختصارات للطباعة</h2><p class="mt-1 text-sm text-slate-500 dark:text-slate-400">حدد الاختصارات العامة واختصارات الفصول التي تريد حفظها PDF.</p></div><button type="button" data-action="close" class="rounded-lg px-3 py-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="إغلاق">✕</button></div>
+              <div class="mt-4 grid grid-cols-1 sm:grid-cols-[1fr_1fr] gap-2"><input data-role="search" type="search" placeholder="ابحث باسم الاختصار..." class="w-full min-w-0 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-sm"><select data-role="chapter" aria-label="تصفية حسب الفصل" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-sm"><option value="ALL">كل الاختصارات</option><option value="GENERAL">الاختصارات العامة</option></select></div>
+              <div class="mt-3 flex flex-wrap items-center justify-between gap-2"><div class="flex gap-2"><button type="button" data-action="select-all" class="rounded-lg bg-brand-600 px-3 py-2 text-xs font-bold text-white">تحديد الكل</button><button type="button" data-action="clear" class="rounded-lg border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs font-bold">إلغاء التحديد</button></div><span data-role="count" class="text-sm font-extrabold text-brand-700 dark:text-brand-300"></span></div>
+            </header><div data-role="list" class="min-h-0 flex-1 overflow-y-auto p-3 sm:p-4 space-y-2"></div>
+            <footer class="p-4 border-t border-slate-200 dark:border-slate-700 flex flex-col-reverse sm:flex-row sm:justify-end gap-2"><button type="button" data-action="close" class="rounded-xl border border-slate-200 dark:border-slate-700 px-4 py-2.5 font-bold">إلغاء</button><button type="button" data-action="print" class="rounded-xl bg-brand-700 hover:bg-brand-800 px-5 py-2.5 font-extrabold text-white">طباعة المحدد PDF</button></footer>
+          </section>`;
+        document.body.appendChild(overlay);
+        const list=overlay.querySelector('[data-role="list"]'),search=overlay.querySelector('[data-role="search"]'),chapterSelect=overlay.querySelector('[data-role="chapter"]'),count=overlay.querySelector('[data-role="count"]'),printButton=overlay.querySelector('[data-action="print"]');
+        Array.from(new Set(items.filter(item=>item.category==="chapter").map(item=>item.chapter))).forEach(code=>{const option=document.createElement("option");option.value=code;option.textContent=code;chapterSelect.appendChild(option);});
+        function updateCount(){count.textContent=selected.size+" / "+items.length+" محدد";printButton.disabled=selected.size===0;printButton.classList.toggle("opacity-50",selected.size===0);printButton.classList.toggle("cursor-not-allowed",selected.size===0);}
+        function renderList(){
+          const term=search.value.trim().toLocaleLowerCase(),chapter=chapterSelect.value;list.replaceChildren();
+          const visible=items.filter(item=>(chapter==="ALL"||(chapter==="GENERAL"?item.category==="general":item.chapter===chapter))&&item.title.toLocaleLowerCase().includes(term));
+          if(!visible.length){const empty=document.createElement("p");empty.className="py-8 text-center text-sm font-bold text-slate-500";empty.textContent="لا توجد نتائج مطابقة.";list.appendChild(empty);return;}
+          visible.forEach(item=>{const label=document.createElement("label");label.className="flex items-start gap-3 rounded-xl border border-slate-200 dark:border-slate-700 p-3 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-800";const checkbox=document.createElement("input");checkbox.type="checkbox";checkbox.checked=selected.has(item.key);checkbox.className="mt-1 h-4 w-4 shrink-0 accent-current";checkbox.addEventListener("change",()=>{if(checkbox.checked)selected.add(item.key);else selected.delete(item.key);updateCount();});const wrap=document.createElement("span");wrap.className="min-w-0 flex-1";const title=document.createElement("span");title.className="block font-bold text-sm";title.textContent=item.title;const meta=document.createElement("span");meta.className="mt-1 block text-xs text-slate-500 dark:text-slate-400";meta.textContent=item.category==="general"?"اختصار عام":item.chapter;wrap.append(title,meta);label.append(checkbox,wrap);list.appendChild(label);});
+        }
+        search.addEventListener("input",renderList);chapterSelect.addEventListener("change",renderList);overlay.querySelectorAll('[data-action="close"]').forEach(button=>button.addEventListener("click",()=>overlay.remove()));overlay.addEventListener("click",event=>{if(event.target===overlay)overlay.remove();});
+        overlay.querySelector('[data-action="select-all"]').addEventListener("click",()=>{items.forEach(item=>selected.add(item.key));renderList();updateCount();});
+        overlay.querySelector('[data-action="clear"]').addEventListener("click",()=>{selected.clear();renderList();updateCount();});
+        printButton.addEventListener("click",()=>{const chosen=items.filter(item=>selected.has(item.key));if(!chosen.length)return;const general=chosen.filter(item=>item.category==="general").map(item=>item.html).join("");const chapters=chosen.filter(item=>item.category==="chapter").map(item=>item.html).join("");const markup=general&&chapters?general+'<div class="print-page-break"></div>'+chapters:(general||chapters);overlay.remove();printCurrentViewAsPDF(markup);});
+        renderList();updateCount();
+      }
+function printCurrentViewAsPDF(selectedShortcutMarkup = null) {
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
 
@@ -3925,6 +3966,10 @@ function normalizeMixedDirectionSubtree(root) {
           window.__spektrumPrintStatusListener = true;
         }
         const mode = currentViewMode;
+        if (mode === "shortcuts" && typeof selectedShortcutMarkup !== "string") {
+          openShortcutPrintSelection();
+          return;
+        }
         const isFullBookRequest = mode === "home" || (mode === "book" && isChapterIndexView);
         let printWindow = null;
         if (isFullBookRequest && "Notification" in window && Notification.permission === "default") {
@@ -3992,15 +4037,8 @@ function normalizeMixedDirectionSubtree(root) {
             printTitle += " – Dialoge";
             printMarkup = viewport.innerHTML;
           } else if (mode === "shortcuts") {
-            shortcutsChapterFilter = "ALL";
-            shortcutsTab = "general";
-            renderShortcutsView();
-            const generalShortcutsHTML = viewport.innerHTML;
-            shortcutsTab = "chapters";
-            renderShortcutsView();
-            const chapterShortcutsHTML = viewport.innerHTML;
             printTitle += " – Shortcuts";
-            printMarkup = generalShortcutsHTML + '<div class="print-page-break"></div>' + chapterShortcutsHTML;
+            printMarkup = selectedShortcutMarkup;
           } else {
             showToast("Bitte öffnen Sie zuerst Inhaltsverzeichnis, Redemittel, Dialoge oder Shortcuts.");
             return;

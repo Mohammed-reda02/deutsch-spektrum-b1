@@ -1,0 +1,12 @@
+{
+  "name": "deutsch-spektrum-b1",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=20.x"
+  },
+  "dependencies": {
+    "@vercel/og": "^0.8.5",
+    "react": "^18.3.1"
+  }
+}

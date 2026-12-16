@@ -391,6 +391,23 @@
             list.appendChild(item);
           });
           card.appendChild(list);
+          if (Array.isArray(entry.similarWords) && entry.similarWords.length) {
+            const similarSection = document.createElement("div");
+            similarSection.className = "mt-3";
+            const similarLabel = document.createElement("p");
+            similarLabel.className = "dictionary-example-label";
+            similarLabel.textContent = "Ähnliche Wörter • كلمات ألمانية مشابهة";
+            const similarTerms = document.createElement("div");
+            similarTerms.className = "dictionary-synonym-terms mt-1";
+            entry.similarWords.forEach((term) => {
+              const chip = document.createElement("span");
+              chip.className = "dictionary-synonym-chip";
+              chip.lang = "de"; chip.dir = "ltr"; chip.textContent = term;
+              similarTerms.appendChild(chip);
+            });
+            similarSection.append(similarLabel, similarTerms);
+            card.appendChild(similarSection);
+          }
           (entry.examples || []).forEach((example) => {
             const exampleBox = document.createElement("div");
             exampleBox.className = "dictionary-meaning-example dictionary-word-example";

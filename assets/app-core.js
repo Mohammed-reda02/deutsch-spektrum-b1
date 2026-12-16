@@ -2237,6 +2237,44 @@ function normalizeMixedDirectionSubtree(root) {
       `
             : "";
 
+        const chapterDictionary = (window.SPEKTRUM_DICTIONARY?.chapters || []).find((item) => item.id === ch.id);
+        const dictionaryHTML = chapterDictionary && chapterDictionary.words.length
+          ? `
+        <section class="chapter-dictionary-section book-page rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
+          <div class="chapter-dictionary-heading flex items-center justify-between gap-3 border-b pb-3">
+            <div class="flex items-center gap-2.5">
+              <span class="chapter-dictionary-icon w-8 h-8 rounded-xl flex items-center justify-center"><i class="fa-solid fa-book-atlas"></i></span>
+              <div>
+                <h3 class="font-extrabold text-base sm:text-lg">Wichtige Wörter mit mehreren Bedeutungen</h3>
+                <p class="chapter-dictionary-subtitle text-xs mt-0.5">Mehrere Bedeutungen • معاني متعددة</p>
+              </div>
+            </div>
+            <span class="chapter-dictionary-count text-xs font-bold px-2.5 py-1 rounded-full">${chapterDictionary.words.length} Wörter</span>
+          </div>
+          <div class="grid grid-cols-1 gap-3">
+            ${chapterDictionary.words.map((entry) => `
+              <article class="chapter-dictionary-word rounded-xl p-3.5 print-keep-together">
+                <h4 class="chapter-dictionary-term text-base font-extrabold" dir="ltr" lang="de">${entry.word}</h4>
+                <ol class="chapter-dictionary-meanings mt-2 space-y-2">
+                  ${entry.meanings.map((meaning, index) => `
+                    <li class="chapter-dictionary-meaning">
+                      <div class="flex items-start gap-2">
+                        <span class="chapter-dictionary-number">${index + 1}</span>
+                        <div class="min-w-0 flex-1">
+                          <p class="chapter-dictionary-de" dir="ltr" lang="de">${meaning.de}</p>
+                          <p class="chapter-dictionary-ar mt-0.5" dir="rtl" lang="ar">${meaning.ar}</p>
+                        </div>
+                      </div>
+                    </li>
+                  `).join("")}
+                </ol>
+              </article>
+            `).join("")}
+          </div>
+        </section>
+      `
+          : "";
+
         const idx = bookData.findIndex((c) => c.id === ch.id);
         const prevCh = idx > 0 ? bookData[idx - 1] : null;
         const nextCh = idx < bookData.length - 1 ? bookData[idx + 1] : null;
@@ -2276,6 +2314,7 @@ function normalizeMixedDirectionSubtree(root) {
           <div class="space-y-2">${rulesHTML}</div>
           ${dialoguesHTML}
           ${structuresHTML}
+          ${dictionaryHTML}
 
           <div class="no-print pt-4 flex flex-wrap items-center justify-between gap-3">
             ${

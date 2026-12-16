@@ -8,11 +8,11 @@ async function loadFonts() {
       headers: { "User-Agent": "Mozilla/5.0" }
     }).then((r) => { if (!r.ok) throw new Error("Font service unavailable"); return r.text(); });
     const faces = [...css.matchAll(/@font-face\s*\{([^}]+)\}/g)].map((m) => m[1]);
-    const findFace = (family, range) => faces.find((face) => face.includes("font-family: '" + family + "'") && (!range || face.includes(range)));
+    // Google Fonts may return a full font face without unicode-range declarations.
+    const findFace = (family) => faces.find((face) => face.includes("font-family: '" + family + "'"));
     const fontUrl = (face) => face?.match(/src:\s*url\((https:[^)]+)\)/)?.[1];
-    const cairoFace = findFace("Cairo", "U+0600");
-    const interFace = findFace("Inter", "U+0000");
-    const [cairoUrl, interUrl] = [fontUrl(cairoFace), fontUrl(interFace)];
+    const cairoUrl = fontUrl(findFace("Cairo"));
+    const interUrl = fontUrl(findFace("Inter"));
     if (!cairoUrl || !interUrl) throw new Error("Required fonts could not be resolved");
     const [cairo, inter] = await Promise.all([cairoUrl, interUrl].map((url) => fetch(url).then((r) => { if (!r.ok) throw new Error("Font download failed"); return r.arrayBuffer(); })));
     return [{ name: "Cairo", data: cairo, weight: 400, style: "normal" }, { name: "Inter", data: inter, weight: 400, style: "normal" }];

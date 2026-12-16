@@ -521,23 +521,33 @@
         return true;
       }
 
+      let profileMenuHome = null;
+      let profileMenuAnchor = null;
       window.toggleProfileMenu = function(event) {
         event?.stopPropagation();
         const menu = document.getElementById("profileDropdownMenu");
         const button = document.getElementById("userPhotoButton");
-        if (!menu) return;
-        const opening = menu.classList.contains("hidden");
-        menu.classList.toggle("hidden", !opening);
-        button?.setAttribute("aria-expanded", opening ? "true" : "false");
+        if (!menu || !button) return;
+        if (!menu.classList.contains("hidden")) { window.closeProfileMenu(); return; }
+        profileMenuHome = menu.parentElement; profileMenuAnchor = menu.nextSibling; document.body.appendChild(menu);
+        const rect = button.getBoundingClientRect();
+        menu.style.cssText = "position:fixed;z-index:2147483647;left:"+Math.max(8,Math.min(rect.left,window.innerWidth-Math.min(288,window.innerWidth-16)-8))+"px;top:"+Math.max(8,Math.min(rect.bottom+8,window.innerHeight-320))+"px;right:auto;bottom:auto";
+        menu.classList.remove("hidden"); button.setAttribute("aria-expanded","true");
       };
       window.closeProfileMenu = function() {
-        document.getElementById("profileDropdownMenu")?.classList.add("hidden");
-        document.getElementById("userPhotoButton")?.setAttribute("aria-expanded", "false");
+        const menu=document.getElementById("profileDropdownMenu"),button=document.getElementById("userPhotoButton");
+        if(menu){menu.classList.add("hidden");menu.removeAttribute("style");if(profileMenuHome)profileMenuHome.insertBefore(menu,profileMenuAnchor);}
+        button?.setAttribute("aria-expanded","false");
       };
-      document.addEventListener("click", (event) => {
-        const wrap = document.getElementById("userBox");
-        if (wrap && !wrap.contains(event.target)) window.closeProfileMenu();
-      });
+      document.addEventListener("click",event=>{const menu=document.getElementById("profileDropdownMenu"),button=document.getElementById("userPhotoButton");if(menu&&!menu.contains(event.target)&&button&&!button.contains(event.target))window.closeProfileMenu();});
+      window.showDeleteAccountConfirm=function(onConfirm){
+        let layer=document.getElementById("accountDeleteConfirmLayer");
+        if(!layer){layer=document.createElement("div");layer.id="accountDeleteConfirmLayer";layer.className="fixed inset-0 flex items-center justify-center p-4";layer.style.cssText="z-index:2147483647;background:rgba(2,6,23,.68);backdrop-filter:blur(5px);animation:accountConfirmFade .16s ease-out";
+          layer.innerHTML='<section role="alertdialog" aria-modal="true" style="width:min(440px,100%);background:var(--bg-card,#fff);color:var(--text-main,#0f172a);border:1px solid var(--border-color,#cbd5e1);border-radius:20px;padding:24px;box-shadow:0 24px 80px rgba(0,0,0,.35);animation:accountConfirmPop .2s cubic-bezier(.2,.8,.2,1)"><div style="font-size:28px;color:#dc2626;text-align:center"><i class="fa-solid fa-triangle-exclamation"></i></div><h2 style="font-size:18px;font-weight:900;text-align:center;margin:10px 0">هل تريد حذف الحساب بالكامل من الموقع؟</h2><p style="font-size:14px;line-height:1.8;text-align:center;margin-bottom:20px">سيتم حذف بياناتك بالكامل وتقدمك وبيانات المزامنة السحابية، ولا يمكن استرجاعها مرة أخرى.</p><div style="display:flex;gap:10px"><button type="button" data-cancel style="flex:1;padding:11px;border-radius:12px;background:#64748b;color:white;font-weight:800">إلغاء</button><button type="button" data-confirm style="flex:1;padding:11px;border-radius:12px;background:#dc2626;color:white;font-weight:900">نعم، احذف الحساب</button></div></section>';
+          document.body.appendChild(layer);layer.querySelector("[data-cancel]").onclick=()=>layer.remove();}
+        const b=layer.querySelector("[data-confirm]");b.disabled=false;b.textContent="نعم، احذف الحساب";b.onclick=async()=>{b.disabled=true;b.textContent="جارٍ حذف الحساب والبيانات...";try{await onConfirm();layer.remove();}catch(e){b.disabled=false;b.textContent="إعادة المحاولة";if(window.showToast)window.showToast(e?.message||"تعذر حذف الحساب.");}};
+      };
+      const accountConfirmStyle=document.createElement("style");accountConfirmStyle.textContent="@keyframes accountConfirmFade{from{opacity:0}to{opacity:1}}@keyframes accountConfirmPop{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}";document.head.appendChild(accountConfirmStyle);
       let accountHoldTimer = null;
       let accountHoldButton = null;
       let accountHoldAction = null;
@@ -563,8 +573,14 @@
           const icon = target.querySelector("i");
           if (icon) icon.className = "fa-solid fa-circle-notch fa-spin w-5 text-center";
           try {
-            if (selectedAction === "delete") await window.CLOUD_SYNC?.deleteAccount();
-            else {
+            if (selectedAction === "delete") {
+              window.closeProfileMenu();
+              window.showDeleteAccountConfirm(async () => { await window.CLOUD_SYNC?.deleteAccount(); });
+              if (label) label.textContent = oldLabel;
+              if (icon) icon.className = "fa-solid fa-user-xmark w-5 text-center";
+              target.classList.remove("is-busy");
+              return;
+            } else {
               const ok = await window.CLOUD_SYNC?.logout();
               if (!ok) throw new Error("تعذر تسجيل الخروج. راجع حالة المزامنة وحاول مرة أخرى.");
             }

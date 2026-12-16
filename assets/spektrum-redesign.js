@@ -379,7 +379,7 @@
       closeMenus();
     }, buildExamIndex, "desktopExams"));
     nav.appendChild(navButton("Shortcuts", "fa-bolt", () => go("shortcuts")));
-    nav.appendChild(navButton("Wörterbuch", "fa-book-atlas", () => openDictionaryPage()));
+    nav.appendChild(navButton("Wörterbuch", "fa-book-atlas", () => go("dictionary")));
     nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));
     nav.appendChild(navButton("Redemittel", "fa-comments", () => go("appendix")));
     nav.appendChild(navButton("Fortschritt", "fa-chart-line", () => go("progress")));

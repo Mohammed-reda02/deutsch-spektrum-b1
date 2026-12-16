@@ -1065,11 +1065,11 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 
 /* Dialogue speaker rows: keep the speaker label in its own fixed column. */
 .dialogue-speaker-row {
-  direction: ltr;
+  direction: inherit;
   unicode-bidi: isolate;
-  text-align: left;
+  text-align: start;
   display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
+  grid-template-columns: 6.5rem minmax(0, 1fr);
   align-items: start;
   column-gap: .65rem;
   padding: .35rem 0;
@@ -1112,7 +1112,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 }
 @media (max-width: 480px) {
    .dialogue-speaker-row {
-    grid-template-columns: max-content minmax(0, 1fr);
+    grid-template-columns: 5.5rem minmax(0, 1fr);
     column-gap: .45rem;
   }
 }

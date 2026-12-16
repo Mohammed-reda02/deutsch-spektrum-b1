@@ -28,6 +28,7 @@
 
   function updateToolbar() {
     if (!toolbar) return;
+    for (const card of [...selected]) if (!card.isConnected) selected.delete(card);
     const count = selected.size;
     toolbar.querySelector(".share-image-selection-count").textContent = count + " محدد";
     toolbar.querySelector(".share-image-batch").disabled = count === 0;
@@ -75,7 +76,7 @@
       });
       if (!response.ok) {
         const message = await response.text().catch(() => "");
-        throw new Error(message || "تعذر إنشاء الصورة");
+        throw new Error(response.status === 413 ? "قلّل عدد العناصر أو حجم النصوص المحددة، ثم حاول مرة أخرى." : (message || "تعذر إنشاء الصورة"));
       }
       const blob = await response.blob();
       const file = new File([blob], "spektrum-deutsch-share.png", { type: "image/png" });
@@ -95,7 +96,7 @@
       updateToolbar();
     } catch (error) {
       console.error("Image sharing failed:", error);
-      alert("تعذر تجهيز الصورة الآن. حاول مرة أخرى بعد قليل.");
+      alert(error.message || "تعذر تجهيز الصورة الآن. حاول مرة أخرى بعد قليل.");
     } finally {
       buttons.forEach((button) => { button.disabled = false; if (button.dataset.oldText) { button.innerText = button.dataset.oldText; delete button.dataset.oldText; } });
     }

@@ -27,6 +27,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Ich möchte Ihnen meine neue Kollegin vorstellen.",
               "exampleAr": "أود أن أعرّفكم بزميلتي الجديدة."
             }
+          ],
+          "similarWords": [
+            "präsentieren",
+            "darstellen",
+            "bekannt machen",
+            "sich präsentieren"
           ]
         },
         {
@@ -50,6 +56,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Die Journalistin führt ein Interview mit dem Bürgermeister.",
               "exampleAr": "تجري الصحفية مقابلة مع رئيس البلدية."
             }
+          ],
+          "similarWords": [
+            "leiten",
+            "anführen",
+            "steuern",
+            "begleiten"
           ]
         },
         {
@@ -73,6 +85,58 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Ich treffe mich morgen mit Anna im Café.",
               "exampleAr": "سألتقي بآنا غدًا في المقهى."
             }
+          ],
+          "similarWords": [
+            "begegnen",
+            "sich verabreden",
+            "zusammentreffen",
+            "erwischen"
+          ]
+        },
+        {
+          "word": "machen",
+          "meanings": [
+            {
+              "de": "eine Tätigkeit ausführen",
+              "ar": "يقوم بنشاط أو عمل",
+              "exampleDe": "Heute mache ich Sport.",
+              "exampleAr": "أمارس الرياضة اليوم."
+            },
+            {
+              "de": "etwas herstellen oder vorbereiten",
+              "ar": "يصنع أو يُحضّر شيئًا",
+              "exampleDe": "Meine Mutter macht einen Kuchen.",
+              "exampleAr": "تحضّر أمي كعكة."
+            }
+          ],
+          "similarWords": [
+            "tun",
+            "ausführen",
+            "erledigen",
+            "herstellen"
+          ]
+        },
+        {
+          "word": "haben",
+          "meanings": [
+            {
+              "de": "etwas besitzen",
+              "ar": "يمتلك شيئًا",
+              "exampleDe": "Ich habe ein Fahrrad.",
+              "exampleAr": "أمتلك دراجة."
+            },
+            {
+              "de": "Zeit, einen Termin oder eine Verpflichtung haben",
+              "ar": "يكون لديه وقت أو موعد أو التزام",
+              "exampleDe": "Morgen habe ich einen Termin beim Arzt.",
+              "exampleAr": "لدي موعد عند الطبيب غدًا."
+            }
+          ],
+          "similarWords": [
+            "besitzen",
+            "verfügen über",
+            "aufweisen",
+            "innehaben"
           ]
         }
       ],
@@ -121,6 +185,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Er gilt als einer der besten Ärzte der Stadt.",
               "exampleAr": "يُعتبر واحدًا من أفضل أطباء المدينة."
             }
+          ],
+          "similarWords": [
+            "gültig sein",
+            "zutreffen",
+            "zählen",
+            "anerkannt sein"
           ]
         },
         {
@@ -144,6 +214,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Die Stadt liegt im Norden des Landes.",
               "exampleAr": "تقع المدينة في شمال البلاد."
             }
+          ],
+          "similarWords": [
+            "sich befinden",
+            "ruhen",
+            "lagern",
+            "sich erstrecken"
           ]
         },
         {
@@ -161,6 +237,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Das Hotel bietet seinen Gästen kostenloses WLAN.",
               "exampleAr": "يوفر الفندق لضيوفه إنترنت لاسلكيًا مجانيًا."
             }
+          ],
+          "similarWords": [
+            "anbieten",
+            "offerieren",
+            "ermöglichen",
+            "zur Verfügung stellen"
           ]
         }
       ],
@@ -201,6 +283,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Wir bestellen zwei Kaffees und eine Suppe.",
               "exampleAr": "نطلب فنجانَي قهوة وحساءً."
             }
+          ],
+          "similarWords": [
+            "ordern",
+            "reservieren",
+            "anfordern",
+            "beauftragen"
           ]
         },
         {
@@ -218,6 +306,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Das Ticket kostet fünfunddreißig Euro.",
               "exampleAr": "سعر التذكرة خمسة وثلاثون يورو."
             }
+          ],
+          "similarWords": [
+            "einen Preis haben",
+            "betragen",
+            "probieren",
+            "kosten"
           ]
         },
         {
@@ -235,6 +329,35 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Der Tee schmeckt bitter.",
               "exampleAr": "مذاق الشاي مُرّ."
             }
+          ],
+          "similarWords": [
+            "munden",
+            "einen Geschmack haben",
+            "nach etwas schmecken",
+            "gefallen"
+          ]
+        },
+        {
+          "word": "anbieten",
+          "meanings": [
+            {
+              "de": "jemandem etwas geben oder vorschlagen",
+              "ar": "يعرض على شخص شيئًا أو يقترحه",
+              "exampleDe": "Der Arzt bietet mir eine andere Behandlung an.",
+              "exampleAr": "يعرض عليّ الطبيب علاجًا آخر."
+            },
+            {
+              "de": "eine Ware zum Verkauf bereitstellen",
+              "ar": "يطرح سلعة للبيع",
+              "exampleDe": "Der Laden bietet frisches Brot an.",
+              "exampleAr": "يعرض المتجر خبزًا طازجًا للبيع."
+            }
+          ],
+          "similarWords": [
+            "offerieren",
+            "vorschlagen",
+            "bereitstellen",
+            "zur Verfügung stellen"
           ]
         }
       ],
@@ -283,6 +406,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Kannst du deiner Schwester Grüße von mir ausrichten?",
               "exampleAr": "هل يمكنك نقل تحياتي إلى أختك؟"
             }
+          ],
+          "similarWords": [
+            "organisieren",
+            "veranstalten",
+            "durchführen",
+            "übermitteln"
           ]
         },
         {
@@ -306,6 +435,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Einen Moment bitte, ich verbinde Sie mit der Personalabteilung.",
               "exampleAr": "لحظة من فضلك، سأوصلك بقسم الموارد البشرية."
             }
+          ],
+          "similarWords": [
+            "verknüpfen",
+            "koppeln",
+            "zusammenführen",
+            "anschließen"
           ]
         },
         {
@@ -323,6 +458,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Wir verschieben das Treffen auf nächste Woche.",
               "exampleAr": "نؤجل اللقاء إلى الأسبوع القادم."
             }
+          ],
+          "similarWords": [
+            "verlegen",
+            "aufschieben",
+            "vertagen",
+            "verlagern"
           ]
         }
       ],
@@ -363,6 +504,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Sie nimmt im Oktober ihr Studium an der Universität auf.",
               "exampleAr": "تبدأ دراستها الجامعية في أكتوبر."
             }
+          ],
+          "similarWords": [
+            "erfassen",
+            "registrieren",
+            "annehmen",
+            "beginnen"
           ]
         },
         {
@@ -386,6 +533,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Er hat seine Ausbildung erfolgreich abgeschlossen.",
               "exampleAr": "أنهى تدريبه بنجاح."
             }
+          ],
+          "similarWords": [
+            "beenden",
+            "fertigstellen",
+            "vollenden",
+            "zu Ende bringen"
           ]
         },
         {
@@ -409,6 +562,58 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Sie hat die Prüfung beim ersten Versuch bestanden.",
               "exampleAr": "اجتازت الامتحان من المحاولة الأولى."
             }
+          ],
+          "similarWords": [
+            "existieren",
+            "erfolgreich sein",
+            "sich zusammensetzen",
+            "absolvieren"
+          ]
+        },
+        {
+          "word": "einstellen",
+          "meanings": [
+            {
+              "de": "eine Person beschäftigen oder anstellen",
+              "ar": "يوظف شخصًا",
+              "exampleDe": "Die Firma stellt neue Mitarbeiter ein.",
+              "exampleAr": "توظف الشركة موظفين جددًا."
+            },
+            {
+              "de": "ein Gerät oder eine Funktion regulieren",
+              "ar": "يضبط جهازًا أو وظيفة",
+              "exampleDe": "Ich stelle die Heizung auf zwanzig Grad ein.",
+              "exampleAr": "أضبط التدفئة على عشرين درجة."
+            }
+          ],
+          "similarWords": [
+            "anstellen",
+            "beschäftigen",
+            "regulieren",
+            "justieren"
+          ]
+        },
+        {
+          "word": "sich bewerben",
+          "meanings": [
+            {
+              "de": "um eine Arbeitsstelle bitten",
+              "ar": "يتقدم لوظيفة",
+              "exampleDe": "Ich bewerbe mich um eine Stelle als Verkäufer.",
+              "exampleAr": "أتقدم لوظيفة بائع."
+            },
+            {
+              "de": "sich um einen Studien- oder Ausbildungsplatz bemühen",
+              "ar": "يتقدم لمقعد دراسي أو تدريبي",
+              "exampleDe": "Sie bewirbt sich um einen Studienplatz in Kairo.",
+              "exampleAr": "تتقدم للحصول على مقعد دراسي في القاهرة."
+            }
+          ],
+          "similarWords": [
+            "sich um eine Stelle bemühen",
+            "eine Bewerbung einreichen",
+            "kandidieren",
+            "sich vorstellen"
           ]
         }
       ],
@@ -457,6 +662,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Die Wirkung des Medikaments hält mehrere Stunden an.",
               "exampleAr": "يستمر مفعول الدواء عدة ساعات."
             }
+          ],
+          "similarWords": [
+            "festhalten",
+            "bewahren",
+            "stoppen",
+            "andauern"
           ]
         },
         {
@@ -480,6 +691,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Die Frau steht an der Bushaltestelle.",
               "exampleAr": "تقف المرأة عند محطة الحافلات."
             }
+          ],
+          "similarWords": [
+            "sich befinden",
+            "aufrecht sein",
+            "stillstehen",
+            "geschrieben sein"
           ]
         },
         {
@@ -503,6 +720,58 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Die Schuhe passen mir perfekt.",
               "exampleAr": "الحذاء مناسب لمقاسي تمامًا."
             }
+          ],
+          "similarWords": [
+            "geeignet sein",
+            "entsprechen",
+            "harmonieren",
+            "stimmen"
+          ]
+        },
+        {
+          "word": "fühlen",
+          "meanings": [
+            {
+              "de": "eine körperliche Empfindung wahrnehmen",
+              "ar": "يشعر بإحساس جسدي",
+              "exampleDe": "Ich fühle einen Schmerz im Rücken.",
+              "exampleAr": "أشعر بألم في ظهري."
+            },
+            {
+              "de": "einen emotionalen Zustand erleben",
+              "ar": "يشعر بحالة عاطفية أو نفسية",
+              "exampleDe": "Heute fühle ich mich glücklich.",
+              "exampleAr": "أشعر بالسعادة اليوم."
+            }
+          ],
+          "similarWords": [
+            "empfinden",
+            "spüren",
+            "wahrnehmen",
+            "fühlen"
+          ]
+        },
+        {
+          "word": "schenken",
+          "meanings": [
+            {
+              "de": "jemandem ein Geschenk geben",
+              "ar": "يهدي شخصًا هدية",
+              "exampleDe": "Ich schenke meiner Mutter Blumen.",
+              "exampleAr": "أهدي أمي زهورًا."
+            },
+            {
+              "de": "jemandem Zeit oder Aufmerksamkeit geben",
+              "ar": "يمنح شخصًا وقتًا أو اهتمامًا",
+              "exampleDe": "Ich schenke meinen Kindern jeden Abend Zeit.",
+              "exampleAr": "أمنح أطفالي وقتًا كل مساء."
+            }
+          ],
+          "similarWords": [
+            "verschenken",
+            "überreichen",
+            "spendieren",
+            "widmen"
           ]
         }
       ],
@@ -551,6 +820,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Der Flug fällt wegen des starken Nebels aus.",
               "exampleAr": "أُلغيت الرحلة بسبب الضباب الكثيف."
             }
+          ],
+          "similarWords": [
+            "entfallen",
+            "abgesagt werden",
+            "nicht stattfinden",
+            "versagen"
           ]
         },
         {
@@ -574,6 +849,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Ich übernehme die Verantwortung für diesen Fehler.",
               "exampleAr": "أتحمل مسؤولية هذا الخطأ."
             }
+          ],
+          "similarWords": [
+            "annehmen",
+            "verantworten",
+            "fortführen",
+            "sich kümmern um"
           ]
         },
         {
@@ -597,6 +878,58 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Dein Name steht auf dem Anmeldeformular.",
               "exampleAr": "اسمك مكتوب في استمارة التسجيل."
             }
+          ],
+          "similarWords": [
+            "sich befinden",
+            "aufrecht sein",
+            "stillstehen",
+            "geschrieben sein"
+          ]
+        },
+        {
+          "word": "sprechen",
+          "meanings": [
+            {
+              "de": "eine Sprache benutzen",
+              "ar": "يتحدث بلغة معينة",
+              "exampleDe": "Sie spricht sehr gut Deutsch.",
+              "exampleAr": "تتحدث الألمانية جيدًا جدًا."
+            },
+            {
+              "de": "mit jemandem ein Gespräch führen oder ein Thema besprechen",
+              "ar": "يتحدث مع شخص أو يناقش موضوعًا",
+              "exampleDe": "Wir sprechen heute über unsere Reisepläne.",
+              "exampleAr": "نتحدث اليوم عن خطط سفرنا."
+            }
+          ],
+          "similarWords": [
+            "reden",
+            "sich unterhalten",
+            "sich äußern",
+            "erzählen"
+          ]
+        },
+        {
+          "word": "reisen",
+          "meanings": [
+            {
+              "de": "an einen anderen Ort fahren",
+              "ar": "يسافر إلى مكان آخر",
+              "exampleDe": "Nächsten Sommer reisen wir nach Spanien.",
+              "exampleAr": "نسافر إلى إسبانيا في الصيف القادم."
+            },
+            {
+              "de": "unterwegs sein und verschiedene Orte besuchen",
+              "ar": "يتنقل ويزور أماكن مختلفة",
+              "exampleDe": "Auf der Reise besuchen wir viele kleine Dörfer.",
+              "exampleAr": "نزور قرى صغيرة كثيرة أثناء الرحلة."
+            }
+          ],
+          "similarWords": [
+            "verreisen",
+            "unterwegs sein",
+            "fahren",
+            "eine Reise unternehmen"
           ]
         }
       ],
@@ -637,6 +970,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Die Preise für Lebensmittel steigen weiter.",
               "exampleAr": "تواصل أسعار المواد الغذائية الارتفاع."
             }
+          ],
+          "similarWords": [
+            "zunehmen",
+            "ansteigen",
+            "klettern",
+            "einsteigen"
           ]
         },
         {
@@ -660,6 +999,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Er führt ein Team von zehn Mitarbeitern.",
               "exampleAr": "يدير فريقًا من عشرة موظفين."
             }
+          ],
+          "similarWords": [
+            "leiten",
+            "anführen",
+            "steuern",
+            "begleiten"
           ]
         },
         {
@@ -677,6 +1022,58 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Die Zahl der Arbeitslosen sinkt langsam.",
               "exampleAr": "ينخفض عدد العاطلين عن العمل ببطء."
             }
+          ],
+          "similarWords": [
+            "abnehmen",
+            "fallen",
+            "zurückgehen",
+            "absinken"
+          ]
+        },
+        {
+          "word": "berichten",
+          "meanings": [
+            {
+              "de": "Informationen erzählen oder mitteilen",
+              "ar": "يروي أو ينقل معلومات",
+              "exampleDe": "Der Reporter berichtet live über das Ereignis.",
+              "exampleAr": "ينقل المراسل تفاصيل الحدث مباشرةً."
+            },
+            {
+              "de": "einen Bericht verfassen",
+              "ar": "يكتب تقريرًا",
+              "exampleDe": "Sie berichtet in ihrem Blog über die Reise.",
+              "exampleAr": "تكتب تقريرًا عن الرحلة في مدونتها."
+            }
+          ],
+          "similarWords": [
+            "mitteilen",
+            "erzählen",
+            "informieren",
+            "schildern"
+          ]
+        },
+        {
+          "word": "laufen",
+          "meanings": [
+            {
+              "de": "zu Fuß gehen oder rennen",
+              "ar": "يمشي أو يجري",
+              "exampleDe": "Ich laufe jeden Morgen im Park.",
+              "exampleAr": "أجري في الحديقة كل صباح."
+            },
+            {
+              "de": "funktionieren (z. B. ein Gerät)",
+              "ar": "يعمل أو يشتغل (مثل جهاز)",
+              "exampleDe": "Die Waschmaschine läuft wieder.",
+              "exampleAr": "تعمل الغسالة مجددًا."
+            }
+          ],
+          "similarWords": [
+            "rennen",
+            "gehen",
+            "funktionieren",
+            "ablaufen"
           ]
         }
       ],
@@ -717,6 +1114,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Kannst du diese Maschine sicher bedienen?",
               "exampleAr": "هل تستطيع تشغيل هذه الآلة بأمان؟"
             }
+          ],
+          "similarWords": [
+            "benutzen",
+            "steuern",
+            "betreuen",
+            "servieren"
           ]
         },
         {
@@ -740,6 +1143,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Das Unternehmen entwickelt ein neues medizinisches Gerät.",
               "exampleAr": "تطور الشركة جهازًا طبيًا جديدًا."
             }
+          ],
+          "similarWords": [
+            "entwerfen",
+            "gestalten",
+            "hervorbringen",
+            "sich entfalten"
           ]
         },
         {
@@ -757,6 +1166,35 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Die Firma stellt Möbel aus Holz her.",
               "exampleAr": "تصنع الشركة أثاثًا من الخشب."
             }
+          ],
+          "similarWords": [
+            "produzieren",
+            "fertigen",
+            "erzeugen",
+            "anfertigen"
+          ]
+        },
+        {
+          "word": "aufgeben",
+          "meanings": [
+            {
+              "de": "eine Aufgabe oder Hausaufgabe geben",
+              "ar": "يعطي مهمة أو واجبًا",
+              "exampleDe": "Der Lehrer gibt uns eine Hausaufgabe auf.",
+              "exampleAr": "يعطينا المعلم واجبًا منزليًا."
+            },
+            {
+              "de": "mit einem Versuch aufhören",
+              "ar": "يستسلم ويتوقف عن المحاولة",
+              "exampleDe": "Gib nicht auf, du schaffst das!",
+              "exampleAr": "لا تستسلم، ستنجح في ذلك!"
+            }
+          ],
+          "similarWords": [
+            "abbrechen",
+            "verzichten",
+            "kapitulieren",
+            "erteilen"
           ]
         }
       ],
@@ -797,6 +1235,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Die Ärztin behandelt den Patienten wegen einer Infektion.",
               "exampleAr": "تعالج الطبيبة المريض بسبب عدوى."
             }
+          ],
+          "similarWords": [
+            "therapieren",
+            "versorgen",
+            "erörtern",
+            "umgehen mit"
           ]
         },
         {
@@ -814,6 +1258,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Der Arzt verschreibt ihr ein Antibiotikum.",
               "exampleAr": "يصف لها الطبيب مضادًا حيويًا."
             }
+          ],
+          "similarWords": [
+            "verordnen",
+            "auf Rezept geben",
+            "aufschreiben",
+            "sich verschreiben"
           ]
         },
         {
@@ -831,6 +1281,58 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Die Hausärztin überweist den Patienten an einen Kardiologen.",
               "exampleAr": "تحوّل طبيبة الأسرة المريض إلى طبيب قلب."
             }
+          ],
+          "similarWords": [
+            "transferieren",
+            "weiterleiten",
+            "übermitteln",
+            "an einen Facharzt schicken"
+          ]
+        },
+        {
+          "word": "sich fühlen",
+          "meanings": [
+            {
+              "de": "einen körperlichen Zustand erleben",
+              "ar": "يشعر بحالة جسدية",
+              "exampleDe": "Nach dem Sport fühle ich mich müde.",
+              "exampleAr": "أشعر بالتعب بعد الرياضة."
+            },
+            {
+              "de": "eine emotionale Stimmung erleben",
+              "ar": "يشعر بحالة نفسية أو عاطفية",
+              "exampleDe": "Nach dem Gespräch fühle ich mich erleichtert.",
+              "exampleAr": "أشعر بالارتياح بعد المحادثة."
+            }
+          ],
+          "similarWords": [
+            "empfinden",
+            "spüren",
+            "sich erleben",
+            "sich befinden"
+          ]
+        },
+        {
+          "word": "bewegen",
+          "meanings": [
+            {
+              "de": "den Körper oder einen Körperteil bewegen",
+              "ar": "يحرك الجسم أو جزءًا منه",
+              "exampleDe": "Ich bewege meine Arme langsam.",
+              "exampleAr": "أحرك ذراعيّ ببطء."
+            },
+            {
+              "de": "jemanden emotional beeinflussen",
+              "ar": "يؤثر في شخص عاطفيًا",
+              "exampleDe": "Der Film hat mich tief bewegt.",
+              "exampleAr": "أثر الفيلم فيّ بشدة."
+            }
+          ],
+          "similarWords": [
+            "verschieben",
+            "verlagern",
+            "rühren",
+            "emotional berühren"
           ]
         }
       ],
@@ -879,6 +1381,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Wir ziehen im März nach Hamburg.",
               "exampleAr": "سننتقل إلى هامبورج في مارس."
             }
+          ],
+          "similarWords": [
+            "umziehen",
+            "schleppen",
+            "zerren",
+            "heranziehen"
           ]
         },
         {
@@ -896,6 +1404,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Wir ziehen nächste Woche in die neue Wohnung ein.",
               "exampleAr": "سننتقل إلى الشقة الجديدة الأسبوع القادم."
             }
+          ],
+          "similarWords": [
+            "eine Wohnung beziehen",
+            "umziehen",
+            "Geld kassieren",
+            "einnehmen"
           ]
         },
         {
@@ -919,6 +1433,58 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Das Kind liegt auf dem Sofa.",
               "exampleAr": "الطفل مستلقٍ على الأريكة."
             }
+          ],
+          "similarWords": [
+            "sich befinden",
+            "ruhen",
+            "lagern",
+            "sich erstrecken"
+          ]
+        },
+        {
+          "word": "stellen",
+          "meanings": [
+            {
+              "de": "etwas aufrecht an einen Ort setzen",
+              "ar": "يضع شيئًا في وضع قائم",
+              "exampleDe": "Ich stelle die Vase auf den Tisch.",
+              "exampleAr": "أضع المزهرية على الطاولة."
+            },
+            {
+              "de": "eine Frage stellen",
+              "ar": "يطرح سؤالًا",
+              "exampleDe": "Darf ich Ihnen eine Frage stellen?",
+              "exampleAr": "هل يمكنني أن أطرح عليك سؤالًا؟"
+            }
+          ],
+          "similarWords": [
+            "aufstellen",
+            "platzieren",
+            "positionieren",
+            "abstellen"
+          ]
+        },
+        {
+          "word": "hängen",
+          "meanings": [
+            {
+              "de": "etwas an etwas befestigen",
+              "ar": "يعلّق شيئًا بشيء",
+              "exampleDe": "Ich hänge das Bild an die Wand.",
+              "exampleAr": "أعلّق الصورة على الحائط."
+            },
+            {
+              "de": "an einer Stelle frei herunterhängen",
+              "ar": "يتدلى من مكان",
+              "exampleDe": "Die Lampe hängt über dem Esstisch.",
+              "exampleAr": "يتدلى المصباح فوق طاولة الطعام."
+            }
+          ],
+          "similarWords": [
+            "aufhängen",
+            "befestigen",
+            "baumeln",
+            "herunterhängen"
           ]
         }
       ],
@@ -953,6 +1519,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Die Konferenz findet nächste Woche statt.",
               "exampleAr": "يُعقد المؤتمر الأسبوع القادم."
             }
+          ],
+          "similarWords": [
+            "geschehen",
+            "sich ereignen",
+            "veranstaltet werden",
+            "sich abspielen"
           ]
         },
         {
@@ -976,6 +1548,12 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Gib mir bitte den Schlüssel.",
               "exampleAr": "من فضلك أعطني المفتاح."
             }
+          ],
+          "similarWords": [
+            "überreichen",
+            "aushändigen",
+            "anbieten",
+            "veranstalten"
           ]
         },
         {
@@ -993,6 +1571,35 @@ window.SPEKTRUM_DICTIONARY = {
               "exampleDe": "Die Konzertkarten sind schon ausverkauft.",
               "exampleAr": "نفدت تذاكر الحفل بالفعل."
             }
+          ],
+          "similarWords": [
+            "vergriffen",
+            "restlos verkauft",
+            "nicht mehr erhältlich",
+            "ausgebucht"
+          ]
+        },
+        {
+          "word": "auswählen",
+          "meanings": [
+            {
+              "de": "eine Sache aus mehreren nehmen",
+              "ar": "يختار شيئًا من بين عدة أشياء",
+              "exampleDe": "Ich wähle ein blaues Hemd aus.",
+              "exampleAr": "أختار قميصًا أزرق."
+            },
+            {
+              "de": "eine Entscheidung zwischen Möglichkeiten treffen",
+              "ar": "يتخذ اختيارًا بين بدائل",
+              "exampleDe": "Wir wählen zwischen zwei Angeboten aus.",
+              "exampleAr": "نختار بين عرضين."
+            }
+          ],
+          "similarWords": [
+            "aussuchen",
+            "wählen",
+            "selektieren",
+            "bestimmen"
           ]
         }
       ],

@@ -49,6 +49,7 @@
       group?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow")
         .forEach((control) => control.setAttribute("aria-expanded", "false"));
     });
+    document.querySelectorAll(".dictionary-chapter-trigger").forEach((trigger) => trigger.setAttribute("aria-expanded", "false"));
     const mobile = $("redesignMobileMenu");
     const dockContent = $("dockContentBtn");
     if (mobile) mobile.classList.remove("menu-open");
@@ -189,7 +190,7 @@
 
     function positionSubmenu() {
       const bounds = row.getBoundingClientRect();
-      const width = Math.min(300, window.innerWidth - 32);
+      const width = Math.min(340, window.innerWidth - 32);
       const left = Math.max(16, Math.min(bounds.right + 10, window.innerWidth - width - 16));
       const availableHeight = Math.max(160, window.innerHeight - 32);
       const panelHeight = Math.min(submenu.scrollHeight || 0, availableHeight);
@@ -298,22 +299,71 @@
     allWordsButton.textContent = "كل الكلمات";
     allWordsButton.setAttribute("aria-pressed", String(selectedChapterId === "all"));
     allWordsButton.addEventListener("click", () => openDictionaryPage("all"));
-    const chapterSelect = document.createElement("select");
-    chapterSelect.className = "dictionary-chapter-select";
-    chapterSelect.setAttribute("aria-label", "اختيار درس لعرض كلماته");
-    const allOption = document.createElement("option");
-    allOption.value = "all";
-    allOption.textContent = "عرض كل الدروس";
-    chapterSelect.appendChild(allOption);
+    const selectedChapter = chapters.find((chapter) => String(chapter.id) === String(selectedChapterId));
+    const chapterTrigger = document.createElement("button");
+    chapterTrigger.type = "button";
+    chapterTrigger.className = "dictionary-chapter-trigger";
+    chapterTrigger.setAttribute("aria-label", "اختيار درس لعرض كلماته");
+    chapterTrigger.setAttribute("aria-haspopup", "menu");
+    chapterTrigger.setAttribute("aria-expanded", "false");
+    const triggerLabel = selectedChapter
+      ? String(selectedChapter.title || selectedChapter.code || selectedChapter.id)
+      : "اختيار الدرس";
+    chapterTrigger.innerHTML = '<span>' + triggerLabel + '</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i>';
+
+    const chapterMenu = document.createElement("div");
+    chapterMenu.className = "redesign-section-submenu dictionary-chapter-menu";
+    chapterMenu.hidden = true;
+    chapterMenu.setAttribute("role", "menu");
+    chapterMenu.setAttribute("aria-label", "دروس القاموس");
+
     chapters.forEach((chapter) => {
-      const option = document.createElement("option");
-      option.value = String(chapter.id);
-      option.textContent = String(chapter.title || chapter.code || chapter.id);
-      chapterSelect.appendChild(option);
+      const wordCount = Array.isArray(chapter.words) ? chapter.words.length : 0;
+      chapterMenu.appendChild(makeIndexButton(
+        String(chapter.title || chapter.code || chapter.id),
+        wordCount + " Wörter",
+        "fa-book-open",
+        () => {
+          chapterMenu.remove();
+          openDictionaryPage(String(chapter.id));
+        },
+        "dictionary-chapter-link"
+      ));
     });
-    chapterSelect.value = selectedChapterId;
-    chapterSelect.addEventListener("change", () => openDictionaryPage(chapterSelect.value));
-    filterBar.append(allWordsButton, chapterSelect);
+
+    chapterTrigger.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      if (chapterMenu.classList.contains("is-open")) {
+        closeMenus();
+        return;
+      }
+      closeMenus();
+      if (!chapterMenu.__redesignHomePlaceholder) {
+        chapterMenu.__redesignHomePlaceholder = document.createComment("dictionary-menu-home");
+        page.insertBefore(chapterMenu.__redesignHomePlaceholder, chapterMenu);
+      }
+      document.body.appendChild(chapterMenu);
+      chapterMenu.hidden = false;
+      const bounds = chapterTrigger.getBoundingClientRect();
+      const width = Math.min(360, window.innerWidth - 32);
+      const left = Math.max(16, Math.min(bounds.left, window.innerWidth - width - 16));
+      const availableHeight = Math.max(160, window.innerHeight - 32);
+      const panelHeight = Math.min(chapterMenu.scrollHeight || 0, availableHeight);
+      const top = Math.max(16, Math.min(bounds.bottom + 8, window.innerHeight - panelHeight - 16));
+      chapterMenu.style.setProperty("--submenu-left", left + "px");
+      chapterMenu.style.setProperty("--submenu-top", top + "px");
+      chapterMenu.style.setProperty("--submenu-width", width + "px");
+      chapterMenu.style.setProperty("--submenu-max-height", availableHeight + "px");
+      const triggerBounds = chapterTrigger.getBoundingClientRect();
+      chapterMenu.style.setProperty("--submenu-origin-x", Math.max(0, Math.min(width, triggerBounds.left + triggerBounds.width / 2 - left)) + "px");
+      chapterMenu.style.setProperty("--submenu-origin-y", "0px");
+      chapterTrigger.setAttribute("aria-expanded", "true");
+      requestAnimationFrame(() => chapterMenu.classList.add("is-open"));
+    });
+
+    filterBar.append(allWordsButton, chapterTrigger);
+    page.appendChild(chapterMenu);
     page.appendChild(filterBar);
     const visibleChapters = selectedChapterId === "all"
       ? chapters
@@ -850,7 +900,7 @@
     document.addEventListener("pointerdown", (event) => {
       const activePopup = document.querySelector(".redesign-section-submenu.is-open");
       if (!activePopup || activePopup.contains(event.target)) return;
-      if (event.target.closest(".redesign-section-main, .redesign-nav-arrow")) return;
+      if (event.target.closest(".redesign-section-main, .redesign-nav-arrow, .dictionary-chapter-trigger")) return;
       closeMenus();
     }, true);
     // Mobile navigation reuses the desktop sidebar drawer; no separate bottom dock.

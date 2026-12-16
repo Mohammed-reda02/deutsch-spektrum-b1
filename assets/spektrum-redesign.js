@@ -334,6 +334,23 @@
           grid.appendChild(card);
         });
         section.appendChild(grid);
+        const synonymGroups = chapter.synonymGroups || [];
+        if (synonymGroups.length) {
+          const synonymHeading = document.createElement("h3");
+          synonymHeading.className = "font-bold text-sm pt-2";
+          synonymHeading.textContent = "Synonyme & ähnliche Bedeutungen • كلمات مترادفة أو متقاربة";
+          section.appendChild(synonymHeading);
+          const synonymGrid = document.createElement("div");
+          synonymGrid.className = "grid grid-cols-1 sm:grid-cols-2 gap-3";
+          synonymGroups.forEach((group) => {
+            const card = document.createElement("article"); card.className = "dictionary-word-card rounded-xl p-3.5";
+            const terms = document.createElement("p"); terms.className = "dictionary-word-term font-extrabold text-base"; terms.lang = "de"; terms.dir = "ltr"; terms.textContent = (group.words || []).join(" • ");
+            const meaning = document.createElement("p"); meaning.className = "dictionary-meaning-de mt-2"; meaning.lang = "de"; meaning.dir = "ltr"; meaning.textContent = group.meaning || "";
+            const arabic = document.createElement("p"); arabic.className = "dictionary-meaning-ar mt-0.5"; arabic.lang = "ar"; arabic.dir = "rtl"; arabic.textContent = group.ar || "";
+            card.append(terms, meaning, arabic); synonymGrid.appendChild(card);
+          });
+          section.appendChild(synonymGrid);
+        }
         page.appendChild(section);
       });
     }

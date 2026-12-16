@@ -433,8 +433,8 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
       justify-content: center;
       text-align: center;
       color: #FFFFFF !important;
-      background-color: #5E1D24 !important;
-      background-image: linear-gradient(112deg, #5E1D24 0%, #3D4A3E 58%, #6B8E7B 100%) !important;
+      background-color: var(--sp-primary, #0B3D91) !important;
+      background-image: linear-gradient(112deg, var(--sp-primary, #0B3D91) 0%, var(--sp-secondary, #15803D) 58%, var(--sp-accent, #D97706) 100%) !important;
       break-before: page;
       page-break-before: always;
       break-after: page;
@@ -488,7 +488,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
     .print-book-cover-content { position:relative; z-index:1; width:100%; min-height:220mm; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:12mm; }
     .print-book-cover-mark { font-size:29pt; font-weight:900; letter-spacing:.025em; color:#fff!important; }
     .print-book-cover-mark span { color:var(--print-cover-light,#FFFFFF)!important; }
-    .print-book-cover-level { padding:5mm 17mm; border-radius:999px; background:var(--print-cover-light,#FFFFFF)!important; color:var(--print-cover-primary,#5E1D24)!important; font-size:27pt; font-weight:900; letter-spacing:.08em; }
+    .print-book-cover-level { padding:5mm 17mm; border-radius:999px; background:var(--print-cover-light,#FFFFFF)!important; color:var(--print-cover-primary,var(--sp-primary, #0B3D91))!important; font-size:27pt; font-weight:900; letter-spacing:.08em; }
     .print-book-cover-rule { width:58mm; height:2px; background:var(--print-cover-light,#FFFFFF); }
     .print-book-cover h1 { margin:0; color:#fff!important; font-size:23pt; font-weight:850; text-align:center; }
     .print-book-cover p { margin:0; color:var(--print-cover-light,#FFF1E8)!important; font-size:13pt; letter-spacing:.04em; }

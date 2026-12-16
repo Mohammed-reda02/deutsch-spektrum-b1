@@ -71,7 +71,7 @@
     <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261214-audit-v5-r1" />
       <link rel="stylesheet" href="assets/b1-theme.css?v=20261214-audit-v5-r1" />
       <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261212-audit-quiz-cascade-r1" />
-    <link rel="stylesheet" href="assets/navigation.css?v=20261216-dictionary-r5" />
+    <link rel="stylesheet" href="assets/navigation.css?v=20261216-unfold-fast-r1" />
   <style id="account-menu-styles">
     .profile-menu-enter{transform-origin:bottom left;animation:profileMenuIn .18s ease-out both}
     #profileDropdownMenu{left:calc(100% + .5rem);right:auto;bottom:0;top:auto;margin-top:0;width:min(18rem,calc(100vw - 1.5rem));max-height:calc(100vh - 2rem);overflow-y:auto}
@@ -204,8 +204,8 @@
                 <div id="syncStatus" class="text-[10px] text-slate-500 dark:text-slate-400 mt-2"></div>
               </div>
               <div class="py-1 border-b border-slate-100 dark:border-slate-700">
-                <button id="editModeBtn" type="button" style="display:none" onclick="toggleEditMode(); closeProfileMenu();" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-3 transition">
-                  <i class="fa-solid fa-pen-to-square text-amber-500 w-5 text-center"></i><span class="font-bold">التعديل المباشر (Live Edit)</span>
+                <button id="editModeBtn" type="button" style="display:none" onclick="closeProfileMenu(); A1_ADMIN_MENU.handlePenClick(event);" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-3 transition">
+                  <i class="fa-solid fa-pen text-amber-500 w-5 text-center"></i><span class="font-bold">Admin Page</span>
                 </button>
               </div>
               <div class="py-1">
@@ -1659,7 +1659,7 @@ Antwort: A"
 
     <!-- Visitor counter & Admin logic -->
     <script defer src="assets/visit-counter.js?v=20261216-navigation-r2"></script>
-    <script type="module" src="assets/firebase-init.js?v=20261216-mobile-firestore-lazy-r1"></script>
+    <script type="module" src="assets/firebase-init.js?v=20261216-account-confirm-r1"></script>
     <script defer src="assets/spektrum-redesign.js?v=20261216-navigation-r2"></script>
     <script defer src="assets/b1-motion-fixes.js?v=20261210-b1-motion-r1"></script>
     <script>

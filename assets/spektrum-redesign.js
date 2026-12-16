@@ -273,22 +273,20 @@
   function openDictionaryPage() {
     const viewport = $("contentViewport");
     if (!viewport) return;
-
     const chapters = window.SPEKTRUM_DICTIONARY?.chapters || [];
     const page = document.createElement("section");
     page.className = "dictionary-page space-y-5";
-
     const heading = document.createElement("header");
     heading.className = "dictionary-page-header rounded-2xl p-5 sm:p-6 shadow-sm";
     const eyebrow = document.createElement("span");
     eyebrow.className = "text-xs font-extrabold uppercase tracking-wider dictionary-eyebrow";
-    eyebrow.textContent = "Deutsch lernen • B1+";
+    eyebrow.textContent = "Deutsch lernen • " + (window.SPEKTRUM_DICTIONARY?.level || "Deutsch");
     const title = document.createElement("h1");
     title.className = "text-2xl font-extrabold mt-2";
     title.textContent = "Wörterbuch";
     const description = document.createElement("p");
     description.className = "text-sm mt-1 dictionary-description";
-    description.textContent = "Wichtige Wörter aus Grammatik, Dialogen und Redemitteln – nach Kapiteln geordnet. كل كلمة ومعانيها بالألماني وترجمتها بالعربي.";
+    description.textContent = "Mehrere Bedeutungen mit passenden Beispielen und ähnlichen Wörtern mit ihren Unterschieden. كل معنى بشرحه ومثاله، مع توضيح الفروق بين الكلمات المتقاربة.";
     heading.append(eyebrow, title, description);
     page.appendChild(heading);
 
@@ -298,77 +296,172 @@
       emptyState.textContent = "Für dieses Niveau wurden noch keine Wörter hinzugefügt.";
       page.appendChild(emptyState);
     } else {
-      chapters.forEach((chapter) => {
+      chapters.forEach((chapter, chapterIndex) => {
+        const source = typeof getChapters === "function" ? getChapters().find((item) => item.id === chapter.id) : null;
         const section = document.createElement("section");
         section.className = "dictionary-chapter-section rounded-2xl p-4 sm:p-5 space-y-3";
+        section.style.setProperty("--dictionary-chapter-index", String(chapterIndex % 4));
         const chapterTitle = document.createElement("h2");
         chapterTitle.className = "dictionary-chapter-title font-extrabold text-base sm:text-lg";
-        chapterTitle.textContent = chapter.title;
+        chapterTitle.textContent = chapter.title || (source && source.titleDe) || chapter.id.toUpperCase();
         section.appendChild(chapterTitle);
 
+        const wordsHeading = document.createElement("h3");
+        wordsHeading.className = "dictionary-section-label dictionary-section-label-meanings";
+        wordsHeading.textContent = "Mehrere Bedeutungen • معاني متعددة";
+        section.appendChild(wordsHeading);
         const grid = document.createElement("div");
         grid.className = "grid grid-cols-1 sm:grid-cols-2 gap-3";
-        chapter.words.forEach((entry) => {
+        (chapter.words || []).forEach((entry, wordIndex) => {
           const card = document.createElement("article");
           card.className = "dictionary-word-card rounded-xl p-3.5";
+          card.style.setProperty("--dictionary-word-index", String(wordIndex % 4));
           const word = document.createElement("h3");
           word.className = "dictionary-word-term font-extrabold text-base";
-          word.lang = "de";
-          word.dir = "ltr";
-          word.textContent = entry.word;
+          word.lang = "de"; word.dir = "ltr"; word.textContent = entry.word || "";
           card.appendChild(word);
-
           const list = document.createElement("ol");
           list.className = "dictionary-meanings-list mt-2 space-y-2";
-          entry.meanings.forEach((meaning, index) => {
+          (entry.meanings || []).forEach((meaning, index) => {
             const item = document.createElement("li");
             item.className = "dictionary-meaning-item";
             const german = document.createElement("p");
             german.className = "dictionary-meaning-de";
-            german.lang = "de";
-            german.dir = "ltr";
-            german.textContent = (index + 1) + ". " + meaning.de;
+            german.lang = "de"; german.dir = "ltr";
+            german.textContent = (index + 1) + ". " + (meaning.de || "");
             const arabic = document.createElement("p");
             arabic.className = "dictionary-meaning-ar mt-0.5";
-            arabic.lang = "ar";
-            arabic.dir = "rtl";
-            arabic.textContent = meaning.ar;
+            arabic.lang = "ar"; arabic.dir = "rtl";
+            arabic.textContent = meaning.ar || "";
             item.append(german, arabic);
+
+            const examples = [];
+            if (meaning.exampleDe || meaning.exampleAr) examples.push({ de: meaning.exampleDe || "", ar: meaning.exampleAr || "" });
+            if (meaning.example && (meaning.example.de || meaning.example.ar)) examples.push(meaning.example);
+            if (Array.isArray(meaning.examples)) examples.push(...meaning.examples);
+            examples.forEach((example) => {
+              const exampleBox = document.createElement("div");
+              exampleBox.className = "dictionary-meaning-example";
+              const exampleLabel = document.createElement("span");
+              exampleLabel.className = "dictionary-example-label";
+              exampleLabel.textContent = "Beispiel • مثال";
+              const exampleDe = document.createElement("p");
+              exampleDe.className = "dictionary-example-de";
+              exampleDe.lang = "de"; exampleDe.dir = "ltr";
+              exampleDe.textContent = example.de || "";
+              exampleBox.append(exampleLabel, exampleDe);
+              if (example.ar) {
+                const exampleAr = document.createElement("p");
+                exampleAr.className = "dictionary-example-ar";
+                exampleAr.lang = "ar"; exampleAr.dir = "rtl";
+                exampleAr.textContent = example.ar;
+                exampleBox.appendChild(exampleAr);
+              }
+              item.appendChild(exampleBox);
+            });
             list.appendChild(item);
           });
           card.appendChild(list);
-          (entry.examples || []).forEach((example) => { const de = document.createElement("p"); de.className = "dictionary-meaning-de text-xs mt-2"; de.lang = "de"; de.dir = "ltr"; de.textContent = example.de || ""; card.appendChild(de); if (example.ar) { const ar = document.createElement("p"); ar.className = "dictionary-meaning-ar text-xs mt-0.5"; ar.lang = "ar"; ar.dir = "rtl"; ar.textContent = example.ar; card.appendChild(ar); } });
+          (entry.examples || []).forEach((example) => {
+            const exampleBox = document.createElement("div");
+            exampleBox.className = "dictionary-meaning-example dictionary-word-example";
+            const label = document.createElement("span");
+            label.className = "dictionary-example-label";
+            label.textContent = "Weitere Beispiele • أمثلة إضافية";
+            const de = document.createElement("p");
+            de.className = "dictionary-example-de"; de.lang = "de"; de.dir = "ltr"; de.textContent = example.de || "";
+            exampleBox.append(label, de);
+            if (example.ar) {
+              const ar = document.createElement("p");
+              ar.className = "dictionary-example-ar"; ar.lang = "ar"; ar.dir = "rtl"; ar.textContent = example.ar;
+              exampleBox.appendChild(ar);
+            }
+            card.appendChild(exampleBox);
+          });
           grid.appendChild(card);
         });
         section.appendChild(grid);
-        const synonymGroups = chapter.synonymGroups || [];
-        if (synonymGroups.length) {
+
+        const groups = chapter.synonymGroups || [];
+        if (groups.length) {
           const synonymHeading = document.createElement("h3");
-          synonymHeading.className = "font-bold text-sm pt-2";
+          synonymHeading.className = "dictionary-section-label dictionary-section-label-synonyms";
           synonymHeading.textContent = "Synonyme & ähnliche Bedeutungen • كلمات مترادفة أو متقاربة";
           section.appendChild(synonymHeading);
           const synonymGrid = document.createElement("div");
           synonymGrid.className = "grid grid-cols-1 sm:grid-cols-2 gap-3";
-          synonymGroups.forEach((group) => {
-            const card = document.createElement("article"); card.className = "dictionary-word-card rounded-xl p-3.5";
-            const terms = document.createElement("p"); terms.className = "dictionary-word-term font-extrabold text-base"; terms.lang = "de"; terms.dir = "ltr"; terms.textContent = (group.words || []).join(" • ");
-            const meaning = document.createElement("p"); meaning.className = "dictionary-meaning-de mt-2"; meaning.lang = "de"; meaning.dir = "ltr"; meaning.textContent = group.meaning || "";
-            const arabic = document.createElement("p"); arabic.className = "dictionary-meaning-ar mt-0.5"; arabic.lang = "ar"; arabic.dir = "rtl"; arabic.textContent = group.ar || "";
-            card.append(terms, meaning, arabic); synonymGrid.appendChild(card);
+          groups.forEach((group, groupIndex) => {
+            const card = document.createElement("article");
+            card.className = "dictionary-synonym-card rounded-xl p-3.5";
+            card.style.setProperty("--dictionary-word-index", String(groupIndex % 4));
+            const terms = document.createElement("div");
+            terms.className = "dictionary-synonym-terms";
+            (group.words || []).forEach((term) => {
+              const chip = document.createElement("span");
+              chip.className = "dictionary-synonym-chip";
+              chip.lang = "de"; chip.dir = "ltr"; chip.textContent = term;
+              terms.appendChild(chip);
+            });
+            card.appendChild(terms);
+            if (group.meaning) {
+              const meaning = document.createElement("p");
+              meaning.className = "dictionary-meaning-de mt-2";
+              meaning.lang = "de"; meaning.dir = "ltr"; meaning.textContent = group.meaning;
+              card.appendChild(meaning);
+            }
+            if (group.ar) {
+              const arabic = document.createElement("p");
+              arabic.className = "dictionary-meaning-ar mt-0.5";
+              arabic.lang = "ar"; arabic.dir = "rtl"; arabic.textContent = group.ar;
+              card.appendChild(arabic);
+            }
+            const differences = group.differences || group.difference || group.distinctions;
+            const differenceItems = Array.isArray(differences) ? differences : differences ? [differences] : [];
+            if (differenceItems.length) {
+              const diffBox = document.createElement("div");
+              diffBox.className = "dictionary-synonym-differences";
+              const diffTitle = document.createElement("span");
+              diffTitle.className = "dictionary-difference-label";
+              diffTitle.textContent = "Unterschiede • الفروق";
+              diffBox.appendChild(diffTitle);
+              differenceItems.forEach((difference) => {
+                const row = document.createElement("p");
+                row.className = "dictionary-difference-text";
+                if (typeof difference === "string") row.textContent = difference;
+                else row.textContent = [difference.word || difference.term || "", difference.de || difference.difference || difference.meaning || "", difference.ar || ""].filter(Boolean).join(" — ");
+                diffBox.appendChild(row);
+              });
+              card.appendChild(diffBox);
+            }
+            (group.examples || []).forEach((example) => {
+              const exampleBox = document.createElement("div");
+              exampleBox.className = "dictionary-meaning-example";
+              const label = document.createElement("span");
+              label.className = "dictionary-example-label";
+              label.textContent = "Beispiel • مثال";
+              const de = document.createElement("p");
+              de.className = "dictionary-example-de"; de.lang = "de"; de.dir = "ltr"; de.textContent = example.de || "";
+              exampleBox.append(label, de);
+              if (example.ar) {
+                const ar = document.createElement("p");
+                ar.className = "dictionary-example-ar"; ar.lang = "ar"; ar.dir = "rtl"; ar.textContent = example.ar;
+                exampleBox.appendChild(ar);
+              }
+              card.appendChild(exampleBox);
+            });
+            synonymGrid.appendChild(card);
           });
           section.appendChild(synonymGrid);
         }
         page.appendChild(section);
       });
     }
-
     viewport.replaceChildren(page);
     closeMenus();
-    closeGuestSidebar();
+    if (typeof closeGuestSidebar === "function") closeGuestSidebar();
     const scroller = $("mainContentArea");
     if (scroller) scroller.scrollTop = 0;
   }
-
   window.openDictionaryPage = openDictionaryPage;
 
   function buildDesktopNav() {

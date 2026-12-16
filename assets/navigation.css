@@ -88,9 +88,9 @@
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  clip-path: inset(0 100% 100% 0 round 18px);
+  clip-path: inset(48% 48% 48% 48% round 18px);
   transform: scale(.96);
-  transform-origin: var(--submenu-origin-x, left) var(--submenu-origin-y, top);
+  transform-origin: var(--submenu-origin-x, 50%) var(--submenu-origin-y, 50%);
   transition: opacity .14s ease, clip-path .22s cubic-bezier(.2,.8,.2,1), transform .22s cubic-bezier(.2,.8,.2,1), visibility .14s ease;
 }
 

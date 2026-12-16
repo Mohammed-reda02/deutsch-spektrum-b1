@@ -1069,10 +1069,10 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   unicode-bidi: isolate;
   text-align: start;
   display: grid;
-  grid-template-columns: 6.5rem minmax(0, 1fr);
+  grid-template-columns: 3.75rem minmax(0, 1fr);
   align-items: start;
-  column-gap: .65rem;
-  padding: .35rem 0;
+  column-gap: .2rem;
+  padding: .12rem 0;
   min-width: 0;
 }
 .dialogue-speaker-label {
@@ -1126,10 +1126,6 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   #printContent .dialogue-speaker-color-6, #singleChapterPrintRoot .dialogue-speaker-color-6 { color: var(--dialogue-speaker-7, #c2410c) !important; }
   #printContent .dialogue-speaker-color-7, #singleChapterPrintRoot .dialogue-speaker-color-7 { color: var(--dialogue-speaker-8, #0369a1) !important; }
 @media print {
-  #printContent .dialogue-speaker-transcript > .dialogue-speaker-row,
-  #singleChapterPrintRoot .dialogue-speaker-transcript > .dialogue-speaker-row {
-    display: contents !important;
-  }
   #printContent .dialogue-speaker-label,
   #singleChapterPrintRoot .dialogue-speaker-label {
     direction: ltr;
@@ -1143,8 +1139,10 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   }
 
    .dialogue-speaker-row {
-    grid-template-columns: max-content minmax(0, 1fr);
-    column-gap: 2.5mm;
+    display: grid !important;
+    grid-template-columns: 14mm minmax(0, 1fr) !important;
+    column-gap: 1mm !important;
+    padding: 1mm 0 !important;
     break-inside: avoid-page;
     page-break-inside: avoid;
   }
@@ -1237,19 +1235,21 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 
 /* Tighten dialogue columns: speaker labels sit close to their own text. */
 .dialogue-speaker-row {
-  grid-template-columns: 4.25rem minmax(0, 1fr) !important;
-  column-gap: .35rem !important;
+  grid-template-columns: 3.75rem minmax(0, 1fr) !important;
+  column-gap: .2rem !important;
+  padding: .12rem 0 !important;
 }
 @media (max-width: 480px) {
   .dialogue-speaker-row {
-    grid-template-columns: 3.8rem minmax(0, 1fr) !important;
-    column-gap: 0 !important;
+    grid-template-columns: 3.45rem minmax(0, 1fr) !important;
+    column-gap: .12rem !important;
   }
 }
 @media print {
   .dialogue-speaker-row {
-    grid-template-columns: 17mm minmax(0, 1fr) !important;
-    column-gap: 1.5mm !important;
+    grid-template-columns: 14mm minmax(0, 1fr) !important;
+    column-gap: 1mm !important;
+    padding: 1mm 0 !important;
   }
 }
 

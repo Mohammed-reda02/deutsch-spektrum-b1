@@ -345,6 +345,8 @@
     if (scroller) scroller.scrollTop = 0;
   }
 
+  window.openDictionaryPage = openDictionaryPage;
+
   function buildDesktopNav() {
     const sidebar = $("sidebarNav");
     if (!sidebar || $("redesignSidebarNav")) return;

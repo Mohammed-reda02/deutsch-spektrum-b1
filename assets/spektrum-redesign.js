@@ -122,7 +122,7 @@
         metric.className = "redesign-chapter-metric";
         metric.setAttribute("aria-label", label + ": " + count);
         metric.title = label + ": " + count;
-        metric.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><strong>' + count + '</strong>';
+        metric.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><span>' + label + '</span><strong>' + count + '</strong>';
         topics.appendChild(metric);
       });
       card.appendChild(topics);

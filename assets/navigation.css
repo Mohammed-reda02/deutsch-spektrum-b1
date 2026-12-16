@@ -88,16 +88,18 @@
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
-  transform: translateX(-8px) scale(.985);
-  transform-origin: left top;
-  transition: opacity .2s ease, transform .24s cubic-bezier(.22, .8, .25, 1), visibility .2s ease;
+  clip-path: inset(0 100% 100% 0 round 18px);
+  transform: scale(.96);
+  transform-origin: var(--submenu-origin-x, left) var(--submenu-origin-y, top);
+  transition: opacity .14s ease, clip-path .22s cubic-bezier(.2,.8,.2,1), transform .22s cubic-bezier(.2,.8,.2,1), visibility .14s ease;
 }
 
 .redesign-section-submenu.is-open {
   opacity: 1;
   visibility: visible;
   pointer-events: auto;
-  transform: translateX(0) scale(1);
+  clip-path: inset(0 0 0 0 round 18px);
+  transform: scale(1);
 }
 
 .redesign-section-submenu[hidden] {

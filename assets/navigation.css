@@ -979,23 +979,23 @@ html[data-theme="dark"] #contentViewport .exam-index-count {
   color: var(--sp-dark-accent) !important;
   background: color-mix(in srgb, var(--sp-dark-accent) 20%, var(--sp-dark-surface)) !important;
 }
-#sidebarFooter .sidebar-pdf-save {
+html:not(.dark) #sidebarFooter button.sidebar-pdf-save {
   background: var(--sp-accent, var(--sp-primary)) !important;
   color: var(--sp-primary-deep, var(--sp-text, #0f172a)) !important;
   border-color: var(--sp-accent, var(--sp-primary)) !important;
 }
-#sidebarFooter .sidebar-pdf-save i { color: inherit !important; }
-#sidebarFooter .sidebar-pdf-save:hover {
+html:not(.dark) #sidebarFooter button.sidebar-pdf-save i { color: inherit !important; }
+html:not(.dark) #sidebarFooter button.sidebar-pdf-save:hover {
   background: color-mix(in srgb, var(--sp-accent, var(--sp-primary)) 86%, black) !important;
   border-color: var(--sp-accent, var(--sp-primary)) !important;
 }
-html.dark #sidebarFooter .sidebar-pdf-save,
-html[data-theme="dark"] #sidebarFooter .sidebar-pdf-save {
+html.dark #sidebarFooter button.sidebar-pdf-save,
+html[data-theme="dark"] #sidebarFooter button.sidebar-pdf-save {
   background: var(--sp-dark-accent, var(--sp-dark-primary)) !important;
   color: var(--sp-dark-page, #0b132b) !important;
   border-color: var(--sp-dark-accent, var(--sp-dark-primary)) !important;
 }
-html.dark #sidebarFooter .sidebar-pdf-save:hover,
-html[data-theme="dark"] #sidebarFooter .sidebar-pdf-save:hover {
+html.dark #sidebarFooter button.sidebar-pdf-save:hover,
+html[data-theme="dark"] #sidebarFooter button.sidebar-pdf-save:hover {
   background: color-mix(in srgb, var(--sp-dark-accent, var(--sp-dark-primary)) 86%, white) !important;
 }

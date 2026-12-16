@@ -2296,7 +2296,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
                 const previousScrollTop = scroller ? scroller.scrollTop : 0;
                 const activeView = currentViewMode;
                 const preserveLesson = activeView === "book" && !isChapterIndexView;
-                switchViewMode(activeView, preserveLesson);
+                switchViewMode(activeView, preserveLesson, true);
                 requestAnimationFrame(() => {
                   const refreshedScroller = document.getElementById("mainContentArea");
                   if (refreshedScroller) refreshedScroller.scrollTop = previousScrollTop;

@@ -515,7 +515,7 @@ html[data-theme="dark"] #contentViewport .exam-index-card-detail { color: #cbd5e
 #contentViewport .dictionary-filter-all,
 #contentViewport .dictionary-chapter-select {
   min-height: 40px;
-  border: 1px solid color-mix(in srgb, var(--sp-accent) 42%, var(--dict-border));
+  border: 1px solid var(--dict-border);
   border-radius: 10px;
   padding: 8px 13px;
   background: var(--dict-card);
@@ -524,9 +524,9 @@ html[data-theme="dark"] #contentViewport .exam-index-card-detail { color: #cbd5e
   font-weight: 800;
 }
 #contentViewport .dictionary-filter-all.is-active {
-  color: var(--sp-primary-deep, var(--sp-text));
-  background: var(--sp-accent);
-  border-color: var(--sp-accent);
+  color: var(--sp-primary);
+  background: color-mix(in srgb, var(--sp-primary) 10%, var(--dict-card));
+  border-color: color-mix(in srgb, var(--sp-primary) 32%, var(--dict-border));
 }
 #contentViewport .dictionary-chapter-select { flex: 1 1 220px; min-width: 180px; }
 #contentViewport .dictionary-chapter-section {
@@ -783,11 +783,10 @@ html[data-theme="dark"] #contentViewport .dictionary-chapter-select {
   color: var(--dict-text);
   border-color: var(--dict-border);
 }
-html.dark #contentViewport .dictionary-filter-all.is-active,
-html[data-theme="dark"] #contentViewport .dictionary-filter-all.is-active {
-  background: var(--sp-dark-accent);
-  color: var(--sp-dark-page);
-  border-color: var(--sp-dark-accent);
+html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-filter-all.is-active {
+  background: var(--sp-dark-surface-raised, var(--dict-card));
+  color: var(--sp-dark-text);
+  border-color: var(--sp-dark-border);
 }
 html.dark #contentViewport .dictionary-meaning-item,
 html[data-theme="dark"] #contentViewport .dictionary-meaning-item {

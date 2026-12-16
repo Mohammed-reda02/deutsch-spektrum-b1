@@ -122,7 +122,7 @@
         metric.className = "redesign-chapter-metric";
         metric.setAttribute("aria-label", label + ": " + count);
         metric.title = label + ": " + count;
-        metric.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><span>' + label + '</span><strong>' + count + '</strong>';
+        metric.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><strong>' + count + '</strong>';
         topics.appendChild(metric);
       });
       card.appendChild(topics);
@@ -189,11 +189,11 @@
 
     function positionSubmenu() {
       const bounds = row.getBoundingClientRect();
-      const width = Math.min(340, window.innerWidth - 24);
-      const left = Math.max(12, Math.min(bounds.right + 10, window.innerWidth - width - 12));
-      const availableHeight = Math.max(160, window.innerHeight - 24);
+      const width = Math.min(300, window.innerWidth - 32);
+      const left = Math.max(16, Math.min(bounds.right + 10, window.innerWidth - width - 16));
+      const availableHeight = Math.max(160, window.innerHeight - 32);
       const panelHeight = Math.min(submenu.scrollHeight || 0, availableHeight);
-      const top = Math.max(12, Math.min(bounds.top, window.innerHeight - panelHeight - 12));
+      const top = Math.max(16, Math.min(bounds.top, window.innerHeight - panelHeight - 16));
       submenu.style.setProperty("--submenu-left", left + "px");
       submenu.style.setProperty("--submenu-top", top + "px");
       submenu.style.setProperty("--submenu-width", width + "px");

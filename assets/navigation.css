@@ -291,7 +291,7 @@ html[data-theme="dark"] .redesign-section-submenu .redesign-index-empty {
 
 /* Dictionary landing page — theme-aware and intentionally empty until its
    vocabulary structure and entries are defined. */
-#contentViewport .dictionary-page > header {
+#contentViewport .dictionary-page > header:not(.dictionary-page-header) {
   background: var(--sp-surface, var(--bg-card)) !important;
   border-color: var(--sp-border, var(--border-color)) !important;
   color: var(--sp-text, var(--text-main)) !important;

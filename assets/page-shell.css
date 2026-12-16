@@ -690,7 +690,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
       #printContent .grammar-rule-card { box-shadow: none !important; }
       #printContent .grammar-rule-card .grammatikregel-box {
         border-color: #D8DDE3 !important;
-        border-left-color: #8F4338 !important;
+        border-left-color: var(--rule-border, var(--sp-primary)) !important;
       }
 
       /* Preserve the live site's muted-green Erklärung card in print. */

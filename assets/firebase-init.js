@@ -740,7 +740,7 @@
         const profileEmail = $("profileEmail");
         if (profileName) profileName.textContent = u.displayName || "حساب Google";
         if (profileEmail) profileEmail.textContent = u.email || "";
-        const profileEditButton = $("profileEditModeBtn");
+        const profileEditButton = $("editModeBtn");
         if (profileEditButton) profileEditButton.style.display = sessionStorage.getItem(SITE_CONFIG.ID + "_ADMINKEY") ? "" : "none";
 
         // Load the reconciled local/cloud snapshot before initializing authenticated content.

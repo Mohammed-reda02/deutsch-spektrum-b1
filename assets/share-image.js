@@ -30,8 +30,14 @@
     if (!toolbar) return;
     for (const card of [...selected]) if (!card.isConnected) selected.delete(card);
     const count = selected.size;
-    toolbar.querySelector(".share-image-selection-count").textContent = count + " محدد";
-    toolbar.querySelector(".share-image-batch").disabled = count === 0;
+    const countLabel = toolbar.querySelector(".share-image-selection-count");
+    const batchButton = toolbar.querySelector(".share-image-batch");
+    const nextLabel = count + " محدد";
+    const nextDisabled = count === 0;
+    // Avoid creating a new childList mutation when the displayed state is unchanged.
+    // This prevents the MutationObserver from repeatedly triggering itself.
+    if (countLabel.textContent !== nextLabel) countLabel.textContent = nextLabel;
+    if (batchButton.disabled !== nextDisabled) batchButton.disabled = nextDisabled;
   }
 
   function enhanceCard(card) {

@@ -57,6 +57,24 @@ window.SPEKTRUM_DICTIONARY = {
             }
           ]
         }
+      ],
+      "synonymGroups": [
+        {
+          "words": [
+            "machen",
+            "tun"
+          ],
+          "meaning": "eine Tätigkeit ausführen",
+          "ar": "يقوم بعمل أو نشاط"
+        },
+        {
+          "words": [
+            "kennenlernen",
+            "sich bekannt machen"
+          ],
+          "meaning": "eine Person zum ersten Mal treffen",
+          "ar": "يتعرّف على شخص لأول مرة"
+        }
       ]
     },
     {
@@ -111,6 +129,24 @@ window.SPEKTRUM_DICTIONARY = {
             }
           ]
         }
+      ],
+      "synonymGroups": [
+        {
+          "words": [
+            "der Ausflug",
+            "die Exkursion"
+          ],
+          "meaning": "eine Reise zu einem Ziel in der Nähe",
+          "ar": "رحلة قصيرة أو نزهة إلى مكان"
+        },
+        {
+          "words": [
+            "vergleichen",
+            "gegenüberstellen"
+          ],
+          "meaning": "Gemeinsamkeiten und Unterschiede prüfen",
+          "ar": "يقارن بين أوجه الشبه والاختلاف"
+        }
       ]
     },
     {
@@ -160,6 +196,24 @@ window.SPEKTRUM_DICTIONARY = {
               "ar": "يعجب شخصًا مذاقه أو لا يعجبه"
             }
           ]
+        }
+      ],
+      "synonymGroups": [
+        {
+          "words": [
+            "lecker",
+            "köstlich"
+          ],
+          "meaning": "sehr gut schmeckend",
+          "ar": "لذيذ جدًا"
+        },
+        {
+          "words": [
+            "zubereiten",
+            "kochen"
+          ],
+          "meaning": "Essen vorbereiten",
+          "ar": "يُحضّر الطعام أو يطبخه"
         }
       ]
     },
@@ -214,6 +268,24 @@ window.SPEKTRUM_DICTIONARY = {
               "ar": "ينقل شيئًا من مكان إلى آخر"
             }
           ]
+        }
+      ],
+      "synonymGroups": [
+        {
+          "words": [
+            "vereinbaren",
+            "abmachen"
+          ],
+          "meaning": "gemeinsam einen Termin festlegen",
+          "ar": "يتفق على موعد"
+        },
+        {
+          "words": [
+            "verschieben",
+            "verlegen"
+          ],
+          "meaning": "einen Termin auf später setzen",
+          "ar": "يؤجل موعدًا"
         }
       ]
     },
@@ -273,6 +345,24 @@ window.SPEKTRUM_DICTIONARY = {
             }
           ]
         }
+      ],
+      "synonymGroups": [
+        {
+          "words": [
+            "der Tagesablauf",
+            "die Tagesroutine"
+          ],
+          "meaning": "die regelmäßigen Aktivitäten eines Tages",
+          "ar": "الأنشطة اليومية المعتادة"
+        },
+        {
+          "words": [
+            "sich informieren",
+            "Informationen einholen"
+          ],
+          "meaning": "Informationen suchen und bekommen",
+          "ar": "يستعلم أو يحصل على معلومات"
+        }
       ]
     },
     {
@@ -330,6 +420,24 @@ window.SPEKTRUM_DICTIONARY = {
               "ar": "يكون الوقت مناسبًا"
             }
           ]
+        }
+      ],
+      "synonymGroups": [
+        {
+          "words": [
+            "glücklich",
+            "zufrieden"
+          ],
+          "meaning": "ein positives Gefühl haben",
+          "ar": "يشعر بالسعادة أو الرضا"
+        },
+        {
+          "words": [
+            "einladen",
+            "bitten zu kommen"
+          ],
+          "meaning": "jemanden zu einer Feier oder einem Treffen bitten",
+          "ar": "يدعو شخصًا لمناسبة أو لقاء"
         }
       ]
     },
@@ -389,6 +497,24 @@ window.SPEKTRUM_DICTIONARY = {
             }
           ]
         }
+      ],
+      "synonymGroups": [
+        {
+          "words": [
+            "die Reise",
+            "die Fahrt"
+          ],
+          "meaning": "das Reisen zu einem anderen Ort",
+          "ar": "رحلة أو انتقال إلى مكان آخر"
+        },
+        {
+          "words": [
+            "empfehlen",
+            "vorschlagen"
+          ],
+          "meaning": "jemandem etwas als gut raten",
+          "ar": "ينصح بشيء أو يقترحه"
+        }
       ]
     },
     {
@@ -442,6 +568,24 @@ window.SPEKTRUM_DICTIONARY = {
               "ar": "يغرق أو يهبط تحت سطح الماء"
             }
           ]
+        }
+      ],
+      "synonymGroups": [
+        {
+          "words": [
+            "die Nachricht",
+            "die Meldung"
+          ],
+          "meaning": "eine Information über ein Ereignis",
+          "ar": "خبر أو معلومة عن حدث"
+        },
+        {
+          "words": [
+            "gleichzeitig",
+            "zur selben Zeit"
+          ],
+          "meaning": "in demselben Moment",
+          "ar": "في الوقت نفسه"
         }
       ]
     },
@@ -497,6 +641,24 @@ window.SPEKTRUM_DICTIONARY = {
             }
           ]
         }
+      ],
+      "synonymGroups": [
+        {
+          "words": [
+            "reklamieren",
+            "beanstanden"
+          ],
+          "meaning": "sich über ein Produkt beschweren",
+          "ar": "يشتكي من عيب في منتج"
+        },
+        {
+          "words": [
+            "entwickeln",
+            "konstruieren"
+          ],
+          "meaning": "etwas Neues planen und herstellen",
+          "ar": "يطوّر أو يصمّم شيئًا جديدًا"
+        }
       ]
     },
     {
@@ -546,6 +708,24 @@ window.SPEKTRUM_DICTIONARY = {
               "ar": "يحوّل أموالًا إلى حساب آخر"
             }
           ]
+        }
+      ],
+      "synonymGroups": [
+        {
+          "words": [
+            "fit",
+            "sportlich"
+          ],
+          "meaning": "körperlich leistungsfähig und gesund",
+          "ar": "لائق بدنيًا وصحي"
+        },
+        {
+          "words": [
+            "sich entspannen",
+            "sich erholen"
+          ],
+          "meaning": "nach Anstrengung Ruhe finden",
+          "ar": "يسترخي أو يستعيد نشاطه"
         }
       ]
     },
@@ -601,6 +781,24 @@ window.SPEKTRUM_DICTIONARY = {
             }
           ]
         }
+      ],
+      "synonymGroups": [
+        {
+          "words": [
+            "die Wohnung",
+            "das Apartment"
+          ],
+          "meaning": "Räume zum Wohnen",
+          "ar": "مسكن أو شقة"
+        },
+        {
+          "words": [
+            "umziehen",
+            "die Wohnung wechseln"
+          ],
+          "meaning": "in eine andere Wohnung ziehen",
+          "ar": "ينتقل إلى مسكن آخر"
+        }
       ]
     },
     {
@@ -650,6 +848,24 @@ window.SPEKTRUM_DICTIONARY = {
               "ar": "لم تعد هناك أماكن أو نسخ متاحة"
             }
           ]
+        }
+      ],
+      "synonymGroups": [
+        {
+          "words": [
+            "das Fest",
+            "die Feier"
+          ],
+          "meaning": "eine besondere Veranstaltung",
+          "ar": "احتفال أو مناسبة"
+        },
+        {
+          "words": [
+            "stattfinden",
+            "veranstaltet werden"
+          ],
+          "meaning": "zu einer geplanten Zeit passieren",
+          "ar": "يُقام أو يحدث في موعد محدد"
         }
       ]
     }

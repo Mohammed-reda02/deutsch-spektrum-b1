@@ -1966,13 +1966,15 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         }
 
         function closeAll() {
-          [
-            "adminDropdownMenu",
-            "adminPasscodeBox",
-          ].forEach(function (id) {
-            var el = document.getElementById(id);
-            if (el) el.classList.add("hidden");
-          });
+          var passBox = document.getElementById("adminPasscodeBox");
+          var home = document.getElementById("adminMenuContainer");
+          if (passBox && home && passBox.parentElement !== home) {
+            home.appendChild(passBox);
+            passBox.className = "absolute right-0 mt-2 w-72 rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 p-4 z-50 text-slate-800 dark:text-slate-100 text-xs space-y-3 hidden";
+          }
+          var layer = document.getElementById("adminPassModalLayer");
+          if (layer) layer.remove();
+          ["adminDropdownMenu","adminPasscodeBox"].forEach(function(id){var el=document.getElementById(id);if(el)el.classList.add("hidden");});
         }
 
         function openMenuOrPass(dropId, passBoxId, errId, inpId, event) {
@@ -1987,6 +1989,16 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           if (isAuthorized()) {
             if (drop) drop.classList.remove("hidden");
           } else if (passBox) {
+            var layer = document.createElement("div");
+            layer.id = "adminPassModalLayer";
+            layer.style.cssText = "position:fixed;inset:0;z-index:2147483646;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(2,6,23,.62);backdrop-filter:blur(5px);animation:adminLayerFade .15s ease-out";
+            var panel = document.createElement("div");
+            panel.style.cssText = "width:min(380px,100%);padding:12px;border-radius:20px;background:var(--bg-card,#fff);box-shadow:0 24px 80px rgba(0,0,0,.35);animation:adminPanelPop .2s cubic-bezier(.2,.8,.2,1)";
+            layer.appendChild(panel); document.body.appendChild(layer); panel.appendChild(passBox);
+            passBox.className = "w-full rounded-2xl p-4 text-slate-800 dark:text-slate-100 text-xs space-y-3";
+            layer.addEventListener("click",function(ev){if(ev.target===layer)closeAll();});
+            var style=document.getElementById("adminModalMotionStyle");
+            if(!style){style=document.createElement("style");style.id="adminModalMotionStyle";style.textContent="@keyframes adminLayerFade{from{opacity:0}to{opacity:1}}@keyframes adminPanelPop{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}";document.head.appendChild(style);}
             passBox.classList.remove("hidden");
             var err = document.getElementById(errId);
             if (err) err.classList.add("hidden");

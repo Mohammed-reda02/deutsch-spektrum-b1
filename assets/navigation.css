@@ -301,3 +301,80 @@ html[data-theme="dark"] .redesign-section-submenu .redesign-index-empty {
   color: var(--sp-primary, var(--brand-primary));
   font-size: 30px;
 }
+
+/* B1 multi-meaning vocabulary: chapter cards and dictionary page */
+#contentViewport .chapter-dictionary-section,
+#contentViewport .dictionary-chapter-section {
+  color: var(--sp-text, var(--text-main));
+  background: var(--sp-surface, var(--bg-card));
+  border: 1px solid var(--sp-border, var(--border-color));
+}
+#contentViewport .chapter-dictionary-heading {
+  border-color: var(--sp-border, var(--border-color));
+}
+#contentViewport .chapter-dictionary-icon {
+  color: #fff;
+  background: var(--sp-primary, #1556a5);
+}
+#contentViewport .chapter-dictionary-subtitle,
+#contentViewport .dictionary-description {
+  color: var(--sp-muted, var(--text-muted));
+}
+#contentViewport .chapter-dictionary-count {
+  color: var(--sp-primary, #1556a5);
+  background: color-mix(in srgb, var(--sp-primary, #1556a5) 11%, transparent);
+}
+#contentViewport .chapter-dictionary-word,
+#contentViewport .dictionary-word-card {
+  color: var(--sp-text, var(--text-main));
+  background: var(--sp-card, var(--bg-card));
+  border: 1px solid var(--sp-border, var(--border-color));
+}
+#contentViewport .chapter-dictionary-term,
+#contentViewport .dictionary-word-term {
+  color: var(--sp-primary, #1556a5);
+}
+#contentViewport .chapter-dictionary-meaning,
+#contentViewport .dictionary-meaning-item {
+  padding-top: 8px;
+  border-top: 1px solid var(--sp-border, var(--border-color));
+}
+#contentViewport .chapter-dictionary-meaning:first-child,
+#contentViewport .dictionary-meaning-item:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+#contentViewport .chapter-dictionary-number {
+  display: inline-flex;
+  flex: 0 0 22px;
+  width: 22px;
+  height: 22px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  color: var(--sp-primary, #1556a5);
+  background: color-mix(in srgb, var(--sp-primary, #1556a5) 11%, transparent);
+  font-size: 11px;
+  font-weight: 800;
+}
+#contentViewport .chapter-dictionary-de,
+#contentViewport .dictionary-meaning-de {
+  color: var(--sp-text, var(--text-main));
+  font-size: 13px;
+  line-height: 1.55;
+  font-weight: 650;
+}
+#contentViewport .chapter-dictionary-ar,
+#contentViewport .dictionary-meaning-ar {
+  color: var(--sp-muted, var(--text-muted));
+  font-size: 12px;
+  line-height: 1.65;
+}
+#contentViewport .dictionary-page-header {
+  color: var(--sp-text, var(--text-main));
+  background: var(--sp-surface, var(--bg-card));
+  border: 1px solid var(--sp-border, var(--border-color));
+}
+#contentViewport .dictionary-chapter-title {
+  color: var(--sp-primary, #1556a5);
+}

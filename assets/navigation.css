@@ -816,3 +816,76 @@ html[data-theme="dark"] #contentViewport .dictionary-section-label { color: var(
   #contentViewport .dictionary-meaning-ar,
   #contentViewport .dictionary-example-ar { color: #374151 !important; }
 }
+
+/* Theme-aware text colors.
+   Keep semantic highlights intact; normalize ordinary, muted and navigation
+   text so the same element never keeps a light-mode color in dark mode. */
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-900,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-800 {
+  color: var(--text-main, var(--sp-text)) !important;
+}
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-700,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-600,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-slate-500,
+html:not(.dark):not([data-theme="dark"]) .redesign-nav-label,
+html:not(.dark):not([data-theme="dark"]) .redesign-index-link-meta,
+html:not(.dark):not([data-theme="dark"]) .redesign-index-empty,
+html:not(.dark):not([data-theme="dark"]) .exam-index-card-detail {
+  color: var(--text-muted, var(--sp-muted, var(--sp-text))) !important;
+}
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-brand-800,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-brand-700,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-rose-700,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-red-700,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-rule-card .grammar-rule-title-ar,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-rule-card .text-brand-800,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-rule-card .sb-tok-1 {
+  color: var(--sp-primary, var(--brand-primary)) !important;
+}
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-teal-700,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-teal-800,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-emerald-700,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .text-green-700,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-rule-card .grammar-rule-title-de,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-rule-card .grammar-explanation-label,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .grammar-rule-card .sb-tok-2 {
+  color: var(--sp-secondary, var(--brand-accent)) !important;
+}
+html:not(.dark):not([data-theme="dark"]) .exam-index-eyebrow {
+  color: var(--sp-primary, var(--brand-primary)) !important;
+}
+
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-900,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-800,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-700,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-600 {
+  color: var(--dark-text-main, var(--sp-dark-text, var(--sp-text))) !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-500,
+html:is(.dark,[data-theme="dark"]) .redesign-nav-label,
+html:is(.dark,[data-theme="dark"]) .redesign-index-link-meta,
+html:is(.dark,[data-theme="dark"]) .redesign-index-empty,
+html:is(.dark,[data-theme="dark"]) .exam-index-card-detail {
+  color: var(--dark-text-muted, var(--dark-text-main, var(--sp-dark-text))) !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-brand-800,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-brand-700,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-rose-700,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-red-700,
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card .grammar-rule-title-ar,
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card .text-brand-800,
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card .sb-tok-1 {
+  color: var(--sp-dark-primary, var(--dark-primary-ocean, var(--sp-dark-text))) !important;
+}
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-teal-700,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-teal-800,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-emerald-700,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-green-700,
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card .grammar-rule-title-de,
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card .grammar-explanation-label,
+html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card .sb-tok-2 {
+  color: var(--sp-dark-secondary, var(--dark-secondary-sky, var(--sp-dark-text))) !important;
+}
+html:is(.dark,[data-theme="dark"]) .exam-index-eyebrow {
+  color: var(--sp-dark-secondary, var(--dark-secondary-sky, var(--sp-dark-text))) !important;
+}

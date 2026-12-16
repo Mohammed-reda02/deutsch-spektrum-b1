@@ -226,15 +226,20 @@
         document.body.appendChild(submenu);
         submenu.hidden = false;
         positionSubmenu();
+        const triggerBounds = arrow.getBoundingClientRect();
+        const panelBounds = submenu.getBoundingClientRect();
+        const originX = Math.max(0, Math.min(panelBounds.width, triggerBounds.left + triggerBounds.width / 2 - panelBounds.left));
+        const originY = Math.max(0, Math.min(panelBounds.height, triggerBounds.top + triggerBounds.height / 2 - panelBounds.top));
+        submenu.style.setProperty("--submenu-origin-x", originX + "px");
+        submenu.style.setProperty("--submenu-origin-y", originY + "px");
         requestAnimationFrame(() => submenu.classList.add("is-open"));
       } else {
         submenu.classList.remove("is-open");
-        submenu.hidden = true;
-        if (submenu.__redesignHomePlaceholder?.parentNode) {
-          submenu.__redesignHomePlaceholder.parentNode.insertBefore(
-            submenu, submenu.__redesignHomePlaceholder.nextSibling
-          );
-        }
+        window.setTimeout(() => {
+          if (submenu.classList.contains("is-open")) return;
+          submenu.hidden = true;
+          if (submenu.__redesignHomePlaceholder?.parentNode) submenu.__redesignHomePlaceholder.parentNode.insertBefore(submenu, submenu.__redesignHomePlaceholder.nextSibling);
+        }, 220);
       }
       main.setAttribute("aria-expanded", String(open));
       arrow.setAttribute("aria-expanded", String(open));
@@ -258,7 +263,7 @@
   function moveAccountControlsToSidebar() {
     const account = $("sidebarAccountActions");
     if (!account) return;
-    ["loginBtn", "userBox", "adminMenuContainer"].forEach((id) => {
+    ["loginBtn", "userBox"].forEach((id) => {
       const control = $(id);
       if (control && control.parentElement !== account) account.appendChild(control);
     });

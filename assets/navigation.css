@@ -420,6 +420,37 @@ html[data-theme="dark"] .redesign-section-submenu .redesign-index-empty {
 }
 
 /* Dictionary page: individual word accents, deep-red highlights, and complete theme tokens. */
+
+#contentViewport .dictionary-page > .dictionary-page-header {
+  background: linear-gradient(120deg, color-mix(in srgb, #7f1d1d 13%, var(--dict-surface)), color-mix(in srgb, #991b1b 8%, var(--dict-surface)), var(--dict-surface)) !important;
+}
+html.dark #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 0"] .dictionary-word-term,
+html[data-theme="dark"] #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 0"] .dictionary-word-term { color: #fca5a5 !important; }
+html.dark #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 1"] .dictionary-word-term,
+html[data-theme="dark"] #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 1"] .dictionary-word-term { color: #93c5fd !important; }
+html.dark #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 2"] .dictionary-word-term,
+html[data-theme="dark"] #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 2"] .dictionary-word-term { color: #c4b5fd !important; }
+html.dark #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 3"] .dictionary-word-term,
+html[data-theme="dark"] #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 3"] .dictionary-word-term { color: #fcd34d !important; }
+html.dark #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 4"] .dictionary-word-term,
+html[data-theme="dark"] #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 4"] .dictionary-word-term { color: #5eead4 !important; }
+html.dark #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 5"] .dictionary-word-term,
+html[data-theme="dark"] #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 5"] .dictionary-word-term { color: #f9a8d4 !important; }
+html.dark #contentViewport .exam-index-header,
+html[data-theme="dark"] #contentViewport .exam-index-header {
+  color: #f1f5f9 !important;
+  background: #111827 !important;
+  border-color: #374151 !important;
+}
+html.dark #contentViewport .exam-index-card,
+html[data-theme="dark"] #contentViewport .exam-index-card {
+  color: #f1f5f9 !important;
+  background: #1e293b !important;
+  border-color: #475569 !important;
+}
+html.dark #contentViewport .exam-index-card-detail,
+html[data-theme="dark"] #contentViewport .exam-index-card-detail { color: #cbd5e1 !important; }
+
 #contentViewport .dictionary-page {
   --dict-surface: var(--sp-surface, var(--bg-card, #ffffff));
   --dict-card: var(--sp-card, var(--bg-card, #ffffff));

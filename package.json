@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "engines": {
-    "node": ">=20.x"
+    "node": "22.x"
   },
   "dependencies": {
     "@vercel/og": "^0.8.5",

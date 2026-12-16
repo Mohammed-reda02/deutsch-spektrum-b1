@@ -37,16 +37,17 @@
   function closeMenus() {
     document.querySelectorAll(".redesign-section-submenu").forEach((submenu) => {
       submenu.classList.remove("is-open");
-      submenu.hidden = true;
       submenu.style.removeProperty("display");
+      window.setTimeout(() => {
+        if (submenu.classList.contains("is-open")) return;
+        submenu.hidden = true;
+        if (submenu.__redesignHomePlaceholder?.parentNode) {
+          submenu.__redesignHomePlaceholder.parentNode.insertBefore(submenu, submenu.__redesignHomePlaceholder.nextSibling);
+        }
+      }, 220);
       const group = submenu.__redesignHomeGroup || submenu.closest(".redesign-section-group");
       group?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow")
         .forEach((control) => control.setAttribute("aria-expanded", "false"));
-      if (submenu.__redesignHomePlaceholder?.parentNode) {
-        submenu.__redesignHomePlaceholder.parentNode.insertBefore(
-          submenu, submenu.__redesignHomePlaceholder.nextSibling
-        );
-      }
     });
     const mobile = $("redesignMobileMenu");
     const dockContent = $("dockContentBtn");

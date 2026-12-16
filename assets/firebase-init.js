@@ -8,16 +8,6 @@
         setPersistence,
         browserLocalPersistence,
       } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
-      import {
-        getFirestore,
-        doc,
-        getDoc,
-        setDoc,
-        collection,
-        getDocs,
-        onSnapshot,
-      } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
-
       const firebaseConfig = {
         apiKey: "AIzaSyCoRm0rv_jhVD3Ztsi3yPVpZDifL13hNCQ",
         authDomain: "deutsche-spektrum-b1.firebaseapp.com",
@@ -29,7 +19,27 @@
       };
       const app = initializeApp(firebaseConfig);
       const auth = getAuth(app);
-      const db = getFirestore(app);
+      let db = null;
+      let doc, getDoc, setDoc, collection, getDocs, onSnapshot;
+      let firestoreApiPromise = null;
+
+      // Visitors do not need Firestore. Load the cloud database SDK only
+      // after Firebase confirms that a student is signed in.
+      async function ensureFirestore() {
+        if (!firestoreApiPromise) {
+          firestoreApiPromise = import("https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js")
+            .then((firestore) => {
+              ({ doc, getDoc, setDoc, collection, getDocs, onSnapshot } = firestore);
+              db = firestore.getFirestore(app);
+              return db;
+            })
+            .catch((error) => {
+              firestoreApiPromise = null;
+              throw error;
+            });
+        }
+        return firestoreApiPromise;
+      }
 
       const readStorageKey = (key) => {
         try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; }
@@ -156,22 +166,26 @@
 
       window.SPEKTRUM_SAVE_EXAM_ATTEMPT = async (attempt) => {
         if (!user || !attempt?.id) return false;
+        await ensureFirestore();
         await setDoc(doc(db, "users", user.uid, "examAttempts", String(attempt.id)), { ...attempt, updatedAt: Date.now() }, { merge: true });
         return true;
       };
       window.SPEKTRUM_SAVE_ACTIVE_EXAM = async (attempt) => {
         if (!user || !attempt?.examKey) return false;
+        await ensureFirestore();
         const key = encodeURIComponent(String(attempt.examKey));
         await setDoc(doc(db, "users", user.uid, "activeExams", key), { ...attempt, status:"in_progress", updatedAt:Date.now() }, { merge:true });
         return true;
       };
       window.SPEKTRUM_CLEAR_ACTIVE_EXAM = async (examKey) => {
         if (!user || !examKey) return false;
+        await ensureFirestore();
         await setDoc(doc(db, "users", user.uid, "activeExams", encodeURIComponent(String(examKey))), { examKey:String(examKey), status:"completed", updatedAt:Date.now() }, { merge:true });
         return true;
       };
       window.SPEKTRUM_SYNC_EXAM_DATA = async () => {
         if (!user) return;
+        await ensureFirestore();
         const activeKey = window.SPEKTRUM_EXAM_ACTIVE_STORAGE_KEY;
         const attemptsKey = typeof window.SPEKTRUM_GET_EXAM_ATTEMPTS_STORAGE_KEY === "function"
           ? window.SPEKTRUM_GET_EXAM_ATTEMPTS_STORAGE_KEY()
@@ -552,6 +566,7 @@
 
       async function syncAfterReconnect() {
         if (!user || !ready || !navigator.onLine || reconnectSyncRunning) return;
+        if (!db) await ensureFirestore();
         reconnectSyncRunning = true;
         if (reconnectSyncTimer) {
           clearTimeout(reconnectSyncTimer);
@@ -622,6 +637,7 @@
         // Load the reconciled local/cloud snapshot before initializing authenticated content.
 
         try {
+          await ensureFirestore();
           setStatus("جاري المزامنة...");
           const snap = await getDoc(ref());
           const cloudData = snap.exists() ? snap.data() : {};
@@ -686,8 +702,8 @@
           if (hasProgressData(guestProgressData) && !hasProgressData(userProgressData)) {
             try { localStorage.setItem(userProgressKey, JSON.stringify(guestProgressData)); } catch (storageError) {}
           }
-          ready = true;
-          startCloudListeners(u.uid, userProgressKey);
+          ready = !!db;
+          if (db) startCloudListeners(u.uid, userProgressKey);
           setStatus("⚠ تعذر مزامنة التقدّم — النسخة المحلية متاحة");
         }
         if (typeof window.SPEKTRUM_HANDLE_AUTH_CHANGE === "function") {

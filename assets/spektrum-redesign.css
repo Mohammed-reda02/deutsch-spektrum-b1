@@ -5622,7 +5622,7 @@ html.dark #contentViewport > .space-y-6 {
   #printContent .de-text, #contentViewport .de-text { font-size:8.5pt !important; }
   #printContent table, #contentViewport table {
     width:100% !important; max-width:100% !important;
-    table-layout:fixed !important; border-collapse:collapse !important;
+    table-layout:auto !important; border-collapse:collapse !important;
   }
   #printContent table th, #printContent table td,
   #contentViewport table th, #contentViewport table td {

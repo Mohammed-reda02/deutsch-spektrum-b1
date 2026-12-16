@@ -47,12 +47,12 @@
     <script src="assets/site-config.js"></script>
     <title>SPEKTRUM DEUTSCH B1+</title>
     <link rel="icon" type="image/png" href="/icon-B1%2B.png?v=1" />
-    <!-- Tailwind CSS -->
-    <script src="assets/tailwind-config.js"></script>
-    <script
-      src="https://cdn.tailwindcss.com"
-      onload="applyTailwindConfig()"
-    ></script>
+    <!-- Prebuilt Tailwind CSS (no runtime CDN compiler) -->
+    <link rel="stylesheet" href="assets/tailwind.generated.css?v=20261216-r1" />
+    <!-- Preconnect: reduce connection setup time for critical external styles -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
     <!-- Google Fonts: Cairo for Arabic & Inter for German -->
     <link
       href="https://fonts.googleapis.com/css2?family=ADLaM+Display&amp;family=Cairo:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap"
@@ -1556,7 +1556,7 @@ Antwort: A"
     </div>
 
     <!-- APPLICATION DATA & LOGIC -->
-    <script src="assets/app-core.js?v=20261216-dialogue-columns-r4"></script>
+    <script defer src="assets/app-core.js?v=20261216-dialogue-columns-r4"></script>
 
     <!-- Owner panel for the visitor counter -->
     <div
@@ -1636,10 +1636,10 @@ Antwort: A"
     </div>
 
     <!-- Visitor counter & Admin logic -->
-    <script src="assets/visit-counter.js"></script>
-    <script type="module" src="assets/firebase-init.js?v=20261212-cloud-live-sync-r1"></script>
-    <script src="assets/spektrum-redesign.js?v=20261211-popup-dismiss-home-r5"></script>
-    <script src="assets/b1-motion-fixes.js?v=20261210-b1-motion-r1"></script>
+    <script defer src="assets/visit-counter.js"></script>
+    <script type="module" src="assets/firebase-init.js?v=20261216-mobile-firestore-lazy-r1"></script>
+    <script defer src="assets/spektrum-redesign.js?v=20261211-popup-dismiss-home-r5"></script>
+    <script defer src="assets/b1-motion-fixes.js?v=20261210-b1-motion-r1"></script>
     <script>
     if ("serviceWorker" in navigator && location.protocol === "https:") {
       window.addEventListener("load", () => {

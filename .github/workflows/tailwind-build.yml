@@ -1,0 +1,40 @@
+name: Build production Tailwind CSS
+
+on:
+  push:
+    branches: [mobile-performance]
+    paths:
+      - "index.html"
+      - "assets/**/*.js"
+      - "data/**/*.json"
+      - "assets/tailwind.input.css"
+      - "tailwind.config.cjs"
+      - ".github/workflows/tailwind-build.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: mobile-performance
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Compile Tailwind CSS
+        run: npx --yes tailwindcss@3.4.17 -c tailwind.config.cjs -i ./assets/tailwind.input.css -o ./assets/tailwind.generated.css --minify
+      - name: Commit generated CSS
+        run: |
+          git add assets/tailwind.generated.css
+          if git diff --cached --quiet -- assets/tailwind.generated.css; then
+            echo "Generated CSS is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Build production Tailwind CSS"
+          git push

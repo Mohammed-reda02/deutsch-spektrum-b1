@@ -108,7 +108,9 @@ window.SPEKTRUM_DICTIONARY = {
             },
             {
               "de": "sich in waagerechter Position befinden",
-              "ar": "يكون مستلقيًا أو في وضع أفقي"
+              "ar": "يكون مستلقيًا أو في وضع أفقي",
+              "exampleDe": "Nach der Operation muss der Patient einige Stunden ruhig liegen.",
+              "exampleAr": "يجب أن يستلقي المريض بهدوء عدة ساعات بعد العملية."
             },
             {
               "de": "an etwas liegen: die Ursache sein",

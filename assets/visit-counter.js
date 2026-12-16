@@ -1357,6 +1357,17 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         }, null, 2);
         previewDictionaryImport();
       }
+      function insertDictionaryTextTemplate() {
+        const chapterId = document.getElementById("addTargetChapterSelect").value;
+        document.getElementById("dictionaryImportInput").value =
+          "CHAPTER: " + chapterId + "\n" +
+          "WORD: aufnehmen\n" +
+          "POS: Verb\n" +
+          "MEANING: etwas beginnen oder annehmen | يبدأ أو يتولى شيئًا\n" +
+          "EXAMPLE: Sie nimmt eine neue Arbeit auf. | تبدأ عملاً جديدًا.\n" +
+          "SYNONYM: beginnen, anfangen | mit etwas starten | يبدأ شيئًا";
+        previewDictionaryImport();
+      }
       function handleDictionaryFileUpload(event) {
         const file = event.target.files && event.target.files[0]; if (!file) return;
         const reader = new FileReader();
@@ -1391,7 +1402,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         const synonyms = document.getElementById("dictionaryManualSynonyms").value.split(",").map((item) => item.trim()).filter(Boolean);
         const synonymDe = document.getElementById("dictionaryManualSynonymDe").value.trim(), synonymAr = document.getElementById("dictionaryManualSynonymAr").value.trim();
         if (synonyms.length) {
-          if (synonyms.length < 2 || !synonymDe || !synonymAr) return showToast("مجموعة المرادفات تحتاج كلمتين على الأقل ومعنى ألمانيًا وعربيًا.");
+          if (synonyms.length < 1 || !synonymDe || !synonymAr) return showToast("مجموعة المرادفات تحتاج كلمتين على الأقل ومعنى ألمانيًا وعربيًا.");
           dictionary.synonymGroups.push({ words: [word, ...synonyms], meaning: synonymDe, ar: synonymAr });
         }
         document.getElementById("dictionaryImportInput").value = JSON.stringify({ schemaVersion: 1, type: "dictionary-import", chapterId: document.getElementById("addTargetChapterSelect").value, dictionary }, null, 2);

@@ -642,7 +642,7 @@
             if (!saved) throw new Error("تعذر حفظ آخر التعديلات قبل الحذف. حاول مرة أخرى.");
           }
           await reauthenticateWithPopup(account, new GoogleAuthProvider());
-          await ensureFirestore();
+          if (typeof ensureFirestore === "function") await ensureFirestore();
           const uid = account.uid;
           for (const name of ["data", "examAttempts", "activeExams"]) {
             const snapshot = await getDocs(collection(db, "users", uid, name));

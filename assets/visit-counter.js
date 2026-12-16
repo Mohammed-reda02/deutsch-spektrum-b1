@@ -1493,9 +1493,17 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           }
 
           const lessonsArray = (Array.isArray(lessonObj) ? lessonObj : [lessonObj]).map((payload) => {
-            if (!payload || payload.type !== "lesson") return payload;
-            const chapter = payload.chapter || {}, lesson = payload.lesson || {};
-            return { ...chapter, ...lesson, id: chapter.id || payload.chapterId || lesson.id, dictionary: payload.dictionary || lesson.dictionary || chapter.dictionary };
+            if (!payload || typeof payload !== "object" || Array.isArray(payload)) return payload;
+            const isLessonPayload = payload.type === "lesson";
+            const chapter = isLessonPayload ? (payload.chapter || {}) : {};
+            const lesson = isLessonPayload ? (payload.lesson || {}) : payload;
+            const dictionary = payload.dictionary || lesson.dictionary || chapter.dictionary;
+            return {
+              ...chapter,
+              ...lesson,
+              id: isLessonPayload ? (chapter.id || payload.chapterId || lesson.id) : lesson.id,
+              _dictionaryImport: dictionary || null,
+            };
           });
           const selectedSlotNum =
             parseInt(
@@ -1503,10 +1511,25 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
               10,
             ) || bookData.length + 1;
 
+          // Validate every attached dictionary before changing any lesson data.
+          try {
+            lessonsArray.forEach((item, idx) => {
+              if (!item || !item._dictionaryImport) return;
+              const slotNum = selectedSlotNum + idx;
+              const chapterId = (item.id || `k${slotNum}`).toLowerCase();
+              item._validatedDictionary = window.SPEKTRUM_DICTIONARY_MANAGER.parse(
+                JSON.stringify({ chapterId, dictionary: item._dictionaryImport }),
+                chapterId,
+              ).dictionary;
+            });
+          } catch (error) {
+            showToast("بيانات القاموس داخل ملف الدرس غير صالحة: " + (error.message || ""));
+            return;
+          }
+
           lessonsArray.forEach((item, idx) => {
             const slotNum = selectedSlotNum + idx;
             const chapId = (item.id || `k${slotNum}`).toLowerCase();
-            if (item.dictionary && window.SPEKTRUM_DICTIONARY_MANAGER) window.SPEKTRUM_DICTIONARY_MANAGER.importLesson(chapId, item.dictionary);
             const chapCode = item.code || `K${slotNum}`;
             const newChap = {
               id: chapId,
@@ -1548,6 +1571,19 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           } catch (e) {}
           saveQuizBank();
 
+          let dictionaryImportFailed = false;
+          lessonsArray.forEach((item, idx) => {
+            if (!item || !item._validatedDictionary) return;
+            const slotNum = selectedSlotNum + idx;
+            const chapId = (item.id || `k${slotNum}`).toLowerCase();
+            try {
+              window.SPEKTRUM_DICTIONARY_MANAGER.importLesson(chapId, item._validatedDictionary);
+            } catch (error) {
+              dictionaryImportFailed = true;
+              console.error("Dictionary import failed for " + chapId, error);
+            }
+          });
+
           const lastAddedId =
             lessonsArray[lessonsArray.length - 1].id ||
             bookData[bookData.length - 1].id;
@@ -1559,7 +1595,9 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           renderSidebarChapters();
           renderMainViewport();
           showToast(
-            "Kapitel mit allen Regeln und Fragen erfolgreich importiert und hinzugefügt!",
+            dictionaryImportFailed
+              ? "تم استيراد الدرس، لكن تعذر حفظ بعض كلمات القاموس محليًا."
+              : "Kapitel mit allen Regeln und Fragen erfolgreich importiert und hinzugefügt!",
           );
           return;
         }

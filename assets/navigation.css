@@ -68,7 +68,7 @@
   top: var(--submenu-top, 100px) !important;
   right: auto !important;
   bottom: auto !important;
-  width: min(var(--submenu-width, 300px), calc(100vw - 32px)) !important;
+  width: min(var(--submenu-width, 340px), calc(100vw - 32px)) !important;
   max-width: calc(100vw - 32px) !important;
   max-height: var(--submenu-max-height, calc(100dvh - 24px)) !important;
   margin: 0 !important;
@@ -267,7 +267,7 @@ html[data-theme="dark"] .redesign-section-submenu .redesign-index-empty {
     top: var(--submenu-top, 12px) !important;
     right: auto !important;
     bottom: auto !important;
-    width: min(300px, calc(100vw - 32px)) !important;
+    width: min(340px, calc(100vw - 32px)) !important;
     max-width: calc(100vw - 32px) !important;
     max-height: calc(100dvh - 32px) !important;
     transform: translateY(7px) scale(.97);
@@ -1005,4 +1005,81 @@ html[data-theme="dark"] #sidebarFooter button.sidebar-pdf-save {
 html.dark #sidebarFooter button.sidebar-pdf-save:hover,
 html[data-theme="dark"] #sidebarFooter button.sidebar-pdf-save:hover {
   background: color-mix(in srgb, var(--sp-dark-accent, var(--sp-dark-primary)) 86%, white) !important;
+}
+
+
+/* Vocabulary lesson picker: same floating panel and transition as lesson/exam indexes. */
+#contentViewport .dictionary-filter-bar {
+  justify-content: flex-start;
+}
+#contentViewport .dictionary-chapter-trigger {
+  min-height: 38px;
+  width: auto;
+  min-width: 164px;
+  max-width: 210px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 11px;
+  border: 1px solid var(--dict-border);
+  border-radius: 10px;
+  background: var(--dict-card);
+  color: var(--sp-primary, var(--dict-text));
+  font-size: 12px;
+  font-weight: 800;
+  text-align: start;
+  transition: background .18s ease, border-color .18s ease, color .18s ease;
+}
+#contentViewport .dictionary-chapter-trigger:hover,
+#contentViewport .dictionary-chapter-trigger[aria-expanded="true"] {
+  background: var(--sp-primary-soft, var(--dict-card));
+  border-color: var(--sp-primary, var(--dict-border));
+  color: var(--sp-primary, var(--dict-text));
+}
+#contentViewport .dictionary-chapter-trigger > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#contentViewport .dictionary-chapter-trigger > i {
+  flex: 0 0 auto;
+  font-size: 10px;
+}
+.dictionary-chapter-menu {
+  width: min(360px, calc(100vw - 32px)) !important;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 9px !important;
+  overflow-y: auto;
+}
+.dictionary-chapter-menu .redesign-index-link {
+  min-height: 38px;
+  flex: 0 0 auto;
+  padding: 7px 10px !important;
+  border-radius: 10px !important;
+  background: var(--sp-surface-raised, var(--bg-card)) !important;
+  color: var(--sp-primary, var(--text-main)) !important;
+}
+.dictionary-chapter-menu .redesign-index-link-title {
+  color: inherit !important;
+  font-size: 11px;
+  font-weight: 800;
+}
+.dictionary-chapter-menu .redesign-index-link-meta {
+  color: var(--sp-muted, var(--text-muted)) !important;
+  font-size: 10px;
+  font-weight: 750;
+}
+html.dark .dictionary-chapter-menu .redesign-index-link,
+html[data-theme="dark"] .dictionary-chapter-menu .redesign-index-link {
+  background: var(--sp-dark-surface-raised, var(--bg-card)) !important;
+  color: var(--sp-dark-text, var(--text-main)) !important;
+  border-color: var(--sp-dark-border, var(--border-color)) !important;
+}
+html.dark .dictionary-chapter-menu .redesign-index-link-meta,
+html[data-theme="dark"] .dictionary-chapter-menu .redesign-index-link-meta {
+  color: var(--sp-dark-text, var(--text-muted)) !important;
 }

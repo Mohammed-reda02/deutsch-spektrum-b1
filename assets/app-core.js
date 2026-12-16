@@ -3047,8 +3047,10 @@ function normalizeMixedDirectionSubtree(root) {
         initQuizSession(chId);
         renderSidebarChapters();
         renderQuizView();
-        saveNavigationState();
+        const mainScroller = document.getElementById("mainContentArea");
+        if (mainScroller) mainScroller.scrollTop = 0;
         window.scrollTo({ top: 0, behavior: "smooth" });
+        saveNavigationState();
         const sidebar = document.getElementById("sidebarNav");
         if (
           window.innerWidth < 1024 &&

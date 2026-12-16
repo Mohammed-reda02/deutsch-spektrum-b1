@@ -2278,6 +2278,7 @@ function normalizeMixedDirectionSubtree(root) {
                     </li>
                   `).join("")}
                 </ol>
+                ${(entry.examples || []).length ? `<div class="mt-2 space-y-1">${entry.examples.map((example) => `<p class="chapter-dictionary-de text-xs" dir="ltr" lang="de">${example.de}</p>${example.ar ? `<p class="chapter-dictionary-ar text-xs" dir="rtl" lang="ar">${example.ar}</p>` : ""}`).join("")}</div>` : ""}
               </article>
             `).join("")}
           </div>

@@ -50,6 +50,7 @@
         const allowedViews = [
           "home",
           "book",
+          "dictionary",
           "appendix",
           "dialogues",
           "quiz",
@@ -75,6 +76,7 @@
         switchViewMode(
           saved.view,
           saved.view === "book" && !isChapterIndexView,
+          true,
         );
 
         requestAnimationFrame(() => {
@@ -86,6 +88,12 @@
           });
         });
       }
+      // Persist the active page and reading position when the tab is hidden or reloaded.
+      window.addEventListener("pagehide", saveNavigationState);
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "hidden") saveNavigationState();
+      });
+
       let isEditMode = false;
       let editingContentTarget = null;
 
@@ -1349,7 +1357,7 @@
         }
       }
 
-      function switchViewMode(mode, preserveBookLesson = false) {
+      function switchViewMode(mode, preserveBookLesson = false, skipScrollToTop = false) {
         if (currentViewMode === "quiz" && mode !== "quiz") examSaveActive();
         currentViewMode = mode;
         updateModeButtonsUI();
@@ -1359,6 +1367,8 @@
         } else if (mode === "book") {
           if (!preserveBookLesson) isChapterIndexView = true;
           renderBookView();
+        } else if (mode === "dictionary") {
+          if (typeof window.openDictionaryPage === "function") window.openDictionaryPage();
         } else if (mode === "appendix") {
           renderAppendixView();
         } else if (mode === "dialogues") {
@@ -1372,8 +1382,10 @@
           renderProgressView();
         }
         const mainScroller = document.getElementById("mainContentArea");
-        if (mainScroller) mainScroller.scrollTop = 0;
-        window.scrollTo({ top: 0, behavior: "smooth" });
+        if (!skipScrollToTop) {
+          if (mainScroller) mainScroller.scrollTop = 0;
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
         saveNavigationState();
       }
 
@@ -1473,7 +1485,7 @@
         container.innerHTML = `
         <section class="space-y-5">
           
-          <div class="rounded-2xl p-5 sm:p-6 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm flex flex-wrap items-center justify-between gap-3">
+          <div class="chapter-index-header rounded-2xl p-5 sm:p-6 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm flex flex-wrap items-center justify-between gap-3">
             <div>
               <h2 class="sp-gradient-heading font-extrabold text-xl sm:text-2xl">Lektionen – Grammatikübersicht</h2>
               <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Wählen Sie eine Lektion aus, um Grammatik, Redemittel und Dialoge zu öffnen.</p>
@@ -1597,6 +1609,14 @@
             count: `${totalChapters} Kapitel`,
           },
           {
+            mode: "dictionary",
+            icon: "fa-book-atlas",
+            color: "brand",
+            title: "Wörterbuch",
+            desc: "Mehrere Bedeutungen und Synonyme nach Kapitel.",
+            count: "K1–K12",
+          },
+          {
             mode: "appendix",
             icon: "fa-star",
             color: "orange",
@@ -1665,7 +1685,7 @@
             ${cards
               .map(
                 (c) => `
-              <button onclick="switchViewMode('${c.mode}')" class="${c.wide ? "sm:col-span-2" : ""} text-left book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 hover:border-brand-600 dark:hover:border-amber-400 hover:-translate-y-0.5 transition flex items-start justify-between gap-4">
+              <button onclick="${c.mode === "quiz" ? "renderExamIndexPage()" : "switchViewMode('" + c.mode + "')"}" class="${c.wide ? "sm:col-span-2" : ""} text-left book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 hover:border-brand-600 dark:hover:border-amber-400 hover:-translate-y-0.5 transition flex items-start justify-between gap-4">
                 <div class="flex items-start gap-3.5">
                   <div class="w-11 h-11 rounded-xl ${badgeCls[c.color]} flex items-center justify-center text-lg shrink-0">
                     <i class="fa-solid ${c.icon}"></i>
@@ -2237,6 +2257,58 @@ function normalizeMixedDirectionSubtree(root) {
       `
             : "";
 
+        const chapterDictionary = (window.SPEKTRUM_DICTIONARY?.chapters || []).find((item) => item.id === ch.id);
+        const dictionaryHTML = chapterDictionary && chapterDictionary.words.length
+          ? `
+        <section class="chapter-dictionary-section book-page rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
+          <div class="chapter-dictionary-heading flex items-center justify-between gap-3 border-b pb-3">
+            <div class="flex items-center gap-2.5">
+              <span class="chapter-dictionary-icon w-8 h-8 rounded-xl flex items-center justify-center"><i class="fa-solid fa-book-atlas"></i></span>
+              <div>
+                <h3 class="font-extrabold text-base sm:text-lg">Wichtige Wörter mit mehreren Bedeutungen</h3>
+                <p class="chapter-dictionary-subtitle text-xs mt-0.5">Mehrere Bedeutungen • معاني متعددة</p>
+              </div>
+            </div>
+            <span class="chapter-dictionary-count text-xs font-bold px-2.5 py-1 rounded-full">${chapterDictionary.words.length} Wörter</span>
+          </div>
+          <div class="grid grid-cols-1 gap-3">
+            ${chapterDictionary.words.map((entry) => `
+              <article class="chapter-dictionary-word rounded-xl p-3.5 print-keep-together">
+                <h4 class="chapter-dictionary-term text-base font-extrabold" dir="ltr" lang="de">${entry.word}</h4>
+                <ol class="chapter-dictionary-meanings mt-2 space-y-2">
+                  ${entry.meanings.map((meaning, index) => `
+                    <li class="chapter-dictionary-meaning">
+                      <div class="flex items-start gap-2">
+                        <span class="chapter-dictionary-number">${index + 1}</span>
+                        <div class="min-w-0 flex-1">
+                          <p class="chapter-dictionary-de" dir="ltr" lang="de">${meaning.de}</p>
+                          <p class="chapter-dictionary-ar mt-0.5" dir="rtl" lang="ar">${meaning.ar}</p>
+                        </div>
+                      </div>
+                    </li>
+                  `).join("")}
+                </ol>
+                ${(entry.examples || []).length ? `<div class="mt-2 space-y-1">${entry.examples.map((example) => `<p class="chapter-dictionary-de text-xs" dir="ltr" lang="de">${example.de}</p>${example.ar ? `<p class="chapter-dictionary-ar text-xs" dir="rtl" lang="ar">${example.ar}</p>` : ""}`).join("")}</div>` : ""}
+              </article>
+            `).join("")}
+          </div>
+        </section>
+      `
+          : "";
+
+        const dictionarySynonymsHTML = chapterDictionary && chapterDictionary.synonymGroups?.length ? `
+          <div class="chapter-dictionary-synonyms space-y-3">
+            <h4 class="font-bold text-sm">Synonyme & ähnliche Bedeutungen • كلمات مترادفة أو متقاربة</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${chapterDictionary.synonymGroups.map(group => `
+                <article class="dictionary-word-card rounded-xl p-3.5">
+                  <p class="dictionary-word-term font-extrabold" dir="ltr" lang="de">${group.words.join(" • ")}</p>
+                  <p class="dictionary-meaning-de mt-1" dir="ltr" lang="de">${group.meaning}</p>
+                  <p class="dictionary-meaning-ar" dir="rtl" lang="ar">${group.ar}</p>
+                </article>
+              `).join("")}
+            </div>
+          </div>` : "";
         const idx = bookData.findIndex((c) => c.id === ch.id);
         const prevCh = idx > 0 ? bookData[idx - 1] : null;
         const nextCh = idx < bookData.length - 1 ? bookData[idx + 1] : null;
@@ -2274,6 +2346,8 @@ function normalizeMixedDirectionSubtree(root) {
           </div>
 
           <div class="space-y-2">${rulesHTML}</div>
+          ${dictionaryHTML}
+          ${dictionarySynonymsHTML}
           ${dialoguesHTML}
           ${structuresHTML}
 
@@ -2968,13 +3042,15 @@ function normalizeMixedDirectionSubtree(root) {
       // ==================== QUIZ & EXAM ENGINE ====================
       function selectQuizChapter(chId) {
         selectedQuizChapter = chId;
+        currentViewMode = "quiz";
+        updateModeButtonsUI();
         initQuizSession(chId);
         renderSidebarChapters();
         renderQuizView();
-        // Persist the selected exam immediately; otherwise reload falls back
-        // to the previously saved chapter (often the first lesson).
-        saveNavigationState();
+        const mainScroller = document.getElementById("mainContentArea");
+        if (mainScroller) mainScroller.scrollTop = 0;
         window.scrollTo({ top: 0, behavior: "smooth" });
+        saveNavigationState();
         const sidebar = document.getElementById("sidebarNav");
         if (
           window.innerWidth < 1024 &&
@@ -2983,7 +3059,6 @@ function normalizeMixedDirectionSubtree(root) {
           toggleSidebar();
         }
       }
-
       function getAllOrderedQuestions() {
         let allQ = [];
         bookData.forEach((ch) => {
@@ -3345,14 +3420,14 @@ function normalizeMixedDirectionSubtree(root) {
                         if (isAnswered) {
                           if (oIdx === item.correct) {
                             btnStyle =
-                              "bg-emerald-600 text-white border-emerald-600 font-extrabold shadow";
+                              "quiz-option-correct font-extrabold shadow";
                             iconHtml = `<span class="w-6 h-6 rounded-lg bg-white text-emerald-700 font-extrabold text-xs flex items-center justify-center shrink-0"><i class="fa-solid fa-check"></i></span>`;
                           } else if (
                             oIdx === userChoice &&
                             userChoice !== item.correct
                           ) {
                             btnStyle =
-                              "bg-red-600 text-white border-red-600 font-bold";
+                              "quiz-option-wrong font-bold";
                             iconHtml = `<span class="w-6 h-6 rounded-lg bg-white text-red-700 font-extrabold text-xs flex items-center justify-center shrink-0"><i class="fa-solid fa-xmark"></i></span>`;
                           } else {
                             btnStyle =

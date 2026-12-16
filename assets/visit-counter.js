@@ -1349,6 +1349,66 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         return lesson;
       }
 
+      function insertDictionaryTemplate() {
+        document.getElementById("dictionaryImportInput").value = JSON.stringify({
+          schemaVersion: 1, type: "dictionary-import",
+          chapterId: document.getElementById("addTargetChapterSelect").value,
+          dictionary: { words: [{ word: "aufnehmen", partOfSpeech: "Verb", meanings: [{ de: "etwas beginnen oder annehmen", ar: "يبدأ أو يتولى شيئًا" }], examples: [{ de: "Sie nimmt eine neue Arbeit auf.", ar: "تبدأ عملاً جديدًا." }] }], synonymGroups: [{ words: ["beginnen", "anfangen"], meaning: "mit etwas starten", ar: "يبدأ شيئًا" }] }
+        }, null, 2);
+        previewDictionaryImport();
+      }
+      function insertDictionaryTextTemplate() {
+        const chapterId = document.getElementById("addTargetChapterSelect").value;
+        document.getElementById("dictionaryImportInput").value =
+          "CHAPTER: " + chapterId + "\n" +
+          "WORD: aufnehmen\n" +
+          "POS: Verb\n" +
+          "MEANING: etwas beginnen oder annehmen | يبدأ أو يتولى شيئًا\n" +
+          "EXAMPLE: Sie nimmt eine neue Arbeit auf. | تبدأ عملاً جديدًا.\n" +
+          "SYNONYM: beginnen, anfangen | mit etwas starten | يبدأ شيئًا";
+        previewDictionaryImport();
+      }
+      function handleDictionaryFileUpload(event) {
+        const file = event.target.files && event.target.files[0]; if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => { document.getElementById("dictionaryImportInput").value = e.target.result || ""; previewDictionaryImport(); };
+        reader.onerror = () => showToast("تعذر قراءة الملف.");
+        reader.readAsText(file); event.target.value = "";
+      }
+      function previewDictionaryImport() {
+        const raw = document.getElementById("dictionaryImportInput").value.trim();
+        const target = document.getElementById("addTargetChapterSelect").value;
+        const preview = document.getElementById("dictionaryImportPreview");
+        try {
+          const parsed = window.SPEKTRUM_DICTIONARY_MANAGER.parse(raw, target);
+          const chapter = (window.SPEKTRUM_DICTIONARY.chapters || []).find((item) => item.id === parsed.chapterId);
+          const existing = new Set((chapter?.words || []).map((item) => String(item.word || "").trim().toLocaleLowerCase("de")));
+          const duplicates = parsed.dictionary.words.filter((item) => existing.has(String(item.word || "").trim().toLocaleLowerCase("de"))).length;
+          preview.classList.remove("hidden");
+          preview.innerHTML = '<p class="font-extrabold text-emerald-700 dark:text-emerald-300">البيانات سليمة وجاهزة للاستيراد</p><p>Kapitel: <b dir="ltr">' + parsed.chapterId + '</b></p><p>كلمات: <b>' + parsed.dictionary.words.length + '</b> — مجموعات مرادفات: <b>' + parsed.dictionary.synonymGroups.length + '</b></p><p>كلمات موجودة مسبقًا: <b>' + duplicates + '</b> — سيتم دمج المعاني والأمثلة الجديدة دون تكرار.</p>';
+          return true;
+        } catch (error) {
+          preview.classList.remove("hidden");
+          preview.innerHTML = '<p class="font-extrabold text-red-600">تعذر اعتماد الملف</p><p>' + String(error.message || error) + '</p>';
+          return false;
+        }
+      }
+      function addManualDictionaryEntry() {
+        const word = document.getElementById("dictionaryManualWord").value.trim();
+        const pairs = (id) => document.getElementById(id).value.split(/\r?\n/).map((line) => line.trim()).filter(Boolean).map((line) => { const parts = line.split("|"); return { de: (parts.shift() || "").trim(), ar: parts.join("|").trim() }; });
+        const meanings = pairs("dictionaryManualMeanings"), examples = pairs("dictionaryManualExamples");
+        if (!word || !meanings.length || meanings.some((item) => !item.de || !item.ar)) return showToast("اكتب الكلمة ومعنى واحدًا على الأقل بالألماني والعربي.");
+        const dictionary = { words: [{ word, partOfSpeech: document.getElementById("dictionaryManualPos").value.trim(), meanings, examples }], synonymGroups: [] };
+        const synonyms = document.getElementById("dictionaryManualSynonyms").value.split(",").map((item) => item.trim()).filter(Boolean);
+        const synonymDe = document.getElementById("dictionaryManualSynonymDe").value.trim(), synonymAr = document.getElementById("dictionaryManualSynonymAr").value.trim();
+        if (synonyms.length) {
+          if (synonyms.length < 1 || !synonymDe || !synonymAr) return showToast("مجموعة المرادفات تحتاج كلمتين على الأقل ومعنى ألمانيًا وعربيًا.");
+          dictionary.synonymGroups.push({ words: [word, ...synonyms], meaning: synonymDe, ar: synonymAr });
+        }
+        document.getElementById("dictionaryImportInput").value = JSON.stringify({ schemaVersion: 1, type: "dictionary-import", chapterId: document.getElementById("addTargetChapterSelect").value, dictionary }, null, 2);
+        previewDictionaryImport(); showToast("اتضافت للمعاينة فقط؛ اضغط حفظ بعد المراجعة.");
+      }
+
       function toggleAddContentType() {
         const type = document.getElementById("addContentType").value;
         const targetWrap = document.getElementById("addTargetChapterWrap");
@@ -1359,6 +1419,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           "structure",
           "dialogue",
           "shortcut",
+          "dictionary",
           "question",
         ];
 
@@ -1372,6 +1433,10 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         if (type === "chapter") {
           targetWrap.classList.add("hidden");
           posWrap.classList.add("hidden");
+        } else if (type === "dictionary") {
+          targetWrap.classList.remove("hidden");
+          posWrap.classList.add("hidden");
+          refreshAddTargetSelectForType();
         } else if (type === "question") {
           targetWrap.classList.remove("hidden");
           posWrap.classList.add("hidden");
@@ -1390,6 +1455,17 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         ).value;
         const posValue =
           document.getElementById("addInsertPositionSelect")?.value || "END";
+
+        if (type === "dictionary") {
+          try {
+            const result = window.SPEKTRUM_DICTIONARY_MANAGER.importText(document.getElementById("dictionaryImportInput").value, targetChapterId);
+            closeAddLessonModal();
+            if (document.querySelector(".dictionary-page") && typeof window.openDictionaryPage === "function") window.openDictionaryPage();
+            else renderMainViewport();
+            showToast("تم استيراد " + result.words + " كلمة و" + result.synonymGroups + " مجموعة مرادفات إلى " + result.chapterId + ".");
+          } catch (error) { showToast(error.message || "تعذر استيراد بيانات القاموس."); }
+          return;
+        }
 
         if (type === "chapter") {
           const raw = document
@@ -1416,14 +1492,40 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             lessonObj = parseStructuredTextLesson(raw);
           }
 
-          const lessonsArray = Array.isArray(lessonObj)
-            ? lessonObj
-            : [lessonObj];
+          const lessonsArray = (Array.isArray(lessonObj) ? lessonObj : [lessonObj]).map((payload) => {
+            if (!payload || typeof payload !== "object" || Array.isArray(payload)) return payload;
+            const isLessonPayload = payload.type === "lesson";
+            const chapter = isLessonPayload ? (payload.chapter || {}) : {};
+            const lesson = isLessonPayload ? (payload.lesson || {}) : payload;
+            const dictionary = payload.dictionary || lesson.dictionary || chapter.dictionary;
+            return {
+              ...chapter,
+              ...lesson,
+              id: isLessonPayload ? (chapter.id || payload.chapterId || lesson.id) : lesson.id,
+              _dictionaryImport: dictionary || null,
+            };
+          });
           const selectedSlotNum =
             parseInt(
               document.getElementById("addChapterSlotSelect")?.value,
               10,
             ) || bookData.length + 1;
+
+          // Validate every attached dictionary before changing any lesson data.
+          try {
+            lessonsArray.forEach((item, idx) => {
+              if (!item || !item._dictionaryImport) return;
+              const slotNum = selectedSlotNum + idx;
+              const chapterId = (item.id || `k${slotNum}`).toLowerCase();
+              item._validatedDictionary = window.SPEKTRUM_DICTIONARY_MANAGER.parse(
+                JSON.stringify({ chapterId, dictionary: item._dictionaryImport }),
+                chapterId,
+              ).dictionary;
+            });
+          } catch (error) {
+            showToast("بيانات القاموس داخل ملف الدرس غير صالحة: " + (error.message || ""));
+            return;
+          }
 
           lessonsArray.forEach((item, idx) => {
             const slotNum = selectedSlotNum + idx;
@@ -1469,6 +1571,19 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           } catch (e) {}
           saveQuizBank();
 
+          let dictionaryImportFailed = false;
+          lessonsArray.forEach((item, idx) => {
+            if (!item || !item._validatedDictionary) return;
+            const slotNum = selectedSlotNum + idx;
+            const chapId = (item.id || `k${slotNum}`).toLowerCase();
+            try {
+              window.SPEKTRUM_DICTIONARY_MANAGER.importLesson(chapId, item._validatedDictionary);
+            } catch (error) {
+              dictionaryImportFailed = true;
+              console.error("Dictionary import failed for " + chapId, error);
+            }
+          });
+
           const lastAddedId =
             lessonsArray[lessonsArray.length - 1].id ||
             bookData[bookData.length - 1].id;
@@ -1480,7 +1595,9 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           renderSidebarChapters();
           renderMainViewport();
           showToast(
-            "Kapitel mit allen Regeln und Fragen erfolgreich importiert und hinzugefügt!",
+            dictionaryImportFailed
+              ? "تم استيراد الدرس، لكن تعذر حفظ بعض كلمات القاموس محليًا."
+              : "Kapitel mit allen Regeln und Fragen erfolgreich importiert und hinzugefügt!",
           );
           return;
         }
@@ -1849,13 +1966,15 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         }
 
         function closeAll() {
-          [
-            "adminDropdownMenu",
-            "adminPasscodeBox",
-          ].forEach(function (id) {
-            var el = document.getElementById(id);
-            if (el) el.classList.add("hidden");
-          });
+          var passBox = document.getElementById("adminPasscodeBox");
+          var home = document.getElementById("adminMenuContainer");
+          if (passBox && home && passBox.parentElement !== home) {
+            home.appendChild(passBox);
+            passBox.className = "absolute right-0 mt-2 w-72 rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 p-4 z-50 text-slate-800 dark:text-slate-100 text-xs space-y-3 hidden";
+          }
+          var layer = document.getElementById("adminPassModalLayer");
+          if (layer) layer.remove();
+          ["adminDropdownMenu","adminPasscodeBox"].forEach(function(id){var el=document.getElementById(id);if(el)el.classList.add("hidden");});
         }
 
         function openMenuOrPass(dropId, passBoxId, errId, inpId, event) {
@@ -1870,6 +1989,16 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           if (isAuthorized()) {
             if (drop) drop.classList.remove("hidden");
           } else if (passBox) {
+            var layer = document.createElement("div");
+            layer.id = "adminPassModalLayer";
+            layer.style.cssText = "position:fixed;inset:0;z-index:2147483646;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(2,6,23,.62);backdrop-filter:blur(5px);animation:adminLayerFade .15s ease-out";
+            var panel = document.createElement("div");
+            panel.style.cssText = "width:min(380px,100%);padding:12px;border-radius:20px;background:var(--bg-card,#fff);box-shadow:0 24px 80px rgba(0,0,0,.35);animation:adminPanelPop .2s cubic-bezier(.2,.8,.2,1)";
+            layer.appendChild(panel); document.body.appendChild(layer); panel.appendChild(passBox);
+            passBox.className = "w-full rounded-2xl p-4 text-slate-800 dark:text-slate-100 text-xs space-y-3";
+            layer.addEventListener("click",function(ev){if(ev.target===layer)closeAll();});
+            var style=document.getElementById("adminModalMotionStyle");
+            if(!style){style=document.createElement("style");style.id="adminModalMotionStyle";style.textContent="@keyframes adminLayerFade{from{opacity:0}to{opacity:1}}@keyframes adminPanelPop{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}";document.head.appendChild(style);}
             passBox.classList.remove("hidden");
             var err = document.getElementById(errId);
             if (err) err.classList.add("hidden");
@@ -1919,6 +2048,8 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
               try {
                 sessionStorage.setItem(LS_ADMIN, val);
               } catch (e) {}
+              var profileEdit = document.getElementById("adminPageBtn");
+              if (profileEdit) profileEdit.style.display = "";
               closeAll();
               var drop = document.getElementById(dropId);
               if (drop) drop.classList.remove("hidden");
@@ -1929,16 +2060,22 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             });
         }
 
+        var profileEditAtLoad = document.getElementById("adminPageBtn");
+        if (profileEditAtLoad) profileEditAtLoad.style.display = "";
+
         function lockMenu() {
           try {
             sessionStorage.removeItem(LS_ADMIN);
           } catch (e) {}
+          var profileEdit = document.getElementById("adminPageBtn");
+          if (profileEdit) profileEdit.style.display = "";
           closeAll();
           if (typeof showToast === "function")
             showToast("Bearbeitung gesperrt (Besucher-Modus)");
         }
 
         document.addEventListener("click", function (e) {
+          if (e.target && e.target.closest && e.target.closest("#adminPassModalLayer")) return;
           var c1 = document.getElementById("adminMenuContainer");
           if (!c1 || !c1.contains(e.target)) closeAll();
         });
@@ -1993,7 +2130,6 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           refreshChapterSelectDropdowns();
           renderSidebarChapters();
           restoreNavigationState();
-          switchViewMode(currentViewMode, true);
           finishAccessAtHome();
           publicContentLoaded = true;
         } catch (error) {
@@ -2149,8 +2285,6 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         const search = document.getElementById("globalSearchInput");
         if (sidebar) sidebar.style.display = "";
         if (search && search.parentElement) search.parentElement.style.display = "";
-        renderContentSkeleton();
-
         try {
           const hasCache = hydrateFromCache();
           if (hasCache && bookData.length > 0) {
@@ -2182,7 +2316,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
                 const previousScrollTop = scroller ? scroller.scrollTop : 0;
                 const activeView = currentViewMode;
                 const preserveLesson = activeView === "book" && !isChapterIndexView;
-                switchViewMode(activeView, preserveLesson);
+                switchViewMode(activeView, preserveLesson, true);
                 requestAnimationFrame(() => {
                   const refreshedScroller = document.getElementById("mainContentArea");
                   if (refreshedScroller) refreshedScroller.scrollTop = previousScrollTop;
@@ -2193,6 +2327,8 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
               console.error("Background content refresh failed; cached content remains available:", error);
             });
           } else {
+            // Show the loading skeleton only when there is no usable local cache.
+            renderContentSkeleton();
             await loadBookData();
             if (window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED") return;
             if (bookData.length > 0) {

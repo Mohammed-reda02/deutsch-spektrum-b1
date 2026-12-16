@@ -67,12 +67,23 @@
 
 
     <!-- TOP HEADER BAR -->
-      <link rel="stylesheet" href="assets/page-shell.css?v=20261216-dialogue-columns-r5" />
-    <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261214-audit-v5-r1" />
-      <link rel="stylesheet" href="assets/b1-theme.css?v=20261214-audit-v5-r1" />
+      <link rel="stylesheet" href="assets/page-shell.css?v=v6-theme-palette-r9" />
+    <link rel="stylesheet" href="assets/spektrum-redesign.css?v=v6-theme-palette-r9" />
+      <link rel="stylesheet" href="assets/b1-theme.css?v=v6-theme-palette-r9" />
       <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261212-audit-quiz-cascade-r1" />
-    <link rel="stylesheet" href="assets/navigation.css?v=20261215-submenu-compact-r1" />
-  </head>
+    <link rel="stylesheet" href="assets/navigation.css?v=v6-theme-palette-r9" />
+  <style id="account-menu-styles">
+    .profile-menu-enter{transform-origin:bottom left;animation:profileMenuIn .18s ease-out both}
+    #profileDropdownMenu{left:calc(100% + .5rem);right:auto;bottom:0;top:auto;margin-top:0;width:min(18rem,calc(100vw - 1.5rem));max-height:calc(100vh - 2rem);overflow-y:auto}
+    @media(max-width:480px){#profileDropdownMenu{left:calc(100% + .4rem);right:auto;bottom:0;width:min(17rem,calc(100vw - 1rem))}}
+    @keyframes profileMenuIn{from{opacity:0;transform:translateY(7px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+    .account-hold-btn{position:relative;isolation:isolate;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+    .account-hold-progress{position:absolute;left:0;bottom:0;height:3px;width:0;background:currentColor;opacity:.55;pointer-events:none}
+    .account-hold-btn.is-holding .account-hold-progress{animation:accountHoldFill var(--hold-duration,1000ms) linear forwards}
+    @keyframes accountHoldFill{from{width:0}to{width:100%}}
+    .account-hold-btn.is-busy{opacity:.75;pointer-events:none}
+  </style>
+</head>
 
   <body>
     <header
@@ -181,39 +192,23 @@
             <i class="fa-brands fa-google text-red-500"></i
             ><span class="hidden sm:inline">دخول بجوجل</span>
           </button>
-          <div
-            id="userBox"
-            style="display: none"
-            class="items-center gap-2 text-xs"
-          >
-            <img
-              id="userPhoto"
-              width="32"
-              height="32"
-              decoding="async"
-              class="w-8 h-8 rounded-full"
-              referrerpolicy="no-referrer"
-              alt=""
-            />
-            <span id="syncStatus" class="hidden sm:inline text-blue-200"></span>
-            <button
-              type="button"
-              onclick="window.CLOUD_SYNC?.logout()"
-              class="px-2.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 font-bold"
-            >
-              خروج
+          <div id="userBox" style="display:none" class="relative text-xs">
+            <button id="userPhotoButton" type="button" onclick="toggleProfileMenu(event)" aria-label="حسابي" aria-expanded="false"
+              class="w-10 h-10 rounded-full ring-2 ring-white/70 hover:ring-white shadow overflow-hidden transition focus:outline-none focus:ring-4 focus:ring-white/30">
+              <img id="userPhoto" width="40" height="40" decoding="async" class="w-full h-full object-cover" referrerpolicy="no-referrer" alt="صورة الحساب" />
             </button>
-          </div>
-          <div class="relative" id="adminMenuContainer">
-            <button
-              type="button"
-              onclick="A1_ADMIN_MENU.handlePenClick(event)"
-              id="penAdminBtn"
-              class="w-10 h-10 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-sm font-extrabold flex items-center justify-center shadow transition"
-              title="Admin-Menü"
-            >
-              <i class="fa-solid fa-pen"></i>
-            </button>
+            <div id="profileDropdownMenu" onclick="event.stopPropagation()" class="absolute right-0 mt-2 w-72 rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 p-2 z-[100] text-slate-800 dark:text-slate-100 hidden profile-menu-enter">
+              <div class="px-3 py-3 border-b border-slate-100 dark:border-slate-700">
+                <div id="profileDisplayName" class="font-extrabold text-sm truncate">الحساب</div>
+                <div id="profileEmail" dir="ltr" class="text-[11px] text-slate-500 dark:text-slate-400 truncate mt-1 text-left"></div>
+                <div id="syncStatus" class="text-[10px] text-slate-500 dark:text-slate-400 mt-2"></div>
+              </div>
+              <div class="py-1 border-b border-slate-100 dark:border-slate-700">
+                <button id="adminPageBtn" type="button" onclick="closeProfileMenu(); A1_ADMIN_MENU.handlePenClick(event);" class="w-full text-left text-sm font-semibold px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-3 transition">
+                  <i class="fa-solid fa-pen text-amber-500 w-5 text-center"></i><span class="font-bold">Admin Page</span>
+                </button>
+              <div class="relative" id="adminMenuContainer">
+            
 
             <div
               id="adminPasscodeBox"
@@ -386,6 +381,19 @@
               </div>
             </div>
           </div>
+
+              </div>
+              <div class="py-1">
+                <button id="profileLogoutBtn" type="button" onpointerdown="startAccountHold('logout',event)" onpointerup="endAccountHold(event)" onpointerleave="endAccountHold(event)" onpointercancel="endAccountHold(event)" oncontextmenu="return false" class="account-hold-btn w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-700 flex items-center gap-3 transition">
+                  <i class="fa-solid fa-right-from-bracket w-5 text-center"></i><span class="font-bold">اضغط مطولًا لتسجيل الخروج</span><span class="account-hold-progress"></span>
+                </button>
+                <button id="profileDeleteBtn" type="button" onpointerdown="startAccountHold('delete',event)" onpointerup="endAccountHold(event)" onpointerleave="endAccountHold(event)" onpointercancel="endAccountHold(event)" oncontextmenu="return false" class="account-hold-btn relative overflow-hidden w-full text-left px-3 py-2.5 rounded-xl text-red-600 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-900/20 flex items-center gap-3 transition mt-1">
+                  <i class="fa-solid fa-user-xmark w-5 text-center"></i><span class="font-bold">اضغط مطولًا لحذف الحساب</span><span class="account-hold-progress"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+          
         </div>
       </div>
     </header>
@@ -879,6 +887,7 @@ Antwort: A"
                 <option value="structure">⭐ Redemittel / Struktur</option>
                 <option value="dialogue">💬 Dialog</option>
                 <option value="shortcut">⚡ Shortcut / Lern-Hack</option>
+                <option value="dictionary">📖 Wörterbuch / كلمات القاموس</option>
               </select>
             </div>
 
@@ -1333,7 +1342,36 @@ Antwort: A"
             </div>
           </div>
 
-          <div class="pt-2 flex justify-end gap-2">
+                    <!-- Dictionary import and manual entry -->
+          <div id="addPane_dictionary" class="hidden space-y-3">
+            <div class="rounded-xl border border-slate-200 dark:border-slate-700 p-3 space-y-2">
+              <p class="font-extrabold">استيراد كلمات القاموس من Gemini</p>
+              <p class="text-xs text-slate-500 dark:text-slate-400">JSON هو الأفضل. ملف TXT يقبل الصيغة المنظمة الموضحة في القالب. الموقع لا يستخرج كلمات ولا يفسر المعاني.</p>
+              <div class="flex flex-wrap gap-2">
+                <label class="px-3 py-2 rounded-lg bg-brand-600 text-white text-xs font-bold cursor-pointer">رفع JSON / TXT
+                  <input type="file" accept=".json,.txt,application/json,text/plain" onchange="handleDictionaryFileUpload(event)" class="hidden" />
+                </label>
+                <button type="button" onclick="insertDictionaryTemplate()" class="px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold">قالب JSON</button>
+                <button type="button" onclick="insertDictionaryTextTemplate()" class="px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold">قالب TXT</button>
+                <button type="button" onclick="previewDictionaryImport()" class="px-3 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold">معاينة والتحقق</button>
+              </div>
+              <textarea id="dictionaryImportInput" rows="9" dir="ltr" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-mono text-xs" placeholder='{"schemaVersion":1,"type":"dictionary-import","chapterId":"k1","dictionary":{"words":[{"word":"aufnehmen","partOfSpeech":"Verb","meanings":[{"de":"...","ar":"..."}],"examples":[{"de":"...","ar":"..."}]}],"synonymGroups":[]}}'></textarea>
+              <div id="dictionaryImportPreview" class="hidden rounded-xl bg-slate-100 dark:bg-slate-900 p-3 text-xs" aria-live="polite"></div>
+            </div>
+            <div class="border-t border-slate-200 dark:border-slate-700 pt-3 space-y-2">
+              <p class="font-extrabold">إدخال كلمة يدويًا</p>
+              <input id="dictionaryManualWord" type="text" dir="ltr" placeholder="الكلمة الألمانية (word)" class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700" />
+              <input id="dictionaryManualPos" type="text" dir="auto" placeholder="نوع الكلمة (اختياري) — noun / verb / adjective" class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700" />
+              <textarea id="dictionaryManualMeanings" rows="3" dir="auto" placeholder="كل معنى في سطر بالشكل: المعنى بالألماني | الترجمة العربية" class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"></textarea>
+              <textarea id="dictionaryManualExamples" rows="3" dir="auto" placeholder="أمثلة اختيارية، كل مثال في سطر: الجملة الألمانية | ترجمتها العربية" class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"></textarea>
+              <input id="dictionaryManualSynonyms" type="text" dir="ltr" placeholder="مرادفات اختيارية مفصولة بفاصلة: beginnen, anfangen" class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700" />
+              <input id="dictionaryManualSynonymDe" type="text" dir="auto" placeholder="المعنى المشترك بالألماني (للمرادفات)" class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700" />
+              <input id="dictionaryManualSynonymAr" type="text" dir="auto" placeholder="المعنى المشترك بالعربي (للمرادفات)" class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700" />
+              <button type="button" onclick="addManualDictionaryEntry()" class="px-4 py-2 rounded-xl bg-emerald-600 text-white font-bold text-xs">إضافة الكلمة للمعاينة</button>
+            </div>
+          </div>
+
+<div class="pt-2 flex justify-end gap-2">
             <button
               onclick="closeAddLessonModal()"
               class="px-4 py-2.5 rounded-xl bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold text-xs"
@@ -1556,7 +1594,9 @@ Antwort: A"
     </div>
 
     <!-- APPLICATION DATA & LOGIC -->
-    <script defer src="assets/app-core.js?v=20261216-dialogue-columns-r4"></script>
+    <script defer src="assets/dictionary-data.js?v=20261216-v6-dictionary-merge-r4"></script>
+    <script defer src="assets/dictionary-manager.js?v=20261216-import-v1"></script>
+    <script defer src="assets/app-core.js?v=20261216-v6-dictionary-merge-r4"></script>
 
     <!-- Owner panel for the visitor counter -->
     <div
@@ -1636,9 +1676,9 @@ Antwort: A"
     </div>
 
     <!-- Visitor counter & Admin logic -->
-    <script defer src="assets/visit-counter.js"></script>
-    <script type="module" src="assets/firebase-init.js?v=20261216-mobile-firestore-lazy-r1"></script>
-    <script defer src="assets/spektrum-redesign.js?v=20261211-popup-dismiss-home-r5"></script>
+    <script defer src="assets/visit-counter.js?v=20261216-admin-edit-restored-r3"></script>
+    <script type="module" src="assets/firebase-init.js?v=20261216-account-confirm-r2"></script>
+    <script defer src="assets/spektrum-redesign.js?v=20261216-v6-dictionary-merge-r4"></script>
     <script defer src="assets/b1-motion-fixes.js?v=20261210-b1-motion-r1"></script>
     <script>
     if ("serviceWorker" in navigator && location.protocol === "https:") {

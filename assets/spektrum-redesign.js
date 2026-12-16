@@ -37,16 +37,17 @@
   function closeMenus() {
     document.querySelectorAll(".redesign-section-submenu").forEach((submenu) => {
       submenu.classList.remove("is-open");
-      submenu.hidden = true;
       submenu.style.removeProperty("display");
+      window.setTimeout(() => {
+        if (submenu.classList.contains("is-open")) return;
+        submenu.hidden = true;
+        if (submenu.__redesignHomePlaceholder?.parentNode) {
+          submenu.__redesignHomePlaceholder.parentNode.insertBefore(submenu, submenu.__redesignHomePlaceholder.nextSibling);
+        }
+      }, 220);
       const group = submenu.__redesignHomeGroup || submenu.closest(".redesign-section-group");
       group?.querySelectorAll(".redesign-section-main,.redesign-nav-arrow")
         .forEach((control) => control.setAttribute("aria-expanded", "false"));
-      if (submenu.__redesignHomePlaceholder?.parentNode) {
-        submenu.__redesignHomePlaceholder.parentNode.insertBefore(
-          submenu, submenu.__redesignHomePlaceholder.nextSibling
-        );
-      }
     });
     const mobile = $("redesignMobileMenu");
     const dockContent = $("dockContentBtn");
@@ -106,6 +107,7 @@
         "redesign-chapter-title"
       );
       card.appendChild(titleButton);
+
       const topics = document.createElement("div");
       topics.className = "redesign-chapter-metrics";
       const rules = Array.isArray(chapter.rules) ? chapter.rules.length : 0;
@@ -133,7 +135,6 @@
       submenu.appendChild(empty);
     }
   }
-
   function buildExamIndex(submenu) {
     submenu.replaceChildren();
     getChapters().forEach((chapter) => {
@@ -226,15 +227,20 @@
         document.body.appendChild(submenu);
         submenu.hidden = false;
         positionSubmenu();
+        const triggerBounds = arrow.getBoundingClientRect();
+        const panelBounds = submenu.getBoundingClientRect();
+        const originX = Math.max(0, Math.min(panelBounds.width, triggerBounds.left + triggerBounds.width / 2 - panelBounds.left));
+        const originY = Math.max(0, Math.min(panelBounds.height, triggerBounds.top + triggerBounds.height / 2 - panelBounds.top));
+        submenu.style.setProperty("--submenu-origin-x", originX + "px");
+        submenu.style.setProperty("--submenu-origin-y", originY + "px");
         requestAnimationFrame(() => submenu.classList.add("is-open"));
       } else {
         submenu.classList.remove("is-open");
-        submenu.hidden = true;
-        if (submenu.__redesignHomePlaceholder?.parentNode) {
-          submenu.__redesignHomePlaceholder.parentNode.insertBefore(
-            submenu, submenu.__redesignHomePlaceholder.nextSibling
-          );
-        }
+        window.setTimeout(() => {
+          if (submenu.classList.contains("is-open")) return;
+          submenu.hidden = true;
+          if (submenu.__redesignHomePlaceholder?.parentNode) submenu.__redesignHomePlaceholder.parentNode.insertBefore(submenu, submenu.__redesignHomePlaceholder.nextSibling);
+        }, 220);
       }
       main.setAttribute("aria-expanded", String(open));
       arrow.setAttribute("aria-expanded", String(open));
@@ -258,11 +264,251 @@
   function moveAccountControlsToSidebar() {
     const account = $("sidebarAccountActions");
     if (!account) return;
-    ["loginBtn", "userBox", "adminMenuContainer"].forEach((id) => {
+    ["loginBtn", "userBox"].forEach((id) => {
       const control = $(id);
       if (control && control.parentElement !== account) account.appendChild(control);
     });
   }
+
+  function openDictionaryPage(selectedChapterId = "all") {
+    const viewport = $("contentViewport");
+    if (!viewport) return;
+    const chapters = window.SPEKTRUM_DICTIONARY?.chapters || [];
+    const page = document.createElement("section");
+    page.className = "dictionary-page space-y-5";
+    const heading = document.createElement("header");
+    heading.className = "dictionary-page-header rounded-2xl p-5 sm:p-6 shadow-sm";
+    const eyebrow = document.createElement("span");
+    eyebrow.className = "text-xs font-extrabold uppercase tracking-wider dictionary-eyebrow";
+    eyebrow.textContent = "Deutsch lernen • " + (window.SPEKTRUM_DICTIONARY?.level || "Deutsch");
+    const title = document.createElement("h1");
+    title.className = "text-2xl font-extrabold mt-2";
+    title.textContent = "Wörterbuch";
+    const description = document.createElement("p");
+    description.className = "text-sm mt-1 dictionary-description";
+    description.textContent = "Mehrere Bedeutungen mit passenden Beispielen und ähnlichen Wörtern mit ihren Unterschieden. كل معنى بشرحه ومثاله، مع توضيح الفروق بين الكلمات المتقاربة.";
+    heading.append(eyebrow, title, description);
+    page.appendChild(heading);
+
+    const filterBar = document.createElement("div");
+    filterBar.className = "dictionary-filter-bar";
+    const allWordsButton = document.createElement("button");
+    allWordsButton.type = "button";
+    allWordsButton.className = "dictionary-filter-all" + (selectedChapterId === "all" ? " is-active" : "");
+    allWordsButton.textContent = "كل الكلمات";
+    allWordsButton.setAttribute("aria-pressed", String(selectedChapterId === "all"));
+    allWordsButton.addEventListener("click", () => openDictionaryPage("all"));
+    const chapterSelect = document.createElement("select");
+    chapterSelect.className = "dictionary-chapter-select";
+    chapterSelect.setAttribute("aria-label", "اختيار درس لعرض كلماته");
+    const allOption = document.createElement("option");
+    allOption.value = "all";
+    allOption.textContent = "عرض كل الدروس";
+    chapterSelect.appendChild(allOption);
+    chapters.forEach((chapter) => {
+      const option = document.createElement("option");
+      option.value = String(chapter.id);
+      option.textContent = String(chapter.title || chapter.code || chapter.id);
+      chapterSelect.appendChild(option);
+    });
+    chapterSelect.value = selectedChapterId;
+    chapterSelect.addEventListener("change", () => openDictionaryPage(chapterSelect.value));
+    filterBar.append(allWordsButton, chapterSelect);
+    page.appendChild(filterBar);
+    const visibleChapters = selectedChapterId === "all"
+      ? chapters
+      : chapters.filter((chapter) => String(chapter.id) === String(selectedChapterId));
+
+    if (!visibleChapters.length) {
+      const emptyState = document.createElement("div");
+      emptyState.className = "dictionary-empty-state";
+      emptyState.textContent = "Für dieses Niveau wurden noch keine Wörter hinzugefügt.";
+      page.appendChild(emptyState);
+    } else {
+      visibleChapters.forEach((chapter, chapterIndex) => {
+        const source = typeof getChapters === "function" ? getChapters().find((item) => item.id === chapter.id) : null;
+        const section = document.createElement("section");
+        section.className = "dictionary-chapter-section rounded-2xl p-4 sm:p-5 space-y-3";
+        section.style.setProperty("--dictionary-chapter-index", String(chapterIndex % 4));
+        const chapterTitle = document.createElement("h2");
+        chapterTitle.className = "dictionary-chapter-title font-extrabold text-base sm:text-lg";
+        chapterTitle.textContent = chapter.title || (source && source.titleDe) || chapter.id.toUpperCase();
+        section.appendChild(chapterTitle);
+
+        const wordsHeading = document.createElement("h3");
+        wordsHeading.className = "dictionary-section-label dictionary-section-label-meanings";
+        wordsHeading.textContent = "Mehrere Bedeutungen • معاني متعددة";
+        section.appendChild(wordsHeading);
+        const grid = document.createElement("div");
+        grid.className = "grid grid-cols-1 sm:grid-cols-2 gap-3";
+        (chapter.words || []).forEach((entry, wordIndex) => {
+          const card = document.createElement("article");
+          card.className = "dictionary-word-card rounded-xl p-3.5";
+          card.style.setProperty("--dictionary-word-index", String(wordIndex % 6));
+          const word = document.createElement("h3");
+          word.className = "dictionary-word-term font-extrabold text-base";
+          word.lang = "de"; word.dir = "ltr"; word.textContent = entry.word || "";
+          card.appendChild(word);
+          const list = document.createElement("ol");
+          list.className = "dictionary-meanings-list mt-2 space-y-2";
+          (entry.meanings || []).forEach((meaning, index) => {
+            const item = document.createElement("li");
+            item.className = "dictionary-meaning-item";
+            const german = document.createElement("p");
+            german.className = "dictionary-meaning-de";
+            german.lang = "de"; german.dir = "ltr";
+            german.textContent = (index + 1) + ". " + (meaning.de || "");
+            const arabic = document.createElement("p");
+            arabic.className = "dictionary-meaning-ar mt-0.5";
+            arabic.lang = "ar"; arabic.dir = "rtl";
+            arabic.textContent = meaning.ar || "";
+            item.append(german, arabic);
+
+            const examples = [];
+            if (meaning.exampleDe || meaning.exampleAr) examples.push({ de: meaning.exampleDe || "", ar: meaning.exampleAr || "" });
+            if (meaning.example && (meaning.example.de || meaning.example.ar)) examples.push(meaning.example);
+            if (Array.isArray(meaning.examples)) examples.push(...meaning.examples);
+            examples.forEach((example) => {
+              const exampleBox = document.createElement("div");
+              exampleBox.className = "dictionary-meaning-example";
+              const exampleLabel = document.createElement("span");
+              exampleLabel.className = "dictionary-example-label";
+              exampleLabel.textContent = "Beispiel • مثال";
+              const exampleDe = document.createElement("p");
+              exampleDe.className = "dictionary-example-de";
+              exampleDe.lang = "de"; exampleDe.dir = "ltr";
+              exampleDe.textContent = example.de || "";
+              exampleBox.append(exampleLabel, exampleDe);
+              if (example.ar) {
+                const exampleAr = document.createElement("p");
+                exampleAr.className = "dictionary-example-ar";
+                exampleAr.lang = "ar"; exampleAr.dir = "rtl";
+                exampleAr.textContent = example.ar;
+                exampleBox.appendChild(exampleAr);
+              }
+              item.appendChild(exampleBox);
+            });
+            list.appendChild(item);
+          });
+          card.appendChild(list);
+          if (Array.isArray(entry.similarWords) && entry.similarWords.length) {
+            const similarSection = document.createElement("div");
+            similarSection.className = "mt-3";
+            const similarLabel = document.createElement("p");
+            similarLabel.className = "dictionary-example-label";
+            similarLabel.textContent = "Ähnliche Wörter • كلمات ألمانية مشابهة";
+            const similarTerms = document.createElement("div");
+            similarTerms.className = "dictionary-synonym-terms mt-1";
+            entry.similarWords.forEach((term) => {
+              const chip = document.createElement("span");
+              chip.className = "dictionary-synonym-chip";
+              chip.lang = "de"; chip.dir = "ltr"; chip.textContent = term;
+              similarTerms.appendChild(chip);
+            });
+            similarSection.append(similarLabel, similarTerms);
+            card.appendChild(similarSection);
+          }
+          (entry.examples || []).forEach((example) => {
+            const exampleBox = document.createElement("div");
+            exampleBox.className = "dictionary-meaning-example dictionary-word-example";
+            const label = document.createElement("span");
+            label.className = "dictionary-example-label";
+            label.textContent = "Weitere Beispiele • أمثلة إضافية";
+            const de = document.createElement("p");
+            de.className = "dictionary-example-de"; de.lang = "de"; de.dir = "ltr"; de.textContent = example.de || "";
+            exampleBox.append(label, de);
+            if (example.ar) {
+              const ar = document.createElement("p");
+              ar.className = "dictionary-example-ar"; ar.lang = "ar"; ar.dir = "rtl"; ar.textContent = example.ar;
+              exampleBox.appendChild(ar);
+            }
+            card.appendChild(exampleBox);
+          });
+          grid.appendChild(card);
+        });
+        section.appendChild(grid);
+
+        const groups = chapter.synonymGroups || [];
+        if (groups.length) {
+          const synonymHeading = document.createElement("h3");
+          synonymHeading.className = "dictionary-section-label dictionary-section-label-synonyms";
+          synonymHeading.textContent = "Synonyme & ähnliche Bedeutungen • كلمات مترادفة أو متقاربة";
+          section.appendChild(synonymHeading);
+          const synonymGrid = document.createElement("div");
+          synonymGrid.className = "grid grid-cols-1 sm:grid-cols-2 gap-3";
+          groups.forEach((group, groupIndex) => {
+            const card = document.createElement("article");
+            card.className = "dictionary-synonym-card rounded-xl p-3.5";
+            card.style.setProperty("--dictionary-word-index", String(groupIndex % 4));
+            const terms = document.createElement("div");
+            terms.className = "dictionary-synonym-terms";
+            (group.words || []).forEach((term) => {
+              const chip = document.createElement("span");
+              chip.className = "dictionary-synonym-chip";
+              chip.lang = "de"; chip.dir = "ltr"; chip.textContent = term;
+              terms.appendChild(chip);
+            });
+            card.appendChild(terms);
+            if (group.meaning) {
+              const meaning = document.createElement("p");
+              meaning.className = "dictionary-meaning-de mt-2";
+              meaning.lang = "de"; meaning.dir = "ltr"; meaning.textContent = group.meaning;
+              card.appendChild(meaning);
+            }
+            if (group.ar) {
+              const arabic = document.createElement("p");
+              arabic.className = "dictionary-meaning-ar mt-0.5";
+              arabic.lang = "ar"; arabic.dir = "rtl"; arabic.textContent = group.ar;
+              card.appendChild(arabic);
+            }
+            const differences = group.differences || group.difference || group.distinctions;
+            const differenceItems = Array.isArray(differences) ? differences : differences ? [differences] : [];
+            if (differenceItems.length) {
+              const diffBox = document.createElement("div");
+              diffBox.className = "dictionary-synonym-differences";
+              const diffTitle = document.createElement("span");
+              diffTitle.className = "dictionary-difference-label";
+              diffTitle.textContent = "Unterschiede • الفروق";
+              diffBox.appendChild(diffTitle);
+              differenceItems.forEach((difference) => {
+                const row = document.createElement("p");
+                row.className = "dictionary-difference-text";
+                if (typeof difference === "string") row.textContent = difference;
+                else row.textContent = [difference.word || difference.term || "", difference.de || difference.difference || difference.meaning || "", difference.ar || ""].filter(Boolean).join(" — ");
+                diffBox.appendChild(row);
+              });
+              card.appendChild(diffBox);
+            }
+            (group.examples || []).forEach((example) => {
+              const exampleBox = document.createElement("div");
+              exampleBox.className = "dictionary-meaning-example";
+              const label = document.createElement("span");
+              label.className = "dictionary-example-label";
+              label.textContent = "Beispiel • مثال";
+              const de = document.createElement("p");
+              de.className = "dictionary-example-de"; de.lang = "de"; de.dir = "ltr"; de.textContent = example.de || "";
+              exampleBox.append(label, de);
+              if (example.ar) {
+                const ar = document.createElement("p");
+                ar.className = "dictionary-example-ar"; ar.lang = "ar"; ar.dir = "rtl"; ar.textContent = example.ar;
+                exampleBox.appendChild(ar);
+              }
+              card.appendChild(exampleBox);
+            });
+            synonymGrid.appendChild(card);
+          });
+          section.appendChild(synonymGrid);
+        }
+        page.appendChild(section);
+      });
+    }
+    viewport.replaceChildren(page);
+    closeMenus();
+    if (typeof closeGuestSidebar === "function") closeGuestSidebar();
+    const scroller = $("mainContentArea");
+    if (scroller) scroller.scrollTop = 0;
+  }
+  window.openDictionaryPage = openDictionaryPage;
 
   function buildDesktopNav() {
     const sidebar = $("sidebarNav");
@@ -277,9 +523,10 @@
       if (typeof window.renderExamIndexPage === "function") window.renderExamIndexPage();
       closeMenus();
     }, buildExamIndex, "desktopExams"));
-    nav.appendChild(navButton("Redemittel", "fa-comments", () => go("appendix")));
-    nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));
     nav.appendChild(navButton("Shortcuts", "fa-bolt", () => go("shortcuts")));
+    nav.appendChild(navButton("Wörterbuch", "fa-book-atlas", () => go("dictionary")));
+    nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));
+    nav.appendChild(navButton("Redemittel", "fa-comments", () => go("appendix")));
     nav.appendChild(navButton("Fortschritt", "fa-chart-line", () => go("progress")));
     const account = $("sidebarAccountActions");
     if (account) sidebar.insertBefore(nav, account);
@@ -431,46 +678,102 @@
       if (!viewport) return;
       const chapters = Array.isArray(bookData) ? bookData : [];
       const quizData = typeof quizBank !== "undefined" ? quizBank : {};
+      const totalQuestions = chapters.reduce((sum, chapter) => {
+        const list = quizData[chapter.id];
+        return sum + (Array.isArray(list) ? list.length : 0);
+      }, 0);
       const section = document.createElement("section");
-      section.className = "space-y-5";
+      section.className = "exam-index-page space-y-5";
       const heading = document.createElement("header");
-      heading.className = "rounded-2xl p-5 sm:p-6 bg-white border border-slate-200 shadow-sm";
+      heading.className = "exam-index-header rounded-2xl p-5 sm:p-6 shadow-sm";
       const eyebrow = document.createElement("span");
-      eyebrow.className = "text-xs font-extrabold uppercase tracking-wider text-rose-700";
+      eyebrow.className = "exam-index-eyebrow text-xs font-extrabold uppercase tracking-wider";
       eyebrow.textContent = "Prüfung";
       const title = document.createElement("h1");
       title.className = "text-2xl font-extrabold mt-2";
-      title.textContent = "Wähle eine Lektion";
+      title.textContent = "Wähle eine Prüfung";
       const description = document.createElement("p");
-      description.className = "text-sm text-slate-500 mt-1";
-      description.textContent = "Die Anzahl der verfügbaren Fragen wird neben jeder Lektion angezeigt.";
+      description.className = "text-sm mt-1";
+      description.textContent = "اختر امتحان درس محدد أو أحد النماذج الشاملة.";
       heading.append(eyebrow, title, description);
       section.appendChild(heading);
-      const grid = document.createElement("div");
-      grid.className = "exam-index-grid";
-      chapters.forEach((ch) => {
-        const count = Array.isArray(quizData[ch.id]) ? quizData[ch.id].length : 0;
+
+      const createExamCard = (label, detail, count, examKey, icon, extraClass = "") => {
         const card = document.createElement("button");
         card.type = "button";
-        card.className = "exam-index-card";
+        card.className = "exam-index-card " + extraClass;
+        const iconNode = document.createElement("span");
+        iconNode.className = "exam-index-card-icon";
+        iconNode.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i>';
         const titleWrap = document.createElement("span");
-        const lessonTitle = document.createElement("strong");
-        lessonTitle.className = "block text-sm font-extrabold";
-        lessonTitle.textContent = String(ch.titleDe || ch.code || "Lektion");
+        titleWrap.className = "exam-index-card-copy";
+        const cardTitle = document.createElement("strong");
+        cardTitle.className = "block text-sm font-extrabold";
+        cardTitle.textContent = label;
         const sub = document.createElement("span");
-        sub.className = "block mt-1 text-xs text-slate-500";
-        sub.textContent = "Prüfung für " + String(ch.code || "");
-        titleWrap.append(lessonTitle, sub);
+        sub.className = "block mt-1 text-xs exam-index-card-detail";
+        sub.textContent = detail;
+        titleWrap.append(cardTitle, sub);
         const badge = document.createElement("span");
         badge.className = "exam-index-count";
         badge.textContent = count + " Fragen";
-        card.append(titleWrap, badge);
+        card.append(iconNode, titleWrap, badge);
         card.addEventListener("click", () => {
-          if (typeof window.selectQuizChapter === "function") window.selectQuizChapter(ch.id);
+          if (typeof window.selectQuizChapter === "function") window.selectQuizChapter(examKey);
         });
-        grid.appendChild(card);
+        return card;
+      };
+
+      const lessonsHeading = document.createElement("h2");
+      lessonsHeading.className = "exam-index-section-title";
+      lessonsHeading.textContent = "Prüfungen nach Lektion";
+      section.appendChild(lessonsHeading);
+      const lessonsGrid = document.createElement("div");
+      lessonsGrid.className = "exam-index-grid";
+      chapters.forEach((chapter) => {
+        const list = quizData[chapter.id];
+        const count = Array.isArray(list) ? list.length : 0;
+        lessonsGrid.appendChild(createExamCard(
+          String(chapter.titleDe || chapter.code || "Lektion"),
+          "Prüfung für " + String(chapter.code || ""),
+          count,
+          chapter.id,
+          "fa-book-open"
+        ));
       });
-      section.appendChild(grid);
+      section.appendChild(lessonsGrid);
+
+      const modelsHeading = document.createElement("h2");
+      modelsHeading.className = "exam-index-section-title";
+      modelsHeading.textContent = "Modelltests • النماذج الشاملة";
+      section.appendChild(modelsHeading);
+      const modelsGrid = document.createElement("div");
+      modelsGrid.className = "exam-index-grid exam-index-models-grid";
+      for (let modelIndex = 0; modelIndex < 5; modelIndex++) {
+        const count = Math.max(0, Math.floor((totalQuestions - 1 - modelIndex) / 5) + 1);
+        const modelNumber = modelIndex + 1;
+        modelsGrid.appendChild(createExamCard(
+          "Modelltest " + modelNumber,
+          "Gesamttest aus allen Lektionen",
+          count,
+          "MODEL_" + modelNumber,
+          "fa-award",
+          "exam-index-model-card"
+        ));
+      }
+      section.appendChild(modelsGrid);
+      const allGrid = document.createElement("div");
+      allGrid.className = "exam-index-all-grid";
+      allGrid.appendChild(createExamCard(
+        "Alle Fragen (K1–K12)",
+        "Gesamte Fragenbank",
+        totalQuestions,
+        "ALL",
+        "fa-layer-group",
+        "exam-index-all-card"
+      ));
+      section.appendChild(allGrid);
+
       viewport.replaceChildren(section);
       closeMenus();
       closeGuestSidebar();

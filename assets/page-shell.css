@@ -433,8 +433,8 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
       justify-content: center;
       text-align: center;
       color: #FFFFFF !important;
-      background-color: #5E1D24 !important;
-      background-image: linear-gradient(112deg, #5E1D24 0%, #3D4A3E 58%, #6B8E7B 100%) !important;
+      background-color: var(--sp-primary, #0B3D91) !important;
+      background-image: linear-gradient(112deg, var(--sp-primary, #0B3D91) 0%, var(--sp-secondary, #15803D) 58%, var(--sp-accent, #D97706) 100%) !important;
       break-before: page;
       page-break-before: always;
       break-after: page;
@@ -488,7 +488,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
     .print-book-cover-content { position:relative; z-index:1; width:100%; min-height:220mm; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:12mm; }
     .print-book-cover-mark { font-size:29pt; font-weight:900; letter-spacing:.025em; color:#fff!important; }
     .print-book-cover-mark span { color:var(--print-cover-light,#FFFFFF)!important; }
-    .print-book-cover-level { padding:5mm 17mm; border-radius:999px; background:var(--print-cover-light,#FFFFFF)!important; color:var(--print-cover-primary,#5E1D24)!important; font-size:27pt; font-weight:900; letter-spacing:.08em; }
+    .print-book-cover-level { padding:5mm 17mm; border-radius:999px; background:var(--print-cover-light,#FFFFFF)!important; color:var(--print-cover-primary,var(--sp-primary, #0B3D91))!important; font-size:27pt; font-weight:900; letter-spacing:.08em; }
     .print-book-cover-rule { width:58mm; height:2px; background:var(--print-cover-light,#FFFFFF); }
     .print-book-cover h1 { margin:0; color:#fff!important; font-size:23pt; font-weight:850; text-align:center; }
     .print-book-cover p { margin:0; color:var(--print-cover-light,#FFF1E8)!important; font-size:13pt; letter-spacing:.04em; }
@@ -690,7 +690,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
       #printContent .grammar-rule-card { box-shadow: none !important; }
       #printContent .grammar-rule-card .grammatikregel-box {
         border-color: #D8DDE3 !important;
-        border-left-color: #8F4338 !important;
+        border-left-color: var(--rule-border, var(--sp-primary)) !important;
       }
 
       /* Preserve the live site's muted-green Erklärung card in print. */
@@ -1065,14 +1065,14 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 
 /* Dialogue speaker rows: keep the speaker label in its own fixed column. */
 .dialogue-speaker-row {
-  direction: ltr;
+  direction: inherit;
   unicode-bidi: isolate;
-  text-align: left;
+  text-align: start;
   display: grid;
-  grid-template-columns: max-content minmax(0, 1fr);
+  grid-template-columns: 3.75rem minmax(0, 1fr);
   align-items: start;
-  column-gap: .65rem;
-  padding: .35rem 0;
+  column-gap: .2rem;
+  padding: .12rem 0;
   min-width: 0;
 }
 .dialogue-speaker-label {
@@ -1112,7 +1112,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 }
 @media (max-width: 480px) {
    .dialogue-speaker-row {
-    grid-template-columns: max-content minmax(0, 1fr);
+    grid-template-columns: 5.5rem minmax(0, 1fr);
     column-gap: .45rem;
   }
 }
@@ -1125,11 +1125,8 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   #printContent .dialogue-speaker-color-5, #singleChapterPrintRoot .dialogue-speaker-color-5 { color: var(--dialogue-speaker-6, #4d7c0f) !important; }
   #printContent .dialogue-speaker-color-6, #singleChapterPrintRoot .dialogue-speaker-color-6 { color: var(--dialogue-speaker-7, #c2410c) !important; }
   #printContent .dialogue-speaker-color-7, #singleChapterPrintRoot .dialogue-speaker-color-7 { color: var(--dialogue-speaker-8, #0369a1) !important; }
+}
 @media print {
-  #printContent .dialogue-speaker-transcript > .dialogue-speaker-row,
-  #singleChapterPrintRoot .dialogue-speaker-transcript > .dialogue-speaker-row {
-    display: contents !important;
-  }
   #printContent .dialogue-speaker-label,
   #singleChapterPrintRoot .dialogue-speaker-label {
     direction: ltr;
@@ -1143,8 +1140,10 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   }
 
    .dialogue-speaker-row {
-    grid-template-columns: max-content minmax(0, 1fr);
-    column-gap: 2.5mm;
+    display: grid !important;
+    grid-template-columns: 14mm minmax(0, 1fr) !important;
+    column-gap: 1mm !important;
+    padding: 1mm 0 !important;
     break-inside: avoid-page;
     page-break-inside: avoid;
   }
@@ -1237,19 +1236,21 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 
 /* Tighten dialogue columns: speaker labels sit close to their own text. */
 .dialogue-speaker-row {
-  grid-template-columns: 4.25rem minmax(0, 1fr) !important;
-  column-gap: .35rem !important;
+  grid-template-columns: 3.75rem minmax(0, 1fr) !important;
+  column-gap: .2rem !important;
+  padding: .12rem 0 !important;
 }
 @media (max-width: 480px) {
   .dialogue-speaker-row {
-    grid-template-columns: 3.8rem minmax(0, 1fr) !important;
-    column-gap: 0 !important;
+    grid-template-columns: 3.45rem minmax(0, 1fr) !important;
+    column-gap: .12rem !important;
   }
 }
 @media print {
   .dialogue-speaker-row {
-    grid-template-columns: 17mm minmax(0, 1fr) !important;
-    column-gap: 1.5mm !important;
+    grid-template-columns: 14mm minmax(0, 1fr) !important;
+    column-gap: 1mm !important;
+    padding: 1mm 0 !important;
   }
 }
 
@@ -1423,7 +1424,9 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 .dialogue-speaker-spacer { display: none !important; }
 
 @media (max-width: 480px) {
-  .dialogue-speaker-row { grid-template-columns: 4.75rem minmax(0, 1fr) !important; column-gap: .3rem !important; }
+  .dialogue-speaker-row { grid-template-columns: fit-content(3.8rem) minmax(0, 1fr) !important; column-gap: .05rem !important; }
+  .dialogue-speaker-transcript { grid-template-columns: fit-content(3.8rem) minmax(0, 1fr) !important; column-gap: .05rem !important; }
+  .dialogue-speaker-transcript > .dialogue-speaker-row > .dialogue-speaker-label { margin-inline-end: 0 !important; }
 }
 @media print {
   #printContent, #contentViewport, .print-document { font-size: 8.5pt !important; }
@@ -1466,8 +1469,8 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 .dialogue-speaker-transcript {
   display: grid !important;
   grid-template-columns: max-content minmax(0, 1fr) !important;
-  column-gap: .25rem !important;
-  row-gap: .12rem !important;
+  column-gap: .1rem !important;
+  row-gap: .03rem !important;
   align-items: start !important;
   width: 100% !important;
   min-width: 0 !important;
@@ -1482,7 +1485,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   max-width: none !important;
   min-width: 0 !important;
   margin: 0 !important;
-  margin-inline-end: 6px !important;
+  margin-inline-end: 2px !important;
   padding: 0 !important;
   white-space: nowrap !important;
   text-align: start !important;
@@ -1504,7 +1507,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
 }
 @media print {
   .dialogue-speaker-transcript {
-    column-gap: 1mm !important;
-    row-gap: .6mm !important;
+    column-gap: .5mm !important;
+    row-gap: .2mm !important;
   }
 }

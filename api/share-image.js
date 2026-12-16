@@ -28,15 +28,16 @@ export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ error: "Method not allowed" });
   try {
     const body = typeof req.body === "string" ? JSON.parse(req.body) : req.body || {};
-    const items = Array.isArray(body.items) ? body.items.slice(0, 8) : [];
+    const items = Array.isArray(body.items) ? body.items : [];
     if (!items.length) return res.status(400).json({ error: "No content selected" });
+    if (items.length > 4) return res.status(413).json({ error: "Select up to four items per image" });
     const safeItems = items.map((item) => ({
       type: item.type === "shortcut" ? "Shortcut" : "Wörterbuch",
       text: String(item.text || "").replace(/<[^>]*>/g, "").trim().slice(0, 9000)
     })).filter((item) => item.text);
     if (!safeItems.length) return res.status(400).json({ error: "Empty content" });
     const totalChars = safeItems.reduce((sum, item) => sum + item.text.length, 0);
-    if (totalChars > 18000) return res.status(413).json({ error: "Please select fewer items" });
+    if (totalChars > 7000) return res.status(413).json({ error: "Selected content is too long for one image" });
     const fonts = await loadFonts();
     const height = Math.min(5600, Math.max(900, 330 + safeItems.reduce((sum, item) => sum + 170 + Math.ceil(item.text.length / 62) * 34, 0)));
     const h = React.createElement;
@@ -48,7 +49,7 @@ export default async function handler(req, res) {
         h("div", { style: { color: "#174a83", fontSize: 20, fontWeight: 800 } }, item.type),
         h("div", { style: { color: "#64748b", fontSize: 16 } }, String(index + 1).padStart(2, "0"))
       ),
-      h("div", { style: { display: "flex", flexDirection: "column", gap: 8, color: "#172b45", fontSize: 25, lineHeight: 1.55, whiteSpace: "pre-wrap", overflowWrap: "break-word", direction: textDirection(item.text), textAlign: textDirection(item.text) === "rtl" ? "right" : "left", fontFamily: textDirection(item.text) === "rtl" ? "Cairo" : "Inter" } }, item.text)
+      h("div", { style: { display: "flex", flexDirection: "column", gap: 8, color: "#172b45", fontSize: 25, lineHeight: 1.55, whiteSpace: "pre-wrap" } }, ...item.text.split("\\n").map((line, lineIndex) => { const direction = textDirection(line); return h("div", { key: lineIndex, style: { direction, textAlign: direction === "rtl" ? "right" : "left", fontFamily: direction === "rtl" ? "Cairo" : "Inter" } }, line || " "); }))
     ));
     const element = h("div", { style: { display: "flex", flexDirection: "column", width: "100%", height: "100%", padding: "38px 42px", background: "#eef4fb", color: "#172b45", fontFamily: "Inter" } },
       h("div", { style: { display: "flex", flexDirection: "row", alignItems: "center", gap: 16, marginBottom: 24, paddingBottom: 18, borderBottom: "3px solid #174a83" } },

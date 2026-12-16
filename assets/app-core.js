@@ -3934,7 +3934,7 @@ function normalizeMixedDirectionSubtree(root) {
               <div class="mt-4 grid grid-cols-1 sm:grid-cols-[1fr_1fr] gap-2"><input data-role="search" type="search" placeholder="ابحث باسم الاختصار..." class="w-full min-w-0 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-sm"><select data-role="chapter" aria-label="تصفية حسب الفصل" class="w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 text-sm"><option value="ALL">كل الاختصارات</option><option value="GENERAL">الاختصارات العامة</option></select></div>
               <div class="mt-3 flex flex-wrap items-center justify-between gap-2"><div class="flex gap-2"><button type="button" data-action="select-all" class="rounded-lg bg-brand-600 px-3 py-2 text-xs font-bold text-white">تحديد الكل</button><button type="button" data-action="clear" class="rounded-lg border border-slate-200 dark:border-slate-700 px-3 py-2 text-xs font-bold">إلغاء التحديد</button></div><span data-role="count" class="text-sm font-extrabold text-brand-700 dark:text-brand-300"></span></div>
             </header><div data-role="list" class="min-h-0 flex-1 overflow-y-auto p-3 sm:p-4 space-y-2"></div>
-            <footer class="p-4 border-t border-slate-200 dark:border-slate-700 flex flex-col-reverse sm:flex-row sm:justify-end gap-2"><button type="button" data-action="close" class="rounded-xl border border-slate-200 dark:border-slate-700 px-4 py-2.5 font-bold">إلغاء</button><button type="button" data-action="print" class="rounded-xl bg-brand-700 hover:bg-brand-800 px-5 py-2.5 font-extrabold text-white">طباعة المحدد PDF</button></footer>
+            <footer class="p-4 border-t border-slate-200 dark:border-slate-700 flex flex-col-reverse sm:flex-row sm:justify-end gap-2"><button type="button" data-action="close" class="rounded-xl border border-slate-200 dark:border-slate-700 px-4 py-2.5 font-bold">إلغاء</button><button type="button" data-action="print-all" class="rounded-xl border border-brand-600 px-4 py-2.5 font-bold text-brand-700 dark:text-brand-300">طباعة الكل</button><button type="button" data-action="print" class="rounded-xl bg-brand-700 hover:bg-brand-800 px-5 py-2.5 font-extrabold text-white">طباعة المحدد PDF</button></footer>
           </section>`;
         document.body.appendChild(overlay);
         const list=overlay.querySelector('[data-role="list"]'),search=overlay.querySelector('[data-role="search"]'),chapterSelect=overlay.querySelector('[data-role="chapter"]'),count=overlay.querySelector('[data-role="count"]'),printButton=overlay.querySelector('[data-action="print"]');
@@ -3950,6 +3950,12 @@ function normalizeMixedDirectionSubtree(root) {
         overlay.querySelector('[data-action="select-all"]').addEventListener("click",()=>{items.forEach(item=>selected.add(item.key));renderList();updateCount();});
         overlay.querySelector('[data-action="clear"]').addEventListener("click",()=>{selected.clear();renderList();updateCount();});
         printButton.addEventListener("click",()=>{const chosen=items.filter(item=>selected.has(item.key));if(!chosen.length)return;const general=chosen.filter(item=>item.category==="general").map(item=>item.html).join("");const chapters=chosen.filter(item=>item.category==="chapter").map(item=>item.html).join("");const markup=general&&chapters?general+'<div class="print-page-break"></div>'+chapters:(general||chapters);overlay.remove();printCurrentViewAsPDF(markup);});
+        overlay.querySelector('[data-action="print-all"]').addEventListener("click",()=>{
+          const general=items.filter(item=>item.category==="general").map(item=>item.html).join("");
+          const chapters=items.filter(item=>item.category==="chapter").map(item=>item.html).join("");
+          const markup=general&&chapters?general+'<div class="print-page-break"></div>'+chapters:(general||chapters);
+          overlay.remove();printCurrentViewAsPDF(markup);
+        });
         renderList();updateCount();
       }
 function printCurrentViewAsPDF(selectedShortcutMarkup = null) {

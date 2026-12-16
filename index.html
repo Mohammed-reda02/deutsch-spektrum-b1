@@ -71,7 +71,7 @@
     <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261214-audit-v5-r1" />
       <link rel="stylesheet" href="assets/b1-theme.css?v=20261214-audit-v5-r1" />
       <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261212-audit-quiz-cascade-r1" />
-    <link rel="stylesheet" href="assets/navigation.css?v=20261216-unfold-fast-r2" />
+    <link rel="stylesheet" href="assets/navigation.css?v=20261216-arrow-unfold-r3" />
   <style id="account-menu-styles">
     .profile-menu-enter{transform-origin:bottom left;animation:profileMenuIn .18s ease-out both}
     #profileDropdownMenu{left:calc(100% + .5rem);right:auto;bottom:0;top:auto;margin-top:0;width:min(18rem,calc(100vw - 1.5rem));max-height:calc(100vh - 2rem);overflow-y:auto}
@@ -204,30 +204,11 @@
                 <div id="syncStatus" class="text-[10px] text-slate-500 dark:text-slate-400 mt-2"></div>
               </div>
               <div class="py-1 border-b border-slate-100 dark:border-slate-700">
-                <button id="editModeBtn" type="button" style="display:none" onclick="closeProfileMenu(); A1_ADMIN_MENU.handlePenClick(event);" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-3 transition">
+                <button id="editModeBtn" type="button" onclick="closeProfileMenu(); A1_ADMIN_MENU.handlePenClick(event);" class="w-full text-left text-sm font-semibold px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-3 transition">
                   <i class="fa-solid fa-pen text-amber-500 w-5 text-center"></i><span class="font-bold">Admin Page</span>
                 </button>
-              </div>
-              <div class="py-1">
-                <button id="profileLogoutBtn" type="button" onpointerdown="startAccountHold('logout',event)" onpointerup="endAccountHold(event)" onpointerleave="endAccountHold(event)" onpointercancel="endAccountHold(event)" oncontextmenu="return false" class="account-hold-btn w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-700 flex items-center gap-3 transition">
-                  <i class="fa-solid fa-right-from-bracket w-5 text-center"></i><span class="font-bold">اضغط مطولًا لتسجيل الخروج</span><span class="account-hold-progress"></span>
-                </button>
-                <button id="profileDeleteBtn" type="button" onpointerdown="startAccountHold('delete',event)" onpointerup="endAccountHold(event)" onpointerleave="endAccountHold(event)" onpointercancel="endAccountHold(event)" oncontextmenu="return false" class="account-hold-btn relative overflow-hidden w-full text-left px-3 py-2.5 rounded-xl text-red-600 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-900/20 flex items-center gap-3 transition mt-1">
-                  <i class="fa-solid fa-user-xmark w-5 text-center"></i><span class="font-bold">اضغط مطولًا لحذف الحساب</span><span class="account-hold-progress"></span>
-                </button>
-              </div>
-            </div>
-          </div>
-          <div class="relative" id="adminMenuContainer">
-            <button
-              type="button"
-              onclick="A1_ADMIN_MENU.handlePenClick(event)"
-              id="penAdminBtn"
-              class="w-10 h-10 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-sm font-extrabold flex items-center justify-center shadow transition"
-              title="Admin-Menü"
-            >
-              <i class="fa-solid fa-pen"></i>
-            </button>
+              <div class="relative" id="adminMenuContainer">
+            
 
             <div
               id="adminPasscodeBox"
@@ -376,6 +357,19 @@
               </div>
             </div>
           </div>
+
+              </div>
+              <div class="py-1">
+                <button id="profileLogoutBtn" type="button" onpointerdown="startAccountHold('logout',event)" onpointerup="endAccountHold(event)" onpointerleave="endAccountHold(event)" onpointercancel="endAccountHold(event)" oncontextmenu="return false" class="account-hold-btn w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-700 flex items-center gap-3 transition">
+                  <i class="fa-solid fa-right-from-bracket w-5 text-center"></i><span class="font-bold">اضغط مطولًا لتسجيل الخروج</span><span class="account-hold-progress"></span>
+                </button>
+                <button id="profileDeleteBtn" type="button" onpointerdown="startAccountHold('delete',event)" onpointerup="endAccountHold(event)" onpointerleave="endAccountHold(event)" onpointercancel="endAccountHold(event)" oncontextmenu="return false" class="account-hold-btn relative overflow-hidden w-full text-left px-3 py-2.5 rounded-xl text-red-600 dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-900/20 flex items-center gap-3 transition mt-1">
+                  <i class="fa-solid fa-user-xmark w-5 text-center"></i><span class="font-bold">اضغط مطولًا لحذف الحساب</span><span class="account-hold-progress"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+          
         </div>
       </div>
     </header>
@@ -1658,9 +1652,9 @@ Antwort: A"
     </div>
 
     <!-- Visitor counter & Admin logic -->
-    <script defer src="assets/visit-counter.js?v=20261216-admin-modal-r1"></script>
+    <script defer src="assets/visit-counter.js?v=20261216-admin-in-account-r2"></script>
     <script type="module" src="assets/firebase-init.js?v=20261216-account-confirm-r2"></script>
-    <script defer src="assets/spektrum-redesign.js?v=20261216-navigation-r2"></script>
+    <script defer src="assets/spektrum-redesign.js?v=20261216-arrow-unfold-r3"></script>
     <script defer src="assets/b1-motion-fixes.js?v=20261210-b1-motion-r1"></script>
     <script>
     if ("serviceWorker" in navigator && location.protocol === "https:") {

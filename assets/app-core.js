@@ -1485,7 +1485,7 @@
         container.innerHTML = `
         <section class="space-y-5">
           
-          <div class="rounded-2xl p-5 sm:p-6 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm flex flex-wrap items-center justify-between gap-3">
+          <div class="chapter-index-header rounded-2xl p-5 sm:p-6 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 shadow-sm flex flex-wrap items-center justify-between gap-3">
             <div>
               <h2 class="sp-gradient-heading font-extrabold text-xl sm:text-2xl">Lektionen – Grammatikübersicht</h2>
               <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Wählen Sie eine Lektion aus, um Grammatik, Redemittel und Dialoge zu öffnen.</p>

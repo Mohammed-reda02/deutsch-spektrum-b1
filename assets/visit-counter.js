@@ -1349,6 +1349,55 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         return lesson;
       }
 
+      function insertDictionaryTemplate() {
+        document.getElementById("dictionaryImportInput").value = JSON.stringify({
+          schemaVersion: 1, type: "dictionary-import",
+          chapterId: document.getElementById("addTargetChapterSelect").value,
+          dictionary: { words: [{ word: "aufnehmen", partOfSpeech: "Verb", meanings: [{ de: "etwas beginnen oder annehmen", ar: "يبدأ أو يتولى شيئًا" }], examples: [{ de: "Sie nimmt eine neue Arbeit auf.", ar: "تبدأ عملاً جديدًا." }] }], synonymGroups: [{ words: ["beginnen", "anfangen"], meaning: "mit etwas starten", ar: "يبدأ شيئًا" }] }
+        }, null, 2);
+        previewDictionaryImport();
+      }
+      function handleDictionaryFileUpload(event) {
+        const file = event.target.files && event.target.files[0]; if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => { document.getElementById("dictionaryImportInput").value = e.target.result || ""; previewDictionaryImport(); };
+        reader.onerror = () => showToast("تعذر قراءة الملف.");
+        reader.readAsText(file); event.target.value = "";
+      }
+      function previewDictionaryImport() {
+        const raw = document.getElementById("dictionaryImportInput").value.trim();
+        const target = document.getElementById("addTargetChapterSelect").value;
+        const preview = document.getElementById("dictionaryImportPreview");
+        try {
+          const parsed = window.SPEKTRUM_DICTIONARY_MANAGER.parse(raw, target);
+          const chapter = (window.SPEKTRUM_DICTIONARY.chapters || []).find((item) => item.id === parsed.chapterId);
+          const existing = new Set((chapter?.words || []).map((item) => String(item.word || "").trim().toLocaleLowerCase("de")));
+          const duplicates = parsed.dictionary.words.filter((item) => existing.has(String(item.word || "").trim().toLocaleLowerCase("de"))).length;
+          preview.classList.remove("hidden");
+          preview.innerHTML = '<p class="font-extrabold text-emerald-700 dark:text-emerald-300">البيانات سليمة وجاهزة للاستيراد</p><p>Kapitel: <b dir="ltr">' + parsed.chapterId + '</b></p><p>كلمات: <b>' + parsed.dictionary.words.length + '</b> — مجموعات مرادفات: <b>' + parsed.dictionary.synonymGroups.length + '</b></p><p>كلمات موجودة مسبقًا: <b>' + duplicates + '</b> — سيتم دمج المعاني والأمثلة الجديدة دون تكرار.</p>';
+          return true;
+        } catch (error) {
+          preview.classList.remove("hidden");
+          preview.innerHTML = '<p class="font-extrabold text-red-600">تعذر اعتماد الملف</p><p>' + String(error.message || error) + '</p>';
+          return false;
+        }
+      }
+      function addManualDictionaryEntry() {
+        const word = document.getElementById("dictionaryManualWord").value.trim();
+        const pairs = (id) => document.getElementById(id).value.split(/\r?\n/).map((line) => line.trim()).filter(Boolean).map((line) => { const parts = line.split("|"); return { de: (parts.shift() || "").trim(), ar: parts.join("|").trim() }; });
+        const meanings = pairs("dictionaryManualMeanings"), examples = pairs("dictionaryManualExamples");
+        if (!word || !meanings.length || meanings.some((item) => !item.de || !item.ar)) return showToast("اكتب الكلمة ومعنى واحدًا على الأقل بالألماني والعربي.");
+        const dictionary = { words: [{ word, partOfSpeech: document.getElementById("dictionaryManualPos").value.trim(), meanings, examples }], synonymGroups: [] };
+        const synonyms = document.getElementById("dictionaryManualSynonyms").value.split(",").map((item) => item.trim()).filter(Boolean);
+        const synonymDe = document.getElementById("dictionaryManualSynonymDe").value.trim(), synonymAr = document.getElementById("dictionaryManualSynonymAr").value.trim();
+        if (synonyms.length) {
+          if (synonyms.length < 2 || !synonymDe || !synonymAr) return showToast("مجموعة المرادفات تحتاج كلمتين على الأقل ومعنى ألمانيًا وعربيًا.");
+          dictionary.synonymGroups.push({ words: [word, ...synonyms], meaning: synonymDe, ar: synonymAr });
+        }
+        document.getElementById("dictionaryImportInput").value = JSON.stringify({ schemaVersion: 1, type: "dictionary-import", chapterId: document.getElementById("addTargetChapterSelect").value, dictionary }, null, 2);
+        previewDictionaryImport(); showToast("اتضافت للمعاينة فقط؛ اضغط حفظ بعد المراجعة.");
+      }
+
       function toggleAddContentType() {
         const type = document.getElementById("addContentType").value;
         const targetWrap = document.getElementById("addTargetChapterWrap");
@@ -1359,6 +1408,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           "structure",
           "dialogue",
           "shortcut",
+          "dictionary",
           "question",
         ];
 
@@ -1372,6 +1422,10 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         if (type === "chapter") {
           targetWrap.classList.add("hidden");
           posWrap.classList.add("hidden");
+        } else if (type === "dictionary") {
+          targetWrap.classList.remove("hidden");
+          posWrap.classList.add("hidden");
+          refreshAddTargetSelectForType();
         } else if (type === "question") {
           targetWrap.classList.remove("hidden");
           posWrap.classList.add("hidden");
@@ -1390,6 +1444,17 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         ).value;
         const posValue =
           document.getElementById("addInsertPositionSelect")?.value || "END";
+
+        if (type === "dictionary") {
+          try {
+            const result = window.SPEKTRUM_DICTIONARY_MANAGER.importText(document.getElementById("dictionaryImportInput").value, targetChapterId);
+            closeAddLessonModal();
+            if (document.querySelector(".dictionary-page") && typeof window.openDictionaryPage === "function") window.openDictionaryPage();
+            else renderMainViewport();
+            showToast("تم استيراد " + result.words + " كلمة و" + result.synonymGroups + " مجموعة مرادفات إلى " + result.chapterId + ".");
+          } catch (error) { showToast(error.message || "تعذر استيراد بيانات القاموس."); }
+          return;
+        }
 
         if (type === "chapter") {
           const raw = document
@@ -1416,9 +1481,11 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             lessonObj = parseStructuredTextLesson(raw);
           }
 
-          const lessonsArray = Array.isArray(lessonObj)
-            ? lessonObj
-            : [lessonObj];
+          const lessonsArray = (Array.isArray(lessonObj) ? lessonObj : [lessonObj]).map((payload) => {
+            if (!payload || payload.type !== "lesson") return payload;
+            const chapter = payload.chapter || {}, lesson = payload.lesson || {};
+            return { ...chapter, ...lesson, id: chapter.id || payload.chapterId || lesson.id, dictionary: payload.dictionary || lesson.dictionary || chapter.dictionary };
+          });
           const selectedSlotNum =
             parseInt(
               document.getElementById("addChapterSlotSelect")?.value,
@@ -1428,6 +1495,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           lessonsArray.forEach((item, idx) => {
             const slotNum = selectedSlotNum + idx;
             const chapId = (item.id || `k${slotNum}`).toLowerCase();
+            if (item.dictionary && window.SPEKTRUM_DICTIONARY_MANAGER) window.SPEKTRUM_DICTIONARY_MANAGER.importLesson(chapId, item.dictionary);
             const chapCode = item.code || `K${slotNum}`;
             const newChap = {
               id: chapId,

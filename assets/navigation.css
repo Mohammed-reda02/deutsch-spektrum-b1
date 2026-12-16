@@ -269,3 +269,35 @@ html[data-theme="dark"] .redesign-section-submenu .redesign-index-empty {
     transition: none !important;
   }
 }
+
+/* Dictionary landing page — theme-aware and intentionally empty until its
+   vocabulary structure and entries are defined. */
+#contentViewport .dictionary-page > header {
+  background: var(--sp-surface, var(--bg-card)) !important;
+  border-color: var(--sp-border, var(--border-color)) !important;
+  color: var(--sp-text, var(--text-main)) !important;
+}
+#contentViewport .dictionary-eyebrow {
+  color: var(--sp-primary, var(--brand-primary)) !important;
+}
+#contentViewport .dictionary-description {
+  color: var(--sp-muted, var(--text-muted)) !important;
+}
+#contentViewport .dictionary-empty-state {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 28px 20px;
+  border: 1px dashed var(--sp-border, var(--border-color));
+  border-radius: 18px;
+  background: var(--sp-surface, var(--bg-card));
+  color: var(--sp-text, var(--text-main));
+  text-align: center;
+}
+#contentViewport .dictionary-empty-state > i {
+  color: var(--sp-primary, var(--brand-primary));
+  font-size: 30px;
+}

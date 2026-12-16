@@ -1051,12 +1051,12 @@ html[data-theme="dark"] #sidebarFooter button.sidebar-pdf-save:hover {
   width: min(360px, calc(100vw - 32px)) !important;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: 9px !important;
+  gap: 4px;
+  padding: 8px !important;
   overflow-y: auto;
 }
 .dictionary-chapter-menu .redesign-index-link {
-  min-height: 38px;
+  min-height: 34px;
   flex: 0 0 auto;
   padding: 7px 10px !important;
   border-radius: 10px !important;

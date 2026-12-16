@@ -735,7 +735,7 @@
       if (scroller) scroller.scrollTop = 0;
     };
   }
-  function patchExistingLabels()
+  function patchExistingLabels() {
     const login = $("loginBtn");
     if (login) {
       const span = login.querySelector("span");

@@ -26,6 +26,8 @@ function textDirection(value) {
 
 export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ error: "Method not allowed" });
+  const origin = req.headers.origin;
+  if (origin) { try { if (new URL(origin).host !== req.headers.host) return res.status(403).json({ error: "Cross-origin requests are not allowed" }); } catch (_) { return res.status(403).json({ error: "Invalid origin" }); } }
   try {
     const body = typeof req.body === "string" ? JSON.parse(req.body) : req.body || {};
     const items = Array.isArray(body.items) ? body.items : [];

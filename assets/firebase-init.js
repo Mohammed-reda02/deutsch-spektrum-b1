@@ -4,6 +4,8 @@
         GoogleAuthProvider,
         signInWithPopup,
         signOut,
+        deleteUser,
+        reauthenticateWithPopup,
         onAuthStateChanged,
         setPersistence,
         browserLocalPersistence,
@@ -20,7 +22,7 @@
       const app = initializeApp(firebaseConfig);
       const auth = getAuth(app);
       let db = null;
-      let doc, getDoc, setDoc, collection, getDocs, onSnapshot;
+      let doc, getDoc, setDoc, collection, getDocs, deleteDoc, onSnapshot;
       let firestoreApiPromise = null;
 
       // Visitors do not need Firestore. Load the cloud database SDK only
@@ -29,7 +31,7 @@
         if (!firestoreApiPromise) {
           firestoreApiPromise = import("https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js")
             .then((firestore) => {
-              ({ doc, getDoc, setDoc, collection, getDocs, onSnapshot } = firestore);
+              ({ doc, getDoc, setDoc, collection, getDocs, deleteDoc, onSnapshot } = firestore);
               db = firestore.getFirestore(app);
               return db;
             })
@@ -519,6 +521,75 @@
         return true;
       }
 
+      window.toggleProfileMenu = function(event) {
+        event?.stopPropagation();
+        const menu = document.getElementById("profileDropdownMenu");
+        const button = document.getElementById("userPhotoButton");
+        if (!menu) return;
+        const opening = menu.classList.contains("hidden");
+        menu.classList.toggle("hidden", !opening);
+        button?.setAttribute("aria-expanded", opening ? "true" : "false");
+      };
+      window.closeProfileMenu = function() {
+        document.getElementById("profileDropdownMenu")?.classList.add("hidden");
+        document.getElementById("userPhotoButton")?.setAttribute("aria-expanded", "false");
+      };
+      document.addEventListener("click", (event) => {
+        const wrap = document.getElementById("userBox");
+        if (wrap && !wrap.contains(event.target)) window.closeProfileMenu();
+      });
+      let accountHoldTimer = null;
+      let accountHoldButton = null;
+      let accountHoldAction = null;
+      window.startAccountHold = function(action, event) {
+        event?.preventDefault();
+        if (accountHoldTimer) clearTimeout(accountHoldTimer);
+        const button = event?.currentTarget;
+        if (!button || button.classList.contains("is-busy")) return;
+        accountHoldButton = button;
+        accountHoldAction = action;
+        button.classList.add("is-holding");
+        button.style.setProperty("--hold-duration", action === "delete" ? "2000ms" : "1000ms");
+        accountHoldTimer = setTimeout(async () => {
+          const target = accountHoldButton;
+          const selectedAction = accountHoldAction;
+          accountHoldTimer = null;
+          if (!target) return;
+          target.classList.remove("is-holding");
+          target.classList.add("is-busy");
+          const label = target.querySelector("span.font-bold");
+          const oldLabel = label?.textContent || "";
+          if (label) label.textContent = selectedAction === "delete" ? "جارٍ حذف الحساب والبيانات..." : "جارٍ تسجيل الخروج...";
+          const icon = target.querySelector("i");
+          if (icon) icon.className = "fa-solid fa-circle-notch fa-spin w-5 text-center";
+          try {
+            if (selectedAction === "delete") await window.CLOUD_SYNC?.deleteAccount();
+            else {
+              const ok = await window.CLOUD_SYNC?.logout();
+              if (!ok) throw new Error("تعذر تسجيل الخروج. راجع حالة المزامنة وحاول مرة أخرى.");
+            }
+            window.closeProfileMenu();
+          } catch (error) {
+            console.error("Account action failed:", error);
+            if (typeof window.showToast === "function") window.showToast(error?.message || "تعذر إتمام العملية.");
+            if (label) label.textContent = oldLabel;
+            if (icon) icon.className = selectedAction === "delete" ? "fa-solid fa-user-xmark w-5 text-center" : "fa-solid fa-right-from-bracket w-5 text-center";
+            target.classList.remove("is-busy");
+          } finally {
+            accountHoldButton = null;
+            accountHoldAction = null;
+          }
+        }, action === "delete" ? 2000 : 1000);
+      };
+      window.endAccountHold = function() {
+        if (!accountHoldTimer) return;
+        clearTimeout(accountHoldTimer);
+        accountHoldTimer = null;
+        accountHoldButton?.classList.remove("is-holding");
+        accountHoldButton = null;
+        accountHoldAction = null;
+      };
+
       window.CLOUD_SYNC = {
         push(data) {
           if (!user || !ready) return;
@@ -549,14 +620,46 @@
               const saved = await flushPendingBeforeLogout();
               if (!saved) {
                 setStatus("⚠ لم يتم تسجيل الخروج لأن آخر التعديلات لم تُحفظ. تحقق من الاتصال وحاول مرة أخرى.");
-                return;
+                return false;
               }
             }
             await signOut(auth);
+            return true;
           } catch (error) {
             console.error("Logout failed:", error);
             setStatus("تعذر تسجيل الخروج. حاول مرة أخرى.");
+            return false;
           }
+        },
+        async deleteAccount() {
+          const account = auth.currentUser;
+          if (!account) throw new Error("لا يوجد حساب مسجل حاليًا.");
+          if (!navigator.onLine) throw new Error("يلزم الاتصال بالإنترنت لحذف الحساب وبياناته السحابية.");
+          if (timer) { clearTimeout(timer); timer = null; }
+          if (saving && inFlight) await inFlight;
+          if (pending) {
+            const saved = await flushPendingBeforeLogout();
+            if (!saved) throw new Error("تعذر حفظ آخر التعديلات قبل الحذف. حاول مرة أخرى.");
+          }
+          await reauthenticateWithPopup(account, new GoogleAuthProvider());
+          await ensureFirestore();
+          const uid = account.uid;
+          for (const name of ["data", "examAttempts", "activeExams"]) {
+            const snapshot = await getDocs(collection(db, "users", uid, name));
+            for (const entry of snapshot.docs) await deleteDoc(entry.ref);
+          }
+          await deleteDoc(doc(db, "users", uid));
+          const accountProgressKey = SITE_CONFIG.ID + "_STUDENT_PROGRESS_USER_" + uid;
+          const guestProgressKey = SITE_CONFIG.ID + "_STUDENT_PROGRESS_GUEST";
+          const accountProgress = readStorageKey(accountProgressKey);
+          if (hasProgressData(accountProgress)) {
+            const guestProgress = readStorageKey(guestProgressKey);
+            const preserved = hasProgressData(guestProgress) ? merge(guestProgress, accountProgress) : accountProgress;
+            localStorage.setItem(guestProgressKey, JSON.stringify(preserved));
+          }
+          localStorage.removeItem(accountProgressKey);
+          await deleteUser(account);
+          return true;
         },
       };
 
@@ -633,6 +736,12 @@
         }
 
         $("userPhoto").src = u.photoURL || "";
+        const profileName = $("profileDisplayName");
+        const profileEmail = $("profileEmail");
+        if (profileName) profileName.textContent = u.displayName || "حساب Google";
+        if (profileEmail) profileEmail.textContent = u.email || "";
+        const profileEditButton = $("profileEditModeBtn");
+        if (profileEditButton) profileEditButton.style.display = sessionStorage.getItem(SITE_CONFIG.ID + "_ADMINKEY") ? "" : "none";
 
         // Load the reconciled local/cloud snapshot before initializing authenticated content.
 

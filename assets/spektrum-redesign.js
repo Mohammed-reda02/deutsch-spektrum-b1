@@ -632,46 +632,102 @@
       if (!viewport) return;
       const chapters = Array.isArray(bookData) ? bookData : [];
       const quizData = typeof quizBank !== "undefined" ? quizBank : {};
+      const totalQuestions = chapters.reduce((sum, chapter) => {
+        const list = quizData[chapter.id];
+        return sum + (Array.isArray(list) ? list.length : 0);
+      }, 0);
       const section = document.createElement("section");
-      section.className = "space-y-5";
+      section.className = "exam-index-page space-y-5";
       const heading = document.createElement("header");
-      heading.className = "rounded-2xl p-5 sm:p-6 bg-white border border-slate-200 shadow-sm";
+      heading.className = "exam-index-header rounded-2xl p-5 sm:p-6 shadow-sm";
       const eyebrow = document.createElement("span");
-      eyebrow.className = "text-xs font-extrabold uppercase tracking-wider text-rose-700";
+      eyebrow.className = "exam-index-eyebrow text-xs font-extrabold uppercase tracking-wider";
       eyebrow.textContent = "Prüfung";
       const title = document.createElement("h1");
       title.className = "text-2xl font-extrabold mt-2";
-      title.textContent = "Wähle eine Lektion";
+      title.textContent = "Wähle eine Prüfung";
       const description = document.createElement("p");
-      description.className = "text-sm text-slate-500 mt-1";
-      description.textContent = "Die Anzahl der verfügbaren Fragen wird neben jeder Lektion angezeigt.";
+      description.className = "text-sm mt-1";
+      description.textContent = "اختر امتحان درس محدد أو أحد النماذج الشاملة.";
       heading.append(eyebrow, title, description);
       section.appendChild(heading);
-      const grid = document.createElement("div");
-      grid.className = "exam-index-grid";
-      chapters.forEach((ch) => {
-        const count = Array.isArray(quizData[ch.id]) ? quizData[ch.id].length : 0;
+
+      const createExamCard = (label, detail, count, examKey, icon, extraClass = "") => {
         const card = document.createElement("button");
         card.type = "button";
-        card.className = "exam-index-card";
+        card.className = "exam-index-card " + extraClass;
+        const iconNode = document.createElement("span");
+        iconNode.className = "exam-index-card-icon";
+        iconNode.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i>';
         const titleWrap = document.createElement("span");
-        const lessonTitle = document.createElement("strong");
-        lessonTitle.className = "block text-sm font-extrabold";
-        lessonTitle.textContent = String(ch.titleDe || ch.code || "Lektion");
+        titleWrap.className = "exam-index-card-copy";
+        const cardTitle = document.createElement("strong");
+        cardTitle.className = "block text-sm font-extrabold";
+        cardTitle.textContent = label;
         const sub = document.createElement("span");
-        sub.className = "block mt-1 text-xs text-slate-500";
-        sub.textContent = "Prüfung für " + String(ch.code || "");
-        titleWrap.append(lessonTitle, sub);
+        sub.className = "block mt-1 text-xs exam-index-card-detail";
+        sub.textContent = detail;
+        titleWrap.append(cardTitle, sub);
         const badge = document.createElement("span");
         badge.className = "exam-index-count";
         badge.textContent = count + " Fragen";
-        card.append(titleWrap, badge);
+        card.append(iconNode, titleWrap, badge);
         card.addEventListener("click", () => {
-          if (typeof window.selectQuizChapter === "function") window.selectQuizChapter(ch.id);
+          if (typeof window.selectQuizChapter === "function") window.selectQuizChapter(examKey);
         });
-        grid.appendChild(card);
+        return card;
+      };
+
+      const lessonsHeading = document.createElement("h2");
+      lessonsHeading.className = "exam-index-section-title";
+      lessonsHeading.textContent = "Prüfungen nach Lektion";
+      section.appendChild(lessonsHeading);
+      const lessonsGrid = document.createElement("div");
+      lessonsGrid.className = "exam-index-grid";
+      chapters.forEach((chapter) => {
+        const list = quizData[chapter.id];
+        const count = Array.isArray(list) ? list.length : 0;
+        lessonsGrid.appendChild(createExamCard(
+          String(chapter.titleDe || chapter.code || "Lektion"),
+          "Prüfung für " + String(chapter.code || ""),
+          count,
+          chapter.id,
+          "fa-book-open"
+        ));
       });
-      section.appendChild(grid);
+      section.appendChild(lessonsGrid);
+
+      const modelsHeading = document.createElement("h2");
+      modelsHeading.className = "exam-index-section-title";
+      modelsHeading.textContent = "Modelltests • النماذج الشاملة";
+      section.appendChild(modelsHeading);
+      const modelsGrid = document.createElement("div");
+      modelsGrid.className = "exam-index-grid exam-index-models-grid";
+      for (let modelIndex = 0; modelIndex < 5; modelIndex++) {
+        const count = Math.max(0, Math.floor((totalQuestions - 1 - modelIndex) / 5) + 1);
+        const modelNumber = modelIndex + 1;
+        modelsGrid.appendChild(createExamCard(
+          "Modelltest " + modelNumber,
+          "Gesamttest aus allen Lektionen",
+          count,
+          "MODEL_" + modelNumber,
+          "fa-award",
+          "exam-index-model-card"
+        ));
+      }
+      section.appendChild(modelsGrid);
+      const allGrid = document.createElement("div");
+      allGrid.className = "exam-index-all-grid";
+      allGrid.appendChild(createExamCard(
+        "Alle Fragen (K1–K12)",
+        "Gesamte Fragenbank",
+        totalQuestions,
+        "ALL",
+        "fa-layer-group",
+        "exam-index-all-card"
+      ));
+      section.appendChild(allGrid);
+
       viewport.replaceChildren(section);
       closeMenus();
       closeGuestSidebar();
@@ -679,7 +735,7 @@
       if (scroller) scroller.scrollTop = 0;
     };
   }
-  function patchExistingLabels() {
+  function patchExistingLabels()
     const login = $("loginBtn");
     if (login) {
       const span = login.querySelector("span");

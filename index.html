@@ -1344,6 +1344,7 @@ Antwort: A"
                   <input type="file" accept=".json,.txt,application/json,text/plain" onchange="handleDictionaryFileUpload(event)" class="hidden" />
                 </label>
                 <button type="button" onclick="insertDictionaryTemplate()" class="px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold">قالب JSON</button>
+                <button type="button" onclick="insertDictionaryTextTemplate()" class="px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold">قالب TXT</button>
                 <button type="button" onclick="previewDictionaryImport()" class="px-3 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold">معاينة والتحقق</button>
               </div>
               <textarea id="dictionaryImportInput" rows="9" dir="ltr" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-mono text-xs" placeholder='{"schemaVersion":1,"type":"dictionary-import","chapterId":"k1","dictionary":{"words":[{"word":"aufnehmen","partOfSpeech":"Verb","meanings":[{"de":"...","ar":"..."}],"examples":[{"de":"...","ar":"..."}]}],"synonymGroups":[]}}'></textarea>

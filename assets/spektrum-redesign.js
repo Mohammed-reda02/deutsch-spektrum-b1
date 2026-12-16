@@ -270,7 +270,7 @@
     });
   }
 
-  function openDictionaryPage() {
+  function openDictionaryPage(selectedChapterId = "all") {
     const viewport = $("contentViewport");
     if (!viewport) return;
     const chapters = window.SPEKTRUM_DICTIONARY?.chapters || [];
@@ -290,13 +290,42 @@
     heading.append(eyebrow, title, description);
     page.appendChild(heading);
 
-    if (!chapters.length) {
+    const filterBar = document.createElement("div");
+    filterBar.className = "dictionary-filter-bar";
+    const allWordsButton = document.createElement("button");
+    allWordsButton.type = "button";
+    allWordsButton.className = "dictionary-filter-all" + (selectedChapterId === "all" ? " is-active" : "");
+    allWordsButton.textContent = "كل الكلمات";
+    allWordsButton.setAttribute("aria-pressed", String(selectedChapterId === "all"));
+    allWordsButton.addEventListener("click", () => openDictionaryPage("all"));
+    const chapterSelect = document.createElement("select");
+    chapterSelect.className = "dictionary-chapter-select";
+    chapterSelect.setAttribute("aria-label", "اختيار درس لعرض كلماته");
+    const allOption = document.createElement("option");
+    allOption.value = "all";
+    allOption.textContent = "عرض كل الدروس";
+    chapterSelect.appendChild(allOption);
+    chapters.forEach((chapter) => {
+      const option = document.createElement("option");
+      option.value = String(chapter.id);
+      option.textContent = String(chapter.title || chapter.code || chapter.id);
+      chapterSelect.appendChild(option);
+    });
+    chapterSelect.value = selectedChapterId;
+    chapterSelect.addEventListener("change", () => openDictionaryPage(chapterSelect.value));
+    filterBar.append(allWordsButton, chapterSelect);
+    page.appendChild(filterBar);
+    const visibleChapters = selectedChapterId === "all"
+      ? chapters
+      : chapters.filter((chapter) => String(chapter.id) === String(selectedChapterId));
+
+    if (!visibleChapters.length) {
       const emptyState = document.createElement("div");
       emptyState.className = "dictionary-empty-state";
       emptyState.textContent = "Für dieses Niveau wurden noch keine Wörter hinzugefügt.";
       page.appendChild(emptyState);
     } else {
-      chapters.forEach((chapter, chapterIndex) => {
+      visibleChapters.forEach((chapter, chapterIndex) => {
         const source = typeof getChapters === "function" ? getChapters().find((item) => item.id === chapter.id) : null;
         const section = document.createElement("section");
         section.className = "dictionary-chapter-section rounded-2xl p-4 sm:p-5 space-y-3";
@@ -315,7 +344,7 @@
         (chapter.words || []).forEach((entry, wordIndex) => {
           const card = document.createElement("article");
           card.className = "dictionary-word-card rounded-xl p-3.5";
-          card.style.setProperty("--dictionary-word-index", String(wordIndex % 4));
+          card.style.setProperty("--dictionary-word-index", String(wordIndex % 6));
           const word = document.createElement("h3");
           word.className = "dictionary-word-term font-extrabold text-base";
           word.lang = "de"; word.dir = "ltr"; word.textContent = entry.word || "";

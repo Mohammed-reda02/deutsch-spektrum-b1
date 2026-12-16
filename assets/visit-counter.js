@@ -2036,6 +2036,8 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
               try {
                 sessionStorage.setItem(LS_ADMIN, val);
               } catch (e) {}
+              var profileEdit = document.getElementById("profileEditModeBtn");
+              if (profileEdit) profileEdit.style.display = "";
               closeAll();
               var drop = document.getElementById(dropId);
               if (drop) drop.classList.remove("hidden");
@@ -2046,10 +2048,15 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             });
         }
 
+        var profileEditAtLoad = document.getElementById("profileEditModeBtn");
+        if (profileEditAtLoad) profileEditAtLoad.style.display = isAuthorized() ? "" : "none";
+
         function lockMenu() {
           try {
             sessionStorage.removeItem(LS_ADMIN);
           } catch (e) {}
+          var profileEdit = document.getElementById("profileEditModeBtn");
+          if (profileEdit) profileEdit.style.display = "none";
           closeAll();
           if (typeof showToast === "function")
             showToast("Bearbeitung gesperrt (Besucher-Modus)");

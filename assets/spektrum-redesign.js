@@ -268,36 +268,75 @@
     const viewport = $("contentViewport");
     if (!viewport) return;
 
+    const chapters = window.SPEKTRUM_DICTIONARY?.chapters || [];
     const page = document.createElement("section");
     page.className = "dictionary-page space-y-5";
 
     const heading = document.createElement("header");
-    heading.className = "rounded-2xl p-5 sm:p-6 bg-white border border-slate-200 shadow-sm";
+    heading.className = "dictionary-page-header rounded-2xl p-5 sm:p-6 shadow-sm";
     const eyebrow = document.createElement("span");
     eyebrow.className = "text-xs font-extrabold uppercase tracking-wider dictionary-eyebrow";
-    eyebrow.textContent = "Deutsch lernen";
+    eyebrow.textContent = "Deutsch lernen • B1+";
     const title = document.createElement("h1");
     title.className = "text-2xl font-extrabold mt-2";
     title.textContent = "Wörterbuch";
     const description = document.createElement("p");
     description.className = "text-sm mt-1 dictionary-description";
-    description.textContent = "Hier entsteht dein Wörterbuch für Wörter aus Grammatikregeln, Dialogen und Redemitteln.";
+    description.textContent = "Wichtige Wörter aus Grammatik, Dialogen und Redemitteln – nach Kapiteln geordnet. كل كلمة ومعانيها بالألماني وترجمتها بالعربي.";
     heading.append(eyebrow, title, description);
     page.appendChild(heading);
 
-    const emptyState = document.createElement("div");
-    emptyState.className = "dictionary-empty-state";
-    const icon = document.createElement("i");
-    icon.className = "fa-solid fa-book-open";
-    icon.setAttribute("aria-hidden", "true");
-    const message = document.createElement("p");
-    message.className = "font-bold";
-    message.textContent = "Das Wörterbuch ist vorbereitet.";
-    const note = document.createElement("p");
-    note.className = "text-sm dictionary-description";
-    note.textContent = "Es wurden noch keine Wörter oder Bedeutungen hinzugefügt.";
-    emptyState.append(icon, message, note);
-    page.appendChild(emptyState);
+    if (!chapters.length) {
+      const emptyState = document.createElement("div");
+      emptyState.className = "dictionary-empty-state";
+      emptyState.textContent = "Für dieses Niveau wurden noch keine Wörter hinzugefügt.";
+      page.appendChild(emptyState);
+    } else {
+      chapters.forEach((chapter) => {
+        const section = document.createElement("section");
+        section.className = "dictionary-chapter-section rounded-2xl p-4 sm:p-5 space-y-3";
+        const chapterTitle = document.createElement("h2");
+        chapterTitle.className = "dictionary-chapter-title font-extrabold text-base sm:text-lg";
+        chapterTitle.textContent = chapter.title;
+        section.appendChild(chapterTitle);
+
+        const grid = document.createElement("div");
+        grid.className = "grid grid-cols-1 sm:grid-cols-2 gap-3";
+        chapter.words.forEach((entry) => {
+          const card = document.createElement("article");
+          card.className = "dictionary-word-card rounded-xl p-3.5";
+          const word = document.createElement("h3");
+          word.className = "dictionary-word-term font-extrabold text-base";
+          word.lang = "de";
+          word.dir = "ltr";
+          word.textContent = entry.word;
+          card.appendChild(word);
+
+          const list = document.createElement("ol");
+          list.className = "dictionary-meanings-list mt-2 space-y-2";
+          entry.meanings.forEach((meaning, index) => {
+            const item = document.createElement("li");
+            item.className = "dictionary-meaning-item";
+            const german = document.createElement("p");
+            german.className = "dictionary-meaning-de";
+            german.lang = "de";
+            german.dir = "ltr";
+            german.textContent = (index + 1) + ". " + meaning.de;
+            const arabic = document.createElement("p");
+            arabic.className = "dictionary-meaning-ar mt-0.5";
+            arabic.lang = "ar";
+            arabic.dir = "rtl";
+            arabic.textContent = meaning.ar;
+            item.append(german, arabic);
+            list.appendChild(item);
+          });
+          card.appendChild(list);
+          grid.appendChild(card);
+        });
+        section.appendChild(grid);
+        page.appendChild(section);
+      });
+    }
 
     viewport.replaceChildren(page);
     closeMenus();

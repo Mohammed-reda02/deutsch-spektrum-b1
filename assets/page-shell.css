@@ -1125,6 +1125,7 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
   #printContent .dialogue-speaker-color-5, #singleChapterPrintRoot .dialogue-speaker-color-5 { color: var(--dialogue-speaker-6, #4d7c0f) !important; }
   #printContent .dialogue-speaker-color-6, #singleChapterPrintRoot .dialogue-speaker-color-6 { color: var(--dialogue-speaker-7, #c2410c) !important; }
   #printContent .dialogue-speaker-color-7, #singleChapterPrintRoot .dialogue-speaker-color-7 { color: var(--dialogue-speaker-8, #0369a1) !important; }
+}
 @media print {
   #printContent .dialogue-speaker-label,
   #singleChapterPrintRoot .dialogue-speaker-label {

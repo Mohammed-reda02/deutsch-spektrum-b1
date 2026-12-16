@@ -467,6 +467,7 @@ html[data-theme="dark"] #contentViewport .exam-index-card-detail { color: #cbd5e
   --dict-section-label-color: var(--sp-primary);
   --dict-synonym-label-bg: var(--sp-secondary-soft);
   --dict-synonym-label-color: var(--sp-secondary);
+  --dict-chip-bg-mix: 11%;
   color: var(--dict-text);
   background: var(--dict-surface);
 }
@@ -596,7 +597,7 @@ html[data-theme="dark"] #contentViewport .exam-index-card-detail { color: #cbd5e
   padding: 5px 9px;
   border-radius: 8px;
   color: var(--dict-chip-color, var(--sp-primary));
-  background: color-mix(in srgb, var(--dict-chip-color, var(--sp-primary)) 11%, var(--dict-card));
+  background: color-mix(in srgb, var(--dict-chip-color, var(--sp-primary)) var(--dict-chip-bg-mix), var(--dict-card));
   border: 1px solid color-mix(in srgb, var(--dict-chip-color, var(--sp-primary)) 28%, var(--dict-border));
   font-weight: 850;
   font-size: 13px;
@@ -723,6 +724,7 @@ html[data-theme="dark"] #contentViewport .dictionary-page {
   --dict-section-label-color: #93c5fd;
   --dict-synonym-label-bg: #123324;
   --dict-synonym-label-color: #86efac;
+  --dict-chip-bg-mix: 24%;
 }
 html.dark #contentViewport .dictionary-page-header,
 html[data-theme="dark"] #contentViewport .dictionary-page-header {

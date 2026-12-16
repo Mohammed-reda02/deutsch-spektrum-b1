@@ -107,6 +107,7 @@
         "redesign-chapter-title"
       );
       card.appendChild(titleButton);
+
       const topics = document.createElement("div");
       topics.className = "redesign-chapter-metrics";
       const rules = Array.isArray(chapter.rules) ? chapter.rules.length : 0;
@@ -121,7 +122,7 @@
         metric.className = "redesign-chapter-metric";
         metric.setAttribute("aria-label", label + ": " + count);
         metric.title = label + ": " + count;
-        metric.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><span>' + label + '</span><strong>' + count + '</strong>';
+        metric.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><strong>' + count + '</strong>';
         topics.appendChild(metric);
       });
       card.appendChild(topics);
@@ -134,7 +135,6 @@
       submenu.appendChild(empty);
     }
   }
-
   function buildExamIndex(submenu) {
     submenu.replaceChildren();
     getChapters().forEach((chapter) => {

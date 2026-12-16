@@ -2285,6 +2285,19 @@ function normalizeMixedDirectionSubtree(root) {
       `
           : "";
 
+        const dictionarySynonymsHTML = chapterDictionary && chapterDictionary.synonymGroups?.length ? `
+          <div class="chapter-dictionary-synonyms space-y-3">
+            <h4 class="font-bold text-sm">Synonyme & ähnliche Bedeutungen • كلمات مترادفة أو متقاربة</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              ${chapterDictionary.synonymGroups.map(group => `
+                <article class="dictionary-word-card rounded-xl p-3.5">
+                  <p class="dictionary-word-term font-extrabold" dir="ltr" lang="de">${group.words.join(" • ")}</p>
+                  <p class="dictionary-meaning-de mt-1" dir="ltr" lang="de">${group.meaning}</p>
+                  <p class="dictionary-meaning-ar" dir="rtl" lang="ar">${group.ar}</p>
+                </article>
+              `).join("")}
+            </div>
+          </div>` : "";
         const idx = bookData.findIndex((c) => c.id === ch.id);
         const prevCh = idx > 0 ? bookData[idx - 1] : null;
         const nextCh = idx < bookData.length - 1 ? bookData[idx + 1] : null;
@@ -2325,6 +2338,7 @@ function normalizeMixedDirectionSubtree(root) {
           ${dialoguesHTML}
           ${structuresHTML}
           ${dictionaryHTML}
+          ${dictionarySynonymsHTML}
 
           <div class="no-print pt-4 flex flex-wrap items-center justify-between gap-3">
             ${

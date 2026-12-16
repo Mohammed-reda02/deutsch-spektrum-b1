@@ -331,6 +331,7 @@
             list.appendChild(item);
           });
           card.appendChild(list);
+          (entry.examples || []).forEach((example) => { const de = document.createElement("p"); de.className = "dictionary-meaning-de text-xs mt-2"; de.lang = "de"; de.dir = "ltr"; de.textContent = example.de || ""; card.appendChild(de); if (example.ar) { const ar = document.createElement("p"); ar.className = "dictionary-meaning-ar text-xs mt-0.5"; ar.lang = "ar"; ar.dir = "rtl"; ar.textContent = example.ar; card.appendChild(ar); } });
           grid.appendChild(card);
         });
         section.appendChild(grid);

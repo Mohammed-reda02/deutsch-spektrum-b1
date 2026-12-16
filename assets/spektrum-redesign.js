@@ -264,6 +264,48 @@
     });
   }
 
+  function openDictionaryPage() {
+    const viewport = $("contentViewport");
+    if (!viewport) return;
+
+    const page = document.createElement("section");
+    page.className = "dictionary-page space-y-5";
+
+    const heading = document.createElement("header");
+    heading.className = "rounded-2xl p-5 sm:p-6 bg-white border border-slate-200 shadow-sm";
+    const eyebrow = document.createElement("span");
+    eyebrow.className = "text-xs font-extrabold uppercase tracking-wider dictionary-eyebrow";
+    eyebrow.textContent = "Deutsch lernen";
+    const title = document.createElement("h1");
+    title.className = "text-2xl font-extrabold mt-2";
+    title.textContent = "Wörterbuch";
+    const description = document.createElement("p");
+    description.className = "text-sm mt-1 dictionary-description";
+    description.textContent = "Hier entsteht dein Wörterbuch für Wörter aus Grammatikregeln, Dialogen und Redemitteln.";
+    heading.append(eyebrow, title, description);
+    page.appendChild(heading);
+
+    const emptyState = document.createElement("div");
+    emptyState.className = "dictionary-empty-state";
+    const icon = document.createElement("i");
+    icon.className = "fa-solid fa-book-open";
+    icon.setAttribute("aria-hidden", "true");
+    const message = document.createElement("p");
+    message.className = "font-bold";
+    message.textContent = "Das Wörterbuch ist vorbereitet.";
+    const note = document.createElement("p");
+    note.className = "text-sm dictionary-description";
+    note.textContent = "Es wurden noch keine Wörter oder Bedeutungen hinzugefügt.";
+    emptyState.append(icon, message, note);
+    page.appendChild(emptyState);
+
+    viewport.replaceChildren(page);
+    closeMenus();
+    closeGuestSidebar();
+    const scroller = $("mainContentArea");
+    if (scroller) scroller.scrollTop = 0;
+  }
+
   function buildDesktopNav() {
     const sidebar = $("sidebarNav");
     if (!sidebar || $("redesignSidebarNav")) return;
@@ -277,9 +319,10 @@
       if (typeof window.renderExamIndexPage === "function") window.renderExamIndexPage();
       closeMenus();
     }, buildExamIndex, "desktopExams"));
-    nav.appendChild(navButton("Redemittel", "fa-comments", () => go("appendix")));
-    nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));
     nav.appendChild(navButton("Shortcuts", "fa-bolt", () => go("shortcuts")));
+    nav.appendChild(navButton("Wörterbuch", "fa-book-atlas", () => openDictionaryPage()));
+    nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));
+    nav.appendChild(navButton("Redemittel", "fa-comments", () => go("appendix")));
     nav.appendChild(navButton("Fortschritt", "fa-chart-line", () => go("progress")));
     const account = $("sidebarAccountActions");
     if (account) sidebar.insertBefore(nav, account);

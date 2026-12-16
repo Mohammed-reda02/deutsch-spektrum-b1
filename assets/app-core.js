@@ -1359,6 +1359,8 @@
         } else if (mode === "book") {
           if (!preserveBookLesson) isChapterIndexView = true;
           renderBookView();
+        } else if (mode === "dictionary") {
+          if (typeof window.openDictionaryPage === "function") window.openDictionaryPage();
         } else if (mode === "appendix") {
           renderAppendixView();
         } else if (mode === "dialogues") {
@@ -1595,6 +1597,14 @@
             title: "Kapitel",
             desc: "Alle Grammatikregeln, Tabellen und Beispiele.",
             count: `${totalChapters} Kapitel`,
+          },
+          {
+            mode: "dictionary",
+            icon: "fa-book-atlas",
+            color: "brand",
+            title: "Wörterbuch",
+            desc: "Mehrere Bedeutungen und Synonyme nach Kapitel.",
+            count: "K1–K12",
           },
           {
             mode: "appendix",

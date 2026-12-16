@@ -4043,14 +4043,46 @@ function normalizeMixedDirectionSubtree(root) {
       var printStartedAt = performance.now();
       var fontsReady = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
       var printImages = Array.from(document.querySelectorAll("#printContent img"));
-      printImages.forEach(function (img) { img.loading = "eager"; });
-      var imagesReady = Promise.all(printImages.map(function (img) {
-        if (img.complete) return Promise.resolve();
-        return new Promise(function (resolve) {
-          img.addEventListener("load", resolve, { once: true });
-          img.addEventListener("error", resolve, { once: true });
+      function waitForPrintImage(img) {
+        img.loading = "eager";
+        var loaded = img.complete ? Promise.resolve() : new Promise(function (resolve) {
+          var settled = false;
+          function finish() {
+            if (settled) return;
+            settled = true;
+            clearTimeout(timeoutId);
+            resolve();
+          }
+          var timeoutId = setTimeout(finish, 12000);
+          img.addEventListener("load", finish, { once: true });
+          img.addEventListener("error", finish, { once: true });
         });
-      }));
+        return loaded.then(function () {
+          if (!img.naturalWidth || !img.naturalHeight) return false;
+          if (typeof img.decode === "function") {
+            return img.decode().then(function () {
+              return !!(img.naturalWidth && img.naturalHeight);
+            }).catch(function () {
+              return !!(img.naturalWidth && img.naturalHeight);
+            });
+          }
+          return true;
+        });
+      }
+      var imagesReady = Promise.all(printImages.map(waitForPrintImage)).then(function (results) {
+        var coverImage = document.querySelector("#printContent .print-book-cover img");
+        var coverIndex = coverImage ? printImages.indexOf(coverImage) : -1;
+        if (coverIndex !== -1 && results[coverIndex] !== true) {
+          var coverError = new Error("The full-book cover image did not load or decode.");
+          coverError.code = "PRINT_COVER_IMAGE_FAILED";
+          throw coverError;
+        }
+        var failedImages = results.filter(function (ready) { return ready !== true; }).length;
+        if (failedImages) {
+          updatePrintStatus("تعذر تحميل " + failedImages + " صورة داخل المحتوى؛ سيتم متابعة الطباعة بعد التأكد من الغلاف.", "warning");
+        }
+        return results;
+      });
 
       Promise.all([fontsReady, imagesReady]).then(function () {
         updatePrintStatus("تم تحميل الموارد؛ جاري تنسيق صفحات الطباعة...");
@@ -4091,6 +4123,10 @@ function normalizeMixedDirectionSubtree(root) {
         }, 700);
       }).catch(function (error) {
         console.error("Print pagination did not finish cleanly:", error);
+        if (error && error.code === "PRINT_COVER_IMAGE_FAILED") {
+          updatePrintStatus("صورة الغلاف لم تُحمّل بشكل صحيح؛ لم نبدأ الطباعة حتى لا يصدر الكتاب بدون غلاف. أعد تحميل الصفحة وحاول مرة أخرى.", "warning");
+          return;
+        }
         updatePrintStatus("تعذر إكمال تنسيق بعض الصفحات؛ سيتم فتح الطباعة بالمحتوى المتاح.", "warning");
         window.focus();
         setTimeout(function () {

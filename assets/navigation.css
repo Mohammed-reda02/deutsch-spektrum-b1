@@ -704,11 +704,11 @@ html[data-theme="dark"] #contentViewport .exam-index-card-detail { color: #cbd5e
 
 html.dark #contentViewport .dictionary-page,
 html[data-theme="dark"] #contentViewport .dictionary-page {
-  --dict-surface: var(--sp-dark-surface, #211318);
-  --dict-card: var(--sp-dark-surface-raised, #302027);
-  --dict-text: var(--sp-dark-text, #f8edf0);
+  --dict-surface: var(--sp-dark-surface, #1c2541);
+  --dict-card: var(--sp-dark-surface-raised, #263454);
+  --dict-text: var(--sp-dark-text, #f1f5f9);
   --dict-muted: #cbd5e1;
-  --dict-border: var(--sp-dark-border, #49333a);
+  --dict-border: var(--sp-dark-border, #2a3759);
   --dict-color-0: #60a5fa;
   --dict-color-1: #4ade80;
   --dict-color-2: #f2b84b;

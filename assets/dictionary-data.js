@@ -134,18 +134,10 @@ window.SPEKTRUM_DICTIONARY = {
         {
           "words": [
             "der Ausflug",
-            "die Exkursion"
+            "die Reise"
           ],
-          "meaning": "eine Reise zu einem Ziel in der Nähe",
-          "ar": "رحلة قصيرة أو نزهة إلى مكان"
-        },
-        {
-          "words": [
-            "vergleichen",
-            "gegenüberstellen"
-          ],
-          "meaning": "Gemeinsamkeiten und Unterschiede prüfen",
-          "ar": "يقارن بين أوجه الشبه والاختلاف"
+          "meaning": "eine Fahrt oder Unternehmung an einen anderen Ort",
+          "ar": "رحلة أو انتقال إلى مكان آخر"
         }
       ]
     },
@@ -274,18 +266,10 @@ window.SPEKTRUM_DICTIONARY = {
         {
           "words": [
             "vereinbaren",
-            "abmachen"
+            "einen Termin festlegen"
           ],
-          "meaning": "gemeinsam einen Termin festlegen",
-          "ar": "يتفق على موعد"
-        },
-        {
-          "words": [
-            "verschieben",
-            "verlegen"
-          ],
-          "meaning": "einen Termin auf später setzen",
-          "ar": "يؤجل موعدًا"
+          "meaning": "gemeinsam einen Zeitpunkt bestimmen",
+          "ar": "يتفق على موعد ويحدده"
         }
       ]
     },
@@ -501,19 +485,11 @@ window.SPEKTRUM_DICTIONARY = {
       "synonymGroups": [
         {
           "words": [
-            "die Reise",
-            "die Fahrt"
-          ],
-          "meaning": "das Reisen zu einem anderen Ort",
-          "ar": "رحلة أو انتقال إلى مكان آخر"
-        },
-        {
-          "words": [
             "empfehlen",
-            "vorschlagen"
+            "raten"
           ],
-          "meaning": "jemandem etwas als gut raten",
-          "ar": "ينصح بشيء أو يقترحه"
+          "meaning": "jemandem sagen, was gut oder sinnvoll wäre",
+          "ar": "ينصح شخصًا بما هو جيد أو مناسب"
         }
       ]
     },
@@ -574,18 +550,10 @@ window.SPEKTRUM_DICTIONARY = {
         {
           "words": [
             "die Nachricht",
-            "die Meldung"
+            "die Information"
           ],
-          "meaning": "eine Information über ein Ereignis",
-          "ar": "خبر أو معلومة عن حدث"
-        },
-        {
-          "words": [
-            "gleichzeitig",
-            "zur selben Zeit"
-          ],
-          "meaning": "in demselben Moment",
-          "ar": "في الوقت نفسه"
+          "meaning": "eine Mitteilung über ein Ereignis oder einen Sachverhalt",
+          "ar": "معلومة أو رسالة عن حدث أو موضوع"
         }
       ]
     },
@@ -646,18 +614,10 @@ window.SPEKTRUM_DICTIONARY = {
         {
           "words": [
             "reklamieren",
-            "beanstanden"
+            "sich beschweren"
           ],
-          "meaning": "sich über ein Produkt beschweren",
-          "ar": "يشتكي من عيب في منتج"
-        },
-        {
-          "words": [
-            "entwickeln",
-            "konstruieren"
-          ],
-          "meaning": "etwas Neues planen und herstellen",
-          "ar": "يطوّر أو يصمّم شيئًا جديدًا"
+          "meaning": "einen Fehler oder ein Problem mit einer Ware melden",
+          "ar": "يشتكي من عيب أو مشكلة في سلعة"
         }
       ]
     },
@@ -786,18 +746,10 @@ window.SPEKTRUM_DICTIONARY = {
         {
           "words": [
             "die Wohnung",
-            "das Apartment"
+            "der Wohnraum"
           ],
-          "meaning": "Räume zum Wohnen",
-          "ar": "مسكن أو شقة"
-        },
-        {
-          "words": [
-            "umziehen",
-            "die Wohnung wechseln"
-          ],
-          "meaning": "in eine andere Wohnung ziehen",
-          "ar": "ينتقل إلى مسكن آخر"
+          "meaning": "ein Raum oder eine Unterkunft zum Wohnen",
+          "ar": "مكان أو مساحة مخصصة للسكن"
         }
       ]
     },

@@ -2068,7 +2068,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             sessionStorage.removeItem(LS_ADMIN);
           } catch (e) {}
           var profileEdit = document.getElementById("editModeBtn");
-          if (profileEdit) profileEdit.style.display = "none";
+          if (profileEdit) profileEdit.style.display = "";
           closeAll();
           if (typeof showToast === "function")
             showToast("Bearbeitung gesperrt (Besucher-Modus)");

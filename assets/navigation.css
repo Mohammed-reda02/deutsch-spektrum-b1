@@ -419,104 +419,370 @@ html[data-theme="dark"] .redesign-section-submenu .redesign-index-empty {
   font-size: 9px;
 }
 
-/* Rich, theme-aware dictionary palette and chapter index banner. */
+/* Dictionary page: individual word accents, deep-red highlights, and complete theme tokens. */
+#contentViewport .dictionary-page {
+  --dict-surface: var(--sp-surface, var(--bg-card, #ffffff));
+  --dict-card: var(--sp-card, var(--bg-card, #ffffff));
+  --dict-text: var(--sp-text, var(--text-main, #1f2937));
+  --dict-muted: var(--sp-muted, var(--text-muted, #64748b));
+  --dict-border: var(--sp-border, var(--border-color, #e2e8f0));
+  --dict-red: #7f1d1d;
+  color: var(--dict-text);
+}
 #contentViewport .dictionary-page-header {
-  position: relative;
-  overflow: hidden;
-  isolation: isolate;
-  background: linear-gradient(118deg,
-    color-mix(in srgb, var(--sp-primary, var(--brand-primary)) 17%, var(--sp-surface, var(--bg-card))),
-    color-mix(in srgb, var(--sp-accent, var(--brand-primary)) 13%, var(--sp-surface, var(--bg-card))),
-    color-mix(in srgb, var(--sp-success, var(--brand-primary)) 10%, var(--sp-surface, var(--bg-card)))) !important;
-  border: 1px solid color-mix(in srgb, var(--sp-primary, var(--brand-primary)) 28%, var(--sp-border, var(--border-color))) !important;
-  box-shadow: 0 10px 28px color-mix(in srgb, var(--sp-primary, var(--brand-primary)) 10%, transparent);
+  color: var(--dict-text) !important;
+  background: linear-gradient(120deg, color-mix(in srgb, #7f1d1d 13%, var(--dict-surface)), color-mix(in srgb, #991b1b 8%, var(--dict-surface)), var(--dict-surface)) !important;
+  border: 1px solid color-mix(in srgb, #7f1d1d 28%, var(--dict-border)) !important;
 }
-#contentViewport .dictionary-page-header::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  width: 190px;
-  height: 190px;
-  inset-inline-end: -65px;
-  top: -105px;
-  border-radius: 50%;
-  background: color-mix(in srgb, var(--sp-accent, var(--brand-primary)) 17%, transparent);
+#contentViewport .dictionary-page-header h1 { color: #7f1d1d !important; }
+#contentViewport .dictionary-eyebrow { color: #991b1b !important; }
+#contentViewport .dictionary-description { color: var(--dict-muted) !important; }
+
+#contentViewport .dictionary-filter-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid var(--dict-border);
+  border-radius: 14px;
+  background: var(--dict-surface);
 }
-#contentViewport .dictionary-page-header h1 { color: var(--sp-primary, var(--brand-primary)); }
+#contentViewport .dictionary-filter-all,
+#contentViewport .dictionary-chapter-select {
+  min-height: 40px;
+  border: 1px solid var(--dict-border);
+  border-radius: 10px;
+  padding: 8px 13px;
+  background: var(--dict-card);
+  color: var(--dict-text);
+  font-size: 13px;
+  font-weight: 800;
+}
+#contentViewport .dictionary-filter-all.is-active {
+  color: #fff;
+  background: #7f1d1d;
+  border-color: #7f1d1d;
+}
+#contentViewport .dictionary-chapter-select {
+  flex: 1 1 220px;
+  min-width: 180px;
+}
 #contentViewport .dictionary-chapter-section {
-  border-inline-start: 4px solid var(--sp-primary, var(--brand-primary));
-  background: linear-gradient(135deg, color-mix(in srgb, var(--sp-primary, var(--brand-primary)) 5%, var(--sp-surface, var(--bg-card))), var(--sp-surface, var(--bg-card)));
+  color: var(--dict-text);
+  background: var(--dict-surface);
+  border: 1px solid var(--dict-border);
+  border-radius: 16px;
 }
-#contentViewport .dictionary-chapter-section:nth-of-type(4n + 2) { border-inline-start-color: var(--sp-accent, var(--sp-primary, var(--brand-primary))); }
-#contentViewport .dictionary-chapter-section:nth-of-type(4n + 3) { border-inline-start-color: var(--sp-success, var(--sp-primary, var(--brand-primary))); }
-#contentViewport .dictionary-chapter-section:nth-of-type(4n + 4) { border-inline-start-color: var(--sp-warning, var(--sp-primary, var(--brand-primary))); }
-#contentViewport .dictionary-chapter-title { color: var(--sp-primary, var(--brand-primary)); }
+#contentViewport .dictionary-chapter-title { color: var(--dict-text); }
 #contentViewport .dictionary-section-label {
-  display: flex; align-items: center; gap: 8px;
-  font-size: 13px; font-weight: 850; padding: 7px 10px;
-  border-radius: 10px; width: fit-content;
-  background: color-mix(in srgb, var(--sp-primary, var(--brand-primary)) 10%, transparent);
-  color: var(--sp-primary, var(--brand-primary));
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 9px;
+  color: #7f1d1d;
+  background: color-mix(in srgb, #7f1d1d 10%, var(--dict-surface));
+  border: 1px solid color-mix(in srgb, #7f1d1d 18%, var(--dict-border));
+  font-size: 12px;
+  font-weight: 850;
 }
 #contentViewport .dictionary-section-label-synonyms {
-  background: color-mix(in srgb, var(--sp-accent, var(--sp-primary, var(--brand-primary))) 12%, transparent);
-  color: var(--sp-accent, var(--sp-primary, var(--brand-primary)));
+  color: #6d28d9;
+  background: color-mix(in srgb, #6d28d9 9%, var(--dict-surface));
+  border-color: color-mix(in srgb, #6d28d9 18%, var(--dict-border));
 }
 #contentViewport .dictionary-word-card,
 #contentViewport .dictionary-synonym-card {
-  position: relative; overflow: hidden;
-  border: 1px solid color-mix(in srgb, var(--sp-primary, var(--brand-primary)) 18%, var(--sp-border, var(--border-color)));
-  background: color-mix(in srgb, var(--sp-primary, var(--brand-primary)) 3%, var(--sp-surface, var(--bg-card)));
+  position: relative;
+  overflow: hidden;
+  color: var(--dict-text);
+  background: var(--dict-card);
+  border: 1px solid var(--dict-border);
+  box-shadow: 0 2px 9px rgba(15, 23, 42, .045);
 }
 #contentViewport .dictionary-word-card::before,
 #contentViewport .dictionary-synonym-card::before {
-  content: ""; display: block; height: 3px; margin: -14px -14px 11px;
-  background: var(--sp-primary, var(--brand-primary));
+  content: "";
+  display: block;
+  height: 4px;
+  margin: -14px -14px 11px;
+  background: #7f1d1d;
 }
-#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 1"]::before { background: var(--sp-accent, var(--sp-primary, var(--brand-primary))); }
-#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 2"]::before { background: var(--sp-success, var(--sp-primary, var(--brand-primary))); }
-#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 3"]::before { background: var(--sp-warning, var(--sp-primary, var(--brand-primary))); }
-#contentViewport .dictionary-synonym-card::before { background: var(--sp-accent, var(--sp-primary, var(--brand-primary))); }
-#contentViewport .dictionary-word-term { color: var(--sp-primary, var(--brand-primary)); }
+#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 0"]::before { background: #7f1d1d; }
+#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 1"]::before { background: #1d4ed8; }
+#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 2"]::before { background: #6d28d9; }
+#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 3"]::before { background: #b45309; }
+#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 4"]::before { background: #0f766e; }
+#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 5"]::before { background: #be185d; }
+#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 0"] .dictionary-word-term { color: #991b1b; }
+#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 1"] .dictionary-word-term { color: #1d4ed8; }
+#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 2"] .dictionary-word-term { color: #6d28d9; }
+#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 3"] .dictionary-word-term { color: #b45309; }
+#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 4"] .dictionary-word-term { color: #0f766e; }
+#contentViewport .dictionary-word-card[style*="--dictionary-word-index: 5"] .dictionary-word-term { color: #be185d; }
+#contentViewport .dictionary-synonym-card::before { background: #6d28d9; }
+#contentViewport .dictionary-word-term { font-weight: 900; }
 #contentViewport .dictionary-meaning-item {
-  padding: 9px 10px; border: 1px solid var(--sp-border, var(--border-color));
-  border-radius: 10px; background: color-mix(in srgb, var(--sp-surface, var(--bg-card)) 90%, var(--sp-primary, var(--brand-primary)));
+  padding: 9px 10px;
+  border: 1px solid var(--dict-border);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--dict-card) 94%, #7f1d1d);
 }
 #contentViewport .dictionary-meaning-item:nth-child(2n) {
-  background: color-mix(in srgb, var(--sp-surface, var(--bg-card)) 92%, var(--sp-accent, var(--sp-primary, var(--brand-primary))));
+  background: color-mix(in srgb, var(--dict-card) 96%, #64748b);
 }
+#contentViewport .dictionary-meaning-de { color: var(--dict-text); font-size: 13px; line-height: 1.6; font-weight: 650; }
+#contentViewport .dictionary-meaning-ar { color: var(--dict-muted); font-size: 12px; line-height: 1.7; }
 #contentViewport .dictionary-meaning-example {
-  margin-top: 7px; padding: 7px 9px; border-radius: 8px;
-  border-inline-start: 3px solid var(--sp-success, var(--sp-primary, var(--brand-primary)));
-  background: color-mix(in srgb, var(--sp-success, var(--sp-primary, var(--brand-primary))) 9%, var(--sp-surface, var(--bg-card)));
+  margin-top: 7px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border-inline-start: 3px solid #991b1b;
+  background: color-mix(in srgb, #7f1d1d 9%, var(--dict-card));
 }
 #contentViewport .dictionary-example-label,
 #contentViewport .dictionary-difference-label {
-  display: inline-block; margin-bottom: 3px; font-size: 10px; font-weight: 850;
-  color: var(--sp-success, var(--sp-primary, var(--brand-primary)));
+  display: inline-block;
+  margin-bottom: 3px;
+  font-size: 10px;
+  font-weight: 850;
+  color: #991b1b;
 }
-#contentViewport .dictionary-example-de { color: var(--sp-text, var(--text-main)); font-size: 12px; line-height: 1.55; font-weight: 650; }
-#contentViewport .dictionary-example-ar { color: var(--sp-muted, var(--text-muted)); font-size: 11px; line-height: 1.6; margin-top: 2px; }
+#contentViewport .dictionary-example-de { color: var(--dict-text); font-size: 12px; line-height: 1.6; font-weight: 650; }
+#contentViewport .dictionary-example-ar { color: var(--dict-muted); font-size: 11px; line-height: 1.7; margin-top: 2px; }
 #contentViewport .dictionary-synonym-terms { display: flex; flex-wrap: wrap; gap: 6px; }
 #contentViewport .dictionary-synonym-chip {
-  display: inline-flex; padding: 5px 9px; border-radius: 8px;
-  color: var(--sp-accent, var(--sp-primary, var(--brand-primary)));
-  background: color-mix(in srgb, var(--sp-accent, var(--sp-primary, var(--brand-primary))) 12%, transparent);
-  border: 1px solid color-mix(in srgb, var(--sp-accent, var(--sp-primary, var(--brand-primary))) 25%, transparent);
-  font-weight: 850; font-size: 13px;
+  display: inline-flex;
+  padding: 5px 9px;
+  border-radius: 8px;
+  color: #6d28d9;
+  background: color-mix(in srgb, #6d28d9 10%, var(--dict-card));
+  border: 1px solid color-mix(in srgb, #6d28d9 25%, var(--dict-border));
+  font-weight: 850;
+  font-size: 13px;
 }
 #contentViewport .dictionary-synonym-differences {
-  margin-top: 9px; padding: 8px 10px; border-radius: 9px;
-  background: color-mix(in srgb, var(--sp-warning, var(--sp-primary, var(--brand-primary))) 10%, var(--sp-surface, var(--bg-card)));
-  border-inline-start: 3px solid var(--sp-warning, var(--sp-primary, var(--brand-primary)));
+  margin-top: 9px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  background: color-mix(in srgb, #b45309 10%, var(--dict-card));
+  border-inline-start: 3px solid #b45309;
 }
-#contentViewport .dictionary-difference-label { color: var(--sp-warning, var(--sp-primary, var(--brand-primary))); }
-#contentViewport .dictionary-difference-text { color: var(--sp-text, var(--text-main)); font-size: 12px; line-height: 1.6; margin-top: 3px; }
+#contentViewport .dictionary-difference-label { color: #b45309; }
+#contentViewport .dictionary-difference-text { color: var(--dict-text); font-size: 12px; line-height: 1.65; margin-top: 3px; }
+
 #contentViewport .chapter-index-header {
-  background: linear-gradient(115deg,
-    color-mix(in srgb, var(--sp-primary, var(--brand-primary)) 16%, var(--sp-surface, var(--bg-card))),
-    color-mix(in srgb, var(--sp-accent, var(--brand-primary)) 12%, var(--sp-surface, var(--bg-card)))) !important;
+  background: linear-gradient(115deg, color-mix(in srgb, var(--sp-primary, var(--brand-primary)) 16%, var(--sp-surface, var(--bg-card))), color-mix(in srgb, var(--sp-accent, var(--brand-primary)) 12%, var(--sp-surface, var(--bg-card)))) !important;
   border: 1px solid color-mix(in srgb, var(--sp-primary, var(--brand-primary)) 25%, var(--sp-border, var(--border-color))) !important;
   box-shadow: 0 8px 24px color-mix(in srgb, var(--sp-primary, var(--brand-primary)) 9%, transparent);
 }
 #contentViewport .chapter-index-header h2 { color: var(--sp-primary, var(--brand-primary)); }
+
+/* Exam index: theme-aware header and separate lesson/model-test groups. */
+#contentViewport .exam-index-header {
+  color: var(--sp-text, var(--text-main));
+  background: var(--sp-surface, var(--bg-card));
+  border: 1px solid var(--sp-border, var(--border-color));
+}
+#contentViewport .exam-index-eyebrow { color: #991b1b; }
+#contentViewport .exam-index-header h1 { color: var(--sp-text, var(--text-main)); }
+#contentViewport .exam-index-header p { color: var(--sp-muted, var(--text-muted)); }
+#contentViewport .exam-index-section-title {
+  color: var(--sp-text, var(--text-main));
+  font-size: 15px;
+  font-weight: 900;
+}
+#contentViewport .exam-index-card {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid var(--sp-border, var(--border-color));
+  border-radius: 14px;
+  background: var(--sp-surface, var(--bg-card));
+  color: var(--sp-text, var(--text-main));
+  text-align: start;
+}
+#contentViewport .exam-index-card-copy { flex: 1 1 auto; min-width: 0; }
+#contentViewport .exam-index-card-detail { color: var(--sp-muted, var(--text-muted)); }
+#contentViewport .exam-index-card-icon {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  color: #fff;
+  background: #7f1d1d;
+}
+#contentViewport .exam-index-model-card .exam-index-card-icon { background: #6d28d9; }
+#contentViewport .exam-index-all-card .exam-index-card-icon { background: #1d4ed8; }
+#contentViewport .exam-index-count {
+  flex: 0 0 auto;
+  padding: 5px 8px;
+  border-radius: 8px;
+  color: #7f1d1d;
+  background: color-mix(in srgb, #7f1d1d 10%, var(--sp-surface, var(--bg-card)));
+  font-size: 11px;
+  font-weight: 850;
+}
+#contentViewport .exam-index-models-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); }
+#contentViewport .exam-index-all-grid { display: grid; grid-template-columns: minmax(0, 1fr); }
+#contentViewport .exam-index-card:hover {
+  border-color: #991b1b;
+  transform: translateY(-1px);
+}
+
+/* Keep quiz answer feedback visually identical before and after a reload. */
+#contentViewport button[data-quiz-option].quiz-option-correct {
+  background: #15803d !important;
+  border-color: #15803d !important;
+  color: #fff !important;
+  box-shadow: 0 4px 14px rgba(21, 128, 61, .2) !important;
+}
+#contentViewport button[data-quiz-option].quiz-option-wrong {
+  background: #dc2626 !important;
+  border-color: #dc2626 !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+#contentViewport button[data-quiz-option].quiz-option-muted {
+  background: var(--sp-surface, var(--bg-card)) !important;
+  color: var(--sp-muted, var(--text-muted)) !important;
+  border-color: var(--sp-border, var(--border-color)) !important;
+  opacity: .58 !important;
+}
+#contentViewport button[data-quiz-option].quiz-option-correct .quiz-option-icon,
+#contentViewport button[data-quiz-option].quiz-option-wrong .quiz-option-icon {
+  background: #fff !important;
+  color: inherit !important;
+}
+
+html.dark #contentViewport .dictionary-page,
+html[data-theme="dark"] #contentViewport .dictionary-page {
+  --dict-surface: #111827;
+  --dict-card: #1e293b;
+  --dict-text: #f1f5f9;
+  --dict-muted: #cbd5e1;
+  --dict-border: #475569;
+}
+html.dark #contentViewport .dictionary-page-header,
+html[data-theme="dark"] #contentViewport .dictionary-page-header {
+  background: linear-gradient(120deg, #3b171d, #2a1c2b 58%, #172033) !important;
+  border-color: #71343b !important;
+}
+html.dark #contentViewport .dictionary-page-header h1,
+html[data-theme="dark"] #contentViewport .dictionary-page-header h1 { color: #fecaca !important; }
+html.dark #contentViewport .dictionary-eyebrow,
+html[data-theme="dark"] #contentViewport .dictionary-eyebrow { color: #fca5a5 !important; }
+html.dark #contentViewport .dictionary-chapter-section,
+html[data-theme="dark"] #contentViewport .dictionary-chapter-section,
+html.dark #contentViewport .dictionary-filter-bar,
+html[data-theme="dark"] #contentViewport .dictionary-filter-bar,
+html.dark #contentViewport .dictionary-word-card,
+html[data-theme="dark"] #contentViewport .dictionary-word-card,
+html.dark #contentViewport .dictionary-synonym-card,
+html[data-theme="dark"] #contentViewport .dictionary-synonym-card {
+  background-color: var(--dict-card) !important;
+  border-color: var(--dict-border) !important;
+  color: var(--dict-text) !important;
+}
+html.dark #contentViewport .dictionary-filter-all,
+html.dark #contentViewport .dictionary-chapter-select,
+html[data-theme="dark"] #contentViewport .dictionary-filter-all,
+html[data-theme="dark"] #contentViewport .dictionary-chapter-select {
+  background: #1e293b !important;
+  color: #f1f5f9 !important;
+  border-color: #64748b !important;
+}
+html.dark #contentViewport .dictionary-filter-all.is-active,
+html[data-theme="dark"] #contentViewport .dictionary-filter-all.is-active {
+  background: #7f1d1d !important;
+  color: #fff !important;
+  border-color: #fca5a5 !important;
+}
+html.dark #contentViewport .dictionary-word-term,
+html[data-theme="dark"] #contentViewport .dictionary-word-term,
+html.dark #contentViewport .dictionary-meaning-de,
+html[data-theme="dark"] #contentViewport .dictionary-meaning-de,
+html.dark #contentViewport .dictionary-difference-text,
+html[data-theme="dark"] #contentViewport .dictionary-difference-text { color: #f1f5f9; }
+html.dark #contentViewport .dictionary-meaning-item,
+html[data-theme="dark"] #contentViewport .dictionary-meaning-item {
+  background: #263449 !important;
+  border-color: #475569 !important;
+}
+html.dark #contentViewport .dictionary-meaning-ar,
+html[data-theme="dark"] #contentViewport .dictionary-meaning-ar,
+html.dark #contentViewport .dictionary-example-ar,
+html[data-theme="dark"] #contentViewport .dictionary-example-ar,
+html.dark #contentViewport .dictionary-description,
+html[data-theme="dark"] #contentViewport .dictionary-description { color: #cbd5e1 !important; }
+html.dark #contentViewport .dictionary-meaning-example,
+html[data-theme="dark"] #contentViewport .dictionary-meaning-example {
+  background: rgba(127, 29, 29, .24) !important;
+  border-inline-start-color: #f87171 !important;
+}
+html.dark #contentViewport .dictionary-example-label,
+html[data-theme="dark"] #contentViewport .dictionary-example-label { color: #fca5a5 !important; }
+html.dark #contentViewport .dictionary-synonym-chip,
+html[data-theme="dark"] #contentViewport .dictionary-synonym-chip {
+  color: #d8b4fe !important;
+  background: rgba(109, 40, 217, .22) !important;
+  border-color: #7c3aed !important;
+}
+html.dark #contentViewport .dictionary-synonym-differences,
+html[data-theme="dark"] #contentViewport .dictionary-synonym-differences {
+  background: rgba(180, 83, 9, .2) !important;
+  border-inline-start-color: #f59e0b !important;
+}
+html.dark #contentViewport .dictionary-difference-label,
+html[data-theme="dark"] #contentViewport .dictionary-difference-label { color: #fbbf24 !important; }
+html.dark #contentViewport .dictionary-chapter-title,
+html[data-theme="dark"] #contentViewport .dictionary-chapter-title,
+html.dark #contentViewport .dictionary-section-label,
+html[data-theme="dark"] #contentViewport .dictionary-section-label { color: #f1f5f9 !important; }
+html.dark #contentViewport .dictionary-section-label-synonyms,
+html[data-theme="dark"] #contentViewport .dictionary-section-label-synonyms {
+  color: #d8b4fe !important;
+  background: rgba(109, 40, 217, .2) !important;
+  border-color: #7c3aed !important;
+}
+
+/* Print each vocabulary rectangle as one intact block, not all words as one page unit. */
+@media print {
+  #contentViewport .dictionary-filter-bar { display: none !important; }
+  #contentViewport .dictionary-page .grid {
+    display: block !important;
+  }
+  #contentViewport .dictionary-word-card,
+  #contentViewport .dictionary-synonym-card {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 0 8px !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    box-shadow: none !important;
+  }
+  #contentViewport .dictionary-chapter-section {
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+    background: #fff !important;
+    color: #111827 !important;
+    border-color: #d1d5db !important;
+  }
+  #contentViewport .dictionary-word-card,
+  #contentViewport .dictionary-synonym-card,
+  #contentViewport .dictionary-meaning-item {
+    background: #fff !important;
+    color: #111827 !important;
+  }
+  #contentViewport .dictionary-meaning-de,
+  #contentViewport .dictionary-example-de,
+  #contentViewport .dictionary-difference-text { color: #111827 !important; }
+  #contentViewport .dictionary-meaning-ar,
+  #contentViewport .dictionary-example-ar { color: #374151 !important; }
+}

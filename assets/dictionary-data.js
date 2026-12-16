@@ -310,8 +310,8 @@ window.SPEKTRUM_DICTIONARY = {
           "similarWords": [
             "einen Preis haben",
             "betragen",
-            "probieren",
-            "kosten"
+            "preislich liegen",
+            "probieren"
           ]
         },
         {
@@ -748,7 +748,7 @@ window.SPEKTRUM_DICTIONARY = {
             "empfinden",
             "spüren",
             "wahrnehmen",
-            "fühlen"
+            "verspüren"
           ]
         },
         {
@@ -852,9 +852,9 @@ window.SPEKTRUM_DICTIONARY = {
           ],
           "similarWords": [
             "annehmen",
-            "verantworten",
+            "Verantwortung tragen",
             "fortführen",
-            "sich kümmern um"
+            "in Besitz nehmen"
           ]
         },
         {

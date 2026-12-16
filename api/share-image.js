@@ -7,9 +7,9 @@ async function loadFonts() {
     const css = await fetch("https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&family=Inter:wght@400;600;700;800&display=swap", {
       headers: { "User-Agent": "Mozilla/5.0" }
     }).then((r) => { if (!r.ok) throw new Error("Font service unavailable"); return r.text(); });
-    const faces = [...css.matchAll(/@font-face\\s*\\{([^}]+)\\}/g)].map((m) => m[1]);
+    const faces = [...css.matchAll(/@font-face\s*\{([^}]+)\}/g)].map((m) => m[1]);
     const findFace = (family, range) => faces.find((face) => face.includes("font-family: '" + family + "'") && (!range || face.includes(range)));
-    const fontUrl = (face) => face?.match(/src:\s*url\\((https:[^)]+)\\)/)?.[1];
+    const fontUrl = (face) => face?.match(/src:\s*url\((https:[^)]+)\)/)?.[1];
     const cairoFace = findFace("Cairo", "U+0600");
     const interFace = findFace("Inter", "U+0000");
     const [cairoUrl, interUrl] = [fontUrl(cairoFace), fontUrl(interFace)];
@@ -21,7 +21,7 @@ async function loadFonts() {
 }
 
 function textDirection(value) {
-  return /[\\u0600-\\u06FF]/.test(value) ? "rtl" : "ltr";
+  return /[\u0600-\u06FF]/.test(value) ? "rtl" : "ltr";
 }
 
 export default async function handler(req, res) {
@@ -49,7 +49,7 @@ export default async function handler(req, res) {
         h("div", { style: { color: "#174a83", fontSize: 20, fontWeight: 800 } }, item.type),
         h("div", { style: { color: "#64748b", fontSize: 16 } }, String(index + 1).padStart(2, "0"))
       ),
-      h("div", { style: { display: "flex", flexDirection: "column", gap: 8, color: "#172b45", fontSize: 25, lineHeight: 1.55, whiteSpace: "pre-wrap" } }, ...item.text.split("\\n").map((line, lineIndex) => { const direction = textDirection(line); return h("div", { key: lineIndex, style: { direction, textAlign: direction === "rtl" ? "right" : "left", fontFamily: direction === "rtl" ? "Cairo" : "Inter" } }, line || " "); }))
+      h("div", { style: { display: "flex", flexDirection: "column", gap: 8, color: "#172b45", fontSize: 25, lineHeight: 1.55, whiteSpace: "pre-wrap" } }, ...item.text.split("\n").map((line, lineIndex) => { const direction = textDirection(line); return h("div", { key: lineIndex, style: { direction, textAlign: direction === "rtl" ? "right" : "left", fontFamily: direction === "rtl" ? "Cairo" : "Inter" } }, line || " "); }))
     ));
     const element = h("div", { style: { display: "flex", flexDirection: "column", width: "100%", height: "100%", padding: "38px 42px", background: "#eef4fb", color: "#172b45", fontFamily: "Inter" } },
       h("div", { style: { display: "flex", flexDirection: "row", alignItems: "center", gap: 16, marginBottom: 24, paddingBottom: 18, borderBottom: "3px solid #174a83" } },

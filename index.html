@@ -204,7 +204,7 @@
                 <div id="syncStatus" class="text-[10px] text-slate-500 dark:text-slate-400 mt-2"></div>
               </div>
               <div class="py-1 border-b border-slate-100 dark:border-slate-700">
-                <button id="editModeBtn" type="button" onclick="closeProfileMenu(); A1_ADMIN_MENU.handlePenClick(event);" class="w-full text-left text-sm font-semibold px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-3 transition">
+                <button id="adminPageBtn" type="button" onclick="closeProfileMenu(); A1_ADMIN_MENU.handlePenClick(event);" class="w-full text-left text-sm font-semibold px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-3 transition">
                   <i class="fa-solid fa-pen text-amber-500 w-5 text-center"></i><span class="font-bold">Admin Page</span>
                 </button>
               <div class="relative" id="adminMenuContainer">
@@ -260,6 +260,30 @@
               onclick="event.stopPropagation()"
               class="absolute right-0 mt-2 w-72 rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 py-2 z-50 text-slate-800 dark:text-slate-100 text-xs sm:text-sm font-bold divide-y divide-slate-100 dark:divide-slate-700/60 hidden"
             >
+              <div class="p-1.5">
+                <button
+                  type="button"
+                  onclick="
+                    toggleEditMode();
+                    A1_ADMIN_MENU.closeAll();
+                  "
+                  id="editModeBtn"
+                  class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition"
+                >
+                  <i
+                    class="fa-solid fa-pen-to-square text-amber-500 text-base w-5 text-center"
+                  ></i>
+                  <div>
+                    <div class="font-extrabold">
+                      Direktbearbeitung (Live Edit)
+                    </div>
+                    <div class="text-[10px] text-slate-400 font-normal">
+                      Texte direkt auf der Seite bearbeiten
+                    </div>
+                  </div>
+                </button>
+              </div>
+
               <div class="p-1.5">
                 <button
                   type="button"
@@ -1652,7 +1676,7 @@ Antwort: A"
     </div>
 
     <!-- Visitor counter & Admin logic -->
-    <script defer src="assets/visit-counter.js?v=20261216-admin-in-account-r2"></script>
+    <script defer src="assets/visit-counter.js?v=20261216-admin-edit-restored-r3"></script>
     <script type="module" src="assets/firebase-init.js?v=20261216-account-confirm-r2"></script>
     <script defer src="assets/spektrum-redesign.js?v=20261216-v6-dictionary-merge-r4"></script>
     <script defer src="assets/b1-motion-fixes.js?v=20261210-b1-motion-r1"></script>

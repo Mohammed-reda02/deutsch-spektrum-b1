@@ -105,7 +105,7 @@
       const GH_CONFIG = {
         OWNER: "Mohammed-reda02",
         REPO: "deutsch-spektrum-b1",
-        BRANCH: "v2",
+        BRANCH: "website-url",
       };
 
       const GH_META = {

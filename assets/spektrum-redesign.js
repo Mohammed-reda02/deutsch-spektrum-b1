@@ -3,6 +3,16 @@
   const $ = (id) => document.getElementById(id);
   const isMobile = () => window.matchMedia("(max-width: 767px)").matches;
 
+  function stopMenuPositionTracking(menu) {
+    const handler = menu?.__positionHandler;
+    if (!handler) return;
+    window.removeEventListener("resize", handler);
+    window.removeEventListener("scroll", handler, true);
+    window.visualViewport?.removeEventListener("resize", handler);
+    window.visualViewport?.removeEventListener("scroll", handler);
+    menu.__positionHandler = null;
+  }
+
   function navButton(label, icon, action, extra = "") {
     const b = document.createElement("button");
     b.type = "button";
@@ -36,6 +46,7 @@
 
   function closeMenus() {
     document.querySelectorAll(".redesign-section-submenu").forEach((submenu) => {
+      stopMenuPositionTracking(submenu);
       submenu.classList.remove("is-open");
       submenu.style.removeProperty("display");
       window.setTimeout(() => {
@@ -222,6 +233,7 @@
       if (open) {
         document.querySelectorAll(".redesign-section-submenu").forEach((other) => {
           if (other !== submenu) {
+            stopMenuPositionTracking(other);
             other.hidden = true;
             other.classList.remove("is-open");
             const otherGroup = other.__redesignHomeGroup || other.closest(".redesign-section-group");
@@ -258,13 +270,7 @@
         submenu.style.setProperty("--submenu-origin-y", originY + "px");
         requestAnimationFrame(() => submenu.classList.add("is-open"));
       } else {
-        if (submenu.__positionHandler) {
-          window.removeEventListener("resize", submenu.__positionHandler);
-          window.removeEventListener("scroll", submenu.__positionHandler, true);
-          window.visualViewport?.removeEventListener("resize", submenu.__positionHandler);
-          window.visualViewport?.removeEventListener("scroll", submenu.__positionHandler);
-          submenu.__positionHandler = null;
-        }
+        stopMenuPositionTracking(submenu);
         submenu.classList.remove("is-open");
         window.setTimeout(() => {
           if (submenu.classList.contains("is-open")) return;
@@ -353,6 +359,7 @@
         wordCount + " Wörter",
         "fa-book-open",
         () => {
+          stopMenuPositionTracking(chapterMenu);
           chapterMenu.remove();
           openDictionaryPage(String(chapter.id));
         },

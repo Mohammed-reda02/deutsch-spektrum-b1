@@ -208,7 +208,7 @@
     arrow.innerHTML = '<i class="fa-solid fa-chevron-right"></i>';
 
     const submenu = document.createElement("div");
-    submenu.className = "redesign-section-submenu";
+    submenu.className = "redesign-section-submenu" + (id === "desktopExams" ? " is-exam-submenu" : "");
     submenu.id = id + "Index";
     submenu.hidden = true;
     submenu.setAttribute("aria-label", label);

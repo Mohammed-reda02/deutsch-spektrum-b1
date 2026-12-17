@@ -159,6 +159,25 @@
       closeMenus();
       closeGuestSidebar();
     }, "redesign-index-link"));
+    const totalModelQuestions = getChapters().reduce((sum, chapter) => {
+      const questions = typeof quizBank !== "undefined" && Array.isArray(quizBank[chapter.id])
+        ? quizBank[chapter.id].length : 0;
+      return sum + questions;
+    }, 0);
+    for (let modelIndex = 1; modelIndex <= 5; modelIndex++) {
+      const modelCount = Math.max(0, Math.floor((totalModelQuestions - modelIndex) / 5) + 1);
+      submenu.appendChild(makeIndexButton(
+        "Modelltest " + modelIndex,
+        modelCount + " Fragen • Alle Lektionen",
+        "fa-award",
+        () => {
+          if (typeof window.selectQuizChapter === "function") window.selectQuizChapter("MODEL_" + modelIndex);
+          closeMenus();
+          closeGuestSidebar();
+        },
+        "redesign-exam-link"
+      ));
+    }
     submenu.appendChild(makeIndexButton("Modelltest 6", "اختيار درسين أو أكثر", "fa-list-check", () => {
       if (typeof window.selectQuizChapter === "function") window.selectQuizChapter("MODEL_6");
       closeMenus();

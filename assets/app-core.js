@@ -3008,7 +3008,7 @@ function normalizeMixedDirectionSubtree(root) {
       function examFinish() {
         if (!currentExamAttempt || currentExamAttempt.status === "completed") return;
         const attempt = examMake("completed"); examArchive(attempt);
-        const active = examRead(EXAM_ACTIVE_KEY); delete active[selectedQuizChapter];\n        if (String(selectedQuizChapter).startsWith("MODEL_")) initQuizSession(selectedQuizChapter);
+        const active = examRead(EXAM_ACTIVE_KEY); delete active[selectedQuizChapter];
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
         if (window.SPEKTRUM_CLEAR_ACTIVE_EXAM) window.SPEKTRUM_CLEAR_ACTIVE_EXAM(selectedQuizChapter).catch((error) => console.error("Active exam cloud cleanup failed:", error));
         currentExamAttempt = attempt;
@@ -3256,6 +3256,7 @@ function normalizeMixedDirectionSubtree(root) {
         if (currentExamAttempt && currentExamAttempt.status !== "completed" && Object.keys(userQuizAnswers).length) examArchive(examMake("abandoned"));
         const active = examRead(EXAM_ACTIVE_KEY); delete active[selectedQuizChapter];
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
+        if (String(selectedQuizChapter).startsWith("MODEL_")) initQuizSession(selectedQuizChapter);
         userQuizAnswers = {}; quizFilterWrongOnly = false;
         currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(selectedQuizChapter), examLabel:examLabel(selectedQuizChapter), startedAt:Date.now(), status:"in_progress" };
         examSaveActive(); renderQuizView();

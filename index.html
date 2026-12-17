@@ -67,17 +67,17 @@
 
 
     <!-- TOP HEADER BAR -->
-      <link rel="stylesheet" href="assets/page-shell.css?v=v6-theme-palette-r9" />
-    <link rel="stylesheet" href="assets/spektrum-redesign.css?v=v6-theme-palette-r9" />
-      <link rel="stylesheet" href="assets/b1-theme.css?v=v6-theme-palette-r9" />
+      <link rel="stylesheet" href="assets/page-shell.css?v=v6-theme-palette-r10" />
+    <link rel="stylesheet" href="assets/spektrum-redesign.css?v=v6-theme-palette-r10" />
+      <link rel="stylesheet" href="assets/b1-theme.css?v=v6-theme-palette-r10" />
       <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261212-audit-quiz-cascade-r1" />
-    <link rel="stylesheet" href="assets/navigation.css?v=v6-theme-palette-r9" />
+    <link rel="stylesheet" href="assets/navigation.css" />
   <style id="account-menu-styles">
     .profile-menu-enter{transform-origin:bottom left;animation:profileMenuIn .18s ease-out both}
-    #profileDropdownMenu{left:calc(100% + .5rem);right:auto;bottom:0;top:auto;margin-top:0;width:min(18rem,calc(100vw - 1.5rem));max-height:calc(100vh - 2rem);overflow-y:auto}
-    @media(max-width:480px){#profileDropdownMenu{left:calc(100% + .4rem);right:auto;bottom:0;width:min(17rem,calc(100vw - 1rem))}}
+    #profileDropdownMenu{left:calc(100% + .5rem);right:auto;bottom:0;top:auto;margin-top:0;width:min(16rem,calc(100vw - 1.5rem));max-height:calc(100vh - 2rem);overflow-y:auto;font-size:12px}
+    @media(max-width:480px){#profileDropdownMenu{left:calc(100% + .4rem);right:auto;bottom:0;width:min(15rem,calc(100vw - 1rem))}}
     @keyframes profileMenuIn{from{opacity:0;transform:translateY(7px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
-    .account-hold-btn{position:relative;isolation:isolate;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+    .account-hold-btn{position:relative;isolation:isolate;touch-action:pan-y;user-select:none;-webkit-user-select:none;min-height:44px;padding:9px 10px!important;gap:8px!important;font-size:11px}.account-hold-btn>span.font-bold{font-size:11px;line-height:1.35}.account-hold-btn>i{font-size:12px;width:16px!important}
     .account-hold-progress{position:absolute;left:0;bottom:0;height:3px;width:0;background:currentColor;opacity:.55;pointer-events:none}
     .account-hold-btn.is-holding .account-hold-progress{animation:accountHoldFill var(--hold-duration,1000ms) linear forwards}
     @keyframes accountHoldFill{from{width:0}to{width:100%}}
@@ -197,7 +197,7 @@
               class="w-10 h-10 rounded-full ring-2 ring-white/70 hover:ring-white shadow overflow-hidden transition focus:outline-none focus:ring-4 focus:ring-white/30">
               <img id="userPhoto" width="40" height="40" decoding="async" class="w-full h-full object-cover" referrerpolicy="no-referrer" alt="صورة الحساب" />
             </button>
-            <div id="profileDropdownMenu" onclick="event.stopPropagation()" class="absolute right-0 mt-2 w-72 rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 p-2 z-[100] text-slate-800 dark:text-slate-100 hidden profile-menu-enter">
+            <div id="profileDropdownMenu" onclick="event.stopPropagation()" class="absolute right-0 mt-2 w-64 rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 p-2 z-[100] text-slate-800 dark:text-slate-100 hidden profile-menu-enter">
               <div class="px-3 py-3 border-b border-slate-100 dark:border-slate-700">
                 <div id="profileDisplayName" class="font-extrabold text-sm truncate">الحساب</div>
                 <div id="profileEmail" dir="ltr" class="text-[11px] text-slate-500 dark:text-slate-400 truncate mt-1 text-left"></div>
@@ -516,7 +516,7 @@
           <div class="grid grid-cols-1 gap-2">
             <button
               onclick="printCurrentChapter()"
-              class="py-1.5 px-2 rounded-lg bg-brand-100 dark:bg-brand-900/50 hover:bg-brand-200 text-brand-800 dark:text-blue-200 font-semibold flex items-center justify-center gap-1 transition"
+              class="sidebar-pdf-save py-1.5 px-2 rounded-lg bg-brand-100 dark:bg-brand-900/50 hover:bg-brand-200 text-brand-800 dark:text-blue-200 font-semibold flex items-center justify-center gap-1 transition"
             >
               <i class="fa-solid fa-file-pdf"></i> Aktuellen Bereich als PDF speichern
             </button>
@@ -1678,7 +1678,7 @@ Antwort: A"
     <!-- Visitor counter & Admin logic -->
     <script defer src="assets/visit-counter.js?v=20261216-admin-edit-restored-r3"></script>
     <script type="module" src="assets/firebase-init.js?v=20261216-account-confirm-r2"></script>
-    <script defer src="assets/spektrum-redesign.js?v=20261216-v6-dictionary-merge-r4"></script>
+    <script defer src="assets/spektrum-redesign.js?v=v6-dictionary-menu-r1"></script>
     <script defer src="assets/b1-motion-fixes.js?v=20261210-b1-motion-r1"></script>
     <script>
     if ("serviceWorker" in navigator && location.protocol === "https:") {

@@ -5777,7 +5777,7 @@ html:not(.dark) #redesignMobileMenu {
 html:not(.dark) #redesignMobileDock .dock-action,
 html:not(.dark) #redesignMobileMenu .redesign-nav-btn { color: #fff !important; }
 html.dark header.no-print {
-  background: var(--sp-dark-page, var(--sp-dark-bg)) !important;
+  background: var(--dark-header-bg, var(--sp-dark-primary, var(--sp-dark-page, var(--sp-dark-bg)))) !important;
   border-color: var(--sp-dark-border, var(--sp-border)) !important;
 }
 html.dark #sidebarNav,

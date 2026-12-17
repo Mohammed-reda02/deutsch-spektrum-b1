@@ -86,6 +86,9 @@
     .account-hold-btn.is-holding .account-hold-progress{animation:accountHoldFill var(--hold-duration,1000ms) linear forwards}
     @keyframes accountHoldFill{from{width:0}to{width:100%}}
     .account-hold-btn.is-busy{opacity:.75;pointer-events:none}
+    #profileDropdownMenu [data-font-level]{min-height:36px;transition:background-color .15s,color .15s}
+    #profileDropdownMenu [data-font-level].is-active{background:var(--sp-primary,#173f36);color:#fff;border-color:var(--sp-primary,#173f36)}
+  
   </style>
 </head>
 
@@ -206,6 +209,15 @@
                 <div id="profileDisplayName" class="font-extrabold text-sm truncate">الحساب</div>
                 <div id="profileEmail" dir="ltr" class="text-[11px] text-slate-500 dark:text-slate-400 truncate mt-1 text-left"></div>
                 <div id="syncStatus" class="text-[10px] text-slate-500 dark:text-slate-400 mt-2"></div>
+              </div>
+              <div class="px-3 py-3 border-b border-slate-100 dark:border-slate-700">
+                <div class="text-xs font-bold mb-2">حجم الخط</div>
+                <div class="grid grid-cols-4 gap-1.5" role="group" aria-label="حجم الخط">
+                  <button type="button" data-font-level="1" onclick="setSiteFontSize(1)" class="rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold">Ä−−</button>
+                  <button type="button" data-font-level="2" onclick="setSiteFontSize(2)" class="rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold">Ä−</button>
+                  <button type="button" data-font-level="3" onclick="setSiteFontSize(3)" class="rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold">Ä</button>
+                  <button type="button" data-font-level="4" onclick="setSiteFontSize(4)" class="rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-sm font-bold">Ä+</button>
+                </div>
               </div>
               <div class="py-1 border-b border-slate-100 dark:border-slate-700">
                 <button id="adminPageBtn" type="button" onclick="closeProfileMenu(); A1_ADMIN_MENU.handlePenClick(event);" class="w-full text-left text-sm font-semibold px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-3 transition">

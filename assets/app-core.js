@@ -2260,8 +2260,8 @@ function normalizeMixedDirectionSubtree(root) {
 
         const chapterDictionary = (window.SPEKTRUM_DICTIONARY?.chapters || []).find((item) => item.id === ch.id);
         const dictionaryHTML = chapterDictionary && ((chapterDictionary.words || []).length || (chapterDictionary.synonymGroups || []).length) ? `
-          <section class="chapter-dictionary-section dictionary-chapter-section book-page rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
-            <h3 class="font-extrabold text-base sm:text-lg">Wörterbuch • Mehrere Bedeutungen & ähnliche Wörter</h3>
+          <section class="dictionary-chapter-section rounded-2xl p-4 sm:p-5 space-y-3">
+            <h3 class="dictionary-chapter-title font-extrabold text-base sm:text-lg">Wörterbuch • Mehrere Bedeutungen & ähnliche Wörter</h3>
             ${(chapterDictionary.words || []).length ? `
               <h4 class="dictionary-section-label dictionary-section-label-meanings">Mehrere Bedeutungen • معاني متعددة</h4>
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">

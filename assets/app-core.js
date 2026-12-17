@@ -3008,7 +3008,7 @@ function normalizeMixedDirectionSubtree(root) {
       function examFinish() {
         if (!currentExamAttempt || currentExamAttempt.status === "completed") return;
         const attempt = examMake("completed"); examArchive(attempt);
-        const active = examRead(EXAM_ACTIVE_KEY); delete active[selectedQuizChapter];
+        const active = examRead(EXAM_ACTIVE_KEY); delete active[selectedQuizChapter];\n        if (String(selectedQuizChapter).startsWith("MODEL_")) initQuizSession(selectedQuizChapter);
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
         if (window.SPEKTRUM_CLEAR_ACTIVE_EXAM) window.SPEKTRUM_CLEAR_ACTIVE_EXAM(selectedQuizChapter).catch((error) => console.error("Active exam cloud cleanup failed:", error));
         currentExamAttempt = attempt;
@@ -3028,7 +3028,7 @@ function normalizeMixedDirectionSubtree(root) {
           restoreQuestions(saved); userQuizAnswers = { ...(saved.answers || {}) }; currentExamAttempt = saved;
         } else {
           const history = examRead(examAttemptsStorageKey()), list = history[key] || [], latest = list[0];
-          if (latest && latest.questions && latest.questions.length === activeQuizQuestions.length) {
+          if (latest && latest.status === "in_progress" && latest.questions && latest.questions.length === activeQuizQuestions.length) {
             restoreQuestions(latest); userQuizAnswers = { ...(latest.answers || {}) }; currentExamAttempt = latest;
           } else {
             userQuizAnswers = {};
@@ -3352,7 +3352,7 @@ function normalizeMixedDirectionSubtree(root) {
           currentHeaderTitle = "Gesamtfragenbank aller Kapitel (K1 bis K12)";
         } else if (selectedQuizChapter.startsWith("MODEL_")) {
           const mNum = selectedQuizChapter.split("_")[1];
-          currentHeaderTitle = `Gesamttest — Modell ${mNum} (gleichmäßig aus K1 bis K12 verteilt)`;
+          currentHeaderTitle = String(selectedQuizChapter).startsWith("MODEL_6:") ? "Modelltest 6 — ausgewählte Kapitel" : `Gesamttest — Modell ${mNum} (gleichmäßig aus K1 bis K12 verteilt)`;
         } else {
           currentHeaderTitle = `${activeChObj ? activeChObj.titleDe + (activeChObj.titleAr ? " — " + activeChObj.titleAr : "") : selectedQuizChapter}`;
         }

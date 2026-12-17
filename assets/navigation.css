@@ -967,11 +967,19 @@ html:is(.dark,[data-theme="dark"]) #contentViewport .text-black {
   color: var(--dark-text-main, var(--sp-dark-text, var(--sp-text))) !important;
 }
 html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-500,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-gray-400,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-gray-500,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-neutral-400,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-neutral-500,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-zinc-400,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-zinc-500,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-stone-400,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-stone-500,
 html:is(.dark,[data-theme="dark"]) .redesign-nav-label,
 html:is(.dark,[data-theme="dark"]) .redesign-index-link-meta,
 html:is(.dark,[data-theme="dark"]) .redesign-index-empty,
 html:is(.dark,[data-theme="dark"]) .exam-index-card-detail {
-  color: var(--dark-text-muted, var(--dark-text-main, var(--sp-dark-text))) !important;
+  color: color-mix(in srgb, var(--sp-dark-text, #f1f5f9) 78%, transparent) !important;
 }
 html:is(.dark,[data-theme="dark"]) #contentViewport .text-brand-800,
 html:is(.dark,[data-theme="dark"]) #contentViewport .text-brand-700,
@@ -980,7 +988,7 @@ html:is(.dark,[data-theme="dark"]) #contentViewport .text-red-700,
 html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card .grammar-rule-title-ar,
 html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card .text-brand-800,
 html:is(.dark,[data-theme="dark"]) #contentViewport .grammar-rule-card .sb-tok-1 {
-  color: var(--sp-dark-primary, var(--dark-primary-ocean, var(--sp-dark-text))) !important;
+  color: var(--sp-dark-accent, var(--sp-dark-secondary, var(--sp-dark-text))) !important;
 }
 html:is(.dark,[data-theme="dark"]) #contentViewport .text-teal-700,
 html:is(.dark,[data-theme="dark"]) #contentViewport .text-teal-800,

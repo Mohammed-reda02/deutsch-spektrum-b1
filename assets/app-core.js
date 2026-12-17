@@ -3911,7 +3911,145 @@ function normalizeMixedDirectionSubtree(root) {
       // Print the complete content represented by the currently selected section.
       // The temporary filters are reset only while building the print snapshot and
       // are restored immediately, so the student's screen state is not changed.
+
+      // ==================== SHORTCUT PRINT SELECTION ====================
+      let shortcutsPrintSelection = null;
+
+      function escapeShortcutsPrintText(value) {
+        return String(value || "").replace(/[&<>"']/g, (char) => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+        })[char]);
+      }
+
+      function closeShortcutsPrintSelectionModal() {
+        const modal = document.getElementById("shortcutsPrintSelectionModal");
+        if (modal) modal.remove();
+      }
+
+      function openShortcutsPrintSelection() {
+        const viewport = document.getElementById("contentViewport");
+        if (!viewport) return;
+        const previousTab = shortcutsTab;
+        const previousFilter = shortcutsChapterFilter;
+        const items = [];
+
+        try {
+          shortcutsChapterFilter = "ALL";
+          ["general", "chapters"].forEach((tab) => {
+            shortcutsTab = tab;
+            renderShortcutsView();
+            viewport.querySelectorAll(".shortcut-card").forEach((card) => {
+              const clone = card.cloneNode(true);
+              clone.querySelectorAll("button").forEach((button) => button.remove());
+              const titleNode = card.querySelector("h3");
+              const chapterNode = card.querySelector("span");
+              const title = titleNode ? titleNode.textContent.trim() : "Shortcut";
+              const chapter = tab === "general"
+                ? "عام"
+                : (chapterNode ? chapterNode.textContent.trim() : "فصل");
+              items.push({
+                section: tab,
+                title,
+                chapter,
+                html: clone.outerHTML
+              });
+            });
+          });
+        } finally {
+          shortcutsTab = previousTab;
+          shortcutsChapterFilter = previousFilter;
+          renderShortcutsView();
+        }
+
+        window.__shortcutsPrintItems = items;
+        if (!items.length) {
+          showToast("لا توجد اختصارات متاحة للطباعة.");
+          return;
+        }
+
+        const modal = document.createElement("div");
+        modal.id = "shortcutsPrintSelectionModal";
+        modal.className = "no-print fixed inset-0 z-[99999] flex items-center justify-center bg-black/60 p-3 sm:p-5";
+        const list = items.map((item, index) => `
+          <label class="flex items-start gap-3 rounded-xl border border-slate-200 dark:border-slate-700 p-3 hover:bg-slate-50 dark:hover:bg-slate-700/50 cursor-pointer">
+            <input type="checkbox" class="shortcuts-print-choice mt-1 h-4 w-4 accent-purple-600" value="${index}" checked>
+            <span class="min-w-0 flex-1">
+              <span class="block text-sm font-extrabold text-slate-800 dark:text-slate-100">${escapeShortcutsPrintText(item.title)}</span>
+              <span class="block text-[11px] text-slate-500 dark:text-slate-400 mt-1">${item.section === "general" ? "اختصار عام" : "اختصار فصل"} · ${escapeShortcutsPrintText(item.chapter)}</span>
+            </span>
+          </label>
+        `).join("");
+        modal.innerHTML = `
+          <section class="w-full max-w-2xl max-h-[90vh] flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 shadow-2xl border border-slate-200 dark:border-slate-700">
+            <header class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-200 dark:border-slate-700">
+              <div>
+                <h2 class="font-extrabold text-base">اختيار الاختصارات للطباعة</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">حدد الاختصارات التي تريد طباعتها أو اطبعها كلها.</p>
+              </div>
+              <button type="button" onclick="closeShortcutsPrintSelectionModal()" class="rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-700 font-bold" aria-label="إغلاق">✕</button>
+            </header>
+            <div class="flex flex-wrap gap-2 px-5 py-3 border-b border-slate-200 dark:border-slate-700">
+              <button type="button" onclick="toggleShortcutsPrintChoices(true)" class="rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-700 text-xs font-bold">تحديد الكل</button>
+              <button type="button" onclick="toggleShortcutsPrintChoices(false)" class="rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-700 text-xs font-bold">إلغاء التحديد</button>
+              <span id="shortcutsPrintSelectedCount" class="mr-auto self-center text-xs font-bold text-slate-500"></span>
+            </div>
+            <div id="shortcutsPrintChoicesList" class="p-4 space-y-2 overflow-y-auto">${list}</div>
+            <footer class="flex flex-wrap justify-end gap-2 px-5 py-4 border-t border-slate-200 dark:border-slate-700">
+              <button type="button" onclick="closeShortcutsPrintSelectionModal()" class="rounded-xl px-4 py-2.5 bg-slate-100 dark:bg-slate-700 text-xs font-bold">إلغاء</button>
+              <button type="button" onclick="printShortcutsSelection(false)" class="rounded-xl px-4 py-2.5 bg-purple-700 text-white text-xs font-extrabold">طباعة المحدد</button>
+              <button type="button" onclick="printShortcutsSelection(true)" class="rounded-xl px-4 py-2.5 bg-emerald-600 text-white text-xs font-extrabold">طباعة الكل</button>
+            </footer>
+          </section>
+        `;
+        document.body.appendChild(modal);
+        modal.querySelectorAll(".shortcuts-print-choice").forEach((input) => {
+          input.addEventListener("change", updateShortcutsPrintSelectedCount);
+        });
+        updateShortcutsPrintSelectedCount();
+      }
+
+      function updateShortcutsPrintSelectedCount() {
+        const modal = document.getElementById("shortcutsPrintSelectionModal");
+        if (!modal) return;
+        const selected = modal.querySelectorAll(".shortcuts-print-choice:checked").length;
+        const count = modal.querySelector("#shortcutsPrintSelectedCount");
+        if (count) count.textContent = "المحدد: " + selected;
+      }
+
+      function toggleShortcutsPrintChoices(checked) {
+        const modal = document.getElementById("shortcutsPrintSelectionModal");
+        if (!modal) return;
+        modal.querySelectorAll(".shortcuts-print-choice").forEach((input) => {
+          input.checked = checked;
+        });
+        updateShortcutsPrintSelectedCount();
+      }
+
+      function printShortcutsSelection(printAll) {
+        const modal = document.getElementById("shortcutsPrintSelectionModal");
+        if (!modal) return;
+        const choices = Array.from(modal.querySelectorAll(".shortcuts-print-choice"));
+        const selectedIndexes = printAll
+          ? choices.map((input) => Number(input.value))
+          : choices.filter((input) => input.checked).map((input) => Number(input.value));
+        if (!selectedIndexes.length) {
+          showToast("حدد اختصارًا واحدًا على الأقل قبل الطباعة.");
+          return;
+        }
+        const allItems = window.__shortcutsPrintItems || [];
+        const selectedItems = selectedIndexes.map((index) => allItems[index]).filter(Boolean);
+        const generalHTML = selectedItems.filter((item) => item.section === "general").map((item) => item.html).join("");
+        const chapterHTML = selectedItems.filter((item) => item.section === "chapters").map((item) => item.html).join("");
+        shortcutsPrintSelection = generalHTML + (generalHTML && chapterHTML ? '<div class="print-page-break"></div>' : "") + chapterHTML;
+        closeShortcutsPrintSelectionModal();
+        printCurrentViewAsPDF();
+      }
+
       async function printCurrentViewAsPDF() {
+        if (currentViewMode === "shortcuts" && !shortcutsPrintSelection) {
+          openShortcutsPrintSelection();
+          return;
+        }
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
 
@@ -3992,15 +4130,8 @@ function normalizeMixedDirectionSubtree(root) {
             printTitle += " – Dialoge";
             printMarkup = viewport.innerHTML;
           } else if (mode === "shortcuts") {
-            shortcutsChapterFilter = "ALL";
-            shortcutsTab = "general";
-            renderShortcutsView();
-            const generalShortcutsHTML = viewport.innerHTML;
-            shortcutsTab = "chapters";
-            renderShortcutsView();
-            const chapterShortcutsHTML = viewport.innerHTML;
             printTitle += " – Shortcuts";
-            printMarkup = generalShortcutsHTML + '<div class="print-page-break"></div>' + chapterShortcutsHTML;
+            printMarkup = shortcutsPrintSelection || "";
           } else {
             showToast("Bitte öffnen Sie zuerst Inhaltsverzeichnis, Redemittel, Dialoge oder Shortcuts.");
             return;
@@ -4015,6 +4146,7 @@ function normalizeMixedDirectionSubtree(root) {
           dialoguesFilter = previous.dialogues;
           shortcutsChapterFilter = previous.shortcuts;
           shortcutsTab = previous.shortcutsTab;
+          if (mode === "shortcuts") shortcutsPrintSelection = null;
           if (mode === "appendix") renderAppendixView();
           else if (mode === "dialogues") renderDialoguesView();
           else if (mode === "shortcuts") renderShortcutsView();
@@ -4077,6 +4209,43 @@ function normalizeMixedDirectionSubtree(root) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${safeTitle}</title>
   ${headAssets}
+
+  <style id="shortcuts-print-layout">
+    @media print {
+      #printContent .shortcut-card {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+        break-inside: avoid-page !important;
+        page-break-inside: avoid !important;
+        overflow: visible !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      #printContent .shortcut-card button,
+      #printContent .shortcut-card .no-print {
+        display: none !important;
+      }
+      #printContent .shortcut-card h3,
+      #printContent .shortcut-card p,
+      #printContent .shortcut-card li,
+      #printContent .shortcut-card div {
+        orphans: 2;
+        widows: 2;
+      }
+      #printContent .shortcut-card [dir="rtl"] {
+        direction: rtl !important;
+        unicode-bidi: plaintext;
+        text-align: right;
+      }
+      #printContent .shortcut-card [dir="ltr"] {
+        direction: ltr !important;
+        unicode-bidi: isolate;
+        text-align: left;
+      }
+    }
+  </style>
 
 
 

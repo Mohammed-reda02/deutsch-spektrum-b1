@@ -4802,3 +4802,114 @@ function normalizeMixedDirectionSubtree(root) {
           box.classList.add("hidden");
         }, 3500);
       }
+
+      // Mobile/browser Back navigation: walk through in-app views, then let
+      // the browser/Android handle Back normally once the Home view is reached.
+      (function installSpektrumBackNavigation() {
+        const HISTORY_KEY = "__spektrumAppView";
+        let restoring = false;
+        let appDepth = 0;
+        let rootReady = false;
+
+        function snapshot() {
+          return {
+            mode: currentViewMode || "home",
+            chapter: currentChapterId || null,
+            chapterIndex: !!isChapterIndexView,
+            quizChapter: typeof selectedQuizChapter === "undefined" ? null : selectedQuizChapter
+          };
+        }
+
+        function sameState(a, b) {
+          return !!a && !!b && a.mode === b.mode &&
+            a.chapter === b.chapter && a.chapterIndex === b.chapterIndex &&
+            a.quizChapter === b.quizChapter;
+        }
+
+        function writeState(state, replace) {
+          const payload = { [HISTORY_KEY]: true, view: state };
+          if (replace) history.replaceState(payload, "", location.href);
+          else history.pushState(payload, "", location.href);
+        }
+
+        function recordCurrentView() {
+          if (restoring || !rootReady) return;
+          const next = snapshot();
+          if (next.mode === "home") {
+            if (appDepth > 0) {
+              const depth = appDepth;
+              appDepth = 0;
+              history.go(-depth);
+            } else {
+              writeState(next, true);
+            }
+            return;
+          }
+          if (sameState(history.state && history.state.view, next)) return;
+          writeState(next, false);
+          appDepth += 1;
+        }
+
+        const originalSwitchViewMode = window.switchViewMode;
+        const originalSelectChapter = window.selectChapter;
+        const originalSelectQuizChapter = window.selectQuizChapter;
+
+        if (typeof originalSwitchViewMode === "function") {
+          window.switchViewMode = function (...args) {
+            const result = originalSwitchViewMode.apply(this, args);
+            recordCurrentView();
+            return result;
+          };
+        }
+        if (typeof originalSelectChapter === "function") {
+          window.selectChapter = function (...args) {
+            const result = originalSelectChapter.apply(this, args);
+            recordCurrentView();
+            return result;
+          };
+        }
+        if (typeof originalSelectQuizChapter === "function") {
+          window.selectQuizChapter = function (...args) {
+            const result = originalSelectQuizChapter.apply(this, args);
+            recordCurrentView();
+            return result;
+          };
+        }
+
+        function restoreView(view) {
+          if (!view) return;
+          restoring = true;
+          try {
+            if (view.mode === "book" && !view.chapterIndex && view.chapter && typeof originalSelectChapter === "function") {
+              originalSelectChapter(view.chapter);
+            } else if (view.mode === "quiz" && view.quizChapter && typeof originalSelectQuizChapter === "function") {
+              originalSelectQuizChapter(view.quizChapter);
+            } else if (typeof originalSwitchViewMode === "function") {
+              originalSwitchViewMode(view.mode || "home");
+            }
+          } finally {
+            restoring = false;
+          }
+        }
+
+        window.addEventListener("popstate", function (event) {
+          const state = event.state;
+          if (!state || state[HISTORY_KEY] !== true) return;
+          if (appDepth > 0) appDepth -= 1;
+          restoreView(state.view);
+        });
+
+        // The first app entry is Home. If a saved session restores another
+        // section, make it the first Back destination.
+        window.setTimeout(function () {
+          if (rootReady) return;
+          const current = snapshot();
+          const home = { mode: "home", chapter: current.chapter, chapterIndex: true, quizChapter: current.quizChapter };
+          writeState(home, true);
+          rootReady = true;
+          if (current.mode !== "home") {
+            writeState(current, false);
+            appDepth = 1;
+          }
+        }, 0);
+      })();

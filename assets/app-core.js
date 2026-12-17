@@ -3926,6 +3926,53 @@ function normalizeMixedDirectionSubtree(root) {
         if (modal) modal.remove();
       }
 
+      function updateShortcutsPrintSelectedCount() {
+        const modal = document.getElementById("shortcutsPrintSelectionModal");
+        if (!modal) return;
+        const choices = Array.from(modal.querySelectorAll(".shortcuts-print-choice"));
+        const selected = choices.filter((input) => input.checked).length;
+        const count = modal.querySelector("#shortcutsPrintSelectedCount");
+        if (count) count.textContent = "المحدد: " + selected + " من " + choices.length;
+
+        modal.querySelectorAll("[data-shortcuts-group-select]").forEach((groupInput) => {
+          const group = groupInput.dataset.shortcutsGroupSelect;
+          const groupChoices = Array.from(modal.querySelectorAll('.shortcuts-print-choice[data-shortcuts-group="' + group + '"]'));
+          const selectedInGroup = groupChoices.filter((input) => input.checked).length;
+          groupInput.checked = groupChoices.length > 0 && selectedInGroup === groupChoices.length;
+          groupInput.indeterminate = selectedInGroup > 0 && selectedInGroup < groupChoices.length;
+        });
+      }
+
+      function toggleShortcutsPrintChoices(checked) {
+        const modal = document.getElementById("shortcutsPrintSelectionModal");
+        if (!modal) return;
+        modal.querySelectorAll(".shortcuts-print-choice, [data-shortcuts-group-select]").forEach((input) => {
+          input.checked = checked;
+          if ("indeterminate" in input) input.indeterminate = false;
+        });
+        updateShortcutsPrintSelectedCount();
+      }
+
+      function printShortcutsSelection(printAll) {
+        const modal = document.getElementById("shortcutsPrintSelectionModal");
+        if (!modal) return;
+        const choices = Array.from(modal.querySelectorAll(".shortcuts-print-choice"));
+        const selectedIndexes = choices
+          .filter((input) => printAll || input.checked)
+          .map((input) => Number(input.value));
+        if (!selectedIndexes.length) {
+          showToast("حدد اختصارًا واحدًا على الأقل أو درسًا كاملًا قبل الطباعة.");
+          return;
+        }
+        const allItems = window.__shortcutsPrintItems || [];
+        const selectedItems = selectedIndexes.map((index) => allItems[index]).filter(Boolean);
+        const generalHTML = selectedItems.filter((item) => item.section === "general").map((item) => item.html).join("");
+        const chapterHTML = selectedItems.filter((item) => item.section === "chapters").map((item) => item.html).join("");
+        shortcutsPrintSelection = generalHTML + (generalHTML && chapterHTML ? '<div class="print-page-break"></div>' : "") + chapterHTML;
+        closeShortcutsPrintSelectionModal();
+        printCurrentViewAsPDF();
+      }
+
       function openShortcutsPrintSelection() {
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
@@ -3942,15 +3989,14 @@ function normalizeMixedDirectionSubtree(root) {
               const clone = card.cloneNode(true);
               clone.querySelectorAll("button").forEach((button) => button.remove());
               const titleNode = card.querySelector("h3");
-              const chapterNode = card.querySelector("span");
-              const title = titleNode ? titleNode.textContent.trim() : "Shortcut";
-              const chapter = tab === "general"
-                ? "عام"
-                : (chapterNode ? chapterNode.textContent.trim() : "فصل");
+              const codeNode = tab === "chapters"
+                ? card.querySelector(":scope > div:first-child > div span")
+                : null;
+              const chapterCode = codeNode ? codeNode.textContent.trim() : "";
               items.push({
                 section: tab,
-                title,
-                chapter,
+                chapterCode,
+                title: titleNode ? titleNode.textContent.trim() : "Shortcut",
                 html: clone.outerHTML
               });
             });
@@ -3967,82 +4013,111 @@ function normalizeMixedDirectionSubtree(root) {
           return;
         }
 
+        const groups = [{
+          key: "general",
+          title: "الاختصارات العامة",
+          description: "اختصارات عامة غير مرتبطة بدرس",
+          section: "general",
+          items: items.map((item, index) => ({ item, index })).filter(({ item }) => item.section === "general")
+        }];
+        bookData.forEach((chapter) => {
+          const chapterItems = items.map((item, index) => ({ item, index }))
+            .filter(({ item }) => item.section === "chapters" && item.chapterCode === String(chapter.code).trim());
+          if (chapterItems.length) {
+            groups.push({
+              key: "chapter-" + groups.length,
+              title: String(chapter.code || "درس"),
+              description: chapter.titleDe || chapter.title || chapter.name || "اختصارات الدرس",
+              section: "chapters",
+              items: chapterItems
+            });
+          }
+        });
+        const groupedChapterIndexes = new Set(groups.slice(1).flatMap((group) => group.items.map(({ index }) => index)));
+        const ungrouped = items.map((item, index) => ({ item, index }))
+          .filter(({ item, index }) => item.section === "chapters" && !groupedChapterIndexes.has(index));
+        if (ungrouped.length) {
+          groups.push({
+            key: "chapter-other",
+            title: "دروس أخرى",
+            description: "اختصارات لم يتم ربطها برمز درس معروف",
+            section: "chapters",
+            items: ungrouped
+          });
+        }
+
+        const groupHTML = groups.filter((group) => group.items.length).map((group, groupIndex) => {
+          const choicesHTML = group.items.map(({ item, index }) => `
+            <label class="flex items-start gap-3 rounded-xl border border-slate-200 dark:border-slate-700 p-3 hover:bg-slate-50 dark:hover:bg-slate-700/40 cursor-pointer">
+              <input type="checkbox" class="shortcuts-print-choice mt-1 h-4 w-4 shrink-0 accent-purple-600" data-shortcuts-group="${groupIndex}" value="${index}">
+              <span class="min-w-0 flex-1 text-sm font-bold text-slate-800 dark:text-slate-100">${escapeShortcutsPrintText(item.title)}</span>
+            </label>
+          `).join("");
+          return `
+            <section class="rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden" data-shortcuts-group-section="${groupIndex}">
+              <div class="flex items-center gap-3 p-3 sm:p-4 bg-slate-50 dark:bg-slate-700/50">
+                <input type="checkbox" class="h-5 w-5 shrink-0 accent-purple-600" data-shortcuts-group-select="${groupIndex}" aria-label="تحديد المجموعة كاملة">
+                <div class="min-w-0 flex-1">
+                  <h3 class="font-extrabold text-sm sm:text-base text-slate-800 dark:text-slate-100">${escapeShortcutsPrintText(group.title)}</h3>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">${group.items.length} اختصار · ${escapeShortcutsPrintText(group.description)}</p>
+                </div>
+                <span class="text-xs text-slate-500 dark:text-slate-400">حدد الدرس بالكامل</span>
+              </div>
+              <details class="group-details">
+                <summary class="cursor-pointer select-none px-4 py-3 text-xs font-bold text-purple-700 dark:text-purple-300 hover:bg-purple-50 dark:hover:bg-slate-700/40">عرض اختصارات المجموعة واختيار عناصر منفردة</summary>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 p-3 border-t border-slate-200 dark:border-slate-700">${choicesHTML}</div>
+              </details>
+            </section>
+          `;
+        }).join("");
+
         const modal = document.createElement("div");
         modal.id = "shortcutsPrintSelectionModal";
-        modal.className = "no-print fixed inset-0 z-[99999] flex items-center justify-center bg-black/60 p-3 sm:p-5";
-        const list = items.map((item, index) => `
-          <label class="flex items-start gap-3 rounded-xl border border-slate-200 dark:border-slate-700 p-3 hover:bg-slate-50 dark:hover:bg-slate-700/50 cursor-pointer">
-            <input type="checkbox" class="shortcuts-print-choice mt-1 h-4 w-4 accent-purple-600" value="${index}" checked>
-            <span class="min-w-0 flex-1">
-              <span class="block text-sm font-extrabold text-slate-800 dark:text-slate-100">${escapeShortcutsPrintText(item.title)}</span>
-              <span class="block text-[11px] text-slate-500 dark:text-slate-400 mt-1">${item.section === "general" ? "اختصار عام" : "اختصار فصل"} · ${escapeShortcutsPrintText(item.chapter)}</span>
-            </span>
-          </label>
-        `).join("");
+        modal.className = "no-print fixed inset-0 z-[99999] flex items-center justify-center bg-black/60 p-2 sm:p-5";
         modal.innerHTML = `
-          <section class="w-full max-w-2xl max-h-[90vh] flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 shadow-2xl border border-slate-200 dark:border-slate-700">
-            <header class="flex items-center justify-between gap-3 px-5 py-4 border-b border-slate-200 dark:border-slate-700">
-              <div>
-                <h2 class="font-extrabold text-base">اختيار الاختصارات للطباعة</h2>
-                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">حدد الاختصارات التي تريد طباعتها أو اطبعها كلها.</p>
+          <section class="w-full max-w-3xl max-h-[92dvh] flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 shadow-2xl border border-slate-200 dark:border-slate-700">
+            <header class="flex items-center justify-between gap-3 px-4 sm:px-5 py-4 border-b border-slate-200 dark:border-slate-700 shrink-0">
+              <div class="min-w-0">
+                <h2 class="font-extrabold text-base sm:text-lg">اختيار الاختصارات للطباعة</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">اختار الاختصارات العامة أو درسًا كاملًا، أو افتح الدرس وحدد اختصارات بعينها.</p>
               </div>
-              <button type="button" onclick="closeShortcutsPrintSelectionModal()" class="rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-700 font-bold" aria-label="إغلاق">✕</button>
+              <button type="button" data-shortcuts-action="close" class="rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-700 font-bold shrink-0" aria-label="إغلاق">✕</button>
             </header>
-            <div class="flex flex-wrap gap-2 px-5 py-3 border-b border-slate-200 dark:border-slate-700">
-              <button type="button" onclick="toggleShortcutsPrintChoices(true)" class="rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-700 text-xs font-bold">تحديد الكل</button>
-              <button type="button" onclick="toggleShortcutsPrintChoices(false)" class="rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-700 text-xs font-bold">إلغاء التحديد</button>
-              <span id="shortcutsPrintSelectedCount" class="mr-auto self-center text-xs font-bold text-slate-500"></span>
+            <div class="flex flex-wrap items-center gap-2 px-4 sm:px-5 py-3 border-b border-slate-200 dark:border-slate-700 shrink-0">
+              <button type="button" data-shortcuts-action="select-all" class="rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-700 text-xs font-bold">تحديد الكل</button>
+              <button type="button" data-shortcuts-action="clear-all" class="rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-700 text-xs font-bold">إلغاء التحديد</button>
+              <span id="shortcutsPrintSelectedCount" class="sm:mr-auto text-xs font-extrabold text-purple-700 dark:text-purple-300">المحدد: 0</span>
             </div>
-            <div id="shortcutsPrintChoicesList" class="p-4 space-y-2 overflow-y-auto">${list}</div>
-            <footer class="flex flex-wrap justify-end gap-2 px-5 py-4 border-t border-slate-200 dark:border-slate-700">
-              <button type="button" onclick="closeShortcutsPrintSelectionModal()" class="rounded-xl px-4 py-2.5 bg-slate-100 dark:bg-slate-700 text-xs font-bold">إلغاء</button>
-              <button type="button" onclick="printShortcutsSelection(false)" class="rounded-xl px-4 py-2.5 bg-purple-700 text-white text-xs font-extrabold">طباعة المحدد</button>
-              <button type="button" onclick="printShortcutsSelection(true)" class="rounded-xl px-4 py-2.5 bg-emerald-600 text-white text-xs font-extrabold">طباعة الكل</button>
+            <div id="shortcutsPrintChoicesList" class="min-h-0 flex-1 overflow-y-auto overscroll-contain p-3 sm:p-4 space-y-3">${groupHTML}</div>
+            <footer class="flex flex-col-reverse sm:flex-row sm:justify-end gap-2 px-4 sm:px-5 py-3 sm:py-4 border-t border-slate-200 dark:border-slate-700 shrink-0">
+              <button type="button" data-shortcuts-action="close" class="rounded-xl px-4 py-3 sm:py-2.5 bg-slate-100 dark:bg-slate-700 text-xs font-bold">إلغاء</button>
+              <button type="button" data-shortcuts-action="print-selected" class="rounded-xl px-4 py-3 sm:py-2.5 bg-purple-700 text-white text-xs font-extrabold">طباعة المحدد</button>
+              <button type="button" data-shortcuts-action="print-all" class="rounded-xl px-4 py-3 sm:py-2.5 bg-emerald-600 text-white text-xs font-extrabold">طباعة الكل</button>
             </footer>
           </section>
         `;
         document.body.appendChild(modal);
-        modal.querySelectorAll(".shortcuts-print-choice").forEach((input) => {
-          input.addEventListener("change", updateShortcutsPrintSelectedCount);
+
+        modal.addEventListener("change", (event) => {
+          const target = event.target;
+          if (target.matches("[data-shortcuts-group-select]")) {
+            const group = target.dataset.shortcutsGroupSelect;
+            modal.querySelectorAll('.shortcuts-print-choice[data-shortcuts-group="' + group + '"]').forEach((input) => {
+              input.checked = target.checked;
+            });
+          }
+          updateShortcutsPrintSelectedCount();
+        });
+        modal.addEventListener("click", (event) => {
+          const action = event.target.closest("[data-shortcuts-action]")?.dataset.shortcutsAction;
+          if (!action) return;
+          if (action === "close") closeShortcutsPrintSelectionModal();
+          if (action === "select-all") toggleShortcutsPrintChoices(true);
+          if (action === "clear-all") toggleShortcutsPrintChoices(false);
+          if (action === "print-selected") printShortcutsSelection(false);
+          if (action === "print-all") printShortcutsSelection(true);
         });
         updateShortcutsPrintSelectedCount();
-      }
-
-      function updateShortcutsPrintSelectedCount() {
-        const modal = document.getElementById("shortcutsPrintSelectionModal");
-        if (!modal) return;
-        const selected = modal.querySelectorAll(".shortcuts-print-choice:checked").length;
-        const count = modal.querySelector("#shortcutsPrintSelectedCount");
-        if (count) count.textContent = "المحدد: " + selected;
-      }
-
-      function toggleShortcutsPrintChoices(checked) {
-        const modal = document.getElementById("shortcutsPrintSelectionModal");
-        if (!modal) return;
-        modal.querySelectorAll(".shortcuts-print-choice").forEach((input) => {
-          input.checked = checked;
-        });
-        updateShortcutsPrintSelectedCount();
-      }
-
-      function printShortcutsSelection(printAll) {
-        const modal = document.getElementById("shortcutsPrintSelectionModal");
-        if (!modal) return;
-        const choices = Array.from(modal.querySelectorAll(".shortcuts-print-choice"));
-        const selectedIndexes = printAll
-          ? choices.map((input) => Number(input.value))
-          : choices.filter((input) => input.checked).map((input) => Number(input.value));
-        if (!selectedIndexes.length) {
-          showToast("حدد اختصارًا واحدًا على الأقل قبل الطباعة.");
-          return;
-        }
-        const allItems = window.__shortcutsPrintItems || [];
-        const selectedItems = selectedIndexes.map((index) => allItems[index]).filter(Boolean);
-        const generalHTML = selectedItems.filter((item) => item.section === "general").map((item) => item.html).join("");
-        const chapterHTML = selectedItems.filter((item) => item.section === "chapters").map((item) => item.html).join("");
-        shortcutsPrintSelection = generalHTML + (generalHTML && chapterHTML ? '<div class="print-page-break"></div>' : "") + chapterHTML;
-        closeShortcutsPrintSelectionModal();
-        printCurrentViewAsPDF();
       }
 
       async function printCurrentViewAsPDF() {

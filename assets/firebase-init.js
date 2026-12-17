@@ -538,6 +538,35 @@
           ? document.getElementById("userPhotoButton")
           : document.getElementById("loginBtn");
       }
+      function positionProfileMenu() {
+        const menu = document.getElementById("profileDropdownMenu");
+        const button = getProfileMenuTrigger();
+        if (!menu || !button || menu.classList.contains("hidden")) return;
+        const viewportWidth = document.documentElement.clientWidth || window.innerWidth;
+        const viewportHeight = window.innerHeight;
+        const margin = 8;
+        const menuWidth = Math.max(1, Math.min(288, viewportWidth - margin * 2));
+        menu.style.cssText = "position:fixed;z-index:2147483647;width:" + menuWidth +
+          "px;max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px);overflow-x:hidden;overflow-y:auto;left:0;top:0;right:auto;bottom:auto;box-sizing:border-box";
+        const rect = button.getBoundingClientRect();
+        const menuHeight = Math.min(menu.scrollHeight, Math.max(1, viewportHeight - margin * 2));
+        const rightSpace = viewportWidth - rect.right - margin;
+        const leftSpace = rect.left - margin;
+        let left = rightSpace >= menuWidth + 8 ? rect.right + 8
+          : leftSpace >= menuWidth + 8 ? rect.left - menuWidth - 8
+          : Math.max(margin, Math.min(rect.left, viewportWidth - menuWidth - margin));
+        let top = rect.bottom + 8;
+        if (top + menuHeight > viewportHeight - margin) top = rect.top - menuHeight - 8;
+        top = Math.max(margin, Math.min(top, viewportHeight - menuHeight - margin));
+        left = Math.max(margin, Math.min(left, viewportWidth - menuWidth - margin));
+        menu.style.left = left + "px";
+        menu.style.top = top + "px";
+      }
+      window.addEventListener("resize", positionProfileMenu);
+      window.addEventListener("scroll", positionProfileMenu, true);
+      window.visualViewport?.addEventListener("resize", positionProfileMenu);
+      window.visualViewport?.addEventListener("scroll", positionProfileMenu);
+
       window.toggleProfileMenu = function(event) {
         event?.stopPropagation();
         const menu = document.getElementById("profileDropdownMenu");
@@ -547,15 +576,8 @@
         profileMenuHome = menu.parentElement;
         profileMenuAnchor = menu.nextSibling;
         document.body.appendChild(menu);
-        const rect = button.getBoundingClientRect();
-        const menuWidth = Math.min(288, window.innerWidth - 16);
-        const preferredLeft = rect.right + 8;
-        const menuLeft = preferredLeft + menuWidth <= window.innerWidth - 8
-          ? preferredLeft
-          : Math.max(8, rect.left - menuWidth - 8);
-        menu.style.cssText = "position:fixed;z-index:2147483647;left:" + menuLeft + "px;top:" +
-          Math.max(8, Math.min(rect.bottom + 8, window.innerHeight - 320)) + "px;right:auto;bottom:auto";
         menu.classList.remove("hidden");
+        positionProfileMenu();
         button.setAttribute("aria-expanded", "true");
       };
       window.closeProfileMenu = function() {
@@ -578,11 +600,12 @@
         if (menu && !menu.contains(event.target) && !clickedTrigger) window.closeProfileMenu();
       });
 
+      const siteFontBaseSize = getComputedStyle(document.documentElement).fontSize || "16px";
       window.setSiteFontSize = function(level) {
         const scales = {1:"0.88",2:"0.94",3:"1",4:"1.10"};
         const chosen = scales[Number(level)] ? Number(level) : 3;
         try { localStorage.setItem("SPEKTRUM_FONT_SIZE", String(chosen)); } catch (_) {}
-        document.documentElement.style.fontSize = "calc(16px * " + scales[chosen] + ")";
+        document.documentElement.style.fontSize = "calc(" + siteFontBaseSize + " * " + scales[chosen] + ")";
         document.documentElement.style.setProperty("--sp-font-scale", scales[chosen]);
         document.querySelectorAll("#profileDropdownMenu [data-font-level]").forEach((button) => {
           const active = Number(button.dataset.fontLevel) === chosen;

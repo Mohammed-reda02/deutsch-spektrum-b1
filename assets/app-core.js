@@ -2977,12 +2977,13 @@ function normalizeMixedDirectionSubtree(root) {
       function examRead(key) { try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) { return {}; } }
       function examLabel(key) {
         if (key === "ALL") return "Alle Fragen • كل الأسئلة";
+        if (String(key).startsWith("MODEL_6:")) return "Modelltest 6 • ausgewählte Kapitel";
         if (String(key).startsWith("MODEL_")) return "Modelltest " + String(key).split("_")[1];
         const ch = bookData.find((x) => String(x.id) === String(key));
         return ch ? ch.code + " – " + ch.titleDe : String(key);
       }
       function examSnapshot() {
-        return activeQuizQuestions.map((q, i) => ({ index:i, question:String(q.q || q.question || ""), options:(q.options || []).map(String), correct:Number(q.correct), explanation:String(q.explain || q.explanation || ""), chapterCode:String(q.chapterCode || "") }));
+        return activeQuizQuestions.map((q, i) => ({ index:i, question:String(q.q || q.question || ""), options:(q.options || []).map(String), correct:Number(q.correct), explanation:String(q.explain || q.explanation || ""), chapterCode:String(q.chapterCode || ""), chapterTitle:String(q.chapterTitle || ""), origChapterId:String(q.origChapterId || ""), origIdx:Number(q.origIdx ?? -1) }));
       }
       function examMake(status) {
         const questions = examSnapshot(), answers = { ...userQuizAnswers };
@@ -3016,12 +3017,19 @@ function normalizeMixedDirectionSubtree(root) {
       function examRestore(key) {
         const active = examRead(EXAM_ACTIVE_KEY), saved = active[key];
         try { localStorage.setItem(EXAM_LAST_KEY, String(key)); } catch(e) {}
+        const restoreQuestions = (record) => {
+          activeQuizQuestions = record.questions.map((q) => ({
+            q:String(q.question || q.q || ""), options:(q.options || []).map(String), correct:Number(q.correct),
+            explain:String(q.explanation || q.explain || ""), chapterCode:String(q.chapterCode || ""),
+            chapterTitle:String(q.chapterTitle || ""), origChapterId:String(q.origChapterId || ""), origIdx:Number(q.origIdx ?? -1)
+          }));
+        };
         if (saved && saved.questions && saved.questions.length === activeQuizQuestions.length) {
-          userQuizAnswers = { ...(saved.answers || {}) }; currentExamAttempt = saved;
+          restoreQuestions(saved); userQuizAnswers = { ...(saved.answers || {}) }; currentExamAttempt = saved;
         } else {
           const history = examRead(examAttemptsStorageKey()), list = history[key] || [], latest = list[0];
           if (latest && latest.questions && latest.questions.length === activeQuizQuestions.length) {
-            userQuizAnswers = { ...(latest.answers || {}) }; currentExamAttempt = latest;
+            restoreQuestions(latest); userQuizAnswers = { ...(latest.answers || {}) }; currentExamAttempt = latest;
           } else {
             userQuizAnswers = {};
             currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(key), examLabel:examLabel(key), startedAt:Date.now(), status:"in_progress" };
@@ -3072,6 +3080,15 @@ function normalizeMixedDirectionSubtree(root) {
 
       // ==================== QUIZ & EXAM ENGINE ====================
       function selectQuizChapter(chId) {
+        if (chId === "MODEL_6") {
+          const entered = window.prompt("اكتب أكواد الدروس المطلوبة مفصولة بفواصل (مثال: K1, K2):");
+          if (entered === null) return;
+          const wanted = entered.split(",").map((x) => x.trim().toLowerCase()).filter(Boolean);
+          const chosen = bookData.filter((ch) => wanted.includes(String(ch.code || "").trim().toLowerCase()));
+          const uniqueIds = [...new Set(chosen.map((ch) => ch.id))];
+          if (uniqueIds.length < 2) { showToast("لازم تختار درسين على الأقل باستخدام أكواد الدروس."); return; }
+          chId = "MODEL_6:" + uniqueIds.join(",");
+        }
         selectedQuizChapter = chId;
         currentViewMode = "quiz";
         updateModeButtonsUI();
@@ -3089,6 +3106,16 @@ function normalizeMixedDirectionSubtree(root) {
         ) {
           toggleSidebar();
         }
+      }
+      function shuffleExamList(items) {
+        const list = [...items];
+        for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
+        return list;
+      }
+      function shuffleExamOptions(question) {
+        const options = (question.options || []).map((text, index) => ({text, correct:index === Number(question.correct)}));
+        const shuffled = shuffleExamList(options);
+        return {...question, options:shuffled.map((item) => item.text), correct:Math.max(0,shuffled.findIndex((item) => item.correct))};
       }
       function getAllOrderedQuestions() {
         let allQ = [];
@@ -3114,11 +3141,16 @@ function normalizeMixedDirectionSubtree(root) {
 
       function initQuizSession(chId) {
         selectedQuizChapter = chId;
-        if (chId === "ALL") activeQuizQuestions = getAllOrderedQuestions();
-        else if (chId.startsWith("MODEL_")) {
+        const allQ = getAllOrderedQuestions();
+        if (chId === "ALL") activeQuizQuestions = allQ;
+        else if (String(chId).startsWith("MODEL_6:")) {
+          const chapterIds = chId.slice("MODEL_6:".length).split(",");
+          const pool = shuffleExamList(allQ.filter((q) => chapterIds.includes(String(q.origChapterId))));
+          const count = chapterIds.length === 2 ? 40 : 60;
+          activeQuizQuestions = pool.slice(0, Math.min(count, pool.length)).map(shuffleExamOptions);
+        } else if (chId.startsWith("MODEL_")) {
           const modelIndex = parseInt(chId.split("_")[1], 10) - 1;
-          const allQ = getAllOrderedQuestions();
-          activeQuizQuestions = allQ.filter((_, idx) => idx % 5 === modelIndex);
+          activeQuizQuestions = shuffleExamList(allQ.filter((_, idx) => idx % 5 === modelIndex)).map(shuffleExamOptions);
         } else {
           const chObj = bookData.find((c) => c.id === chId), list = quizBank[chId] || [];
           activeQuizQuestions = list.map((item, idx) => ({
@@ -3302,6 +3334,7 @@ function normalizeMixedDirectionSubtree(root) {
           `;
           }),
           modelsButtonsHtml,
+          `<button onclick="selectQuizChapter('MODEL_6')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold transition flex items-center gap-1.5 border bg-violet-50 dark:bg-violet-950/50 text-violet-800 dark:text-violet-300 border-violet-300 dark:border-violet-800 hover:bg-violet-100"><i class="fa-solid fa-list-check"></i><span>Modelltest 6 • اختيار الدروس</span></button>`,
           `<button onclick="selectQuizChapter('ALL')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold transition flex items-center gap-1.5 border ${
             selectedQuizChapter === "ALL"
               ? "bg-indigo-700 text-white border-indigo-700 shadow"
@@ -3435,7 +3468,7 @@ function normalizeMixedDirectionSubtree(root) {
                     </span>
                     <div>
                       <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 mb-1">
-                        ${item.chapterCode}
+                        ${String(selectedQuizChapter).startsWith("MODEL_") ? "" : item.chapterCode}
                       </span>
                       <h4 class="de-text font-bold text-base sm:text-lg text-slate-900 dark:text-white leading-snug" dir="auto">${questionText}</h4>
                     </div>

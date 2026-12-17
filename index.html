@@ -8,7 +8,11 @@
       (() => {
         const updateSystemThemeColor = () => {
           const dark = document.documentElement.classList.contains("dark");
-          const color = dark ? "#0F2B5B" : "#0B3D91";
+          const header = document.querySelector("header.no-print");
+          const headerColor = header ? getComputedStyle(header).backgroundColor : "";
+          const color = headerColor && headerColor !== "rgba(0, 0, 0, 0)"
+            ? headerColor
+            : (dark ? "#0F172A" : "#163832");
           let meta = document.querySelector('meta[name="theme-color"]');
           if (!meta) {
             meta = document.createElement("meta");

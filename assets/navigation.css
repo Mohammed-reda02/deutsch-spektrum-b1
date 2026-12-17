@@ -1160,3 +1160,115 @@ html[data-theme="dark"] .dictionary-chapter-menu .redesign-index-link-meta {
 }
 
 
+/* Theme-cascade correction: shared navigation, dictionary contrast and account surfaces. */
+html:is(.dark, [data-theme="dark"]) #sidebarNav,
+html:is(.dark, [data-theme="dark"]) #redesignSidebarNav {
+  background: var(--sp-dark-surface, var(--sp-dark-border, #172033)) !important;
+  border-color: var(--sp-dark-border, #334155) !important;
+  color: var(--sp-dark-text, #f1f5f9) !important;
+}
+html:is(.dark, [data-theme="dark"]) #redesignSidebarNav .redesign-nav-btn,
+html:is(.dark, [data-theme="dark"]) #redesignSidebarNav .redesign-section-main,
+html:is(.dark, [data-theme="dark"]) #redesignSidebarNav .redesign-section-main span,
+html:is(.dark, [data-theme="dark"]) #redesignSidebarNav .redesign-nav-btn span {
+  color: var(--sp-dark-text, #f1f5f9) !important;
+}
+html:is(.dark, [data-theme="dark"]) #redesignSidebarNav .redesign-nav-btn:hover,
+html:is(.dark, [data-theme="dark"]) #redesignSidebarNav .redesign-nav-btn.is-active,
+html:is(.dark, [data-theme="dark"]) #redesignSidebarNav .redesign-section-main:hover,
+html:is(.dark, [data-theme="dark"]) #redesignSidebarNav .redesign-section-main[aria-expanded="true"] {
+  background: var(--sp-dark-surface-raised, #263449) !important;
+  border-color: var(--sp-dark-border, #3b4b63) !important;
+  color: var(--sp-dark-text, #f1f5f9) !important;
+}
+html:is(.dark, [data-theme="dark"]) #redesignSidebarNav .redesign-nav-btn i,
+html:is(.dark, [data-theme="dark"]) #redesignSidebarNav .redesign-section-main i,
+html:is(.dark, [data-theme="dark"]) #redesignSidebarNav .redesign-nav-arrow i {
+  color: var(--sp-dark-secondary, var(--sp-dark-accent, #93c5fd)) !important;
+}
+html:is(.dark, [data-theme="dark"]) .redesign-section-submenu {
+  background: var(--sp-dark-surface, #172033) !important;
+  border-color: var(--sp-dark-border, #334155) !important;
+  color: var(--sp-dark-text, #f1f5f9) !important;
+}
+html:is(.dark, [data-theme="dark"]) .redesign-section-submenu .redesign-chapter-group,
+html:is(.dark, [data-theme="dark"]) .redesign-section-submenu .redesign-index-link,
+html:is(.dark, [data-theme="dark"]) .redesign-section-submenu .redesign-exam-link {
+  background: var(--sp-dark-surface-raised, #263449) !important;
+  border-color: var(--sp-dark-border, #3b4b63) !important;
+  color: var(--sp-dark-text, #f1f5f9) !important;
+}
+html:is(.dark, [data-theme="dark"]) .redesign-section-submenu .redesign-index-link-title,
+html:is(.dark, [data-theme="dark"]) .redesign-section-submenu .redesign-exam-link-title,
+html:is(.dark, [data-theme="dark"]) .redesign-section-submenu .redesign-chapter-metric {
+  color: var(--sp-dark-text, #f1f5f9) !important;
+}
+html:is(.dark, [data-theme="dark"]) .redesign-section-submenu .redesign-index-link-meta,
+html:is(.dark, [data-theme="dark"]) .redesign-section-submenu .redesign-index-empty {
+  color: var(--sp-dark-muted, #cbd5e1) !important;
+}
+html:is(.dark, [data-theme="dark"]) #redesignMobileMenu {
+  background: var(--sp-dark-surface, #172033) !important;
+  border-color: var(--sp-dark-border, #334155) !important;
+  color: var(--sp-dark-text, #f1f5f9) !important;
+}
+
+/* Login trigger is dark-surface aware; the sidebar account button keeps its own project styling. */
+header.no-print #loginBtn.sp-login-trigger {
+  background: var(--sp-primary, var(--brand-primary, #173f36)) !important;
+  color: #fff !important;
+  border: 1px solid var(--sp-primary, var(--brand-primary, #173f36)) !important;
+}
+html:is(.dark, [data-theme="dark"]) header.no-print #loginBtn.sp-login-trigger {
+  background: var(--sp-dark-surface-raised, var(--sp-dark-surface, #263449)) !important;
+  color: var(--sp-dark-text, #f1f5f9) !important;
+  border-color: var(--sp-dark-border, #475569) !important;
+}
+html:is(.dark, [data-theme="dark"]) #profileDropdownMenu {
+  background: var(--sp-dark-surface-raised, var(--sp-dark-surface, #263449)) !important;
+  color: var(--sp-dark-text, #f1f5f9) !important;
+  border-color: var(--sp-dark-border, #475569) !important;
+}
+html:is(.dark, [data-theme="dark"]) #profileDropdownMenu .text-slate-500,
+html:is(.dark, [data-theme="dark"]) #profileDropdownMenu .text-slate-400 {
+  color: var(--sp-dark-muted, #cbd5e1) !important;
+}
+
+/* Dictionary: ensure readable light-mode body copy and a contrasting header eyebrow. */
+html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-page-header .dictionary-eyebrow {
+  color: var(--sp-light, #fff) !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .22);
+}
+html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-meaning-de,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-difference-text,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-example-de,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-chapter-title {
+  color: var(--sp-text, var(--text-main, #1f2937)) !important;
+}
+html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-meaning-ar,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-example-ar,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-example-label,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-description {
+  color: var(--sp-muted, var(--text-muted, #475569)) !important;
+}
+html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-page {
+  --dict-card: var(--sp-dark-surface-raised, var(--sp-dark-surface, #263449));
+  --dict-text: var(--sp-dark-text, #f1f5f9);
+  --dict-muted: var(--sp-dark-muted, #cbd5e1);
+  --dict-border: var(--sp-dark-border, #3b4b63);
+}
+html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-page-header .dictionary-eyebrow {
+  color: var(--sp-dark-accent, var(--sp-dark-secondary, #fbbf24)) !important;
+}
+html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-meaning-de,
+html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-difference-text,
+html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-de,
+html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-chapter-title,
+html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-section-label {
+  color: var(--dict-text) !important;
+}
+html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-meaning-ar,
+html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-ar,
+html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-label {
+  color: var(--dict-muted) !important;
+}

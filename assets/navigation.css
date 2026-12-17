@@ -1247,9 +1247,13 @@ html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-chapter-ti
 }
 html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-meaning-ar,
 html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-example-ar,
-html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-example-label,
-html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-description {
+html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-example-label {
   color: var(--sp-muted, var(--text-muted, #475569)) !important;
+}
+html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-page-header h1,
+html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-page-header .dictionary-description {
+  color: var(--sp-light, #fff) !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .22);
 }
 html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-page {
   --dict-card: var(--sp-dark-surface-raised, var(--sp-dark-surface, #263449));

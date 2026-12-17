@@ -1372,3 +1372,51 @@ html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-label {
   line-height: 1.2;
   white-space: nowrap;
 }
+
+
+
+/* Exam submenu: remove the scroll container and tighten each row so all six exams fit naturally. */
+.redesign-section-submenu.is-exam-submenu {
+  max-height: none !important;
+  height: auto !important;
+  overflow: visible !important;
+  overflow-y: visible !important;
+  overflow-x: visible !important;
+  align-content: start !important;
+  gap: 4px !important;
+  padding: 6px !important;
+}
+.redesign-section-submenu.is-exam-submenu > .redesign-index-link:not(.redesign-exam-link) {
+  min-height: 28px !important;
+  height: auto !important;
+  padding: 4px 7px !important;
+  line-height: 1.15 !important;
+}
+.redesign-section-submenu.is-exam-submenu > .redesign-exam-link {
+  min-height: 32px !important;
+  height: auto !important;
+  padding: 4px 6px !important;
+  gap: 3px !important;
+  align-items: center !important;
+  line-height: 1.15 !important;
+}
+.redesign-section-submenu.is-exam-submenu .redesign-index-link-main {
+  gap: 4px !important;
+  align-items: center !important;
+}
+.redesign-section-submenu.is-exam-submenu .redesign-index-link-main > i {
+  flex-basis: 12px !important;
+  width: 12px !important;
+  font-size: 10px !important;
+}
+.redesign-section-submenu.is-exam-submenu .redesign-index-link-text {
+  gap: 1px !important;
+}
+.redesign-section-submenu.is-exam-submenu .redesign-index-link-title {
+  font-size: 11px !important;
+  line-height: 1.15 !important;
+}
+.redesign-section-submenu.is-exam-submenu .redesign-index-link-meta {
+  font-size: 9px !important;
+  line-height: 1.1 !important;
+}

@@ -217,6 +217,31 @@
   color: var(--sp-muted, var(--text-muted)) !important;
 }
 
+/* Exam title and question count share one compact row. */
+.redesign-section-submenu .redesign-exam-link .redesign-index-link-main {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.redesign-section-submenu .redesign-exam-link .redesign-index-link-text {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+}
+.redesign-section-submenu .redesign-exam-link .redesign-index-link-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.redesign-section-submenu .redesign-exam-link .redesign-index-link-meta {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
 html.dark .redesign-section-submenu,
 html[data-theme="dark"] .redesign-section-submenu {
   border-color: var(--sp-dark-border, var(--border-color)) !important;
@@ -441,10 +466,16 @@ html[data-theme="dark"] .redesign-section-submenu .redesign-index-empty {
 /* Dictionary page: blue, green and warm-brown accents from the active theme. */
 
 #contentViewport .dictionary-page > .dictionary-page-header {
-  background: linear-gradient(120deg, var(--sp-primary) 0%, var(--sp-secondary) 62%, var(--sp-accent) 100%);
+  background: linear-gradient(
+    115deg,
+    var(--sp-primary) 0%,
+    color-mix(in srgb, var(--sp-primary) 82%, var(--sp-secondary)) 66%,
+    color-mix(in srgb, var(--sp-primary) 72%, var(--sp-accent)) 100%
+  );
   color: #fff;
-  border-color: color-mix(in srgb, var(--sp-accent) 52%, var(--sp-primary));
-  box-shadow: 0 8px 24px color-mix(in srgb, var(--sp-primary) 18%, transparent);
+  border: 1px solid color-mix(in srgb, var(--sp-accent) 38%, var(--sp-primary));
+  border-radius: 20px;
+  box-shadow: 0 10px 26px color-mix(in srgb, var(--sp-primary) 22%, transparent);
 }
 html.dark #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 0"] .dictionary-word-term,
 html[data-theme="dark"] #contentViewport .dictionary-word-card[style*="--dictionary-word-index: 0"] .dictionary-word-term { color: var(--dict-color-0); }
@@ -754,8 +785,15 @@ html[data-theme="dark"] #contentViewport .dictionary-chapter-section {
   --dict-chip-bg-mix: 24%;
 }
 html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-page-header {
-  background: linear-gradient(120deg, var(--sp-dark-primary) 0%, var(--sp-dark-secondary) 62%, var(--sp-dark-accent) 100%) !important;
-  border-color: color-mix(in srgb, var(--sp-dark-accent) 48%, var(--sp-dark-border)) !important;
+  background: linear-gradient(
+    115deg,
+    var(--sp-dark-primary) 0%,
+    color-mix(in srgb, var(--sp-dark-primary) 78%, var(--sp-dark-secondary)) 68%,
+    color-mix(in srgb, var(--sp-dark-primary) 72%, var(--sp-dark-surface)) 100%
+  ) !important;
+  border: 1px solid color-mix(in srgb, var(--sp-dark-secondary) 34%, var(--sp-dark-border)) !important;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .28) !important;
   color: var(--sp-dark-text) !important;
 }
 html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-page-header h1 {
@@ -860,6 +898,13 @@ html[data-theme="dark"] #contentViewport .dictionary-section-label { color: var(
   #contentViewport .dictionary-example-ar { color: #374151 !important; }
 }
 
+html:is(.dark, [data-theme="dark"]) #contentViewport > .space-y-6 {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
 /* Theme-aware text colors.
    Keep semantic highlights intact; normalize ordinary, muted and navigation
    text so the same element never keeps a light-mode color in dark mode. */
@@ -901,7 +946,24 @@ html:not(.dark):not([data-theme="dark"]) .exam-index-eyebrow {
 html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-900,
 html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-800,
 html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-700,
-html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-600 {
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-600,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-gray-900,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-gray-800,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-gray-700,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-gray-600,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-neutral-900,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-neutral-800,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-neutral-700,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-neutral-600,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-zinc-900,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-zinc-800,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-zinc-700,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-zinc-600,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-stone-900,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-stone-800,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-stone-700,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-stone-600,
+html:is(.dark,[data-theme="dark"]) #contentViewport .text-black {
   color: var(--dark-text-main, var(--sp-dark-text, var(--sp-text))) !important;
 }
 html:is(.dark,[data-theme="dark"]) #contentViewport .text-slate-500,

@@ -3092,10 +3092,10 @@ function normalizeMixedDirectionSubtree(root) {
               <h3 id="model6PickerTitle" class="font-extrabold text-base text-slate-900 dark:text-white">Modelltest 6 — اختيار الدروس</h3>
               <p class="text-sm text-slate-500 dark:text-slate-300 mt-1">اختار درسين على الأقل. درسين = 40 سؤال، وأكثر من درسين = 60 سؤال.</p>
             </header>
-            <div class="p-4 overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-2">
-              ${bookData.map((ch) => `<label class="flex items-center gap-3 rounded-xl border border-slate-200 dark:border-slate-700 p-3 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-700/60">
+            <div class="p-3 overflow-y-auto grid grid-cols-2 gap-2">
+              ${bookData.map((ch) => `<label class="flex items-center gap-3 rounded-lg border border-slate-200 dark:border-slate-700 p-2 min-h-[58px] cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-700/60">
                 <input type="checkbox" class="model6-chapter-choice w-4 h-4 accent-teal-600" value="${escapeText(ch.id)}">
-                <span class="min-w-0"><strong class="block text-sm">${escapeText(ch.code || ch.id)}</strong><span class="block text-xs text-slate-500 dark:text-slate-300 truncate">${escapeText(ch.titleDe || ch.title || "")}</span></span>
+                <span class="min-w-0"><strong class="block text-xs">${escapeText(ch.code || ch.id)}</strong><span class="block text-xs text-slate-500 dark:text-slate-300 truncate">${escapeText(ch.titleDe || ch.title || "")}</span></span>
               </label>`).join("")}
             </div>
             <footer class="p-4 border-t border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">

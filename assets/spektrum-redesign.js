@@ -93,6 +93,11 @@
 
   function buildLessonIndex(submenu) {
     submenu.replaceChildren();
+    submenu.appendChild(makeIndexButton("فهرس الدروس", "عرض كل الدروس", "fa-list", () => {
+      go("book");
+      closeMenus();
+      closeGuestSidebar();
+    }, "redesign-index-link"));
     getChapters().forEach((chapter) => {
       const card = document.createElement("section");
       card.className = "redesign-chapter-group";
@@ -138,6 +143,16 @@
   }
   function buildExamIndex(submenu) {
     submenu.replaceChildren();
+    submenu.appendChild(makeIndexButton("فهرس الامتحانات", "عرض كل الامتحانات والنماذج", "fa-list", () => {
+      if (typeof window.renderExamIndexPage === "function") window.renderExamIndexPage();
+      closeMenus();
+      closeGuestSidebar();
+    }, "redesign-index-link"));
+    submenu.appendChild(makeIndexButton("Modelltest 6", "اختيار درسين أو أكثر", "fa-list-check", () => {
+      if (typeof window.selectQuizChapter === "function") window.selectQuizChapter("MODEL_6");
+      closeMenus();
+      closeGuestSidebar();
+    }, "redesign-exam-link"));
     getChapters().forEach((chapter) => {
       const count = typeof quizBank !== "undefined" && Array.isArray(quizBank[chapter.id])
         ? quizBank[chapter.id].length : 0;
@@ -766,7 +781,7 @@
         titleWrap.append(cardTitle, sub);
         const badge = document.createElement("span");
         badge.className = "exam-index-count";
-        badge.textContent = count + " Fragen";
+        badge.textContent = typeof count === "string" ? count : count + " Fragen";
         card.append(iconNode, titleWrap, badge);
         card.addEventListener("click", () => {
           if (typeof window.selectQuizChapter === "function") window.selectQuizChapter(examKey);
@@ -811,6 +826,14 @@
           "exam-index-model-card"
         ));
       }
+      modelsGrid.appendChild(createExamCard(
+        "Modelltest 6",
+        "اختيار الدروس — درسين = 40 سؤالًا، وأكثر = 60 سؤالًا",
+        "40 / 60 Fragen",
+        "MODEL_6",
+        "fa-list-check",
+        "exam-index-model-card"
+      ));
       section.appendChild(modelsGrid);
       const allGrid = document.createElement("div");
       allGrid.className = "exam-index-all-grid";

@@ -1327,7 +1327,7 @@ html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-label {
   width: min(340px, calc(100vw - 32px)) !important;
   padding: 9px !important;
 }
-.redesign-section-submenu.is-exam-submenu > .redesign-index-link {
+.redesign-section-submenu.is-exam-submenu > .redesign-index-link:not(.redesign-exam-link) {
   grid-column: 1 / -1;
   min-height: 36px;
   padding: 7px 9px !important;

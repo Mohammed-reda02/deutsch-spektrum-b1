@@ -3079,16 +3079,43 @@ function normalizeMixedDirectionSubtree(root) {
       }
 
       // ==================== QUIZ & EXAM ENGINE ====================
+      function openModel6ChapterPicker() {
+        const old = document.getElementById("model6ChapterPicker");
+        if (old) old.remove();
+        const escapeText = (value) => String(value || "").replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+        const overlay = document.createElement("div");
+        overlay.id = "model6ChapterPicker";
+        overlay.className = "fixed inset-0 z-[100000] flex items-center justify-center bg-slate-950/60 p-3";
+        overlay.innerHTML = `
+          <section role="dialog" aria-modal="true" aria-labelledby="model6PickerTitle" class="w-full max-w-xl max-h-[88vh] overflow-hidden rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 flex flex-col">
+            <header class="p-4 border-b border-slate-200 dark:border-slate-700">
+              <h3 id="model6PickerTitle" class="font-extrabold text-base text-slate-900 dark:text-white">Modelltest 6 — اختيار الدروس</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-300 mt-1">اختار درسين على الأقل. درسين = 40 سؤال، وأكثر من درسين = 60 سؤال.</p>
+            </header>
+            <div class="p-4 overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-2">
+              ${bookData.map((ch) => `<label class="flex items-center gap-3 rounded-xl border border-slate-200 dark:border-slate-700 p-3 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-700/60">
+                <input type="checkbox" class="model6-chapter-choice w-4 h-4 accent-teal-600" value="${escapeText(ch.id)}">
+                <span class="min-w-0"><strong class="block text-sm">${escapeText(ch.code || ch.id)}</strong><span class="block text-xs text-slate-500 dark:text-slate-300 truncate">${escapeText(ch.titleDe || ch.title || "")}</span></span>
+              </label>`).join("")}
+            </div>
+            <footer class="p-4 border-t border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
+              <button type="button" id="model6Cancel" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-bold">إلغاء</button>
+              <button type="button" id="model6Start" class="px-4 py-2 rounded-xl bg-brand-700 text-white text-sm font-bold">ابدأ الامتحان</button>
+            </footer>
+          </section>`;
+        document.body.appendChild(overlay);
+        overlay.addEventListener("click", (event) => { if (event.target === overlay) overlay.remove(); });
+        overlay.querySelector("#model6Cancel").addEventListener("click", () => overlay.remove());
+        overlay.querySelector("#model6Start").addEventListener("click", () => {
+          const ids = [...overlay.querySelectorAll(".model6-chapter-choice:checked")].map((input) => input.value);
+          if (ids.length < 2) { showToast("لازم تختار درسين على الأقل."); return; }
+          overlay.remove();
+          selectQuizChapter("MODEL_6:" + ids.join(","));
+        });
+      }
+
       function selectQuizChapter(chId) {
-        if (chId === "MODEL_6") {
-          const entered = window.prompt("اكتب أكواد الدروس المطلوبة مفصولة بفواصل (مثال: K1, K2):");
-          if (entered === null) return;
-          const wanted = entered.split(",").map((x) => x.trim().toLowerCase()).filter(Boolean);
-          const chosen = bookData.filter((ch) => wanted.includes(String(ch.code || "").trim().toLowerCase()));
-          const uniqueIds = [...new Set(chosen.map((ch) => ch.id))];
-          if (uniqueIds.length < 2) { showToast("لازم تختار درسين على الأقل باستخدام أكواد الدروس."); return; }
-          chId = "MODEL_6:" + uniqueIds.join(",");
-        }
+        if (chId === "MODEL_6") { openModel6ChapterPicker(); return; }
         selectedQuizChapter = chId;
         currentViewMode = "quiz";
         updateModeButtonsUI();

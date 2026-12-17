@@ -2194,6 +2194,9 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         if (!window.SPEKTRUM_OPEN_HOME_AFTER_ACCESS) return;
         if (!Array.isArray(bookData) || !bookData.length) return;
         window.SPEKTRUM_OPEN_HOME_AFTER_ACCESS = false;
+        // A shared deep link takes priority over the first-visit Home redirect.
+        // This lets new visitors keep the exact lesson or section they opened.
+        if (typeof getSpektrumHashRoute === "function" && getSpektrumHashRoute()) return;
         currentChapterId = bookData[0]?.id || currentChapterId;
         selectedQuizChapter = currentChapterId || "k1";
         if (typeof window.switchViewMode === "function") window.switchViewMode("home");

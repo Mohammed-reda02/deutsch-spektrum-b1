@@ -23,6 +23,59 @@
       // Persist the authenticated student's current page and reading position.
       const NAV_STATE_KEY = SITE_CONFIG.ID + "_NAVIGATION_STATE";
 
+      // Shareable hash routes work on both Vercel and static GitHub Pages.
+      function getSpektrumHashRoute() {
+        const raw = String(window.location.hash || "").replace(/^#\/?/, "");
+        if (!raw) return null;
+        const parts = raw.split("/").filter(Boolean).map((part) => {
+          try { return decodeURIComponent(part); } catch (e) { return part; }
+        });
+        const section = (parts[0] || "").toLowerCase();
+        const detail = parts[1] || "";
+        if (section === "home") return { view: "home", chapter: null, chapterIndex: true, quizChapter: null };
+        if (section === "lessons") return detail
+          ? { view: "book", chapter: detail.toLowerCase(), chapterIndex: false, quizChapter: null }
+          : { view: "book", chapter: null, chapterIndex: true, quizChapter: null };
+        if (section === "exams") {
+          const exam = detail.toLowerCase();
+          const quizChapter = !exam || exam === "all" ? "ALL"
+            : /^model-[1-5]$/.test(exam) ? exam.replace("-", "_").toUpperCase()
+            : exam === "model-6" ? (parts[2] ? "MODEL_6:" + parts[2].split(",").join(",") : "MODEL_6")
+            : exam;
+          return { view: "quiz", chapter: null, chapterIndex: true, quizChapter };
+        }
+        const views = {
+          dictionary: "dictionary", appendix: "appendix", dialogues: "dialogues",
+          shortcuts: "shortcuts", progress: "progress"
+        };
+        return views[section]
+          ? { view: views[section], chapter: null, chapterIndex: true, quizChapter: null }
+          : null;
+      }
+
+      function getSpektrumRouteHash(state) {
+        const view = state && state.mode || "home";
+        if (view === "book") {
+          return state.chapterIndex || !state.chapter
+            ? "#/lessons"
+            : "#/lessons/" + encodeURIComponent(state.chapter);
+        }
+        if (view === "quiz") {
+          const exam = String(state.quizChapter || "ALL");
+          const segment = exam === "ALL" ? "all"
+            : /^MODEL_[1-5]$/.test(exam) ? exam.toLowerCase().replace("_", "-")
+            : exam === "MODEL_6" ? "model-6"
+            : exam.startsWith("MODEL_6:") ? "model-6/" + encodeURIComponent(exam.slice("MODEL_6:".length))
+            : exam.toLowerCase();
+          return "#/exams/" + encodeURIComponent(segment);
+        }
+        const routes = {
+          home: "home", dictionary: "dictionary", appendix: "appendix",
+          dialogues: "dialogues", shortcuts: "shortcuts", progress: "progress"
+        };
+        return "#/" + (routes[view] || "home");
+      }
+
       function saveNavigationState() {
         const scroller = document.getElementById("mainContentArea");
         try {
@@ -40,10 +93,12 @@
       }
 
       function restoreNavigationState() {
-        let saved = null;
-        try {
-          saved = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
-        } catch (e) {}
+        let saved = getSpektrumHashRoute();
+        if (!saved) {
+          try {
+            saved = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
+          } catch (e) {}
+        }
         // The last opened view is authoritative. EXAM_LAST_KEY only tracks the
         // selected exam and must never force navigation back to the quiz page.
 
@@ -69,9 +124,22 @@
         currentChapterId = chapterExists(saved.chapter)
           ? saved.chapter
           : bookData[0]?.id || "k1";
-        const quizExists = (id) => id === "ALL" || /^MODEL_[1-5]$/.test(String(id || "")) || chapterExists(id);
+        const quizExists = (id) => id === "ALL" || /^MODEL_[1-6]$/.test(String(id || "")) ||
+          (String(id || "").startsWith("MODEL_6:") && String(id).slice(8).split(",").length >= 2 &&
+            String(id).slice(8).split(",").every(chapterExists)) || chapterExists(id);
         selectedQuizChapter = quizExists(saved.quizChapter) ? saved.quizChapter : currentChapterId;
         isChapterIndexView = saved.chapterIndex !== false;
+
+        // Model 6 requires the student to choose at least two chapters first.
+        // Restore its picker instead of starting an empty exam session.
+        if (saved.view === "quiz" && selectedQuizChapter === "MODEL_6") {
+          currentViewMode = "quiz";
+          updateModeButtonsUI();
+          renderSidebarChapters();
+          renderQuizView();
+          if (typeof openModel6ChapterPicker === "function") openModel6ChapterPicker();
+          return;
+        }
 
         switchViewMode(
           saved.view,
@@ -105,7 +173,7 @@
       const GH_CONFIG = {
         OWNER: "Mohammed-reda02",
         REPO: "deutsch-spektrum-b1",
-        BRANCH: "v2",
+        BRANCH: "website-url",
       };
 
       const GH_META = {
@@ -3085,9 +3153,10 @@ function normalizeMixedDirectionSubtree(root) {
         const escapeText = (value) => String(value || "").replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
         const overlay = document.createElement("div");
         overlay.id = "model6ChapterPicker";
-        overlay.className = "fixed inset-0 z-[100000] flex items-center justify-center bg-slate-950/60 p-3";
+        overlay.className = "fixed inset-0 flex items-center justify-center bg-slate-950/60 p-3";
+        overlay.style.cssText = "position:fixed;inset:0;z-index:2147483647;isolation:isolate;display:flex;align-items:center;justify-content:center;";
         overlay.innerHTML = `
-          <section role="dialog" aria-modal="true" aria-labelledby="model6PickerTitle" class="w-full max-w-xl max-h-[88vh] overflow-hidden rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 flex flex-col">
+          <section role="dialog" aria-modal="true" aria-labelledby="model6PickerTitle" style="position:relative;z-index:1;isolation:isolate;opacity:1;" class="w-full max-w-xl max-h-[88vh] overflow-hidden rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 flex flex-col">
             <header class="p-4 border-b border-slate-200 dark:border-slate-700">
               <h3 id="model6PickerTitle" class="font-extrabold text-base text-slate-900 dark:text-white">Modelltest 6 — اختيار الدروس</h3>
               <p class="text-sm text-slate-500 dark:text-slate-300 mt-1">اختار درسين على الأقل. درسين = 40 سؤال، وأكثر من درسين = 60 سؤال.</p>
@@ -4828,8 +4897,9 @@ function normalizeMixedDirectionSubtree(root) {
 
         function writeState(state, replace) {
           const payload = { [HISTORY_KEY]: true, view: state };
-          if (replace) history.replaceState(payload, "", location.href);
-          else history.pushState(payload, "", location.href);
+          const routeUrl = location.pathname + location.search + getSpektrumRouteHash(state);
+          if (replace) history.replaceState(payload, "", routeUrl);
+          else history.pushState(payload, "", routeUrl);
         }
 
         function recordCurrentView() {
@@ -4903,11 +4973,33 @@ function normalizeMixedDirectionSubtree(root) {
         // section, make it the first Back destination.
         window.setTimeout(function () {
           if (rootReady) return;
-          const current = snapshot();
+          const route = getSpektrumHashRoute();
+          let savedNavigation = null;
+          if (!route) {
+            try {
+              savedNavigation = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
+            } catch (e) {}
+          }
+          const savedModes = ["home", "book", "dictionary", "appendix", "dialogues", "quiz", "shortcuts", "progress"];
+          const current = route
+            ? {
+                mode: route.view,
+                chapter: route.chapter || "k1",
+                chapterIndex: !!route.chapterIndex,
+                quizChapter: route.quizChapter || selectedQuizChapter || "k1"
+              }
+            : savedNavigation && savedModes.includes(savedNavigation.view)
+              ? {
+                  mode: savedNavigation.view,
+                  chapter: savedNavigation.chapter || "k1",
+                  chapterIndex: savedNavigation.chapterIndex !== false,
+                  quizChapter: savedNavigation.quizChapter || selectedQuizChapter || "k1"
+                }
+              : snapshot();
           const home = { mode: "home", chapter: current.chapter, chapterIndex: true, quizChapter: current.quizChapter };
-          writeState(home, true);
+          writeState(route ? current : home, true);
           rootReady = true;
-          if (current.mode !== "home") {
+          if (!route && current.mode !== "home") {
             writeState(current, false);
             appDepth = 1;
           }

@@ -1,18 +1,24 @@
 /* B1 motion fixes: one circular theme reveal and local quiz feedback. */
 
-/* The theme snapshot itself is the only theme transition. Disable legacy
-   per-element color transitions while the circular reveal is running. */
+/* One authoritative circular View Transition; suppress the browser's
+   default root cross-fade so the expanding circle remains the only reveal. */
 html.sp-theme-changing,
 html.sp-theme-changing * {
   transition: none !important;
 }
-
-::view-transition-old(root) {
+::view-transition-group(root) {
   animation: none !important;
 }
-
+::view-transition-image-pair(root) {
+  isolation: isolate;
+}
+::view-transition-old(root) {
+  animation: none !important;
+  mix-blend-mode: normal;
+}
 ::view-transition-new(root) {
-  animation: b1-theme-circle-reveal 720ms cubic-bezier(.2,.72,.22,1) both;
+  animation: b1-theme-circle-reveal 720ms cubic-bezier(.2,.72,.22,1) both !important;
+  mix-blend-mode: normal;
 }
 
 @keyframes b1-theme-circle-reveal {

@@ -2263,7 +2263,12 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         const consent = { version: "1.0", acceptedAt: new Date().toISOString() };
         try { localStorage.setItem(PRIVACY_CONSENT_KEY, JSON.stringify(consent)); } catch (error) {}
         window.SPEKTRUM_OPEN_HOME_AFTER_ACCESS = true;
-        window.CLOUD_SYNC?.login();
+        const login = window.CLOUD_SYNC?.login;
+        if (typeof login !== "function") {
+          showToast("خدمة تسجيل الدخول لسه بتجهز. استنى لحظة وحاول تاني.");
+          return;
+        }
+        login();
       }
       function openPrivacyPolicyFromLogin() { privacyPolicyReturnToLogin = true; renderPrivacyPolicyPage(); }
       function returnFromPrivacyPolicy() {

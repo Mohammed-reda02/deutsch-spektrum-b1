@@ -1316,21 +1316,3 @@ html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-label {
   color: var(--dict-muted) !important;
 }
 
-/* Sync conflict dialog: follow the active dark palette, including its dynamically-created panel. */
-html.dark #spektrumSyncConflict > div,
-html[data-theme="dark"] #spektrumSyncConflict > div {
-  background: var(--sp-dark-surface) !important;
-  color: var(--sp-dark-text) !important;
-  border-color: var(--sp-dark-border) !important;
-}
-html.dark #spektrumSyncConflict > div > div > section,
-html[data-theme="dark"] #spektrumSyncConflict > div > div > section {
-  background: var(--sp-dark-page) !important;
-  color: var(--sp-dark-text) !important;
-  border-color: var(--sp-dark-border) !important;
-}
-html.dark #spektrumSyncConflict [data-sync-choice="merge"],
-html[data-theme="dark"] #spektrumSyncConflict [data-sync-choice="merge"] {
-  color: var(--sp-dark-text) !important;
-  border-color: var(--sp-dark-border) !important;
-}

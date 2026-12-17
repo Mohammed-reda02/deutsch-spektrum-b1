@@ -6343,3 +6343,29 @@ html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
 
 html.dark .exam-chart-point { fill:var(--sp-dark-secondary,#3ba7f2); }
 html.dark .exam-attempts-chart polyline { stroke:var(--sp-dark-secondary,#3ba7f2); }
+
+
+
+/* Theme reveal and lesson-banner surface audit: the circular snapshot must be the only transition layer. */
+#contentViewport .chapter-hero .chapter-description,
+#contentViewport .chapter-hero .chapter-curriculum,
+#contentViewport .lesson-hero .chapter-description,
+#contentViewport .lesson-hero .chapter-curriculum,
+#contentViewport .chapter-hero .index-curriculum-banner,
+#contentViewport .lesson-hero .index-curriculum-banner {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+#contentViewport .chapter-hero .chapter-description::before,
+#contentViewport .chapter-hero .chapter-description::after,
+#contentViewport .chapter-hero .chapter-curriculum::before,
+#contentViewport .chapter-hero .chapter-curriculum::after,
+#contentViewport .lesson-hero .chapter-description::before,
+#contentViewport .lesson-hero .chapter-description::after,
+#contentViewport .lesson-hero .chapter-curriculum::before,
+#contentViewport .lesson-hero .chapter-curriculum::after {
+  background: transparent !important;
+  box-shadow: none !important;
+}

@@ -404,7 +404,9 @@
       window.visualViewport?.addEventListener("resize", positionChapterMenu);
       window.visualViewport?.addEventListener("scroll", positionChapterMenu);
       const triggerBounds = chapterTrigger.getBoundingClientRect();
-      chapterMenu.style.setProperty("--submenu-origin-x", Math.max(0, Math.min(width, triggerBounds.left + triggerBounds.width / 2 - left)) + "px");
+      const menuLeft = parseFloat(chapterMenu.style.getPropertyValue("--submenu-left")) || 16;
+      const menuWidth = parseFloat(chapterMenu.style.getPropertyValue("--submenu-width")) || 360;
+      chapterMenu.style.setProperty("--submenu-origin-x", Math.max(0, Math.min(menuWidth, triggerBounds.left + triggerBounds.width / 2 - menuLeft)) + "px");
       chapterMenu.style.setProperty("--submenu-origin-y", "0px");
       chapterTrigger.setAttribute("aria-expanded", "true");
       // Apply the open state synchronously so closeMenus' pending hide timer

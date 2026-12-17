@@ -23,6 +23,58 @@
       // Persist the authenticated student's current page and reading position.
       const NAV_STATE_KEY = SITE_CONFIG.ID + "_NAVIGATION_STATE";
 
+      // Shareable hash routes work on both Vercel and static GitHub Pages.
+      function getSpektrumHashRoute() {
+        const raw = String(window.location.hash || "").replace(/^#\/?/, "");
+        if (!raw) return null;
+        const parts = raw.split("/").filter(Boolean).map((part) => {
+          try { return decodeURIComponent(part); } catch (e) { return part; }
+        });
+        const section = (parts[0] || "").toLowerCase();
+        const detail = parts[1] || "";
+        if (section === "home") return { view: "home", chapter: null, chapterIndex: true, quizChapter: null };
+        if (section === "lessons") return detail
+          ? { view: "book", chapter: detail.toLowerCase(), chapterIndex: false, quizChapter: null }
+          : { view: "book", chapter: null, chapterIndex: true, quizChapter: null };
+        if (section === "exams") {
+          const exam = detail.toLowerCase();
+          const quizChapter = !exam || exam === "all" ? "ALL"
+            : /^model-[1-5]$/.test(exam) ? exam.replace("-", "_").toUpperCase()
+            : exam === "model-6" ? "MODEL_6"
+            : exam;
+          return { view: "quiz", chapter: null, chapterIndex: true, quizChapter };
+        }
+        const views = {
+          dictionary: "dictionary", appendix: "appendix", dialogues: "dialogues",
+          shortcuts: "shortcuts", progress: "progress"
+        };
+        return views[section]
+          ? { view: views[section], chapter: null, chapterIndex: true, quizChapter: null }
+          : null;
+      }
+
+      function getSpektrumRouteHash(state) {
+        const view = state && state.mode || "home";
+        if (view === "book") {
+          return state.chapterIndex || !state.chapter
+            ? "#/lessons"
+            : "#/lessons/" + encodeURIComponent(state.chapter);
+        }
+        if (view === "quiz") {
+          const exam = String(state.quizChapter || "ALL");
+          const segment = exam === "ALL" ? "all"
+            : /^MODEL_[1-5]$/.test(exam) ? exam.toLowerCase().replace("_", "-")
+            : exam === "MODEL_6" ? "model-6"
+            : exam.toLowerCase();
+          return "#/exams/" + encodeURIComponent(segment);
+        }
+        const routes = {
+          home: "home", dictionary: "dictionary", appendix: "appendix",
+          dialogues: "dialogues", shortcuts: "shortcuts", progress: "progress"
+        };
+        return "#/" + (routes[view] || "home");
+      }
+
       function saveNavigationState() {
         const scroller = document.getElementById("mainContentArea");
         try {
@@ -40,10 +92,12 @@
       }
 
       function restoreNavigationState() {
-        let saved = null;
-        try {
-          saved = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
-        } catch (e) {}
+        let saved = getSpektrumHashRoute();
+        if (!saved) {
+          try {
+            saved = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
+          } catch (e) {}
+        }
         // The last opened view is authoritative. EXAM_LAST_KEY only tracks the
         // selected exam and must never force navigation back to the quiz page.
 
@@ -4828,8 +4882,9 @@ function normalizeMixedDirectionSubtree(root) {
 
         function writeState(state, replace) {
           const payload = { [HISTORY_KEY]: true, view: state };
-          if (replace) history.replaceState(payload, "", location.href);
-          else history.pushState(payload, "", location.href);
+          const routeUrl = location.pathname + location.search + getSpektrumRouteHash(state);
+          if (replace) history.replaceState(payload, "", routeUrl);
+          else history.pushState(payload, "", routeUrl);
         }
 
         function recordCurrentView() {
@@ -4903,11 +4958,19 @@ function normalizeMixedDirectionSubtree(root) {
         // section, make it the first Back destination.
         window.setTimeout(function () {
           if (rootReady) return;
-          const current = snapshot();
+          const route = getSpektrumHashRoute();
+          const current = route
+            ? {
+                mode: route.view,
+                chapter: route.chapter || "k1",
+                chapterIndex: !!route.chapterIndex,
+                quizChapter: route.quizChapter || selectedQuizChapter || "k1"
+              }
+            : snapshot();
           const home = { mode: "home", chapter: current.chapter, chapterIndex: true, quizChapter: current.quizChapter };
-          writeState(home, true);
+          writeState(route ? current : home, true);
           rootReady = true;
-          if (current.mode !== "home") {
+          if (!route && current.mode !== "home") {
             writeState(current, false);
             appDepth = 1;
           }

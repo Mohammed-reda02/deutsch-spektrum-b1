@@ -2977,12 +2977,13 @@ function normalizeMixedDirectionSubtree(root) {
       function examRead(key) { try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) { return {}; } }
       function examLabel(key) {
         if (key === "ALL") return "Alle Fragen • كل الأسئلة";
+        if (String(key).startsWith("MODEL_6:")) return "Modelltest 6 • ausgewählte Kapitel";
         if (String(key).startsWith("MODEL_")) return "Modelltest " + String(key).split("_")[1];
         const ch = bookData.find((x) => String(x.id) === String(key));
         return ch ? ch.code + " – " + ch.titleDe : String(key);
       }
       function examSnapshot() {
-        return activeQuizQuestions.map((q, i) => ({ index:i, question:String(q.q || q.question || ""), options:(q.options || []).map(String), correct:Number(q.correct), explanation:String(q.explain || q.explanation || ""), chapterCode:String(q.chapterCode || "") }));
+        return activeQuizQuestions.map((q, i) => ({ index:i, question:String(q.q || q.question || ""), options:(q.options || []).map(String), correct:Number(q.correct), explanation:String(q.explain || q.explanation || ""), chapterCode:String(q.chapterCode || ""), chapterTitle:String(q.chapterTitle || ""), origChapterId:String(q.origChapterId || ""), origIdx:Number(q.origIdx ?? -1) }));
       }
       function examMake(status) {
         const questions = examSnapshot(), answers = { ...userQuizAnswers };
@@ -3016,12 +3017,19 @@ function normalizeMixedDirectionSubtree(root) {
       function examRestore(key) {
         const active = examRead(EXAM_ACTIVE_KEY), saved = active[key];
         try { localStorage.setItem(EXAM_LAST_KEY, String(key)); } catch(e) {}
+        const restoreQuestions = (record) => {
+          activeQuizQuestions = record.questions.map((q) => ({
+            q:String(q.question || q.q || ""), options:(q.options || []).map(String), correct:Number(q.correct),
+            explain:String(q.explanation || q.explain || ""), chapterCode:String(q.chapterCode || ""),
+            chapterTitle:String(q.chapterTitle || ""), origChapterId:String(q.origChapterId || ""), origIdx:Number(q.origIdx ?? -1)
+          }));
+        };
         if (saved && saved.questions && saved.questions.length === activeQuizQuestions.length) {
-          userQuizAnswers = { ...(saved.answers || {}) }; currentExamAttempt = saved;
+          restoreQuestions(saved); userQuizAnswers = { ...(saved.answers || {}) }; currentExamAttempt = saved;
         } else {
           const history = examRead(examAttemptsStorageKey()), list = history[key] || [], latest = list[0];
-          if (latest && latest.questions && latest.questions.length === activeQuizQuestions.length) {
-            userQuizAnswers = { ...(latest.answers || {}) }; currentExamAttempt = latest;
+          if (latest && latest.status === "in_progress" && latest.questions && latest.questions.length === activeQuizQuestions.length) {
+            restoreQuestions(latest); userQuizAnswers = { ...(latest.answers || {}) }; currentExamAttempt = latest;
           } else {
             userQuizAnswers = {};
             currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(key), examLabel:examLabel(key), startedAt:Date.now(), status:"in_progress" };
@@ -3071,7 +3079,43 @@ function normalizeMixedDirectionSubtree(root) {
       }
 
       // ==================== QUIZ & EXAM ENGINE ====================
+      function openModel6ChapterPicker() {
+        const old = document.getElementById("model6ChapterPicker");
+        if (old) old.remove();
+        const escapeText = (value) => String(value || "").replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
+        const overlay = document.createElement("div");
+        overlay.id = "model6ChapterPicker";
+        overlay.className = "fixed inset-0 z-[100000] flex items-center justify-center bg-slate-950/60 p-3";
+        overlay.innerHTML = `
+          <section role="dialog" aria-modal="true" aria-labelledby="model6PickerTitle" class="w-full max-w-xl max-h-[88vh] overflow-hidden rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 flex flex-col">
+            <header class="p-4 border-b border-slate-200 dark:border-slate-700">
+              <h3 id="model6PickerTitle" class="font-extrabold text-base text-slate-900 dark:text-white">Modelltest 6 — اختيار الدروس</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-300 mt-1">اختار درسين على الأقل. درسين = 40 سؤال، وأكثر من درسين = 60 سؤال.</p>
+            </header>
+            <div class="p-4 overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-2">
+              ${bookData.map((ch) => `<label class="flex items-center gap-3 rounded-xl border border-slate-200 dark:border-slate-700 p-3 cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-700/60">
+                <input type="checkbox" class="model6-chapter-choice w-4 h-4 accent-teal-600" value="${escapeText(ch.id)}">
+                <span class="min-w-0"><strong class="block text-sm">${escapeText(ch.code || ch.id)}</strong><span class="block text-xs text-slate-500 dark:text-slate-300 truncate">${escapeText(ch.titleDe || ch.title || "")}</span></span>
+              </label>`).join("")}
+            </div>
+            <footer class="p-4 border-t border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
+              <button type="button" id="model6Cancel" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-bold">إلغاء</button>
+              <button type="button" id="model6Start" class="px-4 py-2 rounded-xl bg-brand-700 text-white text-sm font-bold">ابدأ الامتحان</button>
+            </footer>
+          </section>`;
+        document.body.appendChild(overlay);
+        overlay.addEventListener("click", (event) => { if (event.target === overlay) overlay.remove(); });
+        overlay.querySelector("#model6Cancel").addEventListener("click", () => overlay.remove());
+        overlay.querySelector("#model6Start").addEventListener("click", () => {
+          const ids = [...overlay.querySelectorAll(".model6-chapter-choice:checked")].map((input) => input.value);
+          if (ids.length < 2) { showToast("لازم تختار درسين على الأقل."); return; }
+          overlay.remove();
+          selectQuizChapter("MODEL_6:" + ids.join(","));
+        });
+      }
+
       function selectQuizChapter(chId) {
+        if (chId === "MODEL_6") { openModel6ChapterPicker(); return; }
         selectedQuizChapter = chId;
         currentViewMode = "quiz";
         updateModeButtonsUI();
@@ -3089,6 +3133,16 @@ function normalizeMixedDirectionSubtree(root) {
         ) {
           toggleSidebar();
         }
+      }
+      function shuffleExamList(items) {
+        const list = [...items];
+        for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
+        return list;
+      }
+      function shuffleExamOptions(question) {
+        const options = (question.options || []).map((text, index) => ({text, correct:index === Number(question.correct)}));
+        const shuffled = shuffleExamList(options);
+        return {...question, options:shuffled.map((item) => item.text), correct:Math.max(0,shuffled.findIndex((item) => item.correct))};
       }
       function getAllOrderedQuestions() {
         let allQ = [];
@@ -3114,11 +3168,16 @@ function normalizeMixedDirectionSubtree(root) {
 
       function initQuizSession(chId) {
         selectedQuizChapter = chId;
-        if (chId === "ALL") activeQuizQuestions = getAllOrderedQuestions();
-        else if (chId.startsWith("MODEL_")) {
+        const allQ = getAllOrderedQuestions();
+        if (chId === "ALL") activeQuizQuestions = allQ;
+        else if (String(chId).startsWith("MODEL_6:")) {
+          const chapterIds = chId.slice("MODEL_6:".length).split(",");
+          const pool = shuffleExamList(allQ.filter((q) => chapterIds.includes(String(q.origChapterId))));
+          const count = chapterIds.length === 2 ? 40 : 60;
+          activeQuizQuestions = pool.slice(0, Math.min(count, pool.length)).map(shuffleExamOptions);
+        } else if (chId.startsWith("MODEL_")) {
           const modelIndex = parseInt(chId.split("_")[1], 10) - 1;
-          const allQ = getAllOrderedQuestions();
-          activeQuizQuestions = allQ.filter((_, idx) => idx % 5 === modelIndex);
+          activeQuizQuestions = shuffleExamList(allQ.filter((_, idx) => idx % 5 === modelIndex)).map(shuffleExamOptions);
         } else {
           const chObj = bookData.find((c) => c.id === chId), list = quizBank[chId] || [];
           activeQuizQuestions = list.map((item, idx) => ({
@@ -3224,6 +3283,7 @@ function normalizeMixedDirectionSubtree(root) {
         if (currentExamAttempt && currentExamAttempt.status !== "completed" && Object.keys(userQuizAnswers).length) examArchive(examMake("abandoned"));
         const active = examRead(EXAM_ACTIVE_KEY); delete active[selectedQuizChapter];
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
+        if (String(selectedQuizChapter).startsWith("MODEL_")) initQuizSession(selectedQuizChapter);
         userQuizAnswers = {}; quizFilterWrongOnly = false;
         currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(selectedQuizChapter), examLabel:examLabel(selectedQuizChapter), startedAt:Date.now(), status:"in_progress" };
         examSaveActive(); renderQuizView();
@@ -3302,6 +3362,7 @@ function normalizeMixedDirectionSubtree(root) {
           `;
           }),
           modelsButtonsHtml,
+          `<button onclick="selectQuizChapter('MODEL_6')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold transition flex items-center gap-1.5 border bg-violet-50 dark:bg-violet-950/50 text-violet-800 dark:text-violet-300 border-violet-300 dark:border-violet-800 hover:bg-violet-100"><i class="fa-solid fa-list-check"></i><span>Modelltest 6 • اختيار الدروس</span></button>`,
           `<button onclick="selectQuizChapter('ALL')" class="px-3.5 py-2 rounded-xl text-xs font-extrabold transition flex items-center gap-1.5 border ${
             selectedQuizChapter === "ALL"
               ? "bg-indigo-700 text-white border-indigo-700 shadow"
@@ -3319,7 +3380,7 @@ function normalizeMixedDirectionSubtree(root) {
           currentHeaderTitle = "Gesamtfragenbank aller Kapitel (K1 bis K12)";
         } else if (selectedQuizChapter.startsWith("MODEL_")) {
           const mNum = selectedQuizChapter.split("_")[1];
-          currentHeaderTitle = `Gesamttest — Modell ${mNum} (gleichmäßig aus K1 bis K12 verteilt)`;
+          currentHeaderTitle = String(selectedQuizChapter).startsWith("MODEL_6:") ? "Modelltest 6 — ausgewählte Kapitel" : `Gesamttest — Modell ${mNum} (gleichmäßig aus K1 bis K12 verteilt)`;
         } else {
           currentHeaderTitle = `${activeChObj ? activeChObj.titleDe + (activeChObj.titleAr ? " — " + activeChObj.titleAr : "") : selectedQuizChapter}`;
         }
@@ -3435,7 +3496,7 @@ function normalizeMixedDirectionSubtree(root) {
                     </span>
                     <div>
                       <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 mb-1">
-                        ${item.chapterCode}
+                        ${String(selectedQuizChapter).startsWith("MODEL_") ? "" : item.chapterCode}
                       </span>
                       <h4 class="de-text font-bold text-base sm:text-lg text-slate-900 dark:text-white leading-snug" dir="auto">${questionText}</h4>
                     </div>

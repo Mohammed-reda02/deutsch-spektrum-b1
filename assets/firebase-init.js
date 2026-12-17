@@ -810,8 +810,12 @@
         $("userBox").style.display = u ? "flex" : "none";
         const profileHeader = $("profileAccountHeader");
         const loginAction = $("profileLoginAction");
-        if (profileHeader) profileHeader.style.display = u ? "" : "none";
-        if (loginAction) loginAction.style.display = u ? "none" : "";
+        const logoutButton = $("profileLogoutBtn");
+        const deleteButton = $("profileDeleteBtn");
+        if (profileHeader) profileHeader.classList.toggle("hidden", !u);
+        if (loginAction) loginAction.classList.toggle("hidden", !!u);
+        if (logoutButton) logoutButton.classList.toggle("hidden", !u);
+        if (deleteButton) deleteButton.classList.toggle("hidden", !u);
 
         if (!u) {
           if (typeof window.SPEKTRUM_HANDLE_AUTH_CHANGE === "function") {

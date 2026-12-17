@@ -600,12 +600,12 @@
         if (menu && !menu.contains(event.target) && !clickedTrigger) window.closeProfileMenu();
       });
 
-      const siteFontBaseSize = getComputedStyle(document.documentElement).fontSize || "16px";
+      const siteFontBaseSize = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
       window.setSiteFontSize = function(level) {
         const scales = {1:"0.88",2:"0.94",3:"1",4:"1.10"};
         const chosen = scales[Number(level)] ? Number(level) : 3;
         try { localStorage.setItem("SPEKTRUM_FONT_SIZE", String(chosen)); } catch (_) {}
-        document.documentElement.style.fontSize = "calc(" + siteFontBaseSize + " * " + scales[chosen] + ")";
+        document.documentElement.style.fontSize = (siteFontBaseSize * Number(scales[chosen])) + "px";
         document.documentElement.style.setProperty("--sp-font-scale", scales[chosen]);
         document.querySelectorAll("#profileDropdownMenu [data-font-level]").forEach((button) => {
           const active = Number(button.dataset.fontLevel) === chosen;

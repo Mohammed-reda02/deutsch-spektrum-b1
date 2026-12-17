@@ -1859,27 +1859,6 @@ header.no-print #themeIcon { color:#FFFFFF !important; }
   #redesignMobileDock, #redesignMobileMenu { display:none !important; }
 }
 
-/* Circular theme reveal: the new color scheme grows outward from the
-   dark-mode control on both desktop and mobile. */
-@supports (view-transition-name: root) {
-  ::view-transition-old(root) {
-    animation: none;
-    z-index: 0;
-  }
-  ::view-transition-new(root) {
-    animation: spektrum-theme-circle .72s cubic-bezier(.2,.78,.18,1) both;
-    z-index: 1;
-  }
-}
-@keyframes spektrum-theme-circle {
-  from {
-    clip-path: circle(0px at var(--theme-x, 50vw) var(--theme-y, 50vh));
-  }
-  to {
-    clip-path: circle(var(--theme-radius, 150vmax) at var(--theme-x, 50vw) var(--theme-y, 50vh));
-  }
-}
-
 /* Heading gradient follows the active theme instead of remaining theme primary-red. */
 #contentViewport .sp-gradient-heading {
   display: inline-block;
@@ -6346,6 +6325,7 @@ html.dark .exam-attempts-chart polyline { stroke:var(--sp-dark-secondary,#3ba7f2
 
 
 
+@media screen {
 /* Theme reveal and lesson-banner surface audit: the circular snapshot must be the only transition layer. */
 #contentViewport .chapter-hero .chapter-description,
 #contentViewport .chapter-hero .chapter-curriculum,
@@ -6368,4 +6348,6 @@ html.dark .exam-attempts-chart polyline { stroke:var(--sp-dark-secondary,#3ba7f2
 #contentViewport .lesson-hero .chapter-curriculum::after {
   background: transparent !important;
   box-shadow: none !important;
+}
+
 }

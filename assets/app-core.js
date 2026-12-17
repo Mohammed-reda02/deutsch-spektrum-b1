@@ -4959,6 +4959,13 @@ function normalizeMixedDirectionSubtree(root) {
         window.setTimeout(function () {
           if (rootReady) return;
           const route = getSpektrumHashRoute();
+          let savedNavigation = null;
+          if (!route) {
+            try {
+              savedNavigation = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
+            } catch (e) {}
+          }
+          const savedModes = ["home", "book", "dictionary", "appendix", "dialogues", "quiz", "shortcuts", "progress"];
           const current = route
             ? {
                 mode: route.view,
@@ -4966,7 +4973,14 @@ function normalizeMixedDirectionSubtree(root) {
                 chapterIndex: !!route.chapterIndex,
                 quizChapter: route.quizChapter || selectedQuizChapter || "k1"
               }
-            : snapshot();
+            : savedNavigation && savedModes.includes(savedNavigation.view)
+              ? {
+                  mode: savedNavigation.view,
+                  chapter: savedNavigation.chapter || "k1",
+                  chapterIndex: savedNavigation.chapterIndex !== false,
+                  quizChapter: savedNavigation.quizChapter || selectedQuizChapter || "k1"
+                }
+              : snapshot();
           const home = { mode: "home", chapter: current.chapter, chapterIndex: true, quizChapter: current.quizChapter };
           writeState(route ? current : home, true);
           rootReady = true;

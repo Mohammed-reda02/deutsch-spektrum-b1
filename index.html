@@ -193,7 +193,8 @@
           <button
             id="loginBtn"
             type="button"
-            onclick="window.openLoginPage?.()"
+            onclick="toggleProfileMenu(event)"
+            aria-expanded="false"
             class="px-3 h-10 rounded-xl bg-white text-slate-900 text-xs font-extrabold flex items-center gap-1.5 shadow"
           >
             <i class="fa-brands fa-google text-red-500"></i
@@ -205,7 +206,12 @@
               <img id="userPhoto" width="40" height="40" decoding="async" class="w-full h-full object-cover" referrerpolicy="no-referrer" alt="صورة الحساب" />
             </button>
             <div id="profileDropdownMenu" onclick="event.stopPropagation()" class="absolute right-0 mt-2 w-64 rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 p-2 z-[100] text-slate-800 dark:text-slate-100 hidden profile-menu-enter">
-              <div class="px-3 py-3 border-b border-slate-100 dark:border-slate-700">
+              <div id="profileLoginAction" class="hidden px-2 py-2 border-b border-slate-100 dark:border-slate-700">
+                <button type="button" onclick="closeProfileMenu(); openLoginPage();" class="w-full text-right px-3 py-2.5 rounded-xl bg-brand-50 dark:bg-slate-700/60 text-brand-800 dark:text-amber-300 font-extrabold flex items-center gap-2">
+                  <i class="fa-brands fa-google text-red-500"></i><span>تسجيل الدخول بحساب Google</span>
+                </button>
+              </div>
+              <div id="profileAccountHeader" class="px-3 py-3 border-b border-slate-100 dark:border-slate-700">
                 <div id="profileDisplayName" class="font-extrabold text-sm truncate">الحساب</div>
                 <div id="profileEmail" dir="ltr" class="text-[11px] text-slate-500 dark:text-slate-400 truncate mt-1 text-left"></div>
                 <div id="syncStatus" class="text-[10px] text-slate-500 dark:text-slate-400 mt-2"></div>
@@ -1692,8 +1698,8 @@ Antwort: A"
     </div>
 
     <!-- Visitor counter & Admin logic -->
-    <script defer src="assets/visit-counter.js?v=20261216-admin-edit-restored-r3"></script>
-    <script type="module" src="assets/firebase-init.js?v=20261217-font-scale-r1"></script>
+    <script defer src="assets/visit-counter.js?v=20261217-google-auth-menu-r1"></script>
+    <script type="module" src="assets/firebase-init.js?v=20261217-google-auth-menu-r1"></script>
     <script defer src="assets/spektrum-redesign.js?v=v6-dictionary-menu-r1"></script>
     <script defer src="assets/b1-motion-fixes.js?v=20261210-b1-motion-r1"></script>
     <script>

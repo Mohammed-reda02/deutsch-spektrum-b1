@@ -1316,3 +1316,59 @@ html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-label {
   color: var(--dict-muted) !important;
 }
 
+
+
+/* Compact desktop exam index: two-column cards keep the full list visible without a tall scrolling panel. */
+.redesign-section-submenu.is-exam-submenu {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: start;
+  gap: 7px !important;
+  width: min(340px, calc(100vw - 32px)) !important;
+  padding: 9px !important;
+}
+.redesign-section-submenu.is-exam-submenu > .redesign-index-link {
+  grid-column: 1 / -1;
+  min-height: 36px;
+  padding: 7px 9px !important;
+  font-size: 12px;
+}
+.redesign-section-submenu.is-exam-submenu > .redesign-exam-link {
+  min-width: 0;
+  min-height: 48px;
+  padding: 7px 8px !important;
+  gap: 5px;
+  justify-content: center;
+  align-items: flex-start;
+  font-size: 12px;
+}
+.redesign-section-submenu.is-exam-submenu .redesign-index-link-main {
+  min-width: 0;
+  width: 100%;
+  gap: 6px;
+}
+.redesign-section-submenu.is-exam-submenu .redesign-index-link-main > i {
+  flex: 0 0 14px;
+  width: 14px;
+  font-size: 11px;
+}
+.redesign-section-submenu.is-exam-submenu .redesign-index-link-text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  white-space: normal;
+}
+.redesign-section-submenu.is-exam-submenu .redesign-index-link-title {
+  max-width: 100%;
+  font-size: 12px;
+  line-height: 1.25;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.redesign-section-submenu.is-exam-submenu .redesign-index-link-meta {
+  font-size: 10px;
+  line-height: 1.2;
+  white-space: nowrap;
+}

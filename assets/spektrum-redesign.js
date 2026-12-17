@@ -407,7 +407,9 @@
       chapterMenu.style.setProperty("--submenu-origin-x", Math.max(0, Math.min(width, triggerBounds.left + triggerBounds.width / 2 - left)) + "px");
       chapterMenu.style.setProperty("--submenu-origin-y", "0px");
       chapterTrigger.setAttribute("aria-expanded", "true");
-      requestAnimationFrame(() => chapterMenu.classList.add("is-open"));
+      // Apply the open state synchronously so closeMenus' pending hide timer
+      // can see the menu is open and cannot hide it after this click.
+      chapterMenu.classList.add("is-open");
     });
 
     filterBar.append(allWordsButton, chapterTrigger);

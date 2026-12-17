@@ -819,6 +819,12 @@
         const badge = document.createElement("span");
         badge.className = "exam-index-count";
         badge.textContent = typeof count === "string" ? count : count + " Fragen";
+        if (examKey === "MODEL_6") {
+          sub.dir = "rtl";
+          sub.lang = "ar";
+          badge.dir = "rtl";
+          badge.lang = "ar";
+        }
         card.append(iconNode, titleWrap, badge);
         card.addEventListener("click", () => {
           if (typeof window.selectQuizChapter === "function") window.selectQuizChapter(examKey);
@@ -856,7 +862,7 @@
         const modelNumber = modelIndex + 1;
         modelsGrid.appendChild(createExamCard(
           "Modelltest " + modelNumber,
-          "Gesamttest aus allen Lektionen",
+          "Alle Lektionen • Gesamttest",
           count,
           "MODEL_" + modelNumber,
           "fa-award",
@@ -865,8 +871,8 @@
       }
       modelsGrid.appendChild(createExamCard(
         "Modelltest 6",
-        "اختيار الدروس — درسين = 40 سؤالًا، وأكثر = 60 سؤالًا",
-        "40 / 60 Fragen",
+        "اختر درسين أو أكثر",
+        "40 أو 60 سؤالًا",
         "MODEL_6",
         "fa-list-check",
         "exam-index-model-card"

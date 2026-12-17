@@ -123,9 +123,20 @@
         currentChapterId = chapterExists(saved.chapter)
           ? saved.chapter
           : bookData[0]?.id || "k1";
-        const quizExists = (id) => id === "ALL" || /^MODEL_[1-5]$/.test(String(id || "")) || chapterExists(id);
+        const quizExists = (id) => id === "ALL" || /^MODEL_[1-6]$/.test(String(id || "")) || chapterExists(id);
         selectedQuizChapter = quizExists(saved.quizChapter) ? saved.quizChapter : currentChapterId;
         isChapterIndexView = saved.chapterIndex !== false;
+
+        // Model 6 requires the student to choose at least two chapters first.
+        // Restore its picker instead of starting an empty exam session.
+        if (saved.view === "quiz" && selectedQuizChapter === "MODEL_6") {
+          currentViewMode = "quiz";
+          updateModeButtonsUI();
+          renderSidebarChapters();
+          renderQuizView();
+          if (typeof openModel6ChapterPicker === "function") openModel6ChapterPicker();
+          return;
+        }
 
         switchViewMode(
           saved.view,

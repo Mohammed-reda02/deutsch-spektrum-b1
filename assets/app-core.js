@@ -3153,9 +3153,10 @@ function normalizeMixedDirectionSubtree(root) {
         const escapeText = (value) => String(value || "").replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
         const overlay = document.createElement("div");
         overlay.id = "model6ChapterPicker";
-        overlay.className = "fixed inset-0 z-[100000] flex items-center justify-center bg-slate-950/60 p-3";
+        overlay.className = "fixed inset-0 flex items-center justify-center bg-slate-950/60 p-3";
+        overlay.style.cssText = "position:fixed;inset:0;z-index:2147483647;isolation:isolate;display:flex;align-items:center;justify-content:center;";
         overlay.innerHTML = `
-          <section role="dialog" aria-modal="true" aria-labelledby="model6PickerTitle" class="w-full max-w-xl max-h-[88vh] overflow-hidden rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 flex flex-col">
+          <section role="dialog" aria-modal="true" aria-labelledby="model6PickerTitle" style="position:relative;z-index:1;isolation:isolate;opacity:1;" class="w-full max-w-xl max-h-[88vh] overflow-hidden rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 flex flex-col">
             <header class="p-4 border-b border-slate-200 dark:border-slate-700">
               <h3 id="model6PickerTitle" class="font-extrabold text-base text-slate-900 dark:text-white">Modelltest 6 — اختيار الدروس</h3>
               <p class="text-sm text-slate-500 dark:text-slate-300 mt-1">اختار درسين على الأقل. درسين = 40 سؤال، وأكثر من درسين = 60 سؤال.</p>

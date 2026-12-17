@@ -78,8 +78,8 @@
     <link rel="stylesheet" href="assets/navigation.css" />
   <style id="account-menu-styles">
     .profile-menu-enter{transform-origin:bottom left;animation:profileMenuIn .18s ease-out both}
-    #profileDropdownMenu{left:calc(100% + .5rem);right:auto;bottom:0;top:auto;margin-top:0;width:min(16rem,calc(100vw - 1.5rem));max-height:calc(100vh - 2rem);overflow-y:auto;font-size:12px}
-    @media(max-width:480px){#profileDropdownMenu{left:calc(100% + .4rem);right:auto;bottom:0;width:min(15rem,calc(100vw - 1rem))}}
+    #profileDropdownMenu{box-sizing:border-box;width:min(18rem,calc(100vw - 16px));max-width:calc(100vw - 16px);max-height:calc(100dvh - 16px);overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;font-size:12px}
+    #adminPasscodeBox,#adminDropdownMenu{box-sizing:border-box;max-height:calc(100dvh - 24px)!important;overflow-x:hidden!important;overflow-y:auto!important}
     @keyframes profileMenuIn{from{opacity:0;transform:translateY(7px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
     .account-hold-btn{position:relative;isolation:isolate;touch-action:pan-y;user-select:none;-webkit-user-select:none;min-height:44px;padding:9px 10px!important;gap:8px!important;font-size:11px}.account-hold-btn>span.font-bold{font-size:11px;line-height:1.35}.account-hold-btn>i{font-size:12px;width:16px!important}
     .account-hold-progress{position:absolute;left:0;bottom:0;height:3px;width:0;background:currentColor;opacity:.55;pointer-events:none}
@@ -218,11 +218,11 @@
               </div>
               <div class="px-3 py-3 border-b border-slate-100 dark:border-slate-700">
                 <div class="text-xs font-bold mb-2">حجم الخط</div>
-                <div class="grid grid-cols-4 gap-1.5" role="group" aria-label="حجم الخط">
-                  <button type="button" data-font-level="1" onclick="setSiteFontSize(1)" class="rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold">Ä−−</button>
-                  <button type="button" data-font-level="2" onclick="setSiteFontSize(2)" class="rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold">Ä−</button>
-                  <button type="button" data-font-level="3" aria-pressed="true" onclick="setSiteFontSize(3)" class="is-active rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold">Ä</button>
-                  <button type="button" data-font-level="4" onclick="setSiteFontSize(4)" class="rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-sm font-bold">Ä+</button>
+                <div class="flex flex-nowrap gap-1.5" role="group" aria-label="حجم الخط">
+                  <button type="button" data-font-level="1" onclick="setSiteFontSize(1)" class="flex-1 min-w-0 whitespace-nowrap rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold">Ä−−</button>
+                  <button type="button" data-font-level="2" onclick="setSiteFontSize(2)" class="flex-1 min-w-0 whitespace-nowrap rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold">Ä−</button>
+                  <button type="button" data-font-level="3" aria-pressed="true" onclick="setSiteFontSize(3)" class="is-active flex-1 min-w-0 whitespace-nowrap rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold">Ä</button>
+                  <button type="button" data-font-level="4" onclick="setSiteFontSize(4)" class="flex-1 min-w-0 whitespace-nowrap rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-sm font-bold">Ä+</button>
                 </div>
               </div>
               <div class="py-1 border-b border-slate-100 dark:border-slate-700">

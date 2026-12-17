@@ -205,11 +205,13 @@
 
     function positionSubmenu() {
       const bounds = row.getBoundingClientRect();
-      const width = Math.min(340, window.innerWidth - 32);
-      const left = Math.max(16, Math.min(bounds.right + 10, window.innerWidth - width - 16));
-      const availableHeight = Math.max(160, window.innerHeight - 32);
+      const viewportWidth = document.documentElement.clientWidth || window.innerWidth;
+      const viewportHeight = window.innerHeight;
+      const width = Math.max(1, Math.min(340, viewportWidth - 32));
+      const left = Math.max(16, Math.min(bounds.right + 10, viewportWidth - width - 16));
+      const availableHeight = Math.max(1, viewportHeight - 32);
       const panelHeight = Math.min(submenu.scrollHeight || 0, availableHeight);
-      const top = Math.max(16, Math.min(bounds.top, window.innerHeight - panelHeight - 16));
+      const top = Math.max(16, Math.min(bounds.top, viewportHeight - panelHeight - 16));
       submenu.style.setProperty("--submenu-left", left + "px");
       submenu.style.setProperty("--submenu-top", top + "px");
       submenu.style.setProperty("--submenu-width", width + "px");
@@ -243,6 +245,11 @@
         document.body.appendChild(submenu);
         submenu.hidden = false;
         positionSubmenu();
+        submenu.__positionHandler = positionSubmenu;
+        window.addEventListener("resize", positionSubmenu);
+        window.addEventListener("scroll", positionSubmenu, true);
+        window.visualViewport?.addEventListener("resize", positionSubmenu);
+        window.visualViewport?.addEventListener("scroll", positionSubmenu);
         const triggerBounds = arrow.getBoundingClientRect();
         const panelBounds = submenu.getBoundingClientRect();
         const originX = Math.max(0, Math.min(panelBounds.width, triggerBounds.left + triggerBounds.width / 2 - panelBounds.left));
@@ -251,6 +258,13 @@
         submenu.style.setProperty("--submenu-origin-y", originY + "px");
         requestAnimationFrame(() => submenu.classList.add("is-open"));
       } else {
+        if (submenu.__positionHandler) {
+          window.removeEventListener("resize", submenu.__positionHandler);
+          window.removeEventListener("scroll", submenu.__positionHandler, true);
+          window.visualViewport?.removeEventListener("resize", submenu.__positionHandler);
+          window.visualViewport?.removeEventListener("scroll", submenu.__positionHandler);
+          submenu.__positionHandler = null;
+        }
         submenu.classList.remove("is-open");
         window.setTimeout(() => {
           if (submenu.classList.contains("is-open")) return;
@@ -360,16 +374,28 @@
       }
       document.body.appendChild(chapterMenu);
       chapterMenu.hidden = false;
-      const bounds = chapterTrigger.getBoundingClientRect();
-      const width = Math.min(360, window.innerWidth - 32);
-      const left = Math.max(16, Math.min(bounds.left, window.innerWidth - width - 16));
-      const availableHeight = Math.max(160, window.innerHeight - 32);
-      const panelHeight = Math.min(chapterMenu.scrollHeight || 0, availableHeight);
-      const top = Math.max(16, Math.min(bounds.bottom + 8, window.innerHeight - panelHeight - 16));
-      chapterMenu.style.setProperty("--submenu-left", left + "px");
-      chapterMenu.style.setProperty("--submenu-top", top + "px");
-      chapterMenu.style.setProperty("--submenu-width", width + "px");
-      chapterMenu.style.setProperty("--submenu-max-height", availableHeight + "px");
+      const positionChapterMenu = () => {
+        const bounds = chapterTrigger.getBoundingClientRect();
+        const viewportWidth = document.documentElement.clientWidth || window.innerWidth;
+        const viewportHeight = window.innerHeight;
+        const width = Math.max(1, Math.min(360, viewportWidth - 32));
+        const left = Math.max(16, Math.min(bounds.left, viewportWidth - width - 16));
+        const availableHeight = Math.max(1, viewportHeight - 32);
+        const panelHeight = Math.min(chapterMenu.scrollHeight || 0, availableHeight);
+        let top = bounds.bottom + 8;
+        if (top + panelHeight > viewportHeight - 16) top = bounds.top - panelHeight - 8;
+        top = Math.max(16, Math.min(top, viewportHeight - panelHeight - 16));
+        chapterMenu.style.setProperty("--submenu-left", left + "px");
+        chapterMenu.style.setProperty("--submenu-top", top + "px");
+        chapterMenu.style.setProperty("--submenu-width", width + "px");
+        chapterMenu.style.setProperty("--submenu-max-height", availableHeight + "px");
+      };
+      positionChapterMenu();
+      chapterMenu.__positionHandler = positionChapterMenu;
+      window.addEventListener("resize", positionChapterMenu);
+      window.addEventListener("scroll", positionChapterMenu, true);
+      window.visualViewport?.addEventListener("resize", positionChapterMenu);
+      window.visualViewport?.addEventListener("scroll", positionChapterMenu);
       const triggerBounds = chapterTrigger.getBoundingClientRect();
       chapterMenu.style.setProperty("--submenu-origin-x", Math.max(0, Math.min(width, triggerBounds.left + triggerBounds.width / 2 - left)) + "px");
       chapterMenu.style.setProperty("--submenu-origin-y", "0px");

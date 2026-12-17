@@ -2259,57 +2259,87 @@ function normalizeMixedDirectionSubtree(root) {
             : "";
 
         const chapterDictionary = (window.SPEKTRUM_DICTIONARY?.chapters || []).find((item) => item.id === ch.id);
-        const dictionaryHTML = chapterDictionary && chapterDictionary.words.length
-          ? `
-        <section class="chapter-dictionary-section book-page rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
-          <div class="chapter-dictionary-heading flex items-center justify-between gap-3 border-b pb-3">
-            <div class="flex items-center gap-2.5">
-              <span class="chapter-dictionary-icon w-8 h-8 rounded-xl flex items-center justify-center"><i class="fa-solid fa-book-atlas"></i></span>
-              <div>
-                <h3 class="font-extrabold text-base sm:text-lg">Wichtige Wörter mit mehreren Bedeutungen</h3>
-                <p class="chapter-dictionary-subtitle text-xs mt-0.5">Mehrere Bedeutungen • معاني متعددة</p>
-              </div>
-            </div>
-            <span class="chapter-dictionary-count text-xs font-bold px-2.5 py-1 rounded-full">${chapterDictionary.words.length} Wörter</span>
-          </div>
-          <div class="grid grid-cols-1 gap-3">
-            ${chapterDictionary.words.map((entry) => `
-              <article class="chapter-dictionary-word rounded-xl p-3.5 print-keep-together">
-                <h4 class="chapter-dictionary-term text-base font-extrabold" dir="ltr" lang="de">${entry.word}</h4>
-                <ol class="chapter-dictionary-meanings mt-2 space-y-2">
-                  ${entry.meanings.map((meaning, index) => `
-                    <li class="chapter-dictionary-meaning">
-                      <div class="flex items-start gap-2">
-                        <span class="chapter-dictionary-number">${index + 1}</span>
-                        <div class="min-w-0 flex-1">
-                          <p class="chapter-dictionary-de" dir="ltr" lang="de">${meaning.de}</p>
-                          <p class="chapter-dictionary-ar mt-0.5" dir="rtl" lang="ar">${meaning.ar}</p>
-                        </div>
+        const dictionaryHTML = chapterDictionary && ((chapterDictionary.words || []).length || (chapterDictionary.synonymGroups || []).length) ? `
+          <section class="chapter-dictionary-section dictionary-chapter-section book-page rounded-2xl p-5 sm:p-6 shadow-sm space-y-4">
+            <h3 class="font-extrabold text-base sm:text-lg">Wörterbuch • Mehrere Bedeutungen & ähnliche Wörter</h3>
+            ${(chapterDictionary.words || []).length ? `
+              <h4 class="dictionary-section-label dictionary-section-label-meanings">Mehrere Bedeutungen • معاني متعددة</h4>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                ${chapterDictionary.words.map((entry, wordIndex) => `
+                  <article class="dictionary-word-card rounded-xl p-3.5 print-keep-together" style="--dictionary-word-index: ${wordIndex % 6}">
+                    <h4 class="dictionary-word-term font-extrabold text-base" dir="ltr" lang="de">${entry.word || ""}</h4>
+                    <ol class="dictionary-meanings-list mt-2 space-y-2">
+                      ${(entry.meanings || []).map((meaning, index) => `
+                        <li class="dictionary-meaning-item">
+                          <p class="dictionary-meaning-de" dir="ltr" lang="de">${index + 1}. ${meaning.de || ""}</p>
+                          <p class="dictionary-meaning-ar mt-0.5" dir="rtl" lang="ar">${meaning.ar || ""}</p>
+                          ${(() => {
+                            const examples = [];
+                            if (meaning.exampleDe || meaning.exampleAr) examples.push({ de: meaning.exampleDe || "", ar: meaning.exampleAr || "" });
+                            if (meaning.example && (meaning.example.de || meaning.example.ar)) examples.push(meaning.example);
+                            if (Array.isArray(meaning.examples)) examples.push(...meaning.examples);
+                            return examples.map(example => `
+                              <div class="dictionary-meaning-example">
+                                <span class="dictionary-example-label">Beispiel • مثال</span>
+                                <p class="dictionary-example-de" dir="ltr" lang="de">${example.de || ""}</p>
+                                ${example.ar ? `<p class="dictionary-example-ar" dir="rtl" lang="ar">${example.ar}</p>` : ""}
+                              </div>
+                            `).join("");
+                          })()}
+                        </li>
+                      `).join("")}
+                    </ol>
+                    ${Array.isArray(entry.similarWords) && entry.similarWords.length ? `
+                      <div class="mt-3">
+                        <p class="dictionary-example-label">Ähnliche Wörter • كلمات ألمانية مشابهة</p>
+                        <div class="dictionary-synonym-terms mt-1">${entry.similarWords.map(term => `<span class="dictionary-synonym-chip" dir="ltr" lang="de">${term}</span>`).join("")}</div>
                       </div>
-                    </li>
-                  `).join("")}
-                </ol>
-                ${(entry.examples || []).length ? `<div class="mt-2 space-y-1">${entry.examples.map((example) => `<p class="chapter-dictionary-de text-xs" dir="ltr" lang="de">${example.de}</p>${example.ar ? `<p class="chapter-dictionary-ar text-xs" dir="rtl" lang="ar">${example.ar}</p>` : ""}`).join("")}</div>` : ""}
-              </article>
-            `).join("")}
-          </div>
-        </section>
-      `
-          : "";
-
-        const dictionarySynonymsHTML = chapterDictionary && chapterDictionary.synonymGroups?.length ? `
-          <div class="chapter-dictionary-synonyms space-y-3">
-            <h4 class="font-bold text-sm">Synonyme & ähnliche Bedeutungen • كلمات مترادفة أو متقاربة</h4>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              ${chapterDictionary.synonymGroups.map(group => `
-                <article class="dictionary-word-card rounded-xl p-3.5">
-                  <p class="dictionary-word-term font-extrabold" dir="ltr" lang="de">${group.words.join(" • ")}</p>
-                  <p class="dictionary-meaning-de mt-1" dir="ltr" lang="de">${group.meaning}</p>
-                  <p class="dictionary-meaning-ar" dir="rtl" lang="ar">${group.ar}</p>
-                </article>
-              `).join("")}
-            </div>
-          </div>` : "";
+                    ` : ""}
+                    ${(entry.examples || []).length ? `
+                      ${entry.examples.map(example => `
+                        <div class="dictionary-meaning-example dictionary-word-example">
+                          <span class="dictionary-example-label">Weitere Beispiele • أمثلة إضافية</span>
+                          <p class="dictionary-example-de" dir="ltr" lang="de">${example.de || ""}</p>
+                          ${example.ar ? `<p class="dictionary-example-ar" dir="rtl" lang="ar">${example.ar}</p>` : ""}
+                        </div>
+                      `).join("")}
+                    ` : ""}
+                  </article>
+                `).join("")}
+              </div>
+            ` : ""}
+            ${(chapterDictionary.synonymGroups || []).length ? `
+              <h4 class="dictionary-section-label dictionary-section-label-synonyms">Synonyme & ähnliche Bedeutungen • كلمات مترادفة أو متقاربة</h4>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                ${chapterDictionary.synonymGroups.map((group, groupIndex) => `
+                  <article class="dictionary-synonym-card rounded-xl p-3.5 print-keep-together" style="--dictionary-word-index: ${groupIndex % 4}">
+                    <div class="dictionary-synonym-terms">
+                      ${(group.words || []).map(term => `<span class="dictionary-synonym-chip" dir="ltr" lang="de">${term}</span>`).join("")}
+                    </div>
+                    ${group.meaning ? `<p class="dictionary-meaning-de mt-2" dir="ltr" lang="de">${group.meaning}</p>` : ""}
+                    ${group.ar ? `<p class="dictionary-meaning-ar mt-0.5" dir="rtl" lang="ar">${group.ar}</p>` : ""}
+                    ${(() => {
+                      const differences = group.differences || group.difference || group.distinctions;
+                      const differenceItems = Array.isArray(differences) ? differences : differences ? [differences] : [];
+                      return differenceItems.length ? `
+                        <div class="dictionary-synonym-differences">
+                          <span class="dictionary-difference-label">Unterschiede • الفروق</span>
+                          ${differenceItems.map(difference => `<p class="dictionary-difference-text">${typeof difference === "string" ? difference : [difference.word || difference.term || "", difference.de || difference.difference || difference.meaning || "", difference.ar || ""].filter(Boolean).join(" — ")}</p>`).join("")}
+                        </div>` : "";
+                    })()}
+                    ${(group.examples || []).map(example => `
+                      <div class="dictionary-meaning-example">
+                        <span class="dictionary-example-label">Beispiel • مثال</span>
+                        <p class="dictionary-example-de" dir="ltr" lang="de">${example.de || ""}</p>
+                        ${example.ar ? `<p class="dictionary-example-ar" dir="rtl" lang="ar">${example.ar}</p>` : ""}
+                      </div>
+                    `).join("")}
+                  </article>
+                `).join("")}
+              </div>
+            ` : ""}
+          </section>` : "";
+        const dictionarySynonymsHTML = "";
         const idx = bookData.findIndex((c) => c.id === ch.id);
         const prevCh = idx > 0 ? bookData[idx - 1] : null;
         const nextCh = idx < bookData.length - 1 ? bookData[idx + 1] : null;

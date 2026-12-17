@@ -40,7 +40,7 @@
           const exam = detail.toLowerCase();
           const quizChapter = !exam || exam === "all" ? "ALL"
             : /^model-[1-5]$/.test(exam) ? exam.replace("-", "_").toUpperCase()
-            : exam === "model-6" ? "MODEL_6"
+            : exam === "model-6" ? (parts[2] ? "MODEL_6:" + parts[2].split(",").join(",") : "MODEL_6")
             : exam;
           return { view: "quiz", chapter: null, chapterIndex: true, quizChapter };
         }
@@ -65,6 +65,7 @@
           const segment = exam === "ALL" ? "all"
             : /^MODEL_[1-5]$/.test(exam) ? exam.toLowerCase().replace("_", "-")
             : exam === "MODEL_6" ? "model-6"
+            : exam.startsWith("MODEL_6:") ? "model-6/" + encodeURIComponent(exam.slice("MODEL_6:".length))
             : exam.toLowerCase();
           return "#/exams/" + encodeURIComponent(segment);
         }
@@ -123,7 +124,9 @@
         currentChapterId = chapterExists(saved.chapter)
           ? saved.chapter
           : bookData[0]?.id || "k1";
-        const quizExists = (id) => id === "ALL" || /^MODEL_[1-6]$/.test(String(id || "")) || chapterExists(id);
+        const quizExists = (id) => id === "ALL" || /^MODEL_[1-6]$/.test(String(id || "")) ||
+          (String(id || "").startsWith("MODEL_6:") && String(id).slice(8).split(",").length >= 2 &&
+            String(id).slice(8).split(",").every(chapterExists)) || chapterExists(id);
         selectedQuizChapter = quizExists(saved.quizChapter) ? saved.quizChapter : currentChapterId;
         isChapterIndexView = saved.chapterIndex !== false;
 

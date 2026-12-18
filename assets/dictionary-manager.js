@@ -156,6 +156,33 @@
     return temp;
   }
 
+  function createWordMeta() {
+    return { chapterIds: [], isGeneral: false, meanings: [], examples: [], similarWords: [], partOfSpeech: "", notes: "" };
+  }
+
+  function collectWordMeta(meta, entry, bucketId) {
+    const links = Array.isArray(entry.chapterIds) ? entry.chapterIds : (bucketId === "general" ? [] : [bucketId]);
+    meta.chapterIds = Array.from(new Set([...meta.chapterIds, ...links]));
+    meta.isGeneral = !!(meta.isGeneral || entry.isGeneral || bucketId === "general");
+    if (!meta.partOfSpeech && entry.partOfSpeech) meta.partOfSpeech = clean(entry.partOfSpeech);
+    if (!meta.notes && entry.notes) meta.notes = clean(entry.notes);
+    (entry.meanings || []).forEach((meaning) => mergeMeaning(meta.meanings, meaning));
+    (entry.examples || []).forEach((example) => {
+      if (clean(example.de)) uniquePush(meta.examples, clone(example), (item) => norm(item.de) + "|" + norm(item.ar));
+    });
+    meta.similarWords = Array.from(new Set([...meta.similarWords, ...(entry.similarWords || []).map(clean).filter(Boolean)]));
+  }
+
+  function applyWordMeta(entry, meta) {
+    entry.chapterIds = [...meta.chapterIds];
+    entry.isGeneral = meta.isGeneral;
+    entry.meanings = clone(meta.meanings);
+    entry.examples = clone(meta.examples);
+    entry.similarWords = [...meta.similarWords];
+    if (meta.partOfSpeech) entry.partOfSpeech = meta.partOfSpeech;
+    if (meta.notes) entry.notes = meta.notes;
+  }
+
   function syncStoredWordLinks(target, words, chapterIds, isGeneral) {
     const keys = new Set((words || []).map((word) => norm(word.word)).filter(Boolean));
     const linksByWord = new Map();
@@ -164,16 +191,15 @@
       (data && data.words || []).forEach((entry) => {
         const key = norm(entry.word);
         if (!keys.has(key)) return;
-        const meta = linksByWord.get(key) || { chapterIds: [], isGeneral: false };
-        const links = Array.isArray(entry.chapterIds) ? entry.chapterIds : (bucket === "general" ? [] : [bucket]);
-        meta.chapterIds = Array.from(new Set([...meta.chapterIds, ...links]));
-        meta.isGeneral = !!(meta.isGeneral || entry.isGeneral || bucket === "general");
+        const meta = linksByWord.get(key) || createWordMeta();
+        collectWordMeta(meta, entry, bucket);
         linksByWord.set(key, meta);
       });
     });
     (words || []).forEach((word) => {
       const key = norm(word.word);
-      const meta = linksByWord.get(key) || { chapterIds: [], isGeneral: false };
+      const meta = linksByWord.get(key) || createWordMeta();
+      collectWordMeta(meta, word, "");
       meta.chapterIds = Array.from(new Set([...meta.chapterIds, ...chapterIds]));
       meta.isGeneral = !!(meta.isGeneral || isGeneral);
       linksByWord.set(key, meta);
@@ -182,9 +208,7 @@
       const data = target[bucket];
       (data && data.words || []).forEach((entry) => {
         const meta = linksByWord.get(norm(entry.word));
-        if (!meta) return;
-        entry.chapterIds = [...meta.chapterIds];
-        entry.isGeneral = meta.isGeneral;
+        if (meta) applyWordMeta(entry, meta);
       });
     });
   }
@@ -195,17 +219,13 @@
     chapters.forEach((chapter) => (chapter.words || []).forEach((entry) => {
       const key = norm(entry.word);
       if (!key) return;
-      const meta = linksByWord.get(key) || { chapterIds: [], isGeneral: false };
-      const links = Array.isArray(entry.chapterIds) ? entry.chapterIds : (chapter.id === "general" ? [] : [chapter.id]);
-      meta.chapterIds = Array.from(new Set([...meta.chapterIds, ...links]));
-      meta.isGeneral = !!(meta.isGeneral || entry.isGeneral || chapter.id === "general");
+      const meta = linksByWord.get(key) || createWordMeta();
+      collectWordMeta(meta, entry, chapter.id);
       linksByWord.set(key, meta);
     }));
     chapters.forEach((chapter) => (chapter.words || []).forEach((entry) => {
       const meta = linksByWord.get(norm(entry.word));
-      if (!meta) return;
-      entry.chapterIds = [...meta.chapterIds];
-      entry.isGeneral = meta.isGeneral;
+      if (meta) applyWordMeta(entry, meta);
     }));
   }
 
@@ -273,6 +293,7 @@
     });
     const chapter = (window.SPEKTRUM_DICTIONARY.chapters || []).find((item) => item.id === id);
     if (chapter) window.SPEKTRUM_DICTIONARY.chapters = window.SPEKTRUM_DICTIONARY.chapters.filter((item) => item.id !== id);
+    syncVisibleWordLinks();
   }
 
   window.SPEKTRUM_DICTIONARY.chapters = (window.SPEKTRUM_DICTIONARY.chapters || []).filter((chapter) => !deletedChapters.has(chapter.id));

@@ -1553,7 +1553,8 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             closeAddLessonModal();
             if (document.querySelector(".dictionary-page") && typeof window.openDictionaryPage === "function") window.openDictionaryPage();
             else renderMainViewport();
-            showToast("تم استيراد " + result.words + " كلمة و" + result.synonymGroups + " مجموعة مرادفات إلى " + result.chapterId + ".");
+            const destinations = [result.chapterIds.join("، "), result.isGeneral ? "القسم العام" : ""].filter(Boolean).join(" + ");
+            showToast("تم استيراد " + result.words + " كلمة و" + result.synonymGroups + " مجموعة مرادفات إلى " + destinations + ".");
           } catch (error) { showToast(error.message || "تعذر استيراد بيانات القاموس."); }
           return;
         }

@@ -1529,7 +1529,14 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
         if (type === "dictionary") {
           try {
-            const result = window.SPEKTRUM_DICTIONARY_MANAGER.importText(document.getElementById("dictionaryImportInput").value, targetChapterId);
+            const linkedSelect = document.getElementById("dictionaryLinkedChapters");
+            const chapterIds = linkedSelect ? Array.from(linkedSelect.selectedOptions).map((option) => option.value) : [targetChapterId];
+            const isGeneral = !!document.getElementById("dictionaryIsGeneral")?.checked;
+            const result = window.SPEKTRUM_DICTIONARY_MANAGER.importText(
+              document.getElementById("dictionaryImportInput").value,
+              targetChapterId,
+              { chapterIds, isGeneral }
+            );
             closeAddLessonModal();
             if (document.querySelector(".dictionary-page") && typeof window.openDictionaryPage === "function") window.openDictionaryPage();
             else renderMainViewport();

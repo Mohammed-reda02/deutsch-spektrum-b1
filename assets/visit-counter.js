@@ -313,15 +313,18 @@
 
         ch[prop].splice(idx, 1);
         if (type === "rule") {
-          (shortcutsBank[targetId] || []).forEach((shortcut) => {
-            const placement = shortcut.chapterPlacements && shortcut.chapterPlacements[targetId];
-            const match = typeof placement === "string" ? placement.match(/^rule:(\d+)$/) : null;
-            if (!match) return;
-            const ruleIndex = Number(match[1]);
-            if (ruleIndex === idx) shortcut.chapterPlacements[targetId] = "after_grammar";
-            else if (ruleIndex > idx) shortcut.chapterPlacements[targetId] = "rule:" + (ruleIndex - 1);
+          let placementsChanged = false;
+          Object.keys(shortcutsBank).forEach((bucket) => {
+            (shortcutsBank[bucket] || []).forEach((shortcut) => {
+              const placement = shortcut.chapterPlacements && shortcut.chapterPlacements[targetId];
+              const match = typeof placement === "string" ? placement.match(/^rule:(\d+)$/) : null;
+              if (!match) return;
+              const ruleIndex = Number(match[1]);
+              if (ruleIndex === idx) { shortcut.chapterPlacements[targetId] = "after_grammar"; placementsChanged = true; }
+              else if (ruleIndex > idx) { shortcut.chapterPlacements[targetId] = "rule:" + (ruleIndex - 1); placementsChanged = true; }
+            });
           });
-          if (Array.isArray(shortcutsBank[targetId])) saveShortcutsBank();
+          if (placementsChanged) saveShortcutsBank();
           ch.rules.forEach((r, i) => (r.num = i + 1));
         }
 
@@ -1946,12 +1949,18 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
           ch.rules = ch.rules || [];
           const insertionIndex = posValue === "END" ? ch.rules.length : posValue === "START" ? 0 : Math.max(0, Math.min(ch.rules.length, parseInt(posValue, 10) || 0));
-          (shortcutsBank[ch.id] || []).forEach((shortcut) => {
-            const placement = shortcut.chapterPlacements && shortcut.chapterPlacements[ch.id];
-            const match = typeof placement === "string" ? placement.match(/^rule:(\d+)$/) : null;
-            if (match && Number(match[1]) >= insertionIndex) shortcut.chapterPlacements[ch.id] = "rule:" + (Number(match[1]) + rulesToAdd.length);
+          let placementsChanged = false;
+          Object.keys(shortcutsBank).forEach((bucket) => {
+            (shortcutsBank[bucket] || []).forEach((shortcut) => {
+              const placement = shortcut.chapterPlacements && shortcut.chapterPlacements[ch.id];
+              const match = typeof placement === "string" ? placement.match(/^rule:(\d+)$/) : null;
+              if (match && Number(match[1]) >= insertionIndex) {
+                shortcut.chapterPlacements[ch.id] = "rule:" + (Number(match[1]) + rulesToAdd.length);
+                placementsChanged = true;
+              }
+            });
           });
-          if (Array.isArray(shortcutsBank[ch.id])) saveShortcutsBank();
+          if (placementsChanged) saveShortcutsBank();
           rulesToAdd.forEach((rItem, i) => {
             insertAtPosition(
               ch.rules,

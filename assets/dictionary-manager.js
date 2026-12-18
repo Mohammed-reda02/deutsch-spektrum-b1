@@ -156,6 +156,59 @@
     return temp;
   }
 
+  function syncStoredWordLinks(target, words, chapterIds, isGeneral) {
+    const keys = new Set((words || []).map((word) => norm(word.word)).filter(Boolean));
+    const linksByWord = new Map();
+    Object.keys(target).forEach((bucket) => {
+      const data = target[bucket];
+      (data && data.words || []).forEach((entry) => {
+        const key = norm(entry.word);
+        if (!keys.has(key)) return;
+        const meta = linksByWord.get(key) || { chapterIds: [], isGeneral: false };
+        const links = Array.isArray(entry.chapterIds) ? entry.chapterIds : (bucket === "general" ? [] : [bucket]);
+        meta.chapterIds = Array.from(new Set([...meta.chapterIds, ...links]));
+        meta.isGeneral = !!(meta.isGeneral || entry.isGeneral || bucket === "general");
+        linksByWord.set(key, meta);
+      });
+    });
+    (words || []).forEach((word) => {
+      const key = norm(word.word);
+      const meta = linksByWord.get(key) || { chapterIds: [], isGeneral: false };
+      meta.chapterIds = Array.from(new Set([...meta.chapterIds, ...chapterIds]));
+      meta.isGeneral = !!(meta.isGeneral || isGeneral);
+      linksByWord.set(key, meta);
+    });
+    Object.keys(target).forEach((bucket) => {
+      const data = target[bucket];
+      (data && data.words || []).forEach((entry) => {
+        const meta = linksByWord.get(norm(entry.word));
+        if (!meta) return;
+        entry.chapterIds = [...meta.chapterIds];
+        entry.isGeneral = meta.isGeneral;
+      });
+    });
+  }
+
+  function syncVisibleWordLinks() {
+    const chapters = window.SPEKTRUM_DICTIONARY.chapters || [];
+    const linksByWord = new Map();
+    chapters.forEach((chapter) => (chapter.words || []).forEach((entry) => {
+      const key = norm(entry.word);
+      if (!key) return;
+      const meta = linksByWord.get(key) || { chapterIds: [], isGeneral: false };
+      const links = Array.isArray(entry.chapterIds) ? entry.chapterIds : (chapter.id === "general" ? [] : [chapter.id]);
+      meta.chapterIds = Array.from(new Set([...meta.chapterIds, ...links]));
+      meta.isGeneral = !!(meta.isGeneral || entry.isGeneral || chapter.id === "general");
+      linksByWord.set(key, meta);
+    }));
+    chapters.forEach((chapter) => (chapter.words || []).forEach((entry) => {
+      const meta = linksByWord.get(norm(entry.word));
+      if (!meta) return;
+      entry.chapterIds = [...meta.chapterIds];
+      entry.isGeneral = meta.isGeneral;
+    }));
+  }
+
   function save(parsed) {
     const ids = Array.from(new Set([...parsed.chapterIds, ...(parsed.isGeneral ? ["general"] : [])]));
     if (!ids.length) ids.push("general");
@@ -164,11 +217,13 @@
       const staged = next[id] ? clone(next[id]) : { words: [], synonymGroups: [] };
       next[id] = mergeStored(staged, parsed.dictionary, parsed.chapterIds, parsed.isGeneral);
     });
+    syncStoredWordLinks(next, parsed.dictionary.words, parsed.chapterIds, parsed.isGeneral);
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(next)); }
     catch (_) { throw Error("مساحة التخزين المحلية ممتلئة أو غير متاحة؛ لم يتم الحفظ."); }
     Object.keys(store).forEach((key) => delete store[key]);
     Object.assign(store, next);
-    ids.forEach((id) => mergeData(id, next[id]));
+    Object.keys(next).forEach((id) => mergeData(id, next[id]));
+    syncVisibleWordLinks();
   }
 
   function importText(raw, fallback, options) {
@@ -222,5 +277,6 @@
 
   window.SPEKTRUM_DICTIONARY.chapters = (window.SPEKTRUM_DICTIONARY.chapters || []).filter((chapter) => !deletedChapters.has(chapter.id));
   Object.keys(store).forEach((id) => mergeData(id, store[id] || {}));
+  syncVisibleWordLinks();
   window.SPEKTRUM_DICTIONARY_MANAGER = { parse, importText, importLesson, removeChapter };
 })();

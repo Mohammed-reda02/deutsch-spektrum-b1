@@ -2122,6 +2122,13 @@ function normalizeMixedDirectionSubtree(root) {
               )
               .join("");
 
+            const ruleShortcuts = (shortcutsBank[ch.id] || []).filter((item) => item.chapterPlacements && item.chapterPlacements[ch.id] === "rule:" + rIdx);
+            const ruleShortcutsHTML = ruleShortcuts.map((item) => `
+              <div class="print-keep-together rule-shortcut-card p-4 rounded-xl bg-purple-50 dark:bg-purple-950/30 border border-purple-300/50 dark:border-purple-800/50 space-y-2">
+                <div class="font-extrabold text-purple-800 dark:text-purple-300">${escapeA2Html(item.title || "Shortcut")}</div>
+                ${renderShortcutRichContent(item)}
+              </div>
+            `).join("");
             return `
           <section class="grammar-rule-card book-page print-keep-together rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
             <div class="grammar-rule-heading flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
@@ -2260,10 +2267,21 @@ function normalizeMixedDirectionSubtree(root) {
               </h4>
               ${examplesHTML}
             </div>
+            ${ruleShortcutsHTML}
           </section>
         `;
           })
           .join("");
+
+        const afterGrammarShortcuts = (shortcutsBank[ch.id] || []).filter((item) =>
+          !item.chapterPlacements || !item.chapterPlacements[ch.id] || item.chapterPlacements[ch.id] === "after_grammar"
+        );
+        const afterGrammarShortcutsHTML = afterGrammarShortcuts.map((item) => `
+          <div class="book-page print-keep-together rounded-2xl p-4 border border-purple-200/70 dark:border-slate-700 bg-purple-50/50 dark:bg-purple-950/20 space-y-2">
+            <div class="font-extrabold text-purple-800 dark:text-purple-300">${escapeA2Html(item.title || "Shortcut")}</div>
+            ${renderShortcutRichContent(item)}
+          </div>
+        `).join("");
 
         const dialoguesHTML =
           ch.dialogues && ch.dialogues.length > 0
@@ -2445,6 +2463,7 @@ function normalizeMixedDirectionSubtree(root) {
           </div>
 
           <div class="space-y-2">${rulesHTML}</div>
+          ${afterGrammarShortcutsHTML}
           ${dictionaryHTML}
           ${dictionarySynonymsHTML}
           ${dialoguesHTML}

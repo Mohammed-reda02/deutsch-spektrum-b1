@@ -1044,8 +1044,20 @@
         editingContentTarget = { type: type, chapterId: chapterId, index: index };
         document.getElementById("addContentType").value = type;
         refreshAddTargetSelectForType();
-        document.getElementById("addTargetChapterSelect").value = chapterId;
+        document.getElementById("addTargetChapterSelect").value = bookData.some((item) => item.id === chapterId) ? chapterId : ((item.chapterIds || [])[0] || (bookData[0] && bookData[0].id) || "");
         toggleAddContentType();
+        if (type === "shortcut") {
+          const linkedSelect = document.getElementById("shortcutLinkedChapters");
+          const linkedIds = Array.isArray(item.chapterIds) ? item.chapterIds : (chapterId === "general" ? [] : [chapterId]);
+          if (linkedSelect) Array.from(linkedSelect.options).forEach((option) => { option.selected = linkedIds.includes(option.value); });
+          const generalToggle = document.getElementById("shortcutIsGeneral");
+          if (generalToggle) generalToggle.checked = !!item.isGeneral || chapterId === "general";
+          renderShortcutGrammarPlacementControls();
+          linkedIds.forEach((linkedId) => {
+            const placement = document.getElementById("shortcutPlacement_" + linkedId);
+            if (placement) placement.value = (item.chapterPlacements || {})[linkedId] || "after_grammar";
+          });
+        }
         const rawId = { rule: "rawRuleJsonText", structure: "rawStructureJsonText", dialogue: "rawDialogueJsonText", shortcut: "rawShortcutJsonText" }[type];
         const originalJson = JSON.stringify(item, null, 2);
         document.getElementById(rawId).value = originalJson;
@@ -1703,7 +1715,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
         if (editingContentTarget) {
           const target = editingContentTarget;
-          if (target.type !== type || target.chapterId !== targetChapterId) return showToast("نوع المحتوى أو الدرس المستهدف غير مطابق.");
+          if (target.type !== type || (type !== "shortcut" && target.chapterId !== targetChapterId)) return showToast("نوع المحتوى أو الدرس المستهدف غير مطابق.");
           const rawId = { rule: "rawRuleJsonText", structure: "rawStructureJsonText", dialogue: "rawDialogueJsonText", shortcut: "rawShortcutJsonText" }[type];
           let updatedItem;
           const rawValue = document.getElementById(rawId).value.trim();
@@ -1754,24 +1766,31 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             const list = shortcutsBank[target.chapterId] || [];
             if (!list[target.index]) return showToast("الاختصار لم يعد موجوداً.");
             const previousShortcut = list[target.index];
-            if (previousShortcut._linkId) {
-              updatedItem = {
-                ...updatedItem,
-                _linkId: previousShortcut._linkId,
-                chapterIds: previousShortcut.chapterIds || [],
-                isGeneral: !!previousShortcut.isGeneral,
-                chapterPlacements: previousShortcut.chapterPlacements || {}
-              };
-              Object.keys(shortcutsBank).forEach((bucket) => {
-                if (!Array.isArray(shortcutsBank[bucket])) return;
-                shortcutsBank[bucket] = shortcutsBank[bucket].map((item) =>
-                  item._linkId === previousShortcut._linkId ? { ...updatedItem } : item
-                );
-              });
-            } else {
-              list[target.index] = updatedItem;
-              shortcutsBank[target.chapterId] = list;
+            const linkedSelect = document.getElementById("shortcutLinkedChapters");
+            const chapterIds = linkedSelect ? Array.from(linkedSelect.selectedOptions).map((option) => option.value).filter(Boolean) : (previousShortcut.chapterIds || []);
+            const isGeneral = !!document.getElementById("shortcutIsGeneral")?.checked;
+            if (!chapterIds.length && !isGeneral) return showToast("اختر درسًا واحدًا على الأقل أو فعّل الإضافة للقسم العام.");
+            const chapterPlacements = {};
+            chapterIds.forEach((chapterId) => {
+              const placement = document.getElementById("shortcutPlacement_" + chapterId);
+              chapterPlacements[chapterId] = placement ? placement.value : ((previousShortcut.chapterPlacements || {})[chapterId] || "after_grammar");
+            });
+            const linkId = previousShortcut._linkId || ("sc_edit_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 7));
+            updatedItem = { ...updatedItem, _linkId: linkId, chapterIds, isGeneral, chapterPlacements };
+            Object.keys(shortcutsBank).forEach((bucket) => {
+              if (!Array.isArray(shortcutsBank[bucket])) return;
+              shortcutsBank[bucket] = shortcutsBank[bucket].filter((item, index) =>
+                previousShortcut._linkId ? item._linkId !== previousShortcut._linkId : !(bucket === target.chapterId && index === target.index)
+              );
+            });
+            if (isGeneral) {
+              if (!Array.isArray(shortcutsBank.general)) shortcutsBank.general = [];
+              shortcutsBank.general.push({ ...updatedItem });
             }
+            chapterIds.forEach((chapterId) => {
+              if (!Array.isArray(shortcutsBank[chapterId])) shortcutsBank[chapterId] = [];
+              shortcutsBank[chapterId].push({ ...updatedItem });
+            });
             saveShortcutsBank();
           } else {
             const targetChapter = bookData.find((item) => item.id === target.chapterId);

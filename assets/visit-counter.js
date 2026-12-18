@@ -1526,6 +1526,10 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           const selected = previous.size ? previous.has(chapter.id) : chapter.id === target;
           return '<option value="' + chapter.id + '"' + (selected ? " selected" : "") + '>' + (chapter.code || chapter.id) + " — " + (chapter.titleDe || "") + '</option>';
         }).join("");
+        if (target === "general" && !previous.size) {
+          const generalToggle = document.getElementById("shortcutIsGeneral");
+          if (generalToggle) generalToggle.checked = true;
+        }
         renderShortcutGrammarPlacementControls();
       }
 
@@ -1841,7 +1845,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           const chapterIds = chapterSelect
             ? Array.from(chapterSelect.selectedOptions).map((option) => option.value).filter(Boolean)
             : (targetChapterId ? [targetChapterId] : []);
-          const isGeneral = !!document.getElementById("shortcutIsGeneral")?.checked;
+          const isGeneral = !!document.getElementById("shortcutIsGeneral")?.checked || targetChapterId === "general";
           if (!chapterIds.length && !isGeneral) return showToast("اختر درسًا واحدًا على الأقل أو فعّل الإضافة للقسم العام.");
           const chapterPlacements = {};
           chapterIds.forEach((chapterId) => {

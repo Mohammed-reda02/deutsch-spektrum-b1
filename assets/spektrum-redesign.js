@@ -446,7 +446,16 @@
     const visibleChapters = (selectedChapterId === "all"
       ? chapters
       : chapters.filter((chapter) => String(chapter.id) === String(selectedChapterId)))
-      .map((chapter) => ({ ...chapter, words: [...(chapter.words || [])] }));
+      .map((chapter) => ({
+        ...chapter,
+        words: (chapter.words || []).map((entry) => ({
+          ...entry,
+          meanings: (entry.meanings || []).map((meaning) => ({ ...meaning, examples: Array.isArray(meaning.examples) ? meaning.examples.map((example) => ({ ...example })) : meaning.examples })),
+          examples: Array.isArray(entry.examples) ? entry.examples.map((example) => ({ ...example })) : entry.examples,
+          chapterIds: Array.isArray(entry.chapterIds) ? [...entry.chapterIds] : entry.chapterIds,
+          similarWords: Array.isArray(entry.similarWords) ? [...entry.similarWords] : entry.similarWords
+        }))
+      }));
     if (selectedChapterId === "all") {
       const seenWords = new Map();
       visibleChapters.forEach((chapter) => {
@@ -461,6 +470,32 @@
           const first = seenWords.get(key);
           first.chapterIds = Array.from(new Set([...(first.chapterIds || []), ...(entry.chapterIds || []), chapter.id]));
           first.isGeneral = !!(first.isGeneral || entry.isGeneral);
+          const meaningKey = (item) => String(item.de || "").trim().toLocaleLowerCase("de") + "|" + String(item.ar || "").trim();
+          (entry.meanings || []).forEach((meaning) => {
+            const key = meaningKey(meaning);
+            const existingMeaning = (first.meanings || []).find((item) => meaningKey(item) === key);
+            if (!existingMeaning) {
+              first.meanings.push({ ...meaning });
+              return;
+            }
+            const examples = [];
+            const collect = (item) => {
+              if (item.exampleDe || item.exampleAr) examples.push({ de: item.exampleDe || "", ar: item.exampleAr || "" });
+              if (item.example && (item.example.de || item.example.ar)) examples.push(item.example);
+              if (Array.isArray(item.examples)) examples.push(...item.examples);
+            };
+            collect(existingMeaning);
+            collect(meaning);
+            const mergedExamples = [];
+            examples.forEach((example) => {
+              const exampleKey = String(example.de || "").trim().toLocaleLowerCase("de") + "|" + String(example.ar || "").trim();
+              if (!mergedExamples.some((item) => String(item.de || "").trim().toLocaleLowerCase("de") + "|" + String(item.ar || "").trim() === exampleKey)) mergedExamples.push({ de: example.de || "", ar: example.ar || "" });
+            });
+            delete existingMeaning.exampleDe;
+            delete existingMeaning.exampleAr;
+            delete existingMeaning.example;
+            if (mergedExamples.length) existingMeaning.examples = mergedExamples;
+          });
           const mergeUnique = (target, incoming, keyOf) => {
             const result = Array.isArray(target) ? target : [];
             (incoming || []).forEach((item) => {
@@ -469,7 +504,6 @@
             });
             return result;
           };
-          first.meanings = mergeUnique(first.meanings, entry.meanings, (item) => String(item.de || "").trim().toLocaleLowerCase("de") + "|" + String(item.ar || "").trim());
           first.examples = mergeUnique(first.examples, entry.examples, (item) => String(item.de || "").trim().toLocaleLowerCase("de") + "|" + String(item.ar || "").trim());
           first.similarWords = Array.from(new Set([...(first.similarWords || []), ...(entry.similarWords || [])]));
           return false;

@@ -1724,20 +1724,30 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             return;
           }
 
-          const bucketKey = targetChapterId || "general";
-          if (!Array.isArray(shortcutsBank[bucketKey]))
-            shortcutsBank[bucketKey] = [];
-
+          const chapterSelect = document.getElementById("shortcutLinkedChapters");
+          const chapterIds = chapterSelect
+            ? Array.from(chapterSelect.selectedOptions).map((option) => option.value).filter(Boolean)
+            : (targetChapterId ? [targetChapterId] : []);
+          const isGeneral = !!document.getElementById("shortcutIsGeneral")?.checked;
+          if (!chapterIds.length && !isGeneral) return showToast("اختر درسًا واحدًا على الأقل أو فعّل الإضافة للقسم العام.");
+          const chapterPlacements = {};
+          chapterIds.forEach((chapterId) => {
+            const placement = document.getElementById("shortcutPlacement_" + chapterId);
+            chapterPlacements[chapterId] = placement ? placement.value : "after_grammar";
+          });
+          const linkIds = [];
           shortcutsToAdd.forEach((scItem, i) => {
-            insertAtPosition(
-              shortcutsBank[bucketKey],
-              scItem,
-              posValue === "END"
-                ? "END"
-                : posValue === "START"
-                  ? String(i)
-                  : String(parseInt(posValue, 10) + i),
-            );
+            const linkId = "sc_" + Date.now().toString(36) + "_" + i + "_" + Math.random().toString(36).slice(2, 7);
+            linkIds.push(linkId);
+            const linkedItem = { ...scItem, _linkId: linkId, isGeneral, chapterIds, chapterPlacements };
+            if (isGeneral) {
+              if (!Array.isArray(shortcutsBank.general)) shortcutsBank.general = [];
+              insertAtPosition(shortcutsBank.general, linkedItem, posValue === "END" ? "END" : posValue === "START" ? String(i) : String(parseInt(posValue, 10) + i));
+            }
+            chapterIds.forEach((chapterId) => {
+              if (!Array.isArray(shortcutsBank[chapterId])) shortcutsBank[chapterId] = [];
+              insertAtPosition(shortcutsBank[chapterId], linkedItem, "END");
+            });
           });
 
           saveShortcutsBank();

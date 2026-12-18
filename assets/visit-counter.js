@@ -1754,6 +1754,13 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             if (!list[target.index]) return showToast("الاختصار لم يعد موجوداً.");
             const previousShortcut = list[target.index];
             if (previousShortcut._linkId) {
+              updatedItem = {
+                ...updatedItem,
+                _linkId: previousShortcut._linkId,
+                chapterIds: previousShortcut.chapterIds || [],
+                isGeneral: !!previousShortcut.isGeneral,
+                chapterPlacements: previousShortcut.chapterPlacements || {}
+              };
               Object.keys(shortcutsBank).forEach((bucket) => {
                 if (!Array.isArray(shortcutsBank[bucket])) return;
                 shortcutsBank[bucket] = shortcutsBank[bucket].map((item) =>

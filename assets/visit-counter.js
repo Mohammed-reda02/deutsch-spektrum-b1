@@ -1440,6 +1440,17 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         showToast("اتضافت للمعاينة مع الحفاظ على الكلمات السابقة؛ اضغط حفظ بعد المراجعة.");
       }
 
+      function refreshDictionaryChapterOptions() {
+        const select = document.getElementById("dictionaryLinkedChapters");
+        if (!select) return;
+        const previous = new Set(Array.from(select.selectedOptions).map((option) => option.value));
+        const target = document.getElementById("addTargetChapterSelect")?.value || "";
+        select.innerHTML = bookData.map((chapter) => {
+          const selected = previous.size ? previous.has(chapter.id) : chapter.id === target;
+          return '<option value="' + chapter.id + '"' + (selected ? " selected" : "") + '>' + (chapter.code || chapter.id) + " — " + (chapter.titleDe || "") + '</option>';
+        }).join("");
+      }
+
       function toggleAddContentType() {
         const type = document.getElementById("addContentType").value;
         const targetWrap = document.getElementById("addTargetChapterWrap");

@@ -1465,10 +1465,10 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         showToast("اتضافت للمعاينة مع الحفاظ على الكلمات السابقة؛ اضغط حفظ بعد المراجعة.");
       }
 
-      function refreshDictionaryChapterOptions() {
+      function refreshDictionaryChapterOptions(resetSelection) {
         const select = document.getElementById("dictionaryLinkedChapters");
         if (!select) return;
-        const previous = new Set(Array.from(select.selectedOptions).map((option) => option.value));
+        const previous = resetSelection ? new Set() : new Set(Array.from(select.selectedOptions).map((option) => option.value));
         const target = document.getElementById("addTargetChapterSelect")?.value || "";
         select.innerHTML = bookData.map((chapter) => {
           const selected = previous.size ? previous.has(chapter.id) : chapter.id === target;
@@ -1517,10 +1517,10 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         }
       }
 
-      function refreshShortcutChapterOptions() {
+      function refreshShortcutChapterOptions(resetSelection) {
         const select = document.getElementById("shortcutLinkedChapters");
         if (!select) return;
-        const previous = new Set(Array.from(select.selectedOptions).map((option) => option.value));
+        const previous = resetSelection ? new Set() : new Set(Array.from(select.selectedOptions).map((option) => option.value));
         const target = document.getElementById("addTargetChapterSelect")?.value || "";
         select.innerHTML = bookData.map((chapter) => {
           const selected = previous.size ? previous.has(chapter.id) : chapter.id === target;

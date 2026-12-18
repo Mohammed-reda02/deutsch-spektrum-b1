@@ -2841,8 +2841,15 @@ function normalizeMixedDirectionSubtree(root) {
           return;
         }
         armedShortcutDel = null;
-        if (!shortcutsBank[bucket]) return;
-        shortcutsBank[bucket].splice(idx, 1);
+        if (!shortcutsBank[bucket] || !shortcutsBank[bucket][idx]) return;
+        const selectedShortcut = shortcutsBank[bucket][idx];
+        if (selectedShortcut._linkId) {
+          Object.keys(shortcutsBank).forEach((key) => {
+            if (Array.isArray(shortcutsBank[key])) shortcutsBank[key] = shortcutsBank[key].filter((item) => item._linkId !== selectedShortcut._linkId);
+          });
+        } else {
+          shortcutsBank[bucket].splice(idx, 1);
+        }
         saveShortcutsBank();
         renderShortcutsView();
         showToast("Lerntipp gelöscht.");
@@ -3002,7 +3009,7 @@ function normalizeMixedDirectionSubtree(root) {
                   `
                       : ""
                   }
-                  ${isEditMode && (isGeneral || sc.deletable) ? `<button onclick="deleteShortcutItem('${targetBucket}', ${targetIdx}, this)" class="text-slate-400 hover:text-red-600 text-xs px-1.5" title="Löschen"><i class="fa-solid fa-trash-can"></i></button>` : ""}
+
                 </div>
               </div>
               ${renderShortcutRichContent(sc)}

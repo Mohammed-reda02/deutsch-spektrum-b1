@@ -1087,6 +1087,14 @@
       function openAddLessonModal() {
         editingContentTarget = null;
         setContentModalMode(false);
+        ["dictionaryIsGeneral", "shortcutIsGeneral"].forEach((id) => {
+          const checkbox = document.getElementById(id);
+          if (checkbox) checkbox.checked = false;
+        });
+        ["dictionaryLinkedChapters", "shortcutLinkedChapters"].forEach((id) => {
+          const select = document.getElementById(id);
+          if (select) Array.from(select.options).forEach((option) => { option.selected = false; });
+        });
         document.getElementById("addContentType").value = "chapter";
         refreshAddTargetSelectForType();
         toggleAddContentType();

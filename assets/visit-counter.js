@@ -335,6 +335,7 @@
         const targetId = sel ? sel.value : null;
         if (!targetId) return;
 
+        if (window.SPEKTRUM_DICTIONARY_MANAGER?.removeChapter) window.SPEKTRUM_DICTIONARY_MANAGER.removeChapter(targetId);
         bookData = bookData.filter((c) => c.id !== targetId);
         if (customChapterHTML && customChapterHTML[targetId]) {
           delete customChapterHTML[targetId];

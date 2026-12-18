@@ -288,7 +288,14 @@
 
         if (type === "shortcut") {
           if (!shortcutsBank[targetId] || !shortcutsBank[targetId][idx]) return;
-          shortcutsBank[targetId].splice(idx, 1);
+          const selectedShortcut = shortcutsBank[targetId][idx];
+          if (selectedShortcut._linkId) {
+            Object.keys(shortcutsBank).forEach((bucket) => {
+              if (Array.isArray(shortcutsBank[bucket])) shortcutsBank[bucket] = shortcutsBank[bucket].filter((item) => item._linkId !== selectedShortcut._linkId);
+            });
+          } else {
+            shortcutsBank[targetId].splice(idx, 1);
+          }
           saveShortcutsBank();
           closeDeleteChapterModal();
           renderMainViewport();
@@ -342,7 +349,16 @@
           delete quizBank[targetId];
           saveQuizBank();
         }
-        if (shortcutsBank && shortcutsBank[targetId]) {
+        if (shortcutsBank) {
+          Object.keys(shortcutsBank).forEach((bucket) => {
+            if (!Array.isArray(shortcutsBank[bucket])) return;
+            shortcutsBank[bucket] = shortcutsBank[bucket].filter((item) => {
+              if (!Array.isArray(item.chapterIds)) return bucket !== targetId;
+              item.chapterIds = item.chapterIds.filter((id) => id !== targetId);
+              if (item.chapterPlacements) delete item.chapterPlacements[targetId];
+              return item.chapterIds.length > 0 || !!item.isGeneral;
+            });
+          });
           delete shortcutsBank[targetId];
           saveShortcutsBank();
         }

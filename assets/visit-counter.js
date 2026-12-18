@@ -312,7 +312,18 @@
           return;
 
         ch[prop].splice(idx, 1);
-        if (type === "rule") ch.rules.forEach((r, i) => (r.num = i + 1));
+        if (type === "rule") {
+          (shortcutsBank[targetId] || []).forEach((shortcut) => {
+            const placement = shortcut.chapterPlacements && shortcut.chapterPlacements[targetId];
+            const match = typeof placement === "string" ? placement.match(/^rule:(\\d+)$/) : null;
+            if (!match) return;
+            const ruleIndex = Number(match[1]);
+            if (ruleIndex === idx) shortcut.chapterPlacements[targetId] = "after_grammar";
+            else if (ruleIndex > idx) shortcut.chapterPlacements[targetId] = "rule:" + (ruleIndex - 1);
+          });
+          if (Array.isArray(shortcutsBank[targetId])) saveShortcutsBank();
+          ch.rules.forEach((r, i) => (r.num = i + 1));
+        }
 
         if (customChapterHTML[ch.id]) {
           delete customChapterHTML[ch.id];
@@ -1934,6 +1945,13 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           }
 
           ch.rules = ch.rules || [];
+          const insertionIndex = posValue === "END" ? ch.rules.length : posValue === "START" ? 0 : Math.max(0, Math.min(ch.rules.length, parseInt(posValue, 10) || 0));
+          (shortcutsBank[ch.id] || []).forEach((shortcut) => {
+            const placement = shortcut.chapterPlacements && shortcut.chapterPlacements[ch.id];
+            const match = typeof placement === "string" ? placement.match(/^rule:(\\d+)$/) : null;
+            if (match && Number(match[1]) >= insertionIndex) shortcut.chapterPlacements[ch.id] = "rule:" + (Number(match[1]) + rulesToAdd.length);
+          });
+          if (Array.isArray(shortcutsBank[ch.id])) saveShortcutsBank();
           rulesToAdd.forEach((rItem, i) => {
             insertAtPosition(
               ch.rules,

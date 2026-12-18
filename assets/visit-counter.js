@@ -1851,13 +1851,14 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           document.getElementById("rawShortcutJsonText").value = "";
 
           closeAddLessonModal();
-          shortcutsTab = bucketKey === "general" ? "general" : "chapters";
+          shortcutsTab = isGeneral && !chapterIds.length ? "general" : "chapters";
           if (currentViewMode === "shortcuts") renderShortcutsView();
-          showToast(
-            bucketKey === "general"
-              ? `تمت إضافة ${shortcutsToAdd.length} نصيحة عامة بنجاح!`
-              : `تمت إضافة ${shortcutsToAdd.length} نصيحة إلى ${bucketKey.toUpperCase()} بنجاح!`,
-          );
+          const linkedLabels = chapterIds.map((id) => {
+            const chapter = bookData.find((item) => item.id === id);
+            return chapter ? (chapter.code || id.toUpperCase()) : id.toUpperCase();
+          });
+          const destinationLabel = [linkedLabels.join("، "), isGeneral ? "القسم العام" : ""].filter(Boolean).join(" + ");
+          showToast(`تمت إضافة ${shortcutsToAdd.length} Shortcut إلى ${destinationLabel} بنجاح!`);
           return;
         }
 

@@ -133,7 +133,8 @@
   }
 
   function save(parsed) {
-    const ids = parsed.chapterIds.length ? parsed.chapterIds : ["general"];
+    const ids = Array.from(new Set([...parsed.chapterIds, ...(parsed.isGeneral ? ["general"] : [])]));
+    if (!ids.length) ids.push("general");
     const next = { ...store };
     ids.forEach((id) => {
       const staged = next[id] ? clone(next[id]) : { words: [], synonymGroups: [] };

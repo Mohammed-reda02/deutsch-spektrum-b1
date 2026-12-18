@@ -30,6 +30,30 @@
     if (!items.some((existing) => key(existing) === value)) items.push(item);
   }
 
+  function mergeMeaning(targetMeanings, incoming) {
+    const meaning = clone(incoming);
+    const key = norm(meaning.de) + "|" + norm(meaning.ar);
+    const existing = targetMeanings.find((item) => norm(item.de) + "|" + norm(item.ar) === key);
+    if (!existing) { targetMeanings.push(meaning); return; }
+    const examples = [];
+    const collect = (item) => {
+      if (item.exampleDe || item.exampleAr) examples.push({ de: clean(item.exampleDe), ar: clean(item.exampleAr) });
+      if (item.example && (item.example.de || item.example.ar)) examples.push({ de: clean(item.example.de), ar: clean(item.example.ar) });
+      (Array.isArray(item.examples) ? item.examples : []).forEach((example) => examples.push({ de: clean(example.de), ar: clean(example.ar) }));
+    };
+    collect(existing);
+    collect(meaning);
+    const merged = [];
+    examples.forEach((example) => {
+      if (!example.de && !example.ar) return;
+      uniquePush(merged, example, (item) => norm(item.de) + "|" + norm(item.ar));
+    });
+    delete existing.exampleDe;
+    delete existing.exampleAr;
+    delete existing.example;
+    if (merged.length) existing.examples = merged;
+  }
+
   function mergeData(id, data) {
     const chapter = ensureChapter(id);
     (data.words || []).forEach((incoming) => {
@@ -49,7 +73,7 @@
       if (!Array.isArray(entry.examples)) entry.examples = [];
       (incoming.meanings || []).forEach((meaning) => {
         const de = clean(meaning.de), ar = clean(meaning.ar);
-        if (de && ar) uniquePush(entry.meanings, clone(meaning), (item) => norm(item.de) + "|" + norm(item.ar));
+        if (de && ar) mergeMeaning(entry.meanings, meaning);
       });
       (incoming.examples || []).forEach((example) => {
         const de = clean(example.de), ar = clean(example.ar);
@@ -124,7 +148,7 @@
       if (word.notes && !entry.notes) entry.notes = word.notes;
       if (!Array.isArray(entry.meanings)) entry.meanings = [];
       if (!Array.isArray(entry.examples)) entry.examples = [];
-      (word.meanings || []).forEach((meaning) => uniquePush(entry.meanings, clone(meaning), (item) => norm(item.de) + "|" + norm(item.ar)));
+      (word.meanings || []).forEach((meaning) => mergeMeaning(entry.meanings, meaning));
       (word.examples || []).forEach((example) => { if (clean(example.de)) uniquePush(entry.examples, clone(example), (item) => norm(item.de) + "|" + norm(item.ar)); });
       if (Array.isArray(word.similarWords)) entry.similarWords = Array.from(new Set([...(entry.similarWords || []), ...word.similarWords]));
     });

@@ -922,7 +922,7 @@ Antwort: A"
               >
               <select
                 id="addTargetChapterSelect"
-                onchange="refreshAddPositionOptions()"
+                onchange="refreshAddPositionOptions(); if (document.getElementById('addContentType').value === 'shortcut') refreshShortcutChapterOptions()"
                 class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-bold text-slate-800 dark:text-slate-100"
               >
                 <option value="k1">K1 – Kapitel 1: Hallo und guten Tag</option>

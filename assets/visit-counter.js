@@ -1460,7 +1460,35 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           targetWrap.classList.remove("hidden");
           posWrap.classList.remove("hidden");
           refreshAddTargetSelectForType();
+          if (type === "shortcut") refreshShortcutChapterOptions();
         }
+      }
+
+      function refreshShortcutChapterOptions() {
+        const select = document.getElementById("shortcutLinkedChapters");
+        if (!select) return;
+        const previous = new Set(Array.from(select.selectedOptions).map((option) => option.value));
+        const target = document.getElementById("addTargetChapterSelect")?.value || "";
+        select.innerHTML = bookData.map((chapter) => {
+          const selected = previous.size ? previous.has(chapter.id) : chapter.id === target;
+          return '<option value="' + chapter.id + '"' + (selected ? " selected" : "") + '>' + (chapter.code || chapter.id) + " — " + (chapter.titleDe || "") + '</option>';
+        }).join("");
+        renderShortcutGrammarPlacementControls();
+      }
+
+      function renderShortcutGrammarPlacementControls() {
+        const select = document.getElementById("shortcutLinkedChapters");
+        const wrap = document.getElementById("shortcutGrammarPlacementControls");
+        if (!select || !wrap) return;
+        const selectedIds = Array.from(select.selectedOptions).map((option) => option.value);
+        wrap.innerHTML = selectedIds.map((chapterId) => {
+          const chapter = bookData.find((item) => item.id === chapterId);
+          const rules = (chapter && chapter.rules) || [];
+          const options = ['<option value="after_grammar">بعد قسم Grammar مباشرةً</option>'].concat(
+            rules.map((rule, index) => '<option value="rule:' + index + '">نهاية القاعدة: ' + (rule.titleDe || rule.titleAr || ("Regel " + (index + 1))) + '</option>')
+          ).join("");
+          return '<label class="block rounded-lg border border-slate-200 dark:border-slate-700 p-2 text-xs"><span class="font-bold block mb-1">' + (chapter?.code || chapterId) + ' — موضع الظهور</span><select id="shortcutPlacement_' + chapterId + '" class="w-full p-2 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700">' + options + '</select></label>';
+        }).join("");
       }
 
       function submitAddContent() {

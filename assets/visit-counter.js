@@ -1397,12 +1397,16 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         const target = document.getElementById("addTargetChapterSelect").value;
         const preview = document.getElementById("dictionaryImportPreview");
         try {
-          const parsed = window.SPEKTRUM_DICTIONARY_MANAGER.parse(raw, target);
-          const chapter = (window.SPEKTRUM_DICTIONARY.chapters || []).find((item) => item.id === parsed.chapterId);
-          const existing = new Set((chapter?.words || []).map((item) => String(item.word || "").trim().toLocaleLowerCase("de")));
+          const linkedSelect = document.getElementById("dictionaryLinkedChapters");
+          const chapterIds = linkedSelect ? Array.from(linkedSelect.selectedOptions).map((option) => option.value) : [target];
+          const isGeneral = !!document.getElementById("dictionaryIsGeneral")?.checked;
+          const parsed = window.SPEKTRUM_DICTIONARY_MANAGER.parse(raw, target, { chapterIds, isGeneral });
+          const linkedChapters = (window.SPEKTRUM_DICTIONARY.chapters || []).filter((item) => parsed.chapterIds.includes(item.id));
+          const existing = new Set(linkedChapters.flatMap((chapter) => (chapter.words || []).map((item) => String(item.word || "").trim().toLocaleLowerCase("de"))));
           const duplicates = parsed.dictionary.words.filter((item) => existing.has(String(item.word || "").trim().toLocaleLowerCase("de"))).length;
+          const linkedLabel = parsed.chapterIds.length ? parsed.chapterIds.join("، ") : "بدون درس";
           preview.classList.remove("hidden");
-          preview.innerHTML = '<p class="font-extrabold text-emerald-700 dark:text-emerald-300">البيانات سليمة وجاهزة للاستيراد</p><p>Kapitel: <b dir="ltr">' + parsed.chapterId + '</b></p><p>كلمات: <b>' + parsed.dictionary.words.length + '</b> — مجموعات مرادفات: <b>' + parsed.dictionary.synonymGroups.length + '</b></p><p>كلمات موجودة مسبقًا: <b>' + duplicates + '</b> — سيتم دمج المعاني والأمثلة الجديدة دون تكرار.</p>';
+          preview.innerHTML = '<p class="font-extrabold text-emerald-700 dark:text-emerald-300">البيانات سليمة وجاهزة للاستيراد</p><p>الدروس: <b dir="ltr">' + linkedLabel + '</b>' + (parsed.isGeneral ? ' + القسم العام' : '') + '</p><p>كلمات: <b>' + parsed.dictionary.words.length + '</b> — مجموعات مرادفات: <b>' + parsed.dictionary.synonymGroups.length + '</b></p><p>كلمات موجودة مسبقًا: <b>' + duplicates + '</b> — سيتم دمج المعاني والأمثلة الجديدة دون تكرار.</p>';
           return true;
         } catch (error) {
           preview.classList.remove("hidden");

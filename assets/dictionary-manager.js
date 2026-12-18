@@ -1,21 +1,182 @@
 /* Local dictionary import and merge layer. No AI parsing or semantic inference. */
 (function () {
-"use strict";
-const configId=window.SITE_CONFIG&&window.SITE_CONFIG.ID?window.SITE_CONFIG.ID:"SPEKTRUM";
-const STORAGE_KEY=configId+"_DICTIONARY_ADDITIONS_V1";
-const clean=v=>String(v==null?"":v).trim();
-const norm=v=>clean(v).toLocaleLowerCase("de").replace(/\s+/g," ");
-const clone=v=>JSON.parse(JSON.stringify(v));
-const store=(()=>{try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||"{}")||{};}catch(_){return {};}})();
-function ensureChapter(id){const chapters=window.SPEKTRUM_DICTIONARY.chapters;let ch=chapters.find(x=>x.id===id);if(!ch){ch={id,words:[],synonymGroups:[]};chapters.push(ch);}if(!Array.isArray(ch.words))ch.words=[];if(!Array.isArray(ch.synonymGroups))ch.synonymGroups=[];return ch;}
-function uniquePush(arr,item,key){const k=key(item);if(!arr.some(x=>key(x)===k))arr.push(item);}
-function mergeData(id,data){const ch=ensureChapter(id);(data.words||[]).forEach(w=>{const word=clean(w.word);if(!word)return;let entry=ch.words.find(x=>norm(x.word)===norm(word));if(!entry){entry={word,meanings:[],examples:[]};ch.words.push(entry);}if(w.partOfSpeech&&!entry.partOfSpeech)entry.partOfSpeech=clean(w.partOfSpeech);if(w.notes&&!entry.notes)entry.notes=clean(w.notes);if(!Array.isArray(entry.meanings))entry.meanings=[];if(!Array.isArray(entry.examples))entry.examples=[];(w.meanings||[]).forEach(m=>{const de=clean(m.de),ar=clean(m.ar);if(de&&ar)uniquePush(entry.meanings,{de,ar},x=>norm(x.de)+"|"+norm(x.ar));});(w.examples||[]).forEach(e=>{const de=clean(e.de),ar=clean(e.ar);if(de)uniquePush(entry.examples,{de,ar},x=>norm(x.de)+"|"+norm(x.ar));});});(data.synonymGroups||[]).forEach(g=>{const words=(g.words||[]).map(clean).filter(Boolean),meaning=clean(g.meaning),ar=clean(g.ar);if(words.length<2||!meaning||!ar)return;uniquePush(ch.synonymGroups,{words,meaning,ar,examples:g.examples||[]},x=>(x.words||[]).map(norm).sort().join("|")+"|"+norm(x.meaning)+"|"+norm(x.ar));});}
-function parseText(raw){const lines=raw.split(/\r?\n/).map(x=>x.trim()).filter(Boolean),dictionary={words:[],synonymGroups:[]};let chapterId="",current=null;const pair=v=>{const i=v.indexOf("|");return i<0?[v.trim(),""]:[v.slice(0,i).trim(),v.slice(i+1).trim()];};lines.forEach(line=>{const i=line.indexOf(":");if(i<0)return;const key=line.slice(0,i).trim().toUpperCase(),value=line.slice(i+1).trim();if(key==="CHAPTER"){chapterId=value.toLowerCase();return;}if(key==="WORD"){current={word:value,meanings:[],examples:[]};dictionary.words.push(current);return;}if(key==="SYNONYM"){const p=value.split("|").map(x=>x.trim());dictionary.synonymGroups.push({words:(p[0]||"").split(",").map(x=>x.trim()).filter(Boolean),meaning:p[1]||"",ar:p[2]||""});current=null;return;}if(key==="POS"&&current)current.partOfSpeech=value;if(key==="MEANING"&&current){const [de,ar]=pair(value);current.meanings.push({de,ar});}if(key==="EXAMPLE"&&current){const [de,ar]=pair(value);current.examples.push({de,ar});}});return {chapterId,dictionary};}
-function parse(raw,fallback){const input=clean(raw).replace(/^\x60{3}(?:json|txt|text)?\s*/i,"").replace(/\s*\x60{3}$/,"").trim();if(!input)throw Error("أدخل بيانات القاموس أولاً.");let payload=input[0]==="{"||input[0]==="["?JSON.parse(input):parseText(input);if(Array.isArray(payload))payload={dictionary:{words:payload}};const chapterId=clean(payload.chapterId||payload.chapter||fallback).toLowerCase(),dictionary=payload.dictionary||payload;if(!chapterId)throw Error("حدد Kapitel المستهدف أو أضف chapterId داخل الملف.");if(!Array.isArray(dictionary.words)&&!Array.isArray(dictionary.synonymGroups))throw Error("الملف لازم يحتوي dictionary.words أو dictionary.synonymGroups.");const words=Array.isArray(dictionary.words)?dictionary.words:[],groups=Array.isArray(dictionary.synonymGroups)?dictionary.synonymGroups:[];words.forEach((w,i)=>{if(!clean(w.word))throw Error("الكلمة رقم "+(i+1)+" بدون word.");if(!Array.isArray(w.meanings)||!w.meanings.length)throw Error("الكلمة "+w.word+" لازم تحتوي معنى واحد على الأقل.");w.meanings.forEach(m=>{if(!clean(m.de)||!clean(m.ar))throw Error("كل معنى يحتاج de و ar: "+w.word);});(w.examples||[]).forEach(e=>{if(!clean(e.de))throw Error("كل مثال يحتاج نصًا ألمانيًا: "+w.word);});});groups.forEach(g=>{if(!Array.isArray(g.words)||g.words.length<2||!clean(g.meaning)||!clean(g.ar))throw Error("كل synonymGroup يحتاج كلمتين ومعنى ألماني وعربي.");});return {chapterId,dictionary:{words,synonymGroups:groups}};}
-function mergeInto(target,data){const original=window.SPEKTRUM_DICTIONARY;window.SPEKTRUM_DICTIONARY={level:original.level,chapters:[{id:"_temporary",words:target.words,synonymGroups:target.synonymGroups}]};mergeData("_temporary",data);target.words=window.SPEKTRUM_DICTIONARY.chapters[0].words;target.synonymGroups=window.SPEKTRUM_DICTIONARY.chapters[0].synonymGroups;window.SPEKTRUM_DICTIONARY=original;}
-function save(id,data){const staged=store[id]?clone(store[id]):{words:[],synonymGroups:[]};mergeInto(staged,data);const next={...store,[id]:staged};try{localStorage.setItem(STORAGE_KEY,JSON.stringify(next));}catch(_){throw Error("مساحة التخزين المحلية ممتلئة أو غير متاحة؛ لم يتم الحفظ.");}store[id]=staged;mergeData(id,data);}
-function importText(raw,fallback){const parsed=parse(raw,fallback);save(parsed.chapterId,parsed.dictionary);return {chapterId:parsed.chapterId,words:parsed.dictionary.words.length,synonymGroups:parsed.dictionary.synonymGroups.length};}
-function importLesson(id,dictionary){if(!dictionary||(!Array.isArray(dictionary.words)&&!Array.isArray(dictionary.synonymGroups)))return 0;const parsed=parse(JSON.stringify({chapterId:id,dictionary}),id);save(parsed.chapterId,parsed.dictionary);return parsed.dictionary.words.length+parsed.dictionary.synonymGroups.length;}
-Object.keys(store).forEach(id=>mergeData(id,store[id]||{}));
-window.SPEKTRUM_DICTIONARY_MANAGER={parse,importText,importLesson};
+  "use strict";
+  const configId = window.SITE_CONFIG && window.SITE_CONFIG.ID ? window.SITE_CONFIG.ID : "SPEKTRUM";
+  const STORAGE_KEY = configId + "_DICTIONARY_ADDITIONS_V1";
+  const DELETED_KEY = configId + "_DICTIONARY_DELETED_CHAPTERS";
+  const clean = (value) => String(value == null ? "" : value).trim();
+  const norm = (value) => clean(value).toLocaleLowerCase("de").replace(/\s+/g, " ");
+  const clone = (value) => JSON.parse(JSON.stringify(value));
+  const store = (() => { try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}") || {}; } catch (_) { return {}; } })();
+  const deletedChapters = (() => { try { return new Set(JSON.parse(localStorage.getItem(DELETED_KEY) || "[]")); } catch (_) { return new Set(); } })();
+
+  function ensureChapter(id) {
+    const chapters = window.SPEKTRUM_DICTIONARY.chapters;
+    let chapter = chapters.find((item) => item.id === id);
+    if (!chapter) {
+      chapter = { id, title: id === "general" ? "كلمات عامة" : id.toUpperCase(), words: [], synonymGroups: [] };
+      chapters.push(chapter);
+    }
+    if (!Array.isArray(chapter.words)) chapter.words = [];
+    if (!Array.isArray(chapter.synonymGroups)) chapter.synonymGroups = [];
+    deletedChapters.delete(id);
+    return chapter;
+  }
+
+  function uniquePush(items, item, key) {
+    const value = key(item);
+    if (!items.some((existing) => key(existing) === value)) items.push(item);
+  }
+
+  function mergeData(id, data) {
+    const chapter = ensureChapter(id);
+    (data.words || []).forEach((incoming) => {
+      const word = clean(incoming.word);
+      if (!word) return;
+      let entry = chapter.words.find((item) => norm(item.word) === norm(word));
+      if (!entry) {
+        entry = { word, meanings: [], examples: [], chapterIds: [], isGeneral: false };
+        chapter.words.push(entry);
+      }
+      const links = Array.isArray(incoming.chapterIds) ? incoming.chapterIds : (id === "general" ? [] : [id]);
+      entry.chapterIds = Array.from(new Set([...(entry.chapterIds || []), ...links]));
+      entry.isGeneral = !!(entry.isGeneral || incoming.isGeneral || id === "general");
+      if (incoming.partOfSpeech && !entry.partOfSpeech) entry.partOfSpeech = clean(incoming.partOfSpeech);
+      if (incoming.notes && !entry.notes) entry.notes = clean(incoming.notes);
+      if (!Array.isArray(entry.meanings)) entry.meanings = [];
+      if (!Array.isArray(entry.examples)) entry.examples = [];
+      (incoming.meanings || []).forEach((meaning) => {
+        const de = clean(meaning.de), ar = clean(meaning.ar);
+        if (de && ar) uniquePush(entry.meanings, clone(meaning), (item) => norm(item.de) + "|" + norm(item.ar));
+      });
+      (incoming.examples || []).forEach((example) => {
+        const de = clean(example.de), ar = clean(example.ar);
+        if (de) uniquePush(entry.examples, { de, ar }, (item) => norm(item.de) + "|" + norm(item.ar));
+      });
+      if (Array.isArray(incoming.similarWords)) {
+        entry.similarWords = Array.from(new Set([...(entry.similarWords || []), ...incoming.similarWords.map(clean).filter(Boolean)]));
+      }
+    });
+    (data.synonymGroups || []).forEach((group) => {
+      const words = (group.words || []).map(clean).filter(Boolean), meaning = clean(group.meaning), ar = clean(group.ar);
+      if (words.length < 2 || !meaning || !ar) return;
+      uniquePush(chapter.synonymGroups, clone(group), (item) => (item.words || []).map(norm).sort().join("|") + "|" + norm(item.meaning) + "|" + norm(item.ar));
+    });
+  }
+
+  function parseText(raw) {
+    const lines = raw.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
+    const dictionary = { words: [], synonymGroups: [] };
+    let chapterId = "", current = null;
+    const pair = (value) => { const index = value.indexOf("|"); return index < 0 ? [value.trim(), ""] : [value.slice(0, index).trim(), value.slice(index + 1).trim()]; };
+    lines.forEach((line) => {
+      const index = line.indexOf(":");
+      if (index < 0) return;
+      const key = line.slice(0, index).trim().toUpperCase(), value = line.slice(index + 1).trim();
+      if (key === "CHAPTER") { chapterId = value.toLowerCase(); return; }
+      if (key === "WORD") { current = { word: value, meanings: [], examples: [] }; dictionary.words.push(current); return; }
+      if (key === "SYNONYM") { const parts = value.split("|").map((item) => item.trim()); dictionary.synonymGroups.push({ words: (parts[0] || "").split(",").map((item) => item.trim()).filter(Boolean), meaning: parts[1] || "", ar: parts[2] || "" }); current = null; return; }
+      if (key === "POS" && current) current.partOfSpeech = value;
+      if (key === "MEANING" && current) { const [de, ar] = pair(value); current.meanings.push({ de, ar }); }
+      if (key === "EXAMPLE" && current) { const [de, ar] = pair(value); current.examples.push({ de, ar }); }
+    });
+    return { chapterId, dictionary };
+  }
+
+  function parse(raw, fallback, options) {
+    const input = clean(raw).replace(/^\x60{3}(?:json|txt|text)?\s*/i, "").replace(/\s*\x60{3}$/, "").trim();
+    if (!input) throw Error("أدخل بيانات القاموس أولاً.");
+    let payload = input[0] === "{" || input[0] === "[" ? JSON.parse(input) : parseText(input);
+    if (Array.isArray(payload)) payload = { dictionary: { words: payload } };
+    const dictionary = payload.dictionary || payload;
+    const chapterId = clean(payload.chapterId || payload.chapter || fallback).toLowerCase();
+    const requestedIds = options && Array.isArray(options.chapterIds) ? options.chapterIds : (Array.isArray(payload.chapterIds) ? payload.chapterIds : (chapterId ? [chapterId] : []));
+    const chapterIds = Array.from(new Set(requestedIds.map((id) => clean(id).toLowerCase()).filter(Boolean)));
+    const isGeneral = options && typeof options.isGeneral === "boolean" ? options.isGeneral : !!payload.isGeneral;
+    if (!chapterIds.length && !isGeneral) throw Error("اختر درسًا واحدًا على الأقل أو فعّل إضافة الكلمات للقسم العام.");
+    if (!Array.isArray(dictionary.words) && !Array.isArray(dictionary.synonymGroups)) throw Error("الملف لازم يحتوي dictionary.words أو dictionary.synonymGroups.");
+    const words = Array.isArray(dictionary.words) ? dictionary.words : [];
+    const synonymGroups = Array.isArray(dictionary.synonymGroups) ? dictionary.synonymGroups : [];
+    words.forEach((word, index) => {
+      if (!clean(word.word)) throw Error("الكلمة رقم " + (index + 1) + " بدون word.");
+      if (!Array.isArray(word.meanings) || !word.meanings.length) throw Error("الكلمة " + word.word + " لازم تحتوي معنى واحد على الأقل.");
+      word.meanings.forEach((meaning) => { if (!clean(meaning.de) || !clean(meaning.ar)) throw Error("كل معنى يحتاج de و ar: " + word.word); });
+      (word.examples || []).forEach((example) => { if (!clean(example.de)) throw Error("كل مثال يحتاج نصًا ألمانيًا: " + word.word); });
+    });
+    synonymGroups.forEach((group) => { if (!Array.isArray(group.words) || group.words.length < 2 || !clean(group.meaning) || !clean(group.ar)) throw Error("كل synonymGroup يحتاج كلمتين ومعنى ألماني وعربي."); });
+    return { chapterId: chapterIds[0] || "general", chapterIds, isGeneral, dictionary: { words, synonymGroups } };
+  }
+
+  function mergeStored(target, data, chapterIds, isGeneral) {
+    const incoming = {
+      words: (data.words || []).map((word) => ({ ...clone(word), chapterIds, isGeneral })),
+      synonymGroups: clone(data.synonymGroups || [])
+    };
+    const temp = { words: target.words || [], synonymGroups: target.synonymGroups || [] };
+    incoming.words.forEach((word) => {
+      let entry = temp.words.find((item) => norm(item.word) === norm(word.word));
+      if (!entry) { entry = { word: word.word, meanings: [], examples: [], chapterIds: [], isGeneral: false }; temp.words.push(entry); }
+      entry.chapterIds = Array.from(new Set([...(entry.chapterIds || []), ...chapterIds]));
+      entry.isGeneral = !!(entry.isGeneral || isGeneral);
+      if (word.partOfSpeech && !entry.partOfSpeech) entry.partOfSpeech = word.partOfSpeech;
+      if (word.notes && !entry.notes) entry.notes = word.notes;
+      if (!Array.isArray(entry.meanings)) entry.meanings = [];
+      if (!Array.isArray(entry.examples)) entry.examples = [];
+      (word.meanings || []).forEach((meaning) => uniquePush(entry.meanings, clone(meaning), (item) => norm(item.de) + "|" + norm(item.ar)));
+      (word.examples || []).forEach((example) => { if (clean(example.de)) uniquePush(entry.examples, clone(example), (item) => norm(item.de) + "|" + norm(item.ar)); });
+      if (Array.isArray(word.similarWords)) entry.similarWords = Array.from(new Set([...(entry.similarWords || []), ...word.similarWords]));
+    });
+    incoming.synonymGroups.forEach((group) => uniquePush(temp.synonymGroups, clone(group), (item) => (item.words || []).map(norm).sort().join("|") + "|" + norm(item.meaning) + "|" + norm(item.ar)));
+    return temp;
+  }
+
+  function save(parsed) {
+    const ids = parsed.chapterIds.length ? parsed.chapterIds : ["general"];
+    const next = { ...store };
+    ids.forEach((id) => {
+      const staged = next[id] ? clone(next[id]) : { words: [], synonymGroups: [] };
+      next[id] = mergeStored(staged, parsed.dictionary, parsed.chapterIds, parsed.isGeneral);
+    });
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(next)); }
+    catch (_) { throw Error("مساحة التخزين المحلية ممتلئة أو غير متاحة؛ لم يتم الحفظ."); }
+    Object.keys(store).forEach((key) => delete store[key]);
+    Object.assign(store, next);
+    ids.forEach((id) => mergeData(id, next[id]));
+  }
+
+  function importText(raw, fallback, options) {
+    const parsed = parse(raw, fallback, options);
+    save(parsed);
+    return { chapterId: parsed.chapterId, chapterIds: parsed.chapterIds, isGeneral: parsed.isGeneral, words: parsed.dictionary.words.length, synonymGroups: parsed.dictionary.synonymGroups.length };
+  }
+
+  function importLesson(id, dictionary) {
+    if (!dictionary || (!Array.isArray(dictionary.words) && !Array.isArray(dictionary.synonymGroups))) return 0;
+    const parsed = parse(JSON.stringify({ chapterId: id, dictionary }), id);
+    save(parsed);
+    return parsed.dictionary.words.length + parsed.dictionary.synonymGroups.length;
+  }
+
+  function removeChapter(id) {
+    Object.keys(store).forEach((bucket) => {
+      const data = store[bucket];
+      if (!data || !Array.isArray(data.words)) return;
+      data.words = data.words.filter((word) => {
+        word.chapterIds = (word.chapterIds || [bucket]).filter((chapterId) => chapterId !== id);
+        return word.chapterIds.length > 0 || !!word.isGeneral;
+      });
+    });
+    delete store[id];
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
+      deletedChapters.add(id);
+      localStorage.setItem(DELETED_KEY, JSON.stringify(Array.from(deletedChapters)));
+    } catch (_) {}
+    const chapter = (window.SPEKTRUM_DICTIONARY.chapters || []).find((item) => item.id === id);
+    if (chapter) window.SPEKTRUM_DICTIONARY.chapters = window.SPEKTRUM_DICTIONARY.chapters.filter((item) => item.id !== id);
+  }
+
+  window.SPEKTRUM_DICTIONARY.chapters = (window.SPEKTRUM_DICTIONARY.chapters || []).filter((chapter) => !deletedChapters.has(chapter.id));
+  Object.keys(store).forEach((id) => mergeData(id, store[id] || {}));
+  window.SPEKTRUM_DICTIONARY_MANAGER = { parse, importText, importLesson, removeChapter };
 })();

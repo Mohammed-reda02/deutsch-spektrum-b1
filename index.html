@@ -1386,6 +1386,11 @@ Antwort: A"
                 <button type="button" onclick="previewDictionaryImport()" class="px-3 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold">معاينة والتحقق</button>
               </div>
               <textarea id="dictionaryImportInput" rows="9" dir="ltr" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-mono text-xs" placeholder='{"schemaVersion":1,"type":"dictionary-import","chapterId":"k1","dictionary":{"words":[{"word":"aufnehmen","partOfSpeech":"Verb","meanings":[{"de":"...","ar":"..."}],"examples":[{"de":"...","ar":"..."}]}],"synonymGroups":[]}}'></textarea>
+              <label class="flex items-center gap-2 text-xs font-bold"><input id="dictionaryIsGeneral" type="checkbox" class="rounded" /> إضافة الكلمات للقسم العام أيضًا</label>
+              <div class="space-y-1">
+                <label for="dictionaryLinkedChapters" class="text-xs font-bold">ربط الكلمات بدروس (يمكن اختيار أكثر من درس)</label>
+                <select id="dictionaryLinkedChapters" multiple size="4" onchange="previewDictionaryImport()" class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs"></select>
+              </div>
               <div id="dictionaryImportPreview" class="hidden rounded-xl bg-slate-100 dark:bg-slate-900 p-3 text-xs" aria-live="polite"></div>
             </div>
             <div class="border-t border-slate-200 dark:border-slate-700 pt-3 space-y-2">

@@ -19,7 +19,9 @@
     }
     if (!Array.isArray(chapter.words)) chapter.words = [];
     if (!Array.isArray(chapter.synonymGroups)) chapter.synonymGroups = [];
-    deletedChapters.delete(id);
+    if (deletedChapters.delete(id)) {
+      try { localStorage.setItem(DELETED_KEY, JSON.stringify(Array.from(deletedChapters))); } catch (_) {}
+    }
     return chapter;
   }
 
@@ -172,6 +174,14 @@
       deletedChapters.add(id);
       localStorage.setItem(DELETED_KEY, JSON.stringify(Array.from(deletedChapters)));
     } catch (_) {}
+    (window.SPEKTRUM_DICTIONARY.chapters || []).forEach((chapter) => {
+      if (chapter.id === id || !Array.isArray(chapter.words)) return;
+      chapter.words = chapter.words.filter((word) => {
+        if (!Array.isArray(word.chapterIds)) return true;
+        word.chapterIds = word.chapterIds.filter((chapterId) => chapterId !== id);
+        return word.chapterIds.length > 0 || !!word.isGeneral;
+      });
+    });
     const chapter = (window.SPEKTRUM_DICTIONARY.chapters || []).find((item) => item.id === id);
     if (chapter) window.SPEKTRUM_DICTIONARY.chapters = window.SPEKTRUM_DICTIONARY.chapters.filter((item) => item.id !== id);
   }

@@ -453,7 +453,11 @@
         chapter.words = chapter.words.filter((entry) => {
           const key = String(entry.word || "").trim().toLocaleLowerCase("de").replace(/\s+/g, " ");
           if (!key) return true;
-          if (!seenWords.has(key)) { seenWords.set(key, entry); return true; }
+          if (!seenWords.has(key)) {
+            entry.chapterIds = Array.from(new Set([...(entry.chapterIds || []), chapter.id]));
+            seenWords.set(key, entry);
+            return true;
+          }
           const first = seenWords.get(key);
           first.chapterIds = Array.from(new Set([...(first.chapterIds || []), ...(entry.chapterIds || []), chapter.id]));
           first.isGeneral = !!(first.isGeneral || entry.isGeneral);

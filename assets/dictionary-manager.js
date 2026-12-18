@@ -305,14 +305,14 @@
       if (deletedChapters.has(bucket)) return;
       const incoming = remoteData[bucket];
       if (!incoming || typeof incoming !== "object") return;
-      const target = store[bucket] ? clone(store[bucket]) : { words: [], synonymGroups: [] };
+      let target = store[bucket] ? clone(store[bucket]) : { words: [], synonymGroups: [] };
       (incoming.words || []).forEach((word) => {
         const links = (Array.isArray(word.chapterIds) ? word.chapterIds : (bucket === "general" ? [] : [bucket]))
           .filter((id) => !deletedChapters.has(id));
         const general = !!word.isGeneral || bucket === "general";
-        store[bucket] = mergeStored(target, { words: [word], synonymGroups: [] }, links, general);
+        target = mergeStored(target, { words: [word] }, links, general);
       });
-      const latest = store[bucket] || target;
+      const latest = target;
       (incoming.synonymGroups || []).forEach((group) => {
         uniquePush(latest.synonymGroups || (latest.synonymGroups = []), clone(group),
           (item) => (item.words || []).map(norm).sort().join("|") + "|" + norm(item.meaning) + "|" + norm(item.ar));

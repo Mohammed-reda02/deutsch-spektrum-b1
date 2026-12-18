@@ -593,6 +593,32 @@
             list.appendChild(item);
           });
           card.appendChild(list);
+          if (Array.isArray(entry.examples) && entry.examples.length) {
+            const extraExamples = document.createElement("div");
+            extraExamples.className = "dictionary-extra-examples mt-3 space-y-2";
+            const extraLabel = document.createElement("p");
+            extraLabel.className = "dictionary-example-label";
+            extraLabel.textContent = "Weitere Beispiele • أمثلة إضافية";
+            extraExamples.appendChild(extraLabel);
+            entry.examples.forEach((example) => {
+              const exampleBox = document.createElement("div");
+              exampleBox.className = "dictionary-meaning-example";
+              const exampleDe = document.createElement("p");
+              exampleDe.className = "dictionary-example-de";
+              exampleDe.lang = "de"; exampleDe.dir = "ltr";
+              exampleDe.textContent = example.de || "";
+              exampleBox.appendChild(exampleDe);
+              if (example.ar) {
+                const exampleAr = document.createElement("p");
+                exampleAr.className = "dictionary-example-ar";
+                exampleAr.lang = "ar"; exampleAr.dir = "rtl";
+                exampleAr.textContent = example.ar;
+                exampleBox.appendChild(exampleAr);
+              }
+              extraExamples.appendChild(exampleBox);
+            });
+            card.appendChild(extraExamples);
+          }
           if (Array.isArray(entry.similarWords) && entry.similarWords.length) {
             const similarSection = document.createElement("div");
             similarSection.className = "mt-3";

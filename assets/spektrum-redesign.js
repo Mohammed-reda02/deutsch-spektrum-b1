@@ -372,6 +372,7 @@
     chapterMenu.setAttribute("aria-label", "دروس القاموس");
 
     chapters.forEach((chapter) => {
+      if (chapter.id === "general") return;
       const wordCount = Array.isArray(chapter.words) ? chapter.words.length : 0;
       chapterMenu.appendChild(makeIndexButton(
         String(chapter.title || chapter.code || chapter.id),
@@ -433,12 +434,33 @@
       chapterMenu.classList.add("is-open");
     });
 
-    filterBar.append(allWordsButton, chapterTrigger);
+    const generalButton = document.createElement("button");
+    generalButton.type = "button";
+    generalButton.className = "dictionary-filter-all" + (selectedChapterId === "general" ? " is-active" : "");
+    generalButton.textContent = "كلمات عامة";
+    generalButton.setAttribute("aria-pressed", String(selectedChapterId === "general"));
+    generalButton.addEventListener("click", () => openDictionaryPage("general"));
+    filterBar.append(allWordsButton, generalButton, chapterTrigger);
     page.appendChild(chapterMenu);
     page.appendChild(filterBar);
-    const visibleChapters = selectedChapterId === "all"
+    const visibleChapters = (selectedChapterId === "all"
       ? chapters
-      : chapters.filter((chapter) => String(chapter.id) === String(selectedChapterId));
+      : chapters.filter((chapter) => String(chapter.id) === String(selectedChapterId)))
+      .map((chapter) => ({ ...chapter, words: [...(chapter.words || [])] }));
+    if (selectedChapterId === "all") {
+      const seenWords = new Map();
+      visibleChapters.forEach((chapter) => {
+        chapter.words = chapter.words.filter((entry) => {
+          const key = String(entry.word || "").trim().toLocaleLowerCase("de").replace(/\s+/g, " ");
+          if (!key) return true;
+          if (!seenWords.has(key)) { seenWords.set(key, entry); return true; }
+          const first = seenWords.get(key);
+          first.chapterIds = Array.from(new Set([...(first.chapterIds || []), ...(entry.chapterIds || []), chapter.id]));
+          first.isGeneral = !!(first.isGeneral || entry.isGeneral);
+          return false;
+        });
+      });
+    }
 
     if (!visibleChapters.length) {
       const emptyState = document.createElement("div");
@@ -470,6 +492,16 @@
           word.className = "dictionary-word-term font-extrabold text-base";
           word.lang = "de"; word.dir = "ltr"; word.textContent = entry.word || "";
           card.appendChild(word);
+          if (entry.isGeneral || (entry.chapterIds || []).length) {
+            const linked = document.createElement("p");
+            linked.className = "text-[11px] text-slate-500 dark:text-slate-400 mt-1";
+            const labels = (entry.chapterIds || []).map((id) => {
+              const linkedChapter = chapters.find((item) => item.id === id);
+              return linkedChapter ? (linkedChapter.code || linkedChapter.id.toUpperCase()) : id.toUpperCase();
+            });
+            linked.textContent = (entry.isGeneral ? "عام" : "") + (entry.isGeneral && labels.length ? " • " : "") + labels.join("، ");
+            card.appendChild(linked);
+          }
           const list = document.createElement("ol");
           list.className = "dictionary-meanings-list mt-2 space-y-2";
           (entry.meanings || []).forEach((meaning, index) => {

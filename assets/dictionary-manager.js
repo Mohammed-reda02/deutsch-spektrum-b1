@@ -168,12 +168,21 @@
         return word.chapterIds.length > 0 || !!word.isGeneral;
       });
     });
+    const removedChapterData = store[id];
+    const orphanedGeneralWords = removedChapterData && Array.isArray(removedChapterData.words)
+      ? removedChapterData.words.filter((word) => word.isGeneral && !(word.chapterIds || []).length)
+      : [];
+    if (orphanedGeneralWords.length) {
+      const generalTarget = store.general ? clone(store.general) : { words: [], synonymGroups: [] };
+      store.general = mergeStored(generalTarget, { words: orphanedGeneralWords, synonymGroups: [] }, [], true);
+    }
     delete store[id];
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
       deletedChapters.add(id);
       localStorage.setItem(DELETED_KEY, JSON.stringify(Array.from(deletedChapters)));
     } catch (_) {}
+    if (store.general) mergeData("general", store.general);
     (window.SPEKTRUM_DICTIONARY.chapters || []).forEach((chapter) => {
       if (chapter.id === id || !Array.isArray(chapter.words)) return;
       chapter.words = chapter.words.filter((word) => {

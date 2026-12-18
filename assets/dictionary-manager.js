@@ -161,7 +161,7 @@
   }
 
   function collectWordMeta(meta, entry, bucketId) {
-    const links = Array.isArray(entry.chapterIds) ? entry.chapterIds : (bucketId === "general" ? [] : [bucketId]);
+    const links = Array.isArray(entry.chapterIds) ? entry.chapterIds : (bucketId && bucketId !== "general" ? [bucketId] : []);
     meta.chapterIds = Array.from(new Set([...meta.chapterIds, ...links]));
     meta.isGeneral = !!(meta.isGeneral || entry.isGeneral || bucketId === "general");
     if (!meta.partOfSpeech && entry.partOfSpeech) meta.partOfSpeech = clean(entry.partOfSpeech);

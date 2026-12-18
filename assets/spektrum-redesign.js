@@ -461,6 +461,17 @@
           const first = seenWords.get(key);
           first.chapterIds = Array.from(new Set([...(first.chapterIds || []), ...(entry.chapterIds || []), chapter.id]));
           first.isGeneral = !!(first.isGeneral || entry.isGeneral);
+          const mergeUnique = (target, incoming, keyOf) => {
+            const result = Array.isArray(target) ? target : [];
+            (incoming || []).forEach((item) => {
+              const itemKey = keyOf(item);
+              if (!result.some((existing) => keyOf(existing) === itemKey)) result.push(item);
+            });
+            return result;
+          };
+          first.meanings = mergeUnique(first.meanings, entry.meanings, (item) => String(item.de || "").trim().toLocaleLowerCase("de") + "|" + String(item.ar || "").trim());
+          first.examples = mergeUnique(first.examples, entry.examples, (item) => String(item.de || "").trim().toLocaleLowerCase("de") + "|" + String(item.ar || "").trim());
+          first.similarWords = Array.from(new Set([...(first.similarWords || []), ...(entry.similarWords || [])]));
           return false;
         });
       });

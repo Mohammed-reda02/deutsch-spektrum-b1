@@ -1401,12 +1401,27 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         const dictionary = { words: [{ word, partOfSpeech: document.getElementById("dictionaryManualPos").value.trim(), meanings, examples }], synonymGroups: [] };
         const synonyms = document.getElementById("dictionaryManualSynonyms").value.split(",").map((item) => item.trim()).filter(Boolean);
         const synonymDe = document.getElementById("dictionaryManualSynonymDe").value.trim(), synonymAr = document.getElementById("dictionaryManualSynonymAr").value.trim();
-        if (synonyms.length) {
-          if (synonyms.length < 1 || !synonymDe || !synonymAr) return showToast("مجموعة المرادفات تحتاج كلمتين على الأقل ومعنى ألمانيًا وعربيًا.");
-          dictionary.synonymGroups.push({ words: [word, ...synonyms], meaning: synonymDe, ar: synonymAr });
+        if (synonyms.length && (!synonymDe || !synonymAr)) return showToast("مجموعة المرادفات تحتاج معنى ألمانيًا وعربيًا.");
+        if (synonyms.length) dictionary.synonymGroups.push({ words: [word, ...synonyms], meaning: synonymDe, ar: synonymAr });
+
+        const input = document.getElementById("dictionaryImportInput");
+        let payload = { schemaVersion: 1, type: "dictionary-import", chapterId: document.getElementById("addTargetChapterSelect").value, dictionary: { words: [], synonymGroups: [] } };
+        const existingRaw = input.value.trim();
+        if (existingRaw) {
+          try {
+            const parsed = window.SPEKTRUM_DICTIONARY_MANAGER.parse(existingRaw, payload.chapterId);
+            payload.chapterId = parsed.chapterId;
+            payload.dictionary.words.push(...parsed.dictionary.words);
+            payload.dictionary.synonymGroups.push(...parsed.dictionary.synonymGroups);
+          } catch (error) {
+            return showToast("راجع بيانات المعاينة الحالية قبل إضافة كلمة أخرى: " + (error.message || ""));
+          }
         }
-        document.getElementById("dictionaryImportInput").value = JSON.stringify({ schemaVersion: 1, type: "dictionary-import", chapterId: document.getElementById("addTargetChapterSelect").value, dictionary }, null, 2);
-        previewDictionaryImport(); showToast("اتضافت للمعاينة فقط؛ اضغط حفظ بعد المراجعة.");
+        payload.dictionary.words.push(...dictionary.words);
+        payload.dictionary.synonymGroups.push(...dictionary.synonymGroups);
+        input.value = JSON.stringify(payload, null, 2);
+        previewDictionaryImport();
+        showToast("اتضافت للمعاينة مع الحفاظ على الكلمات السابقة؛ اضغط حفظ بعد المراجعة.");
       }
 
       function toggleAddContentType() {

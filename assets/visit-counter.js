@@ -1720,8 +1720,18 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           if (type === "shortcut") {
             const list = shortcutsBank[target.chapterId] || [];
             if (!list[target.index]) return showToast("الاختصار لم يعد موجوداً.");
-            list[target.index] = updatedItem;
-            shortcutsBank[target.chapterId] = list;
+            const previousShortcut = list[target.index];
+            if (previousShortcut._linkId) {
+              Object.keys(shortcutsBank).forEach((bucket) => {
+                if (!Array.isArray(shortcutsBank[bucket])) return;
+                shortcutsBank[bucket] = shortcutsBank[bucket].map((item) =>
+                  item._linkId === previousShortcut._linkId ? { ...updatedItem } : item
+                );
+              });
+            } else {
+              list[target.index] = updatedItem;
+              shortcutsBank[target.chapterId] = list;
+            }
             saveShortcutsBank();
           } else {
             const targetChapter = bookData.find((item) => item.id === target.chapterId);

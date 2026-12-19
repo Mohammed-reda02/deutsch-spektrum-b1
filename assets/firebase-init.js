@@ -39,7 +39,9 @@
       }
       window.SPEKTRUM_TRACK_ANALYTICS = async (type, metadata = {}, eventUser = user) => {
         try {
-          const project = SITE_CONFIG.ID === "b1v1" ? "B1" : String(SITE_CONFIG.ID).toUpperCase();
+          const siteId = String(SITE_CONFIG.ID || "").toLowerCase();
+          const project = siteId.startsWith("a1") ? "A1" : siteId.startsWith("a2") ? "A2" : siteId.startsWith("b1") ? "B1" : ""; 
+          if (!project) return;
           const payload = {
             project, type, visitorId: getAnalyticsVisitorId(),
             path: location.pathname + location.hash,

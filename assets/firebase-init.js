@@ -738,8 +738,8 @@
             const provider = new GoogleAuthProvider();
             provider.setCustomParameters({ prompt: "select_account" });
             // Start the popup synchronously from the tap/click before awaiting anything.
-            await signInWithPopup(auth, provider);
-            const signedInUser = auth.currentUser;
+            const credential = await signInWithPopup(auth, provider);
+            const signedInUser = credential.user || auth.currentUser;
             if (signedInUser) window.SPEKTRUM_TRACK_ANALYTICS?.("login", {}, signedInUser);
           } catch (error) {
             console.error("Google sign-in failed:", error);

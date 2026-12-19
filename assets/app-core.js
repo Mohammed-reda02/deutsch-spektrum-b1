@@ -3078,6 +3078,15 @@ function normalizeMixedDirectionSubtree(root) {
         all[selectedQuizChapter] = { ...currentExamAttempt, status:"in_progress", answers:{...userQuizAnswers}, questions:examSnapshot(), updatedAt:Date.now() };
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(all)); } catch(e) { console.error(e); }
         if (window.SPEKTRUM_SAVE_ACTIVE_EXAM) window.SPEKTRUM_SAVE_ACTIVE_EXAM(all[selectedQuizChapter]).catch((error) => console.error("Active exam cloud save failed:", error));
+        if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+          const activeAttempt = all[selectedQuizChapter];
+          const now = Date.now();
+          const throttleKey = "__spektrumActiveExamAnalytics_" + activeAttempt.id;
+          if (!window[throttleKey] || now - window[throttleKey] > 10000) {
+            window[throttleKey] = now;
+            window.SPEKTRUM_TRACK_ANALYTICS?.("exam_progress", { examId:String(selectedQuizChapter), attempt:activeAttempt });
+          }
+        }
       }
       function examArchive(attempt) {
         const all = examRead(examAttemptsStorageKey()), list = Array.isArray(all[attempt.examKey]) ? all[attempt.examKey] : [];

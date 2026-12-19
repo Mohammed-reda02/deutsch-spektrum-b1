@@ -3080,6 +3080,7 @@ function normalizeMixedDirectionSubtree(root) {
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
         if (window.SPEKTRUM_CLEAR_ACTIVE_EXAM) window.SPEKTRUM_CLEAR_ACTIVE_EXAM(selectedQuizChapter).catch((error) => console.error("Active exam cloud cleanup failed:", error));
         currentExamAttempt = attempt;
+        window.SPEKTRUM_TRACK_ANALYTICS?.("exam_completed", { examId:String(attempt.examKey), score:attempt.percent });
         if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") PROGRESS_APP.recordQuizProgress(selectedQuizChapter, attempt.correct, attempt.answered, attempt.total);
       }
       function examRestore(key) {
@@ -3101,6 +3102,7 @@ function normalizeMixedDirectionSubtree(root) {
           } else {
             userQuizAnswers = {};
             currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(key), examLabel:examLabel(key), startedAt:Date.now(), status:"in_progress" };
+            window.SPEKTRUM_TRACK_ANALYTICS?.("exam_started", { examId:String(key) });
             examSaveActive();
           }
         }
@@ -3355,6 +3357,7 @@ function normalizeMixedDirectionSubtree(root) {
         if (String(selectedQuizChapter).startsWith("MODEL_")) initQuizSession(selectedQuizChapter);
         userQuizAnswers = {}; quizFilterWrongOnly = false;
         currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(selectedQuizChapter), examLabel:examLabel(selectedQuizChapter), startedAt:Date.now(), status:"in_progress" };
+        window.SPEKTRUM_TRACK_ANALYTICS?.("exam_started", { examId:String(selectedQuizChapter) });
         examSaveActive(); renderQuizView();
         showToast("تم بدء محاولة امتحان جديدة. المحاولات السابقة محفوظة في لوحة التقدم.");
       }
@@ -4282,6 +4285,7 @@ function normalizeMixedDirectionSubtree(root) {
       }
 
       async function printCurrentViewAsPDF() {
+        window.SPEKTRUM_TRACK_ANALYTICS?.("print_requested", { examId: null });
         if (currentViewMode === "shortcuts" && !shortcutsPrintSelection) {
           openShortcutsPrintSelection();
           return;

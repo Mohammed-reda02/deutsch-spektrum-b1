@@ -21,6 +21,40 @@
       };
       const app = initializeApp(firebaseConfig);
       const auth = getAuth(app);
+
+      // Central learning analytics: no secrets or exam answers are sent.
+      let analyticsPageViewSent = false;
+      function getAnalyticsVisitorId() {
+        const key = SITE_CONFIG.ID + "_ANALYTICS_VISITOR";
+        try {
+          let value = localStorage.getItem(key);
+          if (!value) {
+            value = (crypto.randomUUID ? crypto.randomUUID() : Date.now() + "_" + Math.random().toString(36).slice(2));
+            localStorage.setItem(key, value);
+          }
+          return value;
+        } catch {
+          return "session_" + Date.now().toString(36);
+        }
+      }
+      window.SPEKTRUM_TRACK_ANALYTICS = async (type, metadata = {}, eventUser = user) => {
+        try {
+          const project = SITE_CONFIG.ID === "b1v1" ? "B1" : String(SITE_CONFIG.ID).toUpperCase();
+          const payload = {
+            project, type, visitorId: getAnalyticsVisitorId(),
+            path: location.pathname + location.hash,
+            ...(metadata && typeof metadata === "object" ? metadata : {})
+          };
+          const headers = { "Content-Type": "application/json" };
+          if (eventUser) headers.Authorization = "Bearer " + await eventUser.getIdToken();
+          await fetch("/api/analytics/events", {
+            method: "POST", headers, body: JSON.stringify(payload),
+            keepalive: true, credentials: "omit"
+          });
+        } catch (error) {
+          console.debug("Analytics event skipped:", error?.message || "unavailable");
+        }
+      };
       // Set persistent auth before the user taps the Google button. Awaiting
       // setPersistence inside the click handler can consume mobile user activation
       // and cause the browser/PWA to block the Google popup.
@@ -705,6 +739,8 @@
             provider.setCustomParameters({ prompt: "select_account" });
             // Start the popup synchronously from the tap/click before awaiting anything.
             await signInWithPopup(auth, provider);
+            const signedInUser = auth.currentUser;
+            if (signedInUser) window.SPEKTRUM_TRACK_ANALYTICS?.("login", {}, signedInUser);
           } catch (error) {
             console.error("Google sign-in failed:", error);
             const messages = {
@@ -824,6 +860,10 @@
         }
         user = u;
         ready = false;
+        if (!analyticsPageViewSent) {
+          analyticsPageViewSent = true;
+          window.SPEKTRUM_TRACK_ANALYTICS?.("page_view", {}, u || null);
+        }
         const guestProgressKey = SITE_CONFIG.ID + "_STUDENT_PROGRESS_GUEST";
         const userProgressKey = u ? SITE_CONFIG.ID + "_STUDENT_PROGRESS_USER_" + u.uid : guestProgressKey;
         const guestProgressData = u ? readStorageKey(guestProgressKey) : {};

@@ -806,6 +806,11 @@
             }
           }
         }
+        setTimeout(() => {
+          if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+            window.SPEKTRUM_TRACK_ANALYTICS?.("progress_snapshot", { progress: load() });
+          }
+        }, 2500);
         function isChapterCompleted(chId) {
           return load().completedChapters.includes(chId);
         }

@@ -798,6 +798,13 @@
             localStorage.setItem(getKey(), JSON.stringify(data));
           } catch (e) {}
           if (window.CLOUD_SYNC) window.CLOUD_SYNC.push(data);
+          if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+            const now = Date.now();
+            if (!window.__spektrumProgressSnapshotAt || now - window.__spektrumProgressSnapshotAt > 15000) {
+              window.__spektrumProgressSnapshotAt = now;
+              window.SPEKTRUM_TRACK_ANALYTICS?.("progress_snapshot", { progress: data });
+            }
+          }
         }
         function isChapterCompleted(chId) {
           return load().completedChapters.includes(chId);
@@ -3081,7 +3088,7 @@ function normalizeMixedDirectionSubtree(root) {
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
         if (window.SPEKTRUM_CLEAR_ACTIVE_EXAM) window.SPEKTRUM_CLEAR_ACTIVE_EXAM(selectedQuizChapter).catch((error) => console.error("Active exam cloud cleanup failed:", error));
         currentExamAttempt = attempt;
-        window.SPEKTRUM_TRACK_ANALYTICS?.("exam_completed", { examId:String(attempt.examKey), score:attempt.percent });
+        window.SPEKTRUM_TRACK_ANALYTICS?.("exam_completed", { examId:String(attempt.examKey), score:attempt.percent, attempt });
         if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") PROGRESS_APP.recordQuizProgress(selectedQuizChapter, attempt.correct, attempt.answered, attempt.total);
       }
       function examRestore(key) {

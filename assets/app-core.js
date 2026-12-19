@@ -815,6 +815,7 @@
           }
           data.completedChaptersUpdatedAt = Date.now();
           save(data);
+          if (done) window.SPEKTRUM_TRACK_ANALYTICS?.("lesson_completed", { lessonId: String(chId) });
           renderSidebarChapters();
 
           if (currentViewMode === "progress") {

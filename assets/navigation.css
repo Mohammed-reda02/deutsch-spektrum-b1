@@ -1051,15 +1051,7 @@ html[data-theme="dark"] #redesignSidebarNav .redesign-section-main,
 html.dark #redesignSidebarNav .redesign-section-main span,
 html[data-theme="dark"] #redesignSidebarNav .redesign-section-main span {
   color: var(--sp-dark-text, #f1f5f9) !important;
-}
-html.dark #redesignSidebarNav .redesign-section-main i,
-html[data-theme="dark"] #redesignSidebarNav .redesign-section-main i,
-html.dark .redesign-nav-btn i,
-html[data-theme="dark"] .redesign-nav-btn i,
-html.dark .redesign-index-link-main > i,
-html[data-theme="dark"] .redesign-index-link-main > i,
-html.dark #redesignMobileDock .dock-action i,
-html[data-theme="dark"] #redesignMobileDock .dock-action i {
+}html.dark #redesignSidebarNav .redesign-section-main i, html[data-theme="dark"] #redesignSidebarNav .redesign-section-main i, html.dark .redesign-nav-btn i, html[data-theme="dark"] .redesign-nav-btn i, html.dark .redesign-index-link-main > i, html[data-theme="dark"] .redesign-index-link-main > i{
   color: var(--sp-dark-text, #f1f5f9) !important;
 }
 html.dark #contentViewport .chapter-index-action,
@@ -1245,11 +1237,6 @@ html:is(.dark, [data-theme="dark"]) .redesign-section-submenu .redesign-chapter-
 html:is(.dark, [data-theme="dark"]) .redesign-section-submenu .redesign-index-link-meta,
 html:is(.dark, [data-theme="dark"]) .redesign-section-submenu .redesign-index-empty {
   color: var(--sp-dark-muted, #cbd5e1) !important;
-}
-html:is(.dark, [data-theme="dark"]) #redesignMobileMenu {
-  background: var(--sp-dark-surface, #172033) !important;
-  border-color: var(--sp-dark-border, #334155) !important;
-  color: var(--sp-dark-text, #f1f5f9) !important;
 }
 
 /* Login trigger is dark-surface aware; the sidebar account button keeps its own project styling. */

@@ -1039,6 +1039,13 @@
           document.getElementById("addScTitle").value = item.title || "";
           document.getElementById("addScBody").value = item.body || "";
           document.getElementById("addScEx").value = item.ex || "";
+          const chapterSelect = document.getElementById("shortcutLinkedChapters");
+          const chapterIds = Array.isArray(item.chapterIds) && item.chapterIds.length ? item.chapterIds : [chapterId];
+          if (chapterSelect) Array.from(chapterSelect.options).forEach((option) => option.selected = chapterIds.includes(option.value));
+          const generalToggle = document.getElementById("shortcutIsGeneral");
+          if (generalToggle) generalToggle.checked = !!item.isGeneral;
+          window.__editingShortcutPlacements = item.chapterPlacements || {};
+          renderShortcutGrammarPlacementControls();
         }
         setContentModalMode(true);
       }
@@ -1535,11 +1542,20 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
         if (type === "dictionary") {
           try {
-            const result = window.SPEKTRUM_DICTIONARY_MANAGER.importText(document.getElementById("dictionaryImportInput").value, targetChapterId);
+            const chapterSelect = document.getElementById("dictionaryLinkedChapters");
+            const chapterIds = chapterSelect ? Array.from(chapterSelect.selectedOptions).map((option) => option.value) : [targetChapterId];
+            const isGeneral = !!document.getElementById("dictionaryIsGeneral")?.checked;
+            const ruleLinks = getSelectedDictionaryRuleLinks();
+            const result = window.SPEKTRUM_DICTIONARY_MANAGER.importText(
+              document.getElementById("dictionaryImportInput").value,
+              targetChapterId,
+              { chapterIds, isGeneral, ruleLinks }
+            );
             closeAddLessonModal();
             if (document.querySelector(".dictionary-page") && typeof window.openDictionaryPage === "function") window.openDictionaryPage();
             else renderMainViewport();
-            showToast("تم استيراد " + result.words + " كلمة و" + result.synonymGroups + " مجموعة مرادفات إلى " + result.chapterId + ".");
+            const destinations = [result.chapterIds.join("، "), result.isGeneral ? "القسم العام" : ""].filter(Boolean).join(" + ");
+            showToast("تم استيراد " + result.words + " كلمة و" + result.synonymGroups + " مجموعة مرادفات إلى " + destinations + " وربط " + ruleLinks.length + " قاعدة.");
           } catch (error) { showToast(error.message || "تعذر استيراد بيانات القاموس."); }
           return;
         }
@@ -1736,87 +1752,51 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             return showToast("بيانات العنصر غير صالحة.");
           }
           if (type === "shortcut") {
-            const list = shortcutsBank[target.chapterId] || [];
-            if (!list[target.index]) return showToast("الاختصار لم يعد موجوداً.");
-            list[target.index] = updatedItem;
-            shortcutsBank[target.chapterId] = list;
-            saveShortcutsBank();
-          } else {
-            const targetChapter = bookData.find((item) => item.id === target.chapterId);
-            const prop = { rule: "rules", structure: "structures", dialogue: "dialogues" }[type];
-            if (!targetChapter || !Array.isArray(targetChapter[prop]) || !targetChapter[prop][target.index]) return showToast("العنصر المطلوب تعديله لم يعد موجوداً.");
-            targetChapter[prop][target.index] = updatedItem;
-            if (type === "rule") targetChapter.rules.forEach((rule, idx) => rule.num = idx + 1);
-            if (customChapterHTML[target.chapterId]) {
-              delete customChapterHTML[target.chapterId];
-              try { localStorage.setItem(EDITED_HTML_CHAPS_KEY, JSON.stringify(customChapterHTML)); } catch (error) {}
-            }
-            saveBookData();
-          }
-          closeAddLessonModal();
-          renderSidebarChapters();
-          renderMainViewport();
-          if (currentViewMode === "shortcuts") renderShortcutsView();
-          return showToast("تم حفظ تعديل العنصر بنجاح.");
-        }
-
-        if (type === "shortcut") {
-          const rawSc = document
-            .getElementById("rawShortcutJsonText")
-            .value.trim();
+          const rawSc = document.getElementById("rawShortcutJsonText").value.trim();
           const title = document.getElementById("addScTitle").value.trim();
           const body = document.getElementById("addScBody").value.trim();
           const ex = document.getElementById("addScEx").value.trim();
-
           let shortcutsToAdd = [];
-          if (title && body) {
-            shortcutsToAdd.push({ title, body, ex });
-          } else if (rawSc) {
-            try {
-              shortcutsToAdd = parseRawSubItems("shortcut", rawSc);
-            } catch (e) {
-              return showToast("خطأ في صيغة JSON أو النص للاختصارات!");
-            }
+          if (title && body) shortcutsToAdd.push({ title, body, ex });
+          else if (rawSc) {
+            try { shortcutsToAdd = parseRawSubItems("shortcut", rawSc); }
+            catch (error) { return showToast("خطأ في صيغة JSON أو النص للاختصارات!"); }
           }
-
-          if (!shortcutsToAdd.length) {
-            showToast(
-              "أدخل عنوان الاختصار ومحتواه أو الصق ملف/كود JSON صالحاً!",
-            );
-            return;
-          }
-
-          const bucketKey = targetChapterId || "general";
-          if (!Array.isArray(shortcutsBank[bucketKey]))
-            shortcutsBank[bucketKey] = [];
-
-          shortcutsToAdd.forEach((scItem, i) => {
-            insertAtPosition(
-              shortcutsBank[bucketKey],
-              scItem,
-              posValue === "END"
-                ? "END"
-                : posValue === "START"
-                  ? String(i)
-                  : String(parseInt(posValue, 10) + i),
-            );
+          if (!shortcutsToAdd.length) return showToast("أدخل عنوان الاختصار ومحتواه أو الصق ملف/كود JSON صالحاً!");
+          const chapterSelect = document.getElementById("shortcutLinkedChapters");
+          const chapterIds = chapterSelect ? Array.from(chapterSelect.selectedOptions).map((option) => option.value).filter(Boolean) : (targetChapterId ? [targetChapterId] : []);
+          const isGeneral = !!document.getElementById("shortcutIsGeneral")?.checked || targetChapterId === "general";
+          if (!chapterIds.length && !isGeneral) return showToast("اختر درسًا واحدًا على الأقل أو فعّل الإضافة للقسم العام.");
+          const chapterPlacements = {};
+          chapterIds.forEach((chapterId) => {
+            const placement = document.getElementById("shortcutPlacement_" + chapterId);
+            chapterPlacements[chapterId] = placement ? Array.from(placement.selectedOptions).map((option) => option.value) : ["after_grammar"];
           });
-
+          shortcutsToAdd.forEach((scItem, index) => {
+            const linkId = "sc_" + Date.now().toString(36) + "_" + index + "_" + Math.random().toString(36).slice(2, 7);
+            const linkedItem = { ...scItem, _linkId: linkId, isGeneral, chapterIds, chapterPlacements };
+            if (isGeneral) {
+              if (!Array.isArray(shortcutsBank.general)) shortcutsBank.general = [];
+              insertAtPosition(shortcutsBank.general, linkedItem, posValue === "END" ? "END" : posValue === "START" ? String(index) : String(parseInt(posValue, 10) + index));
+            }
+            chapterIds.forEach((chapterId) => {
+              if (!Array.isArray(shortcutsBank[chapterId])) shortcutsBank[chapterId] = [];
+              insertAtPosition(shortcutsBank[chapterId], linkedItem, "END");
+            });
+          });
           saveShortcutsBank();
-
           document.getElementById("addScTitle").value = "";
           document.getElementById("addScBody").value = "";
           document.getElementById("addScEx").value = "";
           document.getElementById("rawShortcutJsonText").value = "";
-
           closeAddLessonModal();
-          shortcutsTab = bucketKey === "general" ? "general" : "chapters";
+          shortcutsTab = isGeneral && !chapterIds.length ? "general" : "chapters";
           if (currentViewMode === "shortcuts") renderShortcutsView();
-          showToast(
-            bucketKey === "general"
-              ? `تمت إضافة ${shortcutsToAdd.length} نصيحة عامة بنجاح!`
-              : `تمت إضافة ${shortcutsToAdd.length} نصيحة إلى ${bucketKey.toUpperCase()} بنجاح!`,
-          );
+          const labels = chapterIds.map((id) => {
+            const chapter = bookData.find((item) => item.id === id);
+            return chapter ? (chapter.code || id.toUpperCase()) : id.toUpperCase();
+          });
+          showToast("تمت إضافة " + shortcutsToAdd.length + " Shortcut إلى " + [labels.join("، "), isGeneral ? "القسم العام" : ""].filter(Boolean).join(" + ") + ".");
           return;
         }
 

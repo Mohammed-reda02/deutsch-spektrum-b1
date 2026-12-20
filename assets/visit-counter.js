@@ -1044,8 +1044,15 @@
           if (chapterSelect) Array.from(chapterSelect.options).forEach((option) => option.selected = chapterIds.includes(option.value));
           const generalToggle = document.getElementById("shortcutIsGeneral");
           if (generalToggle) generalToggle.checked = !!item.isGeneral;
-          window.__editingShortcutPlacements = item.chapterPlacements || {};
+          window.__editingShortcutPlacements = {};
           renderShortcutGrammarPlacementControls();
+          Object.entries(item.chapterPlacements || {}).forEach(([linkedChapterId, rawPlacement]) => {
+            const placement = document.getElementById("shortcutPlacement_" + linkedChapterId);
+            if (!placement) return;
+            const values = Array.isArray(rawPlacement) ? rawPlacement : [rawPlacement];
+            Array.from(placement.options).forEach((option) => option.selected = values.includes(option.value));
+          });
+          window.__editingShortcutPlacements = item.chapterPlacements || {};
         }
         setContentModalMode(true);
       }

@@ -34,8 +34,35 @@
 
   search.classList.add("sp-nav-search");
   search.setAttribute("aria-label", "Suche");
-  tools.append(search, themeButton);
+  tools.append(search);
   nav.insertBefore(tools, nav.firstChild);
+
+  const accountArea = $("sidebarAccountActions");
+  const loginButton = $("loginBtn");
+  const userBox = $("userBox");
+  const accountTools = document.createElement("div");
+  accountTools.id = "spNavAccountTools";
+  accountTools.className = "sp-nav-account-tools";
+  if (accountArea) {
+    if (loginButton) accountArea.appendChild(loginButton);
+    if (userBox) accountTools.appendChild(userBox);
+    accountTools.appendChild(themeButton);
+    accountArea.appendChild(accountTools);
+  } else {
+    tools.appendChild(themeButton);
+  }
+
+  const printButton = sidebar.querySelector(".sidebar-pdf-save");
+  if (printButton) {
+    const printIcon = printButton.querySelector("i") || document.createElement("i");
+    printIcon.className = "fa-solid fa-file-pdf";
+    const printLabel = document.createElement("span");
+    printLabel.textContent = "Als PDF speichern";
+    printButton.className = "redesign-nav-btn sp-nav-print-button";
+    printButton.type = "button";
+    printButton.replaceChildren(printIcon, printLabel);
+    nav.appendChild(printButton);
+  }
 
   const navHeader = document.createElement("div");
   navHeader.className = "sp-nav-header";

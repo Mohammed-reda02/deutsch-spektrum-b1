@@ -55,6 +55,16 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
 }
 .sp-nav-theme-toggle #themeIcon { color:var(--sp-secondary); }
 .sp-nav-tool-label { font-size:12px; font-weight:750; }
+.sp-nav-state-toggle:hover,
+.sp-nav-theme-toggle:hover {
+  background:var(--sp-secondary-soft, var(--sp-soft));
+  border-color:var(--sp-secondary);
+}
+.dark .sp-nav-state-toggle:hover,
+.dark .sp-nav-theme-toggle:hover {
+  background:var(--sp-dark-accent-soft, var(--sp-dark-surface));
+  border-color:var(--sp-dark-secondary, var(--sp-dark-border));
+}
 .dark .sp-nav-state-toggle,
 .dark .sp-nav-theme-toggle { border-color:var(--sp-dark-border, var(--sp-border)); }
 .dark .sp-nav-search #globalSearchInput {
@@ -1828,7 +1838,7 @@ header.no-print #themeIcon { color:#FFFFFF !important; }
 
 /* Phone: the sidebar is the only navigation surface. */
 @media (max-width:767px) {
-  header.no-print { display:none !important; }
+  header.no-print { display:none; }
   #desktopSidebarToggle { display:none !important; }
   #sidebarNav {
     display:flex !important;

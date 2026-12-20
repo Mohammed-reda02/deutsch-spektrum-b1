@@ -204,6 +204,52 @@
     if (input) window.requestAnimationFrame(() => input.focus());
   });
 
+  function fitAccountPopover(popover, anchor) {
+    if (!popover || !anchor || popover.classList.contains("hidden")) return;
+    const visual = window.visualViewport;
+    const leftEdge = (visual ? visual.offsetLeft : 0) + 8;
+    const topEdge = (visual ? visual.offsetTop : 0) + 8;
+    const viewportWidth = visual ? visual.width : window.innerWidth;
+    const viewportHeight = visual ? visual.height : window.innerHeight;
+    const width = Math.min(Math.max(popover.scrollWidth, 240), viewportWidth - 16);
+    const height = Math.min(popover.scrollHeight, viewportHeight - 16);
+    const anchorRect = anchor.getBoundingClientRect();
+    const left = Math.max(leftEdge, Math.min(anchorRect.right - width, leftEdge + viewportWidth - width - 8));
+    const below = anchorRect.bottom + 8;
+    const top = below + height <= topEdge + viewportHeight - 8
+      ? below
+      : Math.max(topEdge, anchorRect.top - height - 8);
+    Object.assign(popover.style, {
+      position: "fixed",
+      left: left + "px",
+      right: "auto",
+      top: top + "px",
+      bottom: "auto",
+      width: width + "px",
+      maxWidth: "calc(100vw - 16px)",
+      maxHeight: (viewportHeight - 16) + "px",
+      overflowX: "hidden",
+      overflowY: "auto",
+      overscrollBehavior: "contain"
+    });
+  }
+
+  function positionAccountPopovers() {
+    const profileMenu = $("profileDropdownMenu");
+    fitAccountPopover(profileMenu, $("userPhotoButton") || $("loginBtn"));
+    const adminAnchor = $("adminPageBtn") || $("adminMenuContainer");
+    fitAccountPopover($("adminPasscodeBox"), adminAnchor);
+    fitAccountPopover($("adminDropdownMenu"), adminAnchor);
+  }
+
+  if (accountArea) {
+    accountArea.addEventListener("click", () => window.requestAnimationFrame(positionAccountPopovers));
+    window.addEventListener("resize", positionAccountPopovers);
+    window.addEventListener("scroll", positionAccountPopovers, true);
+    window.visualViewport?.addEventListener("resize", positionAccountPopovers);
+    window.visualViewport?.addEventListener("scroll", positionAccountPopovers);
+  }
+
   function syncViewportMode() {
     if (mobileQuery.matches) {
       sidebar.classList.remove("sp-nav-rail");

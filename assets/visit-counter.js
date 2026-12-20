@@ -1954,6 +1954,32 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           }
 
           ch.rules = ch.rules || [];
+          const insertStart = posValue === "END"
+            ? ch.rules.length
+            : posValue === "START"
+              ? 0
+              : Math.max(0, Math.min(ch.rules.length, parseInt(posValue, 10) || 0));
+          const insertedRuleCount = rulesToAdd.length;
+          if (window.SPEKTRUM_DICTIONARY_MANAGER?.insertRules) {
+            window.SPEKTRUM_DICTIONARY_MANAGER.insertRules(ch.id, insertStart, insertedRuleCount);
+          }
+          let shortcutPlacementsChanged = false;
+          Object.keys(shortcutsBank || {}).forEach((bucket) => {
+            (shortcutsBank[bucket] || []).forEach((shortcut) => {
+              const raw = shortcut.chapterPlacements && shortcut.chapterPlacements[ch.id];
+              if (raw === undefined) return;
+              const placements = Array.isArray(raw) ? raw : [raw];
+              const shifted = placements.map((placement) => {
+                const match = typeof placement === "string" ? placement.match(/^rule:(\d+)$/) : null;
+                return match && Number(match[1]) >= insertStart
+                  ? "rule:" + (Number(match[1]) + insertedRuleCount)
+                  : placement;
+              });
+              if (JSON.stringify(shifted) !== JSON.stringify(placements)) shortcutPlacementsChanged = true;
+              shortcut.chapterPlacements = { ...(shortcut.chapterPlacements || {}), [ch.id]: shifted };
+            });
+          });
+          if (shortcutPlacementsChanged) saveShortcutsBank();
           rulesToAdd.forEach((rItem, i) => {
             insertAtPosition(
               ch.rules,

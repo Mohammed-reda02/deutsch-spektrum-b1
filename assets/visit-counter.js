@@ -1818,7 +1818,9 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             const chapterPlacements = {};
             chapterIds.forEach((chapterId) => {
               const placement = document.getElementById("shortcutPlacement_" + chapterId);
-              chapterPlacements[chapterId] = placement ? Array.from(placement.selectedOptions).map((option) => option.value) : ((previousShortcut.chapterPlacements || {})[chapterId] || ["after_grammar"]);
+              const selectedPlacements = placement ? Array.from(placement.selectedOptions).map((option) => option.value) : [];
+              const previousPlacement = (previousShortcut.chapterPlacements || {})[chapterId];
+              chapterPlacements[chapterId] = selectedPlacements.length ? selectedPlacements : (Array.isArray(previousPlacement) ? previousPlacement : previousPlacement ? [previousPlacement] : ["after_grammar"]);
             });
             const linkId = previousShortcut._linkId || ("sc_edit_" + Date.now().toString(36));
             updatedItem = { ...updatedItem, _linkId: linkId, chapterIds, isGeneral, chapterPlacements };
@@ -1873,7 +1875,8 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           const chapterPlacements = {};
           chapterIds.forEach((chapterId) => {
             const placement = document.getElementById("shortcutPlacement_" + chapterId);
-            chapterPlacements[chapterId] = placement ? Array.from(placement.selectedOptions).map((option) => option.value) : ["after_grammar"];
+            const selectedPlacements = placement ? Array.from(placement.selectedOptions).map((option) => option.value) : [];
+            chapterPlacements[chapterId] = selectedPlacements.length ? selectedPlacements : ["after_grammar"];
           });
           shortcutsToAdd.forEach((scItem, index) => {
             const linkId = "sc_" + Date.now().toString(36) + "_" + index + "_" + Math.random().toString(36).slice(2, 7);

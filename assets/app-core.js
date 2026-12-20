@@ -4170,7 +4170,14 @@ function normalizeMixedDirectionSubtree(root) {
 
       function closeShortcutsPrintSelectionModal() {
         const modal = document.getElementById("shortcutsPrintSelectionModal");
-        if (modal) modal.remove();
+        if (!modal) return;
+        if (modal.__shortcutsEscapeHandler) {
+          window.removeEventListener("keydown", modal.__shortcutsEscapeHandler);
+        }
+        if (modal.__previousBodyOverflow !== undefined) {
+          document.body.style.overflow = modal.__previousBodyOverflow;
+        }
+        modal.remove();
       }
 
       function updateShortcutsPrintSelectedCount() {
@@ -4320,9 +4327,15 @@ function normalizeMixedDirectionSubtree(root) {
 
         const modal = document.createElement("div");
         modal.id = "shortcutsPrintSelectionModal";
-        modal.className = "no-print fixed inset-0 z-[99999] flex items-center justify-center bg-black/60 p-2 sm:p-5";
+        modal.className = "no-print fixed inset-0 z-[2147483600] flex items-center justify-center bg-black/60";
+        modal.setAttribute("role", "dialog");
+        modal.setAttribute("aria-modal", "true");
+        modal.setAttribute("aria-labelledby", "shortcutsPrintModalTitle");
+        modal.style.cssText = "position:fixed;inset:0;z-index:2147483600;display:flex;align-items:center;justify-content:center;box-sizing:border-box;padding:max(8px,env(safe-area-inset-top)) 8px max(8px,env(safe-area-inset-bottom));overflow:hidden;touch-action:pan-y;";
+        modal.__previousBodyOverflow = document.body.style.overflow;
+        document.body.style.overflow = "hidden";
         modal.innerHTML = `
-          <section class="w-full max-w-3xl max-h-[92dvh] flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 shadow-2xl border border-slate-200 dark:border-slate-700">
+          <section style="width:min(100%,48rem);max-height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 16px);min-height:0;display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box;" class="rounded-2xl bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 shadow-2xl border border-slate-200 dark:border-slate-700">
             <header class="flex items-center justify-between gap-3 px-4 sm:px-5 py-4 border-b border-slate-200 dark:border-slate-700 shrink-0">
               <div class="min-w-0">
                 <h2 class="font-extrabold text-base sm:text-lg">اختيار الاختصارات للطباعة</h2>
@@ -4335,7 +4348,7 @@ function normalizeMixedDirectionSubtree(root) {
               <button type="button" data-shortcuts-action="clear-all" class="rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-700 text-xs font-bold">إلغاء التحديد</button>
               <span id="shortcutsPrintSelectedCount" class="sm:mr-auto text-xs font-extrabold text-purple-700 dark:text-purple-300">المحدد: 0</span>
             </div>
-            <div id="shortcutsPrintChoicesList" class="min-h-0 flex-1 overflow-y-auto overscroll-contain p-3 sm:p-4 space-y-3">${groupHTML}</div>
+            <div id="shortcutsPrintChoicesList" style="min-height:0;flex:1 1 auto;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;" class="p-3 sm:p-4 space-y-3">${groupHTML}</div>
             <footer class="flex flex-col-reverse sm:flex-row sm:justify-end gap-2 px-4 sm:px-5 py-3 sm:py-4 border-t border-slate-200 dark:border-slate-700 shrink-0">
               <button type="button" data-shortcuts-action="close" class="rounded-xl px-4 py-3 sm:py-2.5 bg-slate-100 dark:bg-slate-700 text-xs font-bold">إلغاء</button>
               <button type="button" data-shortcuts-action="print-selected" class="rounded-xl px-4 py-3 sm:py-2.5 bg-purple-700 text-white text-xs font-extrabold">طباعة المحدد</button>
@@ -4344,6 +4357,17 @@ function normalizeMixedDirectionSubtree(root) {
           </section>
         `;
         document.body.appendChild(modal);
+        modal.__shortcutsEscapeHandler = (event) => {
+          if (event.key === "Escape") {
+            event.preventDefault();
+            closeShortcutsPrintSelectionModal();
+          }
+        };
+        window.addEventListener("keydown", modal.__shortcutsEscapeHandler);
+        modal.addEventListener("click", (event) => {
+          if (event.target === modal) closeShortcutsPrintSelectionModal();
+        });
+        modal.querySelector('[data-shortcuts-action="close"]')?.focus();
 
         modal.addEventListener("change", (event) => {
           const target = event.target;

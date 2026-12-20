@@ -2141,7 +2141,10 @@ function normalizeMixedDirectionSubtree(root) {
             const linkedDictionaryWordsHTML = linkedDictionaryWords.length ? `
               <div class="linked-dictionary-words rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50/60 dark:bg-emerald-950/20 p-3 space-y-2">
                 <h4 class="text-xs font-extrabold text-emerald-800 dark:text-emerald-300">Wortschatz dieser Regel • كلمات مرتبطة بالقاعدة</h4>
-                <div class="flex flex-wrap gap-2">${linkedDictionaryWords.map((entry) => `<span class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-emerald-200 dark:border-emerald-800 text-xs font-bold" dir="ltr" lang="de">${escapeA2Html(entry.word || "")}</span>`).join("")}</div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${linkedDictionaryWords.map((entry) => {
+                  const meaning = (entry.meanings || [])[0] || {};
+                  return `<div class="rounded-lg bg-white dark:bg-slate-800 border border-emerald-200 dark:border-emerald-800 p-2"><div class="text-xs font-extrabold" dir="ltr" lang="de">${escapeA2Html(entry.word || "")}</div>${meaning.de ? `<div class="text-[11px] text-slate-600 dark:text-slate-300 mt-1" dir="ltr" lang="de">${escapeA2Html(meaning.de)}</div>` : ""}${meaning.ar ? `<div class="text-[11px] text-slate-600 dark:text-slate-300 mt-0.5" dir="rtl" lang="ar">${escapeA2Html(meaning.ar)}</div>` : ""}</div>`;
+                }).join("")}</div>
               </div>` : "";
 
             const ruleShortcuts = (shortcutsBank[ch.id] || []).filter((item) => {

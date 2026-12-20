@@ -1062,6 +1062,15 @@
 
       function openAddLessonModal() {
         editingContentTarget = null;
+        window.__editingShortcutPlacements = {};
+        ["dictionaryLinkedChapters", "dictionaryLinkedRules", "shortcutLinkedChapters"].forEach((id) => {
+          const select = document.getElementById(id);
+          if (select) Array.from(select.options).forEach((option) => option.selected = false);
+        });
+        ["dictionaryIsGeneral", "shortcutIsGeneral"].forEach((id) => {
+          const toggle = document.getElementById(id);
+          if (toggle) toggle.checked = false;
+        });
         setContentModalMode(false);
         document.getElementById("addContentType").value = "chapter";
         refreshAddTargetSelectForType();

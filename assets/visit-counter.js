@@ -313,7 +313,7 @@
               if (raw === undefined) return;
               const placements = Array.isArray(raw) ? raw : [raw];
               const updated = placements.reduce((result, placement) => {
-                const match = typeof placement === "string" ? placement.match(/^rule:(\\d+)$/) : null;
+                const match = typeof placement === "string" ? placement.match(/^rule:(\d+)$/) : null;
                 if (!match) result.push(placement);
                 else {
                   const linkedIndex = Number(match[1]);

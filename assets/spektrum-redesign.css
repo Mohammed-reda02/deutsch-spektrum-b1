@@ -1659,7 +1659,12 @@ header.no-print #themeIcon { }
   color:var(--sp-dark-text) !important;
   border-color:var(--sp-dark-border) !important;
 }
-.dark header.no-print button[onclick="toggleSidebar()"],
+
+.dark header.no-print button[onclick="toggleSidebar()"] {
+  background:var(--sp-dark-surface) !important;
+  color:var(--sp-dark-text) !important;
+  border-color:var(--sp-dark-border) !important;
+}
 .dark header.no-print button:has(#themeIcon) {
   background:var(--sp-dark-surface) !important;
   color:var(--sp-dark-text) !important;
@@ -2052,11 +2057,22 @@ header.no-print button[onclick="toggleSidebar()"] {
 .dark .redesign-nav-arrow:hover,
 .dark .redesign-nav-arrow[aria-expanded="true"] {
 }
-.dark .redesign-nav-btn:hover i,
-.dark .redesign-nav-btn.is-active i,
-.dark .redesign-index-link-main > i,
-.dark .redesign-nav-arrow,
-.dark .redesign-chapter-metric,
+
+.dark .redesign-nav-btn:hover i {
+  color:var(--sp-dark-secondary) !important;
+}
+.dark .redesign-nav-btn.is-active i {
+  color:var(--sp-dark-secondary) !important;
+}
+.dark .redesign-index-link-main > i {
+  color:var(--sp-dark-secondary) !important;
+}
+.dark .redesign-nav-arrow {
+  color:var(--sp-dark-secondary) !important;
+}
+.dark .redesign-chapter-metric {
+  color:var(--sp-dark-secondary) !important;
+}
 .dark .redesign-chapter-metric i {
   color:var(--sp-dark-secondary) !important;
 }
@@ -2086,17 +2102,37 @@ html, body,
 #mainWorkspace, #mainContentShell, #mainContentArea {
   background: var(--sp-page) !important;
 }
-#sidebarNav,
-#sidebarAccountActions,
-#sidebarFooter,
-#contentViewport .book-page,
-#contentViewport .bg-white,
-#contentViewport .bg-slate-50,
-#contentViewport .bg-slate-100,
-#contentViewport .overflow-hidden.bg-white,
-#contentViewport .grammar-rule-card,
-.exam-index-card,
-.redesign-chapter-title,
+
+#sidebarNav {
+}
+#sidebarAccountActions {
+}
+#sidebarFooter {
+}
+#contentViewport .book-page {
+  background: var(--sp-surface) !important;
+}
+#contentViewport .bg-white {
+  background: var(--sp-surface) !important;
+}
+#contentViewport .bg-slate-50 {
+  background: var(--sp-surface) !important;
+}
+#contentViewport .bg-slate-100 {
+  background: var(--sp-surface) !important;
+}
+#contentViewport .overflow-hidden.bg-white {
+  background: var(--sp-surface) !important;
+}
+#contentViewport .grammar-rule-card {
+  background: var(--sp-surface) !important;
+}
+.exam-index-card {
+  background: var(--sp-surface) !important;
+}
+.redesign-chapter-title {
+  background: var(--sp-surface) !important;
+}
 .redesign-exam-link {
   background: var(--sp-surface) !important;
 }
@@ -2185,12 +2221,27 @@ header.no-print #siteBadge {
 
 /* Dark sidebar category navigation: remove the filled highlight behind
    category icons/buttons while keeping the icons themselves readable. */
-.dark #redesignSidebarNav .redesign-nav-btn,
-.dark #redesignMobileMenu .redesign-nav-btn,
-.dark .redesign-nav-btn,
-.dark .redesign-nav-btn:hover,
-.dark .redesign-nav-btn.is-active {
+
+.dark #redesignSidebarNav .redesign-nav-btn {
   background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.dark #redesignMobileMenu .redesign-nav-btn {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.dark .redesign-nav-btn {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.dark .redesign-nav-btn:hover {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.dark .redesign-nav-btn.is-active {
   background-color: transparent !important;
   box-shadow: none !important;
 }
@@ -2202,8 +2253,15 @@ header.no-print #siteBadge {
 }
 
 /* Softer theme primary chapter-title chips in light mode only. */
-#redesignSidebarNav .redesign-chapter-title,
-#redesignMobileMenu .redesign-chapter-title,
+
+#redesignSidebarNav .redesign-chapter-title {
+  background-image: none !important;
+  box-shadow: 0 2px 7px rgba(80, 35, 40, .09) !important;
+}
+#redesignMobileMenu .redesign-chapter-title {
+  background-image: none !important;
+  box-shadow: 0 2px 7px rgba(80, 35, 40, .09) !important;
+}
 .redesign-chapter-title {
   background-image: none !important;
   box-shadow: 0 2px 7px rgba(80, 35, 40, .09) !important;
@@ -2223,13 +2281,41 @@ header.no-print #siteBadge {
 
 /* Dark mode: remove the green-tinted fill behind each chapter heading and
    its grammar / Redemittel / dialogue counts. Keep text and icon colors. */
-.dark #redesignSidebarNav .redesign-chapter-group,
-.dark #redesignMobileMenu .redesign-chapter-group,
-.dark .redesign-chapter-group,
-.dark #redesignSidebarNav .redesign-chapter-title,
-.dark #redesignMobileMenu .redesign-chapter-title,
-.dark .redesign-chapter-title,
-.dark .redesign-chapter-metrics,
+
+.dark #redesignSidebarNav .redesign-chapter-group {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.dark #redesignMobileMenu .redesign-chapter-group {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.dark .redesign-chapter-group {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.dark #redesignSidebarNav .redesign-chapter-title {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.dark #redesignMobileMenu .redesign-chapter-title {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.dark .redesign-chapter-title {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.dark .redesign-chapter-metrics {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
 .dark .redesign-chapter-metric {
   background: transparent !important;
   background-color: transparent !important;
@@ -2928,9 +3014,14 @@ header.no-print #visitCounterBadge { background:rgba(255,255,255,.12)!important;
 #sidebarAccountActions #penAdminBtn { background:var(--sp-premium)!important; color:var(--sp-primary)!important; border-color:var(--sp-premium)!important; }
 .redesign-nav-label { color:#78666A!important; }
 .redesign-nav-btn,.redesign-index-link { }
-.redesign-nav-btn i,.redesign-index-link-main>i { color:var(--sp-accent)!important; }
+
+.redesign-nav-btn i { }
+.redesign-index-link-main>i { color:var(--sp-accent)!important; }
 .redesign-nav-btn:hover,.redesign-nav-btn.is-active,.redesign-index-link:hover,.redesign-nav-arrow:hover,.redesign-nav-arrow[aria-expanded="true"] { }
-.redesign-nav-btn:hover i,.redesign-nav-btn.is-active i,.redesign-nav-arrow:hover i { color:var(--sp-secondary)!important; }
+
+.redesign-nav-btn:hover i { }
+.redesign-nav-btn.is-active i { }
+.redesign-nav-arrow:hover i { color:var(--sp-secondary)!important; }
 .redesign-nav-arrow { background:var(--sp-surface)!important; border-color:var(--sp-border)!important; color:var(--sp-secondary)!important; }
 .redesign-section-submenu { border-left-color:var(--sp-accent)!important; }
 .redesign-chapter-group,.redesign-exam-link { background:var(--sp-surface)!important; border-color:var(--sp-border)!important; }
@@ -2958,7 +3049,9 @@ header.no-print #visitCounterBadge { background:rgba(255,255,255,.12)!important;
 .dark header.no-print button[onclick="toggleSidebar()"] i { color:var(--sp-dark-page)!important; }
 .dark #sidebarNav,.dark #sidebarAccountActions,.dark #sidebarFooter { background:var(--sp-dark-surface)!important; }
 .dark .redesign-nav-btn,.dark .redesign-index-link { }
-.dark .redesign-nav-btn i,.dark .redesign-index-link-main>i { color:var(--sp-dark-secondary)!important; }
+
+.dark .redesign-nav-btn i { }
+.dark .redesign-index-link-main>i { color:var(--sp-dark-secondary)!important; }
 .dark .redesign-nav-btn:hover,.dark .redesign-nav-btn.is-active,.dark .redesign-index-link:hover,.dark .redesign-nav-arrow:hover,.dark .redesign-nav-arrow[aria-expanded="true"] { }
 .dark .redesign-nav-arrow,.dark .redesign-chapter-group,.dark .redesign-exam-link { background:var(--sp-dark-surface)!important; border-color:var(--sp-dark-border)!important; color:var(--sp-dark-text)!important; }
 .dark .redesign-chapter-title { background:var(--sp-dark-primary-soft)!important; border-color:var(--sp-dark-border)!important; color:var(--sp-dark-text)!important; }

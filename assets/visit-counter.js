@@ -288,7 +288,16 @@
 
         if (type === "shortcut") {
           if (!shortcutsBank[targetId] || !shortcutsBank[targetId][idx]) return;
-          shortcutsBank[targetId].splice(idx, 1);
+          const shortcutToDelete = shortcutsBank[targetId][idx];
+          if (shortcutToDelete._linkId) {
+            Object.keys(shortcutsBank).forEach((bucket) => {
+              if (Array.isArray(shortcutsBank[bucket])) {
+                shortcutsBank[bucket] = shortcutsBank[bucket].filter((item) => item._linkId !== shortcutToDelete._linkId);
+              }
+            });
+          } else {
+            shortcutsBank[targetId].splice(idx, 1);
+          }
           saveShortcutsBank();
           closeDeleteChapterModal();
           renderMainViewport();

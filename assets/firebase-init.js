@@ -57,61 +57,6 @@
           console.debug("Analytics event skipped:", error?.message || "unavailable");
         }
       };
-
-      // Per-tab authenticated session tracking. Heartbeats run only while the
-      // page is visible; the server expires online status after three minutes.
-      let analyticsSessionId = null;
-      let analyticsSessionUser = null;
-      let analyticsHeartbeatTimer = null;
-      async function endAnalyticsSession() {
-        const sessionId = analyticsSessionId;
-        const sessionUser = analyticsSessionUser;
-        if (!sessionId || !sessionUser) return;
-        analyticsSessionId = null;
-        analyticsSessionUser = null;
-        if (analyticsHeartbeatTimer) clearInterval(analyticsHeartbeatTimer);
-        analyticsHeartbeatTimer = null;
-        try { await window.SPEKTRUM_TRACK_ANALYTICS?.("session_end", { sessionId }, sessionUser); }
-        catch (_) { /* Session end is best-effort; server heartbeat expiry is the fallback. */ }
-      }
-      function sendAnalyticsHeartbeat() {
-        if (!analyticsSessionId || !analyticsSessionUser || document.visibilityState === "hidden") return;
-        void window.SPEKTRUM_TRACK_ANALYTICS?.("session_heartbeat", { sessionId: analyticsSessionId }, analyticsSessionUser);
-      }
-      function startAnalyticsHeartbeat() {
-        if (analyticsHeartbeatTimer) clearInterval(analyticsHeartbeatTimer);
-        analyticsHeartbeatTimer = null;
-        if (!analyticsSessionId || document.visibilityState === "hidden") return;
-        sendAnalyticsHeartbeat();
-        analyticsHeartbeatTimer = setInterval(sendAnalyticsHeartbeat, 60_000);
-      }
-      async function startAnalyticsSession(sessionUser) {
-        if (!sessionUser) return;
-        if (analyticsSessionId && analyticsSessionUser?.uid === sessionUser.uid) {
-          startAnalyticsHeartbeat();
-          return;
-        }
-        await endAnalyticsSession();
-        const sessionId = (crypto.randomUUID ? crypto.randomUUID() : "s_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2));
-        analyticsSessionId = sessionId;
-        analyticsSessionUser = sessionUser;
-        try { sessionStorage.setItem(SITE_CONFIG.ID + "_ANALYTICS_SESSION", sessionId); } catch (_) {}
-        await window.SPEKTRUM_TRACK_ANALYTICS?.("session_start", { sessionId }, sessionUser);
-        startAnalyticsHeartbeat();
-      }
-      document.addEventListener("visibilitychange", () => {
-        if (document.visibilityState === "hidden") {
-          if (analyticsHeartbeatTimer) clearInterval(analyticsHeartbeatTimer);
-          analyticsHeartbeatTimer = null;
-        } else {
-          startAnalyticsHeartbeat();
-        }
-      });
-      window.addEventListener("pagehide", () => { void endAnalyticsSession(); });
-      window.addEventListener("pageshow", () => {
-        if (auth.currentUser && !analyticsSessionId) void startAnalyticsSession(auth.currentUser);
-      });
-
       // Set persistent auth before the user taps the Google button. Awaiting
       // setPersistence inside the click handler can consume mobile user activation
       // and cause the browser/PWA to block the Google popup.
@@ -821,7 +766,6 @@
                 return false;
               }
             }
-            await endAnalyticsSession();
             await signOut(auth);
             return true;
           } catch (error) {
@@ -918,8 +862,6 @@
         }
         user = u;
         ready = false;
-        if (u) void startAnalyticsSession(u);
-        else void endAnalyticsSession();
         if (!analyticsPageViewSent) {
           analyticsPageViewSent = true;
           window.SPEKTRUM_TRACK_ANALYTICS?.("page_view", {}, u || null);

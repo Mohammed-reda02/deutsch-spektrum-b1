@@ -243,7 +243,7 @@
   }
 
   if (accountArea) {
-    accountArea.addEventListener("click", () => window.requestAnimationFrame(positionAccountPopovers));
+    accountArea.addEventListener("click", () => window.requestAnimationFrame(positionAccountPopovers), true);
     window.addEventListener("resize", positionAccountPopovers);
     window.addEventListener("scroll", positionAccountPopovers, true);
     window.visualViewport?.addEventListener("resize", positionAccountPopovers);

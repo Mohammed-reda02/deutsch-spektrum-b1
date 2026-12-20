@@ -211,72 +211,41 @@ html.sp-theme-changing * {
   background:transparent !important;
   background-color:transparent !important;
   background-image:none !important;
-}
-
-/* Dark-mode submenu surfaces.
+}/* Dark-mode submenu surfaces.
    The final theme authority sets these navigation panels to --card-bg
    (white) with !important, but --card-bg intentionally remains the Light
    token. Override those exact surfaces with the Dark semantic token. */
-.dark #redesignSidebarNav .redesign-section-submenu,
-.dark #redesignMobileMenu .redesign-section-submenu,
-.dark .redesign-section-submenu,
-.dark #redesignSidebarNav .redesign-chapter-group,
-.dark #redesignMobileMenu .redesign-chapter-group,
-.dark .redesign-chapter-group,
-.dark #redesignSidebarNav .redesign-exam-link,
-.dark #redesignMobileMenu .redesign-exam-link,
-.dark .redesign-exam-link {
+.dark #redesignSidebarNav .redesign-section-submenu, .dark .redesign-section-submenu, .dark #redesignSidebarNav .redesign-chapter-group, .dark .redesign-chapter-group, .dark #redesignSidebarNav .redesign-exam-link, .dark .redesign-exam-link{
   background:var(--sp-dark-surface) !important;
   background-color:var(--sp-dark-surface) !important;
   border-color:var(--dark-ui-border) !important;
   color:var(--sp-dark-text) !important;
-}
-
-/* Keep the chapter heading on the project's dark theme surface. */
-.dark #redesignSidebarNav .redesign-chapter-title,
-.dark #redesignMobileMenu .redesign-chapter-title,
-.dark .redesign-chapter-title {
+}/* Keep the chapter heading on the project's dark theme surface. */
+.dark #redesignSidebarNav .redesign-chapter-title, .dark .redesign-chapter-title{
   background:var(--dark-header-bg) !important;
   background-color:var(--dark-header-bg) !important;
   border-color:rgba(226,178,91,.38) !important;
   color:#FFFFFF !important;
-}
-.dark #redesignSidebarNav .redesign-chapter-title *,
-.dark #redesignMobileMenu .redesign-chapter-title *,
-.dark .redesign-chapter-title * {
+}.dark #redesignSidebarNav .redesign-chapter-title *, .dark .redesign-chapter-title *{
   color:#FFFFFF !important;
-}
-
-
-/* Corrected selectors: the navigation is generated with these actual classes
+}/* Corrected selectors: the navigation is generated with these actual classes
    (not redesignSection* IDs), and chapter cards are nested inside the submenu. */
-html.dark #sidebarNav .redesign-section-submenu,
-html.dark #redesignMobileMenu,
-html.dark #redesignMobileMenu .redesign-section-submenu {
+html.dark #sidebarNav .redesign-section-submenu{
   background-color:var(--sp-dark-surface) !important;
   color:var(--sp-dark-text) !important;
-}
-html.dark #sidebarNav .redesign-chapter-group,
-html.dark #redesignMobileMenu .redesign-chapter-group {
+}html.dark #sidebarNav .redesign-chapter-group{
   background:var(--sp-dark-surface) !important;
   background-color:var(--sp-dark-surface) !important;
   border-color:var(--sp-dark-border) !important;
-}
-html.dark #sidebarNav .redesign-section-submenu .redesign-index-link,
-html.dark #redesignMobileMenu .redesign-index-link,
-html.dark #sidebarNav .redesign-section-submenu .redesign-index-link-title {
+}html.dark #sidebarNav .redesign-section-submenu .redesign-index-link, html.dark #sidebarNav .redesign-section-submenu .redesign-index-link-title{
   background-color:transparent !important;
   color:var(--sp-dark-text) !important;
-}
-html.dark #sidebarNav .redesign-section-submenu .redesign-exam-link,
-html.dark #redesignMobileMenu .redesign-exam-link {
+}html.dark #sidebarNav .redesign-section-submenu .redesign-exam-link{
   background:var(--sp-dark-surface) !important;
   background-color:var(--sp-dark-surface) !important;
   border-color:var(--sp-dark-border) !important;
   color:var(--sp-dark-text) !important;
-}
-html.dark #sidebarNav .redesign-section-submenu .redesign-index-link:hover,
-html.dark #redesignMobileMenu .redesign-index-link:hover {
+}html.dark #sidebarNav .redesign-section-submenu .redesign-index-link:hover{
   background:var(--sp-dark-accent-soft) !important;
   border-color:var(--sp-dark-secondary) !important;
   color:#FFFFFF !important;
@@ -307,32 +276,8 @@ html.dark #redesignMobileMenu .redesign-index-link:hover {
   background:transparent !important;
   background-color:transparent !important;
   background-image:none !important;
-}
+}/* Final theme authority for the mobile navigation; avoid legacy burgundy surfaces. */
 
-
-/* Final theme authority for the mobile navigation; avoid legacy burgundy surfaces. */
-html.dark #redesignMobileMenu,
-html.dark #redesignMobileMenu .redesign-section-submenu,
-html.dark #redesignMobileMenu .redesign-chapter-group,
-html.dark #redesignMobileMenu .redesign-exam-link {
-  background: var(--sp-dark-surface) !important;
-  background-color: var(--sp-dark-surface) !important;
-  border-color: var(--sp-dark-border) !important;
-  color: var(--sp-dark-text) !important;
-}
-html.dark #redesignMobileMenu .redesign-index-link,
-html.dark #redesignMobileMenu .redesign-index-link-title,
-html.dark #redesignMobileMenu .redesign-nav-btn {
-  background-color: transparent !important;
-  color: var(--sp-dark-text) !important;
-}
-html.dark #redesignMobileMenu .redesign-index-link:hover,
-html.dark #redesignMobileMenu .redesign-nav-btn:hover,
-html.dark #redesignMobileMenu .redesign-nav-btn.is-active {
-  background: var(--sp-dark-accent-soft) !important;
-  border-color: var(--sp-dark-secondary) !important;
-  color: var(--sp-dark-text) !important;
-}
 
 
 /* ==========================================================

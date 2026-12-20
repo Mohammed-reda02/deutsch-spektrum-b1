@@ -12,13 +12,14 @@ header.no-print {
 header.no-print > div { max-width: none !important; padding-inline: clamp(14px,2vw,28px) !important; }
 #siteLogo { background: var(--sp-light) !important; color: var(--sp-theme primary) !important; }
 #siteBadge { background: var(--sp-crimson) !important; }
-#globalSearchInput { background: rgba(29,12,17,.52) !important; border-color: rgba(255,178,157,.28) !important; }
+header.no-print #globalSearchInput { background: rgba(29,12,17,.52) !important; border-color: rgba(255,178,157,.28) !important; }
 header #themeIcon { color: var(--sp-light) !important; }
 header button[onclick="toggleSidebar()"] { display: none !important; }
 
 #sidebarNav {
-  width: 17.5rem !important;
-  flex: 0 0 17.5rem !important;
+  --sp-nav-width: 17.5rem;
+  width: var(--sp-nav-width) !important;
+  flex: 0 0 var(--sp-nav-width) !important;
   background: #fffdfc !important;
   border-color: #f0dfdc !important;
   box-shadow: 8px 0 30px rgba(53,16,22,.045) !important;
@@ -27,6 +28,62 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
 #sidebarNav > div:has(#modeBookBtn),
 #chapterListContainer { display: none !important; }
 #redesignSidebarNav { display: flex; flex-direction: column; gap: 6px; padding: 18px 12px; flex: 1 1 auto; min-height: 0; }
+
+/* Student navigation controls. Existing theme rules own navigation colors. */
+.sp-nav-header { display:flex; align-items:center; justify-content:flex-end; min-height:40px; }
+.sp-nav-state-toggle {
+  display:inline-flex; align-items:center; justify-content:center; gap:9px;
+  min-width:40px; min-height:38px; padding:0 11px;
+  border:1px solid var(--sp-border); border-radius:12px;
+  background:transparent; color:inherit; font-size:12px; font-weight:750;
+}
+.sp-nav-tools { display:grid; gap:8px; padding:4px 0 10px; border-bottom:1px solid var(--sp-border); }
+.sp-nav-search { width:100%; max-width:none; margin:0; flex:none; }
+.sp-nav-search > i { color:var(--sp-muted, var(--sp-text)); }
+.sp-nav-search #globalSearchInput {
+  width:100%; min-height:42px; padding-inline:38px 34px;
+  background:var(--sp-page); color:var(--sp-text);
+  border:1px solid var(--sp-border); border-radius:12px;
+}
+.sp-nav-search #globalSearchInput::placeholder,
+.sp-nav-search #clearSearchBtn { color:var(--sp-muted, var(--sp-text)); }
+.sp-nav-theme-toggle {
+  display:flex; align-items:center; justify-content:flex-start; gap:11px;
+  width:100%; min-height:42px; padding:8px 12px;
+  border:1px solid var(--sp-border); border-radius:12px;
+  background:transparent; color:inherit; box-shadow:none;
+}
+.sp-nav-theme-toggle #themeIcon { color:var(--sp-secondary); }
+.sp-nav-tool-label { font-size:12px; font-weight:750; }
+.dark .sp-nav-state-toggle,
+.dark .sp-nav-theme-toggle { border-color:var(--sp-dark-border, var(--sp-border)); }
+.dark .sp-nav-search #globalSearchInput {
+  background:var(--sp-dark-surface, var(--sp-surface)); color:var(--sp-dark-text, var(--sp-text));
+  border-color:var(--sp-dark-border, var(--sp-border));
+}
+.dark .sp-nav-theme-toggle #themeIcon { color:var(--sp-dark-secondary, var(--sp-secondary)); }
+
+#sidebarNav.sp-nav-rail { --sp-nav-width:4.75rem; }
+#sidebarNav.sp-nav-rail #redesignSidebarNav { padding-inline:8px; }
+#sidebarNav.sp-nav-rail .redesign-nav-label,
+#sidebarNav.sp-nav-rail .redesign-nav-btn > span,
+#sidebarNav.sp-nav-rail .sp-nav-state-toggle > span,
+#sidebarNav.sp-nav-rail .sp-nav-tool-label { display:none; }
+#sidebarNav.sp-nav-rail .sp-nav-header,
+#sidebarNav.sp-nav-rail .sp-nav-tools { justify-content:center; justify-items:center; }
+#sidebarNav.sp-nav-rail .redesign-nav-btn { justify-content:center; gap:0; padding-inline:8px; }
+#sidebarNav.sp-nav-rail .redesign-section-row { justify-content:center; }
+#sidebarNav.sp-nav-rail .redesign-section-main { width:100%; min-width:0; }
+#sidebarNav.sp-nav-rail .redesign-nav-arrow { display:none; }
+#sidebarNav.sp-nav-rail .sp-nav-search { width:40px; height:40px; overflow:hidden; }
+#sidebarNav.sp-nav-rail .sp-nav-search #globalSearchInput {
+  width:40px; min-height:40px; padding:0; color:transparent; cursor:text;
+}
+#sidebarNav.sp-nav-rail .sp-nav-theme-toggle { width:40px; min-width:40px; padding:0; justify-content:center; }
+#sidebarNav.sp-nav-rail #sidebarAccountActions,
+#sidebarNav.sp-nav-rail #sidebarFooter { display:none; }
+.sp-nav-launcher, .sp-nav-backdrop { display:none; }
+
 .redesign-nav-label {
   display:block; padding: 0 12px 8px; color:#9b7778; font-size:10px;
   font-weight:800; letter-spacing:.12em; text-transform:uppercase;
@@ -1089,7 +1146,7 @@ header.no-print {
 }
 #siteLogo { background:#F59E0B !important; color:#0F172A !important; }
 #siteBadge { background:#0D9488 !important; }
-#globalSearchInput {
+header.no-print #globalSearchInput {
   background:rgba(84,35,28,.78) !important;
   border-color:var(--sp-border) !important;
 }
@@ -1233,8 +1290,8 @@ header #themeIcon { color:#FCD34D !important; }
     left:auto !important;
     height:100% !important;
     min-height:0 !important;
-    flex:0 0 17.5rem !important;
-    width:17.5rem !important;
+    flex:0 0 var(--sp-nav-width,17.5rem) !important;
+    width:var(--sp-nav-width,17.5rem) !important;
     transform:none !important;
     visibility:visible !important;
     z-index:30 !important;
@@ -1769,35 +1826,18 @@ header.no-print #themeIcon { color:#FFFFFF !important; }
 .dark #contentViewport .grammar-rule-card .sb-tok-2 { color:var(--sp-dark-secondary) !important; }
 .dark .exam-index-count { background:var(--sp-dark-secondary-soft) !important; color:var(--sp-dark-text) !important; }
 
-/* Phone: open the exact same sidebar navigation used on desktop. */
+/* Phone: the sidebar is the only navigation surface. */
 @media (max-width:767px) {
-  header.no-print { position:relative !important; }
-  header.no-print > div { align-items:center !important; flex-wrap:wrap !important; }
-  header.no-print > div > div:first-child { flex:1 1 auto !important; min-width:0 !important; }
-  header.no-print button[onclick="toggleSidebar()"] {
-    display:inline-flex !important;
-    width:38px !important; height:38px !important;
-    flex:0 0 38px !important;
-    margin-right:2px !important;
-  }
-  /* Keep the desktop-only collapse control out of the phone header.
-     The original HTML hamburger above is the single mobile menu button. */
+  header.no-print { display:none !important; }
   #desktopSidebarToggle { display:none !important; }
-  header.no-print #siteTitle { font-size:14px !important; white-space:nowrap !important; }
-  header.no-print #siteLogo { width:34px !important; height:34px !important; }
-  header.no-print button:has(#themeIcon) {
-    display:inline-flex !important;
-    position:static !important;
-    transform:none !important;
-    width:38px !important; height:38px !important;
-    flex:0 0 38px !important;
-    margin-left:auto !important;
-  }
   #sidebarNav {
     display:flex !important;
     position:fixed !important;
     inset:0 auto 0 0 !important;
-    width:min(19rem,88vw) !important;
+    --sp-nav-width:min(19rem,88vw);
+    width:var(--sp-nav-width) !important;
+    flex:0 0 var(--sp-nav-width) !important;
+    max-width:88vw;
     height:100dvh !important;
     max-height:100dvh !important;
     min-height:0 !important;
@@ -1808,15 +1848,7 @@ header.no-print #themeIcon { color:#FFFFFF !important; }
     box-shadow:18px 0 42px rgba(35,28,29,.18) !important;
   }
   #sidebarNav:not(.-translate-x-full) { transform:translateX(0) !important; }
-  #sidebarNav > div:first-child {
-    display:flex !important;
-    background:var(--sp-primary) !important;
-    color:#FFFFFF !important;
-  }
-  #sidebarNav > div:first-child button {
-    background:rgba(255,255,255,.14) !important;
-    color:#FFFFFF !important;
-  }
+  #sidebarNav .sp-nav-legacy-mobile-header { display:none; }
   #redesignSidebarNav {
     flex:1 1 auto !important;
     min-height:0 !important;
@@ -1853,7 +1885,45 @@ header.no-print #themeIcon { color:#FFFFFF !important; }
   }
   #sidebarBackdrop:not(.hidden) { opacity:1 !important; pointer-events:auto !important; }
   #redesignMobileDock, #redesignMobileMenu { display:none !important; }
-  #mainContentArea { padding:14px 14px 28px !important; }
+
+  #sidebarNav.sp-nav-mobile-compact { --sp-nav-width:4.75rem; }
+  #sidebarNav.sp-nav-mobile-expanded { --sp-nav-width:min(19rem,88vw); }
+  #sidebarNav.sp-nav-mobile-compact #redesignSidebarNav { padding-inline:8px; }
+  #sidebarNav.sp-nav-mobile-compact .redesign-nav-label,
+  #sidebarNav.sp-nav-mobile-compact .redesign-nav-btn > span,
+  #sidebarNav.sp-nav-mobile-compact .sp-nav-state-toggle > span,
+  #sidebarNav.sp-nav-mobile-compact .sp-nav-tool-label { display:none; }
+  #sidebarNav.sp-nav-mobile-compact .sp-nav-header,
+  #sidebarNav.sp-nav-mobile-compact .sp-nav-tools { justify-content:center; justify-items:center; }
+  #sidebarNav.sp-nav-mobile-compact .redesign-nav-btn { justify-content:center; gap:0; padding-inline:8px; }
+  #sidebarNav.sp-nav-mobile-compact .redesign-section-row { justify-content:center; }
+  #sidebarNav.sp-nav-mobile-compact .redesign-section-main { width:100%; min-width:0; }
+  #sidebarNav.sp-nav-mobile-compact .redesign-nav-arrow { display:none; }
+  #sidebarNav.sp-nav-mobile-compact .sp-nav-search { width:40px; height:40px; overflow:hidden; }
+  #sidebarNav.sp-nav-mobile-compact .sp-nav-search #globalSearchInput { width:40px; min-height:40px; padding:0; color:transparent; }
+  #sidebarNav.sp-nav-mobile-compact .sp-nav-theme-toggle { width:40px; min-width:40px; padding:0; justify-content:center; }
+  #sidebarNav.sp-nav-mobile-compact #sidebarAccountActions,
+  #sidebarNav.sp-nav-mobile-compact #sidebarFooter { display:none; }
+  #sidebarNav.sp-nav-mobile-expanded #sidebarAccountActions { display:flex; }
+  #sidebarNav.sp-nav-mobile-expanded #sidebarFooter { display:block; }
+  #spNavLauncher {
+    position:fixed; display:inline-flex; align-items:center; justify-content:center;
+    top:max(12px,env(safe-area-inset-top)); left:12px; z-index:10002;
+    width:46px; height:46px; border:1px solid var(--sp-border);
+    border-radius:15px; background:var(--sp-surface); color:var(--sp-primary);
+    box-shadow:0 8px 24px rgba(0,0,0,.16); font-size:17px;
+  }
+  body[data-sp-mobile-nav="compact"] #spNavLauncher,
+  body[data-sp-mobile-nav="expanded"] #spNavLauncher { display:none; }
+  #spNavBackdrop {
+    position:fixed; display:block; inset:0; z-index:9998; border:0;
+    background:rgba(0,0,0,.38); opacity:0; pointer-events:none;
+    transition:opacity .2s ease;
+  }
+  #spNavBackdrop.is-visible { opacity:1; pointer-events:auto; }
+  .dark #spNavLauncher { background:var(--sp-dark-surface, var(--sp-surface)); color:var(--sp-dark-text, var(--sp-text)); border-color:var(--sp-dark-border, var(--sp-border)); }
+  #mainContentArea { padding:72px 14px 28px !important; }
+
 }
 @media (min-width:768px) {
   #redesignMobileDock, #redesignMobileMenu { display:none !important; }
@@ -3308,12 +3378,12 @@ header.no-print button[onclick="toggleSidebar()"] {
 }
 header.no-print #visitCounterBadge i,
 header.no-print #themeIcon { color:var(--accent-gold) !important; }
-#globalSearchInput {
+header.no-print #globalSearchInput {
   background:rgba(20,10,12,.48) !important;
   border-color:rgba(226,178,91,.36) !important;
   color:#FFFFFF !important;
 }
-#globalSearchInput::placeholder { color:rgba(255,245,231,.72) !important; }
+header.no-print #globalSearchInput::placeholder { color:rgba(255,245,231,.72) !important; }
 
 /* Navigation, active states and index chips */
 .redesign-nav-btn,

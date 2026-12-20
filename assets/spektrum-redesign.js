@@ -236,13 +236,18 @@
 
     function positionSubmenu() {
       const bounds = row.getBoundingClientRect();
-      const viewportWidth = document.documentElement.clientWidth || window.innerWidth;
-      const viewportHeight = window.innerHeight;
-      const width = Math.max(1, Math.min(340, viewportWidth - 32));
-      const left = Math.max(16, Math.min(bounds.right + 10, viewportWidth - width - 16));
-      const availableHeight = Math.max(1, viewportHeight - 32);
+      const visual = window.visualViewport;
+      const viewportLeft = visual ? visual.offsetLeft : 0;
+      const viewportTop = visual ? visual.offsetTop : 0;
+      const viewportWidth = visual ? visual.width : (document.documentElement.clientWidth || window.innerWidth);
+      const viewportHeight = visual ? visual.height : window.innerHeight;
+      const gutter = 8;
+      const width = Math.max(1, Math.min(340, viewportWidth - gutter * 2));
+      const rightLimit = viewportLeft + viewportWidth - width - gutter;
+      const left = Math.max(viewportLeft + gutter, Math.min(bounds.right + 10, rightLimit));
+      const availableHeight = Math.max(1, viewportHeight - gutter * 2);
       const panelHeight = Math.min(submenu.scrollHeight || 0, availableHeight);
-      const top = Math.max(16, Math.min(bounds.top, viewportHeight - panelHeight - 16));
+      const top = Math.max(viewportTop + gutter, Math.min(bounds.top, viewportTop + viewportHeight - panelHeight - gutter));
       submenu.style.setProperty("--submenu-left", left + "px");
       submenu.style.setProperty("--submenu-top", top + "px");
       submenu.style.setProperty("--submenu-width", width + "px");
@@ -403,15 +408,19 @@
       chapterMenu.hidden = false;
       const positionChapterMenu = () => {
         const bounds = chapterTrigger.getBoundingClientRect();
-        const viewportWidth = document.documentElement.clientWidth || window.innerWidth;
-        const viewportHeight = window.innerHeight;
-        const width = Math.max(1, Math.min(360, viewportWidth - 32));
-        const left = Math.max(16, Math.min(bounds.left, viewportWidth - width - 16));
-        const availableHeight = Math.max(1, viewportHeight - 32);
+        const visual = window.visualViewport;
+        const viewportLeft = visual ? visual.offsetLeft : 0;
+        const viewportTop = visual ? visual.offsetTop : 0;
+        const viewportWidth = visual ? visual.width : (document.documentElement.clientWidth || window.innerWidth);
+        const viewportHeight = visual ? visual.height : window.innerHeight;
+        const gutter = 8;
+        const width = Math.max(1, Math.min(360, viewportWidth - gutter * 2));
+        const left = Math.max(viewportLeft + gutter, Math.min(bounds.left, viewportLeft + viewportWidth - width - gutter));
+        const availableHeight = Math.max(1, viewportHeight - gutter * 2);
         const panelHeight = Math.min(chapterMenu.scrollHeight || 0, availableHeight);
         let top = bounds.bottom + 8;
-        if (top + panelHeight > viewportHeight - 16) top = bounds.top - panelHeight - 8;
-        top = Math.max(16, Math.min(top, viewportHeight - panelHeight - 16));
+        if (top + panelHeight > viewportTop + viewportHeight - gutter) top = bounds.top - panelHeight - 8;
+        top = Math.max(viewportTop + gutter, Math.min(top, viewportTop + viewportHeight - panelHeight - gutter));
         chapterMenu.style.setProperty("--submenu-left", left + "px");
         chapterMenu.style.setProperty("--submenu-top", top + "px");
         chapterMenu.style.setProperty("--submenu-width", width + "px");
@@ -645,6 +654,10 @@
       if (typeof window.renderExamIndexPage === "function") window.renderExamIndexPage();
       closeMenus();
     }, buildExamIndex, "desktopExams"));
+    const examDivider = document.createElement("div");
+    examDivider.className = "redesign-nav-divider";
+    examDivider.setAttribute("role", "separator");
+    nav.appendChild(examDivider);
     nav.appendChild(navButton("Shortcuts", "fa-bolt", () => go("shortcuts")));
     nav.appendChild(navButton("Wörterbuch", "fa-book-atlas", () => go("dictionary")));
     nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));

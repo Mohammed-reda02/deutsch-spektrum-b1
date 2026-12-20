@@ -611,6 +611,25 @@ body { background:#FFFFFF !important; color:#171717 !important; }
   scrollbar-gutter:stable;
   padding-bottom:18px !important;
 }
+
+#redesignSidebarNav,
+.redesign-section-submenu,
+.dictionary-chapter-menu {
+  scrollbar-width:thin;
+  scrollbar-color:var(--sp-secondary) var(--sp-surface);
+}
+#redesignSidebarNav::-webkit-scrollbar,
+.redesign-section-submenu::-webkit-scrollbar,
+.dictionary-chapter-menu::-webkit-scrollbar { width:5px; height:5px; }
+#redesignSidebarNav::-webkit-scrollbar-thumb,
+.redesign-section-submenu::-webkit-scrollbar-thumb,
+.dictionary-chapter-menu::-webkit-scrollbar-thumb {
+  background:var(--sp-secondary);
+  border-radius:999px;
+}
+#redesignSidebarNav::-webkit-scrollbar-track,
+.redesign-section-submenu::-webkit-scrollbar-track,
+.dictionary-chapter-menu::-webkit-scrollbar-track { background:transparent; }
 #redesignSidebarNav .redesign-section-submenu {
   max-height:min(48vh,420px);
   overflow-x:hidden;

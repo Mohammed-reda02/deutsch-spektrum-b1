@@ -243,7 +243,11 @@
   }
 
   if (accountArea) {
-    accountArea.addEventListener("click", () => window.requestAnimationFrame(positionAccountPopovers), true);
+    document.addEventListener("click", (event) => {
+      if (event.target.closest("#sidebarAccountActions, #profileDropdownMenu, #adminMenuContainer")) {
+        window.requestAnimationFrame(positionAccountPopovers);
+      }
+    }, true);
     window.addEventListener("resize", positionAccountPopovers);
     window.addEventListener("scroll", positionAccountPopovers, true);
     window.visualViewport?.addEventListener("resize", positionAccountPopovers);

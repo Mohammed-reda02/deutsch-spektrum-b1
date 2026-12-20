@@ -1428,7 +1428,12 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         const wrap = document.getElementById("shortcutGrammarPlacementControls");
         if (!select || !wrap) return;
         const selectedIds = Array.from(select.selectedOptions).map((option) => option.value);
-        const previous = window.__editingShortcutPlacements || {};
+        const previous = { ...(window.__editingShortcutPlacements || {}) };
+        Array.from(wrap.querySelectorAll("select[id^='shortcutPlacement_']")).forEach((existing) => {
+          const chapterId = existing.id.replace("shortcutPlacement_", "");
+          previous[chapterId] = Array.from(existing.selectedOptions).map((option) => option.value);
+        });
+        window.__editingShortcutPlacements = previous;
         wrap.innerHTML = selectedIds.map((chapterId) => {
           const chapter = bookData.find((item) => item.id === chapterId);
           const rules = (chapter && chapter.rules) || [];

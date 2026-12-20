@@ -39,9 +39,7 @@
   function updateThemeIcons() {
     const dark = document.documentElement.classList.contains("dark");
     const headerIcon = $("themeIcon");
-    const dockIcon = $("dockThemeBtn") && $("dockThemeBtn").querySelector("i");
     if (headerIcon) headerIcon.className = dark ? "fa-solid fa-sun" : "fa-solid fa-moon";
-    if (dockIcon) dockIcon.className = dark ? "fa-solid fa-sun" : "fa-solid fa-moon";
   }
 
   function closeMenus() {
@@ -61,11 +59,6 @@
         .forEach((control) => control.setAttribute("aria-expanded", "false"));
     });
     document.querySelectorAll(".dictionary-chapter-trigger").forEach((trigger) => trigger.setAttribute("aria-expanded", "false"));
-    const mobile = $("redesignMobileMenu");
-    const dockContent = $("dockContentBtn");
-    if (mobile) mobile.classList.remove("menu-open");
-    if (dockContent) dockContent.setAttribute("aria-expanded", "false");
-    document.body.classList.remove("dock-menu-open");
   }
 
   function getChapters() {
@@ -654,90 +647,6 @@
     else sidebar.insertBefore(nav, sidebar.firstChild);
   }
 
-  function buildMobileDock() {
-    if ($("redesignMobileDock")) return;
-    const dock = document.createElement("nav");
-    dock.id = "redesignMobileDock";
-    dock.setAttribute("aria-label", "Hauptnavigation");
-    dock.innerHTML = [
-      '<button class="dock-action" id="dockRedemittelBtn" type="button" title="Redemittel" aria-label="Redemittel"><i class="fa-solid fa-comments"></i></button>',
-      '<button class="dock-action" id="dockDialoguesBtn" type="button" title="Dialoge" aria-label="Dialoge"><i class="fa-solid fa-message"></i></button>',
-      '<button class="dock-action" id="dockShortcutsBtn" type="button" title="Shortcuts" aria-label="Shortcuts"><i class="fa-solid fa-bolt"></i></button>',
-      '<button class="dock-action dock-home-action" id="dockHomeBtn" type="button" title="Startseite" aria-label="Startseite"><i class="fa-solid fa-house"></i></button>',
-      '<button class="dock-action" id="dockLessonsBtn" type="button" title="Lektionen" aria-label="Lektionen"><i class="fa-solid fa-book-open"></i></button>',
-      '<button class="dock-action" id="dockExamsBtn" type="button" title="Prüfungen" aria-label="Prüfungen"><i class="fa-solid fa-clipboard-check"></i></button>',
-      '<button class="dock-action" id="dockProgressBtn" type="button" title="Fortschritt" aria-label="Fortschritt"><i class="fa-solid fa-chart-line"></i></button>'
-    ].join("");
-    document.body.appendChild(dock);
-
-    const menu = document.createElement("div");
-    menu.id = "redesignMobileMenu";
-    menu.setAttribute("role", "menu");
-    const addMobileHeading = (label, icon) => {
-      const heading = document.createElement("div");
-      heading.className = "redesign-mobile-group-title";
-      heading.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><span>' + label + '</span>';
-      menu.appendChild(heading);
-    };
-
-    document.body.appendChild(menu);
-
-    function openDockIndex(kind) {
-      menu.replaceChildren();
-      const isLessons = kind === "lessons";
-      addMobileHeading(isLessons ? "Lektionen" : "Prüfungen", isLessons ? "fa-book-open" : "fa-clipboard-check");
-      getChapters().forEach((chapter) => {
-        const count = typeof quizBank !== "undefined" && Array.isArray(quizBank[chapter.id])
-          ? quizBank[chapter.id].length : 0;
-        menu.appendChild(makeIndexButton(
-          chapter.code + " · " + chapterTitle(chapter),
-          isLessons ? "Lektion öffnen" : count + " Fragen",
-          isLessons ? "fa-book-open" : "fa-clipboard-check",
-          () => {
-            if (isLessons && typeof window.selectChapter === "function") window.selectChapter(chapter.id);
-            if (!isLessons && typeof window.selectQuizChapter === "function") window.selectQuizChapter(chapter.id);
-            closeMenus();
-            closeGuestSidebar();
-          },
-          "redesign-mobile-direct-link"
-        ));
-      });
-      if (!menu.children.length) {
-        const empty = document.createElement("p");
-        empty.className = "redesign-index-empty";
-        empty.textContent = "Noch keine Kapitel vorhanden";
-        menu.appendChild(empty);
-      }
-      menu.classList.add("menu-open");
-      document.body.classList.add("dock-menu-open");
-      dock.classList.remove("dock-hidden");
-    }
-
-    $("dockHomeBtn").addEventListener("click", () => go("home"));
-    $("dockProgressBtn").addEventListener("click", () => go("progress"));
-    $("dockRedemittelBtn").addEventListener("click", () => go("appendix"));
-    $("dockDialoguesBtn").addEventListener("click", () => go("dialogues"));
-    $("dockShortcutsBtn").addEventListener("click", () => go("shortcuts"));
-    $("dockLessonsBtn").addEventListener("click", () => openDockIndex("lessons"));
-    $("dockExamsBtn").addEventListener("click", () => openDockIndex("exams"));
-    document.addEventListener("click", (event) => {
-      if (!menu.contains(event.target) && !dock.contains(event.target)) closeMenus();
-    });
-
-    const scroller = $("mainContentArea");
-    if (scroller) {
-      let last = scroller.scrollTop;
-      scroller.addEventListener("scroll", () => {
-        if (!isMobile() || document.body.classList.contains("dock-menu-open")) return;
-        const current = scroller.scrollTop;
-        const delta = current - last;
-        if (current < 30 || (delta > 5 && current > 70)) dock.classList.remove("dock-hidden");
-        else if (delta < -3 && current > 30) dock.classList.add("dock-hidden");
-        last = current;
-      }, { passive: true });
-    }
-  }
-
   // Login and admin actions live only inside the sidebar account area.
   // Do not inject a second login button into the home page.
   function removeHomeLoginButton() {
@@ -989,7 +898,7 @@
       if (event.target.closest(".redesign-section-main, .redesign-nav-arrow, .dictionary-chapter-trigger")) return;
       closeMenus();
     }, true);
-    // Mobile navigation reuses the desktop sidebar drawer; no separate bottom dock.
+    // Mobile navigation reuses the desktop sidebar in three compactness states.
     addExamIndex();
     installThemeTransition();
     installPageTransitions();

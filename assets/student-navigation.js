@@ -1,6 +1,7 @@
 (function () {
   "use strict";
 
+  function init() {
   const $ = (id) => document.getElementById(id);
   const mobileQuery = window.matchMedia("(max-width: 767px)");
   const sidebar = $("sidebarNav");
@@ -10,6 +11,9 @@
 
   if (!sidebar || !nav || !search || !themeButton || nav.dataset.studentNavigation === "ready") return;
   nav.dataset.studentNavigation = "ready";
+
+  const legacyMobileHeader = sidebar.querySelector(':scope > div[class~="lg:hidden"]');
+  if (legacyMobileHeader) legacyMobileHeader.classList.add("sp-nav-legacy-mobile-header");
 
   let mobileState = "collapsed";
   let previousMobileState = "collapsed";
@@ -21,7 +25,8 @@
   const themeLabel = document.createElement("span");
   themeLabel.className = "sp-nav-tool-label";
   themeLabel.textContent = "Dark Mode";
-  themeButton.classList.add("sp-nav-theme-toggle");
+  themeButton.className = "sp-nav-theme-toggle";
+  themeButton.type = "button";
   themeButton.title = "Dark Mode umschalten";
   themeButton.setAttribute("aria-label", "Dark Mode umschalten");
   themeButton.appendChild(themeLabel);
@@ -164,7 +169,7 @@
     const compact = mobileQuery.matches
       ? mobileState === "compact"
       : sidebar.classList.contains("sp-nav-rail");
-    if (!compact || event.target.closest("input")) return;
+    if (!compact) return;
     if (mobileQuery.matches) setMobileState("expanded");
     else setDesktopRail(false);
     const input = $("globalSearchInput");
@@ -200,5 +205,12 @@
     mobileQuery.addEventListener("change", syncViewportMode);
   } else {
     mobileQuery.addListener(syncViewportMode);
+  }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init, { once: true });
+  } else {
+    init();
   }
 })();

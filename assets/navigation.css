@@ -140,11 +140,9 @@
 .redesign-section-submenu .redesign-chapter-metrics {
   display: flex;
   align-items: center;
-  align-items: center;
-  max-width: 100%;
+  max-width: 42%;
   border-radius: 8px;
   color: var(--sp-muted, var(--text-muted)) !important;
-  max-width: 42%;
 }
 
 .redesign-section-submenu .redesign-chapter-metric {

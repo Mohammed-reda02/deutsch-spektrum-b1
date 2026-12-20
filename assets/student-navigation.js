@@ -1,0 +1,204 @@
+(function () {
+  "use strict";
+
+  const $ = (id) => document.getElementById(id);
+  const mobileQuery = window.matchMedia("(max-width: 767px)");
+  const sidebar = $("sidebarNav");
+  const nav = $("redesignSidebarNav");
+  const search = $("globalSearchContainer");
+  const themeButton = document.querySelector('header.no-print button[onclick="toggleDarkMode()"]');
+
+  if (!sidebar || !nav || !search || !themeButton || nav.dataset.studentNavigation === "ready") return;
+  nav.dataset.studentNavigation = "ready";
+
+  let mobileState = "collapsed";
+  let previousMobileState = "collapsed";
+
+  const tools = document.createElement("div");
+  tools.className = "sp-nav-tools";
+  tools.setAttribute("aria-label", "Suche und Darstellung");
+
+  const themeLabel = document.createElement("span");
+  themeLabel.className = "sp-nav-tool-label";
+  themeLabel.textContent = "Dark Mode";
+  themeButton.classList.add("sp-nav-theme-toggle");
+  themeButton.title = "Dark Mode umschalten";
+  themeButton.setAttribute("aria-label", "Dark Mode umschalten");
+  themeButton.appendChild(themeLabel);
+
+  search.classList.add("sp-nav-search");
+  search.setAttribute("aria-label", "Suche");
+  tools.append(search, themeButton);
+  nav.insertBefore(tools, nav.firstChild);
+
+  const navHeader = document.createElement("div");
+  navHeader.className = "sp-nav-header";
+  const stateToggle = document.createElement("button");
+  stateToggle.type = "button";
+  stateToggle.id = "spNavStateToggle";
+  stateToggle.className = "sp-nav-state-toggle";
+  stateToggle.setAttribute("aria-label", "Navigation einklappen");
+  stateToggle.innerHTML = '<i class="fa-solid fa-angles-left" aria-hidden="true"></i><span>Menü</span>';
+  navHeader.appendChild(stateToggle);
+  nav.insertBefore(navHeader, tools);
+
+  const launcher = document.createElement("button");
+  launcher.type = "button";
+  launcher.id = "spNavLauncher";
+  launcher.className = "sp-nav-launcher";
+  launcher.setAttribute("aria-label", "Navigation öffnen");
+  launcher.setAttribute("aria-expanded", "false");
+  launcher.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+  document.body.appendChild(launcher);
+
+  const backdrop = document.createElement("button");
+  backdrop.type = "button";
+  backdrop.id = "spNavBackdrop";
+  backdrop.className = "sp-nav-backdrop";
+  backdrop.setAttribute("aria-label", "Navigation schließen");
+  document.body.appendChild(backdrop);
+
+  function updateStateControls() {
+    const isMobile = mobileQuery.matches;
+    const isExpanded = isMobile ? mobileState === "expanded" : !sidebar.classList.contains("sp-nav-rail");
+    const icon = stateToggle.querySelector("i");
+    if (isMobile) {
+      if (mobileState === "expanded") {
+        icon.className = "fa-solid fa-angles-left";
+        stateToggle.setAttribute("aria-label", "Navigation kompakt anzeigen");
+      } else if (mobileState === "compact" && previousMobileState === "expanded") {
+        icon.className = "fa-solid fa-xmark";
+        stateToggle.setAttribute("aria-label", "Navigation schließen");
+      } else {
+        icon.className = "fa-solid fa-angles-right";
+        stateToggle.setAttribute("aria-label", "Navigation erweitern");
+      }
+      launcher.setAttribute("aria-expanded", String(mobileState !== "collapsed"));
+    } else {
+      icon.className = isExpanded ? "fa-solid fa-angles-left" : "fa-solid fa-angles-right";
+      stateToggle.setAttribute("aria-label", isExpanded ? "Navigation einklappen" : "Navigation erweitern");
+      launcher.setAttribute("aria-expanded", "false");
+    }
+  }
+
+  function setMobileState(next) {
+    mobileState = next;
+    document.body.dataset.spMobileNav = next;
+    sidebar.classList.toggle("-translate-x-full", next === "collapsed");
+    sidebar.classList.toggle("sp-nav-mobile-compact", next === "compact");
+    sidebar.classList.toggle("sp-nav-mobile-expanded", next === "expanded");
+    backdrop.classList.toggle("is-visible", next !== "collapsed");
+    updateStateControls();
+  }
+
+  function setDesktopRail(compact) {
+    sidebar.classList.toggle("sp-nav-rail", compact);
+    updateStateControls();
+  }
+
+  launcher.addEventListener("click", () => {
+    if (!mobileQuery.matches) return;
+    previousMobileState = "collapsed";
+    setMobileState("compact");
+  });
+
+  stateToggle.addEventListener("click", () => {
+    if (mobileQuery.matches) {
+      if (mobileState === "expanded") {
+        previousMobileState = "expanded";
+        setMobileState("compact");
+      } else if (mobileState === "compact" && previousMobileState === "expanded") {
+        setMobileState("collapsed");
+      } else if (mobileState === "compact") {
+        previousMobileState = "compact";
+        setMobileState("expanded");
+      }
+      return;
+    }
+    setDesktopRail(!sidebar.classList.contains("sp-nav-rail"));
+  });
+
+  backdrop.addEventListener("click", () => {
+    if (mobileQuery.matches) setMobileState("collapsed");
+  });
+
+  window.addEventListener("keydown", (event) => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "b") {
+      event.preventDefault();
+      if (mobileQuery.matches) {
+        if (mobileState === "collapsed") {
+          previousMobileState = "collapsed";
+          setMobileState("compact");
+        } else if (mobileState === "expanded") {
+          previousMobileState = "expanded";
+          setMobileState("compact");
+        } else if (previousMobileState === "expanded") {
+          setMobileState("collapsed");
+        } else {
+          previousMobileState = "compact";
+          setMobileState("expanded");
+        }
+      } else {
+        setDesktopRail(!sidebar.classList.contains("sp-nav-rail"));
+      }
+    }
+  });
+
+  // In icon-only mode, the lesson and exam icons open their existing indexes.
+  nav.addEventListener("click", (event) => {
+    const compact = mobileQuery.matches
+      ? mobileState === "compact"
+      : sidebar.classList.contains("sp-nav-rail");
+    if (!compact) return;
+    const mainButton = event.target.closest(".redesign-section-main");
+    if (!mainButton) return;
+    const arrow = mainButton.parentElement && mainButton.parentElement.querySelector(".redesign-nav-arrow");
+    if (!arrow) return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    arrow.click();
+  }, true);
+
+  // Keep the existing global search implementation; only its location changes.
+  search.addEventListener("click", (event) => {
+    const compact = mobileQuery.matches
+      ? mobileState === "compact"
+      : sidebar.classList.contains("sp-nav-rail");
+    if (!compact || event.target.closest("input")) return;
+    if (mobileQuery.matches) setMobileState("expanded");
+    else setDesktopRail(false);
+    const input = $("globalSearchInput");
+    if (input) window.requestAnimationFrame(() => input.focus());
+  });
+
+  function syncViewportMode() {
+    if (mobileQuery.matches) {
+      sidebar.classList.remove("sp-nav-rail");
+      setMobileState("collapsed");
+    } else {
+      sidebar.classList.remove("-translate-x-full", "sp-nav-mobile-compact", "sp-nav-mobile-expanded");
+      sidebar.classList.add("sp-student-nav");
+      backdrop.classList.remove("is-visible");
+      document.body.removeAttribute("data-sp-mobile-nav");
+      setDesktopRail(false);
+    }
+  }
+
+  // Existing callers (including the original menu hooks) now close the mobile
+  // navigation instead of toggling the retired drawer behavior.
+  window.toggleSidebar = function () {
+    if (mobileQuery.matches) {
+      setMobileState("collapsed");
+      return;
+    }
+    setDesktopRail(!sidebar.classList.contains("sp-nav-rail"));
+  };
+
+  sidebar.classList.add("sp-student-nav");
+  syncViewportMode();
+  if (typeof mobileQuery.addEventListener === "function") {
+    mobileQuery.addEventListener("change", syncViewportMode);
+  } else {
+    mobileQuery.addListener(syncViewportMode);
+  }
+})();

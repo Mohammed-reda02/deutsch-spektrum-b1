@@ -274,11 +274,13 @@
         const bookPath = "data/book/Kapitel.json";
         const quizPath = "data/quiz/Fragen.json";
         const shortcutsPath = "data/shortcuts/shortcuts.json";
+        const dictionaryPath = "data/dictionary/additions.json";
         // These independent payloads load concurrently to reduce startup wait.
-        const [bookJson, quizJson, directSc] = await Promise.all([
+        const [bookJson, quizJson, directSc, dictionaryJson] = await Promise.all([
           fetchDirectJson(bookPath),
           fetchDirectJson(quizPath),
           fetchDirectJson(shortcutsPath),
+          fetchDirectJson(dictionaryPath),
         ]);
 
         // Never replace a valid cached snapshot with an empty/failed response.
@@ -448,6 +450,15 @@
               }
             }
           } catch (e) {}
+        }
+
+        // Merge published dictionary additions without discarding unsent local edits.
+        GH_META.dictionaryPath = dictionaryPath;
+        if (dictionaryJson && typeof dictionaryJson === "object" && !Array.isArray(dictionaryJson)) {
+          if (window.SPEKTRUM_DICTIONARY_MANAGER && typeof window.SPEKTRUM_DICTIONARY_MANAGER.mergeRemoteData === "function") {
+            window.SPEKTRUM_DICTIONARY_MANAGER.mergeRemoteData(dictionaryJson);
+          }
+          GH_META.originals[dictionaryPath] = JSON.stringify(dictionaryJson, null, 2);
         }
 
         // حفظ الكاش السريع
@@ -660,7 +671,20 @@
               }
             });
           }
-          // 3. فحص تعديلات الاختصارات (shortcuts)
+          // 3. فحص إضافات القاموس (dictionary additions)
+          const dictionaryManager = window.SPEKTRUM_DICTIONARY_MANAGER;
+          const dictionaryPath = GH_META.dictionaryPath || "data/dictionary/additions.json";
+          if (dictionaryManager && typeof dictionaryManager.getExportData === "function") {
+            const dictionaryData = dictionaryManager.getExportData();
+            const dictionaryStr = JSON.stringify(dictionaryData, null, 2);
+            const hasDictionaryData = Object.keys(dictionaryData || {}).length > 0;
+            if ((hasDictionaryData || GH_META.originals[dictionaryPath] !== undefined) &&
+                GH_META.originals[dictionaryPath] !== dictionaryStr) {
+              toUpload.push({ path: dictionaryPath, content: dictionaryStr });
+            }
+          }
+
+          // 4. فحص تعديلات الاختصارات (shortcuts)
           if (GH_META.shortcutsAllPath) {
             const str = JSON.stringify(shortcutsBank, null, 2);
             if (GH_META.originals[GH_META.shortcutsAllPath] !== str) {

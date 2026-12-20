@@ -90,9 +90,13 @@
           return;
         }
         await endAnalyticsSession();
-        const sessionId = crypto.randomUUID
+        const sessionId = typeof crypto.randomUUID === "function"
           ? crypto.randomUUID()
-          : "s_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2);
+          : (() => {
+              const bytes = new Uint8Array(16);
+              crypto.getRandomValues(bytes);
+              return "s_" + Array.from(bytes, byte => byte.toString(16).padStart(2, "0")).join("");
+            })();
         analyticsSessionId = sessionId;
         analyticsSessionUser = sessionUser;
         try { sessionStorage.setItem(SITE_CONFIG.ID + "_ANALYTICS_SESSION", sessionId); } catch (_) {}

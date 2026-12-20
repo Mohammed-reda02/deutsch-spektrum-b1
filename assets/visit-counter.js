@@ -353,6 +353,7 @@
         const targetId = sel ? sel.value : null;
         if (!targetId) return;
 
+        if (window.SPEKTRUM_DICTIONARY_MANAGER?.removeChapter) window.SPEKTRUM_DICTIONARY_MANAGER.removeChapter(targetId);
         bookData = bookData.filter((c) => c.id !== targetId);
         if (customChapterHTML && customChapterHTML[targetId]) {
           delete customChapterHTML[targetId];
@@ -367,7 +368,16 @@
           delete quizBank[targetId];
           saveQuizBank();
         }
-        if (shortcutsBank && shortcutsBank[targetId]) {
+        if (shortcutsBank) {
+          Object.keys(shortcutsBank).forEach((bucket) => {
+            if (!Array.isArray(shortcutsBank[bucket])) return;
+            shortcutsBank[bucket] = shortcutsBank[bucket].filter((item) => {
+              if (!Array.isArray(item.chapterIds)) return bucket !== targetId;
+              item.chapterIds = item.chapterIds.filter((chapterId) => chapterId !== targetId);
+              if (item.chapterPlacements) delete item.chapterPlacements[targetId];
+              return item.chapterIds.length > 0 || !!item.isGeneral;
+            });
+          });
           delete shortcutsBank[targetId];
           saveShortcutsBank();
         }

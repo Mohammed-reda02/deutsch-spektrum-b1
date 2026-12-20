@@ -1761,6 +1761,53 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             return showToast("بيانات العنصر غير صالحة.");
           }
           if (type === "shortcut") {
+            const list = shortcutsBank[target.chapterId] || [];
+            if (!list[target.index]) return showToast("الاختصار لم يعد موجوداً.");
+            const previousShortcut = list[target.index];
+            const chapterSelect = document.getElementById("shortcutLinkedChapters");
+            const chapterIds = chapterSelect ? Array.from(chapterSelect.selectedOptions).map((option) => option.value).filter(Boolean) : (previousShortcut.chapterIds || [target.chapterId]);
+            const isGeneral = !!document.getElementById("shortcutIsGeneral")?.checked;
+            if (!chapterIds.length && !isGeneral) return showToast("اختر درسًا واحدًا على الأقل أو فعّل الإضافة للقسم العام.");
+            const chapterPlacements = {};
+            chapterIds.forEach((chapterId) => {
+              const placement = document.getElementById("shortcutPlacement_" + chapterId);
+              chapterPlacements[chapterId] = placement ? Array.from(placement.selectedOptions).map((option) => option.value) : ((previousShortcut.chapterPlacements || {})[chapterId] || ["after_grammar"]);
+            });
+            const linkId = previousShortcut._linkId || ("sc_edit_" + Date.now().toString(36));
+            updatedItem = { ...updatedItem, _linkId: linkId, chapterIds, isGeneral, chapterPlacements };
+            Object.keys(shortcutsBank).forEach((bucket) => {
+              if (!Array.isArray(shortcutsBank[bucket])) return;
+              shortcutsBank[bucket] = shortcutsBank[bucket].filter((entry) => previousShortcut._linkId ? entry._linkId !== previousShortcut._linkId : !(bucket === target.chapterId && entry === previousShortcut));
+            });
+            if (isGeneral) {
+              if (!Array.isArray(shortcutsBank.general)) shortcutsBank.general = [];
+              shortcutsBank.general.push({ ...updatedItem });
+            }
+            chapterIds.forEach((chapterId) => {
+              if (!Array.isArray(shortcutsBank[chapterId])) shortcutsBank[chapterId] = [];
+              shortcutsBank[chapterId].push({ ...updatedItem });
+            });
+            saveShortcutsBank();
+          } else {
+            const targetChapter = bookData.find((item) => item.id === target.chapterId);
+            const prop = { rule: "rules", structure: "structures", dialogue: "dialogues" }[type];
+            if (!targetChapter || !Array.isArray(targetChapter[prop]) || !targetChapter[prop][target.index]) return showToast("العنصر المطلوب تعديله لم يعد موجوداً.");
+            targetChapter[prop][target.index] = updatedItem;
+            if (type === "rule") targetChapter.rules.forEach((rule, idx) => rule.num = idx + 1);
+            if (customChapterHTML[target.chapterId]) {
+              delete customChapterHTML[target.chapterId];
+              try { localStorage.setItem(EDITED_HTML_CHAPS_KEY, JSON.stringify(customChapterHTML)); } catch (error) {}
+            }
+            saveBookData();
+          }
+          closeAddLessonModal();
+          renderSidebarChapters();
+          renderMainViewport();
+          if (currentViewMode === "shortcuts") renderShortcutsView();
+          return showToast("تم حفظ تعديل العنصر بنجاح.");
+        }
+
+        if (type === "shortcut") {
           const rawSc = document.getElementById("rawShortcutJsonText").value.trim();
           const title = document.getElementById("addScTitle").value.trim();
           const body = document.getElementById("addScBody").value.trim();
@@ -1802,7 +1849,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           shortcutsTab = isGeneral && !chapterIds.length ? "general" : "chapters";
           if (currentViewMode === "shortcuts") renderShortcutsView();
           const labels = chapterIds.map((id) => {
-            const chapter = bookData.find((item) => item.id === id);
+            const chapter = bookData.find((entry) => entry.id === id);
             return chapter ? (chapter.code || id.toUpperCase()) : id.toUpperCase();
           });
           showToast("تمت إضافة " + shortcutsToAdd.length + " Shortcut إلى " + [labels.join("، "), isGeneral ? "القسم العام" : ""].filter(Boolean).join(" + ") + ".");

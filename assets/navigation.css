@@ -263,7 +263,7 @@ html[data-theme="dark"] .redesign-section-submenu .redesign-index-empty {
     bottom: auto !important;
     width: min(340px, calc(100vw - 32px)) !important;
     max-width: calc(100vw - 32px) !important;
-    max-height: calc(100dvh - 32px) !important;
+    max-height: var(--submenu-max-height, calc(100dvh - 32px)) !important;
     transform: translateY(7px) scale(.97);
     transform-origin: center bottom;
   }

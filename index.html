@@ -1318,11 +1318,11 @@ Antwort: A"
                 rows="7"
                 dir="ltr"
                 oninput="previewShortcutJson()"
-                placeholder='[{"title":"TE-KA-MO-LO – Satzergänzungen","type":"hybrid","content":[{"type":"text","value":"ترتيب مكملات الجملة"},{"type":"sentence_steps","items":[{"label":"Subjekt + Verb","parts":[{"text":"Ich","role":"Subjekt"},{"text":"fahre","role":"Verb"}]}]}]}]'
+                placeholder='[{"title":"Artikel-Trick (-ung, -heit)","body":"Alle Nomen auf -ung, -heit, -keit sind immer feminin (die).","ex":"die Übung, die Freiheit"}]'
                 class="w-full p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-mono text-xs"
               ></textarea>
               <div class="flex items-center justify-between gap-2">
-                <p class="text-[11px] text-slate-500 dark:text-slate-400">JSON يدعم الآن النصوص والجداول والصور والمخططات التعليمية. الصيغ القديمة تظل مدعومة.</p>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400">JSON يدعم النصوص والجداول والصور والمخططات. الصيغ القديمة تظل مدعومة.</p>
                 <button type="button" onclick="previewShortcutJson()" class="shrink-0 px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-[11px] font-bold">معاينة JSON</button>
               </div>
               <div id="shortcutJsonPreview" class="hidden rounded-xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50/60 dark:bg-slate-900 p-3 space-y-2">
@@ -1362,6 +1362,13 @@ Antwort: A"
                 placeholder="Beispiel (optional)"
                 class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700"
               />
+              <label class="flex items-center gap-2 text-xs font-bold"><input id="shortcutIsGeneral" type="checkbox" class="rounded" /> الاحتفاظ بالاختصار في القسم العام أيضًا</label>
+              <div class="space-y-1">
+                <label for="shortcutLinkedChapters" class="text-xs font-bold">ربط الاختصار بدروس (يمكن اختيار أكثر من درس)</label>
+                <select id="shortcutLinkedChapters" multiple size="4" onchange="renderShortcutGrammarPlacementControls()" class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs"></select>
+                <p class="text-[11px] text-slate-500">يمكن اختيار أكثر من قاعدة داخل كل درس، ويظهر الاختصار عند كل قاعدة محددة.</p>
+              </div>
+              <div id="shortcutGrammarPlacementControls" class="space-y-2"></div>
             </div>
           </div>
 
@@ -1379,6 +1386,15 @@ Antwort: A"
                 <button type="button" onclick="previewDictionaryImport()" class="px-3 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold">معاينة والتحقق</button>
               </div>
               <textarea id="dictionaryImportInput" rows="9" dir="ltr" class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-mono text-xs" placeholder='{"schemaVersion":1,"type":"dictionary-import","chapterId":"k1","dictionary":{"words":[{"word":"aufnehmen","partOfSpeech":"Verb","meanings":[{"de":"...","ar":"..."}],"examples":[{"de":"...","ar":"..."}]}],"synonymGroups":[]}}'></textarea>
+              <label class="flex items-center gap-2 text-xs font-bold"><input id="dictionaryIsGeneral" type="checkbox" class="rounded" /> إضافة الكلمات للقسم العام أيضًا</label>
+              <div class="space-y-1">
+                <label for="dictionaryLinkedChapters" class="text-xs font-bold">ربط الكلمات بدروس (يمكن اختيار أكثر من درس)</label>
+                <select id="dictionaryLinkedChapters" multiple size="4" onchange="refreshDictionaryRuleOptions(); previewDictionaryImport()" class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs"></select>
+              </div>
+              <div class="space-y-1">
+                <label for="dictionaryLinkedRules" class="text-xs font-bold">ربط الكلمات بقواعد Grammar (يمكن اختيار أكثر من قاعدة)</label>
+                <select id="dictionaryLinkedRules" multiple size="4" onchange="previewDictionaryImport()" class="w-full p-2.5 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 text-xs"></select>
+              </div>
               <div id="dictionaryImportPreview" class="hidden rounded-xl bg-slate-100 dark:bg-slate-900 p-3 text-xs" aria-live="polite"></div>
             </div>
             <div class="border-t border-slate-200 dark:border-slate-700 pt-3 space-y-2">

@@ -752,6 +752,7 @@
     const wrapped = function () {
       const root = document.documentElement;
       const themeButton =
+        document.querySelector('#sidebarNav .sp-nav-theme-toggle') ||
         document.querySelector('header.no-print button[onclick="toggleDarkMode()"]') ||
         (document.activeElement && document.activeElement.closest
           ? document.activeElement.closest("button")

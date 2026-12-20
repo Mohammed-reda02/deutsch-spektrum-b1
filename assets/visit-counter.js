@@ -304,6 +304,31 @@
         if (!ch || !Array.isArray(ch[prop]) || ch[prop][idx] === undefined)
           return;
 
+        if (type === "rule") {
+          if (window.SPEKTRUM_DICTIONARY_MANAGER?.removeRule) window.SPEKTRUM_DICTIONARY_MANAGER.removeRule(targetId, idx);
+          let placementsChanged = false;
+          Object.keys(shortcutsBank || {}).forEach((bucket) => {
+            (shortcutsBank[bucket] || []).forEach((shortcut) => {
+              const raw = shortcut.chapterPlacements && shortcut.chapterPlacements[targetId];
+              if (raw === undefined) return;
+              const placements = Array.isArray(raw) ? raw : [raw];
+              const updated = placements.reduce((result, placement) => {
+                const match = typeof placement === "string" ? placement.match(/^rule:(\\d+)$/) : null;
+                if (!match) result.push(placement);
+                else {
+                  const linkedIndex = Number(match[1]);
+                  if (linkedIndex < idx) result.push(placement);
+                  else if (linkedIndex > idx) result.push("rule:" + (linkedIndex - 1));
+                }
+                return result;
+              }, []);
+              const nextPlacements = updated.length ? updated : ["after_grammar"];
+              if (JSON.stringify(nextPlacements) !== JSON.stringify(placements)) placementsChanged = true;
+              shortcut.chapterPlacements = { ...(shortcut.chapterPlacements || {}), [targetId]: nextPlacements };
+            });
+          });
+          if (placementsChanged) saveShortcutsBank();
+        }
         ch[prop].splice(idx, 1);
         if (type === "rule") ch.rules.forEach((r, i) => (r.num = i + 1));
 

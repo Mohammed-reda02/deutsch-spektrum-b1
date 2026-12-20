@@ -143,7 +143,7 @@
     });
     synonymGroups.forEach((group) => { if (!Array.isArray(group.words) || group.words.length < 2 || !clean(group.meaning) || !clean(group.ar)) throw Error("كل synonymGroup يحتاج كلمتين ومعنى ألماني وعربي."); });
     const ruleLinks = mergeRuleLinks([], options && Array.isArray(options.ruleLinks) ? options.ruleLinks : payload.ruleLinks);
-    const linkedWords = words.map((word) => ({ ...word, ruleLinks }));
+    const linkedWords = words.map((word) => ({ ...word, ruleLinks: mergeRuleLinks(word.ruleLinks, ruleLinks) }));
     return { chapterId: chapterIds[0] || "general", chapterIds, isGeneral, ruleLinks, dictionary: { words: linkedWords, synonymGroups } };
   }
 

@@ -24,11 +24,12 @@
 
   const themeLabel = document.createElement("span");
   themeLabel.className = "sp-nav-tool-label";
-  themeLabel.textContent = "Dark Mode";
+  const darkModeActive = document.documentElement.classList.contains("dark");
+  themeLabel.textContent = darkModeActive ? "Light Mode" : "Dark Mode";
   themeButton.className = "sp-nav-theme-toggle";
   themeButton.type = "button";
-  themeButton.title = "Dark Mode umschalten";
-  themeButton.setAttribute("aria-label", "Dark Mode umschalten");
+  themeButton.title = darkModeActive ? "Light Mode aktivieren" : "Dark Mode aktivieren";
+  themeButton.setAttribute("aria-label", themeButton.title);
   themeButton.appendChild(themeLabel);
 
   search.classList.add("sp-nav-search");

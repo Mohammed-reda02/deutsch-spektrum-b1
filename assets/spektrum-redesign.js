@@ -40,6 +40,14 @@
     const dark = document.documentElement.classList.contains("dark");
     const headerIcon = $("themeIcon");
     if (headerIcon) headerIcon.className = dark ? "fa-solid fa-sun" : "fa-solid fa-moon";
+    const themeButton = document.querySelector("#sidebarNav .sp-nav-theme-toggle");
+    if (themeButton) {
+      const label = themeButton.querySelector(".sp-nav-tool-label");
+      const nextMode = dark ? "Light Mode" : "Dark Mode";
+      if (label) label.textContent = nextMode;
+      themeButton.title = nextMode + " aktivieren";
+      themeButton.setAttribute("aria-label", themeButton.title);
+    }
   }
 
   function closeMenus() {

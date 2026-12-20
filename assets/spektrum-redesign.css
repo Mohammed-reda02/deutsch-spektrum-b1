@@ -102,7 +102,6 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
 }
 #sidebarNav.sp-nav-rail .sp-nav-search #globalSearchInput,
 #sidebarNav.sp-nav-rail .sp-nav-search #clearSearchBtn { display:none !important; }
-#sidebarNav.sp-nav-rail .sp-nav-theme-toggle { width:40px; min-width:40px; padding:0; justify-content:center; }
 #sidebarNav.sp-nav-rail #sidebarFooter,
 #sidebarNav.sp-nav-rail #sidebarAccountActions > #loginBtn { display:none; }
 #sidebarNav.sp-nav-rail #sidebarAccountActions {
@@ -113,7 +112,6 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
   gap:6px;
   padding:8px 4px !important;
 }
-#sidebarNav.sp-nav-rail .sp-nav-account-tools { width:100%; align-items:center; }
 #sidebarNav.sp-nav-rail .sp-nav-theme-toggle,
 #sidebarNav.sp-nav-rail .sp-nav-print-button {
   width:40px;
@@ -122,7 +120,6 @@ header button[onclick="toggleSidebar()"] { display: none !important; }
   padding:0;
   justify-content:center;
 }
-#sidebarNav.sp-nav-rail .sp-nav-print-button > span { display:none; }
 .sp-nav-account-tools { display:flex; flex-direction:column; align-items:center; gap:7px; width:100%; }
 .sp-nav-account-tools .sp-nav-theme-toggle { width:100%; }
 .sp-nav-launcher, .sp-nav-backdrop { display:none; }
@@ -1556,7 +1553,6 @@ header.no-print #themeIcon { }
     padding:0;
     justify-content:center;
   }
-  #sidebarNav.sp-nav-mobile-compact .sp-nav-print-button > span { display:none; }
   #sidebarNav.sp-nav-mobile-compact #sidebarAccountActions > #loginBtn,
   #sidebarNav.sp-nav-mobile-compact #sidebarFooter { display:none !important; }
   #sidebarNav.sp-nav-mobile-compact #sidebarAccountActions {

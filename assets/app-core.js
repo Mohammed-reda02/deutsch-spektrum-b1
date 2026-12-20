@@ -2135,6 +2135,26 @@ function normalizeMixedDirectionSubtree(root) {
               )
               .join("");
 
+            const linkedDictionaryWords = (window.SPEKTRUM_DICTIONARY?.chapters || []).flatMap((chapter) =>
+              (chapter.words || []).filter((entry) => (entry.ruleLinks || []).some((link) => link.chapterId === ch.id && Number(link.ruleIndex) === rIdx))
+            );
+            const linkedDictionaryWordsHTML = linkedDictionaryWords.length ? `
+              <div class="linked-dictionary-words rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50/60 dark:bg-emerald-950/20 p-3 space-y-2">
+                <h4 class="text-xs font-extrabold text-emerald-800 dark:text-emerald-300">Wortschatz dieser Regel • كلمات مرتبطة بالقاعدة</h4>
+                <div class="flex flex-wrap gap-2">${linkedDictionaryWords.map((entry) => `<span class="px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-emerald-200 dark:border-emerald-800 text-xs font-bold" dir="ltr" lang="de">${escapeA2Html(entry.word || "")}</span>`).join("")}</div>
+              </div>` : "";
+
+            const ruleShortcuts = (shortcutsBank[ch.id] || []).filter((item) => {
+              const placement = item.chapterPlacements && item.chapterPlacements[ch.id];
+              const placements = Array.isArray(placement) ? placement : placement ? [placement] : [];
+              return placements.includes("rule:" + rIdx);
+            });
+            const ruleShortcutsHTML = ruleShortcuts.map((item) => `
+              <div class="print-keep-together rule-shortcut-card p-4 rounded-xl bg-purple-50 dark:bg-purple-950/30 border border-purple-300/50 dark:border-purple-800/50 space-y-2">
+                <div class="font-extrabold text-purple-800 dark:text-purple-300">${escapeA2Html(item.title || "Shortcut")}</div>
+                ${renderShortcutRichContent(item)}
+              </div>`).join("");
+
             return `
           <section class="grammar-rule-card book-page print-keep-together rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
             <div class="grammar-rule-heading flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
@@ -2273,10 +2293,23 @@ function normalizeMixedDirectionSubtree(root) {
               </h4>
               ${examplesHTML}
             </div>
+            ${linkedDictionaryWordsHTML}
+            ${ruleShortcutsHTML}
           </section>
         `;
           })
           .join("");
+
+        const afterGrammarShortcuts = (shortcutsBank[ch.id] || []).filter((item) => {
+          const placement = item.chapterPlacements && item.chapterPlacements[ch.id];
+          const placements = Array.isArray(placement) ? placement : placement ? [placement] : [];
+          return !placement || placements.includes("after_grammar");
+        });
+        const afterGrammarShortcutsHTML = afterGrammarShortcuts.map((item) => `
+          <div class="book-page print-keep-together rounded-2xl p-4 border border-purple-200/70 dark:border-slate-700 bg-purple-50/50 dark:bg-purple-950/20 space-y-2">
+            <div class="font-extrabold text-purple-800 dark:text-purple-300">${escapeA2Html(item.title || "Shortcut")}</div>
+            ${renderShortcutRichContent(item)}
+          </div>`).join("");
 
         const dialoguesHTML =
           ch.dialogues && ch.dialogues.length > 0
@@ -2458,6 +2491,7 @@ function normalizeMixedDirectionSubtree(root) {
           </div>
 
           <div class="space-y-2">${rulesHTML}</div>
+          ${afterGrammarShortcutsHTML}
           ${dictionaryHTML}
           ${dictionarySynonymsHTML}
           ${dialoguesHTML}

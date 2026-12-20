@@ -315,6 +315,21 @@
     syncVisibleWordLinks();
   }
 
+  function insertRules(chapterId, startIndex, count) {
+    if (!Number.isInteger(startIndex) || !Number.isInteger(count) || count < 1) return;
+    const updateWord = (word) => {
+      word.ruleLinks = (word.ruleLinks || []).map((link) =>
+        link.chapterId === chapterId && Number(link.ruleIndex) >= startIndex
+          ? { ...link, ruleIndex: Number(link.ruleIndex) + count }
+          : link
+      );
+    };
+    Object.keys(store).forEach((bucket) => (store[bucket].words || []).forEach(updateWord));
+    (window.SPEKTRUM_DICTIONARY.chapters || []).forEach((chapter) => (chapter.words || []).forEach(updateWord));
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(store)); } catch (_) {}
+    syncVisibleWordLinks();
+  }
+
   function removeRule(chapterId, ruleIndex) {
     const updateWord = (word) => {
       word.ruleLinks = (word.ruleLinks || []).reduce((result, link) => {
@@ -362,5 +377,5 @@
     return clone(store);
   }
 
-  window.SPEKTRUM_DICTIONARY_MANAGER = { parse, importText, importLesson, removeChapter, removeRule, mergeRemoteData, getExportData };
+  window.SPEKTRUM_DICTIONARY_MANAGER = { parse, importText, importLesson, removeChapter, insertRules, removeRule, mergeRemoteData, getExportData };
 })();

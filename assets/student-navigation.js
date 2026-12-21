@@ -54,6 +54,10 @@
 
   const printButton = sidebar.querySelector(".sidebar-pdf-save");
   if (printButton) {
+    const printArea = document.createElement("div");
+    printArea.className = "sp-nav-print-area";
+    printArea.setAttribute("role", "group");
+    printArea.setAttribute("aria-label", "PDF");
     const printIcon = printButton.querySelector("i") || document.createElement("i");
     printIcon.className = "fa-solid fa-file-pdf";
     const printLabel = document.createElement("span");
@@ -61,7 +65,8 @@
     printButton.className = "redesign-nav-btn sp-nav-print-button";
     printButton.type = "button";
     printButton.replaceChildren(printIcon, printLabel);
-    nav.appendChild(printButton);
+    printArea.appendChild(printButton);
+    nav.appendChild(printArea);
   }
 
   const navHeader = document.createElement("div");

@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v9";
+const CACHE_NAME = "spektrum-pwa-shell-v10";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -8,8 +8,8 @@ const APP_SHELL = [
   "assets/site-config.js",
   "/icon-B1%2B.png?v=1",
   "assets/tailwind.generated.css?v=20261216-r1",
-  "assets/page-shell.css?v=v6-theme-palette-r10",
-  "assets/spektrum-redesign.css?v=20261220-navigation-controls-r4",
+  "assets/page-shell.css?v=20261221-system-bars-r1",
+  "assets/spektrum-redesign.css?v=20261222-nav-motion-r1",
   "assets/b1-theme.css?v=v6-theme-palette-r10",
   "assets/b1-motion-fixes.css?v=20261218-theme-override-cleanup-r3",
   "assets/navigation.css?v=20261221-dark-contrast-r3",
@@ -20,7 +20,7 @@ const APP_SHELL = [
   "assets/visit-counter.js?v=20261221-pwa-offline-r1",
   "assets/firebase-init.js?v=20261221-theme-font-r1",
   "assets/spektrum-redesign.js?v=20261220-navigation-popovers-r2",
-  "assets/student-navigation.js?v=20261220-navigation-controls-r5",
+  "assets/student-navigation.js?v=20261221-desktop-nav-r3",
   "assets/b1-motion-fixes.js?v=20261210-b1-motion-r1",
   "assets/reveal-on-scroll.js?v=20261218-reveal-scroll-r1"
 ];
@@ -47,28 +47,34 @@ async function refreshCacheInBackground(request) {
   }
 }
 
-async function cacheFirstRefresh(request, fallbackUrl = request) {
-  const cached = await caches.match(request) || await caches.match(fallbackUrl);
-  if (cached) {
-    refreshCacheInBackground(request);
-    return cached;
+async function networkFirst(request, fallbackUrl = request) {
+  try {
+    const response = await fetchWithTimeout(request);
+    if (response && response.ok && response.type !== "opaque") {
+      const cache = await caches.open(CACHE_NAME);
+      await cache.put(request, response.clone());
+    }
+    return response;
+  } catch (error) {
+    const cached = await caches.match(request) || await caches.match(fallbackUrl);
+    if (cached) return cached;
+    throw error;
   }
-  const response = await fetchWithTimeout(request);
-  if (response && response.ok && response.type !== "opaque") {
-    const cache = await caches.open(CACHE_NAME);
-    await cache.put(request, response.clone());
-  }
-  return response;
 }
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then((cache) => cache.addAll(APP_SHELL))
-      // First installation can take control immediately. Updates wait until
-      // existing pages close, so an active lesson or exam is never interrupted.
-      .then(() => self.registration.active ? undefined : self.skipWaiting())
+      // A new worker waits until the page confirms it is safe to activate.
+      .then(() => undefined)
   );
+});
+
+self.addEventListener("message", (event) => {
+  if (event.data && event.data.type === "SKIP_WAITING") {
+    self.skipWaiting();
+  }
 });
 
 self.addEventListener("activate", (event) => {
@@ -90,13 +96,13 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin || url.pathname.includes("/api/")) return;
 
   if (request.mode === "navigate") {
-    event.respondWith(cacheFirstRefresh(request, "./index.html"));
+    event.respondWith(networkFirst(request, "./index.html"));
     return;
   }
 
   const isAppAsset = ["script", "style", "image", "font", "manifest"].includes(request.destination);
   const isLocalLearningData = /\/data\//.test(url.pathname) && url.pathname.endsWith(".json");
   if (isAppAsset || isLocalLearningData) {
-    event.respondWith(cacheFirstRefresh(request));
+    event.respondWith(networkFirst(request));
   }
 });

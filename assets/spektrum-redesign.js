@@ -13,12 +13,22 @@
     menu.__positionHandler = null;
   }
 
+  function setActiveNavigation(button) {
+    const nav = $("redesignSidebarNav");
+    if (!nav || !button) return;
+    nav.querySelectorAll(".redesign-nav-btn.is-active").forEach((item) => item.classList.remove("is-active"));
+    button.classList.add("is-active");
+  }
+
   function navButton(label, icon, action, extra = "") {
     const b = document.createElement("button");
     b.type = "button";
     b.className = "redesign-nav-btn " + extra;
     b.innerHTML = '<i class="fa-solid ' + icon + '"></i><span>' + label + '</span>';
-    b.addEventListener("click", action);
+    b.addEventListener("click", () => {
+      setActiveNavigation(b);
+      action();
+    });
     return b;
   }
 
@@ -314,6 +324,7 @@
     };
     main.setAttribute("aria-controls", id + "Index");
     main.setAttribute("aria-expanded", "false");
+    main.addEventListener("click", () => setActiveNavigation(main));
     main.addEventListener("click", toggle);
     arrow.addEventListener("click", toggle);
 
@@ -647,7 +658,7 @@
     const nav = document.createElement("nav");
     nav.id = "redesignSidebarNav";
     nav.setAttribute("aria-label", "Hauptnavigation");
-    nav.innerHTML = '<span class="redesign-nav-label">Navigation</span>';
+    nav.insertAdjacentHTML("beforeend", '<span class="redesign-nav-label">Navigation</span>');
     nav.appendChild(navButton("Startseite", "fa-house", () => go("home")));
     nav.appendChild(expandableNavItem("Lektionen", "fa-book-open", () => go("book"), buildLessonIndex, "desktopLessons"));
     nav.appendChild(expandableNavItem("Übungen", "fa-clipboard-check", () => {
@@ -658,6 +669,7 @@
     examDivider.className = "redesign-nav-divider";
     examDivider.setAttribute("role", "separator");
     nav.appendChild(examDivider);
+    nav.insertAdjacentHTML("beforeend", '<span class="redesign-nav-label">Inhalte</span>');
     nav.appendChild(navButton("Shortcuts", "fa-bolt", () => go("shortcuts")));
     nav.appendChild(navButton("Wörterbuch", "fa-book-atlas", () => go("dictionary")));
     nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));
@@ -666,6 +678,17 @@
     const account = $("sidebarAccountActions");
     if (account) sidebar.insertBefore(nav, account);
     else sidebar.insertBefore(nav, sidebar.firstChild);
+    const initialActive = nav.querySelector(".redesign-nav-btn");
+    if (initialActive) requestAnimationFrame(() => setActiveNavigation(initialActive));
+    sidebar.addEventListener("transitionend", (event) => {
+      if (event.propertyName !== "width" && event.propertyName !== "flex-basis") return;
+      const active = nav.querySelector(".redesign-nav-btn.is-active");
+      if (active) setActiveNavigation(active);
+    });
+    nav.addEventListener("scroll", () => {
+      const active = nav.querySelector(".redesign-nav-btn.is-active");
+      if (active) setActiveNavigation(active);
+    }, { passive: true });
   }
 
   // Login and admin actions live only inside the sidebar account area.

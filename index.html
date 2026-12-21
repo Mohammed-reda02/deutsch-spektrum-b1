@@ -75,7 +75,7 @@
     <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261220-navigation-controls-r4" />
       <link rel="stylesheet" href="assets/b1-theme.css?v=v6-theme-palette-r10" />
       <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261218-theme-override-cleanup-r3" />
-    <link rel="stylesheet" href="assets/navigation.css?v=20261220-navigation-cleanup-r4" />
+    <link rel="stylesheet" href="assets/navigation.css?v=20261221-theme-font-r1" />
     <link rel="stylesheet" href="assets/reveal-on-scroll.css?v=20261218-reveal-scroll-r1" />
   <style id="account-menu-styles">
     .profile-menu-enter{transform-origin:bottom left;animation:profileMenuIn .18s ease-out both}
@@ -87,7 +87,15 @@
     .account-hold-btn.is-holding .account-hold-progress{animation:accountHoldFill var(--hold-duration,1000ms) linear forwards}
     @keyframes accountHoldFill{from{width:0}to{width:100%}}
     .account-hold-btn.is-busy{opacity:.75;pointer-events:none}
-    #profileDropdownMenu [data-font-level]{min-height:36px;transition:background-color .15s,color .15s}
+    #profileDropdownMenu [data-font-level]{min-height:42px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:5px 2px;transition:background-color .15s,color .15s}
+    #profileDropdownMenu [data-font-level] .font-size-preview{display:block;line-height:1;font-weight:900}
+    #profileDropdownMenu [data-font-level="1"] .font-size-preview{font-size:8.4px}
+    #profileDropdownMenu [data-font-level="2"] .font-size-preview{font-size:9.6px}
+    #profileDropdownMenu [data-font-level="3"] .font-size-preview{font-size:10.8px}
+    #profileDropdownMenu [data-font-level="4"] .font-size-preview{font-size:12px}
+    #profileDropdownMenu [data-font-level="5"] .font-size-preview{font-size:13.2px}
+    #profileDropdownMenu [data-font-level="6"] .font-size-preview{font-size:14.4px}
+    #profileDropdownMenu [data-font-level] small{font-size:8px;line-height:1;font-weight:800}
     #profileDropdownMenu [data-font-level].is-active{background:var(--sp-primary,#173f36);color:#fff;border-color:var(--sp-primary,#173f36)}
   
   </style>
@@ -219,11 +227,13 @@
               </div>
               <div class="px-3 py-3 border-b border-slate-100 dark:border-slate-700">
                 <div class="text-xs font-bold mb-2">حجم الخط</div>
-                <div class="flex flex-nowrap gap-1.5" role="group" aria-label="حجم الخط">
-                  <button type="button" data-font-level="1" onclick="setSiteFontSize(1)" class="flex-1 min-w-0 whitespace-nowrap rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold">Ä−−</button>
-                  <button type="button" data-font-level="2" onclick="setSiteFontSize(2)" class="flex-1 min-w-0 whitespace-nowrap rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold">Ä−</button>
-                  <button type="button" data-font-level="3" aria-pressed="true" onclick="setSiteFontSize(3)" class="is-active flex-1 min-w-0 whitespace-nowrap rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold">Ä</button>
-                  <button type="button" data-font-level="4" onclick="setSiteFontSize(4)" class="flex-1 min-w-0 whitespace-nowrap rounded-lg border border-slate-300 dark:border-slate-600 py-2 text-sm font-bold">Ä+</button>
+                <div class="flex flex-nowrap gap-1" role="group" aria-label="حجم الخط">
+                  <button type="button" data-font-level="1" aria-label="حجم الخط 70 بالمئة" title="70%" onclick="setSiteFontSize(1)" class="flex-1 min-w-0 rounded-lg border border-slate-300 dark:border-slate-600 py-1.5 font-bold"><span class="font-size-preview">Ä</span><small>70%</small></button>
+                  <button type="button" data-font-level="2" aria-label="حجم الخط 80 بالمئة" title="80%" onclick="setSiteFontSize(2)" class="flex-1 min-w-0 rounded-lg border border-slate-300 dark:border-slate-600 py-1.5 font-bold"><span class="font-size-preview">Ä</span><small>80%</small></button>
+                  <button type="button" data-font-level="3" aria-label="حجم الخط 90 بالمئة" title="90%" onclick="setSiteFontSize(3)" class="flex-1 min-w-0 rounded-lg border border-slate-300 dark:border-slate-600 py-1.5 font-bold"><span class="font-size-preview">Ä</span><small>90%</small></button>
+                  <button type="button" data-font-level="4" aria-pressed="true" onclick="setSiteFontSize(4)" class="is-active flex-1 min-w-0 rounded-lg border border-slate-300 dark:border-slate-600 py-1.5 font-bold"><span class="font-size-preview">Ä</span><small>100%</small></button>
+                  <button type="button" data-font-level="5" aria-label="حجم الخط 110 بالمئة" title="110%" onclick="setSiteFontSize(5)" class="flex-1 min-w-0 rounded-lg border border-slate-300 dark:border-slate-600 py-1.5 font-bold"><span class="font-size-preview">Ä</span><small>110%</small></button>
+                  <button type="button" data-font-level="6" aria-label="حجم الخط 120 بالمئة" title="120%" onclick="setSiteFontSize(6)" class="flex-1 min-w-0 rounded-lg border border-slate-300 dark:border-slate-600 py-1.5 font-bold"><span class="font-size-preview">Ä</span><small>120%</small></button>
                 </div>
               </div>
               <div class="py-1 border-b border-slate-100 dark:border-slate-700">
@@ -1716,7 +1726,7 @@ Antwort: A"
 
     <!-- Visitor counter & Admin logic -->
     <script defer src="assets/visit-counter.js?v=20261217-shared-deep-link-r1"></script>
-    <script type="module" src="assets/firebase-init.js?v=20261217-google-auth-menu-r2"></script>
+    <script type="module" src="assets/firebase-init.js?v=20261221-theme-font-r1"></script>
     <script defer src="assets/spektrum-redesign.js?v=20261220-navigation-popovers-r2"></script>
         <script defer src="assets/student-navigation.js?v=20261220-navigation-controls-r5"></script>
 <script defer src="assets/b1-motion-fixes.js?v=20261210-b1-motion-r1"></script>

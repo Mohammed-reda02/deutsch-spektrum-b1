@@ -6091,3 +6091,24 @@ html.dark .exam-attempts-chart polyline { stroke:var(--sp-dark-secondary,#3ba7f2
 }
 
 }
+
+/* Desktop navigation: fixed full menu, no collapse rail or horizontal slider. */
+@media (min-width: 768px) {
+  .sp-nav-header { display: none; }
+  #sidebarNav { --sp-nav-width: 17.5rem; }
+  #redesignSidebarNav {
+    gap: 4px;
+    padding: 12px 10px;
+    overflow-x: hidden;
+  }
+  .redesign-nav-btn {
+    min-height: 40px;
+    gap: 8px;
+    padding: 7px 9px;
+  }
+  .redesign-nav-btn i {
+    width: 18px;
+    font-size: 14px;
+  }
+  .redesign-section-row { gap: 3px; }
+}

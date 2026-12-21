@@ -669,7 +669,7 @@
     examDivider.className = "redesign-nav-divider";
     examDivider.setAttribute("role", "separator");
     nav.appendChild(examDivider);
-    nav.insertAdjacentHTML("beforeend", '<span class="redesign-nav-label sp-glass-group">Inhalte</span>');
+    nav.insertAdjacentHTML("beforeend", '<span class="redesign-nav-label">Inhalte</span>');
     nav.appendChild(navButton("Shortcuts", "fa-bolt", () => go("shortcuts")));
     nav.appendChild(navButton("Wörterbuch", "fa-book-atlas", () => go("dictionary")));
     nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));

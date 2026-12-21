@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v9";
+const CACHE_NAME = "spektrum-pwa-shell-v10";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -8,8 +8,8 @@ const APP_SHELL = [
   "assets/site-config.js",
   "/icon-B1%2B.png?v=1",
   "assets/tailwind.generated.css?v=20261216-r1",
-  "assets/page-shell.css?v=v6-theme-palette-r10",
-  "assets/spektrum-redesign.css?v=20261220-navigation-controls-r4",
+  "assets/page-shell.css?v=20261221-system-bars-r1",
+  "assets/spektrum-redesign.css?v=20261222-nav-motion-r1",
   "assets/b1-theme.css?v=v6-theme-palette-r10",
   "assets/b1-motion-fixes.css?v=20261218-theme-override-cleanup-r3",
   "assets/navigation.css?v=20261221-dark-contrast-r3",
@@ -20,7 +20,7 @@ const APP_SHELL = [
   "assets/visit-counter.js?v=20261221-pwa-offline-r1",
   "assets/firebase-init.js?v=20261221-theme-font-r1",
   "assets/spektrum-redesign.js?v=20261220-navigation-popovers-r2",
-  "assets/student-navigation.js?v=20261220-navigation-controls-r5",
+  "assets/student-navigation.js?v=20261221-desktop-nav-r3",
   "assets/b1-motion-fixes.js?v=20261210-b1-motion-r1",
   "assets/reveal-on-scroll.js?v=20261218-reveal-scroll-r1"
 ];
@@ -60,6 +60,7 @@ async function networkFirst(request, fallbackUrl = request) {
     if (cached) return cached;
     throw error;
   }
+}
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

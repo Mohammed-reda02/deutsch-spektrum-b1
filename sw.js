@@ -47,28 +47,33 @@ async function refreshCacheInBackground(request) {
   }
 }
 
-async function cacheFirstRefresh(request, fallbackUrl = request) {
-  const cached = await caches.match(request) || await caches.match(fallbackUrl);
-  if (cached) {
-    refreshCacheInBackground(request);
-    return cached;
+async function networkFirst(request, fallbackUrl = request) {
+  try {
+    const response = await fetchWithTimeout(request);
+    if (response && response.ok && response.type !== "opaque") {
+      const cache = await caches.open(CACHE_NAME);
+      await cache.put(request, response.clone());
+    }
+    return response;
+  } catch (error) {
+    const cached = await caches.match(request) || await caches.match(fallbackUrl);
+    if (cached) return cached;
+    throw error;
   }
-  const response = await fetchWithTimeout(request);
-  if (response && response.ok && response.type !== "opaque") {
-    const cache = await caches.open(CACHE_NAME);
-    await cache.put(request, response.clone());
-  }
-  return response;
-}
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then((cache) => cache.addAll(APP_SHELL))
-      // First installation can take control immediately. Updates wait until
-      // existing pages close, so an active lesson or exam is never interrupted.
-      .then(() => self.registration.active ? undefined : self.skipWaiting())
+      // A new worker waits until the page confirms it is safe to activate.
+      .then(() => undefined)
   );
+});
+
+self.addEventListener("message", (event) => {
+  if (event.data && event.data.type === "SKIP_WAITING") {
+    self.skipWaiting();
+  }
 });
 
 self.addEventListener("activate", (event) => {
@@ -90,13 +95,13 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin || url.pathname.includes("/api/")) return;
 
   if (request.mode === "navigate") {
-    event.respondWith(cacheFirstRefresh(request, "./index.html"));
+    event.respondWith(networkFirst(request, "./index.html"));
     return;
   }
 
   const isAppAsset = ["script", "style", "image", "font", "manifest"].includes(request.destination);
   const isLocalLearningData = /\/data\//.test(url.pathname) && url.pathname.endsWith(".json");
   if (isAppAsset || isLocalLearningData) {
-    event.respondWith(cacheFirstRefresh(request));
+    event.respondWith(networkFirst(request));
   }
 });

@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v2";
+const CACHE_NAME = "spektrum-pwa-shell-v3";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -12,7 +12,7 @@ const APP_SHELL = [
   "assets/spektrum-redesign.css?v=20261220-navigation-controls-r4",
   "assets/b1-theme.css?v=v6-theme-palette-r10",
   "assets/b1-motion-fixes.css?v=20261218-theme-override-cleanup-r3",
-  "assets/navigation.css?v=20261221-theme-font-r1",
+  "assets/navigation.css?v=20261221-dictionary-contrast-r2",
   "assets/reveal-on-scroll.css?v=20261218-reveal-scroll-r1",
   "assets/dictionary-data.js?v=20261216-v6-dictionary-merge-r4",
   "assets/dictionary-manager.js?v=20261216-import-v1",
@@ -29,7 +29,7 @@ async function fetchWithTimeout(request, timeoutMs = 4500) {
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    return await fetch(new Request(request, { signal: controller.signal }));
+    return await fetch(new Request(request, { cache: "no-store", signal: controller.signal }));
   } finally {
     clearTimeout(timeoutId);
   }

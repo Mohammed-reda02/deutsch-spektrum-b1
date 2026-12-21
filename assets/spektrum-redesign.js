@@ -18,14 +18,6 @@
     if (!nav || !button) return;
     nav.querySelectorAll(".redesign-nav-btn.is-active").forEach((item) => item.classList.remove("is-active"));
     button.classList.add("is-active");
-    const indicator = nav.querySelector(".sp-nav-active-indicator");
-    if (!indicator) return;
-    const navRect = nav.getBoundingClientRect();
-    const buttonRect = button.getBoundingClientRect();
-    const top = buttonRect.top - navRect.top + nav.scrollTop;
-    indicator.style.height = buttonRect.height + "px";
-    indicator.style.transform = "translate3d(0," + top + "px,0)";
-    indicator.style.opacity = "1";
   }
 
   function navButton(label, icon, action, extra = "") {
@@ -666,10 +658,6 @@
     const nav = document.createElement("nav");
     nav.id = "redesignSidebarNav";
     nav.setAttribute("aria-label", "Hauptnavigation");
-    const activeIndicator = document.createElement("div");
-    activeIndicator.className = "sp-nav-active-indicator";
-    activeIndicator.setAttribute("aria-hidden", "true");
-    nav.appendChild(activeIndicator);
     nav.insertAdjacentHTML("beforeend", '<span class="redesign-nav-label">Navigation</span>');
     nav.appendChild(navButton("Startseite", "fa-house", () => go("home")));
     nav.appendChild(expandableNavItem("Lektionen", "fa-book-open", () => go("book"), buildLessonIndex, "desktopLessons"));

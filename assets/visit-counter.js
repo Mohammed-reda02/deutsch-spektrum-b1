@@ -2741,7 +2741,7 @@ var QUIZ_ADMIN_MENU = (function () {
             }
           });
         }
-        if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") { === "AUTHENTICATED") {
+        if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
           await loadAuthenticatedAppContent();
         } else {
           await loadPublicVisitorContent();

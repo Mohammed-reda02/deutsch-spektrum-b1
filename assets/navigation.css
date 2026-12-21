@@ -1249,7 +1249,7 @@ html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-page-heade
   text-shadow: 0 1px 2px rgba(0, 0, 0, .22);
 }
 html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-page {
-  --dict-card: var(--sp-dark-surface-raised, var(--sp-dark-surface, #263449));
+  --dict-card: color-mix(in srgb, var(--sp-dark-surface-raised, var(--sp-dark-surface, #263449)) 76%, var(--sp-dark-secondary, var(--sp-dark-primary, #64748b)) 24%);
   --dict-text: var(--sp-dark-text, #f1f5f9);
   --dict-muted: var(--sp-dark-muted, #cbd5e1);
   --dict-border: var(--sp-dark-border, #3b4b63);

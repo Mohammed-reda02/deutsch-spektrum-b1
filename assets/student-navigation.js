@@ -173,7 +173,7 @@
           setMobileState("expanded");
         }
       } else {
-        setDesktopRail(false);
+        toggleDesktopSidebar();
       }
     }
   });
@@ -268,14 +268,24 @@
     }
   }
 
-  // Existing callers (including the original menu hooks) now close the mobile
-  // navigation instead of toggling the retired drawer behavior.
+  function toggleDesktopSidebar() {
+    const collapsed = document.body.classList.toggle("redesign-sidebar-collapsed");
+    const topToggle = document.querySelector('header.no-print button[onclick="toggleSidebar()"]');
+    if (topToggle) {
+      topToggle.setAttribute("aria-expanded", String(!collapsed));
+      topToggle.setAttribute("aria-label", collapsed ? "Navigation öffnen" : "Navigation schließen");
+      const icon = topToggle.querySelector("i");
+      if (icon) icon.className = collapsed ? "fa-solid fa-bars text-lg" : "fa-solid fa-xmark text-lg";
+    }
+  }
+
+  // Desktop sidebar visibility is controlled only by the menu button in the top bar.
   window.toggleSidebar = function () {
     if (mobileQuery.matches) {
       setMobileState("collapsed");
       return;
     }
-    setDesktopRail(false);
+    toggleDesktopSidebar();
   };
 
   sidebar.classList.add("sp-student-nav");

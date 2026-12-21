@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v4";
+const CACHE_NAME = "spektrum-pwa-shell-v5";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -25,7 +25,7 @@ const APP_SHELL = [
   "assets/reveal-on-scroll.js?v=20261218-reveal-scroll-r1"
 ];
 
-async function fetchWithTimeout(request, timeoutMs = 4500) {
+async function fetchWithTimeout(request, timeoutMs = 3000) {
   const controller = new AbortController();
   const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
   try {
@@ -35,21 +35,30 @@ async function fetchWithTimeout(request, timeoutMs = 4500) {
   }
 }
 
-async function networkFirst(request, fallbackUrl = request) {
+async function refreshCacheInBackground(request) {
   try {
     const response = await fetchWithTimeout(request);
     if (response && response.ok && response.type !== "opaque") {
       const cache = await caches.open(CACHE_NAME);
       await cache.put(request, response.clone());
-      return response;
     }
-    const cached = await caches.match(fallbackUrl);
-    return cached || response;
   } catch (error) {
-    const cached = await caches.match(fallbackUrl);
-    if (cached) return cached;
-    throw error;
+    // Keep the last working local copy when the network is slow or unavailable.
   }
+}
+
+async function cacheFirstRefresh(request, fallbackUrl = request) {
+  const cached = await caches.match(request) || await caches.match(fallbackUrl);
+  if (cached) {
+    refreshCacheInBackground(request);
+    return cached;
+  }
+  const response = await fetchWithTimeout(request);
+  if (response && response.ok && response.type !== "opaque") {
+    const cache = await caches.open(CACHE_NAME);
+    await cache.put(request, response.clone());
+  }
+  return response;
 }
 
 self.addEventListener("install", (event) => {
@@ -81,13 +90,13 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin || url.pathname.includes("/api/")) return;
 
   if (request.mode === "navigate") {
-    event.respondWith(networkFirst(request, "./index.html"));
+    event.respondWith(cacheFirstRefresh(request, "./index.html"));
     return;
   }
 
   const isAppAsset = ["script", "style", "image", "font", "manifest"].includes(request.destination);
   const isLocalLearningData = /\/data\//.test(url.pathname) && url.pathname.endsWith(".json");
   if (isAppAsset || isLocalLearningData) {
-    event.respondWith(networkFirst(request));
+    event.respondWith(cacheFirstRefresh(request));
   }
 });

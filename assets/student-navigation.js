@@ -124,8 +124,9 @@
     updateStateControls();
   }
 
-  function setDesktopRail(compact) {
-    sidebar.classList.toggle("sp-nav-rail", compact);
+  function setDesktopRail() {
+    // Desktop navigation stays expanded; compact/expanded states are mobile-only.
+    sidebar.classList.remove("sp-nav-rail");
     updateStateControls();
   }
 
@@ -172,7 +173,7 @@
           setMobileState("expanded");
         }
       } else {
-        setDesktopRail(!sidebar.classList.contains("sp-nav-rail"));
+        setDesktopRail(false);
       }
     }
   });
@@ -274,7 +275,7 @@
       setMobileState("collapsed");
       return;
     }
-    setDesktopRail(!sidebar.classList.contains("sp-nav-rail"));
+    setDesktopRail(false);
   };
 
   sidebar.classList.add("sp-student-nav");

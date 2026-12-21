@@ -10,17 +10,14 @@
           const root = document.documentElement;
           const styles = getComputedStyle(root);
           const dark = root.classList.contains("dark");
-          const primary = styles.getPropertyValue("--sp-primary").trim();
-          const lightPage = styles.getPropertyValue("--sp-page").trim() || "#FBF9F5";
+          const lightPrimary = styles.getPropertyValue("--header-bg").trim() || "#163832";
           const darkPage = styles.getPropertyValue("--sp-dark-page").trim() || "#0F172A";
           const probe = document.createElement("span");
           probe.style.position = "absolute";
           probe.style.visibility = "hidden";
-          probe.style.backgroundColor = dark
-            ? darkPage
-            : `color-mix(in srgb, ${primary || "#64748B"} 18%, ${lightPage} 82%)`;
+          probe.style.backgroundColor = dark ? darkPage : lightPrimary;
           document.body?.appendChild(probe);
-          const color = getComputedStyle(probe).backgroundColor || (dark ? darkPage : lightPage);
+          const color = getComputedStyle(probe).backgroundColor || (dark ? darkPage : lightPrimary);
           probe.remove();
 
           let meta = document.querySelector('meta[name="theme-color"]');

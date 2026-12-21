@@ -474,10 +474,10 @@ html[data-theme="dark"] #contentViewport .exam-index-card-detail { color: #cbd5e
 #contentViewport .dictionary-page,
 #contentViewport .dictionary-chapter-section {
   --dict-surface: var(--sp-surface, var(--bg-card, #ffffff));
-  --dict-card: var(--sp-reading-white, var(--bg-card, #ffffff));
+  --dict-card: color-mix(in srgb, var(--sp-surface, var(--bg-card, #ffffff)) 88%, var(--sp-primary, #2563eb) 12%);
   --dict-text: var(--sp-text, var(--text-main, #1f2937));
   --dict-muted: var(--sp-muted, var(--text-muted, #64748b));
-  --dict-border: var(--sp-border, var(--border-color, #e2e8f0));
+  --dict-border: color-mix(in srgb, var(--sp-border, var(--border-color, #cbd5e1)) 72%, var(--sp-primary, #2563eb) 28%);
   --dict-color-0: var(--rule-border, var(--sp-primary));
   --dict-color-1: var(--structure-border, var(--sp-secondary));
   --dict-color-2: var(--explain-border, var(--sp-accent));
@@ -1249,10 +1249,10 @@ html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-page-heade
   text-shadow: 0 1px 2px rgba(0, 0, 0, .22);
 }
 html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-page {
-  --dict-card: color-mix(in srgb, var(--sp-dark-surface-raised, var(--sp-dark-surface, #263449)) 76%, var(--sp-dark-secondary, var(--sp-dark-primary, #64748b)) 24%);
+  --dict-card: color-mix(in srgb, var(--sp-dark-surface-raised, var(--sp-dark-surface, #263449)) 68%, var(--sp-dark-secondary, var(--sp-dark-primary, #64748b)) 32%);
   --dict-text: var(--sp-dark-text, #f1f5f9);
   --dict-muted: var(--sp-dark-muted, #cbd5e1);
-  --dict-border: var(--sp-dark-border, #3b4b63);
+  --dict-border: color-mix(in srgb, var(--sp-dark-border, #3b4b63) 68%, var(--sp-dark-secondary, var(--sp-dark-primary, #64748b)) 32%);
 }
 html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-page-header .dictionary-eyebrow {
   color: var(--sp-dark-accent, var(--sp-dark-secondary, #fbbf24)) !important;

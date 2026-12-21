@@ -658,7 +658,21 @@
     const nav = document.createElement("nav");
     nav.id = "redesignSidebarNav";
     nav.setAttribute("aria-label", "Hauptnavigation");
-    nav.insertAdjacentHTML("beforeend", '<span class="redesign-nav-label">Navigation</span>');
+    const brand = document.createElement("div");
+    brand.className = "sp-glass-brand";
+    const brandLogo = document.createElement("span");
+    brandLogo.className = "sp-glass-logo";
+    brandLogo.textContent = String(window.SITE_CONFIG?.LEVEL || window.SITE_CONFIG?.BADGE || "DE");
+    const brandCopy = document.createElement("span");
+    brandCopy.className = "sp-glass-brand-copy";
+    const brandTitle = document.createElement("strong");
+    brandTitle.textContent = String(window.SITE_CONFIG?.TITLE || document.title || "Spektrum Deutsch");
+    const brandSubtitle = document.createElement("small");
+    brandSubtitle.textContent = "Deutsch lernen";
+    brandCopy.append(brandTitle, brandSubtitle);
+    brand.append(brandLogo, brandCopy);
+    nav.appendChild(brand);
+    nav.insertAdjacentHTML("beforeend", '<span class="redesign-nav-label sp-glass-group">Lernen</span>');
     nav.appendChild(navButton("Startseite", "fa-house", () => go("home")));
     nav.appendChild(expandableNavItem("Lektionen", "fa-book-open", () => go("book"), buildLessonIndex, "desktopLessons"));
     nav.appendChild(expandableNavItem("Übungen", "fa-clipboard-check", () => {
@@ -669,6 +683,7 @@
     examDivider.className = "redesign-nav-divider";
     examDivider.setAttribute("role", "separator");
     nav.appendChild(examDivider);
+    nav.insertAdjacentHTML("beforeend", '<span class="redesign-nav-label sp-glass-group">Inhalte</span>');
     nav.appendChild(navButton("Shortcuts", "fa-bolt", () => go("shortcuts")));
     nav.appendChild(navButton("Wörterbuch", "fa-book-atlas", () => go("dictionary")));
     nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));

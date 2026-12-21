@@ -6094,23 +6094,42 @@ html.dark .exam-attempts-chart polyline { stroke:var(--sp-dark-secondary,#3ba7f2
 
 }
 
-/* Desktop navigation: fixed full menu, no collapse rail or horizontal slider. */
+/* Desktop navigation: compact spacing in both expanded and icon-only modes. */
 @media (min-width: 768px) {
   .sp-nav-header { display: none; }
   #sidebarNav { --sp-nav-width: 17.5rem; }
   #redesignSidebarNav {
-    gap: 4px;
-    padding: 12px 10px;
+    gap: 3px;
+    padding: 8px 9px;
     overflow-x: hidden;
   }
+  .redesign-nav-label { padding-bottom: 4px; }
   .redesign-nav-btn {
-    min-height: 40px;
-    gap: 8px;
-    padding: 7px 9px;
+    min-height: 36px;
+    gap: 7px;
+    padding: 5px 9px;
   }
   .redesign-nav-btn i {
     width: 18px;
     font-size: 14px;
   }
+  .redesign-submenu { gap: 2px; padding-top: 3px; padding-bottom: 5px; }
+  .redesign-submenu .redesign-nav-btn { min-height: 32px; padding: 4px 9px; }
+  .redesign-nav-divider { margin-block: 4px; }
   .redesign-section-row { gap: 3px; }
+
+  #sidebarNav.sp-nav-rail { --sp-nav-width: 4.25rem; }
+  #sidebarNav.sp-nav-rail #redesignSidebarNav {
+    gap: 1px;
+    padding: 5px 5px 8px;
+  }
+  #sidebarNav.sp-nav-rail .redesign-nav-btn {
+    min-height: 34px;
+    padding: 3px 4px;
+  }
+  #sidebarNav.sp-nav-rail .redesign-nav-btn i { font-size: 15px; }
+  #sidebarNav.sp-nav-rail .redesign-nav-divider { margin-block: 3px; }
+  #sidebarNav.sp-nav-rail #sidebarAccountActions { gap: 4px; padding-block: 5px !important; }
+  #sidebarNav.sp-nav-rail .sp-nav-theme-toggle,
+  #sidebarNav.sp-nav-rail .sp-nav-print-button { min-height: 34px; height: 34px; }
 }

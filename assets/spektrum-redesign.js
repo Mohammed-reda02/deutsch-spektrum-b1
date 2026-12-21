@@ -929,12 +929,72 @@
     window.handleGlobalSearch = wrapped;
   }
 
+  function installActiveSectionTracking() {
+    const nav = $("redesignSidebarNav");
+    if (!nav) return;
+
+    const sectionButton = (indexId) =>
+      document.getElementById(indexId + "Index")
+        ?.closest(".redesign-section-group")
+        ?.querySelector(".redesign-section-main");
+
+    const buttonForMode = (mode) => {
+      if (mode === "book") return sectionButton("desktopLessons");
+      if (mode === "quiz") return sectionButton("desktopExams");
+      const icons = {
+        home: ".fa-house",
+        shortcuts: ".fa-bolt",
+        dictionary: ".fa-book-atlas",
+        dialogues: ".fa-message",
+        appendix: ".fa-comments",
+        progress: ".fa-chart-line"
+      };
+      const icon = icons[mode];
+      return icon ? nav.querySelector(".redesign-nav-btn i" + icon)?.closest(".redesign-nav-btn") : null;
+    };
+
+    const activate = (button) => {
+      if (button) setActiveNavigation(button);
+    };
+
+    const wrapViewAction = (name, resolveButton) => {
+      const original = window[name];
+      if (typeof original !== "function" || original.__spektrumActiveSectionSync) return;
+      const wrapped = function (...args) {
+        const result = original.apply(this, args);
+        const button = resolveButton(...args);
+        if (button) requestAnimationFrame(() => activate(button));
+        return result;
+      };
+      wrapped.__spektrumActiveSectionSync = true;
+      window[name] = wrapped;
+    };
+
+    wrapViewAction("switchViewMode", (mode) => buttonForMode(String(mode || "")));
+    wrapViewAction("selectChapter", () => sectionButton("desktopLessons"));
+    wrapViewAction("selectQuizChapter", () => sectionButton("desktopExams"));
+    wrapViewAction("renderExamIndexPage", () => sectionButton("desktopExams"));
+
+    window.addEventListener("popstate", () => {
+      requestAnimationFrame(() => {
+        const hash = window.location.hash || "";
+        if (hash.startsWith("#/lessons")) activate(sectionButton("desktopLessons"));
+        else if (hash.startsWith("#/exams")) activate(sectionButton("desktopExams"));
+      });
+    });
+
+    const hash = window.location.hash || "";
+    if (hash.startsWith("#/lessons")) activate(sectionButton("desktopLessons"));
+    else if (hash.startsWith("#/exams")) activate(sectionButton("desktopExams"));
+  }
+
   function init() {
     if (document.body.dataset.spektrumRedesign === "ready") return;
     document.body.dataset.spektrumRedesign = "ready";
     document.body.classList.toggle("spektrum-embedded", window.self !== window.top);
     moveAccountControlsToSidebar();
     buildDesktopNav();
+    installActiveSectionTracking();
     // Close the floating index whenever the user interacts outside it or its triggers.
     document.addEventListener("pointerdown", (event) => {
       const activePopup = document.querySelector(".redesign-section-submenu.is-open");

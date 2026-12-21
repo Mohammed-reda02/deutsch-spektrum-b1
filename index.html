@@ -11,13 +11,13 @@
           const styles = getComputedStyle(root);
           const dark = root.classList.contains("dark");
           const lightPrimary = styles.getPropertyValue("--header-bg").trim() || "#163832";
-          const darkPage = styles.getPropertyValue("--sp-dark-page").trim() || "#0F172A";
+          const darkPrimary = styles.getPropertyValue("--dark-header-bg").trim() || styles.getPropertyValue("--sp-dark-primary").trim() || "#0F172A";
           const probe = document.createElement("span");
           probe.style.position = "absolute";
           probe.style.visibility = "hidden";
-          probe.style.backgroundColor = dark ? darkPage : lightPrimary;
+          probe.style.backgroundColor = dark ? darkPrimary : lightPrimary;
           document.body?.appendChild(probe);
-          const color = getComputedStyle(probe).backgroundColor || (dark ? darkPage : lightPrimary);
+          const color = getComputedStyle(probe).backgroundColor || (dark ? darkPrimary : lightPrimary);
           probe.remove();
 
           let meta = document.querySelector('meta[name="theme-color"]');
@@ -79,7 +79,7 @@
 
 
     <!-- TOP HEADER BAR -->
-      <link rel="stylesheet" href="assets/page-shell.css?v=v6-theme-palette-r10" />
+      <link rel="stylesheet" href="assets/page-shell.css?v=20261221-system-bars-r1" />
     <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261220-navigation-controls-r4" />
       <link rel="stylesheet" href="assets/b1-theme.css?v=v6-theme-palette-r10" />
       <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261218-theme-override-cleanup-r3" />

@@ -14,7 +14,7 @@ header.no-print > div { max-width: none !important; padding-inline: clamp(14px,2
 #siteBadge { background: var(--sp-crimson) !important; }
 header.no-print #globalSearchInput { }
 header #themeIcon { }
-header button[onclick="toggleSidebar()"] { display: none !important; }
+header button[onclick="toggleSidebar()"] { display: inline-flex !important; }
 
 #sidebarNav {
   --sp-nav-width: 17.5rem;
@@ -612,22 +612,24 @@ body { background:#FFFFFF !important; color:#171717 !important; }
   padding-bottom:18px !important;
 }
 
-#redesignSidebarNav,
+/* Keep the navigation list scrollable without showing a draggable scrollbar. */
+#redesignSidebarNav {
+  scrollbar-width:none;
+  -ms-overflow-style:none;
+}
+#redesignSidebarNav::-webkit-scrollbar { display:none; width:0; height:0; }
 .redesign-section-submenu,
 .dictionary-chapter-menu {
   scrollbar-width:thin;
   scrollbar-color:var(--sp-secondary) var(--sp-surface);
 }
-#redesignSidebarNav::-webkit-scrollbar,
 .redesign-section-submenu::-webkit-scrollbar,
 .dictionary-chapter-menu::-webkit-scrollbar { width:5px; height:5px; }
-#redesignSidebarNav::-webkit-scrollbar-thumb,
 .redesign-section-submenu::-webkit-scrollbar-thumb,
 .dictionary-chapter-menu::-webkit-scrollbar-thumb {
   background:var(--sp-secondary);
   border-radius:999px;
 }
-#redesignSidebarNav::-webkit-scrollbar-track,
 .redesign-section-submenu::-webkit-scrollbar-track,
 .dictionary-chapter-menu::-webkit-scrollbar-track { background:transparent; }
 #redesignSidebarNav .redesign-section-submenu {

@@ -7,12 +7,22 @@
     <script>
       (() => {
         const updateSystemThemeColor = () => {
-          const dark = document.documentElement.classList.contains("dark");
-          const bodyColor = document.body ? getComputedStyle(document.body).backgroundColor : "";
-          const rootColor = getComputedStyle(document.documentElement).backgroundColor;
-          const color = bodyColor && bodyColor !== "rgba(0, 0, 0, 0)"
-            ? bodyColor
-            : (rootColor && rootColor !== "rgba(0, 0, 0, 0)" ? rootColor : (dark ? "#0F172A" : "#F8FAFC"));
+          const root = document.documentElement;
+          const styles = getComputedStyle(root);
+          const dark = root.classList.contains("dark");
+          const primary = styles.getPropertyValue("--sp-primary").trim();
+          const lightPage = styles.getPropertyValue("--sp-page").trim() || "#FBF9F5";
+          const darkPage = styles.getPropertyValue("--sp-dark-page").trim() || "#0F172A";
+          const probe = document.createElement("span");
+          probe.style.position = "absolute";
+          probe.style.visibility = "hidden";
+          probe.style.backgroundColor = dark
+            ? darkPage
+            : `color-mix(in srgb, ${primary || "#64748B"} 18%, ${lightPage} 82%)`;
+          document.body?.appendChild(probe);
+          const color = getComputedStyle(probe).backgroundColor || (dark ? darkPage : lightPage);
+          probe.remove();
+
           let meta = document.querySelector('meta[name="theme-color"]');
           if (!meta) {
             meta = document.createElement("meta");

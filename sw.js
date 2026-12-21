@@ -41,8 +41,10 @@ async function networkFirst(request, fallbackUrl = request) {
     if (response && response.ok && response.type !== "opaque") {
       const cache = await caches.open(CACHE_NAME);
       await cache.put(request, response.clone());
+      return response;
     }
-    return response;
+    const cached = await caches.match(fallbackUrl);
+    return cached || response;
   } catch (error) {
     const cached = await caches.match(fallbackUrl);
     if (cached) return cached;

@@ -696,12 +696,15 @@
       });
 
       const siteFontBaseSize = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+      const siteFontScales = {1:"0.70",2:"0.80",3:"0.90",4:"1",5:"1.10",6:"1.20"};
       window.setSiteFontSize = function(level) {
-        const scales = {1:"0.88",2:"0.94",3:"1",4:"1.10"};
-        const chosen = scales[Number(level)] ? Number(level) : 3;
-        try { localStorage.setItem("SPEKTRUM_FONT_SIZE", String(chosen)); } catch (_) {}
-        document.documentElement.style.fontSize = (siteFontBaseSize * Number(scales[chosen])) + "px";
-        document.documentElement.style.setProperty("--sp-font-scale", scales[chosen]);
+        const chosen = siteFontScales[Number(level)] ? Number(level) : 4;
+        try {
+          localStorage.setItem("SPEKTRUM_FONT_SIZE", String(chosen));
+          localStorage.setItem("SPEKTRUM_FONT_SIZE_VERSION", "2");
+        } catch (_) {}
+        document.documentElement.style.fontSize = (siteFontBaseSize * Number(siteFontScales[chosen])) + "px";
+        document.documentElement.style.setProperty("--sp-font-scale", siteFontScales[chosen]);
         document.querySelectorAll("#profileDropdownMenu [data-font-level]").forEach((button) => {
           const active = Number(button.dataset.fontLevel) === chosen;
           button.classList.toggle("is-active", active);
@@ -709,8 +712,17 @@
         });
       };
       (function initSiteFontSize() {
-        let level = 3;
-        try { level = Number(localStorage.getItem("SPEKTRUM_FONT_SIZE") || 3); } catch (_) {}
+        let level = 4;
+        try {
+          const storedLevel = Number(localStorage.getItem("SPEKTRUM_FONT_SIZE") || 3);
+          if (localStorage.getItem("SPEKTRUM_FONT_SIZE_VERSION") === "2") {
+            level = storedLevel;
+          } else {
+            const legacyLevels = {1:3,2:3,3:4,4:5};
+            level = legacyLevels[storedLevel] || 4;
+            localStorage.setItem("SPEKTRUM_FONT_SIZE_VERSION", "2");
+          }
+        } catch (_) {}
         window.setSiteFontSize(level);
       })();
 

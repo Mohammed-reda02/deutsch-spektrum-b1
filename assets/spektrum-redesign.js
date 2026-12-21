@@ -39,9 +39,15 @@
   function updateThemeIcons() {
     const dark = document.documentElement.classList.contains("dark");
     const headerIcon = $("themeIcon");
-    const dockIcon = $("dockThemeBtn") && $("dockThemeBtn").querySelector("i");
     if (headerIcon) headerIcon.className = dark ? "fa-solid fa-sun" : "fa-solid fa-moon";
-    if (dockIcon) dockIcon.className = dark ? "fa-solid fa-sun" : "fa-solid fa-moon";
+    const themeButton = document.querySelector("#sidebarNav .sp-nav-theme-toggle");
+    if (themeButton) {
+      const label = themeButton.querySelector(".sp-nav-tool-label");
+      const nextMode = dark ? "Light Mode" : "Dark Mode";
+      if (label) label.textContent = nextMode;
+      themeButton.title = nextMode + " aktivieren";
+      themeButton.setAttribute("aria-label", themeButton.title);
+    }
   }
 
   function closeMenus() {
@@ -61,11 +67,6 @@
         .forEach((control) => control.setAttribute("aria-expanded", "false"));
     });
     document.querySelectorAll(".dictionary-chapter-trigger").forEach((trigger) => trigger.setAttribute("aria-expanded", "false"));
-    const mobile = $("redesignMobileMenu");
-    const dockContent = $("dockContentBtn");
-    if (mobile) mobile.classList.remove("menu-open");
-    if (dockContent) dockContent.setAttribute("aria-expanded", "false");
-    document.body.classList.remove("dock-menu-open");
   }
 
   function getChapters() {
@@ -235,13 +236,18 @@
 
     function positionSubmenu() {
       const bounds = row.getBoundingClientRect();
-      const viewportWidth = document.documentElement.clientWidth || window.innerWidth;
-      const viewportHeight = window.innerHeight;
-      const width = Math.max(1, Math.min(340, viewportWidth - 32));
-      const left = Math.max(16, Math.min(bounds.right + 10, viewportWidth - width - 16));
-      const availableHeight = Math.max(1, viewportHeight - 32);
+      const visual = window.visualViewport;
+      const viewportLeft = visual ? visual.offsetLeft : 0;
+      const viewportTop = visual ? visual.offsetTop : 0;
+      const viewportWidth = visual ? visual.width : (document.documentElement.clientWidth || window.innerWidth);
+      const viewportHeight = visual ? visual.height : window.innerHeight;
+      const gutter = 8;
+      const width = Math.max(1, Math.min(340, viewportWidth - gutter * 2));
+      const rightLimit = viewportLeft + viewportWidth - width - gutter;
+      const left = Math.max(viewportLeft + gutter, Math.min(bounds.right + 10, rightLimit));
+      const availableHeight = Math.max(1, viewportHeight - gutter * 2);
       const panelHeight = Math.min(submenu.scrollHeight || 0, availableHeight);
-      const top = Math.max(16, Math.min(bounds.top, viewportHeight - panelHeight - 16));
+      const top = Math.max(viewportTop + gutter, Math.min(bounds.top, viewportTop + viewportHeight - panelHeight - gutter));
       submenu.style.setProperty("--submenu-left", left + "px");
       submenu.style.setProperty("--submenu-top", top + "px");
       submenu.style.setProperty("--submenu-width", width + "px");
@@ -402,15 +408,19 @@
       chapterMenu.hidden = false;
       const positionChapterMenu = () => {
         const bounds = chapterTrigger.getBoundingClientRect();
-        const viewportWidth = document.documentElement.clientWidth || window.innerWidth;
-        const viewportHeight = window.innerHeight;
-        const width = Math.max(1, Math.min(360, viewportWidth - 32));
-        const left = Math.max(16, Math.min(bounds.left, viewportWidth - width - 16));
-        const availableHeight = Math.max(1, viewportHeight - 32);
+        const visual = window.visualViewport;
+        const viewportLeft = visual ? visual.offsetLeft : 0;
+        const viewportTop = visual ? visual.offsetTop : 0;
+        const viewportWidth = visual ? visual.width : (document.documentElement.clientWidth || window.innerWidth);
+        const viewportHeight = visual ? visual.height : window.innerHeight;
+        const gutter = 8;
+        const width = Math.max(1, Math.min(360, viewportWidth - gutter * 2));
+        const left = Math.max(viewportLeft + gutter, Math.min(bounds.left, viewportLeft + viewportWidth - width - gutter));
+        const availableHeight = Math.max(1, viewportHeight - gutter * 2);
         const panelHeight = Math.min(chapterMenu.scrollHeight || 0, availableHeight);
         let top = bounds.bottom + 8;
-        if (top + panelHeight > viewportHeight - 16) top = bounds.top - panelHeight - 8;
-        top = Math.max(16, Math.min(top, viewportHeight - panelHeight - 16));
+        if (top + panelHeight > viewportTop + viewportHeight - gutter) top = bounds.top - panelHeight - 8;
+        top = Math.max(viewportTop + gutter, Math.min(top, viewportTop + viewportHeight - panelHeight - gutter));
         chapterMenu.style.setProperty("--submenu-left", left + "px");
         chapterMenu.style.setProperty("--submenu-top", top + "px");
         chapterMenu.style.setProperty("--submenu-width", width + "px");
@@ -644,6 +654,10 @@
       if (typeof window.renderExamIndexPage === "function") window.renderExamIndexPage();
       closeMenus();
     }, buildExamIndex, "desktopExams"));
+    const examDivider = document.createElement("div");
+    examDivider.className = "redesign-nav-divider";
+    examDivider.setAttribute("role", "separator");
+    nav.appendChild(examDivider);
     nav.appendChild(navButton("Shortcuts", "fa-bolt", () => go("shortcuts")));
     nav.appendChild(navButton("Wörterbuch", "fa-book-atlas", () => go("dictionary")));
     nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));
@@ -652,90 +666,6 @@
     const account = $("sidebarAccountActions");
     if (account) sidebar.insertBefore(nav, account);
     else sidebar.insertBefore(nav, sidebar.firstChild);
-  }
-
-  function buildMobileDock() {
-    if ($("redesignMobileDock")) return;
-    const dock = document.createElement("nav");
-    dock.id = "redesignMobileDock";
-    dock.setAttribute("aria-label", "Hauptnavigation");
-    dock.innerHTML = [
-      '<button class="dock-action" id="dockRedemittelBtn" type="button" title="Redemittel" aria-label="Redemittel"><i class="fa-solid fa-comments"></i></button>',
-      '<button class="dock-action" id="dockDialoguesBtn" type="button" title="Dialoge" aria-label="Dialoge"><i class="fa-solid fa-message"></i></button>',
-      '<button class="dock-action" id="dockShortcutsBtn" type="button" title="Shortcuts" aria-label="Shortcuts"><i class="fa-solid fa-bolt"></i></button>',
-      '<button class="dock-action dock-home-action" id="dockHomeBtn" type="button" title="Startseite" aria-label="Startseite"><i class="fa-solid fa-house"></i></button>',
-      '<button class="dock-action" id="dockLessonsBtn" type="button" title="Lektionen" aria-label="Lektionen"><i class="fa-solid fa-book-open"></i></button>',
-      '<button class="dock-action" id="dockExamsBtn" type="button" title="Prüfungen" aria-label="Prüfungen"><i class="fa-solid fa-clipboard-check"></i></button>',
-      '<button class="dock-action" id="dockProgressBtn" type="button" title="Fortschritt" aria-label="Fortschritt"><i class="fa-solid fa-chart-line"></i></button>'
-    ].join("");
-    document.body.appendChild(dock);
-
-    const menu = document.createElement("div");
-    menu.id = "redesignMobileMenu";
-    menu.setAttribute("role", "menu");
-    const addMobileHeading = (label, icon) => {
-      const heading = document.createElement("div");
-      heading.className = "redesign-mobile-group-title";
-      heading.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><span>' + label + '</span>';
-      menu.appendChild(heading);
-    };
-
-    document.body.appendChild(menu);
-
-    function openDockIndex(kind) {
-      menu.replaceChildren();
-      const isLessons = kind === "lessons";
-      addMobileHeading(isLessons ? "Lektionen" : "Prüfungen", isLessons ? "fa-book-open" : "fa-clipboard-check");
-      getChapters().forEach((chapter) => {
-        const count = typeof quizBank !== "undefined" && Array.isArray(quizBank[chapter.id])
-          ? quizBank[chapter.id].length : 0;
-        menu.appendChild(makeIndexButton(
-          chapter.code + " · " + chapterTitle(chapter),
-          isLessons ? "Lektion öffnen" : count + " Fragen",
-          isLessons ? "fa-book-open" : "fa-clipboard-check",
-          () => {
-            if (isLessons && typeof window.selectChapter === "function") window.selectChapter(chapter.id);
-            if (!isLessons && typeof window.selectQuizChapter === "function") window.selectQuizChapter(chapter.id);
-            closeMenus();
-            closeGuestSidebar();
-          },
-          "redesign-mobile-direct-link"
-        ));
-      });
-      if (!menu.children.length) {
-        const empty = document.createElement("p");
-        empty.className = "redesign-index-empty";
-        empty.textContent = "Noch keine Kapitel vorhanden";
-        menu.appendChild(empty);
-      }
-      menu.classList.add("menu-open");
-      document.body.classList.add("dock-menu-open");
-      dock.classList.remove("dock-hidden");
-    }
-
-    $("dockHomeBtn").addEventListener("click", () => go("home"));
-    $("dockProgressBtn").addEventListener("click", () => go("progress"));
-    $("dockRedemittelBtn").addEventListener("click", () => go("appendix"));
-    $("dockDialoguesBtn").addEventListener("click", () => go("dialogues"));
-    $("dockShortcutsBtn").addEventListener("click", () => go("shortcuts"));
-    $("dockLessonsBtn").addEventListener("click", () => openDockIndex("lessons"));
-    $("dockExamsBtn").addEventListener("click", () => openDockIndex("exams"));
-    document.addEventListener("click", (event) => {
-      if (!menu.contains(event.target) && !dock.contains(event.target)) closeMenus();
-    });
-
-    const scroller = $("mainContentArea");
-    if (scroller) {
-      let last = scroller.scrollTop;
-      scroller.addEventListener("scroll", () => {
-        if (!isMobile() || document.body.classList.contains("dock-menu-open")) return;
-        const current = scroller.scrollTop;
-        const delta = current - last;
-        if (current < 30 || (delta > 5 && current > 70)) dock.classList.remove("dock-hidden");
-        else if (delta < -3 && current > 30) dock.classList.add("dock-hidden");
-        last = current;
-      }, { passive: true });
-    }
   }
 
   // Login and admin actions live only inside the sidebar account area.
@@ -752,6 +682,7 @@
     const wrapped = function () {
       const root = document.documentElement;
       const themeButton =
+        document.querySelector('#sidebarNav .sp-nav-theme-toggle') ||
         document.querySelector('header.no-print button[onclick="toggleDarkMode()"]') ||
         (document.activeElement && document.activeElement.closest
           ? document.activeElement.closest("button")
@@ -988,7 +919,7 @@
       if (event.target.closest(".redesign-section-main, .redesign-nav-arrow, .dictionary-chapter-trigger")) return;
       closeMenus();
     }, true);
-    // Mobile navigation reuses the desktop sidebar drawer; no separate bottom dock.
+    // Mobile navigation reuses the desktop sidebar in three compactness states.
     addExamIndex();
     installThemeTransition();
     installPageTransitions();

@@ -173,7 +173,7 @@
       const GH_CONFIG = {
         OWNER: "Mohammed-reda02",
         REPO: "deutsch-spektrum-b1",
-        BRANCH: "main",
+        BRANCH: "website-url",
       };
 
       const GH_META = {
@@ -274,11 +274,13 @@
         const bookPath = "data/book/Kapitel.json";
         const quizPath = "data/quiz/Fragen.json";
         const shortcutsPath = "data/shortcuts/shortcuts.json";
+        const dictionaryPath = "data/dictionary/additions.json";
         // These independent payloads load concurrently to reduce startup wait.
-        const [bookJson, quizJson, directSc] = await Promise.all([
+        const [bookJson, quizJson, directSc, dictionaryJson] = await Promise.all([
           fetchDirectJson(bookPath),
           fetchDirectJson(quizPath),
           fetchDirectJson(shortcutsPath),
+          fetchDirectJson(dictionaryPath),
         ]);
 
         // Never replace a valid cached snapshot with an empty/failed response.
@@ -448,6 +450,15 @@
               }
             }
           } catch (e) {}
+        }
+
+        // Merge published dictionary additions without discarding unsent local edits.
+        GH_META.dictionaryPath = dictionaryPath;
+        if (dictionaryJson && typeof dictionaryJson === "object" && !Array.isArray(dictionaryJson)) {
+          if (window.SPEKTRUM_DICTIONARY_MANAGER && typeof window.SPEKTRUM_DICTIONARY_MANAGER.mergeRemoteData === "function") {
+            window.SPEKTRUM_DICTIONARY_MANAGER.mergeRemoteData(dictionaryJson);
+          }
+          GH_META.originals[dictionaryPath] = JSON.stringify(dictionaryJson, null, 2);
         }
 
         // حفظ الكاش السريع
@@ -660,7 +671,20 @@
               }
             });
           }
-          // 3. فحص تعديلات الاختصارات (shortcuts)
+          // 3. فحص إضافات القاموس (dictionary additions)
+          const dictionaryManager = window.SPEKTRUM_DICTIONARY_MANAGER;
+          const dictionaryPath = GH_META.dictionaryPath || "data/dictionary/additions.json";
+          if (dictionaryManager && typeof dictionaryManager.getExportData === "function") {
+            const dictionaryData = dictionaryManager.getExportData();
+            const dictionaryStr = JSON.stringify(dictionaryData, null, 2);
+            const hasDictionaryData = Object.keys(dictionaryData || {}).length > 0;
+            if ((hasDictionaryData || GH_META.originals[dictionaryPath] !== undefined) &&
+                GH_META.originals[dictionaryPath] !== dictionaryStr) {
+              toUpload.push({ path: dictionaryPath, content: dictionaryStr });
+            }
+          }
+
+          // 4. فحص تعديلات الاختصارات (shortcuts)
           if (GH_META.shortcutsAllPath) {
             const str = JSON.stringify(shortcutsBank, null, 2);
             if (GH_META.originals[GH_META.shortcutsAllPath] !== str) {
@@ -798,7 +822,19 @@
             localStorage.setItem(getKey(), JSON.stringify(data));
           } catch (e) {}
           if (window.CLOUD_SYNC) window.CLOUD_SYNC.push(data);
+          if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+            const now = Date.now();
+            if (!window.__spektrumProgressSnapshotAt || now - window.__spektrumProgressSnapshotAt > 15000) {
+              window.__spektrumProgressSnapshotAt = now;
+              window.SPEKTRUM_TRACK_ANALYTICS?.("progress_snapshot", { progress: data });
+            }
+          }
         }
+        setTimeout(() => {
+          if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+            window.SPEKTRUM_TRACK_ANALYTICS?.("progress_snapshot", { progress: load() });
+          }
+        }, 2500);
         function isChapterCompleted(chId) {
           return load().completedChapters.includes(chId);
         }
@@ -815,6 +851,7 @@
           }
           data.completedChaptersUpdatedAt = Date.now();
           save(data);
+          if (done) window.SPEKTRUM_TRACK_ANALYTICS?.("lesson_completed", { lessonId: String(chId) });
           renderSidebarChapters();
 
           if (currentViewMode === "progress") {
@@ -2122,6 +2159,29 @@ function normalizeMixedDirectionSubtree(root) {
               )
               .join("");
 
+            const linkedDictionaryWords = (window.SPEKTRUM_DICTIONARY?.chapters || []).flatMap((chapter) =>
+              (chapter.words || []).filter((entry) => (entry.ruleLinks || []).some((link) => link.chapterId === ch.id && Number(link.ruleIndex) === rIdx))
+            );
+            const linkedDictionaryWordsHTML = linkedDictionaryWords.length ? `
+              <div class="linked-dictionary-words rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50/60 dark:bg-emerald-950/20 p-3 space-y-2">
+                <h4 class="text-xs font-extrabold text-emerald-800 dark:text-emerald-300">Wortschatz dieser Regel • كلمات مرتبطة بالقاعدة</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${linkedDictionaryWords.map((entry) => {
+                  const meaning = (entry.meanings || [])[0] || {};
+                  return `<div class="rounded-lg bg-white dark:bg-slate-800 border border-emerald-200 dark:border-emerald-800 p-2"><div class="text-xs font-extrabold" dir="ltr" lang="de">${escapeA2Html(entry.word || "")}</div>${meaning.de ? `<div class="text-[11px] text-slate-600 dark:text-slate-300 mt-1" dir="ltr" lang="de">${escapeA2Html(meaning.de)}</div>` : ""}${meaning.ar ? `<div class="text-[11px] text-slate-600 dark:text-slate-300 mt-0.5" dir="rtl" lang="ar">${escapeA2Html(meaning.ar)}</div>` : ""}</div>`;
+                }).join("")}</div>
+              </div>` : "";
+
+            const ruleShortcuts = (shortcutsBank[ch.id] || []).filter((item) => {
+              const placement = item.chapterPlacements && item.chapterPlacements[ch.id];
+              const placements = Array.isArray(placement) ? placement : placement ? [placement] : [];
+              return placements.includes("rule:" + rIdx);
+            });
+            const ruleShortcutsHTML = ruleShortcuts.map((item) => `
+              <div class="print-keep-together rule-shortcut-card p-4 rounded-xl bg-purple-50 dark:bg-purple-950/30 border border-purple-300/50 dark:border-purple-800/50 space-y-2">
+                <div class="font-extrabold text-purple-800 dark:text-purple-300">${escapeA2Html(item.title || "Shortcut")}</div>
+                ${renderShortcutRichContent(item)}
+              </div>`).join("");
+
             return `
           <section class="grammar-rule-card book-page print-keep-together rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200 dark:border-slate-700 space-y-4">
             <div class="grammar-rule-heading flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 dark:border-slate-700 pb-3">
@@ -2260,10 +2320,23 @@ function normalizeMixedDirectionSubtree(root) {
               </h4>
               ${examplesHTML}
             </div>
+            ${linkedDictionaryWordsHTML}
+            ${ruleShortcutsHTML}
           </section>
         `;
           })
           .join("");
+
+        const afterGrammarShortcuts = (shortcutsBank[ch.id] || []).filter((item) => {
+          const placement = item.chapterPlacements && item.chapterPlacements[ch.id];
+          const placements = Array.isArray(placement) ? placement : placement ? [placement] : [];
+          return !placement || placements.includes("after_grammar");
+        });
+        const afterGrammarShortcutsHTML = afterGrammarShortcuts.map((item) => `
+          <div class="book-page print-keep-together rounded-2xl p-4 border border-purple-200/70 dark:border-slate-700 bg-purple-50/50 dark:bg-purple-950/20 space-y-2">
+            <div class="font-extrabold text-purple-800 dark:text-purple-300">${escapeA2Html(item.title || "Shortcut")}</div>
+            ${renderShortcutRichContent(item)}
+          </div>`).join("");
 
         const dialoguesHTML =
           ch.dialogues && ch.dialogues.length > 0
@@ -2445,6 +2518,7 @@ function normalizeMixedDirectionSubtree(root) {
           </div>
 
           <div class="space-y-2">${rulesHTML}</div>
+          ${afterGrammarShortcutsHTML}
           ${dictionaryHTML}
           ${dictionarySynonymsHTML}
           ${dialoguesHTML}
@@ -3065,6 +3139,15 @@ function normalizeMixedDirectionSubtree(root) {
         all[selectedQuizChapter] = { ...currentExamAttempt, status:"in_progress", answers:{...userQuizAnswers}, questions:examSnapshot(), updatedAt:Date.now() };
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(all)); } catch(e) { console.error(e); }
         if (window.SPEKTRUM_SAVE_ACTIVE_EXAM) window.SPEKTRUM_SAVE_ACTIVE_EXAM(all[selectedQuizChapter]).catch((error) => console.error("Active exam cloud save failed:", error));
+        if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+          const activeAttempt = all[selectedQuizChapter];
+          const now = Date.now();
+          const throttleKey = "__spektrumActiveExamAnalytics_" + activeAttempt.id;
+          if (!window[throttleKey] || now - window[throttleKey] > 10000) {
+            window[throttleKey] = now;
+            window.SPEKTRUM_TRACK_ANALYTICS?.("exam_progress", { examId:String(selectedQuizChapter), attempt:activeAttempt });
+          }
+        }
       }
       function examArchive(attempt) {
         const all = examRead(examAttemptsStorageKey()), list = Array.isArray(all[attempt.examKey]) ? all[attempt.examKey] : [];
@@ -3080,6 +3163,7 @@ function normalizeMixedDirectionSubtree(root) {
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
         if (window.SPEKTRUM_CLEAR_ACTIVE_EXAM) window.SPEKTRUM_CLEAR_ACTIVE_EXAM(selectedQuizChapter).catch((error) => console.error("Active exam cloud cleanup failed:", error));
         currentExamAttempt = attempt;
+        window.SPEKTRUM_TRACK_ANALYTICS?.("exam_completed", { examId:String(attempt.examKey), score:attempt.percent, attempt });
         if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") PROGRESS_APP.recordQuizProgress(selectedQuizChapter, attempt.correct, attempt.answered, attempt.total);
       }
       function examRestore(key) {
@@ -3101,6 +3185,7 @@ function normalizeMixedDirectionSubtree(root) {
           } else {
             userQuizAnswers = {};
             currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(key), examLabel:examLabel(key), startedAt:Date.now(), status:"in_progress" };
+            window.SPEKTRUM_TRACK_ANALYTICS?.("exam_started", { examId:String(key) });
             examSaveActive();
           }
         }
@@ -3355,6 +3440,7 @@ function normalizeMixedDirectionSubtree(root) {
         if (String(selectedQuizChapter).startsWith("MODEL_")) initQuizSession(selectedQuizChapter);
         userQuizAnswers = {}; quizFilterWrongOnly = false;
         currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(selectedQuizChapter), examLabel:examLabel(selectedQuizChapter), startedAt:Date.now(), status:"in_progress" };
+        window.SPEKTRUM_TRACK_ANALYTICS?.("exam_started", { examId:String(selectedQuizChapter) });
         examSaveActive(); renderQuizView();
         showToast("تم بدء محاولة امتحان جديدة. المحاولات السابقة محفوظة في لوحة التقدم.");
       }
@@ -4084,7 +4170,14 @@ function normalizeMixedDirectionSubtree(root) {
 
       function closeShortcutsPrintSelectionModal() {
         const modal = document.getElementById("shortcutsPrintSelectionModal");
-        if (modal) modal.remove();
+        if (!modal) return;
+        if (modal.__shortcutsEscapeHandler) {
+          window.removeEventListener("keydown", modal.__shortcutsEscapeHandler);
+        }
+        if (modal.__previousBodyOverflow !== undefined) {
+          document.body.style.overflow = modal.__previousBodyOverflow;
+        }
+        modal.remove();
       }
 
       function updateShortcutsPrintSelectedCount() {
@@ -4234,9 +4327,15 @@ function normalizeMixedDirectionSubtree(root) {
 
         const modal = document.createElement("div");
         modal.id = "shortcutsPrintSelectionModal";
-        modal.className = "no-print fixed inset-0 z-[99999] flex items-center justify-center bg-black/60 p-2 sm:p-5";
+        modal.className = "no-print fixed inset-0 z-[2147483600] flex items-center justify-center bg-black/60";
+        modal.setAttribute("role", "dialog");
+        modal.setAttribute("aria-modal", "true");
+        modal.setAttribute("aria-labelledby", "shortcutsPrintModalTitle");
+        modal.style.cssText = "position:fixed;inset:0;z-index:2147483600;display:flex;align-items:center;justify-content:center;box-sizing:border-box;padding:max(8px,env(safe-area-inset-top)) 8px max(8px,env(safe-area-inset-bottom));overflow:hidden;touch-action:pan-y;";
+        modal.__previousBodyOverflow = document.body.style.overflow;
+        document.body.style.overflow = "hidden";
         modal.innerHTML = `
-          <section class="w-full max-w-3xl max-h-[92dvh] flex flex-col overflow-hidden rounded-2xl bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 shadow-2xl border border-slate-200 dark:border-slate-700">
+          <section style="width:min(100%,48rem);max-height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 16px);min-height:0;display:flex;flex-direction:column;overflow:hidden;box-sizing:border-box;" class="rounded-2xl bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 shadow-2xl border border-slate-200 dark:border-slate-700">
             <header class="flex items-center justify-between gap-3 px-4 sm:px-5 py-4 border-b border-slate-200 dark:border-slate-700 shrink-0">
               <div class="min-w-0">
                 <h2 class="font-extrabold text-base sm:text-lg">اختيار الاختصارات للطباعة</h2>
@@ -4249,7 +4348,7 @@ function normalizeMixedDirectionSubtree(root) {
               <button type="button" data-shortcuts-action="clear-all" class="rounded-lg px-3 py-2 bg-slate-100 dark:bg-slate-700 text-xs font-bold">إلغاء التحديد</button>
               <span id="shortcutsPrintSelectedCount" class="sm:mr-auto text-xs font-extrabold text-purple-700 dark:text-purple-300">المحدد: 0</span>
             </div>
-            <div id="shortcutsPrintChoicesList" class="min-h-0 flex-1 overflow-y-auto overscroll-contain p-3 sm:p-4 space-y-3">${groupHTML}</div>
+            <div id="shortcutsPrintChoicesList" style="min-height:0;flex:1 1 auto;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;" class="p-3 sm:p-4 space-y-3">${groupHTML}</div>
             <footer class="flex flex-col-reverse sm:flex-row sm:justify-end gap-2 px-4 sm:px-5 py-3 sm:py-4 border-t border-slate-200 dark:border-slate-700 shrink-0">
               <button type="button" data-shortcuts-action="close" class="rounded-xl px-4 py-3 sm:py-2.5 bg-slate-100 dark:bg-slate-700 text-xs font-bold">إلغاء</button>
               <button type="button" data-shortcuts-action="print-selected" class="rounded-xl px-4 py-3 sm:py-2.5 bg-purple-700 text-white text-xs font-extrabold">طباعة المحدد</button>
@@ -4258,6 +4357,17 @@ function normalizeMixedDirectionSubtree(root) {
           </section>
         `;
         document.body.appendChild(modal);
+        modal.__shortcutsEscapeHandler = (event) => {
+          if (event.key === "Escape") {
+            event.preventDefault();
+            closeShortcutsPrintSelectionModal();
+          }
+        };
+        window.addEventListener("keydown", modal.__shortcutsEscapeHandler);
+        modal.addEventListener("click", (event) => {
+          if (event.target === modal) closeShortcutsPrintSelectionModal();
+        });
+        modal.querySelector('[data-shortcuts-action="close"]')?.focus();
 
         modal.addEventListener("change", (event) => {
           const target = event.target;
@@ -4282,6 +4392,7 @@ function normalizeMixedDirectionSubtree(root) {
       }
 
       async function printCurrentViewAsPDF() {
+        window.SPEKTRUM_TRACK_ANALYTICS?.("print_requested", { examId: null });
         if (currentViewMode === "shortcuts" && !shortcutsPrintSelection) {
           openShortcutsPrintSelection();
           return;

@@ -288,7 +288,16 @@
 
         if (type === "shortcut") {
           if (!shortcutsBank[targetId] || !shortcutsBank[targetId][idx]) return;
-          shortcutsBank[targetId].splice(idx, 1);
+          const shortcutToDelete = shortcutsBank[targetId][idx];
+          if (shortcutToDelete._linkId) {
+            Object.keys(shortcutsBank).forEach((bucket) => {
+              if (Array.isArray(shortcutsBank[bucket])) {
+                shortcutsBank[bucket] = shortcutsBank[bucket].filter((item) => item._linkId !== shortcutToDelete._linkId);
+              }
+            });
+          } else {
+            shortcutsBank[targetId].splice(idx, 1);
+          }
           saveShortcutsBank();
           closeDeleteChapterModal();
           renderMainViewport();
@@ -304,6 +313,31 @@
         if (!ch || !Array.isArray(ch[prop]) || ch[prop][idx] === undefined)
           return;
 
+        if (type === "rule") {
+          if (window.SPEKTRUM_DICTIONARY_MANAGER?.removeRule) window.SPEKTRUM_DICTIONARY_MANAGER.removeRule(targetId, idx);
+          let placementsChanged = false;
+          Object.keys(shortcutsBank || {}).forEach((bucket) => {
+            (shortcutsBank[bucket] || []).forEach((shortcut) => {
+              const raw = shortcut.chapterPlacements && shortcut.chapterPlacements[targetId];
+              if (raw === undefined) return;
+              const placements = Array.isArray(raw) ? raw : [raw];
+              const updated = placements.reduce((result, placement) => {
+                const match = typeof placement === "string" ? placement.match(/^rule:(\d+)$/) : null;
+                if (!match) result.push(placement);
+                else {
+                  const linkedIndex = Number(match[1]);
+                  if (linkedIndex < idx) result.push(placement);
+                  else if (linkedIndex > idx) result.push("rule:" + (linkedIndex - 1));
+                }
+                return result;
+              }, []);
+              const nextPlacements = updated.length ? updated : ["after_grammar"];
+              if (JSON.stringify(nextPlacements) !== JSON.stringify(placements)) placementsChanged = true;
+              shortcut.chapterPlacements = { ...(shortcut.chapterPlacements || {}), [targetId]: nextPlacements };
+            });
+          });
+          if (placementsChanged) saveShortcutsBank();
+        }
         ch[prop].splice(idx, 1);
         if (type === "rule") ch.rules.forEach((r, i) => (r.num = i + 1));
 
@@ -328,6 +362,7 @@
         const targetId = sel ? sel.value : null;
         if (!targetId) return;
 
+        if (window.SPEKTRUM_DICTIONARY_MANAGER?.removeChapter) window.SPEKTRUM_DICTIONARY_MANAGER.removeChapter(targetId);
         bookData = bookData.filter((c) => c.id !== targetId);
         if (customChapterHTML && customChapterHTML[targetId]) {
           delete customChapterHTML[targetId];
@@ -342,7 +377,16 @@
           delete quizBank[targetId];
           saveQuizBank();
         }
-        if (shortcutsBank && shortcutsBank[targetId]) {
+        if (shortcutsBank) {
+          Object.keys(shortcutsBank).forEach((bucket) => {
+            if (!Array.isArray(shortcutsBank[bucket])) return;
+            shortcutsBank[bucket] = shortcutsBank[bucket].filter((item) => {
+              if (!Array.isArray(item.chapterIds)) return bucket !== targetId;
+              item.chapterIds = item.chapterIds.filter((chapterId) => chapterId !== targetId);
+              if (item.chapterPlacements) delete item.chapterPlacements[targetId];
+              return item.chapterIds.length > 0 || !!item.isGeneral;
+            });
+          });
           delete shortcutsBank[targetId];
           saveShortcutsBank();
         }
@@ -677,23 +721,9 @@
               ? JSON.stringify(
                   [
                     {
-                      title: "TE-KA-MO-LO – Satzergänzungen",
-                      type: "hybrid",
-                      body: "",
-                      content: [
-                        { type: "text", tone: "info", value: "Die Angaben im Satz werden häufig in dieser Reihenfolge angeordnet: Temporal – Kausal – Modal – Lokal." },
-                        {
-                          type: "sentence_steps",
-                          items: [
-                            { label: "Grundgerüst", explanation: "Wer? Was tut die Person?", parts: [{ role: "Subjekt", text: "Ich" }, { role: "Verb", text: "fahre" }] },
-                            { label: "TE – Temporal", explanation: "Wann? – Zeitangabe", parts: [{ role: "Subjekt", text: "Ich" }, { role: "Verb", text: "fahre" }, { role: "TE", text: "heute" }] },
-                            { label: "KA – Kausal", explanation: "Warum? – Grund / Ursache", parts: [{ role: "Subjekt", text: "Ich" }, { role: "Verb", text: "fahre" }, { role: "TE", text: "heute" }, { role: "KA", text: "wegen des Regens" }] },
-                            { label: "MO – Modal", explanation: "Wie? – Art und Weise", parts: [{ role: "Subjekt", text: "Ich" }, { role: "Verb", text: "fahre" }, { role: "TE", text: "heute" }, { role: "KA", text: "wegen des Regens" }, { role: "MO", text: "mit dem Bus" }] },
-                            { label: "LO – Lokal", explanation: "Wo? Wohin? – Ortsangabe", parts: [{ role: "Subjekt", text: "Ich" }, { role: "Verb", text: "fahre" }, { role: "TE", text: "heute" }, { role: "KA", text: "wegen des Regens" }, { role: "MO", text: "mit dem Bus" }, { role: "LO", text: "zur Arbeit" }] }
-                          ]
-                        },
-                        { type: "text", tone: "success", value: "Ich fahre heute wegen des Regens mit dem Bus zur Arbeit." }
-                      ],
+                      title: "Artikel-Trick (-ung, -heit, -keit)",
+                      body: "Nomen mit den Endungen -ung, -heit, -keit, -schaft, -tät sind immer feminin (die).",
+                      ex: "die Wohnung, die Freiheit, die Möglichkeit",
                     },
                   ],
                   null,
@@ -1053,6 +1083,20 @@
           document.getElementById("addScTitle").value = item.title || "";
           document.getElementById("addScBody").value = item.body || "";
           document.getElementById("addScEx").value = item.ex || "";
+          const chapterSelect = document.getElementById("shortcutLinkedChapters");
+          const chapterIds = Array.isArray(item.chapterIds) && item.chapterIds.length ? item.chapterIds : [chapterId];
+          if (chapterSelect) Array.from(chapterSelect.options).forEach((option) => option.selected = chapterIds.includes(option.value));
+          const generalToggle = document.getElementById("shortcutIsGeneral");
+          if (generalToggle) generalToggle.checked = !!item.isGeneral;
+          window.__editingShortcutPlacements = {};
+          renderShortcutGrammarPlacementControls();
+          Object.entries(item.chapterPlacements || {}).forEach(([linkedChapterId, rawPlacement]) => {
+            const placement = document.getElementById("shortcutPlacement_" + linkedChapterId);
+            if (!placement) return;
+            const values = Array.isArray(rawPlacement) ? rawPlacement : [rawPlacement];
+            Array.from(placement.options).forEach((option) => option.selected = values.includes(option.value));
+          });
+          window.__editingShortcutPlacements = item.chapterPlacements || {};
         }
         setContentModalMode(true);
       }
@@ -1069,6 +1113,15 @@
 
       function openAddLessonModal() {
         editingContentTarget = null;
+        window.__editingShortcutPlacements = {};
+        ["dictionaryLinkedChapters", "dictionaryLinkedRules", "shortcutLinkedChapters"].forEach((id) => {
+          const select = document.getElementById(id);
+          if (select) Array.from(select.options).forEach((option) => option.selected = false);
+        });
+        ["dictionaryIsGeneral", "shortcutIsGeneral"].forEach((id) => {
+          const toggle = document.getElementById(id);
+          if (toggle) toggle.checked = false;
+        });
         setContentModalMode(false);
         document.getElementById("addContentType").value = "chapter";
         refreshAddTargetSelectForType();
@@ -1375,17 +1428,96 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         reader.onerror = () => showToast("تعذر قراءة الملف.");
         reader.readAsText(file); event.target.value = "";
       }
+      function refreshDictionaryChapterOptions(resetSelection) {
+        const select = document.getElementById("dictionaryLinkedChapters");
+        if (!select) return;
+        const previous = resetSelection ? new Set() : new Set(Array.from(select.selectedOptions).map((option) => option.value));
+        const target = document.getElementById("addTargetChapterSelect")?.value || "";
+        select.innerHTML = bookData.map((chapter) => {
+          const selected = previous.size ? previous.has(chapter.id) : chapter.id === target;
+          return '<option value="' + chapter.id + '"' + (selected ? " selected" : "") + '>' + (chapter.code || chapter.id) + " — " + (chapter.titleDe || "") + '</option>';
+        }).join("");
+        refreshDictionaryRuleOptions();
+      }
+
+      function refreshDictionaryRuleOptions(resetSelection) {
+        const select = document.getElementById("dictionaryLinkedRules");
+        if (!select) return;
+        const previous = resetSelection ? new Set() : new Set(Array.from(select.selectedOptions).map((option) => option.value));
+        const chapterSelect = document.getElementById("dictionaryLinkedChapters");
+        const chapterIds = chapterSelect ? Array.from(chapterSelect.selectedOptions).map((option) => option.value) : [];
+        const chapters = chapterIds.length ? bookData.filter((chapter) => chapterIds.includes(chapter.id)) : [];
+        select.innerHTML = chapters.flatMap((chapter) => (chapter.rules || []).map((rule, index) => {
+          const value = chapter.id + "::" + index;
+          const label = (chapter.code || chapter.id) + " · " + (rule.titleDe || rule.titleAr || ("Regel " + (index + 1)));
+          return '<option value="' + value + '"' + (previous.has(value) ? " selected" : "") + '>' + label + '</option>';
+        })).join("");
+      }
+
+      function getSelectedDictionaryRuleLinks() {
+        const select = document.getElementById("dictionaryLinkedRules");
+        return select ? Array.from(select.selectedOptions).map((option) => {
+          const parts = option.value.split("::");
+          return { chapterId: parts[0], ruleIndex: Number(parts[1]) };
+        }).filter((link) => link.chapterId && Number.isInteger(link.ruleIndex) && link.ruleIndex >= 0) : [];
+      }
+
+      function refreshShortcutChapterOptions(resetSelection) {
+        const select = document.getElementById("shortcutLinkedChapters");
+        if (!select) return;
+        const previous = resetSelection ? new Set() : new Set(Array.from(select.selectedOptions).map((option) => option.value));
+        const target = document.getElementById("addTargetChapterSelect")?.value || "";
+        select.innerHTML = bookData.map((chapter) => {
+          const selected = previous.size ? previous.has(chapter.id) : chapter.id === target;
+          return '<option value="' + chapter.id + '"' + (selected ? " selected" : "") + '>' + (chapter.code || chapter.id) + " — " + (chapter.titleDe || "") + '</option>';
+        }).join("");
+        renderShortcutGrammarPlacementControls();
+      }
+
+      function renderShortcutGrammarPlacementControls() {
+        const select = document.getElementById("shortcutLinkedChapters");
+        const wrap = document.getElementById("shortcutGrammarPlacementControls");
+        if (!select || !wrap) return;
+        const selectedIds = Array.from(select.selectedOptions).map((option) => option.value);
+        const previous = { ...(window.__editingShortcutPlacements || {}) };
+        Array.from(wrap.querySelectorAll("select[id^='shortcutPlacement_']")).forEach((existing) => {
+          const chapterId = existing.id.replace("shortcutPlacement_", "");
+          previous[chapterId] = Array.from(existing.selectedOptions).map((option) => option.value);
+        });
+        window.__editingShortcutPlacements = previous;
+        wrap.innerHTML = selectedIds.map((chapterId) => {
+          const chapter = bookData.find((item) => item.id === chapterId);
+          const rules = (chapter && chapter.rules) || [];
+          const options = ['<option value="after_grammar">بعد قسم Grammar مباشرةً</option>'].concat(
+            rules.map((rule, index) => '<option value="rule:' + index + '">نهاية القاعدة: ' + (rule.titleDe || rule.titleAr || ("Regel " + (index + 1))) + '</option>')
+          ).join("");
+          return '<label class="block rounded-lg border border-slate-200 dark:border-slate-700 p-2 text-xs"><span class="font-bold block mb-1">' + (chapter?.code || chapterId) + ' — مواضع الظهور (يمكن اختيار أكثر من قاعدة)</span><select multiple size="4" id="shortcutPlacement_' + chapterId + '" class="w-full p-2 rounded-lg bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700">' + options + '</select></label>';
+        }).join("");
+        selectedIds.forEach((chapterId) => {
+          const placement = document.getElementById("shortcutPlacement_" + chapterId);
+          if (!placement) return;
+          const raw = previous[chapterId];
+          const values = Array.isArray(raw) ? raw : raw ? [raw] : ["after_grammar"];
+          Array.from(placement.options).forEach((option) => option.selected = values.includes(option.value));
+        });
+      }
+
       function previewDictionaryImport() {
         const raw = document.getElementById("dictionaryImportInput").value.trim();
         const target = document.getElementById("addTargetChapterSelect").value;
         const preview = document.getElementById("dictionaryImportPreview");
         try {
-          const parsed = window.SPEKTRUM_DICTIONARY_MANAGER.parse(raw, target);
-          const chapter = (window.SPEKTRUM_DICTIONARY.chapters || []).find((item) => item.id === parsed.chapterId);
-          const existing = new Set((chapter?.words || []).map((item) => String(item.word || "").trim().toLocaleLowerCase("de")));
+          const linkedSelect = document.getElementById("dictionaryLinkedChapters");
+          const chapterIds = linkedSelect ? Array.from(linkedSelect.selectedOptions).map((option) => option.value) : [target];
+          const isGeneral = !!document.getElementById("dictionaryIsGeneral")?.checked;
+          const ruleLinks = getSelectedDictionaryRuleLinks();
+          const parsed = window.SPEKTRUM_DICTIONARY_MANAGER.parse(raw, target, { chapterIds, isGeneral, ruleLinks });
+          const linkedChapters = (window.SPEKTRUM_DICTIONARY.chapters || []).filter((item) => parsed.chapterIds.includes(item.id));
+          const existing = new Set(linkedChapters.flatMap((chapter) => (chapter.words || []).map((item) => String(item.word || "").trim().toLocaleLowerCase("de"))));
           const duplicates = parsed.dictionary.words.filter((item) => existing.has(String(item.word || "").trim().toLocaleLowerCase("de"))).length;
+          const linkedLabel = parsed.chapterIds.length ? parsed.chapterIds.join("، ") : "بدون درس";
           preview.classList.remove("hidden");
-          preview.innerHTML = '<p class="font-extrabold text-emerald-700 dark:text-emerald-300">البيانات سليمة وجاهزة للاستيراد</p><p>Kapitel: <b dir="ltr">' + parsed.chapterId + '</b></p><p>كلمات: <b>' + parsed.dictionary.words.length + '</b> — مجموعات مرادفات: <b>' + parsed.dictionary.synonymGroups.length + '</b></p><p>كلمات موجودة مسبقًا: <b>' + duplicates + '</b> — سيتم دمج المعاني والأمثلة الجديدة دون تكرار.</p>';
+          preview.innerHTML = '<p class="font-extrabold text-emerald-700 dark:text-emerald-300">البيانات سليمة وجاهزة للاستيراد</p><p>الدروس: <b dir="ltr">' + linkedLabel + '</b>' + (parsed.isGeneral ? ' + القسم العام' : '') + '</p><p>القواعد المرتبطة: <b>' + ruleLinks.length + '</b></p><p>كلمات: <b>' + parsed.dictionary.words.length + '</b> — مجموعات مرادفات: <b>' + parsed.dictionary.synonymGroups.length + '</b></p><p>كلمات موجودة مسبقًا: <b>' + duplicates + '</b> — سيتم دمج المعاني والأمثلة الجديدة دون تكرار.</p>';
           return true;
         } catch (error) {
           preview.classList.remove("hidden");
@@ -1401,12 +1533,27 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         const dictionary = { words: [{ word, partOfSpeech: document.getElementById("dictionaryManualPos").value.trim(), meanings, examples }], synonymGroups: [] };
         const synonyms = document.getElementById("dictionaryManualSynonyms").value.split(",").map((item) => item.trim()).filter(Boolean);
         const synonymDe = document.getElementById("dictionaryManualSynonymDe").value.trim(), synonymAr = document.getElementById("dictionaryManualSynonymAr").value.trim();
-        if (synonyms.length) {
-          if (synonyms.length < 1 || !synonymDe || !synonymAr) return showToast("مجموعة المرادفات تحتاج كلمتين على الأقل ومعنى ألمانيًا وعربيًا.");
-          dictionary.synonymGroups.push({ words: [word, ...synonyms], meaning: synonymDe, ar: synonymAr });
+        if (synonyms.length && (!synonymDe || !synonymAr)) return showToast("مجموعة المرادفات تحتاج معنى ألمانيًا وعربيًا.");
+        if (synonyms.length) dictionary.synonymGroups.push({ words: [word, ...synonyms], meaning: synonymDe, ar: synonymAr });
+
+        const input = document.getElementById("dictionaryImportInput");
+        let payload = { schemaVersion: 1, type: "dictionary-import", chapterId: document.getElementById("addTargetChapterSelect").value, dictionary: { words: [], synonymGroups: [] } };
+        const existingRaw = input.value.trim();
+        if (existingRaw) {
+          try {
+            const parsed = window.SPEKTRUM_DICTIONARY_MANAGER.parse(existingRaw, payload.chapterId);
+            payload.chapterId = parsed.chapterId;
+            payload.dictionary.words.push(...parsed.dictionary.words);
+            payload.dictionary.synonymGroups.push(...parsed.dictionary.synonymGroups);
+          } catch (error) {
+            return showToast("راجع بيانات المعاينة الحالية قبل إضافة كلمة أخرى: " + (error.message || ""));
+          }
         }
-        document.getElementById("dictionaryImportInput").value = JSON.stringify({ schemaVersion: 1, type: "dictionary-import", chapterId: document.getElementById("addTargetChapterSelect").value, dictionary }, null, 2);
-        previewDictionaryImport(); showToast("اتضافت للمعاينة فقط؛ اضغط حفظ بعد المراجعة.");
+        payload.dictionary.words.push(...dictionary.words);
+        payload.dictionary.synonymGroups.push(...dictionary.synonymGroups);
+        input.value = JSON.stringify(payload, null, 2);
+        previewDictionaryImport();
+        showToast("اتضافت للمعاينة مع الحفاظ على الكلمات السابقة؛ اضغط حفظ بعد المراجعة.");
       }
 
       function toggleAddContentType() {
@@ -1437,6 +1584,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           targetWrap.classList.remove("hidden");
           posWrap.classList.add("hidden");
           refreshAddTargetSelectForType();
+          refreshDictionaryChapterOptions();
         } else if (type === "question") {
           targetWrap.classList.remove("hidden");
           posWrap.classList.add("hidden");
@@ -1445,6 +1593,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           targetWrap.classList.remove("hidden");
           posWrap.classList.remove("hidden");
           refreshAddTargetSelectForType();
+          if (type === "shortcut") refreshShortcutChapterOptions();
         }
       }
 
@@ -1458,11 +1607,20 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
 
         if (type === "dictionary") {
           try {
-            const result = window.SPEKTRUM_DICTIONARY_MANAGER.importText(document.getElementById("dictionaryImportInput").value, targetChapterId);
+            const chapterSelect = document.getElementById("dictionaryLinkedChapters");
+            const chapterIds = chapterSelect ? Array.from(chapterSelect.selectedOptions).map((option) => option.value) : [targetChapterId];
+            const isGeneral = !!document.getElementById("dictionaryIsGeneral")?.checked;
+            const ruleLinks = getSelectedDictionaryRuleLinks();
+            const result = window.SPEKTRUM_DICTIONARY_MANAGER.importText(
+              document.getElementById("dictionaryImportInput").value,
+              targetChapterId,
+              { chapterIds, isGeneral, ruleLinks }
+            );
             closeAddLessonModal();
             if (document.querySelector(".dictionary-page") && typeof window.openDictionaryPage === "function") window.openDictionaryPage();
             else renderMainViewport();
-            showToast("تم استيراد " + result.words + " كلمة و" + result.synonymGroups + " مجموعة مرادفات إلى " + result.chapterId + ".");
+            const destinations = [result.chapterIds.join("، "), result.isGeneral ? "القسم العام" : ""].filter(Boolean).join(" + ");
+            showToast("تم استيراد " + result.words + " كلمة و" + result.synonymGroups + " مجموعة مرادفات إلى " + destinations + " وربط " + ruleLinks.length + " قاعدة.");
           } catch (error) { showToast(error.message || "تعذر استيراد بيانات القاموس."); }
           return;
         }
@@ -1661,8 +1819,32 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           if (type === "shortcut") {
             const list = shortcutsBank[target.chapterId] || [];
             if (!list[target.index]) return showToast("الاختصار لم يعد موجوداً.");
-            list[target.index] = updatedItem;
-            shortcutsBank[target.chapterId] = list;
+            const previousShortcut = list[target.index];
+            const chapterSelect = document.getElementById("shortcutLinkedChapters");
+            const chapterIds = chapterSelect ? Array.from(chapterSelect.selectedOptions).map((option) => option.value).filter(Boolean) : (previousShortcut.chapterIds || [target.chapterId]);
+            const isGeneral = !!document.getElementById("shortcutIsGeneral")?.checked;
+            if (!chapterIds.length && !isGeneral) return showToast("اختر درسًا واحدًا على الأقل أو فعّل الإضافة للقسم العام.");
+            const chapterPlacements = {};
+            chapterIds.forEach((chapterId) => {
+              const placement = document.getElementById("shortcutPlacement_" + chapterId);
+              const selectedPlacements = placement ? Array.from(placement.selectedOptions).map((option) => option.value) : [];
+              const previousPlacement = (previousShortcut.chapterPlacements || {})[chapterId];
+              chapterPlacements[chapterId] = selectedPlacements.length ? selectedPlacements : (Array.isArray(previousPlacement) ? previousPlacement : previousPlacement ? [previousPlacement] : ["after_grammar"]);
+            });
+            const linkId = previousShortcut._linkId || ("sc_edit_" + Date.now().toString(36));
+            updatedItem = { ...updatedItem, _linkId: linkId, chapterIds, isGeneral, chapterPlacements };
+            Object.keys(shortcutsBank).forEach((bucket) => {
+              if (!Array.isArray(shortcutsBank[bucket])) return;
+              shortcutsBank[bucket] = shortcutsBank[bucket].filter((entry) => previousShortcut._linkId ? entry._linkId !== previousShortcut._linkId : !(bucket === target.chapterId && entry === previousShortcut));
+            });
+            if (isGeneral) {
+              if (!Array.isArray(shortcutsBank.general)) shortcutsBank.general = [];
+              shortcutsBank.general.push({ ...updatedItem });
+            }
+            chapterIds.forEach((chapterId) => {
+              if (!Array.isArray(shortcutsBank[chapterId])) shortcutsBank[chapterId] = [];
+              shortcutsBank[chapterId].push({ ...updatedItem });
+            });
             saveShortcutsBank();
           } else {
             const targetChapter = bookData.find((item) => item.id === target.chapterId);
@@ -1684,62 +1866,52 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         }
 
         if (type === "shortcut") {
-          const rawSc = document
-            .getElementById("rawShortcutJsonText")
-            .value.trim();
+          const rawSc = document.getElementById("rawShortcutJsonText").value.trim();
           const title = document.getElementById("addScTitle").value.trim();
           const body = document.getElementById("addScBody").value.trim();
           const ex = document.getElementById("addScEx").value.trim();
-
           let shortcutsToAdd = [];
-          if (title && body) {
-            shortcutsToAdd.push({ title, body, ex });
-          } else if (rawSc) {
-            try {
-              shortcutsToAdd = parseRawSubItems("shortcut", rawSc);
-            } catch (e) {
-              return showToast("خطأ في صيغة JSON أو النص للاختصارات!");
-            }
+          if (title && body) shortcutsToAdd.push({ title, body, ex });
+          else if (rawSc) {
+            try { shortcutsToAdd = parseRawSubItems("shortcut", rawSc); }
+            catch (error) { return showToast("خطأ في صيغة JSON أو النص للاختصارات!"); }
           }
-
-          if (!shortcutsToAdd.length) {
-            showToast(
-              "أدخل عنوان الاختصار ومحتواه أو الصق ملف/كود JSON صالحاً!",
-            );
-            return;
-          }
-
-          const bucketKey = targetChapterId || "general";
-          if (!Array.isArray(shortcutsBank[bucketKey]))
-            shortcutsBank[bucketKey] = [];
-
-          shortcutsToAdd.forEach((scItem, i) => {
-            insertAtPosition(
-              shortcutsBank[bucketKey],
-              scItem,
-              posValue === "END"
-                ? "END"
-                : posValue === "START"
-                  ? String(i)
-                  : String(parseInt(posValue, 10) + i),
-            );
+          if (!shortcutsToAdd.length) return showToast("أدخل عنوان الاختصار ومحتواه أو الصق ملف/كود JSON صالحاً!");
+          const chapterSelect = document.getElementById("shortcutLinkedChapters");
+          const chapterIds = chapterSelect ? Array.from(chapterSelect.selectedOptions).map((option) => option.value).filter(Boolean) : (targetChapterId ? [targetChapterId] : []);
+          const isGeneral = !!document.getElementById("shortcutIsGeneral")?.checked || targetChapterId === "general";
+          if (!chapterIds.length && !isGeneral) return showToast("اختر درسًا واحدًا على الأقل أو فعّل الإضافة للقسم العام.");
+          const chapterPlacements = {};
+          chapterIds.forEach((chapterId) => {
+            const placement = document.getElementById("shortcutPlacement_" + chapterId);
+            const selectedPlacements = placement ? Array.from(placement.selectedOptions).map((option) => option.value) : [];
+            chapterPlacements[chapterId] = selectedPlacements.length ? selectedPlacements : ["after_grammar"];
           });
-
+          shortcutsToAdd.forEach((scItem, index) => {
+            const linkId = "sc_" + Date.now().toString(36) + "_" + index + "_" + Math.random().toString(36).slice(2, 7);
+            const linkedItem = { ...scItem, _linkId: linkId, isGeneral, chapterIds, chapterPlacements };
+            if (isGeneral) {
+              if (!Array.isArray(shortcutsBank.general)) shortcutsBank.general = [];
+              insertAtPosition(shortcutsBank.general, linkedItem, posValue === "END" ? "END" : posValue === "START" ? String(index) : String(parseInt(posValue, 10) + index));
+            }
+            chapterIds.forEach((chapterId) => {
+              if (!Array.isArray(shortcutsBank[chapterId])) shortcutsBank[chapterId] = [];
+              insertAtPosition(shortcutsBank[chapterId], linkedItem, "END");
+            });
+          });
           saveShortcutsBank();
-
           document.getElementById("addScTitle").value = "";
           document.getElementById("addScBody").value = "";
           document.getElementById("addScEx").value = "";
           document.getElementById("rawShortcutJsonText").value = "";
-
           closeAddLessonModal();
-          shortcutsTab = bucketKey === "general" ? "general" : "chapters";
+          shortcutsTab = isGeneral && !chapterIds.length ? "general" : "chapters";
           if (currentViewMode === "shortcuts") renderShortcutsView();
-          showToast(
-            bucketKey === "general"
-              ? `تمت إضافة ${shortcutsToAdd.length} نصيحة عامة بنجاح!`
-              : `تمت إضافة ${shortcutsToAdd.length} نصيحة إلى ${bucketKey.toUpperCase()} بنجاح!`,
-          );
+          const labels = chapterIds.map((id) => {
+            const chapter = bookData.find((entry) => entry.id === id);
+            return chapter ? (chapter.code || id.toUpperCase()) : id.toUpperCase();
+          });
+          showToast("تمت إضافة " + shortcutsToAdd.length + " Shortcut إلى " + [labels.join("، "), isGeneral ? "القسم العام" : ""].filter(Boolean).join(" + ") + ".");
           return;
         }
 
@@ -1791,6 +1963,32 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           }
 
           ch.rules = ch.rules || [];
+          const insertStart = posValue === "END"
+            ? ch.rules.length
+            : posValue === "START"
+              ? 0
+              : Math.max(0, Math.min(ch.rules.length, parseInt(posValue, 10) || 0));
+          const insertedRuleCount = rulesToAdd.length;
+          if (window.SPEKTRUM_DICTIONARY_MANAGER?.insertRules) {
+            window.SPEKTRUM_DICTIONARY_MANAGER.insertRules(ch.id, insertStart, insertedRuleCount);
+          }
+          let shortcutPlacementsChanged = false;
+          Object.keys(shortcutsBank || {}).forEach((bucket) => {
+            (shortcutsBank[bucket] || []).forEach((shortcut) => {
+              const raw = shortcut.chapterPlacements && shortcut.chapterPlacements[ch.id];
+              if (raw === undefined) return;
+              const placements = Array.isArray(raw) ? raw : [raw];
+              const shifted = placements.map((placement) => {
+                const match = typeof placement === "string" ? placement.match(/^rule:(\d+)$/) : null;
+                return match && Number(match[1]) >= insertStart
+                  ? "rule:" + (Number(match[1]) + insertedRuleCount)
+                  : placement;
+              });
+              if (JSON.stringify(shifted) !== JSON.stringify(placements)) shortcutPlacementsChanged = true;
+              shortcut.chapterPlacements = { ...(shortcut.chapterPlacements || {}), [ch.id]: shifted };
+            });
+          });
+          if (shortcutPlacementsChanged) saveShortcutsBank();
           rulesToAdd.forEach((rItem, i) => {
             insertAtPosition(
               ch.rules,
@@ -2117,11 +2315,54 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         if (publicContentLoading || publicContentLoaded) return;
         publicContentLoading = true;
         try {
-          // Guests load the same public learning content as signed-in users.
-          // Authentication is only needed for cloud progress synchronization.
+          // Reuse the existing local snapshot immediately; refresh it in the
+          // background only when online and not inside an active exam.
           const hasCache = hydrateFromCache();
+          if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") return;
+
+          if (hasCache && Array.isArray(bookData) && bookData.length) {
+            currentChapterId = bookData[0]?.id || null;
+            selectedQuizChapter = currentChapterId || "k1";
+            refreshChapterSelectDropdowns();
+            renderSidebarChapters();
+            restoreNavigationState();
+            finishAccessAtHome();
+            publicContentLoaded = true;
+
+            if (navigator.onLine !== false && currentViewMode !== "quiz" && !isEditMode) {
+              const cachedSnapshot = JSON.stringify({ bookData, quizBank, shortcutsBank, customChapterHTML });
+              loadBookData().then(() => {
+                const latestSnapshot = JSON.stringify({ bookData, quizBank, shortcutsBank, customChapterHTML });
+                if (
+                  latestSnapshot !== cachedSnapshot &&
+                  !isEditMode &&
+                  currentViewMode !== "quiz" &&
+                  window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED"
+                ) {
+                  refreshChapterSelectDropdowns();
+                  renderSidebarChapters();
+                  const scroller = document.getElementById("mainContentArea");
+                  const previousScrollTop = scroller ? scroller.scrollTop : 0;
+                  const activeView = currentViewMode;
+                  const preserveLesson = activeView === "book" && !isChapterIndexView;
+                  switchViewMode(activeView, preserveLesson, true);
+                  requestAnimationFrame(() => {
+                    const refreshedScroller = document.getElementById("mainContentArea");
+                    if (refreshedScroller) refreshedScroller.scrollTop = previousScrollTop;
+                    saveNavigationState();
+                  });
+                }
+              }).catch((error) => {
+                console.error("Background visitor content refresh failed; cached content remains available:", error);
+              });
+            }
+            return;
+          }
+
+          // The existing skeleton is shown only when no usable local content exists.
+          renderContentSkeleton();
           const loaded = await loadBookData();
-          if (!loaded && (!hasCache || !Array.isArray(bookData) || !bookData.length)) {
+          if (!loaded || !Array.isArray(bookData) || !bookData.length) {
             throw new Error("Public learning content is unavailable.");
           }
           if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") return;
@@ -2147,14 +2388,25 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       function renderContentSkeleton() {
         const viewport = document.getElementById("contentViewport");
         if (!viewport) return;
-        const cards = Array.from({ length: 6 }, () => `
+        const cards = Array.from({ length: 6 }, (_, index) => `
           <article class="sp-skeleton-card" aria-hidden="true">
-            <div class="sp-skeleton-card-top"><span class="sp-skeleton-dot"></span><span class="sp-skeleton-line is-short"></span></div>
-            <div class="sp-skeleton-card-lines"><span class="sp-skeleton-line is-title"></span><span class="sp-skeleton-line is-long"></span><span class="sp-skeleton-line is-medium"></span></div>
+            <div class="sp-skeleton-card-top">
+              <span class="sp-skeleton-dot"></span>
+              <span class="sp-skeleton-line is-short"></span>
+            </div>
+            <div class="sp-skeleton-card-lines">
+              <span class="sp-skeleton-line is-title"></span>
+              <span class="sp-skeleton-line is-long"></span>
+              <span class="sp-skeleton-line is-medium"></span>
+            </div>
           </article>`).join("");
         viewport.innerHTML = `
           <section class="sp-loading-skeleton" aria-label="Loading content" aria-busy="true">
-            <div class="sp-skeleton-hero"><span class="sp-skeleton-line is-short"></span><span class="sp-skeleton-line is-title"></span><span class="sp-skeleton-line is-long"></span></div>
+            <div class="sp-skeleton-hero">
+              <span class="sp-skeleton-line is-short"></span>
+              <span class="sp-skeleton-line is-title"></span>
+              <span class="sp-skeleton-line is-long"></span>
+            </div>
             <div class="sp-skeleton-grid">${cards}</div>
           </section>`;
       }
@@ -2346,9 +2598,6 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             refreshChapterSelectDropdowns();
             restoreNavigationState();
           }
-          // Build the chapter navigation as soon as local/public content is ready.
-          // Do not depend on Firebase cloud-sync finishing before showing the sidebar.
-          renderSidebarChapters();
           finishAccessAtHome();
           authenticatedContentLoaded = true;
         } catch (error) {
@@ -2387,10 +2636,85 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         });
       }
 
+var QUIZ_ADMIN_MENU = (function () {
+      var LS_ADMIN = SITE_CONFIG.ID + '_ADMINKEY';
 
+      function isAuthorized() {
+        try { return Boolean(sessionStorage.getItem(LS_ADMIN)); } catch (e) { return false; }
+      }
+
+      function closeAll() {
+        ['adminDropdownMenu', 'adminPasscodeBox', 'quizDropdownMenu', 'quizPasscodeBox'].forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el) el.classList.add('hidden');
+        });
+      }
+
+      function openMenuOrPass(dropId, passBoxId, errId, inpId, event) {
+        if (event) event.stopPropagation();
+        var drop = document.getElementById(dropId);
+        var passBox = document.getElementById(passBoxId);
+        var isOpen = (drop && !drop.classList.contains('hidden')) || (passBox && !passBox.classList.contains('hidden'));
+        closeAll();
+        if (isOpen) return;
+        if (isAuthorized()) {
+          if (drop) drop.classList.remove('hidden');
+        } else if (passBox) {
+          passBox.classList.remove('hidden');
+          var err = document.getElementById(errId);
+          if (err) err.classList.add('hidden');
+          var inp = document.getElementById(inpId);
+          if (inp) { inp.value = ''; setTimeout(function () { inp.focus(); }, 50); }
+        }
+      }
+
+      function verifyWithAbacus(inpId, errId, dropId, okMsg) {
+        var inp = document.getElementById(inpId);
+        var err = document.getElementById(errId);
+        var val = inp ? inp.value.trim() : '';
+        if (!val) { if (err) err.classList.remove('hidden'); return; }
+        if (err) err.classList.add('hidden');
+
+        var curVal = parseInt((document.getElementById('visitCounterValue').textContent || '0').replace(/,/g, ''), 10) || 0;
+        var url = 'https://abacus.jasoncameron.dev/set/' + SITE_CONFIG.COUNTER_NS + '/' + SITE_CONFIG.COUNTER_KEY + '?value=' + curVal;
+
+        fetch(url, { method: 'POST', headers: { 'Authorization': 'Bearer ' + val } })
+          .then(function (r) { if (!r.ok) throw new Error(r.status); })
+          .then(function () {
+            try { sessionStorage.setItem(LS_ADMIN, val); } catch (e) { }
+            closeAll();
+            var drop = document.getElementById(dropId);
+            if (drop) drop.classList.remove('hidden');
+            if (typeof showToast === 'function') showToast(okMsg);
+          })
+          .catch(function () {
+            if (err) err.classList.remove('hidden');
+          });
+      }
+
+      function lockMenu() {
+        try { sessionStorage.removeItem(LS_ADMIN); } catch (e) { }
+        closeAll();
+        if (typeof showToast === 'function') showToast('Bearbeitung gesperrt (Besucher-Modus)');
+      }
+
+      document.addEventListener('click', function (e) {
+        var c1 = document.getElementById('adminMenuContainer');
+        var c2 = document.getElementById('quizAdminMenuContainer');
+        if ((!c1 || !c1.contains(e.target)) && (!c2 || !c2.contains(e.target))) closeAll();
+      });
+
+      return {
+        handlePenClick: function (e) { openMenuOrPass('adminDropdownMenu', 'adminPasscodeBox', 'adminPassError', 'adminPassInput', e); },
+        handleQuizMenuClick: function (e) { openMenuOrPass('quizDropdownMenu', 'quizPasscodeBox', 'quizPassError', 'quizPassInput', e); },
+        verifyPass: function () { verifyWithAbacus('adminPassInput', 'adminPassError', 'adminDropdownMenu', 'Bearbeitungsmenü aktiviert ✔'); },
+        verifyQuizPass: function () { verifyWithAbacus('quizPassInput', 'quizPassError', 'quizDropdownMenu', 'Fragenverwaltung geöffnet ✔'); },
+        lockMenu: lockMenu,
+        closeAll: closeAll
+      };
+    })();
 
       async function initApp() {
-        installMixedDirectionObserver();
         moveAccountActionsIntoSidebar();
         document.title = SITE_CONFIG.TITLE;
         document.getElementById("siteTitle").textContent = SITE_CONFIG.TITLE;
@@ -2402,7 +2726,21 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             document.documentElement.classList.add("dark");
           }
         } catch (e) {}
-        spektrumAppInitialized = true;
+                spektrumAppInitialized = true;
+        installMixedDirectionObserver();
+        if (!window.__spektrumOnlineRefreshBound) {
+          window.__spektrumOnlineRefreshBound = true;
+          window.addEventListener("online", () => {
+            if (!spektrumAppInitialized || currentViewMode === "quiz" || isEditMode) return;
+            if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+              authenticatedContentLoaded = false;
+              loadAuthenticatedAppContent();
+            } else {
+              publicContentLoaded = false;
+              loadPublicVisitorContent();
+            }
+          });
+        }
         if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
           await loadAuthenticatedAppContent();
         } else {

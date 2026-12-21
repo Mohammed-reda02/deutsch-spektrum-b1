@@ -164,5 +164,13 @@
       ]
     }
   ],
-  "k1": []
+  "k1": [
+    {
+      "title": "TEST — Shortcut",
+      "type": "hybrid",
+      "body": "TEST EDIT: تم تعديل الشورتكات بنجاح.",
+      "ex": "Ich lerne heute Deutsch.",
+      "content": []
+    }
+  ]
 }

@@ -21,6 +21,101 @@
       };
       const app = initializeApp(firebaseConfig);
       const auth = getAuth(app);
+
+      // Central learning analytics: no secrets or exam answers are sent.
+      let analyticsPageViewSent = false;
+      function getAnalyticsVisitorId() {
+        const key = SITE_CONFIG.ID + "_ANALYTICS_VISITOR";
+        try {
+          let value = localStorage.getItem(key);
+          if (!value) {
+            value = (crypto.randomUUID ? crypto.randomUUID() : Date.now() + "_" + Math.random().toString(36).slice(2));
+            localStorage.setItem(key, value);
+          }
+          return value;
+        } catch {
+          return "session_" + Date.now().toString(36);
+        }
+      }
+      window.SPEKTRUM_TRACK_ANALYTICS = async (type, metadata = {}, eventUser = user) => {
+        try {
+          const siteId = String(SITE_CONFIG.ID || "").toLowerCase();
+          const project = siteId.startsWith("a1") ? "A1" : siteId.startsWith("a2") ? "A2" : siteId.startsWith("b1") ? "B1" : ""; 
+          if (!project) return;
+          const payload = {
+            project, type, visitorId: getAnalyticsVisitorId(),
+            path: location.pathname + location.hash,
+            ...(metadata && typeof metadata === "object" ? metadata : {})
+          };
+          const headers = { "Content-Type": "application/json" };
+          if (eventUser) headers.Authorization = "Bearer " + await eventUser.getIdToken();
+          await fetch("https://deutsch-admin-center-reda-ae55.vercel.app/api/analytics/events", {
+            method: "POST", headers, body: JSON.stringify(payload),
+            keepalive: true, credentials: "omit"
+          });
+        } catch (error) {
+          console.debug("Analytics event skipped:", error?.message || "unavailable");
+        }
+      };
+      // Per-tab authenticated session tracking for the central dashboard.
+      let analyticsSessionId = null;
+      let analyticsSessionUser = null;
+      let analyticsHeartbeatTimer = null;
+      async function endAnalyticsSession() {
+        const sessionId = analyticsSessionId;
+        const sessionUser = analyticsSessionUser;
+        if (!sessionId || !sessionUser) return;
+        analyticsSessionId = null;
+        analyticsSessionUser = null;
+        if (analyticsHeartbeatTimer) clearInterval(analyticsHeartbeatTimer);
+        analyticsHeartbeatTimer = null;
+        try { await window.SPEKTRUM_TRACK_ANALYTICS?.("session_end", { sessionId }, sessionUser); }
+        catch (_) { /* Best-effort; the server expires stale heartbeats. */ }
+      }
+      function sendAnalyticsHeartbeat() {
+        if (!analyticsSessionId || !analyticsSessionUser || document.visibilityState === "hidden") return;
+        void window.SPEKTRUM_TRACK_ANALYTICS?.("session_heartbeat", { sessionId: analyticsSessionId }, analyticsSessionUser);
+      }
+      function startAnalyticsHeartbeat() {
+        if (analyticsHeartbeatTimer) clearInterval(analyticsHeartbeatTimer);
+        analyticsHeartbeatTimer = null;
+        if (!analyticsSessionId || document.visibilityState === "hidden") return;
+        sendAnalyticsHeartbeat();
+        analyticsHeartbeatTimer = setInterval(sendAnalyticsHeartbeat, 60_000);
+      }
+      async function startAnalyticsSession(sessionUser) {
+        if (!sessionUser) return;
+        if (analyticsSessionId && analyticsSessionUser?.uid === sessionUser.uid) {
+          startAnalyticsHeartbeat();
+          return;
+        }
+        await endAnalyticsSession();
+        const sessionId = typeof crypto.randomUUID === "function"
+          ? crypto.randomUUID()
+          : (() => {
+              const bytes = new Uint8Array(16);
+              crypto.getRandomValues(bytes);
+              return "s_" + Array.from(bytes, byte => byte.toString(16).padStart(2, "0")).join("");
+            })();
+        analyticsSessionId = sessionId;
+        analyticsSessionUser = sessionUser;
+        try { sessionStorage.setItem(SITE_CONFIG.ID + "_ANALYTICS_SESSION", sessionId); } catch (_) {}
+        await window.SPEKTRUM_TRACK_ANALYTICS?.("session_start", { sessionId }, sessionUser);
+        startAnalyticsHeartbeat();
+      }
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "hidden") {
+          if (analyticsHeartbeatTimer) clearInterval(analyticsHeartbeatTimer);
+          analyticsHeartbeatTimer = null;
+        } else {
+          startAnalyticsHeartbeat();
+        }
+      });
+      window.addEventListener("pagehide", () => { void endAnalyticsSession(); });
+      window.addEventListener("pageshow", () => {
+        if (auth.currentUser && !analyticsSessionId) void startAnalyticsSession(auth.currentUser);
+      });
+
       // Set persistent auth before the user taps the Google button. Awaiting
       // setPersistence inside the click handler can consume mobile user activation
       // and cause the browser/PWA to block the Google popup.
@@ -601,12 +696,15 @@
       });
 
       const siteFontBaseSize = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;
+      const siteFontScales = {1:"0.70",2:"0.80",3:"0.90",4:"1",5:"1.10",6:"1.20"};
       window.setSiteFontSize = function(level) {
-        const scales = {1:"0.88",2:"0.94",3:"1",4:"1.10"};
-        const chosen = scales[Number(level)] ? Number(level) : 3;
-        try { localStorage.setItem("SPEKTRUM_FONT_SIZE", String(chosen)); } catch (_) {}
-        document.documentElement.style.fontSize = (siteFontBaseSize * Number(scales[chosen])) + "px";
-        document.documentElement.style.setProperty("--sp-font-scale", scales[chosen]);
+        const chosen = siteFontScales[Number(level)] ? Number(level) : 4;
+        try {
+          localStorage.setItem("SPEKTRUM_FONT_SIZE", String(chosen));
+          localStorage.setItem("SPEKTRUM_FONT_SIZE_VERSION", "2");
+        } catch (_) {}
+        document.documentElement.style.fontSize = (siteFontBaseSize * Number(siteFontScales[chosen])) + "px";
+        document.documentElement.style.setProperty("--sp-font-scale", siteFontScales[chosen]);
         document.querySelectorAll("#profileDropdownMenu [data-font-level]").forEach((button) => {
           const active = Number(button.dataset.fontLevel) === chosen;
           button.classList.toggle("is-active", active);
@@ -614,8 +712,17 @@
         });
       };
       (function initSiteFontSize() {
-        let level = 3;
-        try { level = Number(localStorage.getItem("SPEKTRUM_FONT_SIZE") || 3); } catch (_) {}
+        let level = 4;
+        try {
+          const storedLevel = Number(localStorage.getItem("SPEKTRUM_FONT_SIZE") || 3);
+          if (localStorage.getItem("SPEKTRUM_FONT_SIZE_VERSION") === "2") {
+            level = storedLevel;
+          } else {
+            const legacyLevels = {1:3,2:3,3:4,4:5};
+            level = legacyLevels[storedLevel] || 4;
+            localStorage.setItem("SPEKTRUM_FONT_SIZE_VERSION", "2");
+          }
+        } catch (_) {}
         window.setSiteFontSize(level);
       })();
 
@@ -704,7 +811,9 @@
             const provider = new GoogleAuthProvider();
             provider.setCustomParameters({ prompt: "select_account" });
             // Start the popup synchronously from the tap/click before awaiting anything.
-            await signInWithPopup(auth, provider);
+            const credential = await signInWithPopup(auth, provider);
+            const signedInUser = credential.user || auth.currentUser;
+            if (signedInUser) window.SPEKTRUM_TRACK_ANALYTICS?.("login", {}, signedInUser);
           } catch (error) {
             console.error("Google sign-in failed:", error);
             const messages = {
@@ -728,6 +837,7 @@
                 return false;
               }
             }
+            await endAnalyticsSession();
             await signOut(auth);
             return true;
           } catch (error) {
@@ -824,6 +934,12 @@
         }
         user = u;
         ready = false;
+        if (u) void startAnalyticsSession(u);
+        else void endAnalyticsSession();
+        if (!analyticsPageViewSent) {
+          analyticsPageViewSent = true;
+          window.SPEKTRUM_TRACK_ANALYTICS?.("page_view", {}, u || null);
+        }
         const guestProgressKey = SITE_CONFIG.ID + "_STUDENT_PROGRESS_GUEST";
         const userProgressKey = u ? SITE_CONFIG.ID + "_STUDENT_PROGRESS_USER_" + u.uid : guestProgressKey;
         const guestProgressData = u ? readStorageKey(guestProgressKey) : {};

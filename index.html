@@ -8,11 +8,11 @@
       (() => {
         const updateSystemThemeColor = () => {
           const dark = document.documentElement.classList.contains("dark");
-          const header = document.querySelector("header.no-print");
-          const headerColor = header ? getComputedStyle(header).backgroundColor : "";
-          const color = headerColor && headerColor !== "rgba(0, 0, 0, 0)"
-            ? headerColor
-            : (dark ? "#0F172A" : "#163832");
+          const bodyColor = document.body ? getComputedStyle(document.body).backgroundColor : "";
+          const rootColor = getComputedStyle(document.documentElement).backgroundColor;
+          const color = bodyColor && bodyColor !== "rgba(0, 0, 0, 0)"
+            ? bodyColor
+            : (rootColor && rootColor !== "rgba(0, 0, 0, 0)" ? rootColor : (dark ? "#0F172A" : "#F8FAFC"));
           let meta = document.querySelector('meta[name="theme-color"]');
           if (!meta) {
             meta = document.createElement("meta");
@@ -75,7 +75,7 @@
     <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261220-navigation-controls-r4" />
       <link rel="stylesheet" href="assets/b1-theme.css?v=v6-theme-palette-r10" />
       <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261218-theme-override-cleanup-r3" />
-    <link rel="stylesheet" href="assets/navigation.css?v=20261221-theme-font-r1" />
+    <link rel="stylesheet" href="assets/navigation.css?v=20261221-dictionary-contrast-r2" />
     <link rel="stylesheet" href="assets/reveal-on-scroll.css?v=20261218-reveal-scroll-r1" />
   <style id="account-menu-styles">
     .profile-menu-enter{transform-origin:bottom left;animation:profileMenuIn .18s ease-out both}

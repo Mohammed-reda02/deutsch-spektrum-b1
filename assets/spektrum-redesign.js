@@ -658,21 +658,7 @@
     const nav = document.createElement("nav");
     nav.id = "redesignSidebarNav";
     nav.setAttribute("aria-label", "Hauptnavigation");
-    const brand = document.createElement("div");
-    brand.className = "sp-glass-brand";
-    const brandLogo = document.createElement("span");
-    brandLogo.className = "sp-glass-logo";
-    brandLogo.textContent = String(window.SITE_CONFIG?.LOGO || "DE");
-    const brandCopy = document.createElement("span");
-    brandCopy.className = "sp-glass-brand-copy";
-    const brandTitle = document.createElement("strong");
-    brandTitle.textContent = String(window.SITE_CONFIG?.TITLE || document.title || "Spektrum Deutsch");
-    const brandSubtitle = document.createElement("small");
-    brandSubtitle.textContent = "Deutsch lernen";
-    brandCopy.append(brandTitle, brandSubtitle);
-    brand.append(brandLogo, brandCopy);
-    nav.appendChild(brand);
-    nav.insertAdjacentHTML("beforeend", '<span class="redesign-nav-label sp-glass-group">Lernen</span>');
+    nav.insertAdjacentHTML("beforeend", '<span class="redesign-nav-label">Navigation</span>');
     nav.appendChild(navButton("Startseite", "fa-house", () => go("home")));
     nav.appendChild(expandableNavItem("Lektionen", "fa-book-open", () => go("book"), buildLessonIndex, "desktopLessons"));
     nav.appendChild(expandableNavItem("Übungen", "fa-clipboard-check", () => {

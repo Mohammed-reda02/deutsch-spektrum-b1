@@ -978,14 +978,14 @@
     window.addEventListener("popstate", () => {
       requestAnimationFrame(() => {
         const hash = window.location.hash || "";
-        if (/^#\\/lessons(?:\\/|$)/i.test(hash)) activate(sectionButton("desktopLessons"));
-        else if (/^#\\/exams(?:\\/|$)/i.test(hash)) activate(sectionButton("desktopExams"));
+        if (hash.startsWith("#/lessons")) activate(sectionButton("desktopLessons"));
+        else if (hash.startsWith("#/exams")) activate(sectionButton("desktopExams"));
       });
     });
 
     const hash = window.location.hash || "";
-    if (/^#\\/lessons(?:\\/|$)/i.test(hash)) activate(sectionButton("desktopLessons"));
-    else if (/^#\\/exams(?:\\/|$)/i.test(hash)) activate(sectionButton("desktopExams"));
+    if (hash.startsWith("#/lessons")) activate(sectionButton("desktopLessons"));
+    else if (hash.startsWith("#/exams")) activate(sectionButton("desktopExams"));
   }
 
   function init() {

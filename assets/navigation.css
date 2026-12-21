@@ -1249,10 +1249,10 @@ html:not(.dark):not([data-theme="dark"]) #contentViewport .dictionary-page-heade
   text-shadow: 0 1px 2px rgba(0, 0, 0, .22);
 }
 html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-page {
-  --dict-card: color-mix(in srgb, var(--sp-dark-surface-raised, var(--sp-dark-surface, #263449)) 58%, var(--sp-dark-secondary, var(--sp-dark-primary, #64748b)) 42%);
+  --dict-card: color-mix(in srgb, var(--sp-dark-surface-raised, var(--sp-dark-surface, #263449)) 42%, var(--sp-dark-secondary, var(--sp-dark-primary, #64748b)) 58%);
   --dict-text: var(--sp-dark-text, #f1f5f9);
   --dict-muted: var(--sp-dark-muted, #cbd5e1);
-  --dict-border: color-mix(in srgb, var(--sp-dark-border, #3b4b63) 58%, var(--sp-dark-secondary, var(--sp-dark-primary, #64748b)) 42%);
+  --dict-border: color-mix(in srgb, var(--sp-dark-border, #3b4b63) 42%, var(--sp-dark-secondary, var(--sp-dark-primary, #64748b)) 58%);
 }
 html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-page-header .dictionary-eyebrow {
   color: var(--sp-dark-accent, var(--sp-dark-secondary, #fbbf24)) !important;

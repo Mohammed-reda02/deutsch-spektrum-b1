@@ -147,6 +147,14 @@
           true,
         );
 
+        // If a previously saved route cannot render (for example after an
+        // offline update), recover to Home instead of leaving a blank viewport.
+        const restoredViewport = document.getElementById("contentViewport");
+        if (!restoredViewport || !restoredViewport.innerHTML.trim()) {
+          currentViewMode = "home";
+          switchViewMode("home", false, true);
+        }
+
         requestAnimationFrame(() => {
           requestAnimationFrame(() => {
             const scroller = document.getElementById("mainContentArea");

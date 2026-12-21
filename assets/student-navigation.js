@@ -124,9 +124,8 @@
     updateStateControls();
   }
 
-  function setDesktopRail() {
-    // Desktop navigation stays expanded; compact/expanded states are mobile-only.
-    sidebar.classList.remove("sp-nav-rail");
+  function setDesktopRail(collapsed = false) {
+    sidebar.classList.toggle("sp-nav-rail", Boolean(collapsed));
     updateStateControls();
   }
 
@@ -269,7 +268,8 @@
   }
 
   function toggleDesktopSidebar() {
-    const collapsed = document.body.classList.toggle("redesign-sidebar-collapsed");
+    const collapsed = !sidebar.classList.contains("sp-nav-rail");
+    setDesktopRail(collapsed);
     const topToggle = document.querySelector('header.no-print button[onclick="toggleSidebar()"]');
     if (topToggle) {
       topToggle.setAttribute("aria-expanded", String(!collapsed));

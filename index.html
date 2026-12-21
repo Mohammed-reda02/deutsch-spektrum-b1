@@ -1733,10 +1733,22 @@ Antwort: A"
     <script defer src="assets/reveal-on-scroll.js?v=20261218-reveal-scroll-r1"></script>
     <script>
     if ("serviceWorker" in navigator && location.protocol === "https:") {
-      window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./sw.js").catch((error) => {
+      window.addEventListener("load", async () => {
+        try {
+          const registration = await navigator.serviceWorker.register("./sw.js", {
+            updateViaCache: "none"
+          });
+          // Check immediately on app launch, then again whenever connectivity
+          // returns or the installed app becomes visible.
+          const checkForPwaUpdate = () => registration.update().catch(() => {});
+          checkForPwaUpdate();
+          window.addEventListener("online", checkForPwaUpdate);
+          document.addEventListener("visibilitychange", () => {
+            if (!document.hidden) checkForPwaUpdate();
+          });
+        } catch (error) {
           console.error("PWA service worker registration failed:", error);
-        });
+        }
       });
     }
   </script>

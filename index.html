@@ -1779,6 +1779,7 @@ Antwort: A"
             registration.update().then(activateWaitingWorker).catch(() => {});
           };
           registration.addEventListener("updatefound", watchInstallingWorker);
+          if (registration.installing) watchInstallingWorker();
           navigator.serviceWorker.addEventListener("controllerchange", () => {
             controllerChanged = true;
             reloadWhenSafe();

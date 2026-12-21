@@ -1511,3 +1511,12 @@ html, body { min-height: 100%; height: auto !important; overflow: visible !impor
     row-gap: .2mm !important;
   }
 }
+
+/* Edge-to-edge translucent system-bar tint for supported standalone browsers. */
+html { background: transparent; }
+body::before,
+body::after { content: ""; position: fixed; z-index: 9999; left: 0; right: 0; height: env(safe-area-inset-top, 0px); pointer-events: none; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); background: rgba(15, 23, 42, .18); }
+body::before { top: 0; }
+body::after { top: auto; bottom: 0; height: env(safe-area-inset-bottom, 0px); }
+html:not(.dark):not([data-theme="dark"]) body::before,
+html:not(.dark):not([data-theme="dark"]) body::after { background: rgba(255, 255, 255, .30); }

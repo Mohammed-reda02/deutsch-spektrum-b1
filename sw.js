@@ -1,37 +1,91 @@
-const CACHE_NAME = "spektrum-pwa-shell-v1";
-const APP_SHELL = ["./", "./index.html", "./manifest.json", "./icon-pwa.svg", "./icon-B1+.png"];
+const CACHE_NAME = "spektrum-pwa-shell-v2";
+const CACHE_PREFIX = "spektrum-pwa-shell-";
+const APP_SHELL = [
+  "./",
+  "./index.html",
+  "./manifest.json",
+  "./icon-B1+.png",
+  "assets/site-config.js",
+  "/icon-B1%2B.png?v=1",
+  "assets/tailwind.generated.css?v=20261216-r1",
+  "assets/page-shell.css?v=v6-theme-palette-r10",
+  "assets/spektrum-redesign.css?v=20261220-navigation-controls-r4",
+  "assets/b1-theme.css?v=v6-theme-palette-r10",
+  "assets/b1-motion-fixes.css?v=20261218-theme-override-cleanup-r3",
+  "assets/navigation.css?v=20261221-theme-font-r1",
+  "assets/reveal-on-scroll.css?v=20261218-reveal-scroll-r1",
+  "assets/dictionary-data.js?v=20261216-v6-dictionary-merge-r4",
+  "assets/dictionary-manager.js?v=20261216-import-v1",
+  "assets/app-core.js?v=20261220-shortcuts-modal-r2",
+  "assets/visit-counter.js?v=20261217-shared-deep-link-r1",
+  "assets/firebase-init.js?v=20261221-theme-font-r1",
+  "assets/spektrum-redesign.js?v=20261220-navigation-popovers-r2",
+  "assets/student-navigation.js?v=20261220-navigation-controls-r5",
+  "assets/b1-motion-fixes.js?v=20261210-b1-motion-r1",
+  "assets/reveal-on-scroll.js?v=20261218-reveal-scroll-r1"
+];
+
+async function fetchWithTimeout(request, timeoutMs = 4500) {
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(new Request(request, { signal: controller.signal }));
+  } finally {
+    clearTimeout(timeoutId);
+  }
+}
+
+async function networkFirst(request, fallbackUrl = request) {
+  try {
+    const response = await fetchWithTimeout(request);
+    if (response && response.ok && response.type !== "opaque") {
+      const cache = await caches.open(CACHE_NAME);
+      await cache.put(request, response.clone());
+    }
+    return response;
+  } catch (error) {
+    const cached = await caches.match(fallbackUrl);
+    if (cached) return cached;
+    throw error;
+  }
+}
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
       .then((cache) => cache.addAll(APP_SHELL))
-      .then(() => self.skipWaiting())
+      // First installation can take control immediately. Updates wait until
+      // existing pages close, so an active lesson or exam is never interrupted.
+      .then(() => self.registration.active ? undefined : self.skipWaiting())
   );
 });
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))))
+      .then((keys) => Promise.all(
+        keys.filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME)
+          .map((key) => caches.delete(key))
+      ))
       .then(() => self.clients.claim())
   );
 });
 
 self.addEventListener("fetch", (event) => {
-  if (event.request.method !== "GET" || new URL(event.request.url).origin !== self.location.origin) return;
-  if (event.request.mode === "navigate") {
-    event.respondWith(fetch(event.request).catch(() => caches.match("./index.html")));
+  const request = event.request;
+  if (request.method !== "GET") return;
+
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin || url.pathname.includes("/api/")) return;
+
+  if (request.mode === "navigate") {
+    event.respondWith(networkFirst(request, "./index.html"));
     return;
   }
-  if (["image", "manifest"].includes(event.request.destination)) {
-    event.respondWith(
-      fetch(event.request).then((response) => {
-        if (response.ok) {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
-        }
-        return response;
-      }).catch(() => caches.match(event.request))
-    );
+
+  const isAppAsset = ["script", "style", "image", "font", "manifest"].includes(request.destination);
+  const isLocalLearningData = /\/data\//.test(url.pathname) && url.pathname.endsWith(".json");
+  if (isAppAsset || isLocalLearningData) {
+    event.respondWith(networkFirst(request));
   }
 });

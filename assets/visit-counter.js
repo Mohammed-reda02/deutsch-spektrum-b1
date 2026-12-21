@@ -2315,11 +2315,54 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         if (publicContentLoading || publicContentLoaded) return;
         publicContentLoading = true;
         try {
-          // Guests load the same public learning content as signed-in users.
-          // Authentication is only needed for cloud progress synchronization.
+          // Reuse the existing local snapshot immediately; refresh it in the
+          // background only when online and not inside an active exam.
           const hasCache = hydrateFromCache();
+          if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") return;
+
+          if (hasCache && Array.isArray(bookData) && bookData.length) {
+            currentChapterId = bookData[0]?.id || null;
+            selectedQuizChapter = currentChapterId || "k1";
+            refreshChapterSelectDropdowns();
+            renderSidebarChapters();
+            restoreNavigationState();
+            finishAccessAtHome();
+            publicContentLoaded = true;
+
+            if (navigator.onLine !== false && currentViewMode !== "quiz" && !isEditMode) {
+              const cachedSnapshot = JSON.stringify({ bookData, quizBank, shortcutsBank, customChapterHTML });
+              loadBookData().then(() => {
+                const latestSnapshot = JSON.stringify({ bookData, quizBank, shortcutsBank, customChapterHTML });
+                if (
+                  latestSnapshot !== cachedSnapshot &&
+                  !isEditMode &&
+                  currentViewMode !== "quiz" &&
+                  window.SPEKTRUM_AUTH_STATE !== "AUTHENTICATED"
+                ) {
+                  refreshChapterSelectDropdowns();
+                  renderSidebarChapters();
+                  const scroller = document.getElementById("mainContentArea");
+                  const previousScrollTop = scroller ? scroller.scrollTop : 0;
+                  const activeView = currentViewMode;
+                  const preserveLesson = activeView === "book" && !isChapterIndexView;
+                  switchViewMode(activeView, preserveLesson, true);
+                  requestAnimationFrame(() => {
+                    const refreshedScroller = document.getElementById("mainContentArea");
+                    if (refreshedScroller) refreshedScroller.scrollTop = previousScrollTop;
+                    saveNavigationState();
+                  });
+                }
+              }).catch((error) => {
+                console.error("Background visitor content refresh failed; cached content remains available:", error);
+              });
+            }
+            return;
+          }
+
+          // The existing skeleton is shown only when no usable local content exists.
+          renderContentSkeleton();
           const loaded = await loadBookData();
-          if (!loaded && (!hasCache || !Array.isArray(bookData) || !bookData.length)) {
+          if (!loaded || !Array.isArray(bookData) || !bookData.length) {
             throw new Error("Public learning content is unavailable.");
           }
           if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") return;
@@ -2683,9 +2726,22 @@ var QUIZ_ADMIN_MENU = (function () {
             document.documentElement.classList.add("dark");
           }
         } catch (e) {}
-        spektrumAppInitialized = true;
+                spektrumAppInitialized = true;
         installMixedDirectionObserver();
-        if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+        if (!window.__spektrumOnlineRefreshBound) {
+          window.__spektrumOnlineRefreshBound = true;
+          window.addEventListener("online", () => {
+            if (!spektrumAppInitialized || currentViewMode === "quiz" || isEditMode) return;
+            if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
+              authenticatedContentLoaded = false;
+              loadAuthenticatedAppContent();
+            } else {
+              publicContentLoaded = false;
+              loadPublicVisitorContent();
+            }
+          });
+        }
+        if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") { === "AUTHENTICATED") {
           await loadAuthenticatedAppContent();
         } else {
           await loadPublicVisitorContent();

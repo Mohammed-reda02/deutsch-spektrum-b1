@@ -662,7 +662,7 @@
     brand.className = "sp-glass-brand";
     const brandLogo = document.createElement("span");
     brandLogo.className = "sp-glass-logo";
-    brandLogo.textContent = String(window.SITE_CONFIG?.LEVEL || window.SITE_CONFIG?.BADGE || "DE");
+    brandLogo.textContent = String(window.SITE_CONFIG?.LOGO || "DE");
     const brandCopy = document.createElement("span");
     brandCopy.className = "sp-glass-brand-copy";
     const brandTitle = document.createElement("strong");

@@ -533,6 +533,78 @@
 
         let extraUploadQueue = [];
         let extraDeleteQueue = [];
+        async function commitBatch(toUpload, toDelete, token) {
+          const uploadMap = new Map();
+          for (const item of toUpload) uploadMap.set(item.path, item);
+          const deletePaths = [...new Set(toDelete)];
+          for (const path of deletePaths) {
+            if (uploadMap.has(path)) throw new Error(`تعارض داخلي: الملف ${path} مطلوب حفظه وحذفه في العملية نفسها.`);
+          }
+          const branch = encodeURIComponent(GH_CONFIG.BRANCH);
+          const baseUrl = `https://api.github.com/repos/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}`;
+          const headers = {
+            Authorization: "Bearer " + token,
+            Accept: "application/vnd.github+json",
+            "Content-Type": "application/json",
+          };
+          async function request(url, options) {
+            const res = await fetch(url, { ...options, headers });
+            if (!res.ok) {
+              const err = await res.json().catch(() => ({}));
+              throw new Error(err.message || `GitHub API error (HTTP ${res.status}).`);
+            }
+            return res.json();
+          }
+          const ref = await request(`${baseUrl}/git/ref/heads/${branch}`, {});
+          const parentSha = ref.object?.sha;
+          if (!parentSha) throw new Error("تعذر تحديد آخر نسخة من الفرع v7.");
+          const parent = await request(`${baseUrl}/git/commits/${parentSha}`, {});
+          const baseTree = parent.tree?.sha;
+          if (!baseTree) throw new Error("تعذر قراءة شجرة ملفات الفرع v7.");
+          const treeEntries = [
+            ...[...uploadMap.values()].map((item) => ({
+              path: item.path,
+              mode: "100644",
+              type: "blob",
+              content: item.content,
+            })),
+            ...deletePaths.map((path) => ({
+              path,
+              mode: "100644",
+              type: "blob",
+              sha: null,
+            })),
+          ];
+          if (!treeEntries.length) return true;
+          const tree = await request(`${baseUrl}/git/trees`, {
+            method: "POST",
+            body: JSON.stringify({ base_tree: baseTree, tree: treeEntries }),
+          });
+          if (!tree.sha) throw new Error("GitHub لم يُرجع نسخة شجرة الملفات الجديدة.");
+          const commit = await request(`${baseUrl}/git/commits`, {
+            method: "POST",
+            body: JSON.stringify({
+              message: "Update site content from Lesetexte admin",
+              tree: tree.sha,
+              parents: [parentSha],
+            }),
+          });
+          if (!commit.sha) throw new Error("GitHub لم يُرجع معرّف الحفظ الجديد.");
+          await request(`${baseUrl}/git/refs/heads/${branch}`, {
+            method: "PATCH",
+            body: JSON.stringify({ sha: commit.sha, force: false }),
+          });
+          for (const [path, item] of uploadMap) {
+            GH_META.originals[path] = item.content;
+            delete GH_META.shas[path];
+          }
+          for (const path of deletePaths) {
+            delete GH_META.originals[path];
+            delete GH_META.shas[path];
+          }
+          return true;
+        }
+
         async function pushChanges() {
           if (GH_CONFIG.BRANCH !== "v7") {
             showToast(`تم إيقاف الحفظ للحماية: الفرع الحالي (${GH_CONFIG.BRANCH}) ليس v7.`);
@@ -661,14 +733,11 @@
             `جاري الحفظ على GitHub (${toUpload.length + toDelete.length} ملف)...`,
           );
           try {
-            for (const item of toUpload) {
-              await putFile(item.path, item.content, token);
-              extraUploadQueue = extraUploadQueue.filter((queued) => queued.path !== item.path);
-            }
-            for (const delPath of [...new Set(toDelete)]) {
-              await deleteFile(delPath, token);
-              extraDeleteQueue = extraDeleteQueue.filter((queued) => queued !== delPath);
-            }
+            await commitBatch(toUpload, toDelete, token);
+            const savedPaths = new Set(toUpload.map((item) => item.path));
+            const deletedPaths = new Set(toDelete);
+            extraUploadQueue = extraUploadQueue.filter((queued) => !savedPaths.has(queued.path));
+            extraDeleteQueue = extraDeleteQueue.filter((queued) => !deletedPaths.has(queued));
             showToast(
               "تم حفظ التعديلات على GitHub بنجاح ✔ (تظهر للزوار خلال دقيقة)",
             );

@@ -317,7 +317,10 @@
         t.texts.forEach(x=>{
           if(!/^[a-z0-9][a-z0-9_-]*$/i.test(x.id||""))throw Error("معرّف النص غير صالح.");
           if(textIds.has(x.id))throw Error("معرّف نص مكرر داخل الموضوع "+t.id+".");textIds.add(x.id);
-          validateTextObject(x);count++;
+          validateTextObject(x);
+          if(x.topicId&&x.topicId!==t.id)throw Error("معرّف الموضوع داخل النص لا يطابق الموضوع: "+x.id);
+          if(x.lessonData?.quiz&&JSON.stringify(x.lessonData.quiz)!==JSON.stringify(x.quiz))throw Error("اختبار lessonData لا يطابق اختبار الموقع في النص: "+x.id);
+          count++;
         });
       });
       box.textContent="الملف سليم: "+d.topics.length+" موضوع / "+count+" نص / "+(count*10)+" سؤال.";

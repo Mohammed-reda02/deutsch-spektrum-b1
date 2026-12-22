@@ -112,6 +112,11 @@
       return '<section data-admin-block="'+i+'" class="rounded-xl border border-slate-200 dark:border-slate-700 p-3 space-y-2"><h4 class="font-bold text-sm">جزء النص '+(i+1)+'</h4>'+adminField("النص الألماني",b[deKey],'data-admin-field="'+deKey+'"')+adminField("الترجمة العربية",b[arKey],'data-admin-field="'+arKey+'"')+adminField("الشرح / الملاحظة",b.comment,'data-admin-field="comment"')+'</section>';
     }).join("");
     root.innerHTML='<div class="space-y-3">'+adminField("عنوان النص بالألمانية",text.titleDe,'data-admin-root-field="titleDe"')+adminField("عنوان النص بالعربية",text.titleAr,'data-admin-root-field="titleAr"')+adminField("مقدمة بالعربية",text.introAr,'data-admin-root-field="introAr"')+'<div class="space-y-2"><h4 class="font-bold text-sm">محتوى النص</h4>'+(blocks||'<p class="text-xs text-slate-500">لا توجد أجزاء في هذا النص.</p>')+'</div><details class="rounded-xl border border-slate-200 dark:border-slate-700 p-3"><summary class="cursor-pointer font-bold text-sm">تعديل أسئلة الاختبار (10 أسئلة) — محرر JSON</summary><p class="text-xs text-slate-500 my-2">يمكنك تعديل الأسئلة والاختيارات والتفسير هنا. حافظ على وجود 10 أسئلة بالضبط.</p><textarea id="leseAdminQuiz" rows="14" dir="ltr" class="w-full p-3 rounded-lg border bg-slate-50 dark:bg-slate-900 font-mono text-xs">'+esc(JSON.stringify(text.quiz||[],null,2))+'</textarea></details></div>';
+    const toolbar=document.createElement("div");toolbar.className="flex flex-wrap gap-2";
+    [["paragraph","+ إضافة فقرة"],["vocabulary","+ إضافة قسم مفردات"]].forEach(([type,label])=>{const button=document.createElement("button");button.type="button";button.className="px-3 py-2 rounded-lg border text-xs";button.textContent=label;button.addEventListener("click",()=>adminAddBlock(type));toolbar.appendChild(button);});
+    root.prepend(toolbar);
+    root.querySelectorAll("[data-admin-block]").forEach((section,index)=>{const button=document.createElement("button");button.type="button";button.className="text-xs text-red-600";button.textContent="حذف الجزء";button.addEventListener("click",()=>adminRemoveBlock(index));section.prepend(button);});
+
   }
   function collectAdminForm(base){
     const updated=JSON.parse(JSON.stringify(base)),root=$("leseAdminVisual");
@@ -125,6 +130,20 @@
     });
     const quiz=$("leseAdminQuiz");if(quiz)updated.quiz=JSON.parse(quiz.value);
     return updated;
+  }
+
+  function adminAddBlock(type){
+    const id=$("leseAdminText")?.value,base=topicData?.texts.find(t=>t.id===id);if(!base)return;
+    try{const updated=collectAdminForm(base);updated.blocks=updated.blocks||[];
+      if(type==="vocabulary")updated.blocks.push({id:"vocabulary-"+Date.now(),type:"vocabulary",title:"Wortschatz • المفردات",words:[]});
+      else updated.blocks.push({id:"paragraph-"+Date.now(),type:"paragraph",de:"",ar:"",comment:""});
+      topicData.texts[topicData.texts.findIndex(t=>t.id===id)]=updated;adminOriginalJson=JSON.stringify(updated,null,2);$("leseAdminEditor").value=adminOriginalJson;renderAdminForm(updated);
+    }catch(e){$("leseAdminStatus").textContent="تعذر إضافة الجزء: "+e.message;}
+  }
+  function adminRemoveBlock(index){
+    const id=$("leseAdminText")?.value,base=topicData?.texts.find(t=>t.id===id);if(!base||!confirm("هل تريد حذف هذا الجزء؟"))return;
+    try{const updated=collectAdminForm(base);updated.blocks.splice(index,1);topicData.texts[topicData.texts.findIndex(t=>t.id===id)]=updated;adminOriginalJson=JSON.stringify(updated,null,2);$("leseAdminEditor").value=adminOriginalJson;renderAdminForm(updated);}
+    catch(e){$("leseAdminStatus").textContent="تعذر حذف الجزء: "+e.message;}
   }
   function loadAdminTextEditor(){
     const id=$("leseAdminText")?.value,text=topicData?.texts.find(t=>t.id===id);
@@ -288,6 +307,6 @@
       box.textContent="تم حفظ الملفات على GitHub بنجاح.";
     }catch(e){box.textContent="فشل الحفظ: "+e.message;}
   }
-  window.LESETEXTE={render,openTopic,openText,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary};window.renderLesetexteView=render;
+  window.LESETEXTE={render,openTopic,openText,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock};window.renderLesetexteView=render;
   function onReady(){installAdmin();setTimeout(()=>{const btn=$("modeLesetexteBtn");if(btn?.classList.contains("bg-white")){setSidebarControl(true);render();}},0);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",onReady);else onReady();
 })();

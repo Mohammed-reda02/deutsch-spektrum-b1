@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v17";
+const CACHE_NAME = "spektrum-pwa-shell-v18";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -17,7 +17,7 @@ const APP_SHELL = [
   "assets/dictionary-data.js?v=20261216-v6-dictionary-merge-r4",
   "assets/dictionary-manager.js?v=20261216-import-v1",
   "assets/app-core.js?v=20261222-v8-lesetexte-r4",
-  "assets/lesetexte.js?v=20261222-v8-lesetexte-r3",
+  "assets/lesetexte.js?v=20261222-v8-lesetexte-r4",
   "data/lesetexte/index.json",
   "assets/visit-counter.js?v=20261221-pwa-offline-r1",
   "assets/firebase-init.js?v=20261222-v8-lesetexte-r2",

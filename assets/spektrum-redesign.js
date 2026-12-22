@@ -24,7 +24,10 @@
     const b = document.createElement("button");
     b.type = "button";
     b.className = "redesign-nav-btn " + extra;
-    b.innerHTML = '<i class="fa-solid ' + icon + '"></i><span>' + label + '</span>';
+    b.dataset.tooltip = label;
+    b.title = label;
+    b.setAttribute("aria-label", label);
+    b.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><span>' + label + '</span>';
     b.addEventListener("click", () => {
       setActiveNavigation(b);
       action();
@@ -226,7 +229,10 @@
     const main = document.createElement("button");
     main.type = "button";
     main.className = "redesign-nav-btn redesign-section-main";
-    main.innerHTML = '<i class="fa-solid ' + icon + '"></i><span>' + label + '</span>';
+    main.dataset.tooltip = label;
+    main.title = label;
+    main.setAttribute("aria-label", label);
+    main.innerHTML = '<i class="fa-solid ' + icon + '" aria-hidden="true"></i><span>' + label + '</span>';
 
     const arrow = document.createElement("button");
     arrow.type = "button";
@@ -674,7 +680,19 @@
     nav.appendChild(navButton("Wörterbuch", "fa-book-atlas", () => go("dictionary")));
     nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));
     nav.appendChild(navButton("Redemittel", "fa-comments", () => go("appendix")));
-    nav.appendChild(navButton("Fortschritt", "fa-chart-line", () => go("progress")));
+    const progressTopDivider = document.createElement("div");
+    progressTopDivider.className = "redesign-nav-divider sp-nav-progress-divider";
+    progressTopDivider.setAttribute("role", "separator");
+    nav.appendChild(progressTopDivider);
+    nav.appendChild(navButton("التقدم", "fa-chart-line", () => go("progress"), "sp-nav-progress-button"));
+    const progressBottomDivider = document.createElement("div");
+    progressBottomDivider.className = "redesign-nav-divider sp-nav-progress-divider";
+    progressBottomDivider.setAttribute("role", "separator");
+    nav.appendChild(progressBottomDivider);
+    const printArea = document.createElement("div");
+    printArea.className = "sp-nav-print-area";
+    printArea.setAttribute("aria-label", "حفظ PDF");
+    nav.appendChild(printArea);
     const account = $("sidebarAccountActions");
     if (account) sidebar.insertBefore(nav, account);
     else sidebar.insertBefore(nav, sidebar.firstChild);
@@ -689,6 +707,20 @@
       const active = nav.querySelector(".redesign-nav-btn.is-active");
       if (active) setActiveNavigation(active);
     }, { passive: true });
+    let tooltipTimer = 0;
+    nav.addEventListener("pointerdown", (event) => {
+      const button = event.target.closest("button[data-tooltip]");
+      nav.querySelectorAll("[data-tooltip-open]").forEach((item) => item.removeAttribute("data-tooltip-open"));
+      if (!button) return;
+      button.setAttribute("data-tooltip-open", "true");
+      window.clearTimeout(tooltipTimer);
+      tooltipTimer = window.setTimeout(() => button.removeAttribute("data-tooltip-open"), 1500);
+    });
+    nav.addEventListener("focusout", (event) => {
+      if (!nav.contains(event.relatedTarget)) {
+        nav.querySelectorAll("[data-tooltip-open]").forEach((item) => item.removeAttribute("data-tooltip-open"));
+      }
+    });
   }
 
   // Login and admin actions live only inside the sidebar account area.
@@ -878,7 +910,15 @@
       login.title = "Mit Google anmelden";
     }
     const pdf = $("sidebarFooter") && $("sidebarFooter").querySelector("button");
-    if (pdf) pdf.innerHTML = '<i class="fa-solid fa-file-pdf"></i> Als PDF speichern';
+    const printArea = $("redesignSidebarNav")?.querySelector(".sp-nav-print-area");
+    if (pdf && printArea) {
+      pdf.classList.add("sp-nav-print-button");
+      pdf.dataset.tooltip = "حفظ PDF";
+      pdf.title = "حفظ PDF";
+      pdf.setAttribute("aria-label", "حفظ PDF");
+      pdf.innerHTML = '<i class="fa-solid fa-file-pdf" aria-hidden="true"></i><span>حفظ PDF</span>';
+      printArea.appendChild(pdf);
+    }
     const edit = $("penAdminBtn");
     if (edit) edit.title = "Bearbeiten";
     const title = $("siteTitle");

@@ -533,7 +533,7 @@
             ensureModal();
             document.getElementById("ghTokenInput").value = "";
             document.getElementById("ghTokenModal").classList.remove("hidden");
-            return;
+            return false;
           }
 
           if (isEditMode && typeof saveInlineEdits === "function") {
@@ -660,9 +660,11 @@
             showToast(
               "تم حفظ التعديلات على GitHub بنجاح ✔ (تظهر للزوار خلال دقيقة)",
             );
+            return true;
           } catch (e) {
             console.error(e);
             showToast("فشل الحفظ على GitHub: " + e.message);
+            return false;
             if (
               String(e.message).includes("401") ||
               String(e.message).includes("Bad credentials")
@@ -697,7 +699,7 @@
           },
         };
       })();
-      window.SPEKTRUM_GH_SYNC = { saveFiles: async (files) => { GH_SYNC.queueFiles(files); await GH_SYNC.pushChanges(); }, deleteFiles: async (paths) => { GH_SYNC.queueDeletes(paths); await GH_SYNC.pushChanges(); } };
+      window.SPEKTRUM_GH_SYNC = { saveFiles: async (files) => { GH_SYNC.queueFiles(files); return await GH_SYNC.pushChanges(); }, deleteFiles: async (paths) => { GH_SYNC.queueDeletes(paths); return await GH_SYNC.pushChanges(); } };
       // ==================== MEIN FORTSCHRITT & LESEZEICHEN ====================
       window._BM_REGISTRY = {};
       let progressBookmarkFilter = "ALL";

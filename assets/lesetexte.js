@@ -1,0 +1,264 @@
+(() => {
+  "use strict";
+  const INDEX="data/lesetexte/index.json", $=id=>document.getElementById(id);
+  const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  let indexData=null,topicData=null,currentText=null,quizSession=null,showAll=false;
+  const state=()=>{const raw=window.PROGRESS_APP?.load?.()?.lesetexteState||{},attempts=raw.attempts&&typeof raw.attempts==="object"&&!Array.isArray(raw.attempts)?raw.attempts:{};return{...raw,completed:Array.isArray(raw.completed)?raw.completed.filter(x=>typeof x==="string"):[],bookmarks:Array.isArray(raw.bookmarks)?raw.bookmarks.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[],sentenceBookmarks:Array.isArray(raw.sentenceBookmarks)?raw.sentenceBookmarks.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[],attempts:Object.fromEntries(Object.entries(attempts).map(([key,value])=>[key,Array.isArray(value)?value.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[]]))};};
+  function saveState(next){if(window.PROGRESS_APP?.saveLesetexteState)window.PROGRESS_APP.saveLesetexteState(next);else localStorage.setItem((window.SITE_CONFIG?.ID||"site")+"_LESETEXTE",JSON.stringify(next));}
+  async function getIndex(force=false){if(indexData&&!force)return indexData;const r=await fetch(INDEX+(force?"?t="+Date.now():""),{cache:"no-cache"});if(!r.ok)throw Error("تعذر تحميل فهرس Lesetexte.");const d=await r.json();if(d.type!=="lesetexte-index"||!Array.isArray(d.topics))throw Error("صيغة فهرس Lesetexte غير صحيحة.");indexData=d;return d;}
+  async function getTopic(meta){if(topicData?.topicId===meta.id)return topicData;const r=await fetch(meta.path||("data/lesetexte/topics/"+meta.id+".json"),{cache:"no-cache"});if(!r.ok)throw Error("تعذر تحميل الموضوع.");const d=await r.json();if(d.topicId!==meta.id||!Array.isArray(d.texts))throw Error("ملف الموضوع غير صالح.");topicData=d;return d;}
+  function shell(html){const el=$("contentViewport");if(el)el.innerHTML='<section class="space-y-4 lesetexte-root">'+html+'</section>';}
+  function heading(title,back=""){return '<div class="flex items-center justify-between gap-3 flex-wrap"><h1 class="text-2xl font-extrabold de-text">'+esc(title)+'</h1>'+(back?'<button onclick="'+back+'" class="px-3 py-2 rounded-xl border text-sm">رجوع</button>':"")+'</div>';}
+
+  function renderThemenkatalog(){
+    const topics=[{"title":"01. Person und Identität","ar":"الشخص والهوية","items":["Fragen und Antworten zur Person","Länder und Sprachen (Auswahl)","Zahlen"]},{"title":"02. Familie und Beziehungen","ar":"الأسرة والعلاقات","items":["Angaben zur Person/Familie","Einladung und Reaktion","Gute Wünsche","Hochzeit und Familie"]},{"title":"03. Beruf und Arbeitsleben","ar":"المهنة والحياة العملية","items":["Berufe und Tätigkeiten","Gegenstände (Auswahl)","Telefonieren","Einkaufen im Geschäft","Tätigkeiten im Büro/im Beruf (Auswahl)","Termine","Wichtig im Job","Tätigkeiten im Beruf","Tätigkeiten im Büro","Tipps fürs Büro","Tätigkeiten in verschiedenen Berufen","Firmen und Firmenpräsentation","Alltag/Im Büro/An der Uni","Berufe mit Zukunft","Telefonieren und Termine vereinbaren","Berufliche Tätigkeiten","Berufliche Korrespondenz","Diskussion/Meinungsäußerung","Bewerbung um ein Praktikum"]},{"title":"04. Bildung und Lernen","ar":"التعليم والتعلّم","items":["Über die eigene Ausbildung berichten","Universitäten und Hochschulen","Tätigkeiten an der Universität","Schule und Studium","Lernen","Wie wir lernen","Lernprozess","Volkshochschulen"]},{"title":"05. Essen und Ernährung","ar":"الطعام والتغذية","items":["Im Café","Einige Getränke und Speisen","Über Essgewohnheiten berichten","Lebensmittel (Auswahl)","In der Küche","Im Restaurant","Über ein Restaurant berichten","Spezialitäten","Essgewohnheiten und Lebensmittel","Köche und kochen","Einkaufen","Nahrungsmittel, Lieblingsgerichte, Kochen","Ernährung und Essgewohnheiten","Vorschläge und Reaktionen","Restaurants"]},{"title":"06. Gesundheit und Körper","ar":"الصحة والجسم","items":["Der Körper","Gesundheit/Krankheit","Glück und Zufriedenheit","Sport","Gesundheitssystem","Fit und gesund","Positives Denken und Gefühle","Gesund und fit im Alltag","Der Körper und gesundheitliche Probleme","Ratschläge/Tipps geben","Power-Nap","Hausmittel","Vor- und Nachteile nennen"]},{"title":"07. Wohnen und Haushalt","ar":"السكن والمنزل","items":["Allgemeine Informationen über das Wohnen","Beschreibung von Wohnung und Lage","Zimmer und Möbel (Auswahl)","Tätigkeiten im Haushalt, Hausordnung","Wegbeschreibung","Tätigkeiten zu Hause/im Haushalt","Angaben zu einer Wohnung","Tätigkeiten in einer Wohnung/einem Haus"]},{"title":"08. Reisen und Verkehr","ar":"السفر والمواصلات","items":["Verkehrsmittel","Monate","Jahreszeiten und Wetter","Verkehr","Urlaub","Wichtige Dinge für die Reise (Auswahl)","Vor dem Urlaub","Ausflugsziele","Informationen erfragen","Über Ausflugsziele sprechen","Sprachen","Urlaub und Reisen","Verkehr und Verkehrsmittel","Städtereisen","Reisen","Entdecker und Abenteurer","Probleme im Urlaub und im Verkehr","Umwelt und Verkehr"]},{"title":"09. Freizeit, Sport und Kultur","ar":"الترفيه والرياضة والثقافة","items":["Hobbys","Freizeitaktivitäten"]},{"title":"10. Städte, Orte und Gesellschaft","ar":"المدن والأماكن والمجتمع","items":["In der Stadt","Im Hotel","Informationen über eine Stadt","Informationen über Berliner Sehenswürdigkeiten","Über eine Veranstaltung berichten","Deutsche Politik","Historische Städte","Weihnachtsfest und Weihnachtsmarkt","Musikfestivals","Volksfeste","Kulturveranstaltungen","Kulturelle Gepflogenheiten","Historische Fakten und Sehenswürdigkeiten","Politik und Politiker","Frauenwahlrecht"]},{"title":"11. Medien und Kommunikation","ar":"الإعلام والتواصل","items":["E-Mails (Anfang und Ende)","Anrede und Gruß in E-Mails","Smalltalk","Aus den Nachrichten","Mediennutzung","Fernsehen","Multitasking","Aktuelles","Krimis","Lesen und Bücher","Filme und Filmauswahl","Audiovisuelle Medien","Nachrichten","Vorschläge und Reaktionen"]},{"title":"12. Technik, Produkte und Konsum","ar":"التكنولوجيا والمنتجات والاستهلاك","items":["Erfindungen","Technik und Geräte","Besitz/Eigentum","Labels und Werbung","Produkte und ihre Eigenschaften","Im Lotto gewinnen","Erfinder und Erfindungen","Kreativität","Geld für die Forschung"]},{"title":"13. Natur, Umwelt und Wetter","ar":"الطبيعة والبيئة والطقس","items":["Tiere","Landschaft und Natur","Städte vorstellen/präsentieren","Grüne Städte"]},{"title":"14. Alltag, Zeit und Lebensgestaltung","ar":"الحياة اليومية والوقت وتنظيم الحياة","items":["Wichtige Wendungen im Alltag","Reaktionen im Gespräch","Zeitpunkt und Zeitdauer","Tagesablauf, alltägliche Aktivitäten","Tage und Tageszeiten","Tagesablauf, alltägliche Aktivitäten – Über die Vergangenheit berichten","Einkaufen im Internet","Kleidung und Mode (Auswahl)","Eine Grafik beschreiben","Technische Probleme","Über Trends berichten","Fragen an die Touristeninformation","Tagesablauf","Berühmte Kaufhäuser","Einkaufen","Alltag","Freude und Ärger im Alltag","Umfrage-/Studienergebnisse","Veränderungen","Eine Biografie","Informationen zu Städten","Vorschläge für gemeinsame Aktivitäten","Wie wir leben","Herausforderungen im Alltag"]}];
+    return '<section class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm p-4 sm:p-5 space-y-4"><div class="flex flex-wrap items-center justify-between gap-2"><div><h2 class="text-lg sm:text-xl font-extrabold text-slate-800 dark:text-slate-100">فهرس Lesetexte</h2><p class="text-xs text-slate-500 dark:text-slate-400 mt-1">14 موضوع رئيسي · 156 موضوع فرعي</p></div><span class="text-xs font-bold rounded-full px-3 py-1 bg-brand-50 dark:bg-slate-700 text-brand-700 dark:text-amber-300">A1+ / A2+ / B1+</span></div><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">'+topics.map(topic=>'<details class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 overflow-hidden"><summary class="cursor-pointer list-none flex items-center justify-between gap-3 p-3 hover:bg-slate-100 dark:hover:bg-slate-800"><span class="min-w-0"><span class="block text-sm font-extrabold text-slate-800 dark:text-slate-100" dir="ltr">'+esc(topic.title)+'</span><span class="block text-xs text-slate-500 dark:text-slate-400 mt-0.5" dir="rtl">'+esc(topic.ar)+'</span></span><span class="shrink-0 text-xs font-bold text-brand-700 dark:text-amber-300">'+topic.items.length+'</span></summary><ol class="px-4 pb-3 pt-1 space-y-1.5 list-decimal list-inside text-xs sm:text-sm text-slate-700 dark:text-slate-300">'+topic.items.map(item=>'<li class="leading-relaxed" dir="ltr">'+esc(item)+'</li>').join('')+'</ol></details>').join('')+'</div></section>';
+  }
+  async function render(){shell('<p class="p-8 text-center">جاري تحميل النصوص...</p>');try{const d=await getIndex(),s=state();const cards=d.topics.map(t=>{const total=Number(t.textCount)||0,done=s.completed.filter(k=>k.startsWith(t.id+":")).length;return '<button onclick="LESETEXTE.openTopic(\''+esc(t.id)+'\')" class="text-right p-4 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800"><div class="flex justify-between gap-2"><b class="de-text">'+esc(t.titleDe||t.id)+'</b><span class="text-xs">'+done+'/'+total+'</span></div><p class="ar-text text-sm text-slate-500 mt-1">'+esc(t.titleAr||"")+'</p></button>';}).join("");shell(heading("Lesetexte")+renderThemenkatalog()+'<div class="flex justify-between items-center rounded-xl p-3 bg-slate-100 dark:bg-slate-800"><b>الترجمات</b><button onclick="LESETEXTE.toggleAll()" class="px-3 py-2 rounded-lg bg-brand-700 text-white text-xs">'+(showAll?"إخفاء الكل":"إظهار الكل")+'</button></div><div class="grid sm:grid-cols-2 gap-3">'+(cards||'<p class="p-6 text-center text-slate-500">لم تتم إضافة موضوعات بعد.</p>')+'</div>');}catch(e){shell(heading("Lesetexte")+'<p class="p-5 rounded-xl bg-red-50 text-red-700">'+esc(e.message)+'</p>');}}
+  async function openTopic(id){
+    const meta=(await getIndex()).topics.find(t=>t.id===id);if(!meta)return;
+    const d=await getTopic(meta),s=state();
+    const cards=d.texts.map(t=>{const done=s.completed.includes(id+":"+t.id);return '<button onclick="LESETEXTE.openText(\''+esc(id)+'\',\''+esc(t.id)+'\')" class="text-right p-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800"><b class="de-text">'+esc(t.titleDe||t.id)+'</b><span class="float-left">'+(done?"✓":"›")+'</span><p class="ar-text text-sm text-slate-500 mt-1">'+esc(t.titleAr||"")+'</p></button>';}).join("");
+    shell(heading(d.titleDe||meta.titleDe,'LESETEXTE.render()')+'<button onclick="LESETEXTE.printTopic(\''+esc(id)+'\')" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-xs">طباعة كل نصوص الموضوع</button><div class="grid sm:grid-cols-2 gap-3">'+cards+'</div>');
+  }
+  function trans(ar,id){return ar?'<div data-lese-trans="'+esc(id)+'" class="'+(showAll?"":"hidden ")+'ar-text text-sm text-slate-500 dark:text-slate-400 mt-2">'+esc(ar)+'</div>':"";}
+  function renderBlock(b,i){const id=b.id||("block-"+i);if(b.type==="vocabulary"||b.type==="vocab"){const rows=(b.words||b.items||[]).map(w=>'<tr class="border-b border-slate-200 dark:border-slate-700"><td class="p-2 de-text font-bold" dir="ltr">'+esc(w.word)+'</td><td class="p-2">'+esc(w.meaningDe||"")+'</td><td class="p-2 ar-text '+(showAll?"":"hidden")+'" data-lese-trans="'+esc(id)+'-vocab">'+esc(w.meaningAr||w.ar||"")+'</td><td class="p-2"><span dir="ltr" class="de-text">'+esc(w.exampleDe||"")+'</span><div data-lese-trans="'+esc(id)+'-vocab" class="ar-text text-xs text-slate-500 '+(showAll?"":"hidden")+'">'+esc(w.exampleAr||"")+'</div></td></tr>').join("");return '<section class="lese-vocab-block p-4 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 break-inside-avoid"><h3 class="font-extrabold mb-3">'+esc(b.title||"Wortschatz • المفردات")+'</h3><button title="إظهار/إخفاء ترجمة المفردات" onclick="LESETEXTE.toggleOne(this.dataset.translation)" data-translation="'+esc(id)+'-vocab" class="w-8 h-8 rounded-lg border mb-2"><i class="fa-solid fa-language"></i></button><div class="overflow-x-auto"><table class="w-full text-sm"><thead><tr><th>الكلمة</th><th>المعنى بالألمانية</th><th>المعنى بالعربية</th><th>مثال</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';}const de=b.de||b.textDe||b.sentenceDe||"",ar=b.ar||b.textAr||b.translation||"";return '<article class="p-4 sm:p-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 break-inside-avoid"><div class="flex gap-2 items-start"><div class="min-w-0 flex-1"><p class="de-text text-lg sm:text-xl font-semibold leading-relaxed" dir="ltr" lang="de">'+esc(de)+'</p>'+trans(ar,id)+(b.comment?'<div class="mt-3 p-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 text-sm">'+esc(b.comment)+'</div>':"")+'</div>'+(ar?'<button aria-label="إظهار الترجمة" title="إظهار/إخفاء الترجمة" onclick="LESETEXTE.toggleOne(\''+esc(id)+'\')" class="w-8 h-8 rounded-lg border shrink-0"><i class="fa-solid fa-language"></i></button>':"")+'</div><button onclick="LESETEXTE.saveSentence(\''+esc(id)+'\')" class="mt-3 text-xs text-slate-500"><i class="fa-regular fa-bookmark"></i> حفظ الجملة</button></article>';}
+  async function openText(topicId,textId){const meta=(await getIndex()).topics.find(t=>t.id===topicId);const d=await getTopic(meta);currentText=d.texts.find(t=>t.id===textId);if(!currentText)return;renderText();}
+  function renderText(){const s=state(),key=topicData.topicId+":"+currentText.id,done=s.completed.includes(key),blocks=(currentText.blocks||[]).map(renderBlock).join("");shell(heading(currentText.titleDe||currentText.id,'LESETEXTE.openTopic(\''+esc(topicData.topicId)+'\')')+'<div class="flex flex-wrap gap-2"><button onclick="LESETEXTE.toggleAll()" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-xs">'+(showAll?"إخفاء الترجمات":"إظهار الترجمات")+'</button><button onclick="LESETEXTE.saveText()" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-xs">حفظ النص</button><button onclick="LESETEXTE.print()" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-xs">طباعة</button><button onclick="LESETEXTE.startQuiz()" class="px-3 py-2 rounded-lg bg-brand-700 text-white text-xs">ابدأ الاختبار</button></div>'+(currentText.introAr?'<p class="ar-text p-4 rounded-xl bg-slate-50 dark:bg-slate-900">'+esc(currentText.introAr)+'</p>':"")+'<div class="space-y-3">'+blocks+'</div><div class="p-4 rounded-xl border flex items-center justify-between"><b>إكمال النص</b><button onclick="LESETEXTE.complete()" class="px-4 py-2 rounded-lg '+(done?"bg-emerald-700 text-white":"bg-slate-100 dark:bg-slate-700")+'">'+(done?"مكتمل ✓":"تحديد كمكتمل")+'</button></div>');}
+  function toggleOne(id){document.querySelectorAll('[data-lese-trans="'+CSS.escape(id)+'"]').forEach(el=>el.classList.toggle("hidden"));}
+  function setSidebarControl(active){const btn=$("lesetexteSidebarTranslations");if(!btn)return;btn.classList.toggle("hidden",!active);const label=btn.querySelector("span");if(label)label.textContent=showAll?"إخفاء كل الترجمات":"إظهار كل الترجمات";}function toggleAll(){showAll=!showAll;document.querySelectorAll("[data-lese-trans]").forEach(el=>el.classList.toggle("hidden",!showAll));const btn=$("lesetexteSidebarTranslations"),label=btn?.querySelector("span");if(label)label.textContent=showAll?"إخفاء كل الترجمات":"إظهار كل الترجمات";if(currentText)renderText();}
+  function complete(){const s=state(),k=topicData.topicId+":"+currentText.id,i=s.completed.indexOf(k);if(i<0)s.completed.push(k);else s.completed.splice(i,1);s.completedUpdatedAt=Date.now();saveState(s);renderText();}
+  function saveText(){const s=state(),k=topicData.topicId+":"+currentText.id;if(!s.bookmarks.some(x=>x.key===k))s.bookmarks.push({key:k,topicId:topicData.topicId,textId:currentText.id,title:currentText.titleDe||currentText.id});saveState(s);window.showToast?.("تم حفظ النص.");}
+  function saveSentence(id){const b=currentText.blocks.find((x,i)=>(x.id||"block-"+i)===id);if(!b)return;const s=state();if(!s.sentenceBookmarks.some(x=>x.blockId===id&&x.textId===currentText.id&&x.topicId===topicData.topicId))s.sentenceBookmarks.push({topicId:topicData.topicId,textId:currentText.id,blockId:id,sentence:b.de||b.textDe||b.sentenceDe||""});saveState(s);window.showToast?.("تم حفظ الجملة.");}
+  function startQuiz(){const q=currentText.quiz||[];if(q.length!==10){window.showToast?.("الاختبار يجب أن يحتوي على 10 أسئلة بالضبط.");return;}quizSession={questions:q,index:0,correct:0,answers:[]};showQuestion();}
+  function showQuestion(){const q=quizSession.questions[quizSession.index],n=quizSession.index,opts=(q.options||[]).map((o,i)=>'<button onclick="LESETEXTE.answer('+i+')" class="w-full text-right p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800"><span class="de-text" dir="ltr">'+esc(typeof o==="string"?o:o.de||o.text||"")+'</span>'+(typeof o==="string"?"":'<span class="ar-text block text-sm text-slate-500">'+esc(o.ar||"")+'</span>')+'</button>').join("");shell(heading("اختبار: "+(currentText.titleDe||""),'LESETEXTE.renderText()')+'<p class="text-xs text-slate-500">السؤال '+(n+1)+' من 10</p><h2 class="text-lg font-extrabold de-text" dir="ltr">'+esc(q.questionDe||q.question||"")+'</h2>'+(q.questionAr?'<p class="ar-text text-sm text-slate-500">'+esc(q.questionAr)+'</p>':"")+'<div class="grid gap-2 mt-4">'+opts+'</div><div id="lese-feedback" class="mt-4"></div>');}
+  function answer(i){
+    if(quizSession.answers[quizSession.index]!==undefined)return;
+    const q=quizSession.questions[quizSession.index],correct=Number(q.correctIndex??q.correct??0),ok=i===correct;
+    const correctOption=q.options[correct],correctLabel=typeof correctOption==="string"?correctOption:(correctOption?.de||correctOption?.text||"");
+    const correctArabic=typeof correctOption==="string"?"":(correctOption?.ar||"");
+    quizSession.answers[quizSession.index]=i;if(ok)quizSession.correct++;
+    const explanation=q.explanationAr||q.explanationDe||q.explain||q.explanation||"";
+    $("lese-feedback").innerHTML='<div class="p-4 rounded-xl '+(ok?"bg-emerald-50 text-emerald-800":"bg-red-50 text-red-800")+'"><b>'+(ok?"إجابة صحيحة ✓":"إجابة غير صحيحة")+'</b><p class="mt-2 text-sm"><strong>الإجابة الصحيحة:</strong> <span class="de-text" dir="ltr">'+esc(correctLabel)+'</span>'+(correctArabic?'<span class="ar-text block">'+esc(correctArabic)+'</span>':"")+'</p><p class="mt-2 text-sm">'+esc(explanation)+'</p><button onclick="LESETEXTE.next()" class="mt-3 px-4 py-2 rounded-lg bg-brand-700 text-white text-xs">'+(quizSession.index===9?"إنهاء":"السؤال التالي")+'</button></div>';
+  }
+  function next(){if(quizSession.index<9){quizSession.index++;showQuestion();return;}const s=state(),k=topicData.topicId+":"+currentText.id,correct=quizSession.correct;(s.attempts[k]||=[]).push({correct,total:10,percent:Math.round(correct*10),createdAt:Date.now()});saveState(s);const p=Math.round(correct*10);quizSession=null;shell(heading("نتيجة الاختبار",'LESETEXTE.renderText()')+'<div class="p-8 rounded-2xl bg-white dark:bg-slate-800 text-center border"><div class="text-5xl font-extrabold">'+p+'%</div><p class="mt-2">'+correct+' من 10</p><button onclick="LESETEXTE.startQuiz()" class="mt-4 px-4 py-2 rounded-lg bg-brand-700 text-white">إعادة الاختبار</button></div>');}
+  function printHtml(html){
+    const root=document.createElement("main");root.className="lese-print";root.innerHTML=html;root.querySelectorAll("button").forEach(b=>b.remove());
+    const style=document.createElement("style");
+    style.textContent='@page{size:A4 landscape;margin:9mm}body.lesetexte-printing>*:not(.lese-print){display:none!important}.lese-print{display:none;box-sizing:border-box;width:100%;font-family:Inter,Arial,sans-serif;color:#111}.lese-print .lese-print-block{break-inside:auto;page-break-inside:auto;margin:0 0 7px;border:1px solid #ddd;border-radius:7px;padding:8px}.lese-print article{break-inside:avoid;page-break-inside:avoid}.lese-print .lese-vocab-block{break-inside:auto!important;page-break-inside:auto!important}.lese-print p{orphans:3;widows:3}.lese-print .de-text{font-size:13pt}.lese-print .ar-text{font-size:9pt;color:#555!important}.lese-print table{width:100%;border-collapse:collapse;font-size:8pt;break-inside:auto;page-break-inside:auto}.lese-print thead{display:table-header-group}.lese-print tr,.lese-print th,.lese-print td{break-inside:avoid;page-break-inside:avoid}.lese-print td,.lese-print th{border:1px solid #ddd;padding:3px}.lese-print [data-lese-trans]{display:block!important}@media print{body.lesetexte-printing>.lese-print{display:block;column-count:3;column-gap:7mm;column-fill:balance}.lese-print,.lese-print *{color:#111!important;background-color:transparent!important;box-shadow:none!important}.lese-print .ar-text{color:#555!important}body.lesetexte-printing{font-family:Inter,Arial,sans-serif;color:#111}}';
+    document.head.appendChild(style);document.body.appendChild(root);document.body.classList.add("lesetexte-printing");
+    const cleanup=()=>{document.body.classList.remove("lesetexte-printing");root.remove();style.remove();window.removeEventListener("afterprint",cleanup);clearTimeout(cleanupTimer);};
+    window.addEventListener("afterprint",cleanup);const cleanupTimer=setTimeout(cleanup,60000);window.print();
+  }
+  function printCurrent(){if(!currentText)return;const root=$("contentViewport").cloneNode(true);root.querySelectorAll("button").forEach(b=>b.remove());root.querySelectorAll("[data-lese-trans]").forEach(e=>e.classList.remove("hidden"));printHtml(root.innerHTML);}
+  async function printTopic(id){const meta=(await getIndex()).topics.find(t=>t.id===id);if(!meta)return;const d=await getTopic(meta);const html=d.texts.map(t=>'<section class="lese-print-block"><h2 class="de-text text-xl font-extrabold mb-3">'+esc(t.titleDe||t.id)+'</h2>'+((t.blocks||[]).map(renderBlock).join(""))+'</section>').join("");printHtml(html);}
+  async function renderProgressSummary(){
+    const host=$("lesetexte-progress-card"),resultsHost=$("lesetexte-results-card");
+    if(!host||!resultsHost)return;
+    try{
+      const idx=await getIndex(),s=state(),topicCards=[],resultGroups=[];
+      let validCompleted=0;
+      for(const meta of idx.topics){
+        const d=await getTopic(meta),texts=d.texts||[];
+        const done=texts.filter(t=>s.completed.includes(meta.id+":"+t.id)).length;
+        validCompleted+=done;
+        const textCards=texts.map(t=>{
+          const key=meta.id+":"+t.id,complete=s.completed.includes(key),attempts=s.attempts[key]||[];
+          const attemptCards=attempts.map((a,n)=>{
+            const percent=Math.max(0,Math.min(100,Number(a.percent)||0));
+            const date=a.createdAt?new Date(a.createdAt).toLocaleString("ar-EG"):"";
+            return '<div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 p-3"><div class="flex items-center justify-between gap-2 text-xs"><span>المحاولة '+(n+1)+(date?' • '+esc(date):"")+'</span><b>'+percent+'%</b></div><div class="mt-2 h-2.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden" role="img" aria-label="نتيجة المحاولة '+(n+1)+': '+percent+' بالمئة"><div class="h-full rounded-full bg-brand-600" style="width:'+percent+'%"></div></div><div class="mt-1 text-[11px] text-slate-500">'+(Number(a.correct)||0)+' من 10 إجابات صحيحة</div></div>';
+          }).join("");
+          if(attempts.length)resultGroups.push({topic:meta.titleDe||meta.id,title:t.titleDe||t.id,attempts});
+          return '<div class="flex items-center justify-between gap-2 py-2 text-right border-t border-slate-200 dark:border-slate-700"><button onclick="LESETEXTE.openText(\''+esc(meta.id)+'\',\''+esc(t.id)+'\')" class="min-w-0 flex-1 text-right de-text text-sm">'+esc(t.titleDe||t.id)+'</button><span class="text-xs shrink-0 '+(complete?'text-emerald-600':'text-slate-400')+'">'+(complete?'مكتمل ✓':'لم يكتمل')+'</span></div>';
+        }).join("");
+        topicCards.push('<details class="rounded-xl border border-slate-200 dark:border-slate-700 p-3"><summary class="cursor-pointer flex justify-between gap-2 font-bold"><span>'+esc(meta.titleDe||meta.id)+' <small class="ar-text text-slate-500">'+esc(meta.titleAr||"")+'</small></span><span class="text-xs">'+done+'/'+texts.length+'</span></summary><div class="mt-2">'+textCards+'</div></details>');
+      }
+      host.innerHTML='<div class="flex justify-between items-center gap-3"><h2 class="font-extrabold">Lesetexte • إكمال النصوص</h2><span class="text-xs text-slate-500">'+validCompleted+' نص مكتمل</span></div><div class="grid gap-2 mt-3">'+(topicCards.join("")||'<p class="text-sm text-slate-500">لا توجد موضوعات مضافة بعد.</p>')+'</div>';
+      const savedTextHtml=s.bookmarks.length?s.bookmarks.map(b=>'<button onclick="LESETEXTE.openText(\''+esc(b.topicId)+'\',\''+esc(b.textId)+'\')" class="text-right p-3 rounded-xl border border-slate-200 dark:border-slate-700"><b class="de-text text-sm">'+esc(b.title||b.textId)+'</b></button>').join(""):'<p class="text-xs text-slate-500">لا توجد نصوص محفوظة.</p>';
+      const savedSentenceHtml=s.sentenceBookmarks.length?s.sentenceBookmarks.map(b=>'<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900 text-sm"><p class="de-text" dir="ltr">'+esc(b.sentence||"")+'</p><small class="text-slate-500">'+esc(b.textId||"")+'</small></div>').join(""):'<p class="text-xs text-slate-500">لا توجد جمل محفوظة.</p>';
+      host.insertAdjacentHTML("beforeend",'<div class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700"><h3 class="font-bold mb-2">النصوص المحفوظة</h3><div class="grid sm:grid-cols-2 gap-2">'+savedTextHtml+'</div><h3 class="font-bold mt-4 mb-2">الجمل المحفوظة</h3><div class="grid gap-2">'+savedSentenceHtml+'</div></div>');
+      const groupedHtml=resultGroups.map(group=>'<details class="rounded-xl border border-slate-200 dark:border-slate-700 p-3"><summary class="cursor-pointer font-bold"><span>'+esc(group.topic)+'</span><span class="block mt-1 text-sm font-medium de-text">'+esc(group.title)+'</span><span class="block text-xs text-slate-500 mt-1">'+group.attempts.length+' محاولة</span></summary><div class="mt-3 grid gap-2">'+group.attempts.join("")+'</div></details>').join("");
+      resultsHost.innerHTML='<h2 class="font-extrabold">Lesetexte Testergebnisse • نتائج الاختبارات</h2><p class="text-xs text-slate-500 mt-1">النتائج مرتبة حسب الموضوع ثم النص، وكل محاولة ظاهرة بشكل مستقل.</p><div class="mt-3 grid gap-2">'+(groupedHtml||'<p class="text-sm text-slate-500">لم يتم إجراء اختبارات Lesetexte بعد.</p>')+'</div>';
+    }catch(e){host.textContent="تعذر تحميل تقدم Lesetexte.";resultsHost.textContent="تعذر تحميل نتائج Lesetexte.";}
+  }
+  async function loadAdminTopics(){
+    const select=$("leseAdminTopic"),status=$("leseAdminStatus");if(!select)return;
+    try{const d=await getIndex(true);select.innerHTML='<option value="">اختر الموضوع</option>'+d.topics.map(t=>'<option value="'+esc(t.id)+'">'+esc(t.titleDe||t.id)+'</option>').join("");status.textContent="تم تحميل "+d.topics.length+" موضوع.";}catch(e){status.textContent=e.message;}
+  }
+  async function loadAdminTexts(){
+    const topicId=$("leseAdminTopic")?.value,select=$("leseAdminText");if(!topicId||!select)return;
+    const meta=(await getIndex()).topics.find(t=>t.id===topicId);topicData=await getTopic(meta);
+    select.innerHTML='<option value="">اختر النص</option>'+topicData.texts.map(t=>'<option value="'+esc(t.id)+'">'+esc(t.titleDe||t.id)+'</option>').join("");
+    $("leseAdminEditor").value="";adminOriginalJson="";$("leseAdminVisual").innerHTML="";$("leseAdminStatus").textContent="تم تحميل "+topicData.texts.length+" نص.";
+  }
+  let adminOriginalJson="";
+  function adminField(label,value,attrs){
+    return '<label class="block space-y-1 text-xs"><span class="font-semibold text-slate-600 dark:text-slate-300">'+esc(label)+'</span><textarea '+attrs+' rows="2" class="w-full p-2 rounded-lg border bg-white dark:bg-slate-900 text-sm">'+esc(value||"")+'</textarea></label>';
+  }
+  function renderAdminForm(text){
+    const root=$("leseAdminVisual");if(!root)return;
+    const blocks=(text.blocks||[]).map((b,i)=>{
+      const vocab=b.type==="vocabulary"||b.type==="vocab";
+      if(vocab){
+        const words=(b.words||b.items||[]).map((w,n)=>{
+          const arKey=Object.prototype.hasOwnProperty.call(w,"meaningAr")?"meaningAr":"ar";
+          return '<div class="grid sm:grid-cols-2 gap-2 p-3 rounded-lg border border-slate-200 dark:border-slate-700"><b class="sm:col-span-2 text-xs">كلمة '+(n+1)+'</b>'+adminField("الكلمة",w.word,'data-admin-word="'+n+'" data-admin-field="word"')+adminField("المعنى بالألمانية",w.meaningDe,'data-admin-word="'+n+'" data-admin-field="meaningDe"')+adminField("المعنى بالعربية",w[arKey],'data-admin-word="'+n+'" data-admin-field="'+arKey+'"')+adminField("مثال بالألمانية",w.exampleDe,'data-admin-word="'+n+'" data-admin-field="exampleDe"')+adminField("ترجمة المثال",w.exampleAr,'data-admin-word="'+n+'" data-admin-field="exampleAr"')+'</div>';
+        }).join("");
+        return '<section data-admin-block="'+i+'" class="rounded-xl border border-slate-200 dark:border-slate-700 p-3 space-y-2"><h4 class="font-bold text-sm">قسم مفردات '+(i+1)+'</h4>'+adminField("عنوان القسم",b.title,'data-admin-field="title"')+'<div class="grid gap-2">'+words+'</div></section>';
+      }
+      const deKey=Object.prototype.hasOwnProperty.call(b,"de")?"de":Object.prototype.hasOwnProperty.call(b,"textDe")?"textDe":"sentenceDe";
+      const arKey=Object.prototype.hasOwnProperty.call(b,"ar")?"ar":Object.prototype.hasOwnProperty.call(b,"textAr")?"textAr":"translation";
+      return '<section data-admin-block="'+i+'" class="rounded-xl border border-slate-200 dark:border-slate-700 p-3 space-y-2"><h4 class="font-bold text-sm">جزء النص '+(i+1)+'</h4>'+adminField("النص الألماني",b[deKey],'data-admin-field="'+deKey+'"')+adminField("الترجمة العربية",b[arKey],'data-admin-field="'+arKey+'"')+adminField("الشرح / الملاحظة",b.comment,'data-admin-field="comment"')+'</section>';
+    }).join("");
+    root.innerHTML='<div class="space-y-3">'+adminField("عنوان النص بالألمانية",text.titleDe,'data-admin-root-field="titleDe"')+adminField("عنوان النص بالعربية",text.titleAr,'data-admin-root-field="titleAr"')+adminField("مقدمة بالعربية",text.introAr,'data-admin-root-field="introAr"')+'<div class="space-y-2"><h4 class="font-bold text-sm">محتوى النص</h4>'+(blocks||'<p class="text-xs text-slate-500">لا توجد أجزاء في هذا النص.</p>')+'</div><details class="rounded-xl border border-slate-200 dark:border-slate-700 p-3"><summary class="cursor-pointer font-bold text-sm">تعديل أسئلة الاختبار (10 أسئلة) — محرر JSON</summary><p class="text-xs text-slate-500 my-2">يمكنك تعديل الأسئلة والاختيارات والتفسير هنا. حافظ على وجود 10 أسئلة بالضبط.</p><textarea id="leseAdminQuiz" rows="14" dir="ltr" class="w-full p-3 rounded-lg border bg-slate-50 dark:bg-slate-900 font-mono text-xs">'+esc(JSON.stringify(text.quiz||[],null,2))+'</textarea></details></div>';
+  }
+  function collectAdminForm(base){
+    const updated=JSON.parse(JSON.stringify(base)),root=$("leseAdminVisual");
+    root.querySelectorAll("[data-admin-root-field]").forEach(el=>updated[el.dataset.adminRootField]=el.value);
+    root.querySelectorAll("[data-admin-field]:not([data-admin-word])").forEach(el=>{
+      const b=updated.blocks[Number(el.closest("[data-admin-block]")?.dataset.adminBlock)];if(b)b[el.dataset.adminField]=el.value;
+    });
+    root.querySelectorAll("[data-admin-word][data-admin-field]").forEach(el=>{
+      const b=updated.blocks[Number(el.closest("[data-admin-block]")?.dataset.adminBlock)];
+      const words=b?.words||b?.items,w=words?.[Number(el.dataset.adminWord)];if(w)w[el.dataset.adminField]=el.value;
+    });
+    const quiz=$("leseAdminQuiz");if(quiz)updated.quiz=JSON.parse(quiz.value);
+    return updated;
+  }
+  function loadAdminTextEditor(){
+    const id=$("leseAdminText")?.value,text=topicData?.texts.find(t=>t.id===id);
+    const editor=$("leseAdminEditor");
+    adminOriginalJson=text?JSON.stringify(text,null,2):"";
+    if(editor)editor.value=adminOriginalJson;
+    if(text)renderAdminForm(text);else $("leseAdminVisual").innerHTML="";
+  }
+  async function saveAdminText(){
+    const topicId=$("leseAdminTopic")?.value,id=$("leseAdminText")?.value,status=$("leseAdminStatus");
+    try{
+      if(!topicId||!id)throw Error("اختر الموضوع والنص أولاً.");
+      const editor=$("leseAdminEditor"),base=topicData?.texts.find(t=>t.id===id);
+      if(!base)throw Error("النص غير موجود.");
+      const updated=editor.value!==adminOriginalJson?JSON.parse(editor.value):collectAdminForm(base);
+      if(updated.id!==id)throw Error("لا يمكن تغيير معرّف النص أثناء التعديل.");
+      validateTextObject(updated);
+      const i=topicData.texts.findIndex(t=>t.id===id);if(i<0)throw Error("النص غير موجود.");
+      topicData.texts[i]=updated;
+      const meta=(await getIndex()).topics.find(t=>t.id===topicId);
+      if(!window.SPEKTRUM_GH_SYNC?.saveFiles)throw Error("آلية الحفظ على GitHub غير جاهزة.");
+      await window.SPEKTRUM_GH_SYNC.saveFiles([{path:meta.path||"data/lesetexte/topics/"+topicId+".json",content:JSON.stringify(topicData,null,2)}]);
+      adminOriginalJson=JSON.stringify(updated,null,2);editor.value=adminOriginalJson;renderAdminForm(updated);
+      indexData=null;status.textContent="تم حفظ التعديل وإرساله إلى GitHub.";
+    }catch(e){status.textContent="تعذر الحفظ: "+e.message;}
+  }
+  async function deleteAdminText(){
+    const topicId=$("leseAdminTopic")?.value,id=$("leseAdminText")?.value,status=$("leseAdminStatus");if(!topicId||!id)return;
+    if(!confirm("هل تريد حذف هذا النص نهائيًا من Lesetexte؟"))return;
+    try{
+      const idx=await getIndex(),meta=idx.topics.find(t=>t.id===topicId);
+      if(!meta)throw Error("الموضوع غير موجود في الفهرس.");
+      const topicPath=meta.path||"data/lesetexte/topics/"+topicId+".json";
+      const remaining=topicData.texts.filter(t=>t.id!==id);
+      const files=[],deletes=[];
+      if(remaining.length){
+        topicData.texts=remaining;meta.textCount=remaining.length;
+        files.push({path:topicPath,content:JSON.stringify(topicData,null,2)},{path:INDEX,content:JSON.stringify(idx,null,2)});
+      }else{
+        idx.topics=idx.topics.filter(t=>t.id!==topicId);
+        files.push({path:INDEX,content:JSON.stringify(idx,null,2)});
+        deletes.push(topicPath);
+      }
+      await window.SPEKTRUM_GH_SYNC.saveChanges(files,deletes);
+      topicData=null;indexData=null;await loadAdminTopics();$("leseAdminText").innerHTML="";$("leseAdminEditor").value="";adminOriginalJson="";$("leseAdminVisual").innerHTML="";status.textContent="تم حذف النص من الفهرس والمحتوى.";
+    }catch(e){status.textContent="تعذر الحذف: "+e.message;}
+  }
+  async function deleteAdminTopic(){
+    const topicId=$("leseAdminTopic")?.value,status=$("leseAdminStatus");if(!topicId)return;
+    if(!confirm("سيتم حذف الموضوع وكل النصوص التابعة له من الموقع. هل تريد المتابعة؟"))return;
+    try{
+      const idx=await getIndex(),currentMeta=idx.topics.find(t=>t.id===topicId);
+      if(!currentMeta)throw Error("الموضوع غير موجود في الفهرس.");
+      const metaPath=currentMeta.path||"data/lesetexte/topics/"+topicId+".json";
+      idx.topics=idx.topics.filter(t=>t.id!==topicId);
+      await window.SPEKTRUM_GH_SYNC.saveChanges([{path:INDEX,content:JSON.stringify(idx,null,2)}],[metaPath]);
+      topicData=null;indexData=null;await loadAdminTopics();$("leseAdminText").innerHTML="";$("leseAdminEditor").value="";adminOriginalJson="";$("leseAdminVisual").innerHTML="";status.textContent="تم حذف الموضوع وكل نصوصه من الفهرس.";
+    }catch(e){status.textContent="تعذر الحذف: "+e.message;}
+  }
+  async function installAdmin(){const select=$("addContentType");if(!select||$("addPane_lesetexte"))return;const pane=document.createElement("div");pane.id="addPane_lesetexte";pane.className="hidden rounded-xl border border-slate-200 dark:border-slate-700 p-4 space-y-3";pane.innerHTML='<b>استيراد Lesetexte</b><p class="text-xs text-slate-500">ارفع JSON شاملًا. تُضاف النصوص الجديدة فقط، وتُقسّم تلقائيًا إلى index.json وملف مستقل لكل موضوع.</p><input id="lesetexteUpload" type="file" accept=".json,application/json" class="block text-xs"><textarea id="lesetexteJson" rows="9" dir="ltr" class="w-full p-3 rounded-xl border bg-slate-50 dark:bg-slate-900 font-mono text-xs" placeholder=\'{"type":"lesetexte-import","topics":[{"id":"topic-01","titleDe":"...","texts":[{"id":"text-01","titleDe":"...","blocks":[],"quiz":[]}]}]}\'></textarea><button type="button" id="lesetexteValidate" class="px-4 py-2 rounded-lg bg-indigo-600 text-white text-xs">معاينة والتحقق</button><div id="lesetexteStatus" class="text-xs"></div>';pane.insertAdjacentHTML("beforeend","<div class=\"mt-5 pt-4 border-t border-slate-200 dark:border-slate-700 space-y-3\"><b>إدارة النصوص الموجودة</b><div class=\"flex flex-wrap gap-2\"><button type=\"button\" id=\"leseAdminLoad\" class=\"px-3 py-2 rounded-lg bg-slate-700 text-white text-xs\">تحميل الموضوعات</button><select id=\"leseAdminTopic\" class=\"min-w-0 flex-1 p-2 rounded-lg border bg-white dark:bg-slate-900 text-xs\"><option value=\"\">اختر الموضوع</option></select><select id=\"leseAdminText\" class=\"min-w-0 flex-1 p-2 rounded-lg border bg-white dark:bg-slate-900 text-xs\"><option value=\"\">اختر النص</option></select></div><textarea id=\"leseAdminEditor\" rows=\"12\" dir=\"ltr\" class=\"w-full p-3 rounded-xl border bg-slate-50 dark:bg-slate-900 font-mono text-xs\" placeholder=\"اختر نصًا لتحرير بياناته الكاملة بصيغة JSON.\"></textarea><div class=\"flex flex-wrap gap-2\"><button type=\"button\" id=\"leseAdminSave\" class=\"px-3 py-2 rounded-lg bg-emerald-700 text-white text-xs\">حفظ تعديل النص</button><button type=\"button\" id=\"leseAdminDeleteText\" class=\"px-3 py-2 rounded-lg bg-red-600 text-white text-xs\">حذف النص</button><button type=\"button\" id=\"leseAdminDeleteTopic\" class=\"px-3 py-2 rounded-lg bg-red-800 text-white text-xs\">حذف الموضوع بالكامل</button></div><div id=\"leseAdminStatus\" class=\"text-xs text-slate-500\" aria-live=\"polite\"></div></div>");const editor=$("leseAdminEditor"),visual=document.createElement("div");visual.id="leseAdminVisual";visual.className="space-y-3";editor?.insertAdjacentElement("beforebegin",visual);if(editor){const details=document.createElement("details");details.className="rounded-xl border border-slate-200 dark:border-slate-700 p-3";const summary=document.createElement("summary");summary.className="cursor-pointer text-xs font-bold";summary.textContent="محرر JSON المتقدم (اختياري)";editor.parentNode.insertBefore(details,editor);details.appendChild(summary);details.appendChild(editor);}const target=$("addLessonModalBackdrop")?.querySelector(".p-6.overflow-y-auto");if(!target)return;target.appendChild(pane);const originalToggle=window.toggleAddContentType;if(typeof originalToggle==="function")window.toggleAddContentType=function(){originalToggle.apply(this,arguments);const active=select.value==="lesetexte";pane.classList.toggle("hidden",!active);if(active){$("addTargetChapterWrap")?.classList.add("hidden");$("addPositionWrap")?.classList.add("hidden");}};const originalSubmit=window.submitAddContent;if(typeof originalSubmit==="function")window.submitAddContent=function(){if(select.value==="lesetexte")return saveImport();return originalSubmit.apply(this,arguments);};$("lesetexteUpload").addEventListener("change",e=>{const f=e.target.files?.[0];if(!f)return;const rd=new FileReader();rd.onload=()=>{$("lesetexteJson").value=String(rd.result||"");validateImport();};rd.readAsText(f);});$("lesetexteValidate").addEventListener("click",validateImport);$("leseAdminLoad").addEventListener("click",loadAdminTopics);$("leseAdminTopic").addEventListener("change",loadAdminTexts);$("leseAdminText").addEventListener("change",loadAdminTextEditor);$("leseAdminSave").addEventListener("click",saveAdminText);$("leseAdminDeleteText").addEventListener("click",deleteAdminText);$("leseAdminDeleteTopic").addEventListener("click",deleteAdminTopic);}
+  function validateTextObject(x){
+    if(!x||typeof x!=="object"||!x.id||!Array.isArray(x.blocks))throw Error("كل نص يحتاج id وblocks.");
+    if(!Array.isArray(x.quiz)||x.quiz.length!==10)throw Error("كل نص يجب أن يحتوي على 10 أسئلة بالضبط.");
+    x.quiz.forEach((q,i)=>{
+      if(!q||!(q.questionDe||q.question)||!Array.isArray(q.options)||q.options.length<2)throw Error("السؤال "+(i+1)+" يحتاج نصًا واختيارين على الأقل.");
+      const correct=Number(q.correctIndex??q.correct);
+      if(!Number.isInteger(correct)||correct<0||correct>=q.options.length)throw Error("مؤشر الإجابة الصحيحة غير صالح في السؤال "+(i+1)+".");
+      if(!(q.explanationAr||q.explanationDe||q.explain||q.explanation))throw Error("أضف تفسير الإجابة للسؤال "+(i+1)+".");
+    });
+  }
+  function validateImport(){
+    const box=$("lesetexteStatus");
+    try{
+      const d=JSON.parse($("lesetexteJson").value);
+      if(d.type!=="lesetexte-import"||!Array.isArray(d.topics)||!d.topics.length)throw Error("يجب أن يحتوي الملف type=lesetexte-import وtopics.");
+      const topicIds=new Set();let count=0;
+      d.topics.forEach(t=>{
+        if(!t.id||!Array.isArray(t.texts))throw Error("كل موضوع يحتاج id وtexts.");
+        if(!/^[a-z0-9][a-z0-9_-]*$/i.test(t.id))throw Error("معرّف الموضوع غير صالح: "+t.id);
+        if(topicIds.has(t.id))throw Error("معرّف موضوع مكرر: "+t.id);topicIds.add(t.id);
+        const textIds=new Set();
+        t.texts.forEach(x=>{
+          if(!/^[a-z0-9][a-z0-9_-]*$/i.test(x.id||""))throw Error("معرّف النص غير صالح.");
+          if(textIds.has(x.id))throw Error("معرّف نص مكرر داخل الموضوع "+t.id+".");textIds.add(x.id);
+          validateTextObject(x);count++;
+        });
+      });
+      box.textContent="الملف سليم: "+d.topics.length+" موضوع / "+count+" نص / "+(count*10)+" سؤال.";
+      box.dataset.valid="1";return d;
+    }catch(e){box.textContent="خطأ: "+e.message;box.dataset.valid="0";return null;}
+  }
+  async function saveImport(){
+    const incoming=validateImport();if(!incoming)return;
+    const box=$("lesetexteStatus");
+    try{
+      const response=await fetch(INDEX,{cache:"no-cache"});
+      if(!response.ok)throw Error("تعذر تحميل الفهرس الحالي؛ لم يتم إجراء أي تعديل.");
+      const idx=await response.json();
+      if(idx.type!=="lesetexte-index"||!Array.isArray(idx.topics))throw Error("الفهرس الحالي غير صالح؛ أوقفنا الاستيراد لحماية البيانات.");
+      const files=new Map();
+      for(const t of incoming.topics){
+        const meta=idx.topics.find(x=>x.id===t.id);
+        const path=meta?.path||"data/lesetexte/topics/"+t.id+".json";
+        const old=await fetch(path,{cache:"no-cache"});
+        let data;
+        if(old.ok){
+          data=await old.json();
+          if(data.topicId!==t.id||!Array.isArray(data.texts))throw Error("ملف الموضوع غير صالح: "+t.id);
+        }else if(old.status===404&&!meta){
+          data={schemaVersion:1,topicId:t.id,titleDe:t.titleDe||t.id,titleAr:t.titleAr||"",texts:[]};
+        }else{
+          throw Error("تعذر تحميل ملف الموضوع "+t.id+"؛ لم يتم استبدال أي بيانات.");
+        }
+        const known=new Set(data.texts.map(x=>x.id));
+        for(const x of t.texts){
+          if(known.has(x.id))throw Error("النص موجود بالفعل: "+x.id);
+          data.texts.push(x);
+        }
+        data.titleDe=t.titleDe||data.titleDe;
+        data.titleAr=t.titleAr||data.titleAr;
+        files.set(path,JSON.stringify(data,null,2));
+        if(meta){
+          meta.titleDe=data.titleDe;meta.titleAr=data.titleAr;meta.textCount=data.texts.length;meta.path=path;
+        }else{
+          idx.topics.push({id:t.id,titleDe:data.titleDe,titleAr:data.titleAr,textCount:data.texts.length,path});
+        }
+      }
+      files.set(INDEX,JSON.stringify(idx,null,2));
+      if(!window.SPEKTRUM_GH_SYNC?.saveFiles)throw Error("آلية الحفظ على GitHub غير جاهزة.");
+      await window.SPEKTRUM_GH_SYNC.saveFiles(Array.from(files,([path,content])=>({path,content})));
+      indexData=null;topicData=null;
+      box.textContent="تم حفظ الملفات على GitHub بنجاح.";
+    }catch(e){box.textContent="فشل الحفظ: "+e.message;}
+  }
+  window.LESETEXTE={render,openTopic,openText,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary};window.renderLesetexteView=render;
+  function onReady(){installAdmin();setTimeout(()=>{const btn=$("modeLesetexteBtn");if(btn?.classList.contains("bg-white")){setSidebarControl(true);render();}},0);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",onReady);else onReady();
+})();

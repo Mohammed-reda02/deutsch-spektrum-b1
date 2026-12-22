@@ -51,21 +51,30 @@
     const host=$("lesetexte-progress-card"),resultsHost=$("lesetexte-results-card");
     if(!host||!resultsHost)return;
     try{
-      const idx=await getIndex(),s=state(),topicCards=[],resultRows=[];
+      const idx=await getIndex(),s=state(),topicCards=[],resultGroups=[];
+      let validCompleted=0;
       for(const meta of idx.topics){
-        const d=await getTopic(meta),texts=d.texts||[],done=texts.filter(t=>s.completed.includes(meta.id+":"+t.id)).length;
-        const rows=texts.map(t=>{
+        const d=await getTopic(meta),texts=d.texts||[];
+        const done=texts.filter(t=>s.completed.includes(meta.id+":"+t.id)).length;
+        validCompleted+=done;
+        const textCards=texts.map(t=>{
           const key=meta.id+":"+t.id,complete=s.completed.includes(key),attempts=s.attempts[key]||[];
-          attempts.forEach((a,n)=>resultRows.push({topic:meta.titleDe||meta.id,title:t.titleDe||t.id,number:n+1,...a}));
-          return '<button onclick="LESETEXTE.openText(\''+esc(meta.id)+'\',\''+esc(t.id)+'\')" class="w-full flex items-center justify-between gap-2 py-2 text-right border-t border-slate-200 dark:border-slate-700"><span class="de-text text-sm">'+esc(t.titleDe||t.id)+'</span><span class="text-xs '+(complete?'text-emerald-600':'text-slate-400')+'">'+(complete?'مكتمل ✓':'لم يكتمل')+'</span></button>';
+          const attemptCards=attempts.map((a,n)=>{
+            const percent=Math.max(0,Math.min(100,Number(a.percent)||0));
+            const date=a.createdAt?new Date(a.createdAt).toLocaleString("ar-EG"):"";
+            return '<div class="rounded-lg bg-slate-50 dark:bg-slate-900/70 p-3"><div class="flex items-center justify-between gap-2 text-xs"><span>المحاولة '+(n+1)+(date?' • '+esc(date):"")+'</span><b>'+percent+'%</b></div><div class="mt-2 h-2.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden" role="img" aria-label="نتيجة المحاولة '+(n+1)+': '+percent+' بالمئة"><div class="h-full rounded-full bg-brand-600" style="width:'+percent+'%"></div></div><div class="mt-1 text-[11px] text-slate-500">'+(Number(a.correct)||0)+' من 10 إجابات صحيحة</div></div>';
+          }).join("");
+          if(attempts.length)resultGroups.push({topic:meta.titleDe||meta.id,title:t.titleDe||t.id,attempts});
+          return '<div class="flex items-center justify-between gap-2 py-2 text-right border-t border-slate-200 dark:border-slate-700"><button onclick="LESETEXTE.openText(\''+esc(meta.id)+'\',\''+esc(t.id)+'\')" class="min-w-0 flex-1 text-right de-text text-sm">'+esc(t.titleDe||t.id)+'</button><span class="text-xs shrink-0 '+(complete?'text-emerald-600':'text-slate-400')+'">'+(complete?'مكتمل ✓':'لم يكتمل')+'</span></div>';
         }).join("");
-        topicCards.push('<details class="rounded-xl border border-slate-200 dark:border-slate-700 p-3"><summary class="cursor-pointer flex justify-between gap-2 font-bold"><span>'+esc(meta.titleDe||meta.id)+' <small class="ar-text text-slate-500">'+esc(meta.titleAr||'')+'</small></span><span class="text-xs">'+done+'/'+texts.length+'</span></summary><div class="mt-2">'+rows+'</div></details>');
+        topicCards.push('<details class="rounded-xl border border-slate-200 dark:border-slate-700 p-3"><summary class="cursor-pointer flex justify-between gap-2 font-bold"><span>'+esc(meta.titleDe||meta.id)+' <small class="ar-text text-slate-500">'+esc(meta.titleAr||"")+'</small></span><span class="text-xs">'+done+'/'+texts.length+'</span></summary><div class="mt-2">'+textCards+'</div></details>');
       }
-      host.innerHTML='<div class="flex justify-between items-center gap-3"><h2 class="font-extrabold">Lesetexte • إكمال النصوص</h2><span class="text-xs text-slate-500">'+s.completed.length+' نص مكتمل</span></div><div class="grid gap-2 mt-3">'+(topicCards.join("")||'<p class="text-sm text-slate-500">لا توجد موضوعات مضافة بعد.</p>')+'</div>';
+      host.innerHTML='<div class="flex justify-between items-center gap-3"><h2 class="font-extrabold">Lesetexte • إكمال النصوص</h2><span class="text-xs text-slate-500">'+validCompleted+' نص مكتمل</span></div><div class="grid gap-2 mt-3">'+(topicCards.join("")||'<p class="text-sm text-slate-500">لا توجد موضوعات مضافة بعد.</p>')+'</div>';
       const savedTextHtml=s.bookmarks.length?s.bookmarks.map(b=>'<button onclick="LESETEXTE.openText(\''+esc(b.topicId)+'\',\''+esc(b.textId)+'\')" class="text-right p-3 rounded-xl border border-slate-200 dark:border-slate-700"><b class="de-text text-sm">'+esc(b.title||b.textId)+'</b></button>').join(""):'<p class="text-xs text-slate-500">لا توجد نصوص محفوظة.</p>';
       const savedSentenceHtml=s.sentenceBookmarks.length?s.sentenceBookmarks.map(b=>'<div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900 text-sm"><p class="de-text" dir="ltr">'+esc(b.sentence||"")+'</p><small class="text-slate-500">'+esc(b.textId||"")+'</small></div>').join(""):'<p class="text-xs text-slate-500">لا توجد جمل محفوظة.</p>';
       host.insertAdjacentHTML("beforeend",'<div class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-700"><h3 class="font-bold mb-2">النصوص المحفوظة</h3><div class="grid sm:grid-cols-2 gap-2">'+savedTextHtml+'</div><h3 class="font-bold mt-4 mb-2">الجمل المحفوظة</h3><div class="grid gap-2">'+savedSentenceHtml+'</div></div>');
-      resultsHost.innerHTML='<h2 class="font-extrabold">Lesetexte Testergebnisse • نتائج الاختبارات</h2><div class="mt-3 space-y-2">'+(resultRows.length?resultRows.map(a=>'<div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-900/60 text-sm"><div><b class="de-text">'+esc(a.title)+'</b><div class="text-xs text-slate-500">'+esc(a.topic)+' • محاولة '+a.number+'</div></div><b class="shrink-0">'+(Number(a.percent)||0)+'%</b></div>').join(""):'<p class="text-sm text-slate-500">لم يتم إجراء اختبارات Lesetexte بعد.</p>')+'</div>';
+      const groupedHtml=resultGroups.map(group=>'<details class="rounded-xl border border-slate-200 dark:border-slate-700 p-3"><summary class="cursor-pointer font-bold"><span>'+esc(group.topic)+'</span><span class="block mt-1 text-sm font-medium de-text">'+esc(group.title)+'</span><span class="block text-xs text-slate-500 mt-1">'+group.attempts.length+' محاولة</span></summary><div class="mt-3 grid gap-2">'+group.attempts.join("")+'</div></details>').join("");
+      resultsHost.innerHTML='<h2 class="font-extrabold">Lesetexte Testergebnisse • نتائج الاختبارات</h2><p class="text-xs text-slate-500 mt-1">النتائج مرتبة حسب الموضوع ثم النص، وكل محاولة ظاهرة بشكل مستقل.</p><div class="mt-3 grid gap-2">'+(groupedHtml||'<p class="text-sm text-slate-500">لم يتم إجراء اختبارات Lesetexte بعد.</p>')+'</div>';
     }catch(e){host.textContent="تعذر تحميل تقدم Lesetexte.";resultsHost.textContent="تعذر تحميل نتائج Lesetexte.";}
   }
   async function loadAdminTopics(){

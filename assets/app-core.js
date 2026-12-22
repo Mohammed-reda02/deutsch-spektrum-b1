@@ -699,7 +699,7 @@
           },
         };
       })();
-      window.SPEKTRUM_GH_SYNC = { saveFiles: async (files) => { GH_SYNC.queueFiles(files); return await GH_SYNC.pushChanges(); }, deleteFiles: async (paths) => { GH_SYNC.queueDeletes(paths); return await GH_SYNC.pushChanges(); } };
+      window.SPEKTRUM_GH_SYNC = { saveFiles: async (files) => { GH_SYNC.queueFiles(files); const ok = await GH_SYNC.pushChanges(); if (ok !== true) throw new Error("لم يتم تأكيد حفظ الملفات على GitHub."); return true; }, deleteFiles: async (paths) => { GH_SYNC.queueDeletes(paths); const ok = await GH_SYNC.pushChanges(); if (ok !== true) throw new Error("لم يتم تأكيد حذف الملفات من GitHub."); return true; } };
       // ==================== MEIN FORTSCHRITT & LESEZEICHEN ====================
       window._BM_REGISTRY = {};
       let progressBookmarkFilter = "ALL";

@@ -147,6 +147,9 @@
         }).join("");
         return '<section data-admin-block="'+i+'" class="rounded-xl border border-slate-200 dark:border-slate-700 p-3 space-y-2"><h4 class="font-bold text-sm">قسم مفردات '+(i+1)+'</h4>'+adminField("عنوان القسم",b.title,'data-admin-field="title"')+'<div class="grid gap-2">'+words+'</div></section>';
       }
+      if(["sentence_analysis","adjective_analysis","grammar","redemittel","reading","speaking"].includes(b.type)){
+        return '<section data-admin-block="'+i+'" class="rounded-xl border border-slate-200 dark:border-slate-700 p-3 space-y-2"><h4 class="font-bold text-sm">قسم '+esc(b.title||b.nameDe||b.type)+' — JSON</h4><p class="text-xs text-slate-500">حرّر بيانات هذا القسم مع الحفاظ على أسماء الحقول.</p><textarea data-admin-block-json="'+i+'" rows="10" dir="ltr" class="w-full p-3 rounded-lg border bg-slate-50 dark:bg-slate-900 font-mono text-xs">'+esc(JSON.stringify(b,null,2))+'</textarea></section>';
+      }
       const deKey=Object.prototype.hasOwnProperty.call(b,"de")?"de":Object.prototype.hasOwnProperty.call(b,"textDe")?"textDe":"sentenceDe";
       const arKey=Object.prototype.hasOwnProperty.call(b,"ar")?"ar":Object.prototype.hasOwnProperty.call(b,"textAr")?"textAr":"translation";
       return '<section data-admin-block="'+i+'" class="rounded-xl border border-slate-200 dark:border-slate-700 p-3 space-y-2"><h4 class="font-bold text-sm">جزء النص '+(i+1)+'</h4>'+adminField("النص الألماني",b[deKey],'data-admin-field="'+deKey+'"')+adminField("الترجمة العربية",b[arKey],'data-admin-field="'+arKey+'"')+adminField("الشرح / الملاحظة",b.comment,'data-admin-field="comment"')+'</section>';
@@ -161,6 +164,7 @@
   function collectAdminForm(base){
     const updated=JSON.parse(JSON.stringify(base)),root=$("leseAdminVisual");
     root.querySelectorAll("[data-admin-root-field]").forEach(el=>updated[el.dataset.adminRootField]=el.value);
+    root.querySelectorAll("[data-admin-block-json]").forEach(el=>{const index=Number(el.dataset.adminBlockJson);updated.blocks[index]=JSON.parse(el.value);});
     root.querySelectorAll("[data-admin-field]:not([data-admin-word])").forEach(el=>{
       const b=updated.blocks[Number(el.closest("[data-admin-block]")?.dataset.adminBlock)];if(b)b[el.dataset.adminField]=el.value;
     });
@@ -175,8 +179,11 @@
   function adminAddBlock(type){
     const id=$("leseAdminText")?.value,base=topicData?.texts.find(t=>t.id===id);if(!base)return;
     try{const updated=collectAdminForm(base);updated.blocks=updated.blocks||[];
-      if(type==="vocabulary")updated.blocks.push({id:"vocabulary-"+Date.now(),type:"vocabulary",title:"Wortschatz • المفردات",words:[]});
-      else updated.blocks.push({id:(type||"paragraph")+"-"+Date.now(),type:type||"paragraph",de:"",ar:"",comment:""});
+      const idSuffix=Date.now();
+      if(type==="vocabulary")updated.blocks.push({id:"vocabulary-"+idSuffix,type:"vocabulary",title:"Wortschatz • المفردات",words:[]});
+      else if(type==="grammar")updated.blocks.push({id:"grammar-"+idSuffix,type:"grammar",nameDe:"",explanationAr:"",structure:"",wordOrderAr:"",textExample:"",newExampleDe:"",newExampleAr:"",commonMistake:""});
+      else if(type==="redemittel")updated.blocks.push({id:"redemittel-"+idSuffix,type:"redemittel",title:"Redemittel • التعبيرات",items:[]});
+      else updated.blocks.push({id:(type||"paragraph")+"-"+idSuffix,type:type||"paragraph",de:"",ar:"",comment:""});
       topicData.texts[topicData.texts.findIndex(t=>t.id===id)]=updated;adminOriginalJson=JSON.stringify(updated,null,2);$("leseAdminEditor").value=adminOriginalJson;renderAdminForm(updated);
     }catch(e){$("leseAdminStatus").textContent="تعذر إضافة الجزء: "+e.message;}
   }

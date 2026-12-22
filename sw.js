@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v10";
+const CACHE_NAME = "spektrum-pwa-shell-v11";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -7,7 +7,7 @@ const APP_SHELL = [
   "./icon-B1+.png",
   "assets/site-config.js",
   "/icon-B1%2B.png?v=1",
-  "assets/tailwind.generated.css?v=20261216-r1",
+  "assets/tailwind.generated.css?v=20261222-v8-lesetexte-r1",
   "assets/page-shell.css?v=20261221-system-bars-r1",
   "assets/spektrum-redesign.css?v=20261222-nav-motion-r1",
   "assets/b1-theme.css?v=v6-theme-palette-r10",
@@ -16,9 +16,11 @@ const APP_SHELL = [
   "assets/reveal-on-scroll.css?v=20261218-reveal-scroll-r1",
   "assets/dictionary-data.js?v=20261216-v6-dictionary-merge-r4",
   "assets/dictionary-manager.js?v=20261216-import-v1",
-  "assets/app-core.js?v=20261221-main-branch-r1",
+  "assets/app-core.js?v=20261222-v8-lesetexte-r1",
+  "assets/lesetexte.js?v=20261222-v8-lesetexte-r1",
+  "data/lesetexte/index.json",
   "assets/visit-counter.js?v=20261221-pwa-offline-r1",
-  "assets/firebase-init.js?v=20261221-theme-font-r1",
+  "assets/firebase-init.js?v=20261222-v8-lesetexte-r1",
   "assets/spektrum-redesign.js?v=20261222-nav-active-section-r1",
   "assets/student-navigation.js?v=20261221-desktop-nav-r3",
   "assets/b1-motion-fixes.js?v=20261210-b1-motion-r1",

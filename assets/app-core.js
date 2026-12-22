@@ -1173,6 +1173,9 @@
             }
           </section>
 
+          <section id="lesetexte-progress-card" class="book-page rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-700 space-y-3"><p class="text-sm text-slate-500">جاري تحميل تقدم Lesetexte...</p></section>
+          <section id="lesetexte-results-card" class="book-page rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-700 space-y-3"><p class="text-sm text-slate-500">جاري تحميل نتائج Lesetexte...</p></section>
+
           <!-- Bookmarks (Lesezeichen) -->
           <section class="book-page rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-700 space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 dark:border-slate-700 pb-3">
@@ -1242,6 +1245,7 @@
           </div>
         </div>
       `;
+        if (window.LESETEXTE?.renderProgressSummary) window.LESETEXTE.renderProgressSummary();
       }
       function saveBookData() {
         try {

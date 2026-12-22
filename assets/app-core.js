@@ -103,10 +103,13 @@
       let userQuizAnswers = {};
       let quizFilterWrongOnly = false;
 
+      const deployHost = String(window.location.hostname || "").toLowerCase();
+      const previewBranchMatch = deployHost.match(/-git-([a-z0-9-]+)-reda-ae55\\.vercel\\.app$/);
+      const resolvedGitBranch = window.SPEKTRUM_DEPLOY_CONFIG?.BRANCH || previewBranchMatch?.[1] || ((deployHost === "localhost" || deployHost === "127.0.0.1") ? "v7" : "main");
       const GH_CONFIG = {
         OWNER: "Mohammed-reda02",
         REPO: "deutsch-spektrum-b1",
-        BRANCH: "v7",
+        BRANCH: resolvedGitBranch,
       };
 
       const GH_META = {

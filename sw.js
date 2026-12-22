@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v10";
+const CACHE_NAME = "spektrum-pwa-shell-v11";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",

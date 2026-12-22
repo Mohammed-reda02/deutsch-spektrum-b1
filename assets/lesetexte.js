@@ -37,16 +37,8 @@
     const cleanup=()=>{document.body.classList.remove("lesetexte-printing");root.remove();style.remove();window.removeEventListener("afterprint",cleanup);};
     window.addEventListener("afterprint",cleanup);window.print();setTimeout(cleanup,1800);
   }
-  function printCurrent(){
-    if(!currentText)return;
-    const root=$("contentViewport").cloneNode(true);root.querySelectorAll("button").forEach(b=>b.remove());root.querySelectorAll("[data-lese-trans]").forEach(e=>e.classList.remove("hidden"));printHtml(root.innerHTML);
-  }
-  async function printTopic(id){
-    const meta=(await getIndex()).topics.find(t=>t.id===id);if(!meta)return;
-    const d=await getTopic(meta);
-    const html=d.texts.map(t=>'<section class="lese-print-block"><h2 class="de-text text-xl font-extrabold mb-3">'+esc(t.titleDe||t.id)+'</h2>'+((t.blocks||[]).map(renderBlock).join(""))+'</section>').join("");
-    printHtml(html);
-  }
+  function printCurrent(){if(!currentText)return;const root=$("contentViewport").cloneNode(true);root.querySelectorAll("button").forEach(b=>b.remove());root.querySelectorAll("[data-lese-trans]").forEach(e=>e.classList.remove("hidden"));printHtml(root.innerHTML);}
+  async function printTopic(id){const meta=(await getIndex()).topics.find(t=>t.id===id);if(!meta)return;const d=await getTopic(meta);const html=d.texts.map(t=>'<section class="lese-print-block"><h2 class="de-text text-xl font-extrabold mb-3">'+esc(t.titleDe||t.id)+'</h2>'+((t.blocks||[]).map(renderBlock).join(""))+'</section>').join("");printHtml(html);}
   async function renderProgressSummary(){
     const host=$("lesetexte-progress-card"),resultsHost=$("lesetexte-results-card");
     if(!host||!resultsHost)return;

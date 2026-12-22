@@ -6151,3 +6151,79 @@ html.dark .exam-attempts-chart polyline { stroke:var(--sp-dark-secondary,#3ba7f2
 #sidebarNav.sp-nav-rail .redesign-nav-btn,#sidebarNav.sp-nav-mobile-compact .redesign-nav-btn { justify-content:center; gap:0; }
 #sidebarNav.sp-nav-rail .redesign-nav-btn > i,#sidebarNav.sp-nav-mobile-compact .redesign-nav-btn > i { transform:translateX(0); }
 @media (prefers-reduced-motion:reduce) { #sidebarNav,.redesign-nav-btn,.redesign-nav-btn > i,.redesign-nav-btn > span,.sp-nav-tool-label,.sp-nav-state-toggle > span { transition-duration:.01ms !important; animation-duration:.01ms !important; } }
+
+
+/* V7: accessible labels for icon-only navigation and separated bottom actions. */
+#sidebarNav .redesign-nav-btn[data-tooltip],
+#sidebarNav .sp-nav-print-button[data-tooltip] { position:relative; }
+#sidebarNav .redesign-nav-btn[data-tooltip]::after,
+#sidebarNav .sp-nav-print-button[data-tooltip]::after {
+  content:attr(data-tooltip);
+  position:absolute;
+  left:calc(100% + 10px);
+  top:50%;
+  transform:translate(-4px,-50%);
+  z-index:10000;
+  width:max-content;
+  max-width:min(220px,calc(100vw - 90px));
+  padding:7px 10px;
+  border:1px solid var(--sp-border,var(--border-color));
+  border-radius:9px;
+  background:var(--sp-card,var(--sp-surface,#fff));
+  color:var(--sp-text,var(--text-color,#222));
+  box-shadow:0 8px 24px rgba(0,0,0,.16);
+  font-size:12px;
+  font-weight:750;
+  line-height:1.35;
+  white-space:nowrap;
+  pointer-events:none;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .14s ease,transform .14s ease,visibility .14s ease;
+}
+#sidebarNav.sp-nav-rail .redesign-nav-btn[data-tooltip]::after,
+#sidebarNav.sp-nav-rail .sp-nav-print-button[data-tooltip]::after,
+#sidebarNav.sp-nav-mobile-compact .redesign-nav-btn[data-tooltip]::after,
+#sidebarNav.sp-nav-mobile-compact .sp-nav-print-button[data-tooltip]::after {
+  left:calc(100% + 9px);
+}
+#sidebarNav.sp-nav-rail .redesign-nav-btn[data-tooltip]:hover::after,
+#sidebarNav.sp-nav-rail .redesign-nav-btn[data-tooltip]:focus-visible::after,
+#sidebarNav.sp-nav-rail .redesign-nav-btn[data-tooltip][data-tooltip-open]::after,
+#sidebarNav.sp-nav-rail .sp-nav-print-button[data-tooltip]:hover::after,
+#sidebarNav.sp-nav-rail .sp-nav-print-button[data-tooltip]:focus-visible::after,
+#sidebarNav.sp-nav-rail .sp-nav-print-button[data-tooltip][data-tooltip-open]::after,
+#sidebarNav.sp-nav-mobile-compact .redesign-nav-btn[data-tooltip]:hover::after,
+#sidebarNav.sp-nav-mobile-compact .redesign-nav-btn[data-tooltip]:focus-visible::after,
+#sidebarNav.sp-nav-mobile-compact .redesign-nav-btn[data-tooltip][data-tooltip-open]::after,
+#sidebarNav.sp-nav-mobile-compact .sp-nav-print-button[data-tooltip]:hover::after,
+#sidebarNav.sp-nav-mobile-compact .sp-nav-print-button[data-tooltip]:focus-visible::after,
+#sidebarNav.sp-nav-mobile-compact .sp-nav-print-button[data-tooltip][data-tooltip-open]::after {
+  opacity:1;
+  visibility:visible;
+  transform:translate(0,-50%);
+}
+#sidebarNav .sp-nav-print-area {
+  border-top:0;
+  padding-top:0;
+  margin-top:0;
+}
+#sidebarNav .sp-nav-progress-divider { width:calc(100% - 18px); }
+#sidebarNav.sp-nav-rail .sp-nav-progress-divider,
+#sidebarNav.sp-nav-mobile-compact .sp-nav-progress-divider { width:28px; }
+#sidebarNav.sp-nav-rail .sp-nav-print-button[data-tooltip]::after,
+#sidebarNav.sp-nav-mobile-compact .sp-nav-print-button[data-tooltip]::after { left:calc(100% + 9px); }
+#sidebarNav .sp-nav-print-button { min-height:40px; }
+#sidebarNav .sp-nav-print-button > span { margin-inline-start:8px; }
+#sidebarNav.sp-nav-rail .sp-nav-print-button > span,
+#sidebarNav.sp-nav-mobile-compact .sp-nav-print-button > span { margin:0; }
+.dark #sidebarNav .redesign-nav-btn[data-tooltip]::after,
+.dark #sidebarNav .sp-nav-print-button[data-tooltip]::after {
+  background:var(--sp-dark-surface,var(--sp-surface,#302027));
+  color:var(--sp-dark-text,var(--sp-text,#fff));
+  border-color:var(--sp-dark-border,var(--sp-border));
+}
+@media (prefers-reduced-motion:reduce) {
+  #sidebarNav .redesign-nav-btn[data-tooltip]::after,
+  #sidebarNav .sp-nav-print-button[data-tooltip]::after { transition:none; }
+}

@@ -2470,6 +2470,41 @@ function normalizeMixedDirectionSubtree(root) {
         renderAppendixView();
       }
 
+      // ==================== REDEMlTTEL THEMENKATALOG (INDEX ONLY) ====================
+      function renderRedemittelThemenkatalogIndex() {
+        const topics = [{"title":"01. Person und Identität","ar":"الشخص والهوية","items":["Fragen und Antworten zur Person","Länder und Sprachen (Auswahl)","Zahlen"]},{"title":"02. Familie und Beziehungen","ar":"الأسرة والعلاقات","items":["Angaben zur Person/Familie","Einladung und Reaktion","Gute Wünsche","Hochzeit und Familie"]},{"title":"03. Beruf und Arbeitsleben","ar":"المهنة والحياة العملية","items":["Berufe und Tätigkeiten","Gegenstände (Auswahl)","Telefonieren","Einkaufen im Geschäft","Tätigkeiten im Büro/im Beruf (Auswahl)","Termine","Wichtig im Job","Tätigkeiten im Beruf","Tätigkeiten im Büro","Tipps fürs Büro","Tätigkeiten in verschiedenen Berufen","Firmen und Firmenpräsentation","Alltag/Im Büro/An der Uni","Berufe mit Zukunft","Telefonieren und Termine vereinbaren","Berufliche Tätigkeiten","Berufliche Korrespondenz","Diskussion/Meinungsäußerung","Bewerbung um ein Praktikum"]},{"title":"04. Bildung und Lernen","ar":"التعليم والتعلّم","items":["Über die eigene Ausbildung berichten","Universitäten und Hochschulen","Tätigkeiten an der Universität","Schule und Studium","Lernen","Wie wir lernen","Lernprozess","Volkshochschulen"]},{"title":"05. Essen und Ernährung","ar":"الطعام والتغذية","items":["Im Café","Einige Getränke und Speisen","Über Essgewohnheiten berichten","Lebensmittel (Auswahl)","In der Küche","Im Restaurant","Über ein Restaurant berichten","Spezialitäten","Essgewohnheiten und Lebensmittel","Köche und kochen","Einkaufen","Nahrungsmittel, Lieblingsgerichte, Kochen","Ernährung und Essgewohnheiten","Vorschläge und Reaktionen","Restaurants"]},{"title":"06. Gesundheit und Körper","ar":"الصحة والجسم","items":["Der Körper","Gesundheit/Krankheit","Glück und Zufriedenheit","Sport","Gesundheitssystem","Fit und gesund","Positives Denken und Gefühle","Gesund und fit im Alltag","Der Körper und gesundheitliche Probleme","Ratschläge/Tipps geben","Power-Nap","Hausmittel","Vor- und Nachteile nennen"]},{"title":"07. Wohnen und Haushalt","ar":"السكن والمنزل","items":["Allgemeine Informationen über das Wohnen","Beschreibung von Wohnung und Lage","Zimmer und Möbel (Auswahl)","Tätigkeiten im Haushalt, Hausordnung","Wegbeschreibung","Tätigkeiten zu Hause/im Haushalt","Angaben zu einer Wohnung","Tätigkeiten in einer Wohnung/einem Haus"]},{"title":"08. Reisen und Verkehr","ar":"السفر والمواصلات","items":["Verkehrsmittel","Monate","Jahreszeiten und Wetter","Verkehr","Urlaub","Wichtige Dinge für die Reise (Auswahl)","Vor dem Urlaub","Ausflugsziele","Informationen erfragen","Über Ausflugsziele sprechen","Sprachen","Urlaub und Reisen","Verkehr und Verkehrsmittel","Städtereisen","Reisen","Entdecker und Abenteurer","Probleme im Urlaub und im Verkehr","Umwelt und Verkehr"]},{"title":"09. Freizeit, Sport und Kultur","ar":"الترفيه والرياضة والثقافة","items":["Hobbys","Freizeitaktivitäten"]},{"title":"10. Städte, Orte und Gesellschaft","ar":"المدن والأماكن والمجتمع","items":["In der Stadt","Im Hotel","Informationen über eine Stadt","Informationen über Berliner Sehenswürdigkeiten","Über eine Veranstaltung berichten","Deutsche Politik","Historische Städte","Weihnachtsfest und Weihnachtsmarkt","Musikfestivals","Volksfeste","Kulturveranstaltungen","Kulturelle Gepflogenheiten","Historische Fakten und Sehenswürdigkeiten","Politik und Politiker","Frauenwahlrecht"]},{"title":"11. Medien und Kommunikation","ar":"الإعلام والتواصل","items":["E-Mails (Anfang und Ende)","Anrede und Gruß in E-Mails","Smalltalk","Aus den Nachrichten","Mediennutzung","Fernsehen","Multitasking","Aktuelles","Krimis","Lesen und Bücher","Filme und Filmauswahl","Audiovisuelle Medien","Nachrichten","Vorschläge und Reaktionen"]},{"title":"12. Technik, Produkte und Konsum","ar":"التكنولوجيا والمنتجات والاستهلاك","items":["Erfindungen","Technik und Geräte","Besitz/Eigentum","Labels und Werbung","Produkte und ihre Eigenschaften","Im Lotto gewinnen","Erfinder und Erfindungen","Kreativität","Geld für die Forschung"]},{"title":"13. Natur, Umwelt und Wetter","ar":"الطبيعة والبيئة والطقس","items":["Tiere","Landschaft und Natur","Städte vorstellen/präsentieren","Grüne Städte"]},{"title":"14. Alltag, Zeit und Lebensgestaltung","ar":"الحياة اليومية والوقت وتنظيم الحياة","items":["Wichtige Wendungen im Alltag","Reaktionen im Gespräch","Zeitpunkt und Zeitdauer","Tagesablauf, alltägliche Aktivitäten","Tage und Tageszeiten","Tagesablauf, alltägliche Aktivitäten – Über die Vergangenheit berichten","Einkaufen im Internet","Kleidung und Mode (Auswahl)","Eine Grafik beschreiben","Technische Probleme","Über Trends berichten","Fragen an die Touristeninformation","Tagesablauf","Berühmte Kaufhäuser","Einkaufen","Alltag","Freude und Ärger im Alltag","Umfrage-/Studienergebnisse","Veränderungen","Eine Biografie","Informationen zu Städten","Vorschläge für gemeinsame Aktivitäten","Wie wir leben","Herausforderungen im Alltag"]}];
+        const escapeText = (value) => String(value).replace(/[&<>"']/g, (char) => ({
+          "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+        })[char]);
+        return `
+          <section class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm p-4 sm:p-5 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2 class="text-lg sm:text-xl font-extrabold text-slate-800 dark:text-slate-100">Themenkatalog – Redemittel &amp; Wortschatz</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">14 Hauptthemen · 156 Unterthemen</p>
+              </div>
+              <span class="text-xs font-bold rounded-full px-3 py-1 bg-brand-50 dark:bg-slate-700 text-brand-700 dark:text-amber-300">A1+ / A2+ / B1+</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              ${topics.map((topic, index) => `
+                <details class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 overflow-hidden">
+                  <summary class="cursor-pointer list-none flex items-center justify-between gap-3 p-3 hover:bg-slate-100 dark:hover:bg-slate-800">
+                    <span class="min-w-0">
+                      <span class="block text-sm font-extrabold text-slate-800 dark:text-slate-100" dir="ltr">${escapeText(topic.title)}</span>
+                      <span class="block text-xs text-slate-500 dark:text-slate-400 mt-0.5" dir="rtl">${escapeText(topic.ar)}</span>
+                    </span>
+                    <span class="shrink-0 text-xs font-bold text-brand-700 dark:text-amber-300">${topic.items.length}</span>
+                  </summary>
+                  <ol class="px-4 pb-3 pt-1 space-y-1.5 list-decimal list-inside text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+                    ${topic.items.map((item, itemIndex) => `<li class="leading-relaxed" dir="ltr">${escapeText(item)}</li>`).join("")}
+                  </ol>
+                </details>
+              `).join("")}
+            </div>
+          </section>
+        `;
+      }
+
       function renderAppendixView() {
         const viewport = document.getElementById("contentViewport");
         let allItems = [];
@@ -2509,6 +2544,7 @@ function normalizeMixedDirectionSubtree(root) {
             <p class="text-xs sm:text-sm text-amber-100 mt-1">Alle wichtigen Redemittel, Strukturen und Wendungen von Kapitel 1 bis Kapitel 12 übersichtlich zusammengefasst.</p>
           </div>
 
+          ${renderRedemittelThemenkatalogIndex()}
           <div class="no-print flex flex-wrap gap-2">${filterBtns}</div>
 
           <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden">

@@ -51,13 +51,20 @@
         (Array.isArray(data.completedChapters) && data.completedChapters.length) ||
         Object.keys(data.quizResults || {}).length ||
         (Array.isArray(data.bookmarks) && data.bookmarks.length) ||
-        data.lastChapter
+        data.lastChapter ||
+        (data.lesetexteState && (
+          (Array.isArray(data.lesetexteState.completed) && data.lesetexteState.completed.length) ||
+          (Array.isArray(data.lesetexteState.bookmarks) && data.lesetexteState.bookmarks.length) ||
+          (Array.isArray(data.lesetexteState.sentenceBookmarks) && data.lesetexteState.sentenceBookmarks.length) ||
+          Object.values(data.lesetexteState.attempts || {}).some((list) => Array.isArray(list) && list.length)
+        ))
       ));
       const progressStamp = (data) => Math.max(
         Number(data?.updatedAt) || 0,
         Number(data?.completedChaptersUpdatedAt) || 0,
         Number(data?.bookmarksUpdatedAt) || 0,
         Number(data?.lastChapterUpdatedAt) || 0,
+        Number(data?.lesetexteStateUpdatedAt) || 0,
         ...Object.values(data?.quizResults || {}).map((item) => Number(item?.updatedAt) || 0)
       );
       const progressSummary = (data) => {
@@ -66,7 +73,9 @@
         return {
           completed: Array.isArray(data?.completedChapters) ? data.completedChapters.length : 0,
           last: last ? (last.title || last.titleDe || last.id || "درس محفوظ") : "لا يوجد",
-          quizzes: quizCount
+          quizzes: quizCount,
+          lesetexteCompleted: Array.isArray(data?.lesetexteState?.completed) ? data.lesetexteState.completed.length : 0,
+          lesetexteAttempts: Object.values(data?.lesetexteState?.attempts || {}).reduce((sum, list) => sum + (Array.isArray(list) ? list.length : 0), 0)
         };
       };
       const formatSyncDate = (stamp) => stamp
@@ -389,6 +398,35 @@
           "bookmarksUpdatedAt",
           true,
         );
+        const leseA = a.lesetexteState || {};
+        const leseB = b.lesetexteState || {};
+        const leseACompletedAt = time(leseA.completedUpdatedAt);
+        const leseBCompletedAt = time(leseB.completedUpdatedAt);
+        const leseCompleted = leseACompletedAt || leseBCompletedAt
+          ? (leseBCompletedAt > leseACompletedAt ? arr(leseB.completed) : arr(leseA.completed))
+          : [...new Set([...arr(leseA.completed), ...arr(leseB.completed)])];
+        const mergeLeseList = (left, right, keyOf) => {
+          const map = new Map();
+          [...arr(left), ...arr(right)].forEach((item) => { if (item) map.set(keyOf(item), item); });
+          return [...map.values()];
+        };
+        const leseBookmarks = mergeLeseList(leseA.bookmarks, leseB.bookmarks, (x) => x.key || (x.topicId + ":" + x.textId));
+        const leseSentenceBookmarks = mergeLeseList(leseA.sentenceBookmarks, leseB.sentenceBookmarks, (x) => x.topicId + ":" + x.textId + ":" + x.blockId);
+        const leseAttempts = {};
+        for (const source of [leseA.attempts || {}, leseB.attempts || {}]) {
+          for (const [key, attempts] of Object.entries(source)) {
+            leseAttempts[key] = mergeLeseList(leseAttempts[key], attempts, (x) => String(x.createdAt || "") + ":" + String(x.correct) + ":" + String(x.total));
+            leseAttempts[key].sort((x, y) => time(x.createdAt) - time(y.createdAt));
+          }
+        }
+        const lesetexteState = {
+          completed: leseCompleted,
+          completedUpdatedAt: Math.max(leseACompletedAt, leseBCompletedAt),
+          bookmarks: leseBookmarks,
+          sentenceBookmarks: leseSentenceBookmarks,
+          attempts: leseAttempts,
+        };
+        const lesetexteStateUpdatedAt = Math.max(time(a.lesetexteStateUpdatedAt), time(b.lesetexteStateUpdatedAt));
 
         const resetAt = Math.max(
           time(a.quizResultsResetAt),
@@ -449,6 +487,8 @@
           quizResultsResetAt: resetAt,
           bookmarks: bookmarks.values,
           bookmarksUpdatedAt: bookmarks.updatedAt,
+          lesetexteState,
+          lesetexteStateUpdatedAt,
         };
       }
 

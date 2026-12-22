@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v11";
+const CACHE_NAME = "spektrum-pwa-shell-v12";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -21,7 +21,7 @@ const APP_SHELL = [
   "data/lesetexte/index.json",
   "assets/visit-counter.js?v=20261221-pwa-offline-r1",
   "assets/firebase-init.js?v=20261222-v8-lesetexte-r1",
-  "assets/spektrum-redesign.js?v=20261222-nav-active-section-r1",
+  "assets/spektrum-redesign.js?v=20261222-lesetexte-nav-r1",
   "assets/student-navigation.js?v=20261221-desktop-nav-r3",
   "assets/b1-motion-fixes.js?v=20261210-b1-motion-r1",
   "assets/reveal-on-scroll.js?v=20261218-reveal-scroll-r1"

@@ -3,7 +3,7 @@
   const INDEX="data/lesetexte/index.json", $=id=>document.getElementById(id);
   const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   let indexData=null,topicData=null,currentText=null,quizSession=null,showAll=false;
-  const state=()=>window.PROGRESS_APP?.load?.().lesetexteState||{completed:[],bookmarks:[],sentenceBookmarks:[],attempts:{}};
+  const state=()=>{const raw=window.PROGRESS_APP?.load?.()?.lesetexteState||{};return{...raw,completed:Array.isArray(raw.completed)?raw.completed:[],bookmarks:Array.isArray(raw.bookmarks)?raw.bookmarks:[],sentenceBookmarks:Array.isArray(raw.sentenceBookmarks)?raw.sentenceBookmarks:[],attempts:raw.attempts&&typeof raw.attempts==="object"&&!Array.isArray(raw.attempts)?raw.attempts:{}};};
   function saveState(next){if(window.PROGRESS_APP?.saveLesetexteState)window.PROGRESS_APP.saveLesetexteState(next);else localStorage.setItem((window.SITE_CONFIG?.ID||"site")+"_LESETEXTE",JSON.stringify(next));}
   async function getIndex(force=false){if(indexData&&!force)return indexData;const r=await fetch(INDEX+(force?"?t="+Date.now():""),{cache:"no-cache"});if(!r.ok)throw Error("تعذر تحميل فهرس Lesetexte.");const d=await r.json();if(d.type!=="lesetexte-index"||!Array.isArray(d.topics))throw Error("صيغة فهرس Lesetexte غير صحيحة.");indexData=d;return d;}
   async function getTopic(meta){if(topicData?.topicId===meta.id)return topicData;const r=await fetch(meta.path||("data/lesetexte/topics/"+meta.id+".json"),{cache:"no-cache"});if(!r.ok)throw Error("تعذر تحميل الموضوع.");const d=await r.json();if(d.topicId!==meta.id||!Array.isArray(d.texts))throw Error("ملف الموضوع غير صالح.");topicData=d;return d;}

@@ -115,7 +115,7 @@
     const toolbar=document.createElement("div");toolbar.className="flex flex-wrap gap-2";
     [["paragraph","+ إضافة فقرة"],["vocabulary","+ إضافة قسم مفردات"]].forEach(([type,label])=>{const button=document.createElement("button");button.type="button";button.className="px-3 py-2 rounded-lg border text-xs";button.textContent=label;button.addEventListener("click",()=>adminAddBlock(type));toolbar.appendChild(button);});
     root.prepend(toolbar);
-    root.querySelectorAll("[data-admin-block]").forEach((section,index)=>{const button=document.createElement("button");button.type="button";button.className="text-xs text-red-600";button.textContent="حذف الجزء";button.addEventListener("click",()=>adminRemoveBlock(index));section.prepend(button);});
+    root.querySelectorAll("[data-admin-block]").forEach((section,index)=>{const button=document.createElement("button");button.type="button";button.className="text-xs text-red-600";button.textContent="حذف الجزء";button.addEventListener("click",()=>adminRemoveBlock(index));section.prepend(button);const block=adminDraft.blocks[index];if(block&&(block.type==="vocabulary"||block.type==="vocab")){const add=document.createElement("button");add.type="button";add.className="px-3 py-2 rounded-lg border text-xs";add.textContent="+ إضافة كلمة";add.addEventListener("click",()=>adminAddWord(index));section.appendChild(add);const seen=new Set();section.querySelectorAll("[data-admin-word]").forEach(field=>{const n=field.dataset.adminWord;if(seen.has(n))return;seen.add(n);const card=field.closest(".grid");if(!card)return;const del=document.createElement("button");del.type="button";del.className="text-xs text-red-600";del.textContent="حذف الكلمة";del.addEventListener("click",()=>adminRemoveWord(index,Number(n)));card.prepend(del);});}});
 
   }
   function collectAdminForm(base){
@@ -144,6 +144,14 @@
     const id=$("leseAdminText")?.value,base=topicData?.texts.find(t=>t.id===id);if(!base||!confirm("هل تريد حذف هذا الجزء؟"))return;
     try{const updated=collectAdminForm(base);updated.blocks.splice(index,1);topicData.texts[topicData.texts.findIndex(t=>t.id===id)]=updated;adminOriginalJson=JSON.stringify(updated,null,2);$("leseAdminEditor").value=adminOriginalJson;renderAdminForm(updated);}
     catch(e){$("leseAdminStatus").textContent="تعذر حذف الجزء: "+e.message;}
+  }
+  function adminAddWord(blockIndex){
+    const id=$("leseAdminText")?.value,base=topicData?.texts.find(t=>t.id===id);if(!base)return;
+    try{const updated=collectAdminForm(base),block=updated.blocks[blockIndex];if(!block)return;const list=block.words||block.items||(block.words=[]);list.push({word:"",meaningDe:"",meaningAr:"",exampleDe:"",exampleAr:""});topicData.texts[topicData.texts.findIndex(t=>t.id===id)]=updated;adminOriginalJson=JSON.stringify(updated,null,2);$("leseAdminEditor").value=adminOriginalJson;renderAdminForm(updated);}catch(e){$("leseAdminStatus").textContent=e.message;}
+  }
+  function adminRemoveWord(blockIndex,wordIndex){
+    const id=$("leseAdminText")?.value,base=topicData?.texts.find(t=>t.id===id);if(!base||!confirm("حذف هذه الكلمة؟"))return;
+    try{const updated=collectAdminForm(base),block=updated.blocks[blockIndex],list=block?.words||block?.items;if(!list)return;list.splice(wordIndex,1);topicData.texts[topicData.texts.findIndex(t=>t.id===id)]=updated;adminOriginalJson=JSON.stringify(updated,null,2);$("leseAdminEditor").value=adminOriginalJson;renderAdminForm(updated);}catch(e){$("leseAdminStatus").textContent=e.message;}
   }
   function loadAdminTextEditor(){
     const id=$("leseAdminText")?.value,text=topicData?.texts.find(t=>t.id===id);
@@ -307,6 +315,6 @@
       box.textContent="تم حفظ الملفات على GitHub بنجاح.";
     }catch(e){box.textContent="فشل الحفظ: "+e.message;}
   }
-  window.LESETEXTE={render,openTopic,openText,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock};window.renderLesetexteView=render;
+  window.LESETEXTE={render,openTopic,openText,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
   function onReady(){installAdmin();setTimeout(()=>{const btn=$("modeLesetexteBtn");if(btn?.classList.contains("bg-white")){setSidebarControl(true);render();}},0);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",onReady);else onReady();
 })();

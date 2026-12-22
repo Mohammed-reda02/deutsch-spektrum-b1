@@ -709,6 +709,7 @@
             quizResults: {},
             bookmarks: [],
             lesetexteState: { completed: [], bookmarks: [], sentenceBookmarks: [], attempts: {} },
+            lesetexteStateUpdatedAt: 0,
             completedChaptersUpdatedAt: 0,
             bookmarksUpdatedAt: 0,
             quizResultsResetAt: 0,
@@ -734,6 +735,7 @@
                 ? parsed.bookmarks
                 : [],
               lesetexteState: parsed.lesetexteState && typeof parsed.lesetexteState === "object" ? parsed.lesetexteState : { completed: [], bookmarks: [], sentenceBookmarks: [], attempts: {} },
+              lesetexteStateUpdatedAt: Number(parsed.lesetexteStateUpdatedAt) || 0,
               completedChaptersUpdatedAt: Number(parsed.completedChaptersUpdatedAt) || 0,
               bookmarksUpdatedAt: Number(parsed.bookmarksUpdatedAt) || 0,
               quizResultsResetAt: Number(parsed.quizResultsResetAt) || 0,
@@ -921,7 +923,7 @@
 
         return {
           load,
-          saveLesetexteState: (lesetexteState) => { const data = load(); data.lesetexteState = lesetexteState; save(data); },
+          saveLesetexteState: (lesetexteState) => { const data = load(); data.lesetexteState = lesetexteState; data.lesetexteStateUpdatedAt = Date.now(); save(data); },
           isChapterCompleted,
           toggleChapterCompleted,
           setLastChapter,

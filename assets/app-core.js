@@ -1461,8 +1461,8 @@
 
           <!-- LocalStorage Notice -->
           <div class="p-4 rounded-2xl bg-blue-50 dark:bg-slate-800/80 border border-blue-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300 space-y-1">
-            <div><i class="fa-solid fa-circle-info text-brand-600 mr-1"></i><strong>Hinweis:</strong> Dein Fortschritt wird lokal in diesem Browser (LocalStorage) ohne Konto gespeichert. Auf einem anderen Gerät ist er nicht automatisch verfügbar.</div>
-            <div class="ar-text"><strong>ملاحظة:</strong> يتم حفظ تقدّمك ودرجاتك ومحفوظاتك محلياً في هذا المتصفح فقط بدون الحاجة لتسجيل دخول، ولن يظهر تلقائياً عند فتح الموقع من جهاز آخر.</div>
+            <div><i class="fa-solid fa-circle-info text-brand-600 mr-1"></i><strong>Hinweis:</strong> Ohne Anmeldung wird dein Fortschritt lokal in diesem Browser gespeichert. Wenn du angemeldet bist, wird er mit deinem Konto synchronisiert und kann auf anderen Geräten verfügbar sein.</div>
+            <div class="ar-text"><strong>ملاحظة:</strong> بدون تسجيل دخول، يتم حفظ تقدّمك محليًا في هذا المتصفح. عند تسجيل الدخول، تتم مزامنته مع حسابك ويمكنك متابعة تقدمك على أجهزتك الأخرى.</div>
           </div>
         </div>
       `;

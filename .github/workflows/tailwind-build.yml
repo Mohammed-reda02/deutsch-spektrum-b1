@@ -2,7 +2,7 @@ name: Build production Tailwind CSS
 
 on:
   push:
-    branches: [mobile-performance]
+    branches: [mobile-performance, v7]
     paths:
       - "index.html"
       - "assets/**/*.js"
@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: mobile-performance
+          ref: ${{ github.ref_name }}
           token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/setup-node@v4
         with:

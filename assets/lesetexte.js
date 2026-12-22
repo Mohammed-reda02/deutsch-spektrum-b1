@@ -188,7 +188,49 @@
       box.dataset.valid="1";return d;
     }catch(e){box.textContent="خطأ: "+e.message;box.dataset.valid="0";return null;}
   }
-  async function saveImport(){const incoming=validateImport();if(!incoming)return;const box=$("lesetexteStatus");try{const r=await fetch(INDEX,{cache:"no-cache"}),idx=r.ok?await r.json():{schemaVersion:1,type:"lesetexte-index",topics:[]},files=new Map();for(const t of incoming.topics){const meta=idx.topics.find(x=>x.id===t.id),path=meta?.path||"data/lesetexte/topics/"+t.id+".json",old=await fetch(path,{cache:"no-cache"}),data=old.ok?await old.json():{schemaVersion:1,topicId:t.id,titleDe:t.titleDe||t.id,titleAr:t.titleAr||"",texts:[]},known=new Set(data.texts.map(x=>x.id));for(const x of t.texts){if(known.has(x.id))throw Error("النص موجود بالفعل: "+x.id);data.texts.push(x);}data.titleDe=t.titleDe||data.titleDe;data.titleAr=t.titleAr||data.titleAr;files.set(path,JSON.stringify(data,null,2));if(meta){meta.titleDe=data.titleDe;meta.titleAr=data.titleAr;meta.textCount=data.texts.length;meta.path=path;}else idx.topics.push({id:t.id,titleDe:data.titleDe,titleAr:data.titleAr,textCount:data.texts.length,path});}files.set(INDEX,JSON.stringify(idx,null,2));if(!window.SPEKTRUM_GH_SYNC?.saveFiles)throw Error("آلية الحفظ على GitHub غير جاهزة.");await window.SPEKTRUM_GH_SYNC.saveFiles(Array.from(files,([path,content])=>({path,content})));indexData=null;topicData=null;box.textContent="تم إرسال الملفات للحفظ على GitHub. راجع رسالة نجاح الحفظ.";}catch(e){box.textContent="فشل الحفظ: "+e.message;}}
+  async function saveImport(){
+    const incoming=validateImport();if(!incoming)return;
+    const box=$("lesetexteStatus");
+    try{
+      const response=await fetch(INDEX,{cache:"no-cache"});
+      if(!response.ok)throw Error("تعذر تحميل الفهرس الحالي؛ لم يتم إجراء أي تعديل.");
+      const idx=await response.json();
+      if(idx.type!=="lesetexte-index"||!Array.isArray(idx.topics))throw Error("الفهرس الحالي غير صالح؛ أوقفنا الاستيراد لحماية البيانات.");
+      const files=new Map();
+      for(const t of incoming.topics){
+        const meta=idx.topics.find(x=>x.id===t.id);
+        const path=meta?.path||"data/lesetexte/topics/"+t.id+".json";
+        const old=await fetch(path,{cache:"no-cache"});
+        let data;
+        if(old.ok){
+          data=await old.json();
+          if(data.topicId!==t.id||!Array.isArray(data.texts))throw Error("ملف الموضوع غير صالح: "+t.id);
+        }else if(old.status===404&&!meta){
+          data={schemaVersion:1,topicId:t.id,titleDe:t.titleDe||t.id,titleAr:t.titleAr||"",texts:[]};
+        }else{
+          throw Error("تعذر تحميل ملف الموضوع "+t.id+"؛ لم يتم استبدال أي بيانات.");
+        }
+        const known=new Set(data.texts.map(x=>x.id));
+        for(const x of t.texts){
+          if(known.has(x.id))throw Error("النص موجود بالفعل: "+x.id);
+          data.texts.push(x);
+        }
+        data.titleDe=t.titleDe||data.titleDe;
+        data.titleAr=t.titleAr||data.titleAr;
+        files.set(path,JSON.stringify(data,null,2));
+        if(meta){
+          meta.titleDe=data.titleDe;meta.titleAr=data.titleAr;meta.textCount=data.texts.length;meta.path=path;
+        }else{
+          idx.topics.push({id:t.id,titleDe:data.titleDe,titleAr:data.titleAr,textCount:data.texts.length,path});
+        }
+      }
+      files.set(INDEX,JSON.stringify(idx,null,2));
+      if(!window.SPEKTRUM_GH_SYNC?.saveFiles)throw Error("آلية الحفظ على GitHub غير جاهزة.");
+      await window.SPEKTRUM_GH_SYNC.saveFiles(Array.from(files,([path,content])=>({path,content})));
+      indexData=null;topicData=null;
+      box.textContent="تم حفظ الملفات على GitHub بنجاح.";
+    }catch(e){box.textContent="فشل الحفظ: "+e.message;}
+  }
   window.LESETEXTE={render,openTopic,openText,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary};window.renderLesetexteView=render;
   function onReady(){installAdmin();setTimeout(()=>{const btn=$("modeLesetexteBtn");if(btn?.classList.contains("bg-white")){setSidebarControl(true);render();}},0);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",onReady);else onReady();
 })();

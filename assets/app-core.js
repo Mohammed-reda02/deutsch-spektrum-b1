@@ -644,7 +644,7 @@
           if (!parentSha) throw new Error("تعذر تحديد آخر نسخة من الفرع الحالي.");
           const parent = await request(`${baseUrl}/git/commits/${parentSha}`, {});
           const baseTree = parent.tree?.sha;
-          if (!baseTree) throw new Error("تعذر قراءة شجرة ملفات الفرع v7.");
+          if (!baseTree) throw new Error("تعذر قراءة شجرة ملفات الفرع الحالي.");
           const treeEntries = [
             ...[...uploadMap.values()].map((item) => ({
               path: item.path,

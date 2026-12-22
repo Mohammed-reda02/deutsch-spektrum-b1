@@ -111,7 +111,7 @@
   function collectAdminForm(base){
     const updated=JSON.parse(JSON.stringify(base)),root=$("leseAdminVisual");
     root.querySelectorAll("[data-admin-root-field]").forEach(el=>updated[el.dataset.adminRootField]=el.value);
-    root.querySelectorAll("[data-admin-block][data-admin-field]").forEach(el=>{
+    root.querySelectorAll("[data-admin-field]:not([data-admin-word])").forEach(el=>{
       const b=updated.blocks[Number(el.closest("[data-admin-block]")?.dataset.adminBlock)];if(b)b[el.dataset.adminField]=el.value;
     });
     root.querySelectorAll("[data-admin-word][data-admin-field]").forEach(el=>{

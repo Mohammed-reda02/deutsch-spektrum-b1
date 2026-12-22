@@ -408,6 +408,7 @@
       const GH_SYNC = (function () {
         const TOKEN_KEY = SITE_CONFIG.ID + "_GH_TOKEN";
         let sessionToken = "";
+        let pendingPushResolve = null;
 
         // Remove any legacy persistent token. GitHub credentials must not survive
         // a page reload in browser storage.
@@ -500,12 +501,15 @@
         async function deleteFile(path, token) {
           const url = `https://api.github.com/repos/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/contents/${encodePath(path)}`;
           if (!GH_META.shas[path]) {
-            try {
-              const metaRes = await fetch(`${url}?ref=${GH_CONFIG.BRANCH}`, { headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" } });
-              if (metaRes.ok) { const metaJson = await metaRes.json(); if (metaJson && metaJson.sha) GH_META.shas[path] = metaJson.sha; }
-            } catch (e) {}
+            const metaRes = await fetch(`${url}?ref=${GH_CONFIG.BRANCH}`, { headers: { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" } });
+            if (!metaRes.ok) {
+              const err = await metaRes.json().catch(() => ({}));
+              throw new Error(err.message || `تعذر التحقق من الملف قبل حذفه (HTTP ${metaRes.status}).`);
+            }
+            const metaJson = await metaRes.json();
+            if (metaJson && metaJson.sha) GH_META.shas[path] = metaJson.sha;
           }
-          if (!GH_META.shas[path]) return;
+          if (!GH_META.shas[path]) throw new Error(`تعذر تحديد نسخة الملف المطلوب حذفه: ${path}`);
           const res = await fetch(url, {
             method: "DELETE",
             headers: {
@@ -519,21 +523,27 @@
               branch: GH_CONFIG.BRANCH,
             }),
           });
-          if (res.ok) {
-            delete GH_META.shas[path];
-            delete GH_META.originals[path];
+          if (!res.ok) {
+            const err = await res.json().catch(() => ({}));
+            throw new Error(err.message || `فشل حذف ${path} (HTTP ${res.status}).`);
           }
+          delete GH_META.shas[path];
+          delete GH_META.originals[path];
         }
 
         let extraUploadQueue = [];
         let extraDeleteQueue = [];
         async function pushChanges() {
+          if (GH_CONFIG.BRANCH !== "v7") {
+            showToast(`تم إيقاف الحفظ للحماية: الفرع الحالي (${GH_CONFIG.BRANCH}) ليس v7.`);
+            return false;
+          }
           const token = getToken();
           if (!token) {
             ensureModal();
             document.getElementById("ghTokenInput").value = "";
             document.getElementById("ghTokenModal").classList.remove("hidden");
-            return false;
+            return new Promise((resolve) => { pendingPushResolve = resolve; });
           }
 
           if (isEditMode && typeof saveInlineEdits === "function") {
@@ -644,19 +654,21 @@
 
           if (toUpload.length === 0 && toDelete.length === 0) {
             showToast("لا توجد تعديلات جديدة لرفعها على GitHub.");
-            return;
+            return true;
           }
 
           showToast(
             `جاري الحفظ على GitHub (${toUpload.length + toDelete.length} ملف)...`,
           );
           try {
-            for (const item of toUpload)
+            for (const item of toUpload) {
               await putFile(item.path, item.content, token);
-            extraUploadQueue = [];
-            for (const delPath of [...new Set(toDelete)]) await deleteFile(delPath, token);
-            extraUploadQueue = [];
-            extraDeleteQueue = [];
+              extraUploadQueue = extraUploadQueue.filter((queued) => queued.path !== item.path);
+            }
+            for (const delPath of [...new Set(toDelete)]) {
+              await deleteFile(delPath, token);
+              extraDeleteQueue = extraDeleteQueue.filter((queued) => queued !== delPath);
+            }
             showToast(
               "تم حفظ التعديلات على GitHub بنجاح ✔ (تظهر للزوار خلال دقيقة)",
             );
@@ -684,13 +696,21 @@
           closeModal: function () {
             const m = document.getElementById("ghTokenModal");
             if (m) m.classList.add("hidden");
+            if (pendingPushResolve) {
+              const resolve = pendingPushResolve;
+              pendingPushResolve = null;
+              resolve(false);
+            }
           },
-          saveTokenAndPush: function () {
+          saveTokenAndPush: async function () {
             const val = document.getElementById("ghTokenInput").value.trim();
             if (!val) return showToast("أدخل الـ Token أولاً!");
             sessionToken = val;
+            const resolve = pendingPushResolve;
+            pendingPushResolve = null;
             this.closeModal();
-            pushChanges();
+            const ok = await pushChanges();
+            if (resolve) resolve(ok === true);
           },
           clearToken: function () {
             sessionToken = "";
@@ -699,7 +719,33 @@
           },
         };
       })();
-      window.SPEKTRUM_GH_SYNC = { saveFiles: async (files) => { GH_SYNC.queueFiles(files); const ok = await GH_SYNC.pushChanges(); if (ok !== true) throw new Error("لم يتم تأكيد حفظ الملفات على GitHub."); return true; }, deleteFiles: async (paths) => { GH_SYNC.queueDeletes(paths); const ok = await GH_SYNC.pushChanges(); if (ok !== true) throw new Error("لم يتم تأكيد حذف الملفات من GitHub."); return true; } };
+      const assertLesetexteWriteBranch = () => {
+        if (GH_CONFIG.BRANCH !== "v7") throw new Error(`الحفظ متوقف للحماية: الموقع متصل بالفرع ${GH_CONFIG.BRANCH} وليس v7.`);
+      };
+      window.SPEKTRUM_GH_SYNC = {
+        saveFiles: async (files) => {
+          assertLesetexteWriteBranch();
+          GH_SYNC.queueFiles(files);
+          const ok = await GH_SYNC.pushChanges();
+          if (ok !== true) throw new Error("لم يتم تأكيد حفظ الملفات على GitHub.");
+          return true;
+        },
+        deleteFiles: async (paths) => {
+          assertLesetexteWriteBranch();
+          GH_SYNC.queueDeletes(paths);
+          const ok = await GH_SYNC.pushChanges();
+          if (ok !== true) throw new Error("لم يتم تأكيد حذف الملفات من GitHub.");
+          return true;
+        },
+        saveChanges: async (files, paths = []) => {
+          assertLesetexteWriteBranch();
+          GH_SYNC.queueFiles(files);
+          GH_SYNC.queueDeletes(paths);
+          const ok = await GH_SYNC.pushChanges();
+          if (ok !== true) throw new Error("لم يتم تأكيد حفظ التغييرات وحذف الملفات على GitHub.");
+          return true;
+        },
+      };
       // ==================== MEIN FORTSCHRITT & LESEZEICHEN ====================
       window._BM_REGISTRY = {};
       let progressBookmarkFilter = "ALL";

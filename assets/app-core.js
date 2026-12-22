@@ -541,7 +541,6 @@
           const toDelete = [];
           if (extraUploadQueue.length) toUpload.push(...extraUploadQueue);
           if (extraDeleteQueue.length) toDelete.push(...extraDeleteQueue);
-          if (extraUploadQueue.length) toUpload.push(...extraUploadQueue);
 
           // 1. فحص تعديلات الدروس (book)
           if (GH_META.bookArrayPath) {

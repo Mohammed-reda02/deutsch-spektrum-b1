@@ -1453,6 +1453,12 @@
             }
           </section>
 
+          <!-- Lesetexte progress and saved items -->
+          <section class="book-page rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-700 space-y-4">
+            <div id="lesetexte-progress-card" class="space-y-3"></div>
+            <div id="lesetexte-results-card" class="pt-4 border-t border-slate-200 dark:border-slate-700 space-y-3"></div>
+          </section>
+
           <!-- LocalStorage Notice -->
           <div class="p-4 rounded-2xl bg-blue-50 dark:bg-slate-800/80 border border-blue-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300 space-y-1">
             <div><i class="fa-solid fa-circle-info text-brand-600 mr-1"></i><strong>Hinweis:</strong> Dein Fortschritt wird lokal in diesem Browser (LocalStorage) ohne Konto gespeichert. Auf einem anderen Gerät ist er nicht automatisch verfügbar.</div>
@@ -1460,6 +1466,7 @@
           </div>
         </div>
       `;
+        window.LESETEXTE?.renderProgressSummary?.();
       }
       function saveBookData() {
         try {

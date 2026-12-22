@@ -42,10 +42,10 @@
       const rows=(b.items||[]).map(x=>'<tr class="border-b border-slate-200 dark:border-slate-700"><td class="p-2 de-text font-bold" dir="ltr">'+esc(x.surfaceForm)+'</td><td class="p-2">'+esc(x.meaningAr)+'</td><td class="p-2">'+esc(x.noun)+' · '+esc(x.genus)+' · '+esc(x.case)+'</td><td class="p-2">'+esc(x.article)+' / '+esc(x.declensionType)+' / '+esc(x.ending)+'</td><td class="p-2">'+esc(x.reasonAr)+' '+esc(x.usage)+'</td></tr>').join("");
       return '<section class="'+card+'">'+headingText(b.title||"Adjektivdeklination • تصريف الصفات")+(rows?'<div class="overflow-x-auto"><table class="w-full text-sm"><thead><tr><th class="p-2">الصيغة</th><th class="p-2">المعنى</th><th class="p-2">الاسم والحالة</th><th class="p-2">نوع التصريف</th><th class="p-2">السبب</th></tr></thead><tbody>'+rows+'</tbody></table></div>':'<p class="text-sm text-slate-500">لا توجد صفات تحتاج إلى تحليل في هذا النص.</p>')+'</section>';
     }
-    if(type==="grammar"){
+    if(type==="grammar"&&Object.prototype.hasOwnProperty.call(b,"explanationAr")){
       return '<section class="'+card+'">'+headingText(b.title||b.nameDe||"Grammatik • القواعد")+'<p class="de-text font-bold" dir="ltr">'+esc(b.nameDe||"")+'</p><p class="ar-text text-sm mt-2">'+esc(b.explanationAr||"")+'</p><div class="mt-3 grid sm:grid-cols-2 gap-3 text-sm"><div><b>التركيب</b><p dir="ltr" class="de-text mt-1">'+esc(b.structure||"")+'</p></div><div><b>ترتيب الكلمات</b><p class="mt-1">'+esc(b.wordOrderAr||"")+'</p></div></div>'+(b.textExample?'<div class="mt-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-900"><b class="text-xs">من النص</b><p class="de-text mt-1" dir="ltr">'+esc(b.textExample)+'</p></div>':"")+(b.newExampleDe?'<div class="mt-2"><b class="text-xs">مثال جديد</b><p class="de-text" dir="ltr">'+esc(b.newExampleDe)+'</p><p class="ar-text text-sm text-slate-500">'+esc(b.newExampleAr||"")+'</p></div>':"")+(b.commonMistake?'<p class="mt-3 text-sm text-amber-700 dark:text-amber-300"><b>خطأ شائع:</b> '+esc(b.commonMistake)+'</p>':"")+'</section>';
     }
-    if(type==="redemittel"){
+    if(type==="redemittel"&&Array.isArray(b.items)){
       const items=(b.items||[]).map(x=>'<div class="rounded-xl bg-slate-50 dark:bg-slate-900 p-3"><p class="de-text font-bold" dir="ltr">'+esc(x.expressionDe)+'</p><p class="ar-text text-sm">'+esc(x.meaningAr)+'</p><p class="text-xs text-slate-500 mt-1">'+esc(x.whenToUseAr)+'</p><p class="de-text mt-2" dir="ltr">'+esc(x.exampleDe)+'</p><p class="ar-text text-sm text-slate-500">'+esc(x.exampleAr)+'</p></div>').join("");
       return '<section class="'+card+'">'+headingText(b.title||"Redemittel • التعبيرات")+'<div class="space-y-2">'+items+'</div></section>';
     }
@@ -299,8 +299,8 @@
       if(blockIds.has(blockId))throw Error("معرّف جزء مكرر: "+blockId);blockIds.add(blockId);
       if(blockType==="sentence_analysis"&&(!b.sentenceDe||!b.translationAr||!Array.isArray(b.newExamples)||b.newExamples.length<1||b.newExamples.length>2))throw Error("بيانات تحليل الجملة غير مكتملة في الجزء "+(i+1)+".");
       if((blockType==="vocabulary"||blockType==="vocab")&&!Array.isArray(b.words||b.items))throw Error("قسم المفردات يحتاج قائمة كلمات.");
-      if(blockType==="redemittel"&&!Array.isArray(b.items))throw Error("قسم Redemittel يحتاج قائمة تعبيرات.");
-      if(blockType==="grammar"&&!b.explanationAr)throw Error("شرح القاعدة غير موجود في الجزء "+(i+1)+".");
+      if(blockType==="redemittel"&&b.items!==undefined&&!Array.isArray(b.items))throw Error("قائمة Redemittel غير صالحة.");
+      if(blockType==="grammar"&&Object.prototype.hasOwnProperty.call(b,"explanationAr")&&!b.explanationAr)throw Error("شرح القاعدة غير موجود في الجزء "+(i+1)+".");
     });
     if(x.lessonData?.level&&(x.lessonData.level.text!=="B1"||x.lessonData.level.explanation!=="A1"))throw Error("مستوى الدرس يجب أن يكون B1 والشرح العربي A1.");
     x.quiz.forEach((q,i)=>{

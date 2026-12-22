@@ -286,13 +286,14 @@
     if(!Array.isArray(x.quiz)||x.quiz.length!==10)throw Error("كل نص يجب أن يحتوي على 10 أسئلة بالضبط.");
     const blockIds=new Set(),allowedBlocks=new Set(["paragraph","vocabulary","vocab","sentence_analysis","adjective_analysis","grammar","redemittel","reading","speaking"]);
     x.blocks.forEach((b,i)=>{
-      if(!b||typeof b!=="object"||!b.id||!b.type)throw Error("كل جزء يحتاج id وtype واضحين.");
-      if(!allowedBlocks.has(b.type))throw Error("نوع جزء غير مدعوم في الجزء "+(i+1)+": "+b.type);
-      if(blockIds.has(b.id))throw Error("معرّف جزء مكرر: "+b.id);blockIds.add(b.id);
-      if(b.type==="sentence_analysis"&&(!b.sentenceDe||!b.translationAr||!Array.isArray(b.newExamples)||b.newExamples.length<1||b.newExamples.length>2))throw Error("بيانات تحليل الجملة غير مكتملة في الجزء "+(i+1)+".");
-      if(b.type==="vocabulary"&&!Array.isArray(b.words||b.items))throw Error("قسم المفردات يحتاج قائمة كلمات.");
-      if(b.type==="redemittel"&&!Array.isArray(b.items))throw Error("قسم Redemittel يحتاج قائمة تعبيرات.");
-      if(b.type==="grammar"&&!b.explanationAr)throw Error("شرح القاعدة غير موجود في الجزء "+(i+1)+".");
+      if(!b||typeof b!=="object")throw Error("أحد أجزاء النص غير صالح.");
+      const blockId=b.id||("block-"+i),blockType=b.type||"paragraph";
+      if(!allowedBlocks.has(blockType))throw Error("نوع جزء غير مدعوم في الجزء "+(i+1)+": "+blockType);
+      if(blockIds.has(blockId))throw Error("معرّف جزء مكرر: "+blockId);blockIds.add(blockId);
+      if(blockType==="sentence_analysis"&&(!b.sentenceDe||!b.translationAr||!Array.isArray(b.newExamples)||b.newExamples.length<1||b.newExamples.length>2))throw Error("بيانات تحليل الجملة غير مكتملة في الجزء "+(i+1)+".");
+      if((blockType==="vocabulary"||blockType==="vocab")&&!Array.isArray(b.words||b.items))throw Error("قسم المفردات يحتاج قائمة كلمات.");
+      if(blockType==="redemittel"&&!Array.isArray(b.items))throw Error("قسم Redemittel يحتاج قائمة تعبيرات.");
+      if(blockType==="grammar"&&!b.explanationAr)throw Error("شرح القاعدة غير موجود في الجزء "+(i+1)+".");
     });
     if(x.lessonData?.level&&(x.lessonData.level.text!=="B1"||x.lessonData.level.explanation!=="A1"))throw Error("مستوى الدرس يجب أن يكون B1 والشرح العربي A1.");
     x.quiz.forEach((q,i)=>{

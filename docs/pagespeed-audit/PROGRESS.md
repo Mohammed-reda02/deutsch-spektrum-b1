@@ -159,3 +159,19 @@
 - Initial HTML contains only the account-photo `img` element; no large hero/content image was found in the initial document markup. The account image has explicit 40x40 dimensions and async decoding. Image optimization is therefore not the first mobile bottleneck visible from the initial HTML.
 - No CSS loading-mode change was made. Making the stylesheets asynchronous without browser coverage risks FOUC, icon flash, and CLS. No PageSpeed improvement is claimed from this read-only audit.
 - Next: inspect the full dynamic icon/font usage and the exact CSS unused-byte evidence; then choose a reversible, testable critical-style/font strategy. Browser regression and six PageSpeed re-runs remain blocked until an approved, accessible preview/testing route exists. TinyFish/browser-login automation is not part of this project path.
+
+
+## 2026-12-23 — Font Awesome CSS subset implementation
+
+- Audited the initial HTML, all external JavaScript bundles, Firebase initialization, and the available A1 content JSON files for Font Awesome classes. The inventory includes the dynamic Firebase loading indicator (`fa-circle-notch fa-spin`), regular bookmark, brand icons, and the solid icons used by the app/admin/navigation/Lesetexte flows.
+- Replaced the full Font Awesome 6.5.1 CDN CSS (≈102,641 raw bytes) with a local 3,899-byte subset stylesheet containing 71 valid icon mappings plus the required spin animation and reduced-motion behavior. This is a 96.2% reduction in stylesheet source bytes; it is not a measured network-transfer or PageSpeed gain. The three WOFF2 font files remain on the same cdnjs host and use `font-display:swap`.
+- One existing class, `fa-layer-plus`, is not provided by the official Font Awesome Free 6.5.1 stylesheet, so it was not included; it was already unsupported by the previous full CDN CSS and was not changed as part of this performance batch.
+- Replaced the external `all.min.css` reference in `index.html` with `assets/fontawesome-subset.min.css?v=20261223-fa-subset-r1` in all three sites.
+- Added the subset stylesheet to each service-worker APP_SHELL and incremented the cache version (A1 v29, A2 v30, B1 v29). Verified each index uses the local file, no longer requests the full Font Awesome CSS, and the exact file is included in APP_SHELL.
+- Updated the GitHub Actions workflow in all three repositories so changes to this subset trigger CI and Clean-CSS validates the subset stylesheet.
+- CI passed for all three sites, including JS syntax, minified JS generation/validation, CSS minification, Font Awesome subset CSS validation, Tailwind compilation, and generated-asset commit step:
+  - A1: https://github.com/Mohammed-reda02/spektrum-deutsch-a1/actions/runs/51353974575
+  - A2: https://github.com/Mohammed-reda02/spektrum-deutsch-a2/actions/runs/51353991574
+  - B1: https://github.com/Mohammed-reda02/deutsch-spektrum-b1/actions/runs/51354000299
+- No browser rendering test or PageSpeed re-measurement was possible because the Vercel Preview access wall remains in place. No merge or deployment was performed.
+- Branch comparison after this batch: A1 39 ahead / 0 behind; A2 38 ahead / 0 behind; B1 42 ahead / 0 behind relative to `main`.

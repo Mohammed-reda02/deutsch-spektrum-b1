@@ -1391,7 +1391,7 @@ html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-label {
   }
   #sidebarNav.sp-student-nav.sp-nav-sheet-open { transform:translateY(0) !important; opacity:1 !important; visibility:visible !important; pointer-events:auto !important; }
   #sidebarNav .sp-nav-header { display:none !important; }
-  #sidebarNav.sp-nav-mobile-expanded #sidebarAccountActions,
+  #sidebarNav.sp-nav-mobile-expanded #sidebarAccountActions { display:flex !important; }
   #sidebarNav.sp-nav-mobile-expanded #sidebarFooter { display:block !important; }
   #sidebarBackdrop { z-index:10000 !important; }
 }

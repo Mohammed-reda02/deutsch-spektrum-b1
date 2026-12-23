@@ -17,14 +17,18 @@ permissions:
 
 jobs:
   lighthouse:
-    name: Local Lighthouse (mobile + desktop)
+    name: Local Lighthouse (${{ matrix.ref }})
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        ref: [main, V8-audit]
     timeout-minutes: 20
     steps:
       - name: Checkout audit branch
         uses: actions/checkout@v4
         with:
-          ref: V8-audit
+          ref: ${{ matrix.ref }}
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -56,11 +60,12 @@ jobs:
           CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
         run: |
           mkdir -p artifacts
+          echo "AUDIT_REF=${{ matrix.ref }}" >> "$GITHUB_ENV"
           npx --yes lighthouse@13.9.0 http://127.0.0.1:4173/ \
             --chrome-path="$CHROME_PATH" \
             --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
             --only-categories=performance,accessibility,best-practices,seo \
-            --output=json --output-path=artifacts/mobile.json \
+            --output=json --output-path=artifacts/mobile-${{ matrix.ref }}.json \
             --throttling-method=simulate \
             --max-wait-for-load=60000 --max-wait-for-fcp=30000 --quiet
 
@@ -73,7 +78,7 @@ jobs:
             --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
             --preset=desktop \
             --only-categories=performance,accessibility,best-practices,seo \
-            --output=json --output-path=artifacts/desktop.json \
+            --output=json --output-path=artifacts/desktop-${{ matrix.ref }}.json \
             --throttling-method=simulate \
             --max-wait-for-load=60000 --max-wait-for-fcp=30000 --quiet
 
@@ -82,8 +87,9 @@ jobs:
         run: |
           node - <<'NODE'
           const fs = require('node:fs');
+          const ref = process.env.AUDIT_REF || 'unknown';
           for (const name of ['mobile', 'desktop']) {
-            const path = `artifacts/${name}.json`;
+            const path = `artifacts/${name}-${ref}.json`;
             if (!fs.existsSync(path)) {
               console.log(`${name}: report was not generated`);
               continue;
@@ -118,7 +124,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: pagespeed-local-reports-${{ github.run_number }}
+          name: pagespeed-local-reports-${{ matrix.ref }}-${{ github.run_number }}
           path: artifacts/*.json
           if-no-files-found: warn
           retention-days: 14

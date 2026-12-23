@@ -56,11 +56,11 @@ jobs:
       - name: Generate minified comparison copies of local stylesheets
         run: |
           set -euo pipefail
-          for file in \\
-            assets/page-shell.css \\
-            assets/spektrum-redesign.css \\
-            assets/b1-motion-fixes.css \\
-            assets/navigation.css \\
+          for file in \
+            assets/page-shell.css \
+            assets/spektrum-redesign.css \
+            assets/b1-motion-fixes.css \
+            assets/navigation.css \
             assets/reveal-on-scroll.css; do
             if [ -f "$file" ]; then
               npx --yes clean-css-cli@5.6.3 "$file" -o "${file%.css}.min.css"

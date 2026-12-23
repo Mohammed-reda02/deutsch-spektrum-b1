@@ -407,3 +407,22 @@ Review of the existing lesson index UI and `data/book/Kapitel.json` confirms the
 ## Loader and offline-cache audit update — 2026-12-23
 
 The current loader fetches the aggregate book, aggregate quiz, shortcuts, and dictionary additions concurrently, then rebuilds in-memory banks and stores a combined fast snapshot in LocalStorage. It numerically sorts lessons after loading, which must be replaced by manifest order. The Service Worker already applies network-first caching with cached fallback to every same-origin JSON under `/data/`, so per-lesson JSON can be cached dynamically without adding every lesson file to APP_SHELL. However, offline availability is guaranteed only for files actually fetched/cached before going offline. The new loader must fetch/validate the manifest first, load all required lesson and quiz files with bounded concurrency, and atomically replace the current snapshot only after all required files pass validation. Keep a versioned LocalStorage snapshot and a safe legacy-cache migration path. Test warm offline, cold offline, partial fetch failure, and online refresh before considering the migration complete. See ADMIN-CRUD-AUDIT-2026-12-23.md, section 15. No runtime code or data was changed.
+
+## Full architecture review completed — 2026-12-23
+
+The full read-only review now covers the data loader, LocalStorage fast cache, Service Worker/offline behavior, exam engine and all six models, exam persistence/analytics, Admin CRUD and GitHub batch writes, dictionary and shortcut relationships, and the separate Lesetexte loader/Admin. Detailed findings and verified code paths are recorded in ADMIN-CRUD-AUDIT-2026-12-23.md, sections 15–20.
+
+### Confirmed implementation constraints
+- Preserve current UI consumers initially by reconstructing bookData, quizBank, and shortcutsBank from manifest-driven files.
+- Manifest order must replace numeric sorting.
+- Per-model exam allocation must be quota-based per lesson, not global-index modulo 5.
+- Model 6 currently enforces 2–4 selected lessons (40 questions for 2; 60 for 3–4). The requested one-lesson case has no defined target yet and must be decided before implementation.
+- Admin selectors contain fixed lesson ranges; replace them with manifest-driven options and add a real create-lesson flow inside the existing Admin.
+- Keep dictionary multi-lesson/rule links and shortcut shared identity/placements.
+- Reuse one atomic Git commit for each related set of lesson, question, and manifest writes.
+- Keep B1 test data untouched.
+- Preserve existing Lesetexte Admin and resolve A1's five topic files that are not referenced by its currently empty index before cleanup or migration.
+- Use versioned snapshots and validate complete data before replacing the current online/offline snapshot.
+
+### Review gate
+No runtime implementation starts until the Model 6 one-lesson target, A1 orphan Lesetexte files, final manifest/content/question schemas, and migration/rollback strategy are agreed. No merge or deployment is authorized by this review.

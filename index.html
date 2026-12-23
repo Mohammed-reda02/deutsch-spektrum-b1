@@ -297,7 +297,7 @@
                   type="button"
                   onclick="
                     toggleEditMode();
-                    A1_ADMIN_MENU.closeAll();
+                    
                   "
                   id="editModeBtn"
                   class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition"
@@ -321,7 +321,7 @@
                   type="button"
                   onclick="
                     openAddLessonModal();
-                    A1_ADMIN_MENU.closeAll();
+                    
                   "
                   class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-emerald-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition"
                 >
@@ -346,7 +346,7 @@
                   type="button"
                   onclick="
                     openDeleteChapterModal();
-                    A1_ADMIN_MENU.closeAll();
+                    
                   "
                   class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-red-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition"
                 >
@@ -366,15 +366,15 @@
 
               <div class="p-1.5 border-t border-slate-100 dark:border-slate-700/60">
                 <div class="px-3 pt-2 pb-1 text-[11px] uppercase tracking-wide font-extrabold text-slate-400">Fragenverwaltung</div>
-                <button type="button" onclick="openQuizModal('single'); A1_ADMIN_MENU.closeAll();" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition">
+                <button type="button" onclick="openQuizModal('single'); " class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition">
                   <i class="fa-solid fa-plus-circle text-amber-500 text-base w-5 text-center"></i>
                   <div><div class="font-extrabold">Neue Frage hinzufügen</div><div class="text-[10px] text-slate-400 font-normal">Einzelne Frage mit Optionen &amp; Erklärung</div></div>
                 </button>
-                <button type="button" onclick="openQuizModal('bulk'); A1_ADMIN_MENU.closeAll();" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-emerald-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition">
+                <button type="button" onclick="openQuizModal('bulk'); " class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-emerald-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition">
                   <i class="fa-solid fa-file-import text-emerald-600 text-base w-5 text-center"></i>
                   <div><div class="font-extrabold text-emerald-700 dark:text-emerald-400">Fragen aus Text / JSON</div><div class="text-[10px] text-slate-400 font-normal">Mehrere Fragen auf einmal importieren</div></div>
                 </button>
-                <button type="button" onclick="openDeleteQuestionsModal(); A1_ADMIN_MENU.closeAll();" class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-red-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition">
+                <button type="button" onclick="openDeleteQuestionsModal(); " class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-red-50 dark:hover:bg-slate-700/60 flex items-center gap-2.5 transition">
                   <i class="fa-solid fa-trash-can text-red-600 text-base w-5 text-center"></i>
                   <div><div class="font-extrabold text-red-600 dark:text-red-400">Fragen löschen</div><div class="text-[10px] text-slate-400 font-normal">Einzelne oder mehrere Fragen löschen</div></div>
                 </button>
@@ -385,7 +385,7 @@
                   type="button"
                   onclick="
                     GH_SYNC.pushChanges();
-                    A1_ADMIN_MENU.closeAll();
+                    
                   "
                   class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-emerald-100 dark:hover:bg-slate-700/60 flex items-center gap-2.5 text-emerald-700 dark:text-emerald-400 transition"
                 >

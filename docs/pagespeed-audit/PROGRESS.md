@@ -290,3 +290,19 @@
 - Deleted only those five unreferenced empty files on A1 V8-audit. The Lesetexte index and Admin functionality were left intact.
 - No Lesetexte files were removed from A2 or B1.
 - No browser-based exam interaction/offline test has been performed yet. No merge, deployment, or main-branch write.
+
+## 2026-12-23 — Per-lesson data generation, IndexedDB prefetch, and Admin dual-write
+
+- Generated the versioned per-lesson data layout from the existing legacy aggregates without deleting or rewriting those aggregates:
+  - data/book/index.json (12 ordered lesson records)
+  - data/book/lessons/k1..k12.json (12 lesson content files)
+  - data/quiz/lessons/k1..k12.json (12 lesson question files)
+- The manifest keeps the existing index-card fields, explicit order, and content/questions paths. The generated content and question files preserve the source payload fields; the existing two-question k1 fixture and TEST EDIT marker were preserved exactly.
+- Added assets/offline-content.js and its generated minified copy. It downloads the manifest, prioritizes the active/last lesson and its question file, then processes remaining lesson content/questions sequentially with a short delay, followed by shortcuts, dictionary additions, Lesetexte index, and legacy compatibility aggregates.
+- The downloader stores parsed JSON in IndexedDB, requests persistent browser storage when supported, and relies on the Service Worker JSON fetch handler to cache the same downloaded data for browser/PWA offline fallback. It is not limited to an installed PWA.
+- Added a chapter-render hook to move a newly opened lesson to the front of the remaining background queue.
+- Added the downloader to the page script list, the Service Worker app shell, and the build/minification workflow. The Service Worker uses a longer timeout for learning-data JSON requests while keeping normal app-asset requests on the short timeout.
+- Updated Admin's GitHub save path to mirror current bookData/quizBank into per-lesson files and refresh the central manifest in the same batch commit. Lesson deletion removes its per-lesson content and question paths. Legacy aggregate files remain writable during the migration period.
+- Build workflow succeeded after the changes. Generated minified app-core and offline-content assets are present and linked from index.html; source and generated JS syntax checks passed.
+- Important remaining integration gate: the existing runtime loader still reads the legacy aggregate files as its primary in-memory source. The new manifest/per-lesson files are generated, kept in sync by Admin, and prefetched/cached, but the app has not yet switched its visible lesson/exam data reads to manifest-first loading. Next step is to switch the runtime loader to manifest-first while retaining safe legacy fallback, then add route-aware loading gates for exams and aggregate views.
+- No browser/device acceptance test has been performed yet. No merge, deployment, or main-branch write.

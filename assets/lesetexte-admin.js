@@ -519,12 +519,10 @@
     }
   }
 
-  function installB1IndexViewer(pane) {
-    if (!/^b1/i.test(String(window.SITE_CONFIG?.ID || ""))) return;
-    const title = pane.querySelector("b");
-    const header = document.createElement("div");
-    header.className = "flex flex-wrap items-center justify-between gap-3";
-    if (title) header.appendChild(title);
+  function installB1IndexViewer(root) {
+    if (!/^b1/i.test(String(window.SITE_CONFIG?.ID || "")) || !root || root.dataset.b1IndexInstalled === "1") return;
+    const title = root.querySelector("h1");
+    const header = title?.parentElement || root;
     const button = document.createElement("button");
     button.type = "button";
     button.id = "openB1Inhaltsverzeichnis";
@@ -532,8 +530,8 @@
     button.textContent = "B1 Inhaltsverzeichnis";
     button.addEventListener("click", openB1Index);
     header.appendChild(button);
-    pane.prepend(header);
-
+    root.dataset.b1IndexInstalled = "1";
+    if (document.getElementById("leseB1IndexModal")) return;
     const modal = document.createElement("div");
     modal.id = "leseB1IndexModal";
     modal.className = "hidden fixed inset-0 z-[70] bg-black/65 backdrop-blur-sm p-3 sm:p-6 flex items-center justify-center";
@@ -588,7 +586,6 @@
 
     const title = pane.querySelector("b");
     if (title) title.textContent = "إدارة Lesetexte";
-    installB1IndexViewer(pane);
 
     const originalToggle = window.toggleAddContentType;
     if (typeof originalToggle === "function" && !originalToggle.__lesetexteAutoCategory) {
@@ -640,12 +637,16 @@
 
   function onReady() {
     install();
+    const installBookIndex = () => installB1IndexViewer(document.querySelector("#contentViewport .lesetexte-root"));
+    installBookIndex();
     setTimeout(install,0);
+    setTimeout(installBookIndex,0);
     setTimeout(enforceNoLessonSelection,50);
     if (document.body && !window.__lesetexteAdminPaneObserver) {
       const observer = new MutationObserver(() => {
         const pane = document.getElementById("addPane_lesetexte");
         if (pane && pane.dataset.autoCategoryInstalled !== "1") install();
+        installB1IndexViewer(document.querySelector("#contentViewport .lesetexte-root"));
       });
       observer.observe(document.body, {childList:true,subtree:true});
       window.__lesetexteAdminPaneObserver = observer;

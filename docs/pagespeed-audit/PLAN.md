@@ -3,7 +3,7 @@
 **Created:** 2026-12-23  
 **Branch:** `V8-audit`  
 **Repositories:** A1, A2, B1  
-**Status:** Plan approved for execution; baseline measurements captured separately.
+**Status:** In progress — safe source optimizations and local comparison complete; official PSI and full functional validation pending.
 
 ## 1. Objective
 
@@ -91,3 +91,27 @@ For every affected repository:
 | Date | Repository | Branch | Change / decision | Validation |
 |---|---|---|---|---|
 | 2026-12-23 | A1, A2, B1 | `V8-audit` | Created audit branches from `main`; saved this plan before source changes. | Branch existence confirmed. |
+
+
+## 7. Current status — 2026-12-23
+
+**Overall:** Source-level work is in progress. The controlled optimization batches and local main-vs-audit Lighthouse comparison are complete; official PageSpeed acceptance and full functional browser regression are still pending.
+
+### Completed
+- Phase 1 repository/branch/source audit and baseline capture.
+- Phase 2 diagnosis and prioritization.
+- Phase 3 safe batches: SEO descriptions, aligned preconnects, script defer scheduling, JavaScript/CSS minification, and a local Font Awesome 6.5.1 subset with Firebase spinner support. The subset is in the PWA app shell and Clean-CSS validation is part of CI.
+- Phase 4 automated build checks and local Chrome/Lighthouse mobile + desktop comparison of `main` (read-only) versus `V8-audit` in GitHub Actions.
+- Documentation of each change, source dependency, and local measurement caveat.
+
+### Intentionally not changed
+- No broad CSS asynchronous loading or critical-CSS extraction: without full browser coverage this risks FOUC, icon flash, and CLS.
+- No removal or lazy-loading of app-core, visit-counter, dictionary, Firebase, or Lesetexte scripts: source inspection found dependencies on Admin hooks, authentication, synchronization, and core routing.
+- The proposed per-lesson/per-exam data splitting and per-section data loading is deferred until this PageSpeed plan is closed, as requested.
+
+### Remaining acceptance gates
+1. Full functional browser regression for navigation, lessons, dictionary, quizzes, Lesetexte, print/PDF, Admin/Firebase, translation, PWA/offline, and online update behavior.
+2. Fresh official PageSpeed Insights reports for all six A1/A2/B1 mobile/desktop combinations against reachable `V8-audit` preview URLs. Existing Preview URLs are protected by Vercel SSO; no TinyFish, login automation, bypass creation, merge, or deployment is part of the current path.
+3. Final before/after report and explicit user approval before any merge or production deployment.
+
+**Branch safety:** all work remains on `V8-audit`; `main` was checked out read-only for comparison and was not modified. No merge or deployment occurred.

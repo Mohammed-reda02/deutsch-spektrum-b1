@@ -29,11 +29,16 @@
     const transText=(value,key)=>value?'<div data-lese-trans="'+esc(key)+'" class="ar-text text-sm text-slate-500 dark:text-slate-400 mt-2 '+(showAll?"":"hidden")+'">'+esc(value)+'</div>':"";
     if(type==="vocabulary"||type==="vocab"){
       const rows=(b.words||b.items||[]).map(w=>{
-        const details=[w.article,w.wordType,w.genus,w.plural?("Plural: "+w.plural):""].filter(Boolean).join(" · ");
-        return '<tr class="border-b border-slate-200 dark:border-slate-700"><td class="p-2"><div class="de-text font-bold" dir="ltr">'+esc(w.word)+'</div><div class="text-xs text-slate-500">'+esc(details)+'</div></td><td class="p-2">'+esc(w.meaningDe||"")+'</td><td class="p-2"><div data-lese-trans="'+esc(id)+'-vocab" class="ar-text '+(showAll?"":"hidden")+'">'+esc(w.meaningAr||w.ar||"")+'</div></td><td class="p-2"><span dir="ltr" class="de-text">'+esc(w.exampleDe||"")+'</span><div data-lese-trans="'+esc(id)+'-vocab" class="ar-text text-xs text-slate-500 '+(showAll?"":"hidden")+'">'+esc(w.exampleAr||"")+'</div><div class="text-xs text-slate-500 mt-1">'+esc(w.usageNote||"")+'</div></td></tr>';
+        const details=[w.article,w.genus,w.plural?("Plural: "+w.plural):"",Array.isArray(w.levelSource)?w.levelSource.join(", "):""].filter(Boolean).join(" · ");
+        const verbForms=w.verbForms?[w.verbForms.praeteritum?"Präteritum: "+w.verbForms.praeteritum:"",w.verbForms.partizip_ii?"Partizip II: "+w.verbForms.partizip_ii:""].filter(Boolean).join(" · "):"";
+        const verbProps=w.verbProperties?[w.verbProperties.separable&&w.verbProperties.separable!=="nicht_anwendbar"?"Trennbar: "+w.verbProperties.separable:"",w.verbProperties.reflexive&&w.verbProperties.reflexive!=="nicht_anwendbar"?"Reflexiv: "+w.verbProperties.reflexive:"",w.verbProperties.case_requirement,w.verbProperties.preposition].filter(Boolean).join(" · "):"";
+        const extra=[verbForms,verbProps,w.usageNote].filter(Boolean).join(" | ");
+        return '<tr class="border-b border-slate-200 dark:border-slate-700"><td class="p-2"><div class="de-text font-bold" dir="ltr">'+esc(w.word)+'</div><div class="text-xs text-slate-500">'+esc(details)+'</div></td><td class="p-2">'+esc(w.wordType||"")+'</td><td class="p-2"><div data-lese-trans="'+esc(id)+'-vocab" class="ar-text '+(showAll?"":"hidden")+'">'+esc(w.meaningAr||w.ar||"")+'</div></td><td class="p-2 text-xs">'+esc(extra)+'</td></tr>';
       }).join("");
-      return '<section class="lese-vocab-block '+card+'">'+headingText(b.title||"Wortschatz • المفردات")+'<button title="إظهار/إخفاء ترجمة المفردات" onclick="LESETEXTE.toggleOne(this.dataset.translation)" data-translation="'+esc(id)+'-vocab" class="w-8 h-8 rounded-lg border mb-2"><i class="fa-solid fa-language"></i></button><div class="overflow-x-auto"><table class="w-full text-sm"><thead><tr><th class="p-2">الكلمة / النوع</th><th class="p-2">المعنى بالألمانية</th><th class="p-2">المعنى بالعربية</th><th class="p-2">مثال وملاحظة</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
+      const relations=(b.wordRelations||[]).map(relation=>'<details class="mt-2 rounded-xl bg-slate-50 dark:bg-slate-900 p-3"><summary class="cursor-pointer font-bold text-sm">'+esc(relation.type)+" · "+esc(relation.headword)+'</summary><div class="mt-2 space-y-2">'+(relation.entries||[]).map(entry=>'<div class="text-sm"><b class="de-text" dir="ltr">'+esc(entry.word)+'</b> — '+esc(entry.meaningAr)+'<p class="text-xs text-slate-500">'+esc(entry.distinctionAr)+'</p><p class="de-text" dir="ltr">'+esc(entry.exampleDe)+'</p><p class="ar-text">'+esc(entry.exampleAr)+'</p></div>').join("")+'</div></details>').join("");
+      return '<section class="lese-vocab-block '+card+'">'+headingText(b.title||"Wortschatz • المفردات")+'<button title="إظهار/إخفاء ترجمة المفردات" onclick="LESETEXTE.toggleOne(this.dataset.translation)" data-translation="'+esc(id)+'-vocab" class="w-8 h-8 rounded-lg border mb-2"><i class="fa-solid fa-language"></i></button><div class="overflow-x-auto"><table class="w-full text-sm"><thead><tr><th class="p-2">الكلمة</th><th class="p-2">النوع</th><th class="p-2">المعنى بالعربية</th><th class="p-2">التصريف والاستخدام</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+relations+'</section>';
     }
+
     if(type==="sentence_analysis"){
       const examples=(b.newExamples||[]).map((x,n)=>'<div class="mt-3 rounded-xl bg-slate-50 dark:bg-slate-900 p-3"><p class="de-text" dir="ltr">'+esc(x.de)+'</p><p class="ar-text text-sm text-slate-500">'+esc(x.ar)+'</p><p class="text-xs text-brand-700 dark:text-amber-300 mt-1">'+esc(x.focus)+'</p></div>').join("");
       return '<section class="'+card+'">'+headingText(b.title||("Satz für Satz • الجملة "+(i+1)))+'<p class="de-text text-lg font-semibold leading-relaxed" dir="ltr" lang="de">'+esc(b.sentenceDe||"")+'</p>'+transText(b.translationAr,id+"-translation")+(b.translationAr?transButton(id+"-translation"):"")+(b.keyItems?.length?'<div class="mt-3"><b class="text-sm">كلمات مهمة</b><ul class="list-disc list-inside text-sm mt-1 space-y-1">'+b.keyItems.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>':"")+examples+'</section>';
@@ -71,7 +76,28 @@
   function saveText(){const s=state(),k=topicData.topicId+":"+currentText.id;if(!s.bookmarks.some(x=>x.key===k))s.bookmarks.push({key:k,topicId:topicData.topicId,textId:currentText.id,title:currentText.titleDe||currentText.id});saveState(s);window.showToast?.("تم حفظ النص.");}
   function saveSentence(id){const b=currentText.blocks.find((x,i)=>(x.id||"block-"+i)===id);if(!b)return;const s=state();if(!s.sentenceBookmarks.some(x=>x.blockId===id&&x.textId===currentText.id&&x.topicId===topicData.topicId))s.sentenceBookmarks.push({topicId:topicData.topicId,textId:currentText.id,blockId:id,sentence:b.de||b.textDe||b.sentenceDe||""});saveState(s);window.showToast?.("تم حفظ الجملة.");}
   function startQuiz(){const q=currentText.quiz||[];if(q.length!==10){window.showToast?.("الاختبار يجب أن يحتوي على 10 أسئلة بالضبط.");return;}quizSession={questions:q,index:0,correct:0,answers:[]};showQuestion();}
-  function showQuestion(){const q=quizSession.questions[quizSession.index],n=quizSession.index,opts=(q.options||[]).map((o,i)=>'<button onclick="LESETEXTE.answer('+i+')" class="w-full text-right p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800"><span class="de-text" dir="ltr">'+esc(typeof o==="string"?o:o.de||o.text||"")+'</span>'+(typeof o==="string"?"":'<span class="ar-text block text-sm text-slate-500">'+esc(o.ar||"")+'</span>')+'</button>').join("");shell(heading("اختبار: "+(currentText.titleDe||""),'LESETEXTE.renderText()')+'<p class="text-xs text-slate-500">السؤال '+(n+1)+' من 10</p><h2 class="text-lg font-extrabold de-text" dir="ltr">'+esc(q.questionDe||q.question||"")+'</h2>'+(q.questionAr?'<p class="ar-text text-sm text-slate-500">'+esc(q.questionAr)+'</p>':"")+'<div class="grid gap-2 mt-4">'+opts+'</div><div id="lese-feedback" class="mt-4"></div>');}
+  function showQuestion(){
+    const q=quizSession.questions[quizSession.index],n=quizSession.index,options=Array.isArray(q.options)?q.options:[];
+    const opts=options.map((o,i)=>'<button onclick="LESETEXTE.answer('+i+')" class="w-full text-right p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800"><span class="de-text" dir="ltr">'+esc(typeof o==="string"?o:o.de||o.text||"")+'</span>'+(typeof o==="string"?"":'<span class="ar-text block text-sm text-slate-500">'+esc(o.ar||"")+'</span>')+'</button>').join("");
+    const openAnswer=options.length?'':'<div class="mt-3 space-y-2"><textarea id="lese-open-answer" rows="3" class="w-full p-3 rounded-xl border bg-white dark:bg-slate-800" placeholder="اكتب إجابتك هنا..."></textarea><button onclick="LESETEXTE.revealOpenAnswer()" class="px-4 py-2 rounded-lg bg-brand-700 text-white text-xs">عرض الإجابة والتفسير</button></div>';
+    shell(heading("اختبار: "+(currentText.titleDe||""),'LESETEXTE.renderText()')+'<p class="text-xs text-slate-500">السؤال '+(n+1)+' من 10</p><h2 class="text-lg font-extrabold de-text" dir="ltr">'+esc(q.questionDe||q.question||"")+'</h2>'+(q.questionAr?'<p class="ar-text text-sm text-slate-500">'+esc(q.questionAr)+'</p>':"")+'<div class="grid gap-2 mt-4">'+opts+'</div>'+openAnswer+'<div id="lese-feedback" class="mt-4"></div>');
+  }
+  function revealOpenAnswer(){
+    const q=quizSession?.questions[quizSession.index];if(!q||Array.isArray(q.options)&&q.options.length)return;
+    const answer=q.correctAnswer||q.correct_answer||"";
+    const explanation=q.explanationAr||q.explanation_ar||q.explanationDe||q.explain||q.explanation||"";
+    $("lese-feedback").innerHTML='<div class="p-4 rounded-xl bg-slate-100 dark:bg-slate-800"><b>الإجابة النموذجية</b><p class="de-text mt-2" dir="ltr">'+esc(answer)+'</p><p class="mt-2 text-sm">'+esc(explanation)+'</p><div class="flex flex-wrap gap-2 mt-3"><button onclick="LESETEXTE.answerOpen(true)" class="px-3 py-2 rounded-lg bg-emerald-700 text-white text-xs">إجابتي صحيحة</button><button onclick="LESETEXTE.answerOpen(false)" class="px-3 py-2 rounded-lg bg-amber-600 text-white text-xs">أحتاج مراجعة</button></div></div>';
+  }
+  function answerOpen(isCorrect){
+    if(quizSession.answers[quizSession.index]!==undefined)return;
+    const q=quizSession.questions[quizSession.index];
+    if(isCorrect)quizSession.correct++;
+    quizSession.answers[quizSession.index]=isCorrect?1:0;
+    const answer=q.correctAnswer||q.correct_answer||"";
+    const explanation=q.explanationAr||q.explanation_ar||q.explanationDe||q.explain||q.explanation||"";
+    $("lese-feedback").innerHTML='<div class="p-4 rounded-xl '+(isCorrect?"bg-emerald-50 text-emerald-800":"bg-amber-50 text-amber-900")+'"><b>'+(isCorrect?"تم تسجيل إجابتك كصحيحة ✓":"تم تسجيلها للمراجعة")+'</b><p class="de-text mt-2" dir="ltr">'+esc(answer)+'</p><p class="mt-2 text-sm">'+esc(explanation)+'</p><button onclick="LESETEXTE.next()" class="mt-3 px-4 py-2 rounded-lg bg-brand-700 text-white text-xs">'+(quizSession.index===9?"إنهاء":"السؤال التالي")+'</button></div>';
+  }
+
   function answer(i){
     if(quizSession.answers[quizSession.index]!==undefined)return;
     const q=quizSession.questions[quizSession.index],correct=Number(q.correctIndex??q.correct??0),ok=i===correct;
@@ -297,20 +323,25 @@
       const blockId=b.id||("block-"+i),blockType=b.type||"paragraph";
       if(!allowedBlocks.has(blockType))throw Error("نوع جزء غير مدعوم في الجزء "+(i+1)+": "+blockType);
       if(blockIds.has(blockId))throw Error("معرّف جزء مكرر: "+blockId);blockIds.add(blockId);
-      if(blockType==="sentence_analysis"&&(!b.sentenceDe||!b.translationAr||!Array.isArray(b.newExamples)||b.newExamples.length<1||b.newExamples.length>2))throw Error("بيانات تحليل الجملة غير مكتملة في الجزء "+(i+1)+".");
+      if(blockType==="sentence_analysis"&&(!b.sentenceDe||!b.translationAr||!Array.isArray(b.newExamples)||b.newExamples.length<1||b.newExamples.length>3))throw Error("بيانات تحليل الجملة غير مكتملة في الجزء "+(i+1)+".");
       if((blockType==="vocabulary"||blockType==="vocab")&&!Array.isArray(b.words||b.items))throw Error("قسم المفردات يحتاج قائمة كلمات.");
       if(blockType==="redemittel"&&b.items!==undefined&&!Array.isArray(b.items))throw Error("قائمة Redemittel غير صالحة.");
       if(blockType==="grammar"&&Object.prototype.hasOwnProperty.call(b,"explanationAr")&&!b.explanationAr)throw Error("شرح القاعدة غير موجود في الجزء "+(i+1)+".");
     });
-    if(x.lessonData?.level&&(x.lessonData.level.text!=="B1"||x.lessonData.level.explanation!=="A1"))throw Error("مستوى الدرس يجب أن يكون B1 والشرح العربي A1.");
+    if(x.quiz.some(q=>!q||!(q.questionDe||q.question)||!Array.isArray(q.options)))throw Error("كل سؤال يحتاج نصًا ومصفوفة اختيارات.");
     x.quiz.forEach((q,i)=>{
-      if(!q||!(q.questionDe||q.question)||!Array.isArray(q.options)||q.options.length<2)throw Error("السؤال "+(i+1)+" يحتاج نصًا واختيارين على الأقل.");
-      const correct=Number(q.correctIndex??q.correct);
-      if(!Number.isInteger(correct)||correct<0||correct>=q.options.length)throw Error("مؤشر الإجابة الصحيحة غير صالح في السؤال "+(i+1)+".");
-      if(!(q.explanationAr||q.explanationDe||q.explain||q.explanation))throw Error("أضف تفسير الإجابة للسؤال "+(i+1)+".");
-      if(q.options.some(o=>!(typeof o==="string"||(o&&typeof o==="object"&&(o.de||o.text)))))throw Error("أحد اختيارات السؤال "+(i+1)+" غير صالح.");
+      if(q.options.length===0){
+        if(!(q.correctAnswer||q.correct_answer))throw Error("السؤال المفتوح "+(i+1)+" يحتاج إجابة نموذجية.");
+      }else{
+        const correct=Number(q.correctIndex??q.correct);
+        if(!Number.isInteger(correct)||correct<0||correct>=q.options.length)throw Error("مؤشر الإجابة الصحيحة غير صالح في السؤال "+(i+1)+".");
+      }
+      if(!(q.explanationAr||q.explanation_ar||q.explanationDe||q.explain||q.explanation))throw Error("أضف تفسير الإجابة للسؤال "+(i+1)+".");
+      if(q.options.some(o=>!(typeof o==="string"||(o&&typeof o==="object"&&(o.de||o.text)))))throw Error("أحد اختيارات السؤال غير صالح.");
     });
+    if(x.lessonData?.level&&(x.lessonData.level.text!=="B1"||x.lessonData.level.explanation!=="A1"))throw Error("مستوى الدرس يجب أن يكون B1 والشرح العربي A1.");
   }
+
   function validateImport(){
     const box=$("lesetexteStatus");
     try{
@@ -378,6 +409,6 @@
       box.textContent="تم حفظ الملفات على GitHub بنجاح.";
     }catch(e){box.textContent="فشل الحفظ: "+e.message;}
   }
-  window.LESETEXTE={render,openTopic,openText,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
+  window.LESETEXTE={render,openTopic,openText,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord,revealOpenAnswer,answerOpen};window.renderLesetexteView=render;
   function onReady(){installAdmin();setTimeout(()=>{const btn=$("modeLesetexteBtn");if(btn?.classList.contains("bg-white")){setSidebarControl(true);render();}},0);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",onReady);else onReady();
 })();

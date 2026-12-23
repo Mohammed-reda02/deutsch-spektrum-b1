@@ -11,7 +11,8 @@
         "إلى اللقاء"
       ],
       "correct": 0,
-      "explain": "TEST EDIT: Guten Morgen تعني صباح الخير، وتُستخدم للتحية في الصباح."
+      "explain": "TEST EDIT: Guten Morgen تعني صباح الخير، وتُستخدم للتحية في الصباح.",
+      "lessonId": "k1"
     },
     {
       "q": "Er ___ Deutsch.",
@@ -21,7 +22,8 @@
         "lerne"
       ],
       "correct": 1,
-      "explain": "مع الضمير Er نُصرّف الفعل lernen إلى lernt في المضارع."
+      "explain": "مع الضمير Er نُصرّف الفعل lernen إلى lernt في المضارع.",
+      "lessonId": "k1"
     }
   ]
 }

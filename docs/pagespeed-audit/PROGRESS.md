@@ -195,3 +195,12 @@
 - The local B1 simulated LCP was an outlier (14–17s while observed trace LCP was below 0.6s), so local LCP scores are not accepted as production measurements. The local environment also lacks Vercel edge/CDN and production HTTP/2/3 behavior.
 - The reports show substantial unused-code estimates on the initial home view, but no JavaScript/CSS was removed from those estimates because the relevant scripts also support Admin, Firebase, dictionary, and Lesetexte flows. The larger content-splitting architecture remains deferred per the agreed order.
 - Original PageSpeed acceptance remains pending: fresh PSI against a reachable V8-audit preview and functional browser regression checks. No TinyFish, login automation, merge, production deploy, or Vercel setting changes were used.
+
+
+## 2026-12-23 — Google Fonts non-blocking load
+
+- Applied on `V8-audit` only across A1/A2/B1: Google Fonts CSS is preloaded and promoted to a stylesheet on load, with a `noscript` fallback. Existing font families/weights, preconnects, and swap behavior remain unchanged.
+- All three build/Tailwind workflows and all six Lighthouse matrix jobs (main + V8-audit, mobile + desktop) completed successfully. Run links and interpretation are recorded in `SOURCE-AUDIT-2026-12-23.md` section 14.
+- The comparison is main versus the current audit branch, not an isolated A/B test of this one change. Mobile Performance remains mixed: A1 57 vs 52, A2 54 vs 52, B1 47 vs 55. B1 mobile TBT reached 804ms and is a priority diagnostic. Desktop V8 scores were higher in this run. These local simulated results do not replace PSI.
+- Local CLS remained low; however, font swap and visual appearance still require real browser QA. No performance gain is attributed specifically to the font-link change.
+- No merge, deploy, production changes, TinyFish, or login automation.

@@ -5,6 +5,7 @@ on:
     branches: [mobile-performance, v8-redemittel-edition, V8-audit]
     paths:
       - "index.html"
+      - "sw.js"
       - "assets/**/*.js"
       - "assets/**/*.css"
       - "!assets/**/*.min.js"
@@ -31,6 +32,7 @@ jobs:
           node-version: 20
       - name: Validate JavaScript syntax
         run: |
+          node --check sw.js
           node --check assets/app-core.js
           node --check assets/lesetexte.js
           node --input-type=module --check < assets/firebase-init.js

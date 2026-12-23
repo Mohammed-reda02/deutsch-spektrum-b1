@@ -148,3 +148,14 @@
 - Final CI run passed, including service-worker syntax, original/minified JavaScript syntax, minification generation, and Tailwind compilation: https://github.com/Mohammed-reda02/deutsch-spektrum-b1/actions/runs/51351898571
 - Compared V8-audit with main: branch is 35 commits ahead and 0 behind. All intended changes remain confined to V8-audit; main was not modified and no merge was performed.
 - Remaining acceptance gate: browser smoke tests for startup, login/auth, navigation, dictionary, Lesetexte, print, admin editing, and online/offline/update flows, followed by six PageSpeed re-measurements. Preview access is still blocked by Vercel SSO, so no score improvement is claimed.
+
+
+## 2026-12-23 — Follow-up render-blocking CSS and font audit
+
+- Re-inspected the current V8-audit HTML after minified assets were activated. Google Fonts is requested with `display=swap`; the three preconnects (Google Fonts, Google static font host, and cdnjs) are present across A1/A2/B1. No duplicate preconnect or missing font-display hint was found.
+- The Google Fonts request currently includes ADLaM Display, Cairo (400/600/700/800), and Inter (400/500/600/700/800). ADLaM Display is referenced by the site's CSS, so removing it without a complete font-usage replacement would change the intended typography.
+- Font Awesome 6.5.1 is still loaded as the full external `all.min.css` stylesheet and remains a render-blocking candidate. Initial HTML contains multiple Font Awesome icon classes; dynamically generated/admin content may use more. Do not replace it with a narrow subset until the full runtime icon inventory and a safe fallback are verified.
+- Local CSS remains in the critical stylesheet chain (Tailwind output, page shell, redesign, level-specific motion/theme, navigation, reveal-on-scroll). Minification reduces bytes but does not remove render blocking.
+- Initial HTML contains only the account-photo `img` element; no large hero/content image was found in the initial document markup. The account image has explicit 40x40 dimensions and async decoding. Image optimization is therefore not the first mobile bottleneck visible from the initial HTML.
+- No CSS loading-mode change was made. Making the stylesheets asynchronous without browser coverage risks FOUC, icon flash, and CLS. No PageSpeed improvement is claimed from this read-only audit.
+- Next: inspect the full dynamic icon/font usage and the exact CSS unused-byte evidence; then choose a reversible, testable critical-style/font strategy. Browser regression and six PageSpeed re-runs remain blocked until an approved, accessible preview/testing route exists. TinyFish/browser-login automation is not part of this project path.

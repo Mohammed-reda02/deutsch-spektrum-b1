@@ -224,3 +224,16 @@
 - Added the local font stylesheet and all three font binaries to the PWA app shell and incremented the cache from v29 to v30.
 - Added the upstream SIL Open Font License texts for all three font families in `fonts/OFL-LICENSES.txt`.
 - Static checks: index uses the local stylesheet and contains no Google Fonts host references; service-worker app shell contains the stylesheet and all font files. Browser rendering/offline QA and new PageSpeed measurements remain outstanding; no score gain is claimed.
+
+
+## 2026-12-23 — User-approved exam and offline architecture; implementation started
+
+- Confirmed Model 6: select one or more lessons and choose 10/20/30/40/50/60/70 questions; 70 is the hard maximum.
+- Confirmed there are no general questions: every question belongs to a lesson.
+- Models 1–5 will use dynamic per-lesson allocations, split into five disjoint model sets as evenly as possible. Remainders rotate between models; no question duplication or cross-lesson substitution. Lessons with fewer than five questions will be flagged as insufficient rather than hidden.
+- Confirmed background download of the entire level dataset for both ordinary browser visits and installed PWA first launch. The active lesson/rule is fetched and stored first; all remaining datasets then download gradually at low priority and resume on a later visit after interruption.
+- Approved storage split: Cache Storage for shell/static assets, IndexedDB for structured learning content, LocalStorage for small preferences/UI state.
+- Confirmed full-corpus scope: lessons, question banks, dictionary, shortcuts, Redemittel, dialogues, Lesetexte, and every other configured learning dataset.
+- Existing Admin remains the only editor; its selectors and CRUD writes must become manifest-driven. B1 test fixture data must remain byte-for-byte unchanged.
+- Added the detailed contract and implementation order in `docs/data-architecture/IMPLEMENTATION-DECISIONS-2026-12-23.md`.
+- This commit records decisions only. Runtime migration starts after schema and rollback format are finalized; no main/other branch changes, merge, or deployment.

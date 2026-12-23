@@ -124,3 +124,12 @@
 - Across the 11 classic external scripts compared: 640,874 raw UTF-8 bytes original versus 426,019 bytes minified; 214,855 bytes saved (33.5%). These are source asset bytes before HTTP compression, not measured transfer savings.
 - The minified files remain comparison artifacts only. index.html still points to the original scripts, so this experiment has not changed what the sites serve.
 - No browser regression test or PageSpeed re-measurement was possible because Preview access remained behind Vercel SSO. No merge or production deployment.
+
+
+### CSS minification comparison results
+- Added a controlled Clean-CSS comparison stage for local stylesheets; final CI run succeeded: https://github.com/Mohammed-reda02/deutsch-spektrum-b1/actions/runs/51351098664
+- CSS source totals: 430,178 raw UTF-8 bytes original → 343,961 bytes minified; 86,217 bytes saved (20.0%).
+- Combined with the 11-script JavaScript comparison, raw source savings are approximately 301,072 bytes for this site. These are pre-compression source bytes, not measured network-transfer savings.
+- B1 includes its additional b1-theme.css stylesheet in the comparison.
+- The generated minified CSS/JS copies remain unreferenced by index.html. No runtime change or PageSpeed gain is claimed. Browser QA remains blocked by Vercel SSO; no merge or production deployment.
+- Before switching any references, the matching sw.js APP_SHELL entries and CACHE_NAME must also be updated so offline installation and update behavior remain correct.

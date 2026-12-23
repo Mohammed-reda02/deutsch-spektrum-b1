@@ -120,6 +120,7 @@
           <div id="siteNavigationControls" class="flex items-center gap-2">
             <button id="sidebarMenuToggle" type="button" onclick="toggleSidebar()" aria-expanded="false" aria-label="Menü öffnen oder schließen" class="p-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-white focus:outline-none shadow" title="Menü"><i class="fa-solid fa-bars text-lg"></i></button>
             <button id="lesetexteSidebarTranslations" type="button" onclick="LESETEXTE.toggleAll()" class="hidden px-3 py-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-white focus:outline-none shadow items-center gap-2" title="Übersetzung anzeigen" aria-label="Übersetzung anzeigen"><i class="fa-solid fa-language text-lg"></i><span class="lesetexte-translation-label">Übersetzung anzeigen</span></button>
+            <button id="lessonTranslationsToggle" type="button" class="hidden px-3 py-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-white focus:outline-none shadow items-center gap-2" title="Übersetzung anzeigen" aria-label="Übersetzung anzeigen"><i class="fa-solid fa-language text-lg"></i><span class="lesson-translation-label">Übersetzung anzeigen</span></button>
           </div>
           <div id="siteBrandHome"
             onclick="switchViewMode('home')"
@@ -1638,6 +1639,7 @@ Antwort: A"
     <script defer src="assets/dictionary-data.js?v=20261216-v6-dictionary-merge-r4"></script>
     <script defer src="assets/dictionary-manager.js?v=20261216-import-v1"></script>
     <script defer src="assets/app-core.js?v=20261223-lesetexte-open-r2"></script>
+    <script defer src="assets/lesson-translation-controls.js?v=20261223-lesson-translation-r1"></script>
     <script src="assets/lesetexte.js?v=20261223-translation-controls-r2"></script>
 
     <!-- Owner panel for the visitor counter -->

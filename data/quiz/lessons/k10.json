@@ -13,7 +13,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي worüber لأن السؤال هنا عن شيء أو فكرة غير عاقلة مع حرف الجر über الذي يبدأ بحرف متحرك (ü)، فندمج wo + r + über لتصبح worüber. أما über wen فتُستخدم للسؤال عن شخص عاقل، وwovor تأتي مع vor. تذكّر: غير عاقل مع حرف جر يبدأ بمتحرك = wo + r + Präposition.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Frage benutzt man, wenn die Antwort eine PERSON ist (z. B. „Über meinen Chef.“ bei „sich ärgern über“)?",
@@ -25,7 +26,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي Über wen ärgerst du dich? لأن الطرف المسؤول عن الإزعاج هنا شخص عاقل (meinen Chef)، ومع الأشخاص نستخدم حرف الجر أولًا متبوعًا بـ wen (للنصب) أو wem (للجر)، ولا نستخدم wo-. تذكّر: عند السؤال عن شخص عاقل نستخدم حرف الجر + wen/wem.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Welches Pronominaladverb (da(r)-) ersetzt die Sache in „Ich freue mich auf den Urlaub.“ -> „Ich freue mich ___.“?",
@@ -37,7 +39,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي darauf لأن الفعل هنا sich freuen auf (+ Akkusativ) للترقب والتطلع إلى شيء قادم، ومع حرف الجر auf الذي يبدأ بحرف متحرك ندمج da + r + auf لتصبح darauf. أما darüber فمع über، وdavon مع von. تذكّر: freuen auf -> darauf.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Ergänze den Infinitiv mit „zu“: „Es ist wichtig, jeden Tag ___ und gesund ***.“",
@@ -49,7 +52,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي zu lernen / zu bleiben لأن التعبير غير الشخصي (Es ist wichtig, ...) يتبعه المصدر المقترن بـ zu في نهاية الجملة دون تصريف. تذكّر وضع zu قبل المصدر بعد تعبيرات مثل Es ist wichtig أو Es ist nicht leicht.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Konjunktion drückt einen Gegengrund („على الرغم من“) aus: „Max treibt jeden Morgen Sport, ___ er viel arbeiten muss.“?",
@@ -61,7 +65,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي obwohl لأن الجملة تعبّر عن تناقض أو سبب معاكس (ممارسة الرياضة رغم كثرة العمل)، وتبدأ جملة obwohl التابعة التي يذهب فعلها المُصرّف (muss) إلى آخرها. تذكّر: obwohl = على الرغم من وتنقل الفعل المُصرّف للنهاية.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Was bedeutet im Kapitel 10 das Wort „Sportmuffel“?",
@@ -73,7 +78,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (شخص لا يحب الرياضة أو يتهرب منها ويتكاسل عن الحركة)؛ فالمقطع Muffel يدل على من لا يحب شيئًا أو يتهرب منه، وSportmuffel هو من يتجنب ممارسة الرياضة. تذكّر معنى Sportmuffel ومرادفه العملي في الدرس.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Redepartikel passt in eine Frage, um freundlich Interesse oder Überraschung auszudrücken: „Was ist ___ los?“?",
@@ -85,7 +91,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي denn لأن denn تُستخدم ككلمة تلطيف حوارية في الأسئلة لإظهار الاهتمام أو الاستغراب اللطيف، كما في التعبير الشائع: Was ist denn los?. تذكّر استخدام denn داخل الأسئلة المحكية.",
       "difficulty": "easy",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k10"
     },
     {
       "q": "Wie steht „zu“ bei einem trennbaren Verb wie „abholen“ oder „aufstehen“ im Infinitiv mit zu?",
@@ -97,7 +104,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Zwischen Präfix und Verb: abzuholen / aufzustehen لأن في الأفعال القابلة للانفصال يُكتب zu متصلًا بين البادئة المنفصلة وجذر الفعل في كلمة واحدة (مثل: abzuholen / aufzustehen). تذكّر كتابة abzuholen وaufzustehen متصلةً مع zu في الوسط.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Satzmelodie hat eine normale Ja/Nein-Frage (wie „Treibst du regelmäßig Sport?“) am Satzende?",
@@ -109,7 +117,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Steigende Melodie (Stimme steigt am Ende) لأن أسئلة نعم/لا (Ja/Nein-Fragen) ترتفع فيها نغمة الصوت بوضوح في نهاية السؤال، بينما تهبط النغمة في الجمل الخبرية وأسئلة W-Fragen. تذكّر صعود نغمة الصوت في نهاية سؤال نعم/لا.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Was bedeutet im Bereich „Gesundheitssystem“ der Ausdruck „den Patienten zu einem Facharzt überweisen“?",
@@ -121,7 +130,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (تحويل المريض إلى طبيب استشاري تخصصي)؛ ففي النظام الصحي الألماني يتوجه المريض عادةً أولاً إلى Hausarzt الذي قد يحوله إلى Facharzt عند الحاجة. تذكّر مفردات النظام الصحي في الدرس.",
       "difficulty": "easy",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k10"
     },
     {
       "q": "Was bedeutet das Sprichwort „Jeder ist seines Glückes Schmied.“?",
@@ -133,7 +143,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (كل إنسان صانع سعادته بيده)؛ وهو مثل ألماني ورد في الدرس لتشجيع التفكير الإيجابي وتحمل المسؤولية الشخصية عن السعادة. تذكّر معنى هذا المثل الشائع.",
       "difficulty": "easy",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Reaktion passt, wenn ein Freund sagt: „Ich habe heute viel Stress und bewege mich zu wenig.“ und du einen freundlichen Rat geben möchtest?",
@@ -145,7 +156,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي „Geh doch mal spazieren! Das hilft, Stress abzubauen und den Körper fit zu halten.“ لأنها تقدم اقتراحًا مشجعًا مع doch وتربط المشي بتخفيف التوتر والحفاظ على اللياقة. تذكّر تعبيرات الحركة وتخفيف التوتر في الدرس.",
       "difficulty": "easy",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k10"
     },
     {
       "q": "Welcher Satz zeigt die richtige Wortstellung, wenn der „obwohl“-Satz vor dem Hauptsatz steht?",
@@ -157,7 +169,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Obwohl er viel arbeiten muss, treibt Max jeden Morgen Sport. لأنه عندما تتصدر جملة obwohl الجملة الكاملة، يأتي الفعل المُصرّف للجملة الرئيسية (treibt) مباشرة بعد الفاصلة ثم الفاعل (Max)، بينما يأتي الفعل المُصرّف لجملة obwohl في نهايتها (muss). تذكّر: بعد فاصلة جملة obwohl المتقدمة يأتي الفعل الرئيسي أولًا.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k10"
     },
     {
       "q": "Welcher Satz enthält einen Fehler bei „wo(r)-“ vs. „Präposition + wen/wem“ oder bei „Infinitiv mit zu“?",
@@ -169,7 +182,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Worüber ärgerst du dich? – Über meinen Bruder. / Es ist wichtig, jeden Tag zu lernst. لأنها تجمع خطأين: السؤال عن شخص عاقل (meinen Bruder) بـ Worüber بدل Über wen، وتصريف الفعل بعد zu (zu lernst) بدل تركه مصدرًا (zu lernen). تذكّر: مع الأشخاص نستخدم حرف الجر + wen/wem، وبعد zu نستخدم المصدر.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k10"
     },
     {
       "q": "Ergänze mit dem passenden Fragewort („wo(r)-“ oder „Präposition + wem/wen“): „*** hast du Angst? – Vor Prüfungen. Und ___ sprichst du? – Mit meinem Arzt.“",
@@ -181,7 +195,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Wovor / Mit wem لأن Angst haben vor تطلب vor ومع الشيء غير العاقل (Prüfungen) نستخدم wo + vor = wovor (دون r لأن vor تبدأ بحرف ساكن)، وsprechen mit مع شخص عاقل (meinem Arzt) نستخدم Mit wem. تذكّر: wovor لغير العاقل مع vor، وMit wem للعاقل مع mit.",
       "difficulty": "medium",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k10"
     },
     {
       "q": "Was ist der Unterschied zwischen „weil“ und „obwohl“ im Kapitel 10?",
@@ -193,7 +208,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي „weil“ gibt einen erwarteten Grund an, während „obwohl“ einen Gegengrund (unerwartete Folge trotz eines Umstands) angibt. لأن weil توضح السبب المبرر للفعل، بينما obwohl تبين حدوث شيء رغم وجود ظرف معاكس، وكلاهما يضع الفعل المُصرّف في نهاية الجملة التابعة. تذكّر: weil = سبب، وobwohl = تناقض رغم ذلك.",
       "difficulty": "medium",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k10"
     },
     {
       "q": "Wähle die richtige Form des Pronominaladverbs für „denken an“ und „träumen von“: „Ich ___ oft ___, und sie ___ ***, nach Deutschland zu reisen.“",
@@ -205,7 +221,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي denke / daran / träumt / davon لأن denken an تأخذ daran (مع r لأن an تبدأ بمتحرك)، وträumen von تأخذ davon (دون r لأن von تبدأ بساكن). تذكّر ربط كل ضمير ظرفي بحرف الجر الأصلي للفعل.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Formulierung passt in den Kontext „Gesundheitssystem“, wenn jemand von einer gesetzlichen Krankenkasse und Medikamenten spricht?",
@@ -217,7 +234,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي „Der Arzt verschreibt ein Medikament, ich hole es aus der Apotheke, und die Krankenkasse übernimmt die Behandlungskosten.“ لأنها تجمع مصطلحات النظام الصحي في الدرس: وصف الدواء، صرفه من الصيدلية، وتحمل شركة التأمين لتكاليف العلاج. تذكّر مفردات النظام الصحي.",
       "difficulty": "medium",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k10"
     },
     {
       "q": "Welcher Satz korrigiert den Fehler in „Obwohl er viel arbeiten muss, Max treibt jeden Morgen Sport.“ richtig?",
@@ -229,7 +247,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Obwohl er viel arbeiten muss, treibt Max jeden Morgen Sport. لأن الجملة الرئيسية بعد الفاصلة يجب أن تبدأ بالفعل المُصرّف treibt ثم الفاعل Max وليس بالفاعل Max أولًا. تذكّر: بعد فاصلة الجملة الفرعية المتقدمة يأتي الفعل المُصرّف مباشرة.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k10"
     },
     {
       "q": "Welche Kombination passt zu „eine Entscheidung treffen“ und „Angst haben vor“ im Kapitel 10?",
@@ -241,7 +260,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Man trifft eine Entscheidung (nicht „macht“) und hat Angst vor + Dativ (nicht „ängstet“). لأن الدرس ينبه صراحة إلى استخدام treffen مع Entscheidung وAngst haben vor + Dativ كاسم مع فعل haben. تذكّر: eine Entscheidung treffen وAngst haben vor + Dativ.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Was passt in die Situation: Du möchtest jemandem raten, mehr Wasser zu trinken und genug zu schlafen, um fit zu bleiben.",
@@ -253,7 +273,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي „Du solltest ausreichend Wasser trinken und genug schlafen, um fit zu bleiben und die Konzentration zu verbessern.“ لأنها تقدم نصيحة بلطافة مع solltest وتذكر الهدف بالمحافظة على اللياقة وتحسين التركيز. تذكّر تعبيرات اللياقة والتركيز في الدرس.",
       "difficulty": "medium",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k10"
     },
     {
       "q": "Wie lautet die richtige Form mit „Infinitiv mit zu“ nach dem Verb „empfehlen“ oder „bitten“?",
@@ -265,7 +286,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Ich empfehle dir, mehr Sport zu treiben, und bitte dich, die Gäste abzuholen. لأن المصدر يأتي في نهاية الجملة مسبوقًا بـ zu (zu treiben)، ومع الفعل المنفصل abholen يُكتب zu بين البادئة والجذر في كلمة واحدة (abzuholen). تذكّر: zu قبل المصدر، وabzuholen متصلة مع الفعل المنفصل.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k10"
     },
     {
       "q": "Was bedeutet im Text über „Positives Denken und Gefühle“: „sich zu sehr auf Fehler konzentrieren und zu lange über Probleme nachdenken“?",
@@ -277,7 +299,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (الإفراط في التركيز على الأخطاء والتفكير الطويل المرهق في المشكلات)؛ ففي الدرس يُنصح بتجنب ذلك وتعلم التفكير الإيجابي واللطف مع النفس. تذكّر مفردات التفكير الإيجابي في الدرس.",
       "difficulty": "medium",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k10"
     },
     {
       "q": "Wann benutzt man im Kapitel 10 „doch“ in einem Aussagesatz (wie „Das habe ich doch schon gemacht!“)?",
@@ -289,7 +312,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Um eine bekannte Tatsache zu betonen oder leichten Ärger / Einwand auszudrücken لأن doch في الجملة الخبرية تُستخدم للتأكيد على أمر معروف مسبقًا أو لإظهار انزعاج خفيف أو استدراك. تذكّر وظيفتي doch في جمل الطلب والخبر.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Analysiere den Kontext: „Ich habe letzte Woche die B2-Prüfung bestanden. Darüber habe ich mich wirklich sehr gefreut. Am Anfang war ich sehr nervös, aber am Ende hat alles gut geklappt.“ Was lässt sich daraus schließen?",
@@ -301,7 +325,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Die Person hat die B2-Prüfung bestanden, war anfangs nervös, hatte am Ende Erfolg und hat sich sehr darüber gefreut. لأن الرسالة توضح اجتياز امتحان B2، والتوتر في البداية، والنجاح في النهاية، والفرح الكبير بذلك (Darüber). تذكّر ربط تفاصيل النص بالمعنى الصحيح.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k10"
     },
     {
       "q": "Welcher Satz kombiniert korrekt einen „obwohl“-Satz mit einem „Infinitiv mit zu“ im Hauptsatz?",
@@ -313,7 +338,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Obwohl er müde ist, versucht er, noch eine Stunde zu lernen. لأن فعل جملة obwohl يأتي في نهايتها (ist)، وبعد الفاصلة يبدأ الشق الرئيسي بالفعل المُصرّف versucht ثم الفاعل er، ثم يأتي المصدر zu lernen في نهاية الجملة. تذكّر الترتيب النحوي عند الجمع بين obwohl والمصدر مع zu.",
       "difficulty": "hard",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k10"
     },
     {
       "q": "In welchem Satz sind Fragewort/Pronominaladverb, Präposition und „obwohl“ grammatisch einwandfrei kombiniert?",
@@ -325,7 +351,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Worüber ärgerst du dich? – Ich ärgere mich darüber, dass es regnet, obwohl wir spazieren gehen wollten. لأن sich ärgern über تأخذ worüber وdarüber، وفي جملة obwohl التابعة يأتي المصدر gehen ثم الفعل الناقص المُصرّف wollten في النهاية. تذكّر ترابط أداة السؤال والضمير الظرفي مع ترتيب الفعل في نهاية الجملة الفرعية.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Ergänze sinnvoll im Kontext von Sport, Gesundheit und Gefühlen: „*** du dich über Misserfolge ärgerst, solltest du positiv denken und Stress ___, ___ gesund zu bleiben.“",
@@ -337,7 +364,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Wenn / abbauen / um لأن wenn تصوغ الشرط أو الحالة («إذا انزعجت من الإخفاقات»)، وabbauen يعبر عن تخفيف التوتر (Stress abbauen)، وum ... zu bleiben يعبر عن الغاية («لكي تبقى بصحة جيدة»). تذكّر استخدام wenn للشرط وum ... zu للغاية بنفس الفاعل.",
       "difficulty": "hard",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k10"
     },
     {
       "q": "Welcher Satz enthält einen grammatischen oder lexikalischen Fehler bei „wo(r)-“, „obwohl“ oder „Infinitiv mit zu“?",
@@ -349,7 +377,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Er hat keine Zeit, mit dir zu telefonieren, obwohl hat er heute frei. لأن الفعل المُصرّف hat في جملة obwohl التابعة يجب أن يوضع في نهاية الجملة الفرعية (obwohl er heute frei hat)، وليس قبل الفاعل er. تذكّر إرسال الفعل المُصرّف إلى نهاية جملة obwohl دائمًا.",
       "difficulty": "hard",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k10"
     },
     {
       "q": "Wähle die beste Reaktion in dieser Alltagssituation: Eine Freundin fragt: „Wovor hast du eigentlich Angst, und was machst du, um das Immunsystem zu stärken?“",
@@ -361,7 +390,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي „Manchmal habe ich Angst vor Prüfungen, aber um mein Immunsystem zu stärken, esse ich viel Obst und Gemüse und treibe regelmäßig Sport.“ لأنها تجيب مباشرة عن الخوف من الامتحانات وعن تقوية المناعة بالخضار والفواكه والرياضة كما ورد في الدرس. تذكّر ربط الإجابة بموضوع السؤال.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k10"
     },
     {
       "q": "Vergleiche die beiden Fragen: (1) „Worüber freust du dich?“ und (2) „Über wen freust du dich?“ Was ist der Unterschied?",
@@ -373,7 +403,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Frage (1) mit „worüber“ fragt nach einer Sache oder einem Ereignis, während Frage (2) mit „über wen“ nach einer Person fragt. لأن wo(r)- تُستخدم مع الأشياء والوقائع، بينما حرف الجر + wen/wem يُستخدم مع الأشخاص. تذكّر التفرقة بين wo(r)- لغير العاقل وحرف الجر + wen/wem للعاقل.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k10"
     },
     {
       "q": "In welchem Satz wird ein Verb mit Präposition („sich kümmern um“ / „denken an“) richtig mit Pronominaladverb und Nebensatz verbunden?",
@@ -385,7 +416,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Sie kümmert sich darum, dass alles vorbereitet ist, und denkt oft daran, wie schön ihr Urlaub war. لأن sich kümmern um يرتبط بـ darum، وdenken an يرتبط بـ daran، وفي جملة dass التابعة يأتي الفعل المُصرّف ist في النهاية. تذكّر مطابقة الضمير الظرفي لحرف الجر المرتبط بالفعل.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k10"
     },
     {
       "q": "Ergänze sinnvoll im Kontext des Gesundheitssystems: „Wenn man krank wird, geht man zuerst zum ___, und wenn nötig, ___ der Arzt den Patienten zum ___, damit er richtig behandelt wird.“",
@@ -397,7 +429,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Hausarzt / überweist / Facharzt لأن المريض في النظام الصحي يتوجه أولاً إلى طبيب الأسرة (Hausarzt) الذي قد يحوله (überweist) إلى طبيب استشاري متخصص (Facharzt) لتلقي العلاج المناسب. تذكّر تسلسل الرعاية الصحية في الدرس.",
       "difficulty": "hard",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k10"
     }
   ]
 }

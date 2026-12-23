@@ -490,6 +490,7 @@
     if(!d.category?.main_de||!d.category?.main_ar||!d.category?.sub_de||!d.category?.sub_ar)throw Error("بيانات التصنيف الأربعة مطلوبة في category.");
     if(d.level?.text!=="B1"||d.level?.explanation!=="A1")throw Error("المستوى المطلوب هو B1 للنص وA1 للشرح العربي.");
     if(d.source?.file!=="deutsch_redemittel_themenkatalog.md"||!Array.isArray(d.source.source_items))throw Error("بيانات المصدر غير مطابقة للـPrompt المعتمد.");
+    if(!Array.isArray(d.adjective_analysis)||!Array.isArray(d.grammar)||!d.vocabulary||!Array.isArray(d.vocabulary.items)||!Array.isArray(d.vocabulary.word_relations)||!Array.isArray(d.redemittel)||!d.reading||typeof d.reading.main_idea!=="string"||!Array.isArray(d.reading.detail_questions)||!Array.isArray(d.reading.context_clues)||!d.speaking||!Array.isArray(d.speaking.questions)||!d.speaking.speaking_task||!Array.isArray(d.speaking.support_phrases))throw Error("بنية JSON لا تطابق الحقول المطلوبة في Schema.");
     if(!d.text?.full_text||!Array.isArray(d.text.sentences)||d.text.sentences.length<5||d.text.sentences.length>6)throw Error("النص يجب أن يحتوي على 5 إلى 6 جمل.");
     if(!d.translation)throw Error("الترجمة العربية الكاملة مطلوبة.");
     if(!Array.isArray(d.sentence_analysis)||d.sentence_analysis.length!==d.text.sentences.length)throw Error("عدد تحليلات الجمل يجب أن يطابق عدد جمل النص.");

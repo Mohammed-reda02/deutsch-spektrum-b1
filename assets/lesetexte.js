@@ -23,7 +23,50 @@
     if(d.type!=="spektrum-b1-book-index"||!Array.isArray(d.chapters)||d.chapters.length!==12)throw Error("ملف فهرس B1 غير صالح.");
     b1IndexData=d;return d;
   }
-  function shell(html){const el=$("contentViewport");if(el)el.innerHTML='<section class="space-y-4 lesetexte-root">'+html+'</section>';}
+  function ensureLesetexteStyles(){
+    if(document.getElementById("lesetexte-visual-system"))return;
+    const style=document.createElement("style");style.id="lesetexte-visual-system";
+    style.textContent=`
+      #contentViewport .lesetexte-root .lese-block{position:relative;overflow:hidden;border-width:1px 1px 1px 4px!important;box-shadow:0 2px 8px rgba(20,20,20,.035)}
+      #contentViewport .lesetexte-root .lese-block>h3{padding-bottom:.65rem;border-bottom:1px solid var(--lese-accent-border);color:var(--lese-accent-text)}
+      #contentViewport .lesetexte-root .lese-block--text{--lese-accent:#0f766e;--lese-accent-text:#115e59;--lese-accent-border:#99d5cb;background:#f0faf8!important;border-color:#b7e4dc!important}
+      #contentViewport .lesetexte-root .lese-block--sentence{--lese-accent:#2563eb;--lese-accent-text:#1e40af;--lese-accent-border:#b6d0fb;background:#f2f7ff!important;border-color:#bfd5fb!important}
+      #contentViewport .lesetexte-root .lese-block--vocab{--lese-accent:#15803d;--lese-accent-text:#166534;--lese-accent-border:#b7dfc4;background:#f2faf4!important;border-color:#b9dfc4!important}
+      #contentViewport .lesetexte-root .lese-block--adjective{--lese-accent:#b45309;--lese-accent-text:#92400e;--lese-accent-border:#f2d29b;background:#fff9ed!important;border-color:#f2d7aa!important}
+      #contentViewport .lesetexte-root .lese-block--grammar{--lese-accent:#0f766e;--lese-accent-text:#115e59;--lese-accent-border:#9bd5cb;background:#f2faf8!important;border-color:#a8d8cf!important}
+      #contentViewport .lesetexte-root .lese-block--redemittel{--lese-accent:#c2410c;--lese-accent-text:#9a3412;--lese-accent-border:#f3c5a7;background:#fff7f1!important;border-color:#f3c5a7!important}
+      #contentViewport .lesetexte-root .lese-block--reading{--lese-accent:#0369a1;--lese-accent-text:#075985;--lese-accent-border:#a9d9ee;background:#f1faff!important;border-color:#b4dfef!important}
+      #contentViewport .lesetexte-root .lese-block--speaking{--lese-accent:#be185d;--lese-accent-text:#9d174d;--lese-accent-border:#f0bad1;background:#fff4f8!important;border-color:#efc2d4!important}
+      #contentViewport .lesetexte-root .lese-block .lese-accent-panel{background:color-mix(in srgb,var(--lese-accent) 7%,white);border:1px solid var(--lese-accent-border);border-radius:.8rem;padding:.8rem}
+      #contentViewport .lesetexte-root .lese-block .de-text{color:#171717}
+      #contentViewport .lesetexte-root .lese-block .ar-text{color:#55515a}
+      #contentViewport .lesetexte-root .lese-block .lese-block-tag{display:inline-flex;align-items:center;gap:.35rem;padding:.2rem .55rem;border-radius:.5rem;background:color-mix(in srgb,var(--lese-accent) 11%,white);color:var(--lese-accent-text);font-size:.7rem;font-weight:800}
+      .dark #contentViewport .lesetexte-root .lese-block--text{background:#203b39!important;border-color:#3b7770!important;--lese-accent-text:#9ee6dc;--lese-accent-border:#416d68}
+      .dark #contentViewport .lesetexte-root .lese-block--sentence{background:#202f49!important;border-color:#42699f!important;--lese-accent-text:#b8d2ff;--lese-accent-border:#45638e}
+      .dark #contentViewport .lesetexte-root .lese-block--vocab{background:#20392b!important;border-color:#427454!important;--lese-accent-text:#a8e5ba;--lese-accent-border:#477857}
+      .dark #contentViewport .lesetexte-root .lese-block--adjective{background:#45351f!important;border-color:#88632f!important;--lese-accent-text:#f6d59d;--lese-accent-border:#8d6b3e}
+      .dark #contentViewport .lesetexte-root .lese-block--grammar{background:#203b39!important;border-color:#3b7770!important;--lese-accent-text:#9ee6dc;--lese-accent-border:#416d68}
+      .dark #contentViewport .lesetexte-root .lese-block--redemittel{background:#462d25!important;border-color:#8e5943!important;--lese-accent-text:#ffc09e;--lese-accent-border:#8e5943}
+      .dark #contentViewport .lesetexte-root .lese-block--reading{background:#203544!important;border-color:#47778d!important;--lese-accent-text:#a9e2f7;--lese-accent-border:#47778d}
+      .dark #contentViewport .lesetexte-root .lese-block--speaking{background:#422b38!important;border-color:#8c4b69!important;--lese-accent-text:#f4b8d1;--lese-accent-border:#8c4b69}
+      .dark #contentViewport .lesetexte-root .lese-block .de-text{color:#f7f3ef}
+      .dark #contentViewport .lesetexte-root .lese-block .ar-text{color:#ded6d1}
+      #contentViewport .lesetexte-root .lese-quiz-question{background:var(--sp-reading-white,#fff);border:1px solid #e6ddd2;border-radius:1rem;padding:1rem}
+      #contentViewport .lesetexte-root .lese-quiz-option{display:flex;width:100%;align-items:flex-start;gap:.7rem;text-align:right;padding:.8rem;border:1px solid #d8dce3;border-radius:.8rem;background:#fff;color:#222;transition:border-color .15s,background .15s}
+      #contentViewport .lesetexte-root .lese-quiz-option.is-selected{border-color:#0f766e;background:#e7f5f2;box-shadow:inset 0 0 0 1px #0f766e}
+      #contentViewport .lesetexte-root .lese-quiz-option:focus-visible{outline:3px solid #93c5fd;outline-offset:2px}
+      #contentViewport .lesetexte-root .lese-quiz-result-correct{background:#edf8f0;border:1px solid #b7dfc4;border-right:4px solid #16803d}
+      #contentViewport .lesetexte-root .lese-quiz-result-wrong{background:#fff1f1;border:1px solid #f1c1c1;border-right:4px solid #dc2626}
+      .dark #contentViewport .lesetexte-root .lese-quiz-question{background:#302528;border-color:#514044}
+      .dark #contentViewport .lesetexte-root .lese-quiz-option{background:#292326;color:#f4f0ed;border-color:#5a4549}
+      .dark #contentViewport .lesetexte-root .lese-quiz-option.is-selected{background:#23423e;border-color:#70c9bc}
+      .dark #contentViewport .lesetexte-root .lese-quiz-result-correct{background:#20392b;border-color:#477857;color:#e7f8ec}
+      .dark #contentViewport .lesetexte-root .lese-quiz-result-wrong{background:#442a2d;border-color:#8e4d55;color:#ffe7e7}
+      #contentViewport .lesetexte-root .lese-quiz-option:disabled{cursor:default;opacity:1}
+    `;
+    document.head.appendChild(style);
+  }
+  function shell(html){ensureLesetexteStyles();const el=$("contentViewport");if(el)el.innerHTML='<section class="space-y-4 lesetexte-root">'+html+'</section>';}
   function heading(title,back=""){return '<div class="flex items-center justify-between gap-3 flex-wrap"><h1 class="text-2xl font-extrabold de-text">'+esc(title)+'</h1>'+(back?'<button onclick="'+back+'" class="px-3 py-2 rounded-xl border text-sm">رجوع</button>':"")+'</div>';}
 
   const normTitle=value=>String(value||"").toLocaleLowerCase().replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
@@ -149,7 +192,7 @@
   }
   function trans(ar,id){return ar?'<div data-lese-trans="'+esc(id)+'" class="'+(showAll?"":"hidden ")+'ar-text text-sm text-slate-500 dark:text-slate-400 mt-2">'+esc(ar)+'</div>':"";}
   function renderBlock(b,i){
-    const id=b.id||("block-"+i),type=b.type||"paragraph",card="p-4 sm:p-5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 break-inside-avoid";
+    const id=b.id||("block-"+i),type=b.type||"paragraph",palette=({paragraph:"text",text:"text",sentence_analysis:"sentence",vocabulary:"vocab",vocab:"vocab",adjective_analysis:"adjective",grammar:"grammar",redemittel:"redemittel",reading:"reading",speaking:"speaking"})[type]||"text",card="lese-block lese-block--"+palette+" p-4 sm:p-5 rounded-2xl border bg-white dark:bg-slate-800 break-inside-avoid";
     const headingText=title=>title?'<h3 class="font-extrabold text-base mb-3">'+esc(title)+'</h3>':"";
     const transButton=key=>'<button aria-label="إظهار الترجمة" title="إظهار/إخفاء الترجمة" onclick="LESETEXTE.toggleOne(\''+esc(key)+'\')" class="w-8 h-8 rounded-lg border shrink-0"><i class="fa-solid fa-language"></i></button>';
     const transText=(value,key)=>value?'<div data-lese-trans="'+esc(key)+'" class="ar-text text-sm text-slate-500 dark:text-slate-400 mt-2 '+(showAll?"":"hidden")+'">'+esc(value)+'</div>':"";
@@ -196,7 +239,74 @@
   function complete(){const s=state(),k=topicData.topicId+":"+currentText.id,i=s.completed.indexOf(k);if(i<0)s.completed.push(k);else s.completed.splice(i,1);s.completedUpdatedAt=Date.now();saveState(s);renderText();}
   function saveText(){const s=state(),k=topicData.topicId+":"+currentText.id;if(!s.bookmarks.some(x=>x.key===k))s.bookmarks.push({key:k,topicId:topicData.topicId,textId:currentText.id,title:currentText.titleDe||currentText.id});saveState(s);window.showToast?.("تم حفظ النص.");}
   function saveSentence(id){const b=currentText.blocks.find((x,i)=>(x.id||"block-"+i)===id);if(!b)return;const s=state();if(!s.sentenceBookmarks.some(x=>x.blockId===id&&x.textId===currentText.id&&x.topicId===topicData.topicId))s.sentenceBookmarks.push({topicId:topicData.topicId,textId:currentText.id,blockId:id,sentence:b.de||b.textDe||b.sentenceDe||""});saveState(s);window.showToast?.("تم حفظ الجملة.");}
-  function startQuiz(){const q=currentText.quiz||[];if(q.length!==10){window.showToast?.("الاختبار يجب أن يحتوي على 10 أسئلة بالضبط.");return;}quizSession={questions:q,index:0,correct:0,answers:[]};showQuestion();}
+  function startQuiz(){
+    const questions=currentText?.quiz||[];
+    if(questions.length!==10){window.showToast?.("الاختبار يجب أن يحتوي على 10 أسئلة بالضبط.");return;}
+    quizSession={questions,index:0,answers:Array(questions.length).fill(null),submitted:false,correct:0};
+    renderQuizPage();
+  }
+  function optionLabel(option){return typeof option==="string"?option:(option?.de||option?.text||option?.label||"");}
+  function optionArabic(option){return typeof option==="string"?"":(option?.ar||"");}
+  function correctIndex(question){const raw=question.correctIndex??question.correct??0;return Number.isInteger(Number(raw))?Number(raw):0;}
+  function renderQuizPage(){
+    if(!quizSession)return;
+    const questions=quizSession.questions;
+    const cards=questions.map((q,qi)=>{
+      const options=(q.options||[]).map((option,oi)=>{
+        const selected=quizSession.answers[qi]===oi;
+        return '<button type="button" class="lese-quiz-option '+(selected?'is-selected':'')+'" data-quiz-option="'+oi+'" aria-pressed="'+selected+'" onclick="LESETEXTE.chooseAnswer('+qi+','+oi+')"><span class="w-6 h-6 rounded-full border flex items-center justify-center text-xs font-extrabold shrink-0">'+String.fromCharCode(65+oi)+'</span><span class="min-w-0"><span class="de-text block" dir="ltr">'+esc(optionLabel(option))+'</span>'+(optionArabic(option)?'<span class="ar-text block text-sm mt-1">'+esc(optionArabic(option))+'</span>':'')+'</span></button>';
+      }).join("");
+      const feedback=quizSession.submitted?renderQuestionFeedback(q,qi):"";
+      return '<article class="lese-quiz-question space-y-3" id="lese-quiz-question-'+qi+'" data-quiz-question="'+qi+'"><div class="flex items-start justify-between gap-3"><span class="lese-block-tag">السؤال '+(qi+1)+' من '+questions.length+'</span></div><h2 class="font-extrabold text-base sm:text-lg de-text" dir="ltr">'+esc(q.questionDe||q.question||"")+'</h2>'+(q.questionAr?'<p class="ar-text text-sm">'+esc(q.questionAr)+'</p>':'')+'<div class="grid gap-2">'+options+'</div>'+feedback+'</article>';
+    }).join("");
+    const answered=quizSession.answers.filter(x=>x!==null).length;
+    const top=heading("اختبار: "+(currentText.titleDe||""),'LESETEXTE.renderText()');
+    const progress='<div class="rounded-xl border p-3 flex flex-wrap items-center justify-between gap-2"><span class="text-sm font-bold">إجاباتك</span><span id="lese-quiz-progress" class="text-xs text-slate-500">'+answered+' / '+questions.length+' أسئلة مجابة</span></div>';
+    const action=quizSession.submitted
+      ? '<button type="button" onclick="LESETEXTE.startQuiz()" class="px-4 py-3 rounded-xl bg-brand-700 text-white font-bold">إعادة الاختبار</button>'
+      : '<div class="space-y-2"><p id="lese-quiz-warning" class="text-sm text-amber-700 dark:text-amber-300" aria-live="polite"></p><button type="button" onclick="LESETEXTE.submitQuiz()" class="px-5 py-3 rounded-xl bg-brand-700 text-white font-extrabold">إنهاء الاختبار وتصحيح الإجابات</button></div>';
+    const summary=quizSession.submitted?'<section class="rounded-2xl border p-5 text-center bg-white dark:bg-slate-800"><div class="text-4xl font-extrabold">'+Math.round(quizSession.correct/questions.length*100)+'%</div><p class="font-bold mt-1">'+quizSession.correct+' من '+questions.length+' إجابات صحيحة</p></section>':"";
+    shell(top+progress+summary+'<div class="grid gap-3">'+cards+'</div><div class="flex justify-end">'+action+'</div>');
+  }
+  function chooseAnswer(questionIndex,optionIndex){
+    if(!quizSession||quizSession.submitted)return;
+    const q=quizSession.questions[questionIndex];
+    if(!q||!Array.isArray(q.options)||!q.options[optionIndex])return;
+    quizSession.answers[questionIndex]=optionIndex;
+    const card=$("lese-quiz-question-"+questionIndex);
+    if(card)card.querySelectorAll("[data-quiz-option]").forEach(button=>{
+      const selected=Number(button.dataset.quizOption)===optionIndex;
+      button.classList.toggle("is-selected",selected);
+      button.setAttribute("aria-pressed",String(selected));
+    });
+    const progress=$("lese-quiz-progress");
+    if(progress)progress.textContent=quizSession.answers.filter(x=>x!==null).length+" / "+quizSession.questions.length+" أسئلة مجابة";
+    const warning=$("lese-quiz-warning");if(warning)warning.textContent="";
+  }
+  function renderQuestionFeedback(question,index){
+    const chosen=quizSession.answers[index],correct=correctIndex(question),ok=chosen===correct;
+    const chosenOption=question.options?.[chosen],correctOption=question.options?.[correct];
+    const explanation=question.explanationAr||question.explanationDe||question.explain||question.explanation||"";
+    return '<div class="mt-3 p-3 rounded-xl '+(ok?'lese-quiz-result-correct':'lese-quiz-result-wrong')+'"><b>'+(ok?'إجابة صحيحة ✓':'إجابة غير صحيحة')+'</b><p class="text-sm mt-2"><strong>إجابتك:</strong> <span class="de-text" dir="ltr">'+esc(optionLabel(chosenOption))+'</span></p><p class="text-sm mt-1"><strong>الإجابة الصحيحة:</strong> <span class="de-text" dir="ltr">'+esc(optionLabel(correctOption))+'</span>'+(optionArabic(correctOption)?'<span class="ar-text block">'+esc(optionArabic(correctOption))+'</span>':'')+'</p>'+(explanation?'<p class="text-sm mt-2">'+esc(explanation)+'</p>':'')+'</div>';
+  }
+  function submitQuiz(){
+    if(!quizSession||quizSession.submitted)return;
+    const unanswered=quizSession.answers.findIndex(answer=>answer===null);
+    if(unanswered!==-1){
+      const warning=$("lese-quiz-warning");if(warning)warning.textContent="لسه فيه "+quizSession.answers.filter(x=>x===null).length+" أسئلة من غير إجابة.";
+      $("lese-quiz-question-"+unanswered)?.scrollIntoView({behavior:"smooth",block:"center"});
+      return;
+    }
+    quizSession.correct=quizSession.questions.reduce((total,q,index)=>total+(quizSession.answers[index]===correctIndex(q)?1:0),0);
+    quizSession.submitted=true;
+    const score=quizSession.correct,total=quizSession.questions.length,percent=Math.round(score/total*100);
+    const st=state(),key=topicData.topicId+":"+currentText.id;
+    (st.attempts[key]||=[]).push({correct:score,total,percent,createdAt:Date.now()});saveState(st);
+    renderQuizPage();
+    const viewport=$("contentViewport");if(viewport)viewport.scrollTo({top:0,behavior:"smooth"});
+  }
+  function answer(optionIndex){if(quizSession)chooseAnswer(quizSession.index||0,optionIndex);}
+  function next(){submitQuiz();}
   function showQuestion(){const q=quizSession.questions[quizSession.index],n=quizSession.index,opts=(q.options||[]).map((o,i)=>'<button onclick="LESETEXTE.answer('+i+')" class="w-full text-right p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800"><span class="de-text" dir="ltr">'+esc(typeof o==="string"?o:o.de||o.text||"")+'</span>'+(typeof o==="string"?"":'<span class="ar-text block text-sm text-slate-500">'+esc(o.ar||"")+'</span>')+'</button>').join("");shell(heading("اختبار: "+(currentText.titleDe||""),'LESETEXTE.renderText()')+'<p class="text-xs text-slate-500">السؤال '+(n+1)+' من 10</p><h2 class="text-lg font-extrabold de-text" dir="ltr">'+esc(q.questionDe||q.question||"")+'</h2>'+(q.questionAr?'<p class="ar-text text-sm text-slate-500">'+esc(q.questionAr)+'</p>':"")+'<div class="grid gap-2 mt-4">'+opts+'</div><div id="lese-feedback" class="mt-4"></div>');}
   function answer(i){
     if(quizSession.answers[quizSession.index]!==undefined)return;
@@ -504,6 +614,6 @@
       box.textContent="تم حفظ الملفات على GitHub بنجاح.";
     }catch(e){box.textContent="فشل الحفظ: "+e.message;}
   }
-  window.LESETEXTE={render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,refreshIndex,filterBookIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
+  window.LESETEXTE={render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,refreshIndex,filterBookIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,chooseAnswer,submitQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
   function onReady(){installAdmin();setTimeout(()=>{const btn=$("modeLesetexteBtn");if(btn?.classList.contains("bg-white")){setSidebarControl(true);render();}},0);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",onReady);else onReady();
 })();

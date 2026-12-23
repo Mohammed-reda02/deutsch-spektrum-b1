@@ -497,7 +497,7 @@
       }).filter(Boolean).join("");
       if (q && !sections) return "";
       return '<details class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 p-3" '+(q?"open":"")+'>'+
-        '<summary class="cursor-pointer flex justify-between gap-3 font-extrabold"><span dir="ltr">Kapitel '+chapter.number+': '+esc(chapter.title)+'</span><span class="text-xs text-slate-500">'S. '+(chapter.page||"–")+' · '+chapter.sections.length+' Bereiche</span></summary>'+
+        '<summary class="cursor-pointer flex justify-between gap-3 font-extrabold"><span dir="ltr">Kapitel '+chapter.number+': '+esc(chapter.title)+'</span><span class="text-xs text-slate-500">S. '+(chapter.page||"–")+' · '+chapter.sections.length+' Bereiche</span></summary>'+
         '<div class="mt-3 grid gap-2">'+sections+'</div></details>';
     }).filter(Boolean).join("");
     host.innerHTML = html || '<p class="p-4 text-center text-sm text-slate-500">لا توجد نتائج مطابقة.</p>';

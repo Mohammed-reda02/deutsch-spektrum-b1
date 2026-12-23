@@ -239,6 +239,9 @@
                 <button id="adminPageBtn" type="button" onclick="closeProfileMenu(); A1_ADMIN_MENU.handlePenClick(event);" class="w-full text-left text-sm font-semibold px-3 py-2.5 rounded-xl hover:bg-amber-50 dark:hover:bg-slate-700/60 flex items-center gap-3 transition">
                   <i class="fa-solid fa-pen text-amber-500 w-5 text-center"></i><span class="font-bold">Admin Page</span>
                 </button>
+                <button id="changeGithubTokenBtn" type="button" onclick="closeProfileMenu(); GH_SYNC.openTokenModal();" class="w-full text-left text-sm font-semibold px-3 py-2.5 rounded-xl hover:bg-emerald-50 dark:hover:bg-slate-700/60 flex items-center gap-3 transition">
+                  <i class="fa-brands fa-github text-emerald-600 w-5 text-center"></i><span class="font-bold">تغيير GitHub Token</span>
+                </button>
               <div class="relative" id="adminMenuContainer">
             
 
@@ -1631,7 +1634,7 @@ Antwort: A"
     <!-- APPLICATION DATA & LOGIC -->
     <script defer src="assets/dictionary-data.min.js?v=20261223-minify-r1"></script>
     <script defer src="assets/dictionary-manager.min.js?v=20261223-minify-r1"></script>
-    <script defer src="assets/app-core.min.js?v=20261223-main-token-adminstay-r2"></script>
+    <script defer src="assets/app-core.min.js?v=20261223-github-token-switch-r1"></script>
     <script defer src="assets/offline-content.min.js?v=20261223-offline-r1"></script>
     <script src="assets/auto-update-check.min.js?v=20261223-minify-r1" defer></script>
     <script defer src="assets/lesson-translation-controls.min.js?v=20261223-minify-r1"></script>

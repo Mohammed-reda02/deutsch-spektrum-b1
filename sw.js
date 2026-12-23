@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v19";
+const CACHE_NAME = "spektrum-pwa-shell-v20";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -9,7 +9,7 @@ const APP_SHELL = [
   "/icon-B1%2B.png?v=1",
   "assets/tailwind.generated.css?v=20261222-v8-lesetexte-r2",
   "assets/page-shell.css?v=20261221-system-bars-r1",
-  "assets/spektrum-redesign.css?v=20261223-nav-unified-r1",
+  "assets/spektrum-redesign.css?v=20261223-nav-unified-r2",
   "assets/b1-theme.css?v=v6-theme-palette-r10",
   "assets/b1-motion-fixes.css?v=20261218-theme-override-cleanup-r3",
   "assets/navigation.css?v=20261221-dark-contrast-r3",
@@ -21,7 +21,7 @@ const APP_SHELL = [
   "data/lesetexte/index.json",
   "assets/visit-counter.js?v=20261221-pwa-offline-r1",
   "assets/firebase-init.js?v=20261222-v8-lesetexte-r2",
-  "assets/spektrum-redesign.js?v=20261223-nav-unified-r2",
+  "assets/spektrum-redesign.js?v=20261223-nav-unified-r3",
   "assets/student-navigation.js?v=20261223-nav-unified-r1",
   "assets/b1-motion-fixes.js?v=20261210-b1-motion-r1",
   "assets/reveal-on-scroll.js?v=20261218-reveal-scroll-r1"

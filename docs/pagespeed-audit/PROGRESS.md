@@ -321,3 +321,11 @@
 - JSON can be read from the offline-content IndexedDB cache when network and Service Worker fetches are unavailable.
 - Existing in-memory `bookData` and `quizBank` interfaces remain unchanged for renderers, exams, and Admin. Manifest and per-lesson originals are retained for GitHub dual-write comparisons.
 - CI build/minification, JavaScript syntax checks, and manifest/question validation passed on 2026-12-23. Browser interaction, cold/warm offline, and online-refresh acceptance tests remain pending. B1 k1's two-question test fixture remains untouched.
+
+
+## Model 6 lesson selection parity — 2026-12-23
+
+- B1 now matches A1/A2: Model 6 allows one through four selected lessons, disables additional unchecked lessons at four, and rejects saved routes containing more than four lessons.
+- The student still chooses 10–70 questions in increments of ten, constrained by the selected lessons' actual question availability.
+- B1 k1's two-question test fixture remains unchanged.
+- CI syntax/build validation is pending for this parity fix; browser interaction tests remain pending.

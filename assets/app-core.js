@@ -134,7 +134,7 @@
             const [idsValue, countValue] = value.slice("MODEL_6:".length).split(":");
             const ids = (idsValue || "").split(",").filter(Boolean);
             const validCount = !countValue || [10,20,30,40,50,60,70].includes(Number(countValue));
-            return ids.length >= 1 && new Set(ids).size === ids.length && validCount && ids.every(chapterExists);
+            return ids.length >= 1 && ids.length <= 4 && new Set(ids).size === ids.length && validCount && ids.every(chapterExists);
           }
           return chapterExists(value);
         };
@@ -3525,7 +3525,7 @@ function normalizeMixedDirectionSubtree(root) {
           <section role="dialog" aria-modal="true" aria-labelledby="model6PickerTitle" style="position:relative;z-index:1;isolation:isolate;opacity:1;" class="w-full max-w-xl max-h-[88vh] overflow-hidden rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 flex flex-col">
             <header class="p-4 border-b border-slate-200 dark:border-slate-700">
               <h3 id="model6PickerTitle" class="font-extrabold text-base text-slate-900 dark:text-white">Modelltest 6 — اختيار الدروس وعدد الأسئلة</h3>
-              <p class="text-sm text-slate-500 dark:text-slate-300 mt-1">اختار درسًا واحدًا أو أكثر، ثم حدد عدد الأسئلة من 10 إلى 70.</p>
+              <p class="text-sm text-slate-500 dark:text-slate-300 mt-1">اختار من درس إلى أربعة دروس، ثم حدد عدد الأسئلة من 10 إلى 70.</p>
             </header>
             <div class="p-3 border-b border-slate-200 dark:border-slate-700 space-y-2">
               <label for="model6QuestionCount" class="block text-sm font-bold text-slate-800 dark:text-slate-100">عدد الأسئلة</label>
@@ -3556,6 +3556,9 @@ function normalizeMixedDirectionSubtree(root) {
         const getSelectedIds = () => [...overlay.querySelectorAll(".model6-chapter-choice:checked")].map((input) => input.value);
         const updateAvailability = () => {
           const ids = getSelectedIds();
+          overlay.querySelectorAll(".model6-chapter-choice").forEach((input) => {
+            input.disabled = !input.checked && ids.length >= 4;
+          });
           const total = getModel6AvailableCount(ids);
           const maxFeasible = Math.min(70, Math.floor(total / 10) * 10);
           [...countSelect.options].forEach((option) => {
@@ -3578,6 +3581,7 @@ function normalizeMixedDirectionSubtree(root) {
           const count = Number(countSelect.value);
           const available = getModel6AvailableCount(ids);
           if (!ids.length) { showToast("اختار درسًا واحدًا على الأقل."); return; }
+          if (ids.length > 4) { showToast("مسموح باختيار أربعة دروس كحد أقصى."); return; }
           if (!Number.isInteger(count) || count < 10 || count > 70 || count > available) {
             showToast("عدد الأسئلة المختار أكبر من المتاح في الدروس المحددة.");
             updateAvailability();

@@ -83,7 +83,7 @@
     <link rel="stylesheet" href="assets/spektrum-redesign.css?v=20261223-nav-unified-r2" />
       <link rel="stylesheet" href="assets/b1-theme.css?v=v6-theme-palette-r10" />
       <link rel="stylesheet" href="assets/b1-motion-fixes.css?v=20261218-theme-override-cleanup-r3" />
-    <link rel="stylesheet" href="assets/navigation.css?v=20261221-dark-contrast-r3" />
+    <link rel="stylesheet" href="assets/navigation.css?v=20261223-mobile-bottom-menu-r1" />
     <link rel="stylesheet" href="assets/reveal-on-scroll.css?v=20261218-reveal-scroll-r1" />
   <style id="account-menu-styles">
     .profile-menu-enter{transform-origin:bottom left;animation:profileMenuIn .18s ease-out both}
@@ -116,16 +116,12 @@
       <div
         class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap lg:flex-nowrap items-center justify-between gap-3 relative"
       >
-        <div class="flex items-center gap-3">
-          <button
-            onclick="toggleSidebar()"
-            class="p-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-white focus:outline-none"
-            title="Seitenleiste"
-          >
-            <i class="fa-solid fa-bars text-lg"></i>
-          </button>
-          <button id="lesetexteSidebarTranslations" type="button" onclick="LESETEXTE.toggleAll()" class="hidden p-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-white focus:outline-none" title="إظهار كل الترجمات" aria-label="إظهار كل الترجمات"><i class="fa-solid fa-language text-lg"></i></button>
-          <div
+        <div id="headerBrandGroup" class="flex items-center gap-3">
+          <div id="siteNavigationControls" class="flex items-center gap-2">
+            <button id="sidebarMenuToggle" type="button" onclick="toggleSidebar()" aria-expanded="false" aria-label="Menü öffnen oder schließen" class="p-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-white focus:outline-none shadow" title="Menü"><i class="fa-solid fa-bars text-lg"></i></button>
+            <button id="lesetexteSidebarTranslations" type="button" onclick="LESETEXTE.toggleAll()" class="hidden px-3 py-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-white focus:outline-none shadow items-center gap-2" title="Übersetzung anzeigen" aria-label="Übersetzung anzeigen"><i class="fa-solid fa-language text-lg"></i><span class="lesetexte-translation-label">Übersetzung anzeigen</span></button>
+          </div>
+          <div id="siteBrandHome"
             onclick="switchViewMode('home')"
             onkeydown="
               if (event.key === 'Enter' || event.key === ' ')
@@ -439,6 +435,26 @@
         </div>
       </div>
     </header>
+
+    <script>
+      (() => {
+        const controls = document.getElementById("siteNavigationControls");
+        const headerGroup = document.getElementById("headerBrandGroup");
+        const brand = document.getElementById("siteBrandHome");
+        if (!controls || !headerGroup || !brand) return;
+        const mobileLayout = window.matchMedia("(max-width: 1023px)");
+        const placeControls = () => {
+          if (mobileLayout.matches) {
+            if (controls.parentElement !== document.body) document.body.appendChild(controls);
+          } else if (controls.parentElement !== headerGroup) {
+            headerGroup.insertBefore(controls, brand);
+          }
+        };
+        placeControls();
+        mobileLayout.addEventListener?.("change", placeControls);
+        window.addEventListener("resize", placeControls, { passive: true });
+      })();
+    </script>
 
     <!-- MAIN WORKSPACE -->
     <div id="mainWorkspace" class="flex-1 min-h-0 w-full max-w-none mx-0 flex relative overflow-hidden">
@@ -1622,7 +1638,7 @@ Antwort: A"
     <script defer src="assets/dictionary-data.js?v=20261216-v6-dictionary-merge-r4"></script>
     <script defer src="assets/dictionary-manager.js?v=20261216-import-v1"></script>
     <script defer src="assets/app-core.js?v=20261223-lesetexte-open-r2"></script>
-    <script src="assets/lesetexte.js?v=20261223-translation-controls-r1"></script>
+    <script src="assets/lesetexte.js?v=20261223-translation-controls-r2"></script>
 
     <!-- Owner panel for the visitor counter -->
     <div

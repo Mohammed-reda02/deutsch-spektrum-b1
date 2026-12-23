@@ -1,20 +1,108 @@
 (() => {
   "use strict";
-  const INDEX="data/lesetexte/index.json", $=id=>document.getElementById(id);
+  const INDEX="data/lesetexte/index.json", CATALOG="data/lesetexte/themenkatalog.json", B1_INDEX="data/lesetexte/b1-inhaltsverzeichnis.json", $=id=>document.getElementById(id);
   const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  let indexData=null,topicData=null,currentText=null,quizSession=null,showAll=false;
+  let indexData=null,catalogData=null,b1IndexData=null,topicData=null,currentText=null,quizSession=null,showAll=false;
   const state=()=>{const raw=window.PROGRESS_APP?.load?.()?.lesetexteState||{},attempts=raw.attempts&&typeof raw.attempts==="object"&&!Array.isArray(raw.attempts)?raw.attempts:{};return{...raw,completed:Array.isArray(raw.completed)?raw.completed.filter(x=>typeof x==="string"):[],bookmarks:Array.isArray(raw.bookmarks)?raw.bookmarks.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[],sentenceBookmarks:Array.isArray(raw.sentenceBookmarks)?raw.sentenceBookmarks.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[],attempts:Object.fromEntries(Object.entries(attempts).map(([key,value])=>[key,Array.isArray(value)?value.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[]]))};};
   function saveState(next){if(window.PROGRESS_APP?.saveLesetexteState)window.PROGRESS_APP.saveLesetexteState(next);else localStorage.setItem((window.SITE_CONFIG?.ID||"site")+"_LESETEXTE",JSON.stringify(next));}
   async function getIndex(force=false){if(indexData&&!force)return indexData;const r=await fetch(INDEX+(force?"?t="+Date.now():""),{cache:"no-cache"});if(!r.ok)throw Error("تعذر تحميل فهرس Lesetexte.");const d=await r.json();if(d.type!=="lesetexte-index"||!Array.isArray(d.topics))throw Error("صيغة فهرس Lesetexte غير صحيحة.");indexData=d;return d;}
   async function getTopic(meta){if(topicData?.topicId===meta.id)return topicData;const r=await fetch(meta.path||("data/lesetexte/topics/"+meta.id+".json"),{cache:"no-cache"});if(!r.ok)throw Error("تعذر تحميل الموضوع.");const d=await r.json();if(d.topicId!==meta.id||!Array.isArray(d.texts))throw Error("ملف الموضوع غير صالح.");topicData=d;return d;}
+  async function getCatalog(force=false){
+    if(catalogData&&!force)return catalogData;
+    const r=await fetch(CATALOG+(force?"?t="+Date.now():""),{cache:"no-cache"});
+    if(!r.ok)throw Error("تعذر تحميل الفهرس العام.");
+    const d=await r.json();
+    if(d.type!=="lesetexte-themenkatalog"||!Array.isArray(d.mainTopics))throw Error("صيغة الفهرس العام غير صحيحة.");
+    catalogData=d;return d;
+  }
+  async function getB1Index(force=false){
+    if(b1IndexData&&!force)return b1IndexData;
+    const r=await fetch(B1_INDEX+(force?"?t="+Date.now():""),{cache:"no-cache"});
+    if(!r.ok)throw Error("تعذر تحميل فهرس B1 Inhaltsverzeichnis.");
+    const d=await r.json();
+    if(d.type!=="spektrum-b1-book-index"||!Array.isArray(d.chapters)||d.chapters.length!==12)throw Error("ملف فهرس B1 غير صالح.");
+    b1IndexData=d;return d;
+  }
   function shell(html){const el=$("contentViewport");if(el)el.innerHTML='<section class="space-y-4 lesetexte-root">'+html+'</section>';}
   function heading(title,back=""){return '<div class="flex items-center justify-between gap-3 flex-wrap"><h1 class="text-2xl font-extrabold de-text">'+esc(title)+'</h1>'+(back?'<button onclick="'+back+'" class="px-3 py-2 rounded-xl border text-sm">رجوع</button>':"")+'</div>';}
 
-  function renderThemenkatalog(){
-    const topics=[{"title":"01. Person und Identität","ar":"الشخص والهوية","items":["Fragen und Antworten zur Person","Länder und Sprachen (Auswahl)","Zahlen"]},{"title":"02. Familie und Beziehungen","ar":"الأسرة والعلاقات","items":["Angaben zur Person/Familie","Einladung und Reaktion","Gute Wünsche","Hochzeit und Familie"]},{"title":"03. Beruf und Arbeitsleben","ar":"المهنة والحياة العملية","items":["Berufe und Tätigkeiten","Gegenstände (Auswahl)","Telefonieren","Einkaufen im Geschäft","Tätigkeiten im Büro/im Beruf (Auswahl)","Termine","Wichtig im Job","Tätigkeiten im Beruf","Tätigkeiten im Büro","Tipps fürs Büro","Tätigkeiten in verschiedenen Berufen","Firmen und Firmenpräsentation","Alltag/Im Büro/An der Uni","Berufe mit Zukunft","Telefonieren und Termine vereinbaren","Berufliche Tätigkeiten","Berufliche Korrespondenz","Diskussion/Meinungsäußerung","Bewerbung um ein Praktikum"]},{"title":"04. Bildung und Lernen","ar":"التعليم والتعلّم","items":["Über die eigene Ausbildung berichten","Universitäten und Hochschulen","Tätigkeiten an der Universität","Schule und Studium","Lernen","Wie wir lernen","Lernprozess","Volkshochschulen"]},{"title":"05. Essen und Ernährung","ar":"الطعام والتغذية","items":["Im Café","Einige Getränke und Speisen","Über Essgewohnheiten berichten","Lebensmittel (Auswahl)","In der Küche","Im Restaurant","Über ein Restaurant berichten","Spezialitäten","Essgewohnheiten und Lebensmittel","Köche und kochen","Einkaufen","Nahrungsmittel, Lieblingsgerichte, Kochen","Ernährung und Essgewohnheiten","Vorschläge und Reaktionen","Restaurants"]},{"title":"06. Gesundheit und Körper","ar":"الصحة والجسم","items":["Der Körper","Gesundheit/Krankheit","Glück und Zufriedenheit","Sport","Gesundheitssystem","Fit und gesund","Positives Denken und Gefühle","Gesund und fit im Alltag","Der Körper und gesundheitliche Probleme","Ratschläge/Tipps geben","Power-Nap","Hausmittel","Vor- und Nachteile nennen"]},{"title":"07. Wohnen und Haushalt","ar":"السكن والمنزل","items":["Allgemeine Informationen über das Wohnen","Beschreibung von Wohnung und Lage","Zimmer und Möbel (Auswahl)","Tätigkeiten im Haushalt, Hausordnung","Wegbeschreibung","Tätigkeiten zu Hause/im Haushalt","Angaben zu einer Wohnung","Tätigkeiten in einer Wohnung/einem Haus"]},{"title":"08. Reisen und Verkehr","ar":"السفر والمواصلات","items":["Verkehrsmittel","Monate","Jahreszeiten und Wetter","Verkehr","Urlaub","Wichtige Dinge für die Reise (Auswahl)","Vor dem Urlaub","Ausflugsziele","Informationen erfragen","Über Ausflugsziele sprechen","Sprachen","Urlaub und Reisen","Verkehr und Verkehrsmittel","Städtereisen","Reisen","Entdecker und Abenteurer","Probleme im Urlaub und im Verkehr","Umwelt und Verkehr"]},{"title":"09. Freizeit, Sport und Kultur","ar":"الترفيه والرياضة والثقافة","items":["Hobbys","Freizeitaktivitäten"]},{"title":"10. Städte, Orte und Gesellschaft","ar":"المدن والأماكن والمجتمع","items":["In der Stadt","Im Hotel","Informationen über eine Stadt","Informationen über Berliner Sehenswürdigkeiten","Über eine Veranstaltung berichten","Deutsche Politik","Historische Städte","Weihnachtsfest und Weihnachtsmarkt","Musikfestivals","Volksfeste","Kulturveranstaltungen","Kulturelle Gepflogenheiten","Historische Fakten und Sehenswürdigkeiten","Politik und Politiker","Frauenwahlrecht"]},{"title":"11. Medien und Kommunikation","ar":"الإعلام والتواصل","items":["E-Mails (Anfang und Ende)","Anrede und Gruß in E-Mails","Smalltalk","Aus den Nachrichten","Mediennutzung","Fernsehen","Multitasking","Aktuelles","Krimis","Lesen und Bücher","Filme und Filmauswahl","Audiovisuelle Medien","Nachrichten","Vorschläge und Reaktionen"]},{"title":"12. Technik, Produkte und Konsum","ar":"التكنولوجيا والمنتجات والاستهلاك","items":["Erfindungen","Technik und Geräte","Besitz/Eigentum","Labels und Werbung","Produkte und ihre Eigenschaften","Im Lotto gewinnen","Erfinder und Erfindungen","Kreativität","Geld für die Forschung"]},{"title":"13. Natur, Umwelt und Wetter","ar":"الطبيعة والبيئة والطقس","items":["Tiere","Landschaft und Natur","Städte vorstellen/präsentieren","Grüne Städte"]},{"title":"14. Alltag, Zeit und Lebensgestaltung","ar":"الحياة اليومية والوقت وتنظيم الحياة","items":["Wichtige Wendungen im Alltag","Reaktionen im Gespräch","Zeitpunkt und Zeitdauer","Tagesablauf, alltägliche Aktivitäten","Tage und Tageszeiten","Tagesablauf, alltägliche Aktivitäten – Über die Vergangenheit berichten","Einkaufen im Internet","Kleidung und Mode (Auswahl)","Eine Grafik beschreiben","Technische Probleme","Über Trends berichten","Fragen an die Touristeninformation","Tagesablauf","Berühmte Kaufhäuser","Einkaufen","Alltag","Freude und Ärger im Alltag","Umfrage-/Studienergebnisse","Veränderungen","Eine Biografie","Informationen zu Städten","Vorschläge für gemeinsame Aktivitäten","Wie wir leben","Herausforderungen im Alltag"]}];
-    return '<section class="bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 shadow-sm p-4 sm:p-5 space-y-4"><div class="flex flex-wrap items-center justify-between gap-2"><div><h2 class="text-lg sm:text-xl font-extrabold text-slate-800 dark:text-slate-100">فهرس Lesetexte</h2><p class="text-xs text-slate-500 dark:text-slate-400 mt-1">14 موضوع رئيسي · 156 موضوع فرعي</p></div><span class="text-xs font-bold rounded-full px-3 py-1 bg-brand-50 dark:bg-slate-700 text-brand-700 dark:text-amber-300">A1+ / A2+ / B1+</span></div><div class="grid grid-cols-1 sm:grid-cols-2 gap-2">'+topics.map(topic=>'<details class="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 overflow-hidden"><summary class="cursor-pointer list-none flex items-center justify-between gap-3 p-3 hover:bg-slate-100 dark:hover:bg-slate-800"><span class="min-w-0"><span class="block text-sm font-extrabold text-slate-800 dark:text-slate-100" dir="ltr">'+esc(topic.title)+'</span><span class="block text-xs text-slate-500 dark:text-slate-400 mt-0.5" dir="rtl">'+esc(topic.ar)+'</span></span><span class="shrink-0 text-xs font-bold text-brand-700 dark:text-amber-300">'+topic.items.length+'</span></summary><ol class="px-4 pb-3 pt-1 space-y-1.5 list-decimal list-inside text-xs sm:text-sm text-slate-700 dark:text-slate-300">'+topic.items.map(item=>'<li class="leading-relaxed" dir="ltr">'+esc(item)+'</li>').join('')+'</ol></details>').join('')+'</div></section>';
+  const normTitle=value=>String(value||"").toLocaleLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/ß/g,"ss").replace(/[^a-z0-9]+/g," ").trim();
+  const BOOK_ITEM_ALIASES={
+    "sich kennenlernen":"Fragen und Antworten zur Person",
+    "sich und andere vorstellen":"Fragen und Antworten zur Person",
+    "alltagsaktivitaeten":"Tagesablauf, alltägliche Aktivitäten",
+    "freizeit und freizeitverhalten":"Freizeitaktivitäten",
+    "biografisches":"Eine Biografie",
+    "berufe und berufliche taetigkeiten":"Berufe und Tätigkeiten",
+    "nahrungsmittel und lieblingsgerichte":"Nahrungsmittel, Lieblingsgerichte, Kochen",
+    "ernaehrung und essgewohnheiten":"Ernährung und Essgewohnheiten"
+  };
+  function findBookTopic(item,catalog){
+    const wanted=BOOK_ITEM_ALIASES[normTitle(item)]||item,key=normTitle(wanted);
+    for(const main of catalog.mainTopics||[]){
+      const sub=(main.subtopics||[]).find(x=>normTitle(x.titleDe)===key);
+      if(sub)return {main,sub};
+    }
+    return null;
   }
-  async function render(){shell('<p class="p-8 text-center">جاري تحميل النصوص...</p>');try{const d=await getIndex(),s=state();const cards=d.topics.map(t=>{const total=Number(t.textCount)||0,done=s.completed.filter(k=>k.startsWith(t.id+":")).length;return '<button onclick="LESETEXTE.openTopic(\''+esc(t.id)+'\')" class="text-right p-4 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800"><div class="flex justify-between gap-2"><b class="de-text">'+esc(t.titleDe||t.id)+'</b><span class="text-xs">'+done+'/'+total+'</span></div><p class="ar-text text-sm text-slate-500 mt-1">'+esc(t.titleAr||"")+'</p></button>';}).join("");shell(heading("Lesetexte")+renderThemenkatalog()+(cards?'<div class="flex justify-between items-center rounded-xl p-3 bg-slate-100 dark:bg-slate-800"><b>الترجمات</b><button onclick="LESETEXTE.toggleAll()" class="px-3 py-2 rounded-lg bg-brand-700 text-white text-xs">'+(showAll?"إخفاء الكل":"إظهار الكل")+'</button></div><div class="grid sm:grid-cols-2 gap-3">'+cards+'</div>':''));}catch(e){shell(heading("Lesetexte")+'<p class="p-5 rounded-xl bg-red-50 text-red-700">'+esc(e.message)+'</p>');}}
+  function topicMetaForSubtopic(main,sub,index){
+    return (index.topics||[]).find(t=>String(t.subtopicId||"")===String(sub.id)&&String(t.mainTopicId||"")===String(main.id))
+      ||(index.topics||[]).find(t=>normTitle(t.subtopicTitleDe||t.titleDe)===normTitle(sub.titleDe));
+  }
+  function isTopicAvailable(meta){return !!meta&&Number(meta.textCount)>0;}
+  function indexActionButton(label,action){
+    return '<button type="button" onclick="LESETEXTE.'+action+'()" class="px-3 py-2 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/30 dark:hover:bg-amber-900/40 text-amber-800 dark:text-amber-200 text-xs font-extrabold">'+esc(label)+'</button>';
+  }
+  function indexHeading(title,buttonLabel,action){
+    return '<div class="flex flex-wrap items-center justify-between gap-3"><h1 class="text-2xl font-extrabold de-text">'+esc(title)+'</h1>'+indexActionButton(buttonLabel,action)+'</div>';
+  }
+  async function renderGeneralIndex(){
+    shell('<p class="p-8 text-center">جاري تحميل الفهرس...</p>');
+    try{
+      const [catalog,index]=await Promise.all([getCatalog(),getIndex()]);
+      const groups=(catalog.mainTopics||[]).map(main=>{
+        const entries=(main.subtopics||[]).map(sub=>{
+          const meta=topicMetaForSubtopic(main,sub,index),active=isTopicAvailable(meta);
+          const label='<span class="font-semibold" dir="ltr">'+esc(sub.titleDe)+'</span>'+(sub.titleAr?'<span class="block text-xs mt-1" dir="rtl">'+esc(sub.titleAr)+'</span>':'');
+          return active
+            ? '<button type="button" onclick="LESETEXTE.openAvailableTopic(&#39;'+esc(meta.id)+'&#39;)" class="w-full text-left flex items-center justify-between gap-3 rounded-lg px-3 py-2.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-amber-400 hover:bg-amber-50/60 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100"><span>'+label+'</span><span class="text-xs font-bold text-emerald-600 dark:text-emerald-400 shrink-0">متاح · '+Number(meta.textCount)+'</span></button>'
+            : '<div aria-disabled="true" class="w-full flex items-center justify-between gap-3 rounded-lg px-3 py-2.5 bg-slate-100/80 dark:bg-slate-900/60 border border-slate-200/70 dark:border-slate-800 text-slate-400 dark:text-slate-600 cursor-not-allowed"><span>'+label+'</span><span class="text-xs shrink-0">قريبًا</span></div>';
+        }).join("");
+        const available=(main.subtopics||[]).filter(sub=>isTopicAvailable(topicMetaForSubtopic(main,sub,index))).length;
+        return '<details class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 overflow-hidden"><summary class="cursor-pointer list-none flex items-center justify-between gap-3 p-4 hover:bg-slate-100 dark:hover:bg-slate-800"><span><span class="block font-extrabold text-slate-800 dark:text-slate-100" dir="ltr">'+esc(main.titleDe)+'</span><span class="block text-xs text-slate-500 dark:text-slate-400 mt-1" dir="rtl">'+esc(main.titleAr||"")+'</span></span><span class="text-xs font-bold text-slate-500 shrink-0">'+available+'/'+(main.subtopics||[]).length+'</span></summary><div class="p-3 pt-0 grid gap-2">'+entries+'</div></details>';
+      }).join("");
+      shell(indexHeading("فهرس Lesetexte","B1 Inhaltsverzeichnis","openBookIndex")+'<section class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 space-y-2"><p class="text-sm text-slate-600 dark:text-slate-300">اختار الموضوع الرئيسي، وبعدها اضغط على موضوع فرعي متاح لفتح النص مباشرة.</p><div class="flex flex-wrap gap-3 text-xs"><span class="text-emerald-600 dark:text-emerald-400">● متاح: يوجد نص</span><span class="text-slate-400">● رمادي: لم يُضف نص بعد</span></div></section><div class="grid grid-cols-1 sm:grid-cols-2 gap-3">'+groups+'</div>');
+    }catch(e){shell(indexHeading("فهرس Lesetexte","B1 Inhaltsverzeichnis","openBookIndex")+'<p class="p-5 rounded-xl bg-red-50 text-red-700">'+esc(e.message)+'</p>');}
+  }
+  async function renderBookIndex(){
+    shell('<p class="p-8 text-center">جاري تحميل فهرس B1...</p>');
+    try{
+      const [book,catalog,index]=await Promise.all([getB1Index(),getCatalog(),getIndex()]);
+      const chapters=book.chapters.map(chapter=>{
+        const sections=chapter.sections.map(section=>{
+          const items=section.items.map(item=>{
+            const match=findBookTopic(item,catalog),meta=match?topicMetaForSubtopic(match.main,match.sub,index):null,active=isTopicAvailable(meta);
+            return active
+              ? '<button type="button" onclick="LESETEXTE.openAvailableTopic(&#39;'+esc(meta.id)+'&#39;)" class="w-full text-left rounded-lg px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 hover:border-amber-400" dir="ltr">'+esc(item)+'<span class="float-right text-xs text-emerald-600 dark:text-emerald-400">●</span></button>'
+              : '<div aria-disabled="true" class="w-full rounded-lg px-3 py-2 bg-slate-100/70 dark:bg-slate-900/60 border border-slate-200/70 dark:border-slate-800 text-slate-400 dark:text-slate-600 cursor-not-allowed" dir="ltr">'+esc(item)+'</div>';
+          }).join("");
+          return '<details class="rounded-xl border border-slate-200 dark:border-slate-700 p-3"><summary class="cursor-pointer font-bold text-sm">'+esc(section.title)+' <span class="text-xs text-slate-500">('+section.items.length+')</span></summary><div class="mt-2 grid gap-1.5">'+items+'</div></details>';
+        }).join("");
+        return '<details class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 p-3"><summary class="cursor-pointer flex justify-between gap-3 font-extrabold"><span dir="ltr">Kapitel '+chapter.number+': '+esc(chapter.title)+'</span><span class="text-xs text-slate-500">S. '+(chapter.page||"–")+'</span></summary><div class="mt-3 grid gap-2">'+sections+'</div></details>';
+      }).join("");
+      shell(indexHeading("B1 Inhaltsverzeichnis","الفهرس العام","openGeneralIndex")+'<p class="text-sm text-slate-500 dark:text-slate-400">فهرس كتاب Spektrum Deutsch B1+ · العناوين الرمادية لم يُضف لها نص بعد.</p><div class="grid gap-3">'+chapters+'</div>');
+    }catch(e){shell(indexHeading("B1 Inhaltsverzeichnis","الفهرس العام","openGeneralIndex")+'<p class="p-5 rounded-xl bg-red-50 text-red-700">'+esc(e.message)+'</p>');}
+  }
+  async function render(){return renderGeneralIndex();}
+  async function openAvailableTopic(id){
+    const meta=(await getIndex()).topics.find(t=>t.id===id);
+    if(!isTopicAvailable(meta))return;
+    const data=await getTopic(meta);
+    if(data.texts.length===1)openText(id,data.texts[0].id);
+    else openTopic(id);
+  }
+  function openBookIndex(){renderBookIndex();}
+  function openGeneralIndex(){renderGeneralIndex();}
   async function openTopic(id){
     const meta=(await getIndex()).topics.find(t=>t.id===id);if(!meta)return;
     const d=await getTopic(meta),s=state();
@@ -378,6 +466,6 @@
       box.textContent="تم حفظ الملفات على GitHub بنجاح.";
     }catch(e){box.textContent="فشل الحفظ: "+e.message;}
   }
-  window.LESETEXTE={render,openTopic,openText,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
+  window.LESETEXTE={render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
   function onReady(){installAdmin();setTimeout(()=>{const btn=$("modeLesetexteBtn");if(btn?.classList.contains("bg-white")){setSidebarControl(true);render();}},0);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",onReady);else onReady();
 })();

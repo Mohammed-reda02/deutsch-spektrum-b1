@@ -3282,6 +3282,7 @@ function normalizeMixedDirectionSubtree(root) {
       const EXAM_ACTIVE_KEY = SITE_CONFIG.ID + "_EXAM_ACTIVE_V1";
       const EXAM_LAST_KEY = SITE_CONFIG.ID + "_EXAM_LAST_EXAM_V1";
       const EXAM_ATTEMPTS_KEY = SITE_CONFIG.ID + "_EXAM_ATTEMPTS_V1";
+      const EXAM_ALGORITHM_VERSION = 2;
       let currentExamAttempt = null;
       window.SPEKTRUM_EXAM_ACTIVE_STORAGE_KEY = EXAM_ACTIVE_KEY;
       window.SPEKTRUM_GET_EXAM_ATTEMPTS_STORAGE_KEY = examAttemptsStorageKey;
@@ -3308,12 +3309,12 @@ function normalizeMixedDirectionSubtree(root) {
         const questions = examSnapshot(), answers = { ...userQuizAnswers };
         let correct = 0;
         Object.keys(answers).forEach((i) => { if (questions[Number(i)] && Number(answers[i]) === questions[Number(i)].correct) correct++; });
-        return { id:currentExamAttempt.id, examKey:String(selectedQuizChapter), examLabel:examLabel(selectedQuizChapter), status, startedAt:currentExamAttempt.startedAt, finishedAt:Date.now(), total:questions.length, answered:Object.keys(answers).length, correct, wrong:Object.keys(answers).length-correct, percent:questions.length ? Math.round(correct/questions.length*100) : 0, answers, questions };
+        return { id:currentExamAttempt.id, examKey:String(selectedQuizChapter), examLabel:examLabel(selectedQuizChapter), examAlgorithmVersion:EXAM_ALGORITHM_VERSION, status, startedAt:currentExamAttempt.startedAt, finishedAt:Date.now(), total:questions.length, answered:Object.keys(answers).length, correct, wrong:Object.keys(answers).length-correct, percent:questions.length ? Math.round(correct/questions.length*100) : 0, answers, questions };
       }
       function examSaveActive() {
         if (!currentExamAttempt || currentExamAttempt.status === "completed") return;
         const all = examRead(EXAM_ACTIVE_KEY);
-        all[selectedQuizChapter] = { ...currentExamAttempt, status:"in_progress", answers:{...userQuizAnswers}, questions:examSnapshot(), updatedAt:Date.now() };
+        all[selectedQuizChapter] = { ...currentExamAttempt, examAlgorithmVersion:EXAM_ALGORITHM_VERSION, status:"in_progress", answers:{...userQuizAnswers}, questions:examSnapshot(), updatedAt:Date.now() };
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(all)); } catch(e) { console.error(e); }
         if (window.SPEKTRUM_SAVE_ACTIVE_EXAM) window.SPEKTRUM_SAVE_ACTIVE_EXAM(all[selectedQuizChapter]).catch((error) => console.error("Active exam cloud save failed:", error));
         if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
@@ -3346,6 +3347,12 @@ function normalizeMixedDirectionSubtree(root) {
       function examRestore(key) {
         const active = examRead(EXAM_ACTIVE_KEY), saved = active[key];
         try { localStorage.setItem(EXAM_LAST_KEY, String(key)); } catch(e) {}
+        if (saved && saved.questions && saved.examAlgorithmVersion !== EXAM_ALGORITHM_VERSION) {
+          const legacyKey = String(key) + "__legacy_" + String(saved.examAlgorithmVersion || "unknown");
+          active[legacyKey] = saved;
+          delete active[key];
+          try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
+        }
         const restoreQuestions = (record) => {
           activeQuizQuestions = record.questions.map((q) => ({
             q:String(q.question || q.q || ""), options:(q.options || []).map(String), correct:Number(q.correct),
@@ -3353,15 +3360,15 @@ function normalizeMixedDirectionSubtree(root) {
             chapterTitle:String(q.chapterTitle || ""), origChapterId:String(q.origChapterId || ""), origIdx:Number(q.origIdx ?? -1)
           }));
         };
-        if (saved && saved.questions && saved.questions.length === activeQuizQuestions.length) {
+        if (saved && saved.examAlgorithmVersion === EXAM_ALGORITHM_VERSION && saved.questions && saved.questions.length === activeQuizQuestions.length) {
           restoreQuestions(saved); userQuizAnswers = { ...(saved.answers || {}) }; currentExamAttempt = saved;
         } else {
           const history = examRead(examAttemptsStorageKey()), list = history[key] || [], latest = list[0];
-          if (latest && latest.status === "in_progress" && latest.questions && latest.questions.length === activeQuizQuestions.length) {
+          if (latest && latest.status === "in_progress" && latest.examAlgorithmVersion === EXAM_ALGORITHM_VERSION && latest.questions && latest.questions.length === activeQuizQuestions.length) {
             restoreQuestions(latest); userQuizAnswers = { ...(latest.answers || {}) }; currentExamAttempt = latest;
           } else {
             userQuizAnswers = {};
-            currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(key), examLabel:examLabel(key), startedAt:Date.now(), status:"in_progress" };
+            currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(key), examLabel:examLabel(key), examAlgorithmVersion:EXAM_ALGORITHM_VERSION, startedAt:Date.now(), status:"in_progress" };
             window.SPEKTRUM_TRACK_ANALYTICS?.("exam_started", { examId:String(key) });
             examSaveActive();
           }

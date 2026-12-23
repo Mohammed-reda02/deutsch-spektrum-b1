@@ -39,7 +39,7 @@ jobs:
 
       - name: Start local static server
         run: |
-          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/pagespeed-server.log 2>&1 &
+          npx --yes http-server@14.1.1 . -p 4173 -a 127.0.0.1 -g -c-1 > /tmp/pagespeed-server.log 2>&1 &
           echo $! > /tmp/pagespeed-server.pid
           for i in {1..30}; do
             if curl -fsS http://127.0.0.1:4173/ >/dev/null; then
@@ -61,7 +61,8 @@ jobs:
             --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
             --only-categories=performance,accessibility,best-practices,seo \
             --output=json --output-path=artifacts/mobile.json \
-            --max-wait-for-load=45000 --quiet
+            --throttling-method=devtools \\
+            --max-wait-for-load=60000 --max-wait-for-fcp=30000 --quiet
 
       - name: Run Lighthouse desktop
         env:

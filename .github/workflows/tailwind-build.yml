@@ -61,11 +61,11 @@ jobs:
       - name: Commit generated CSS
         run: |
           git add assets/tailwind.generated.css assets/*.min.js
-          if git diff --cached --quiet -- assets/tailwind.generated.css; then
+          if git diff --cached --quiet -- assets/tailwind.generated.css assets/*.min.js; then
             echo "Generated CSS is already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Build production Tailwind CSS"
+          git commit -m "Build generated CSS and minified JS"
           git push

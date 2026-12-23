@@ -898,8 +898,7 @@
       if (span) span.textContent = "Anmelden";
       login.title = "Mit Google anmelden";
     }
-    const pdf = $("sidebarFooter") && $("sidebarFooter").querySelector("button");
-    if (pdf) pdf.innerHTML = '<i class="fa-solid fa-file-pdf"></i> Als PDF speichern';
+    // The sidebar footer now contains only the Lesetexte translation control.
     const edit = $("penAdminBtn");
     if (edit) edit.title = "Bearbeiten";
     const title = $("siteTitle");

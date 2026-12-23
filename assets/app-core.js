@@ -46,7 +46,7 @@
         }
         const views = {
           dictionary: "dictionary", appendix: "appendix", dialogues: "dialogues",
-          shortcuts: "shortcuts", progress: "progress"
+          shortcuts: "shortcuts", progress: "progress", lesetexte: "lesetexte"
         };
         return views[section]
           ? { view: views[section], chapter: null, chapterIndex: true, quizChapter: null }
@@ -71,7 +71,7 @@
         }
         const routes = {
           home: "home", dictionary: "dictionary", appendix: "appendix",
-          dialogues: "dialogues", shortcuts: "shortcuts", progress: "progress"
+          dialogues: "dialogues", shortcuts: "shortcuts", progress: "progress", lesetexte: "lesetexte"
         };
         return "#/" + (routes[view] || "home");
       }
@@ -111,6 +111,7 @@
           "quiz",
           "shortcuts",
           "progress",
+          "lesetexte",
         ];
         if (!saved || !allowedViews.includes(saved.view)) {
           switchViewMode("home");
@@ -182,10 +183,17 @@
       let userQuizAnswers = {};
       let quizFilterWrongOnly = false;
 
+      const deployHost = String(window.location.hostname || "").toLowerCase();
+      const previewBranchMatch = deployHost.match(/-git-([a-z0-9-]+)-reda-ae55\.vercel\.app$/);
+      const configuredBranch = String(window.SPEKTRUM_DEPLOY_CONFIG?.BRANCH || "").trim();
+      const isLocalHost = deployHost === "localhost" || deployHost === "127.0.0.1";
+      const isHashedPreview = /-[a-z0-9]{8,}-reda-ae55\.vercel\.app$/.test(deployHost) && !previewBranchMatch;
+      const resolvedGitBranch = configuredBranch || previewBranchMatch?.[1] || (isLocalHost ? "v8-redemittel-edition" : isHashedPreview ? "" : "main");
+      const isResolvedGitBranchExplicit = Boolean(configuredBranch || previewBranchMatch || isLocalHost);
       const GH_CONFIG = {
         OWNER: "Mohammed-reda02",
         REPO: "deutsch-spektrum-b1",
-        BRANCH: "main",
+        BRANCH: resolvedGitBranch || null,
       };
 
       const GH_META = {
@@ -265,7 +273,7 @@
         async function fetchDirectJson(path) {
           const urls = [
             `./${encodePath(path)}`,
-            `https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${encodePath(path)}`,
+            ...(GH_CONFIG.BRANCH ? [`https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${encodePath(path)}`] : []),
           ];
           for (const u of urls) {
             try {
@@ -495,6 +503,7 @@
       const GH_SYNC = (function () {
         const TOKEN_KEY = SITE_CONFIG.ID + "_GH_TOKEN";
         let sessionToken = "";
+        let pendingPushResolve = null;
 
         // Remove any legacy persistent token. GitHub credentials must not survive
         // a page reload in browser storage.
@@ -606,21 +615,100 @@
           }
         }
 
+        let extraUploadQueue = [];
+        let extraDeleteQueue = [];
+        async function commitBatch(toUpload, toDelete, token) {
+          const uploadMap = new Map();
+          for (const item of toUpload) uploadMap.set(item.path, item);
+          const deletePaths = [...new Set(toDelete)];
+          for (const path of deletePaths) {
+            if (uploadMap.has(path)) throw new Error(`تعارض داخلي: الملف ${path} مطلوب حفظه وحذفه في العملية نفسها.`);
+          }
+          const branch = encodeURIComponent(GH_CONFIG.BRANCH);
+          const baseUrl = `https://api.github.com/repos/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}`;
+          const headers = {
+            Authorization: "Bearer " + token,
+            Accept: "application/vnd.github+json",
+            "Content-Type": "application/json",
+          };
+          async function request(url, options) {
+            const res = await fetch(url, { ...options, headers });
+            if (!res.ok) {
+              const err = await res.json().catch(() => ({}));
+              throw new Error(err.message || `GitHub API error (HTTP ${res.status}).`);
+            }
+            return res.json();
+          }
+          const ref = await request(`${baseUrl}/git/ref/heads/${branch}`, {});
+          const parentSha = ref.object?.sha;
+          if (!parentSha) throw new Error("تعذر تحديد آخر نسخة من الفرع الحالي.");
+          const parent = await request(`${baseUrl}/git/commits/${parentSha}`, {});
+          const baseTree = parent.tree?.sha;
+          if (!baseTree) throw new Error("تعذر قراءة شجرة ملفات الفرع الحالي.");
+          const treeEntries = [
+            ...[...uploadMap.values()].map((item) => ({
+              path: item.path,
+              mode: "100644",
+              type: "blob",
+              content: item.content,
+            })),
+            ...deletePaths.map((path) => ({
+              path,
+              mode: "100644",
+              type: "blob",
+              sha: null,
+            })),
+          ];
+          if (!treeEntries.length) return true;
+          const tree = await request(`${baseUrl}/git/trees`, {
+            method: "POST",
+            body: JSON.stringify({ base_tree: baseTree, tree: treeEntries }),
+          });
+          if (!tree.sha) throw new Error("GitHub لم يُرجع نسخة شجرة الملفات الجديدة.");
+          const commit = await request(`${baseUrl}/git/commits`, {
+            method: "POST",
+            body: JSON.stringify({
+              message: "Update site content from Lesetexte admin",
+              tree: tree.sha,
+              parents: [parentSha],
+            }),
+          });
+          if (!commit.sha) throw new Error("GitHub لم يُرجع معرّف الحفظ الجديد.");
+          await request(`${baseUrl}/git/refs/heads/${branch}`, {
+            method: "PATCH",
+            body: JSON.stringify({ sha: commit.sha, force: false }),
+          });
+          for (const [path, item] of uploadMap) {
+            GH_META.originals[path] = item.content;
+            delete GH_META.shas[path];
+          }
+          for (const path of deletePaths) {
+            delete GH_META.originals[path];
+            delete GH_META.shas[path];
+          }
+          return true;
+        }
+
+        
         async function pushChanges() {
+          if (!isResolvedGitBranchExplicit || !GH_CONFIG.BRANCH || GH_CONFIG.BRANCH === "main") {
+            showToast("تم إيقاف الحفظ للحماية: لم يتم تأكيد فرع Preview مسموح به (main للقراءة فقط).");
+            return false;
+          }
           const token = getToken();
           if (!token) {
             ensureModal();
             document.getElementById("ghTokenInput").value = "";
             document.getElementById("ghTokenModal").classList.remove("hidden");
-            return;
+            return new Promise((resolve) => { pendingPushResolve = resolve; });
           }
 
           if (isEditMode && typeof saveInlineEdits === "function") {
             saveInlineEdits();
           }
 
-          const toUpload = [];
-          const toDelete = [];
+          const toUpload = [...extraUploadQueue];
+          const toDelete = [...extraDeleteQueue];
 
           // 1. فحص تعديلات الدروس (book)
           if (GH_META.bookArrayPath) {
@@ -734,19 +822,20 @@
 
           if (toUpload.length === 0 && toDelete.length === 0) {
             showToast("لا توجد تعديلات جديدة لرفعها على GitHub.");
-            return;
+            return true;
           }
 
           showToast(
             `جاري الحفظ على GitHub (${toUpload.length + toDelete.length} ملف)...`,
           );
           try {
-            for (const item of toUpload)
-              await putFile(item.path, item.content, token);
-            for (const delPath of toDelete) await deleteFile(delPath, token);
-            showToast(
-              "تم حفظ التعديلات على GitHub بنجاح ✔ (تظهر للزوار خلال دقيقة)",
-            );
+            await commitBatch(toUpload, toDelete, token);
+            const savedPaths = new Set(toUpload.map((item) => item.path));
+            const deletedPaths = new Set(toDelete);
+            extraUploadQueue = extraUploadQueue.filter((item) => !savedPaths.has(item.path));
+            extraDeleteQueue = extraDeleteQueue.filter((path) => !deletedPaths.has(path));
+            showToast("تم حفظ التعديلات على GitHub بنجاح ✔ (تظهر للزوار خلال دقيقة)");
+            return true;
           } catch (e) {
             console.error(e);
             showToast("فشل الحفظ على GitHub: " + e.message);
@@ -755,25 +844,34 @@
               String(e.message).includes("Bad credentials")
             ) {
               ensureModal();
-              document
-                .getElementById("ghTokenModal")
-                .classList.remove("hidden");
+              document.getElementById("ghTokenModal").classList.remove("hidden");
             }
+            return false;
           }
         }
 
         return {
           pushChanges,
+          queueFiles: (files) => { extraUploadQueue.push(...files); },
+          queueDeletes: (paths) => { extraDeleteQueue.push(...paths); },
           closeModal: function () {
             const m = document.getElementById("ghTokenModal");
             if (m) m.classList.add("hidden");
+            if (pendingPushResolve) {
+              const resolve = pendingPushResolve;
+              pendingPushResolve = null;
+              resolve(false);
+            }
           },
-          saveTokenAndPush: function () {
+          saveTokenAndPush: async function () {
             const val = document.getElementById("ghTokenInput").value.trim();
             if (!val) return showToast("أدخل الـ Token أولاً!");
             sessionToken = val;
+            const resolve = pendingPushResolve;
+            pendingPushResolve = null;
             this.closeModal();
-            pushChanges();
+            const ok = await pushChanges();
+            if (resolve) resolve(ok === true);
           },
           clearToken: function () {
             sessionToken = "";
@@ -782,6 +880,14 @@
           },
         };
       })();
+      const assertLesetexteWriteBranch = () => {
+        if (!isResolvedGitBranchExplicit || !GH_CONFIG.BRANCH || GH_CONFIG.BRANCH === "main") throw new Error("الحفظ متوقف للحماية: يلزم فتح نسخة Preview لفرع غير main.");
+      };
+      window.SPEKTRUM_GH_SYNC = {
+        saveFiles: async (files) => { assertLesetexteWriteBranch(); GH_SYNC.queueFiles(files); if (await GH_SYNC.pushChanges() !== true) throw new Error("لم يتم تأكيد حفظ الملفات على GitHub."); return true; },
+        deleteFiles: async (paths) => { assertLesetexteWriteBranch(); GH_SYNC.queueDeletes(paths); if (await GH_SYNC.pushChanges() !== true) throw new Error("لم يتم تأكيد حذف الملفات من GitHub."); return true; },
+        saveChanges: async (files, paths = []) => { assertLesetexteWriteBranch(); GH_SYNC.queueFiles(files); GH_SYNC.queueDeletes(paths); if (await GH_SYNC.pushChanges() !== true) throw new Error("لم يتم تأكيد حفظ التغييرات وحذف الملفات على GitHub."); return true; },
+      };
       // ==================== MEIN FORTSCHRITT & LESEZEICHEN ====================
       window._BM_REGISTRY = {};
       let progressBookmarkFilter = "ALL";
@@ -795,6 +901,8 @@
             lastChapter: null,
             quizResults: {},
             bookmarks: [],
+            lesetexteState: { completed: [], bookmarks: [], sentenceBookmarks: [], attempts: {} },
+            lesetexteStateUpdatedAt: 0,
             completedChaptersUpdatedAt: 0,
             bookmarksUpdatedAt: 0,
             quizResultsResetAt: 0,
@@ -819,6 +927,8 @@
               bookmarks: Array.isArray(parsed.bookmarks)
                 ? parsed.bookmarks
                 : [],
+              lesetexteState: parsed.lesetexteState && typeof parsed.lesetexteState === "object" ? parsed.lesetexteState : { completed: [], bookmarks: [], sentenceBookmarks: [], attempts: {} },
+              lesetexteStateUpdatedAt: Number(parsed.lesetexteStateUpdatedAt) || 0,
               completedChaptersUpdatedAt: Number(parsed.completedChaptersUpdatedAt) || 0,
               bookmarksUpdatedAt: Number(parsed.bookmarksUpdatedAt) || 0,
               quizResultsResetAt: Number(parsed.quizResultsResetAt) || 0,
@@ -1019,6 +1129,7 @@
 
         return {
           load,
+          saveLesetexteState: (lesetexteState) => { const data = load(); data.lesetexteState = lesetexteState; data.lesetexteStateUpdatedAt = Date.now(); save(data); },
           isChapterCompleted,
           toggleChapterCompleted,
           setLastChapter,
@@ -1342,13 +1453,20 @@
             }
           </section>
 
+          <!-- Lesetexte progress and saved items -->
+          <section class="book-page rounded-2xl p-5 sm:p-6 border border-slate-200 dark:border-slate-700 space-y-4">
+            <div id="lesetexte-progress-card" class="space-y-3"></div>
+            <div id="lesetexte-results-card" class="pt-4 border-t border-slate-200 dark:border-slate-700 space-y-3"></div>
+          </section>
+
           <!-- LocalStorage Notice -->
           <div class="p-4 rounded-2xl bg-blue-50 dark:bg-slate-800/80 border border-blue-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300 space-y-1">
-            <div><i class="fa-solid fa-circle-info text-brand-600 mr-1"></i><strong>Hinweis:</strong> Dein Fortschritt wird lokal in diesem Browser (LocalStorage) ohne Konto gespeichert. Auf einem anderen Gerät ist er nicht automatisch verfügbar.</div>
-            <div class="ar-text"><strong>ملاحظة:</strong> يتم حفظ تقدّمك ودرجاتك ومحفوظاتك محلياً في هذا المتصفح فقط بدون الحاجة لتسجيل دخول، ولن يظهر تلقائياً عند فتح الموقع من جهاز آخر.</div>
+            <div><i class="fa-solid fa-circle-info text-brand-600 mr-1"></i><strong>Hinweis:</strong> Ohne Anmeldung wird dein Fortschritt lokal in diesem Browser gespeichert. Wenn du angemeldet bist, wird er mit deinem Konto synchronisiert und kann auf anderen Geräten verfügbar sein.</div>
+            <div class="ar-text"><strong>ملاحظة:</strong> بدون تسجيل دخول، يتم حفظ تقدّمك محليًا في هذا المتصفح. عند تسجيل الدخول، تتم مزامنته مع حسابك ويمكنك متابعة تقدمك على أجهزتك الأخرى.</div>
           </div>
         </div>
       `;
+        window.LESETEXTE?.renderProgressSummary?.();
       }
       function saveBookData() {
         try {
@@ -1477,6 +1595,7 @@
       function switchViewMode(mode, preserveBookLesson = false, skipScrollToTop = false) {
         if (currentViewMode === "quiz" && mode !== "quiz") examSaveActive();
         currentViewMode = mode;
+        if (window.LESETEXTE?.setSidebarControl) window.LESETEXTE.setSidebarControl(mode === "lesetexte");
         window.dispatchEvent(new Event("spektrum:safe-update-check"));
         updateModeButtonsUI();
         renderSidebarChapters();
@@ -1498,6 +1617,8 @@
           renderShortcutsView();
         } else if (mode === "progress") {
           renderProgressView();
+        } else if (mode === "lesetexte") {
+          if (typeof window.renderLesetexteView === "function") window.renderLesetexteView();
         }
         const mainScroller = document.getElementById("mainContentArea");
         if (!skipScrollToTop) {
@@ -1653,6 +1774,7 @@
           quiz: document.getElementById("modeQuizBtn"),
           shortcuts: document.getElementById("modeShortcutsBtn"),
           progress: document.getElementById("modeProgressBtn"),
+          lesetexte: document.getElementById("modeLesetexteBtn"),
         };
         Object.keys(modes).forEach((k) => {
           if (!modes[k]) return;
@@ -1765,6 +1887,14 @@
             title: "Redemittel",
             desc: "Wichtige Strukturen und Wendungen im Überblick.",
             count: `${totalStructures} Redemittel`,
+          },
+          {
+            mode: "lesetexte",
+            icon: "fa-book-open",
+            color: "emerald",
+            title: "Lesetexte",
+            desc: "Deutsche Lesetexte mit Übersetzung, Erklärungen und Wortschatz.",
+            count: "14 Hauptthemen • 156 Unterthemen",
           },
           {
             mode: "progress",

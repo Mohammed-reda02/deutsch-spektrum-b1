@@ -60,7 +60,7 @@
     <title>SPEKTRUM DEUTSCH B1+</title>
     <link rel="icon" type="image/png" href="/icon-B1%2B.png?v=1" />
     <!-- Prebuilt Tailwind CSS (no runtime CDN compiler) -->
-    <link rel="stylesheet" href="assets/tailwind.generated.css?v=20261216-r1" />
+    <link rel="stylesheet" href="assets/tailwind.generated.css?v=20261222-v8-lesetexte-r2" />
     <!-- Preconnect: reduce connection setup time for critical external styles -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -482,6 +482,7 @@
               <i class="fa-solid fa-star text-orange-500"></i
               ><span>Redemittel</span>
             </button>
+            <button id="modeLesetexteBtn" onclick="switchViewMode('lesetexte')" class="py-2 px-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-white/60 transition flex items-center justify-center gap-1"><i class="fa-solid fa-book-open text-emerald-600"></i><span>Lesetexte</span></button>
             <button
               id="modeDialoguesBtn"
               onclick="switchViewMode('dialogues')"
@@ -526,6 +527,7 @@
           id="sidebarFooter"
           class="p-3 border-t border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 space-y-2 text-xs"
         >
+          <button id="lesetexteSidebarTranslations" type="button" onclick="LESETEXTE.toggleAll()" class="hidden w-full py-2 px-3 rounded-lg border border-brand-200 dark:border-slate-600 bg-white dark:bg-slate-800 text-brand-700 dark:text-amber-300 font-bold flex items-center justify-center gap-2"><i class="fa-solid fa-language"></i><span>إظهار كل الترجمات</span></button>
           <div
             class="flex items-center justify-between text-slate-500 dark:text-slate-400"
           >
@@ -929,6 +931,7 @@ Antwort: A"
                 <option value="dialogue">💬 Dialog</option>
                 <option value="shortcut">⚡ Shortcut / Lern-Hack</option>
                 <option value="dictionary">📖 Wörterbuch / كلمات القاموس</option>
+                <option value="lesetexte">📚 Lesetexte (JSON)</option>
               </select>
             </div>
 
@@ -1653,7 +1656,8 @@ Antwort: A"
     <!-- APPLICATION DATA & LOGIC -->
     <script defer src="assets/dictionary-data.js?v=20261216-v6-dictionary-merge-r4"></script>
     <script defer src="assets/dictionary-manager.js?v=20261216-import-v1"></script>
-    <script defer src="assets/app-core.js?v=20261221-main-branch-r1"></script>
+    <script defer src="assets/app-core.js?v=20261222-v8-lesetexte-r4"></script>
+    <script src="assets/lesetexte.js?v=20261222-v8-lesetexte-r5"></script>
 
     <!-- Owner panel for the visitor counter -->
     <div
@@ -1734,8 +1738,8 @@ Antwort: A"
 
     <!-- Visitor counter & Admin logic -->
     <script defer src="assets/visit-counter.js?v=20261221-pwa-offline-r1"></script>
-    <script type="module" src="assets/firebase-init.js?v=20261221-theme-font-r1"></script>
-    <script defer src="assets/spektrum-redesign.js?v=20261222-nav-active-section-r1"></script>
+    <script type="module" src="assets/firebase-init.js?v=20261222-v8-lesetexte-r2"></script>
+    <script defer src="assets/spektrum-redesign.js?v=20261222-lesetexte-nav-r1"></script>
         <script defer src="assets/student-navigation.js?v=20261221-desktop-nav-r3"></script>
 <script defer src="assets/b1-motion-fixes.js?v=20261210-b1-motion-r1"></script>
     <script defer src="assets/reveal-on-scroll.js?v=20261218-reveal-scroll-r1"></script>

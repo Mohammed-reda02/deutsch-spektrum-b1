@@ -2,7 +2,7 @@ name: Build production Tailwind CSS
 
 on:
   push:
-    branches: [mobile-performance]
+    branches: [mobile-performance, v8-redemittel-edition]
     paths:
       - "index.html"
       - "assets/**/*.js"
@@ -20,11 +20,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: mobile-performance
+          ref: ${{ github.ref_name }}
           token: ${{ secrets.GITHUB_TOKEN }}
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Validate JavaScript syntax
+        run: |
+          node --check assets/app-core.js
+          node --check assets/lesetexte.js
+          node --input-type=module --check < assets/firebase-init.js
       - name: Compile Tailwind CSS
         run: npx --yes tailwindcss@3.4.17 -c tailwind.config.cjs -i ./assets/tailwind.input.css -o ./assets/tailwind.generated.css --minify
       - name: Commit generated CSS

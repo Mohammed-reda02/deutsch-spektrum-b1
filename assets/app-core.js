@@ -769,8 +769,8 @@
 
         
         async function pushChanges() {
-          if (!isResolvedGitBranchExplicit || !GH_CONFIG.BRANCH || GH_CONFIG.BRANCH === "main") {
-            showToast("تم إيقاف الحفظ للحماية: لم يتم تأكيد فرع Preview مسموح به (main للقراءة فقط).");
+          if (!GH_CONFIG.BRANCH) {
+            showToast("تعذر تحديد فرع GitHub المستهدف للحفظ.");
             return false;
           }
           const token = getToken();
@@ -995,7 +995,7 @@
         };
       })();
       const assertLesetexteWriteBranch = () => {
-        if (!isResolvedGitBranchExplicit || !GH_CONFIG.BRANCH || GH_CONFIG.BRANCH === "main") throw new Error("الحفظ متوقف للحماية: يلزم فتح نسخة Preview لفرع غير main.");
+        if (!GH_CONFIG.BRANCH) throw new Error("تعذر تحديد فرع GitHub المستهدف للحفظ.");
       };
       window.SPEKTRUM_GH_SYNC = {
         saveFiles: async (files) => { assertLesetexteWriteBranch(); GH_SYNC.queueFiles(files); if (await GH_SYNC.pushChanges() !== true) throw new Error("لم يتم تأكيد حفظ الملفات على GitHub."); return true; },

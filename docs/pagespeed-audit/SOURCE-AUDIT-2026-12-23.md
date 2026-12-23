@@ -141,3 +141,12 @@ These are candidate bundles to inspect for code actually needed at first paint. 
 - The B1 comparison includes the additional b1-theme.css stylesheet; A1/A2 do not have that file in their stylesheet chain.
 - Minified copies remain comparison artifacts and are not linked by index.html. No runtime or PageSpeed improvement is claimed until references are switched, browser behavior is verified, and PSI is re-run.
 - Important PWA constraint: sw.js pre-caches the exact original JS/CSS URLs in APP_SHELL and versions the cache with CACHE_NAME. Any later switch to minified filenames must update APP_SHELL and increment CACHE_NAME in each level; otherwise offline install/cache behavior could regress.
+
+
+## 11. Minified assets switched on in V8-audit — 2026-12-23
+
+- Updated index.html to load the generated minified versions of all 11 classic external scripts and 6 local stylesheets. site-config.js remains synchronous and unchanged; firebase-init.js remains the original module; tailwind.generated.css remains unchanged.
+- Updated the service-worker APP_SHELL list to contain the exact minified URLs and incremented CACHE_NAME to v28. A static cross-check confirmed every local script and stylesheet URL referenced by index.html is represented in APP_SHELL.
+- The generated copies remain derived from the original source files. Terser was run without top-level name mangling; Clean-CSS output stays at the same relative asset paths, preserving relative url() resolution.
+- CI passed: https://github.com/Mohammed-reda02/deutsch-spektrum-b1/actions/runs/51351570810. This validates source/minified JS syntax, minification commands, and Tailwind compilation, but does not replace browser testing.
+- Browser regression tests and PageSpeed re-measurement remain outstanding due to the Vercel SSO access wall. The change exists only on V8-audit; it has not been merged or deployed to production.

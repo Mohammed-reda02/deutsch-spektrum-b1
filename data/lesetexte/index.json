@@ -1,5 +1,19 @@
 {
   "schemaVersion": 1,
   "type": "lesetexte-index",
-  "topics": []
+  "topics": [
+    {
+      "id": "thema-01-01",
+      "titleDe": "Fragen und Antworten zur Person",
+      "titleAr": "",
+      "textCount": 1,
+      "path": "data/lesetexte/topics/thema-01-01.json",
+      "mainTopicId": "01",
+      "mainTitleDe": "Person und Identität",
+      "mainTitleAr": "الشخص والهوية",
+      "subtopicId": "01-01",
+      "subtopicTitleDe": "Fragen und Antworten zur Person",
+      "subtopicTitleAr": ""
+    }
+  ]
 }

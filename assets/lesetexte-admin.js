@@ -642,6 +642,14 @@
     install();
     setTimeout(install,0);
     setTimeout(enforceNoLessonSelection,50);
+    if (document.body && !window.__lesetexteAdminPaneObserver) {
+      const observer = new MutationObserver(() => {
+        const pane = document.getElementById("addPane_lesetexte");
+        if (pane && pane.dataset.autoCategoryInstalled !== "1") install();
+      });
+      observer.observe(document.body, {childList:true,subtree:true});
+      window.__lesetexteAdminPaneObserver = observer;
+    }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded",onReady,{once:true});
   else onReady();

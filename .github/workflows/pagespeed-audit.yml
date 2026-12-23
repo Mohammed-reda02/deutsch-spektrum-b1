@@ -1,0 +1,122 @@
+name: PageSpeed branch audit
+
+on:
+  push:
+    branches: [V8-audit]
+    paths:
+      - "index.html"
+      - "sw.js"
+      - "manifest.json"
+      - "assets/**"
+      - "data/**"
+      - ".github/workflows/pagespeed-audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lighthouse:
+    name: Local Lighthouse (mobile + desktop)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout audit branch
+        uses: actions/checkout@v4
+        with:
+          ref: V8-audit
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Set up Chrome
+        id: chrome
+        uses: browser-actions/setup-chrome@v1
+        with:
+          chrome-version: stable
+
+      - name: Start local static server
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > /tmp/pagespeed-server.log 2>&1 &
+          echo $! > /tmp/pagespeed-server.pid
+          for i in {1..30}; do
+            if curl -fsS http://127.0.0.1:4173/ >/dev/null; then
+              echo "Local site is responding."
+              exit 0
+            fi
+            sleep 1
+          done
+          cat /tmp/pagespeed-server.log
+          exit 1
+
+      - name: Run Lighthouse mobile
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: |
+          mkdir -p artifacts
+          npx --yes lighthouse@13.9.0 http://127.0.0.1:4173/ \
+            --chrome-path="$CHROME_PATH" \
+            --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
+            --only-categories=performance,accessibility,best-practices,seo \
+            --output=json --output-path=artifacts/mobile.json \
+            --max-wait-for-load=45000 --quiet
+
+      - name: Run Lighthouse desktop
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: |
+          npx --yes lighthouse@13.9.0 http://127.0.0.1:4173/ \
+            --chrome-path="$CHROME_PATH" \
+            --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
+            --preset=desktop \
+            --only-categories=performance,accessibility,best-practices,seo \
+            --output=json --output-path=artifacts/desktop.json \
+            --max-wait-for-load=45000 --quiet
+
+      - name: Print key metrics
+        if: always()
+        run: |
+          node - <<'NODE'
+          const fs = require('node:fs');
+          for (const name of ['mobile', 'desktop']) {
+            const path = `artifacts/${name}.json`;
+            if (!fs.existsSync(path)) {
+              console.log(`${name}: report was not generated`);
+              continue;
+            }
+            const report = JSON.parse(fs.readFileSync(path, 'utf8'));
+            const audits = report.audits || {};
+            const metric = (id) => {
+              const value = audits[id]?.numericValue;
+              if (typeof value !== 'number') return 'n/a';
+              return id === 'cumulative-layout-shift' ? value.toFixed(3) : Math.round(value) + ' ms';
+            };
+            const score = (id) => {
+              const value = report.categories?.[id]?.score;
+              return typeof value === 'number' ? Math.round(value * 100) : 'n/a';
+            };
+            console.log(JSON.stringify({
+              device: name,
+              performance: score('performance'),
+              accessibility: score('accessibility'),
+              bestPractices: score('best-practices'),
+              seo: score('seo'),
+              FCP: metric('first-contentful-paint'),
+              LCP: metric('largest-contentful-paint'),
+              speedIndex: metric('speed-index'),
+              TBT: metric('total-blocking-time'),
+              CLS: metric('cumulative-layout-shift')
+            }));
+          }
+          NODE
+
+      - name: Upload Lighthouse reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pagespeed-local-reports-${{ github.run_number }}
+          path: artifacts/*.json
+          if-no-files-found: warn
+          retention-days: 14

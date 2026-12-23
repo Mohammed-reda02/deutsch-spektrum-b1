@@ -2183,7 +2183,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           closeAll();
           if (isOpen) return;
           if (isAuthorized()) {
-            if (drop) drop.classList.remove("hidden");
+            if (window.SPEKTRUM_ADMIN_PAGE) window.SPEKTRUM_ADMIN_PAGE.open(); else if (drop) drop.classList.remove("hidden");
           } else if (passBox) {
             var layer = document.createElement("div");
             layer.id = "adminPassModalLayer";
@@ -2247,8 +2247,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
               var profileEdit = document.getElementById("adminPageBtn");
               if (profileEdit) profileEdit.style.display = "";
               closeAll();
-              var drop = document.getElementById(dropId);
-              if (drop) drop.classList.remove("hidden");
+              if (window.SPEKTRUM_ADMIN_PAGE) window.SPEKTRUM_ADMIN_PAGE.open(); else { var drop = document.getElementById(dropId); if (drop) drop.classList.remove("hidden"); }
               if (typeof showToast === "function") showToast(okMsg);
             })
             .catch(function () {
@@ -2260,6 +2259,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         if (profileEditAtLoad) profileEditAtLoad.style.display = "";
 
         function lockMenu() {
+          if (window.SPEKTRUM_ADMIN_PAGE) window.SPEKTRUM_ADMIN_PAGE.close();
           try {
             sessionStorage.removeItem(LS_ADMIN);
           } catch (e) {}
@@ -2294,6 +2294,35 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
           closeAll: closeAll,
         };
       })();
+
+
+        function installAdminPage() {
+          if (window.SPEKTRUM_ADMIN_PAGE) return;
+          var root = document.createElement("section");
+          root.id = "spektrumAdminPage";
+          root.setAttribute("aria-label","Admin Page");
+          root.style.cssText = "display:none;position:fixed;inset:0;z-index:40;background:#f8fafc;color:#0f172a;font-family:inherit";
+          root.innerHTML = '<style>#spektrumAdminPage *{box-sizing:border-box}#spektrumAdminPage .sap-layout{display:grid;grid-template-columns:280px minmax(0,1fr);height:100%;min-height:0}#spektrumAdminPage .sap-side{background:#102f2a;color:#fff;padding:18px 14px;overflow:auto}#spektrumAdminPage .sap-main{min-width:0;overflow:auto;padding:clamp(18px,3vw,42px);background:#f8fafc}#spektrumAdminPage .sap-nav{width:100%;display:flex;align-items:center;gap:10px;text-align:right;padding:11px 12px;border-radius:12px;color:#e2e8f0;font-weight:700;font-size:13px}#spektrumAdminPage .sap-nav:hover,#spektrumAdminPage .sap-nav[aria-expanded=true]{background:#ffffff1c;color:#fff}#spektrumAdminPage .sap-sub{padding:5px 8px 8px 0;display:grid;gap:4px}#spektrumAdminPage .sap-sub button{width:100%;text-align:right;padding:9px 12px;border-radius:9px;color:#d1fae5;font-size:12px}#spektrumAdminPage .sap-sub button:hover{background:#ffffff18;color:white}#spektrumAdminPage .sap-divider{height:1px;background:#ffffff24;margin:13px 4px}#spektrumAdminPage .sap-close{width:38px;height:38px;border-radius:12px;background:#ffffff1b;color:white;font-size:24px;line-height:1}#spektrumAdminPage .sap-close:hover{background:#dc2626}#spektrumAdminPage .sap-action{width:100%;display:flex;align-items:center;gap:10px;text-align:right;padding:12px;border-radius:12px;font-size:13px;font-weight:800}#spektrumAdminPage .sap-action:hover{background:#e2e8f0}#spektrumAdminPage .sap-card{max-width:850px;background:white;border:1px solid #e2e8f0;border-radius:22px;padding:clamp(20px,3vw,34px);box-shadow:0 12px 35px #0f172a0c}#spektrumAdminPage .sap-mobile-head{display:none}@media(max-width:760px){#spektrumAdminPage .sap-layout{grid-template-columns: minmax(0,1fr)}#spektrumAdminPage .sap-side{position:absolute;z-index:2;inset:0 auto 0 0;width:min(300px,86vw);transform:translateX(-105%);transition:transform .2s ease;box-shadow:12px 0 35px #0003}#spektrumAdminPage.sap-sidebar-open .sap-side{transform:translateX(0)}#spektrumAdminPage .sap-mobile-head{display:flex;align-items:center;gap:10px;margin-bottom:20px}#spektrumAdminPage .sap-main{padding:18px}#spektrumAdminPage .sap-mobile-menu{padding:9px 12px;border-radius:10px;background:#e2e8f0;font-weight:800}}</style><div class="sap-layout"><aside class="sap-side"><div class="flex items-center justify-between gap-2 mb-5"><div><div class="text-[10px] uppercase tracking-[.2em] text-emerald-200">Deutsch Spektrum</div><h2 class="text-xl font-black mt-1">Admin Page</h2></div><button type="button" class="sap-close" data-sap-close aria-label="إغلاق صفحة الإدارة">×</button></div><div class="text-[11px] text-emerald-100/70 mb-3">لوحة إدارة المحتوى</div><button class="sap-nav" data-sap-toggle="add" aria-expanded="false"><span>＋</span><span>إضافة</span><span class="mr-auto">⌄</span></button><div class="sap-sub" data-sap-sub="add" hidden><button data-sap-add="chapter">＋ درس جديد</button><button data-sap-add="rule">＋ قاعدة</button><button data-sap-add="structure">＋ Redemittel / Struktur</button><button data-sap-add="dialogue">＋ Dialog</button><button data-sap-add="shortcut">＋ Shortcut</button><button data-sap-add="dictionary">＋ كلمات القاموس</button><button data-sap-add="lesetexte">＋ Lesetexte / كتاب</button></div><button class="sap-nav" data-sap-toggle="delete" aria-expanded="false"><span>⌫</span><span>حذف</span><span class="mr-auto">⌄</span></button><div class="sap-sub" data-sap-sub="delete" hidden><button data-sap-delete="content">حذف محتوى</button><button data-sap-delete="questions">حذف أسئلة</button></div><button class="sap-nav" data-sap-toggle="questions" aria-expanded="false"><span>☷</span><span>إدارة الأسئلة</span><span class="mr-auto">⌄</span></button><div class="sap-sub" data-sap-sub="questions" hidden><button data-sap-question="single">إضافة سؤال واحد</button><button data-sap-question="bulk">استيراد أسئلة من JSON</button><button data-sap-question="delete">حذف أسئلة</button></div><div class="sap-divider"></div><button class="sap-action text-amber-100" data-sap-edit><span>✎</span><span>التعديل المباشر</span></button><button class="sap-action text-emerald-100" data-sap-save><span>↥</span><span>حفظ في GitHub للكل</span></button><button class="sap-action text-emerald-100" data-sap-token><span>⌘</span><span>تغيير GitHub Token</span></button><div class="sap-divider"></div><button class="sap-action text-red-200" data-sap-logout><span>⇥</span><span>خروج من Admin Page</span></button></aside><main class="sap-main"><div class="sap-mobile-head"><button class="sap-mobile-menu" data-sap-mobile-menu>☰ القائمة</button><strong>Admin Page</strong><button type="button" class="sap-close text-slate-900 bg-slate-200 ml-auto" data-sap-close aria-label="إغلاق صفحة الإدارة">×</button></div><div class="sap-card"><div class="text-xs font-bold text-emerald-700 mb-2">ADMIN WORKSPACE</div><h1 class="text-2xl sm:text-3xl font-black mb-3">إدارة Deutsch Spektrum</h1><p class="text-sm leading-7 text-slate-600">اختار العملية من القائمة الجانبية. هتفضل صفحة الإدارة مفتوحة أثناء إضافة المحتوى أو حذفه أو حفظ التعديلات. زر X بيخفي الصفحة فقط، أما «خروج من Admin Page» بينهي جلسة الإدارة ويطلب كلمة السر عند الدخول مرة تانية.</p><div class="grid sm:grid-cols-2 gap-3 mt-6"><div class="rounded-xl bg-emerald-50 p-4"><div class="font-extrabold text-emerald-900 text-sm">الحفظ على GitHub</div><p class="text-xs text-emerald-800 mt-1">استخدم زر الحفظ لرفع كل التغييرات المعلقة.</p></div><div class="rounded-xl bg-amber-50 p-4"><div class="font-extrabold text-amber-900 text-sm">التعديل المباشر</div><p class="text-xs text-amber-800 mt-1">هيفتح الموقع في وضع التعديل، والخروج منه مش هيرجعك للأدمن.</p></div></div></div></main></div>';
+          document.body.appendChild(root);
+          function closePage(){root.style.display="none";document.body.classList.remove("spektrum-admin-page-open");}
+          function openPage(){root.style.display="block";document.body.classList.add("spektrum-admin-page-open");root.classList.remove("sap-sidebar-open");}
+          function setAdd(type){if(typeof window.openAddLessonModal==="function")window.openAddLessonModal();var select=document.getElementById("addContentType");if(select){select.value=type;if(typeof window.toggleAddContentType==="function")window.toggleAddContentType();}var intro=document.querySelector("#addPane_lesetexte p");if(type==="lesetexte"&&intro)intro.textContent="ارفع ملف JSON، وسيتم التعرف تلقائيًا على Hauptthema وUnterthema وربط النص بالتصنيف المناسب دون اختيار درس أو موضع يدوي.";}
+          root.querySelectorAll("[data-sap-close]").forEach(function(b){b.addEventListener("click",closePage);});
+          root.querySelectorAll("[data-sap-toggle]").forEach(function(b){b.addEventListener("click",function(){var key=b.getAttribute("data-sap-toggle"),sub=root.querySelector('[data-sap-sub="'+key+'"]'),open=sub.hidden;sub.hidden=!open;b.setAttribute("aria-expanded",String(open));});});
+          root.querySelectorAll("[data-sap-add]").forEach(function(b){b.addEventListener("click",function(){setAdd(b.getAttribute("data-sap-add"));root.classList.remove("sap-sidebar-open");});});
+          root.querySelectorAll("[data-sap-delete]").forEach(function(b){b.addEventListener("click",function(){if(b.getAttribute("data-sap-delete")==="questions"){if(typeof window.openDeleteQuestionsModal==="function")window.openDeleteQuestionsModal();}else if(typeof window.openDeleteChapterModal==="function")window.openDeleteChapterModal();root.classList.remove("sap-sidebar-open");});});
+          root.querySelectorAll("[data-sap-question]").forEach(function(b){b.addEventListener("click",function(){var action=b.getAttribute("data-sap-question");if(action==="delete"){if(typeof window.openDeleteQuestionsModal==="function")window.openDeleteQuestionsModal();}else if(typeof window.openQuizModal==="function")window.openQuizModal(action);root.classList.remove("sap-sidebar-open");});});
+          root.querySelector("[data-sap-save]").addEventListener("click",function(){if(window.GH_SYNC&&typeof window.GH_SYNC.pushChanges==="function")window.GH_SYNC.pushChanges();});
+          root.querySelector("[data-sap-token]").addEventListener("click",function(){if(window.GH_SYNC&&typeof window.GH_SYNC.openTokenModal==="function")window.GH_SYNC.openTokenModal();});
+          root.querySelector("[data-sap-edit]").addEventListener("click",function(){closePage();var btn=document.getElementById("editModeBtn");if(btn)btn.click();else if(typeof window.toggleEditMode==="function")window.toggleEditMode();});
+          root.querySelector("[data-sap-logout]").addEventListener("click",function(){window.SPEKTRUM_ADMIN_PAGE.close();try{sessionStorage.removeItem(SITE_CONFIG.ID+"_ADMINKEY");}catch(e){}closePage();closeAll();if(typeof showToast==="function")showToast("تم إنهاء جلسة الإدارة. يلزم تسجيل الدخول مرة أخرى.");});
+          root.querySelector("[data-sap-mobile-menu]").addEventListener("click",function(){root.classList.toggle("sap-sidebar-open");});
+          root.addEventListener("keydown",function(e){if(e.key==="Escape")closePage();});
+          window.SPEKTRUM_ADMIN_PAGE={open:openPage,close:closePage,isOpen:function(){return root.style.display!=="none";}};
+          var banner=document.getElementById("editModeBanner");
+          if(banner){var mo=new MutationObserver(function(){if(!banner.classList.contains("hidden")&&!document.getElementById("sapExitLiveEdit")){var exit=document.createElement("button");exit.id="sapExitLiveEdit";exit.type="button";exit.className="px-3.5 py-2 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-extrabold shadow";exit.textContent="خروج من التعديل المباشر";exit.addEventListener("click",function(){var btn=document.getElementById("editModeBtn");if(btn)btn.click();else if(typeof window.toggleEditMode==="function")window.toggleEditMode();});banner.querySelector(".flex.flex-wrap.items-center.gap-2")?.appendChild(exit);}});mo.observe(banner,{attributes:true,attributeFilter:["class"]});}
+        }
+        installAdminPage();
 
       function renderMainViewport() {
         switchViewMode(currentViewMode, true);

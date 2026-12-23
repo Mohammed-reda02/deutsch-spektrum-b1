@@ -2273,11 +2273,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             showToast("Bearbeitung gesperrt (Besucher-Modus)");
         }
 
-        document.addEventListener("click", function (e) {
-          if (e.target && e.target.closest && e.target.closest("#adminPassModalLayer")) return;
-          var c1 = document.getElementById("adminMenuContainer");
-          if (!c1 || !c1.contains(e.target)) closeAll();
-        });
+        // Admin Page remains open until the user explicitly closes or locks it.
 
         return {
           handlePenClick: function (e) {

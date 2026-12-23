@@ -59,6 +59,7 @@ jobs:
           for file in \
             assets/page-shell.css \
             assets/spektrum-redesign.css \
+            assets/b1-theme.css \
             assets/b1-motion-fixes.css \
             assets/navigation.css \
             assets/reveal-on-scroll.css; do

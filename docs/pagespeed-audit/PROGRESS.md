@@ -312,3 +312,12 @@
 - Added a build-time Node validation step that reads data/book/index.json and every referenced per-lesson content/question file.
 - CI now rejects missing/duplicate lesson IDs, duplicate or invalid order values, mismatched lesson/question IDs or file types, missing question prompts, invalid options, and out-of-range correct-answer indices.
 - The new validation step and the complete build workflow passed in A1, A2, and B1.
+
+
+## Manifest-first runtime loader — 2026-12-23
+
+- Runtime content loading validates the central lesson manifest and loads every referenced lesson and question file in manifest order, using batches of three lessons.
+- A new snapshot is accepted only when every lesson and question payload passes identity and question-shape validation; otherwise the loader falls back to legacy aggregate files and preserves the previous valid snapshot.
+- JSON can be read from the offline-content IndexedDB cache when network and Service Worker fetches are unavailable.
+- Existing in-memory `bookData` and `quizBank` interfaces remain unchanged for renderers, exams, and Admin. Manifest and per-lesson originals are retained for GitHub dual-write comparisons.
+- CI build/minification and browser/offline acceptance tests are pending. B1 k1's two-question test fixture remains untouched.

@@ -302,6 +302,11 @@
               console.error("Error loading/parsing", path, e);
             }
           }
+          try {
+            const offlineValue = window.SPEKTRUM_OFFLINE_CONTENT &&
+              await window.SPEKTRUM_OFFLINE_CONTENT.get(path);
+            if (offlineValue !== null && offlineValue !== undefined) return offlineValue;
+          } catch (e) {}
           return null;
         }
 
@@ -320,10 +325,42 @@
           fetchDirectJson(dictionaryPath),
           fetchDirectJson("data/book/index.json"),
         ]);
-        if (lessonIndexJson && Array.isArray(lessonIndexJson.lessons)) {
-          GH_META.lessonIndex = lessonIndexJson;
-          GH_META.originals["data/book/index.json"] = JSON.stringify(lessonIndexJson, null, 2);
+        // Prefer the manifest-backed lesson files. Keep the legacy aggregate
+        // payloads as an all-or-nothing fallback during the migration.
+        let manifestSnapshotReady = false;
+        if (lessonIndexJson && lessonIndexJson.type === "spektrum-book-index" &&
+            Array.isArray(lessonIndexJson.lessons) && lessonIndexJson.lessons.length > 0) {
+          const orderedEntries = [...lessonIndexJson.lessons].sort((a, b) => Number(a.order) - Number(b.order));
+          const seenIds = new Set(), loadedEntries = [];
+          let validManifest = true;
+          for (let offset = 0; offset < orderedEntries.length; offset += 3) {
+            const results = await Promise.all(orderedEntries.slice(offset, offset + 3).map(async (entry) => {
+              const id = String(entry.id || "").toLowerCase();
+              if (!id || seenIds.has(id) || !entry.contentPath || !entry.questionsPath) { validManifest = false; return null; }
+              seenIds.add(id);
+              const [lesson, questionFile] = await Promise.all([fetchDirectJson(entry.contentPath), fetchDirectJson(entry.questionsPath)]);
+              if (!lesson || lesson.type !== "spektrum-lesson" || String(lesson.id).toLowerCase() !== id ||
+                  !questionFile || questionFile.type !== "spektrum-questions" ||
+                  String(questionFile.lessonId).toLowerCase() !== id || !Array.isArray(questionFile.questions)) {
+                validManifest = false; return null;
+              }
+              const questionsValid = questionFile.questions.every((question) =>
+                question && (question.q || question.question) && Array.isArray(question.options) &&
+                question.options.length >= 2 && Number.isInteger(Number(question.correct)) &&
+                Number(question.correct) >= 0 && Number(question.correct) < question.options.length);
+              if (!questionsValid) { validManifest = false; return null; }
+              return { entry, lesson, questionFile };
+            }));
+            loadedEntries.push(...results);
+          }
+          if (validManifest && loadedEntries.length === orderedEntries.length) {
+            bookJson = loadedEntries.map(({ lesson }) => lesson);
+            quizJson = Object.fromEntries(loadedEntries.map(({ entry, questionFile }) =>
+              [String(entry.id).toLowerCase(), questionFile.questions]));
+            manifestSnapshotReady = true;
+          } else console.warn("Manifest lesson snapshot incomplete; falling back to legacy aggregate content.");
         }
+        if (lessonIndexJson && Array.isArray(lessonIndexJson.lessons)) GH_META.lessonIndex = lessonIndexJson;
 
         // Never replace a valid cached snapshot with an empty/failed response.
         if (!bookJson || (Array.isArray(bookJson) && bookJson.length === 0)) {
@@ -344,6 +381,18 @@
         GH_META.shortcutsAllPath = null;
         GH_META.shas = {};
         GH_META.originals = {};
+        if (manifestSnapshotReady && lessonIndexJson) {
+          GH_META.lessonIndex = lessonIndexJson;
+          GH_META.originals["data/book/index.json"] = JSON.stringify(lessonIndexJson, null, 2);
+          for (const entry of lessonIndexJson.lessons) {
+            const lesson = bookJson.find((item) => String(item.id).toLowerCase() === String(entry.id).toLowerCase());
+            const questions = quizJson[String(entry.id).toLowerCase()] || [];
+            if (lesson) GH_META.originals[entry.contentPath] = JSON.stringify(lesson, null, 2);
+            GH_META.originals[entry.questionsPath] = JSON.stringify({
+              schemaVersion: 1, type: "spektrum-questions", lessonId: entry.id, questions
+            }, null, 2);
+          }
+        }
 
         if (bookJson) {
           const isArr = Array.isArray(bookJson);

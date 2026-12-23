@@ -13,7 +13,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي schöner لأن درجة المقارنة (Komparativ) للصفات تُكوَّن بإضافة -er إلى الصفة الأساسية (schön). أما am schönsten فهي صيغة التفضيل الظرفي (Superlativ)، وschönste صيغة تفضيل مقترنة باسم. تذكّر أن Komparativ ينتهي دائمًا بـ -er.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Wie heißt der Genitiv-Artikel für ein maskulines Nomen wie „der Park“?",
@@ -25,7 +26,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي des Parks لأن حالة المجرور بالإضافة (Genitiv) للاسم المذكر تأخذ الأداة des ويُضاف إلى الاسم غالبًا -s أو -es. أما der Park ففي Nominativ، وdem Park في Dativ. تذكّر: في Genitiv للمذكر والمحايد نستخدم des مع إضافة -s/-es للاسم.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Wohin? Ich fahre morgen ___ Meer.",
@@ -37,7 +39,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي ans لأن السؤال بـ Wohin? يدل على حركة واتجاه نحو مكان مائي أو حافة، وحرف الجر an مع Akkusativ في das Meer يُدمج ليصبح ans (an + das = ans). أما am فتُستخدم للمكان الثابت (Wo? + Dativ). تذكّر: حركة واتجاه مع an + das = ans.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k2"
     },
     {
       "q": "Was bedeutet „ein Wahrzeichen der Stadt sein“?",
@@ -49,7 +52,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (أن يكون معلمًا رمزيًا للمدينة)؛ فالتعبير ein Wahrzeichen der Stadt sein يُستخدم لوصف معلم بارز يرمز إلى المدينة أو البلد في سياق وجهات الرحلات. تذكّر ربط Wahrzeichen بالمعالم الرمزية الشهيرة.",
       "difficulty": "easy",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k2"
     },
     {
       "q": "Wo? Heute Abend bin ich ___ Party.",
@@ -61,7 +65,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي auf der لأن الجملة تعبّر عن مكان ثابت (Wo?) مرتبط بفعالية أو مناسبة (Party)، ومع auf + Dativ للمؤنث die Party تصبح auf der Party. أما auf die فمع الحركة (Wohin? + Akkusativ). تذكّر أن auf تأتي مع الفعاليات والأنشطة، ومع مكان الثبات نستخدم Dativ.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k2"
     },
     {
       "q": "Wie lautet die Steigerungsform von „gut“ im Komparativ?",
@@ -73,7 +78,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي besser لأن الصفة gut من الصيغ الشاذة في التصعيد؛ فالمقارنة منها besser والتفضيل am besten. أما güter فصيغة خاطئة غير موجودة في الألمانية. تذكّر الشواذ الأساسية: gut -> besser -> am besten.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Auf welchem Wortteil liegt der Hauptakzent bei dem Kompositum „das Märchenschloss“?",
@@ -85,7 +91,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Auf dem ersten Wortteil (Märchen-) لأن النبر الرئيسي (Wortakzent) في الأسماء المركبة يقع على الكلمة الأولى المحددة (Bestimmungswort)، بينما تحدد الكلمة الأخيرة الأداة (das Schloss). تذكّر: في المركبات النبر على الجزء الأول والأداة من الجزء الأخير.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Welche Frage passt beim Anruf bei der Touristeninformation, wenn man nach dem Preis für ein Ticket fragt?",
@@ -97,7 +104,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Wie viel kostet eine Eintrittskarte? لأنها تسأل مباشرة عن تكلفة أو سعر تذكرة الدخول (Eintrittskarte) عند الاستعلام السياحي. تذكّر استخدام Wie viel kostet ...? للسؤال عن السعر.",
       "difficulty": "easy",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k2"
     },
     {
       "q": "Welche Präposition steht bei „nach Spanien / nach Berlin“ immer mit dem Dativ?",
@@ -109,7 +117,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي nach لأن حرف الجر nach يُستخدم للاتجاه نحو المدن والبلدان والاتجاهات التي ليس لها أداة معرفة، ويأتي دائمًا مع Dativ. تذكّر: nach تأتي مع المدن والبلدان الخالية من الأداة مثل nach Berlin.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Was bedeutet „vor Tieren Angst haben“?",
@@ -121,7 +130,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (أن يخاف من الحيوانات)؛ فالتعبير Angst haben vor + Dativ يعبر عن الخوف من شيء أو شخص، مثل الخوف من الثعابين أو العناكب. تذكّر الربط بين Angst haben وvor.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k2"
     },
     {
       "q": "Wie lautet die Komparativ- und Superlativform von „viel“?",
@@ -133,7 +143,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي mehr – am meisten لأن viel صفة ذات صيغة خاصة في التصعيد؛ فالمقارنة منها mehr والتفضيل am meisten. أما vieler فغير صحيحة. تذكّر الثلاثية: viel -> mehr -> am meisten.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Was bedeutet „Möglichkeiten zur Übernachtung bieten“?",
@@ -145,7 +156,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (توفير إمكانيات للمبيت والإقامة)؛ فهذا التعبير يُستخدم عند وصف الفنادق أو الأكواخ أو وجهات الرحلات التي تتيح مكانًا للمبيت. تذكّر ربط Übernachtung بالمبيت والإقامة.",
       "difficulty": "easy",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k2"
     },
     {
       "q": "Welcher Vergleich drückt Gleichheit (التساوي) zwischen zwei Ausflugszielen richtig aus?",
@@ -157,7 +169,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Ich finde den Ausflug genauso interessant wie eine Reise nach Salzburg. لأن التساوي في الصفة يُصاغ بـ (genauso / so) + الصفة في درجتها الأصلية (interessant) + wie. أما استخدام wie مع -er أو als مع so فخطأ شائع. تذكّر: التساوي مع wie، والاختلاف مع als.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Welcher Satz enthält einen Fehler bei der Steigerung von „teuer“ oder „dunkel“?",
@@ -169,7 +182,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي Dieses Ticket ist teuerer als das andere. لأن الصفات المنتهية بـ -er أو -el تحذف حرف e الداخلي في صيغة المقارنة؛ فالصحيح هو teurer وليس teuerer، ودائمًا dunkler وليس dunkeler. تذكّر حذف حرف e قبل -er في teuer وdunkel.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k2"
     },
     {
       "q": "Ergänze den Genitiv: „Der Bau ___ Doms hat 632 Jahre gedauert.“",
@@ -181,7 +195,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي des لأن der Dom اسم مذكر في حالة الإضافة (Genitiv)، فتتحول الأداة der إلى des ويُضاف -s إلى الاسم (des Doms) للإجابة عن سؤال: بناءُ مَن؟ (Wessen Bau?). تذكّر: مذكر في Genitiv = des + الاسم مع -s/-es.",
       "difficulty": "medium",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k2"
     },
     {
       "q": "Wähle die richtige Kombination für „Ort: Wo? + Dativ“: „Klaus ist schon ___ Chef.“",
@@ -193,7 +208,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي beim لأن السؤال هنا عن مكان ثابت أو تواجد عند شخص (Wo?)، وحرف الجر bei مع Dativ للمذكر dem Chef يُدمج ليصبح beim (bei + dem = beim). أما zum فتُستخدم للاتجاه والحركة (Wohin? zu + dem). تذكّر: bei + dem = beim للمكان الثابت.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Was passt inhaltlich: „Auf dem Berggipfel ist es sehr kalt, deshalb muss man ___ tragen.“",
@@ -205,7 +221,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي warme Kleidung لأن السياق يتحدث عن البرودة الشديدة على قمة الجبل، والنتيجة المنطقية هي ضرورة ارتداء ملابس دافئة (warme Kleidung tragen müssen). تذكّر ربط برودة الطقس في المرتفعات بارتداء الملابس الدافئة.",
       "difficulty": "medium",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k2"
     },
     {
       "q": "Welche Präposition mit Genitiv passt in den Satz: „___ des Regens gehen wir spazieren.“",
@@ -217,7 +234,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Trotz لأن حرف الجر trotz يطلب حالة Genitiv ويعني «على الرغم من»، ويتناسب مع الخروج للتنزه رغم هطول المطر (Trotz des Regens). تذكّر أن trotz وwährend وwegen من حروف الجر التي تأتي مع Genitiv.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Wie lautet die richtige Satzstellung im Vergleichssatz mit „als“?",
@@ -229,7 +247,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Der Ausflug ist interessanter als die Reise. لأن المقارنة عند وجود اختلاف/تفضيل تستخدم صيغة Komparativ المنتهية بـ -er (interessanter) متبوعة بكلمة als. تذكّر: Komparativ (-er) يأتي دائمًا مع als وليس wie.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k2"
     },
     {
       "q": "Welcher Satz beschreibt eine Bewegung (Wohin?) mit „auf“ im Akkusativ richtig?",
@@ -241,7 +260,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Am Wochenende reisen wir auf die Insel Mainau. لأن الفعل reisen هنا يدل على حركة/اتجاه نحو جزيرة (Wohin?)، وحرف الجر auf مع الحركة يأخذ Akkusativ، فتبقى die Insel في Akkusativ هي die Insel. أما auf der فمع المكان الثابت (Wo?). تذكّر: حركة إلى مكان مفتوح أو جزيرة مع auf = Akkusativ.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Was bedeutet die Aussage: „Der Ausflug nach Salzburg gefällt mir am besten.“?",
@@ -253,7 +273,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (الرحلة إلى سالزبورغ تعجبني أكثر من غيرها)؛ فالتعبير gefallen + Dativ مع am besten يعبّر عن أعلى درجة من الإعجاب والتفضيل الشخصي للرحلة. تذكّر أن gefallen تأخذ Dativ للشخص الذي يعجبه الشيء (mir).",
       "difficulty": "medium",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k2"
     },
     {
       "q": "Welche Wendung passt am besten, wenn man am Telefon höflich prüfen möchte, ob man beim richtigen Ansprechpartner ist?",
@@ -265,7 +286,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Bin ich da bei Ihnen richtig? لأنها الجملة المخصصة في الدرس للتأكد بأدب عبر الهاتف أو الاستعلام عما إذا كان المتصل قد وصل إلى الشخص أو القسم الصحيح. تذكّر استخدام هذه الصيغة في بداية الاستفسار الهاتفي.",
       "difficulty": "medium",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k2"
     },
     {
       "q": "Welcher Satz zeigt die richtige Superlativform von „hoch“ bzw. „nah“?",
@@ -277,7 +299,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Der höchste Berg liegt im Süden des Landes. لأن الصفة hoch شاذة في التصعيد؛ ففي المقارنة تصبح höher (بحذف c)، وفي التفضيل المقترن باسم مذكر تصبح der höchste. أما nah فتصبح am nächsten / der nächste. تذكّر تغيّر hoch إلى höher / höchste.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Welcher Satz korrigiert den Fehler in „Wir fahren morgen in die Schweiz“? (Hinweis: prüfe, ob der Satz richtig oder ein anderer Satz fehlerhaft ist.)",
@@ -289,7 +312,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي „Wir fahren morgen in die Schweiz.“ ist grammatisch korrekt (weil „die Schweiz“ einen Artikel hat). لأن اسم الدولة die Schweiz يأتي بأداة معرفة مؤنثة، وعند السفر إليها (Wohin?) نستخدم in + Akkusativ فتبقى in die Schweiz. أما nach فتُستخدم مع البلدان بلا أداة مثل nach Spanien. تذكّر: الدول ذات الأداة تأخذ in، والدول بلا أداة تأخذ nach.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k2"
     },
     {
       "q": "Analysiere den Kontext: „Birgit hat die Stadt Münster schon oft in TV-Krimis gesehen. Für ihren Ausflug hat sie eine Krimitour gebucht, und die Teilnehmer sind durch die Stadt gelaufen und haben verschiedene Tatorte besichtigt.“ Was lässt sich daraus schließen?",
@@ -301,7 +325,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Birgit kannte Münster vorher aus TV-Krimis und hat an einer geführten Krimitour teilgenommen, bei der Tatorte besichtigt wurden. لأن النص يوضح أنها شاهدت مونستر في مسلسلات بوليسية تلفزيونية من قبل، وحجزت جولة بوليسية تجوّل فيها المشاركون وتفقدوا مسارح الجرائم. تذكّر قراءة تفاصيل النص بدقة قبل اختيار الاستنتاج.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k2"
     },
     {
       "q": "Welcher Satz verbindet korrekt einen Vergleich mit „als“ und eine Begründung mit „weil“?",
@@ -313,7 +338,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Ich finde den Ausflug interessanter als eine Reise nach Salzburg, weil man dort eine fantastische Aussicht hat. لأن المقارنة مع التفضيل تستخدم interessanter als، وفي جملة السبب مع weil يذهب الفعل المُصرّف (hat) إلى نهاية الجملة الفرعية. تذكّر الجمع بين قاعدة المقارنة بـ als وترتيب الجملة الفرعية مع weil.",
       "difficulty": "hard",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k2"
     },
     {
       "q": "In welchem Satz wird „Genitiv“ sowohl für Besitz/Zugehörigkeit als auch für eine Genitiv-Präposition korrekt angewendet?",
@@ -325,7 +351,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Während des Konzerts hörten wir die Musik des Orchesters. لأن حرف الجر während يطلب حالة Genitiv (während des Konzerts)، كما أن الإضافة المحددة للموسيقى تأتي أيضًا بصيغة Genitiv (des Orchesters). تذكّر أن während تأتي مع Genitiv في الزمان والمناسبات.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Welche Kombination aus „an / in / auf“ und Kasus passt in diesen Kontext: „Zuerst fahren wir ___ den See und machen dort ein Picknick ___ See; danach gehen wir ___ den Markt.“?",
@@ -337,7 +364,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي an / am / auf لأن الذهاب إلى البحيرة (Wohin?) مع an يأخذ Akkusativ (an den See)، والجلوس أو التنزه عند البحيرة (Wo?) يأخذ Dativ مدمجًا (am See = an dem See)، والذهاب إلى السوق المفتوح (Wohin?) يأخذ auf + Akkusativ (auf den Markt). تذكّر التمييز بين الحركة والمكان الثابت مع an وauf.",
       "difficulty": "hard",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k2"
     },
     {
       "q": "Welcher Satz enthält einen Fehler bei der Kombination aus Präposition, Kasus oder Komparation?",
@@ -349,7 +377,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Der Berg Sinai liegt im Süden des Landes und ist der höchste Berg, aber das Wasser am Roten Meer ist wärmer wie im Norden. لأن الصفة المقارنة wärmer يجب أن تتبعها كلمة als وليس wie عند التعبير عن التفوق والاختلاف. تذكّر: Komparativ + als دائمًا.",
       "difficulty": "hard",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k2"
     },
     {
       "q": "Ein Freund fragt am Telefon: „Wann hat das Museum geöffnet und gibt es dort auch ein Restaurant?“ Welche Antwort passt am besten zur Situation einer Auskunft?",
@@ -361,7 +390,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي „Das Museum hat jeden Tag von 9 bis 18 Uhr geöffnet, und ja, es gibt dort auch ein Restaurant und Parkplätze.“ لأنها تجيب مباشرة عن مواعيد فتح المتحف وعن توفر المطعم (والمرافق المرتبطة بالاستفسار السياحي)، بينما الخيارات الأخرى تتعلق بالطعام اليومي والمنزل. تذكّر مطابقة الإجابة لموضوع السؤال في السياق.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k2"
     },
     {
       "q": "Vergleiche die beiden Sätze: (1) „Anna ist jünger als Lisa.“ und (2) „Anna ist nicht so alt wie Lisa.“ Was gilt für ihre Bedeutung im الدرس؟",
@@ -373,7 +403,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Beide Sätze drücken einen Altersunterschied aus: Lisa ist älter als Anna. لأن «آنا أصغر سنًا من ليزا» و«آنا ليست في نفس عمر ليزا» يعبّران عن وجود فرق في العمر لصالح ليزا. تذكّر أن nicht so + Adjektiv + wie ينفي التساوي ويشير إلى عدم التطابق.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k2"
     },
     {
       "q": "In welchem Satz ist das Partizip II im Perfekt im Kontext eines Ausflugs richtig gebildet und mit dem passenden Hilfsverb verbunden?",
@@ -385,7 +416,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Klaus ist mit seiner Familie in den Tiergarten gefahren, und sie haben viele Tiere gesehen. لأن fahren فعل حركة فيأخذ sein في Perfekt مع اسم المفعول gefahren، بينما sehen يأخذ haben مع اسم المفعول gesehen. تذكّر: fahren -> ist gefahren، وsehen -> hat gesehen.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     },
     {
       "q": "Ergänze sinnvoll im Kontext von Ausflugszielen: „Die Burg ___ aus dem 11. Jahrhundert, und die Hütte ___ bequeme Möglichkeiten zur Übernachtung.“",
@@ -397,7 +429,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي stammt / bietet لأن stammen aus + Jahrhundert يُستخدم لتحديد تاريخ نشأة القلعة أو المبنى التاريخي، وbieten يُستخدم مع «إمكانيات للمبيت» (Möglichkeiten zur Übernachtung bieten). تذكّر ربط كل فعل بسياقه الصحيح في وصف المعالم.",
       "difficulty": "hard",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k2"
     },
     {
       "q": "Welcher Satz zeigt die richtige Kombination aus „Wohin? + Akkusativ“ bei einem geschlossenen Raum oder einer Einrichtung mit „in“?",
@@ -409,7 +442,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Nach dem Unterricht gehe ich direkt in den Supermarkt, aber jetzt sitze ich schon im Kino. لأن الذهاب إلى السوبرماركت (Wohin?) حركة فتأخذ in + Akkusativ (in den Supermarkt)، بينما الجلوس في السينما (Wo?) مكان ثابت فيأخذ in + Dativ مدمجًا (im Kino = in dem Kino). تذكّر: حركة إلى الداخل = in + Akk.، وثبات بالداخل = in + Dat. (im).",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k2"
     }
   ]
 }

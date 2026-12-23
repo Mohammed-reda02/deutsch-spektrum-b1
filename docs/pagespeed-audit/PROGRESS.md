@@ -335,3 +335,10 @@
 
 - Corrected the fetched aggregate variables to `let` because the validated manifest path replaces the legacy book and quiz payloads with the loaded per-lesson snapshot before the existing normalization pipeline runs.
 - This avoids assignment to a constant at runtime. CI validation is being rerun; browser/offline acceptance remains pending.
+
+
+## Final CI confirmation — 2026-12-23
+
+- The manifest-first loader and the final payload-variable correction passed the repository build workflow: JavaScript syntax validation, per-lesson manifest/question validation, minification, minified-JS syntax validation, and Tailwind compilation.
+- Model 6 supports 1–4 lessons across A1/A2/B1, with 10-question increments up to 70 subject to the selected lessons' available question pool.
+- Browser UI checks, real offline cold-start/warm-start checks, and online refresh acceptance remain unverified and are the next validation stage.

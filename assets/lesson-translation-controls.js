@@ -43,6 +43,12 @@
       if (heading && nodes.length) addGroup(card, chapterId + ":word:" + index, nodes, heading, "after");
     });
 
+    Array.from(chapterRoot.querySelectorAll(".linked-dictionary-words .grid > div")).forEach((card, index) => {
+      const nodes = Array.from(card.querySelectorAll('[dir="rtl"]'));
+      const heading = card.firstElementChild;
+      if (heading && nodes.length) addGroup(card, chapterId + ":linked-word:" + index, nodes, heading, "after");
+    });
+
     Array.from(chapterRoot.querySelectorAll(".chapter-dialogue-item")).forEach((item, index) => {
       const nodes = Array.from(item.querySelectorAll(".ar-text"));
       const heading = item.querySelector(".flex.items-center.justify-between") || item.querySelector("h4");

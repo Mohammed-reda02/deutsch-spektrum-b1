@@ -34,17 +34,17 @@ jobs:
       - name: Generate minified comparison copies of classic scripts
         run: |
           set -euo pipefail
-          for file in \\
-            assets/dictionary-data.js \\
-            assets/dictionary-manager.js \\
-            assets/app-core.js \\
-            assets/auto-update-check.js \\
-            assets/lesson-translation-controls.js \\
-            assets/lesetexte.js \\
-            assets/visit-counter.js \\
-            assets/spektrum-redesign.js \\
-            assets/student-navigation.js \\
-            assets/reveal-on-scroll.js \\
+          for file in \
+            assets/dictionary-data.js \
+            assets/dictionary-manager.js \
+            assets/app-core.js \
+            assets/auto-update-check.js \
+            assets/lesson-translation-controls.js \
+            assets/lesetexte.js \
+            assets/visit-counter.js \
+            assets/spektrum-redesign.js \
+            assets/student-navigation.js \
+            assets/reveal-on-scroll.js \
             assets/b1-motion-fixes.js; do
             if [ -f "$file" ]; then
               npx --yes terser@5.39.0 "$file" --compress --mangle --output "${file%.js}.min.js"

@@ -350,3 +350,14 @@
 - The build still checks out `${{ github.ref_name }}` and commits generated CSS/minified assets back to the branch that triggered it.
 - Startup loader audit: `index.html` loads `visit-counter.min.js`; its `DOMContentLoaded` initialization routes public and authenticated startup through `hydrateFromCache()` and then `loadBookData()` when needed, with background refresh when a usable cache exists. No missing startup call was found in this path.
 - Browser interaction, real offline cold-start/warm-start, online reconnection, and exam-model acceptance tests remain pending; this static audit does not claim those tests passed.
+
+
+## Main CI green + exam-data static audit — 2026-12-23
+
+- The `Build production Tailwind CSS` push workflow completed successfully on `main` in all three repositories. Runs: A1 `51409224537`, A2 `51409234684`, B1 `51409246256`.
+- Each run passed JavaScript syntax checks, manifest/per-lesson question-bank validation, script/style minification, minified-JS syntax checks, Font Awesome CSS validation, and Tailwind compilation; generated assets were committed successfully.
+- Static source-data audit found 12 lessons in each level: A1 has 380 questions, A2 has 402, and B1 has 367 (including the intentionally retained two-question K1 test fixture with its `TEST EDIT:` text).
+- Models 1–5 are balanced by the current per-lesson round-robin allocation: A1 = 76/76/76/76/76; A2 = 81/81/80/80/80; B1 = 74/74/73/73/73. Within every lesson, model allocations differ by no more than one question.
+- Model 6's static code path enforces 1–4 unique selected lessons, 10–70 questions in increments of ten, availability-based disabling, selection only from chosen lesson pools, and round-robin sampling before final shuffle.
+- The Add Content target selector is rebuilt from the loaded `bookData` when the Admin modal opens/type changes; its K1–K11 HTML options are only initial fallback markup, not the active list after refresh.
+- These are source/CI checks only. Browser UI, live exam completion, cold/warm offline, and reconnection refresh acceptance remain pending.

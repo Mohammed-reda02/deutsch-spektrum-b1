@@ -637,7 +637,7 @@
 
   function onReady() {
     install();
-    const findLesetexteRoot = () => { const viewport = document.querySelector("#contentViewport"); if (!viewport) return null; const root = viewport.querySelector(".lesetexte-root"); if (root) return root; const heading = viewport.querySelector("h1, h2"); return heading && /lesetexte/i.test(heading.textContent || "") ? viewport : null; };
+    const findLesetexteRoot = () => { const viewport = document.querySelector("#contentViewport"); if (!viewport) return null; const root = viewport.querySelector(".lesetexte-root"); if (root) return root; const heading = viewport.querySelector("h1, h2"); return (heading && /lesetexte/i.test(heading.textContent || "")) || /lesetexte/i.test(viewport.textContent || "") ? viewport : null; };
     const installBookIndex = () => installB1IndexViewer(findLesetexteRoot());
     installBookIndex();
     setTimeout(install,0);

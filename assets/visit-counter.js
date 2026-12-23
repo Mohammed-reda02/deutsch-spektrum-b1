@@ -134,10 +134,7 @@
         if (menu) menu.classList.add("hidden");
       }
 
-      document.addEventListener("click", (e) => {
-        const container = document.getElementById("adminMenuContainer");
-        if (container && !container.contains(e.target)) closeAdminDropdown();
-      });
+      // Admin Page remains open until explicitly closed or locked.
 
       function refreshChapterSelectDropdowns() {
         const selects = [

@@ -221,6 +221,7 @@
         shortcutsAllPath: null,
         shas: {},
         originals: {},
+        lessonIndex: null,
       };
 
       function ghFormatChapterPayload(ch) {
@@ -312,12 +313,17 @@
         const shortcutsPath = "data/shortcuts/shortcuts.json";
         const dictionaryPath = "data/dictionary/additions.json";
         // These independent payloads load concurrently to reduce startup wait.
-        const [bookJson, quizJson, directSc, dictionaryJson] = await Promise.all([
+        const [bookJson, quizJson, directSc, dictionaryJson, lessonIndexJson] = await Promise.all([
           fetchDirectJson(bookPath),
           fetchDirectJson(quizPath),
           fetchDirectJson(shortcutsPath),
           fetchDirectJson(dictionaryPath),
+          fetchDirectJson("data/book/index.json"),
         ]);
+        if (lessonIndexJson && Array.isArray(lessonIndexJson.lessons)) {
+          GH_META.lessonIndex = lessonIndexJson;
+          GH_META.originals["data/book/index.json"] = JSON.stringify(lessonIndexJson, null, 2);
+        }
 
         // Never replace a valid cached snapshot with an empty/failed response.
         if (!bookJson || (Array.isArray(bookJson) && bookJson.length === 0)) {
@@ -787,7 +793,42 @@
               }
             });
           }
-          // 3. فحص إضافات القاموس (dictionary additions)
+          // 3. Mirror Admin changes into the manifest + independent lesson/question files.
+          // Keep legacy aggregate files writable during the migration window.
+          const previousIndex = GH_META.lessonIndex && Array.isArray(GH_META.lessonIndex.lessons)
+            ? GH_META.lessonIndex : { schemaVersion: 1, type: "spektrum-book-index", level: String(SITE_CONFIG.ID || "").slice(0, 2).toUpperCase(), lessons: [] };
+          const nextEntries = [];
+          const nextLessonIds = new Set(bookData.map((chapter) => String(chapter.id).toLowerCase()));
+          bookData.forEach((chapter, index) => {
+            const id = String(chapter.id).toLowerCase();
+            const contentPath = "data/book/lessons/" + id + ".json";
+            const questionsPath = "data/quiz/lessons/" + id + ".json";
+            const content = { ...ghFormatChapterPayload(chapter), schemaVersion: 1, type: "spektrum-lesson" };
+            delete content.questions;
+            delete content.quiz;
+            const questionData = { schemaVersion: 1, type: "spektrum-questions", lessonId: id, questions: Array.isArray(quizBank[id]) ? quizBank[id] : [] };
+            const contentStr = JSON.stringify(content, null, 2);
+            const questionsStr = JSON.stringify(questionData, null, 2);
+            if (GH_META.originals[contentPath] !== contentStr) toUpload.push({ path: contentPath, content: contentStr });
+            if (GH_META.originals[questionsPath] !== questionsStr) toUpload.push({ path: questionsPath, content: questionsStr });
+            nextEntries.push({ id, order: index + 1, code: chapter.code || "", titleDe: chapter.titleDe || "", titleAr: chapter.titleAr || "", curriculumTopics: chapter.curriculumTopics || "", contentPath, questionsPath, counts: { rules: (chapter.rules || []).length, dialogues: (chapter.dialogues || []).length, structures: (chapter.structures || []).length } });
+          });
+          previousIndex.lessons.forEach((entry) => {
+            if (nextLessonIds.has(String(entry.id).toLowerCase())) return;
+            if (entry.contentPath) toDelete.push(entry.contentPath);
+            if (entry.questionsPath) toDelete.push(entry.questionsPath);
+          });
+          const sameEntries = JSON.stringify(previousIndex.lessons) === JSON.stringify(nextEntries);
+          const nextLessonIndex = {
+            schemaVersion: 1, type: "spektrum-book-index",
+            level: previousIndex.level || String(SITE_CONFIG.ID || "").slice(0, 2).toUpperCase(),
+            updatedAt: sameEntries && previousIndex.updatedAt ? previousIndex.updatedAt : new Date().toISOString(),
+            lessons: nextEntries
+          };
+          const nextIndexStr = JSON.stringify(nextLessonIndex, null, 2);
+          if (GH_META.originals["data/book/index.json"] !== nextIndexStr) toUpload.push({ path: "data/book/index.json", content: nextIndexStr });
+
+          // 4. فحص إضافات القاموس (dictionary additions)
           const dictionaryManager = window.SPEKTRUM_DICTIONARY_MANAGER;
           const dictionaryPath = GH_META.dictionaryPath || "data/dictionary/additions.json";
           if (dictionaryManager && typeof dictionaryManager.getExportData === "function") {
@@ -846,6 +887,7 @@
           );
           try {
             await commitBatch(toUpload, toDelete, token);
+            GH_META.lessonIndex = nextLessonIndex;
             const savedPaths = new Set(toUpload.map((item) => item.path));
             const deletedPaths = new Set(toDelete);
             extraUploadQueue = extraUploadQueue.filter((item) => !savedPaths.has(item.path));

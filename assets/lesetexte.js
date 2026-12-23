@@ -96,25 +96,40 @@
       shell(indexHeading("فهرس Lesetexte","B1 Inhaltsverzeichnis","openBookIndex")+'<section class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 p-4 space-y-2"><p class="text-sm text-slate-600 dark:text-slate-300">اختار الموضوع الرئيسي، وبعدها اضغط على موضوع فرعي متاح لفتح النص مباشرة.</p><div class="flex flex-wrap gap-3 text-xs"><span class="text-emerald-600 dark:text-emerald-400">● متاح: يوجد نص</span><span class="text-slate-400">● رمادي: لم يُضف نص بعد</span></div></section><div class="grid grid-cols-1 sm:grid-cols-2 gap-3">'+groups+'</div>');
     }catch(e){shell(indexHeading("فهرس Lesetexte","B1 Inhaltsverzeichnis","openBookIndex")+'<p class="p-5 rounded-xl bg-red-50 text-red-700">'+esc(e.message)+'</p>');}
   }
+  function renderBookIndexResults(query=""){
+    const host=$("lesetexteBookIndexResults");
+    if(!host||!b1IndexData)return;
+    const q=normTitle(query);
+    const chapters=b1IndexData.chapters.map(chapter=>{
+      const chapterMatch=!q||normTitle(chapter.title).includes(q);
+      const sections=chapter.sections.map(section=>{
+        const sectionMatch=!q||normTitle(section.title).includes(q);
+        const matched=section.items.filter(item=>!q||normTitle(item).includes(q));
+        if(q&&!chapterMatch&&!sectionMatch&&!matched.length)return "";
+        const visible=chapterMatch||sectionMatch?section.items:matched;
+        const items=visible.map(item=>{
+          const match=findBookTopic(item,catalogData),meta=match?topicMetaForSubtopic(match.main,match.sub,indexData):null,active=isTopicAvailable(meta);
+          return active
+            ? '<button type="button" onclick="LESETEXTE.openAvailableTopic(&#39;'+esc(meta.id)+'&#39;)" class="w-full text-left rounded-lg px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 hover:border-amber-400" dir="ltr">'+esc(item)+'<span class="float-right text-xs text-emerald-600 dark:text-emerald-400">●</span></button>'
+            : '<div aria-disabled="true" class="w-full rounded-lg px-3 py-2 bg-slate-100/70 dark:bg-slate-900/60 border border-slate-200/70 dark:border-slate-800 text-slate-400 dark:text-slate-600 cursor-not-allowed" dir="ltr">'+esc(item)+'</div>';
+        }).join("");
+        return '<details class="rounded-xl border border-slate-200 dark:border-slate-700 p-3" '+(q?"open":"")+'><summary class="cursor-pointer font-bold text-sm">'+esc(section.title)+' <span class="text-xs text-slate-500">('+visible.length+')</span></summary><div class="mt-2 grid gap-1.5">'+items+'</div></details>';
+      }).filter(Boolean).join("");
+      if(q&&!chapterMatch&&!sections)return "";
+      return '<details class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 p-3" '+(q?"open":"")+'><summary class="cursor-pointer flex justify-between gap-3 font-extrabold"><span dir="ltr">Kapitel '+chapter.number+': '+esc(chapter.title)+'</span><span class="text-xs text-slate-500">S. '+(chapter.page||"–")+'</span></summary><div class="mt-3 grid gap-2">'+sections+'</div></details>';
+    }).filter(Boolean).join("");
+    host.innerHTML=chapters||'<p class="p-4 text-center text-sm text-slate-500">لا توجد نتائج مطابقة.</p>';
+  }
   async function renderBookIndex(){
     shell('<p class="p-8 text-center">جاري تحميل فهرس B1...</p>');
     try{
       const [book,catalog,index]=await Promise.all([getB1Index(),getCatalog(),getIndex()]);
-      const chapters=book.chapters.map(chapter=>{
-        const sections=chapter.sections.map(section=>{
-          const items=section.items.map(item=>{
-            const match=findBookTopic(item,catalog),meta=match?topicMetaForSubtopic(match.main,match.sub,index):null,active=isTopicAvailable(meta);
-            return active
-              ? '<button type="button" onclick="LESETEXTE.openAvailableTopic(&#39;'+esc(meta.id)+'&#39;)" class="w-full text-left rounded-lg px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 hover:border-amber-400" dir="ltr">'+esc(item)+'<span class="float-right text-xs text-emerald-600 dark:text-emerald-400">●</span></button>'
-              : '<div aria-disabled="true" class="w-full rounded-lg px-3 py-2 bg-slate-100/70 dark:bg-slate-900/60 border border-slate-200/70 dark:border-slate-800 text-slate-400 dark:text-slate-600 cursor-not-allowed" dir="ltr">'+esc(item)+'</div>';
-          }).join("");
-          return '<details class="rounded-xl border border-slate-200 dark:border-slate-700 p-3"><summary class="cursor-pointer font-bold text-sm">'+esc(section.title)+' <span class="text-xs text-slate-500">('+section.items.length+')</span></summary><div class="mt-2 grid gap-1.5">'+items+'</div></details>';
-        }).join("");
-        return '<details class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 p-3"><summary class="cursor-pointer flex justify-between gap-3 font-extrabold"><span dir="ltr">Kapitel '+chapter.number+': '+esc(chapter.title)+'</span><span class="text-xs text-slate-500">S. '+(chapter.page||"–")+'</span></summary><div class="mt-3 grid gap-2">'+sections+'</div></details>';
-      }).join("");
-      shell(indexHeading("B1 Inhaltsverzeichnis","الفهرس العام","openGeneralIndex")+'<p class="text-sm text-slate-500 dark:text-slate-400">فهرس كتاب Spektrum Deutsch B1+ · العناوين الرمادية لم يُضف لها نص بعد.</p><div class="grid gap-3">'+chapters+'</div>');
+      b1IndexData=book;catalogData=catalog;indexData=index;
+      shell(indexHeading("B1 Inhaltsverzeichnis","الفهرس العام","openGeneralIndex")+'<p class="text-sm text-slate-500 dark:text-slate-400">فهرس كتاب Spektrum Deutsch B1+ · العناوين الرمادية لم يُضف لها نص بعد.</p><input type="search" id="lesetexteBookIndexSearch" oninput="LESETEXTE.filterBookIndex(this.value)" placeholder="ابحث في فهرس B1..." class="w-full p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm"><div id="lesetexteBookIndexResults" class="grid gap-3"></div>');
+      renderBookIndexResults("");
     }catch(e){shell(indexHeading("B1 Inhaltsverzeichnis","الفهرس العام","openGeneralIndex")+'<p class="p-5 rounded-xl bg-red-50 text-red-700">'+esc(e.message)+'</p>');}
   }
+  function filterBookIndex(query){renderBookIndexResults(query);}
   async function render(){return renderGeneralIndex();}
   async function openAvailableTopic(id){
     const meta=(await getIndex()).topics.find(t=>t.id===id);
@@ -488,6 +503,6 @@
       box.textContent="تم حفظ الملفات على GitHub بنجاح.";
     }catch(e){box.textContent="فشل الحفظ: "+e.message;}
   }
-  window.LESETEXTE={render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
+  window.LESETEXTE={render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,filterBookIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
   function onReady(){installAdmin();setTimeout(()=>{const btn=$("modeLesetexteBtn");if(btn?.classList.contains("bg-white")){setSidebarControl(true);render();}},0);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",onReady);else onReady();
 })();

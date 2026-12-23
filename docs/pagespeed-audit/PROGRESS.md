@@ -185,3 +185,13 @@
 - `lesetexte.js` does more than render the reading page: its DOM-ready hook installs the Lesetexte Admin pane and wraps the existing Admin add-content handlers. Removing it from initial loading without first redesigning the Admin hook lifecycle would break content management. It also already fetches its topic JSON on demand.
 - No further JavaScript lazy-loading or feature splitting was made in this phase. This is an intentional safety decision, not an indication that the unused-JS opportunity is fully resolved. A deeper modularization can be handled as a separate architecture phase later, after the current PageSpeed work and its browser regression tests.
 - The existing minified assets and deferred loading remain in place; Firebase, Admin, dictionary, lesson, quiz, print, translation, and PWA behavior were not altered by this dependency review.
+
+
+## 2026-12-23 — Local Lighthouse branch comparison
+
+- Added `.github/workflows/pagespeed-audit.yml` on `V8-audit`. It uses public GitHub Actions runners, Chrome stable, Lighthouse 13.9.0, a local HTTP/1.1 + gzip static server, and the same simulated throttling mode as PSI. It compares `main` (read-only checkout) with `V8-audit` in a matrix; it never writes to `main` and does not deploy.
+- All six matrix jobs completed successfully (main and V8-audit, mobile and desktop, for A1/A2/B1). Reports are retained as workflow artifacts for 14 days.
+- Results and caveats are recorded in `docs/pagespeed-audit/LOCAL-LIGHTHOUSE-COMPARISON-2026-12-23.md` in each repository. In this local comparison, V8-audit improved FCP/Speed Index across all three and desktop Performance across all three; mobile Performance scores were mixed and TBT varied. These are directional only, not production PSI results.
+- The local B1 simulated LCP was an outlier (14–17s while observed trace LCP was below 0.6s), so local LCP scores are not accepted as production measurements. The local environment also lacks Vercel edge/CDN and production HTTP/2/3 behavior.
+- The reports show substantial unused-code estimates on the initial home view, but no JavaScript/CSS was removed from those estimates because the relevant scripts also support Admin, Firebase, dictionary, and Lesetexte flows. The larger content-splitting architecture remains deferred per the agreed order.
+- Original PageSpeed acceptance remains pending: fresh PSI against a reachable V8-audit preview and functional browser regression checks. No TinyFish, login automation, merge, production deploy, or Vercel setting changes were used.

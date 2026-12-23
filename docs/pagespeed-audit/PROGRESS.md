@@ -253,3 +253,24 @@
 - GitHub Actions build validation passed (JS syntax, minified JS validation, CSS validation, and Tailwind build). Build run: 51383067388.
 - Source commit: b870b0c678c6230f5982fcad39ae98f6e0f7971e.
 - Browser interaction, exam restore/answer submission, and fresh PageSpeed tests are not yet completed. No merge, deployment, or main-branch write.
+
+## 2026-12-23 — Schema draft and legacy-data dry-run validation
+
+- Added three versioned JSON Schema definitions under docs/data-architecture/schemas/: book-index.schema.json, lesson.schema.json, and questions.schema.json.
+- Defined the manifest projection with explicit lesson order, current index-visible metadata, and separate content/question paths. Lesson and question payloads retain the existing field shapes and allow extra lesson/question fields so imports and level-specific content are not discarded.
+- Ran a read-only migration-shape validation against the current legacy JSON files; no repository data files were rewritten:
+  - A1: 12 lessons, 380 questions, no orphan question banks, no malformed question records.
+  - A2: 12 lessons, 402 questions, no orphan question banks, no malformed question records.
+  - B1: 12 lessons, 367 questions, no orphan question banks, no malformed question records. The two-question k1 fixture remains unchanged.
+- All current lessons contain the required index/content fields and the expected rules/dialogues/structures arrays. Every question has a valid prompt, at least two options, and a correct-answer index within range.
+- The dry-run produced the expected data/book/lessons/<lessonId>.json and data/quiz/lessons/<lessonId>.json path map in memory only. No new runtime data files have been written yet.
+- A1's five unreferenced Lesetexte topic files are still pending exact path enumeration and consumer checks; they have not been deleted.
+
+## 2026-12-23 — Exam engine hardening and PWA cache invalidation
+
+- Added duplicate lesson-ID protection to Model 6 route validation, availability counting, and question-pool construction so a crafted/stale route cannot count or serve the same lesson twice.
+- Versioned the changed app-core.min.js URL to 20261223-exam-r2 in both index.html and sw.js.
+- Incremented the PWA shell cache versions to A1 v32, A2 v33, and B1 v32 so installed clients install the updated service worker and cache the matching exam-engine asset.
+- Confirmed the generated assets/app-core.min.js in all three repositories contains the new Model 6 picker, per-lesson model allocator, round-robin selector, and duplicate-ID guard.
+- Latest build jobs passed JavaScript syntax, minified-JS syntax, Font Awesome CSS validation, and Tailwind compilation. The final generated-asset push step was rejected with fetch first because concurrent workflow/API commits advanced the same branch during the run. This is a Git synchronization race, not a syntax/build failure; rerun validation after the branch settles.
+- No browser-based interaction test has been performed yet. No merge, deployment, or main-branch write.

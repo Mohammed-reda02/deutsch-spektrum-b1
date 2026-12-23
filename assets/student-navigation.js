@@ -3,10 +3,11 @@
 
   function init() {
   const $ = (id) => document.getElementById(id);
-  const mobileQuery = window.matchMedia("(max-width: 767px)");
+  const mobileQuery = window.matchMedia("(max-width: 1023px)");
   const sidebar = $("sidebarNav");
   const nav = $("redesignSidebarNav");
   const search = $("globalSearchContainer");
+  const backdrop = $("sidebarBackdrop");
   const themeButton = document.querySelector('header.no-print button[onclick="toggleDarkMode()"]');
 
   if (!sidebar || !nav || !search || !themeButton || nav.dataset.studentNavigation === "ready") return;
@@ -16,7 +17,6 @@
   if (legacyMobileHeader) legacyMobileHeader.classList.add("sp-nav-legacy-mobile-header");
 
   let mobileState = "collapsed";
-  let previousMobileState = "collapsed";
 
   const tools = document.createElement("div");
   tools.className = "sp-nav-tools";
@@ -62,7 +62,7 @@
     printIcon.className = "fa-solid fa-file-pdf";
     const printLabel = document.createElement("span");
     printLabel.textContent = "Als PDF speichern";
-    printButton.className = "redesign-nav-btn sp-nav-print-button";
+    printButton.className = "sp-nav-print-button sidebar-pdf-save p-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-white focus:outline-none shadow flex items-center justify-center gap-2";
     printButton.type = "button";
     printButton.replaceChildren(printIcon, printLabel);
     const progressButton = nav.querySelector(".redesign-nav-btn i.fa-chart-line")?.closest(".redesign-nav-btn");
@@ -85,52 +85,32 @@
   navHeader.appendChild(stateToggle);
   nav.insertBefore(navHeader, tools);
 
-  const launcher = document.createElement("button");
-  launcher.type = "button";
-  launcher.id = "spNavLauncher";
-  launcher.className = "sp-nav-launcher";
-  launcher.setAttribute("aria-label", "Navigation öffnen");
-  launcher.setAttribute("aria-expanded", "false");
-  launcher.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
-  document.body.appendChild(launcher);
-
-  const backdrop = document.createElement("button");
-  backdrop.type = "button";
-  backdrop.id = "spNavBackdrop";
-  backdrop.className = "sp-nav-backdrop";
-  backdrop.setAttribute("aria-label", "Navigation schließen");
-  document.body.appendChild(backdrop);
-
   function updateStateControls() {
     const isMobile = mobileQuery.matches;
     const isExpanded = isMobile ? mobileState === "expanded" : !sidebar.classList.contains("sp-nav-rail");
     const icon = stateToggle.querySelector("i");
     if (isMobile) {
-      if (mobileState === "expanded") {
-        icon.className = "fa-solid fa-angles-left";
-        stateToggle.setAttribute("aria-label", "Navigation kompakt anzeigen");
-      } else if (mobileState === "compact" && previousMobileState === "expanded") {
-        icon.className = "fa-solid fa-xmark";
-        stateToggle.setAttribute("aria-label", "Navigation schließen");
-      } else {
-        icon.className = "fa-solid fa-angles-right";
-        stateToggle.setAttribute("aria-label", "Navigation erweitern");
+      icon.className = isExpanded ? "fa-solid fa-xmark" : "fa-solid fa-bars";
+      stateToggle.setAttribute("aria-label", isExpanded ? "Navigation schließen" : "Navigation öffnen");
+      const menuButton = $("sidebarMenuToggle");
+      if (menuButton) {
+        menuButton.setAttribute("aria-expanded", String(isExpanded));
+        const menuIcon = menuButton.querySelector("i");
+        if (menuIcon) menuIcon.className = isExpanded ? "fa-solid fa-xmark text-lg" : "fa-solid fa-bars text-lg";
       }
-      launcher.setAttribute("aria-expanded", String(mobileState !== "collapsed"));
     } else {
       icon.className = isExpanded ? "fa-solid fa-angles-left" : "fa-solid fa-angles-right";
       stateToggle.setAttribute("aria-label", isExpanded ? "Navigation einklappen" : "Navigation erweitern");
-      launcher.setAttribute("aria-expanded", "false");
     }
   }
 
   function setMobileState(next) {
-    mobileState = next;
-    document.body.dataset.spMobileNav = next;
-    sidebar.classList.toggle("-translate-x-full", next === "collapsed");
-    sidebar.classList.toggle("sp-nav-mobile-compact", next === "compact");
-    sidebar.classList.toggle("sp-nav-mobile-expanded", next === "expanded");
-    backdrop.classList.toggle("is-visible", next !== "collapsed");
+    mobileState = next === "expanded" ? "expanded" : "collapsed";
+    document.body.dataset.spMobileNav = mobileState;
+    sidebar.classList.remove("-translate-x-full", "sp-nav-mobile-compact");
+    sidebar.classList.toggle("sp-nav-mobile-expanded", mobileState === "expanded");
+    sidebar.classList.toggle("sp-nav-sheet-open", mobileState === "expanded");
+    if (backdrop) backdrop.classList.toggle("hidden", mobileState === "collapsed");
     updateStateControls();
   }
 
@@ -139,48 +119,19 @@
     updateStateControls();
   }
 
-  launcher.addEventListener("click", () => {
-    if (!mobileQuery.matches) return;
-    previousMobileState = "collapsed";
-    setMobileState("compact");
-  });
-
   stateToggle.addEventListener("click", () => {
     if (mobileQuery.matches) {
-      if (mobileState === "expanded") {
-        previousMobileState = "expanded";
-        setMobileState("compact");
-      } else if (mobileState === "compact" && previousMobileState === "expanded") {
-        setMobileState("collapsed");
-      } else if (mobileState === "compact") {
-        previousMobileState = "compact";
-        setMobileState("expanded");
-      }
+      setMobileState("collapsed");
       return;
     }
     setDesktopRail(!sidebar.classList.contains("sp-nav-rail"));
-  });
-
-  backdrop.addEventListener("click", () => {
-    if (mobileQuery.matches) setMobileState("collapsed");
   });
 
   window.addEventListener("keydown", (event) => {
     if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "b") {
       event.preventDefault();
       if (mobileQuery.matches) {
-        if (mobileState === "collapsed") {
-          previousMobileState = "collapsed";
-          setMobileState("compact");
-        } else if (mobileState === "expanded") {
-          previousMobileState = "expanded";
-          setMobileState("compact");
-        } else if (previousMobileState === "expanded") {
-          setMobileState("collapsed");
-        } else {
-          previousMobileState = "compact";
-          setMobileState("expanded");
-        }
+        setMobileState(mobileState === "expanded" ? "collapsed" : "expanded");
       } else {
         toggleDesktopSidebar();
       }
@@ -266,12 +217,13 @@
 
   function syncViewportMode() {
     if (mobileQuery.matches) {
-      sidebar.classList.remove("sp-nav-rail");
+      sidebar.classList.remove("sp-nav-rail", "-translate-x-full");
+      sidebar.classList.add("sp-student-nav");
       setMobileState("collapsed");
     } else {
-      sidebar.classList.remove("-translate-x-full", "sp-nav-mobile-compact", "sp-nav-mobile-expanded");
+      sidebar.classList.remove("-translate-x-full", "sp-nav-mobile-compact", "sp-nav-mobile-expanded", "sp-nav-sheet-open");
       sidebar.classList.add("sp-student-nav");
-      backdrop.classList.remove("is-visible");
+      if (backdrop) backdrop.classList.add("hidden");
       document.body.removeAttribute("data-sp-mobile-nav");
       setDesktopRail(false);
     }
@@ -292,7 +244,7 @@
   // Desktop sidebar visibility is controlled only by the menu button in the top bar.
   window.toggleSidebar = function () {
     if (mobileQuery.matches) {
-      setMobileState("collapsed");
+      setMobileState(mobileState === "expanded" ? "collapsed" : "expanded");
       return;
     }
     toggleDesktopSidebar();

@@ -1586,22 +1586,6 @@ header.no-print #themeIcon { }
   #sidebarNav.sp-nav-mobile-compact .sp-nav-account-tools { width:100%; align-items:center; }
   #sidebarNav.sp-nav-mobile-expanded #sidebarAccountActions { display:flex; }
   #sidebarNav.sp-nav-mobile-expanded #sidebarFooter { display:block; }
-  #spNavLauncher {
-    position:fixed; display:inline-flex; align-items:center; justify-content:center;
-    top:max(12px,env(safe-area-inset-top)); left:12px; z-index:10002;
-    width:46px; height:46px; border:1px solid var(--sp-border);
-    border-radius:15px; background:var(--sp-surface); color:var(--sp-primary);
-    box-shadow:0 8px 24px rgba(0,0,0,.16); font-size:17px;
-  }
-  body[data-sp-mobile-nav="compact"] #spNavLauncher,
-  body[data-sp-mobile-nav="expanded"] #spNavLauncher { display:none; }
-  #spNavBackdrop {
-    position:fixed; display:block; inset:0; z-index:9998; border:0;
-    background:rgba(0,0,0,.38); opacity:0; pointer-events:none;
-    transition:opacity .2s ease;
-  }
-  #spNavBackdrop.is-visible { opacity:1; pointer-events:auto; }
-  .dark #spNavLauncher { background:var(--sp-dark-surface, var(--sp-surface)); color:var(--sp-dark-text, var(--sp-text)); border-color:var(--sp-dark-border, var(--sp-border)); }
   #mainContentArea { padding:72px 14px 28px !important; }
 
 }

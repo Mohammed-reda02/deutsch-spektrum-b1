@@ -195,6 +195,13 @@
         REPO: "deutsch-spektrum-b1",
         BRANCH: resolvedGitBranch || null,
       };
+      
+      // Public runtime identity for the branch-aware update checker.
+      window.SPEKTRUM_UPDATE_CONFIG = {
+        OWNER: GH_CONFIG.OWNER,
+        REPO: GH_CONFIG.REPO,
+        BRANCH: GH_CONFIG.BRANCH,
+      };
 
       const GH_META = {
         book: {},

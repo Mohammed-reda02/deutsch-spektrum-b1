@@ -61,7 +61,7 @@ jobs:
             --chrome-flags="--headless --no-sandbox --disable-dev-shm-usage" \
             --only-categories=performance,accessibility,best-practices,seo \
             --output=json --output-path=artifacts/mobile.json \
-            --throttling-method=devtools \\
+            --throttling-method=devtools \
             --max-wait-for-load=60000 --max-wait-for-fcp=30000 --quiet
 
       - name: Run Lighthouse desktop
@@ -74,7 +74,8 @@ jobs:
             --preset=desktop \
             --only-categories=performance,accessibility,best-practices,seo \
             --output=json --output-path=artifacts/desktop.json \
-            --max-wait-for-load=45000 --quiet
+            --throttling-method=devtools \
+            --max-wait-for-load=60000 --max-wait-for-fcp=30000 --quiet
 
       - name: Print key metrics
         if: always()

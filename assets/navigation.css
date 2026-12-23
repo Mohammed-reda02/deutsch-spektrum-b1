@@ -1373,3 +1373,22 @@ html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-label {
   #siteNavigationControls #lesetexteSidebarTranslations:not(.hidden) { display:inline-flex; }
 }
 @media print { #siteNavigationControls { display:none !important; } }
+
+
+/* Shared translation control for lessons and Lesetexte. */
+#siteNavigationControls #sidebarMenuToggle,
+#siteNavigationControls #lesetexteSidebarTranslations,
+#siteNavigationControls #lessonTranslationsToggle { min-height:44px; border:1px solid color-mix(in srgb,currentColor 16%,transparent); }
+#siteNavigationControls #lessonTranslationsToggle:not(.hidden) { display:inline-flex; align-items:center; justify-content:center; }
+#siteNavigationControls .lesson-translation-label { white-space:nowrap; font-size:12px; font-weight:800; }
+.lesson-translation-item-toggle { display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; margin:5px 0; border:1px solid rgba(100,116,139,.35); border-radius:9px; color:var(--brand-700,#1f7668); background:rgba(255,255,255,.72); cursor:pointer; }
+.dark .lesson-translation-item-toggle { color:#fbbf24; background:rgba(15,23,42,.72); border-color:rgba(148,163,184,.3); }
+.lesson-translation-item-toggle:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
+@media (max-width:1023px) {
+  #siteNavigationControls #sidebarMenuToggle,
+  #siteNavigationControls #lesetexteSidebarTranslations,
+  #siteNavigationControls #lessonTranslationsToggle { width:48px; height:48px; min-height:48px; padding:0; border-radius:14px; box-shadow:0 8px 24px rgba(0,0,0,.22); }
+  #siteNavigationControls .lesson-translation-label { display:none; }
+  #siteNavigationControls #lessonTranslationsToggle:not(.hidden) { display:inline-flex; }
+}
+@media print { .lesson-translation-item-toggle { display:none !important; } }

@@ -67,3 +67,16 @@
 
 ### Deployment check
 - Re-checked Vercel deployment history for `V8-audit` after the CI runs; no Vercel deployment was listed for the branch.
+
+
+## 2026-12-23 — B1 Desktop baseline completed
+
+- Ran a dedicated Google PageSpeed Insights Desktop analysis for the deployed B1 URL: `https://deutsch-spektrum-b1.vercel.app/`.
+- Lighthouse 13.9.0 results: Performance 94, Accessibility 96, Best Practices 96, SEO 90.
+- Lab metrics: FCP 0.5 s, LCP 1.5 s, Speed Index 1.1 s, TBT 80 ms, CLS 0.017.
+- Total network payload: 1,311 KiB. CrUX field data remains unavailable.
+- Captured opportunities: render-blocking CSS (260 ms estimated), font-display (40 ms), unused JS (110 KiB), unused CSS (53 KiB), JS minification (50 KiB), CSS minification (10 KiB), plus forced reflow, 3 long tasks, and 3 non-composited animations.
+- Accessibility diagnostics: one contrast issue and 10 manual-review items. Best Practices diagnostics include console errors and CSP/security-header checks. SEO again flags missing meta description on the currently deployed response.
+- Updated `BASELINE-2026-12-23.md` with the completed B1 Desktop row and detailed follow-up. The meta-description finding is expected because the production deployment has not received the unmerged `V8-audit` source fix.
+- No source code or deployed site was changed by this measurement. No merge or deployment performed.
+- Next: inspect the B1-specific desktop opportunities and console/security diagnostics alongside source dependencies before making any loading changes.

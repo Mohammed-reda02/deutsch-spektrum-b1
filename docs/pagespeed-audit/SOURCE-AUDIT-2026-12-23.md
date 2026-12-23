@@ -150,3 +150,13 @@ These are candidate bundles to inspect for code actually needed at first paint. 
 - The generated copies remain derived from the original source files. Terser was run without top-level name mangling; Clean-CSS output stays at the same relative asset paths, preserving relative url() resolution.
 - CI passed: https://github.com/Mohammed-reda02/deutsch-spektrum-b1/actions/runs/51351570810. This validates source/minified JS syntax, minification commands, and Tailwind compilation, but does not replace browser testing.
 - Browser regression tests and PageSpeed re-measurement remain outstanding due to the Vercel SSO access wall. The change exists only on V8-audit; it has not been merged or deployed to production.
+
+
+## 12. Font Awesome subset — 2026-12-23
+
+- The original full Font Awesome 6.5.1 stylesheet was replaced on `V8-audit` by `assets/fontawesome-subset.min.css` (3,899 raw bytes versus approximately 102,641 bytes for the upstream full stylesheet).
+- The subset contains 71 valid icon mappings found in the initial HTML, app scripts, navigation, Lesetexte, and Firebase initialization. It includes the regular bookmark, Google/GitHub brand glyphs, and the `fa-circle-notch fa-spin` loading indicator used by Firebase. The spin animation respects `prefers-reduced-motion`.
+- The original stylesheet referenced three font families/weights. The subset declares the same Font Awesome 6.5.1 solid, regular, and brands WOFF2 files from cdnjs with `font-display:swap`; the font files themselves remain external and are not claimed as eliminated payload.
+- `fa-layer-plus` appears in existing markup but is not defined by the official Font Awesome Free 6.5.1 CSS. It was therefore already unsupported before this change and remains outside the subset; no visual substitute was guessed.
+- The local subset stylesheet is linked from `index.html`, included in the service-worker APP_SHELL, and the cache version was incremented. The full external `all.min.css` link is absent from the current index.
+- GitHub Actions now explicitly validates the subset CSS with Clean-CSS and triggers when this file changes. All three V8-audit workflows passed. Browser QA and fresh PageSpeed runs remain pending due to Vercel Preview SSO access restrictions.

@@ -35,6 +35,7 @@ jobs:
         run: |
           node --check sw.js
           node --check assets/app-core.js
+          node --check assets/offline-content.js
           node --check assets/lesetexte.js
           node --input-type=module --check < assets/firebase-init.js
       - name: Generate minified comparison copies of classic scripts
@@ -44,6 +45,7 @@ jobs:
             assets/dictionary-data.js \
             assets/dictionary-manager.js \
             assets/app-core.js \
+            assets/offline-content.js \
             assets/auto-update-check.js \
             assets/lesson-translation-controls.js \
             assets/lesetexte.js \

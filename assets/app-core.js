@@ -2732,6 +2732,7 @@ function normalizeMixedDirectionSubtree(root) {
       }
 
       function renderSingleChapter(chId) {
+        window.SPEKTRUM_OFFLINE_CONTENT?.prioritize(chId);
         if (!bookData.length) {
           document.getElementById("contentViewport").innerHTML =
             '<div class="bg-white dark:bg-slate-800 rounded-2xl p-10 text-center border border-slate-200 dark:border-slate-700"><p class="font-bold">Keine Kapitel vorhanden. Öffnen Sie das Bearbeitungsmenü und fügen Sie ein neues Kapitel hinzu.</p></div>';

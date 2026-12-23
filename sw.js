@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v34";
+const CACHE_NAME = "spektrum-pwa-shell-v35";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -22,6 +22,7 @@ const APP_SHELL = [
   "assets/dictionary-data.min.js?v=20261223-minify-r1",
   "assets/dictionary-manager.min.js?v=20261223-minify-r1",
   "assets/app-core.min.js?v=20261223-exam-r4",
+  "assets/offline-content.min.js?v=20261223-offline-r1",
   "assets/auto-update-check.min.js?v=20261223-minify-r1",
   "assets/lesson-translation-controls.min.js?v=20261223-minify-r1",
   "assets/lesetexte.min.js?v=20261223-minify-r1",
@@ -56,9 +57,9 @@ async function refreshCacheInBackground(request) {
   }
 }
 
-async function networkFirst(request, fallbackUrl = request) {
+async function networkFirst(request, fallbackUrl = request, timeoutMs = 3000) {
   try {
-    const response = await fetchWithTimeout(request);
+    const response = await fetchWithTimeout(request, timeoutMs);
     if (response && response.ok && response.type !== "opaque") {
       const cache = await caches.open(CACHE_NAME);
       await cache.put(request, response.clone());
@@ -112,6 +113,6 @@ self.addEventListener("fetch", (event) => {
   const isAppAsset = ["script", "style", "image", "font", "manifest"].includes(request.destination);
   const isLocalLearningData = /\/data\//.test(url.pathname) && url.pathname.endsWith(".json");
   if (isAppAsset || isLocalLearningData) {
-    event.respondWith(networkFirst(request));
+    event.respondWith(networkFirst(request, request, isLocalLearningData ? 15000 : 3000));
   }
 });

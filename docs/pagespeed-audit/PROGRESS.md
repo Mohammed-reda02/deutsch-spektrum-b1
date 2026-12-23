@@ -1,0 +1,56 @@
+# V8-audit Progress Log
+
+## 2026-12-23 — Initial setup, baseline, source audit, first safe fixes
+
+### Branch setup
+- Created `V8-audit` from `main` in:
+  - `Mohammed-reda02/spektrum-deutsch-a1`
+  - `Mohammed-reda02/spektrum-deutsch-a2`
+  - `Mohammed-reda02/deutsch-spektrum-b1`
+- Verified each branch is exactly at the `main` base before audit commits.
+- Verified the branch did not already exist before creation.
+- Current comparison after audit commits: each branch is 4 commits ahead of `main`, 0 behind.
+- No merge to `main`.
+
+### Saved project documents
+- `PLAN.md` — overall scope, safeguards, work phases, acceptance criteria.
+- `BASELINE-2026-12-23.md` — initial six-case PageSpeed baseline and caveats.
+- `SOURCE-AUDIT-2026-12-23.md` — source findings and implementation constraints.
+
+### Initial PageSpeed baseline
+- A1 Performance: Mobile 83 / Desktop 94.
+- A2 Performance: Mobile 84 / Desktop 94.
+- B1 Performance: Mobile 86 / Desktop category scores not captured; desktop lab metrics were FCP 522 ms, LCP 1,208 ms, Speed Index 1,001 ms, TBT 0 ms, CLS 0.06.
+- Captured Accessibility: 95–100; Best Practices: 96 (B1 Mobile 96); SEO: 90.
+- CrUX field data unavailable for all six reports.
+- Largest recurring performance opportunities: render-blocking CSS, unused JS, unused CSS, and font loading.
+
+### Source audit
+- Confirmed the head stylesheet chain includes Google Fonts, Font Awesome CDN, Tailwind output, site redesign CSS, page shell, navigation, and level-specific CSS.
+- Confirmed A1 lacked the three preconnect hints already present in A2/B1.
+- Confirmed the A1 classic script tags have inconsistent defer usage compared with A2/B1; `lesetexte.js` is non-deferred in all three. Do not change script order without dependency tracing.
+- Confirmed large shared candidate assets: `app-core.js` (~273–276 KB), `visit-counter.js` (~136 KB), `spektrum-redesign.css` (~276–316 KB), and `navigation.css` (~67–72 KB).
+- Confirmed Firebase Auth/Firestore, analytics, dictionary fetches, and PWA update/offline logic are present and must be preserved.
+- Confirmed the HTML head lacked meta descriptions in all three levels.
+
+### Implemented (source change)
+- Added accurate level-specific `meta name="description"` values to A1, A2, and B1.
+- Added the existing A2/B1 preconnect pattern to A1 for Google Fonts, Google Fonts static assets, and cdnjs.
+- No JS, CSS, Firebase, service worker, content, or feature behavior changed in this batch.
+- Verified all three branch HTML files contain the intended meta description and all three preconnects.
+
+### Commits
+- A1: `407a5c8f38cefbb75049fbf2c4da05cd0efbe3dc` — SEO description + preconnects.
+- A2: `b0e1d5c28f04dadc69517fa28eafeee7bcc825a1` — SEO description.
+- B1: `c7f88b37cdce08a30561c2dd28c8247da7d4460b` — SEO description.
+
+### Deployment boundary
+- Checked Vercel deployment history for branch `V8-audit` across all three projects; no deployment was listed at the time of the check.
+- No production deployment, merge, or production-site modification was initiated.
+
+### Next actions
+1. Inspect the exact Lighthouse diagnostics/console issues behind Best Practices 95–96.
+2. Trace app initialization and global dependencies before deciding whether additional scripts can be deferred or loaded on demand.
+3. Inspect CSS usage and the Tailwind build pipeline before splitting, minifying, or removing styles.
+4. Evaluate safe non-blocking/local delivery for Font Awesome and Google Fonts, preserving icon rendering and typography.
+5. Build and functionally validate each batch before the six-run PageSpeed re-test.

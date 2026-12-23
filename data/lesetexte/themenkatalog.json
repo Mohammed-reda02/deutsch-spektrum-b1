@@ -1,0 +1,1041 @@
+{
+  "schemaVersion": 1,
+  "type": "lesetexte-themenkatalog",
+  "source": "deutsch_redemittel_themenkatalog.md",
+  "mainTopics": [
+    {
+      "id": "01",
+      "titleDe": "Person und Identität",
+      "titleAr": "الشخص والهوية",
+      "subtopics": [
+        {
+          "id": "01-01",
+          "number": "1.1",
+          "titleDe": "Fragen und Antworten zur Person",
+          "titleAr": ""
+        },
+        {
+          "id": "01-02",
+          "number": "1.2",
+          "titleDe": "Länder und Sprachen (Auswahl)",
+          "titleAr": ""
+        },
+        {
+          "id": "01-03",
+          "number": "1.3",
+          "titleDe": "Zahlen",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "titleDe": "Familie und Beziehungen",
+      "titleAr": "الأسرة والعلاقات",
+      "subtopics": [
+        {
+          "id": "02-01",
+          "number": "2.1",
+          "titleDe": "Angaben zur Person/Familie",
+          "titleAr": ""
+        },
+        {
+          "id": "02-02",
+          "number": "2.2",
+          "titleDe": "Einladung und Reaktion",
+          "titleAr": ""
+        },
+        {
+          "id": "02-03",
+          "number": "2.3",
+          "titleDe": "Gute Wünsche",
+          "titleAr": ""
+        },
+        {
+          "id": "02-04",
+          "number": "2.4",
+          "titleDe": "Hochzeit und Familie",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "titleDe": "Beruf und Arbeitsleben",
+      "titleAr": "المهنة والحياة العملية",
+      "subtopics": [
+        {
+          "id": "03-01",
+          "number": "3.1",
+          "titleDe": "Berufe und Tätigkeiten",
+          "titleAr": ""
+        },
+        {
+          "id": "03-02",
+          "number": "3.2",
+          "titleDe": "Gegenstände (Auswahl)",
+          "titleAr": ""
+        },
+        {
+          "id": "03-03",
+          "number": "3.3",
+          "titleDe": "Telefonieren",
+          "titleAr": ""
+        },
+        {
+          "id": "03-04",
+          "number": "3.4",
+          "titleDe": "Einkaufen im Geschäft",
+          "titleAr": ""
+        },
+        {
+          "id": "03-05",
+          "number": "3.5",
+          "titleDe": "Tätigkeiten im Büro/im Beruf (Auswahl)",
+          "titleAr": ""
+        },
+        {
+          "id": "03-06",
+          "number": "3.6",
+          "titleDe": "Termine",
+          "titleAr": ""
+        },
+        {
+          "id": "03-07",
+          "number": "3.7",
+          "titleDe": "Wichtig im Job",
+          "titleAr": ""
+        },
+        {
+          "id": "03-08",
+          "number": "3.8",
+          "titleDe": "Tätigkeiten im Beruf",
+          "titleAr": ""
+        },
+        {
+          "id": "03-09",
+          "number": "3.9",
+          "titleDe": "Tätigkeiten im Büro",
+          "titleAr": ""
+        },
+        {
+          "id": "03-10",
+          "number": "3.10",
+          "titleDe": "Tipps fürs Büro",
+          "titleAr": ""
+        },
+        {
+          "id": "03-11",
+          "number": "3.11",
+          "titleDe": "Tätigkeiten in verschiedenen Berufen",
+          "titleAr": ""
+        },
+        {
+          "id": "03-12",
+          "number": "3.12",
+          "titleDe": "Firmen und Firmenpräsentation",
+          "titleAr": ""
+        },
+        {
+          "id": "03-13",
+          "number": "3.13",
+          "titleDe": "Alltag/Im Büro/An der Uni",
+          "titleAr": ""
+        },
+        {
+          "id": "03-14",
+          "number": "3.14",
+          "titleDe": "Berufe mit Zukunft",
+          "titleAr": ""
+        },
+        {
+          "id": "03-15",
+          "number": "3.15",
+          "titleDe": "Telefonieren und Termine vereinbaren",
+          "titleAr": ""
+        },
+        {
+          "id": "03-16",
+          "number": "3.16",
+          "titleDe": "Berufliche Tätigkeiten",
+          "titleAr": ""
+        },
+        {
+          "id": "03-17",
+          "number": "3.17",
+          "titleDe": "Berufliche Korrespondenz",
+          "titleAr": ""
+        },
+        {
+          "id": "03-18",
+          "number": "3.18",
+          "titleDe": "Diskussion/Meinungsäußerung",
+          "titleAr": ""
+        },
+        {
+          "id": "03-19",
+          "number": "3.19",
+          "titleDe": "Bewerbung um ein Praktikum",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "titleDe": "Bildung und Lernen",
+      "titleAr": "التعليم والتعلّم",
+      "subtopics": [
+        {
+          "id": "04-01",
+          "number": "4.1",
+          "titleDe": "Über die eigene Ausbildung berichten",
+          "titleAr": ""
+        },
+        {
+          "id": "04-02",
+          "number": "4.2",
+          "titleDe": "Universitäten und Hochschulen",
+          "titleAr": ""
+        },
+        {
+          "id": "04-03",
+          "number": "4.3",
+          "titleDe": "Tätigkeiten an der Universität",
+          "titleAr": ""
+        },
+        {
+          "id": "04-04",
+          "number": "4.4",
+          "titleDe": "Schule und Studium",
+          "titleAr": ""
+        },
+        {
+          "id": "04-05",
+          "number": "4.5",
+          "titleDe": "Lernen",
+          "titleAr": ""
+        },
+        {
+          "id": "04-06",
+          "number": "4.6",
+          "titleDe": "Wie wir lernen",
+          "titleAr": ""
+        },
+        {
+          "id": "04-07",
+          "number": "4.7",
+          "titleDe": "Lernprozess",
+          "titleAr": ""
+        },
+        {
+          "id": "04-08",
+          "number": "4.8",
+          "titleDe": "Volkshochschulen",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "titleDe": "Essen und Ernährung",
+      "titleAr": "الطعام والتغذية",
+      "subtopics": [
+        {
+          "id": "05-01",
+          "number": "5.1",
+          "titleDe": "Im Café",
+          "titleAr": ""
+        },
+        {
+          "id": "05-02",
+          "number": "5.2",
+          "titleDe": "Einige Getränke und Speisen",
+          "titleAr": ""
+        },
+        {
+          "id": "05-03",
+          "number": "5.3",
+          "titleDe": "Über Essgewohnheiten berichten",
+          "titleAr": ""
+        },
+        {
+          "id": "05-04",
+          "number": "5.4",
+          "titleDe": "Lebensmittel (Auswahl)",
+          "titleAr": ""
+        },
+        {
+          "id": "05-05",
+          "number": "5.5",
+          "titleDe": "In der Küche",
+          "titleAr": ""
+        },
+        {
+          "id": "05-06",
+          "number": "5.6",
+          "titleDe": "Im Restaurant",
+          "titleAr": ""
+        },
+        {
+          "id": "05-07",
+          "number": "5.7",
+          "titleDe": "Über ein Restaurant berichten",
+          "titleAr": ""
+        },
+        {
+          "id": "05-08",
+          "number": "5.8",
+          "titleDe": "Spezialitäten",
+          "titleAr": ""
+        },
+        {
+          "id": "05-09",
+          "number": "5.9",
+          "titleDe": "Essgewohnheiten und Lebensmittel",
+          "titleAr": ""
+        },
+        {
+          "id": "05-10",
+          "number": "5.10",
+          "titleDe": "Köche und kochen",
+          "titleAr": ""
+        },
+        {
+          "id": "05-11",
+          "number": "5.11",
+          "titleDe": "Einkaufen",
+          "titleAr": ""
+        },
+        {
+          "id": "05-12",
+          "number": "5.12",
+          "titleDe": "Nahrungsmittel, Lieblingsgerichte, Kochen",
+          "titleAr": ""
+        },
+        {
+          "id": "05-13",
+          "number": "5.13",
+          "titleDe": "Ernährung und Essgewohnheiten",
+          "titleAr": ""
+        },
+        {
+          "id": "05-14",
+          "number": "5.14",
+          "titleDe": "Vorschläge und Reaktionen",
+          "titleAr": ""
+        },
+        {
+          "id": "05-15",
+          "number": "5.15",
+          "titleDe": "Restaurants",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "titleDe": "Gesundheit und Körper",
+      "titleAr": "الصحة والجسم",
+      "subtopics": [
+        {
+          "id": "06-01",
+          "number": "6.1",
+          "titleDe": "Der Körper",
+          "titleAr": ""
+        },
+        {
+          "id": "06-02",
+          "number": "6.2",
+          "titleDe": "Gesundheit/Krankheit",
+          "titleAr": ""
+        },
+        {
+          "id": "06-03",
+          "number": "6.3",
+          "titleDe": "Glück und Zufriedenheit",
+          "titleAr": ""
+        },
+        {
+          "id": "06-04",
+          "number": "6.4",
+          "titleDe": "Sport",
+          "titleAr": ""
+        },
+        {
+          "id": "06-05",
+          "number": "6.5",
+          "titleDe": "Gesundheitssystem",
+          "titleAr": ""
+        },
+        {
+          "id": "06-06",
+          "number": "6.6",
+          "titleDe": "Fit und gesund",
+          "titleAr": ""
+        },
+        {
+          "id": "06-07",
+          "number": "6.7",
+          "titleDe": "Positives Denken und Gefühle",
+          "titleAr": ""
+        },
+        {
+          "id": "06-08",
+          "number": "6.8",
+          "titleDe": "Gesund und fit im Alltag",
+          "titleAr": ""
+        },
+        {
+          "id": "06-09",
+          "number": "6.9",
+          "titleDe": "Der Körper und gesundheitliche Probleme",
+          "titleAr": ""
+        },
+        {
+          "id": "06-10",
+          "number": "6.10",
+          "titleDe": "Ratschläge/Tipps geben",
+          "titleAr": ""
+        },
+        {
+          "id": "06-11",
+          "number": "6.11",
+          "titleDe": "Power-Nap",
+          "titleAr": ""
+        },
+        {
+          "id": "06-12",
+          "number": "6.12",
+          "titleDe": "Hausmittel",
+          "titleAr": ""
+        },
+        {
+          "id": "06-13",
+          "number": "6.13",
+          "titleDe": "Vor- und Nachteile nennen",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "titleDe": "Wohnen und Haushalt",
+      "titleAr": "السكن والمنزل",
+      "subtopics": [
+        {
+          "id": "07-01",
+          "number": "7.1",
+          "titleDe": "Allgemeine Informationen über das Wohnen",
+          "titleAr": ""
+        },
+        {
+          "id": "07-02",
+          "number": "7.2",
+          "titleDe": "Beschreibung von Wohnung und Lage",
+          "titleAr": ""
+        },
+        {
+          "id": "07-03",
+          "number": "7.3",
+          "titleDe": "Zimmer und Möbel (Auswahl)",
+          "titleAr": ""
+        },
+        {
+          "id": "07-04",
+          "number": "7.4",
+          "titleDe": "Tätigkeiten im Haushalt, Hausordnung",
+          "titleAr": ""
+        },
+        {
+          "id": "07-05",
+          "number": "7.5",
+          "titleDe": "Wegbeschreibung",
+          "titleAr": ""
+        },
+        {
+          "id": "07-06",
+          "number": "7.6",
+          "titleDe": "Tätigkeiten zu Hause/im Haushalt",
+          "titleAr": ""
+        },
+        {
+          "id": "07-07",
+          "number": "7.7",
+          "titleDe": "Angaben zu einer Wohnung",
+          "titleAr": ""
+        },
+        {
+          "id": "07-08",
+          "number": "7.8",
+          "titleDe": "Tätigkeiten in einer Wohnung/einem Haus",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "titleDe": "Reisen und Verkehr",
+      "titleAr": "السفر والمواصلات",
+      "subtopics": [
+        {
+          "id": "08-01",
+          "number": "8.1",
+          "titleDe": "Verkehrsmittel",
+          "titleAr": ""
+        },
+        {
+          "id": "08-02",
+          "number": "8.2",
+          "titleDe": "Monate",
+          "titleAr": ""
+        },
+        {
+          "id": "08-03",
+          "number": "8.3",
+          "titleDe": "Jahreszeiten und Wetter",
+          "titleAr": ""
+        },
+        {
+          "id": "08-04",
+          "number": "8.4",
+          "titleDe": "Verkehr",
+          "titleAr": ""
+        },
+        {
+          "id": "08-05",
+          "number": "8.5",
+          "titleDe": "Urlaub",
+          "titleAr": ""
+        },
+        {
+          "id": "08-06",
+          "number": "8.6",
+          "titleDe": "Wichtige Dinge für die Reise (Auswahl)",
+          "titleAr": ""
+        },
+        {
+          "id": "08-07",
+          "number": "8.7",
+          "titleDe": "Vor dem Urlaub",
+          "titleAr": ""
+        },
+        {
+          "id": "08-08",
+          "number": "8.8",
+          "titleDe": "Ausflugsziele",
+          "titleAr": ""
+        },
+        {
+          "id": "08-09",
+          "number": "8.9",
+          "titleDe": "Informationen erfragen",
+          "titleAr": ""
+        },
+        {
+          "id": "08-10",
+          "number": "8.10",
+          "titleDe": "Über Ausflugsziele sprechen",
+          "titleAr": ""
+        },
+        {
+          "id": "08-11",
+          "number": "8.11",
+          "titleDe": "Sprachen",
+          "titleAr": ""
+        },
+        {
+          "id": "08-12",
+          "number": "8.12",
+          "titleDe": "Urlaub und Reisen",
+          "titleAr": ""
+        },
+        {
+          "id": "08-13",
+          "number": "8.13",
+          "titleDe": "Verkehr und Verkehrsmittel",
+          "titleAr": ""
+        },
+        {
+          "id": "08-14",
+          "number": "8.14",
+          "titleDe": "Städtereisen",
+          "titleAr": ""
+        },
+        {
+          "id": "08-15",
+          "number": "8.15",
+          "titleDe": "Reisen",
+          "titleAr": ""
+        },
+        {
+          "id": "08-16",
+          "number": "8.16",
+          "titleDe": "Entdecker und Abenteurer",
+          "titleAr": ""
+        },
+        {
+          "id": "08-17",
+          "number": "8.17",
+          "titleDe": "Probleme im Urlaub und im Verkehr",
+          "titleAr": ""
+        },
+        {
+          "id": "08-18",
+          "number": "8.18",
+          "titleDe": "Umwelt und Verkehr",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "titleDe": "Freizeit, Sport und Kultur",
+      "titleAr": "الترفيه والرياضة والثقافة",
+      "subtopics": [
+        {
+          "id": "09-01",
+          "number": "9.1",
+          "titleDe": "Hobbys",
+          "titleAr": ""
+        },
+        {
+          "id": "09-02",
+          "number": "9.2",
+          "titleDe": "Freizeitaktivitäten",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "titleDe": "Städte, Orte und Gesellschaft",
+      "titleAr": "المدن والأماكن والمجتمع",
+      "subtopics": [
+        {
+          "id": "10-01",
+          "number": "10.1",
+          "titleDe": "In der Stadt",
+          "titleAr": ""
+        },
+        {
+          "id": "10-02",
+          "number": "10.2",
+          "titleDe": "Im Hotel",
+          "titleAr": ""
+        },
+        {
+          "id": "10-03",
+          "number": "10.3",
+          "titleDe": "Informationen über eine Stadt",
+          "titleAr": ""
+        },
+        {
+          "id": "10-04",
+          "number": "10.4",
+          "titleDe": "Informationen über Berliner Sehenswürdigkeiten",
+          "titleAr": ""
+        },
+        {
+          "id": "10-05",
+          "number": "10.5",
+          "titleDe": "Über eine Veranstaltung berichten",
+          "titleAr": ""
+        },
+        {
+          "id": "10-06",
+          "number": "10.6",
+          "titleDe": "Deutsche Politik",
+          "titleAr": ""
+        },
+        {
+          "id": "10-07",
+          "number": "10.7",
+          "titleDe": "Historische Städte",
+          "titleAr": ""
+        },
+        {
+          "id": "10-08",
+          "number": "10.8",
+          "titleDe": "Weihnachtsfest und Weihnachtsmarkt",
+          "titleAr": ""
+        },
+        {
+          "id": "10-09",
+          "number": "10.9",
+          "titleDe": "Musikfestivals",
+          "titleAr": ""
+        },
+        {
+          "id": "10-10",
+          "number": "10.10",
+          "titleDe": "Volksfeste",
+          "titleAr": ""
+        },
+        {
+          "id": "10-11",
+          "number": "10.11",
+          "titleDe": "Kulturveranstaltungen",
+          "titleAr": ""
+        },
+        {
+          "id": "10-12",
+          "number": "10.12",
+          "titleDe": "Kulturelle Gepflogenheiten",
+          "titleAr": ""
+        },
+        {
+          "id": "10-13",
+          "number": "10.13",
+          "titleDe": "Historische Fakten und Sehenswürdigkeiten",
+          "titleAr": ""
+        },
+        {
+          "id": "10-14",
+          "number": "10.14",
+          "titleDe": "Politik und Politiker",
+          "titleAr": ""
+        },
+        {
+          "id": "10-15",
+          "number": "10.15",
+          "titleDe": "Frauenwahlrecht",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "titleDe": "Medien und Kommunikation",
+      "titleAr": "الإعلام والتواصل",
+      "subtopics": [
+        {
+          "id": "11-01",
+          "number": "11.1",
+          "titleDe": "E-Mails (Anfang und Ende)",
+          "titleAr": ""
+        },
+        {
+          "id": "11-02",
+          "number": "11.2",
+          "titleDe": "Anrede und Gruß in E-Mails",
+          "titleAr": ""
+        },
+        {
+          "id": "11-03",
+          "number": "11.3",
+          "titleDe": "Smalltalk",
+          "titleAr": ""
+        },
+        {
+          "id": "11-04",
+          "number": "11.4",
+          "titleDe": "Aus den Nachrichten",
+          "titleAr": ""
+        },
+        {
+          "id": "11-05",
+          "number": "11.5",
+          "titleDe": "Mediennutzung",
+          "titleAr": ""
+        },
+        {
+          "id": "11-06",
+          "number": "11.6",
+          "titleDe": "Fernsehen",
+          "titleAr": ""
+        },
+        {
+          "id": "11-07",
+          "number": "11.7",
+          "titleDe": "Multitasking",
+          "titleAr": ""
+        },
+        {
+          "id": "11-08",
+          "number": "11.8",
+          "titleDe": "Aktuelles",
+          "titleAr": ""
+        },
+        {
+          "id": "11-09",
+          "number": "11.9",
+          "titleDe": "Krimis",
+          "titleAr": ""
+        },
+        {
+          "id": "11-10",
+          "number": "11.10",
+          "titleDe": "Lesen und Bücher",
+          "titleAr": ""
+        },
+        {
+          "id": "11-11",
+          "number": "11.11",
+          "titleDe": "Filme und Filmauswahl",
+          "titleAr": ""
+        },
+        {
+          "id": "11-12",
+          "number": "11.12",
+          "titleDe": "Audiovisuelle Medien",
+          "titleAr": ""
+        },
+        {
+          "id": "11-13",
+          "number": "11.13",
+          "titleDe": "Nachrichten",
+          "titleAr": ""
+        },
+        {
+          "id": "11-14",
+          "number": "11.14",
+          "titleDe": "Vorschläge und Reaktionen",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "titleDe": "Technik, Produkte und Konsum",
+      "titleAr": "التكنولوجيا والمنتجات والاستهلاك",
+      "subtopics": [
+        {
+          "id": "12-01",
+          "number": "12.1",
+          "titleDe": "Erfindungen",
+          "titleAr": ""
+        },
+        {
+          "id": "12-02",
+          "number": "12.2",
+          "titleDe": "Technik und Geräte",
+          "titleAr": ""
+        },
+        {
+          "id": "12-03",
+          "number": "12.3",
+          "titleDe": "Besitz/Eigentum",
+          "titleAr": ""
+        },
+        {
+          "id": "12-04",
+          "number": "12.4",
+          "titleDe": "Labels und Werbung",
+          "titleAr": ""
+        },
+        {
+          "id": "12-05",
+          "number": "12.5",
+          "titleDe": "Produkte und ihre Eigenschaften",
+          "titleAr": ""
+        },
+        {
+          "id": "12-06",
+          "number": "12.6",
+          "titleDe": "Im Lotto gewinnen",
+          "titleAr": ""
+        },
+        {
+          "id": "12-07",
+          "number": "12.7",
+          "titleDe": "Erfinder und Erfindungen",
+          "titleAr": ""
+        },
+        {
+          "id": "12-08",
+          "number": "12.8",
+          "titleDe": "Kreativität",
+          "titleAr": ""
+        },
+        {
+          "id": "12-09",
+          "number": "12.9",
+          "titleDe": "Geld für die Forschung",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "titleDe": "Natur, Umwelt und Wetter",
+      "titleAr": "الطبيعة والبيئة والطقس",
+      "subtopics": [
+        {
+          "id": "13-01",
+          "number": "13.1",
+          "titleDe": "Tiere",
+          "titleAr": ""
+        },
+        {
+          "id": "13-02",
+          "number": "13.2",
+          "titleDe": "Landschaft und Natur",
+          "titleAr": ""
+        },
+        {
+          "id": "13-03",
+          "number": "13.3",
+          "titleDe": "Städte vorstellen/präsentieren",
+          "titleAr": ""
+        },
+        {
+          "id": "13-04",
+          "number": "13.4",
+          "titleDe": "Grüne Städte",
+          "titleAr": ""
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "titleDe": "Alltag, Zeit und Lebensgestaltung",
+      "titleAr": "الحياة اليومية والوقت وتنظيم الحياة",
+      "subtopics": [
+        {
+          "id": "14-01",
+          "number": "14.1",
+          "titleDe": "Wichtige Wendungen im Alltag",
+          "titleAr": ""
+        },
+        {
+          "id": "14-02",
+          "number": "14.2",
+          "titleDe": "Reaktionen im Gespräch",
+          "titleAr": ""
+        },
+        {
+          "id": "14-03",
+          "number": "14.3",
+          "titleDe": "Zeitpunkt und Zeitdauer",
+          "titleAr": ""
+        },
+        {
+          "id": "14-04",
+          "number": "14.4",
+          "titleDe": "Tagesablauf, alltägliche Aktivitäten",
+          "titleAr": ""
+        },
+        {
+          "id": "14-05",
+          "number": "14.5",
+          "titleDe": "Tage und Tageszeiten",
+          "titleAr": ""
+        },
+        {
+          "id": "14-06",
+          "number": "14.6",
+          "titleDe": "Tagesablauf, alltägliche Aktivitäten – Über die Vergangenheit berichten",
+          "titleAr": ""
+        },
+        {
+          "id": "14-07",
+          "number": "14.7",
+          "titleDe": "Einkaufen im Internet",
+          "titleAr": ""
+        },
+        {
+          "id": "14-08",
+          "number": "14.8",
+          "titleDe": "Kleidung und Mode (Auswahl)",
+          "titleAr": ""
+        },
+        {
+          "id": "14-09",
+          "number": "14.9",
+          "titleDe": "Eine Grafik beschreiben",
+          "titleAr": ""
+        },
+        {
+          "id": "14-10",
+          "number": "14.10",
+          "titleDe": "Technische Probleme",
+          "titleAr": ""
+        },
+        {
+          "id": "14-11",
+          "number": "14.11",
+          "titleDe": "Über Trends berichten",
+          "titleAr": ""
+        },
+        {
+          "id": "14-12",
+          "number": "14.12",
+          "titleDe": "Fragen an die Touristeninformation",
+          "titleAr": ""
+        },
+        {
+          "id": "14-13",
+          "number": "14.13",
+          "titleDe": "Tagesablauf",
+          "titleAr": ""
+        },
+        {
+          "id": "14-14",
+          "number": "14.14",
+          "titleDe": "Berühmte Kaufhäuser",
+          "titleAr": ""
+        },
+        {
+          "id": "14-15",
+          "number": "14.15",
+          "titleDe": "Einkaufen",
+          "titleAr": ""
+        },
+        {
+          "id": "14-16",
+          "number": "14.16",
+          "titleDe": "Alltag",
+          "titleAr": ""
+        },
+        {
+          "id": "14-17",
+          "number": "14.17",
+          "titleDe": "Freude und Ärger im Alltag",
+          "titleAr": ""
+        },
+        {
+          "id": "14-18",
+          "number": "14.18",
+          "titleDe": "Umfrage-/Studienergebnisse",
+          "titleAr": ""
+        },
+        {
+          "id": "14-19",
+          "number": "14.19",
+          "titleDe": "Veränderungen",
+          "titleAr": ""
+        },
+        {
+          "id": "14-20",
+          "number": "14.20",
+          "titleDe": "Eine Biografie",
+          "titleAr": ""
+        },
+        {
+          "id": "14-21",
+          "number": "14.21",
+          "titleDe": "Informationen zu Städten",
+          "titleAr": ""
+        },
+        {
+          "id": "14-22",
+          "number": "14.22",
+          "titleDe": "Vorschläge für gemeinsame Aktivitäten",
+          "titleAr": ""
+        },
+        {
+          "id": "14-23",
+          "number": "14.23",
+          "titleDe": "Wie wir leben",
+          "titleAr": ""
+        },
+        {
+          "id": "14-24",
+          "number": "14.24",
+          "titleDe": "Herausforderungen im Alltag",
+          "titleAr": ""
+        }
+      ]
+    }
+  ]
+}

@@ -160,3 +160,12 @@ These are candidate bundles to inspect for code actually needed at first paint. 
 - `fa-layer-plus` appears in existing markup but is not defined by the official Font Awesome Free 6.5.1 CSS. It was therefore already unsupported before this change and remains outside the subset; no visual substitute was guessed.
 - The local subset stylesheet is linked from `index.html`, included in the service-worker APP_SHELL, and the cache version was incremented. The full external `all.min.css` link is absent from the current index.
 - GitHub Actions now explicitly validates the subset CSS with Clean-CSS and triggers when this file changes. All three V8-audit workflows passed. Browser QA and fresh PageSpeed runs remain pending due to Vercel Preview SSO access restrictions.
+
+
+## 13. Unused-JavaScript dependency review — 2026-12-23
+
+- `app-core.js` is the core router/rendering runtime and also owns quizzes, progress, print, and GitHub content synchronization; it is not safe to defer as one bundle.
+- `dictionary-data.js` initializes `window.SPEKTRUM_DICTIONARY`; `dictionary-manager.js` consumes it immediately, merges local additions, and supplies APIs used by app-core's remote sync/Admin flows. Preserve their current order.
+- `visit-counter.js` also owns owner/admin CRUD, import, authenticated initialization, and online refresh; it cannot be treated as a decorative visitor-counter widget.
+- `lesetexte.js` registers the Lesetexte Admin pane and wraps existing Admin add-content handlers at DOM readiness, in addition to rendering the reading section. It already fetches topic JSON on demand. Deferring/removing this script without redesigning its Admin lifecycle would risk Admin functionality.
+- No additional script splitting was applied in this PageSpeed batch. The remaining unused-JS opportunity requires a separate modularization and browser regression project; current minification and defer changes are retained.

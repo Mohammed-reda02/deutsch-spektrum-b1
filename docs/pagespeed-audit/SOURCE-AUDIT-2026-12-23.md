@@ -131,3 +131,13 @@ These are candidate bundles to inspect for code actually needed at first paint. 
 - All generated minified files passed node --check; the existing JavaScript checks and Tailwind build also passed in the final CI run.
 - These figures are uncompressed source bytes. Actual HTTP transfer savings will be smaller/different after Brotli or gzip, and runtime performance has not been measured.
 - The generated files are not referenced by index.html yet. This comparison therefore does not alter application runtime. Switching the script references is a separate controlled implementation step requiring browser regression checks and a fresh PageSpeed run.
+
+
+## 10. CSS minification comparison results — 2026-12-23
+
+- Generated minified copies of local render-blocking stylesheets using Clean-CSS CLI 5.6.3. Original CSS files were retained.
+- CSS byte comparison for this repository: **430,178 bytes original → 343,961 bytes minified**, saving **86,217 bytes (20.0%)**.
+- Combined raw source reduction from the 11 classic JS files and local CSS files is **301,072 bytes**. This is not the same as HTTP transfer savings because Vercel may apply gzip/Brotli compression.
+- The B1 comparison includes the additional b1-theme.css stylesheet; A1/A2 do not have that file in their stylesheet chain.
+- Minified copies remain comparison artifacts and are not linked by index.html. No runtime or PageSpeed improvement is claimed until references are switched, browser behavior is verified, and PSI is re-run.
+- Important PWA constraint: sw.js pre-caches the exact original JS/CSS URLs in APP_SHELL and versions the cache with CACHE_NAME. Any later switch to minified filenames must update APP_SHELL and increment CACHE_NAME in each level; otherwise offline install/cache behavior could regress.

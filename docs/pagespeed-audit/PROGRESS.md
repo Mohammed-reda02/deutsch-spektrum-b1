@@ -237,3 +237,19 @@
 - Existing Admin remains the only editor; its selectors and CRUD writes must become manifest-driven. B1 test fixture data must remain byte-for-byte unchanged.
 - Added the detailed contract and implementation order in `docs/data-architecture/IMPLEMENTATION-DECISIONS-2026-12-23.md`.
 - This commit records decisions only. Runtime migration starts after schema and rollback format are finalized; no main/other branch changes, merge, or deployment.
+
+
+## 2026-12-23 — First exam-engine implementation batch
+
+- Updated `assets/app-core.js` on `V8-audit` only.
+- Models 1–5 now build their sets per lesson rather than filtering the flattened global list. Each lesson's questions are assigned to five disjoint model buckets with floor/ceil-balanced counts; remainder rotation spreads extra questions across models. No question is duplicated and no question is sourced outside its owning lesson.
+- Model 6 now allows one or more selected lessons and an explicit 10/20/30/40/50/60/70 question count. The picker calculates availability from selected lessons, disables counts that cannot be met, and shows the available/maximum count.
+- Model 6 selection round-robins across the selected lesson pools, redistributing a short lesson's share only among other selected lessons. It never pulls from unselected lessons. The final question sequence is shuffled and answer/explanation metadata is retained.
+- The selected lesson IDs and requested count are included in the exam route, so reload/restore keeps the selected configuration. Legacy Model 6 routes without an explicit count remain readable using the prior 40/60 default as a compatibility fallback.
+- Static distribution simulation against the current data yielded these model totals:
+  - A1: 74, 74, 73, 73, 73 (380 total; every question assigned exactly once).
+  - A2: 74, 74, 73, 73, 73 (402 total; every question assigned exactly once).
+  - B1: 74, 74, 73, 73, 73 (367 total; every question assigned exactly once). B1 k1 has only two fixture questions, so only two of the five models can receive one from k1; fixture content was not modified.
+- GitHub Actions build validation passed (JS syntax, minified JS validation, CSS validation, and Tailwind build). Build run: 51383067388.
+- Source commit: b870b0c678c6230f5982fcad39ae98f6e0f7971e.
+- Browser interaction, exam restore/answer submission, and fresh PageSpeed tests are not yet completed. No merge, deployment, or main-branch write.

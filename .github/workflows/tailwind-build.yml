@@ -56,6 +56,7 @@ jobs:
             if (lesson.id !== entry.id || lesson.type !== 'spektrum-lesson') throw new Error('Lesson file identity mismatch: ' + entry.id);
             if (bank.lessonId !== entry.id || bank.type !== 'spektrum-questions' || !Array.isArray(bank.questions)) throw new Error('Question file identity mismatch: ' + entry.id);
             for (const [index, question] of bank.questions.entries()) {
+              if (!question || question.lessonId !== entry.id) throw new Error('Question lessonId mismatch: ' + entry.id + '#' + (index + 1));
               const options = question.options;
               const correct = Number(question.correct);
               if ((!question.q && !question.question) || !Array.isArray(options) || options.length < 2 || !Number.isInteger(correct) || correct < 0 || correct >= options.length) {

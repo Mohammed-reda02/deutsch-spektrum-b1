@@ -13,7 +13,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي denen لأن ضمير الوصل في حالة الجر للجمع (Dativ Plural) هو denen (استثناء مهم يختلف عن أداة التعريف den)، وذلك لأن الفعل helfen يطلب حالة Dativ. أما den فخاطئة كضمير وصل في Dativ Plural، وdie للرفع أو النصب. تذكّر: ضمير الوصل في داتيف الجمع = denen.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Welches Verb drückt einen Zustand / Ort („Wo? + Dativ“) aus: „Das Buch ___ auf dem Schreibtisch.“?",
@@ -25,7 +26,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي liegt لأن الفعل liegen (مستلقٍ / موضوع أفقيًا) يعبر عن موقع أو حالة ثابتة (Wo?) ويأخذ Dativ (auf dem Schreibtisch). أما legen ففعل حركة يأخذ مفعولًا وAkkusativ، وstellen للوضع الرأسي. تذكّر: liegen للموقع الأفقي الثابت (Wo? + Dativ).",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Welche Konjunktiv-II-Form passt zu einem höflichen Vorschlag: „Wie ___ es, wenn wir heute Nachmittag ins Museum gehen?“?",
@@ -37,7 +39,8 @@
       "correct": 2,
       "explain": "الإجابة الصحيحة هي wäre لأن صيغة Konjunktiv II لفعل sein هي wäre، والتعبير Wie wäre es, wenn ...? يُستخدم لتقديم اقتراح مهذب ولطيف. أما war فماضٍ بسيط، وist مضارع. تذكّر صيغة الاقتراح: Wie wäre es, wenn ...?",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Welches Indefinitpronomen verlangt im Deutschen immer ein Verb im Singular (z. B. „___ macht auf Reisen keine Fotos.“)?",
@@ -49,7 +52,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي niemand لأن الضمير المبهم niemand يعامل معاملة المفرد في تصريف الفعل (niemand macht)، بينما alle وdie meisten وviele وeinige وwenige تأتي مع فعل في الجمع. تذكّر: niemand يأتي دائمًا مع فعل في المفرد.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Was bedeutet im Bereich „Wohnen und Wohnungen“ der Ausdruck „Die Kaltmiete beträgt 400 Euro.“?",
@@ -61,7 +65,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (تبلغ قيمة الإيجار الأساسي بدون تدفئة وخدمات إضافية 400 يورو)؛ فـ Kaltmiete هي الأجرة الأساسية قبل إضافة مصاريف الخدمات (Nebenkosten). تذكّر التمييز بين Kaltmiete وNebenkosten عند وصف السكن.",
       "difficulty": "easy",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k11"
     },
     {
       "q": "Ergänze das Verb für die Handlung / Bewegung („Wohin? + Akkusativ“): „Ich ___ das Bild an die Wand und ___ die Vase neben den Laptop.“",
@@ -73,7 +78,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي hänge / stelle لأن تعليق الصورة على الجدار (an die Wand) ووضع المزهرية بجانب اللاب توب (neben den Laptop) يدلان على حركة/وضع (Wohin? + Akkusativ)، فنستخدم hängen (المنتظم للحركة) وstellen. تذكّر: stellen وlegen وhängen (فعل الحركة) تأتي مع Akkusativ.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k11"
     },
     {
       "q": "Was bedeutet im Bereich „Heimwerkertätigkeiten“ der Ausdruck „die Glühbirne wechseln“?",
@@ -85,7 +91,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (تغيير المصباح الكهربائي)؛ فـ die Glühbirne هي لمبة/مصباح الإضاءة، وwechseln يعني يغير أو يبدل، وهو من أنشطة الصيانة المنزلية في الدرس. تذكّر مفردات الصيانة المنزلية في الفصل الحادي عشر.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k11"
     },
     {
       "q": "Wie wird das „h“ im Wortinneren nach einem Vokal (wie in „wohnen“, „die Bahn“, „das Jahr“) ausgesprochen?",
@@ -97,7 +104,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي Es ist stumm (Dehnungs-h) und verlängert den Vokal لأن حرف h في وسط الكلمة بعد حرف علة يكون صامتًا ووظيفته مد حرف العلة السابق (Dehnungs-h)، بينما يُنطق هاءً واضحة في بداية الكلمة مثل Haus. تذكّر: h في وسط الكلمة بعد حرف علة صامتة للمد.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Wo steht das konjugierte Verb in einem Relativsatz (wie „... der hier von 1501 bis 1505 studierte.“)?",
@@ -109,7 +117,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي An letzter Stelle im Relativsatz لأن جملة الصلة هي جملة تابعة (Nebensatz) يذهب فيها الفعل المُصرّف دائمًا إلى آخر موقع في الجملة. تذكّر: في جملة الصلة الفعل المُصرّف في النهاية.",
       "difficulty": "easy",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k11"
     },
     {
       "q": "Welche Reaktion passt, wenn man auf einer Städtereise höflich eine Stadtrundfahrt oder einen Museumsbesuch vorschlagen möchte?",
@@ -121,7 +130,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي „Wir könnten eine Stadtrundfahrt machen. Wie wäre es, wenn wir ins Museum gehen?“ لأنها تستخدم صيغة Konjunktiv II لتقديم اقتراحات مهذبة ومناسبة لرحلة مدينة. تذكّر استخدام könnten وWie wäre es, wenn ...? للاقتراح اللبق.",
       "difficulty": "easy",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k11"
     },
     {
       "q": "Was bedeutet im Kapitel 11 der Ausdruck „in einer Wohngemeinschaft (WG) wohnen“?",
@@ -133,7 +143,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (السكن في مسكن مشترك يتشارك فيه السكان المطبخ أو المرافق)؛ فـ Wohngemeinschaft (WG) شائعة جدًا بين الطلاب والشباب في ألمانيا. تذكّر معنى WG ومفردات Mitbewohner.",
       "difficulty": "easy",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k11"
     },
     {
       "q": "Welches Wort passt in den Kontext einer historischen Stadt: „Die Universität wurde 1379 gegründet und ___ zu den ältesten Universitäten Europas.“?",
@@ -145,7 +156,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي zählt لأن الفعل zählen zu + Dativ يأتي بمعنى «يُعدّ من بين / يُصنّف ضمن»، وهو مناسب لوصف مكانة الجامعة العريقة. تذكّر: zählen zu + Dativ.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k11"
     },
     {
       "q": "Wähle das richtige Relativpronomen im Akkusativ Maskulinum: „Das ist der Student, ___ alle kennen.“",
@@ -157,7 +169,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي den لأن الاسم الموصوف der Student مذكر ويأتي هنا مفعولًا به منصوبًا (Akkusativ) للفعل kennen داخل جملة الصلة (alle kennen den Studenten -> den). أما der فللرفع، وdem للجر Dativ. تذكّر تحديد حالة الضمير حسب دوره داخل جملة الصلة.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Welcher Satz enthält einen Fehler bei einem Relativpronomen oder einem Positions-/Richtungsverb?",
@@ -169,7 +182,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Das sind die Nachbarn, den ich oft helfe, und das Buch legt auf dem Schreibtisch. لأنها تجمع خطأين: استخدام den بدل denen في Dativ Plural مع helfen، واستخدام legt بدل liegt للموقع الثابت مع auf dem Schreibtisch. تذكّر: denen لداتيف الجمع، وliegt للموقع الثابت.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k11"
     },
     {
       "q": "Ergänze mit dem richtigen Verb und Kasus („Wo? + Dativ“ oder „Wohin? + Akkusativ“): „Der Chef ___ auf dem Stuhl, aber jetzt ___ er sich auf den Stuhl.“",
@@ -181,7 +195,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي sitzt / setzt لأن الجلوس الثابت على الكرسي (Wo? + Dativ) يستخدم sitzen (sitzt auf dem Stuhl)، بينما فعل الجلوس نفسه / الانتقال إلى الكرسي (Wohin? + Akkusativ) يستخدم sich setzen (setzt sich auf den Stuhl). تذكّر الفرق بين sitzen وsich setzen.",
       "difficulty": "medium",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k11"
     },
     {
       "q": "Wie lautet die richtige Satzstellung im Konjunktiv II mit „würde-“: „Ich besichtige lieber den Dom.“ -> ?",
@@ -193,7 +208,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Ich würde lieber den Dom besichtigen. لأن صيغة Konjunktiv II بـ würde تضع würde مُصرّفًا في المركز الثاني، ويأتي الفعل الأساسي في صيغة المصدر (besichtigen) في نهاية الجملة. تذكّر: würde في المركز الثاني والمصدر في آخر الجملة.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k11"
     },
     {
       "q": "Welche Präposition mit Genitiv passt in den Satz: „Die Altstadt befindet sich ___ der Stadtmauer.“?",
@@ -205,7 +221,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي innerhalb لأن حرف الجر innerhalb يطلب حالة Genitiv ويعني «داخل نطاق»، ويتناسب مع الموقع داخل سور المدينة التاريخية (innerhalb der Stadtmauer). تذكّر: innerhalb + Genitiv.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Was passt in die Situation: Du besichtigst eine Wohnung und möchtest nach den Kosten (Kaltmiete und Nebenkosten) sowie der Lage fragen.",
@@ -217,7 +234,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي „Wie hoch sind die Kaltmiete und die Nebenkosten, und liegt die Wohnung im Zentrum oder in einer ruhigen Gegend?“ لأنها تسأل بدقة عن الإيجار الأساسي وتكاليف الخدمات وموقع الشقة في سياق معاينة السكن. تذكّر مفردات وصف الشقة والإيجار.",
       "difficulty": "medium",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k11"
     },
     {
       "q": "Welcher Ausdruck gehört zum Thema „Städtereisen“ und passt zu „Fotos“ oder „Sehenswürdigkeiten“?",
@@ -229,7 +247,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Sehenswürdigkeiten besichtigen / Fotos machen, betrachten und posten لأن زيارة المعالم السياحية والتقاط الصور ومشاهدتها ونشرها من الأنشطة الرئيسية في رحلات المدن والتصوير. تذكّر تعبيرات Städtereisen وFotografieren في الدرس.",
       "difficulty": "medium",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k11"
     },
     {
       "q": "Welcher Satz korrigiert den Fehler in „Niemand machen auf Reisen Fotos, aber alle macht Fotos.“ richtig?",
@@ -241,7 +260,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Niemand macht auf Reisen Fotos, aber alle machen Fotos. لأن niemand تأخذ فعلًا في المفرد (macht)، بينما alle تأخذ فعلًا في الجمع (machen). تذكّر: niemand + مفرد، وalle + جمع.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k11"
     },
     {
       "q": "Was lässt sich aus dem Interview zum Fotografieren auf Reisen im Kapitel 11 schließen?",
@@ -253,7 +273,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Teilnehmer 1 fotografiert oft und postet Fotos online oder verschickt sie, während Teilnehmer 2 nur manchmal fotografiert und ein Fotoalbum macht. لأن الحوار يوضح هذا التباين بدقة بين المشاركين. تذكّر قراءة تفاصيل الحوار لفهم الفروق بين المتحدثين.",
       "difficulty": "medium",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k11"
     },
     {
       "q": "Welche Präteritum- und Perfektformen gehören zu „liegen“ (Ort) und „legen“ (Richtung)?",
@@ -265,7 +286,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي liegen: lag / hat gelegen | legen: legte / hat gelegt لأن liegen فعل غير منتظم للموقع الثابت، بينما legen فعل منتظم للوضع والحركة. تذكّر حفظ التصريفات الثلاثة لكل زوج من الأفعال.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Wie lautet die richtige Satzstellung im Relativsatz im Dativ: „Das ist der Mann, dem ich oft helfe.“ — wo steht das Verb „helfe“?",
@@ -277,7 +299,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Am Ende des Relativsatzes (nach „oft“) لأن الفعل المُصرّف في جملة الصلة التابعة يأتي دائمًا في نهايتها. تذكّر وضع الفعل المُصرّف في نهاية جملة الصلة.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k11"
     },
     {
       "q": "Welche Bedeutung hat in einer Wohnungsbeschreibung: „Die Kaltmiete beträgt 400 Euro, und außerdem muss man noch Nebenkosten zahlen.“?",
@@ -289,7 +312,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (الإيجار الأساسي 400 يورو، وبالإضافة إلى ذلك يجب دفع تكاليف إضافية)؛ فالجملة توضح الفرق بين الإيجار الأساسي والمصاريف الإضافية. تذكّر مصطلحي Kaltmiete وNebenkosten.",
       "difficulty": "medium",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k11"
     },
     {
       "q": "Analysiere den Kontext: „Der bekannteste Student war Martin Luther, der hier von 1501 bis 1505 studierte. Die Universität wurde 1379 gegründet und zählt zu den ältesten Universitäten Europas.“ Was lässt sich daraus schließen?",
@@ -301,7 +325,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Die Universität besteht schon sehr lange (seit 1379) und Martin Luther studierte dort von 1501 bis 1505. لأن النص يبيّن تاريخ تأسيس الجامعة (1379) وفترة دراسة مارتن لوثر فيها (1501–1505). تذكّر ربط الوقائع التاريخية الواردة في النص.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k11"
     },
     {
       "q": "Welcher Satz kombiniert korrekt einen Relativsatz im Dativ Plural („denen“) und einen höflichen Vorschlag mit „würde-“?",
@@ -313,7 +338,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Ich würde gern den Nachbarn, denen ich beim Umzug geholfen habe, zum Essen einladen. لأن ضمير الوصل في Dativ Plural هو denen، وفي جملة الصلة يأتي الفعل المُصرّف habe في النهاية بعد geholfen، بينما يأتي مصدر الجملة الرئيسية einladen في نهاية الجملة الكبرى. تذكّر ترتيب الأفعال في الجملة الرئيسية وجملة الصلة.",
       "difficulty": "hard",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k11"
     },
     {
       "q": "In welchem Satz sind sowohl das Positions-/Richtungsverb als auch das Relativpronomen grammatisch einwandfrei?",
@@ -325,7 +351,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Das Bild, das an der Wand hängt, habe ich gestern an die Wand gehängt. لأن das Bild محايد فيأخذ ضمير الوصل das، وحالة الثبات على الجدار تأخذ Dativ (an der Wand)، وفعل التعليق المنتظم في الماضي التام هو gehängt. تذكّر مطابقة ضمير الوصل لنوع الاسم المحايد وتصريف الفعل المنتظم.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Ergänze sinnvoll im Kontext von Wohnen und Nachbarschaft: „Wir ___ in eine neue Wohnung ___, ___ die Wände und ___ den Nachbarn ein Werkzeug, wenn er etwas braucht.“",
@@ -337,7 +364,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي ziehen / um / streichen / leihen لأن الانتقال إلى شقة جديدة يُعبَّر عنه بـ umziehen (ziehen ... um)، وطلاء الجدران بـ die Wände streichen، وإعارة أداة للجيران بـ leihen. تذكّر أفعال السكن والأنشطة المنزلية في الدرس.",
       "difficulty": "hard",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k11"
     },
     {
       "q": "Welcher Satz enthält einen grammatischen oder lexikalischen Fehler bei Relativsatz, Indefinitpronomen oder Konjunktiv II?",
@@ -349,7 +377,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Niemand machen auf Reisen Fotos, und wie wäre es, wenn wir gehen heute ins Museum?. لأنها تجمع خطأين: تصريف الفعل في الجمع مع niemand (الصواب macht)، ووضع الفعل gehen قبل نهاية جملة wenn (الصواب wenn wir heute ins Museum gehen). تذكّر: niemand يأخذ مفردًا، وفي wenn الفعل في النهاية.",
       "difficulty": "hard",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k11"
     },
     {
       "q": "Wähle die beste Reaktion in dieser Alltagssituation: Ein Freund schlägt vor: „Wollen wir am Samstag ins Kino gehen?“ und du möchtest höflich einen anderen Vorschlag machen.",
@@ -361,7 +390,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي „Wie wäre es, wenn wir stattdessen durch die Altstadt laufen und ein Museum besuchen? Ich würde gern ein paar Fotos machen.“ لأنها تقدم اقتراحًا بديلًا مهذبًا باستخدام Wie wäre es, wenn ...? وwürde gern + المصدر في سياق رحلة المدينة. تذكّر صيغ الاقتراح المهذب في الفصل الحادي عشر.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k11"
     },
     {
       "q": "Vergleiche die beiden Sätze: (1) „Das Buch liegt auf dem Tisch.“ und (2) „Ich lege das Buch auf den Tisch.“ Was ist der Unterschied in Verb und Kasus?",
@@ -373,7 +403,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Satz (1) beschreibt die Lage (Wo?) mit „liegen“ und Dativ (auf dem Tisch); Satz (2) beschreibt eine Aktion (Wohin?) mit „legen“ und Akkusativ (auf den Tisch). لأن liegen تدل على الوضع الثابت مع Dativ، بينما legen تدل على وضع الشيء وفاعليته مع Akkusativ. تذكّر: Wo? = liegen + Dativ؛ Wohin? = legen + Akkusativ.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k11"
     },
     {
       "q": "In welchem Satz werden ein Relativpronomen im Nominativ oder Akkusativ und ein unbestimmtes Zahlwort richtig kombiniert?",
@@ -385,7 +416,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Viele Touristen, die diese Stadt besuchen, machen Fotos, aber niemand vergisst die Sehenswürdigkeiten. لأن ضمير الوصل العائد على Viele Touristen (جمع مرفوع كفاعل في جملة الصلة) هو die مع الفعل besuchen في نهايتها، وniemand تأخذ فعلًا في المفرد (vergisst). تذكّر مطابقة ضمير الوصل للجمع وتصريف المفرد مع niemand.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k11"
     },
     {
       "q": "Ergänze sinnvoll im Kontext einer Wohnung und Umgebung: „Die Wohnung ___ 60 Quadratmeter groß und ___ zwei Zimmer; sie ___ in einer ruhigen Gegend, und ___ haben gute Einkaufsmöglichkeiten.“",
@@ -397,7 +429,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي ist / hat / liegt / wir لأن وصف مساحة الشقة يستخدم ist، وعدد الغرف يستخدم hat، وموقعها الهادئ يستخدم liegt، وتوفر فرص التسوق في الحي يتناسب مع الضمير wir (haben). تذكّر التعبيرات النموذجية لوصف الشقة ومحيطها.",
       "difficulty": "hard",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k11"
     }
   ]
 }

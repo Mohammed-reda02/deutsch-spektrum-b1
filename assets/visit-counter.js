@@ -1714,6 +1714,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
               incomingQuestions.length > 0
             ) {
               quizBank[chapId] = incomingQuestions.map((q) => ({
+                lessonId: chapId,
                 q: q.q || q.question || "",
                 options: q.options || ["A", "B", "C"],
                 correct: typeof q.correct === "number" ? q.correct : 0,

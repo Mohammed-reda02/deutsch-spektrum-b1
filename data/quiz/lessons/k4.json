@@ -13,7 +13,8 @@
       "correct": 1,
       "explain": "الإجابة الصحيحة هي mir لأن الضمير الشخصي ich في حالة الجر Dativ يصبح mir (مثل: Der Termin passt mir gut). أما mich ففي حالة النصب Akkusativ (مثل: Er erreicht mich). تذكّر: Akkusativ = mich، وDativ = mir.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k4"
     },
     {
       "q": "Welche Präposition benutzt man für eine genaue Uhrzeit wie „8.00 Uhr“?",
@@ -25,7 +26,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي um لأن تحديد الساعة الزمنية المحددة يستخدم حرف الجر um مع Akkusativ (مثل: Ich komme um 8.00 Uhr). أما am فتُستخدم مع الأيام وأوقات اليوم وعطلة نهاية الأسبوع، وim مع الشهور والفصول. تذكّر: الساعة تأخذ um.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k4"
     },
     {
       "q": "Wie heißt die Ordinalzahl im Nominativ nach „Heute ist der ...“ für den Tag „1“?",
@@ -37,7 +39,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي erste لأن صيغة العدد الترتيبي للرقم 1 في حالة الرفع Nominativ مع der هي der erste (مثل: Heute ist der erste Januar). أما ersten ففي حالة الجر Dativ بعد am (am ersten Januar)، وeinste صيغة غير موجودة. تذكّر: der erste (Nom.) مقابل am ersten (Dat.).",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k4"
     },
     {
       "q": "Was bedeutet am Telefon der Satz: „Kann ich ihr bitte etwas ausrichten?“",
@@ -49,7 +52,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (هل يمكنني أن أبلّغها رسالة من فضلك؟)؛ فالتعبير jemandem etwas ausrichten يُستخدم عند الاتصال بشخص غير موجود لنقل رسالة أو خبر إليه، وهنا ihr تعود على أنثى في Dativ. تذكّر استخدام ausrichten لنقل الرسائل الهاتفية.",
       "difficulty": "easy",
-      "category": "Redemittel"
+      "category": "Redemittel",
+      "lessonId": "k4"
     },
     {
       "q": "Welches Verb verlangt in „Herr Fischer gibt mir das Dokument.“ das Dativobjekt (Person) und das Akkusativobjekt (Sache)?",
@@ -61,7 +65,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي geben لأن الفعل geben من الأفعال التي تأخذ مفعولين: شخصًا في Dativ (mir) وشيئًا في Akkusativ (das Dokument). أما schlafen وkommen فلا يأخذان مفعولين كهذين. تذكّر أفعال المفعولين مثل geben وschicken وzeigen وerklären.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k4"
     },
     {
       "q": "Ergänze: „Der Kurs ist ___ Montag und die Besprechung ist ___ 11.00 bis 12.00 Uhr.“",
@@ -73,7 +78,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي am / von لأن أيام الأسبوع تأخذ am (am Montag)، والمدة الزمنية الممتدة من ساعة إلى أخرى تأخذ von ... bis (von 11.00 bis 12.00 Uhr). تذكّر: am + يوم، وvon ... bis + فترة زمنية.",
       "difficulty": "easy",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k4"
     },
     {
       "q": "Welche Konjunktion leitet einen indirekten Fragesatz aus einer Ja/Nein-Frage („Kommt der Monteur heute?“) ein?",
@@ -85,7 +91,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي ob لأن الأسئلة المباشرة التي تبدأ بالفعل دون أداة استفهام (Ja/Nein-Fragen) تتحول إلى أسئلة غير مباشرة باستخدام أداة الربط ob (مثل: Ich weiß nicht, ob der Monteur heute kommt). تذكّر أن ob تأتي مع الأسئلة التي لا تملك أداة استفهام.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k4"
     },
     {
       "q": "Was bedeutet im Büro der Ausdruck „Termine vereinbaren und verschieben“?",
@@ -97,7 +104,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (تحديد المواعيد وتأجيلها)؛ فـ vereinbaren يعني يتفق على موعد ويحدده، وverschieben يعني يؤجل موعدًا إلى وقت لاحق. تذكّر هذين الفعلين الأساسيين في تنظيم المواعيد.",
       "difficulty": "easy",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k4"
     },
     {
       "q": "Welches Personalpronomen im Dativ gehört zu „sie (Plural)“ bzw. „Sie (formell)“?",
@@ -109,7 +117,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي ihnen / Ihnen لأن ضمير الجمع sie في حالة الجر Dativ هو ihnen (بحرف i صغير)، وصيغة الاحترام Sie في Dativ هي Ihnen (بحرف I كبير). أما ihn فمفعول به لـ er، وihm جر لـ er/es. تذكّر التفرقة بين ihnen وIhnen.",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k4"
     },
     {
       "q": "Welchen Laut hat der Buchstabe „w“ in Wörtern wie „wann“, „wer“ und „während“?",
@@ -121,7 +130,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Stimmhaftes [v] لأن حرف w في اللغة الألمانية يُنطق دائمًا صوتًا رنانًا [v] (مثل حرف V الإنجليزي)، بينما يُنطق حرف v في الكلمات الألمانية الأصلية مثل vier وvor صوتًا مهموسًا [f]. تذكّر: w = [v]، وv في vier/vor = [f].",
       "difficulty": "easy",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k4"
     },
     {
       "q": "Welche Frage passt beim Telefonieren, wenn man nach dem Grund des Anrufs fragt?",
@@ -133,7 +143,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Worum geht es bitte? لأنها إحدى الصيغ المعتادة في الدرس للسؤال عن موضوع الاتصال أو سببه (مثل: Es geht um eine Reparatur). تذكّر ربط Worum geht es? بالسؤال عن سبب أو موضوع المكالمة.",
       "difficulty": "easy",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k4"
     },
     {
       "q": "Was bedeutet „seit fünf Jahren“ in „Peter arbeitet seit fünf Jahren für die Firma.“?",
@@ -145,7 +156,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي (منذ خمس سنوات وبدأ في الماضي وما زال مستمرًا)؛ فحرف الجر seit مع Dativ يدل على فترة زمنية بدأت في الماضي وتستمر حتى الحاضر. تذكّر أن seit تأتي مع Dativ وتدل على الاستمرار حتى الآن.",
       "difficulty": "easy",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k4"
     },
     {
       "q": "Wähle die richtige Satzstellung im indirekten Fragesatz mit Fragewort: „Weißt du, ...?“",
@@ -157,7 +169,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي wann der Monteur kommt? لأن السؤال غير المباشر هو جملة تابعة (Nebensatz) يذهب فيها الفعل المُصرّف (kommt) إلى آخر الجملة بعد أداة الاستفهام والفاعل والمتممات. تذكّر وضع الفعل المُصرّف في نهاية السؤال غير المباشر.",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k4"
     },
     {
       "q": "Welcher Satz enthält einen Fehler bei der Kombination aus Verb mit Dativ/Akkusativ oder Pronomen?",
@@ -169,7 +182,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Der Termin passt mich leider nicht, weil ich da keine Zeit habe. لأن الفعل passen يطلب حالة الجر Dativ (لمن يناسب؟)، فضمير أنا في Dativ هو mir وليس mich. تذكّر أن passen وhelfen يطلبان Dativ دائمًا.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k4"
     },
     {
       "q": "Ergänze das Datum nach „am“ im Dativ: „Haben Sie ___ ersten Januar Zeit und kommen Sie ___ vierten April zurück?“",
@@ -181,7 +195,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي am / am لأن تحديد يوم محدد من الشهر يأتي مع am + Dativ، وفي حالة Dativ تأخذ الأعداد الترتيبية النهاية -ten (am ersten Januar / am vierten April). تذكّر: بعد am نستخدم -ten/sten في التاريخ.",
       "difficulty": "medium",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k4"
     },
     {
       "q": "Welcher Satz ordnet Dativobjekt (Person) und Akkusativobjekt (Sache) als Nomen richtig an?",
@@ -193,7 +208,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Er schickt dem Chef die Fehlerliste. لأن الشخص في حالة Dativ (dem Chef) يأتي عادةً قبل الشيء في حالة Akkusativ (die Fehlerliste) عندما يكون المفعولان اسمين. تذكّر: Dativ (Person) قبل Akkusativ (Sache).",
       "difficulty": "medium",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k4"
     },
     {
       "q": "Was passt in die Situation: Am Telefon sagt jemand: „Herr Grün ist nicht im Büro.“ Wie reagiert man höflich, um eine Verbindung oder Nachricht zu erbitten?",
@@ -205,7 +221,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي „Können Sie mich bitte mit Frau Lorenz verbinden?“ oder „Kann ich ihm bitte etwas ausrichten?“ لأنها صيغ هاتفية مهذبة مناسبة لطلب التحويل إلى شخص آخر أو ترك رسالة له عند عدم وجوده في المكتب. تذكّر تعبيرات المكالمات الهاتفية في الدرس.",
       "difficulty": "medium",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k4"
     },
     {
       "q": "Welche temporale Präposition passt für eine gleichzeitige Handlung („Beim Kaffeetrinken...“) und welche für den Zeitraum „während“?",
@@ -217,7 +234,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي beim (+ Dativ) / während (+ Genitiv) لأن beim (bei + dem) تُستخدم مع الأنشطة والأحداث المتزامنة مثل beim Kaffeetrinken وتأخذ Dativ، بينما während تأتي مع Genitiv مثل während der Arbeitszeit. تذكّر حالة الإعراب مع كل حرف جر زمني.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k4"
     },
     {
       "q": "Welcher Satz drückt eine höfliche Terminverschiebung („Geht es vielleicht etwas später?“) in einem Terminvorschlag richtig aus?",
@@ -229,7 +247,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Der Chef hat am Donnerstag um 10 Uhr Zeit. – Geht es vielleicht etwas später? Um 14 Uhr passt es mir besser. لأن السياق يتناول اقتراح موعد ثم طلب تأخيره قليلاً إلى الساعة 14:00 لكونه أنسب. تذكّر عبارات اقتراح وتعديل المواعيد.",
       "difficulty": "medium",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k4"
     },
     {
       "q": "Welcher Ausdruck gehört zum Thema „Tätigkeiten im Büro“ und passt zu „E-Mails“ oder „Berichte“?",
@@ -241,7 +260,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي E-Mails weiterleiten / Berichte schreiben لأن إعادة توجيه رسائل البريد الإلكتروني (weiterleiten) وكتابة التقارير (Berichte schreiben) من المهام المكتبية الأساسية المذكورة في الدرس. تذكّر أفعال العمل المكتبي الشائعة.",
       "difficulty": "medium",
-      "category": "Wortschatz"
+      "category": "Wortschatz",
+      "lessonId": "k4"
     },
     {
       "q": "Welcher Satz korrigiert den Fehler in „Ich wohne im zweite Stock und das ist mein dritte Versuch.“ richtig?",
@@ -253,7 +273,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Ich wohne im zweiten Stock und das ist mein dritter Versuch. لأن im (in dem) تتطلب Dativ فتصبح im zweiten Stock، وder Versuch اسم مذكر في حالة الرفع مع أداة التنكير mein فيأخذ نهاية الصفة المذكر dritter. تذكّر الانتباه إلى حالة الإعراب ونوع الاسم.",
       "difficulty": "medium",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k4"
     },
     {
       "q": "Wähle die passende Form des Personalpronomens im Akkusativ und Dativ: „Können Sie ___ bitte helfen und ___ danach anrufen?“",
@@ -265,7 +286,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي mir / mich لأن الفعل helfen يطلب حالة الجر Dativ (فـ «أنا» تصبح mir)، بينما الفعل anrufen يطلب حالة النصب Akkusativ (فـ «أنا» تصبح mich). تذكّر أن helfen تأخذ Dativ وanrufen تأخذ Akkusativ.",
       "difficulty": "medium",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k4"
     },
     {
       "q": "Welche Kombination aus „im / am / vor“ passt in den Satz: „___ Moment habe ich keine Zeit, aber ___ dem Mittagessen können wir sprechen.“?",
@@ -277,7 +299,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Im / vor لأن التعبير الثابت في الدرس هو Im Moment (في اللحظة الحالية)، وحرف الجر vor مع Dativ يعني «قبل» (vor dem Mittagessen). تذكّر: Im Moment وvor + Dativ.",
       "difficulty": "medium",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k4"
     },
     {
       "q": "Welcher Satz zeigt einen Tipp aus „Tipps fürs Büro“ zum Verhalten beim Smalltalk oder bei Terminen?",
@@ -289,7 +312,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Beim Smalltalk sollte man nicht über private Probleme, Krankheit, Politik und Religion reden, und man muss zu Terminen pünktlich kommen. لأنها تعكس بدقة نصائح بيئة العمل وآداب التعامل في الدرس. تذكّر قواعد السلوك المهني في المكتب.",
       "difficulty": "medium",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k4"
     },
     {
       "q": "Analysiere den Kontext: „Frau Stein ist im Moment nicht im Büro. Bitte richten Sie ihr aus, dass die Dokumente noch nicht angekommen sind, und sie soll mich bitte zurückrufen.“ Was möchte der Anrufer?",
@@ -301,7 +325,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Der Anrufer möchte, dass Frau Stein eine Nachricht über fehlende Dokumente erhält und ihn bald zurückruft. لأن المتصل يطلب إبلاغ السيدة شتاين بعدم وصول المستندات ومعاودة الاتصال به. تذكّر ربط محتوى الرسالة الهاتفية بالهدف العملي للمتصل.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k4"
     },
     {
       "q": "Welcher Satz verbindet korrekt einen indirekten Fragesatz mit „ob“ und eine Zeitangabe mit „zwischen ... und“?",
@@ -313,7 +338,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Können Sie mir sagen, ob der Monteur zwischen 9.00 und 10.00 Uhr kommt? لأن السؤال المباشر (Kommt der Monteur zwischen 9.00 und 10.00 Uhr?) سؤال نعم/لا فيُربط بـ ob، ويأتي الفعل المُصرّف (kommt) في نهاية الجملة التابعة. تذكّر ترتيب الفعل في نهاية جملة ob.",
       "difficulty": "hard",
-      "category": "Satzbau"
+      "category": "Satzbau",
+      "lessonId": "k4"
     },
     {
       "q": "In welchem Satz sind zwei Ergänzungen (Dativ + Akkusativ) und ein Pronomen im Dativ bzw. Akkusativ grammatisch einwandfrei?",
@@ -325,7 +351,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Frau Müller bietet den Gästen einen Kaffee an, und Herr Fischer gibt mir das Dokument. لأن den Gästen جمع في Dativ (مع -n في الجمع)، وeinen Kaffee مفعول به مذكر في Akkusativ، وmir ضمير في Dativ، وdas Dokument مفعول به محايد في Akkusativ. تذكّر توافق الحالات الإعرابية مع نوع الاسم والضمير.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k4"
     },
     {
       "q": "Ergänze sinnvoll im Kontext: „Ich habe ___ gestern angerufen, aber er war nicht da; deshalb habe ich ___ eine Nachricht geschickt und frage nun, ___ er heute Zeit hat.“",
@@ -337,7 +364,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي ihn / ihm / ob لأن anrufen يأخذ Akkusativ (ihn)، وschicken مع شخص متلقٍ يأخذ Dativ (ihm)، والسؤال عمّا إذا كان لديه وقت اليوم (سؤال نعم/لا ضمني) يُربط بـ ob. تذكّر التمييز بين حالة النصب مع anrufen وحالة الجر للشخص المتلقي.",
       "difficulty": "hard",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k4"
     },
     {
       "q": "Welcher Satz enthält einen grammatischen Fehler bei der Zeitangabe, dem Datum oder dem indirekten Fragesatz?",
@@ -349,7 +377,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Ich arbeite seit fünf Jahren in der Firma, und am erste Januar habe ich einen Termin, aber ich weiß nicht, wann kommt der Chef. لأن هذه الجملة تجمع خطأين: am erste Januar (والصواب am ersten Januar في Dativ)، وwann kommt der Chef (والصواب wann der Chef kommt بوضع الفعل في نهاية السؤال غير المباشر). تذكّر مراجعة نهاية التاريخ في Dativ وموقع الفعل في الجملة التابعة.",
       "difficulty": "hard",
-      "category": "Fehlerkorrektur"
+      "category": "Fehlerkorrektur",
+      "lessonId": "k4"
     },
     {
       "q": "Wähle die beste Reaktion in dieser Alltagssituation am Arbeitsplatz: Ein Kollege sagt: „Unser 3D-Drucker ist kaputt, und ich habe noch viele E-Mails und Berichte zu schreiben.“",
@@ -361,7 +390,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي „Wo liegt das Problem genau? Soll ich dem Informatiker Bescheid geben und dir bei den Berichten helfen?“ لأنها تستفسر عن المشكلة وتعرض التواصل مع قسم تقنية المعلومات وتقديم المساعدة في التقارير ضمن سياق العمل المكتبي. تذكّر مطابقة الرد لموقف العمل اليومي.",
       "difficulty": "hard",
-      "category": "Alltagssituationen"
+      "category": "Alltagssituationen",
+      "lessonId": "k4"
     },
     {
       "q": "Vergleiche die beiden Sätze: (1) „Peter arbeitet seit fünf Jahren für die Firma.“ und (2) „Die Besprechung dauert von 11.00 bis 12.00 Uhr.“ Was ist der Unterschied in der Zeitangabe?",
@@ -373,7 +403,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Satz (1) nennt eine andauernde Dauer bis jetzt (seit), während Satz (2) einen festen Anfangs- und Endzeitpunkt (von ... bis) angibt. لأن seit تعبر عن مدة بدأت في الماضي ومستمرة حتى الآن، بينما von ... bis تحدد بداية ونهاية زمنية محددة. تذكّر الفرق الدلالي بين seit وvon ... bis.",
       "difficulty": "hard",
-      "category": "Verständnis"
+      "category": "Verständnis",
+      "lessonId": "k4"
     },
     {
       "q": "In welchem Satz wird ein indirekter Fragesatz mit Fragewort („Wo“) korrekt mit einem anderen Verb im Hauptsatz kombiniert?",
@@ -385,7 +416,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Können Sie mir bitte sagen, wo das Problem liegt und wann Sie Zeit haben? لأن الجملتين الفرعيتين الموصولتين بـ wo وwann هما جملتان تابعتان يقع فيهما الفعل المُصرّف (liegt وhaben) في النهاية. تذكّر أن الجملة التابعة تضع الفعل المُصرّف في آخرها دائمًا.",
       "difficulty": "hard",
-      "category": "Grammatik"
+      "category": "Grammatik",
+      "lessonId": "k4"
     },
     {
       "q": "Ergänze sinnvoll im Kontext: „___ der Arbeitszeit telefonieren wir nicht privat, und ___ der Besprechung schickt er ___ die Unterlagen.“",
@@ -397,7 +429,8 @@
       "correct": 0,
       "explain": "الإجابة الصحيحة هي Während / nach / mir لأن während تأتي مع Genitiv (während der Arbeitszeit)، وnach تأتي مع Dativ (nach der Besprechung)، وschicken مع شخص مستفيد يأخذ Dativ (mir). تذكّر ربط حروف الجر بحالات الإعراب الصحيحة.",
       "difficulty": "hard",
-      "category": "Lückentext"
+      "category": "Lückentext",
+      "lessonId": "k4"
     }
   ]
 }

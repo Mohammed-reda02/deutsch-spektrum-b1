@@ -41,7 +41,27 @@
   }
 
   function go(mode) {
-    if (typeof window.switchViewMode === "function") window.switchViewMode(mode);
+    if (typeof window.switchViewMode === "function") {
+      try { window.switchViewMode(mode); }
+      catch (error) { console.error("Spektrum navigation failed:", error); }
+    }
+    if (mode === "lesetexte") {
+      const viewport = $("contentViewport");
+      const renderLesetexte = window.renderLesetexteView || window.LESETEXTE?.render;
+      if (!viewport?.querySelector(".lesetexte-root") && typeof renderLesetexte === "function") {
+        try {
+          const result = renderLesetexte();
+          if (result && typeof result.catch === "function") result.catch((error) => {
+            console.error("Lesetexte render failed:", error);
+            const target = $("contentViewport");
+            if (target) target.innerHTML = '<section class="lesetexte-root p-5 rounded-xl border border-red-200 bg-red-50 text-red-700">تعذر فتح صفحة Lesetexte. حدّث الصفحة وحاول مرة أخرى.</section>';
+          });
+        } catch (error) {
+          console.error("Lesetexte render failed:", error);
+          if (viewport) viewport.innerHTML = '<section class="lesetexte-root p-5 rounded-xl border border-red-200 bg-red-50 text-red-700">تعذر فتح صفحة Lesetexte. حدّث الصفحة وحاول مرة أخرى.</section>';
+        }
+      }
+    }
     closeMenus();
     closeGuestSidebar();
   }
@@ -674,7 +694,7 @@
     nav.appendChild(navButton("Wörterbuch", "fa-book-atlas", () => go("dictionary")));
     nav.appendChild(navButton("Dialoge", "fa-message", () => go("dialogues")));
     nav.appendChild(navButton("Redemittel", "fa-comments", () => go("appendix")));
-    nav.appendChild(navButton("Lesetexte", "fa-book", () => go("lesetexte")));
+    nav.appendChild(navButton("Lesetexte", "fa-book", () => go("lesetexte"), "sp-nav-lesetexte"));
     nav.appendChild(navButton("Fortschritt", "fa-chart-line", () => go("progress")));
     const account = $("sidebarAccountActions");
     if (account) sidebar.insertBefore(nav, account);

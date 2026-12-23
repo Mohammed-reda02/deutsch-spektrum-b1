@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v28";
+const CACHE_NAME = "spektrum-pwa-shell-v29";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -8,6 +8,7 @@ const APP_SHELL = [
   "assets/site-config.js",
   "/icon-B1%2B.png?v=1",
   "assets/tailwind.generated.css?v=20261222-v8-lesetexte-r2",
+  "assets/fontawesome-subset.min.css?v=20261223-fa-subset-r1",
   "assets/page-shell.min.css?v=20261223-minify-r1",
   "assets/spektrum-redesign.min.css?v=20261223-minify-r1",
   "assets/b1-theme.min.css?v=20261223-minify-r1",

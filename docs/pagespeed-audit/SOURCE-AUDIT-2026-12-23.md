@@ -106,3 +106,19 @@ These are candidate bundles to inspect for code actually needed at first paint. 
 ### Validation boundary
 - This is a scheduling change only; it does not reduce JavaScript bytes downloaded. It is intended to remove parser-blocking execution and must be verified in browser before being considered accepted.
 - GitHub Actions syntax/build validation has been triggered by the index updates. Browser flow checks and PageSpeed re-measurement require a preview URL; no deployment was initiated.
+
+
+## 8. Second-stage JavaScript payload audit — 2026-12-23
+
+### Findings across A1/A2/B1
+- `app-core.js` is approximately 273–276 KB of source and contains the core book/data loader, navigation and route restoration, rendering, search, quiz/exam, print, dictionary/shortcut, and history behavior. It is a broad runtime dependency, not an isolated optional feature bundle.
+- `visit-counter.js` is approximately 136 KB in each project. Despite its filename, it also contains owner/admin content CRUD, import parsers, login/public/authenticated content initialization, and online refresh. Its full removal or admin-only lazy loading is unsafe without first separating the visitor counter and startup/auth responsibilities.
+- Both files are already deferred in the HTML. `defer` prevents parser-blocking execution but does not reduce their transfer bytes or parsing work.
+- The architecture and large-file sizes are materially similar across all three levels; the level-specific motion-fix script remains separate.
+
+### Controlled minification experiment
+- Added a build-only Terser stage for classic external scripts, producing sibling `.min.js` files while retaining all original sources.
+- Minification uses compression and local-scope mangling only; top-level names are not mangled, preserving globals referenced by inline HTML and other classic scripts.
+- The generated files are syntax-checked in CI and are not referenced by `index.html` in this experiment. Therefore this step does not change runtime behavior.
+- `firebase-init.js` is a module and is intentionally excluded from this first pass.
+- Next decision depends on actual source/minified byte comparisons and successful CI. No claim of PageSpeed improvement is made before an approved browser preview and fresh PSI measurements.

@@ -274,3 +274,19 @@
 - Confirmed the generated assets/app-core.min.js in all three repositories contains the new Model 6 picker, per-lesson model allocator, round-robin selector, and duplicate-ID guard.
 - Latest build jobs passed JavaScript syntax, minified-JS syntax, Font Awesome CSS validation, and Tailwind compilation. The final generated-asset push step was rejected with fetch first because concurrent workflow/API commits advanced the same branch during the run. This is a Git synchronization race, not a syntax/build failure; rerun validation after the branch settles.
 - No browser-based interaction test has been performed yet. No merge, deployment, or main-branch write.
+
+## 2026-12-23 — Exam snapshot compatibility and A1 Lesetexte cleanup
+
+- Added exam algorithm versioning to prevent old Models 1–6 active attempts from restoring answers onto a newly distributed question set.
+- Legacy model exam drafts without the new algorithm version are preserved under a separate legacy key and are not reused for the new algorithm. Historical completed attempts remain stored with their original question snapshots.
+- Kept individual lesson quiz drafts on their legacy algorithm version (1), so this exam-model change does not unnecessarily invalidate an in-progress lesson quiz.
+- All three repositories now serve app-core.min.js with URL version 20261223-exam-r4 and updated service-worker cache names: A1 v34, A2 v35, B1 v34.
+- Final reruns of the build workflows succeeded in A1/A2/B1, including source JS checks, generated minified-JS syntax checks, Font Awesome CSS validation, and Tailwind compilation. Generated app-core.min.js files were confirmed to include the new exam picker, quota allocator, Model 6 selection, and attempt-version compatibility.
+- The local Lighthouse main-vs-V8-audit matrix completed successfully for all three repositories. These are local directional checks, not fresh production PSI measurements; no PageSpeed score improvement is claimed.
+
+### A1-only cleanup
+- Confirmed the five files under data/lesetexte/topics/ were empty placeholders (each had texts: []).
+- Confirmed data/lesetexte/index.json has topics: [] and none of the five topic IDs are referenced by assets/lesetexte.js, app-core.js, visit-counter.js, or index.html.
+- Deleted only those five unreferenced empty files on A1 V8-audit. The Lesetexte index and Admin functionality were left intact.
+- No Lesetexte files were removed from A2 or B1.
+- No browser-based exam interaction/offline test has been performed yet. No merge, deployment, or main-branch write.

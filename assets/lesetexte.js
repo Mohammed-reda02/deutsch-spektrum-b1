@@ -15,7 +15,7 @@
     catalogData=d;return d;
   }
   function normalizeCategoryName(value){
-    return String(value||"").normalize("NFKC").replace(/^\\s*\\d+(?:\\.\\d+)?\\.?\\s*/,"").trim().replace(/\\s+/g," ").toLocaleLowerCase("de");
+    return String(value||"").normalize("NFKC").replace(/^\s*\d+(?:\.\d+)?\.?\s*/,"").trim().replace(/\s+/g," ").toLocaleLowerCase("de");
   }
   function resolveThemenkatalogCategory(catalog,category){
     const mainName=normalizeCategoryName(category?.main_de),subName=normalizeCategoryName(category?.sub_de);
@@ -476,7 +476,7 @@
       let correctIndex=options.findIndex(o=>normalizeAnswer(o)===normalizeAnswer(answer));
       if(correctIndex<0&&options.length){
         if(/^[A-Z]$/i.test(answer))correctIndex=answer.toUpperCase().charCodeAt(0)-65;
-        else if(/^\\d+$/.test(answer))correctIndex=Number(answer)-1;
+        else if(/^\d+$/.test(answer))correctIndex=Number(answer)-1;
       }
       const openQuestion=options.length===0;
       return {questionDe:q.question,options,correctIndex,correctAnswer:answer,openQuestion,explanationAr:q.explanation_ar,sourceType:q.type,number:q.number||i+1};

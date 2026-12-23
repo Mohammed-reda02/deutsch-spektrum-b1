@@ -307,13 +307,13 @@
 function normalizePlainText(raw){
     const fields={},allowed=new Set(["ID","TITLE_DE","TITLE_AR","MAIN_DE","MAIN_AR","SUB_DE","SUB_AR","TEXT_DE","TRANSLATION_AR"]);
     let current="";
-    String(raw||"").replace(/\\r/g,"").split("\\n").forEach(line=>{
-      const match=line.match(/^\\s*([A-Z_]+)\\s*:\\s*(.*)$/i);
+    String(raw||"").replace(/\r/g,"").split("\n").forEach(line=>{
+      const match=line.match(/^\s*([A-Z_]+)\s*:\s*(.*)$/i);
       if(match&&allowed.has(match[1].toUpperCase())){
         current=match[1].toUpperCase();
         fields[current]=match[2]||"";
       }else if(current){
-        fields[current]+=(fields[current]?"\\n":"")+line;
+        fields[current]+=(fields[current]?"\n":"")+line;
       }else if(line.trim()){
         throw new Error("النص العادي لازم يستخدم قالب الحقول: ID وTITLE_DE وTITLE_AR وMAIN_DE وSUB_DE وTEXT_DE وTRANSLATION_AR.");
       }

@@ -40,7 +40,7 @@
           const exam = detail.toLowerCase();
           const quizChapter = !exam || exam === "all" ? "ALL"
             : /^model-[1-5]$/.test(exam) ? exam.replace("-", "_").toUpperCase()
-            : exam === "model-6" ? (parts[2] ? "MODEL_6:" + parts[2].split(",").join(",") : "MODEL_6")
+            : exam === "model-6" ? (parts[2] ? "MODEL_6:" + parts[2].split(",").join(",") + (parts[3] ? ":" + parts[3] : "") : "MODEL_6")
             : exam;
           return { view: "quiz", chapter: null, chapterIndex: true, quizChapter };
         }
@@ -62,10 +62,12 @@
         }
         if (view === "quiz") {
           const exam = String(state.quizChapter || "ALL");
+          if (exam.startsWith("MODEL_6:")) {
+            const [ids, count] = exam.slice("MODEL_6:".length).split(":");
+            return "#/exams/model-6/" + encodeURIComponent(ids) + (count ? "/" + count : "");
+          }
           const segment = exam === "ALL" ? "all"
-            : /^MODEL_[1-5]$/.test(exam) ? exam.toLowerCase().replace("_", "-")
-            : exam === "MODEL_6" ? "model-6"
-            : exam.startsWith("MODEL_6:") ? "model-6/" + encodeURIComponent(exam.slice("MODEL_6:".length))
+            : /^MODEL_[1-6]$/.test(exam) ? exam.toLowerCase().replace("_", "-")
             : exam.toLowerCase();
           return "#/exams/" + encodeURIComponent(segment);
         }
@@ -125,14 +127,21 @@
         currentChapterId = chapterExists(saved.chapter)
           ? saved.chapter
           : bookData[0]?.id || "k1";
-        const quizExists = (id) => id === "ALL" || /^MODEL_[1-6]$/.test(String(id || "")) ||
-          (String(id || "").startsWith("MODEL_6:") && String(id).slice(8).split(",").length >= 2 &&
-            String(id).slice(8).split(",").every(chapterExists)) || chapterExists(id);
+        const quizExists = (id) => {
+          const value = String(id || "");
+          if (value === "ALL" || value === "MODEL_6" || /^MODEL_[1-5]$/.test(value)) return true;
+          if (value.startsWith("MODEL_6:")) {
+            const [idsValue, countValue] = value.slice("MODEL_6:".length).split(":");
+            const ids = (idsValue || "").split(",").filter(Boolean);
+            const validCount = !countValue || [10,20,30,40,50,60,70].includes(Number(countValue));
+            return ids.length >= 1 && ids.length <= 4 && new Set(ids).size === ids.length && validCount && ids.every(chapterExists);
+          }
+          return chapterExists(value);
+        };
         selectedQuizChapter = quizExists(saved.quizChapter) ? saved.quizChapter : currentChapterId;
         isChapterIndexView = saved.chapterIndex !== false;
 
-        // Model 6 requires the student to choose at least two chapters first.
-        // Restore its picker instead of starting an empty exam session.
+        // Model 6 opens its picker when no lesson selection has been saved yet.
         if (saved.view === "quiz" && selectedQuizChapter === "MODEL_6") {
           currentViewMode = "quiz";
           updateModeButtonsUI();
@@ -212,6 +221,7 @@
         shortcutsAllPath: null,
         shas: {},
         originals: {},
+        lessonIndex: null,
       };
 
       function ghFormatChapterPayload(ch) {
@@ -292,6 +302,11 @@
               console.error("Error loading/parsing", path, e);
             }
           }
+          try {
+            const offlineValue = window.SPEKTRUM_OFFLINE_CONTENT &&
+              await window.SPEKTRUM_OFFLINE_CONTENT.get(path);
+            if (offlineValue !== null && offlineValue !== undefined) return offlineValue;
+          } catch (e) {}
           return null;
         }
 
@@ -303,12 +318,49 @@
         const shortcutsPath = "data/shortcuts/shortcuts.json";
         const dictionaryPath = "data/dictionary/additions.json";
         // These independent payloads load concurrently to reduce startup wait.
-        const [bookJson, quizJson, directSc, dictionaryJson] = await Promise.all([
+        let [bookJson, quizJson, directSc, dictionaryJson, lessonIndexJson] = await Promise.all([
           fetchDirectJson(bookPath),
           fetchDirectJson(quizPath),
           fetchDirectJson(shortcutsPath),
           fetchDirectJson(dictionaryPath),
+          fetchDirectJson("data/book/index.json"),
         ]);
+        // Prefer the manifest-backed lesson files. Keep the legacy aggregate
+        // payloads as an all-or-nothing fallback during the migration.
+        let manifestSnapshotReady = false;
+        if (lessonIndexJson && lessonIndexJson.type === "spektrum-book-index" &&
+            Array.isArray(lessonIndexJson.lessons) && lessonIndexJson.lessons.length > 0) {
+          const orderedEntries = [...lessonIndexJson.lessons].sort((a, b) => Number(a.order) - Number(b.order));
+          const seenIds = new Set(), loadedEntries = [];
+          let validManifest = true;
+          for (let offset = 0; offset < orderedEntries.length; offset += 3) {
+            const results = await Promise.all(orderedEntries.slice(offset, offset + 3).map(async (entry) => {
+              const id = String(entry.id || "").toLowerCase();
+              if (!id || seenIds.has(id) || !entry.contentPath || !entry.questionsPath) { validManifest = false; return null; }
+              seenIds.add(id);
+              const [lesson, questionFile] = await Promise.all([fetchDirectJson(entry.contentPath), fetchDirectJson(entry.questionsPath)]);
+              if (!lesson || lesson.type !== "spektrum-lesson" || String(lesson.id).toLowerCase() !== id ||
+                  !questionFile || questionFile.type !== "spektrum-questions" ||
+                  String(questionFile.lessonId).toLowerCase() !== id || !Array.isArray(questionFile.questions)) {
+                validManifest = false; return null;
+              }
+              const questionsValid = questionFile.questions.every((question) =>
+                question && (question.q || question.question) && Array.isArray(question.options) &&
+                question.options.length >= 2 && Number.isInteger(Number(question.correct)) &&
+                Number(question.correct) >= 0 && Number(question.correct) < question.options.length);
+              if (!questionsValid) { validManifest = false; return null; }
+              return { entry, lesson, questionFile };
+            }));
+            loadedEntries.push(...results);
+          }
+          if (validManifest && loadedEntries.length === orderedEntries.length) {
+            bookJson = loadedEntries.map(({ lesson }) => lesson);
+            quizJson = Object.fromEntries(loadedEntries.map(({ entry, questionFile }) =>
+              [String(entry.id).toLowerCase(), questionFile.questions]));
+            manifestSnapshotReady = true;
+          } else console.warn("Manifest lesson snapshot incomplete; falling back to legacy aggregate content.");
+        }
+        if (lessonIndexJson && Array.isArray(lessonIndexJson.lessons)) GH_META.lessonIndex = lessonIndexJson;
 
         // Never replace a valid cached snapshot with an empty/failed response.
         if (!bookJson || (Array.isArray(bookJson) && bookJson.length === 0)) {
@@ -329,6 +381,18 @@
         GH_META.shortcutsAllPath = null;
         GH_META.shas = {};
         GH_META.originals = {};
+        if (manifestSnapshotReady && lessonIndexJson) {
+          GH_META.lessonIndex = lessonIndexJson;
+          GH_META.originals["data/book/index.json"] = JSON.stringify(lessonIndexJson, null, 2);
+          for (const entry of lessonIndexJson.lessons) {
+            const lesson = bookJson.find((item) => String(item.id).toLowerCase() === String(entry.id).toLowerCase());
+            const questions = quizJson[String(entry.id).toLowerCase()] || [];
+            if (lesson) GH_META.originals[entry.contentPath] = JSON.stringify(lesson, null, 2);
+            GH_META.originals[entry.questionsPath] = JSON.stringify({
+              schemaVersion: 1, type: "spektrum-questions", lessonId: entry.id, questions
+            }, null, 2);
+          }
+        }
 
         if (bookJson) {
           const isArr = Array.isArray(bookJson);
@@ -778,7 +842,42 @@
               }
             });
           }
-          // 3. فحص إضافات القاموس (dictionary additions)
+          // 3. Mirror Admin changes into the manifest + independent lesson/question files.
+          // Keep legacy aggregate files writable during the migration window.
+          const previousIndex = GH_META.lessonIndex && Array.isArray(GH_META.lessonIndex.lessons)
+            ? GH_META.lessonIndex : { schemaVersion: 1, type: "spektrum-book-index", level: String(SITE_CONFIG.ID || "").slice(0, 2).toUpperCase(), lessons: [] };
+          const nextEntries = [];
+          const nextLessonIds = new Set(bookData.map((chapter) => String(chapter.id).toLowerCase()));
+          bookData.forEach((chapter, index) => {
+            const id = String(chapter.id).toLowerCase();
+            const contentPath = "data/book/lessons/" + id + ".json";
+            const questionsPath = "data/quiz/lessons/" + id + ".json";
+            const content = { ...ghFormatChapterPayload(chapter), schemaVersion: 1, type: "spektrum-lesson" };
+            delete content.questions;
+            delete content.quiz;
+            const questionData = { schemaVersion: 1, type: "spektrum-questions", lessonId: id, questions: Array.isArray(quizBank[id]) ? quizBank[id] : [] };
+            const contentStr = JSON.stringify(content, null, 2);
+            const questionsStr = JSON.stringify(questionData, null, 2);
+            if (GH_META.originals[contentPath] !== contentStr) toUpload.push({ path: contentPath, content: contentStr });
+            if (GH_META.originals[questionsPath] !== questionsStr) toUpload.push({ path: questionsPath, content: questionsStr });
+            nextEntries.push({ id, order: index + 1, code: chapter.code || "", titleDe: chapter.titleDe || "", titleAr: chapter.titleAr || "", curriculumTopics: chapter.curriculumTopics || "", contentPath, questionsPath, counts: { rules: (chapter.rules || []).length, dialogues: (chapter.dialogues || []).length, structures: (chapter.structures || []).length } });
+          });
+          previousIndex.lessons.forEach((entry) => {
+            if (nextLessonIds.has(String(entry.id).toLowerCase())) return;
+            if (entry.contentPath) toDelete.push(entry.contentPath);
+            if (entry.questionsPath) toDelete.push(entry.questionsPath);
+          });
+          const sameEntries = JSON.stringify(previousIndex.lessons) === JSON.stringify(nextEntries);
+          const nextLessonIndex = {
+            schemaVersion: 1, type: "spektrum-book-index",
+            level: previousIndex.level || String(SITE_CONFIG.ID || "").slice(0, 2).toUpperCase(),
+            updatedAt: sameEntries && previousIndex.updatedAt ? previousIndex.updatedAt : new Date().toISOString(),
+            lessons: nextEntries
+          };
+          const nextIndexStr = JSON.stringify(nextLessonIndex, null, 2);
+          if (GH_META.originals["data/book/index.json"] !== nextIndexStr) toUpload.push({ path: "data/book/index.json", content: nextIndexStr });
+
+          // 4. فحص إضافات القاموس (dictionary additions)
           const dictionaryManager = window.SPEKTRUM_DICTIONARY_MANAGER;
           const dictionaryPath = GH_META.dictionaryPath || "data/dictionary/additions.json";
           if (dictionaryManager && typeof dictionaryManager.getExportData === "function") {
@@ -837,6 +936,7 @@
           );
           try {
             await commitBatch(toUpload, toDelete, token);
+            GH_META.lessonIndex = nextLessonIndex;
             const savedPaths = new Set(toUpload.map((item) => item.path));
             const deletedPaths = new Set(toDelete);
             extraUploadQueue = extraUploadQueue.filter((item) => !savedPaths.has(item.path));
@@ -1002,8 +1102,9 @@
                 ).find((row) => row.dataset.progressChapter === chId);
                 if (chapterRow) {
                   chapterRow.classList.remove("progress-chapter-complete");
-                  void chapterRow.offsetWidth;
-                  chapterRow.classList.add("progress-chapter-complete");
+                  requestAnimationFrame(() => {
+                    requestAnimationFrame(() => chapterRow.classList.add("progress-chapter-complete"));
+                  });
                 }
               }
             });
@@ -2722,6 +2823,7 @@ function normalizeMixedDirectionSubtree(root) {
       }
 
       function renderSingleChapter(chId) {
+        window.SPEKTRUM_OFFLINE_CONTENT?.prioritize(chId);
         if (!bookData.length) {
           document.getElementById("contentViewport").innerHTML =
             '<div class="bg-white dark:bg-slate-800 rounded-2xl p-10 text-center border border-slate-200 dark:border-slate-700"><p class="font-bold">Keine Kapitel vorhanden. Öffnen Sie das Bearbeitungsmenü und fügen Sie ein neues Kapitel hinzu.</p></div>';
@@ -3272,6 +3374,7 @@ function normalizeMixedDirectionSubtree(root) {
       const EXAM_ACTIVE_KEY = SITE_CONFIG.ID + "_EXAM_ACTIVE_V1";
       const EXAM_LAST_KEY = SITE_CONFIG.ID + "_EXAM_LAST_EXAM_V1";
       const EXAM_ATTEMPTS_KEY = SITE_CONFIG.ID + "_EXAM_ATTEMPTS_V1";
+      const EXAM_ALGORITHM_VERSION = 2;
       let currentExamAttempt = null;
       window.SPEKTRUM_EXAM_ACTIVE_STORAGE_KEY = EXAM_ACTIVE_KEY;
       window.SPEKTRUM_GET_EXAM_ATTEMPTS_STORAGE_KEY = examAttemptsStorageKey;
@@ -3284,6 +3387,10 @@ function normalizeMixedDirectionSubtree(root) {
         return EXAM_ATTEMPTS_KEY + "_" + (userMatch ? userMatch[1] : "GUEST");
       }
       function examRead(key) { try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch (e) { return {}; } }
+      function getExamAlgorithmVersion(key) {
+        const value = String(key || "");
+        return value === "ALL" || value.startsWith("MODEL_") ? EXAM_ALGORITHM_VERSION : 1;
+      }
       function examLabel(key) {
         if (key === "ALL") return "Alle Fragen • كل الأسئلة";
         if (String(key).startsWith("MODEL_6:")) return "Modelltest 6 • ausgewählte Kapitel";
@@ -3298,12 +3405,12 @@ function normalizeMixedDirectionSubtree(root) {
         const questions = examSnapshot(), answers = { ...userQuizAnswers };
         let correct = 0;
         Object.keys(answers).forEach((i) => { if (questions[Number(i)] && Number(answers[i]) === questions[Number(i)].correct) correct++; });
-        return { id:currentExamAttempt.id, examKey:String(selectedQuizChapter), examLabel:examLabel(selectedQuizChapter), status, startedAt:currentExamAttempt.startedAt, finishedAt:Date.now(), total:questions.length, answered:Object.keys(answers).length, correct, wrong:Object.keys(answers).length-correct, percent:questions.length ? Math.round(correct/questions.length*100) : 0, answers, questions };
+        return { id:currentExamAttempt.id, examKey:String(selectedQuizChapter), examLabel:examLabel(selectedQuizChapter), examAlgorithmVersion:getExamAlgorithmVersion(selectedQuizChapter), status, startedAt:currentExamAttempt.startedAt, finishedAt:Date.now(), total:questions.length, answered:Object.keys(answers).length, correct, wrong:Object.keys(answers).length-correct, percent:questions.length ? Math.round(correct/questions.length*100) : 0, answers, questions };
       }
       function examSaveActive() {
         if (!currentExamAttempt || currentExamAttempt.status === "completed") return;
         const all = examRead(EXAM_ACTIVE_KEY);
-        all[selectedQuizChapter] = { ...currentExamAttempt, status:"in_progress", answers:{...userQuizAnswers}, questions:examSnapshot(), updatedAt:Date.now() };
+        all[selectedQuizChapter] = { ...currentExamAttempt, examAlgorithmVersion:getExamAlgorithmVersion(selectedQuizChapter), status:"in_progress", answers:{...userQuizAnswers}, questions:examSnapshot(), updatedAt:Date.now() };
         try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(all)); } catch(e) { console.error(e); }
         if (window.SPEKTRUM_SAVE_ACTIVE_EXAM) window.SPEKTRUM_SAVE_ACTIVE_EXAM(all[selectedQuizChapter]).catch((error) => console.error("Active exam cloud save failed:", error));
         if (window.SPEKTRUM_AUTH_STATE === "AUTHENTICATED") {
@@ -3335,7 +3442,14 @@ function normalizeMixedDirectionSubtree(root) {
       }
       function examRestore(key) {
         const active = examRead(EXAM_ACTIVE_KEY), saved = active[key];
+        const algorithmVersion = getExamAlgorithmVersion(key);
         try { localStorage.setItem(EXAM_LAST_KEY, String(key)); } catch(e) {}
+        if (saved && saved.questions && Number(saved.examAlgorithmVersion ?? 1) !== algorithmVersion) {
+          const legacyKey = String(key) + "__legacy_" + String(saved.examAlgorithmVersion || "unknown");
+          active[legacyKey] = saved;
+          delete active[key];
+          try { localStorage.setItem(EXAM_ACTIVE_KEY, JSON.stringify(active)); } catch(e) {}
+        }
         const restoreQuestions = (record) => {
           activeQuizQuestions = record.questions.map((q) => ({
             q:String(q.question || q.q || ""), options:(q.options || []).map(String), correct:Number(q.correct),
@@ -3343,15 +3457,15 @@ function normalizeMixedDirectionSubtree(root) {
             chapterTitle:String(q.chapterTitle || ""), origChapterId:String(q.origChapterId || ""), origIdx:Number(q.origIdx ?? -1)
           }));
         };
-        if (saved && saved.questions && saved.questions.length === activeQuizQuestions.length) {
+        if (saved && Number(saved.examAlgorithmVersion ?? 1) === algorithmVersion && saved.questions && saved.questions.length === activeQuizQuestions.length) {
           restoreQuestions(saved); userQuizAnswers = { ...(saved.answers || {}) }; currentExamAttempt = saved;
         } else {
           const history = examRead(examAttemptsStorageKey()), list = history[key] || [], latest = list[0];
-          if (latest && latest.status === "in_progress" && latest.questions && latest.questions.length === activeQuizQuestions.length) {
+          if (latest && latest.status === "in_progress" && Number(latest.examAlgorithmVersion ?? 1) === algorithmVersion && latest.questions && latest.questions.length === activeQuizQuestions.length) {
             restoreQuestions(latest); userQuizAnswers = { ...(latest.answers || {}) }; currentExamAttempt = latest;
           } else {
             userQuizAnswers = {};
-            currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(key), examLabel:examLabel(key), startedAt:Date.now(), status:"in_progress" };
+            currentExamAttempt = { id:String(Date.now())+"_"+Math.random().toString(36).slice(2,8), examKey:String(key), examLabel:examLabel(key), examAlgorithmVersion:algorithmVersion, startedAt:Date.now(), status:"in_progress" };
             window.SPEKTRUM_TRACK_ANALYTICS?.("exam_started", { examId:String(key) });
             examSaveActive();
           }
@@ -3410,28 +3524,71 @@ function normalizeMixedDirectionSubtree(root) {
         overlay.innerHTML = `
           <section role="dialog" aria-modal="true" aria-labelledby="model6PickerTitle" style="position:relative;z-index:1;isolation:isolate;opacity:1;" class="w-full max-w-xl max-h-[88vh] overflow-hidden rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 flex flex-col">
             <header class="p-4 border-b border-slate-200 dark:border-slate-700">
-              <h3 id="model6PickerTitle" class="font-extrabold text-base text-slate-900 dark:text-white">Modelltest 6 — اختيار الدروس</h3>
-              <p class="text-sm text-slate-500 dark:text-slate-300 mt-1">اختار درسين على الأقل. درسين = 40 سؤال، وأكثر من درسين = 60 سؤال.</p>
+              <h3 id="model6PickerTitle" class="font-extrabold text-base text-slate-900 dark:text-white">Modelltest 6 — اختيار الدروس وعدد الأسئلة</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-300 mt-1">اختار من درس إلى أربعة دروس، ثم حدد عدد الأسئلة من 10 إلى 70.</p>
             </header>
-            <div class="p-3 overflow-y-auto grid grid-cols-2 gap-2">
-              ${bookData.map((ch) => `<label class="flex items-center gap-3 rounded-lg border border-slate-200 dark:border-slate-700 p-2 min-h-[58px] cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-700/60">
-                <input type="checkbox" class="model6-chapter-choice w-4 h-4 accent-teal-600" value="${escapeText(ch.id)}">
-                <span class="min-w-0"><strong class="block text-xs">${escapeText(ch.code || ch.id)}</strong><span class="block text-xs text-slate-500 dark:text-slate-300 truncate">${escapeText(ch.titleDe || ch.title || "")}</span></span>
-              </label>`).join("")}
+            <div class="p-3 border-b border-slate-200 dark:border-slate-700 space-y-2">
+              <label for="model6QuestionCount" class="block text-sm font-bold text-slate-800 dark:text-slate-100">عدد الأسئلة</label>
+              <select id="model6QuestionCount" class="w-full p-2.5 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-sm">
+                ${[10,20,30,40,50,60,70].map((n) => `<option value="${n}">${n} سؤال</option>`).join("")}
+              </select>
+              <p id="model6Availability" class="text-xs text-slate-500 dark:text-slate-300" aria-live="polite">اختار درسًا واحدًا أو أكثر لعرض عدد الأسئلة المتاحة.</p>
+            </div>
+            <div class="p-3 overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-2">
+              ${bookData.map((ch) => {
+                const available = (quizBank[ch.id] || []).length;
+                return `<label class="flex items-center gap-3 rounded-lg border border-slate-200 dark:border-slate-700 p-2 min-h-[58px] cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-700/60">
+                  <input type="checkbox" class="model6-chapter-choice w-4 h-4 accent-teal-600" value="${escapeText(ch.id)}">
+                  <span class="min-w-0 flex-1"><strong class="block text-xs">${escapeText(ch.code || ch.id)}</strong><span class="block text-xs text-slate-500 dark:text-slate-300 truncate">${escapeText(ch.titleDe || ch.title || "")}</span></span>
+                  <span class="shrink-0 text-[11px] text-slate-500 dark:text-slate-400">${available} سؤال</span>
+                </label>`;
+              }).join("")}
             </div>
             <footer class="p-4 border-t border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
               <button type="button" id="model6Cancel" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-bold">إلغاء</button>
-              <button type="button" id="model6Start" class="px-4 py-2 rounded-xl bg-brand-700 text-white text-sm font-bold">ابدأ الامتحان</button>
+              <button type="button" id="model6Start" class="px-4 py-2 rounded-xl bg-brand-700 text-white text-sm font-bold disabled:opacity-40 disabled:cursor-not-allowed">ابدأ الامتحان</button>
             </footer>
           </section>`;
         document.body.appendChild(overlay);
+        const countSelect = overlay.querySelector("#model6QuestionCount");
+        const availability = overlay.querySelector("#model6Availability");
+        const startButton = overlay.querySelector("#model6Start");
+        const getSelectedIds = () => [...overlay.querySelectorAll(".model6-chapter-choice:checked")].map((input) => input.value);
+        const updateAvailability = () => {
+          const ids = getSelectedIds();
+          overlay.querySelectorAll(".model6-chapter-choice").forEach((input) => {
+            input.disabled = !input.checked && ids.length >= 4;
+          });
+          const total = getModel6AvailableCount(ids);
+          const maxFeasible = Math.min(70, Math.floor(total / 10) * 10);
+          [...countSelect.options].forEach((option) => {
+            option.disabled = Number(option.value) > maxFeasible;
+          });
+          if (Number(countSelect.value) > maxFeasible) {
+            countSelect.value = String(maxFeasible || 10);
+          }
+          availability.textContent = ids.length
+            ? `المتاح في الدروس المختارة: ${total} سؤال. الحد الأقصى الممكن: ${maxFeasible} سؤال.`
+            : "اختار درسًا واحدًا أو أكثر لعرض عدد الأسئلة المتاحة.";
+          startButton.disabled = ids.length === 0 || maxFeasible < 10;
+        };
         overlay.addEventListener("click", (event) => { if (event.target === overlay) overlay.remove(); });
         overlay.querySelector("#model6Cancel").addEventListener("click", () => overlay.remove());
-        overlay.querySelector("#model6Start").addEventListener("click", () => {
-          const ids = [...overlay.querySelectorAll(".model6-chapter-choice:checked")].map((input) => input.value);
-          if (ids.length < 2) { showToast("لازم تختار درسين على الأقل."); return; }
+        overlay.querySelectorAll(".model6-chapter-choice").forEach((input) => input.addEventListener("change", updateAvailability));
+        updateAvailability();
+        startButton.addEventListener("click", () => {
+          const ids = getSelectedIds();
+          const count = Number(countSelect.value);
+          const available = getModel6AvailableCount(ids);
+          if (!ids.length) { showToast("اختار درسًا واحدًا على الأقل."); return; }
+          if (ids.length > 4) { showToast("مسموح باختيار أربعة دروس كحد أقصى."); return; }
+          if (!Number.isInteger(count) || count < 10 || count > 70 || count > available) {
+            showToast("عدد الأسئلة المختار أكبر من المتاح في الدروس المحددة.");
+            updateAvailability();
+            return;
+          }
           overlay.remove();
-          selectQuizChapter("MODEL_6:" + ids.join(","));
+          selectQuizChapter("MODEL_6:" + ids.join(",") + ":" + count);
         });
       }
 
@@ -3487,18 +3644,64 @@ function normalizeMixedDirectionSubtree(root) {
         return allQ;
       }
 
+      function getModel6AvailableCount(chapterIds) {
+        return [...new Set(chapterIds || [])].reduce((total, id) => total + (quizBank[id] || []).length, 0);
+      }
+
+      function getModelExamQuestions(allQ, modelIndex) {
+        const result = [];
+        let remainderRotation = 0;
+        bookData.forEach((chapter) => {
+          const lessonQuestions = allQ.filter((question) => String(question.origChapterId) === String(chapter.id));
+          lessonQuestions.forEach((question, index) => {
+            if ((index + remainderRotation) % 5 === modelIndex) result.push(question);
+          });
+          remainderRotation = (remainderRotation + (lessonQuestions.length % 5)) % 5;
+        });
+        return result;
+      }
+
+      function getModel6ExamQuestions(allQ, chapterIds, requestedCount) {
+        const lessonPools = [...new Set(chapterIds)].map((id) =>
+          shuffleExamList(allQ.filter((question) => String(question.origChapterId) === String(id)))
+        );
+        const selected = [];
+        while (selected.length < requestedCount) {
+          let added = false;
+          for (const pool of lessonPools) {
+            if (!pool.length) continue;
+            selected.push(pool.shift());
+            added = true;
+            if (selected.length >= requestedCount) break;
+          }
+          if (!added) break;
+        }
+        return shuffleExamList(selected);
+      }
+
       function initQuizSession(chId) {
         selectedQuizChapter = chId;
         const allQ = getAllOrderedQuestions();
         if (chId === "ALL") activeQuizQuestions = allQ;
         else if (String(chId).startsWith("MODEL_6:")) {
-          const chapterIds = chId.slice("MODEL_6:".length).split(",");
-          const pool = shuffleExamList(allQ.filter((q) => chapterIds.includes(String(q.origChapterId))));
-          const count = chapterIds.length === 2 ? 40 : 60;
-          activeQuizQuestions = pool.slice(0, Math.min(count, pool.length)).map(shuffleExamOptions);
+          const [idsValue, countValue] = chId.slice("MODEL_6:".length).split(":");
+          const chapterIds = [...new Set(idsValue.split(",").filter(Boolean))];
+          const totalAvailable = getModel6AvailableCount(chapterIds);
+          const requestedCount = Number(countValue) || (chapterIds.length === 2 ? 40 : 60);
+          const feasibleCount = Math.min(70, Math.floor(totalAvailable / 10) * 10);
+          if (feasibleCount < 10) {
+            activeQuizQuestions = [];
+            selectedQuizChapter = "MODEL_6";
+          } else {
+            const count = Math.min(requestedCount, feasibleCount);
+            activeQuizQuestions = getModel6ExamQuestions(allQ, chapterIds, count).map(shuffleExamOptions);
+            if (countValue && Number(countValue) !== count) {
+              selectedQuizChapter = "MODEL_6:" + chapterIds.join(",") + ":" + count;
+            }
+          }
         } else if (chId.startsWith("MODEL_")) {
           const modelIndex = parseInt(chId.split("_")[1], 10) - 1;
-          activeQuizQuestions = shuffleExamList(allQ.filter((_, idx) => idx % 5 === modelIndex)).map(shuffleExamOptions);
+          activeQuizQuestions = shuffleExamList(getModelExamQuestions(allQ, modelIndex)).map(shuffleExamOptions);
         } else {
           const chObj = bookData.find((c) => c.id === chId), list = quizBank[chId] || [];
           activeQuizQuestions = list.map((item, idx) => ({
@@ -3508,7 +3711,7 @@ function normalizeMixedDirectionSubtree(root) {
             origChapterId:chId, origIdx:idx
           }));
         }
-        examRestore(chId);
+        examRestore(selectedQuizChapter);
       }
 
       function answerQuizQuestion(qIndex, optIndex, event) {

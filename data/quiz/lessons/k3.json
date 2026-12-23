@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "type": "spektrum-questions",
+  "lessonId": "k3",
+  "questions": [
+    {
+      "q": "Wie lautet die richtige Präteritum-Form von „lernen“ für „ich“ und „er/sie/es“?",
+      "options": [
+        "lernte",
+        "lerntest",
+        "lernten"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي lernte لأن الأفعال المنتظمة في زمن Präteritum تأخذ (جذر الفعل + -te- + نهاية الضمير)، وصيغتا ich وer/sie/es متطابقتان وتنتهيان بـ -te. أما lerntest فمع du، وlernten مع wir وsie/Sie. تذكّر أن ich وer/sie/es لهما نفس الشكل في Präteritum دائمًا.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Was bedeutet „Tipps zur gesunden Ernährung geben“?",
+      "options": [
+        "تقديم نصائح للتغذية الصحية",
+        "حجز طاولة في مطعم إيطالي",
+        "شراء الخضار من السوق"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (تقديم نصائح للتغذية الصحية)؛ فالتعبير Tipps zur gesunden Ernährung geben يُستخدم في سياق العادات الغذائية والحديث عن الأكل الصحي. تذكّر ربط Ernährung بالتغذية والغذاء.",
+      "difficulty": "easy",
+      "category": "Redemittel"
+    },
+    {
+      "q": "Wie lautet das Präteritum von „können“ ohne Umlaut für „ich“?",
+      "options": [
+        "künnte",
+        "konnte",
+        "könnte"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي konnte لأن الأفعال الناقصة في زمن Präteritum تسقط منها علامة الأوملاوت وتأخذ -te-، فـ können تصبح konnte. أما könnte فصيغة أخرى غير مقصودة هنا، وkünnte غير صحيحة. تذكّر: في ماضي الأفعال الناقصة يختفي الأوملاوت.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welches Wort gehört zu den „Milchprodukte“ im Kapitel?",
+      "options": [
+        "der Joghurt",
+        "der Apfel",
+        "der Lachs"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي der Joghurt لأنه من منتجات الألبان والحليب (Milchprodukte) إلى جانب die Sahne. أما der Apfel فمن الفواكه (Obst)، وder Lachs من الأسماك (Fisch). تذكّر تصنيف الأطعمة في الدرس.",
+      "difficulty": "easy",
+      "category": "Wortschatz"
+    },
+    {
+      "q": "Welche Endung hat das Adjektiv nach „der“ im Nominativ Singular Maskulinum: „der heiße___ Kaffee“?",
+      "options": [
+        "-e",
+        "-en",
+        "-er"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي -e لأن الصفة بعد أداة التعريف der في حالة الرفع (Nominativ) للمفرد المذكر تأخذ النهاية الضعيفة -e (der heiße Kaffee). أما -en فتأتي مع den في النصب أو في Dativ، و-er مع الصفة بدون أداة (starker Kaffee). تذكّر: Nominativ مع der/die/das يأخذ -e للصفة.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Wie lautet das Präteritum von „fahren“ (unregelmäßiges Verb) für „wir“?",
+      "options": [
+        "fuhren",
+        "fahrten",
+        "fährt"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي fuhren لأن fahren فعل غير منتظم يغيّر حرف العلة في جذره في الماضي البسيط إلى u طويلة (fuhr) ويأخذ نهاية الضمير wir وهي -en (wir fuhren). أما fahrten فخطأ لأن الأفعال القوية لا تأخذ -te-، وfährt مضارع مع er/sie/es. تذكّر: fahren -> fuhr -> fuhren.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Ergänze den Satz im Restaurant: „Wir hätten gern ___ Rechnung, bitte.“",
+      "options": [
+        "die",
+        "der",
+        "den"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي die لأن كلمة Rechnung مؤنثة (die Rechnung) وتأتي هنا مفعولًا به (Akkusativ) للفعل hätten gern، وفي المؤنث تبقى الأداة die في الرفع والنصب. تذكّر صيغة طلب الفاتورة: Wir hätten gern die Rechnung.",
+      "difficulty": "easy",
+      "category": "Lückentext"
+    },
+    {
+      "q": "Was bedeutet „Guten Appetit!“ im Restaurant?",
+      "options": [
+        "بالهناء والشفاء / شهية طيبة (عند الطعام)",
+        "كم ثمن الفاتورة من فضلك؟",
+        "هل الحجز باسمك؟"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (بالهناء والشفاء / شهية طيبة عند الطعام)؛ وهي تحية شائعة تُقال عند تقديم الطعام أو قبل البدء بالأكل. أما للمشروبات فنقول Zum Wohl أو Prost. تذكّر استخدام Guten Appetit مع الوجبات.",
+      "difficulty": "easy",
+      "category": "Alltagssituationen"
+    },
+    {
+      "q": "Welches Verb gehört zu den „Mischverben“ mit Vokalwechsel und „-te“ im Präteritum?",
+      "options": [
+        "bringen (brachte)",
+        "lernen (lernte)",
+        "gehen (ging)"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي bringen (brachte) لأنه من الأفعال المختلطة (Mischverben) التي تغيّر حرف العلة في الجذر (i -> a) وتأخذ اللاحقة -te في الماضي. أما lernen فمنتظم (lernte)، وgehen غير منتظم قوي (ging). تذكّر: bringen -> brachte، denken -> dachte، wissen -> wusste.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welchen e-Laut hat das Wort „Tee“ oder „Mehl“?",
+      "options": [
+        "Langes, geschlossenes [e:]",
+        "Kurzes, offenes [ɛ]",
+        "Unbetontes Schwa [ə] am Wortende"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Langes, geschlossenes [e:] لأن حرف e في Tee (مضاعف ee) وفي Mehl (متبوع بـ h) يُنطق صوتًا طويلًا ومغلقًا. أما في essen أو schmecken فينطق قصيرًا مفتوحًا [ɛ]، وفي نهايات مثل Suppe ينطق شوا [ə]. تذكّر التمييز بين مخارج حرف e الثلاثة.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Was bedeutet „einen Michelin-Stern bekommen“?",
+      "options": [
+        "الحصول على نجمة ميشلان التقديرية في الطهي",
+        "فتح متجر لبيع الخضار العضوية",
+        "رفض دفع الحساب في المطعم"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (الحصول على نجمة ميشلان التقديرية في الطهي)؛ فهذا التعبير يرتبط بالنجاح والتميز في عالم الطهي والمطاعم الراقية كما ورد في قصة الطاهي ديفيد. تذكّر ربط Michelin-Stern بالطبخ والمطاعم.",
+      "difficulty": "easy",
+      "category": "Redemittel"
+    },
+    {
+      "q": "Wo steht das konjugierte Verb in einem „dass“-Satz?",
+      "options": [
+        "An letzter Stelle im Nebensatz",
+        "Immer an Position 1 direkt nach dem Komma",
+        "Immer an Position 2 direkt nach „dass“"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي An letzter Stelle im Nebensatz لأن جملة dass هي جملة تابعة (Nebensatz) يذهب فيها الفعل المُصرّف دائمًا إلى آخر موقع في الجملة. أما بعد الفاصلة فتأتي أداة الربط dass ثم الفاعل. تذكّر: في جملة dass الفعل المُصرّف في النهاية المطلقة.",
+      "difficulty": "easy",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Welcher Satz bildet den „dass“-Satz mit dem Verb am Ende richtig?",
+      "options": [
+        "50 Prozent der Deutschen sagen, dass sie zum Essen zu wenig Zeit haben.",
+        "50 Prozent der Deutschen sagen, dass sie haben zum Essen zu wenig Zeit.",
+        "50 Prozent der Deutschen sagen, dass haben sie zum Essen zu wenig Zeit."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي 50 Prozent der Deutschen sagen, dass sie zum Essen zu wenig Zeit haben. لأن الفعل المُصرّف haben في جملة dass التابعة يجب أن يوضع في نهاية الجملة بعد zu wenig Zeit. وضع haben قبل نهاية الجملة خطأ نحوي. تذكّر إرسال الفعل المُصرّف إلى آخر جملة dass.",
+      "difficulty": "medium",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Welcher Satz enthält einen Fehler im Präteritum eines unregelmäßigen Verbs?",
+      "options": [
+        "Er ging gestern früh ins Bett und sah einen Film.",
+        "Wir nahmen zwei Kilo Tomaten und fuhren nach Hause.",
+        "Ich gingte gestern zum Markt und kaufte frisches Obst."
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي Ich gingte gestern zum Markt und kaufte frisches Obst. لأن gehen فعل غير منتظم قوي ماضيه ging، ولا نضيف له اللاحقة -te الخاصة بالأفعال المنتظمة (gingte خطأ). أما ging وsah وnahmen فصحيحة. تذكّر أن الأفعال القوية لا تأخذ -te في الماضي.",
+      "difficulty": "medium",
+      "category": "Fehlerkorrektur"
+    },
+    {
+      "q": "Ergänze mit der richtigen Adjektivendung ohne Artikel (Nullartikel): „Ich trinke morgens gern ___ Kaffee mit ___ Milch.“",
+      "options": [
+        "starken / fettarmer",
+        "starker / fettarme",
+        "starken / fettarme"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي starken / fettarmer لأن Kaffee مذكر بدون أداة في حالة المفعول به (Akkusativ) فتأخذ الصفة نهاية أداة النصب المذكر -en (starken Kaffee)، وMilch مؤنث بدون أداة بعد حرف الجر mit الذي يطلب Dativ فتأخذ الصفة نهاية الجر المؤنث -er (fettarmer Milch). تذكّر تحديد الحالة الإعرابية وجنس الاسم عند غياب الأداة.",
+      "difficulty": "medium",
+      "category": "Lückentext"
+    },
+    {
+      "q": "Welcher Satz verwendet das Modalverb im Präteritum korrekt (ohne Umlaut und mit Infinitiv am Ende)?",
+      "options": [
+        "Ich musste gestern lange arbeiten, weil wir viel zu tun hatten.",
+        "Ich müßte gestern lange arbeiten, weil wir viel zu tun hatten.",
+        "Ich musste gestern lange arbeite, weil wir viel zu tun hatten."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Ich musste gestern lange arbeiten, weil wir viel zu tun hatten. لأن müssen في Präteritum تصبح musste دون أوملاوت، ويأتي الفعل الأساسي arbeiten في صيغة المصدر (Infinitiv) في نهاية الجملة الأولى. تذكّر حذف الأوملاوت في musste وترك المصدر في النهاية.",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Was passt in die Einkaufssituation: „Wir haben heute Gurken im Angebot. ___?“",
+      "options": [
+        "Möchten Sie mal probieren?",
+        "Haben Sie schon reserviert?",
+        "Zahlen Sie zusammen oder getrennt?"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Möchten Sie mal probieren? لأنها الجملة المناسبة عندما يعرض البائع سلعة مخفضة (im Angebot) ويدعو الزبون لتذوقها (probieren). أما السؤال عن الحجز أو طريقة الدفع فمرتبطان بالمطعم. تذكّر ربط probieren بعروض التسوق.",
+      "difficulty": "medium",
+      "category": "Alltagssituationen"
+    },
+    {
+      "q": "Wähle die richtige Form des Adjektivs nach bestimmtem Artikel im Dativ Plural: „Wir sprechen mit den ___ Freunden über das Essen.“",
+      "options": [
+        "guten",
+        "gute",
+        "guter"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي guten لأن الصفة بعد أداة التعريف في صيغة الجمع (Plural) تأخذ دائمًا النهاية -en في جميع الحالات الإعرابية بما فيها Dativ (mit den guten Freunden). تذكّر أن الجمع بعد أداة التعريف يأخذ -en دائمًا.",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Was bedeutet im Restaurant die Frage der Kellnerin: „Zahlen Sie zusammen oder getrennt?“?",
+      "options": [
+        "هل تدفعون الحساب معًا (فاتورة واحدة) أم بشكل منفصل (كل شخص لوحده)؟",
+        "هل تفضلون الجلوس بجانب النافذة أم في الخارج؟",
+        "هل نسيتم طلب المقبلات والحساء؟"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (هل تدفعون الحساب معًا أم بشكل منفصل؟)؛ فهذا سؤال معتاد عند دفع الفاتورة في المطاعم الألمانية لمعرفة هل يُجمع الحساب في فاتورة واحدة (zusammen) أم يُقسّم على كل شخص (getrennt). تذكّر zusammen مقابل getrennt عند الدفع.",
+      "difficulty": "medium",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Welches Verb im Präteritum passt in den Satz: „Die Kellnerin ___ meine Bestellung und brachte das Essen zu spät.“",
+      "options": [
+        "vergaß",
+        "vergisst",
+        "vergessen"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي vergaß لأن السياق في الماضي (brachte das Essen zu spät)، والفعل vergessen غير منتظم ويصبح في Präteritum مع sie صيغة vergaß. أما vergisst فمضارع، وvergessen مصدر أو اسم مفعول. تذكّر: vergessen -> vergaß.",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welcher Ausdruck passt beim Kochen („Köche und kochen“) zu „Zwiebeln“ und „Salat“?",
+      "options": [
+        "Zwiebeln schneiden und Salat waschen",
+        "Zwiebeln reservieren und Salat abbrechen",
+        "Zwiebeln zahlen und Salat bekommen"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Zwiebeln schneiden und Salat waschen لأن تقطيع البصل (Zwiebeln schneiden) وغسل السلطة (Salat waschen) من الأنشطة الفعلية المباشرة أثناء إعداد الطعام في المطبخ. تذكّر أفعال الطهي اليومية في الدرس.",
+      "difficulty": "medium",
+      "category": "Wortschatz"
+    },
+    {
+      "q": "Welcher Satz korrigiert den Fehler in „Ich war hungrig, deshalb esse ich viel.“ im Vergangenheitskontext richtig?",
+      "options": [
+        "Ich war hungrig, deshalb aß ich viel.",
+        "Ich war hungrig, deshalb aßte ich viel.",
+        "Ich war hungrig, deshalb gegessen ich viel."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Ich war hungrig, deshalb aß ich viel. لأن الجملة تتحدث عن الماضي (war hungrig)، والفعل essen غير منتظم ويصبح في Präteritum مع ich صيغة aß (وليس aßte لأنه فعل قوي غير منتظم). تذكّر أن essen في Präteritum يصبح aß.",
+      "difficulty": "medium",
+      "category": "Fehlerkorrektur"
+    },
+    {
+      "q": "Wie lautet die richtige Satzstellung, wenn der „dass“-Satz vor dem Hauptsatz steht?",
+      "options": [
+        "Dass sie zum Essen zu wenig Zeit haben, sagen 50 Prozent der Deutschen.",
+        "Dass sie zum Essen zu wenig Zeit haben, 50 Prozent der Deutschen sagen.",
+        "Dass sie haben zum Essen zu wenig Zeit, sagen 50 Prozent der Deutschen."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Dass sie zum Essen zu wenig Zeit haben, sagen 50 Prozent der Deutschen. لأنه عندما تتصدر الجملة التابعة (Dass-Satz) الجملة الكاملة فإنها تحتل المركز الأول، فيجب أن يأتي الفعل المُصرّف للجملة الرئيسية (sagen) مباشرة بعد الفاصلة متبوعًا بالفاعل. تذكّر: بعد فاصلة الجملة الفرعية المتقدمة يأتي الفعل الرئيسي مباشرة.",
+      "difficulty": "medium",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Welche Kombination von Verben im Präsens und Präteritum passt zu „empfehlen“ und „nehmen“?",
+      "options": [
+        "Mia empfiehlt das Restaurant Roma, und gestern nahm ich dort ein Gericht.",
+        "Mia empfehlt das Restaurant Roma, und gestern nehmt ich dort ein Gericht.",
+        "Mia empfehlt das Restaurant Roma, und gestern nahmt ich dort ein Gericht."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Mia empfiehlt das Restaurant Roma, und gestern nahm ich dort ein Gericht. لأن empfehlen في المضارع مع er/sie/es يغيّر e إلى ie ليصبح empfiehlt، وnehmen في الماضي مع ich يصبح nahm. تذكّر: empfehlen -> empfiehlt، وnehmen -> nahm.",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Analysiere den Restaurant-Dialog: Ein Gast sagt: „Das Essen ist kalt. Haben Sie meine Bestellung vergessen?“ Welche Reaktion und Grammatik passen zusammen?",
+      "options": [
+        "Der Gast reklamiert das kalte Essen und fragt nach einer vergessenen Bestellung; die Kellnerin entschuldigt sich und wärmt es auf oder bereitet es neu zu.",
+        "Der Gast bezahlt sofort das Trinkgeld und lobt das kalte Essen als hervorragend.",
+        "Der Gast bestellt ein neues Auto und fragt nach dem Weg zum Bahnhof."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Der Gast reklamiert das kalte Essen und fragt nach einer vergessenen Bestellung; die Kellnerin entschuldigt sich und wärmt es auf oder bereitet es neu zu. لأن الموقف يمثل شكوى (Reklamation) في المطعم بسبب برودة الطعام واحتمال نسيان الطلب، وترد النادلة بالاعتذار وتقديم الطعام ساخنًا. تذكّر مفردات الشكوى والاعتذار في المطعم.",
+      "difficulty": "hard",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Welcher Satz kombiniert korrekt ein Adjektiv ohne Artikel im Nominativ oder Akkusativ mit einem „dass“-Satz?",
+      "options": [
+        "Heißer Kaffee ist an kalten Tagen ideal, und viele sagen, dass frisches Gemüse gesund ist.",
+        "Heißes Kaffee ist an kalten Tagen ideal, und viele sagen, dass frisches Gemüse gesund ist.",
+        "Heißer Kaffee ist an kalten Tagen ideal, und viele sagen, dass ist frisches Gemüse gesund."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Heißer Kaffee ist an kalten Tagen ideal, und viele sagen, dass frisches Gemüse gesund ist. لأن Kaffee مذكر في الرفع بدون أداة فيأخذ -er (Heißer Kaffee)، وGemüse محايد في الرفع بدون أداة فيأخذ -es (frisches Gemüse)، وفي جملة dass يأتي الفعل المُصرّف (ist) في النهاية. تذكّر ربط نهاية الصفة بدون أداة بنهاية أداة المعرفة مع إرسال الفعل في جملة dass للنهاية.",
+      "difficulty": "hard",
+      "category": "Grammatik"
+    },
+    {
+      "q": "In welchem Satz sind sowohl das Präteritum eines unregelmäßigen Verbs als auch ein Modalverb im Präteritum richtig verwendet?",
+      "options": [
+        "David brach das Studium ab, weil er lieber als Koch arbeiten wollte.",
+        "David brechte das Studium ab, weil er lieber als Koch arbeiten wollte.",
+        "David brach das Studium ab, weil er lieber als Koch wollte arbeiten."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي David brach das Studium ab, weil er lieber als Koch arbeiten wollte. لأن abbrechen في الماضي مع er يصبح brach (مع فصل البادئة ab إلى نهاية الجملة الرئيسية)، وفي جملة weil يأتي المصدر arbeiten ثم الفعل الناقص المُصرّف wollte في نهاية الجملة الفرعية. تذكّر ترتيب الفعل الناقص في نهاية جملة weil.",
+      "difficulty": "hard",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Ergänze sinnvoll im Kontext von David und dem Michelin-Stern: „Letztes Jahr ___ ihm die Jury mit, ___ sein Restaurant einen Michelin-Stern ___ hat.“",
+      "options": [
+        "teilte / dass / bekommen",
+        "teilte / das / bekommt",
+        "mitteilte / dass / bekommst"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي teilte / dass / bekommen لأن الفعل mitteilen فعل قابل للانفصال وفي الماضي مع er/sie/es يصبح teilte (أو mitteilte في السياق الكتابي)، ويليه الفاصلة وأداة الربط dass ثم اسم المفعول bekommen في نهاية جملة dass المسبوقة بـ hat. تذكّر أداة الربط dass مع حرفين s عند ربط جملة الإخبار.",
+      "difficulty": "hard",
+      "category": "Lückentext"
+    },
+    {
+      "q": "Welcher Satz enthält einen grammatischen oder lexikalischen Fehler bei den Adjektivendungen oder der Zeitform?",
+      "options": [
+        "Sie trug warme Kleider und aß gern frische Äpfel, aber am Morgen trank sie ein starker Kaffee.",
+        "Sie trug warme Kleider und aß gern frische Äpfel, und am Abend kochte sie selbst.",
+        "Wir kauften frische Tomaten auf dem Markt und probierten eine Gurke."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Sie trug warme Kleider und aß gern frische Äpfel, aber am Morgen trank sie ein starker Kaffee. لأن Kaffee هنا مفعول به مذكر (Akkusativ) بدون أداة، فيجب أن تأخذ الصفة نهاية النصب المذكر -en (starken Kaffee) وليس -er (starker) التي تخص الرفع. تذكّر: المفعول المذكر بدون أداة يأخذ -en في الصفة.",
+      "difficulty": "hard",
+      "category": "Fehlerkorrektur"
+    },
+    {
+      "q": "Wähle die beste Antwort in dieser Einkaufssituation: Eine Kundin fragt: „Wie viel kosten die Erdbeeren, und haben Sie heute auch Käse im Angebot?“",
+      "options": [
+        "„Die Erdbeeren kosten 3 Euro das Körbchen, und ja, wir haben heute Gouda und Emmentaler im Angebot. Möchten Sie mal probieren?“",
+        "„Ich habe einen Tisch für zwei Personen reserviert, und wir möchten am Fenster sitzen.“",
+        "„Das Essen war kalt, deshalb möchte ich lieber die Rechnung bezahlen.“"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي „Die Erdbeeren kosten 3 Euro das Körbchen, und ja, wir haben heute Gouda und Emmentaler im Angebot. Möchten Sie mal probieren?“ لأنها تجيب مباشرة عن سعر الفراولة وتعرض أنواع الجبن المتوفرة في العرض الخاص مع دعوة للتذوق في سياق التسوق. تذكّر مطابقة الإجابة لموقف البيع والشراء.",
+      "difficulty": "hard",
+      "category": "Alltagssituationen"
+    },
+    {
+      "q": "Was lässt sich aus diesem Satz schließen: „Viele Menschen greifen im Alltag zu Fertiggerichten, obwohl sie wissen, dass frische Lebensmittel gesünder sind, aber am Wochenende kochen sie gern selbst.“?",
+      "options": [
+        "Im Alltag essen viele oft Fertiggerichte, doch sie wissen um die Vorteile frischer Lebensmittel und kochen am Wochenende gern selbst.",
+        "Niemand isst Fertiggerichte, und alle kochen jeden Tag im Restaurant.",
+        "Die Menschen wissen nicht, dass frische Lebensmittel gesund sind, und kaufen nie ein."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Im Alltag essen viele oft Fertiggerichte, doch sie wissen um die Vorteile frischer Lebensmittel und kochen am Wochenende gern selbst. لأن النص يوضح أن كثيرين يعتمدون على الوجبات الجاهزة في أيام العمل العادية مع إدراكهم لأفضلية الأطعمة الطازجة، بينما يفضلون الطبخ بأنفسهم في عطلة نهاية الأسبوع. تذكّر قراءة النص لفهم التباين بين أيام الأسبوع وعطلة نهاية الأسبوع.",
+      "difficulty": "hard",
+      "category": "Verständnis"
+    },
+    {
+      "q": "In welchem Satz wird ein Mischverb im Präteritum richtig angewendet und von einem anderen Präteritum-Verb begleitet?",
+      "options": [
+        "Er dachte an seine Idee, brachte frische Kräuter mit und eröffnete das Restaurant.",
+        "Er denkte an seine Idee, brachte frische Kräuter mit und eröffnete das Restaurant.",
+        "Er dachte an seine Idee, bringte frische Kräuter mit und öffnete er das Restaurant."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Er dachte an seine Idee, brachte frische Kräuter mit und eröffnete das Restaurant. لأن denken فعل مختلط ماضيه dachte (وليس denkte)، وbringen فعل مختلط ماضيه brachte (وليس bringte)، وeröffnen فعل منتظم ماضيه eröffnete. تذكّر الأشكال الصحيحة للأفعال المختلطة في الماضي.",
+      "difficulty": "hard",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welche Kombination aus Adjektivendung im Dativ nach bestimmtem Artikel und Präposition ist korrekt?",
+      "options": [
+        "Sie saß mit dem heißen Tee am Tisch und freute sich über das leckere Essen.",
+        "Sie saß mit dem heiße Tee am Tisch und freute sich über das leckere Essen.",
+        "Sie saß mit den heißen Tee am Tisch und freute sich über das leckere Essen."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Sie saß mit dem heißen Tee am Tisch und freute sich über das leckere Essen. لأن حرف الجر mit يطلب حالة Dativ، ومع المذكر المفرد dem Tee تأخذ الصفة النهاية الضعيفة -en (dem heißen Tee)، بينما Essen محايد منصوب بعد über فيأخذ -e بعد das (das leckere Essen). تذكّر أن جميع حالات Dativ بعد أداة التعريف تأخذ -en للصفة.",
+      "difficulty": "hard",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Ergänze sinnvoll im Kontext: „Ich ___ das nicht genau, aber ich bin der Meinung, ___ man beim Einkaufen auf die Qualität achten ___.“",
+      "options": [
+        "wusste / dass / sollte",
+        "wusste / das / sollst",
+        "weißte / dass / wollte"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي wusste / dass / sollte لأن wissen فعل مختلط ماضيه مع ich هو wusste، وبعد فاصلة الرأي يأتي dass، وفي نهاية جملة dass يأتي الفعل الناقص المصرف مناسبًا للسياق (sollte). تذكّر أن wissen في الماضي يصبح wusste.",
+      "difficulty": "hard",
+      "category": "Lückentext"
+    }
+  ]
+}

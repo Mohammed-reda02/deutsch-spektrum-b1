@@ -1,0 +1,523 @@
+{
+  "id": "k10",
+  "code": "K10",
+  "titleDe": "Kapitel 10: Fit und gesund",
+  "titleAr": "الفصل العاشر: لائق بدنيًا وصحي / الصحة والرياضة والتفكير الإيجابي",
+  "curriculumTopics": "Über Sportarten und Sport sprechen; Lesetexte zu den Themen Sport, Gesundheit und positives Denken verstehen; Empfehlungen geben; Über das Gesundheitssystem im Heimatland berichten; Ein Gespräch im Büro verstehen; Bedingungen, Gründe und Gegengründe formulieren; Über Freude und Ärger sprechen; Eine E-Mail an eine Freundin/einen Freund schreiben; Sport und Sportarten; Bewegung und Gesundheit; Körperteile; Gesundheitssystem; Positives Denken; Gefühle; Fragewörter bei Verben und Wendungen mit Präpositionen (wo(r)- vs. Präposition + wen/wem); Pronominaladverbien (da(r)-); Infinitiv mit zu; Konzessive Nebensätze mit obwohl; Redepartikeln (denn, doch); Aussprache: Satzmelodie",
+  "introAr": "مرحبًا بك في الفصل العاشر (Fit und gesund) من منهج Spektrum Deutsch A2+. يركز هذا الدرس على نمط الحياة الصحي والنشاط البدني، أنواع الرياضات المختلفة ومكافحة الخمول (Sportmuffel)، وتخفيف التوتر العصبي (Stress abbauen) وتعزيز المناعة، وفهم النظام الصحي والتعامل مع الأطباء والعيادات وشركات التأمين الصحي وصرف الأدوية، والتفكير الإيجابي والمشاعر (الفرح، الغضب، الرضا، والخوف). ومن الناحية النحوية يغطي الدرس: أدوات الاستفهام وحروف الجر للأشياء والأشخاص (Fragewörter bei Verben mit Präpositionen: worüber / über wen)، والضمائر الظرفية الدالة على الأشياء (Pronominaladverbien: darüber, darauf, damit)، وتراكيب المصدر مع zu (Infinitiv mit zu)، والجمل التناقضية التابعة المبدوءة بـ obwohl، وكلمات التلطيف والتأكيد الحوارية (Redepartikeln: denn, doch)، مع التدريب على نغمة وميلوديا الجملة الألمانية.",
+  "rules": [
+    {
+      "num": 1,
+      "titleDe": "Fragewörter und Pronominaladverbien bei Verben mit Präpositionen",
+      "titleAr": "أدوات الاستفهام والضمائر الظرفية مع الأفعال المرتبطة بحروف جر (wo(r)- مقابل da(r)- مقابل حرف الجر + wen/wem)",
+      "deExplanation": "Verben mit festen Präpositionen verlangen unterschiedliche Fragewörter und Stellvertreter: 1. Fragt man nach einer Sache, benutzt man „wo- + Präposition“ (beginnt die Präposition mit einem Vokal, fügt man ein „-r-“ ein: worüber, worauf, woran, wovon, wofür, womit, wovor). Als Antwort oder Stellvertreter für Sachen verwendet man „da- + Präposition“ (darüber, darauf, daran, davon, dafür, damit, davor). 2. Fragt man nach einer Person, benutzt man „Präposition + wen“ (Akkusativ) oder „Präposition + wem“ (Dativ), z. B. Über wen ärgerst du dich? / Vor wem hast du Angst? / Auf wen wartest du?",
+      "arExplanation": "عند السؤال عن شيء أو فكرة غير عاقلة مع فعل له حرف جر ثابت، نستخدم wo(r) + حرف الجر: worüber، worauf، woran، worum، wovor، womit، wovon، wofür. نضيف r إذا بدأ حرف الجر بحرف علة، مثل worauf وworüber.\nللإشارة إلى الشيء نستخدم da(r) + حرف الجر: darüber، darauf، daran، davon، damit، dafür.\nأما عند السؤال عن شخص فنستخدم حرف الجر ثم wen مع Akkusativ أو wem مع Dativ: Über wen ärgerst du dich? / Mit wem sprichst du? لا نستخدم worüber أو worauf للسؤال عن الأشخاص.",
+      "satzbau": "Sache: Wo(r) + Präposition ...? -> Da(r) + Präposition ... | Person: Präposition + wen/wem ...?",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "verb",
+            "de": "Worüber",
+            "labelAr": "أداة استفهان لشيء غير عاقل: wo + r + über"
+          },
+          {
+            "role": "verb",
+            "de": "ärgerst",
+            "labelAr": "الفعل المُصرّف (Pos. 2)"
+          },
+          {
+            "role": "subjekt",
+            "de": "du",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "extra",
+            "de": "dich",
+            "labelAr": "الضمير الانعكاسي لـ du"
+          },
+          {
+            "role": "rest",
+            "de": "im Alltag am meisten?",
+            "labelAr": "تكملة السؤال والظرف"
+          }
+        ],
+        "ar": "ممّ تنزعج أو تغضب أكثر ما يكون في حياتك اليومية؟"
+      },
+      "table": {
+        "headers": [
+          "Verb + Präposition",
+          "Frage nach Sache (غير عاقل)",
+          "Pronominaladverb (da-)",
+          "Frage nach Person (عاقل)"
+        ],
+        "rows": [
+          [
+            "sich ärgern über (+ Akk.)",
+            "Worüber ärgerst du dich?",
+            "Ich ärgere mich darüber.",
+            "Über wen ärgerst du dich?"
+          ],
+          [
+            "sich freuen auf (+ Akk.)",
+            "Worauf freust du dich?",
+            "Ich freue mich darauf.",
+            "Auf wen freust du dich?"
+          ],
+          [
+            "sich freuen über (+ Akk.)",
+            "Worüber freust du dich?",
+            "Ich freue mich darüber.",
+            "Über wen freust du dich?"
+          ],
+          [
+            "denken an (+ Akk.)",
+            "Woran denkst du?",
+            "Ich denke daran.",
+            "An wen denkst du?"
+          ],
+          [
+            "Angst haben vor (+ Dat.)",
+            "Wovor hast du Angst?",
+            "Ich habe Angst davor.",
+            "Vor wem hast du Angst?"
+          ],
+          [
+            "warten auf (+ Akk.)",
+            "Worauf wartest du?",
+            "Ich warte darauf.",
+            "Auf wen wartest du?"
+          ],
+          [
+            "sprechen mit (+ Dat.)",
+            "Womit sprichst du? (ungewöhnlich)",
+            "—",
+            "Mit wem sprichst du?"
+          ],
+          [
+            "träumen von (+ Dat.)",
+            "Wovon träumst du?",
+            "Ich träume davon.",
+            "Von wem träumst du?"
+          ]
+        ]
+      },
+      "shortcut": "شيء = wo(r)- في السؤال وda(r)- في الجواب؛ شخص = حرف الجر أولاً + wen (Akk.) أو wem (Dat.).",
+      "examples": [
+        {
+          "de": "**Worüber** ärgerst du dich? – Über den Lärm und das schlechte Wetter.",
+          "ar": "ممّ تنزعج؟ – من الضوضاء والطقس السيئ (غير عاقل)."
+        },
+        {
+          "de": "**Über wen** ärgerst du dich? – Über meinen unpünktlichen Kollegen.",
+          "ar": "ممن تنزعج؟ – من زميلي غير الملتزم بالمواعيد (عاقل)."
+        },
+        {
+          "de": "Ich habe die B2-Prüfung bestanden. **Darüber** habe ich mich riesig **gefreut**.",
+          "ar": "اجتزت اختبار B2. ولقد فرحت بذلك فرحًا غامرًا."
+        },
+        {
+          "de": "**Wovor** hast du Angst? – Vor schweren Prüfungen.",
+          "ar": "مِمّ تخاف؟ – من الامتحانات الصعبة."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titleDe": "Der Infinitiv mit „zu“",
+      "titleAr": "صيغة المصدر المقترن بـ zu (Infinitiv mit zu)",
+      "deExplanation": "Der Infinitiv mit zu wird häufig verwendet, wenn beide Handlungen dasselbe Subjekt haben. Nach bestimmten Verben kann er aber auch bei unterschiedlichen Subjekten stehen. „Zu“ steht unmittelbar vor dem Infinitiv am Satzende. Bei trennbaren Verben steht „-zu-“ zwischen dem Präfix und dem Verbstamm (z. B. aufzustehen, anzurufen, abzuholen). Der Infinitiv mit zu steht besonders häufig: 1. nach unpersönlichen Ausdrücken mit Adjektiven (Es ist nicht leicht / verboten / gesund / wichtig, ... zu ...), 2. nach Nomen in Verbindung mit haben (keine Lust / keine Zeit / die Absicht / den Wunsch / das Ziel haben, ... zu ...), 3. nach Verben wie empfehlen, bitten, hoffen, versuchen, vorschlagen, raten.",
+      "arExplanation": "يأتي Infinitiv mit zu بعد بعض الصفات والتعبيرات والأفعال، مثل: Es ist wichtig, Sport zu treiben؛ Ich habe keine Zeit, dich anzurufen؛ Ich hoffe, dich zu sehen. ومن الأفعال الشائعة: empfehlen، bitten، hoffen، versuchen، raten، vorschlagen.\nمع المصدر العادي تأتي zu منفصلة قبله: zu lernen. ومع الفعل القابل للانفصال تدخل zu بين البادئة والفعل: aufzustehen، anzurufen، abzuholen.\nلا نستخدم zu بعد Modalverben: Ich kann Deutsch sprechen. وإذا اختلف الفاعل بين الجملتين يمكن استخدام dass غالبًا، لكن بعض الأفعال تسمح أيضًا باستخدام Infinitiv mit zu، مثل empfehlen وbitten وraten: Ich empfehle dir, dich anzumelden.",
+      "satzbau": "Hauptsatz + , + Mittelfeld + [zu + Infinitiv | Präfix-zu-Stamm] (Satzende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Es",
+            "labelAr": "الفاعل الشكلي غير الشخصي"
+          },
+          {
+            "role": "verb",
+            "de": "ist",
+            "labelAr": "الفعل (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "nicht leicht,",
+            "labelAr": "صفة متبوعة بفاصلة"
+          },
+          {
+            "role": "extra",
+            "de": "einen Termin beim Facharzt",
+            "labelAr": "شبه جملة المصدر في الوسط"
+          },
+          {
+            "role": "verb-final",
+            "de": "zu bekommen.",
+            "labelAr": "المصدر المقترن بـ zu في نهاية الجملة"
+          }
+        ],
+        "ar": "ليس من السهل الحصول على موعد لدى الطبيب الاستشاري."
+      },
+      "table": {
+        "headers": [
+          "Auslöser (المحفز)",
+          "Beispielstruktur",
+          "Beispielsatz mit zu + Infinitiv"
+        ],
+        "rows": [
+          [
+            "Unpersönlich: Es ist + Adjektiv",
+            "Es ist nicht leicht / verboten / gesund,",
+            "Es ist verboten, hier zu parken."
+          ],
+          [
+            "Nomen + haben",
+            "Lust / Zeit / Absicht / Ziel haben,",
+            "Ich habe keine Lust, heute ins Fitnessstudio zu gehen."
+          ],
+          [
+            "Verben (empfehlen, bitten, hoffen)",
+            "Ich empfehle dir / Ich bitte dich,",
+            "Ich empfehle dir, täglich ausreichend Wasser zu trinken."
+          ],
+          [
+            "Trennbares Verb",
+            "Präfix + zu + Stamm",
+            "Ich bitte dich, mich pünktlich vom Bahnhof abzuholen."
+          ]
+        ]
+      },
+      "shortcut": "Es ist + Adjektiv / Zeit haben / empfehlen = zu قبل المصدر في الآخر؛ ومع المنفصل: auf-zu-stehen.",
+      "examples": [
+        {
+          "de": "Es ist nicht leicht, einen schnellen Termin beim Facharzt **zu bekommen**.",
+          "ar": "ليس من السهل الحصول على موعد سريع لدى الطبيب التخصصي."
+        },
+        {
+          "de": "Ich habe keine Lust, den ganzen Tag im Büro **zu sitzen**.",
+          "ar": "ليس لديّ رغبة في الجلوس طوال اليوم في المكتب."
+        },
+        {
+          "de": "Ich empfehle dir, dich im Fitnessstudio **anzumelden**.",
+          "ar": "أوصيك بأن تسجل في النادي الرياضي (فعل منفصل: anzumelden)."
+        },
+        {
+          "de": "Vergiss bitte nicht, mich morgen früh **anzurufen**.",
+          "ar": "لا تنسَ من فضلك أن تتصل بي صباح الغد."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "titleDe": "Konzessive Nebensätze mit „obwohl“ (Gegengrund)",
+      "titleAr": "الجمل التناقضية التابعة المبدوءة بـ obwohl (السبب المعاكس / التناقض)",
+      "deExplanation": "Nebensätze mit „obwohl“ geben einen Gegengrund (eine Einschränkung) an. Das Geschehen im Hauptsatz tritt ein, obwohl die Bedingung im Nebensatz eigentlich dagegen spricht (unerwartete Folge). „Obwohl“ ist eine Subjunktion und leitet einen Nebensatz ein, in dem das konjugierte Verb an letzter Stelle steht. Steht der obwohl-Satz vorn, beginnt der Hauptsatz direkt mit dem konjugierten Verb.",
+      "arExplanation": "تُستخدم obwohl لبيان أن الحدث وقع رغم وجود سبب معاكس كان يُتوقع أن يمنعه. وهي أداة ربط فرعية، لذلك يأتي الفعل المُصرّف في نهاية جملة obwohl.\nبعد الجملة الرئيسية: Max treibt Sport, obwohl er viel arbeiten muss. وإذا تقدمت: Obwohl er viel arbeiten muss, treibt Max Sport؛ أي يبدأ الشق الرئيسي بعد الفاصلة بالفعل ثم الفاعل.\nالفرق: weil يذكر سببًا منطقيًا، أما obwohl فيذكر عائقًا لم يمنع حدوث الفعل.",
+      "satzbau": "Hauptsatz + , obwohl + Subjekt + Mittelfeld + konjugiertes Verb (Satzende) | Obwohl + Subjekt + ... + Verb (Ende) + , + Verb + Subjekt ...",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Max",
+            "labelAr": "الفاعل في الجملة الرئيسية"
+          },
+          {
+            "role": "verb",
+            "de": "treibt",
+            "labelAr": "فعل الجملة الرئيسية (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "jeden Morgen Sport,",
+            "labelAr": "مفعول به وظرف متبوعًا بفاصلة"
+          },
+          {
+            "role": "extra",
+            "de": "obwohl er sehr viel arbeiten",
+            "labelAr": "أداة التناقض obwohl + الفاعل والمصدر"
+          },
+          {
+            "role": "verb-final",
+            "de": "muss.",
+            "labelAr": "الفعل الناقص المُصرّف في نهاية جملة obwohl"
+          }
+        ],
+        "ar": "يمارس ماكس الرياضة كل صباح، على الرغم من أنه يجب أن يعمل كثيرًا."
+      },
+      "table": {
+        "headers": [
+          "Stellung",
+          "Hauptsatz",
+          "Konzessivsatz mit obwohl (Verb am Ende)"
+        ],
+        "rows": [
+          [
+            "Hauptsatz zuerst",
+            "Max treibt jeden Morgen Sport,",
+            "obwohl er viel arbeiten muss."
+          ],
+          [
+            "Nebensatz zuerst",
+            "Obwohl er viel arbeiten muss,",
+            "treibt Max jeden Morgen Sport."
+          ],
+          [
+            "Beispiel Gesundheit",
+            "Er fühlt sich fit und gesund,",
+            "obwohl er als Antispotler gilt."
+          ],
+          [
+            "Beispiel Alltag",
+            "Ich gehe heute spazieren,",
+            "obwohl es draußen kalt ist."
+          ]
+        ]
+      },
+      "shortcut": "obwohl = على الرغم من (تناقض)، والفعل المُصرّف دائمًا آخر كلمة في جملة obwohl.",
+      "examples": [
+        {
+          "de": "Max treibt jeden Morgen Sport, **obwohl** er sehr viel arbeiten **muss**.",
+          "ar": "يمارس ماكس الرياضة كل صباح، على الرغم من أنه يتعين عليه العمل كثيرًا."
+        },
+        {
+          "de": "**Obwohl** er viel arbeiten **muss**, **treibt** Max jeden Morgen Sport.",
+          "ar": "على الرغم من أنه يجب أن يعمل كثيرًا، يمارس ماكس الرياضة كل صباح."
+        },
+        {
+          "de": "Sie geht zur Arbeit, **obwohl** sie sich nicht ganz fit **fühlt**.",
+          "ar": "تذهب إلى العمل على الرغم من أنها لا تشعر بأنها في كامل لياقتها."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "titleDe": "Redepartikeln: „denn“ und „doch“ in der gesprochenen Sprache",
+      "titleAr": "كلمات التلطيف والتأكيد الحوارية (Redepartikeln: denn وdoch)",
+      "deExplanation": "Redepartikeln gehören zur gesprochenen Sprache und verleihen einem Satz einen emotionalen Ausdruck oder eine Nuance: 1. „denn“ verwendet man in Fragen, um Interesse, Freundlichkeit oder auch Überraschung auszudrücken (z. B. Was ist denn los? / Wo warst du denn?). 2. „doch“ verwendet man in Aufforderungen, um sie freundlicher und ermutigender zu machen (z. B. Mach das doch mal!), oder in Aussagesätzen, um eine bekannte Tatsache zu betonen oder leichten Ärger auszudrücken (z. B. Das habe ich doch schon gemacht!).",
+      "arExplanation": "تُستخدم denn وdoch ككلمات حوارية (Modalpartikeln) تضيف نبرة للجملة دون تغيير تركيبها الأساسي.\n- **denn:** تظهر في الأسئلة لإضافة اهتمام أو استغراب لطيف: Was ist denn los? / Wie geht es dir denn?\n- **doch:** في الطلبات تجعلها ألطف أو تشجيعية: Geh doch mal zum Arzt! وفي الجمل الخبرية تؤكد معلومة أو تعبر عن عتاب خفيف: Das weißt du doch.",
+      "satzbau": "Frage: Fragewort + Verb + Subjekt + denn + ...? | Aufforderung: Imperativ + doch + ...!",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "extra",
+            "de": "Was",
+            "labelAr": "أداة الاستفهام"
+          },
+          {
+            "role": "verb",
+            "de": "ist",
+            "labelAr": "الفعل (Pos. 2)"
+          },
+          {
+            "role": "extra",
+            "de": "denn",
+            "labelAr": "كلمة تلطيف واستفسار ودي (Redepartikel)"
+          },
+          {
+            "role": "rest",
+            "de": "los mit dir?",
+            "labelAr": "تكملة السؤال"
+          }
+        ],
+        "ar": "ما الذي جرى معك بحق؟ / ما بك؟"
+      },
+      "table": {
+        "headers": [
+          "Partikel",
+          "Satzart",
+          "Wirkung / Funktion",
+          "Beispiel aus Kapitel 10"
+        ],
+        "rows": [
+          [
+            "denn",
+            "Fragesatz (سؤال)",
+            "Interesse, Überraschung, Freundlichkeit (اهتمام ودهشة)",
+            "Was ist denn los?"
+          ],
+          [
+            "doch",
+            "Aufforderung (طلب/أمر)",
+            "ermutigend, freundlicher Ratschlag (تشجيع ولطف)",
+            "Mach das doch mal! / Geh doch zum Arzt!"
+          ],
+          [
+            "doch",
+            "Aussagesatz (جملة خبرية)",
+            "bekannte Tatsache betonen, leichter Ärger (تأكيد وعتاب خفيف)",
+            "Das habe ich doch schon gemacht!"
+          ]
+        ]
+      },
+      "shortcut": "denn في السؤال = اهتمام ولطف؛ وdoch في الطلب = تشجيع وتلطيف، وفي الخبر = تأكيد حقيقة معروفة.",
+      "examples": [
+        {
+          "de": "Was ist **denn** los? Du siehst so müde aus.",
+          "ar": "ما الخطب إذن؟ تبدو متعبًا للغاية."
+        },
+        {
+          "de": "Melde dich **doch** mal im Fitnessstudio an!",
+          "ar": "سجّل في النادي الرياضي وجرّب الأمر!"
+        },
+        {
+          "de": "Ich habe den Termin beim Facharzt **doch** schon vereinbart.",
+          "ar": "لقد رتبت الموعد لدى الطبيب الاستشاري بالفعل كما تعلم."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "titleDe": "Aussprache: Die Satzmelodie im Deutschen",
+      "titleAr": "النطق الصوتي: نغمة وميلوديا الجملة (Satzmelodie في الأسئلة والجمل الخبرية)",
+      "deExplanation": "Die Satzmelodie (Intonation) beeinflusst die Bedeutung und Höflichkeit einer Äußerung: 1. Im Aussagesatz und in W-Fragen fällt die Stimme am Satzende meist ab (fallende Melodie). 2. In Ja/Nein-Fragen (Entscheidungsfragen) steigt die Stimme am Satzende deutlich an (steigende Melodie).",
+      "arExplanation": "تساعد نغمة الجملة (Satzmelodie) على تمييز نوعها:\n- الجملة الخبرية (Aussagesatz) وسؤال أداة الاستفهام (W-Frage): نغمة هابطة في النهاية.\n- سؤال نعم/لا (Ja/Nein-Frage): نغمة صاعدة في النهاية.\nمثال: Ich treibe regelmäßig Sport. / Worüber ärgerst du dich? مقابل Treibst du Sport?",
+      "satzbau": "Aussagesatz & W-Frage: Stimme fällt am Ende | Ja/Nein-Frage: Stimme steigt am Ende",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "verb",
+            "de": "Treibst",
+            "labelAr": "فعل في المركز الأول (سؤال نعم/لا)"
+          },
+          {
+            "role": "subjekt",
+            "de": "du",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "rest",
+            "de": "oft Sport?",
+            "labelAr": "نغمة صوتية صاعدة في نهاية السؤال"
+          }
+        ],
+        "ar": "هل تمارس الرياضة كثيرًا؟ (بنغمة صاعدة في النهاية)"
+      },
+      "table": {
+        "headers": [
+          "Satztyp",
+          "Intonationsverlauf",
+          "Beispiel"
+        ],
+        "rows": [
+          [
+            "Aussagesatz",
+            "fallend (هابطة في النهاية)",
+            "Ich gehe heute spazieren."
+          ],
+          [
+            "W-Frage",
+            "fallend (هابطة في النهاية)",
+            "Wann gehst du ins Fitnessstudio?"
+          ],
+          [
+            "Ja/Nein-Frage",
+            "steigend (صاعدة في النهاية)",
+            "Kommst du heute mit zum Training?"
+          ]
+        ]
+      },
+      "shortcut": "الخبر وسؤال أداة الاستفهام نغمة نازلة؛ وسؤال نعم/لا نغمة طالعة لفوق.",
+      "examples": [
+        {
+          "de": "Ich gehe dreimal pro Woche ins **Fitnessstudio**.",
+          "ar": "أذهب ثلاث مرات أسبوعيًا إلى النادي الرياضي (نغمة هابطة)."
+        },
+        {
+          "de": "Hast du heute Zeit für einen **Spaziergang**?",
+          "ar": "هل لديك اليوم وقت للتنزه؟ (نغمة صاعدة لأعلى)."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Gespräch im Büro über Bewegung, Sport und Gesundheit",
+      "de": "Kollege A: Hallo Thomas! Was ist denn los mit dir? Du siehst heute so erschöpft und verspannt aus.\nKollege B: Ach, ich sitze den ganzen Tag nur im Büro am Schreibtisch. Der Arbeitsdruck wächst ständig, und es gibt kaum noch klare Grenzen zwischen Arbeit und Freizeit. Ich bewege mich einfach viel zu wenig!\nKollege A: Das kenne ich leider nur zu gut. Ich war früher auch ein richtiger Sportmuffel und hatte immer eine Ausrede parat. Aber regelmäßige Bewegung ist wirklich die beste Medizin: Man baut effektiv Stress ab, stärkt das Immunsystem und kann sich danach bei der Arbeit viel besser konzentrieren.\nKollege B: Da hast du vollkommen recht. Welche Sportart machst du denn am liebsten?\nKollege A: Ich gehe dreimal pro Woche joggen und mache am Wochenende Yoga aus Spaß. Man muss ja keinen Marathon laufen; schon 30 Minuten zügiges Spazieren helfen enorm, um den Körper fit zu halten und gesund zu bleiben.\nKollege B: Ich habe mir fest vorgenommen, mich endlich im Fitnessstudio anzumelden. Es ist zwar nicht leicht, nach einem langen Arbeitstag die Motivation zu finden, aber man fühlt sich danach einfach viel besser.\nKollege A: Mach das doch einfach! Wir könnten ab nächster Woche auch zusammen trainieren oder nach dem Feierabend eine Runde im Park laufen gehen. Zusammen macht es doppelt so viel Spaß!",
+      "ar": "الزميل أ: مرحبًا يا توماس! ما الخطب إذن؟ تبدو اليوم منهكًا ومشدود الأعصاب للغاية.\nالزميل ب: آه، أنا جالس طوال اليوم في المكتب خلف شاشة الحاسوب. ضغط العمل يتزايد باستمرار، ولم تعد هناك حدود فاصلة بين العمل ووقت الفراغ. أنا أتحرك قليلاً جدًا!\nالزميل أ: أعرف هذا الشعور جيدًا وللأسف الشديد. كنت أنا أيضًا في الماضي شخصًا كسولاً يتهرب من الرياضة (Sportmuffel) ولديّ دائمًا عذر جاهز. لكن الحركة المنتظمة هي بحق أفضل دواء: فالمرء يخفف التوتر العصبي بفاعلية، ويقوي جهاز المناعة، ويصبح قادرًا على التركيز في العمل بصورة أفضل بكثير.\nالزميل ب: معك كل الحق في ذلك. وما هي الرياضة المفضلة التي تمارسها؟\nالزميل أ: أمارس رياضة الجري ثلاث مرات أسبوعيًا، وأمارس اليوغا في عطلة نهاية الأسبوع من باب المتعة. ليس من الضروري أن يركض المرء في ماراثون؛ فحتى المشي السريع لمدة ثلاثين دقيقة كفيل بالمحافظة على رشاقة الجسم ودوام الصحة.\nالزميل ب: لقد عزمت النية أخيرًا على التسجيل في النادي الرياضي. صحيح أنه ليس من السهل إيجاد الدافع بعد يوم عمل شاق، لكن المرء يشعر بعد ذلك بارتياح عظيم.\nالزميل أ: افعل ذلك ولا تتردد! يمكننا أيضًا بدءًا من الأسبوع القادم أن نتمرن معًا أو نذهب للجري في المتنزه بعد انتهاء الدوام؛ فالمشاركة تضاعف الحماس والمتعة!"
+    },
+    {
+      "title": "Das Gesundheitssystem in Deutschland: Arztbesuch und Facharzt",
+      "de": "Patientin: Guten Tag, Herr Doktor Weber. Ich fühle mich seit Tagen gar nicht gut. Ich habe starke Rückenschmerzen und fühle mich ständig müde.\nHausarzt: Guten Tag, Frau Klein. Nehmen Sie bitte Platz. Was fehlt Ihnen denn genau? Ich untersuche Sie jetzt gründlich.\n(Nach der Untersuchung)\nHausarzt: Ihre Muskulatur im Rücken ist stark verspannt, wahrscheinlich vom langen Sitzen im Büro. Ich verschreibe Ihnen Schmerzmittel für die ersten Tage und ein Rezept für Physiotherapie.\nPatientin: Sollte ich denn nicht auch zu einem Facharzt für Orthopädie gehen?\nHausarzt: Im deutschen Gesundheitssystem geht man normalerweise zuerst zum Hausarzt oder Allgemeinmediziner. Wenn es notwendig ist, überweise ich Sie gern zu einem Facharzt. Aber Sie wissen ja: Es ist oft gar nicht leicht, zeitnah einen freien Termin beim Facharzt zu bekommen.\nPatientin: Und wie läuft das mit den Kosten für die Physiotherapie? Übernimmt das meine Versicherung?\nHausarzt: Sie sind doch bei einer gesetzlichen Krankenkasse versichert, richtig? Dann übernimmt die Kasse die Behandlungskosten größtenteils, Sie müssen in der Apotheke und bei der Therapie nur eine geringe Zuzahlung leisten. Wenn die Schmerzen nicht besser werden, müssen wir weitere Untersuchungen machen, aber für eine Operation ins Krankenhaus müssen Sie glücklicherweise nicht.",
+      "ar": "المريضة: يومك سعيد دكتور فيبر. لا أشعر أنني بخير منذ عدة أيام؛ أعاني من آلام مبرحة في الظهر وشعور دائم بالإجهاد.\nطبيب الأسرة: يومك سعيد سيدة كلاين. تفضلي بالجلوس. مِمَّ تشكين بالتحديد؟ سأقوم بفحصك فحصًا دقيقًا الآن.\n(بعد إتمام الفحص الطبي)\nطبيب الأسرة: عضلات الظهر لديك مشدودة للغاية، والسبب الأرجح هو الجلوس المكتبي لساعات طويلة. سأصف لكِ مسكنات للأيام الأولى وتوصية طبية لجلسات علاج طبيعي (Physiotherapie).\nالمريضة: ألا ينبغي لي أيضًا التوجه إلى طبيب استشاري تخصصي في جراحة العظام؟\nطبيب الأسرة: في النظام الصحي الألماني يتوجه المريض في المعتاد أولاً إلى طبيب الأسرة أو الممارس العام. وإذا استدعى الأمر، سأقوم بتحويلكِ بورقة تحويل رسمية (Überweisung) إلى الطبيب التخصصي. غير أنكِ تعلمين بالطبع: ليس من السهل في كثير من الأحيان الحصول على موعد قريب لدى الأطباء الاستشاريين.\nالمريضة: وكيف يتم تسديد نفقات العلاج الطبيعي؟ هل تغطيها شركة التأمين الخاصة بي؟\nطبيب الأسرة: أنتِ مشمولة بالتأمين الصحي الحكومي، أليس كذلك؟ إذن تتحمل شركة التأمين الجزء الأكبر من تكاليف العلاج، ولن تدفعي في الصيدلية ولدى مركز العلاج الطبيعي سوى مساهمة رمزية بسيطة. وإذا لم تتحسن الآلام سنجري فحوصات تكميلية، لكنكِ لحسن الحظ لستِ بحاجة لدخول المستشفى لإجراء عملية جراحية."
+    },
+    {
+      "title": "Interview über Gefühle, Ärger und Freude",
+      "de": "Interviewer: Guten Tag! Wir sprechen heute über Gefühle, Freude und Ärger im Alltag. Worüber ärgern Sie sich denn im Alltag am meisten?\nTeilnehmer: Ich ärgere mich besonders über unzuverlässige Menschen, unfreundlichen Service und den Lärm im Straßenverkehr. Manchmal bin ich auch wütend auf andere Autofahrer, wenn sie die Verkehrsregeln nicht beachten oder zu drängeln anfangen.\nInterviewer: Und über wen oder worauf freuen Sie sich?\nTeilnehmer: Ich freue mich riesig über schöne Blumen, sonniges Frühlingswetter und wenn ich Zeit mit meinen besten Freunden verbringen kann. Und ich freue mich jetzt schon wahnsinnig auf meinen nächsten Urlaub am Meer!\nInterviewer: Haben Sie eigentlich manchmal Angst vor etwas?\nTeilnehmer: Früher hatte ich große Angst vor schwierigen Prüfungen und vor Fehlern bei der Arbeit. Aber ich habe gelernt, dass Fehler menschlich sind. Man sollte optimistisch nach vorne schauen, denn jeder ist schließlich seines eigenen Glückes Schmied!",
+      "ar": "المحاور: يومك سعيد! يدور حديثنا اليوم حول المشاعر الإنسانية وعوامل الفرح والغضب في روتين الحياة. ممّ تنزعج وتغضب أكثر ما يكون في يومك؟\nالمشارك: ينتابني الانزعاج والضيق بوجه خاص من الأشخاص غير الموثوقين، والتعامل الجاف، والضجيج في الشوارع. وأحيانًا أثور غضبًا على السائقين الآخرين عندما يتجاهلون قواعد المرور أو يقودون بتهور.\nالمحاور: وممن أو بمَ تسعد وتفرح في المقابل؟\nالمشارك: يغمرني الفرح الشديد بالأزهار الجميلة، وأيام الربيع المشمسة، وعندما يتسنى لي الجلوس مع أعز أصدقائي. كما أتطلع بشوق وفرح عارمين من الآن لعطلتي القادمة على شاطئ البحر!\nالمحاور: وهل تشعر بالخوف من شيء ما في بعض الأحيان؟\nالمشارك: في السابق كنت أشعر برهبة وخوف شديد من الامتحانات الصعبة والوقوع في أخطاء أثناء العمل. لكنني تعلمت بمرور الوقت أن الخطأ طبيعة بشرية. ينبغي للمرء أن ينظر بتفاؤل للمستقبل؛ فكل إنسان في نهاية المطاف هو صانع سعادته بنفسه!"
+    },
+    {
+      "title": "Positives Denken und mentale Gesundheit",
+      "de": "Jeden Tag gehen einem Menschen etwa 60.000 Gedanken durch den Kopf. Viele Menschen machen den Fehler, dass sie sich zu sehr auf Probleme, Fehler und Misserfolge konzentrieren. Ratgeber und Psychologen betonen jedoch, wie wichtig es ist, positives Denken bewusst zu erlernen. Anstatt zu lange über unlösbare Schwierigkeiten nachzudenken oder Angst vor der Zukunft zu haben, sollte man freundlich zu sich selbst sein und kleine Erfolge feiern. Optimismus stärkt nicht nur die mentale Widerstandskraft, sondern wirkt sich auch nachweislich positiv auf das Immunsystem und das allgemeine Wohlbefinden aus.",
+      "ar": "يمر في عقل الإنسان كل يوم ما يقارب ستين ألف فكرة. ويقع كثير من الناس في فخ الإفراط في التركيز على المنغصات والأخطاء والإخفاقات العابرة. غير أن خبراء علم النفس والكتب الإرشادية يشددون على الأهمية البالغة لتعلم مهارة التفكير الإيجابي بوعي وإرادة. فبدلاً من الاستغراق في التفكير في مشكلات لا حل لها أو الخوف المفرط من الغد، ينبغي للمرء أن يكون رفيقًا بنفسه ويحتفي بنجاحاته البسيطة؛ فالتفاؤل لا يعزز المناعة النفسية فحسب، بل يترك أثرًا إيجابيًا مثبتًا علميًا على جهاز المناعة والصحة البدنية العامة."
+    }
+  ],
+  "structures": [
+    {
+      "de": "sich körperlich fit fühlen / gut für den Körper sein / gesund sein und bleiben",
+      "ar": "يشعر باللياقة البدنية / يكون مفيدًا وممتازًا للجسم / يكون ويظل متمتعًا بالصحة والعافية.",
+      "ex": "Regelmäßige Bewegung ist gut für den Körper, damit man sich fit fühlt und langfristig gesund bleibt."
+    },
+    {
+      "de": "Stress abbauen / das Immunsystem stärken / die Konzentration verbessern / den Körper fit halten",
+      "ar": "يخفف ويزيل التوتر والضغط العصبي / يقوي جهاز المناعة / يحسن القدرة على التركيز / يحافظ على رشاقة ولياقة الجسم.",
+      "ex": "Sport hilft dabei, effektiv Stress abzubauen, das Immunsystem zu stärken und die Konzentration beim Lernen zu verbessern."
+    },
+    {
+      "de": "Sport ist die beste Medizin / ein Sportmuffel sein / sich als Antisportler bezeichnen / eine Ausrede haben",
+      "ar": "الرياضة هي أفضل دواء / يكون شخصًا كسولاً يتهرب من الرياضة / يصف نفسه بأنه عدو للرياضة / يمتلك عذرًا وحجة للتهرب.",
+      "ex": "Mein Kollege bezeichnet sich als Sportmuffel und hat immer eine Ausrede parat, aber Sport ist die beste Medizin."
+    },
+    {
+      "de": "krank werden / zum Hausarzt oder Allgemeinmediziner gehen / Patienten untersuchen und behandeln",
+      "ar": "يمرض ويصاب بوعكة / يذهب إلى طبيب الأسرة أو الممارس العام / يفحص ويعالج المرضى.",
+      "ex": "Wenn man krank wird, sollte man zuerst zum Hausarzt gehen; er untersucht die Patienten und empfiehlt die Behandlung."
+    },
+    {
+      "de": "Medikamente oder Physiotherapie verschreiben / Medikamente aus der Apotheke holen",
+      "ar": "يكتب وصفة طبية (روشتة) للأدوية أو العلاج الطبيعي / يجلب ويشتري الأدوية من الصيدلية.",
+      "ex": "Der Arzt verschreibt mir ein wirksames Medikament, das ich direkt aus der Apotheke abhole."
+    },
+    {
+      "de": "den Patienten zu einem Facharzt überweisen / auf einen Termin beim Facharzt warten",
+      "ar": "يحول المريض إلى طبيب استشاري تخصصي / ينتظر موعدًا لدى الطبيب التخصصي.",
+      "ex": "Der Allgemeinmediziner überweist den Patienten zum Facharzt, aber man muss oft wochenlang auf einen Termin warten."
+    },
+    {
+      "de": "bei einer gesetzlichen oder privaten Krankenkasse versichert sein / krankenversichert sein",
+      "ar": "يكون مؤمنًا عليه لدى شركة تأمين صحي حكومية أو خاصة / يمتلك تأمينًا صحيًا.",
+      "ex": "In Deutschland ist fast jeder Bürger bei einer gesetzlichen oder privaten Krankenkasse versichert."
+    },
+    {
+      "de": "die Behandlungskosten übernehmen / bezahlen / bei schweren Krankheiten ins Krankenhaus kommen",
+      "ar": "تتحمل شركة التأمين تكاليف العلاج وتسددها / يدخل المستشفى في حالات الأمراض والعمليات الجراحية الحرجة.",
+      "ex": "Die Krankenkasse übernimmt die Behandlungskosten, wenn der Patient für eine dringende Operation ins Krankenhaus kommt."
+    },
+    {
+      "de": "positives Denken lernen / täglich 60.000 Gedanken haben / sich zu sehr auf Fehler konzentrieren",
+      "ar": "يتعلم التفكير الإيجابي / تمر في عقله 60 ألف فكرة يوميًا / يفرط في التركيز على الأخطاء والهفوات.",
+      "ex": "Psychologen raten dazu, positives Denken zu lernen und sich nicht zu sehr auf Fehler oder Misserfolge zu konzentrieren."
+    },
+    {
+      "de": "Angst vor Misserfolgen haben / Probleme lösen / zu sich selbst freundlich sein",
+      "ar": "يشعر بالخوف من الفشل / يحل المشكلات والأزمات / يكون رفيقًا ولطيفًا مع نفسه وذاته.",
+      "ex": "Man sollte Probleme mutig lösen, keine Angst vor Fehlern haben und immer freundlich zu sich selbst sein."
+    },
+    {
+      "de": "sich über Blumen oder gute Nachrichten freuen (die Freude) / sich über Misserfolge ärgern (der Ärger)",
+      "ar": "يفرح بالأزهار أو الأخبار السارة (الفرح) / يغضب وينزعج من الإخفاقات (الغضب).",
+      "ex": "Ich freue mich über jede gute Nachricht, anstatt mich über kleine Misserfolge zu ärgern."
+    },
+    {
+      "de": "auf andere Autofahrer wütend sein (die Wut) / über eine schlechte Note traurig sein (die Trauer)",
+      "ar": "يغضب ويثور على السائقين الآخرين في الطريق (الغضب والغيظ) / يحزن بسبب درجة سيئة (الحزن).",
+      "ex": "Im Stau wird er oft wütend auf andere Autofahrer, aber Wut schadet nur der eigenen Gesundheit."
+    },
+    {
+      "de": "Jeder ist seines Glückes Schmied.",
+      "ar": "كل إنسان صانع سعادته بيده (مثل ألماني شهير يؤكد على المسؤولية الشخصية عن السعادة والنجاح).",
+      "ex": "Lass den Kopf nicht hängen und denk positiv, denn jeder ist seines Glückes Schmied!"
+    }
+  ],
+  "schemaVersion": 1,
+  "type": "spektrum-lesson"
+}

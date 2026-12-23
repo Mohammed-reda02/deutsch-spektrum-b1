@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deutsch-spektrum.invalid/schemas/lesson.schema.json",
+  "title": "Deutsch Spektrum lesson content",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "type",
+    "id",
+    "code",
+    "titleDe",
+    "titleAr",
+    "curriculumTopics",
+    "introAr",
+    "rules",
+    "dialogues",
+    "structures"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "type": {
+      "const": "spektrum-lesson"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "code": {
+      "type": "string"
+    },
+    "titleDe": {
+      "type": "string"
+    },
+    "titleAr": {
+      "type": "string"
+    },
+    "curriculumTopics": {
+      "type": "string"
+    },
+    "introAr": {
+      "type": "string"
+    },
+    "rules": {
+      "type": "array"
+    },
+    "dialogues": {
+      "type": "array"
+    },
+    "structures": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,354 @@
+{
+  "id": "k12",
+  "code": "K12",
+  "titleDe": "Kapitel 12: Feste und Festivals",
+  "titleAr": "الفصل الثاني عشر: الأعياد والمهرجانات والفعاليات الثقافية",
+  "curriculumTopics": "Über Familienfeste im Heimatland und Geschenke sprechen; Texte über Weihnachten inhaltlich wiedergeben; Eine Weihnachtskarte schreiben; Berichte über Volksfeste und ein Musikfestival verstehen; Eine Auswahl treffen und begründen; Über Festivals und Volksfeste berichten; Interviews zu Kunst und Kultur führen; Gemeinsam einen Termin finden; Eine Einladung formulieren; Familienfeste; Weihnachten; Geschenke; Volksfeste; Musikfestivals; Kunst und Kultur; Kausale Hauptsätze mit deshalb; Konzessive Hauptsätze mit trotzdem; Gesamtwiederholung Strukturen; Aussprache: Sprechmelodie in Fragen",
+  "introAr": "مرحبًا بك في الفصل الثاني عشر (Feste und Festivals) الختامي من منهج Spektrum Deutsch A2+. يركز هذا الدرس على الأعياد والمناسبات العائلية في الوطن وفي ألمانيا، وتقاليد عيد الميلاد وأسواق الكريسماس، والمهرجانات الشعبية (Volksfeste) ومهرجانات الموسيقى (Musikfestivals)، والفعاليات والعروض الفنية والثقافية، وصياغة الدعوات وتحديد المواعيد المشتركة والاختيار والتعليل. ومن الناحية النحوية يغطي الدرس: الجمل الرئيسية السببية المبدوءة بـ deshalb، والجمل الرئيسية التناقضية المبدوءة بـ trotzdem، ومراجعة شاملة لهياكل المنهج وتصريف الأفعال والأزمنة، بالإضافة إلى نغمة الكلام في الأسئلة (Sprechmelodie in Fragen).",
+  "rules": [
+    {
+      "num": 1,
+      "titleDe": "Kausale Hauptsätze mit „deshalb“ (Folge / Grund)",
+      "titleAr": "الجمل الرئيسية السببية المبدوءة بـ deshalb (بيان النتيجة المترتبة على السبب)",
+      "deExplanation": "„Deshalb“ ist ein Konjunktionaladverb (Adverb) und leitet einen Hauptsatz ein, der die Folge eines im vorherigen Hauptsatz genannten Grundes angibt. Da „deshalb“ ein Adverb ist, steht das konjugierte Verb an Position 2. Steht „deshalb“ an Position 1 nach dem Komma, folgt das konjugierte Verb direkt und danach das Subjekt (z. B. Ich fühle mich nicht wohl, deshalb gehe ich jetzt nach Hause). Steht „deshalb“ im Mittelfeld, steht das Verb an Position 2 nach dem Subjekt (z. B. Ich fühle mich nicht wohl, ich gehe deshalb nach Hause).",
+      "arExplanation": "تربط deshalb جملتين رئيسيتين وتوضح النتيجة («ولذلك»). لأنها ظرف وليست أداة ربط فرعية، يبقى الفعل المُصرّف في Position 2.\nإذا بدأت بها الجملة الثانية: ..., deshalb gehe ich nach Hause. وإذا جاءت في وسط الجملة: ..., ich gehe deshalb nach Hause.\nلا تضع الفعل في نهاية الجملة بعد deshalb، ولا تضع الفاعل قبل الفعل إذا بدأت الجملة بـ deshalb.",
+      "satzbau": "Hauptsatz 1 + , deshalb + Verb (Pos. 2) + Subjekt + ... | Hauptsatz 1 + , Subjekt + Verb (Pos. 2) + deshalb + ...",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "extra",
+            "de": "Ich fühle mich nicht wohl,",
+            "labelAr": "الجملة الرئيسية الأولى (السبب/الحالة)"
+          },
+          {
+            "role": "extra",
+            "de": "deshalb",
+            "labelAr": "الظرف deshalb في Position 1 للجملة الثانية"
+          },
+          {
+            "role": "verb",
+            "de": "gehe",
+            "labelAr": "الفعل المُصرّف في Position 2 مباشرة بعد deshalb"
+          },
+          {
+            "role": "subjekt",
+            "de": "ich",
+            "labelAr": "الفاعل بعد الفعل"
+          },
+          {
+            "role": "rest",
+            "de": "jetzt nach Hause.",
+            "labelAr": "بقية الجملة الرئيسية"
+          }
+        ],
+        "ar": "لا أشعر أنني بخير، ولذلك أذهب الآن إلى المنزل."
+      },
+      "table": {
+        "headers": [
+          "Stellung von deshalb",
+          "Hauptsatz 1",
+          "Hauptsatz 2 (Verb an Position 2!)"
+        ],
+        "rows": [
+          [
+            "deshalb auf Position 1",
+            "Ich fühle mich nicht wohl,",
+            "deshalb gehe ich jetzt nach Hause."
+          ],
+          [
+            "deshalb im Mittelfeld",
+            "Ich fühle mich nicht wohl,",
+            "ich gehe deshalb nach Hause."
+          ]
+        ]
+      },
+      "shortcut": "مع deshalb الفعل دائمًا في المركز الثاني (deshalb gehe ich... / ich gehe deshalb...).",
+      "examples": [
+        {
+          "de": "Ich fühle mich nicht wohl, **deshalb** **gehe** **ich** jetzt nach Hause.",
+          "ar": "لا أشعر أنني بخير، ولذلك أذهب الآن إلى المنزل."
+        },
+        {
+          "de": "Ich fühle mich nicht wohl, **ich** **gehe** **deshalb** nach Hause.",
+          "ar": "لا أشعر أنني بخير، وأنا أذهب لذلك إلى المنزل."
+        },
+        {
+          "de": "Die Eintrittskarten sind ausverkauft, **deshalb** **bleiben** **wir** heute Abend zu Hause.",
+          "ar": "نفدت تذاكر الدخول بالكامل، ولذلك نبقى مساء اليوم في المنزل."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titleDe": "Konzessive Hauptsätze mit „trotzdem“ (Gegengrund)",
+      "titleAr": "الجمل الرئيسية التناقضية المبدوءة بـ trotzdem (بيان السبب المعاكس رغم ذلك)",
+      "deExplanation": "„Trotzdem“ ist ein Konjunktionaladverb (Adverb) und leitet einen Hauptsatz ein, der einen Gegengrund (eine unerwartete Folge trotz des vorher genannten Grundes) angibt. Wie bei „deshalb“ steht das konjugierte Verb an Position 2: entweder direkt nach „trotzdem“ an Position 1 (trotzdem bleibe ich im Büro) oder nach dem Subjekt, wenn „trotzdem“ im Mittelfeld steht (ich bleibe trotzdem im Büro).",
+      "arExplanation": "تُستخدم trotzdem بمعنى «رغم ذلك» لبيان نتيجة مخالفة للمتوقع. وهي ظرف في جملة رئيسية، لذلك يأتي الفعل المُصرّف في Position 2.\nفي بداية الجملة الثانية: ..., trotzdem bleibe ich im Büro. وفي الوسط: ..., ich bleibe trotzdem im Büro.\nالفرق: deshalb يقدم نتيجة منطقية، أما trotzdem فيقدم فعلًا حدث رغم وجود عائق.",
+      "satzbau": "Hauptsatz 1 + , trotzdem + Verb (Pos. 2) + Subjekt + ... | Hauptsatz 1 + , Subjekt + Verb (Pos. 2) + trotzdem + ...",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "extra",
+            "de": "Ich fühle mich nicht wohl,",
+            "labelAr": "الجملة الرئيسية الأولى"
+          },
+          {
+            "role": "extra",
+            "de": "trotzdem",
+            "labelAr": "الظرف trotzdem في Position 1 للجملة الثانية"
+          },
+          {
+            "role": "verb",
+            "de": "bleibe",
+            "labelAr": "الفعل المُصرّف في Position 2 مباشرة بعد trotzdem"
+          },
+          {
+            "role": "subjekt",
+            "de": "ich",
+            "labelAr": "الفاعل بعد الفعل"
+          },
+          {
+            "role": "rest",
+            "de": "im Büro.",
+            "labelAr": "مكان البقاء"
+          }
+        ],
+        "ar": "لا أشعر أنني بخير، ورغم ذلك أبقى في المكتب."
+      },
+      "table": {
+        "headers": [
+          "Konjunktionaladverb",
+          "Funktion",
+          "Position 1 + Verb (Pos. 2)",
+          "Mittelfeld (Verb Pos. 2 + Adverb)"
+        ],
+        "rows": [
+          [
+            "deshalb (ولذلك)",
+            "Folge / Grund (نتيجة منطقية)",
+            "deshalb gehe ich jetzt nach Hause.",
+            "ich gehe deshalb nach Hause."
+          ],
+          [
+            "trotzdem (رغم ذلك)",
+            "Gegengrund (نتيجة معاكسة للسبب)",
+            "trotzdem bleibe ich im Büro.",
+            "ich bleibe trotzdem im Büro."
+          ]
+        ]
+      },
+      "shortcut": "مع trotzdem الفعل في المركز الثاني دائمًا: (trotzdem bleibe ich...) أو (ich bleibe trotzdem...).",
+      "examples": [
+        {
+          "de": "Ich fühle mich nicht wohl, **trotzdem** **bleibe** **ich** im Büro.",
+          "ar": "لا أشعر أنني بخير، ورغم ذلك أبقى في المكتب."
+        },
+        {
+          "de": "Ich fühle mich nicht wohl, **ich** **bleibe** **trotzdem** im Büro.",
+          "ar": "لا أشعر أنني بخير، وأنا أبقى رغم ذلك في المكتب."
+        },
+        {
+          "de": "Es regnet stark, **trotzdem** **besuchen** **wir** den Weihnachtsmarkt.",
+          "ar": "الأمطار تهطل بغزارة، ورغم ذلك نزور سوق عيد الميلاد."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "titleDe": "Gesamtwiederholung Strukturen und Gebrauch der Zeitformen",
+      "titleAr": "مراجعة شاملة للتراكيب الأساسية واستخدام الأزمنة (Präsens, Präteritum, Perfekt)",
+      "deExplanation": "In Kapitel 12 werden zentrale Strukturen und Zeitformen wiederholt: Präsens wird für die Gegenwart sowie mit Zeitangabe für die Zukunft verwendet (z. B. David kauft heute/morgen frisches Gemüse). Perfekt wird für die Vergangenheit in mündlicher Kommunikation und informellen schriftlichen Texten genutzt (David hat gekauft). Präteritum wird für die Vergangenheit in schriftlichen Texten/Berichten sowie regelmäßig bei Modalverben, haben, sein und werden verwendet.",
+      "arExplanation": "مراجعة استخدام الأزمنة:\n- **Präsens:** للحاضر، وقد يدل على المستقبل مع ظرف زمني مثل morgen: David kauft morgen Gemüse.\n- **Perfekt:** للماضي في المحادثات والنصوص غير الرسمية: David hat Gemüse gekauft.\n- **Präteritum:** للماضي في الكتابة والتقارير، ويشيع في الكلام مع Modalverben وhaben وsein وwerden: David kaufte Gemüse.\nفي المضارع انتبه إلى تغيّر الجذر في بعض الأفعال (geben → gibt، lesen → liest، fahren → fährt)، وإلى نهايات الأفعال مثل arbeiten → arbeitet وheißen → heißt.",
+      "satzbau": "Zeitangabe + Verb (Pos. 2) + Subjekt + Mittelfeld + Ende (Perfekt: Partizip II am Ende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "extra",
+            "de": "Morgen",
+            "labelAr": "ظرف زمان للمستقبل في Position 1"
+          },
+          {
+            "role": "verb",
+            "de": "kauft",
+            "labelAr": "فعل المضارع المُصرّف (Pos. 2)"
+          },
+          {
+            "role": "subjekt",
+            "de": "David",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "rest",
+            "de": "frisches Gemüse auf dem Markt.",
+            "labelAr": "المفعول والمكان"
+          }
+        ],
+        "ar": "غدًا يشتري ديفيد خضروات طازجة من السوق."
+      },
+      "table": {
+        "headers": [
+          "Zeitform / Signalwort",
+          "Verwendung",
+          "Beispielsatz mit „kaufen“"
+        ],
+        "rows": [
+          [
+            "Perfekt (z. B. gestern)",
+            "Vergangenheit (mündlich & informell schriftlich)",
+            "David hat frisches Gemüse auf dem Markt gekauft."
+          ],
+          [
+            "Präteritum (z. B. gestern)",
+            "Vergangenheit (schriftlich / Berichte; sowie haben/sein/werden/Modalverben)",
+            "David kaufte frisches Gemüse auf dem Markt."
+          ],
+          [
+            "Präsens (z. B. heute)",
+            "Gegenwart (الحاضر)",
+            "David kauft frisches Gemüse auf dem Markt."
+          ],
+          [
+            "Präsens (z. B. morgen)",
+            "Zukunft mit Zeitangabe (المستقبل مع ظرف زمان)",
+            "David kauft morgen frisches Gemüse auf dem Markt."
+          ]
+        ]
+      },
+      "shortcut": "morgen مع المضارع = مستقبل؛ gestern مع Perfekt أو Präteritum = ماضٍ.",
+      "examples": [
+        {
+          "de": "David **hat** frisches Gemüse auf dem Markt **gekauft**.",
+          "ar": "اشترى ديفيد خضروات طازجة من السوق (ماضٍ تام)."
+        },
+        {
+          "de": "David **kauft** **morgen** frisches Gemüse auf dem Markt.",
+          "ar": "يشتري ديفيد غدًا خضروات طازجة من السوق (مضارع مع ظرف زمني للمستقبل)."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "titleDe": "Aussprache: Sprechmelodie in Fragen",
+      "titleAr": "النطق الصوتي: نغمة الكلام وميلوديا الصوت في الأسئلة",
+      "deExplanation": "Die Sprechmelodie in Fragen richtet sich nach dem Fragetyp: Bei Entscheidungsfragen (Ja/Nein-Fragen) steigt die Stimme am Ende an; bei Ergänzungsfragen (W-Fragen) fällt die Stimme am Ende meistens ab.",
+      "arExplanation": "تختلف نغمة السؤال حسب نوعه:\n- سؤال نعم/لا (Ja/Nein-Frage): ترتفع النغمة في النهاية.\n- سؤال يبدأ بأداة استفهام (W-Frage): تهبط النغمة غالبًا في النهاية.",
+      "satzbau": "Ja/Nein-Frage: Melodie steigend | W-Frage: Melodie fallend",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "verb",
+            "de": "Kommst",
+            "labelAr": "فعل سؤال نعم/لا في Position 1"
+          },
+          {
+            "role": "subjekt",
+            "de": "du",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "rest",
+            "de": "mit auf den Weihnachtsmarkt?",
+            "labelAr": "نغمة صاعدة في نهاية السؤال"
+          }
+        ],
+        "ar": "هل ستأتي معنا إلى سوق عيد الميلاد؟ (نغمة صاعدة)"
+      },
+      "table": {
+        "headers": [
+          "Fragetyp",
+          "Sprechmelodie am Ende",
+          "Beispiel"
+        ],
+        "rows": [
+          [
+            "Ja/Nein-Frage",
+            "steigend (صاعدة)",
+            "Kommst du mit zum Fest?"
+          ],
+          [
+            "W-Frage",
+            "fallend (هابطة)",
+            "Wann findet das Volksfest statt?"
+          ]
+        ]
+      },
+      "shortcut": "نعم/لا = نغمة صاعدة؛ أداة استفهام (W-Frage) = نغمة نازلة.",
+      "examples": [
+        {
+          "de": "**Kommst** du am Samstag mit zum Volksfest?",
+          "ar": "هل ستأتي يوم السبت معنا إلى المهرجان الشعبي؟ (نغمة صاعدة)."
+        },
+        {
+          "de": "**Wann** findet das Musikfestival statt?",
+          "ar": "متى يُقام مهرجان الموسيقى؟ (نغمة هابطة)."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Weihnachtsfest und Weihnachtsmarkt in Deutschland",
+      "de": "In Deutschland gilt das Weihnachtsfest als das wichtigste Familienfest. Viele Menschen verbinden den Weihnachtsbaum mit diesem Fest und überreichen Geschenke am Heiligen Abend oder legen sie unter den Weihnachtsbaum. Weihnachtsmärkte haben oft eine lange Tradition, werden bereits in historischen Dokumenten erwähnt, zählen zu den ältesten Märkten und haben sich im gesamten deutschen Sprachraum ausgebreitet. Sie sind ein fester Bestandteil der Weihnachtszeit, an dem Händler Verkaufsstände für Spielzeug und andere Kleinigkeiten errichten und besondere Waren anbieten. Für die Region sind Weihnachtsmärkte ein wichtiger Wirtschaftsfaktor, von dem viele profitieren; zudem geben Menschen Geld für Weihnachtsgeschenke aus, während Bücher oft die Liste der beliebtesten Geschenke anführen.",
+      "ar": "يُعد عيد الميلاد (Weihnachtsfest) في ألمانيا أهم عيد عائلي على الإطلاق. ويربط كثير من الناس شجرة الكريسماس بهذا العيد، ويسلمون الهدايا عشية عيد الميلاد أو يضعونها تحت الشجرة. وغالبًا ما تحظى أسواق عيد الميلاد بتقاليد عريقة، وتُذكر في وثائق تاريخية، وتُعدّ من أقدم الأسواق، وقد انتشرت في كافة المناطق الناطقة بالألمانية. وهي جزء لا يتجزأ من موسم الكريسماس، حيث يقيم الباعة أكشاكًا لبيع الألعاب وغيرها من التحف والهدايا الصغيرة ويقدمون سلعًا مميزة. وتمثل أسواق الكريسماس عاملًا اقتصاديًا مهمًا للمنطقة يستفيد منه الكثيرون؛ كما ينفق الناس أموالًا على هدايا العيد، بينما تتصدر الكتب غالبًا قائمة أكثر الهدايا شعبية."
+    },
+    {
+      "title": "Volksfeste und Feste im Gespräch",
+      "de": "A: Gehst du am Wochenende auch auf das Volksfest? Es ist ja ein großes und besonderes Fest, das jedes Jahr im August stattfindet.\nB: Ja, auf jeden Fall! Ich bin sehr stolz auf unser lokales Fest, und die Hauptattraktion ist diesmal die große Parade und das Riesenrad.\nA: Zieht man dazu eine Tracht an, also ein Dirndl oder eine Lederhose?\nB: Viele machen das gern, und man kann sich dort wunderbar mit Freunden amüsieren. Für kleine Kinder ist es manchmal nicht so geeignet, wenn es spät und voll wird, aber man kann Schiffe oder Tanzgruppen sehen, Kreuzfahrtschiffe oder Segelschiffe besichtigen und eine Fahrt mit dem Schiff oder dem Riesenrad machen.\nA: Welche anderen Feste feiert ihr sonst noch im Jahr?\nB: Neben Volksfesten feiern wir Neujahr, Karneval, Ostern und Weihnachten sowie den Namenstag und den ersten Schultag. Ich finde solche Traditionen immer sehr interessant!",
+      "ar": "أ: هل ستذهب في عطلة نهاية الأسبوع أيضًا إلى المهرجان الشعبي؟ إنه مهرجان كبير ومميز يُقام كل عام في شهر أغسطس.\nب: نعم، بالتأكيد! أنا أعتز جدًا بمهرجاننا المحلي، والجاذبية الرئيسية هذه المرة هي الاستعراض الكبير وعجلة الملاهي العملاقة.\nأ: وهل يرتدي الناس لذلك زيًا تقليديًا شعبيًا مثل الديرندل أو الليدرهوزه؟\nب: كثيرون يحبون فعل ذلك، ويمكن هناك الاستمتاع والمرح بشكل رائع مع الأصدقاء. وقد لا يكون مناسبًا جدًا للأطفال الصغار عندما يصبح المكان مزدحمًا ومتأخرًا، لكن يمكن مشاهدة السفن أو فرق الرقص، وزيارة سفن الرحلات البحرية أو السفن الشراعية، والقيام بجولة بالقارب أو بعجلة الملاهي.\nأ: وما هي الأعياد والمناسبات الأخرى التي تحتفلون بها خلال العام؟\nب: إلى جانب المهرجانات الشعبية، نحتفل برأس السنة، والكرنفال، وعيد الفصح، وعيد الميلاد، وكذلك بيوم الاسم وأول يوم دراسي. وأجد هذه التقاليد مثيرة للاهتمام دائمًا!"
+    },
+    {
+      "title": "Musikfestivals: Organisation, Ablauf und Erfolg",
+      "de": "Auf einem Musikfestival hören Besucher oft Hardrock und Heavy Metal; manche Veranstaltungen gelten sogar als das größte Heavy-Metal-Festival der Welt. Alles begann, als jemand auf die Idee kam, ein privates Festival zu organisieren. Bands spielen Instrumente und geben Konzerte, während Veranstalter eine Wiese für das Festival mieten und Toiletten sowie Duschen bereitstellen. Das Festival verfügt über acht Bühnen, viele arbeiten als Helfer beim Festival, und manche verdienen mit dem Verkauf von Bier Geld oder erzielen Gewinne. Es werden Bustouren organisiert, die Zahl der Zuschauer steigt langsam an, die Eintrittskarten sind manchmal ausverkauft, und die Besucherzahlen nehmen zu – auch wenn die Ausgaben in manchen Jahren höher sind als die Einnahmen und man sich über das Wachstum des Festivals freut.",
+      "ar": "في مهرجانات الموسيقى يستمع الجمهور غالبًا إلى موسيقى الهارد روك والهيفي ميتال؛ بل تُصنف بعض الفعاليات كأكبر مهرجان لموسيقى الهيفي ميتال في العالم. وقد بدأت القصة عندما خطرت لشخص فكرة تنظيم مهرجان خاص. تعزف الفرق على الآلات الموسيقية وتحيي حفلات، بينما يستأجر المنظمون ساحة عشبية للمهرجان ويوفرون دورات المياه والدش. ويضم المهرجان أكثر من ثماني منصات للعروض، ويعمل كثيرون كمتطوعين ومساعدين خلال المهرجان، ويكسب البعض المال من بيع المشروبات أو يحققون أرباحًا. ويتم تنظيم رحلات بالحافلات، ويرتفع عدد الحضور تدريجيًا، وتنفد تذاكر الدخول أحيانًا، وتتزايد أعداد الزوار – حتى وإن كانت النفقات في بعض الأعوام أعلى من الإيرادات مع الفرح بنمو المهرجان وتطوره."
+    },
+    {
+      "title": "Kulturveranstaltungen und Theater",
+      "de": "Bei Kulturveranstaltungen erleben Menschen Kultur mit allen Sinnen. Autoren lesen aus dem neuesten Buch, Veranstaltungen ziehen viele Besucher an, und im Saal bewegt man sich oder spielt mit dem Publikum. Ensembles zeigen spannende Aufführungen, lassen goldene Zeiten wieder aufleben oder bieten eine Veranstaltung über Architektur an. Schauspieler und Tänzer erarbeiten gemeinsam ein Stück, bis das neue Programm schließlich Premiere hat.",
+      "ar": "في الفعاليات الثقافية يعايش الناس الثقافة بكل حواسهم. يقرأ الكتّاب مقتطفات من أحدث كتاب، وتجذب الفعاليات زوارًا كثيرين، وفي القاعة يتحرك الناس أو يتفاعلون مع الجمهور. وتقدم الفرق عروضًا مشوّقة، وتعيد إحياء العصور الذهبية، أو تطرح فعالية حول العمارة. ويعمل الفنانون على إعداد عمل أو مسرحية حتى يشهد العرض افتتاحه الأول (Premiere)."
+    }
+  ],
+  "structures": [
+    {
+      "de": "das wichtigste Familienfest in Deutschland sein – Geschenke am Heiligen Abend überreichen / unter den Weihnachtsbaum legen",
+      "ar": "يُعد أهم عيد عائلي في ألمانيا – يسلم الهدايا عشية عيد الميلاد أو يضعها تحت شجرة الكريسماس.",
+      "ex": "Weihnachten ist das wichtigste Familienfest in Deutschland, und Geschenke werden oft unter den Weihnachtsbaum gelegt."
+    },
+    {
+      "de": "zu den ältesten Weihnachtsmärkten zählen – eine lange Tradition haben – ein fester Bestandteil der Weihnachtszeit sein",
+      "ar": "يُعدّ من أقدم أسواق عيد الميلاد – يمتلك تقليدًا عريقًا وطويلًا – يكون جزءًا ثابتًا من موسم الكريسماس.",
+      "ex": "Viele Weihnachtsmärkte haben eine lange Tradition und sind ein fester Bestandteil der Weihnachtszeit."
+    },
+    {
+      "de": "Verkaufsstände für Spielzeug und andere Kleinigkeiten errichten – besondere Waren anbieten – ein wichtiger Wirtschaftsfaktor sein",
+      "ar": "يقيم أكشاك بيع للألعاب والتحف الصغيرة – يعرض سلعًا مميزة – يكون عاملًا اقتصاديًا مهمًا للمنطقة.",
+      "ex": "Händler errichten Verkaufsstände für Spielzeug, bieten besondere Waren an und profitieren von den Weihnachtsmärkten."
+    },
+    {
+      "de": "ein wichtiges / besonderes / großes Fest sein – jedes Jahr im August stattfinden – auf ein Fest stolz sein",
+      "ar": "يكون عيدًا أو مهرجانًا مهمًا أو مميزًا أو كبيرًا – يُقام كل عام في شهر أغسطس – يعتز ويفخر بمهرجان معين.",
+      "ex": "Das Fest findet jedes Jahr im August statt, und die Einwohner sind sehr stolz darauf."
+    },
+    {
+      "de": "eine Tracht (ein Dirndl oder eine Lederhose) tragen – sich mit Freunden amüsieren – eine Fahrt mit dem Riesenrad oder Schiff machen",
+      "ar": "يرتدي زيًا تقليديًا شعبيًا (ديرندل أو ليدرهوزه) – يستمتع ويمرح مع الأصدقاء – يقوم بجولة بعجلة الملاهي العملاقة أو بالقارب.",
+      "ex": "Viele Besucher tragen eine Tracht, amüsieren sich mit Freunden und machen eine Fahrt mit dem Riesenrad."
+    },
+    {
+      "de": "ein Festival organisieren – ein Konzert geben – über acht Bühnen verfügen – Gewinne erzielen",
+      "ar": "ينظم مهرجانًا – يحيي حفلاً موسيقيًا – يضم أكثر من ثماني منصات عروض – يحقق أرباحًا مالية.",
+      "ex": "Das Musikfestival verfügt über acht Bühnen, zieht viele Besucher an und erzielt hohe Gewinne."
+    },
+    {
+      "de": "Die Eintrittskarten sind ausverkauft. – Die Zahl der Zuschauer steigt langsam an. – Die Ausgaben sind höher als die Einnahmen.",
+      "ar": "نفدت تذاكر الدخول بالكامل – يرتفع عدد المشاهدين تدريجيًا – النفقات أعلى من الإيرادات.",
+      "ex": "Die Eintrittskarten für das Konzert sind ausverkauft, und die Besucherzahlen nehmen weiter zu."
+    },
+    {
+      "de": "Kultur mit allen Sinnen erleben – spannende Aufführungen zeigen – ein Stück erarbeiten – Premiere haben",
+      "ar": "معايشة الثقافة بكل الحواس – تقديم عروض مشوّقة – إعداد وإخراج مسرحية أو عمل فني – يشهد العرض الأول (Premiere).",
+      "ex": "Im Theater kann man Kultur mit allen Sinnen erleben; das neue Stück hat am Freitag Premiere."
+    }
+  ],
+  "schemaVersion": 1,
+  "type": "spektrum-lesson"
+}

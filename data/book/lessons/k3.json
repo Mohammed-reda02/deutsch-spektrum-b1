@@ -1,0 +1,577 @@
+{
+  "id": "k3",
+  "code": "K3",
+  "titleDe": "Kapitel 3: Essen mit Genuss",
+  "titleAr": "الفصل الثالث: متعة الطعام / الأكل باستمتاع",
+  "curriculumTopics": "Über Lebensmittel und Ernährung sprechen; Texte zum Thema Essen verstehen und wichtige Informationen wiedergeben; Ein Einkaufsgespräch führen; Tätigkeiten beim Kochen beschreiben; Restaurants und Spezialitäten vorstellen; Im Restaurant bestellen und etwas reklamieren; Eine Postkarte schreiben; Verben im Präteritum; Modalverben im Präteritum; Gebrauch der Zeitformen; Deklination der Adjektive nach bestimmtem Artikel und ohne Artikel; Dass-Sätze; Aussprache: e-Laute",
+  "introAr": "مرحبًا بك في الفصل الثالث (Essen mit Genuss) من منهج Spektrum Deutsch A2+. يركز هذا الدرس على ثقافة الطعام، عادات الأكل، التسوق في السوبرماركت والسوق الأسبوعي ومحلات الجزارة والأجبان، المحادثات في المطعم (الحجز، الطلب، الاستحسان، والشكوى)، ووصف مراحل الطبخ وأنشطة المطبخ. ومن الناحية النحوية يغطي الدرس: زمن الماضي البسيط للأفعال العادية وغير المنتظمة والأفعال المختلطة (Verben im Präteritum)، وتصريف الأفعال الناقصة في الماضي (Modalverben im Präteritum)، واستخدام الأزمنة (Präsens وPerfekt وPräteritum)، وإعراب نهايات الصفات بعد أداة التعريف وبدون أداة (Nullartikel / Starke Deklination)، بالإضافة إلى الجمل التابعة الرابطة بـ dass (Dass-Sätze)، والتمييز الصوتي لأصوات حرف e.",
+  "rules": [
+    {
+      "num": 1,
+      "titleDe": "Verben im Präteritum (regelmäßige, unregelmäßige und Mischverben)",
+      "titleAr": "الأفعال في زمن الماضي البسيط (المنتظمة، غير المنتظمة، والأفعال المختلطة)",
+      "deExplanation": "Das Präteritum ist eine Vergangenheitsform, die vor allem in Berichten, Geschichten, Nachrichten und in der Schriftsprache verwendet wird. Regelmäßige Verben bilden das Präteritum mit dem Stamm + -te- + Personalendung (z. B. lernte, kochte). Unregelmäßige Verben verändern ihren Stammvokal (z. B. fuhr, ging, nahm). Mischverben haben einen Stammvokalwechsel und erhalten die regelmäßige Endung -te- (z. B. dachte, brachte, wusste). In der 1. und 3. Person Singular (ich, er/sie/es) sind die Formen immer identisch und haben bei unregelmäßigen Verben keine Endung.",
+      "arExplanation": "يُستخدم Präteritum كثيرًا في القصص والتقارير والأخبار المكتوبة، بينما يُستخدم Perfekt غالبًا في الحديث اليومي. وتشيع صيغة Präteritum أيضًا مع sein وhaben وwerden والأفعال الناقصة في الكلام.\nأنواع الأفعال:\n- المنتظمة (schwach): جذر الفعل + -te + نهاية الضمير: ich lernte، du lerntest. وإذا انتهى الجذر بـ -t أو -d نضيف e لتسهيل النطق: arbeitete، antwortete.\n- غير المنتظمة (stark): يتغير حرف العلة: fahren → fuhr، gehen → ging، nehmen → nahm، geben → gab.\n- المختلطة (Mischverben): يتغير الجذر وتضاف -te: bringen → brachte، denken → dachte، wissen → wusste.\nتتطابق صيغة ich وer/sie/es في Präteritum: ich ging / er ging. ومن الكلمات الدالة: gestern، früher، damals، letztes Jahr، letzte Woche، plötzlich.",
+      "satzbau": "Subjekt + Verb im Präteritum (Pos. 2) + Mittelfeld / Ergänzungen",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "David",
+            "labelAr": "الفاعل (er)"
+          },
+          {
+            "role": "verb",
+            "de": "brach",
+            "labelAr": "فعل غير منتظم في Präteritum (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "das Studium",
+            "labelAr": "المفعول + البادئة المنفصلة في نهاية الجملة"
+          },
+          {
+            "role": "verb-final",
+            "de": "ab.",
+            "labelAr": "البادئة المنفصلة للفعل في نهاية الجملة"
+          }
+        ],
+        "ar": "قطع ديفيد دراسته الجامعية (ترك الدراسة)."
+      },
+      "table": {
+        "headers": [
+          "Pronomen",
+          "lernen (regelmäßig)",
+          "arbeiten (-t/-d Stamm)",
+          "fahren (unregelmäßig)",
+          "nehmen (unregelmäßig)",
+          "bringen (Mischverb)"
+        ],
+        "rows": [
+          [
+            "ich",
+            "lernte",
+            "arbeitete",
+            "fuhr",
+            "nahm",
+            "brachte"
+          ],
+          [
+            "du",
+            "lerntest",
+            "arbeitetest",
+            "fuhrst",
+            "nahmst",
+            "brachtest"
+          ],
+          [
+            "er/sie/es",
+            "lernte",
+            "arbeitete",
+            "fuhr",
+            "nahm",
+            "brachte"
+          ],
+          [
+            "wir",
+            "lernten",
+            "arbeiteten",
+            "fuhren",
+            "nahmen",
+            "brachten"
+          ],
+          [
+            "ihr",
+            "lerntet",
+            "arbeitetet",
+            "fuhrt",
+            "nahmt",
+            "brachtet"
+          ],
+          [
+            "sie / Sie",
+            "lernten",
+            "arbeiteten",
+            "fuhren",
+            "nahmen",
+            "brachten"
+          ]
+        ]
+      },
+      "shortcut": "في Präteritum: المنتظم يأخذ -te-، والشاذ يغير حرف العلة، وich = er/sie/es دائمًا (fuhr / lernte / brachte).",
+      "examples": [
+        {
+          "de": "Er **eröffnete** ein Restaurant und **gehörte** bald zu den großen Köchen.",
+          "ar": "افتتح مطعمًا وأصبح ينتمي قريبًا إلى كبار الطهاة."
+        },
+        {
+          "de": "David **sah** den Eltern beim Kochen zu.",
+          "ar": "راقب ديفيد والديه أثناء الطبخ."
+        },
+        {
+          "de": "Ich **wusste** das nicht und **dachte** an etwas anderes.",
+          "ar": "لم أكن أعلم ذلك وكنت أفكر في شيء آخر."
+        },
+        {
+          "de": "Sie **vergaß** meine Bestellung, aber sie **empfahl** mir ein anderes Gericht.",
+          "ar": "لقد نسيت طلبي، لكنها اقترحت عليّ طبقًا آخر."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titleDe": "Modalverben im Präteritum",
+      "titleAr": "الأفعال الناقصة في زمن الماضي البسيط (Modalverben im Präteritum)",
+      "deExplanation": "Die Modalverben bilden das Präteritum mit dem Verbstamm ohne Umlaut und der regelmäßigen Endung -te-. Die 1. und 3. Person Singular sind identisch (ich musste / er musste). Das Vollverb steht im Infinitiv am Satzende.",
+      "arExplanation": "تُستخدم الأفعال الناقصة في Präteritum للتعبير عن القدرة أو الضرورة أو الرغبة أو الإذن في الماضي. تسقط الأوملاوت: können → konnte، müssen → musste، dürfen → durfte، mögen → mochte، ثم تُضاف نهايات التصريف.\nتتطابق صيغة ich مع er/sie/es: ich konnte / er konnte. ويبقى الفعل الأساسي مصدرًا (Infinitiv) في نهاية الجملة.\nلا يملك möchten ماضيًا مستقلًا؛ نستخدم wollte/wollten من wollen.",
+      "satzbau": "Subjekt + Modalverb im Präteritum (Pos. 2) + ... + Infinitiv (Satzende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Ich",
+            "labelAr": "الفاعل (أنا)"
+          },
+          {
+            "role": "verb",
+            "de": "musste",
+            "labelAr": "فعل ناقص في الماضي (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "gestern lange im Büro",
+            "labelAr": "بقية الجملة + المصدر في نهاية الجملة"
+          },
+          {
+            "role": "verb-final",
+            "de": "arbeiten.",
+            "labelAr": "المصدر (Infinitiv) في نهاية الجملة"
+          }
+        ],
+        "ar": "كان يجب عليّ بالأمس أن أعمل طويلاً في المكتب."
+      },
+      "table": {
+        "headers": [
+          "Pronomen",
+          "können",
+          "müssen",
+          "sollen",
+          "wollen",
+          "dürfen",
+          "mögen"
+        ],
+        "rows": [
+          [
+            "ich",
+            "konnte",
+            "musste",
+            "sollte",
+            "wollte",
+            "durfte",
+            "mochte"
+          ],
+          [
+            "du",
+            "konntest",
+            "musstest",
+            "solltest",
+            "wolltest",
+            "durftest",
+            "mochtest"
+          ],
+          [
+            "er/sie/es",
+            "konnte",
+            "musste",
+            "sollte",
+            "wollte",
+            "durfte",
+            "mochte"
+          ],
+          [
+            "wir",
+            "konnten",
+            "mussten",
+            "sollten",
+            "wollten",
+            "durften",
+            "mochten"
+          ],
+          [
+            "ihr",
+            "konntet",
+            "musstet",
+            "solltet",
+            "wolltet",
+            "durftet",
+            "mochtet"
+          ],
+          [
+            "sie / Sie",
+            "konnten",
+            "mussten",
+            "sollten",
+            "wollten",
+            "durften",
+            "mochten"
+          ]
+        ]
+      },
+      "shortcut": "الأفعال الناقصة في الماضي بلا أوملاوت ومع -te-، والمصدر دائمًا في آخر الجملة.",
+      "examples": [
+        {
+          "de": "Ich **konnte** gestern nicht schlafen, weil ich zu viel Kaffee getrunken hatte.",
+          "ar": "لم أستطع النوم بالأمس لأنني شربت الكثير من القهوة."
+        },
+        {
+          "de": "Als Kind **mochte** ich keinen Spinat und keine Tomaten.",
+          "ar": "عندما كنت طفلاً لم أكن أحب السبانخ ولا الطماطم."
+        },
+        {
+          "de": "Wir **durften** im Restaurant nicht laut sprechen.",
+          "ar": "لم يكن مسموحًا لنا بالتحدث بصوت مرتفع في المطعم."
+        },
+        {
+          "de": "Sie **wollte** den Kuchen selbst backen.",
+          "ar": "كانت تريد خبز الكعكة بنفسها."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "titleDe": "Deklination der Adjektive nach bestimmtem Artikel und ohne Artikel (Nullartikel)",
+      "titleAr": "إعراب نهايات الصفات بعد أداة التعريف وبدون أداة (Nullartikel / Starke Deklination)",
+      "deExplanation": "Folgt das Adjektiv einem bestimmten Artikel (der, die, das), hat es die schwache Deklination: Im Nominativ Singular -e (und im Akkusativ Feminin/Neutrum -e), in allen anderen Fällen (Akkusativ Maskulin, allen Dativ- und Genitivformen sowie im gesamten Plural) immer -en. Steht das Nomen ohne Artikel (Nullartikel), muss das Adjektiv die Kasus- und Genus-Endung des bestimmten Artikels übernehmen (starke Deklination, z. B. starker Kaffee, frische Milch, helles Bier, frische Kräuter). Eine Ausnahme bildet der Genitiv Maskulin/Neutrum auf -en wegen des Nomen-s (starken Kaffees).",
+      "arExplanation": "تتغير نهاية الصفة حسب الأداة والحالة الإعرابية.\n**بعد أداة التعريف (der/die/das):** تأخذ الصفة -e في الرفع للمفرد، وفي النصب للمؤنث والمحايد. وفي باقي الحالات تأخذ -en، ومنها النصب للمذكر، وكل حالات Dativ وGenitiv، والجمع: der heiße Kaffee، den heißen Kaffee، mit dem heißen Kaffee، die frischen Kräuter.\n**بدون أداة (Nullartikel):** تحمل الصفة علامة الجنس والحالة بنفسها: المذكر -er في Nominativ و-en في Akkusativ و-em في Dativ و-en في Genitiv؛ المؤنث -e في Nominativ/Akkusativ و-er في Dativ و-er في Genitiv؛ المحايد -es في Nominativ/Akkusativ و-em في Dativ و-en في Genitiv؛ والجمع -e في Nominativ/Akkusativ و-en في Dativ و-er في Genitiv. أمثلة: starker Kaffee، starken Kaffee، mit starkem Kaffee، wegen starken Kaffees؛ frische Kräuter، mit frischen Kräutern، trotz frischer Kräuter.\nيظهر Nullartikel مع الجمع النكرة والأطعمة والسوائل غير المعدودة وبعض التعبيرات: frische Äpfel، kaltes Wasser، mit großer Freude. لا نستخدم ein مع الجمع.",
+      "satzbau": "Mit bestimmtem Artikel: bestimmter Artikel + Adjektiv (-e / -en) + Nomen | Ohne Artikel: Adjektiv (-er / -es / -e / -em / -en) + Nomen",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Ich",
+            "labelAr": "الفاعل (أنا)"
+          },
+          {
+            "role": "verb",
+            "de": "trinke",
+            "labelAr": "الفعل (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "morgens am liebsten starken Kaffee mit fettarmer Milch.",
+            "labelAr": "مفعول به مذكر بدون أداة (-en) + مجرور Dativ مؤنث بدون أداة (-er)"
+          }
+        ],
+        "ar": "أشرب صباحًا في الغالب قهوة قوية مع حليب قليل الدسم."
+      },
+      "table": {
+        "headers": [
+          "Kasus",
+          "Maskulin (ohne / mit)",
+          "Feminin (ohne / mit)",
+          "Neutrum (ohne / mit)",
+          "Plural (ohne / mit)"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "starker Kaffee / der starke Kaffee",
+            "fettarme Milch / die fettarme Milch",
+            "helles Bier / das helle Bier",
+            "frische Kräuter / die frischen Kräuter"
+          ],
+          [
+            "Akkusativ",
+            "starken Kaffee / den starken Kaffee",
+            "fettarme Milch / die fettarme Milch",
+            "helles Bier / das helle Bier",
+            "frische Kräuter / die frischen Kräuter"
+          ],
+          [
+            "Dativ",
+            "starkem Kaffee / dem starken Kaffee",
+            "fettarmer Milch / der fettarmen Milch",
+            "hellem Bier / dem hellen Bier",
+            "frischen Kräutern / den frischen Kräutern"
+          ],
+          [
+            "Genitiv",
+            "starken Kaffees / des starken Kaffees",
+            "fettarmer Milch / der fettarmen Milch",
+            "hellen Bieres / des hellen Bieres",
+            "frischer Kräuter / der frischen Kräuter"
+          ]
+        ]
+      },
+      "shortcut": "مع أداة المعرفة: لا توجد إلا نهايتان (-e أو -en)، وكل الداتيف والجمع -en. وبدون أداة: تأخذ الصفة نهاية أداة التعريف (er / es / em / e).",
+      "examples": [
+        {
+          "de": "**Heißer** Kaffee ist an kalten Tagen ideal.",
+          "ar": "القهوة الساخنة مثالية في الأيام الباردة."
+        },
+        {
+          "de": "Ich möchte bitte ein Kilo Tomaten und Käse mit **frischen Kräutern**.",
+          "ar": "أود من فضلك كيلو طماطم وجبنًا مع أعشاب طازجة."
+        },
+        {
+          "de": "Er trinkt gern **kaltes Wasser** und mag **italienischen Wein**.",
+          "ar": "هو يحب شرب الماء البارد ويعجبه النبيذ الإيطالي."
+        },
+        {
+          "de": "Wir probieren **das helle Bier** und essen **den frischen Salat**.",
+          "ar": "نحن نجرب البيرة الفاتحة ونأكل السلطة الطازجة."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "titleDe": "Dass-Sätze (Objektsätze und Verbergänzungen)",
+      "titleAr": "الجمل التابعة الرابطة بـ dass (جمل المفعول والإخبار)",
+      "deExplanation": "Dass-Sätze sind Nebensätze, die als Verbergänzung stehen. Das konjugierte Verb steht immer an letzter Stelle im Nebensatz. Häufige Hauptsatz-Auslöser sind Verben des Sagens, Meinens, Denkens und Wissens (sagen, meinen, berichten, wissen, denken) sowie Ausdrücke wie „Es ist schön/schade, dass...“ oder „Ich bin der Meinung, dass...“.",
+      "arExplanation": "تربط dass الجملة الرئيسية بجملة تابعة بمعنى «أنّ»، وتُفصل الجملتان بفاصلة. في جملة dass يأتي الفعل المُصرّف في النهاية: Ich weiß, dass er heute kommt.\nتأتي dass بعد أفعال القول والرأي والمعرفة مثل sagen، meinen، wissen، denken، berichten، وبعد تعبيرات مثل Es ist schön/schade, dass ... وIch bin der Meinung, dass ...\nإذا اجتمع فعل ناقص مع مصدر، يأتي المصدر أولًا ثم الفعل الناقص المُصرّف في نهاية الجملة: dass sie heute länger arbeiten müssen. ويمكن أن تبدأ الجملة بـ dass؛ عندها يأتي فعل الجملة الرئيسية مباشرة بعد الفاصلة: Dass sie zu wenig Zeit haben, sagen viele.",
+      "satzbau": "Hauptsatz + , dass + Subjekt + Mittelfeld + konjugiertes Verb (Satzende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "extra",
+            "de": "50 Prozent der Deutschen sagen,",
+            "labelAr": "الجملة الرئيسية (Hauptsatz)"
+          },
+          {
+            "role": "subjekt",
+            "de": "dass sie",
+            "labelAr": "أداة الربط dass + الفاعل"
+          },
+          {
+            "role": "rest",
+            "de": "zum Essen zu wenig Zeit",
+            "labelAr": "بقية الجملة (Mittelfeld)"
+          },
+          {
+            "role": "verb-final",
+            "de": "haben.",
+            "labelAr": "الفعل المُصرّف في نهاية الجملة تمامًا"
+          }
+        ],
+        "ar": "يقول 50 بالمائة من الألمان إنهم يملكون وقتًا قليلاً جدًا لتناول الطعام."
+      },
+      "table": {
+        "headers": [
+          "Satzposition",
+          "Hauptsatz",
+          "Nebensatz mit dass (Verb am Ende)"
+        ],
+        "rows": [
+          [
+            "Standard (Hauptsatz zuerst)",
+            "50 Prozent der Deutschen sagen,",
+            "dass sie zum Essen zu wenig Zeit haben."
+          ],
+          [
+            "Umstellung (Nebensatz zuerst)",
+            "Dass sie zum Essen zu wenig Zeit haben,",
+            "sagen 50 Prozent der Deutschen."
+          ],
+          [
+            "Mit Mitteilen / Information",
+            "Sie teilt ihm mit,",
+            "dass er einen Michelin-Stern bekommt."
+          ],
+          [
+            "Mit Wissen / Meinung",
+            "Ich weiß genau,",
+            "dass frisches Gemüse sehr gesund ist."
+          ]
+        ]
+      },
+      "shortcut": "بعد dass: ضع فاصلة، وابدأ بـ dass، وارمِ الفعل المُصرّف في آخر كلمة بالجملة.",
+      "examples": [
+        {
+          "de": "Sie teilt ihm mit, **dass** er einen Michelin-Stern **bekommt**.",
+          "ar": "أخبرته بأنه حصل على نجمة ميشلان."
+        },
+        {
+          "de": "Ich finde, **dass** das Essen hervorragend **schmeckt**.",
+          "ar": "أرى أن الطعام طعمه ممتاز ورائع."
+        },
+        {
+          "de": "Meine Familie sagt immer, **dass** mein Essen sehr lecker **ist**.",
+          "ar": "عائلتي تقول دائمًا إن طعامي لذيذ جدًا."
+        },
+        {
+          "de": "Es ist schade, **dass** wir keine Milch mehr **haben**.",
+          "ar": "من المؤسف أنه لم يعد لدينا حليب."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "titleDe": "Aussprache: Die e-Laute im Deutschen",
+      "titleAr": "النطق الصوتي: أصوات حرف e في اللغة الألمانية",
+      "deExplanation": "Im Deutschen gibt es verschiedene Aussprachen des Buchstabens „e“: langes, geschlossenes [e:] (z. B. Tee, Mehl, Steak, fehlen), kurzes, offenes [ɛ] (z. B. essen, fett, Speck, schmecken) sowie das unbetonte Schwa [ə] am Wortende oder in Präfixen/Endungen (z. B. Suppe, Gurke, belegen).",
+      "arExplanation": "لحرف e ثلاثة أصوات مهمة:\n- [e:] طويل ومغلق، ويظهر غالبًا قبل h الصامت أو مع ee أو في مقطع مفتوح: Mehl، fehlen، Tee، Kaffee.\n- [ɛ] قصير ومفتوح، ويظهر غالبًا قبل حرفين ساكنين: essen، fett، Speck، schmecken.\n- [ə] خافت وغير مشدد، ويظهر في نهايات مثل -e و-en وفي بادئات مثل be- وge-: Suppe، Gurke، Tomate، backen.",
+      "satzbau": "geschlossenes [e:] (lang) | offenes [ɛ] (kurz) | unbetontes [ə] (Schwa)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Der Koch",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "verb",
+            "de": "schmeckt",
+            "labelAr": "فعل به e قصيرة مفتوحة [ɛ] قبل ck"
+          },
+          {
+            "role": "rest",
+            "de": "den heißen Tee.",
+            "labelAr": "اسم به ee طويلة ممدودة [e:]"
+          }
+        ],
+        "ar": "يتذوق الطاهي الشاي الساخن."
+      },
+      "table": {
+        "headers": [
+          "Laut",
+          "Aussprachemerkmal",
+          "Beispiele aus dem Kapitel"
+        ],
+        "rows": [
+          [
+            "Langes, geschlossenes [e:]",
+            "ممدود ومغلق (مع ee أو eh)",
+            "der Tee, das Mehl, das Steak, fehlen"
+          ],
+          [
+            "Kurzes, offenes [ɛ]",
+            "قصير ومفتوح (قبل حرفين ساكنين)",
+            "essen, schmecken, fett, das Speck, die Pfeffer"
+          ],
+          [
+            "Unbetontes Schwa [ə]",
+            "خافت في المقاطع الأخيرة غير المشددة",
+            "die Suppe, die Gurke, backen, schneiden"
+          ]
+        ]
+      },
+      "shortcut": "قبل الساكنين المزدوجين e سريعة مفتوحة (schmecken)، ومع المد وee طويلة مغلقة (Tee).",
+      "examples": [
+        {
+          "de": "Ich trinke gern eine Tasse heißen **Tee**.",
+          "ar": "أشرب بكل سرور كوبًا من الشاي الساخن (e طويلة)."
+        },
+        {
+          "de": "Das **Essen** **schmeckt** hervorragend.",
+          "ar": "الطعام طعمه رائع (e قصيرة مفتوحة)."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Einkaufsgespräch auf dem Markt und im Fachgeschäft",
+      "de": "Verkäufer: Guten Morgen! Was darf es sein?\nKunde: Guten Morgen! Ich hätte gern ein Kilo Tomaten, bitte.\nVerkäufer: Natürlich. Möchten Sie lieber die kleinen oder die großen Tomaten?\nKunde: Die kleinen bitte, die sehen frischer aus. Wie viel kosten die Tomaten?\nVerkäufer: Die kosten 2,50 Euro das Kilo. Kommt noch etwas dazu?\nKunde: Ja, ich brauche noch zwei Paprika und drei Gurken.\nVerkäufer: Die Gurken sind heute im Angebot. Möchten Sie mal probieren?\nKunde: Oh ja, gerne! ... Mmmh, die schmecken wirklich gut. Dann nehme ich drei Stück.\nVerkäufer: Wie viel darf es denn sein? Haben Sie noch einen Wunsch?\nKunde: Was kosten die Erdbeeren da drüben?\nVerkäufer: Die Erdbeeren kosten 3 Euro das Körbchen.\nKunde: Gut, dann nehme ich noch ein Körbchen Erdbeeren und 300 Gramm Hähnchenbrust am Stück.\nVerkäufer: Möchten Sie auch noch Käse probieren? Wir haben heute Gouda, Emmentaler und frischen Camembert im Angebot.\nKunde: Ja, ich nehme noch 200 Gramm Gouda und zehn frische Eier.\nVerkäufer: Ist das alles, oder darf es noch etwas sein?\nKunde: Nein, danke, das ist alles.\nVerkäufer: Alles klar, dann macht das zusammen genau 14 Euro und 50 Cent.\nKunde: Hier bitte, 20 Euro.\nVerkäufer: Und 5 Euro und 50 Cent zurück. Vielen Dank und einen schönen Tag noch!\nKunde: Danke ebenfalls, auf Wiedersehen!",
+      "ar": "البائع: صباح الخير! ماذا تطلب حضرتك؟\nالزبون: صباح الخير! أود الحصول على كيلو طماطم من فضلك.\nالبائع: بكل سرور. هل تفضل الطماطم الصغيرة أم الكبيرة؟\nالزبون: الصغيرة من فضلك، إنها تبدو أكثر طزاجة. كم ثمن الطماطم؟\nالبائع: ثمنها 2.50 يورو للكيلو. هل ينضم شيء آخر إلى طلبك؟\nالزبون: نعم، أحتاج أيضًا إلى حبتي فلفل رومي وثلاث حبات خيار.\nالبائع: الخيار في العرض المخفض اليوم. هل تحب أن تتذوق قطعة؟\nالزبون: أوه نعم، بكل سرور! ... ممم، طعمه طيب حقًا. إذن سآخذ ثلاث حبات.\nالبائع: ما الكمية التي ترغب بها؟ هل لديك رغبة أخرى؟\nالزبون: كم ثمن الفراولة هناك؟\nالبائع: الفراولة بـ 3 يورو للسلة.\nالزبون: حسنًا، سآخذ سلة فراولة و300 غرام من صدور الدجاج كقطعة واحدة.\nالبائع: هل ترغب أيضًا في تجربة الجبن؟ لدينا اليوم عروض على جبن الجودا والإمنتال والكاممبرت الطازج.\nالزبون: نعم، سآخذ 200 غرام جودا وعشر بيضات طازجة.\nالبائع: هل هذا كل شيء، أم ترغب في إضافة شيء آخر؟\nالزبون: لا شكرًا، هذا كل شيء.\nالبائع: تمام، إذن الحساب الإجمالي 14 يورو و50 سنتًا بالضبط.\nالزبون: تفضل، هذه عشرون يورو.\nالبائع: وتفضل 5 يورو و50 سنتًا الباقي. شكرًا جزيلاً ويومًا سعيدًا لك!\nالزبون: شكرًا، ولك أيضًا، مع السلامة!"
+    },
+    {
+      "title": "Im Restaurant: Ankunft, Bestellung, Reklamation und Bezahlen",
+      "de": "Kellnerin: Guten Abend! Herzlich willkommen im Restaurant „Zum goldenen Löffel“. Haben Sie reserviert?\nGast: Guten Abend! Ja, ich habe einen Tisch für zwei Personen reserviert, auf den Namen Lange. Wir möchten am liebsten am Fenster sitzen.\nKellnerin: Natürlich, folgen Sie mir bitte. Hier ist Ihr Tisch am Fenster. Was möchten Sie trinken? Haben Sie schon gewählt?\nGast A: Ja, ich hätte gern ein Glas Mineralwasser.\nGast B: Und für mich bitte ein kühles Bier. Zum Wohl!\nKellnerin: Sehr wohl, kommt sofort. Und was darf ich Ihnen zu essen bringen?\nGast A: Ich nehme das Schnitzel mit Kartoffelsalat, und als Vorspeise die Tomatensuppe.\nGast B: Ich hätte gern das Hähnchen mit Reis und frischem Gemüse.\n(Nach einiger Zeit bringt die Kellnerin die Teller.)\nKellnerin: Bitte schön, hier sind Ihre Gerichte. Guten Appetit!\nGast A: Danke schön. ... Ähm, Entschuldigung bitte!\nKellnerin: Ja bitte, was gibt es? Gibt es ein Problem?\nGast A: Ja, leider ist das Essen ganz kalt. Haben Sie vielleicht meine Bestellung verwechselt?\nKellnerin: Oh, das tut mir schrecklich leid! Das darf nicht passieren. Ich nehme den Teller sofort zurück in die Küche und lasse ihn frisch zubereiten.\n(Nach wenigen Minuten kommt die Kellnerin mit dem neuen Gericht.)\nKellnerin: So, hier ist Ihr frisches, heißes Essen. Hat es Ihnen jetzt geschmeckt? Waren Sie mit dem Essen zufrieden?\nGast A: Ja, vielen Dank! Jetzt ist es wirklich hervorragend und köstlich.\nGast B: Kann ich bitte noch etwas Salz und Pfeffer haben?\nKellnerin: Natürlich, hier bitte. Möchten Sie vielleicht noch eine Nachspeise oder einen Kaffee?\nGast A: Für mich bitte ein Stück Apfelkuchen und einen heißen Espresso.\nKellnerin: Sehr gern. ... Möchten Sie dann zahlen?\nGast B: Ja, wir möchten zahlen. Bringen Sie uns bitte die Rechnung.\nKellnerin: Zahlen Sie zusammen oder getrennt?\nGast A: Zusammen bitte. Das macht 46 Euro. Hier sind 50 Euro. Stimmt so.\nKellnerin: Herzlichen Dank für das Trinkgeld! Einen schönen Abend noch und auf Wiedersehen!",
+      "ar": "النادلة: مساء الخير! أهلاً بكم في مطعم «الملعقة الذهبية». هل لديكم حجز مسبق؟\nالضيف: مساء الخير! نعم، حجزت طاولة لشخصين باسم لانغه. ونود الجلوس بجانب النافذة إن أمكن.\nالنادلة: بالطبع، تفضلوا معي. هذه طاولتكم بجانب النافذة. ماذا تحبون أن تشربوا؟ هل اخترتم مشروباتكم؟\nالضيف أ: نعم، أود كأس ماء معدني.\nالضيف ب: وبالنسبة لي بيرة باردة من فضلك. بصحتك!\nالنادلة: بكل سرور، سأحضرها حالاً. وماذا يمكنني أن أقدم لكم من أطباق الطعام؟\nالضيف أ: سآخذ شريحة الشنيتزل مع سلطة البطاطس، وحساء الطماطم كمقبلات.\nالضيف ب: وأنا أود الدجاج مع الأرز والخضار الطازج.\n(بعد قليل تحضر النادلة الأطباق.)\nالنادلة: تفضلوا، هذه وجباتكم. شهية طيبة وبالهناء والشفاء!\nالضيف أ: شكرًا جزيلاً. ... عفوًا، معذرة لو سمحتِ!\nالنادلة: نعم، تفضل، ما الأمر؟ هل هناك مشكلة؟\nالضيف أ: نعم، للأسف الطعام بارد تمامًا. هل نسيتم ربما طلبي الصحيح؟\nالنادلة: أوه، أنا آسفة جدًا! لا ينبغي أن يحدث هذا إطلاقًا. سآخذ الطبق فورًا إلى المطبخ ليُعاد إعداده ساخنًا وطازجًا.\n(بعد دقائق معدودة تعود النادلة بالطبق الجديد.)\nالنادلة: تفضل، ها هو طعامك طازج وساخن. هل أعجبكم الطعام الآن؟ وهل أنتم راضون عنه؟\nالضيف أ: نعم، شكرًا جزيلاً! إنه الآن ممتاز ولذيذ للغاية.\nالضيف ب: هل يمكنني الحصول على قليل من الملح والفلفل لو سمحتِ؟\nالنادلة: بالطبع، تفضل هنا. هل ترغبون في تحلية أو قهوة بعد الطعام؟\nالضيف أ: بالنسبة لي قطعة كعك تفاح وكوب إسبريسو ساخن من فضلك.\nالنادلة: بكل سرور. ... هل تودون دفع الحساب؟\nالضيف ب: نعم، نود الدفع. أحضري لنا الفاتورة من فضلك.\nالنادلة: هل تدفعون معًا أم كل شخص بمفرده؟\nالضيف أ: معًا من فضلك. الحساب 46 يورو؟ تفضلي 50 يورو، والباقي لكِ (الحساب مضبوط هكذا).\nالنادلة: شكرًا جزيلاً على الإكرامية! أتمنى لكم بقية سهرة سعيدة وإلى اللقاء!"
+    },
+    {
+      "title": "Ernährungsgewohnheiten und Kochen in Deutschland",
+      "de": "Über Ernährungsgewohnheiten und Lebensmittel wird in Deutschland viel diskutiert. Untersuchungen haben gezeigt, dass 50 Prozent der Deutschen sagen, dass sie zum Essen oft zu wenig Zeit haben. Viele Menschen greifen deshalb im Alltag zu Fertiggerichten, obwohl sie wissen, dass frische Lebensmittel viel gesünder sind. Nach eigenen Angaben kochen aber immer mehr Menschen am Wochenende gern selbst und probieren neue Rezepte aus. Beim Lebensmitteleinkauf achten die Konsumenten besonders auf die Qualität und Herkunft der Produkte: Sie kaufen frisches Obst und Gemüse wie Äpfel, Erdbeeren, Tomaten und Gurken im Supermarkt, auf dem Wochenmarkt oder direkt beim Biobauern. Auch Fleisch wie Rindfleisch oder Schweinefleisch sowie Fisch, vor allem Lachs und Hering, stehen regelmäßig auf dem Speiseplan. Getreideprodukte wie Brot und Nudeln sowie Milchprodukte wie Joghurt und Sahne gehören zu den Grundnahrungsmitteln. Immer mehr Menschen ernähren sich vegetarisch und verzichten ganz auf Fleisch. Für viele ist das Kochen nicht nur Notwendigkeit, sondern eine echte Leidenschaft, bei der man Salate wäscht, Zwiebeln schneidet, Fleisch anbrät und die Gerichte mit frischen Kräutern würzt.",
+      "ar": "تحظى عادات التغذية والمواد الغذائية بنقاش واسع في ألمانيا. وقد أظهرت الدراسات والإحصاءات أن 50 في المائة من الألمان يصرحون بأن لديهم وقتًا ضيقًا للغاية لتناول الطعام. ولهذا يلجأ كثير من الناس في حياتهم اليومية إلى الوجبات الجاهزة (Fertiggerichte)، على الرغم من معرفتهم التامة بأن الأطعمة الطازجة صحية أكثر بكثير. وبحسب إفاداتهم وتصريحاتهم الشخصية، فإن أعدادًا متزايدة من الناس يفضلون الطبخ بأنفسهم في عطلة نهاية الأسبوع وتجربة وصفات طعام جديدة. وعند شراء المواد الغذائية، يحرص المستهلكون بشكل خاص على مراقبة جودة المنتجات ومصدرها الأصلي؛ فيشترون الفواكه والخضروات الطازجة كالتفاح والفراولة والطماطم والخيار من السوبرماركت أو من السوق الأسبوعي أو مباشرة من المزارع العضوية المعتمدة (Biobauer). كما تحتل اللحوم كلحم البقر أو لحم الضأن والأسماك ولا سيما سمك السلمون والرنجة مكانة منتظمة في قوائم الوجبات. وتُعد منتجات الحبوب مثل الخبز والمعكرونة ومشتقات الحليب مثل الزبادي والقشطة من السلع الغذائية الأساسية. كما تتزايد نسبة النباتيين (Vegetarier) الذين يتخلون تمامًا عن تناول اللحوم. وبالنسبة للكثيرين، لا يقتصر الطبخ على كونه مجرد سد حاجة، بل هو شغف حقيقي ومتعة تشمل غسل أوراق السلطة، وتقطيع البصل، وتحمير اللحم، وتتبيل الأطباق بالأعشاب والبهارات الطازجة."
+    },
+    {
+      "title": "Der Weg zum Spitzenkoch: David und der Michelin-Stern",
+      "de": "David wuchs in einer Familie auf, in der gutes Essen eine zentrale Rolle spielte. Schon als kleiner Junge sah er seinen Eltern beim Kochen mit großer Begeisterung zu. Früher dachte er, dass er ein normales Studium absolvieren sollte, aber nach zwei Semestern brach er das Studium ab und begann eine Ausbildung zum Koch. Er arbeitete viele Jahre hart in verschiedenen renommierten Restaurants, lernte von berühmten Meistern und realisierte schließlich seine eigene Idee: Er eröffnete ein kleines Restaurant mit regionalen und saisonalen Spezialitäten. Jeden Tag wählte er die Zutaten persönlich aus, schnitt frisches Gemüse, briet zartes Fleisch und kreierte neue Saucen. Letztes Jahr teilte ihm die Gourmet-Jury offiziell mit, dass sein Restaurant einen begehrten Michelin-Stern bekommen hat. Heute gehört David zu den großen Köchen des Landes, und sein Lokal gilt als absoluter Geheimtipp für Feinschmecker.",
+      "ar": "نشأ ديفيد في أسرة كان الطعام الشهي يمثل فيها ركنًا أساسيًا في الحياة. ومنذ أن كان طفلاً صغيرًا، كان يراقب والديه أثناء الطهي بشغف وحماس بالغين. وفي السابق كان يعتقد أن عليه إكمال مسار دراسي جامعي تقليدي، إلا أنه بعد فصلين دراسيين فقط قرر قطع دراسته الجامعية وبدأ تدريبًا مهنيًا متخصصًا في فن الطهي. عمل لسنوات طويلة بجد واجتهاد في مطاعم مرموقة متعددة، وتعلّم أسرار المهنة على يد كبار الأساتذة، حتى حقق فكرته الخاصة في نهاية المطاف: حيث افتتح مطعمًا صغيرًا يركز على الوجبات الإقليمية والأطباق الموسمية المبتكرة. كان يختار المكونات بنفسه كل يوم بعناية فائقة، ويقطع الخضار الطازج، ويحمر اللحوم الطرية، ويبتكر صلصات جديدة ومميزة. وفي العام الماضي، أبلغته لجنة التحكيم المرموقة رسميًا بأن مطعمه قد حاز على نجمة ميشلان التقديرية الرفيعة. وأصبح ديفيد اليوم ينتمي عن جدارة إلى صفوة كبار الطهاة، وبات مطعمه يُصنف كوجهة سرية استثنائية (Geheimtipp) لعشاق ومحبي المذاق الرفيع."
+    }
+  ],
+  "structures": [
+    {
+      "de": "Was darf es sein? / Darf es noch etwas sein? – Ich hätte gern ... / Ich möchte bitte ...",
+      "ar": "سؤال البائع في المتجر: «ماذا تطلب؟ / هل ترغب في شيء آخر؟» والرد المهذب: «أودّ... / أريد من فضلك...».",
+      "ex": "Was darf es sein? – Ich hätte gern ein Kilo frische Tomaten und ein Stück Käse."
+    },
+    {
+      "de": "Möchten Sie noch etwas? / Kommt noch was dazu? – Ich nehme / brauche noch ...",
+      "ar": "سؤال البائع عما إذا كان المشتري يريد إضافة مشتريات أخرى والرد المناسب.",
+      "ex": "Kommt noch was dazu? – Ja, ich nehme noch 200 Gramm Gouda."
+    },
+    {
+      "de": "Wie viel darf es denn sein? / Wie viel möchten Sie davon?",
+      "ar": "السؤال عن الكمية أو الوزن المطلوب في محل البقالة أو الجزارة أو الأجبان.",
+      "ex": "Wie viel darf es denn sein? – Ein halbes Kilo Rindfleisch, bitte."
+    },
+    {
+      "de": "Wir haben heute (Schinken/Gurken) im Angebot. Möchten Sie mal probieren? – Ja, gerne. / Nein, danke.",
+      "ar": "عرض السلع المخفضة في العروض الخاصة على الزبون ودعوته لتذوق عينة مجانية.",
+      "ex": "Wir haben heute frischen Käse im Angebot. Möchten Sie mal probieren?"
+    },
+    {
+      "de": "Ist das alles? – Ja, das ist alles. / Das macht ... Euro. / Dann bekomme ich ... Euro.",
+      "ar": "إنهاء عملية الشراء وحساب إجمالي الفاتورة عند الدفع للبائع.",
+      "ex": "Ist das alles? – Ja, das ist alles. – Das macht zusammen 14 Euro und 50 Cent."
+    },
+    {
+      "de": "Haben Sie reserviert? – Ich habe einen Tisch für zwei Personen reserviert, auf den Namen ...",
+      "ar": "سؤال موظف الاستقبال أو النادل عن وجود حجز مسبق، والرد بتأكيد الحجز باسم محدد.",
+      "ex": "Guten Abend! Haben Sie reserviert? – Ja, ich habe einen Tisch für zwei Personen auf den Namen Lange reserviert."
+    },
+    {
+      "de": "Ich möchte lieber (am Fenster) sitzen.",
+      "ar": "التعبير عن الرغبة في الجلوس في مكان مفضل بالمطعم (بجانب النافذة مثلاً).",
+      "ex": "Wenn es möglich ist, möchte ich lieber am Fenster sitzen."
+    },
+    {
+      "de": "Was möchten Sie essen/trinken? / Haben Sie schon gewählt? – Ich hätte gern / Ich nehme ...",
+      "ar": "سؤال النادل عن الطلبات واختيار الوجبات والمشروبات من قائمة الطعام.",
+      "ex": "Haben Sie schon gewählt? – Ja, ich nehme das Schnitzel mit Kartoffelsalat und ein Mineralwasser."
+    },
+    {
+      "de": "Guten Appetit! / Zum Wohl! / Prost!",
+      "ar": "عبارات المجاملة: «بالهناء والشفاء / شهية طيبة (عند الطعام)» و«بصحتك (مع المشروبات كالماء والنبيذ والبيرة)».",
+      "ex": "Hier sind Ihre Gerichte. Guten Appetit und zum Wohl!"
+    },
+    {
+      "de": "Kann ich bitte noch (etwas Salz / die Rechnung) haben?",
+      "ar": "طلب مهذب للحصول على شيء إضافي أثناء تناول الطعام أو طلب الفاتورة.",
+      "ex": "Entschuldigung, kann ich bitte noch etwas Salz und Pfeffer haben?"
+    },
+    {
+      "de": "Haben Sie meine Bestellung vergessen? / Das Essen ist kalt.",
+      "ar": "صيغ للشكوى ولفت انتباه النادل عند تأخر الطلب أو وجود مشكلة في سخونة الوجبة (Reklamation).",
+      "ex": "Entschuldigung, das Essen ist kalt. Können Sie es bitte aufwärmen?"
+    },
+    {
+      "de": "Hat es Ihnen geschmeckt? / Waren Sie mit dem Essen zufrieden? – Das Essen war hervorragend / köstlich / sehr gut.",
+      "ar": "سؤال النادل عن جودة الطعام والرضا عنه، والإشادة بجودة ومذاق الأكل.",
+      "ex": "Hat es Ihnen geschmeckt? – Ja, vielen Dank, das Essen war wirklich köstlich."
+    },
+    {
+      "de": "Wir möchten dann zahlen/bezahlen. / Zahlen Sie zusammen oder getrennt?",
+      "ar": "طلب الحساب ودفع الفاتورة، وسؤال النادل عما إذا كان الدفع مجمعًا أو منفصلاً لكل شخص.",
+      "ex": "Wir möchten dann bitte zahlen. – Sehr gern. Zahlen Sie zusammen oder getrennt?"
+    },
+    {
+      "de": "einen Michelin-Stern bekommen / zu den großen Köchen gehören",
+      "ar": "الحصول على نجمة ميشلان التقديرية في الطهي / الانتماء إلى كبار مشاهير الطهاة.",
+      "ex": "Nach harter Arbeit hat das Restaurant einen Michelin-Stern bekommen."
+    },
+    {
+      "de": "Tipps zur gesunden Ernährung geben / auf die Qualität und Herkunft der Lebensmittel achten",
+      "ar": "تقديم نصائح للتغذية الصحية السليمة / الاهتمام والانتباه لجودة ومصدر المنتجات الغذائية.",
+      "ex": "Viele Menschen achten beim Einkaufen auf die Herkunft und Qualität der Lebensmittel."
+    },
+    {
+      "de": "eine große Rolle spielen / nach eigenen Angaben",
+      "ar": "يلعب دورًا كبيرًا وأساسيًا / وفقًا للبيانات والإفادات الشخصية.",
+      "ex": "Der Preis spielt beim Einkaufen von Lebensmitteln eine große Rolle."
+    }
+  ],
+  "schemaVersion": 1,
+  "type": "spektrum-lesson"
+}

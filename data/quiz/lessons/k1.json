@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "type": "spektrum-questions",
+  "lessonId": "k1",
+  "questions": [
+    {
+      "q": "Was bedeutet „Guten Morgen“?",
+      "options": [
+        "صباح الخير",
+        "مساء الخير",
+        "إلى اللقاء"
+      ],
+      "correct": 0,
+      "explain": "TEST EDIT: Guten Morgen تعني صباح الخير، وتُستخدم للتحية في الصباح."
+    },
+    {
+      "q": "Er ___ Deutsch.",
+      "options": [
+        "lernen",
+        "lernt",
+        "lerne"
+      ],
+      "correct": 1,
+      "explain": "مع الضمير Er نُصرّف الفعل lernen إلى lernt في المضارع."
+    }
+  ]
+}

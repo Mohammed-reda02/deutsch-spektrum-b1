@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "type": "spektrum-questions",
+  "lessonId": "k6",
+  "questions": [
+    {
+      "q": "Welche Präposition gehört zu „gratulieren ___“ im Deutschen (z. B. zum Geburtstag oder zur Hochzeit)?",
+      "options": [
+        "zu (+ Dativ)",
+        "auf (+ Genitiv)",
+        "ohne (+ Nominativ)"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي zu (+ Dativ) لأن الفعل gratulieren يرتبط بحرف الجر zu متبوعًا بحالة الجر Dativ (مثل: Ich gratuliere dir zum Geburtstag / Wir gratulieren euch zur Hochzeit). أما auf فمع zurückblicken في الدرس، وohne لا تأتي هنا. تذكّر: gratulieren zu + Dativ (zum / zur).",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Wie lautet der unbestimmte Artikel ohne Nomen für ein maskulines Nomen im Nominativ (z. B. „der Laptop“: „Hier ist ___.“)?",
+      "options": [
+        "eins",
+        "einer",
+        "welche"
+      ],
+      "correct": 1,
+      "explain": "الإجابة الصحيحة هي einer لأن الاسم المحذوف der Laptop مذكر وفي حالة الرفع (Nominativ)، فعندما تقف أداة التنكير وحدها كضمير تعويضي للمذكر المرفوع تأخذ النهاية -er فتصبح einer. أما eins فمع المحايد، وwelche مع الجمع. تذكّر: مذكر مرفوع بدون اسم = einer.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welches Wort verwendet man als unbestimmten Ersatz ohne Nomen im Plural (z. B. „Hast du Stifte? – Ja, hier sind ___.“)?",
+      "options": [
+        "einen",
+        "eins",
+        "welche"
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي welche لأن صيغة الجمع لا تملك أداة تنكير مفردة في الألمانية، وعند الإشارة إلى شيء جمع نكرة دون ذكر الاسم نستخدم الضمير welche. أما einen فمع المذكر المنصوب، وeins مع المحايد. تذكّر: الجمع نكرة بدون اسم = welche.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Wo steht das konjugierte Verb in einem kausalen Nebensatz mit „weil“?",
+      "options": [
+        "An letzter Stelle im Nebensatz",
+        "Immer an Position 1 direkt nach „weil“",
+        "Direkt nach dem Verb des Hauptsatzes"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي An letzter Stelle im Nebensatz لأن weil أداة ربط فرعية تبدأ جملة تابعة (Nebensatz)، وفي جميع الجمل التابعة يذهب الفعل المُصرّف إلى آخر موقع في الجملة (مثل: ... weil wir uns lieben). تذكّر: في جملة weil الفعل المُصرّف في النهاية.",
+      "difficulty": "easy",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Was bedeutet „sich von jemandem scheiden lassen“?",
+      "options": [
+        "أن ينفصل ويطلق شريك حياته / يطلب الطلاق",
+        "أن يدعو الضيوف إلى حفل الزفاف",
+        "أن يشتري حذاءً رياضيًا جديدًا"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (أن ينفصل ويطلق شريك حياته / يطلب الطلاق)؛ فهذا التعبير يرتبط بالحالة الاجتماعية والزواج في الفصل السادس إلى جانب ledig وverlobt وverheiratet وgeschieden. تذكّر مفردات Familienstand.",
+      "difficulty": "easy",
+      "category": "Redemittel"
+    },
+    {
+      "q": "Ergänze: „Wir laden dich ___ unserer Hochzeit ein und freuen uns ___ diesen Tag.“",
+      "options": [
+        "zu / auf",
+        "mit / bei",
+        "aus / an"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي zu / auf لأن الفعل einladen يرتبط بحرف الجر zu + Dativ (zu unserer Hochzeit)، وsich freuen auf يرتبط بحرف الجر auf + Akkusativ عند التطلع إلى حدث قادم (auf diesen Tag). تذكّر: einladen zu + Dativ.",
+      "difficulty": "easy",
+      "category": "Lückentext"
+    },
+    {
+      "q": "Wie wird der Buchstabe „d“ am Wortende (z. B. in „Geld“, „und“, „Abend“) ausgesprochen?",
+      "options": [
+        "Wie ein stimmloses [t] (Auslautverhärtung)",
+        "Wie ein englisches „th“",
+        "Gar nicht (stumm)"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Wie ein stimmloses [t] (Auslautverhärtung) لأن حرف d في نهاية الكلمة أو المقطع يفقد رنينه ويُنطق كصوت تاء [t] واضح. تذكّر قاعدة Auslautverhärtung: d في آخر الكلمة تُنطق [t].",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Was bedeutet beim Einkaufen von Schuhen oder Kleidung: „Die Schuhe passen mir nicht richtig. Sie sind zu klein.“?",
+      "options": [
+        "الحذاء لا يناسبني تمامًا؛ إنه ضيق جدًا.",
+        "الحذاء معروض في قسم الألعاب بسعر مخفض.",
+        "أريد دفع الفاتورة بشكل منفصل."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (الحذاء لا يناسبني تمامًا؛ إنه ضيق جدًا)؛ فالفعل passen هنا يعبّر عن ملاءمة المقاس للشخص (passen + Dativ: mir)، وzu klein تعني ضيق جدًا (عكس zu groß: واسع جدًا). تذكّر: passen mir وzu groß / zu klein.",
+      "difficulty": "easy",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Welches Verwandtschaftswort passt zu: „Die Schwester meiner Mutter ist meine ...“?",
+      "options": [
+        "Tante",
+        "Schwägerin",
+        "Enkelin"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Tante لأن أخت الأم (أو أخت الأب) هي الخالة/العمة (die Tante). أما Schwägerin فهي زوجة الأخ أو أخت الزوج، وEnkelin هي الحفيدة. تذكّر مفردات العائلة والقرابة في الدرس.",
+      "difficulty": "easy",
+      "category": "Wortschatz"
+    },
+    {
+      "q": "Welche Reaktion passt, wenn jemand Geburtstag hat oder die Prüfung bestanden hat?",
+      "options": [
+        "Herzlichen Glückwunsch zum Geburtstag! / Herzlichen Glückwunsch zur bestandenen Prüfung!",
+        "Geben Sie auch einen Rabatt auf diesen Artikel?",
+        "Welche Größe haben Sie bei den Sportschuhen?"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Herzlichen Glückwunsch zum Geburtstag! / Herzlichen Glückwunsch zur bestandenen Prüfung! لأنها صيغ التهنئة المناسبة في المناسبات السعيدة مثل عيد الميلاد أو النجاح في الامتحان. تذكّر استخدام Herzlichen Glückwunsch zu + Dativ.",
+      "difficulty": "easy",
+      "category": "Alltagssituationen"
+    },
+    {
+      "q": "Welches Verb mit Präposition bedeutet „يُعدّ ضمن / يُصنف من بين“ (z. B. „Das KaDeWe ___ zu den größten Kaufhäusern Europas.“)?",
+      "options": [
+        "zählt",
+        "schenkt",
+        "blickt"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي zählt لأن الفعل zählen zu + Dativ يأتي بمعنى «يُعدّ من بين / يُصنّف ضمن»، مثل: Das KaDeWe zählt zu den größten Kaufhäusern Europas. تذكّر: zählen zu + Dativ.",
+      "difficulty": "easy",
+      "category": "Wortschatz"
+    },
+    {
+      "q": "Wie lautet der unbestimmte Artikel ohne Nomen für ein neutrales Nomen im Nominativ oder Akkusativ (z. B. „das Handy“: „Hier ist ___.“)?",
+      "options": [
+        "eins",
+        "einer",
+        "einen"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي eins لأن الاسم المحذوف das Handy محايد، وعندما تقف أداة التنكير كضمير للمحايد المفرد في الرفع أو النصب تأخذ الشكل eins. تذكّر: المحايد بدون اسم = eins.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Wie lautet die richtige Reihenfolge im Mittelfeld, wenn beide Ergänzungen Personalpronomen sind (Akkusativ + Dativ)?",
+      "options": [
+        "Paul hat es ihnen aber schon gezeigt. (Akkusativ vor Dativ)",
+        "Paul hat ihnen es aber schon gezeigt. (Dativ vor Akkusativ)",
+        "Paul hat gezeigt es ihnen aber schon."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Paul hat es ihnen aber schon gezeigt. لأنه عندما يكون المفعولان كلاهما ضميرين شخصيين، يتقدم ضمير Akkusativ (es) دائمًا على ضمير Dativ (ihnen). تذكّر: ضميران = أكوزاتيف قبل داتيف (es ihnen).",
+      "difficulty": "medium",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Welcher Satz enthält einen Fehler bei den Ergänzungen im Mittelfeld oder bei „weil“?",
+      "options": [
+        "Martina will die neue Kaffeemaschine den Gästen erklären, und wir heiraten, weil lieben wir uns.",
+        "Martina will den Gästen die neue Kaffeemaschine erklären, und wir heiraten, weil wir uns lieben.",
+        "Wir schenken dem Brautpaar zur Hochzeit eine Lampe."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Martina will die neue Kaffeemaschine den Gästen erklären, und wir heiraten, weil lieben wir uns. لأنها تجمع خطأين: تقديم Akkusativ الاسمي على Dativ الاسمي (والصواب den Gästen die neue Kaffeemaschine)، ووضع الفعل lieben قبل الفاعل في جملة weil (والصواب weil wir uns lieben). تذكّر: اسم Dativ قبل اسم Akkusativ، وفي weil الفعل في النهاية.",
+      "difficulty": "medium",
+      "category": "Fehlerkorrektur"
+    },
+    {
+      "q": "Ergänze mit dem richtigen Ersatz ohne Nomen: „Hast du einen Laptop? – Nein, ich habe keinen, aber hier liegt ___.“",
+      "options": [
+        "einer",
+        "eins",
+        "welche"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي einer لأن der Laptop مذكر وفي حالة الرفع (Nominativ) كفاعل للجملة الثانية (hier liegt einer)، فتأخذ أداة التنكير النهاية -er للمذكر المرفوع. تذكّر: der -> einer في الرفع بدون اسم.",
+      "difficulty": "medium",
+      "category": "Lückentext"
+    },
+    {
+      "q": "Welcher Satz zeigt die richtige Stellung, wenn der „weil“-Satz vor dem Hauptsatz steht?",
+      "options": [
+        "Weil wir uns lieben, heiraten wir.",
+        "Weil wir uns lieben, wir heiraten.",
+        "Weil wir lieben uns, heiraten wir."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Weil wir uns lieben, heiraten wir. لأنه عندما تأتي جملة weil في بداية الجملة المركبة، يأتي الفعل المُصرّف للجملة الرئيسية (heiraten) مباشرة بعد الفاصلة ثم الفاعل (wir)، بينما يظل الفعل lieben في نهاية جملة weil. تذكّر: بعد فاصلة جملة weil المتقدمة يبدأ الشق الرئيسي بالفعل.",
+      "difficulty": "medium",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Was passt in die Situation: Du bekommst eine Einladung zu einer Hochzeit, kannst aber an diesem Tag wegen eines wichtigen Termins nicht kommen.",
+      "options": [
+        "„Vielen Dank für die Einladung zu eurer Hochzeit. Leider kann ich an diesem Tag nicht kommen, weil ich schon einen wichtigen Termin habe.“",
+        "„Hier sind die Schuhe eine Nummer größer, geben Sie auch einen Rabatt?“",
+        "„Die Scheidungsquote liegt bei 45 Prozent, deshalb ist das KaDeWe im Zentrum.“"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي „Vielen Dank für die Einladung zu eurer Hochzeit. Leider kann ich an diesem Tag nicht kommen, weil ich schon einen wichtigen Termin habe.“ لأنها تعبر عن الشكر على الدعوة والاعتذار المهذب مع ذكر السبب باستخدام weil. تذكّر تعبيرات الرد على الدعوات.",
+      "difficulty": "medium",
+      "category": "Alltagssituationen"
+    },
+    {
+      "q": "Welches Verb mit Präposition verlangt „auf + Akkusativ“ und passt zu „auf eine lange Geschichte“?",
+      "options": [
+        "zurückblicken auf (+ Akkusativ)",
+        "gratulieren zu (+ Dativ)",
+        "gehören zu (+ Dativ)"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي zurückblicken auf (+ Akkusativ) لأن التعبير zurückblicken auf يعني استعراض تاريخ طويل أو العودة بالذاكرة إلى فترة سابقة مع حالة النصب Akkusativ. تذكّر: zurückblicken auf + Akkusativ.",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Was bedeutet im Text zu „Glück und Zufriedenheit“ der Ausdruck „materiell abgesichert sein“?",
+      "options": [
+        "أن يكون المرء مؤمنًا ماديًا ولديه ما يكفي لتغطية احتياجاته مثل الطعام والإيجار",
+        "أن يتزوج الشخص في المكتب المدني دون حفل",
+        "أن يبحث عن حذاء في الطابق الثاني"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (أن يكون المرء مؤمنًا ماديًا ولديه ما يكفي لتغطية احتياجاته مثل الطعام والإيجار)؛ فهذا التعبير يرتبط بالأمان المادي (materielle Sicherheit) في مناقشة عوامل السعادة. تذكّر ربط materiell abgesichert بالأمان المادي.",
+      "difficulty": "medium",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Wähle die richtige Form des unbestimmten Artikels ohne Nomen im Akkusativ Maskulinum: „Hast du einen Stift? – Ja, ich habe ___.“",
+      "options": [
+        "einen",
+        "einer",
+        "eins"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي einen لأن der Stift مذكر ويأتي هنا مفعولًا به منصوبًا (Akkusativ) للفعل habe، وعند حذف الاسم تبقى نهاية النصب المذكر -en فتصبح einen. تذكّر: den -> einen في النصب بدون اسم.",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welcher Ausdruck gehört zum Thema „Kaufhäuser“ und beschreibt das KaDeWe?",
+      "options": [
+        "ein wahres Paradies für Gourmets sein / im Herzen von Berlin liegen",
+        "eine Prüfung bestehen / das Abitur machen",
+        "Zwiebeln schneiden / Suppe würzen"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي ein wahres Paradies für Gourmets sein / im Herzen von Berlin liegen لأنها من التعبيرات المميزة لوصف المتاجر الكبرى مثل KaDeWe في الفصل السادس. تذكّر مفردات المتاجر الكبرى في الدرس.",
+      "difficulty": "medium",
+      "category": "Wortschatz"
+    },
+    {
+      "q": "Welcher Satz korrigiert den Fehler in „Hier ist ein Handy, und dort ist ein Laptop.“ richtig?",
+      "options": [
+        "Hier ist eins (für das Handy), und dort ist einer (für den Laptop).",
+        "Hier ist eine, und dort ist eins.",
+        "Hier ist welche, und dort ist ein."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Hier ist eins (für das Handy), und dort ist einer (für den Laptop). لأن das Handy محايد فتأخذ أداة التنكير بدون اسم الشكل eins، بينما der Laptop مذكر في حالة الرفع فتأخذ الشكل einer. تذكّر مطابقة النهاية لجنس الاسم المحذوف وحالته الإعرابية.",
+      "difficulty": "medium",
+      "category": "Fehlerkorrektur"
+    },
+    {
+      "q": "Welche Kombination aus Dativobjekt, Präpositionalergänzung und Akkusativobjekt ist im Mittelfeld richtig geordnet?",
+      "options": [
+        "Wir schenken dem Brautpaar zur Hochzeit eine Lampe.",
+        "Wir schenken eine Lampe dem Brautpaar zur Hochzeit.",
+        "Wir schenken zur Hochzeit eine Lampe dem Brautpaar."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Wir schenken dem Brautpaar zur Hochzeit eine Lampe. لأن قاعدة الدرس توضح أنه عند وجود مفعول Dativ ومفعول Akkusativ مع متمم بحرف جر، تأتي شبه الجملة المجرورة (zur Hochzeit) بين مفعول Dativ ومفعول Akkusativ. تذكّر: Dativ + Präposition + Akkusativ.",
+      "difficulty": "medium",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Was bedeutet in der Glückwunsch- und Einladungssprache: „Sagt mir bitte Bescheid.“?",
+      "options": [
+        "أخبروني / أعطوني خبرًا أو ردًا من فضلكم.",
+        "ادفعوا الحساب في الطابق السفلي.",
+        "تطلقوا رسميًا في المحكمة."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (أخبروني / أعطوني خبرًا أو ردًا من فضلكم)؛ فالتعبير Bescheid sagen / geben يُستخدم لطلب إخبار الشخص بقراره أو تأكيد حضوره أو رغبته. تذكّر استخدام Bescheid sagen عند طلب الرد.",
+      "difficulty": "medium",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Analysiere den Kontext: „Viele Ehen halten nicht, weil die Partner nicht gut miteinander kommunizieren oder finanzielle Probleme haben, aber wenn sie offen sprechen und einander helfen, sind sie glücklicher.“ Was lässt sich daraus schließen?",
+      "options": [
+        "Kommunikation und finanzielle Stabilität spielen für eine Ehe eine Rolle, und offenes Sprechen sowie gegenseitige Hilfe können zu mehr Glück beitragen.",
+        "Alle Ehen halten immer ohne Kommunikation und ohne Hilfe.",
+        "Geld und Kommunikation spielen im Kapitel gar keine Rolle."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Kommunikation und finanzielle Stabilität spielen für eine Ehe eine Rolle, und offenes Sprechen sowie gegenseitige Hilfe können zu mehr Glück beitragen. لأن السياق يربط استمرار الزواج بالتواصل والمشكلات المالية، ويربط السعادة بالحديث الصريح والمساعدة المتبادلة. تذكّر استنتاج المعنى من جمل weil وwenn معًا.",
+      "difficulty": "hard",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Welcher Satz kombiniert korrekt eine „weil“-Begründung mit einem Verb mit Präposition (+ Dativ) und dem Verb am Ende?",
+      "options": [
+        "Ich gratuliere dir herzlich zum Geburtstag, weil du heute ein Jahr älter wirst.",
+        "Ich gratuliere dir herzlich zum Geburtstag, weil du wirst heute ein Jahr älter.",
+        "Ich gratuliere dir herzlich für Geburtstag, weil du heute ein Jahr älter wirst."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Ich gratuliere dir herzlich zum Geburtstag, weil du heute ein Jahr älter wirst. لأن gratulieren تأتي مع zu + Dativ (zum Geburtstag)، وفي جملة weil يذهب الفعل المُصرّف wirst إلى نهاية الجملة التابعة. تذكّر: gratulieren zum + الفعل في آخر جملة weil.",
+      "difficulty": "hard",
+      "category": "Satzbau"
+    },
+    {
+      "q": "In welchem Satz sind sowohl die Stellung der Ergänzungen als auch der unbestimmte Artikel ohne Nomen grammatisch korrekt?",
+      "options": [
+        "Hast du eine Lampe? – Nein, ich habe keine, aber ich zeige den Gästen eine, die im Wohnzimmer steht.",
+        "Hast du einen Laptop? – Nein, ich habe keinen, aber ich habe ihn dir gestern gezeigt und hier ist eins.",
+        "Hast du einen Stift? – Nein, ich habe keinen, aber hier ist einer, und ich gebe es dir gleich."
+      ],
+      "correct": 2,
+      "explain": "الإجابة الصحيحة هي Hast du einen Stift? – Nein, ich habe keinen, aber hier ist einer, und ich gebe es dir gleich. لأن der Stift مذكر فتأتي أداة التنكير بدون اسم في الرفع بصيغة einer، والضميران es (Akkusativ) وdir (Dativ) مرتّبان بشكل صحيح (أكوزاتيف قبل داتيف). تذكّر التدقيق في جنس الاسم وحالته الإعرابية مع ترتيب الضمائر.",
+      "difficulty": "hard",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Ergänze sinnvoll im Kontext eines Einkaufsgesprächs: „Diese Schuhe ___ mir nicht richtig, weil sie zu klein sind; haben Sie vielleicht ___ eine Nummer größer und geben Sie auch ___?“",
+      "options": [
+        "passen / welche / einen Rabatt",
+        "gratulieren / eins / eine Trauung",
+        "gehören / einer / ein Märchenschloss"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي passen / welche / einen Rabatt لأن passen مع Dativ (mir) تعبّر عن عدم ملاءمة المقاس، وwelche تعوض عن الأحذية في الجمع، وeinen Rabatt يمثل طلب خصم أو تخفيض (مفعول به مذكر في Akkusativ). تذكّر مفردات تجربة المقاس والخصم في المتجر.",
+      "difficulty": "hard",
+      "category": "Lückentext"
+    },
+    {
+      "q": "Welcher Satz enthält einen grammatischen oder lexikalischen Fehler bei den Verben mit Präpositionen, dem Kasus oder der Wortstellung?",
+      "options": [
+        "Das Kaufhaus gehört zur Karstadt-Gruppe und zählt zu den größten Kaufhäusern, weil es liegt im Zentrum von Berlin.",
+        "Das Kaufhaus gehört zur Karstadt-Gruppe und zählt zu den größten Kaufhäusern, weil es im Zentrum von Berlin liegt.",
+        "Wir laden dich zu unserer Hochzeit ein, weil wir uns freuen auf diesen Tag."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Das Kaufhaus gehört zur Karstadt-Gruppe und zählt zu den größten Kaufhäusern, weil es liegt im Zentrum von Berlin. لأن الفعل liegt في جملة weil التابعة يجب أن يوضع في نهاية الجملة (weil es im Zentrum von Berlin liegt)، وليس في المركز الثاني بعد es. تذكّر إرسال الفعل المُصرّف إلى نهاية جملة weil.",
+      "difficulty": "hard",
+      "category": "Fehlerkorrektur"
+    },
+    {
+      "q": "Wähle die beste Antwort in dieser Alltagssituation: Eine Kundin probiert Schuhe an und sagt: „Sie passen mir nicht richtig, sie sind zu klein.“ Wie reagiert die Verkäuferin passend?",
+      "options": [
+        "„Einen Augenblick bitte, ich schaue im Lager nach, ob wir das Modell noch eine Nummer größer haben.“",
+        "„Herzlichen Glückwunsch zur Beförderung und viel Erfolg im neuen Job!“",
+        "„Wir feiern heute Geburtstag, deshalb gibt es keine Preise auf der Karte.“"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي „Einen Augenblick bitte, ich schaue im Lager nach, ob wir das Modell noch eine Nummer größer haben.“ لأنها تقدم ردًا عمليًا ومناسبًا في المتجر عند عدم ملاءمة المقاس وتطلب التحقق من توفر مقاس أكبر. تذكّر ربط الاستجابة بموقف تجربة المقاس في المحل.",
+      "difficulty": "hard",
+      "category": "Alltagssituationen"
+    },
+    {
+      "q": "Vergleiche die beiden Sätze: (1) „Martina will den Gästen die neue Kaffeemaschine erklären.“ und (2) „Paul hat es ihnen aber schon gezeigt.“ Was gilt für die Reihenfolge im Mittelfeld?",
+      "options": [
+        "Bei zwei Nomen steht Dativ vor Akkusativ (den Gästen + die Maschine); bei zwei Pronomen steht Akkusativ vor Dativ (es + ihnen).",
+        "Bei zwei Pronomen steht immer Dativ vor Akkusativ (ihnen + es).",
+        "In beiden Sätzen spielt die Reihenfolge von Dativ und Akkusativ keine Rolle."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Bei zwei Nomen steht Dativ vor Akkusativ (den Gästen + die Maschine); bei zwei Pronomen steht Akkusativ vor Dativ (es + ihnen). لأن قاعدة الوسط في الدرس تنص على تقديم Dativ على Akkusativ عندما يكونان اسمين، وتقديم Akkusativ على Dativ عندما يكونان ضميرين. تذكّر هذه القاعدة العكسية الدقيقة.",
+      "difficulty": "hard",
+      "category": "Verständnis"
+    },
+    {
+      "q": "In welchem Satz wird ein Verb mit Präposition im Perfekt oder Präsens korrekt mit der passenden Präposition und dem richtigen Kasus verbunden?",
+      "options": [
+        "Sie hat sich von ihrem Mann scheiden lassen, und das Unternehmen blickt auf eine lange Geschichte zurück.",
+        "Sie hat sich von ihrem Mann scheiden lassen, und das Unternehmen blickt auf einer langen Geschichte zurück.",
+        "Wir gratulieren dir auf den Geburtstag und laden dich auf unsere Hochzeit ein."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Sie hat sich von ihrem Mann scheiden lassen, und das Unternehmen blickt auf eine lange Geschichte zurück. لأن zurückblicken auf تأتي مع Akkusativ المؤنث (auf eine lange Geschichte)، بينما gratulieren وeinladen تأتيان مع zu + Dativ وليس auf. تذكّر التمييز بين حروف الجر الثابتة مع كل فعل.",
+      "difficulty": "hard",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Ergänze sinnvoll im Kontext: „Ich bin heute sehr gut gelaunt, ___ ich mit meiner Familie gefeiert habe, und ___ ich jemandem helfen kann, fühle ich mich ___ zufrieden.“",
+      "options": [
+        "weil / wenn / sehr",
+        "ob / wann / zu",
+        "dass / als / wenig"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي weil / wenn / sehr لأن weil تعلل سبب المزاج الجيد («لأنني احتفلت مع عائلتي»)، وwenn تصوغ الشرط («وعندما أستطيع مساعدة شخص»)، وsehr تتناسب مع الشعور بالرضا. تذكّر التمييز بين weil (السبب) وwenn (الشرط).",
+      "difficulty": "hard",
+      "category": "Lückentext"
+    }
+  ]
+}

@@ -917,9 +917,10 @@
       }
       viewport.classList.remove("sp-page-enter");
       const result = fn.apply(this, args);
-      // Reflow lets the next navigation action replay the same short entrance.
-      void viewport.offsetWidth;
-      viewport.classList.add("sp-page-enter");
+      // Restart the entrance on the next paint without forcing synchronous layout.
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => viewport.classList.add("sp-page-enter"));
+      });
       return result;
     };
     ["switchViewMode", "selectChapter", "selectQuizChapter"].forEach((name) => {
@@ -940,8 +941,9 @@
       const result = original.apply(this, args);
       if (viewport && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         viewport.classList.remove("sp-search-enter");
-        void viewport.offsetWidth;
-        viewport.classList.add("sp-search-enter");
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => viewport.classList.add("sp-search-enter"));
+        });
       }
       return result;
     };

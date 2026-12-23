@@ -1,0 +1,457 @@
+{
+  "id": "k5",
+  "code": "K5",
+  "titleDe": "Kapitel 5: Tagesablauf und Ausbildung",
+  "titleAr": "الفصل الخامس: الروتين اليومي والتدريب المهني والدراسة",
+  "curriculumTopics": "Tagesabläufe von Personen, Radiointerviews und einen Text über Schulen in Deutschland verstehen; Über den eigenen Tagesablauf berichten; Ein Interview führen und die Ergebnisse zusammenfassen; Bedingungen formulieren; Informationen über Berufe verstehen und über die eigene Ausbildung sprechen; Informationen über ein Studium erfragen; Eine E-Mail und eine SMS schreiben; Tagesablauf; Schulzeit; Schulen in Deutschland; Ausbildungsberufe und Studiengänge; Lebenslauf; Studieren in Österreich; Reflexive Verben; Verben mit Präpositionen (1); Konditionale Nebensätze mit wenn; Aussprache: Der ang-Laut",
+  "introAr": "مرحبًا بك في الفصل الخامس (Tagesablauf und Ausbildung) من منهج Spektrum Deutsch A2+. يتناول هذا الدرس الحديث عن الروتين اليومي والأنشطة الصباحية والمسائية، ومراحل الدراسة والتعليم في ألمانيا، والتدريب المهني (Ausbildung) والدراسة الجامعية (Studium) والسيرة الذاتية، بالإضافة إلى صياغة الشروط والحالات الشرطية. ومن الناحية النحوية يغطي الدرس: الأفعال الانعكاسية وشبه الانعكاسية (Reflexive und teilreflexive Verben)، والأفعال المرتبطة بحروف جر محددة وحالاتها الإعرابية (Verben mit Präpositionen)، والجمل الشرطية التابعة المبدوءة بـ wenn (Konditionale Nebensätze mit wenn)، والنطق الصوتي للمقطع ang.",
+  "rules": [
+    {
+      "num": 1,
+      "titleDe": "Reflexive und teilreflexive Verben",
+      "titleAr": "الأفعال الانعكاسية (Reflexive Verben) وشبه الانعكاسية (Teilreflexive Verben)",
+      "deExplanation": "Reflexive Verben sind Verben, bei denen sich die Handlung auf das Subjekt zurückbezieht. Das Reflexivpronomen steht im Aussagesatz direkt nach dem konjugierten Verb (Position 2) und im Perfekt direkt nach dem Hilfsverb „haben“ (Partizip II am Satzende). In Nebensätzen (z. B. mit dass) rückt das konjugierte Verb ans Ende, während das Reflexivpronomen meist nach der Konjunktion oder dem Subjekt steht. Teilreflexive Verben können entweder mit einem Reflexivpronomen oder mit einem anderen Akkusativobjekt stehen.",
+      "arExplanation": "الأفعال الانعكاسية (Reflexive Verben) تحتاج ضميرًا يعود على الفاعل: ich mich، du dich، er/sie/es sich، wir uns، ihr euch، sie/Sie sich.\nبعض الأفعال انعكاسية دائمًا مثل sich bewerben، sich freuen، sich interessieren. وأفعال أخرى شبه انعكاسية (teilreflexiv) يمكن أن يأتي معها الضمير إذا عاد الفعل على الفاعل: Ich wasche mich، أو مفعول آخر: Ich wasche meine Hose.\nفي الجملة الخبرية يأتي الضمير الانعكاسي بعد الفعل المُصرّف: Ich freue mich. وفي Perfekt تستخدم هذه الأفعال haben، ويأتي الضمير بعده وPartizip II في النهاية: Ich habe mich gefreut. وفي جملة dass يأتي الفعل المُصرّف في النهاية: dass du dich freust.",
+      "satzbau": "Aussagesatz: Subjekt + Verb (Pos. 2) + Reflexivpronomen + ... | Perfekt: Subjekt + haben (Pos. 2) + Reflexivpronomen + ... + Partizip II (Ende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Ich",
+            "labelAr": "الفاعل (أنا)"
+          },
+          {
+            "role": "verb",
+            "de": "freue",
+            "labelAr": "الفعل الانعكاسي المُصرّف (Pos. 2)"
+          },
+          {
+            "role": "extra",
+            "de": "mich",
+            "labelAr": "الضمير الانعكاسي لـ ich (mich)"
+          },
+          {
+            "role": "rest",
+            "de": "sehr auf den Unterricht.",
+            "labelAr": "بقية الجملة وحرف الجر"
+          }
+        ],
+        "ar": "أنا سعيد جدًا ومترقب للدرس."
+      },
+      "table": {
+        "headers": [
+          "Person / Pronomen",
+          "Reflexivpronomen (Akkusativ)",
+          "Beispiel (sich freuen)",
+          "Perfekt (mit haben)"
+        ],
+        "rows": [
+          [
+            "ich",
+            "mich",
+            "Ich freue mich.",
+            "Ich habe mich gefreut."
+          ],
+          [
+            "du",
+            "dich",
+            "Du freust dich.",
+            "Du hast dich gefreut."
+          ],
+          [
+            "er/sie/es",
+            "sich",
+            "Er/Sie/Es freut sich.",
+            "Er/Sie/Es hat sich gefreut."
+          ],
+          [
+            "wir",
+            "uns",
+            "Wir freuen uns.",
+            "Wir haben uns gefreut."
+          ],
+          [
+            "ihr",
+            "euch",
+            "Ihr freut euch.",
+            "Ihr habt euch gefreut."
+          ],
+          [
+            "sie",
+            "sich",
+            "Sie freuen sich.",
+            "Sie haben sich gefreut."
+          ],
+          [
+            "Sie",
+            "sich",
+            "Sie freuen sich.",
+            "Sie haben sich gefreut."
+          ]
+        ]
+      },
+      "shortcut": "mich / dich / sich / uns / euch / sich؛ وفي Perfekt دائمًا haben + Reflexivpronomen + Partizip II في الآخر.",
+      "examples": [
+        {
+          "de": "Ich **freue mich** sehr und **habe mich** gestern sehr **gefreut**.",
+          "ar": "أنا سعيد جدًا وقد سعدتُ كثيرًا بالأمس."
+        },
+        {
+          "de": "Wir **treffen uns** im Café und **haben uns** dort **getroffen**.",
+          "ar": "نحن نلتقي في المقهى وقد التقينا هناك."
+        },
+        {
+          "de": "Ich **wasche mich** morgens, aber am Abend **wasche** ich **meine Hose**.",
+          "ar": "أغتسل/أغسل نفسي صباحًا، ولكن في المساء أغسل بنطالي (فعل شبه انعكاسي)."
+        },
+        {
+          "de": "Ich finde es gut, dass du **dich freust**.",
+          "ar": "أجد من الجيد أنك سعيد/مسرور."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titleDe": "Verben mit Präpositionen (1)",
+      "titleAr": "الأفعال المرتبطة بحروف جر محددة وحالاتها الإعرابية (Akkusativ أو Dativ)",
+      "deExplanation": "Viele Verben – besonders reflexive Verben – verbinden sich mit einer festen Präposition, die entweder den Akkusativ oder den Dativ verlangt (z. B. sich vorbereiten auf + Akk., sich interessieren für + Akk., sich bewerben um + Akk., sich ärgern über + Akk., sich erinnern an + Akk., sich freuen auf + Akk., sich verlieben in + Akk.; sowie sich unterhalten mit + Dat., telefonieren mit + Dat., sich treffen mit + Dat., sich beschäftigen mit + Dat., sich bedanken bei + Dat.).",
+      "arExplanation": "يجب حفظ الفعل مع حرف الجر والحالة التي يطلبها؛ فالترجمة وحدها لا تكفي.\n**Akkusativ:** sich vorbereiten auf، sich interessieren für، sich bewerben um، sich ärgern über، sich erinnern an، sich freuen auf، sich verlieben in.\n**Dativ:** sich unterhalten mit، telefonieren mit، sich treffen mit، sich beschäftigen mit، sich bedanken bei.\nأمثلة: Ich bereite mich auf die Prüfung vor. / Er telefoniert mit seiner Mutter. احفظ كل تركيب مع حرف الجر والحالة الإعرابية.",
+      "satzbau": "Subjekt + Verb (+ Reflexivpronomen) + Präposition + [Akkusativ oder Dativ]",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Paul",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "verb",
+            "de": "bewirbt",
+            "labelAr": "الفعل (Pos. 2)"
+          },
+          {
+            "role": "extra",
+            "de": "sich um eine Stelle",
+            "labelAr": "الضمير + حرف الجر um مع Akkusativ (eine Stelle)"
+          },
+          {
+            "role": "rest",
+            "de": "bei der Firma.",
+            "labelAr": "مكان العمل"
+          }
+        ],
+        "ar": "يتقدم بول بطلب للحصول على وظيفة لدى الشركة."
+      },
+      "table": {
+        "headers": [
+          "Verb mit Präposition",
+          "Kasus",
+          "Bedeutung (Ar)",
+          "Beispielsatz"
+        ],
+        "rows": [
+          [
+            "sich vorbereiten auf",
+            "Akkusativ",
+            "يستعد لـ / يتحضر لـ",
+            "Ich bereite mich auf die Prüfung vor."
+          ],
+          [
+            "sich interessieren für",
+            "Akkusativ",
+            "يهتم بـ",
+            "Er interessiert sich sehr für moderne Kunst."
+          ],
+          [
+            "sich bewerben um",
+            "Akkusativ",
+            "يتقدم لوظيفة / منحة",
+            "Paul bewirbt sich um eine Stelle."
+          ],
+          [
+            "sich ärgern über",
+            "Akkusativ",
+            "يغضب أو ينزعج من",
+            "Frau Müller ärgert sich über den Chef."
+          ],
+          [
+            "sich erinnern an",
+            "Akkusativ",
+            "يتذكر",
+            "Erinnern Sie sich an Ihre Schulzeit?"
+          ],
+          [
+            "sich freuen auf",
+            "Akkusativ",
+            "يتطلع بفرح إلى",
+            "Wir freuen uns auf den Unterricht."
+          ],
+          [
+            "sich verlieben in",
+            "Akkusativ",
+            "يقع في حب",
+            "Er hat sich in Anna verliebt."
+          ],
+          [
+            "sich unterhalten mit",
+            "Dativ",
+            "يتحادث مع",
+            "Lukas unterhält sich mit einem Freund."
+          ],
+          [
+            "telefonieren mit",
+            "Dativ",
+            "يتحدث هاتفيًا مع",
+            "Er telefoniert jeden Tag mit seiner Mutter."
+          ],
+          [
+            "sich treffen mit",
+            "Dativ",
+            "يلتقي مع",
+            "Wann triffst du dich mit deinem Bruder?"
+          ],
+          [
+            "sich beschäftigen mit",
+            "Dativ",
+            "ينشغل بـ / يبحث في",
+            "Lukas beschäftigt sich intensiv mit Literatur."
+          ],
+          [
+            "sich bedanken bei",
+            "Dativ",
+            "يشكر",
+            "Bedankst du dich bei der Praktikantin?"
+          ]
+        ]
+      },
+      "shortcut": "احفظ الفعل مع حرف الجر وحالته معًا: mit/bei = Dativ؛ für/um/über/auf/an/in = Akkusativ.",
+      "examples": [
+        {
+          "de": "Ich **bereite mich auf** die Prüfung **vor**.",
+          "ar": "أستعد للامتحان."
+        },
+        {
+          "de": "Lukas **beschäftigt sich mit** Literatur.",
+          "ar": "ينشغل لوكاس بالأدب بعمق."
+        },
+        {
+          "de": "Wir **freuen uns auf** den Unterricht.",
+          "ar": "نحن نتطلع بسرور إلى الدرس."
+        },
+        {
+          "de": "Er **telefoniert** jeden Tag **mit** seiner Mutter.",
+          "ar": "هو يتحدث هاتفيًا كل يوم مع والدته."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "titleDe": "Konditionale Nebensätze mit „wenn“",
+      "titleAr": "الجمل الشرطية التابعة المبدوءة بـ wenn (صياغة الشروط والحالات)",
+      "deExplanation": "Sätze mit „wenn“ geben eine Bedingung an. „Wenn“ ist eine Subjunktion und leitet einen Nebensatz ein, in dem das konjugierte Verb an letzter Stelle steht. Der Nebensatz kann nach dem Hauptsatz stehen oder vor dem Hauptsatz; steht er vorn, beginnt der Hauptsatz direkt mit dem konjugierten Verb.",
+      "arExplanation": "تُستخدم wenn للتعبير عن شرط أو حالة متكررة، بمعنى «إذا/عندما». وهي أداة ربط فرعية؛ لذلك يأتي الفعل المُصرّف في نهاية جملة wenn.\nإذا جاءت جملة wenn أولًا، يبدأ الشق الرئيسي بعد الفاصلة بالفعل ثم الفاعل: Wenn ich Zeit habe, lerne ich. وإذا جاءت في النهاية: Ich lerne, wenn ich Zeit habe.\nلا تضع الفعل في المركز الثاني داخل جملة wenn، ولا تبدأ الجملة الرئيسية بالفاعل بعد جملة wenn المتقدمة.",
+      "satzbau": "Hauptsatz zuerst: Hauptsatz + , wenn + Subjekt + ... + Verb (Ende) | Nebensatz zuerst: Wenn + Subjekt + ... + Verb (Ende) + , + Verb (Hauptsatz) + Subjekt + ...",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "extra",
+            "de": "Wenn ich eine Prüfung",
+            "labelAr": "جملة الشرط التابعة (الفعل habe في النهاية)"
+          },
+          {
+            "role": "verb-final",
+            "de": "habe,",
+            "labelAr": "الفعل المُصرّف في نهاية جملة wenn"
+          },
+          {
+            "role": "verb",
+            "de": "lerne",
+            "labelAr": "الفعل المُصرّف للجملة الرئيسية مباشرة بعد الفاصلة"
+          },
+          {
+            "role": "subjekt",
+            "de": "ich",
+            "labelAr": "الفاعل في الجملة الرئيسية"
+          },
+          {
+            "role": "rest",
+            "de": "sehr viel.",
+            "labelAr": "بقية الجملة الرئيسية"
+          }
+        ],
+        "ar": "إذا كان لديّ امتحان، أذاكر كثيرًا جدًا."
+      },
+      "table": {
+        "headers": [
+          "Stellung",
+          "Teil 1",
+          "Teil 2",
+          "Besonderheit bei der Verbposition"
+        ],
+        "rows": [
+          [
+            "Hauptsatz zuerst",
+            "Ich lerne sehr viel,",
+            "wenn ich eine Prüfung habe.",
+            "في wenn يذهب الفعل habe إلى نهاية الجملة الفرعية."
+          ],
+          [
+            "Nebensatz zuerst",
+            "Wenn ich eine Prüfung habe,",
+            "lerne ich sehr viel.",
+            "بعد الفاصلة يبدأ الشق الرئيسي بالفعل lerne ثم الفاعل ich."
+          ]
+        ]
+      },
+      "shortcut": "داخل wenn الفعل في الآخر؛ وإذا تقدمت wenn فبعد الفاصلة يأتي الفعل ثم الفاعل.",
+      "examples": [
+        {
+          "de": "Ich lerne sehr viel, **wenn** ich eine Prüfung **habe**.",
+          "ar": "أذاكر كثيرًا جدًا عندما يكون لديّ امتحان."
+        },
+        {
+          "de": "**Wenn** ich eine Prüfung **habe**, **lerne** ich sehr viel.",
+          "ar": "عندما يكون لديّ امتحان، أذاكر كثيرًا جدًا."
+        },
+        {
+          "de": "**Wenn** ich müde **bin**, **entspanne** ich mich nach der Arbeit.",
+          "ar": "عندما أكون متعبًا، أسترخي بعد العمل."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "titleDe": "Aussprache: Der ang-Laut",
+      "titleAr": "النطق الصوتي: المقطع والصوت ang في اللغة الألمانية",
+      "deExplanation": "Bei Wörtern mit „-ang“ (wie Anfang, lang, Veranstaltung, Empfang) verschmelzen „n“ und „g“ zu einem einzigen velaren Nasallaut [ŋ] nach kurzem „a“ (oder mit „ng“ als ein Nasallaut).",
+      "arExplanation": "في المقطع -ang مثل lang وAnfang وEmpfang يتحد n وg ليشكّلا صوتًا أنفيًا واحدًا [ŋ] من مؤخرة اللسان، قريبًا من ng في كلمة sing الإنجليزية. لا تنطق g كحرف مستقل، ولا تطِل صوت a.",
+      "satzbau": "Vokal [a] + Nasallaut [ŋ] (geschrieben -ng)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Der Anfang",
+            "labelAr": "اسم ينتهي بـ -ang (صوت أنفي [ŋ])"
+          },
+          {
+            "role": "verb",
+            "de": "war",
+            "labelAr": "الفعل في الماضي (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "lang und anstrengend.",
+            "labelAr": "صفة lang وتكملة الجملة"
+          }
+        ],
+        "ar": "كانت البداية طويلة وشاقة."
+      },
+      "table": {
+        "headers": [
+          "Wort / Element",
+          "Lautmerkmal",
+          "Hinweise zur Aussprache"
+        ],
+        "rows": [
+          [
+            "lang / Anfang / Empfang",
+            "Nasallaut [ŋ]",
+            "حرفا n وg ينطقان كصوت أنفي واحد دون فصل g كحرف مستقل"
+          ]
+        ]
+      },
+      "shortcut": "في -ang انطق n وg معًا كصوت أنفي واحد [ŋ].",
+      "examples": [
+        {
+          "de": "Anna entspannt sich nach einem **langen** Arbeitstag.",
+          "ar": "تسترخي آنا بعد يوم عمل طويل."
+        },
+        {
+          "de": "Am **Anfang** des Semesters hat man viele Vorlesungen.",
+          "ar": "في بداية الفصل الدراسي يكون لدى الطالب محاضرات كثيرة."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Tagesablauf im Alltag und in der Freizeit",
+      "de": "A: Wie sieht dein typischer Tagesablauf aus?\nB: Ich stehe meistens um 7.30 Uhr auf. Danach wasche ich mich, dusche und ziehe mich an, bevor ich frühstücke. Anschließend fahre ich zur Uni, zur Arbeit oder ins Büro.\nA: Was machst du dort im Laufe des Tages?\nB: Ich unterhalte mich mit Freunden, Kollegen oder dem Chef und treffe mich mit ihnen. Oft muss ich mich auf eine Präsentation, eine Besprechung oder eine Prüfung vorbereiten, mich mit einem Thema beschäftigen oder einen Vortrag halten.\nA: Ärgert dich manchmal etwas im Alltag?\nB: Manchmal ärgere ich mich über die Technik oder streite mich mit einem Freund. Aber ich interessiere mich sehr für die französische Sprache, schreibe mich gern für einen Kurs ein oder melde mich zum Kurs an.\nA: Und wie endet dein Tag?\nB: Ich freue mich auf den Unterricht oder entspanne mich nach der Arbeit. Manchmal denke ich, es passiert immer das Gleiche – aber so ist mein Alltag.",
+      "ar": "أ: كيف يبدو روتينك اليومي المعتاد؟\nب: أستيقظ في الغالب في الساعة 7:30. بعد ذلك أغتسل وأستحم وأرتدي ملابسي قبل أن أتناول الفطور. ثم أتوجه إلى الجامعة أو العمل أو المكتب.\nأ: ماذا تفعل هناك خلال اليوم؟\nب: أتحادث مع الأصدقاء أو الزملاء أو المدير وألتقي بهم. وكثيرًا ما يتعين عليّ الاستعداد لعرض تقديمي أو اجتماع أو امتحان، أو الانشغال بموضوع معين، أو إلقاء محاضرة/عرض.\nأ: وهل يزعجك شيء أحيانًا في الحياة اليومية؟\nب: أحيانًا أنزعج بسبب المشاكل التقنية أو أختلف/أتجادل مع صديق. ولكنني أهتم جدًا باللغة الفرنسية، وأسجل في دورة أو أتقدم للالتحاق بكورس.\nأ: وكيف ينتهي يومك؟\nب: أتطلع بفرح إلى الدرس أو أسترخي بعد العمل. وأحيانًا أشعر أن الشيء نفسه يتكرر دائمًا – ولكن هكذا هو يومي."
+    },
+    {
+      "title": "Schule und Studium: Bildungsweg und Karriere",
+      "de": "Viele Menschen erinnern sich gern an ihre Schulzeit und sind früher gern in die Schule gegangen. In der Schule hat man oft einen Lieblingslehrer oder eine Lieblingslehrerin sowie ein Lieblingsfach, macht Hausaufgaben, schreibt Tests und bekommt gute oder schlechte Noten. Dabei muss man sich auf den Sport, die Schule oder das Lernen konzentrieren, für eine Prüfung lernen und die Prüfung bestehen. Nach dem Besuch von Kinderkrippe, Kindergarten, Grundschule, Hauptschule, Realschule oder Gymnasium schließt man die Schule mit dem Abitur ab, macht das Abitur oder einen Abschluss und besitzt die allgemeine Hochschulreife. Danach kann man ein Studium aufnehmen, an einer Universität oder Hochschule studieren, wo verschiedene Studiengänge angeboten werden. Man schreibt sich an einer Universität oder für ein Studienfach ein, hat Vorlesungen und Seminare, wobei das Studienjahr in Semester unterteilt ist. Außerdem macht oder absolviert man ein Praktikum, bewirbt sich um einen Praktikumsplatz oder eine Stelle und schreibt eine Bewerbung sowie einen Lebenslauf.",
+      "ar": "يتذكر كثير من الناس فترة دراستهم المدرسية بسرور وكانوا يذهبون إلى المدرسة برغبة في السابق. وفي المدرسة يكون لدى الطالب غالبًا معلم أو معلمة مفضلة ومادة دراسية مفضلة، ويحل الواجبات المنزلية، ويكتب اختبارات، ويحصل على درجات جيدة أو سيئة. وخلال ذلك يجب التركيز على الرياضة أو المدرسة أو المذاكرة، والاستعداد لامتحان واجتيازه بنجاح. وبعد ارتياد الحضانة أو الروضة والمدرسة الابتدائية أو المتوسطة أو الثانوية (الجمنازيوم)، ينهي الطالب المدرسة بالحصول على شهادة الثانوية العامة (الأبيتور) أو يحصل على مؤهل دراسي ويمتلك أهلية القبول الجامعي العام. وبعد ذلك يمكن الالتحاق بالدراسة الجامعية والدراسة في جامعة أو معهد عالٍ يقدم برامج وتخصصات دراسية متنوعة. ويسجل الطالب في جامعة أو في تخصص دراسي معين، ويحضر محاضرات وحلقات دراسية حيث تُقسّم السنة الدراسية إلى فصول دراسية (Semesters). وبالإضافة إلى ذلك يقوم الطالب أو يُتم فترة تدريب عملي (Praktikum)، ويتقدم بطلب للحصول على مكان تدريب أو وظيفة، ويكتب طلب التوظيف والسيرة الذاتية."
+    },
+    {
+      "title": "Tätigkeiten in verschiedenen Berufen und berufliche Entwicklung",
+      "de": "In verschiedenen Berufen gibt es sehr unterschiedliche Aufgaben und Anforderungen. Manche Personen sind ein Alleskönner oder Ansprechpartner im Team, koordinieren Termine, führen Telefongespräche, machen die Abrechnung, prüfen, sortieren oder präsentieren Waren, geben Bestellungen auf oder erstellen eine Liste. In technischen und handwerklichen Berufen repariert man Autos, überwacht Maschinen und Anlagen oder entwickelt Produkte. Andere bilden sich regelmäßig weiter, haben gute Sprachkenntnisse und Karrierechancen oder beschäftigen sich mit Gesetzen und Normen. Im Führungsbereich übernimmt man Aufgaben im Management. Im Gesundheits- und Sozialbereich behandelt man kranke Menschen, unterstützt oder betreut ältere Menschen und hilft Senioren beim Anziehen.",
+      "ar": "في مختلف المهن توجد مهام ومتطلبات شديدة التنوع. فبعض الأشخاص يكونون بمثابة مرجع شامل أو جهة اتصال رئيسية (Ansprechpartner) داخل الفريق، وينسقون المواعيد، ويجرون مكالمات هاتفية، ويعدّون الحسابات والتسويات، ويفحصون أو يفرزون أو يعرضون البضائع، ويصدرون الطلبيات أو يعدّون قائمة. وفي المهن التقنية والحرفية يُصلح البعض السيارات، أو يراقب الآلات والمنشآت، أو يطوّر المنتجات. ويحرص آخرون على تطوير أنفسهم ومواصلة التدريب بانتظام، ويمتلكون مهارات لغوية جيدة وفرصًا مهنية قوية، أو يتابعون القوانين والمعايير. وفي المجال الإداري يتولى المرء مهامًا إدارية قيادية. وفي المجال الصحي والاجتماعي يعالج العاملون المرضى، ويدعمون أو يرعون كبار السن، ويساعدون المسنين في ارتداء الملابس."
+    }
+  ],
+  "structures": [
+    {
+      "de": "sich auf eine Prüfung / eine Präsentation / eine Besprechung vorbereiten",
+      "ar": "الاستعداد والتحضير لامتحان أو عرض تقديمي أو اجتماع (مع حرف الجر auf + Akkusativ).",
+      "ex": "Carola bereitet sich auf die Präsentation vor, und ich bereite mich auf die Prüfung vor."
+    },
+    {
+      "de": "sich für einen Kurs / an einer Universität einschreiben / sich zum Kurs anmelden",
+      "ar": "التسجيل في دورة أو جامعة أو التقدم للالتحاق بكورس معين.",
+      "ex": "Katja meldet sich zu einem Kurs an, und Marie schreibt sich an der Universität ein."
+    },
+    {
+      "de": "sich um einen Praktikumsplatz / eine Stelle bewerben / eine Bewerbung und einen Lebenslauf schreiben",
+      "ar": "التقدم بطلب للحصول على مكان تدريب أو وظيفة، وكتابة خطاب التقديم والسيرة الذاتية.",
+      "ex": "Lukas bewirbt sich um eine Stelle und schreibt eine Bewerbung sowie einen Lebenslauf."
+    },
+    {
+      "de": "sich an die Schulzeit erinnern / sich auf den Sport / die Schule / das Lernen konzentrieren",
+      "ar": "تذكر فترة الدراسة المدرسية (مع an + Akkusativ) / التركيز على الرياضة أو المدرسة أو المذاكرة (مع auf + Akkusativ).",
+      "ex": "Olga erinnert sich an ihre Schulzeit, und Marina konzentriert sich auf den Sport."
+    },
+    {
+      "de": "sich nach der Arbeit entspannen / sich auf den Unterricht freuen",
+      "ar": "الاسترخاء بعد العمل / التطلع بفرح إلى الدرس أو المحاضرة.",
+      "ex": "Anna entspannt sich nach einem langen Arbeitstag, und wir freuen uns auf den Unterricht."
+    },
+    {
+      "de": "die Schule (mit dem Abitur) abschließen / das Abitur oder einen Abschluss machen / die Prüfung bestehen",
+      "ar": "إنهاء المدرسة بالحصول على شهادة الثانوية العامة (الأبيتور) أو شهادة تخرج، واجتياز الامتحان بنجاح.",
+      "ex": "Paul schließt die Schule mit dem Abitur ab und möchte danach die Prüfung bestehen."
+    },
+    {
+      "de": "ein Studium aufnehmen / an einer Universität oder Hochschule studieren / Studiengänge anbieten",
+      "ar": "البدء في دراسة جامعية / الدراسة في جامعة أو كلية عليا / طرح وتقديم تخصصات وبرامج دراسية.",
+      "ex": "Sie nimmt ein Studium auf und studiert an einer Universität, die viele Studiengänge anbietet."
+    },
+    {
+      "de": "Vorlesungen und Seminare haben / ein Praktikum machen oder absolvieren",
+      "ar": "حضور أو وجود محاضرات وحلقات نقاش جامعية / القيام بتدريب عملي أو إتمامه.",
+      "ex": "Im Studium hat man Vorlesungen und Seminare und absolviert ein Praktikum."
+    },
+    {
+      "de": "sich regelmäßig weiterbilden / gute Sprachkenntnisse und Karrierechancen haben",
+      "ar": "تطوير الذات ومواصلة التدريب والتأهيل بانتظام / امتلاك مهارات لغوية جيدة وفرص مهنية واعدة.",
+      "ex": "Frau Müller bildet sich regelmäßig weiter, weil gute Sprachkenntnisse die Karrierechancen verbessern."
+    },
+    {
+      "de": "Aufgaben im Management übernehmen / Maschinen und Anlagen überwachen / kranke Menschen behandeln",
+      "ar": "تولي مهام إدارية / مراقبة الآلات والمنشآت / علاج المرضى في المهن الطبية والصحية.",
+      "ex": "Sie übernimmt neue Aufgaben im Management, während Ärzte kranke Menschen behandeln."
+    },
+    {
+      "de": "ältere Menschen unterstützen oder betreuen / Senioren beim Anziehen helfen",
+      "ar": "دعم ورعاية كبار السن / مساعدة المسنين في ارتداء الملابس.",
+      "ex": "In sozialen Berufen betreut man ältere Menschen und hilft Senioren beim Anziehen."
+    },
+    {
+      "de": "Es passiert immer das Gleiche.",
+      "ar": "يحدث دائمًا الشيء نفسه / يتكرر الأمر ذاته باستمرار.",
+      "ex": "Jeden Morgen klingelt der Wecker um 7.30 Uhr – es passiert immer das Gleiche."
+    }
+  ],
+  "schemaVersion": 1,
+  "type": "spektrum-lesson"
+}

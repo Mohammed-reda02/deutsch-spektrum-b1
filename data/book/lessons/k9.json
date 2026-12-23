@@ -1,0 +1,377 @@
+{
+  "id": "k9",
+  "code": "K9",
+  "titleDe": "Kapitel 9: Ideen und Produkte",
+  "titleAr": "الفصل التاسع: أفكار ومنتجات / الاختراعات والتكنولوجيا والشركات",
+  "curriculumTopics": "Über Erfindungen, Produkte und Technik sprechen; Lesetexte zu Erfindungen und einer Firmengeschichte verstehen; Ein Verkaufsgespräch verstehen; Etwas reklamieren; Über den Nutzen neuer Geräte diskutieren; Telefongespräche führen; Höfliche Bitten formulieren; Eine Firma präsentieren; Vorgänge in der Vergangenheit beschreiben; Eine schriftliche Empfehlung formulieren; Erfindungen; Technik und Geräte; Einkaufsgespräche; Reklamation; Telefonieren; Firmen; Passiv Präteritum; Höfliche Fragen und Bitten (Konjunktiv II mit hätte- und könnte-); Temporale Nebensätze mit wenn und als; Aussprache: Höflich sprechen",
+  "introAr": "مرحبًا بك في الفصل التاسع (Ideen und Produkte) من منهج Spektrum Deutsch A2+. يتناول هذا الدرس عالم الابتكارات والاختراعات التاريخية والحديثة (كبطاقات الائتمان، الأسبرين، الوسائد الهوائية، ومعجون الأسنان)، والتعامل مع الأجهزة والتقنيات والأجهزة المنزلية، وإجراء محادثات الشراء وتقديم الشكاوى واستبدال السلع المعيبة (Reklamation)، والمكالمات الهاتفية الاحترافية لتحديد المواعيد وطلب التحويل، وتقديم وتأسيس الشركات، وقصة نجاح وتأسيس شركتي أديداس وبوما. ومن الناحية النحوية يغطي الدرس: صيغة المبني للمجهول في الماضي البسيط (Passiv Präteritum)، والطلبات والأسئلة المهذبة باستخدام صيغة Konjunktiv II بفعلي hätte- وkönnte-، والتمييز الزمني الدقيق بين wenn وals في الجمل الزمنية في الماضي، ونبرة الحديث المهذب.",
+  "rules": [
+    {
+      "num": 1,
+      "titleDe": "Passiv Präteritum (Vorgänge in der Vergangenheit)",
+      "titleAr": "المبني للمجهول في الماضي البسيط (Passiv Präteritum)",
+      "deExplanation": "Das Passiv im Präteritum beschreibt Handlungen und Vorgänge in der Vergangenheit, bei denen die Handlung im Vordergrund steht. Es wird gebildet aus den Präteritum-Formen von „werden“ (wurde / wurdest / wurde / wurden / wurdet / wurden) + Partizip II am Satzende.",
+      "arExplanation": "يُستخدم Passiv Präteritum لوصف حدث وقع في الماضي مع التركيز على الحدث لا على الفاعل.\nنصرّف werden في Präteritum: ich wurde، du wurdest، er/sie/es wurde، wir wurden، ihr wurdet، sie/Sie wurden. يأتي wurde/wurden في المركز الثاني وPartizip II في نهاية الجملة: Eine Firma wurde gegründet. / Vor Gefahren wurde gewarnt.\nلا تستخدم wird لحدث ماضٍ، ولا تستبدل wurde بـ haben أو sein في هذا التركيب.",
+      "satzbau": "Subjekt + wurde / wurden (Pos. 2) + Mittelfeld + Partizip II (Satzende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Unsere Firma",
+            "labelAr": "نائب الفاعل (المؤسسة)"
+          },
+          {
+            "role": "verb",
+            "de": "wurde",
+            "labelAr": "فعل werden في الماضي البسيط (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "im Jahr 2018 in Berlin",
+            "labelAr": "تحديد الزمان والمكان في الوسط"
+          },
+          {
+            "role": "verb-final",
+            "de": "gegründet.",
+            "labelAr": "اسم المفعول Partizip II في نهاية الجملة"
+          }
+        ],
+        "ar": "تأسست شركتنا في عام 2018 في برلين."
+      },
+      "table": {
+        "headers": [
+          "Pronomen",
+          "werden im Präteritum",
+          "Partizip II (Beispiel)",
+          "Passiv-Satz"
+        ],
+        "rows": [
+          [
+            "ich",
+            "wurde",
+            "gewarnt",
+            "Ich wurde rechtzeitig gewarnt."
+          ],
+          [
+            "du",
+            "wurdest",
+            "informiert",
+            "Du wurdest gestern informiert."
+          ],
+          [
+            "er / sie / es",
+            "wurde",
+            "gegründet",
+            "Die Firma wurde 2018 gegründet."
+          ],
+          [
+            "wir",
+            "wurden",
+            "beraten",
+            "Wir wurden sehr gut beraten."
+          ],
+          [
+            "ihr",
+            "wurdet",
+            "gefragt",
+            "Ihr wurdet nicht gefragt."
+          ],
+          [
+            "sie / Sie",
+            "wurden",
+            "repariert / eingeladen",
+            "Die Geräte wurden repariert."
+          ]
+        ]
+      },
+      "shortcut": "في ماضي المجهول: المفرد wurde، والجمع wurden، واسم المفعول (Partizip II) دائمًا في نهاية الجملة.",
+      "examples": [
+        {
+          "de": "Unsere Firma **wurde** im Jahr 2018 von Frau Müller in Berlin **gegründet**.",
+          "ar": "تأسست شركتنا في عام 2018 بواسطة السيدة مولر في برلين."
+        },
+        {
+          "de": "Umweltforscher warnten vor Gefahren. -> Vor Gefahren **wurde** **gewarnt**.",
+          "ar": "حذر باحثو البيئة من الأخطار. -> تم التحذير من الأخطار."
+        },
+        {
+          "de": "Das neue Medikament **wurde** erfolgreich **entwickelt**.",
+          "ar": "تم تطوير الدواء الجديد بنجاح."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titleDe": "Höfliche Fragen und Bitten mit hätte- und könnte- (Konjunktiv II)",
+      "titleAr": "الأسئلة والطلبات المهذبة بصيغة Konjunktiv II باستخدام hätte- وkönnte-",
+      "deExplanation": "Wenn man besonders höflich, freundlich und respektvoll sein möchte, benutzt man den Konjunktiv II von „haben“ (hätte-) und „können“ (könnte-). Anstelle von „Haben Sie Zeit?“ sagt man „Hätten Sie Zeit?“; anstelle von „Können Sie mir helfen?“ sagt man „Könnten Sie mir helfen?“. Bei könnte- steht das Vollverb im Infinitiv am Satzende.",
+      "arExplanation": "تُستخدم صيغة Konjunktiv II لجعل السؤال أو الطلب أكثر تهذيبًا.\n**hätte-** من haben للسؤال عن التوفر أو طلب شيء: Hätten Sie am Montag Zeit? / Hättest du einen Stift? وتصريفها: ich hätte، du hättest، er/sie/es hätte، wir hätten، ihr hättet، sie/Sie hätten.\n**könnte-** من können لطلب المساعدة أو الاستئذان: Könnten Sie mir helfen? / Könnte ich telefonieren? يأتي könnte مُصرّفًا، والفعل الأساسي مصدرًا في نهاية الجملة. انتبه إلى الأوملاوت في hätte وkönnte.",
+      "satzbau": "Frage: Hätte- / Könnte- (Pos. 1) + Subjekt + ... (+ Infinitiv am Ende bei könnte-)?",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "verb",
+            "de": "Könnten",
+            "labelAr": "صيغة الطلب المهذب Konjunktiv II (Pos. 1 في السؤال)"
+          },
+          {
+            "role": "subjekt",
+            "de": "Sie",
+            "labelAr": "الفاعل بصيغة الاحترام"
+          },
+          {
+            "role": "rest",
+            "de": "mich bitte mit Frau Schwarz",
+            "labelAr": "المفعول وتكملة الجملة المهذبة"
+          },
+          {
+            "role": "verb-final",
+            "de": "verbinden?",
+            "labelAr": "مصدر الفعل في نهاية السؤال"
+          }
+        ],
+        "ar": "هل بإمكان حضرتك من فضلك أن توصلني هاتفيًا بالسيدة شفارتس؟"
+      },
+      "table": {
+        "headers": [
+          "Pronomen",
+          "haben (Indikativ)",
+          "hätte- (Konjunktiv II)",
+          "können (Indikativ)",
+          "könnte- (Konjunktiv II)"
+        ],
+        "rows": [
+          [
+            "ich",
+            "habe",
+            "hätte",
+            "kann",
+            "könnte"
+          ],
+          [
+            "du",
+            "hast",
+            "hättest",
+            "kannst",
+            "könntest"
+          ],
+          [
+            "er / sie / es",
+            "hat",
+            "hätte",
+            "kann",
+            "könnte"
+          ],
+          [
+            "wir",
+            "haben",
+            "hätten",
+            "können",
+            "könnten"
+          ],
+          [
+            "ihr",
+            "habt",
+            "hättet",
+            "könnt",
+            "könntet"
+          ],
+          [
+            "sie / Sie",
+            "haben",
+            "hätten",
+            "können",
+            "könnten"
+          ]
+        ]
+      },
+      "shortcut": "لطلب شيء بأدب: Hätten Sie ...? للملكية والوقت، وKönnten Sie ... + Infinitiv? للمساعدة والخدمات.",
+      "examples": [
+        {
+          "de": "**Hätten Sie** am Mittwoch um 11.00 Uhr Zeit für einen Termin?",
+          "ar": "هل يتوفر لدى حضرتك وقت يوم الأربعاء في الساعة الحادية عشرة لعقد موعد؟"
+        },
+        {
+          "de": "**Könnten Sie** mir bitte die Auftragsnummer durchgeben?",
+          "ar": "هل يمكن لحضرتك من فضلك أن تملي عليّ رقم الطلب؟"
+        },
+        {
+          "de": "**Könnte ich** mal bitte deinen Drucker benutzen?",
+          "ar": "هل يمكنني من فضلك استخدام طابعتك للحظة؟"
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "titleDe": "Temporale Nebensätze: „als“ vs. „wenn“ in der Vergangenheit",
+      "titleAr": "الجمل الزمنية التابعة: الفرق بين als وwenn في الماضي والحاضر",
+      "deExplanation": "Die Konjunktionen „als“ und „wenn“ leiten temporale Nebensätze ein (das konjugierte Verb steht an letzter Stelle). „Als“ gebraucht man für ein einmaliges Ereignis oder einen einmaligen Zustand in der Vergangenheit. „Wenn“ gebraucht man bei mehrmaligen/wiederholten Ereignissen in der Vergangenheit (Signalwort: immer wenn) sowie für alle Ereignisse in Gegenwart und Zukunft.",
+      "arExplanation": "تربط als وwenn جملة زمنية تابعة، ويأتي الفعل المُصرّف في نهاية الجملة التابعة.\n- **als:** لحدث واحد أو فترة واحدة في الماضي: Als ich ein Kind war, spielte ich draußen.\n- **wenn:** للأحداث المتكررة في الماضي، وغالبًا مع immer: Ich telefonierte immer, wenn ich Mittagspause hatte. وتُستخدم أيضًا للحاضر والمستقبل سواء كان الحدث مفردًا أو متكررًا: Wenn das Gerät ankommt, schalte ich es ein.\nلا تستخدم wenn لحدث مفرد وقع مرة واحدة في الماضي.",
+      "satzbau": "Einmalig in der Vergangenheit: Hauptsatz + , als + Subjekt + ... + Verb (Vergangenheit) | Wiederholt / Gegenwart: Hauptsatz + , wenn + Subjekt + ... + Verb",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Ich",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "verb",
+            "de": "habe mit Peter telefoniert,",
+            "labelAr": "فعل ماضٍ في الجملة الرئيسية متبوعًا بفاصلة"
+          },
+          {
+            "role": "extra",
+            "de": "als",
+            "labelAr": "أداة الربط لحدث ماضٍ لمرة واحدة (als)"
+          },
+          {
+            "role": "rest",
+            "de": "ich gestern Mittagspause",
+            "labelAr": "الفاعل والمفعول وظرف الأمس"
+          },
+          {
+            "role": "verb-final",
+            "de": "hatte.",
+            "labelAr": "الفعل المُصرّف في نهاية جملة als في الماضي"
+          }
+        ],
+        "ar": "تحدثت هاتفيًا مع بيتر عندما كنت في استراحة الغداء بالأمس (حدث وقع مرة واحدة)."
+      },
+      "table": {
+        "headers": [
+          "Konjunktion",
+          "Zeitstufe",
+          "Häufigkeit",
+          "Beispiel aus Kapitel 9"
+        ],
+        "rows": [
+          [
+            "als",
+            "Vergangenheit (ماضٍ)",
+            "einmalig (حدث وقع مرة واحدة)",
+            "Ich habe mit Peter telefoniert, als ich Mittagspause hatte."
+          ],
+          [
+            "wenn",
+            "Vergangenheit (ماضٍ)",
+            "mehrmalig / wiederholt (حدث متكرر)",
+            "Ich habe immer mit Peter telefoniert, wenn ich Mittagspause hatte."
+          ],
+          [
+            "wenn",
+            "Gegenwart & Zukunft (حاضر ومستقبل)",
+            "einmalig oder wiederholt",
+            "Ich telefoniere oft mit Peter, wenn ich Mittagspause habe."
+          ]
+        ]
+      },
+      "shortcut": "مرة واحدة في الماضي = als؛ ما عدا ذلك (متكرر في الماضي، أو حاضر ومستقبل) = wenn.",
+      "examples": [
+        {
+          "de": "Ich habe mit Peter telefoniert, **als** ich gestern Mittagspause **hatte**.",
+          "ar": "تحدثت مع بيتر هاتفيًا عندما أخذت استراحة الغداء بالأمس (مرة واحدة في الماضي)."
+        },
+        {
+          "de": "Ich habe **immer** mit Peter telefoniert, **wenn** ich Mittagspause **hatte**.",
+          "ar": "كنت أتحدث دائمًا مع بيتر هاتفيًا كلما كنت آخذ استراحة الغداء (متكرر في الماضي)."
+        },
+        {
+          "de": "Ich telefoniere oft mit Peter, **wenn** ich Mittagspause **habe**.",
+          "ar": "أتحدث كثيرًا مع بيتر عندما أحصل على استراحة الغداء (في الحاضر)."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Reklamation im Geschäft 1: Der Drucker mit Papierstau",
+      "de": "Kunde: Guten Tag. Ich habe bei Ihnen vor zwei Wochen diesen Drucker gekauft, aber er funktioniert leider nicht richtig.\nVerkäufer: Guten Tag! Was ist denn genau das Problem mit dem Gerät?\nKunde: Es kommt ständig zu Papierstaus, auch wenn ich das Papier ganz exakt und vorschriftsmäßig einlege.\nVerkäufer: Haben Sie den Kassenzettel oder die Rechnung dabei?\nKunde: Ja, hier ist der Kassenzettel. Das Gerät ist neu und ich habe selbstverständlich noch Garantie.\nVerkäufer: Gut, vielen Dank. Haben Sie schon versucht, den Drucker neu zu starten oder die Treiber und Einstellungen zu überprüfen?\nKunde: Ja, das habe ich alles schon mehrmals gemacht, aber das Problem bleibt leider bestehen.\nVerkäufer: In Ordnung, wir prüfen das. Möchten Sie das Gerät umtauschen oder lieber Ihr Geld zurückbekommen?\nKunde: Ich möchte den Drucker gern umtauschen und sofort ein funktionierendes Neugerät bekommen.\nVerkäufer: Das ist gar kein Problem. Ich hole Ihnen sofort ein neues Originalgerät aus dem Lager.\nKunde: Vielen herzlichen Dank für die unkomplizierte Hilfe! Damit bin ich absolut einverstanden.",
+      "ar": "الزبون: يومك سعيد. لقد اشتريت من عندكم هذه الطابعة قبل أسبوعين، ولكنها للأسف لا تعمل بشكل سليم.\nالبائع: يومك سعيد ومرحبًا بك! ما هي المشكلة بالتحديد في هذا الجهاز؟\nالزبون: يحدث بانتظام وبشكل مستمر انحشار للورق (Papierstau)، حتى عندما أضع الورق بطريقة صحيحة ودقيقة تمامًا.\nالبائع: هل معك إيصال الشراء (Kassenzettel) أو الفاتورة؟\nالزبون: نعم، تفضل ها هو إيصال الشراء. الجهاز جديد ولا يزال مشمولاً بفترة الضمان بالطبع.\nالبائع: ممتاز، شكرًا لك. هل حاولت إعادة تشغيل الطابعة أو مراجعة برامج التشغيل والإعدادات؟\nالزبون: نعم، قمت بكل ذلك مرارًا وتكرارًا، ولكن المشكلة ظلت قائمة دون حل.\nالبائع: حسنًا، فهمت الأمر. هل ترغب في استبدال الجهاز بجهاز جديد (umtauschen) أم تفضل استرداد نقودك؟\nالزبون: أود استبدال الطابعة والحصول على جهاز جديد صالح للعمل فورًا.\nالبائع: لا توجد مشكلة على الإطلاق. سأحضر لك جهازًا جديدًا في الحال من المستودع.\nالزبون: شكرًا جزيلاً على هذه المساعدة السريعة والتعامل الراقي! أنا موافق ومتفق تمامًا مع هذا الحل."
+    },
+    {
+      "title": "Reklamation im Geschäft 2: Das Smartphone und der Wasserschaden",
+      "de": "Kundin: Guten Tag! Ich habe leider ein großes Problem mit meinem Smartphone, das ich vor einem Monat hier gekauft habe.\nVerkäufer: Guten Tag! Was ist denn damit passiert?\nKundin: In meiner Handtasche ist unbemerkt eine Colaflasche ausgelaufen. Das Smartphone lag in derselben Tasche und war nass, und jetzt lässt es sich überhaupt nicht mehr anschalten.\nVerkäufer: Oh, das tut mir wirklich leid. Haben Sie die Rechnung und die Garantieunterlagen dabei?\nKundin: Ja, hier ist die Kaufrechnung. Ich habe das Gerät doch erst vor wenigen Wochen gekauft und habe noch Garantie.\nVerkäufer: Ich verstehe Ihren Ärger, aber leider deckt die Herstellergarantie normalerweise keine Flüssigkeits- oder Wasserschäden ab.\nKundin: Ach, wie schade! Gibt es denn trotzdem eine Möglichkeit zur professionellen Reparatur?\nVerkäufer: Ja, natürlich. Wir können das Smartphone an unsere Fachwerkstatt einschicken und reparieren lassen, aber die Kosten für Reparatur und Akkutausch müssen Sie selbst tragen.\nKundin: Wie viel würde das denn ungefähr kosten?\nVerkäufer: Das Prüfen und die Reparatur kosten voraussichtlich ungefähr 60 Euro.\nKundin: Damit bin ich zwar nicht ganz glücklich, aber ich brauche mein Smartphone dringend für die Arbeit. Bitte lassen Sie das Gerät reparieren!\nVerkäufer: Sehr gern, ich fülle den Reparaturauftrag sofort für Sie aus.",
+      "ar": "الزبونة: يومك سعيد! لديّ للأسف مشكلة كبيرة في هاتفي الذكي الذي اشتريته من هنا قبل شهر تقريبًا.\nالبائع: يومك سعيد! ما الذي حدث للهاتف بالتحديد؟\nالزبونة: لقد انسكبت زجاجة كولا دون أن أنتبه داخل حقيبة يدي، وكان الهاتف في الحقيبة نفسها فابتل بالسوائل، والآن لا يمكن تشغيله إطلاقًا.\nالبائع: أوه، يؤسفني سماع ذلك حقًا. هل معك الفاتورة ووثائق الضمان؟\nالزبونة: نعم، تفضل هذه فاتورة الشراء. لقد اشتريت الهاتف قبل بضعة أسابيع فقط ولديّ ضمان سارٍ.\nالبائع: أقدر انزعاجك تمامًا، لكن للأسف ضمان الشركة المصنعة لا يغطي عادةً أضرار المياه والسوائل الناتجة عن الحوادث.\nالزبونة: يا للأسف! فهل توجد رغم ذلك إمكانية لإصلاحه بشكل احترافي؟\nالبائع: نعم بالطبع، يمكننا إرسال الهاتف إلى ورشة الصيانة المتخصصة لإصلاحه، ولكن تكاليف الإصلاح وتبديل البطارية ستكون على حسابك.\nالزبونة: وكم سيكلف ذلك تقريبًا؟\nالبائع: فحص الجهاز وإصلاحه سيكلف في حدود 60 يورو تقريبًا.\nالزبونة: لست راضية تمامًا عن دفع التكلفة، لكنني بحاجة ماسة إلى هاتفي للعمل. أرجوك أرسل الجهاز للإصلاح!\nالبائع: بكل سرور، سأملأ استمارة طلب الإصلاح لحضرتك في الحال."
+    },
+    {
+      "title": "Telefongespräch im Büro: Höfliche Bitten mit hätte- und könnte-",
+      "de": "Sekretärin: Firma Bosch & Partner, guten Tag. Was kann ich für Sie tun?\nAnrufer: Guten Tag, Max Müller hier. Könnte ich bitte Frau Klein aus der Marketingabteilung sprechen?\nSekretärin: Guten Tag, Herr Müller. Frau Klein ist heute leider außer Haus auf einer Konferenz. Könnte ich ihr vielleicht etwas ausrichten?\nAnrufer: Ja, das wäre sehr nett. Es geht um unser gemeinsames Projekt für die neue Produktlinie. Könnten Sie Frau Klein bitte sagen, dass sie mich so bald wie möglich zurückrufen soll?\nSekretärin: Natürlich, das notiere ich sofort. Hätten Sie denn im Laufe der nächsten Woche Zeit für eine persönliche Besprechung mit ihr?\nAnrufer: Ja, gern. Hätte Frau Klein vielleicht am Mittwoch um 11.00 Uhr Zeit? Passt es ihr am Mittwochvormittag?\nSekretärin: Einen Augenblick, ich schaue kurz in ihren elektronischen Terminkalender ... Ja, am Mittwoch um 11.00 Uhr hat sie noch keine Termine. Das würde hervorragend passen.\nAnrufer: Wunderbar! Könnten Sie mir den Termin bitte noch kurz per E-Mail bestätigen?\nSekretärin: Sehr gern, Herr Müller, ich sende Ihnen die Einladung gleich zu. Vielen Dank für Ihren Anruf und auf Wiederhören!\nAnrufer: Herzlichen Dank für Ihre freundliche Unterstützung! Auf Wiederhören!",
+      "ar": "السكرتيرة: شركة بوش وشركاه، يومك سعيد. كيف يمكنني مساعدة حضرتك؟\nالمتصل: يومك سعيد، معك ماكس مولر. هل يمكنني بأدب التحدث مع السيدة كلاين من قسم التسويق؟\nالسكرتيرة: يومك سعيد سيد مولر. السيدة كلاين للأسف خارج مقر العمل اليوم لحضور مؤتمر علمي. فهل يمكنني أن أبلغها رسالة من حضرتك؟\nالمتصل: نعم، سيكون هذا لطفًا كبيرًا منك. الأمر يتعلق بمشروعنا المشترك لخط الإنتاج الجديد؛ فهل يمكنكِ أن تطلبي من السيدة كلاين أن تعاود الاتصال بي في أقرب وقت؟\nالسكرتيرة: بالطبع، سأدون ذلك في الحال. وهل يتوفر لدى حضرتك متسع من الوقت خلال الأسبوع القادم لعقد اجتماع شخصي معها؟\nالمتصل: نعم بكل سرور. هل يتوفر لدى السيدة كلاين وقت يوم الأربعاء في الساعة الحادية عشرة صباحًا؟ هل يناسبها قبل ظهر الأربعاء؟\nالسكرتيرة: لحظة واحدة، أتحقق سريعًا من جدول مواعيدها الإلكتروني ... نعم، يوم الأربعاء في تمام الحادية عشرة ليس لديها مواعيد مسجلة، وسيكون هذا الموعد مثاليًا.\nالمتصل: رائع جدًا! فهل يمكنكِ تأكيد هذا الموعد لي باختصار عبر البريد الإلكتروني؟\nالسكرتيرة: بكل سرور سيد مولر، سأرسل لحضرتك دعوة الموعد حالاً. شكرًا جزيلاً لاتصالك وإلى اللقاء عبر الهاتف!\nالمتصل: خالص الشكر على مساعدتك الكريمة ولطفك! مع السلامة!"
+    },
+    {
+      "title": "Firmengeschichte: Die Brüder Dassler (Adidas und Puma)",
+      "de": "Die Entstehung weltbekannter Sportartikelhersteller beruht oft auf faszinierenden Geschichten. In einer kleinen deutschen Stadt begannen die zwei Brüder Adolf und Rudolf Dassler in den 1920er Jahren gemeinsam, innovative Sportschuhe in der Waschküche ihrer Mutter von Hand herzustellen. Beide interessierten sich leidenschaftlich für Sportarten und machten aus ihrem Interesse ein erfolgreiches Geschäft. Ihre Schuhe boten beste Qualität und wurden bald von bekannten Athleten bei internationalen Wettkämpfen getragen. Doch mit dem wachsenden geschäftlichen Erfolg entstanden immer größere persönliche Konflikte und Misstrauen zwischen den Brüdern. Als der Zweite Weltkrieg endete und die Spannungen unerträglich wurden, kam es im Jahr 1948 zum endgültigen Bruch zwischen Adolf und Rudolf Dassler. Die gemeinsame Firma wurde aufgelöst, und die Brüder trennten sich für immer. Jeder von ihnen gründete ein eigenes Unternehmen auf den gegenüberliegenden Seiten des Flusses: Adolf Dassler nannte seine neue Firma „Adidas“, während Rudolf sein Unternehmen „Puma“ taufte. Aus den beiden ehemals verbündeten Brüdern wurden lebenslange Konkurrenten. Bis heute blicken beide Marken auf eine weltweite Erfolgsgeschichte zurück und statten die berühmtesten Fußballer und Vereine der Welt aus.",
+      "ar": "غالبًا ما تستند نشأة كبرى العلامات التجارية العالمية للمستلزمات الرياضية إلى قصص إنسانية مثيرة للدهشة؛ ففي بلدة ألمانية صغيرة، بدأ الشقيقان أدولف ورودولف داسلر خلال عشرينيات القرن الماضي تصنيع أحذية رياضية مبتكرة يدويًا داخل غرفة غسيل الملابس الخاصة بوالدتهما. كان كلاهما شغوفًا بمختلف الرياضات، ونجحا في تحويل هذا الشغف إلى مشروع تجاري رائد، وتميزت أحذيتهما بجودة فائقة سرعان ما لفتت أنظار كبار الرياضيين لارتدائها في البطولات الدولية. غير أنه مع تنامي النجاح والأرباح، اندلعت خلافات شخصية حادة وتصاعدت مشاعر الشك بين الشقيقين. وعندما انتهت الحرب العالمية الثانية وبلغ التوتر ذروته، وقع الانفصال والقطيعة النهائية بين الأخوين في عام 1948؛ حيث تم تصفية الشركة المشتركة وافترق الأخوان إلى غير رجعة. وأسس كل واحد منهما شركته الخاصة المستقلة على ضفتي النهر المتقابلتين: فأطلق أدولف على شركته اسم «أديداس»، بينما سمى رودولف شركته «بوما». وتحول الشقيقان الحليفان إلى منافسين لدودين مدى الحياة، وإلى يومنا هذا تستعرض العلامتان تاريخًا أسطوريًا من النجاح العالمي وترعيان أشهر نجوم كرة القدم وأعرق أندية العالم."
+    },
+    {
+      "title": "Erfindungen, Technik und Nutzen im Alltag",
+      "de": "Erfindungen und technische Innovationen verändern unser Leben von Grund auf. Für viele Menschen ist heute die Kreditkarte die unverzichtbarste Erfindung, weil sie den bargeldlosen Zahlungsverkehr revolutioniert hat und sicheres Einkaufen weltweit ermöglicht. Ebenso spielt das Medikament Aspirin eine herausragende Rolle, weil es weltweit Schmerzen lindert und Krankheiten bekämpft. Im Bereich der Fahrzeugsicherheit rettet der Airbag bei schweren Unfällen tagtäglich unzählige Menschenleben. Auch alltägliche Produkte wie Zahnpasta oder die Kaffeemaschine sind aus unserem modernen Alltag nicht mehr wegzudenken. Beim Kauf neuer Geräte wie Laptops oder Smartphones achten Konsumenten besonders auf das Preis-Leistungs-Verhältnis, eine hochwertige Kamera und einen Akku mit langer Laufzeit. Neue Technologien bringen jedoch nur dann echten Nutzen, wenn Geräte einfach zu bedienen sind und im Falle eines Defekts vom Kundenservice schnell und zuverlässig repariert oder umgetauscht werden können.",
+      "ar": "تغير الاختراعات والابتكارات التقنية مجرى حياتنا اليومية بصورة جذرية؛ فبالنسبة لقطاع واسع من الناس، تُعد بطاقة الائتمان اليوم الاختراع الأكثر أهمية؛ لأنها أحدثت ثورة حقيقية في المدفوعات والمعاملات غير النقدية ويسرت التسوق الآمن في كل مكان. كما يتبوأ دواء الأسبرين مكانة استثنائية نظرًا لقدرته على تخفيف الآلام ومكافحة الالتهابات حول العالم، بينما تسهم الوسائد الهوائية (Airbags) في وسائل النقل في إنقاذ حياة آلاف البشر يوميًا عند وقوع الحوادث الخطيرة. وحتى المستلزمات البسيطة كمعجون الأسنان أو آلات تحضير القهوة باتت جزءًا أصيلاً لا غنى عنه في يومنا المعاصر. وعند الإقدام على شراء أجهزة ذكية كالحواسيب المحمولة أو الهواتف، يركز المستهلك بوعي على ملاءمة السعر للجودة، ودقة الكاميرا، والبطاريات ذات ساعات التشغيل الطويلة. غير أن التكنولوجيا لا تؤتي ثمارها الحقيقية إلا إذا كانت الأجهزة يسيرة الاستخدام وسهلة الإصلاح والاستبدال عند ظهور أي عطل تقني طارئ."
+    }
+  ],
+  "structures": [
+    {
+      "de": "ein technisches Gerät nutzen / benutzen – ein Gerät anschalten / ausschalten / bedienen",
+      "ar": "يستخدم جهازًا تقنيًا – يشغل / يغلق / يتحكم في ويشغل جهازًا أو آلة.",
+      "ex": "Ich benutze die Waschmaschine fast täglich; man muss sie nur anschalten und das richtige Programm einstellen."
+    },
+    {
+      "de": "die Bedienungsanleitung lesen – ein Gerät an Wasser und Strom anschließen",
+      "ar": "يقرأ دليل الإرشادات والتشغيل – يوصل جهازًا بإمدادات المياه والتيار الكهربائي.",
+      "ex": "Bevor man die Spülmaschine anschließt, sollte man unbedingt die Bedienungsanleitung lesen."
+    },
+    {
+      "de": "ein Gerät mit dem Smartphone steuern – eine Taste drücken – einen Knopf drehen",
+      "ar": "يتحكم في الجهاز عبر الهاتف الذكي – يضغط على زر تشغيل – يدير مفتاحًا أو مقبضًا دائريًا.",
+      "ex": "Moderne Haushaltsgeräte kann man bequem per Smartphone steuern oder einfach den Startknopf drücken."
+    },
+    {
+      "de": "Garantie haben – den Kassenzettel oder die Rechnung mithaben / zeigen",
+      "ar": "يمتلك ضمانًا ساريًا – يصطحب معه أو يُظهر إيصال الدفع أو الفاتورة الأصلية.",
+      "ex": "Das Gerät ist neu und ich habe noch zwei Jahre Garantie; hier ist der Kassenzettel."
+    },
+    {
+      "de": "ein Gerät umtauschen / reparieren lassen / reklamieren – sein Geld zurückbekommen",
+      "ar": "يستبدل جهازًا بآخر جديد / يرسل الجهاز للإصلاح / يقدم شكوى على عيب – يسترد أمواله نقدًا.",
+      "ex": "Der Drucker hat ständig Papierstau; ich möchte das Gerät reklamieren und umtauschen."
+    },
+    {
+      "de": "mit etwas einverstanden sein – eine kürzere oder längere Laufzeit haben",
+      "ar": "يكون موافقًا ومتفقًا مع حل أو اقتراح – يمتلك بطارية ذات مدة تشغيل أقصر أو أطول.",
+      "ex": "Der Akku hat eine lange Laufzeit; mit diesem Angebot bin ich vollkommen einverstanden."
+    },
+    {
+      "de": "ein Spiel erfinden – ein Medikament entwickeln – ein Getränk herstellen – Leben retten",
+      "ar": "يبتكر ويخترع لعبة – يطور دواءً علاجيًا – يصنع وينتج مشروبًا – ينقذ الأرواح البشرية.",
+      "ex": "Wissenschaftler haben das Medikament Aspirin entwickelt, und der Airbag kann bei Unfällen Leben retten."
+    },
+    {
+      "de": "den Zahlungsverkehr revolutionieren – eine wichtige Rolle im Alltag spielen",
+      "ar": "يحدث ثورة جذرية في المعاملات والمدفوعات المالية – يلعب دورًا محوريًا في الحياة اليومية.",
+      "ex": "Die Erfindung der Kreditkarte hat den weltweiten Zahlungsverkehr revolutioniert."
+    },
+    {
+      "de": "Könnte ich bitte (Frau Klein) sprechen? – Könnten Sie mich mit (Frau Schwarz) verbinden?",
+      "ar": "هل يمكنني بأدب التحدث مع (السيدة كلاين)؟ – هل بإمكانك توصيلي هاتفيًا بـ (السيدة شفارتس)؟",
+      "ex": "Guten Tag, könnte ich bitte Herrn Weber sprechen? – Einen Moment bitte, ich verbinde Sie."
+    },
+    {
+      "de": "Könnten Sie ihr bitte sagen, dass sie mich zurückrufen soll? – Bitte richten Sie ihr aus, dass ...",
+      "ar": "هل يمكنك أن تطلب منها بأدب أن تعاود الاتصال بي؟ – أرجو أن تبلّغها رسالة بأن...",
+      "ex": "Frau Klein ist nicht da. Könnten Sie ihr bitte ausrichten, dass sie mich dringend zurückrufen soll?"
+    },
+    {
+      "de": "eine Firma gründen / wurde gegründet – Fabriken und Zweigstellen haben",
+      "ar": "يؤسس شركة / تم تأسيسها في عام كذا – يمتلك مصانع وفروعًا ومكاتب إقليمية.",
+      "ex": "Unsere Firma wurde 2018 in Berlin gegründet und hat heute Zweigstellen in Hamburg und München."
+    },
+    {
+      "de": "zu Konkurrenten werden – ein Duell gewinnen – zum endgültigen Bruch führen",
+      "ar": "يتحولان إلى منافسين لدودين – يفوز في مبارزة ومنافسة حامية – يؤدي إلى قطيعة وانفصال نهائي.",
+      "ex": "Aus dem Streit der Brüder Dassler entstanden die Marken Adidas und Puma, die zu großen Konkurrenten wurden."
+    }
+  ],
+  "schemaVersion": 1,
+  "type": "spektrum-lesson"
+}

@@ -1,0 +1,525 @@
+{
+  "id": "k7",
+  "code": "K7",
+  "titleDe": "Kapitel 7: Sprachen und Reisen",
+  "titleAr": "الفصل السابع: اللغات والسفر / وسائل المواصلات والرحلات",
+  "curriculumTopics": "Interviews zu den Kapitelthemen führen; Gründe und Ziele zum Thema Sprachenlernen nennen; Einen Bericht über ein Sprachgenie verstehen; Tipps zum Sprachenlernen formulieren; Über Reiseziele, Aktivitäten im Urlaub und Verkehrsmittel sprechen; Verkehrsdurchsagen verstehen; Eine Urlaubskarte schreiben; Ein Gedicht lesen; Sprachen; Sprachenlernen; Urlaub und Reisen; Länder; Landschaft und Natur; Verkehrsmittel und Verkehr; Empfehlungen mit sollte-; Deklination der Adjektive nach bestimmtem und unbestimmtem Artikel; Genus der Länder; Lokale Präpositionen; Finale Nebensätze mit damit; Aussprache: r-Laute",
+  "introAr": "مرحبًا بك في الفصل السابع (Sprachen und Reisen) من منهج Spektrum Deutsch A2+. يركز هذا الدرس على دوافع وأهداف تعلم اللغات الأجنبية وطرق اكتساب المفردات وتجنب نسيانها، ونصائح التعلم والتحدث بطلاقة، وموضوعات العطلات والسفر واختيار الوجهات السياحية، والأنشطة في الطبيعة (على الشاطئ، في الغابة، في الجبال، وفي البحيرات)، ومقارنة وسائل المواصلات المختلفة ومزاياها وعيوبها، وفهم إعلانات وتنبيهات المرور والقطارات والمطارات وكتابة بطاقات ورسائل السفر والاعتذار عن التأخير. ومن الناحية النحوية يغطي الدرس: صياغة النصائح والتوصيات باستخدام صيغة sollte-، وإعراب نهايات الصفات بعد أداة التعريف وأداة التنكير (Deklination der Adjektive nach bestimmtem und unbestimmtem Artikel)، وتحديد جنس وأداة أسماء الدول (Genus der Länder)، وحروف الجر المكانية وحالاتها مع الدول والمعالم (Lokale Präpositionen)، والجمل الغائية التابعة المبدوءة بأداة الربط damit (Finale Nebensätze)، بالإضافة إلى النطق الصوتي الصحيح لمخارج حرف r.",
+  "rules": [
+    {
+      "num": 1,
+      "titleDe": "Empfehlungen mit sollte- (Konjunktiv II von sollen)",
+      "titleAr": "تقديم النصائح والتوصيات باستخدام صيغة sollte-",
+      "deExplanation": "Für Ratschläge und Empfehlungen verwendet man das Modalverb „sollen“ in der Konjunktiv-II-Form: „sollte-“. Es steht an Position 2 im Satz, und das Vollverb steht im Infinitiv am Satzende. Die gebräuchlichsten Formen auf diesem Niveau sind: du solltest, ihr solltet, Sie sollten (sowie man sollte).",
+      "arExplanation": "تُستخدم sollte-، وهي صيغة Konjunktiv II من sollen، لتقديم نصيحة أو توصية بلطف: du solltest، er/sie/es sollte، man sollte، wir sollten، ihr solltet، Sie sollten.\nيأتي sollte مُصرّفًا في المركز الثاني، ويأتي الفعل الأساسي مصدرًا في نهاية الجملة: Du solltest regelmäßig üben. وهي نصيحة أخف من الإلزام بـ müssen.",
+      "satzbau": "Subjekt + sollte- (Pos. 2) + Mittelfeld + Infinitiv (Satzende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Du",
+            "labelAr": "الفاعل المخاطب"
+          },
+          {
+            "role": "verb",
+            "de": "solltest",
+            "labelAr": "فعل النصيحة sollte- في المركز الثاني"
+          },
+          {
+            "role": "rest",
+            "de": "einen intensiven Sprachkurs",
+            "labelAr": "مفعول به مذكر منصوب في الوسط"
+          },
+          {
+            "role": "verb-final",
+            "de": "besuchen.",
+            "labelAr": "مصدر الفعل الأساسي في نهاية الجملة"
+          }
+        ],
+        "ar": "ينبغي عليك أن تحضر دورة لغة مكثفة."
+      },
+      "table": {
+        "headers": [
+          "Pronomen",
+          "Form von sollte-",
+          "Bedeutung auf Arabisch",
+          "Beispielsatz"
+        ],
+        "rows": [
+          [
+            "ich",
+            "sollte",
+            "ينبغي عليّ",
+            "Ich sollte jeden Tag neue Vokabeln lernen."
+          ],
+          [
+            "du",
+            "solltest",
+            "ينبغي عليك",
+            "Du solltest einen Sprachkurs besuchen."
+          ],
+          [
+            "er / sie / es / man",
+            "sollte",
+            "ينبغي عليه / على المرء",
+            "Man sollte Wörter regelmäßig wiederholen."
+          ],
+          [
+            "wir",
+            "sollten",
+            "ينبغي علينا",
+            "Wir sollten mehr Deutsch sprechen."
+          ],
+          [
+            "ihr",
+            "solltet",
+            "ينبغي عليكم",
+            "Ihr solltet euch nicht über Fehler ärgern."
+          ],
+          [
+            "sie / Sie",
+            "sollten",
+            "ينبغي عليهم / على حضرتك",
+            "Sie sollten das Gepäck nicht unbeaufsichtigt lassen."
+          ]
+        ]
+      },
+      "shortcut": "النصيحة والتوصية = du solltest / man sollte / Sie sollten + المصدر دائمًا في آخر الجملة.",
+      "examples": [
+        {
+          "de": "Du **solltest** einen Sprachkurs **besuchen**.",
+          "ar": "ينبغي عليك حضور دورة لغة."
+        },
+        {
+          "de": "Man **sollte** neue Wörter regelmäßig **wiederholen**.",
+          "ar": "ينبغي على المرء تكرار الكلمات بانتظام."
+        },
+        {
+          "de": "Sie **sollten** sich rechtzeitig über das Reiseland **informieren**.",
+          "ar": "ينبغي على حضرتكم الاستعلام في الوقت المناسب عن بلد السفر."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titleDe": "Deklination der Adjektive nach bestimmtem und unbestimmtem Artikel",
+      "titleAr": "إعراب نهايات الصفات بعد أداة التعريف (der/die/das) وأداة التنكير (ein/eine)",
+      "deExplanation": "Adjektive vor einem Nomen müssen dekliniert werden. Nach dem bestimmten Artikel (der, die, das) endet das Adjektiv im Nominativ Singular immer auf -e (und im Akkusativ Feminin/Neutrum auf -e); in allen anderen Fällen (Akkusativ Maskulin, allen Dativformen und im gesamten Plural) endet es auf -en. Nach dem unbestimmten Artikel (ein, eine) übernimmt das Adjektiv im Nominativ und Akkusativ die Kennung des bestimmten Artikels (Maskulin Nom.: ein kurzer, Neutrum Nom./Akk.: ein schönes, Feminin: eine große), im Akkusativ Maskulin steht einen kurzen, und im gesamten Dativ steht nach einem/einer immer die Endung -en.",
+      "arExplanation": "تتغير نهاية الصفة حسب الأداة والحالة:\n**بعد der/die/das:** في Nominativ المفرد تكون -e؛ وفي Akkusativ للمذكر -en وللمؤنث والمحايد -e؛ وفي Dativ تكون -en لكل الأجناس، وكذلك الجمع في جميع الحالات: der kurze Ausflug، den kurzen Ausflug، mit dem kurzen Ausflug، die großen Zimmer.\n**بعد ein/eine وأدوات الملكية والنفي:** المذكر Nominativ -er (ein kurzer Ausflug)، المذكر Akkusativ -en (einen kurzen Ausflug)، المؤنث Nom./Akk -e (eine große Insel)، والمحايد Nom./Akk -es (ein schönes Hotel). في Dativ والجمع تكون النهاية -en: mit einem kurzen Ausflug، keine großen Zimmer.",
+      "satzbau": "Bestimmter Artikel / Unbestimmter Artikel + Adjektiv (-e / -en / -er / -es) + Nomen",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Wir",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "verb",
+            "de": "buchen",
+            "labelAr": "الفعل (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "einen kurzen Ausflug",
+            "labelAr": "مفعول به مذكر نكرة منصوب: einen + صفة بـ -en + اسم"
+          },
+          {
+            "role": "extra",
+            "de": "in ein schönes Hotel.",
+            "labelAr": "مجرور بحرف الجر in + محايد نكرة منصوب: ein + صفة بـ -es + اسم"
+          }
+        ],
+        "ar": "نحن نحجز رحلة قصيرة في فندق جميل."
+      },
+      "table": {
+        "headers": [
+          "Kasus",
+          "Maskulin (bestimmt / unbestimmt)",
+          "Feminin (bestimmt / unbestimmt)",
+          "Neutrum (bestimmt / unbestimmt)",
+          "Plural (bestimmt / keine)"
+        ],
+        "rows": [
+          [
+            "Nominativ",
+            "der kurze Ausflug / ein kurzer Ausflug",
+            "die große Insel / eine große Insel",
+            "das schöne Hotel / ein schönes Hotel",
+            "die großen Zimmer / keine großen Zimmer"
+          ],
+          [
+            "Akkusativ",
+            "den kurzen Ausflug / einen kurzen Ausflug",
+            "die große Insel / eine große Insel",
+            "das schöne Hotel / ein schönes Hotel",
+            "die großen Zimmer / keine großen Zimmer"
+          ],
+          [
+            "Dativ",
+            "dem kurzen Ausflug / einem kurzen Ausflug",
+            "der großen Insel / einer großen Insel",
+            "dem schönen Hotel / einem schönen Hotel",
+            "den großen Zimmern / keinen großen Zimmern"
+          ]
+        ]
+      },
+      "shortcut": "في الداتيف وفي الجمع بعد الأداة: النهاية دائمًا -en بلا استثناء؛ ومع ein: مذكر مرفوع -er، محايد -es، مؤنث -e.",
+      "examples": [
+        {
+          "de": "Wir machen **einen kurzen Ausflug** und übernachten in **einem schönen Hotel**.",
+          "ar": "نقوم برحلة قصيرة ونبيت في فندق جميل."
+        },
+        {
+          "de": "**Der kurze Ausflug** auf **die große Insel** hat allen gut gefallen.",
+          "ar": "أعجبت الرحلة القصيرة إلى الجزيرة الكبيرة الجميع."
+        },
+        {
+          "de": "Sie wohnen in **den großen Zimmern** des Hotels.",
+          "ar": "هم يسكنون في الغرف الكبيرة بالفندق."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "titleDe": "Nomen: Genus der Länder und Lokale Präpositionen",
+      "titleAr": "جنس أسماء الدول وحروف الجر المكانية مع السفر والبلدان",
+      "deExplanation": "Die meisten Ländernamen im Deutschen sind Neutrum und werden ohne Artikel verwendet (z. B. Deutschland, Ägypten, Italien, Spanien, Kanada, China). Nur wenige Länder haben einen Artikel: maskulin (der Iran, der Irak, der Libanon, der Sudan), feminin (die Schweiz, die Türkei, die Slowakei, die Ukraine, die Mongolei) oder Plural (die Niederlande, die Malediven, die USA). Bei Ländern ohne Artikel verwendet man für die Richtung (Wohin?) „nach“ (+ Dativ). Bei Ländern mit Artikel verwendet man „in“ (+ Akkusativ). Für den Ort (Wo?) verwendet man bei Ländern ohne Artikel „in“ (+ Dativ ohne Artikel) und bei Ländern mit Artikel „in“ (+ Dativ mit Artikel: in der Schweiz, im Iran, in den USA). Für die Herkunft (Woher?) verwendet man „aus“ (+ Dativ).",
+      "arExplanation": "معظم أسماء الدول محايدة وتأتي بلا أداة: Deutschland، Ägypten، Spanien. نستخدم nach للاتجاه، in للمكان، وaus للقدوم منها: nach Deutschland، in Deutschland، aus Deutschland.\nبعض الدول لها أداة: المذكر der Iran/der Irak، المؤنث die Schweiz/die Türkei، والجمع die Niederlande/die USA. مع الاتجاه نستخدم in + Akkusativ (in den Iran، in die Schweiz، in die USA)، ومع المكان in + Dativ (im Iran، in der Schweiz، in den USA)، ومع القدوم aus + Dativ (aus dem Iran، aus der Schweiz، aus den USA).\nفي وصف الأماكن: an للبحر والشاطئ، auf للجزر والمساحات المفتوحة، in للأماكن المغلقة والغابات والجبال. انتبه: لا نستخدم nach مع الدول التي لها أداة.",
+      "satzbau": "Wohin?: nach + Land (ohne Artikel) | in + [den / die / das / die] Land (mit Artikel: Akkusativ) || Wo?: in + Land (ohne Artikel) | in + [dem / der / den] Land (Dativ)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Marcus",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "verb",
+            "de": "fliegt",
+            "labelAr": "فعل السفر والحركة (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "nach Kanada,",
+            "labelAr": "دولة بدون أداة تأخذ nach"
+          },
+          {
+            "role": "extra",
+            "de": "aber wir fahren in die Schweiz.",
+            "labelAr": "دولة مؤنثة تأخذ in + Akkusativ (in die Schweiz)"
+          }
+        ],
+        "ar": "يسافر ماركوس طيرانًا إلى كندا، لكننا نحن نسافر إلى سويسرا."
+      },
+      "table": {
+        "headers": [
+          "Kategorie des Landes",
+          "Beispiele",
+          "Woher? (Herkunft: aus)",
+          "Wo? (Ort: Dativ)",
+          "Wohin? (Richtung)"
+        ],
+        "rows": [
+          [
+            "Länder ohne Artikel (Neutrum)",
+            "Deutschland, Ägypten, Kanada, Italien, China",
+            "aus Ägypten / aus Deutschland",
+            "in Deutschland / in Kanada",
+            "nach Deutschland / nach Kanada"
+          ],
+          [
+            "Länder Maskulin (der)",
+            "der Iran, der Irak, der Libanon, der Sudan",
+            "aus dem Iran / aus dem Libanon",
+            "im Iran (in dem) / im Libanon",
+            "in den Iran / in den Libanon (Akk.)"
+          ],
+          [
+            "Länder Feminin (die)",
+            "die Schweiz, die Türkei, die Slowakei, die Ukraine",
+            "aus der Schweiz / aus der Türkei",
+            "in der Schweiz / in der Türkei (Dat.)",
+            "in die Schweiz / in die Türkei (Akk.)"
+          ],
+          [
+            "Länder Plural (die)",
+            "die Niederlande, die Malediven, die USA",
+            "aus den Niederlanden / aus den USA",
+            "in den Niederlanden / in den USA (Dat.)",
+            "in die Niederlande / in die USA (Akk.)"
+          ]
+        ]
+      },
+      "shortcut": "بدون أداة = nach في الذهاب وin في التواجد؛ ومع أداة = in + Akkusativ في الذهاب (in die Schweiz)، وin + Dativ في التواجد (in der Schweiz).",
+      "examples": [
+        {
+          "de": "Wir fliegen im Sommer **nach Kanada**, aber unsere Freunde reisen **in die Schweiz**.",
+          "ar": "نسافر طيرانًا في الصيف إلى كندا، لكن أصدقاءنا يسافرون إلى سويسرا."
+        },
+        {
+          "de": "Ich war letztes Jahr **in der Schweiz** und komme ursprünglich **aus Ägypten**.",
+          "ar": "كنت العام الماضي في سويسرا، وأنا في الأصل من مصر."
+        },
+        {
+          "de": "Susi liegt **am Strand**, und wir fahren morgen **auf die Insel Rügen**.",
+          "ar": "سوزي مستلقية على الشاطئ، وغدًا نسافر إلى جزيرة روغن."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "titleDe": "Finale Nebensätze mit „damit“ (Zweck und Absicht)",
+      "titleAr": "الجمل الغائية التابعة المبدوءة بأداة الربط damit (التعبير عن الهدف والغاية والنية)",
+      "deExplanation": "Sätze mit „damit“ drücken eine Absicht, ein Ziel oder einen Zweck aus und beantworten die Fragen „Wozu?“ (لأي غرض؟) oder „Mit welchem Ziel?“ (بأي هدف؟). „Damit“ ist eine Subjunktion und leitet einen Nebensatz ein. Das konjugierte Verb steht immer an letzter Stelle im Nebensatz. Ein damit-Satz kann sowohl bei gleichem als auch bei verschiedenem Subjekt zwischen Haupt- und Nebensatz verwendet werden.",
+      "arExplanation": "تُستخدم damit لبيان الهدف أو الغرض (Wozu? / Mit welchem Ziel?). وهي أداة ربط فرعية؛ لذلك يأتي الفعل المُصرّف في نهاية جملة damit: Ich lerne, damit ich die Prüfung bestehe.\nإذا تقدمت جملة damit، يبدأ الشق الرئيسي بعد الفاصلة بالفعل ثم الفاعل: Damit ich die Prüfung bestehe, lerne ich. ويمكن استخدام damit سواء كان الفاعل في الجملتين واحدًا أو مختلفًا.\nالفرق: weil يوضح السبب، أما damit فيوضح الهدف المقصود.",
+      "satzbau": "Hauptsatz + , damit + Subjekt + Mittelfeld + konjugiertes Verb (Satzende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Ich",
+            "labelAr": "الفاعل في الجملة الرئيسية"
+          },
+          {
+            "role": "verb",
+            "de": "wiederhole",
+            "labelAr": "الفعل الرئيسي (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "jeden Tag Vokabeln,",
+            "labelAr": "مفعول به وظرف زمان متبوعًا بفاصلة"
+          },
+          {
+            "role": "extra",
+            "de": "damit ich die Wörter nicht",
+            "labelAr": "أداة الغاية damit + الفاعل + النفي في الجملة التابعة"
+          },
+          {
+            "role": "verb-final",
+            "de": "vergesse.",
+            "labelAr": "الفعل المُصرّف في نهاية جملة damit تمامًا"
+          }
+        ],
+        "ar": "أكرر الكلمات والمفردات كل يوم لكي لا أنسى الكلمات."
+      },
+      "table": {
+        "headers": [
+          "Stellung",
+          "Hauptsatz",
+          "Finalsatz mit damit (Verb am Ende)"
+        ],
+        "rows": [
+          [
+            "Hauptsatz zuerst",
+            "Ich wiederhole jeden Tag Vokabeln,",
+            "damit ich die Wörter nicht vergesse."
+          ],
+          [
+            "Nebensatz zuerst",
+            "Damit ich die Wörter nicht vergesse,",
+            "wiederhole ich jeden Tag Vokabeln."
+          ],
+          [
+            "Gleiches Subjekt",
+            "Er lernt intensiv Deutsch,",
+            "damit er in Deutschland studieren kann."
+          ],
+          [
+            "Verschiedene Subjekte",
+            "Der Lehrer spricht deutlich,",
+            "damit alle Teilnehmer die Aussprache gut verstehen."
+          ]
+        ]
+      },
+      "shortcut": "فاصلة + damit = غاية وهدف (Wozu?)، والفعل المُصرّف دائمًا آخر كلمة في الجملة.",
+      "examples": [
+        {
+          "de": "Ich wiederhole jeden Tag Vokabeln, **damit** ich die Wörter nicht **vergesse**.",
+          "ar": "أكرر المفردات يوميًا لكيلا أنسى الكلمات."
+        },
+        {
+          "de": "**Damit** ich die Wörter nicht **vergesse**, **wiederhole** ich jeden Tag Vokabeln.",
+          "ar": "لكيلا أنسى الكلمات، أكرر المفردات يوميًا."
+        },
+        {
+          "de": "Ich lerne Deutsch, **damit** ich mich im Alltag besser **verständigen kann**.",
+          "ar": "أتعلم الألمانية لكي أتمكن من التفاهم والتواصل بشكل أفضل في الحياة اليومية."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "titleDe": "Aussprache: Die r-Laute im Deutschen",
+      "titleAr": "النطق الصوتي: التمييز بين مخارج وأصوات حرف r في اللغة الألمانية",
+      "deExplanation": "Im Deutschen gibt es zwei Hauptvarianten des Buchstabens „r“: 1. Das konsonantische Reibe-r [ʁ] am Silben- oder Wortanfang sowie nach Konsonanten (z. B. reisen, rot, sprechen, Gruppe, trainieren). 2. Das vokalisierte „r“ [ɐ] am Silbenende, am Wortende (besonders in der Endung „-er“) oder nach langen Vokalen (z. B. der Vater, das Wetter, der Lehrer, hier, wir, vier).",
+      "arExplanation": "لحرف r نطقان شائعان:\n- [ʁ] حلقي، قريب من الغين الخفيفة، ويظهر في بداية الكلمة أو المقطع وبعد حرف ساكن: reisen، rot، sprechen، schreiben.\n- [ɐ] صوت خفيف قريب من الألف، ويظهر غالبًا في نهاية المقطع غير المشدد -er أو بعد حرف علة طويل: Vater، Lehrer، wir، hier، vier.",
+      "satzbau": "Anlaut / nach Konsonant: konsonantisches [ʁ] | Auslaut / nach Vokal / Endung -er: vokalisiertes [ɐ]",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Der Lehrer",
+            "labelAr": "r حلقية في البداية [ʁ] وصوت صائت [ɐ] في النهاية -er"
+          },
+          {
+            "role": "verb",
+            "de": "reist",
+            "labelAr": "r حلقية في بداية الكلمة [ʁ]"
+          },
+          {
+            "role": "rest",
+            "de": "gern im Sommer.",
+            "labelAr": "صوت [ɐ] في Sommer ونهاية الكلمة"
+          }
+        ],
+        "ar": "يسافر المعلم بكل سرور في فصل الصيف."
+      },
+      "table": {
+        "headers": [
+          "Lautvariante",
+          "Position im Wort",
+          "Aussprachemerkmal",
+          "Beispiele aus Kapitel 7"
+        ],
+        "rows": [
+          [
+            "Konsonantisches [ʁ]",
+            "Wortanfang / nach Konsonanten",
+            "غين حلقية احتكاكية ناعمة",
+            "reisen, der Rucksack, die Reise, sprechen, trainieren"
+          ],
+          [
+            "Vokalisiertes [ɐ]",
+            "Wortende / Endung -er / nach langem Vokal",
+            "ألف خفيفة مائلة ومسترخية",
+            "der Vater, das Wetter, das Zimmer, hier, wir, vier, der Koffer"
+          ]
+        ]
+      },
+      "shortcut": "في بداية الكلمة r حلقية رقيقة؛ وفي المقطع الأخير -er ألف خفيفة وناعمة (Lehrer / Wetter).",
+      "examples": [
+        {
+          "de": "Wir **reisen** gern und **sprechen** über das **Wetter**.",
+          "ar": "نحن نحب السفر ونتحدث عن حالة الطقس (مزيج من r الحلقية وr المصوتة)."
+        },
+        {
+          "de": "Der **Lehrer** erklärt die Aussprache von „**hier**“ und „**vier**“.",
+          "ar": "يشرح المعلم نطق كلمتي 'هنا' و'أربعة'."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Interview über Sprachen und Motivation beim Sprachenlernen",
+      "de": "Interviewer: Guten Tag! Erzählen Sie uns bitte: Welche Sprachen sprechen Sie, und wie haben Sie diese Sprachen gelernt?\nTeilnehmer: Guten Tag! Ich spreche Arabisch als Muttersprache. Außerdem spreche ich fließend Englisch und lerne seit einiger Zeit intensiv Deutsch. Ein bisschen Französisch verstehe ich auch. Englisch habe ich in der Schule gelernt und später durch Filme, Musik und das Internet im Selbststudium verbessert.\nInterviewer: Und aus welchen Gründen lernen Sie heute Deutsch? Was motiviert Sie?\nTeilnehmer: Ich lerne Deutsch aus mehreren wichtigen Gründen: vor allem aus beruflichen Gründen, weil ich in Deutschland als qualifizierter Facharzt oder Ingenieur arbeiten möchte, aber auch aus großem Interesse an der deutschen Kultur. Außerdem verbessert die Sprache meine Karrierechancen auf dem Arbeitsmarkt enorm, und das Lernen macht mir einfach Freude.\nInterviewer: Sehen Sie Filme oder hören Sie Musik in der Originalsprache?\nTeilnehmer: Ja, sehr oft! Ich sehe viele Serien in der Originalsprache und höre deutsche Podcasts. Das optimiert die Aussprache und das Hörverstehen ungemein.\nInterviewer: Was finden Sie beim Deutschlernen besonders schwierig?\nTeilnehmer: Am Anfang ist die deutsche Grammatik mit den Artikeln und Fällen nicht ganz einfach, und Muttersprachler sprechen manchmal sehr schnell. Aber man sollte keine Angst vor Fehlern haben: Mit regelmäßiger Übung und täglichem Wiederholen wird man von Tag zu Tag sicherer!",
+      "ar": "المحاور: يومك سعيد! حبذا لو تخبرنا: ما هي اللغات التي تتحدثها، وكيف تعلمت هذه اللغات وأتقنتها؟\nالمشارك: يومك سعيد ومرحبًا بك! لغتي الأم هي اللغة العربية، وبالإضافة إلى ذلك أتحدث الإنجليزية بطلاقة تامة، وأتعلم اللغة الألمانية باجتهاد وشغف منذ فترة، كما أفهم القليل من الفرنسية. تعلمت الإنجليزية في المدرسة وعملت لاحقًا على صقلها وتطويرها ذاتيًا من خلال الأفلام والموسيقى وشبكة الإنترنت.\nالمحاور: وما هي الدوافع والأسباب التي تدفعك حاليًا لتعلم الألمانية؟ ما الذي يمنحك الحافز؟\nالمشارك: أتعلم الألمانية لعدة أسباب جوهرية: في المقام الأول لدوافع وأسباب مهنية؛ حيث أطمح للعمل والعيش في ألمانيا كطبيب بشري متخصص، وكذلك لشغفي العميق بالثقافة الألمانية. وعلاوة على ذلك، فإن إتقان اللغة يعزز حظوظي وفرصي المهنية في سوق العمل بدرجة هائلة، فضلاً عن أن تعلم اللغات يمنحني متعة شخصية.\nالمحاور: وهل تشاهد الأفلام أو تستمع إلى الموسيقى بلغتها الأصلية؟\nالمشارك: نعم، مرارًا وتكرارًا! أشاهد المسلسلات بلغتها الأصلية وأستمع بانتظام إلى البرامج الصوتية (Podcasts) الألمانية؛ فذلك يطور مخارج النطق ويصقل مهارة الاستماع والفهم السماعي بشكل مذهل.\nالمحاور: وما الذي تجده يمثل صعوبة وتحديًا خاصًا في تعلم الألمانية؟\nالمشارك: في البداية تبدو قواعد اللغة الألمانية بحالاتها الإعرابية وأدوات التعريف متشعبة، كما يتحدث أهل اللغة بسرعة أحيانًا. إلا أنه لا ينبغي للمرء أبدًا الخوف من ارتكاب الأخطاء؛ فمع الممارسة اليومية والتكرار المنتظم يصبح المرء أكثر ثقة وتمكنًا يومًا بعد يوم!"
+    },
+    {
+      "title": "Lerntipps: Wie behält man neue Vokabeln?",
+      "de": "A: Du lernst doch so erfolgreich Deutsch. Sag mal, wie machst du das eigentlich mit den vielen neuen Vokabeln? Ich vergesse neue Wörter leider so schnell wieder!\nB: Das ist ein ganz normales Problem beim Sprachenlernen. Eine Sprache kann man leicht wieder vergessen, wenn man sie nicht regelmäßig im Alltag benutzt. Aber man kann viel tun, damit man Vokabeln dauerhaft im Gedächtnis behält!\nA: Welche konkreten Tipps kannst du mir geben? Was sollte ich tun?\nB: Erstens solltest du deinen persönlichen Lernstil finden: Manche Menschen lernen Wörter besser mit Karteikarten oder Apps auf dem Smartphone, andere merken sich Wörter durch Bilder oder Beispielsätze. Zweitens solltest du die Wörter jeden Tag kurz wiederholen, damit du sie nicht vergisst. Drittens ist es sehr nützlich, kurze Texte über interessante Themen zu lesen und sich in der Freizeit aktiv mit der Sprache zu beschäftigen.\nA: Und was mache ich, wenn ich lange Wörter sehe oder mir Grammatikregeln schwerfallen?\nB: Du solltest dich auf keinen Fall über lange Wörter ärgern! Zerlege sie einfach in ihre Teile. Und das Wichtigste: Sprich so oft wie möglich mit anderen Menschen, chatte mit Sprachpartnern und habe absolut keine Angst vor Fehlern. Nur wer Fehler macht, lernt wirklich!",
+      "ar": "أ: أنت ما شاء الله تتعلم الألمانية بنجاح وتفوق باهر. أخبرني بالله عليك: كيف تتعامل مع هذا الكم الهائل من المفردات الجديدة؟ أنا للأسف أنسى الكلمات الجديدة بسرعة البرق!\nب: هذه معضلة مألوفة وشائعة للغاية لدى كل من يتعلم لغة أجنبية؛ فالمرء قد ينسى مفردات اللغة بسهولة إذا لم يوظفها ويمارسها بانتظام في حياته اليومية. لكن هناك الكثير من الوسائل الناجعة لترسيخ المفردات في الذاكرة بصورة مستدامة!\nأ: وما هي النصائح والإرشادات العملية التي تسديها لي؟ ماذا ينبغي عليّ أن أفعل؟\nب: أولاً، ينبغي عليك اكتشاف أسلوبك ونمطك التعليمي الخاص: فالبعض يحفظ الكلمات بصورة أفضل عبر البطاقات التعليمية أو التطبيقات الذكية على الهاتف، وآخرون يستوعبونها عبر الصور أو سياق الجمل النموذجية. ثانيًا، ينبغي عليك مراجعة الكلمات يوميًا لفترة وجيزة لكيلا تنساها. ثالثًا، من المفيد للغاية قراءة نصوص قصيرة تدور حول اهتماماتك والانشغال باللغة بشكل إيجابي في أوقات فراغك.\nأ: وكيف أتصرف حيال الكلمات الطويلة المركبة أو القواعد النحوية المعقدة؟\nب: لا ينبغي لك على الإطلاق الانزعاج أو الغضب من طول الكلمات الألمانية! كل ما عليك هو تفكيك الكلمة الطويلة إلى أجزائها البسيطة. والأهم من كل ذلك: تحدث بالألمانية قدر استطاعتك مع الآخرين، وراسل أصدقاء اللغة، وتخلص تمامًا من هاجس الخوف من الخطأ؛ فالمرء لا يتعلم ولا يرتقي إلا عبر التجربة والخطأ!"
+    },
+    {
+      "title": "Reiseplanung und Verkehrsmittel im Vergleich",
+      "de": "A: Wohin möchtest du diesen Sommer reisen, und welches Verkehrsmittel wählst du für die Urlaubsreise?\nB: Ich plane eine Reise nach Schweden und möchte dort die Natur erkunden. Am liebsten fliege ich mit dem Flugzeug oder fahre mit der Fähre. Wie reist du am liebsten?\nA: Ich reise meistens mit dem Zug oder mit dem Auto. Jedes Verkehrsmittel hat ja seine ganz spezifischen Vor- und Nachteile:\nB: Das stimmt absolut! Das Flugzeug ist sehr schnell, komfortabel und sicher, aber die Flugtickets sind oft ziemlich teuer und man darf nur begrenzt Gepäck mitnehmen. Außerdem muss man rechtzeitig am Flugsteig sein und darf das Gepäck am Flughafen niemals unbeaufsichtigt lassen.\nA: Bei einer Zugreise gefällt mir besonders, dass man viel Beinfreiheit hat, bequem arbeiten oder lesen kann und mitten im Zentrum ankommt. Allerdings gibt es manchmal nervige Verspätungen, oder der Zug fällt wegen eines Streiks ganz aus.\nB: Und was hältst du vom Auto oder Fernbus?\nA: Mit dem Auto ist man natürlich maximal flexibel, kann jederzeit abfahren und viel Gepäck mitnehmen. Aber der gewaltige Nachteil ist: Auf den Autobahnen steht man in der Ferienzeit oft stundenlang im Stau, was unglaublich anstrengend ist. Der Bus wiederum ist extrem preiswert, aber die Fahrt dauert oft sehr lange und es ist ziemlich eng.\nB: Deshalb wähle ich je nach Reiseziel: Für weite Strecken buche ich einen Linienflug, und vor Ort miete ich ein Auto, um Land und Leute unabhängig zu entdecken!",
+      "ar": "أ: إلى أي وجهة تخطط للسفر في عطلة هذا الصيف، وما هي وسيلة المواصلات التي ستعتمد عليها في رحلتك؟\nب: أخطط للقيام برحلة سياحية إلى السويد لاستكشاف معالم الطبيعة الساحرة هناك. وأفضّل شخصيًا السفر بالطائرة أو ركوب العبّارة البحرية. وأنت، كيف تحب أن تسافر؟\nأ: في معظم رحلاتي أسافر إما بالقطار أو بالسيارة الخاصة؛ فلكل وسيلة نقل مزاياها وعيوبها الخاصة بلا شك:\nب: صدقت تمامًا! فالطائرة سريعة للغاية ومريحة وآمنة، إلا أن أسعار التذاكر باهظة في أحيان كثيرة ولا يُسمح للمسافر إلا بحمل وزن محدود من الأمتعة، فضلاً عن وجوب الحضور مبكرًا إلى بوابة السفر والحذر التام من ترك الحقائب دون مراقبة في أرجاء المطار.\nأ: وبالنسبة للقطار، يعجبني فيه بشدة اتساع المقاعد وتوفر الراحة للقراءة أو العمل، والوصول مباشرة إلى قلب المدينة، غير أن ما يعيبه هو التأخيرات المزعجة أحيانًا أو إلغاء بعض الرحلات بسبب الإضرابات.\nب: وما هو رأيك في السفر بالسيارة أو الحافلات السياحية (Fernbus)؟\nأ: تمنح السيارة للمسافر مرونة وحرية مطلقة في التحرك واصطحاب حقائب وأمتعة كثيرة في أي وقت دون التقيد بمواعيد ثابتة، لكن عيبها القاتل يتمثل في الاختناقات والازدحامات المرورية الطويلة على الطرق السريعة في مواسم الإجازات. أما الحافلة فميزتها انخفاض سعر تذكرتها، غير أن رحلتها تستغرق وقتًا طويلاً ومقاعدها ضيقة.\nب: ولهذا السبب أختار الوسيلة بحسب وجهة السفر: للمسافات البعيدة أحجز رحلة طيران منتظمة، وعند وصولي إلى هناك أستأجر سيارة لاستكشاف البلاد ومعالمها بحرية واستقلال!"
+    },
+    {
+      "title": "Aktivitäten in der Natur und Urlaubskarte aus den Bergen",
+      "de": "Liebe Familie,\nherzliche Grüße aus unserem wunderschönen Urlaub im Gebirge! Das Wetter ist einfach herrlich: Die Sonne scheint den ganzen Tag, und die Bergluft ist wunderbar frisch und erholsam.\nWir sind in einem sehr gemütlichen, traditionellen Hotel untergebracht und genießen jeden einzelnen Tag in vollen Zügen. Gestern sind wir früh aufgestanden und auf einen hohen Berg gestiegen. Von dort oben hatten wir eine fantastische, unvergessliche Aussicht über das gesamte Tal! Morgen wollen wir auf einem klaren Bergsee rudern, Fische angeln und am Nachmittag im Wald Pilze suchen.\nAm Wochenende fahren wir weiter an die Küste, damit wir im warmen Meer schwimmen, tauchen und uns am Sandstrand entspannen können. Ich bringe euch aus dem Urlaub viele schöne Geschenke und Fotos mit!\nHerzliche Grüße und bis ganz bald,\nEuer Lukas",
+      "ar": "أفراد عائلتي الأحباء،\nأبعث إليكم بأحر التحيات وأطيب الأشواق من عطلتنا الساحرة هنا في أعالي الجبال! الطقس بديع ومثالي بكل ما تحمله الكلمة من معنى: فالشمس ساطعة طوال اليوم، وهواء الجبال عليل ومنعش يبعث على الراحة وتجديد الطاقة.\nنحن نقيم في فندق ريفي تقليدي دافئ ومريح، ونستمتع بكل لحظة من أيام إجازتنا على أكمل وجه. بالأمس استيقظنا في الصباح الباكر وصعدنا إلى قمة جبل شاهق، وحظينا من هناك بإطلالة خيالية تأسر الألباب على امتداد الوادي بأسره! ونخطط غدًا للتجديف بقارب في بحيرة جبلية رقراقة، وصيد الأسماك، والذهاب في فترة بعد الظهر للبحث عن الفطر في الغابة.\nوفي عطلة نهاية الأسبوع سنواصل رحلتنا نحو الشاطئ لكي نتمكن من السباحة والغوص في مياه البحر الدافئة والاسترخاء على الرمال الناعمة. وسأحضر لكم معي الكثير من الهدايا التذكارية والصور الرائعة من هذه الرحلة!\nلكم مني كل المحبة وأراكم قريبًا جدًا،\nابنكم لوكاس"
+    },
+    {
+      "title": "Verkehrsmeldungen und Ansagen an Bahnhof und Flughafen",
+      "de": "Ansage 1 (Flughafen): „Achtung, ein wichtiger Hinweis für alle Fluggäste: Bitte lassen Sie Ihr Reisegepäck im gesamten Terminalbereich zu keinem Zeitpunkt unbeaufsichtigt! Unbeaufsichtigte Gepäckstücke müssen aus Sicherheitsgründen sofort von der Polizei entfernt werden. Fluggäste nach Kanada zur Lufthansa-Maschine LH 452 begeben sich bitte unmittelbar zum Flugsteig B 24. Der Einsteigevorgang beginnt in wenigen Minuten.“\nAnsage 2 (Bahnhof): „Achtung an Gleis 4: Der Intercity-Express 782 nach München Hauptbahnhof über Nürnberg fährt heute mit einer Verspätung von etwa 25 Minuten ein. Grund dafür ist eine technische Störung an der Strecke. Wir bitten alle Reisenden um Entschuldigung für diese Unannehmlichkeit. Reisende mit Anschluss nach Salzburg nutzen bitte den Ersatzzug an Gleis 6.“\nKurznachricht an Herrn Ehrmann: „Guten Morgen Herr Ehrmann, ich stehe leider im Stau wegen eines schweren Unfalls auf der Autobahn A8 und schaffe es heute Morgen nicht um 10:00 Uhr ins Büro. Ich melde mich sofort telefonisch bei Ihnen, sobald ich im Büro ankomme.“",
+      "ar": "التنبيه الأول (في المطار): «انتباه، إعلان وتنبيه أمني هام لجميع المسافرين: يُرجى التكرم بعدم ترك حقائب وأمتعة السفر دون مراقبة أو مرافقة شخصية في أي وقت من الأوقات داخل صالات المطار! فالأمتعة المتروكة دون رقابة سيتم التحفظ عليها ونقلها فورًا من قِبل الأجهزة الأمنية لدواعي السلامة. ويُرجى من المسافرين الكرام المتوجهين إلى كندا على متن رحلة لوفتهانزا رقم LH 452 التوجه في الحال إلى بوابة الصعود B 24؛ حيث ستبدأ إجراءات الصعود إلى الطائرة خلال دقائق معدودة.»\nالتنبيه الثاني (في محطة القطارات): «انتباه على الرصيف رقم 4: قطار الإنترسيتي السريع (ICE 782) المتجه إلى المحطة المركزية في ميونخ عبر نورنبرغ سيصل اليوم متأخرًا بنحو 25 دقيقة بسبب عطل فني طارئ في مسار الخط الحديدي. نلتمس من حضراتكم العفو والاعتذار عن هذا التأخير الخارج عن إرادتنا. ويمكن للمسافرين الراغبين في مواصلة رحلتهم إلى سالزبورغ استخدام القطار البديل المتواجد على الرصيف رقم 6.»\nرسالة قصيرة إلى السيد إيرمان: «صباح الخير سيد إيرمان، يؤسفني إبلاغك بأنني عالق حاليًا في اختناق مروري حاد بسبب حادث تصادم جسيم على الطريق السريع A8، ولن أتمكن للأسف من الوصول إلى موعد العمل بالمكتب في تمام العاشرة صباحًا. وسأبادر بالتواصل مع حضرتك هاتفيًا فور وصولي مباشرة.»"
+    }
+  ],
+  "structures": [
+    {
+      "de": "eine Fremdsprache / die Sprachen der Nachbarländer (fließend) sprechen",
+      "ar": "يتحدث لغة أجنبية / لغات الدول المجاورة (بطلاقة وسلاسة).",
+      "ex": "Er spricht drei Fremdsprachen fließend und kann sich problemlos auf Deutsch unterhalten."
+    },
+    {
+      "de": "eine Sprache aus Spaß / aus Interesse / aus beruflichen Gründen lernen",
+      "ar": "يتعلم لغة من باب المتعة / بدافع الاهتمام والشغف / لأسباب ودوافع مهنية وعملية.",
+      "ex": "Ich lerne Deutsch sowohl aus beruflichen Gründen als auch aus großem Interesse an der Kultur."
+    },
+    {
+      "de": "einen Vortrag (auf Deutsch) halten / ein vertrauliches Dokument (ins Englische) übersetzen",
+      "ar": "يلقي عرضًا تقديميًا أو محاضرة (بالألمانية) / يترجم مستندًا سريًا وذا خصوصية (إلى الإنجليزية).",
+      "ex": "Sie arbeitet als Übersetzerin, übersetzt vertrauliche Berichte und hält heute einen Vortrag auf Deutsch."
+    },
+    {
+      "de": "als Übersetzer arbeiten / einen Auftrag übernehmen / ein Sprachgenie sein",
+      "ar": "يعمل كمترجم تحريري أو فوري / يتولى مهمة أو تكليف عمل / يكون عبقريًا وموهوبًا في اللغات.",
+      "ex": "Er ist ein echtes Sprachgenie, spricht sechs Sprachen und übernimmt anspruchsvolle Übersetzungsaufträge."
+    },
+    {
+      "de": "drei Amtssprachen sprechen müssen / sich (auf Deutsch) unterhalten / eine Sprache wieder vergessen",
+      "ar": "يتعين عليه التحدث بثلاث لغات رسمية / يتحادث ويتواصل (بالألمانية) / ينسى لغة من جديد لقلة الممارسة.",
+      "ex": "In der Schweiz muss man oft mehrere Amtssprachen sprechen; wer nicht regelmäßig übt, kann eine Sprache wieder vergessen."
+    },
+    {
+      "de": "mit guten Sprachkenntnissen die Chancen auf dem Arbeitsmarkt verbessern / besser kommunizieren können",
+      "ar": "تحسين الفرص والحظوظ في سوق العمل بفضل المهارات اللغوية الممتازة / التمكن من التواصل بشكل أفضل.",
+      "ex": "Gute Sprachkenntnisse verbessern die beruflichen Chancen auf dem internationalen Arbeitsmarkt enorm."
+    },
+    {
+      "de": "Filme in der Originalsprache sehen / Nachrichten in der Zielsprache hören / (keine) Angst vor Fehlern haben",
+      "ar": "مشاهدة الأفلام بلغتها الأصلية / الاستماع إلى نشرات الأخبار باللغة الهدف / عدم الخوف من ارتكاب الأخطاء اللغوية.",
+      "ex": "Um eine Sprache zu meistern, sollte man Filme in der Originalsprache sehen und keine Angst vor Fehlern haben."
+    },
+    {
+      "de": "den Urlaub planen / sich auf eine Reise vorbereiten / eine App herunterladen / eine Liste erstellen",
+      "ar": "يخطط للعطلة والإجازة / يستعد ويتحضر لرحلة سفر / يحمل تطبيقًا هاتفيًا / ينشئ قائمة بالمستلزمات والمهام.",
+      "ex": "Vor der Reise lade ich eine Übersetzungs-App herunter und erstelle eine detaillierte Packliste."
+    },
+    {
+      "de": "einen Abenteuerurlaub / einen Ausflug machen – das Land (mit dem Auto) entdecken / die Insel erkunden",
+      "ar": "يقوم برحلة مغامرات شيقة / يقوم بنزهة – يستكشف البلد (بالسيارة) / يستكشف الجزيرة ويتجول فيها.",
+      "ex": "Wir machen diesen Sommer einen Abenteuerurlaub in Schweden und erkunden die Küste mit dem Fahrrad."
+    },
+    {
+      "de": "Städte besichtigen / sich über das Urlaubsland informieren / am Pool liegen / sich im Urlaub erholen",
+      "ar": "يزور المعالم التاريخية للمدن / يستعلم عن بلد السفر / يستلقي بجانب المسبح / يستجم وينال قسطًا من الراحة في الإجازة.",
+      "ex": "Im Urlaub möchte ich historische Städte besichtigen, am Strand spazieren gehen und mich vom Alltag erholen."
+    },
+    {
+      "de": "das beliebteste Verkehrsmittel für Urlaubsreisen sein/bleiben / ein Auto mieten / das Auto stehen lassen",
+      "ar": "يظل وسيلة النقل الأكثر تفضيلاً وشعبية لرحلات العطلات / يستأجر سيارة / يترك السيارة دون قيادتها تجنبًا للازدحام.",
+      "ex": "Das Auto bleibt das beliebteste Verkehrsmittel, aber bei langen Staus sollte man das Auto lieber stehen lassen."
+    },
+    {
+      "de": "einen Linienflug buchen / mit der Fähre (nach Schweden) fahren / mit dem Bus oder Schiff reisen",
+      "ar": "يحجز رحلة طيران منتظمة / يسافر بالعبّارة البحرية (إلى السويد) / يسافر بالحافلة أو السفينة السياحية.",
+      "ex": "Wir haben einen günstigen Linienflug gebucht und fahren von dort mit der Fähre weiter."
+    },
+    {
+      "de": "stundenlang im Stau stehen / Verspätung haben / der Flug oder Zug ist ausgefallen / gestrichen",
+      "ar": "يقف لساعات طويلة في الاختناق والازدحام المروري / يتأخر عن الموعد / أُلغيت رحلة القطار أو الطيران تمامًا.",
+      "ex": "Wegen eines Unfalls auf der Autobahn stehen wir im Stau und unser Anschlusszug hat Verspätung."
+    },
+    {
+      "de": "das Gepäck nicht unbeaufsichtigt lassen / zu einem Gate oder Flugsteig gehen / von Gleis (4) abfahren",
+      "ar": "عدم ترك الأمتعة والحقائب دون مراقبة وإشراف / التوجه إلى بوابة صعود الطائرة / ينطلق القطار من رصيف رقم كذا.",
+      "ex": "Achtung am Bahnhof: Bitte lassen Sie Ihr Gepäck nicht unbeaufsichtigt! Der ICE fährt heute von Gleis 4 ab."
+    },
+    {
+      "de": "im Wald Pilze suchen / auf der Wiese Blumen pflücken / im Gebirge klettern / auf einen Berg steigen",
+      "ar": "يبحث عن الفطر البري في الغابة / يقطف الزهور في المروج الخضراء / يتسلق في المرتفعات / يصعد إلى قمة الجبل.",
+      "ex": "Im Sommer klettern wir gern im Gebirge, steigen auf hohe Berge und machen Picknick auf der Wiese."
+    },
+    {
+      "de": "auf einem See rudern / Fische angeln / im Meer schwimmen und tauchen / auf dem Meer segeln",
+      "ar": "يجدف بالقارب في بحيرة / يصطاد الأسماك / يسبح ويغوص في مياه البحر / يبحر بالشراع في عرض البحر.",
+      "ex": "Wir rudern gern auf dem See, angeln frische Fische und schwimmen an warmen Tagen im Meer."
+    }
+  ],
+  "schemaVersion": 1,
+  "type": "spektrum-lesson"
+}

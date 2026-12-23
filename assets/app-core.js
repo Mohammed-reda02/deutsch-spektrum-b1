@@ -1618,7 +1618,24 @@
         } else if (mode === "progress") {
           renderProgressView();
         } else if (mode === "lesetexte") {
-          if (typeof window.renderLesetexteView === "function") window.renderLesetexteView();
+          const renderLesetexte = window.renderLesetexteView || window.LESETEXTE?.render;
+          if (typeof renderLesetexte === "function") {
+            try {
+              const result = renderLesetexte();
+              if (result && typeof result.catch === "function") result.catch((error) => {
+                console.error("Lesetexte render failed:", error);
+                const target = document.getElementById("contentViewport");
+                if (target) target.innerHTML = '<section class="lesetexte-root p-5 rounded-xl border border-red-200 bg-red-50 text-red-700">تعذر فتح صفحة Lesetexte. حدّث الصفحة وحاول مرة أخرى.</section>';
+              });
+            } catch (error) {
+              console.error("Lesetexte render failed:", error);
+              const target = document.getElementById("contentViewport");
+              if (target) target.innerHTML = '<section class="lesetexte-root p-5 rounded-xl border border-red-200 bg-red-50 text-red-700">تعذر فتح صفحة Lesetexte. حدّث الصفحة وحاول مرة أخرى.</section>';
+            }
+          } else {
+            const target = document.getElementById("contentViewport");
+            if (target) target.innerHTML = '<section class="lesetexte-root p-5 rounded-xl border border-red-200 bg-red-50 text-red-700">ملف Lesetexte لم يتم تحميله. حدّث الصفحة وحاول مرة أخرى.</section>';
+          }
         }
         const mainScroller = document.getElementById("mainContentArea");
         if (!skipScrollToTop) {

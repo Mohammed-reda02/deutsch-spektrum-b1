@@ -231,8 +231,15 @@
         return obj;
       }
 
+      function normalizeQuizQuestionList(chId, questions) {
+        const lessonId = String(chId || "").toLowerCase();
+        return (Array.isArray(questions) ? questions : []).map((question) =>
+          question && typeof question === "object" ? { ...question, lessonId } : question
+        );
+      }
+
       function ghFormatQuizPayload(chId) {
-        const list = quizBank[chId] || [];
+        const list = normalizeQuizQuestionList(chId, quizBank[chId] || []);
         const meta = GH_META.quiz[chId];
         if (meta && meta.format === "object_questions") {
           return {
@@ -421,7 +428,7 @@
             const incomingQ = item.questions || item.quiz || [];
             if (Array.isArray(incomingQ) && incomingQ.length > 0) {
               if (!quizBank[chapId]) quizBank[chapId] = [];
-              quizBank[chapId].push(...incomingQ);
+              quizBank[chapId].push(...normalizeQuizQuestionList(chapId, incomingQ));
             }
           });
           sortChapters(bookData);
@@ -444,14 +451,14 @@
                 .toString()
                 .toLowerCase();
               if (!quizBank[targetId]) quizBank[targetId] = [];
-              quizBank[targetId].push(...obj.questions);
+              quizBank[targetId].push(...normalizeQuizQuestionList(targetId, obj.questions));
               return;
             }
             Object.keys(obj).forEach((k) => {
               if (Array.isArray(obj[k])) {
                 const keyLower = k.toLowerCase();
                 if (!quizBank[keyLower]) quizBank[keyLower] = [];
-                quizBank[keyLower].push(...obj[k]);
+                quizBank[keyLower].push(...normalizeQuizQuestionList(keyLower, obj[k]));
               }
             });
           };
@@ -855,7 +862,7 @@
             const content = { ...ghFormatChapterPayload(chapter), schemaVersion: 1, type: "spektrum-lesson" };
             delete content.questions;
             delete content.quiz;
-            const questionData = { schemaVersion: 1, type: "spektrum-questions", lessonId: id, questions: Array.isArray(quizBank[id]) ? quizBank[id] : [] };
+            const questionData = { schemaVersion: 1, type: "spektrum-questions", lessonId: id, questions: normalizeQuizQuestionList(id, quizBank[id] || []) };
             const contentStr = JSON.stringify(content, null, 2);
             const questionsStr = JSON.stringify(questionData, null, 2);
             if (GH_META.originals[contentPath] !== contentStr) toUpload.push({ path: contentPath, content: contentStr });
@@ -1585,6 +1592,10 @@
 
       function saveQuizBank() {
         try {
+          bookData.forEach((chapter) => {
+            const id = String(chapter.id || "").toLowerCase();
+            if (Array.isArray(quizBank[id])) quizBank[id] = normalizeQuizQuestionList(id, quizBank[id]);
+          });
           localStorage.setItem(QUIZ_STORAGE_KEY, JSON.stringify(quizBank));
           updateStatsBadges();
         } catch (e) {}
@@ -3637,6 +3648,7 @@ function normalizeMixedDirectionSubtree(root) {
               chapterCode: ch.code,
               chapterTitle: ch.titleDe,
               origChapterId: ch.id,
+              lessonId: ch.id,
               origIdx: idx,
             });
           });
@@ -4153,6 +4165,7 @@ function normalizeMixedDirectionSubtree(root) {
 
         if (!quizBank[chId]) quizBank[chId] = [];
         quizBank[chId].push({
+          lessonId: chId,
           q: qText,
           options: optC ? [optA, optB, optC] : [optA, optB],
           correct: correctIdx,
@@ -4363,6 +4376,7 @@ function normalizeMixedDirectionSubtree(root) {
         if (!quizBank[chId]) quizBank[chId] = [];
         imported.forEach((item) => {
           quizBank[chId].push({
+            lessonId: chId,
             q: item.q,
             options: item.options,
             correct: item.correct,

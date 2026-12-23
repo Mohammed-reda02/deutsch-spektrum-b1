@@ -6,6 +6,7 @@ on:
     paths:
       - "index.html"
       - "assets/**/*.js"
+      - "!assets/**/*.min.js"
       - "data/**/*.json"
       - "assets/tailwind.input.css"
       - "tailwind.config.cjs"
@@ -30,11 +31,36 @@ jobs:
           node --check assets/app-core.js
           node --check assets/lesetexte.js
           node --input-type=module --check < assets/firebase-init.js
+      - name: Generate minified comparison copies of classic scripts
+        run: |
+          set -euo pipefail
+          for file in \\
+            assets/dictionary-data.js \\
+            assets/dictionary-manager.js \\
+            assets/app-core.js \\
+            assets/auto-update-check.js \\
+            assets/lesson-translation-controls.js \\
+            assets/lesetexte.js \\
+            assets/visit-counter.js \\
+            assets/spektrum-redesign.js \\
+            assets/student-navigation.js \\
+            assets/reveal-on-scroll.js \\
+            assets/b1-motion-fixes.js; do
+            if [ -f "$file" ]; then
+              npx --yes terser@5.39.0 "$file" --compress --mangle --output "${file%.js}.min.js"
+            fi
+          done
+      - name: Validate generated minified JavaScript
+        run: |
+          set -euo pipefail
+          for file in assets/*.min.js; do
+            node --check "$file"
+          done
       - name: Compile Tailwind CSS
         run: npx --yes tailwindcss@3.4.17 -c tailwind.config.cjs -i ./assets/tailwind.input.css -o ./assets/tailwind.generated.css --minify
       - name: Commit generated CSS
         run: |
-          git add assets/tailwind.generated.css
+          git add assets/tailwind.generated.css assets/*.min.js
           if git diff --cached --quiet -- assets/tailwind.generated.css; then
             echo "Generated CSS is already up to date."
             exit 0

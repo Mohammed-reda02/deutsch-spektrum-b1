@@ -306,3 +306,9 @@
 - Build workflow succeeded after the changes. Generated minified app-core and offline-content assets are present and linked from index.html; source and generated JS syntax checks passed.
 - Important remaining integration gate: the existing runtime loader still reads the legacy aggregate files as its primary in-memory source. The new manifest/per-lesson files are generated, kept in sync by Admin, and prefetched/cached, but the app has not yet switched its visible lesson/exam data reads to manifest-first loading. Next step is to switch the runtime loader to manifest-first while retaining safe legacy fallback, then add route-aware loading gates for exams and aggregate views.
 - No browser/device acceptance test has been performed yet. No merge, deployment, or main-branch write.
+
+## 2026-12-23 — CI validation for manifest-based lesson data
+
+- Added a build-time Node validation step that reads data/book/index.json and every referenced per-lesson content/question file.
+- CI now rejects missing/duplicate lesson IDs, duplicate or invalid order values, mismatched lesson/question IDs or file types, missing question prompts, invalid options, and out-of-range correct-answer indices.
+- The new validation step and the complete build workflow passed in A1, A2, and B1.

@@ -175,3 +175,13 @@
   - B1: https://github.com/Mohammed-reda02/deutsch-spektrum-b1/actions/runs/51354000299
 - No browser rendering test or PageSpeed re-measurement was possible because the Vercel Preview access wall remains in place. No merge or deployment was performed.
 - Branch comparison after this batch: A1 39 ahead / 0 behind; A2 38 ahead / 0 behind; B1 42 ahead / 0 behind relative to `main`.
+
+
+## 2026-12-23 — Final unused-JavaScript dependency check
+
+- Re-traced the largest scripts before attempting any further deferral. `app-core.js` owns the main router, lesson/quiz/progress rendering, printing, and GitHub content synchronization; it is core startup code and is not a safe lazy-load candidate as a whole.
+- `dictionary-data.js` creates the global `SPEKTRUM_DICTIONARY`; `dictionary-manager.js` immediately consumes that global, merges local additions, and exposes methods used by app-core during remote dictionary synchronization and Admin CRUD. Their current order is intentional; deferring either one alone would create startup/data-sync regressions.
+- `visit-counter.js` includes owner/admin CRUD, content import, authenticated startup, and online refresh in addition to the counter. It is not safe to defer based on its filename.
+- `lesetexte.js` does more than render the reading page: its DOM-ready hook installs the Lesetexte Admin pane and wraps the existing Admin add-content handlers. Removing it from initial loading without first redesigning the Admin hook lifecycle would break content management. It also already fetches its topic JSON on demand.
+- No further JavaScript lazy-loading or feature splitting was made in this phase. This is an intentional safety decision, not an indication that the unused-JS opportunity is fully resolved. A deeper modularization can be handled as a separate architecture phase later, after the current PageSpeed work and its browser regression tests.
+- The existing minified assets and deferred loading remain in place; Firebase, Admin, dictionary, lesson, quiz, print, translation, and PWA behavior were not altered by this dependency review.

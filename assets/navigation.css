@@ -1462,7 +1462,7 @@ html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-label {
     bottom controls visible above the navigation drawer. */
  @media (max-width: 1023px) {
    body > header.no-print { display: none !important; }
-   #mainContentArea { padding-top: 0 !important; }
+   #mainContentArea { padding-top: 16px !important; }
    #siteNavigationControls { z-index: 10002 !important; }
    #siteNavigationControls #lesetexteSidebarTranslations,
    #siteNavigationControls #lessonTranslationsToggle {

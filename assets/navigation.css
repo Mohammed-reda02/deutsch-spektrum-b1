@@ -1357,3 +1357,19 @@ html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-label {
   font-size: 9px !important;
   line-height: 1.1 !important;
 }
+
+
+/* Responsive navigation controls: mobile/tablet bottom-left dock, desktop inline controls. */
+#siteNavigationControls { display:flex; align-items:center; gap:8px; }
+#siteNavigationControls #sidebarMenuToggle,
+#siteNavigationControls #lesetexteSidebarTranslations { min-height:44px; border:1px solid color-mix(in srgb,currentColor 16%,transparent); }
+#siteNavigationControls #lesetexteSidebarTranslations:not(.hidden) { display:inline-flex; align-items:center; justify-content:center; }
+#siteNavigationControls .lesetexte-translation-label { white-space:nowrap; font-size:12px; font-weight:800; }
+@media (max-width:1023px) {
+  #siteNavigationControls { position:fixed; left:16px; bottom:calc(16px + env(safe-area-inset-bottom,0px)); z-index:35; flex-direction:column-reverse; align-items:flex-start; gap:9px; }
+  #siteNavigationControls #sidebarMenuToggle,
+  #siteNavigationControls #lesetexteSidebarTranslations { width:48px; height:48px; min-height:48px; padding:0; border-radius:14px; box-shadow:0 8px 24px rgba(0,0,0,.22); }
+  #siteNavigationControls .lesetexte-translation-label { display:none; }
+  #siteNavigationControls #lesetexteSidebarTranslations:not(.hidden) { display:inline-flex; }
+}
+@media print { #siteNavigationControls { display:none !important; } }

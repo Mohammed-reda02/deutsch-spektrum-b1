@@ -134,15 +134,14 @@
             const [idsValue, countValue] = value.slice("MODEL_6:".length).split(":");
             const ids = (idsValue || "").split(",").filter(Boolean);
             const validCount = !countValue || [10,20,30,40,50,60,70].includes(Number(countValue));
-            return ids.length >= 1 && validCount && ids.every(chapterExists);
+            return ids.length >= 1 && new Set(ids).size === ids.length && validCount && ids.every(chapterExists);
           }
           return chapterExists(value);
         };
         selectedQuizChapter = quizExists(saved.quizChapter) ? saved.quizChapter : currentChapterId;
         isChapterIndexView = saved.chapterIndex !== false;
 
-        // Model 6 requires the student to choose at least two chapters first.
-        // Restore its picker instead of starting an empty exam session.
+        // Model 6 opens its picker when no lesson selection has been saved yet.
         if (saved.view === "quiz" && selectedQuizChapter === "MODEL_6") {
           currentViewMode = "quiz";
           updateModeButtonsUI();
@@ -3538,7 +3537,7 @@ function normalizeMixedDirectionSubtree(root) {
       }
 
       function getModel6AvailableCount(chapterIds) {
-        return (chapterIds || []).reduce((total, id) => total + (quizBank[id] || []).length, 0);
+        return [...new Set(chapterIds || [])].reduce((total, id) => total + (quizBank[id] || []).length, 0);
       }
 
       function getModelExamQuestions(allQ, modelIndex) {
@@ -3555,7 +3554,7 @@ function normalizeMixedDirectionSubtree(root) {
       }
 
       function getModel6ExamQuestions(allQ, chapterIds, requestedCount) {
-        const lessonPools = chapterIds.map((id) =>
+        const lessonPools = [...new Set(chapterIds)].map((id) =>
           shuffleExamList(allQ.filter((question) => String(question.origChapterId) === String(id)))
         );
         const selected = [];
@@ -3578,7 +3577,7 @@ function normalizeMixedDirectionSubtree(root) {
         if (chId === "ALL") activeQuizQuestions = allQ;
         else if (String(chId).startsWith("MODEL_6:")) {
           const [idsValue, countValue] = chId.slice("MODEL_6:".length).split(":");
-          const chapterIds = idsValue.split(",").filter(Boolean);
+          const chapterIds = [...new Set(idsValue.split(",").filter(Boolean))];
           const totalAvailable = getModel6AvailableCount(chapterIds);
           const requestedCount = Number(countValue) || (chapterIds.length === 2 ? 40 : 60);
           const feasibleCount = Math.min(70, Math.floor(totalAvailable / 10) * 10);

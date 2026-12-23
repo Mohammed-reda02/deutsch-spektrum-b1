@@ -169,3 +169,16 @@ These are candidate bundles to inspect for code actually needed at first paint. 
 - `visit-counter.js` also owns owner/admin CRUD, import, authenticated initialization, and online refresh; it cannot be treated as a decorative visitor-counter widget.
 - `lesetexte.js` registers the Lesetexte Admin pane and wraps existing Admin add-content handlers at DOM readiness, in addition to rendering the reading section. It already fetches topic JSON on demand. Deferring/removing this script without redesigning its Admin lifecycle would risk Admin functionality.
 - No additional script splitting was applied in this PageSpeed batch. The remaining unused-JS opportunity requires a separate modularization and browser regression project; current minification and defer changes are retained.
+
+
+## 14. Non-blocking Google Fonts stylesheet — 2026-12-23
+
+- Replaced the render-blocking Google Fonts stylesheet link in `index.html` with a style preload that promotes to `rel=stylesheet` on load. Added a `noscript` stylesheet fallback. Existing preconnects, requested families/weights, and `display=swap` are unchanged.
+- Applied identically on A1/A2/B1 `V8-audit`; no service-worker change was needed because the font CSS remains a remote resource and the HTML entry point is already revalidated by the app shell.
+- Build/Tailwind and Lighthouse workflow runs completed successfully on all three repositories:
+  - A1 build: https://github.com/Mohammed-reda02/spektrum-deutsch-a1/actions/runs/51357867283 ; Lighthouse: https://github.com/Mohammed-reda02/spektrum-deutsch-a1/actions/runs/51357866993
+  - A2 build: https://github.com/Mohammed-reda02/spektrum-deutsch-a2/actions/runs/51357877518 ; Lighthouse: https://github.com/Mohammed-reda02/spektrum-deutsch-a2/actions/runs/51357877538
+  - B1 build: https://github.com/Mohammed-reda02/deutsch-spektrum-b1/actions/runs/51357888670 ; Lighthouse: https://github.com/Mohammed-reda02/deutsch-spektrum-b1/actions/runs/51357888675
+- The Lighthouse workflow still compares `main` with the current `V8-audit` snapshot; it is not a before/after isolation of this font-link change. The results are directional only. Mobile scores remain mixed (A1 V8 57 vs main 52; A2 V8 54 vs main 52; B1 V8 47 vs main 55), while desktop V8 scores were higher (A1 84 vs 77; A2 85 vs 81; B1 85 vs 82). B1 mobile TBT rose to 804ms in this run, so it remains a clear investigation item. Do not attribute these differences specifically to Google Fonts loading.
+- CLS stayed low in the local tests (mobile A1/A2/B1: 0.060/0.060/0.000; desktop: 0.064/0.064/0.014). Browser visual QA is still required to check font swap/layout behavior.
+- No JavaScript/CSS feature removal, data splitting, merge, deployment, or changes to `main` occurred.

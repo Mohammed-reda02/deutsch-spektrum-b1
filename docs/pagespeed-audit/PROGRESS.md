@@ -54,3 +54,16 @@
 3. Inspect CSS usage and the Tailwind build pipeline before splitting, minifying, or removing styles.
 4. Evaluate safe non-blocking/local delivery for Font Awesome and Google Fonts, preserving icon rendering and typography.
 5. Build and functionally validate each batch before the six-run PageSpeed re-test.
+
+### CI / build validation
+- Found that the Tailwind workflow originally excluded `V8-audit`; it only ran for `mobile-performance` and `v8-redemittel-edition`.
+- Added `V8-audit` to the branch filter in all three repositories so this audit branch receives the existing JavaScript syntax checks and Tailwind build.
+- GitHub Actions completed successfully in A1, A2, and B1:
+  - JavaScript syntax validation: success.
+  - Tailwind CSS compilation: success.
+  - Generated CSS commit step: success.
+- The workflow regenerated `assets/tailwind.generated.css` in all three repos. Its source size is 61 bytes smaller than the `main` version in each repo (A1 50,661 → 50,600; A2 51,277 → 51,216; B1 51,270 → 51,209). This small generated-file delta is recorded, not claimed as a meaningful performance improvement.
+- After the workflow commits, each `V8-audit` branch is 7 commits ahead of `main`, 0 behind.
+
+### Deployment check
+- Re-checked Vercel deployment history for `V8-audit` after the CI runs; no Vercel deployment was listed for the branch.

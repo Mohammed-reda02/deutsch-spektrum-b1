@@ -31,6 +31,12 @@
       #contentViewport .lesetexte-root .lese-block>h3{padding-bottom:.65rem;border-bottom:1px solid var(--lese-accent-border);color:var(--lese-accent-text)}
       #contentViewport .lesetexte-root .lese-block--text{--lese-accent:#0f766e;--lese-accent-text:#115e59;--lese-accent-border:#99d5cb;background:#f0faf8!important;border-color:#b7e4dc!important}
       #contentViewport .lesetexte-root .lese-block--sentence{--lese-accent:#2563eb;--lese-accent-text:#1e40af;--lese-accent-border:#b6d0fb;background:#f2f7ff!important;border-color:#bfd5fb!important}
+      #contentViewport .lesetexte-root .lese-block--sentence.lese-sentence-tone-1{--lese-accent:#2563eb;--lese-accent-text:#1e40af;--lese-accent-border:#b6d0fb;background:#f2f7ff!important;border-color:#bfd5fb!important}
+      #contentViewport .lesetexte-root .lese-block--sentence.lese-sentence-tone-2{--lese-accent:#7c3aed;--lese-accent-text:#6d28d9;--lese-accent-border:#d8c4fb;background:#f8f4ff!important;border-color:#ddccfa!important}
+      #contentViewport .lesetexte-root .lese-block--sentence.lese-sentence-tone-3{--lese-accent:#0f766e;--lese-accent-text:#115e59;--lese-accent-border:#a8ddd4;background:#f0faf8!important;border-color:#b5e2da!important}
+      #contentViewport .lesetexte-root .lese-block--sentence.lese-sentence-tone-4{--lese-accent:#c2410c;--lese-accent-text:#9a3412;--lese-accent-border:#f3c5a7;background:#fff7f1!important;border-color:#f3c5a7!important}
+      #contentViewport .lesetexte-root .lese-block--sentence.lese-sentence-tone-5{--lese-accent:#be185d;--lese-accent-text:#9d174d;--lese-accent-border:#f0bad1;background:#fff4f8!important;border-color:#efc2d4!important}
+      #contentViewport .lesetexte-root .lese-block--sentence.lese-sentence-tone-6{--lese-accent:#15803d;--lese-accent-text:#166534;--lese-accent-border:#b7dfc4;background:#f2faf4!important;border-color:#b9dfc4!important}
       #contentViewport .lesetexte-root .lese-block--vocab{--lese-accent:#15803d;--lese-accent-text:#166534;--lese-accent-border:#b7dfc4;background:#f2faf4!important;border-color:#b9dfc4!important}
       #contentViewport .lesetexte-root .lese-block--adjective{--lese-accent:#b45309;--lese-accent-text:#92400e;--lese-accent-border:#f2d29b;background:#fff9ed!important;border-color:#f2d7aa!important}
       #contentViewport .lesetexte-root .lese-block--grammar{--lese-accent:#0f766e;--lese-accent-text:#115e59;--lese-accent-border:#9bd5cb;background:#f2faf8!important;border-color:#a8d8cf!important}
@@ -43,6 +49,12 @@
       #contentViewport .lesetexte-root .lese-block .lese-block-tag{display:inline-flex;align-items:center;gap:.35rem;padding:.2rem .55rem;border-radius:.5rem;background:color-mix(in srgb,var(--lese-accent) 11%,white);color:var(--lese-accent-text);font-size:.7rem;font-weight:800}
       .dark #contentViewport .lesetexte-root .lese-block--text{background:#203b39!important;border-color:#3b7770!important;--lese-accent-text:#9ee6dc;--lese-accent-border:#416d68}
       .dark #contentViewport .lesetexte-root .lese-block--sentence{background:#202f49!important;border-color:#42699f!important;--lese-accent-text:#b8d2ff;--lese-accent-border:#45638e}
+      .dark #contentViewport .lesetexte-root .lese-block--sentence.lese-sentence-tone-1{background:#202f49!important;border-color:#42699f!important;--lese-accent-text:#b8d2ff;--lese-accent-border:#45638e}
+      .dark #contentViewport .lesetexte-root .lese-block--sentence.lese-sentence-tone-2{background:#34284b!important;border-color:#7657a5!important;--lese-accent-text:#dec9ff;--lese-accent-border:#7657a5}
+      .dark #contentViewport .lesetexte-root .lese-block--sentence.lese-sentence-tone-3{background:#203b39!important;border-color:#3b7770!important;--lese-accent-text:#9ee6dc;--lese-accent-border:#416d68}
+      .dark #contentViewport .lesetexte-root .lese-block--sentence.lese-sentence-tone-4{background:#462d25!important;border-color:#8e5943!important;--lese-accent-text:#ffc09e;--lese-accent-border:#8e5943}
+      .dark #contentViewport .lesetexte-root .lese-block--sentence.lese-sentence-tone-5{background:#422b38!important;border-color:#8c4b69!important;--lese-accent-text:#f4b8d1;--lese-accent-border:#8c4b69}
+      .dark #contentViewport .lesetexte-root .lese-block--sentence.lese-sentence-tone-6{background:#20392b!important;border-color:#427454!important;--lese-accent-text:#a8e5ba;--lese-accent-border:#477857}
       .dark #contentViewport .lesetexte-root .lese-block--vocab{background:#20392b!important;border-color:#427454!important;--lese-accent-text:#a8e5ba;--lese-accent-border:#477857}
       .dark #contentViewport .lesetexte-root .lese-block--adjective{background:#45351f!important;border-color:#88632f!important;--lese-accent-text:#f6d59d;--lese-accent-border:#8d6b3e}
       .dark #contentViewport .lesetexte-root .lese-block--grammar{background:#203b39!important;border-color:#3b7770!important;--lese-accent-text:#9ee6dc;--lese-accent-border:#416d68}
@@ -191,8 +203,8 @@
     shell(heading(d.titleDe||meta.titleDe,'LESETEXTE.render()')+'<button onclick="LESETEXTE.printTopic(\''+esc(id)+'\')" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-xs">طباعة كل نصوص الموضوع</button><div class="grid sm:grid-cols-2 gap-3">'+cards+'</div>');
   }
   function trans(ar,id){return ar?'<div data-lese-trans="'+esc(id)+'" class="'+(showAll?"":"hidden ")+'ar-text text-sm text-slate-500 dark:text-slate-400 mt-2">'+esc(ar)+'</div>':"";}
-  function renderBlock(b,i){
-    const id=b.id||("block-"+i),type=b.type||"paragraph",palette=({paragraph:"text",text:"text",sentence_analysis:"sentence",vocabulary:"vocab",vocab:"vocab",adjective_analysis:"adjective",grammar:"grammar",redemittel:"redemittel",reading:"reading",speaking:"speaking"})[type]||"text",card="lese-block lese-block--"+palette+" p-4 sm:p-5 rounded-2xl border bg-white dark:bg-slate-800 break-inside-avoid";
+  function renderBlock(b,i,allBlocks){
+    const id=b.id||("block-"+i),type=b.type||"paragraph",palette=({paragraph:"text",text:"text",sentence_analysis:"sentence",vocabulary:"vocab",vocab:"vocab",adjective_analysis:"adjective",grammar:"grammar",redemittel:"redemittel",reading:"reading",speaking:"speaking"})[type]||"text",sentenceTone=type==="sentence_analysis"?" lese-sentence-tone-"+(((allBlocks||[]).slice(0,i).filter(x=>x.type==="sentence_analysis").length%6)+1):"",card="lese-block lese-block--"+palette+sentenceTone+" p-4 sm:p-5 rounded-2xl border bg-white dark:bg-slate-800 break-inside-avoid";
     const headingText=title=>title?'<h3 class="font-extrabold text-base mb-3">'+esc(title)+'</h3>':"";
     const transButton=key=>'<button aria-label="إظهار الترجمة" title="إظهار/إخفاء الترجمة" onclick="LESETEXTE.toggleOne(\''+esc(key)+'\')" class="w-8 h-8 rounded-lg border shrink-0"><i class="fa-solid fa-language"></i></button>';
     const transText=(value,key)=>value?'<div data-lese-trans="'+esc(key)+'" class="ar-text text-sm text-slate-500 dark:text-slate-400 mt-2 '+(showAll?"":"hidden")+'">'+esc(value)+'</div>':"";

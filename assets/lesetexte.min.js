@@ -140,6 +140,7 @@
   }
   function openBookIndex(){renderBookIndex();}
   function openGeneralIndex(){renderGeneralIndex();}
+  async function refreshIndex(){indexData=null;topicData=null;catalogData=null;return renderGeneralIndex();}
   async function openTopic(id){
     const meta=(await getIndex()).topics.find(t=>t.id===id);if(!meta)return;
     const d=await getTopic(meta),s=state();
@@ -503,6 +504,6 @@
       box.textContent="تم حفظ الملفات على GitHub بنجاح.";
     }catch(e){box.textContent="فشل الحفظ: "+e.message;}
   }
-  window.LESETEXTE={render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,filterBookIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
+  window.LESETEXTE={render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,refreshIndex,filterBookIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
   function onReady(){installAdmin();setTimeout(()=>{const btn=$("modeLesetexteBtn");if(btn?.classList.contains("bg-white")){setSidebarControl(true);render();}},0);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",onReady);else onReady();
 })();

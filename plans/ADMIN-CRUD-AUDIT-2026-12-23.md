@@ -1,0 +1,112 @@
+# Admin CRUD Source Audit — B1
+
+- Branch: `V8-audit` only.
+- Date: 2026-12-23.
+- Method: static inspection of `index.html` and `assets/app-core.js`.
+- Scope: existing Admin Page controls, local persistence, GitHub write path, and implications for per-lesson files.
+- No application code or educational data was changed during this audit.
+
+## 1. Existing Admin Page capabilities to preserve
+
+The current Admin Page is a unified content editor. Its add-content selector exposes:
+- Complete chapter import (JSON/text).
+- Grammar rules.
+- Redemittel / structures.
+- Dialogues.
+- Shortcuts / learning hacks.
+- Dictionary additions.
+- Lesetexte JSON import.
+
+The current UI also includes:
+- Single-question creation.
+- Bulk question import from JSON or structured text, including answer-key parsing.
+- Single/multiple question deletion.
+- Content deletion by type and target chapter.
+- Inline lesson HTML editing.
+- Local save and explicit GitHub save.
+- Download of an updated standalone HTML snapshot and reset-to-default behavior.
+
+These are existing product capabilities, not optional legacy features. The refactor must keep them working through the same Admin Page.
+
+## 2. Confirmed architectural constraints in the current implementation
+
+### 2.1 Lesson selection is hard-coded in markup
+
+The add-content target selector contains a fixed set of chapter options in `index.html` (observed through k11 in the target selector). The complete-chapter slot selector is separately hard-coded to Kapitel 1–12. This conflicts with the approved dynamic index model.
+
+Required change later:
+- Populate all target selectors from the loaded lesson index at runtime.
+- Derive new lesson IDs/paths from the index and validated ID-generation rules.
+- Do not assume 12 lessons, k1…k12, or any fixed number.
+
+### 2.2 Admin edits an in-memory aggregate model
+
+The existing runtime uses `bookData`, `quizBank`, and `shortcutsBank`. Admin operations mutate these structures and then call persistence helpers:
+- `saveBookData()` writes the full `bookData` array to LocalStorage.
+- `saveQuizBank()` writes the full `quizBank` object to LocalStorage.
+- `saveShortcutsBank()` writes the shortcuts aggregate to LocalStorage.
+
+This compatibility model can remain as an in-memory adapter if useful, but it must no longer dictate the physical GitHub storage layout.
+
+### 2.3 Current GitHub save path is aggregate/legacy-layout aware
+
+The existing `GH_SYNC.pushChanges()` compares the in-memory aggregates with `GH_META.originals` and queues writes to the detected legacy paths:
+- A single book array path such as `data/book/Kapitel.json`, or legacy one-file-per-chapter paths.
+- A single quiz aggregate path such as `data/quiz/Fragen.json`, or legacy per-chapter quiz paths.
+- Existing dictionary and shortcuts paths.
+
+It does not yet implement the approved `data/book/index.json` manifest plus independent lesson files and per-lesson question files. It must be redesigned to serialize only changed lesson/question files and update the index atomically/safely.
+
+### 2.4 Question creation/import already has a lesson target
+
+Single and bulk question flows read the selected chapter ID and mutate `quizBank[chId]`. JSON imports may also specify a lesson ID/code, and multi-key objects can distribute questions across multiple lessons. During migration:
+- Validate imported target IDs against the dynamic index.
+- Preserve the current JSON/text import and answer-key parsing behavior.
+- Route each imported bank to its own lesson question file.
+- Do not let an imported unknown ID silently create an orphan lesson bank.
+
+### 2.5 Delete and edit flows need relationship-aware routing
+
+The current delete UI can remove a complete chapter (including rules/questions/shortcuts) or individual content types. Under the new model, deletion must:
+- Remove only the selected lesson's own files and index entry when deleting a lesson.
+- Remove only the selected item's relationship when it is shared across lessons/rules.
+- Preserve global shortcuts/dictionary entries and any item still linked elsewhere.
+- Update lesson/question files and index consistently, without partial dangling references.
+
+## 3. Required migration design for Admin
+
+1. Load the lesson index as the canonical source for all lesson dropdowns and ordering.
+2. Keep the existing Admin Page and all current content-type panes.
+3. Add a storage adapter that maps each existing UI operation to its correct independent data file.
+4. For an existing lesson, write only that lesson file and/or its questions file, plus any shared source file actually changed.
+5. For a new lesson, create a new lesson JSON and question JSON, then update the index; validate IDs and paths before any write.
+6. For reorder-only changes, update index order only; do not rewrite all lesson content.
+7. For delete, stage file deletions and index update as one verified Git commit/tree operation, with preflight checks and rollback-safe failure behavior.
+8. Keep LocalStorage as a cache/draft layer if needed, but distinguish unsaved drafts from successfully committed GitHub data.
+9. Preserve the existing explicit branch guard: writes must remain restricted to the authorized non-main branch. No merge or deployment is part of this audit.
+10. Update standalone HTML export/reset semantics deliberately; do not silently remove these controls during refactoring.
+
+## 4. Verification still required before implementation
+
+Static inspection is not proof of runtime behavior. Before changing the Admin code:
+- Trace every add/edit/delete/reorder handler and its exact call chain in each level.
+- Trace dictionary-manager and Lesetexte write integrations to avoid conflicting writes.
+- Identify every selector populated dynamically versus hard-coded in HTML/JS.
+- Build a mapping table from each content type to its canonical file and relationship rules.
+- Test add/edit/delete/import/reorder in a browser on the authorized branch.
+- Test a lesson count above 12 and a lesson ID not matching the `k<number>` pattern.
+- Verify B1 test fixture content is byte-for-byte preserved during any future migration.
+
+## 5. Level-specific note
+
+B1 has its own level-specific index navigation (`openChapterFromB1Index`). Its current question bank remains intentional test data; do not normalize or repair it during this work.
+
+## 6. Status
+
+- [x] Static Admin structure and persistence pattern inspected.
+- [x] Hard-coded lesson selector constraints identified.
+- [x] Legacy aggregate write path identified.
+- [ ] Full CRUD handler trace completed.
+- [ ] Content-type-to-file mapping approved.
+- [ ] Browser CRUD tests completed.
+- [ ] No implementation or data migration has started.

@@ -26,11 +26,10 @@
   function shell(html){const el=$("contentViewport");if(el)el.innerHTML='<section class="space-y-4 lesetexte-root">'+html+'</section>';}
   function heading(title,back=""){return '<div class="flex items-center justify-between gap-3 flex-wrap"><h1 class="text-2xl font-extrabold de-text">'+esc(title)+'</h1>'+(back?'<button onclick="'+back+'" class="px-3 py-2 rounded-xl border text-sm">رجوع</button>':"")+'</div>';}
 
-  const normTitle=value=>String(value||"").toLocaleLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/ß/g,"ss").replace(/[^a-z0-9]+/g," ").trim();
+  const normTitle=value=>String(value||"").toLocaleLowerCase().replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
   const BOOK_ITEM_ALIASES={
     "sich kennenlernen":"Fragen und Antworten zur Person",
     "sich und andere vorstellen":"Fragen und Antworten zur Person",
-    "alltagsaktivitaeten":"Tagesablauf, alltägliche Aktivitäten",
     "alltagsaktivitaeten":"Tagesablauf, alltägliche Aktivitäten",
     "freizeit und freizeitverhalten":"Freizeitaktivitäten",
     "ueber freizeitaktivitaeten sprechen":"Freizeitaktivitäten",

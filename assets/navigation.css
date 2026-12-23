@@ -1420,13 +1420,13 @@ html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-label {
 @media (max-width:1023px) {
   #sidebarNav.sp-student-nav { position:fixed!important; inset:0 auto 0 0!important; width:clamp(15rem,38vw,19rem)!important; max-width:88vw!important; height:100dvh!important; max-height:100dvh!important; min-height:0!important; border-radius:0!important; transform:translateX(-100%)!important; opacity:1!important; visibility:visible!important; pointer-events:none!important; overflow:hidden!important; transition:transform .28s cubic-bezier(.22,.8,.25,1)!important; z-index:10001!important; }
   #sidebarNav.sp-nav-mobile-compact,#sidebarNav.sp-nav-mobile-expanded { transform:translateX(0)!important; pointer-events:auto!important; }
-  #sidebarNav.sp-nav-mobile-compact { width:clamp(3.5rem,7vw,4.75rem)!important; }
+  #sidebarNav.sp-nav-mobile-compact { width:clamp(4rem, 10vw, 4.75rem)!important; }
   #sidebarNav.sp-nav-mobile-expanded { width:clamp(15rem,38vw,19rem)!important; }
   #sidebarNav .sp-nav-header { display:flex!important; }
   #sidebarNav.sp-nav-mobile-compact #redesignSidebarNav { overflow:hidden!important; padding:clamp(3px,.6vh,6px) 4px!important; gap:clamp(1px,.35vh,4px)!important; }
-  #sidebarNav.sp-nav-mobile-compact .redesign-nav-btn { min-height:clamp(28px,4.7vh,36px)!important; height:clamp(28px,4.7vh,36px)!important; padding:2px 4px!important; font-size:clamp(11px,1.45vh,14px)!important; }
-  #sidebarNav.sp-nav-mobile-compact .redesign-nav-btn>i,#sidebarNav.sp-nav-mobile-compact .redesign-section-main>i,#sidebarNav.sp-nav-mobile-compact .sp-nav-state-toggle>i { font-size:clamp(13px,1.8vh,17px)!important; }
-  #sidebarNav.sp-nav-mobile-compact .sp-nav-theme-toggle,#sidebarNav.sp-nav-mobile-compact .sp-nav-print-button,#sidebarNav.sp-nav-mobile-compact .sp-nav-search { width:clamp(28px,4.8vh,38px)!important; min-width:clamp(28px,4.8vh,38px)!important; min-height:clamp(28px,4.8vh,38px)!important; height:clamp(28px,4.8vh,38px)!important; }
+  #sidebarNav.sp-nav-mobile-compact .redesign-nav-btn { min-height:clamp(34px, 5.2vh, 40px)!important; height:clamp(34px, 5.2vh, 40px)!important; padding:2px 4px!important; font-size:clamp(11px,1.45vh,14px)!important; }
+  #sidebarNav.sp-nav-mobile-compact .redesign-nav-btn>i,#sidebarNav.sp-nav-mobile-compact .redesign-section-main>i,#sidebarNav.sp-nav-mobile-compact .sp-nav-state-toggle>i { font-size:clamp(16px, 2vh, 19px)!important; }
+  #sidebarNav.sp-nav-mobile-compact .sp-nav-theme-toggle,#sidebarNav.sp-nav-mobile-compact .sp-nav-print-button,#sidebarNav.sp-nav-mobile-compact .sp-nav-search { width:clamp(34px, 4.8vh, 40px)!important; min-width:clamp(34px, 4.8vh, 40px)!important; min-height:clamp(34px, 4.8vh, 40px)!important; height:clamp(34px, 4.8vh, 40px)!important; }
   #sidebarNav.sp-nav-mobile-compact #sidebarAccountActions>#loginBtn,#sidebarNav.sp-nav-mobile-compact #sidebarFooter { display:none!important; }
   #sidebarNav.sp-nav-mobile-expanded #redesignSidebarNav { overflow-y:auto!important; overscroll-behavior:contain!important; padding:clamp(8px,1.2vh,14px) clamp(7px,1.1vw,12px)!important; }
   #sidebarNav.sp-nav-mobile-expanded #sidebarAccountActions,#sidebarNav.sp-nav-mobile-expanded #sidebarFooter { display:flex!important; }
@@ -1456,3 +1456,20 @@ html:is(.dark, [data-theme="dark"]) #contentViewport .dictionary-example-label {
   #sidebarNav.sp-nav-mobile-expanded #sidebarAccountActions { gap:clamp(3px,.5vh,6px)!important; padding:clamp(4px,.7vh,8px)!important; }
   #sidebarNav.sp-nav-mobile-expanded #sidebarFooter { padding:clamp(4px,.7vh,8px)!important; }
 }
+
+ 
+ /* Phone and tablet navigation: reclaim the removed top bar and keep both
+    bottom controls visible above the navigation drawer. */
+ @media (max-width: 1023px) {
+   body > header.no-print { display: none !important; }
+   #mainContentArea { padding-top: 0 !important; }
+   #siteNavigationControls { z-index: 10002 !important; }
+   #siteNavigationControls #lesetexteSidebarTranslations,
+   #siteNavigationControls #lessonTranslationsToggle {
+     position: fixed !important;
+     left: 72px !important;
+     bottom: calc(16px + env(safe-area-inset-bottom, 0px)) !important;
+     z-index: 10002 !important;
+   }
+ }
+ 

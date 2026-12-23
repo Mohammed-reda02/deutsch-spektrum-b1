@@ -21,7 +21,6 @@
   if (legacyMobileHeader) legacyMobileHeader.classList.add("sp-nav-legacy-mobile-header");
 
   let mobileState = "collapsed";
-  let previousMobileState = "collapsed";
 
   const tools = document.createElement("div");
   tools.className = "sp-nav-tools";
@@ -98,9 +97,6 @@
       if (mobileState === "expanded") {
         icon.className = "fa-solid fa-angles-left";
         stateToggle.setAttribute("aria-label", "Navigation kompakt anzeigen");
-      } else if (mobileState === "compact" && previousMobileState === "expanded") {
-        icon.className = "fa-solid fa-xmark";
-        stateToggle.setAttribute("aria-label", "Navigation schließen");
       } else {
         icon.className = "fa-solid fa-angles-right";
         stateToggle.setAttribute("aria-label", "Navigation erweitern");
@@ -134,12 +130,8 @@
   stateToggle.addEventListener("click", () => {
     if (mobileQuery.matches) {
       if (mobileState === "expanded") {
-        previousMobileState = "expanded";
         setMobileState("compact");
-      } else if (mobileState === "compact" && previousMobileState === "expanded") {
-        setMobileState("collapsed");
       } else if (mobileState === "compact") {
-        previousMobileState = "compact";
         setMobileState("expanded");
       }
       return;
@@ -156,11 +148,12 @@
       event.preventDefault();
       if (mobileQuery.matches) {
         if (mobileState === "collapsed") {
-          previousMobileState = "collapsed"; setMobileState("compact");
+          setMobileState("compact");
         } else if (mobileState === "expanded") {
-          previousMobileState = "expanded"; setMobileState("compact");
-        } else if (previousMobileState === "expanded") setMobileState("collapsed");
-        else { previousMobileState = "compact"; setMobileState("expanded"); }
+          setMobileState("compact");
+        } else {
+          setMobileState("expanded");
+        }
       } else toggleDesktopSidebar();
     }
   });
@@ -187,7 +180,6 @@
       : sidebar.classList.contains("sp-nav-rail");
     if (!compact) return;
     if (mobileQuery.matches) {
-      previousMobileState = "compact";
       setMobileState("expanded");
     } else setDesktopRail(false);
     const input = $("globalSearchInput");

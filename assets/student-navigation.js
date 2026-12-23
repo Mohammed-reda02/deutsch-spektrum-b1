@@ -55,9 +55,9 @@
   const printButton = sidebar.querySelector(".sidebar-pdf-save");
   if (printButton) {
     const printArea = document.createElement("div");
-    printArea.className = "sp-nav-print-area";
+    printArea.className = "sp-nav-print-area sp-nav-footer-area";
     printArea.setAttribute("role", "group");
-    printArea.setAttribute("aria-label", "PDF");
+    printArea.setAttribute("aria-label", "Fortschritt und PDF");
     const printIcon = printButton.querySelector("i") || document.createElement("i");
     printIcon.className = "fa-solid fa-file-pdf";
     const printLabel = document.createElement("span");
@@ -65,6 +65,11 @@
     printButton.className = "redesign-nav-btn sp-nav-print-button";
     printButton.type = "button";
     printButton.replaceChildren(printIcon, printLabel);
+    const progressButton = nav.querySelector(".redesign-nav-btn i.fa-chart-line")?.closest(".redesign-nav-btn");
+    if (progressButton) {
+      progressButton.classList.add("sp-nav-footer-button");
+      printArea.appendChild(progressButton);
+    }
     printArea.appendChild(printButton);
     nav.appendChild(printArea);
   }

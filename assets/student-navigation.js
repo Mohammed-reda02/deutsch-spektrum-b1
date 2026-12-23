@@ -9,6 +9,9 @@
   const search = $("globalSearchContainer");
   const backdrop = $("sidebarBackdrop");
   const launcher = $("sidebarMenuToggle");
+  const navControls = $("siteNavigationControls");
+  const navControlsHome = navControls ? navControls.parentNode : null;
+  const navControlsNext = navControls ? navControls.nextSibling : null;
   const themeButton = document.querySelector('header.no-print button[onclick="toggleDarkMode()"]');
 
   if (!sidebar || !nav || !search || !themeButton || nav.dataset.studentNavigation === "ready") return;
@@ -243,10 +246,12 @@
 
   function syncViewportMode() {
     if (mobileQuery.matches) {
+      if (navControls && navControls.parentNode !== document.body) document.body.appendChild(navControls);
       sidebar.classList.remove("sp-nav-rail", "-translate-x-full");
       sidebar.classList.add("sp-student-nav");
       setMobileState("collapsed");
     } else {
+      if (navControls && navControlsHome && navControls.parentNode !== navControlsHome) navControlsHome.insertBefore(navControls, navControlsNext);
       sidebar.classList.remove("-translate-x-full", "sp-nav-mobile-compact", "sp-nav-mobile-expanded", "sp-nav-sheet-open");
       sidebar.classList.add("sp-student-nav");
       if (backdrop) backdrop.classList.add("hidden");

@@ -1002,8 +1002,9 @@
                 ).find((row) => row.dataset.progressChapter === chId);
                 if (chapterRow) {
                   chapterRow.classList.remove("progress-chapter-complete");
-                  void chapterRow.offsetWidth;
-                  chapterRow.classList.add("progress-chapter-complete");
+                  requestAnimationFrame(() => {
+                    requestAnimationFrame(() => chapterRow.classList.add("progress-chapter-complete"));
+                  });
                 }
               }
             });

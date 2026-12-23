@@ -204,3 +204,14 @@
 - The comparison is main versus the current audit branch, not an isolated A/B test of this one change. Mobile Performance remains mixed: A1 57 vs 52, A2 54 vs 52, B1 47 vs 55. B1 mobile TBT reached 804ms and is a priority diagnostic. Desktop V8 scores were higher in this run. These local simulated results do not replace PSI.
 - Local CLS remained low; however, font swap and visual appearance still require real browser QA. No performance gain is attributed specifically to the font-link change.
 - No merge, deploy, production changes, TinyFish, or login automation.
+
+
+## 2026-12-23 — B1 JavaScript long-task / forced-layout follow-up
+
+- Scoped this batch to B1 only, on `V8-audit`.
+- Source review found repeated reveal-on-scroll scans after DOM mutations, per-element computed-style reads interleaved with class writes, and a geometry read (`getBoundingClientRect`) used only to reject zero-height candidates. The mutation observer could rescan overlapping inserted subtrees.
+- Updated reveal registration to collect unique candidates, batch style reads before class writes, aggregate mutation roots, and perform one deduplicated scan per animation frame. Removed the unnecessary geometry read; hidden/fixed/sticky exclusions remain.
+- Removed synchronous `offsetWidth` forced-reflow animation restarts in page/search transitions and progress completion. Animation classes now reapply across animation frames.
+- Preserved the reveal selector/exclusions, IntersectionObserver behavior, navigation/search callbacks, progress state, and all app features.
+- CI is expected to regenerate the corresponding `.min.js` assets from source. No CSS/font work, bundle splitting, feature removal, merge, or deployment was included.
+- Validation gate: CI syntax/minification checks and service-worker/app-shell consistency; browser interaction and Lighthouse re-measurement still require an approved accessible preview. No performance gain is claimed before measurement.

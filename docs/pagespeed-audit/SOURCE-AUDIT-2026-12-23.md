@@ -182,3 +182,11 @@ These are candidate bundles to inspect for code actually needed at first paint. 
 - The Lighthouse workflow still compares `main` with the current `V8-audit` snapshot; it is not a before/after isolation of this font-link change. The results are directional only. Mobile scores remain mixed (A1 V8 57 vs main 52; A2 V8 54 vs main 52; B1 V8 47 vs main 55), while desktop V8 scores were higher (A1 84 vs 77; A2 85 vs 81; B1 85 vs 82). B1 mobile TBT rose to 804ms in this run, so it remains a clear investigation item. Do not attribute these differences specifically to Google Fonts loading.
 - CLS stayed low in the local tests (mobile A1/A2/B1: 0.060/0.060/0.000; desktop: 0.064/0.064/0.014). Browser visual QA is still required to check font swap/layout behavior.
 - No JavaScript/CSS feature removal, data splitting, merge, deployment, or changes to `main` occurred.
+
+
+## B1 follow-up — JavaScript scheduling and forced layout
+
+- The B1 reveal-on-scroll mutation observer previously scanned each added element subtree immediately; large render batches could trigger repeated overlapping scans and interleaved computed-style reads/class writes. The scan is now deduplicated and scheduled once per animation frame, with style reads grouped before writes.
+- Removed the reveal candidate's `getBoundingClientRect().height` check because it was not required for eligibility and forced a geometry read during registration.
+- Removed explicit `offsetWidth` layout flushes from B1 page/search transition replay and progress-completion animation replay. Reapplication is scheduled across animation frames instead.
+- These are source-level reductions in avoidable synchronous layout work; they do not prove the Lighthouse long-task count or TBT has improved. Confirm with browser traces and a fresh comparable Lighthouse run.

@@ -63,27 +63,69 @@
     threshold: 0
   });
 
-  function register(element) {
-    if (!isEligible(element)) return;
-    element.classList.add("reveal-on-scroll");
-    observer.observe(element);
+  // Collect candidates first, then perform all style reads before any DOM writes.
+  // This avoids read/write interleaving while large lesson fragments are inserted.
+  function registerBatch(candidates) {
+    const pending = [];
+    candidates.forEach((element) => {
+      if (!(element instanceof HTMLElement) || element.classList.contains("reveal-on-scroll")) return;
+      if (element.closest(excluded)) return;
+
+      let parent = element.parentElement;
+      let nested = false;
+      while (parent && parent !== contentRoot) {
+        if (parent.matches(selector)) {
+          nested = true;
+          break;
+        }
+        parent = parent.parentElement;
+      }
+      if (nested) return;
+
+      const style = window.getComputedStyle(element);
+      if (style.display === "none" || style.visibility === "hidden" ||
+          style.position === "fixed" || style.position === "sticky") return;
+      pending.push(element);
+    });
+
+    pending.forEach((element) => {
+      element.classList.add("reveal-on-scroll");
+      observer.observe(element);
+    });
   }
 
-  function scan(node) {
+  function collect(node, candidates) {
     if (!(node instanceof Element)) return;
-    if (node.matches(selector)) register(node);
-    node.querySelectorAll(selector).forEach(register);
+    if (node.matches(selector)) candidates.add(node);
+    node.querySelectorAll(selector).forEach((element) => candidates.add(element));
   }
 
-  scan(contentRoot);
+  const initialCandidates = new Set();
+  collect(contentRoot, initialCandidates);
+  registerBatch(initialCandidates);
   document.documentElement.classList.add("reveal-scroll-enabled");
+
+  const pendingRoots = new Set();
+  let scanScheduled = false;
+  function scheduleScan() {
+    if (scanScheduled) return;
+    scanScheduled = true;
+    requestAnimationFrame(() => {
+      scanScheduled = false;
+      const candidates = new Set();
+      pendingRoots.forEach((root) => collect(root, candidates));
+      pendingRoots.clear();
+      registerBatch(candidates);
+    });
+  }
 
   const mutations = new MutationObserver((records) => {
     records.forEach((record) => {
       record.addedNodes.forEach((node) => {
-        if (node instanceof Element) scan(node);
+        if (node instanceof Element) pendingRoots.add(node);
       });
     });
+    if (pendingRoots.size) scheduleScan();
   });
   mutations.observe(contentRoot, { childList: true, subtree: true });
 })();

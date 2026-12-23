@@ -12,3 +12,8 @@
 ## الخطط الحالية
 - [إعادة تنظيم بيانات الدروس والامتحانات وتحسين PageSpeed](LESSON-DATA-EXAMS-PAGESPEED-PLAN.md)
 - [تقرير تدقيق المرحلة صفر](PHASE-0-AUDIT-2026-12-23.md)
+
+
+## Admin Page / CRUD audit
+
+- [Admin CRUD source audit — 2026-12-23](./ADMIN-CRUD-AUDIT-2026-12-23.md)

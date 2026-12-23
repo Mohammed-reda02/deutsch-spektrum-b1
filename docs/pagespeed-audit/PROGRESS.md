@@ -342,3 +342,11 @@
 - The manifest-first loader and the final payload-variable correction passed the repository build workflow: JavaScript syntax validation, per-lesson manifest/question validation, minification, minified-JS syntax validation, and Tailwind compilation.
 - Model 6 supports 1–4 lessons across A1/A2/B1, with 10-question increments up to 70 subject to the selected lessons' available question pool.
 - Browser UI checks, real offline cold-start/warm-start checks, and online refresh acceptance remain unverified and are the next validation stage.
+
+
+## Main-branch CI trigger correction — 2026-12-23
+
+- Added `main` to the `tailwind-build.yml` push branch filter in all three repositories. The existing path filters remain unchanged, including exclusions for generated minified assets, so workflow-generated output does not create a repeat build loop.
+- The build still checks out `${{ github.ref_name }}` and commits generated CSS/minified assets back to the branch that triggered it.
+- Startup loader audit: `index.html` loads `visit-counter.min.js`; its `DOMContentLoaded` initialization routes public and authenticated startup through `hydrateFromCache()` and then `loadBookData()` when needed, with background refresh when a usable cache exists. No missing startup call was found in this path.
+- Browser interaction, real offline cold-start/warm-start, online reconnection, and exam-model acceptance tests remain pending; this static audit does not claim those tests passed.

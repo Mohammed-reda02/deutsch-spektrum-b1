@@ -55,7 +55,7 @@
     if (!lesson.title || !lesson.title.de || !lesson.title.ar) throw new Error("العنوان الألماني والعربي مطلوبان في "+lesson.id+".");
     if (!lesson.level || lesson.level.text !== "B1" || lesson.level.explanation !== "A1") throw new Error("المحتوى المطلوب هنا B1 مع شرح عربي A1: "+lesson.id+".");
     if (!lesson.source || !Array.isArray(lesson.source.source_items)) throw new Error("بيانات المصدر source غير مكتملة في "+lesson.id+".");
-    if (!lesson.text || !lesson.text.full_text || !Array.isArray(lesson.text.sentences) || lesson.text.sentences.length < 5 || lesson.text.sentences.length > 6) {
+    if (!lesson.text || !lesson.text.full_text || !Array.isArray(lesson.text.sentences) || (!lesson.__legacyImport && (lesson.text.sentences.length < 5 || lesson.text.sentences.length > 6)) || (lesson.__legacyImport && lesson.text.sentences.length < 1)) {
       throw new Error("النص يحتاج full_text و5–6 جمل في "+lesson.id+".");
     }
     if (typeof lesson.translation !== "string" || !lesson.translation.trim()) throw new Error("الترجمة الكاملة غير موجودة في "+lesson.id+".");
@@ -88,11 +88,11 @@
         }
       }
     });
-    if (!lesson.reading || !Array.isArray(lesson.reading.detail_questions) || lesson.reading.detail_questions.length < 3 || !Array.isArray(lesson.reading.context_clues)) {
+    if (!lesson.__legacyImport && (!lesson.reading || !Array.isArray(lesson.reading.detail_questions) || lesson.reading.detail_questions.length < 3 || !Array.isArray(lesson.reading.context_clues))) {
       throw new Error("قسم Lesetraining غير مكتمل في "+lesson.id+".");
     }
-    if (!lesson.speaking || !Array.isArray(lesson.speaking.questions) || lesson.speaking.questions.length < 6 || lesson.speaking.questions.length > 8 ||
-        !lesson.speaking.speaking_task || !Array.isArray(lesson.speaking.support_phrases)) {
+    if (!lesson.__legacyImport && (!lesson.speaking || !Array.isArray(lesson.speaking.questions) || lesson.speaking.questions.length < 6 || lesson.speaking.questions.length > 8 ||
+        !lesson.speaking.speaking_task || !Array.isArray(lesson.speaking.support_phrases))) {
       throw new Error("قسم Sprechen غير مكتمل في "+lesson.id+".");
     }
     const category = resolveCategory(lesson.category, catalog);
@@ -116,7 +116,8 @@
       type:"sentence_analysis",
       title:"Satz für Satz • الجملة "+(index+1),
       sentenceDe:entry.original,
-      translationAr:entry.translation_ar,
+      translationAr:entry.translation_ar || "",
+      explanationAr:entry.explanation_ar || "",
       keyItems:entry.key_items || [],
       newExamples:(entry.new_examples || []).map(example => ({
         de:example.de, ar:example.ar, focus:example.focus
@@ -200,7 +201,7 @@
       }))
     });
 
-    blocks.push({
+    if (lesson.reading) blocks.push({
       id:"reading",
       type:"reading",
       title:"Lesetraining • فهم القراءة",
@@ -213,7 +214,7 @@
       }))
     });
 
-    blocks.push({
+    if (lesson.speaking) blocks.push({
       id:"speaking",
       type:"speaking",
       title:"Sprechen • المحادثة",
@@ -249,7 +250,7 @@
       id:lesson.id,
       titleDe:lesson.title.de,
       titleAr:lesson.title.ar,
-      introAr:"",
+      introAr:lesson.subtitle_ar || "",
       category:{
         mainId:category.mainId,
         mainDe:category.mainDe,
@@ -265,11 +266,80 @@
     };
   }
 
+  function normalizeLegacyLesson(text, topic) {
+    if (!text || typeof text !== "object" || Array.isArray(text)) {
+      throw new Error("كل عنصر داخل topics[].texts[] يجب أن يكون كائنًا مستقلًا.");
+    }
+    if (text.schema_version !== "1.0.0") {
+      throw new Error("النص " + (text.id || "بدون id") + ": schema_version يجب أن تكون 1.0.0.");
+    }
+
+    const fullText = String(text.textDe || text.text || "").trim();
+    if (!fullText) throw new Error("النص الألماني textDe غير موجود في " + (text.id || "نص بدون id") + ".");
+    const notes = Array.isArray(text.sentenceNotes) ? text.sentenceNotes : [];
+    const notedSentences = notes.map(note => String(note?.sentenceDe || "").trim()).filter(Boolean);
+    const sentences = notedSentences.length ? notedSentences : (fullText.match(/[^.!?]+[.!?]?/g) || []).map(value => value.trim()).filter(Boolean);
+
+    const oldVocabulary = Array.isArray(text.vocabulary) ? text.vocabulary : [];
+    const oldQuiz = Array.isArray(text.quiz) ? text.quiz : [];
+    const mainDe = text.main_de || text.mainDe || topic?.titleDe || "";
+    const mainAr = text.main_ar || text.mainAr || topic?.titleAr || "";
+    const subDe = text.sub_de || text.subDe || text.subtopicTitleDe || "";
+    const subAr = text.sub_ar || text.subAr || text.subtopicTitleAr || "";
+
+    return {
+      __legacyImport:true,
+      schema_version:"1.0.0",
+      id:text.id,
+      title:{de:text.titleDe || text.title?.de || "",ar:text.titleAr || text.title?.ar || ""},
+      subtitle_ar:text.subtitleAr || "",
+      level:{text:"B1",explanation:"A1"},
+      source:{source_items:[]},
+      category:{main_de:mainDe,main_ar:mainAr,sub_de:subDe,sub_ar:subAr},
+      text:{full_text:fullText,sentences},
+      translation:String(text.translationAr || text.translation || ""),
+      sentence_analysis:notes.length ? notes.map(note=>({
+        original:String(note.sentenceDe || ""),
+        translation_ar:String(note.explanationAr || ""),
+        key_items:[],
+        new_examples:[]
+      })) : sentences.map(sentence=>({original:sentence,translation_ar:"",key_items:[],new_examples:[]})),
+      adjective_analysis:[],
+      grammar:[],
+      redemittel:[],
+      vocabulary:{
+        items:oldVocabulary.map(item=>({
+          word:item.de || item.word || "",
+          meaning_ar:item.ar || item.meaning_ar || "",
+          word_type:item.type || item.word_type || ""
+        })),
+        word_relations:[]
+      },
+      quiz:oldQuiz.map(question=>{
+        const options=Array.isArray(question.options) ? question.options.map(option=>String(option)) : [];
+        const rawAnswer=question.correctAnswer ?? question.correct_answer;
+        const answer=typeof rawAnswer==="number" ? (options[rawAnswer] ?? "") : String(rawAnswer ?? "");
+        return {
+          question:question.question || question.questionDe || "",
+          options,
+          correct_answer:answer,
+          explanation_ar:question.explanationAr || question.explanation_ar || question.explanation || ""
+        };
+      })
+    };
+  }
+
   function parsePayload() {
     const raw = JSON.parse($("lesetexteJson").value);
     if (Array.isArray(raw)) return raw;
     if (raw && raw.type === "deutsch-lesetexte-import" && Array.isArray(raw.lessons)) return raw.lessons;
     if (raw && Array.isArray(raw.lessons)) return raw.lessons;
+    if (raw && raw.type === "lesetexte-import" && Array.isArray(raw.topics)) {
+      return raw.topics.flatMap(topic => {
+        if (!Array.isArray(topic.texts)) throw new Error("قائمة texts غير موجودة داخل الموضوع " + (topic.titleDe || topic.id || "") + ".");
+        return topic.texts.map(text => normalizeLegacyLesson(text, topic));
+      });
+    }
     return [raw];
   }
 

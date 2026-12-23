@@ -68,7 +68,7 @@ These are candidate bundles to inspect for code actually needed at first paint. 
 
 ## 4. SEO and Best Practices findings
 
-- The inspected `head` sections have a title but no `meta name="description"`; Lighthouse independently reported the missing description on all three sites. Adding a concise level-specific description is a low-risk candidate.
+- All three `V8-audit` index files now contain a concise level-specific `meta name="description"`. The original production Lighthouse runs still report the missing description because the audit branch has not been deployed; re-measure after an approved preview/deployment.
 - Lighthouse reported Best Practices at 95–96 and mentioned console/CSP-related diagnostics. Source inspection alone does not identify the exact failing diagnostic. Re-check the full Lighthouse diagnostics/console output before changing CSP or suppressing errors.
 
 ## 5. Decisions before implementation
@@ -86,3 +86,23 @@ These are candidate bundles to inspect for code actually needed at first paint. 
 | Date | Repo | Change / decision | Result |
 |---|---|---|---|
 | 2026-12-23 | A1/A2/B1 | Read-only source audit of HTML, JS, CSS, Firebase, and service worker. | Confirmed stylesheet chain, script-loading inconsistency, large candidate bundles, A1 preconnect gap, and missing meta descriptions. No application code modified. |
+
+
+## 7. Follow-up source trace and first loading change — 2026-12-23
+
+### Dependency trace
+- `app-core.js` defines the core progress API and view-routing functions. It references `window.LESETEXTE` only from runtime rendering/navigation functions, not as an unconditional top-level dependency. The Lesetexte script registers its ready callback and exposes `window.LESETEXTE` before `DOMContentLoaded`.
+- `lesetexte.js` uses `window.PROGRESS_APP` when its functions run and waits for DOM readiness before installing admin hooks. Its current position after `app-core.js` and `lesson-translation-controls.js` is retained.
+- `visit-counter.js` uses the core app globals and DOM controls; it must remain after `app-core.js`. The visitor counter, owner/admin controls, auth-state bridge, online refresh, and pull-to-refresh logic are preserved.
+- Firebase initialization is a module and consumes globals supplied by the core scripts; it remains in its existing position after the classic app scripts.
+- The service-worker registration is inline at the end of the document and relies on the load event; deferred scripts still execute before that event. No service-worker code or cache strategy was changed.
+
+### First controlled change
+- Added `defer` to `lesetexte.js` in A1/A2/B1, preserving its position after `app-core.js` and translation controls.
+- In A1, also added `defer` to `app-core.js`, `visit-counter.js`, `spektrum-redesign.js`, `student-navigation.js`, and `a1-motion-fixes.js` to match the already-deferred A2/B1 loading pattern. Their document order was not changed.
+- Kept `site-config.js` synchronous in the head because theme/config initialization needs it early.
+- Did not change Firebase, analytics, CSS delivery, dictionary data fetching, PWA update logic, or any feature code.
+
+### Validation boundary
+- This is a scheduling change only; it does not reduce JavaScript bytes downloaded. It is intended to remove parser-blocking execution and must be verified in browser before being considered accepted.
+- GitHub Actions syntax/build validation has been triggered by the index updates. Browser flow checks and PageSpeed re-measurement require a preview URL; no deployment was initiated.

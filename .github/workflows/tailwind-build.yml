@@ -38,6 +38,34 @@ jobs:
           node --check assets/offline-content.js
           node --check assets/lesetexte.js
           node --input-type=module --check < assets/firebase-init.js
+      - name: Validate lesson manifest and per-lesson question data
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const manifest = JSON.parse(fs.readFileSync('data/book/index.json', 'utf8'));
+          if (manifest.type !== 'spektrum-book-index' || !Array.isArray(manifest.lessons)) throw new Error('Invalid lesson manifest.');
+          const ids = new Set();
+          const orders = new Set();
+          let questionCount = 0;
+          for (const entry of manifest.lessons) {
+            if (!entry.id || ids.has(entry.id)) throw new Error('Missing or duplicate lesson id: ' + entry.id);
+            if (!Number.isInteger(entry.order) || entry.order < 1 || orders.has(entry.order)) throw new Error('Invalid or duplicate lesson order: ' + entry.order);
+            ids.add(entry.id); orders.add(entry.order);
+            const lesson = JSON.parse(fs.readFileSync(entry.contentPath, 'utf8'));
+            const bank = JSON.parse(fs.readFileSync(entry.questionsPath, 'utf8'));
+            if (lesson.id !== entry.id || lesson.type !== 'spektrum-lesson') throw new Error('Lesson file identity mismatch: ' + entry.id);
+            if (bank.lessonId !== entry.id || bank.type !== 'spektrum-questions' || !Array.isArray(bank.questions)) throw new Error('Question file identity mismatch: ' + entry.id);
+            for (const [index, question] of bank.questions.entries()) {
+              const options = question.options;
+              const correct = Number(question.correct);
+              if ((!question.q && !question.question) || !Array.isArray(options) || options.length < 2 || !Number.isInteger(correct) || correct < 0 || correct >= options.length) {
+                throw new Error('Invalid question ' + entry.id + '#' + (index + 1));
+              }
+            }
+            questionCount += bank.questions.length;
+          }
+          console.log('Validated ' + manifest.lessons.length + ' lessons and ' + questionCount + ' questions.');
+          NODE
       - name: Generate minified comparison copies of classic scripts
         run: |
           set -euo pipefail

@@ -99,3 +99,14 @@
 - Run: https://github.com/Mohammed-reda02/deutsch-spektrum-b1/actions/runs/51343939130
 - Tested commit: `d8f3ddd7073779cf23f9488187a1971bc5888fe2`
 - Outcome: JavaScript syntax checks and Tailwind CSS build passed. This validates build/syntax only; browser behavior and performance remain unverified until a preview is available.
+
+
+## 2026-12-23 — Second-stage JavaScript payload audit
+
+- Re-inspected the external script order and the largest classic scripts in A1/A2/B1. The `defer` change affects scheduling, not download size or parsing cost.
+- Confirmed `app-core.js` remains a broad application runtime (book data, navigation/state restoration, rendering, search, quizzes, print, dictionary/shortcuts, and history). Splitting it safely requires a dependency map and browser regression tests; no split was attempted.
+- Confirmed `visit-counter.js` is not just a counter: it includes owner/admin CRUD and import flows plus public/authenticated app initialization and online refresh. Deferring the whole file or loading it only on an admin click would risk core startup and admin behavior; no such change was made.
+- Added a build-only Terser comparison stage for the existing classic external scripts. It writes separate `.min.js` artifacts, validates their syntax, and leaves the original source files untouched. The HTML does not reference these artifacts yet, so this stage does not change runtime behavior.
+- `firebase-init.js` remains a module and is excluded from this first comparison pass.
+- The generated copies are for size comparison only. No performance improvement is claimed until their sizes are measured and the served versions are later verified in an approved preview.
+- No merge, deployment, production change, or browser automation was performed.

@@ -48,55 +48,31 @@
     };
   }
 
-  function validateLesson(lesson, catalog) {
-    if (!lesson || typeof lesson !== "object" || Array.isArray(lesson)) throw new Error("كل عنصر يجب أن يكون كائن JSON مستقلًا.");
-    if (lesson.schema_version !== "1.0.0") throw new Error("schema_version يجب أن تكون 1.0.0.");
-    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(lesson.id || ""))) throw new Error("معرّف النص غير صالح: "+(lesson.id || "بدون id"));
-    if (!lesson.title || !lesson.title.de || !lesson.title.ar) throw new Error("العنوان الألماني والعربي مطلوبان في "+lesson.id+".");
-    if (!lesson.level || lesson.level.text !== "B1" || lesson.level.explanation !== "A1") throw new Error("المحتوى المطلوب هنا B1 مع شرح عربي A1: "+lesson.id+".");
-    if (!lesson.source || !Array.isArray(lesson.source.source_items)) throw new Error("بيانات المصدر source غير مكتملة في "+lesson.id+".");
-    if (!lesson.text || !lesson.text.full_text || !Array.isArray(lesson.text.sentences) || (!lesson.__legacyImport && (lesson.text.sentences.length < 5 || lesson.text.sentences.length > 6)) || (lesson.__legacyImport && lesson.text.sentences.length < 1)) {
-      throw new Error("النص يحتاج full_text و5–6 جمل في "+lesson.id+".");
-    }
-    if (typeof lesson.translation !== "string" || !lesson.translation.trim()) throw new Error("الترجمة الكاملة غير موجودة في "+lesson.id+".");
-    if (!Array.isArray(lesson.sentence_analysis) || lesson.sentence_analysis.length !== lesson.text.sentences.length) {
-      throw new Error("عدد تحليلات الجمل لا يطابق عدد جمل النص في "+lesson.id+".");
-    }
-    lesson.sentence_analysis.forEach((item, index) => {
-      if (!item || item.original !== lesson.text.sentences[index]) {
-        throw new Error("تحليل الجملة رقم "+(index+1)+" لا يطابق النص حرفيًا في "+lesson.id+".");
+  function validateLesson(lesson,catalog){
+    if(!lesson||typeof lesson!=="object"||Array.isArray(lesson))throw new Error("كل عنصر يجب أن يكون كائن JSON مستقلًا.");
+    const simple=!!lesson.__plainTextImport;
+    if(!simple&&lesson.schema_version!=="1.0.0")throw new Error("schema_version يجب أن تكون 1.0.0.");
+    if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(String(lesson.id||"")))throw new Error("معرّف النص غير صالح: "+(lesson.id||"بدون id"));
+    if(!lesson.title||!lesson.title.de||!lesson.title.ar)throw new Error("العنوان الألماني والعربي مطلوبان في "+lesson.id+".");
+    if(!lesson.level||lesson.level.text!=="B1"||lesson.level.explanation!=="A1")throw new Error("المحتوى المطلوب هنا B1 مع شرح عربي A1: "+lesson.id+".");
+    if(!lesson.source||!Array.isArray(lesson.source.source_items))throw new Error("بيانات المصدر source غير مكتملة في "+lesson.id+".");
+    if(!lesson.text||!lesson.text.full_text||!Array.isArray(lesson.text.sentences)||(!simple&&!lesson.__legacyImport&&(lesson.text.sentences.length<5||lesson.text.sentences.length>6))||(lesson.__legacyImport&&lesson.text.sentences.length<1))throw new Error("النص يحتاج full_text وتقسيم الجمل في "+lesson.id+".");
+    if(typeof lesson.translation!=="string"||!lesson.translation.trim())throw new Error("الترجمة الكاملة غير موجودة في "+lesson.id+".");
+    if(!Array.isArray(lesson.sentence_analysis)||(!simple&&lesson.sentence_analysis.length!==lesson.text.sentences.length))throw new Error("عدد تحليلات الجمل لا يطابق عدد جمل النص في "+lesson.id+".");
+    if(!Array.isArray(lesson.adjective_analysis)||!Array.isArray(lesson.grammar)||!Array.isArray(lesson.redemittel))throw new Error("قوائم تحليل الصفات والقواعد وRedemittel يجب أن تكون مصفوفات في "+lesson.id+".");
+    if(!lesson.vocabulary||!Array.isArray(lesson.vocabulary.items)||!Array.isArray(lesson.vocabulary.word_relations))throw new Error("بيانات vocabulary غير مكتملة في "+lesson.id+".");
+    if(!Array.isArray(lesson.quiz)||(!simple&&lesson.quiz.length!==10))throw new Error(simple?"النص البسيط لا يحتاج إلى اختبار داخل الملف.":"كل نص JSON كامل يجب أن يحتوي على 10 أسئلة بالضبط: "+lesson.id+".");
+    if(!simple)lesson.quiz.forEach((question,index)=>{
+      if(!question||!question.question||!Array.isArray(question.options)||!question.correct_answer||!question.explanation_ar)throw new Error("بيانات السؤال رقم "+(index+1)+" غير مكتملة في "+lesson.id+".");
+      if(question.options.length){
+        const answer=norm(question.correct_answer),matches=question.options.some(option=>norm(option)===answer),letter=String(question.correct_answer).trim().toUpperCase(),letterMatch=["A","B","C","D"].indexOf(letter);
+        if(!matches&&!(letterMatch>=0&&letterMatch<question.options.length))throw new Error("الإجابة الصحيحة للسؤال رقم "+(index+1)+" غير موجودة ضمن الاختيارات في "+lesson.id+".");
       }
     });
-    if (!Array.isArray(lesson.adjective_analysis) || !Array.isArray(lesson.grammar) || !Array.isArray(lesson.redemittel)) {
-      throw new Error("قوائم تحليل الصفات والقواعد وRedemittel يجب أن تكون مصفوفات في "+lesson.id+".");
-    }
-    if (!lesson.vocabulary || !Array.isArray(lesson.vocabulary.items) || !Array.isArray(lesson.vocabulary.word_relations)) {
-      throw new Error("بيانات vocabulary غير مكتملة في "+lesson.id+".");
-    }
-    if (!Array.isArray(lesson.quiz) || lesson.quiz.length !== 10) throw new Error("كل نص يجب أن يحتوي على 10 أسئلة بالضبط: "+lesson.id+".");
-    lesson.quiz.forEach((question, index) => {
-      if (!question || !question.question || !Array.isArray(question.options) || !question.correct_answer || !question.explanation_ar) {
-        throw new Error("بيانات السؤال رقم "+(index+1)+" غير مكتملة في "+lesson.id+".");
-      }
-      if (question.options.length) {
-        const answer = norm(question.correct_answer);
-        const matches = question.options.some(option => norm(option) === answer);
-        const letter = String(question.correct_answer).trim().toUpperCase();
-        const letterMatch = ["A","B","C","D"].indexOf(letter);
-        if (!matches && !(letterMatch >= 0 && letterMatch < question.options.length)) {
-          throw new Error("الإجابة الصحيحة للسؤال رقم "+(index+1)+" غير موجودة ضمن الاختيارات في "+lesson.id+".");
-        }
-      }
-    });
-    if (!lesson.__legacyImport && (!lesson.reading || !Array.isArray(lesson.reading.detail_questions) || lesson.reading.detail_questions.length < 3 || !Array.isArray(lesson.reading.context_clues))) {
-      throw new Error("قسم Lesetraining غير مكتمل في "+lesson.id+".");
-    }
-    if (!lesson.__legacyImport && (!lesson.speaking || !Array.isArray(lesson.speaking.questions) || lesson.speaking.questions.length < 6 || lesson.speaking.questions.length > 8 ||
-        !lesson.speaking.speaking_task || !Array.isArray(lesson.speaking.support_phrases))) {
-      throw new Error("قسم Sprechen غير مكتمل في "+lesson.id+".");
-    }
-    const category = resolveCategory(lesson.category, catalog);
-    return {lesson, category};
+    if(!simple&&!lesson.__legacyImport&&(!lesson.reading||!Array.isArray(lesson.reading.detail_questions)||lesson.reading.detail_questions.length<3||!Array.isArray(lesson.reading.context_clues)))throw new Error("قسم Lesetraining غير مكتمل في "+lesson.id+".");
+    if(!simple&&!lesson.__legacyImport&&(!lesson.speaking||!Array.isArray(lesson.speaking.questions)||lesson.speaking.questions.length<6||lesson.speaking.questions.length>8||!lesson.speaking.speaking_task||!Array.isArray(lesson.speaking.support_phrases)))throw new Error("قسم Sprechen غير مكتمل في "+lesson.id+".");
+    const category=resolveCategory(lesson.category,catalog);
+    return {lesson,category};
   }
 
   function mapLesson(item) {
@@ -328,142 +304,131 @@
       })
     };
   }
+function normalizePlainText(raw){
+    const fields={},allowed=new Set(["ID","TITLE_DE","TITLE_AR","MAIN_DE","MAIN_AR","SUB_DE","SUB_AR","TEXT_DE","TRANSLATION_AR"]);
+    let current="";
+    String(raw||"").replace(/\\r/g,"").split("\\n").forEach(line=>{
+      const match=line.match(/^\\s*([A-Z_]+)\\s*:\\s*(.*)$/i);
+      if(match&&allowed.has(match[1].toUpperCase())){
+        current=match[1].toUpperCase();
+        fields[current]=match[2]||"";
+      }else if(current){
+        fields[current]+=(fields[current]?"\\n":"")+line;
+      }else if(line.trim()){
+        throw new Error("النص العادي لازم يستخدم قالب الحقول: ID وTITLE_DE وTITLE_AR وMAIN_DE وSUB_DE وTEXT_DE وTRANSLATION_AR.");
+      }
+    });
+    const fullText=String(fields.TEXT_DE||"").trim();
+    const titleDe=String(fields.TITLE_DE||"").trim();
+    const titleAr=String(fields.TITLE_AR||"").trim();
+    const sentences=(fullText.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[]).map(x=>x.trim()).filter(Boolean);
+    if(!fields.ID||!titleDe||!titleAr||!fields.MAIN_DE||!fields.SUB_DE||!fullText||!String(fields.TRANSLATION_AR||"").trim()){
+      throw new Error("أكمل الحقول المطلوبة في ملف TXT: ID وTITLE_DE وTITLE_AR وMAIN_DE وSUB_DE وTEXT_DE وTRANSLATION_AR.");
+    }
+    return {
+      __plainTextImport:true,schema_version:"1.0.0",id:String(fields.ID).trim().toLowerCase(),
+      title:{de:titleDe,ar:titleAr},subtitle_ar:"",
+      category:{main_de:String(fields.MAIN_DE).trim(),main_ar:String(fields.MAIN_AR||"").trim(),sub_de:String(fields.SUB_DE).trim(),sub_ar:String(fields.SUB_AR||"").trim()},
+      level:{text:"B1",explanation:"A1"},source:{source_items:[]},
+      text:{full_text:fullText,sentences},translation:String(fields.TRANSLATION_AR).trim(),
+      sentence_analysis:[],adjective_analysis:[],grammar:[],vocabulary:{items:[],word_relations:[]},redemittel:[],quiz:[],reading:null,speaking:null
+    };
+  }
 
-  function parsePayload() {
-    const raw = JSON.parse($("lesetexteJson").value);
-    if (Array.isArray(raw)) return raw;
-    if (raw && raw.type === "deutsch-lesetexte-import" && Array.isArray(raw.lessons)) return raw.lessons;
-    if (raw && Array.isArray(raw.lessons)) return raw.lessons;
-    if (raw && raw.type === "lesetexte-import" && Array.isArray(raw.topics)) {
-      return raw.topics.flatMap(topic => {
-        if (!Array.isArray(topic.texts)) throw new Error("قائمة texts غير موجودة داخل الموضوع " + (topic.titleDe || topic.id || "") + ".");
-        return topic.texts.map(text => normalizeLegacyLesson(text, topic));
+  function parsePayload(){
+    const input=$("lesetexteSchemaJson");
+    const value=String(input?.value||"").trim();
+    if(!value)throw new Error("أدخل JSON أو نصًا منظمًا قبل التحقق.");
+    if(!value.startsWith("{")&&!value.startsWith("["))return [normalizePlainText(value)];
+    const raw=JSON.parse(value);
+    if(Array.isArray(raw))return raw;
+    if(raw&&raw.type==="deutsch-lesetexte-import"&&Array.isArray(raw.lessons))return raw.lessons;
+    if(raw&&Array.isArray(raw.lessons))return raw.lessons;
+    if(raw&&raw.type==="lesetexte-import"&&Array.isArray(raw.topics)){
+      return raw.topics.flatMap(topic=>{
+        if(!Array.isArray(topic.texts))throw new Error("قائمة texts غير موجودة داخل الموضوع "+(topic.titleDe||topic.id||"")+".");
+        return topic.texts.map(text=>normalizeLegacyLesson(text,topic));
       });
     }
     return [raw];
   }
 
-  async function validateImport() {
-    const status = $("lesetexteStatus");
-    try {
-      if (!/^b1/i.test(String(window.SITE_CONFIG?.ID || ""))) {
-        throw new Error("استيراد محتوى B1 متاح من Admin موقع B1 فقط؛ محتوى A1 وA2 مؤجل حاليًا.");
-      }
-      const catalog = await loadCatalog();
-      const lessons = parsePayload();
-      if (!lessons.length) throw new Error("ملف JSON لا يحتوي على نصوص.");
-      const ids = new Set();
-      pendingImport = lessons.map(lesson => {
-        const result = validateLesson(lesson, catalog);
-        if (ids.has(lesson.id)) throw new Error("معرّف نص مكرر داخل الملف: "+lesson.id);
+  async function validateImport(){
+    const status=$("lesetexteSchemaStatus");
+    try{
+      if(!/^b1/i.test(String(window.SITE_CONFIG?.ID||"")))throw new Error("إضافة محتوى Lesetexte الحالي مخصصة لموقع B1؛ محتوى A1 وA2 مؤجل حاليًا.");
+      const catalog=await loadCatalog();
+      const lessons=parsePayload();
+      if(!lessons.length)throw new Error("الملف لا يحتوي على نصوص.");
+      const ids=new Set();
+      pendingImport=lessons.map(lesson=>{
+        const result=validateLesson(lesson,catalog);
+        if(ids.has(lesson.id))throw new Error("معرّف نص مكرر داخل الملف: "+lesson.id);
         ids.add(lesson.id);
-        return {...result, text:mapLesson(result)};
+        return {...result,text:mapLesson(result)};
       });
-      status.dataset.valid = "1";
-      status.textContent = "تم التحقق بنجاح: "+pendingImport.length+" نص. التصنيف التلقائي:";
-      const summary = document.createElement("div");
-      summary.className = "mt-2 space-y-1";
-      summary.innerHTML = pendingImport.map(item =>
-        '<div class="rounded-lg bg-emerald-50 dark:bg-emerald-950/30 p-2">'+
-        '<b dir="ltr">'+esc(item.lesson.title.de)+'</b>'+
-        '<span class="block text-xs">'+esc(item.category.mainDe)+" / "+esc(item.category.subDe)+'</span></div>'
-      ).join("");
+      status.dataset.valid="1";
+      status.textContent="تم التحقق بنجاح: "+pendingImport.length+" نص. التصنيف التلقائي من الفهرس:";
+      const summary=document.createElement("div");
+      summary.className="mt-2 space-y-1";
+      summary.innerHTML=pendingImport.map(item=>'<div class="rounded-lg bg-emerald-50 dark:bg-emerald-950/30 p-2"><b dir="ltr">'+esc(item.lesson.title.de)+'</b><span class="block text-xs">'+esc(item.category.mainDe)+" / "+esc(item.category.subDe)+'</span></div>').join("");
       status.appendChild(summary);
       return pendingImport;
-    } catch (error) {
-      pendingImport = [];
-      status.dataset.valid = "0";
-      status.textContent = "خطأ في الملف: "+error.message;
-      return null;
+    }catch(error){
+      pendingImport=[];status.dataset.valid="0";status.textContent="خطأ في الملف: "+error.message;return null;
     }
   }
 
-  async function saveImport() {
-    const items = await validateImport();
-    if (!items) return;
-    const status = $("lesetexteStatus");
-    try {
-      const response = await fetch(INDEX, {cache:"no-cache"});
-      if (!response.ok) throw new Error("تعذر تحميل فهرس Lesetexte الحالي.");
-      const index = await response.json();
-      if (index.type !== "lesetexte-index" || !Array.isArray(index.topics)) {
-        throw new Error("فهرس Lesetexte الحالي غير صالح؛ لم يتم تغيير أي بيانات.");
-      }
-
-      const groups = new Map();
-      for (const item of items) {
-        const topicId = "thema-"+item.category.subId;
-        if (!groups.has(topicId)) groups.set(topicId, {category:item.category,items:[]});
+  async function saveImport(){
+    const items=await validateImport();
+    if(!items)return;
+    const status=$("lesetexteSchemaStatus");
+    try{
+      const response=await fetch(INDEX,{cache:"no-cache"});
+      if(!response.ok)throw new Error("تعذر تحميل فهرس Lesetexte الحالي.");
+      const index=await response.json();
+      if(index.type!=="lesetexte-index"||!Array.isArray(index.topics))throw new Error("فهرس Lesetexte الحالي غير صالح؛ لم يتم تغيير أي بيانات.");
+      const groups=new Map();
+      for(const item of items){
+        const topicId="thema-"+item.category.subId;
+        if(!groups.has(topicId))groups.set(topicId,{category:item.category,items:[]});
         groups.get(topicId).items.push(item);
       }
-
-      const writes = new Map();
-      for (const [topicId, group] of groups) {
-        const category = group.category;
-        const meta = index.topics.find(topic => topic.id === topicId);
-        const path = meta?.path || ("data/lesetexte/topics/"+topicId+".json");
-        const oldResponse = await fetch(path, {cache:"no-cache"});
+      const writes=new Map();
+      for(const [topicId,group] of groups){
+        const category=group.category,meta=index.topics.find(topic=>topic.id===topicId);
+        const path=meta?.path||("data/lesetexte/topics/"+topicId+".json");
+        const oldResponse=await fetch(path,{cache:"no-cache"});
         let data;
-        if (oldResponse.ok) {
-          data = await oldResponse.json();
-          if (data.topicId !== topicId || !Array.isArray(data.texts)) {
-            throw new Error("ملف الموضوع الحالي غير صالح: "+category.subDe);
-          }
-        } else if (oldResponse.status === 404 && !meta) {
-          data = {schemaVersion:1,topicId,titleDe:category.subDe,titleAr:category.subAr,category:{
-            mainId:category.mainId,mainDe:category.mainDe,mainAr:category.mainAr,
-            subId:category.subId,subDe:category.subDe,subAr:category.subAr
-          },texts:[]};
-        } else {
-          throw new Error("تعذر قراءة ملف الموضوع "+category.subDe+"؛ أوقفنا الحفظ لحماية البيانات.");
+        if(oldResponse.ok){
+          data=await oldResponse.json();
+          if(data.topicId!==topicId||!Array.isArray(data.texts))throw new Error("ملف الموضوع الحالي غير صالح: "+category.subDe);
+        }else if(oldResponse.status===404&&!meta){
+          data={schemaVersion:1,topicId,titleDe:category.subDe,titleAr:category.subAr,category:{mainId:category.mainId,mainDe:category.mainDe,mainAr:category.mainAr,subId:category.subId,subDe:category.subDe,subAr:category.subAr},texts:[]};
+        }else throw new Error("تعذر قراءة ملف الموضوع "+category.subDe+"؛ أوقفنا الحفظ لحماية البيانات.");
+        const known=new Set(data.texts.map(text=>text.id));
+        for(const item of group.items){
+          if(known.has(item.text.id))throw new Error("النص موجود بالفعل ولن يتم استبداله: "+item.text.id);
+          data.texts.push(item.text);known.add(item.text.id);
         }
-
-        const known = new Set(data.texts.map(text => text.id));
-        for (const item of group.items) {
-          if (known.has(item.text.id)) throw new Error("النص موجود بالفعل ولن يتم استبداله: "+item.text.id);
-          data.texts.push(item.text);
-          known.add(item.text.id);
-        }
-        data.titleDe = category.subDe;
-        data.titleAr = category.subAr || data.titleAr || "";
-        data.category = {
-          mainId:category.mainId,mainDe:category.mainDe,mainAr:category.mainAr,
-          subId:category.subId,subDe:category.subDe,subAr:category.subAr
-        };
-        writes.set(path, JSON.stringify(data,null,2));
-
-        const nextMeta = {
-          id:topicId,
-          titleDe:category.subDe,
-          titleAr:category.subAr || "",
-          textCount:data.texts.length,
-          path,
-          mainTopicId:category.mainId,
-          mainTitleDe:category.mainDe,
-          mainTitleAr:category.mainAr,
-          subtopicId:category.subId,
-          subtopicTitleDe:category.subDe,
-          subtopicTitleAr:category.subAr || ""
-        };
-        if (meta) Object.assign(meta,nextMeta);
-        else index.topics.push(nextMeta);
+        data.titleDe=category.subDe;data.titleAr=category.subAr||data.titleAr||"";
+        data.category={mainId:category.mainId,mainDe:category.mainDe,mainAr:category.mainAr,subId:category.subId,subDe:category.subDe,subAr:category.subAr};
+        writes.set(path,JSON.stringify(data,null,2));
+        const nextMeta={id:topicId,titleDe:category.subDe,titleAr:category.subAr||"",textCount:data.texts.length,path,mainTopicId:category.mainId,mainTitleDe:category.mainDe,mainTitleAr:category.mainAr,subtopicId:category.subId,subtopicTitleDe:category.subDe,subtopicTitleAr:category.subAr||""};
+        if(meta)Object.assign(meta,nextMeta);else index.topics.push(nextMeta);
       }
-
-      index.topics.sort((a,b) => {
-        const aKey = a.mainTopicId && a.subtopicId ? a.mainTopicId+"-"+a.subtopicId : "zz-"+a.id;
-        const bKey = b.mainTopicId && b.subtopicId ? b.mainTopicId+"-"+b.subtopicId : "zz-"+b.id;
+      index.topics.sort((a,b)=>{
+        const aKey=a.mainTopicId&&a.subtopicId?a.mainTopicId+"-"+a.subtopicId:"zz-"+a.id;
+        const bKey=b.mainTopicId&&b.subtopicId?b.mainTopicId+"-"+b.subtopicId:"zz-"+b.id;
         return aKey.localeCompare(bKey);
       });
-      writes.set(INDEX, JSON.stringify(index,null,2));
-
-      if (!window.SPEKTRUM_GH_SYNC?.saveFiles) throw new Error("آلية الحفظ على GitHub غير جاهزة.");
-      await window.SPEKTRUM_GH_SYNC.saveFiles(Array.from(writes, ([path,content])=>({path,content})));
-      status.dataset.valid = "1";
-      status.textContent = "تم استيراد "+items.length+" نص بنجاح، وتصنيفها تلقائيًا وحفظها على GitHub. صفحة الإدارة ما زالت مفتوحة؛ المحتوى الجديد سيظهر بعد تحديث عرض Lesetexte لاحقًا.";
-    } catch (error) {
-      status.dataset.valid = "0";
-      status.textContent = "فشل الاستيراد: "+error.message;
-    }
+      writes.set(INDEX,JSON.stringify(index,null,2));
+      if(!window.SPEKTRUM_GH_SYNC?.saveFiles)throw new Error("آلية الحفظ على GitHub غير جاهزة.");
+      await window.SPEKTRUM_GH_SYNC.saveFiles(Array.from(writes,([path,content])=>({path,content})));
+      status.dataset.valid="1";
+      status.textContent="تم استيراد "+items.length+" نص بنجاح، وحفظ ملفات الموضوع والفهرس على GitHub. لم يتم ربط النص بأي درس.";
+      window.LESETEXTE?.refreshIndex?.();
+    }catch(error){status.dataset.valid="0";status.textContent="فشل الاستيراد: "+error.message;}
   }
 
   async function loadB1Index() {
@@ -502,46 +467,65 @@
     host.innerHTML = html || '<p class="p-4 text-center text-sm text-slate-500">لا توجد نتائج مطابقة.</p>';
   }
 
-  async function openB1Index() {
-    const modal = $("leseB1IndexModal");
-    if (!modal) return;
-    modal.classList.remove("hidden");
-    const host = $("leseB1IndexContent");
-    host.innerHTML = '<p class="p-6 text-center">جاري تحميل الفهرس...</p>';
-    try {
-      const data = await loadB1Index();
-      const phraseTotal = data.chapters.reduce((n,c)=>n+c.sections.reduce((m,s)=>m+s.items.length,0),0);
-      $("leseB1IndexMeta").textContent = "12 Kapitel · "+data.chapters.reduce((n,c)=>n+c.sections.length,0)+" Themen · "+phraseTotal+" Lernziele, Themen und Strukturen";
-      renderB1Index($("leseB1IndexSearch").value);
-    } catch (error) {
-      host.innerHTML = '<p class="p-4 rounded-xl bg-red-50 text-red-700">'+esc(error.message)+'</p>';
+  async function openB1Index(){return window.LESETEXTE?.openBookIndex?.();}
+
+  function installB1IndexViewer(){
+    document.getElementById("leseB1IndexModal")?.remove();
+    document.querySelectorAll("#openB1Inhaltsverzeichnis").forEach(node=>node.remove());
+  }
+function enforceNoLessonSelection(){
+    const select=$("addContentType");
+    if(select?.value!=="lesetexte")return;
+    $("addTargetChapterWrap")?.classList.add("hidden");
+    $("addPositionWrap")?.classList.add("hidden");
+  }
+  function install(){
+    if(!/^b1/i.test(String(window.SITE_CONFIG?.ID||"")))return;
+    const select=$("addContentType"),pane=$("addPane_lesetexte");
+    if(!select||!pane||pane.dataset.v9ImporterInstalled==="1")return;
+    const manager=Array.from(pane.children).find(child=>child.querySelector&&child.querySelector("#leseAdminNewTopic"));
+    if(!manager)return;
+    Array.from(pane.children).forEach(child=>{if(child!==manager)child.remove();});
+    const section=document.createElement("section");
+    section.id="lesetexteV9Importer";
+    section.className="space-y-3 rounded-xl border border-slate-200 dark:border-slate-700 p-3";
+    section.innerHTML='<div><b>إضافة نص مستقل — Lesetexte</b><p class="text-xs text-slate-500 mt-1">ارفع ملف JSON أو TXT أو الصق المحتوى هنا. لا تختار درسًا؛ التصنيف يتم تلقائيًا بمطابقة MAIN_DE وSUB_DE مع Themenkatalog.</p></div><div class="flex flex-wrap items-center gap-2"><label class="px-3 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold cursor-pointer"><i class="fa-solid fa-upload mr-1"></i>اختيار JSON / TXT<input id="lesetexteSchemaUpload" type="file" accept=".json,.txt,application/json,text/plain" class="hidden"></label><button type="button" id="lesetexteSchemaTemplate" class="px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold">قالب TXT</button></div><textarea id="lesetexteSchemaJson" rows="12" dir="ltr" class="w-full p-3 rounded-xl border bg-slate-50 dark:bg-slate-900 font-mono text-xs" placeholder="الصق JSON كاملًا حسب deutsch_lesson_schema_v1.json أو نص TXT منظمًا."></textarea><div class="flex flex-wrap gap-2"><button type="button" id="lesetexteSchemaValidate" class="px-4 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold">معاينة والتحقق</button><button type="button" id="lesetexteSchemaSave" class="px-4 py-2 rounded-lg bg-emerald-700 text-white text-xs font-bold">استيراد وحفظ</button></div><div id="lesetexteSchemaStatus" class="text-xs" aria-live="polite"></div>';
+    pane.insertBefore(section,manager);
+    pane.dataset.v9ImporterInstalled="1";
+    $("lesetexteSchemaUpload").addEventListener("change",event=>{
+      const file=event.target.files?.[0];if(!file)return;
+      const reader=new FileReader();reader.onload=()=>{$("lesetexteSchemaJson").value=String(reader.result||"");validateImport();};reader.readAsText(file);
+    });
+    $("lesetexteSchemaValidate").addEventListener("click",validateImport);
+    $("lesetexteSchemaSave").addEventListener("click",saveImport);
+    $("lesetexteSchemaTemplate").addEventListener("click",()=>{
+      $("lesetexteSchemaJson").value="ID: person-neuer-text-001\\nTITLE_DE: Ein neuer Text\\nTITLE_AR: عنوان النص بالعربية\\nMAIN_DE: Person und Identität\\nMAIN_AR: الشخص والهوية\\nSUB_DE: Fragen und Antworten zur Person\\nSUB_AR: أسئلة وإجابات عن الشخص\\nTEXT_DE:\\nHier kommt der vollständige deutsche Text hin.\\nTRANSLATION_AR:\\nهنا الترجمة العربية الكاملة للنص.";
+    });
+    const originalToggle=window.toggleAddContentType;
+    if(typeof originalToggle==="function"&&!originalToggle.__lesetexteV9Wrapped){
+      const wrapped=function(){const result=originalToggle.apply(this,arguments);enforceNoLessonSelection();return result;};
+      wrapped.__lesetexteV9Wrapped=true;window.toggleAddContentType=wrapped;
     }
+    const originalSubmit=window.submitAddContent;
+    if(typeof originalSubmit==="function"&&!originalSubmit.__lesetexteV9Wrapped){
+      const wrapped=function(){if(select.value==="lesetexte"){saveImport();return;}return originalSubmit.apply(this,arguments);};
+      wrapped.__lesetexteV9Wrapped=true;window.submitAddContent=wrapped;
+    }
+    if(select.value==="lesetexte"){pane.classList.remove("hidden");enforceNoLessonSelection();}
   }
 
-  function installB1IndexViewer(root) {
-    if (!/^b1/i.test(String(window.SITE_CONFIG?.ID || "")) || !root) return;
-    const legacyButton = root.querySelector("#openB1Inhaltsverzeichnis");
-    if (legacyButton) legacyButton.remove();
-    const legacyModal = document.getElementById("leseB1IndexModal");
-    if (legacyModal) legacyModal.remove();
-  }
-
-  function onReady() {
+  function onReady(){
     install();
-    const findLesetexteRoot = () => { const viewport = document.querySelector("#contentViewport"); if (!viewport) return null; const root = viewport.querySelector(".lesetexte-root"); if (root) return root; const heading = viewport.querySelector("h1, h2"); return (heading && /lesetexte/i.test(heading.textContent || "")) || /lesetexte/i.test(viewport.textContent || "") ? viewport : null; };
-    const installBookIndex = () => installB1IndexViewer(findLesetexteRoot());
-    installBookIndex();
-    setTimeout(install,0);
-    setTimeout(installBookIndex,0);
-    setTimeout(enforceNoLessonSelection,50);
-    if (document.body && !window.__lesetexteAdminPaneObserver) {
-      const observer = new MutationObserver(() => {
-        const pane = document.getElementById("addPane_lesetexte");
-        if (pane && pane.dataset.autoCategoryInstalled !== "1") install();
-        installB1IndexViewer(findLesetexteRoot());
+    installB1IndexViewer();
+    enforceNoLessonSelection();
+    if(document.body&&!window.__lesetexteAdminPaneObserver){
+      const observer=new MutationObserver(()=>{
+        install();
+        installB1IndexViewer();
+        enforceNoLessonSelection();
       });
-      observer.observe(document.body, {childList:true,subtree:true});
-      window.__lesetexteAdminPaneObserver = observer;
+      observer.observe(document.body,{childList:true,subtree:true});
+      window.__lesetexteAdminPaneObserver=observer;
     }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded",onReady,{once:true});

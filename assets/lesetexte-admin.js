@@ -459,8 +459,7 @@
       if (!window.SPEKTRUM_GH_SYNC?.saveFiles) throw new Error("آلية الحفظ على GitHub غير جاهزة.");
       await window.SPEKTRUM_GH_SYNC.saveFiles(Array.from(writes, ([path,content])=>({path,content})));
       status.dataset.valid = "1";
-      status.textContent = "تم استيراد "+items.length+" نص بنجاح، وتصنيفها تلقائيًا وحفظها على GitHub. سيتم تحديث الصفحة...";
-      setTimeout(() => window.location.reload(), 1100);
+      status.textContent = "تم استيراد "+items.length+" نص بنجاح، وتصنيفها تلقائيًا وحفظها على GitHub. صفحة الإدارة ما زالت مفتوحة؛ المحتوى الجديد سيظهر بعد تحديث عرض Lesetexte لاحقًا.";
     } catch (error) {
       status.dataset.valid = "0";
       status.textContent = "فشل الاستيراد: "+error.message;

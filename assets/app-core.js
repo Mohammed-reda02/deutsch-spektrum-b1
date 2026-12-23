@@ -318,7 +318,7 @@
         const shortcutsPath = "data/shortcuts/shortcuts.json";
         const dictionaryPath = "data/dictionary/additions.json";
         // These independent payloads load concurrently to reduce startup wait.
-        const [bookJson, quizJson, directSc, dictionaryJson, lessonIndexJson] = await Promise.all([
+        let [bookJson, quizJson, directSc, dictionaryJson, lessonIndexJson] = await Promise.all([
           fetchDirectJson(bookPath),
           fetchDirectJson(quizPath),
           fetchDirectJson(shortcutsPath),

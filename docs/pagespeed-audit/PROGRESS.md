@@ -329,3 +329,9 @@
 - The student still chooses 10–70 questions in increments of ten, constrained by the selected lessons' actual question availability.
 - B1 k1's two-question test fixture remains unchanged.
 - CI syntax/build validation is pending for this parity fix; browser interaction tests remain pending.
+
+
+## Manifest loader assignment correction — 2026-12-23
+
+- Corrected the fetched aggregate variables to `let` because the validated manifest path replaces the legacy book and quiz payloads with the loaded per-lesson snapshot before the existing normalization pipeline runs.
+- This avoids assignment to a constant at runtime. CI validation is being rerun; browser/offline acceptance remains pending.

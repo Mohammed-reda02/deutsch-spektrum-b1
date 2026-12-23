@@ -2,7 +2,7 @@ name: Build production Tailwind CSS
 
 on:
   push:
-    branches: [mobile-performance, v8-redemittel-edition, V8-audit]
+    branches: [main, mobile-performance, v8-redemittel-edition, V8-audit]
     paths:
       - "index.html"
       - "sw.js"

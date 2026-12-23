@@ -115,3 +115,16 @@ For every affected repository:
 3. Final before/after report and explicit user approval before any merge or production deployment.
 
 **Branch safety:** all work remains on `V8-audit`; `main` was checked out read-only for comparison and was not modified. No merge or deployment occurred.
+
+
+## 8. Approved data architecture decisions — 2026-12-23
+
+The exam and offline-loading decisions have now been confirmed by the user. The detailed contract, quota behavior, priority queue, storage layers, PWA first-launch behavior, migration gates, and implementation order are recorded in `docs/data-architecture/IMPLEMENTATION-DECISIONS-2026-12-23.md`.
+
+- Model 6 supports one or more selected lessons and 10–70 questions in increments of 10 (maximum 70).
+- All questions belong to lessons; there is no general question pool.
+- Models 1–5 use dynamically recalculated, per-lesson, disjoint question allocations across five models.
+- Full-corpus background download is required for browser and installed PWA, but the currently open lesson/rule always takes priority.
+- IndexedDB is the structured-content store; Cache Storage is for app/static/network assets; LocalStorage is for small state.
+- Existing Admin remains the only editor. B1 test data remains untouched.
+- This records approved design, not completed runtime implementation. Browser/offline tests remain mandatory.

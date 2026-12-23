@@ -483,14 +483,17 @@ function enforceNoLessonSelection(){
     if(!/^b1/i.test(String(window.SITE_CONFIG?.ID||"")))return;
     const select=$("addContentType"),pane=$("addPane_lesetexte");
     if(!select||!pane||pane.dataset.v9ImporterInstalled==="1")return;
-    const manager=Array.from(pane.children).find(child=>child.querySelector&&child.querySelector("#leseAdminNewTopic"));
-    if(!manager)return;
-    Array.from(pane.children).forEach(child=>{if(child!==manager)child.remove();});
+    const preserved=Array.from(pane.children).filter(child=>child.querySelector&&(
+      child.querySelector("#leseAdminNewTopic")||child.querySelector("#leseAdminLoad")
+    ));
+    if(!preserved.some(child=>child.querySelector("#leseAdminLoad")))return;
+    Array.from(pane.children).forEach(child=>{if(!preserved.includes(child))child.remove();});
+    const firstManagementRow=preserved.find(child=>child.querySelector("#leseAdminNewTopic"))||preserved[0];
     const section=document.createElement("section");
     section.id="lesetexteV9Importer";
     section.className="space-y-3 rounded-xl border border-slate-200 dark:border-slate-700 p-3";
     section.innerHTML='<div><b>إضافة نص مستقل — Lesetexte</b><p class="text-xs text-slate-500 mt-1">ارفع ملف JSON أو TXT أو الصق المحتوى هنا. لا تختار درسًا؛ التصنيف يتم تلقائيًا بمطابقة MAIN_DE وSUB_DE مع Themenkatalog.</p></div><div class="flex flex-wrap items-center gap-2"><label class="px-3 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold cursor-pointer"><i class="fa-solid fa-upload mr-1"></i>اختيار JSON / TXT<input id="lesetexteSchemaUpload" type="file" accept=".json,.txt,application/json,text/plain" class="hidden"></label><button type="button" id="lesetexteSchemaTemplate" class="px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold">قالب TXT</button></div><textarea id="lesetexteSchemaJson" rows="12" dir="ltr" class="w-full p-3 rounded-xl border bg-slate-50 dark:bg-slate-900 font-mono text-xs" placeholder="الصق JSON كاملًا حسب deutsch_lesson_schema_v1.json أو نص TXT منظمًا."></textarea><div class="flex flex-wrap gap-2"><button type="button" id="lesetexteSchemaValidate" class="px-4 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold">معاينة والتحقق</button><button type="button" id="lesetexteSchemaSave" class="px-4 py-2 rounded-lg bg-emerald-700 text-white text-xs font-bold">استيراد وحفظ</button></div><div id="lesetexteSchemaStatus" class="text-xs" aria-live="polite"></div>';
-    pane.insertBefore(section,manager);
+    pane.insertBefore(section,firstManagementRow);
     pane.dataset.v9ImporterInstalled="1";
     $("lesetexteSchemaUpload").addEventListener("change",event=>{
       const file=event.target.files?.[0];if(!file)return;

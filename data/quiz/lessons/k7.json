@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "type": "spektrum-questions",
+  "lessonId": "k7",
+  "questions": [
+    {
+      "q": "Welche Form von „sollte-“ benutzt man für eine höfliche Empfehlung mit „du“ (z. B. „Du ___ einen Sprachkurs besuchen.“)?",
+      "options": [
+        "solltest",
+        "sollt",
+        "sollen"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي solltest لأن صيغة sollte- للتوصية والنصيحة مع الضمير du تأخذ النهاية -st فتصبح solltest، ويأتي الفعل الأساسي besuchen في صيغة المصدر في نهاية الجملة. أما sollt فمع ihr، وsollen مصدر أو جمع. تذكّر: du solltest + المصدر في آخر الجملة.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welche Präposition und welchen Kasus benutzt man bei der Richtung (Wohin?) zu einem Land ohne Artikel wie „Kanada“ oder „Deutschland“?",
+      "options": [
+        "nach (+ Dativ ohne Artikel)",
+        "in der (+ Dativ)",
+        "auf das (+ Akkusativ)"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي nach (+ Dativ ohne Artikel) لأن السفر أو التوجه (Wohin?) إلى دولة محايدة بدون أداة مثل Kanada أو Deutschland يستخدم حرف الجر nach دون أداة. أما in der فمع الدول المؤنثة ذات الأداة مثل die Schweiz عند تحديد المكان (Wo?). تذكّر: دولة بلا أداة = nach عند الذهاب إليها.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welche Endung hat das Adjektiv nach dem unbestimmten Artikel „ein“ bei einem neutralen Nomen im Nominativ oder Akkusativ (z. B. „ein schön___ Hotel“)?",
+      "options": [
+        "-es",
+        "-er",
+        "-en"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي -es لأن das Hotel اسم محايد، وبعد أداة التنكير ein في حالة الرفع أو النصب تأخذ الصفة النهاية -es الخاصة بالمحايد (ein schönes Hotel). أما -er فمع المذكر المرفوع (ein kurzer Ausflug)، و-en في Dativ أو الجمع. تذكّر: محايد نكرة مع ein = -es.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Wo steht das konjugierte Verb in einem finalen Nebensatz mit „damit“?",
+      "options": [
+        "An letzter Stelle im Nebensatz",
+        "Immer an Position 1 direkt nach „damit“",
+        "Direkt nach dem Subjekt vor der Ergänzung"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي An letzter Stelle im Nebensatz لأن damit أداة ربط فرعية تبدأ جملة غائية تابعة (Finalsatz)، وفي جميع الجمل التابعة يذهب الفعل المُصرّف إلى آخر موقع في الجملة (مثل: ... damit ich die Wörter nicht vergesse). تذكّر: في جملة damit الفعل المُصرّف في النهاية.",
+      "difficulty": "easy",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Welches Land hat im Deutschen einen bestimmten Artikel („die Schweiz“ / „die Türkei“)?",
+      "options": [
+        "die Schweiz",
+        "Deutschland",
+        "Kanada"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي die Schweiz لأن غالبية أسماء الدول محايدة وبلا أداة مثل Deutschland وKanada، بينما القليل منها مؤنث وله أداة مثل die Schweiz وdie Türkei. تذكّر أن die Schweiz دولة مؤنثة ذات أداة.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Was bedeutet beim Reisen und Verkehr der Ausdruck „stundenlang im Stau stehen“?",
+      "options": [
+        "الوقوف لساعات طويلة في الازدحام والاختناق المروري",
+        "حجز رحلة طيران منتظمة إلى كندا",
+        "مراجعة الكلمات الجديدة كل صباح"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (الوقوف لساعات طويلة في الازدحام والاختناق المروري)؛ فهذا التعبير يُستخدم لوصف عيوب السفر بالسيارة أو الحافلة عند وجود زحام مروري خانق. تذكّر ربط Stau بالازدحام المروري.",
+      "difficulty": "easy",
+      "category": "Redemittel"
+    },
+    {
+      "q": "Ergänze im Kontext der Natur: „Wir wandern gern ___ Gebirge und liegen im Sommer ___ Strand.“",
+      "options": [
+        "im / am",
+        "ins / am",
+        "auf dem / vom"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي im / am لأننا نتحدث عن مكان ممارسة المشي: im Gebirge اختصار in dem Gebirge، وتأتي Dativ للمكان، وam Strand اختصار an dem Strand. أما in den Gebirge فخطأ لأن Gebirge اسم محايد (das Gebirge). تذكّر: im Gebirge للمكان، وins Gebirge للاتجاه إلى الداخل.",
+      "difficulty": "easy",
+      "category": "Lückentext"
+    },
+    {
+      "q": "Was bedeutet im Bereich Sprachenlernen: „(keine) Angst vor Fehlern haben“?",
+      "options": [
+        "عدم الخوف من ارتكاب الأخطاء اللغوية",
+        "إلغاء حجز القطار بسبب الإضراب",
+        "استئجار سيارة في بلد السفر"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (عدم الخوف من ارتكاب الأخطاء اللغوية)؛ وهي نصيحة محورية في الفصل السابع لتشجيع المتعلم على التحدث والممارسة دون خوف من الخطأ. تذكّر ربط Angst vor Fehlern بالجرأة في التحدث.",
+      "difficulty": "easy",
+      "category": "Wortschatz"
+    },
+    {
+      "q": "Wie wird das „r“ am Wortende in der unbetonten Endung „-er“ (wie in „der Lehrer“, „das Wetter“, „der Vater“) meist ausgesprochen?",
+      "options": [
+        "Als vokalisiertes „r“ [ɐ] (wie ein kurzes, weiches „a“)",
+        "Als scharfes englisches „sh“",
+        "Als stummes „h“ wie in „gehen“"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Als vokalisiertes „r“ [ɐ] (wie ein kurzes, weiches „a“) لأن حرف r في نهاية الكلمات في المقطع غير المشدد -er أو بعد حروف المد الطويلة ينطق كصوت صائت خفيف مائل يشبه الألف القصيرة الناعمة. تذكّر التمييز بين r المصوتة في النهاية وr الحلقية في البداية.",
+      "difficulty": "easy",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welche Reaktion passt auf die Frage: „Wozu wiederholst du jeden Tag Vokabeln?“?",
+      "options": [
+        "„Ich wiederhole jeden Tag Vokabeln, damit ich die Wörter nicht vergesse.“",
+        "„Ich habe einen Tisch für zwei Personen reserviert.“",
+        "„Der Kuchen schmeckt heute sehr lecker.“"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي „Ich wiederhole jeden Tag Vokabeln, damit ich die Wörter nicht vergesse.“ لأن السؤال بـ Wozu? يسأل عن الغرض والهدف، وجملة damit توضح الغاية وهي عدم نسيان الكلمات. تذكّر ربط Wozu? (لأي غرض؟) بجملة damit.",
+      "difficulty": "easy",
+      "category": "Alltagssituationen"
+    },
+    {
+      "q": "Welches Verkehrsmittel passt zu den Vorteilen: „Man ist flexibel, kann abfahren, wann man will, und kann viel Gepäck mitnehmen, steht aber oft im Stau.“?",
+      "options": [
+        "Das Auto",
+        "Das Flugzeug",
+        "Die Fähre"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Das Auto لأن السيارة تمنح مرونة في موعد الانطلاق وحمل أمتعة كثيرة، لكن من عيوبها الوقوف في الازدحام المروري (Stau). تذكّر مقارنة مزايا وعيوب وسائل المواصلات في الدرس.",
+      "difficulty": "easy",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Was bedeutet die Durchsage am Bahnhof: „Der Zug fährt heute von Gleis 4 ab und hat Verspätung.“?",
+      "options": [
+        "ينطلق القطار اليوم من الرصيف رقم 4 ولديه تأخير.",
+        "تقلع الطائرة من بوابة الصعود رقم 4 دون توقف.",
+        "يغلق المتجر أبوابه في تمام الساعة الرابعة."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (ينطلق القطار اليوم من الرصيف رقم 4 ولديه تأخير)؛ فـ Gleis يعني رصيف القطار، وabfahren يعني ينطلق/يغادر، وVerspätung haben يعني يوجد تأخير. تذكّر مفردات محطة القطار.",
+      "difficulty": "easy",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Welcher Satz zeigt die richtige Stellung, wenn der „damit“-Satz vor dem Hauptsatz steht?",
+      "options": [
+        "Damit ich die Wörter nicht vergesse, wiederhole ich jeden Tag Vokabeln.",
+        "Damit ich die Wörter nicht vergesse, ich wiederhole jeden Tag Vokabeln.",
+        "Damit ich vergesse die Wörter nicht, wiederhole ich jeden Tag Vokabeln."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Damit ich die Wörter nicht vergesse, wiederhole ich jeden Tag Vokabeln. لأنه عندما تتصدر جملة damit الجملة الكاملة، يأتي الفعل المُصرّف للجملة الرئيسية (wiederhole) مباشرة بعد الفاصلة ثم الفاعل (ich)، بينما يأتي فعل جملة damit في نهايتها. تذكّر: بعد فاصلة الجملة الفرعية المتقدمة يبدأ الشق الرئيسي بالفعل.",
+      "difficulty": "medium",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Welcher Satz enthält einen Fehler bei den Ländernamen mit oder ohne Artikel bzw. den lokalen Präpositionen?",
+      "options": [
+        "Wir fahren im Sommer nach die Schweiz und fliegen danach in Kanada.",
+        "Wir fahren im Sommer in die Schweiz und fliegen danach nach Kanada.",
+        "Ich komme aus Ägypten und war letztes Jahr in der Schweiz."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Wir fahren im Sommer nach die Schweiz und fliegen danach in Kanada. لأن die Schweiz دولة مؤنثة ذات أداة فتأخذ in die Schweiz (وليس nach die Schweiz)، وKanada دولة بلا أداة فتأخذ nach Kanada عند السفر إليها (وليس in Kanada). تذكّر: دولة بأداة = in؛ دولة بلا أداة = nach.",
+      "difficulty": "medium",
+      "category": "Fehlerkorrektur"
+    },
+    {
+      "q": "Ergänze die richtige Adjektivendung im Dativ nach bestimmtem oder unbestimmtem Artikel: „Wir wohnen in den groß___ Zimmern und übernachten in einem schön___ Hotel.“",
+      "options": [
+        "-en / -en",
+        "-e / -es",
+        "-er / -e"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي -en / -en لأن den großen Zimmern في حالة الجر للجمع (Dativ Plural) بعد أداة التعريف تأخذ -en، وin einem schönen Hotel في حالة الجر المفرد المحايد (Dativ Neutrum) بعد einem تأخذ أيضًا -en. تذكّر: في حالة Dativ بعد أي أداة تنتهي الصفة دائمًا بـ -en.",
+      "difficulty": "medium",
+      "category": "Lückentext"
+    },
+    {
+      "q": "Was ist der Unterschied zwischen „weil“ und „damit“ im Kapitel 7?",
+      "options": [
+        "„weil“ gibt einen Grund an (Warum?), während „damit“ ein Ziel oder eine Absicht angibt (Wozu?).",
+        "„weil“ steht immer ohne Komma, und „damit“ steht immer mit dem Verb an Position 2.",
+        "Beide Konjunktionen bedeuten das Gleiche und verlangen das Verb an Position 1."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي „weil“ gibt einen Grund an (Warum?), während „damit“ ein Ziel oder eine Absicht angibt (Wozu?). لأن weil توضح السبب (لماذا؟)، بينما damit توضح الغاية والهدف (لأي غرض؟)، وكلاهما يرسل الفعل المُصرّف إلى نهاية الجملة التابعة. تذكّر: weil = سبب، وdamit = غاية/هدف.",
+      "difficulty": "medium",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Wähle die richtige Form für „ein kurzer Ausflug“ im Akkusativ nach „machen“: „Wir machen ___ kurz___ Ausflug.“",
+      "options": [
+        "einen / -en",
+        "ein / -er",
+        "eine / -e"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي einen / -en لأن der Ausflug اسم مذكر ويأتي مفعولًا به منصوبًا (Akkusativ) للفعل machen، فتصبح أداة التنكير einen وتأخذ الصفة النهاية -en (einen kurzen Ausflug). تذكّر: مذكر منصوب مع أداة التنكير = einen + صفة منتهية بـ -en.",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Welche Formulierung passt in der Situation, wenn man wegen eines Staus oder eines Zugausfalls zu spät kommt und eine Nachricht schreibt?",
+      "options": [
+        "„Leider ist der Zug ausgefallen / stehe ich im Stau und habe Verspätung. Tut mir leid!“",
+        "„Wie viel kostet eine Eintrittskarte für den Zoo?“",
+        "„Herzlichen Glückwunsch zum Geburtstag und viel Glück!“"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي „Leider ist der Zug ausgefallen / stehe ich im Stau und habe Verspätung. Tut mir leid!“ لأنها تناسب إبلاغ شخص بالوقوف في الازدحام المروري أو إلغاء القطار والتأخر مع الاعتذار. تذكّر تعبيرات التأخير وإلغاء الرحلات في الدرس.",
+      "difficulty": "medium",
+      "category": "Alltagssituationen"
+    },
+    {
+      "q": "Welcher Ausdruck gehört zum Thema „Sprachenlernen“ und beschreibt das Lernen mit Spaß oder aus beruflichen Gründen?",
+      "options": [
+        "eine Sprache aus Spaß / aus Interesse / aus beruflichen Gründen lernen",
+        "auf der Wiese Blumen pflücken / auf dem Meer segeln",
+        "einen Linienflug buchen / ein Auto mieten"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي eine Sprache aus Spaß / aus Interesse / aus beruflichen Gründen lernen لأنها من التراكيب الأساسية في الدرس لذكر دوافع وأسباب تعلم اللغات. تذكّر حروف الجر مع الدوافع: aus Spaß / aus Interesse / aus beruflichen Gründen.",
+      "difficulty": "medium",
+      "category": "Wortschatz"
+    },
+    {
+      "q": "Welcher Satz korrigiert den Fehler in „Du solltest einen Sprachkurs besuchst.“ richtig?",
+      "options": [
+        "Du solltest einen Sprachkurs besuchen.",
+        "Du solltest einen Sprachkurs besucht.",
+        "Du sollt einen Sprachkurs besuchen."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Du solltest einen Sprachkurs besuchen. لأن الفعل المساعد للنصيحة sollte- يأتي في المركز الثاني (solltest مع du)، ويأتي الفعل الأساسي في صيغة المصدر (besuchen) في نهاية الجملة دون تصريف. تذكّر: sollte- + المصدر في آخر الجملة.",
+      "difficulty": "medium",
+      "category": "Fehlerkorrektur"
+    },
+    {
+      "q": "Welche Kombination von Land und Präposition für Herkunft (Woher?) und Aufenthalt (Wo?) ist richtig?",
+      "options": [
+        "Ich komme aus der Schweiz, aber jetzt wohne ich in Kanada.",
+        "Ich komme von die Schweiz, aber jetzt wohne ich nach Kanada.",
+        "Ich komme aus dem Schweiz, aber jetzt wohne ich an Kanada."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Ich komme aus der Schweiz, aber jetzt wohne ich in Kanada. لأن القدوم من دولة مؤنثة ذات أداة يستخدم aus + Dativ المؤنث (aus der Schweiz)، والتواجد في دولة بلا أداة يستخدم in + اسم الدولة دون أداة (in Kanada). تذكّر: aus + Dativ للقدوم من المكان.",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Wie lautet die richtige Wortstellung im Satz mit „damit“ bei einem Nebensatz mit Modalverb?",
+      "options": [
+        "Ich lerne intensiv Deutsch, damit ich in Deutschland studieren kann.",
+        "Ich lerne intensiv Deutsch, damit ich kann in Deutschland studieren.",
+        "Ich lerne intensiv Deutsch, damit kann ich in Deutschland studieren."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Ich lerne intensiv Deutsch, damit ich in Deutschland studieren kann. لأنه في جملة damit التابعة، يأتي المصدر (studieren) أولاً ثم الفعل الناقص المُصرّف (kann) في النهاية المطلقة للجملة الفرعية. تذكّر وضع الفعل المُصرّف في نهاية الجملة الفرعية.",
+      "difficulty": "medium",
+      "category": "Satzbau"
+    },
+    {
+      "q": "Was bedeutet im Urlaubskontext der Ausdruck „sich im Urlaub erholen“?",
+      "options": [
+        "الاستجمام والراحة واستعادة النشاط في العطلة",
+        "إلغاء الرحلة بسبب إضراب الطيارين",
+        "كتابة محضر اجتماع في المكتب"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي (الاستجمام والراحة واستعادة النشاط في العطلة)؛ فـ sich erholen تعني الراحة والاستجمام وتجديد النشاط، كما في: Im Urlaub möchte ich mich erholen. تذكّر ربط sich erholen بالاستجمام والراحة.",
+      "difficulty": "medium",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Welcher Satz zeigt die richtige Deklination nach bestimmtem Artikel im Nominativ Singular für Maskulinum, Femininum und Neutrum?",
+      "options": [
+        "Der kurze Ausflug, die große Insel und das schöne Hotel sind toll.",
+        "Der kurzer Ausflug, die große Insel und das schönes Hotel sind toll.",
+        "Der kurzen Ausflug, die großen Insel und das schönen Hotel sind toll."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Der kurze Ausflug, die große Insel und das schöne Hotel sind toll. لأن الصفة في حالة الرفع (Nominativ Singular) بعد أداة التعريف der / die / das تأخذ دائمًا النهاية الضعيفة -e لجميع الأجناس الثلاثة. تذكّر: Nominativ بعد der/die/das = -e دائمًا.",
+      "difficulty": "medium",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Analysiere den Kontext: „Ich habe Englisch in der Schule gelernt und später durch Filme und Musik verbessert. Deutsch lerne ich aus beruflichen Gründen, damit ich im Alltag und im Beruf besser kommunizieren kann.“ Was lässt sich daraus schließen?",
+      "options": [
+        "Die Person hat Englisch in der Schule und durch Medien gelernt und lernt Deutsch aus beruflichen Gründen mit dem Ziel, besser kommunizieren zu können.",
+        "Die Person spricht gar kein Englisch und lernt Deutsch nur wegen einer Hochzeit.",
+        "Die Person hat das Sprachenlernen aufgegeben, weil sie keine Wörter behalten kann."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Die Person hat Englisch in der Schule und durch Medien gelernt und lernt Deutsch aus beruflichen Gründen mit dem Ziel, besser kommunizieren zu können. لأن النص يذكر تعلم الإنجليزية في المدرسة وتحسينها بالأفلام والموسيقى، وتعلم الألمانية لأسباب مهنية بهدف تحسين التواصل. تذكّر استخراج الدوافع والأهداف من السياق.",
+      "difficulty": "hard",
+      "category": "Verständnis"
+    },
+    {
+      "q": "Welcher Satz kombiniert korrekt eine Empfehlung mit „sollte-“ und einen „damit“-Satz mit dem Verb am Ende?",
+      "options": [
+        "Du solltest neue Wörter regelmäßig wiederholen, damit du sie nicht vergisst.",
+        "Du solltest neue Wörter regelmäßig wiederholen, damit du vergisst sie nicht.",
+        "Du sollt neue Wörter regelmäßig wiederholen, damit du nicht vergisst sie."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Du solltest neue Wörter regelmäßig wiederholen, damit du sie nicht vergisst. لأن الجملة الرئيسية تقدم نصيحة بـ solltest + المصدر wiederholen، وجملة الغاية مع damit تضع الفعل المُصرّف vergisst في نهايتها. تذكّر الجمع بين صيغة النصيحة وجملة الغاية damit.",
+      "difficulty": "hard",
+      "category": "Satzbau"
+    },
+    {
+      "q": "In welchem Satz sind sowohl die Adjektivendungen (mit/ohne Artikel) als auch die Länderpräpositionen grammatisch korrekt?",
+      "options": [
+        "Wir machen einen kurzen Ausflug in die Schweiz und übernachten in einem schönen Hotel.",
+        "Wir machen ein kurzer Ausflug nach die Schweiz und übernachten in einem schöne Hotel.",
+        "Wir machen einen kurze Ausflug in der Schweiz und übernachten in ein schönes Hotel."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Wir machen einen kurzen Ausflug in die Schweiz und übernachten in einem schönen Hotel. لأن Ausflug مذكر منصوب نكرة (einen kurzen Ausflug)، وdie Schweiz دولة مؤنثة ذات أداة فتأخذ in die Schweiz عند التوجه إليها، وHotel محايد مجرور في Dativ بعد in مع einem فيأخذ -en (in einem schönen Hotel). تذكّر مطابقة كل اسم لحالته الإعرابية وأداته.",
+      "difficulty": "hard",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Ergänze sinnvoll im Kontext einer Reise und Natur: „Im Sommer fliegen wir ___ Kanada, wandern ___ Bergen und fahren am Wochenende ___ Insel Rügen, ___ uns am Meer zu erholen.“",
+      "options": [
+        "nach / in den / auf die / um",
+        "in / am / an den / weil",
+        "aus / auf der / nach / ob"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي nach / in den / auf die / um لأن السفر إلى كندا بدون أداة يأخذ nach، والتعبير عن المشي داخل الجبال يأتي مع in + Dativ الجمع: in den Bergen، والتوجه إلى جزيرة يأخذ auf + Akkusativ (auf die Insel Rügen)، والغاية مع المصدر تتبع um ... zu. تذكّر الفرق بين in den Bergen للمكان وins Gebirge للاتجاه إلى الداخل.",
+      "difficulty": "hard",
+      "category": "Lückentext"
+    },
+    {
+      "q": "Welcher Satz enthält einen grammatischen Fehler bei „damit“, „sollte-“ oder der Länderangabe?",
+      "options": [
+        "Man sollte Filme in der Originalsprache sehen, damit man verbessert das Hörverstehen, und im Sommer reisen wir nach die Türkei.",
+        "Man sollte Filme in der Originalsprache sehen, damit man das Hörverstehen verbessert, und im Sommer reisen wir in die Türkei.",
+        "Ich wiederhole jeden Tag Vokabeln, damit ich die Wörter nicht vergesse."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Man sollte Filme in der Originalsprache sehen, damit man verbessert das Hörverstehen, und im Sommer reisen wir nach die Türkei. لأنها تجمع خطأين: وضع الفعل verbessert قبل نهاية جملة damit (والصواب damit man das Hörverstehen verbessert)، واستخدام nach مع دولة مؤنثة ذات أداة مثل die Türkei (والصواب in die Türkei). تذكّر: في damit الفعل في الآخر، ومع الدول ذات الأداة نستخدم in.",
+      "difficulty": "hard",
+      "category": "Fehlerkorrektur"
+    },
+    {
+      "q": "Wähle die beste Reaktion in dieser Alltagssituation beim Reisen: Eine Freundin sagt: „Der Zug nach Erfurt ist ausgefallen, und alle Flüge sind wegen eines Streiks gestrichen.“",
+      "options": [
+        "„Oh nein, wie ärgerlich! Ich hoffe, es gibt Ersatzbusse zur Weiterfahrt, damit du gut ankommst. Melde dich, sobald du da bist!“",
+        "„Guten Tag, ich hätte gern ein Kilo Tomaten und zwei Gurken.“",
+        "„Herzlichen Glückwunsch zur Hochzeit und viel Glück für eure Zukunft!“"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي „Oh nein, wie ärgerlich! Ich hoffe, es gibt Ersatzbusse zur Weiterfahrt, damit du gut ankommst. Melde dich, sobald du da bist!“ لأنها تتفاعل بشكل طبيعي ومناسب مع تعطل القطار وإلغاء الرحلات وتستحضر مفردات الدرس مثل Ersatzbusse وWeiterfahrt وdamit. تذكّر ربط الاستجابة بموقف تعطل وسائل النقل.",
+      "difficulty": "hard",
+      "category": "Alltagssituationen"
+    },
+    {
+      "q": "Vergleiche die beiden Sätze: (1) „Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.“ und (2) „Ich wiederhole jeden Tag Vokabeln, damit ich die Wörter nicht vergesse.“ Was drücken die Nebensätze jeweils aus?",
+      "options": [
+        "Der „weil“-Satz nennt den Grund (warum), während der „damit“-Satz das Ziel/den Zweck (wozu) nennt.",
+        "Beide Nebensätze nennen nur die Uhrzeit der Handlung.",
+        "In beiden Nebensätzen steht das konjugierte Verb an Position 2."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Der „weil“-Satz nennt den Grund (warum), während der „damit“-Satz das Ziel/den Zweck (wozu) nennt. لأن weil تبين السبب الدافع للفعل، بينما damit تبين الغاية والهدف المراد تحقيقه، وفي كلتيهما يأتي الفعل المُصرّف في نهاية الجملة التابعة. تذكّر الفرق بين السبب مع weil والغاية مع damit.",
+      "difficulty": "hard",
+      "category": "Verständnis"
+    },
+    {
+      "q": "In welchem Satz wird ein Nomen mit Artikel im Maskulinum („der Iran“ / „der Libanon“) richtig mit „in“ für Richtung (Wohin?) und Ort (Wo?) verwendet?",
+      "options": [
+        "Er fliegt nächste Woche in den Iran, aber sein Bruder lebt schon seit zwei Jahren im Libanon.",
+        "Er fliegt nächste Woche nach den Iran, aber sein Bruder lebt schon seit zwei Jahren in Libanon.",
+        "Er fliegt nächste Woche in dem Iran, aber sein Bruder lebt schon seit zwei Jahren in den Libanon."
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي Er fliegt nächste Woche in den Iran, aber sein Bruder lebt schon seit zwei Jahren im Libanon. لأن der Iran وder Libanon من الدول المذكرة ذات الأداة؛ فمع الحركة/الاتجاه (Wohin?) نستخدم in + Akkusativ المذكر (in den Iran)، ومع الثبات/المكان (Wo?) نستخدم in + Dativ المذكر المدمج (im Libanon = in dem Libanon). تذكّر: der Iran -> in den Iran (حركة) / im Libanon (ثبات).",
+      "difficulty": "hard",
+      "category": "Grammatik"
+    },
+    {
+      "q": "Ergänze sinnvoll im Kontext des Sprachenlernens: „Man ___ keine Angst vor Fehlern haben und ___ regelmäßig sprechen, ___ man sicherer wird.“",
+      "options": [
+        "sollte / sollte / damit",
+        "muss / war / weil",
+        "darf / hatte / ob"
+      ],
+      "correct": 0,
+      "explain": "الإجابة الصحيحة هي sollte / sollte / damit لأن الجملة تقدم نصيحتين متتابعتين باستخدام sollte («ينبغي ألا يخاف المرء» و«ينبغي أن يتحدث بانتظام»)، ثم تذكر الغاية باستخدام damit («لكي يصبح أكثر ثقة» مع الفعل wird في نهاية الجملة). تذكّر تنسيق النصيحة بـ sollte والغاية بـ damit.",
+      "difficulty": "hard",
+      "category": "Lückentext"
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "id": "k8",
+  "code": "K8",
+  "titleDe": "Kapitel 8: Medien und Politik",
+  "titleAr": "الفصل الثامن: الإعلام والسياسة / الأحداث الجارية والمجتمع",
+  "curriculumTopics": "Über die Nutzung von Medien sprechen; Gleichzeitige Handlungen beschreiben; Nachrichten und einen Text zum Thema Multitasking verstehen; Über Fernsehen und beliebte Fernsehsendungen berichten und diskutieren; Eine Entscheidung treffen und begründen; Ein Interview zum Thema Nachrichten führen; Aktuelle Ereignisse formulieren; Einige Fakten über die deutsche Politik kennen; Mediennutzung; Multitasking; Fernsehen und Fernsehsendungen; Aktuelles und Nachrichten; Fakten über deutsche Politik; Passiv Präsens (und Vergangenheitsformen im Passiv: Präteritum, Perfekt); Genus der Nomen; Temporale Nebensätze mit wenn; Nominalstrukturen; Präpositionen (bei + Dativ, laut + Genitiv); Aussprache: Informationen zur Aussprache in Wörterbüchern",
+  "introAr": "مرحبًا بك في الفصل الثامن (Medien und Politik) من منهج Spektrum Deutsch A2+. يركز هذا الدرس على استخدام وسائل الإعلام المختلفة (التلفاز، الراديو، الإنترنت، الهواتف الذكية، والمجلات المتخصصة)، وتعدد المهام في وقت واحد (Multitasking) وتأثيره على التركيز والإنتاجية، ونسب المشاهدة وبرامج التلفاز والمنصات الرقمية، ومناقشة الأخبار والأحداث الجارية محليًا ودوليًا، والتعرف على حقائق ومؤسسات النظام السياسي الألماني. ومن الناحية النحوية يغطي الدرس: المبني للمجهول في المضارع (Passiv Präsens) وصيغ الماضي للمبني للمجهول (Präteritum وPerfekt)، وقواعد تحديد جنس وأداة الأسماء (Genus der Nomen)، والتراكيب الاسمية البديلة للأفعال (Nominalstrukturen)، وحرفي الجر bei (+ Dativ) وlaut (+ Genitiv)، والجمل الزمنية التابعة المبدوءة بـ wenn، بالإضافة إلى قراءة رموز النطق في القواميس.",
+  "rules": [
+    {
+      "num": 1,
+      "titleDe": "Passiv (Präsens, Präteritum und Perfekt)",
+      "titleAr": "المبني للمجهول (Passiv في المضارع، والماضي البسيط، والماضي التام)",
+      "deExplanation": "Im Passiv steht die Handlung im Vordergrund, nicht die handelnde Person (das Subjekt des Aktivs). Das Passiv wird mit Formen von „werden“ + Partizip II gebildet: im Präsens „wird/werden + Partizip II“ (z. B. Die Regel wird erklärt), im Präteritum „wurde/wurden + Partizip II“ (z. B. Das Essen wurde gekocht) und im Perfekt „ist/sind + Partizip II + worden“ (z. B. Das Essen ist gekocht worden).",
+      "arExplanation": "في Passiv يكون التركيز على الحدث أو الشيء المتأثر بالفعل، لا على من قام به.\n- Präsens: werden مُصرّفًا + Partizip II في النهاية: Die Grammatik wird erklärt.\n- Präteritum: wurde/wurden + Partizip II: Das Essen wurde gekocht.\n- Perfekt: sein (ist/sind) + Partizip II + worden في النهاية: Das Essen ist gekocht worden.\nفي Passiv Perfekt نستخدم sein وworden، وليس haben أو geworden. ويمكن أن تبدأ الجملة بالمتمم إذا لم يوجد مفعول مباشر.",
+      "satzbau": "Präsens: Subjekt + wird/werden (Pos. 2) + ... + Partizip II (Ende) | Präteritum: ... + wurde/wurden + ... + Partizip II (Ende) | Perfekt: ... + ist/sind + ... + Partizip II + worden (Ende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Die Regel",
+            "labelAr": "الفاعل النحوي في المجهول (ما يقع عليه الفعل)"
+          },
+          {
+            "role": "verb",
+            "de": "wird",
+            "labelAr": "فعل werden المُصرّف في المضارع (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "im Unterricht genau",
+            "labelAr": "بقية الجملة / الظرف"
+          },
+          {
+            "role": "verb-final",
+            "de": "erklärt.",
+            "labelAr": "اسم المفعول Partizip II في نهاية الجملة"
+          }
+        ],
+        "ar": "يتم شرح القاعدة بدقة في الدرس."
+      },
+      "table": {
+        "headers": [
+          "Zeitform",
+          "Bildungsformel",
+          "Aktiv-Beispiel",
+          "Passiv-Beispiel"
+        ],
+        "rows": [
+          [
+            "Präsens (مضارع)",
+            "werden (Präsens) + Partizip II",
+            "Der Koch kocht das Essen.",
+            "Das Essen wird gekocht."
+          ],
+          [
+            "Präteritum (ماضي بسيط)",
+            "wurde / wurden + Partizip II",
+            "Der Koch kochte das Essen.",
+            "Das Essen wurde gekocht."
+          ],
+          [
+            "Perfekt (ماضي تام)",
+            "ist / sind + Partizip II + worden",
+            "Der Koch hat das Essen gekocht.",
+            "Das Essen ist gekocht worden."
+          ]
+        ]
+      },
+      "shortcut": "مضارع: wird + Partizip II | ماضٍ بسيط: wurde + Partizip II | ماضٍ تام: ist + Partizip II + worden.",
+      "examples": [
+        {
+          "de": "Die Lehrerin erklärt die Grammatik. -> Die Grammatik **wird** **erklärt**.",
+          "ar": "تشرح المعلمة القواعد. -> يتم شرح القواعد."
+        },
+        {
+          "de": "Die Polizei kontrollierte den Fahrer. -> Der Fahrer **wurde** **kontrolliert**.",
+          "ar": "فحصت الشرطة السائق. -> تم فحص السائق."
+        },
+        {
+          "de": "Die Firma hat das Haus gebaut. -> Das Haus **ist** **gebaut** **worden**.",
+          "ar": "بنت الشركة المنزل. -> تم بناء المنزل."
+        },
+        {
+          "de": "Umweltforscher warnen vor Gefahren. -> Vor Gefahren **wird** **gewarnt**.",
+          "ar": "يحذر باحثو البيئة من المخاطر. -> يتم التحذير من المخاطر."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titleDe": "Genus der Nomen (Regeln und Endungen)",
+      "titleAr": "تحديد جنس الأسماء وأدوات التعريف (der / die / das)",
+      "deExplanation": "Jedes Nomen im Deutschen hat ein Genus (maskulin, feminin, neutral). Viele Nomen sollte man zusammen mit dem Artikel lernen, aber bestimmte Endungen und Bedeutungsfelder geben hilfreiche Orientierungen: Maskulin sind oft männliche Personen, Tage, Monate, Jahreszeiten, Wetterphänomene und Geräte auf -er (z. B. der Ingenieur, der Dienstag, der März, der Regen, der Drucker); feminin sind weibliche Personen, Nomen auf -ung, -keit, -heit, -ion und viele auf -e (z. B. die Sendung, die Tätigkeit, die Sicherheit, die Information, die Zeitung); neutral sind Nomen aus dem Infinitiv, viele internationale Wörter sowie Nomen auf -ment und -nis (z. B. das Autofahren, das Dokument, das Experiment, das Ergebnis, das Erlebnis).",
+      "arExplanation": "جنس الاسم (Genus) يُحفظ مع الأداة، لكن النهايات تساعد على توقعه:\n- **der:** أسماء الذكور، أيام الأسبوع والشهور والفصول، وكثير من أسماء الطقس؛ مثل der Mann، der Dienstag، der Regen.\n- **die:** أسماء الإناث، والأسماء المنتهية بـ -ung، -keit، -heit، -ion؛ وكثير من الأسماء المنتهية بـ -e، مثل die Zeitung، die Sicherheit، die Schule. توجد استثناءات مثل der Junge وder Name.\n- **das:** الأسماء المشتقة من المصدر، وكثير من الكلمات الدولية، وما ينتهي غالبًا بـ -ment أو -nis؛ مثل das Autofahren، das Auto، das Dokument، das Ergebnis.",
+      "satzbau": "der (Maskulin) | die (Feminin / Plural) | das (Neutrum)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Die Entscheidung",
+            "labelAr": "اسم مؤنث ينتهي بـ -ung (die)"
+          },
+          {
+            "role": "verb",
+            "de": "ist",
+            "labelAr": "الفعل (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "ein wichtiges Ergebnis des Gesprächs.",
+            "labelAr": "اسم محايد ينتهي بـ -nis (das Ergebnis) + إضافة Genitiv"
+          }
+        ],
+        "ar": "القرار هو نتيجة مهمة للنقاش."
+      },
+      "table": {
+        "headers": [
+          "Genus",
+          "Endungen / Wortgruppen",
+          "Beispiele aus Kapitel 8",
+          "Wichtige Hinweise / Ausnahmen"
+        ],
+        "rows": [
+          [
+            "Maskulin (der)",
+            "männliche Personen, Tage, Monate, Jahreszeiten, Wetter, Geräte auf -er",
+            "der Ingenieur, der Dienstag, der März, der Regen, der Sturm, der Drucker, der Fernseher",
+            "تساعد في توقع جنس كثير من الأسماء"
+          ],
+          [
+            "Feminin (die)",
+            "weibliche Personen, -ung, -keit, -heit, -ion, viele auf -e",
+            "die Zeitung, die Meinung, die Entscheidung, die Möglichkeit, die Freiheit, die Information, die Schule",
+            "استثناءات على -e: der Junge, der Name"
+          ],
+          [
+            "Neutrum (das)",
+            "Infinitiv als Nomen, internationale Wörter, -ment, -nis",
+            "das Autofahren, das Radio, das Auto, das Dokument, das Experiment, das Ergebnis, das Erlebnis",
+            "كثير من كلمات -ment و-nis محايدة"
+          ]
+        ]
+      },
+      "shortcut": "نهايات -ung / -keit / -heit / -ion تأخذ die دائمًا، و-ment / -nis تأخذ das غالبًا.",
+      "examples": [
+        {
+          "de": "**Die** **Entscheidung** und **die** **Information** stehen im Mittelpunkt.",
+          "ar": "القرار والمعلومة يقفان في بؤرة الاهتمام."
+        },
+        {
+          "de": "**Das** **Ergebnis** und **das** **Dokument** liegen auf dem Tisch.",
+          "ar": "النتيجة والمستند موجودان على الطاولة."
+        },
+        {
+          "de": "**Der** **Regen** fällt am **Dienstag** im **März**.",
+          "ar": "يهطل المطر يوم الثلاثاء في شهر مارس."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "titleDe": "Nominalstrukturen (Nomen statt Verben in formellen Texten)",
+      "titleAr": "التراكيب الاسمية (استخدام الأسماء بدل الأفعال في النصوص الرسمية)",
+      "deExplanation": "In formellen Texten (wie Berichten oder Nachrichten) drückt man Sachverhalte oft mit Nomen im Genitiv oder mit einer Präposition aus statt mit einem Verb (Nominalstrukturen). Beispiele aus dem Kapitel: „die Zusammenarbeit verbessern“ -> „die Verbesserung der Zusammenarbeit“; „sich für Kunst interessieren“ -> „Interesse an Kunst haben“.",
+      "arExplanation": "في النصوص الرسمية والأخبار يمكن التعبير عن المعنى بتركيب اسمي (Nominalstruktur) بدل الفعل، وغالبًا يتغير تركيب الجملة أو حرف الجر:\n- die Zusammenarbeit verbessern → die Verbesserung der Zusammenarbeit.\n- sich für Kunst interessieren → Interesse an Kunst haben.\nتساعد هذه التراكيب على فهم اللغة الرسمية، ويجب الانتباه إلى أن الاسم المشتق قد يرتبط بحرف جر مختلف عن الفعل.",
+      "satzbau": "Verbale Struktur: Verb + Ergänzung | Nominalstruktur: Nomen + Genitiv / Präposition",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Die Verbesserung",
+            "labelAr": "اسم مشتق في حالة الرفع (تحسين)"
+          },
+          {
+            "role": "verb",
+            "de": "steht",
+            "labelAr": "الفعل (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "der Zusammenarbeit im Mittelpunkt.",
+            "labelAr": "مضاف إليه في Genitiv (der Zusammenarbeit) + ظرف مكان"
+          }
+        ],
+        "ar": "يقع تحسين التعاون في صلب الاهتمام."
+      },
+      "table": {
+        "headers": [
+          "Verbale Struktur (فعلية)",
+          "Nominalstruktur (اسمية رسمية)",
+          "Bedeutung auf Arabisch"
+        ],
+        "rows": [
+          [
+            "die Zusammenarbeit verbessern",
+            "die Verbesserung der Zusammenarbeit",
+            "تحسين التعاون"
+          ],
+          [
+            "sich für Kunst interessieren",
+            "Interesse an Kunst haben",
+            "الاهتمام بالفن / امتلاك اهتمام بالفن"
+          ]
+        ]
+      },
+      "shortcut": "تحويل الفعل إلى اسم في النصوص الرسمية: verbessern -> die Verbesserung der Zusammenarbeit.",
+      "examples": [
+        {
+          "de": "Die Minister wollen **die Verbesserung der Zusammenarbeit** erreichen.",
+          "ar": "يريد الوزراء تحقيق تحسين التعاون."
+        },
+        {
+          "de": "Viele Besucher haben großes **Interesse an Kunst** und Kultur.",
+          "ar": "يمتلك كثير من الزوار اهتمامًا كبيرًا بالفن والثقافة."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "titleDe": "Präpositionen: „bei“ (+ Dativ) und „laut“ (+ Genitiv)",
+      "titleAr": "حرفا الجر: „bei“ (+ Dativ للأحداث المتزامنة) و„laut“ (+ Genitiv / بدون أداة)",
+      "deExplanation": "Die Präposition „bei“ (+ Dativ) beschreibt einen Ort, eine Situation oder eine gleichzeitig stattfindende Handlung (z. B. Ich bügle beim Fernsehen). Die Präposition „laut“ (+ Genitiv, oft ohne Artikel) bedeutet „gemäß / nach Angabe von“ (z. B. Laut Statistik sank die Zahl der Straftaten).",
+      "arExplanation": "**bei + Dativ** تُستخدم للمكان أو لبيان حدوث نشاط أثناء نشاط آخر، وغالبًا تختصر bei dem إلى beim: beim Fernsehen، beim Telefonieren.\n**laut + Genitiv** تعني «بحسب/وفقًا لـ»، وتكثر في التقارير والإحصاءات: Laut Statistik sank die Zahl der Straftaten. لا تخلط بين معنى bei ومعنى laut.",
+      "satzbau": "bei + Dativ (beim + Nomen) | laut + Genitiv (oft ohne Artikel)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "extra",
+            "de": "Laut Statistik",
+            "labelAr": "حرف الجر laut متبوعًا بالاسم دون أداة"
+          },
+          {
+            "role": "verb",
+            "de": "sank",
+            "labelAr": "الفعل في الماضي البسيط (Pos. 2)"
+          },
+          {
+            "role": "subjekt",
+            "de": "die Zahl",
+            "labelAr": "الفاعل (العدد)"
+          },
+          {
+            "role": "rest",
+            "de": "der Straftaten.",
+            "labelAr": "مضاف إليه في Genitiv"
+          }
+        ],
+        "ar": "بحسب الإحصاء، انخفض عدد الجرائم."
+      },
+      "table": {
+        "headers": [
+          "Präposition",
+          "Kasus",
+          "Funktion / Bedeutung",
+          "Beispiel aus Kapitel 8"
+        ],
+        "rows": [
+          [
+            "bei (beim)",
+            "Dativ",
+            "gleichzeitige Handlungen (أثناء حدوث شيء آخر)",
+            "Ich bügle beim Fernsehen."
+          ],
+          [
+            "laut",
+            "Genitiv (oft ohne Artikel)",
+            "gemäß / nach Angabe von (بحسب / وفقًا لـ)",
+            "Laut Statistik sank die Zahl der Straftaten."
+          ]
+        ]
+      },
+      "shortcut": "beim Fernsehen = أثناء مشاهدة التلفاز؛ laut Statistik = بحسب الإحصاء.",
+      "examples": [
+        {
+          "de": "Sie bügle**t** **beim Fernsehen** und schreibt **beim Telefonieren** mit.",
+          "ar": "هي تكوي الملابس أثناء مشاهدة التلفاز وتدوّن الملاحظات أثناء المكالمة الهاتفية."
+        },
+        {
+          "de": "**Laut Statistik** sank die Zahl der Straftaten.",
+          "ar": "بحسب الإحصاء، انخفض عدد الجرائم."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "titleDe": "Temporale Nebensätze mit „wenn“",
+      "titleAr": "الجمل الزمنية التابعة المبدوءة بـ wenn (الأحداث المتزامنة والمتكررة)",
+      "deExplanation": "Sätze mit „wenn“ können eine Zeit angeben (Frage: Wann?) und zeigen, dass Handlungen in Haupt- und Nebensatz gleichzeitig oder wiederholt ablaufen. „Wenn“ leitet einen Nebensatz ein, in dem das konjugierte Verb an letzter Stelle steht. Der Nebensatz kann nach oder vor dem Hauptsatz stehen.",
+      "arExplanation": "تُستخدم wenn هنا كأداة زمنية للتعبير عن حدث متزامن أو متكرر، ويأتي الفعل المُصرّف في نهاية جملة wenn.\nبعد الجملة الرئيسية: Ich telefoniere, wenn ich Mittagspause habe. وإذا تقدمت: Wenn ich Mittagspause habe, telefoniere ich.\nبعد جملة wenn المتقدمة يبدأ الشق الرئيسي بالفعل ثم الفاعل.",
+      "satzbau": "Hauptsatz + , wenn + Subjekt + ... + Verb (Ende) | Wenn + Subjekt + ... + Verb (Ende) + , + Verb (Hauptsatz) + Subjekt + ...",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "extra",
+            "de": "Wenn ich Mittagspause",
+            "labelAr": "جملة زمنية تابعة (الفعل habe في النهاية)"
+          },
+          {
+            "role": "verb-final",
+            "de": "habe,",
+            "labelAr": "الفعل المُصرّف في نهاية جملة wenn"
+          },
+          {
+            "role": "verb",
+            "de": "telefoniere",
+            "labelAr": "فعل الجملة الرئيسية مباشرة بعد الفاصلة"
+          },
+          {
+            "role": "subjekt",
+            "de": "ich",
+            "labelAr": "الفاعل في الجملة الرئيسية"
+          },
+          {
+            "role": "rest",
+            "de": "oft mit Peter.",
+            "labelAr": "بقية الجملة الرئيسية"
+          }
+        ],
+        "ar": "عندما يكون لديّ استراحة الغداء، أتحدث كثيرًا هاتفيًا مع بيتر."
+      },
+      "table": {
+        "headers": [
+          "Stellung",
+          "Hauptsatz",
+          "Temporaler Nebensatz mit wenn (Verb am Ende)"
+        ],
+        "rows": [
+          [
+            "Hauptsatz zuerst",
+            "Ich telefoniere oft mit Peter,",
+            "wenn ich Mittagspause habe."
+          ],
+          [
+            "Nebensatz zuerst",
+            "Wenn ich Mittagspause habe,",
+            "telefoniere ich oft mit Peter."
+          ]
+        ]
+      },
+      "shortcut": "في wenn الزمنية: الفعل في آخر جملة wenn، وإذا بدأت بها فبعد الفاصلة يأتي الفعل ثم الفاعل.",
+      "examples": [
+        {
+          "de": "Ich telefoniere oft mit Peter, **wenn** ich Mittagspause **habe**.",
+          "ar": "أتحدث كثيرًا هاتفيًا مع بيتر عندما يكون لديّ استراحة الغداء."
+        },
+        {
+          "de": "**Wenn** ich Mittagspause **habe**, **telefoniere** ich oft mit Peter.",
+          "ar": "عندما يكون لديّ استراحة الغداء، أتحدث كثيرًا هاتفيًا مع بيتر."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "titleDe": "Aussprache: Informationen zur Aussprache in Wörterbüchern",
+      "titleAr": "النطق الصوتي: قراءة وفهم رموز ومعلومات النطق في القواميس",
+      "deExplanation": "Wörterbücher geben Hinweise zur Aussprache und Betonung an, z. B. durch Lautschrift (IPA), Kennzeichnung von langen oder kurzen Vokalen sowie Betonungszeichen.",
+      "arExplanation": "توضح القواميس عادةً معلومات تساعد على النطق الصحيح، مثل النبر الصوتي (Wortakzent) وطول أو قصر حروف العلة. راجع هذه العلامات عند تعلم كلمة جديدة أو نطقها.",
+      "satzbau": "Wörterbuch-Eintrag -> Lautschrift / Betonung -> korrekte Aussprache",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Das Wörterbuch",
+            "labelAr": "الفاعل (القاموس)"
+          },
+          {
+            "role": "verb",
+            "de": "zeigt",
+            "labelAr": "الفعل (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "die richtige Aussprache und Betonung.",
+            "labelAr": "النطق الصحيح والتشديد"
+          }
+        ],
+        "ar": "يُظهر القاموس النطق الصحيح والتشديد."
+      },
+      "table": {
+        "headers": [
+          "Aspekt im Wörterbuch",
+          "Zweck für Lernende"
+        ],
+        "rows": [
+          [
+            "Aussprache- & Betonungshinweise",
+            "معرفة النطق السليم وموضع التشديد الصوتي للكلمة"
+          ]
+        ]
+      },
+      "shortcut": "استعن بمعلومات النطق في القاموس لتثبيت النطق الصحيح للكلمات الجديدة.",
+      "examples": [
+        {
+          "de": "Ich schaue im Wörterbuch nach, wie man das Wort richtig **ausspricht**.",
+          "ar": "أبحث في القاموس لأعرف كيف يُنطق الكلمة بشكل صحيح."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Interview über Nachrichten und aktuelle Ereignisse",
+      "de": "Interviewer: Hallo! Darf ich dir ein paar Fragen zu Nachrichten und aktuellen Ereignissen stellen?\nTeilnehmer 1: Ja, gern! Ich lese morgens Nachrichten im Internet, checke E-Mails und höre abends Nachrichtensendungen im Radio oder Fernsehen.\nInterviewer: Welche Nachrichten und Themen interessieren dich besonders?\nTeilnehmer 1: Mich interessieren vor allem Neuigkeiten aus dem Inland und aus dem Ausland, Nachrichten aus der Wirtschaft sowie das Wetter. Über aktuelle Ereignisse spreche ich meistens mit meiner Familie und manchmal mit Freunden.\nInterviewer: Und wie sieht es bei dir aus? Wie oft informierst du dich über Aktuelles?\nTeilnehmer 2: Ich schaue jeden Abend die Nachrichten im Fernsehen und lese zwischendurch Nachrichten auf meinem Handy. Besonders interessieren mich Sportereignisse, regionale Nachrichten und Aktuelles aus Kunst und Kultur. Darüber diskutiere ich meistens mit Kollegen und Freunden.\nInterviewer: Vielen Dank euch beiden für das Interview!",
+      "ar": "المحاور: مرحبًا! هل لي أن أطرح عليك بضعة أسئلة حول الأخبار والأحداث الجارية؟\nالمشارك الأول: نعم، بكل سرور! أقرأ الأخبار صباحًا عبر الإنترنت، وأتفقد رسائل البريد الإلكتروني، وأستمع مساءً إلى نشرات الأخبار في الراديو أو التلفاز.\nالمحاور: وما هي الأخبار والموضوعات التي تهمك بشكل خاص؟\nالمشارك الأول: تهمني بالدرجة الأولى أخبار الداخل والخارج، وأخبار الاقتصاد، وكذلك حالة الطقس. وأتحدث في الأحداث الجارية غالبًا مع عائلتي وأحيانًا مع الأصدقاء.\nالمحاور: وكيف يبدو الأمر بالنسبة لك؟ كم مرة تتابع المستجدات والأخبار؟\nالمشارك الثاني: أشاهد الأخبار كل مساء في التلفاز وأقرأ الأخبار بين الحين والآخر على هاتفي المحمول. وتهمني بوجه خاص الأحداث الرياضية، والأخبار الإقليمية، ومستجدات الفن والثقافة. وأناقش ذلك غالبًا مع الزملاء والأصدقاء.\nالمحاور: شكرًا جزيلًا لكليكما على هذه المقابلة!"
+    },
+    {
+      "title": "Mediennutzung, Multitasking und Fernsehen",
+      "de": "Im Alltag nutzen viele Menschen verschiedene Medien: Sie sehen Nachrichtensendungen oder Spiel- und Dokumentarfilme im Fernsehen, hören Musik im Radio, gehen ins Kino, laden Filme herunter, lesen Fachzeitschriften oder spielen auf dem Smartphone. Beim Multitasking führen Menschen mehrere Tätigkeiten gleichzeitig durch, zum Beispiel bügeln sie beim Fernsehen oder schreiben beim Telefonieren mit. Dabei verstehen sie oft nur die Hälfte und können sich schwer auf eine Sache konzentrieren. Wenn eine Tätigkeit automatisch abläuft, sinkt manchmal die Leistungsfähigkeit und die Fehlerquote steigt, bis man schließlich zu einem Ergebnis kommt. Beim Fernsehen entscheiden sich Zuschauer gern für Serien, Shows, Reportagen oder politische Magazine. Beliebte Sendungen liegen oft auf dem Spitzenplatz, auf Platz zwei folgen andere Formate und Platz drei wird belegt, während das Interesse an manchen Sendungen steigt oder sinkt.",
+      "ar": "في الحياة اليومية يستخدم كثير من الناس وسائل إعلام متنوعة: فهم يشاهدون نشرات الأخبار أو الأفلام الروائية والوثائقية في التلفاز، ويستمعون إلى الموسيقى عبر الراديو، ويذهبون إلى السينما، ويحملون الأفلام، ويقرأون المجلات المتخصصة، أو يلعبون على الهاتف الذكي. وفي حالة تعدد المهام (Multitasking) يقوم الناس بتنفيذ عدة أنشطة في الوقت نفسه، مثل كي الملابس أثناء مشاهدة التلفاز أو تدوين الملاحظات أثناء المكالمات الهاتفية. وفي هذه الحالة لا يفهمون غالبًا سوى النصف ويصعب عليهم التركيز على شيء واحد. وعندما يسير نشاط ما تلقائيًا، قد تنخفض الكفاءة أحيانًا وترتفع نسبة الأخطاء حتى يصل المرء في النهاية إلى نتيجة. وفي التلفاز يختار المشاهدون بكل سرور المسلسلات، أو البرامج الترفيهية، أو التقارير المصورة، أو المجلات السياسية. وتحتل البرامج المحبوبة غالبًا المركز الأول، ويليها في المركز الثاني برامج أخرى، ويُشغل المركز الثالث، بينما يرتفع أو ينخفض الاهتمام ببعض البرامج."
+    },
+    {
+      "title": "Präsentation und Begründung: Auswahl einer Fernsehserie",
+      "de": "Ich möchte heute Abend eine spannende Serie sehen. Ich finde diese Serie am interessantesten, weil sie fesselnd ist und man dabei viel mitdenken muss. Als Krimifan finde ich sie sehr unterhaltsam und interessanter als rein informative Sendungen. Wir haben uns gemeinsam für diese Serie entschieden, weil die meisten von uns Krimis mögen und sie sehr beliebt ist. Ein wichtiger Grund dafür ist, dass wir die Handlung spannend finden und die Schauspieler überzeugend sind. Laut Umfragen sehen viele Menschen gern Serien, Shows und Nachrichten, während das Interesse an manchen Formaten sinkt und das Streaming im Internet immer wichtiger wird.",
+      "ar": "أودّ مشاهدة مسلسل مشوّق مساء اليوم. أجد هذا المسلسل الأكثر إثارة للاهتمام لأنه مشوق ويتطلب من المشاهد إعمال الفكر كثيرًا. وبصفتي من محبي القصص البوليسية أجده ممتعًا للغاية وأكثر تشويقًا من البرامج المعلوماتية البحتة. لقد قررنا معًا اختيار هذا المسلسل لأن أغلبنا يحب القصص البوليسية ولأنه يحظى بشعبية كبيرة. ومن الأسباب المهمة لذلك أننا نجد الحبكة الدرامية مشوقة وأن الممثلين متميزون. وبحسب الاستطلاعات يحب كثير من الناس مشاهدة المسلسلات والبرامج والأخبار، بينما يتراجع الاهتمام ببعض الأشكال التلفزيونية وتزداد أهمية البث الرقمي عبر الإنترنت."
+    },
+    {
+      "title": "Deutsche Politik und aktuelle Ereignisse",
+      "de": "In der deutschen Politik spielen der Bundestag, die Bundestagswahl, die Bundeskanzlerin oder der Bundeskanzler, die Bundespräsidentin oder der Bundespräsident, die Ministerinnen und Minister, die Abgeordneten, die Regierung und die Parteien wichtige Rollen. Bei Wahlen wählen Bürgerinnen und Bürger Kandidaten oder Parteien. Der Bundestag entscheidet über Gesetze, bestimmt über finanzielle Mittel, kontrolliert den Einsatz der Bundeswehr und kann das Grundgesetz (die Verfassung) ändern, während die Regierung die Regierungsgeschäfte führt und Richtlinien der Politik bestimmt. Im Bereich Aktuelles interessieren sich Menschen für Neuigkeiten aus dem Inland, dem Ausland, der Wirtschaft sowie aus Kunst und Kultur. Es werden neue Wohnungen gebaut, Maßnahmen getroffen, Gespräche geführt und Ergebnisse erwartet, während Nachrichten auch über Wetter, Sport, Umwelt oder Sicherheit berichten.",
+      "ar": "في السياسة الألمانية يؤدي البرلمان الاتحادي (Bundestag)، والانتخابات البرلمانية الاتحادية، والمستشار أو المستشارة الاتحادية، ورئيس الجمهورية أو رئيسة الجمهورية، والوزراء والوزيرات، والنواب، والحكومة، والأحزاب أدوارًا مهمة. ففي الانتخابات يختار المواطنون والمواطنات مرشحين أو أحزابًا. ويبت البرلمان الاتحادي في القوانين، ويحدد المخصصات المالية، ويراقب مهام الجيش الاتحادي، ويمكنه تعديل القانون الأساسي (الدستور)، بينما تدير الحكومة شؤون الحكم وتحدد خطوط السياسة العامة. وفي مجال الأخبار والمستجدات يهتم الناس بأخبار الداخل والخارج والاقتصاد وكذلك الفن والثقافة. ويتم بناء مساكن جديدة، واتخاذ إجراءات، وإجراء محادثات، وترقب النتائج، بينما تتناول الأخبار أيضًا الطقس، والرياضة، والبيئة، أو السلامة."
+    }
+  ],
+  "structures": [
+    {
+      "de": "Nachrichtensendungen im Fernsehen sehen / sich über aktuelle Politik informieren",
+      "ar": "مشاهدة نشرات الأخبار في التلفاز / الاطلاع والمتابعة للأخبار والسياسة الراهنة.",
+      "ex": "Ich sehe abends Nachrichtensendungen im Fernsehen und informiere mich über aktuelle Politik."
+    },
+    {
+      "de": "mehrere Tätigkeiten gleichzeitig durchführen / Dinge zur gleichen Zeit machen oder tun",
+      "ar": "تنفيذ عدة أنشطة ومهام في الوقت ذاته / القيام بأشياء في اللحظة نفسها (Multitasking).",
+      "ex": "Beim Multitasking führen Menschen mehrere Tätigkeiten gleichzeitig durch, aber die Leistungsfähigkeit sinkt."
+    },
+    {
+      "de": "Die Leistungsfähigkeit sinkt. / Die Fehlerquote steigt. / zu einem Ergebnis kommen",
+      "ar": "تنخفض الكفاءة والقدرة الإنتاجية / ترتفع نسبة الأخطاء / الوصول إلى نتيجة محددة.",
+      "ex": "Wenn man zu viele Dinge gleichzeitig tut, sinkt die Leistungsfähigkeit und die Fehlerquote steigt."
+    },
+    {
+      "de": "auf dem Spitzenplatz liegen / auf Platz zwei folgen / Platz drei belegen",
+      "ar": "يحتل المرتبة الأولى أو الصدارة / يأتي في المركز الثاني / يحتل المركز الثالث (في المشاهدات أو الترتيب).",
+      "ex": "Dramen und Serien liegen oft auf dem Spitzenplatz, auf Platz zwei folgen Shows und Platz drei belegen Nachrichten."
+    },
+    {
+      "de": "Das Interesse an Sendungen steigt oder sinkt. / (keine) Überraschungen bieten",
+      "ar": "يزداد أو يتراجع الاهتمام بالبرامج / يقدّم أو لا يقدّم مفاجآت.",
+      "ex": "Das Interesse an Streaming steigt, während manche Sendungen kaum Überraschungen bieten."
+    },
+    {
+      "de": "der Bundestag / die Bundestagswahl / die Bundeskanzlerin oder der Bundeskanzler / die Bundespräsidentin oder der Bundespräsident",
+      "ar": "البرلمان الاتحادي الألماني / الانتخابات البرلمانية الاتحادية / المستشارة أو المستشار الاتحادي / رئيسة أو رئيس الجمهورية الاتحادية.",
+      "ex": "Bei der Bundestagswahl wählen die Bürger Parteien und Kandidaten für den Bundestag."
+    },
+    {
+      "de": "die Regierungsgeschäfte führen / Richtlinien der Politik bestimmen / über Gesetze entscheiden",
+      "ar": "إدارة شؤون الحكم والحكومة / تحديد الخطوط والتوجهات السياسية العامة / البت والتصويت على القوانين.",
+      "ex": "Der Bundestag entscheidet über Gesetze, und die Regierung führt die Regierungsgeschäfte."
+    },
+    {
+      "de": "das Grundgesetz (die Verfassung) ändern / über finanzielle Mittel bestimmen / den Einsatz der Bundeswehr kontrollieren",
+      "ar": "تعديل القانون الأساسي (الدستور) / تحديد المخصصات والوسائل المالية / الرقابة على مهام وانتشار الجيش الاتحادي.",
+      "ex": "Der Bundestag bestimmt über finanzielle Mittel, kontrolliert den Einsatz der Bundeswehr und kann das Grundgesetz ändern."
+    },
+    {
+      "de": "Geld (auf der Bank) sparen / Geld (für Reisen) ausgeben / Gewinn bringen / als Geldanlage sehen",
+      "ar": "ادخار المال (في البنك) / إنفاق المال (على السفر) / يحقق ربحًا أو عائدًا / يُنظر إليه كاستثمار مالي.",
+      "ex": "Manche sparen Geld auf der Bank, während andere Kunstwerke als Geldanlage sehen und Gewinn erwarten."
+    },
+    {
+      "de": "im Mittelpunkt stehen / die Zusammenarbeit vertiefen und verbessern / zum Weltkulturerbe gehören",
+      "ar": "يكون في بؤرة الاهتمام / تعميق وتحسين التعاون / ينتمي إلى التراث الثقافي العالمي.",
+      "ex": "Im Gespräch stehen aktuelle Ereignisse im Mittelpunkt, und die Minister wollen die Zusammenarbeit vertiefen."
+    }
+  ],
+  "schemaVersion": 1,
+  "type": "spektrum-lesson"
+}

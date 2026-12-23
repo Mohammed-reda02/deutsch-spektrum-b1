@@ -1,0 +1,698 @@
+{
+  "id": "k4",
+  "code": "K4",
+  "titleDe": "Kapitel 4: Im Büro",
+  "titleAr": "الفصل الرابع: في المكتب / بيئة العمل والمراسلات",
+  "curriculumTopics": "Über Tätigkeiten im Büro berichten; Einen Text über Büroarbeit verstehen; Zeitangaben machen; Über die eigene Zeitplanung sprechen; Telefongespräche und Gespräche im Büro führen; Termine vereinbaren oder verschieben; Jemandem etwas ausrichten; Fragen formulieren und beantworten; Tipps für Geschäftsleute verstehen; Über Umgangsformen im Heimatland berichten; Verben mit Dativ und Akkusativ; Personalpronomen im Akkusativ und Dativ; Temporale Präpositionen; Datumsangaben; Indirekte Fragesätze; Aussprache: f-Laut und w-Laut",
+  "introAr": "مرحبًا بك في الفصل الرابع (Im Büro) من منهج Spektrum Deutsch A2+. يركز هذا الدرس على بيئة العمل والمكتب: المهام الإدارية واليومية (التعامل مع الإيميلات، التقارير، الاجتماعات، والمكالمات الهاتفية)، حجز وتأجيل وإلغاء المواعيد الرسمية، التواصل الهاتفي الاحترافي ونقل الرسائل للزملاء، وقواعد السلوك المهني وآداب التعامل في بيئة العمل (Business-Etikette). ومن الناحية النحوية يغطي الدرس: الأفعال التي تأخذ مفعولين (Dativ للشخص وAkkusativ للشيء)، الضمائر الشخصية في حالتي النصب والجر (Personalpronomen im Akkusativ und Dativ)، حروف الجر الزمنية وتحديد المواعيد والمدد (Temporale Angaben)، كتابة وقراءة التواريخ والأعداد الترتيبية (Datumsangaben)، وتكوين الأسئلة غير المباشرة المهذبة (Indirekte Fragesätze mit Fragewort / ob)، والتمييز الصوتي بين صوتي f وw.",
+  "rules": [
+    {
+      "num": 1,
+      "titleDe": "Verben mit Dativ und Akkusativ (Zwei Ergänzungen)",
+      "titleAr": "الأفعال التي تأخذ مفعولين: مفعول به غير مباشر (Dativ) ومفعول به مباشر (Akkusativ)",
+      "deExplanation": "Manche Verben verlangen zwei Ergänzungen: eine Person im Dativ (Wem?) und eine Sache im Akkusativ (Was?). Typische Verben sind: anbieten, bringen, erklären, geben, schenken, schicken, schreiben, zeigen. Das Dativobjekt (die Person) steht normalerweise vor dem Akkusativobjekt (der Sache), wenn beide als Nomen stehen.",
+      "arExplanation": "بعض الأفعال تحتاج مفعولين: الشخص المتلقي في Dativ (Wem?) والشيء أو المعلومة في Akkusativ (Was?). من أمثلتها: geben، schicken، erklären، zeigen، anbieten، schreiben، bringen، schenken.\nترتيب المفعولين:\n- إذا كانا اسمين، يأتي Dativ قبل Akkusativ: Er schickt dem Chef die Fehlerliste.\n- إذا كان أحدهما ضميرًا والآخر اسمًا، يتقدم الضمير.\n- إذا كانا ضميرين، يتقدم Akkusativ على Dativ: Er gibt es mir.\nفي Dativ نستخدم dem للمذكر والمحايد، der للمؤنث، وden مع إضافة -n غالبًا لاسم الجمع.",
+      "satzbau": "Subjekt + Verb (Pos. 2) + Dativobjekt (Person: Wem?) + Akkusativobjekt (Sache: Was?)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Herr Fischer",
+            "labelAr": "الفاعل (المعطي)"
+          },
+          {
+            "role": "verb",
+            "de": "gibt",
+            "labelAr": "الفعل المتعدي لمفعولين (Pos. 2)"
+          },
+          {
+            "role": "extra",
+            "de": "mir",
+            "labelAr": "مفعول Dativ (الشخص: Wem?)"
+          },
+          {
+            "role": "rest",
+            "de": "das Dokument.",
+            "labelAr": "مفعول Akkusativ (الشيء: Was?)"
+          }
+        ],
+        "ar": "يعطيني السيد فيشر المستند."
+      },
+      "table": {
+        "headers": [
+          "Verbtyp",
+          "Frage",
+          "Kasus",
+          "Typische Verben / Beispiele"
+        ],
+        "rows": [
+          [
+            "Nur Akkusativ",
+            "Wen? / Was?",
+            "Akkusativ",
+            "brauchen, anrufen, beantworten, begrüßen, bezahlen, finden, hören, sehen (Ich brauche einen neuen Drucker.)"
+          ],
+          [
+            "Nur Dativ",
+            "Wem?",
+            "Dativ",
+            "helfen, danken, gefallen, gratulieren, leidtun, passen, schmecken (Frau Müller hilft dem Chef. / Der Termin passt mir gut.)"
+          ],
+          [
+            "Dativ + Akkusativ",
+            "Wem? + Was?",
+            "Dativ (Person) + Akkusativ (Sache)",
+            "geben, schicken, zeigen, erklären, anbieten, bringen, schreiben (Er schickt dem Chef die Fehlerliste.)"
+          ]
+        ]
+      },
+      "shortcut": "الشخص المتلقي = Dativ (dem/der/den+n)، والشيء الواقع عليه الفعل = Akkusativ (den/die/das).",
+      "examples": [
+        {
+          "de": "Herr Fischer **gibt** **mir** **das Dokument**.",
+          "ar": "يعطيني السيد فيشر المستند."
+        },
+        {
+          "de": "Er **schickt** **dem Chef** **die Fehlerliste**.",
+          "ar": "يرسل إلى المدير قائمة الأخطاء."
+        },
+        {
+          "de": "Frau Müller **bietet** **den Gästen** **einen Kaffee** **an**.",
+          "ar": "تعرض السيدة مولر على الضيوف قهوة."
+        },
+        {
+          "de": "Der Informatiker **erklärt** **der neuen Mitarbeiterin** **den Kopierer**.",
+          "ar": "يشرح خبير تكنولوجيا المعلومات للموظفة الجديدة طريقة عمل آلة التصوير."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titleDe": "Personalpronomen im Akkusativ und Dativ",
+      "titleAr": "الضمائر الشخصية في حالتي النصب (Akkusativ) والجر (Dativ)",
+      "deExplanation": "Personalpronomen ersetzen bereits erwähnte Nomen. Im Akkusativ und Dativ verändern sie ihre Form je nach Kasus und Person. Im Akkusativ lauten sie: mich, dich, ihn, sie, es, uns, euch, sie, Sie. Im Dativ lauten sie: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+      "arExplanation": "يتغير الضمير الشخصي حسب الحالة الإعرابية:\n- Nominativ: ich, du, er, sie, es, wir, ihr, sie, Sie.\n- Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.\n- Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.\nلاحظ: er → ihn في Akkusativ، وer/es → ihm في Dativ، وsie المفردة → ihr، والجمع → ihnen. وتُكتب Ihnen بحرف كبير عند مخاطبة شخص باحترام.\nأمثلة: Können Sie mich hören? (Akkusativ)؛ Können Sie mir helfen? وDer Termin passt mir (Dativ).",
+      "satzbau": "Subjekt + Verb (Pos. 2) + Personalpronomen (Akkusativ oder Dativ) + ...",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Der Termin",
+            "labelAr": "الفاعل (الموعد)"
+          },
+          {
+            "role": "verb",
+            "de": "passt",
+            "labelAr": "فعل يطلب Dativ (Pos. 2)"
+          },
+          {
+            "role": "extra",
+            "de": "mir",
+            "labelAr": "ضمير شخصي في Dativ (أنا -> mir)"
+          },
+          {
+            "role": "rest",
+            "de": "am Donnerstag um 14 Uhr sehr gut.",
+            "labelAr": "ظرف زمان ومتمم الجملة"
+          }
+        ],
+        "ar": "الموعد يناسبني جدًا يوم الخميس في الساعة الثانية ظهرًا."
+      },
+      "table": {
+        "headers": [
+          "Nominativ (فاعل)",
+          "Akkusativ (مفعول منصوب)",
+          "Dativ (مجرور Dativ)"
+        ],
+        "rows": [
+          [
+            "ich",
+            "mich",
+            "mir"
+          ],
+          [
+            "du",
+            "dich",
+            "dir"
+          ],
+          [
+            "er",
+            "ihn",
+            "ihm"
+          ],
+          [
+            "sie",
+            "sie",
+            "ihr"
+          ],
+          [
+            "es",
+            "es",
+            "ihm"
+          ],
+          [
+            "wir",
+            "uns",
+            "uns"
+          ],
+          [
+            "ihr",
+            "euch",
+            "euch"
+          ],
+          [
+            "sie (Plural)",
+            "sie",
+            "ihnen"
+          ],
+          [
+            "Sie (Höflichkeitsform)",
+            "Sie",
+            "Ihnen"
+          ]
+        ]
+      },
+      "shortcut": "مع passen وhelfen وgeben: الضمير دائمًا Dativ (mir, dir, ihm, ihr, Ihnen)؛ ومع anrufen وbrauchen: Akkusativ (mich, dich, ihn).",
+      "examples": [
+        {
+          "de": "Frau Rot erreicht **mich** unter der Nummer 12 34 56.",
+          "ar": "تصل إليّ السيدة روت على الرقم 12 34 56 (Akkusativ)."
+        },
+        {
+          "de": "Der Termin **passt** **mir** leider nicht.",
+          "ar": "الموعد للأسف لا يناسبني (Dativ)."
+        },
+        {
+          "de": "Können Sie **ihr** bitte etwas ausrichten?",
+          "ar": "هل يمكنك من فضلك أن تبلّغها رسالة؟ (Dativ)."
+        },
+        {
+          "de": "Können Sie **mich** mit Frau Lorenz verbinden?",
+          "ar": "هل يمكنك توصيلي هاتفيًا بالسيدة لورنتس؟ (Akkusativ)."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "titleDe": "Temporale Präpositionen und Zeitangaben",
+      "titleAr": "حروف الجر الزمنية وتحديد المواعيد والفترات الزمنية",
+      "deExplanation": "Temporale Angaben beantworten die Fragen „Wann?“ (Zeitpunkt) oder „Wie lange?“ (Zeitdauer). Für Zeitpunkte verwendet man: um (+ Akkusativ für Uhrzeiten), am (an + dem für Tage, Tageszeiten, Wochenende), im (in + dem für Monate, Jahreszeiten), vor / nach / beim / zwischen (+ Dativ) und während (+ Genitiv). Für die Zeitdauer verwendet man: von ... bis ... (Zeitangaben) und seit (+ Dativ für Handlungen, die in der Vergangenheit begonnen haben und noch andauern).",
+      "arExplanation": "تُستخدم حروف الجر الزمنية للسؤال عن وقت الحدث (Wann?) أو مدته (Wie lange?).\n- um + Akkusativ: الساعة المحددة، مثل um 8 Uhr.\n- am: أيام الأسبوع وأوقات اليوم ونهاية الأسبوع؛ والاستثناء in der Nacht.\n- im: الشهور والفصول وim Moment.\n- vor/nach + Dativ: قبل/بعد حدث.\n- beim + Dativ: أثناء نشاط، مثل beim Essen.\n- zwischen + Dativ: بين وقتين.\n- während + Genitiv: خلال فترة.\n- von ... bis: من ... إلى ...؛ وseit + Dativ لمدة بدأت في الماضي وما زالت مستمرة حتى الآن.\nلا نستخدم am مع الساعة أو um مع أيام الأسبوع، ولا نستخدم seit لحدث انتهى.",
+      "satzbau": "Zeitpunkt / Zeitdauer: [Präposition + Kasus] + Verb (Pos. 2) / im Mittelfeld",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "extra",
+            "de": "Am Donnerstag um 14 Uhr",
+            "labelAr": "تحديد زمني مركب: يوم (am) + ساعة (um)"
+          },
+          {
+            "role": "verb",
+            "de": "passt",
+            "labelAr": "الفعل (Pos. 2)"
+          },
+          {
+            "role": "subjekt",
+            "de": "der Termin",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "rest",
+            "de": "Herrn Becker sehr gut.",
+            "labelAr": "مجرور Dativ للشخص"
+          }
+        ],
+        "ar": "يوم الخميس في الساعة الثانية ظهرًا يناسب الموعد السيد بيكر تمامًا."
+      },
+      "table": {
+        "headers": [
+          "Präposition",
+          "Kasus",
+          "Verwendung (Wann? / Wie lange?)",
+          "Beispiel"
+        ],
+        "rows": [
+          [
+            "um",
+            "Akkusativ",
+            "Uhrzeit (ساعة محددة)",
+            "Ich komme um 8.00 Uhr."
+          ],
+          [
+            "am (an dem)",
+            "Dativ",
+            "Tage, Tageszeiten, Wochenende (أيام وأوقات النهار)",
+            "Der Kurs ist am Montag / am Abend / am Wochenende."
+          ],
+          [
+            "im (in dem)",
+            "Dativ",
+            "Monate, Jahreszeiten, im Moment (شهور وفصول ولحظة)",
+            "Im Januar fahre ich in den Urlaub. / Im Moment habe ich keine Zeit."
+          ],
+          [
+            "vor",
+            "Dativ",
+            "vor einem Ereignis (قبل)",
+            "Die Besprechung ist vor dem Mittagessen."
+          ],
+          [
+            "nach",
+            "Dativ",
+            "nach einem Ereignis (بعد)",
+            "Nach der Besprechung schreibt sie das Protokoll."
+          ],
+          [
+            "beim (bei dem)",
+            "Dativ",
+            "gleichzeitige Handlung (أثناء نشاط متزامن)",
+            "Beim Kaffeetrinken reden wir über den Chef."
+          ],
+          [
+            "zwischen",
+            "Dativ",
+            "zwei Zeitpunkte (بين وقتين)",
+            "Der Monteur kommt zwischen 9.00 und 10.00 Uhr."
+          ],
+          [
+            "während",
+            "Genitiv",
+            "im Verlauf von (خلال/أثناء)",
+            "Was machen Sie während der Arbeitszeit?"
+          ],
+          [
+            "von ... bis",
+            "Dativ / Akk.",
+            "Beginn und Ende (من ... إلى)",
+            "Die Besprechung dauert von 11.00 bis 12.00 Uhr."
+          ],
+          [
+            "seit",
+            "Dativ",
+            "Beginn in der Vergangenheit, dauert an (منذ)",
+            "Peter arbeitet seit fünf Jahren für die Firma."
+          ]
+        ]
+      },
+      "shortcut": "الساعة = um | اليوم والمساء = am | الشهر والفصل = im | النشاط المتزامن = beim | الاستمرار = seit + Dativ.",
+      "examples": [
+        {
+          "de": "Ich arbeite jeden Tag **von 8.00 bis 16.00 Uhr** und komme **um 17.00 Uhr** nach Hause.",
+          "ar": "أعمل كل يوم من الساعة 8:00 حتى 16:00 وأصل إلى المنزل في الساعة 17:00."
+        },
+        {
+          "de": "Peter arbeitet **seit fünf Jahren** für die Firma.",
+          "ar": "بيتر يعمل لدى الشركة منذ خمس سنوات (وما زال يعمل حتى الآن)."
+        },
+        {
+          "de": "**Nach der Besprechung** schreibt Frau Müller das Protokoll.",
+          "ar": "بعد الاجتماع تكتب السيدة مولر المحضر."
+        },
+        {
+          "de": "**Beim Kaffeetrinken** reden die Kollegen oft über Privates.",
+          "ar": "أثناء شرب القهوة يتحدث الزملاء غالبًا في أمور شخصية."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "titleDe": "Datumsangaben und Ordinalzahlen",
+      "titleAr": "كتابة وقراءة التواريخ والأعداد الترتيبية (Ordinalzahlen)",
+      "deExplanation": "Datumsangaben werden mit Ordinalzahlen gebildet. Von 1 bis 19 hängt man an die Grundzahl die Endung -te an (der erste, der zweite, der dritte, der vierte ... der neunzehnte), ab 20 die Endung -ste (der zwanzigste). Im Nominativ (nach „sein“) steht die Endung -te / -ste (Heute ist der erste Januar). Im Dativ (nach „am“) steht immer die Endung -ten / -sten (am ersten Januar).",
+      "arExplanation": "تُستخدم الأعداد الترتيبية (Ordinalzahlen) في التواريخ والترتيب. من 1 إلى 19 نضيف غالبًا -te، ومن 20 فصاعدًا -ste: der vierte، der zehnte، der zwanzigste.\nأشكال مهمة: erste (1)، dritte (3)، siebte (7)، achte (8).\nبعد sein في Nominativ نستخدم der مع الصفة الترتيبية: Heute ist der erste Januar. وبعد am (an dem) في Dativ تنتهي الصفة بـ -ten أو -sten: am ersten Januar، am vierten Mai. وعند كتابة التاريخ بالأرقام توضع نقطة بعد الرقم: 1. Mai.",
+      "satzbau": "Nominativ: Heute ist der + [Ordinalzahl + -te/-ste] + Monat | Dativ: am + [Ordinalzahl + -ten/-sten] + Monat",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Heute",
+            "labelAr": "المبتدأ الزمني"
+          },
+          {
+            "role": "verb",
+            "de": "ist",
+            "labelAr": "فعل الكينونة sein (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "der erste Januar.",
+            "labelAr": "تاريخ في حالة الرفع Nominativ (der erste)"
+          }
+        ],
+        "ar": "اليوم هو الأول من يناير."
+      },
+      "table": {
+        "headers": [
+          "Zahl",
+          "Grundzahl",
+          "Nominativ (der ...)",
+          "Dativ mit am (am ...)"
+        ],
+        "rows": [
+          [
+            "1.",
+            "eins",
+            "der erste",
+            "am ersten"
+          ],
+          [
+            "2.",
+            "zwei",
+            "der zweite",
+            "am zweiten"
+          ],
+          [
+            "3.",
+            "drei",
+            "der dritte",
+            "am dritten"
+          ],
+          [
+            "4.",
+            "vier",
+            "der vierte",
+            "am vierten"
+          ],
+          [
+            "7.",
+            "sieben",
+            "der siebte",
+            "am siebten"
+          ],
+          [
+            "8.",
+            "acht",
+            "der achte",
+            "am achten"
+          ],
+          [
+            "19.",
+            "neunzehn",
+            "der neunzehnte",
+            "am neunzehnten"
+          ],
+          [
+            "20.",
+            "zwanzig",
+            "der zwanzigste",
+            "am zwanzigsten"
+          ],
+          [
+            "31.",
+            "einunddreißig",
+            "der einunddreißigste",
+            "am einunddreißigsten"
+          ]
+        ]
+      },
+      "shortcut": "مع der النهاية -te (der dritte)، ومع am النهاية -ten (am dritten).",
+      "examples": [
+        {
+          "de": "Heute ist **der erste** Januar.",
+          "ar": "اليوم هو الأول من يناير (Nominativ)."
+        },
+        {
+          "de": "Haben Sie **am ersten** Januar Zeit?",
+          "ar": "هل لديك وقت في الأول من يناير؟ (Dativ بعد am)."
+        },
+        {
+          "de": "Ich wohne im **zweiten** Stock und das ist mein **erster** Versuch.",
+          "ar": "أسكن في الطابق الثاني وهذه محاولتي الأولى."
+        },
+        {
+          "de": "Der Chef kommt am **vierten** April aus dem Urlaub zurück.",
+          "ar": "يعود المدير من الإجازة في الرابع من أبريل."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "titleDe": "Indirekte Fragesätze (mit Fragewort und mit ob)",
+      "titleAr": "الأسئلة غير المباشرة المهذبة (بأداة استفهام وبـ ob)",
+      "deExplanation": "Indirekte Fragesätze sind Nebensätze und drücken eine höfliche Frage oder eine Ungewissheit aus. Das konjugierte Verb steht immer an letzter Stelle. Bei Fragen mit Fragewort (W-Fragen) wird das Fragewort als Einleitung des Nebensatzes verwendet (z. B. Wann kommt der Monteur? -> Weißt du, wann der Monteur kommt?). Bei Ja/Nein-Fragen (ohne Fragewort) leitet die Konjunktion „ob“ (ob = هل / إذا ما كان) den Nebensatz ein (z. B. Kommt der Monteur heute? -> Ich weiß nicht, ob der Monteur heute kommt).",
+      "arExplanation": "السؤال غير المباشر (Indirekte Frage) يحوّل السؤال إلى جملة تابعة مهذبة، ويأتي الفعل المُصرّف في نهايتها.\n- إذا كان السؤال الأصلي يحتوي على أداة استفهام، نحتفظ بها: Wann kommt der Monteur? → Weißt du, wann der Monteur kommt?\n- إذا كان سؤال نعم/لا، نستخدم ob: Kommt der Monteur? → Ich weiß nicht, ob er kommt.\nمن المقدمات الشائعة: Können Sie mir sagen ...?، Wissen Sie ...?، Ich möchte gern wissen ...؟ ويجب وضع فاصلة قبل الجملة التابعة.",
+      "satzbau": "Einleitungssatz + , + [Fragewort / ob] + Subjekt + Mittelfeld + konjugiertes Verb (Satzende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "extra",
+            "de": "Weißt du,",
+            "labelAr": "الجملة التمهيدية الاستفهامية"
+          },
+          {
+            "role": "subjekt",
+            "de": "wann der Monteur",
+            "labelAr": "أداة الاستفهام wann + الفاعل"
+          },
+          {
+            "role": "rest",
+            "de": "zur Reparatur",
+            "labelAr": "بقية الجملة (Mittelfeld)"
+          },
+          {
+            "role": "verb-final",
+            "de": "kommt?",
+            "labelAr": "الفعل المُصرّف في نهاية الجملة تمامًا"
+          }
+        ],
+        "ar": "هل تعلم متى يأتي الفنّي المختص لإجراء الإصلاح؟"
+      },
+      "table": {
+        "headers": [
+          "Typ der direkten Frage",
+          "Direkte Frage",
+          "Einleitung",
+          "Indirekte Frage (Verb am Ende)"
+        ],
+        "rows": [
+          [
+            "Mit Fragewort (W-Frage)",
+            "Wann kommt der Monteur?",
+            "Weißt du, / Ich weiß nicht,",
+            "wann der Monteur kommt."
+          ],
+          [
+            "Mit Fragewort (W-Frage)",
+            "Wo liegt das Problem?",
+            "Können Sie mir sagen,",
+            "wo das Problem liegt?"
+          ],
+          [
+            "Mit Fragewort (W-Frage)",
+            "Worum geht es?",
+            "Darf ich fragen,",
+            "worum es geht?"
+          ],
+          [
+            "Ohne Fragewort (Ja/Nein-Frage)",
+            "Kommt der Monteur heute?",
+            "Weißt du, / Ich weiß nicht,",
+            "ob der Monteur heute kommt."
+          ],
+          [
+            "Ohne Fragewort (Ja/Nein-Frage)",
+            "Hat der Chef heute Zeit?",
+            "Können Sie mir sagen,",
+            "ob der Chef heute Zeit hat?"
+          ]
+        ]
+      },
+      "shortcut": "في السؤال غير المباشر: إن وجد Fragewort استخدمه، وإن لم يوجد استخدم ob، وضع الفعل المُصرّف دائمًا آخر كلمة.",
+      "examples": [
+        {
+          "de": "Weißt du, **wann** der Monteur **kommt**?",
+          "ar": "هل تعلم متى يأتي الفني؟ (سؤال بأداة استفهام)."
+        },
+        {
+          "de": "Ich weiß nicht, **ob** der Monteur heute **kommt**.",
+          "ar": "أنا لا أعلم هل سيأتي الفني اليوم أم لا (سؤال نعم/لا بـ ob)."
+        },
+        {
+          "de": "Können Sie mir sagen, **wo** das Problem **liegt**?",
+          "ar": "هل يمكنك أن توضح لي أين تكمن المشكلة؟"
+        },
+        {
+          "de": "Ich möchte wissen, **ob** Sie am Mittwoch um 15.00 Uhr Zeit **haben**.",
+          "ar": "أود أن أعرف هل لديك وقت يوم الأربعاء في الساعة الثالثة عصراً."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "titleDe": "Aussprache: f-Laut und w-Laut",
+      "titleAr": "النطق الصوتي: التمييز بين صوت f وصوت w في الألمانية",
+      "deExplanation": "Der Laut [f] ist stimmlos und wird durch die Buchstaben „f“, „ff“, „ph“ oder „v“ (meistens im deutschen Wortstamm, z. B. vor, vier, von) dargestellt. Der Laut [v] (geschrieben als „w“ oder in Fremdwörtern als „v“) ist stimmhaft (z. B. wann, wer, während, wie, Vase).",
+      "arExplanation": "يختلف صوتا f وw في الألمانية:\n- [f] مهموس، ويُكتب f أو ff، وكذلك v في كثير من الكلمات الألمانية الأصلية، وph في بعض الكلمات الدخيلة: Firma، treffen، vier، vor، Philosophie.\n- [v] مجهور، ويُكتب غالبًا w في الكلمات الألمانية، مثل wann، wer، wie، wo. وقد يُكتب v في كلمات دخيلة مثل Vase، Verb، Universität.\nانتبه إلى أن الحرف v لا يُنطق بالطريقة نفسها في كل الكلمات.",
+      "satzbau": "[f] stimmlos (f, ff, v) | [v] stimmhaft (w, Fremdwort-v)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Frau Fischer",
+            "labelAr": "صوت [f] مهموس مرتين (Fr- / Fisch-)"
+          },
+          {
+            "role": "verb",
+            "de": "weiß",
+            "labelAr": "صوت [v] رنان بحرف w"
+          },
+          {
+            "role": "rest",
+            "de": "von vier Fehlern.",
+            "labelAr": "صوت [f] بحرف v في von وvier وFehlern"
+          }
+        ],
+        "ar": "تعلم السيدة فيشر بأربعة أخطاء."
+      },
+      "table": {
+        "headers": [
+          "Laut",
+          "Schreibweise",
+          "Merkmale",
+          "Beispiele aus Kapitel 4"
+        ],
+        "rows": [
+          [
+            "[f] (stimmlos)",
+            "f, ff, v, ph",
+            "هواء قوي بدون اهتزاز أوتار صوتية",
+            "die Firma, der Fehler, der Chef, vor, vier, von, vielleicht"
+          ],
+          [
+            "[v] (stimmhaft)",
+            "w, v (in Fremdwörtern)",
+            "اهتزاز صوتي واضح",
+            "wann, wer, wo, wie, während, verbinden, wiederholen"
+          ]
+        ]
+      },
+      "shortcut": "حرف w = صوت [v]؛ وحرف v الألماني = صوت [f] (wie vier und vor).",
+      "examples": [
+        {
+          "de": "Frau Fischer arbeitet in einer großen **Firma**.",
+          "ar": "تعمل السيدة فيشر في شركة كبيرة (صوت f)."
+        },
+        {
+          "de": "**Wann** und **wo** wollen **wir** uns treffen?",
+          "ar": "متى وأين نريد أن نلتقي؟ (صوت w الرنان)."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Telefongespräch im Büro: Reparatur und Terminvereinbarung",
+      "de": "Sekretärin: Müller & Partner Bürosysteme, Schneider am Apparat. Was kann ich für Sie tun?\nAnrufer: Guten Tag, hier ist Markus Becker von der Firma TechSolutions. Kann ich bitte Frau Stein sprechen?\nSekretärin: Guten Tag, Herr Becker. Frau Stein ist im Moment leider nicht im Büro. Sie sitzt in einer Besprechung. Kann ich ihr etwas ausrichten?\nAnrufer: Ja, bitte. Bitte richten Sie ihr aus, dass unser neuer 3D-Drucker kaputt ist und die Dokumente nicht ausgedruckt werden können. Sie soll mich bitte so schnell wie möglich zurückrufen.\nSekretärin: Worum geht es genau? Wo liegt das Problem?\nAnrufer: Das Gerät zeigt eine Fehlermeldung an und macht laute Geräusche. Wir brauchen dringend einen Monteur für die Reparatur.\nSekretärin: Unter welcher Telefonnummer kann Frau Stein Sie erreichen?\nAnrufer: Sie erreicht mich direkt unter der Büronummer 12 34 56 oder auf meinem Handy.\nSekretärin: Gut, Herr Becker, ich habe alles notiert. Wissen Sie, wann der Monteur zu Ihnen kommen kann?\nAnrufer: Am besten wäre es morgen Vormittag. Haben Sie morgen Zeit für einen Termin?\nSekretärin: Einen Moment, ich schaue in den Terminkalender ... Passt es Ihnen am Mittwoch um 10.00 Uhr?\nAnrufer: Geht es vielleicht etwas später? Am Mittwoch um 14.00 Uhr passt es mir viel besser.\nSekretärin: Moment ... Ja, am Mittwoch um 14.00 Uhr ist der Termin frei. Der Monteur kommt zwischen 14.00 und 15.00 Uhr zu Ihnen.\nAnrufer: Das ist wunderbar! Vielen Dank für Ihre schnelle und freundliche Hilfe.\nSekretärin: Sehr gern geschehen, Herr Becker. Ich informiere Frau Stein sofort. Einen schönen Tag noch und auf Wiederhören!\nAnrufer: Danke ebenfalls, auf Wiederhören!",
+      "ar": "السكرتيرة: شركة مولر وشركاه للأنظمة المكتبية، شنايدر معك على الهاتف. ما الذي يمكنني فعله لمساعدتك؟\nالمتصل: يومك سعيد، معك ماركوس بيكر من شركة تك سوليوشنز. هل يمكنني التحدث مع السيدة شتاين من فضلك؟\nالسكرتيرة: يومك سعيد سيد بيكر. السيدة شتاين للأسف ليست في المكتب حالياً، فهي تجلس في اجتماع عمل. هل يمكنني أن أبلّغها رسالة؟\nالمتصل: نعم، من فضلك. أرجو أن تبلّغيها بأن طابعتنا ثلاثية الأبعاد الجديدة معطلة ولا يمكننا طباعة المستندات. نرجو منها أن تعاود الاتصال بي في أسرع وقت ممكن.\nالسكرتيرة: عما يدور الأمر بالتحديد؟ وأين تكمن المشكلة؟\nالمتصل: الجهاز يظهر رسالة خطأ ويصدر أصواتاً مرتفعة. نحتاج بشكل عاجل إلى فني صيانة لإجراء الإصلاح.\nالسكرتيرة: على أي رقم هاتف يمكن للسيدة شتاين الوصول إليك؟\nالمتصل: يمكنها الاتصال بي مباشرة على رقم المكتب 12 34 56 أو على هاتفي المحمول.\nالسكرتيرة: حسناً يا سيد بيكر، لقد قيدت جميع البيانات. هل تعلم متى يمكن للفني الحضور إليكم؟\nالمتصل: الأفضل لو كان صباح الغد. هل يتوفر لديكم وقت غداً لتحديد موعد؟\nالسكرتيرة: لحظة واحدة، أتحقق من جدول المواعيد ... هل يناسبك يوم الأربعاء في الساعة العاشرة صباحاً؟\nالمتصل: هل يمكن تأخير الموعد قليلاً؟ يوم الأربعاء في الساعة الثانية ظهراً يناسبني أكثر بكثير.\nالسكرتيرة: لحظة ... نعم، يوم الأربعاء في تمام الثانية ظهراً الموعد متاح. سيصل إليكم الفني بين الساعة 14:00 و15:00.\nالمتصل: هذا رائع جداً! شكراً جزيلاً على مساعدتكم السريعة واللطيفة.\nالسكرتيرة: على الرحب والسعة بكل سرور سيد بيكر. سأخبر السيدة شتاين فوراً. أتمنى لك بقية يوم سعيدة وإلى اللقاء عبر الهاتف!\nالمتصل: شكراً، ولكِ بالمثل، مع السلامة!"
+    },
+    {
+      "title": "Terminabsprache mit dem Chef: Eine neue Projektidee",
+      "de": "Frau Müller: Guten Tag, Firma Schneider, Frau Müller am Apparat. Was kann ich für Sie tun?\nHerr Becker: Guten Tag, Frau Müller, hier ist Herr Becker. Ich möchte gern einen Termin mit dem Chef vereinbaren.\nFrau Müller: Worum geht es bitte, Herr Becker?\nHerr Becker: Ich möchte ihm gern eine neue Projektidee persönlich präsentieren und die ersten Kalkulationen zeigen.\nFrau Müller: Einen Moment bitte, ich schaue direkt im Kalender des Chefs nach ... Der Chef hat am Donnerstag um 10.00 Uhr Zeit.\nHerr Becker: Geht es nicht vielleicht etwas später? Am Donnerstagvormittag muss ich eine dringende Kundenanfrage beantworten. Am Donnerstag um 14.00 Uhr passt es mir deutlich besser.\nFrau Müller: Moment mal bitte ... Ja, Donnerstag um 14.00 Uhr ist noch frei. Das ist auch möglich.\nHerr Becker: Sehr gut, vielen Dank!\nFrau Müller: Dann trage ich den Termin fest ein: Donnerstag, 14.00 Uhr. Bitte melden Sie sich vor dem Gespräch kurz an der Rezeption.\nHerr Becker: Ja, das mache ich gerne. Vielen Dank für Ihre Unterstützung!\nFrau Müller: Gern geschehen. Auf Wiederhören, Herr Becker!\nHerr Becker: Auf Wiederhören, Frau Müller!",
+      "ar": "السيدة مولر: يومك سعيد، شركة شنايدر، السيدة مولر معك. ما الذي يمكنني تقديمه لك؟\nالسيد بيكر: يومك سعيد سيدة مولر، معك السيد بيكر. أود تحديد موعد مع المدير لو سمحتِ.\nالسيدة مولر: عما يدور الأمر من فضلك سيد بيكر؟\nالسيد بيكر: أود أن أعرض عليه فكرة مشروع جديد شخصياً وأطلعه على الحسابات الأولية.\nالسيدة مولر: دقيقة واحدة من فضلك، سأبحث مباشرة في جدول مواعيد المدير ... المدير لديه وقت يوم الخميس في الساعة العاشرة صباحاً.\nالسيد بيكر: ألا يمكن تأخير الموعد قليلاً؟ في صباح الخميس يجب عليّ الرد على طلب عاجل من أحد العملاء. يوم الخميس في الساعة الثانية ظهراً يناسبني بشكل أفضل بكثير.\nالسيدة مولر: دقيقة لو سمحت ... نعم، الخميس في الثانية ظهراً لا يزال شاغراً، وهذا ممكن أيضاً.\nالسيد بيكر: ممتاز جداً، شكراً جزيلاً!\nالسيدة مولر: إذن سأسجل الموعد رسمياً: الخميس، الساعة 14:00. يُرجى مراجعة موظف الاستقبال قبل المقابلة.\nالسيد بيكر: نعم، سأفعل ذلك بكل سرور. شكراً جزيلاً على دعمك ومساعدتك!\nالسيدة مولر: العفو بكل سرور. إلى اللقاء عبر الهاتف سيد بيكر!\nالسيد بيكر: إلى اللقاء سيدة مولر!"
+    },
+    {
+      "title": "Termin beim Hausarzt vereinbaren (Krankmeldung)",
+      "de": "Arzthelferin: Guten Tag, Praxis Dr. Weber, was kann ich für Sie tun?\nPatient: Guten Tag, hier ist Herr Ali. Ich bin leider krank und brauche dringend einen Termin beim Arzt.\nArzthelferin: Was haben Sie denn für Beschwerden, Herr Ali?\nPatient: Ich habe seit gestern starkes Fieber, Husten und Kopfschmerzen. Aus gesundheitlichen Gründen kann ich heute nicht zur Arbeit gehen und brauche ein Attest für meinen Arbeitgeber.\nArzthelferin: Das tut mir leid. Können Sie heute noch in die Sprechstunde kommen?\nPatient: Geht es vielleicht am Nachmittag? Morgens fühle ich mich zu schwach. Am Nachmittag passt es mir besser.\nArzthelferin: Moment mal bitte ... Der Doktor hat heute um 16.00 Uhr einen Termin frei.\nPatient: Ja, das ist sehr gut, 16.00 Uhr passt mir gut.\nArzthelferin: Sehr schön. Dann kommen Sie bitte heute um 16.00 Uhr in die Praxis und bringen Sie unbedingt Ihre Versichertenkarte mit.\nPatient: Ja, natürlich, die Versichertenkarte bringe ich mit. Vielen Dank für Ihre Hilfe!\nArzthelferin: Gern geschehen. Gute Besserung und bis später!\nPatient: Vielen Dank, auf Wiederhören!",
+      "ar": "مساعدة الطبيب: يومك سعيد، عيادة الدكتور فيبر، كيف يمكنني مساعدتك؟\nالمريض: يومك سعيد، معك السيد علي. أنا مريض للأسف وأحتاج بشكل عاجل إلى موعد لدى الطبيب.\nمساعدة الطبيب: ما هي الأعراض والشكوى التي تعاني منها سيد علي؟\nالمريض: لديّ منذ الأمس حمى شديدة وسعال وصداع. ولأسباب صحية لا يمكنني الذهاب إلى العمل اليوم وأحتاج إلى تقرير طبي (شهادة مرضية) لجهة عملي.\nمساعدة الطبيب: يؤسفني سماع ذلك. هل بإمكانك القدوم اليوم إلى موعد الكشف؟\nالمريض: هل يمكن في فترة بعد الظهر؟ أشعر في الصباح بضعف شديد، وفترة بعد الظهر تناسبني أكثر.\nمساعدة الطبيب: لحظة من فضلك ... الدكتور لديه موعد شاغر اليوم في تمام الساعة الرابعة عصراً (16:00).\nالمريض: نعم، هذا ممتاز، الساعة الرابعة تناسبني تماماً.\nمساعدة الطبيب: رائع جداً. إذن تفضل بالحضور اليوم في الرابعة عصراً إلى العيادة واحرص حتماً على إحضار بطاقتك التأمينية.\nالمريض: نعم، بالتأكيد، سأحضر بطاقة التأمين معي. شكراً جزيلاً على مساعدتك!\nمساعدة الطبيب: على الرحب والسعة. شفاك الله وعافاك وإلى اللقاء لاحقاً!\nالمريض: شكراً جزيلاً، مع السلامة!"
+    },
+    {
+      "title": "Der Büroalltag und die persönliche Zeitplanung",
+      "de": "Im Büro arbeiten viele Angestellte und bewältigen während ihrer Arbeitszeit zahlreiche Aufgaben. Am Morgen schalten sie den Computer ein, öffnen die Mailbox, checken dringende Nachrichten und beantworten wichtige E-Mails von Kunden und Partnern. Sie lesen Verträge, Berichte und Protokolle, erstellen Excel-Tabellen und kalkulieren Kosten. Oft müssen sie Dokumente am Kopierer kopieren oder ausdrucken. Um 10.00 Uhr nehmen viele an internen Besprechungen teil, präsentieren neue Projektideen oder tauschen sich mit Kollegen aus. Den Gästen bieten sie Kaffee oder Wasser an und führen sie durch das Haus. Der persönliche Tagesablauf ist meistens genau strukturiert: Viele arbeiten von 8.00 bis 16.00 Uhr, machen um 12.30 Uhr eine Pause in der Kantine und kommen um 17.00 Uhr nach Hause. Am späten Nachmittag kochen sie, spielen mit den Kindern oder treiben Sport, und am Abend sehen sie fern oder lesen ein Buch. Nur am Wochenende bleibt ausreichend Zeit, um Freunde zu treffen, ins Restaurant zu gehen und sich vom anstrengenden Arbeitsalltag zu erholen.",
+      "ar": "يعمل في المكاتب العديد من الموظفين وينجزون خلال ساعات عملهم مهام ومسؤوليات متعددة. ففي الصباح يشغلون أجهزة الحاسوب، ويفتحون صناديق البريد، ويفحصون الرسائل العاجلة ويردون على الإيميلات المهمة الواردة من العملاء والشركاء. كما يقرأون العقود والتقارير ومحاضر الاجتماعات، وينشئون جداول إكسيل، ويحسبون التكاليف والموازنات. وغالبًا ما يضطرون إلى نسخ المستندات أو طباعتها على آلات التصوير. وفي الساعة العاشرة يشارك كثيرون في اجتماعات داخلية، أو يقدمون أفكار مشاريع جديدة، أو يتبادلون الآراء مع زملائهم. ويقدمون للضيوف والزوار القهوة أو الماء ويصحبونهم في جولة تفقدية داخل مقر الشركة. وتتميز الجداول الزمنية الشخصية للموظفين بدقة تنظيمها: إذ يعمل الغالبية من الساعة الثامنة صباحًا حتى الرابعة عصرًا، ويأخذون استراحة الغداء في مقصف الشركة (الكانتين) في الثانية عشرة والنصف، ويعودون إلى منازلهم في الخامسة مساءً. وفي أواخر ساعات العصر يطهون الطعام، أو يلعبون مع أطفالهم، أو يمارسون الرياضة، وفي المساء يشاهدون التلفاز أو يقرأون كتابًا. وفقط في عطلة نهاية الأسبوع يتوفر الوقت الكافي للقاء الأصدقاء، والخروج لتناول العشاء في المطاعم، والاسترخاء للتعافي من إرهاق العمل الأسبوعي."
+    },
+    {
+      "title": "Umgangsformen und Tipps für den geschäftlichen Erfolg (Business-Etikette)",
+      "de": "Für den beruflichen Erfolg im Geschäftsleben sind gute Umgangsformen und eine professionelle Kommunikation von entscheidender Bedeutung. In Deutschland gilt Pünktlichkeit als oberste Pflicht: Zu geschäftlichen Terminen und Besprechungen muss man stets pünktlich erscheinen; Verspätungen gelten als unhöflich und unprofessionell. Bei der Begrüßung gibt man Geschäftspartnern und Kollegen mit festem Blickkontakt die Hand und sagt den passenden Gruß. Im geschäftlichen Umfeld siezt man Vorgesetzte und Geschäftspartner konsequent („Sie-Form“); das Duzen („Du-Form“) wird meistens erst von der hierarchisch höhergestellten Person oder nach längerer vertrauensvoller Zusammenarbeit angeboten. Ein kurzer Smalltalk zu Beginn lockert die Atmosphäre auf, wobei man unverfängliche Themen wie die Anreise oder das Wetter wählt. Über private Probleme, Krankheiten, Politik oder Religion sollte man beim geschäftlichen Smalltalk keinesfalls sprechen. Nach einer kurzen Begrüßung beginnt man zügig mit dem geschäftlichen Teil. Zudem ist aktives Zuhören unerlässlich: Man lässt andere ausreden und hört erst aufmerksam zu, bevor man selbst seine Argumente formuliert. Eine positive Arbeitsatmosphäre, gegenseitiger Respekt und eine offene Teamkommunikation sind letztlich die wichtigsten Grundlagen für langfristigen Erfolg und Zufriedenheit im Beruf.",
+      "ar": "لتحقيق النجاح المهني في عالم الأعمال، تكتسب قواعد اللباقة وآداب السلوك والتواصل الاحترافي أهمية حاسمة. ففي ألمانيا، يُعد الالتزام الدقيق بالمواعيد (Pünktlichkeit) الواجب الأهم على الإطلاق: إذ يجب الحضور إلى مواعيد واجتماعات العمل في الوقت المحدد دون أي تأخير، حيث يُعتبر التأخير تصرفًا غير لائق ومنافياً للمهنية. وعند التحية، يُصافح شركاء العمل والزملاء باليد مع التواصل البصري الواثق وتبادل التحية المناسبة. وفي بيئة العمل الرسمية، تُستخدم صيغة الاحترام دائمًا مع المديرين والشركاء (صيغة Sie)، ولا يُعرض الانتقال إلى صيغة الخطاب المباشر (صيغة Du) إلا من قِبل المسؤول الأعلى رتبة في التدرج الوظيفي أو بعد فترة طويلة من التعاون الوثيق القائم على الثقة المتبادلة. وتساعد الأحاديث الودية القصيرة (Smalltalk) في البداية على تلطيف الأجواء، ويُفضل فيها اختيار مواضيع خفيفة عامة كحالة الطقس أو تفاصيل السفر والوصول، بينما يجب الامتناع التام أثناء هذا الحديث العابر عن التطرق إلى المشاكل الشخصية أو الأمراض أو السياسة أو الدين. وبعد الترحيب المقتضب، يتم الدخول سريعًا وبشكل مباشر في صلب الموضوع التجاري. كما يمثل الإنصات الفعال ركيزة أساسية: فينبغي ترك المتحدث يكمل فكرته دون مقاطعة، والاستماع باهتمام أولاً قبل البدء في طرح الآراء والحجج. وفي النهاية، تظل بيئة العمل الإيجابية، والاحترام المتبادل، والتواصل الشفاف داخل الفريق هي الركائز الأساسية للنجاح المستمر والرضا الوظيفي."
+    }
+  ],
+  "structures": [
+    {
+      "de": "E-Mails öffnen / checken / lesen / beantworten / löschen / weiterleiten / ausdrucken",
+      "ar": "سلسلة الأفعال المهنية المرتبطة بالبريد الإلكتروني: يفتح / يفحص / يقرأ / يرد على / يحذف / يحول ويعيد توجيه / يطبع الإيميلات.",
+      "ex": "Ich öffne morgens meine E-Mails, beantworte dringende Anfragen und leite wichtige Dokumente an den Chef weiter."
+    },
+    {
+      "de": "etwas kopieren / am Kopierer stehen / der neuen Mitarbeiterin den Kopierer erklären",
+      "ar": "يصور مستندات / يقف عند آلة التصوير / يشرح للموظفة الجديدة طريقة تشغيل آلة التصوير.",
+      "ex": "Der Informatiker steht am Kopierer und erklärt der Praktikantin die Funktionen."
+    },
+    {
+      "de": "Excel-Tabellen erstellen / etwas kalkulieren / Rechnungen und Berichte schreiben",
+      "ar": "ينشئ جداول إكسيل / يحسب ويكلف مالياً / يكتب فواتير وتقارير رسمية.",
+      "ex": "Im Büro erstelle ich oft Excel-Tabellen und kalkuliere die Projektkosten."
+    },
+    {
+      "de": "Termine vereinbaren / verschieben / absagen",
+      "ar": "ثلاثية إدارة المواعيد: يتفق على ويحدد موعداً / يؤجل موعداً إلى وقت لاحق / يلغي موعداً نهائياً.",
+      "ex": "Ich möchte einen Termin vereinbaren, aber wenn es nicht passt, können wir den Termin auch verschieben oder absagen."
+    },
+    {
+      "de": "an Besprechungen / Sitzungen / Meetings teilnehmen / in Meetings sitzen",
+      "ar": "يشارك في اجتماعات عمل وجلسات رسمية / يجلس في اجتماعات.",
+      "ex": "Montags nehmen alle Mitarbeiter an einer wichtigen Besprechung teil."
+    },
+    {
+      "de": "Kunden empfangen und beraten / Gästen einen Kaffee anbieten",
+      "ar": "يستقبل العملاء ويقدم لهم الاستشارة / يقدم ويعرض فنجان قهوة على الضيوف.",
+      "ex": "Frau Müller empfängt die Kunden freundlich und bietet den Gästen einen Kaffee an."
+    },
+    {
+      "de": "Überstunden machen / eine Pause machen / eine Pause einlegen",
+      "ar": "يقوم بساعات عمل إضافية / يأخذ استراحة عمل.",
+      "ex": "Clara macht diese Woche viele Überstunden, aber mittags macht sie eine Pause."
+    },
+    {
+      "de": "jemandem etwas ausrichten (z. B. Bitte richten Sie ihm aus, dass ...)",
+      "ar": "يبلّغ شخصاً رسالة أو خبراً نيابة عن متصل (تعبير هاتفي بالغ الأهمية).",
+      "ex": "Herr Grün ist nicht da. Kann ich ihm etwas ausrichten? – Bitte richten Sie ihm aus, dass ich angerufen habe."
+    },
+    {
+      "de": "Können Sie mich bitte mit (Frau Lorenz) verbinden? – Einen Moment, ich verbinde Sie.",
+      "ar": "هل يمكنك من فضلك توصيلي هاتفياً بـ (السيدة لورنتس)؟ – لحظة واحدة، سأقوم بتوصيلك.",
+      "ex": "Guten Tag, können Sie mich bitte mit der Buchhaltung verbinden? – Einen Moment bitte, ich verbinde Sie."
+    },
+    {
+      "de": "Unter welcher Telefonnummer kann man Sie erreichen? – Sie erreichen mich unter der Nummer ...",
+      "ar": "على أي رقم هاتف يمكن الوصول إليك والاتصال بك؟ – يمكنكم الوصول إليّ على الرقم ...",
+      "ex": "Unter welcher Nummer kann Frau Stein Sie erreichen? – Sie erreicht mich unter 01001741795."
+    },
+    {
+      "de": "Worum geht es? – Es geht um (eine Reparatur / ein Projekt).",
+      "ar": "ما هو موضوع الاتصال؟ عما يدور الأمر؟ – يدور الأمر حول (إصلاح جهاز / مشروع جديد).",
+      "ex": "Worum geht es bitte? – Es geht um unseren 3D-Drucker, er ist leider kaputt."
+    },
+    {
+      "de": "Wo liegt das Problem? – Unser (Drucker) ist kaputt. / Wir brauchen einen Monteur.",
+      "ar": "أين تكمن المشكلة؟ – جهاز (الطابعة) معطل لدينا / نحتاج إلى فني صيانة وإصلاح.",
+      "ex": "Wo liegt das Problem? – Die Kaffeemaschine funktioniert nicht mehr, wir brauchen dringend einen Monteur."
+    },
+    {
+      "de": "Passt es Ihnen am (Mittwoch)? / Geht es vielleicht etwas eher oder später?",
+      "ar": "هل يناسبك يوم (الأربعاء)؟ / هل من الممكن تقديم الموعد قليلاً أو تأخيره؟",
+      "ex": "Passt es Ihnen am Donnerstag um 10 Uhr? – Geht es vielleicht etwas später? Um 14 Uhr passt es mir besser."
+    },
+    {
+      "de": "Vielen Dank für Ihre Hilfe! – Gern geschehen. / Auf Wiederhören!",
+      "ar": "شكراً جزيلاً على مساعدتكم! – على الرحب والسعة بكل سرور. / إلى اللقاء عبر الهاتف!",
+      "ex": "Vielen Dank für Ihre freundliche Unterstützung! – Gern geschehen, auf Wiederhören!"
+    },
+    {
+      "de": "Tipps fürs Büro: jemanden grüßen / jemandem die Hand geben / Hierarchien beachten / zu Terminen pünktlich kommen",
+      "ar": "قواعد السلوك المكتبي: يحيي الآخرين / يصافح باليد / يراعي التدرج الوظيفي / يأتي للمواعيد في الوقت المحدد بدقة.",
+      "ex": "Im Büro sollte man Hierarchien beachten, Kollegen freundlich grüßen und immer pünktlich zu Terminen kommen."
+    },
+    {
+      "de": "beim Smalltalk nicht über private Probleme, Krankheit, Politik und Religion reden",
+      "ar": "تجنب الحديث عن المشاكل الشخصية، المرض، السياسة، والدين أثناء الأحاديث الودية العابرة في العمل (Smalltalk).",
+      "ex": "Beim Smalltalk mit Geschäftspartnern redet man lieber über das Wetter als über Politik oder Religion."
+    },
+    {
+      "de": "schnell mit dem geschäftlichen Teil beginnen / erst zuhören, dann reden",
+      "ar": "البدء سريعاً في صلب الموضوع التجاري / الاستماع أولاً بإنصات ثم التحدث.",
+      "ex": "In deutschen Unternehmen beginnt man nach einer kurzen Begrüßung schnell mit dem geschäftlichen Teil des Gesprächs."
+    }
+  ],
+  "schemaVersion": 1,
+  "type": "spektrum-lesson"
+}

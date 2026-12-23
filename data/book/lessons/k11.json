@@ -1,0 +1,522 @@
+{
+  "id": "k11",
+  "code": "K11",
+  "titleDe": "Kapitel 11: Städte und Wohnungen",
+  "titleAr": "الفصل الحادي عشر: المدن والمساكن / رحلات المدن والسكن والأنشطة المنزلية",
+  "curriculumTopics": "Über Städtereisen und das Fotografieren sprechen; Texte über historische Städte verstehen und inhaltlich wiedergeben; Eine Stadt präsentieren; Über einen Ausflug diskutieren und höfliche Vorschläge unterbreiten; Wohnungen und die Wohnumgebung beschreiben; E-Mails an Freunde schreiben; Orts- und Richtungsangaben formulieren; Über Arbeiten in der Wohnung und über Nachbarn sprechen; Städtereisen; Fotografieren; Historische Städte; Wohnen und Wohnungen; Heimwerkertätigkeiten; Nachbarn; Indefinitpronomen und unbestimmte Zahlwörter; Relativsätze (Nominativ, Akkusativ, Dativ); Verben mit lokalen Ergänzungen (Positions- und Richtungsverben: liegen/legen, stehen/stellen, sitzen/setzen, hängen); Höfliche Vorschläge und Meinungsäußerungen (Konjunktiv II mit würde- und wäre); Aussprache: Der h-Laut und Vokale am Wortanfang",
+  "introAr": "مرحبًا بك في الفصل الحادي عشر (Städte und Wohnungen) من منهج Spektrum Deutsch A2+. يركز هذا الدرس على استكشاف المدن التاريخية والسياحية، عادات التصوير وتوثيق المعالم، السكن ووصف الشقق ومحيطها وتكاليف الإيجار (Kaltmiete وNebenkosten)، أعمال الصيانة والإصلاح المنزلي (Heimwerkertätigkeiten)، والعلاقة مع الجيران والسكن المشترك (WG). ومن الناحية النحوية يغطي الدرس: جمل الصلة والموصول (Relativsätze) في حالات الرفع والنصب والجر، أفعال الحركة والموقع المتقابلة مع حروف الجر المكانية المشتركة (Wechselpräpositionen: liegen/legen, stehen/stellen, sitzen/setzen, hängen)، الضمائر غير المحددة وكلمات الكمية (Indefinitpronomen: alle, viele, einige, wenige, niemand)، وصياغة الاقتراحات وإبداء الرأي بأسلوب مهذب بصيغة Konjunktiv II (würde- + Infinitiv وwie wäre es, wenn...)، بالإضافة إلى النطق الصوتي لحرف h وبدايات الكلمات المبدوءة بحروف علة.",
+  "rules": [
+    {
+      "num": 1,
+      "titleDe": "Relativsätze (im Nominativ, Akkusativ und Dativ)",
+      "titleAr": "جمل الصلة والموصول (Relativsätze في حالات الرفع والنصب والجر)",
+      "deExplanation": "Relativsätze sind Nebensätze, die ein Nomen oder Pronomen im Hauptsatz näher beschreiben. Sie werden durch ein Relativpronomen eingeleitet und stehen meist direkt hinter dem Bezugswort. Das Relativpronomen richtet sich in Genus (maskulin, feminin, neutral) und Numerus (Singular, Plural) nach dem Bezugswort im Hauptsatz, aber im Kasus (Nominativ, Akkusativ, Dativ) nach seiner grammatischen Funktion im Relativsatz. Das konjugierte Verb steht immer an letzter Stelle im Relativsatz. Die Relativpronomen entsprechen weitgehend den bestimmten Artikeln, mit einer wichtigen Ausnahme: Dativ Plural lautet „denen“ (nicht „den“).",
+      "arExplanation": "تضيف جملة الصلة (Relativsatz) معلومة عن اسم سبق ذكره. يتحدد جنس وعدد ضمير الوصل من الاسم الموصوف، أما الحالة الإعرابية فتتحدد حسب وظيفة الضمير داخل جملة الصلة.\n- Nominativ: der، die، das، die.\n- Akkusativ: den، die، das، die.\n- Dativ: dem، der، dem، denen.\nتبدأ جملة الصلة بعد فاصلة بضمير الوصل، ويأتي الفعل المُصرّف في نهايتها: Der Student, der hier studiert, ... / die Nachbarn, denen ich helfe. انتبه إلى denen في Dativ الجمع.",
+      "satzbau": "Hauptsatz [Bezugswort] + , [Relativpronomen] + Mittelfeld + konjugiertes Verb (Satzende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Der bekannteste Student war Martin Luther,",
+            "labelAr": "الجملة الرئيسية تنتهي بالاسم الموصوف (Bezugswort)"
+          },
+          {
+            "role": "verb",
+            "de": "der",
+            "labelAr": "ضمير وصل مذكر مفرد فاعل (Nominativ)"
+          },
+          {
+            "role": "rest",
+            "de": "hier von 1501 bis 1505",
+            "labelAr": "الظروف والزمان في الوسط"
+          },
+          {
+            "role": "extra",
+            "de": "studierte.",
+            "labelAr": "الفعل المُصرّف في نهاية جملة الصلة تمامًا"
+          }
+        ],
+        "ar": "كان أشهر طالب هو مارتن لوثر، الذي درس هنا من عام 1501 حتى 1505."
+      },
+      "table": {
+        "headers": [
+          "Kasus",
+          "Maskulinum",
+          "Femininum",
+          "Neutrum",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Nominativ (فاعل)",
+            "der",
+            "die",
+            "das",
+            "die"
+          ],
+          [
+            "Akkusativ (مفعول منصوب)",
+            "den",
+            "die",
+            "das",
+            "die"
+          ],
+          [
+            "Dativ (مجرور داتيف)",
+            "dem",
+            "der",
+            "dem",
+            "denen (استثناء مهم!)"
+          ]
+        ]
+      },
+      "shortcut": "الضمير يأخذ جنسه وعدده من الاسم الموصوف، وإعرابه من جملته؛ وكل الضمائر مثل أداة التعريف ما عدا داتيف الجمع = denen.",
+      "examples": [
+        {
+          "de": "Der bekannteste Student war Martin Luther, **der** hier von 1501 bis 1505 **studierte**.",
+          "ar": "كان أشهر طالب هو مارتن لوثر، الذي درس هنا من عام 1501 حتى عام 1505 (Nominativ)."
+        },
+        {
+          "de": "Das ist der Student, **den** alle Professoren an der Universität **kennen**.",
+          "ar": "هذا هو الطالب الذي يعرفه جميع الأساتذة في الجامعة (Akkusativ)."
+        },
+        {
+          "de": "Das sind die freundlichen Nachbarn, **denen** ich beim Umzug **geholfen habe**.",
+          "ar": "هؤلاء هم الجيران الودودون الذين ساعدتهم أثناء الانتقال للسكن (Dativ Plural: denen)."
+        },
+        {
+          "de": "Das ist das neue Buch, **das** ich gestern mit großem Interesse **gelesen habe**.",
+          "ar": "هذا هو الكتاب الجديد الذي قرأته بالأمس باهتمام بالغ (Neutrum Akkusativ)."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titleDe": "Verben mit lokalen Ergänzungen: Positions- und Richtungsverben",
+      "titleAr": "أفعال الموقع والحركة المتقابلة مع حروف الجر المكانية (liegen/legen, stehen/stellen, sitzen/setzen, hängen)",
+      "deExplanation": "Im Deutschen gibt es Paare von Positionsverben (Zustand/Ort: Wo? + Dativ) und Richtungsverben (Aktion/Bewegung: Wohin? + Akkusativ): 1. liegen (unregelmäßig: liegt, lag, hat gelegen -> Wo? + Dat.) vs. legen (regelmäßig: legt, legte, hat gelegt -> Wohin? + Akk.); 2. stehen (steht, stand, hat gestanden -> Wo? + Dat.) vs. stellen (stellt, stellte, hat gestellt -> Wohin? + Akk.); 3. sitzen (sitzt, saß, hat gesessen -> Wo? + Dat.) vs. sich setzen (setzt sich, setzte sich, hat sich gesetzt -> Wohin? + Akk.); 4. hängen (als Zustand unregelmäßig: hängt, hing, hat gehangen -> Wo? + Dat.) vs. hängen (als Aktion regelmäßig: hängt, hängte, hat gehängt -> Wohin? + Akk.).",
+      "arExplanation": "تصف أفعال الموقع الثابت (Positionsverben) مكان الشيء وتجيب عن Wo?، ويأتي معها Dativ: liegen (أفقيًا)، stehen (رأسيًا)، sitzen، hängen (معلّقًا). أمثلة: Das Buch liegt auf dem Tisch. / Das Bild hängt an der Wand. وهذه الأفعال غير منتظمة في الماضي غالبًا: lag، stand، saß، hing.\nأما أفعال وضع الشيء أو نقله (Richtungsverben) فتجيب عن Wohin? وتستخدم Akkusativ: legen، stellen، sich setzen، hängen (يعلّق): Ich lege das Buch auf den Tisch. / Ich hänge das Bild an die Wand. وصيغها في الماضي منتظمة في الأمثلة: legte، stellte، setzte، hängte.\nويأتي innerhalb مع Genitiv بمعنى «داخل نطاق»: innerhalb der Stadtmauer.",
+      "satzbau": "Wo? (Zustand): Subjekt + [liegt / steht / sitzt / hängt] + [Präposition + Dativ] || Wohin? (Aktion): Subjekt + [legt / stellt / setzt / hängt] + Akkusativobjekt + [Präposition + Akkusativ]",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Ich",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "verb",
+            "de": "stelle",
+            "labelAr": "فعل حركة ووضع رأسي (Wohin?)"
+          },
+          {
+            "role": "rest",
+            "de": "die schöne Vase",
+            "labelAr": "مفعول به منصوب (Akkusativ)"
+          },
+          {
+            "role": "extra",
+            "de": "neben den Laptop.",
+            "labelAr": "حرف جر مشترك + Akkusativ (neben den Laptop)"
+          }
+        ],
+        "ar": "أنا أضع المزهرية الجميلة بجانب الحاسوب المحمول."
+      },
+      "table": {
+        "headers": [
+          "Zustand / Lage (Wo? + Dativ) - unregelmäßig",
+          "Aktion / Richtung (Wohin? + Akkusativ) - regelmäßig",
+          "Bedeutung / Unterschied"
+        ],
+        "rows": [
+          [
+            "liegen (lag, hat gelegen)",
+            "legen (legte, hat gelegt)",
+            "أفقيًا: مستلقٍ (Dativ) مقابل يضع أفقيًا (Akkusativ)"
+          ],
+          [
+            "stehen (stand, hat gestanden)",
+            "stellen (stellte, hat gestellt)",
+            "رأسيًا: واقف (Dativ) مقابل يضع رأسيًا (Akkusativ)"
+          ],
+          [
+            "sitzen (saß, hat gesessen)",
+            "sich setzen (setzte sich, hat sich gesetzt)",
+            "جلوس: جالس (Dativ) مقابل يجلس نفسه (Akkusativ)"
+          ],
+          [
+            "hängen (hing, hat gehangen)",
+            "hängen (hängte, hat gehängt)",
+            "تعليق: معلق كحالة (Dativ) مقابل يُعلّق كحركة (Akkusativ)"
+          ]
+        ]
+      },
+      "shortcut": "Wo? = أفعال شاذة (liegen, stehen, sitzen, hing) + Dativ؛ Wohin? = أفعال منتظمة (legen, stellen, setzen, hängte) + Akkusativ.",
+      "examples": [
+        {
+          "de": "Das Buch **liegt** auf **dem Schreibtisch** (Dativ), aber ich **lege** das Buch auf **den Schreibtisch** (Akkusativ).",
+          "ar": "الكتاب موضوع على المكتب (سكون/Dativ)، لكني أضع الكتاب على المكتب (حركة/Akkusativ)."
+        },
+        {
+          "de": "Die Vase **steht** neben **dem Laptop** (Dativ), und Martina **stellt** die Tasse auf **den Tisch** (Akkusativ).",
+          "ar": "المزهرية واقفة بجانب اللاب توب (ثبات/Dativ)، ومارتينا تضع الفنجان على الطاولة (وضع/Akkusativ)."
+        },
+        {
+          "de": "Der Chef **sitzt** auf **dem Stuhl** (Dativ), und er **setzt sich** auf **den Stuhl** (Akkusativ).",
+          "ar": "المدير جالس على الكرسي (ثبات/Dativ)، وهو يجلس على الكرسي (حركة/Akkusativ)."
+        },
+        {
+          "de": "Das Bild **hängt** an **der Wand** (Dativ), und Franz **hängt** den Mantel in **den Schrank** (Akkusativ).",
+          "ar": "الصورة معلقة على الجدار (ثبات/Dativ)، وفرانز يعلّق المعطف في الخزانة (حركة/Akkusativ)."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "titleDe": "Höfliche Vorschläge und Meinungsäußerungen (Konjunktiv II mit würde- und wäre)",
+      "titleAr": "تقديم الاقتراحات وإبداء الرأي بأسلوب مهذب بصيغة Konjunktiv II (استخدام würde- + المصدر وwäre)",
+      "deExplanation": "Für höfliche Vorschläge, vorsichtige Meinungsäußerungen und Empfehlungen verwendet man den Konjunktiv II: 1. Die meisten Verben bilden den Konjunktiv II mit „würde- + Infinitiv“ (z. B. Ich würde gern den Dom besichtigen. / Wir könnten eine Stadtrundfahrt machen.). 2. Das Verb „sein“ hat die eigene Konjunktiv-II-Form „wäre“ (z. B. Wie wäre es, wenn wir ins Museum gehen? / Das wäre toll!).",
+      "arExplanation": "للاقتراح أو إبداء الرأي بلطف نستخدم Konjunktiv II:\n- **würde + Infinitiv:** نصرّف würde في المركز الثاني ونضع المصدر في النهاية: Ich würde lieber den Dom besichtigen.\n- **Wie wäre es, wenn ...?** لاقتراح فكرة، ويأتي الفعل في نهاية جملة wenn: Wie wäre es, wenn wir ins Museum gehen?\n- **könnten** أيضًا لتقديم اقتراح: Wir könnten die Altstadt erkunden.\nلا تخلط بين wäre وwar، ولا تصرّف المصدر بعد würde.",
+      "satzbau": "Vorschlag: Subjekt + würde- (Pos. 2) + Mittelfeld + Infinitiv (Ende) | Frage: Wie wäre es, wenn + Subjekt + ... + Verb (Ende)?",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Ich",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "verb",
+            "de": "würde",
+            "labelAr": "فعل Konjunktiv II المساعد (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "heute gern die historische Altstadt",
+            "labelAr": "المفعول وظرف الرغبة في الوسط"
+          },
+          {
+            "role": "extra",
+            "de": "besichtigen.",
+            "labelAr": "مصدر الفعل الأساسي في نهاية الجملة"
+          }
+        ],
+        "ar": "أودّ بكل سرور أن أزور البلدة القديمة التاريخية اليوم."
+      },
+      "table": {
+        "headers": [
+          "Pronomen",
+          "sein (Konjunktiv II: wäre-)",
+          "würde- (+ Infinitiv)",
+          "Beispielsatz für Vorschläge"
+        ],
+        "rows": [
+          [
+            "ich",
+            "wäre",
+            "würde besichtigen",
+            "Ich würde lieber den Dom besichtigen."
+          ],
+          [
+            "du",
+            "wärest / wärst",
+            "würdest besichtigen",
+            "Würdest du gern mitkommen?"
+          ],
+          [
+            "er / sie / es",
+            "wäre",
+            "würde besichtigen",
+            "Wie wäre es, wenn wir ins Museum gehen?"
+          ],
+          [
+            "wir",
+            "wären",
+            "würden besichtigen",
+            "Wir würden gern eine Stadtrundfahrt machen."
+          ],
+          [
+            "ihr",
+            "wäret / wärt",
+            "würdet besichtigen",
+            "Würdet ihr lieber einkaufen gehen?"
+          ],
+          [
+            "sie / Sie",
+            "wären",
+            "würden besichtigen",
+            "Sie würden bestimmt viel Spaß haben."
+          ]
+        ]
+      },
+      "shortcut": "للاقتراح: würde + المصدر في نهاية الجملة؛ وسؤال الاقتراح: Wie wäre es, wenn ...?",
+      "examples": [
+        {
+          "de": "Ich **würde** lieber den Dom **besichtigen**.",
+          "ar": "أفضل وأودّ أن أزور الكاتدرائية."
+        },
+        {
+          "de": "**Wie wäre es, wenn** wir zusammen ins Museum **gehen**?",
+          "ar": "ما رأيك لو ذهبنا معًا إلى المتحف؟"
+        },
+        {
+          "de": "Wir **könnten** am Nachmittag einen Spaziergang durch die Altstadt **machen**.",
+          "ar": "يمكننا أن نقوم بجولة سيرًا على الأقدام في البلدة القديمة بعد الظهر."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "titleDe": "Unbestimmte Zahlwörter und Indefinitpronomen",
+      "titleAr": "كلمات الكمية غير المحددة والضمائر المبهمة (alle, die meisten, viele, einige, wenige, niemand)",
+      "deExplanation": "Indefinitpronomen und unbestimmte Zahlwörter drücken unbestimmte Mengen oder Personengruppen aus. Sie lassen sich ungefähr nach der Menge ordnen: alle -> die meisten -> viele -> einige -> wenige -> niemand (0 %, steht mit Verb im Singular). Sie stehen im Plural mit Verb im Plural (außer „niemand“, das im Singular steht: Niemand macht auf Reisen Fotos).",
+      "arExplanation": "تُستخدم كلمات التعميم والكمية لوصف الأشخاص أو الأشياء: alle (الجميع)، die meisten (معظم)، viele (كثيرون)، einige (بعض)، wenige (قليلون)، niemand (لا أحد).\nتأخذ alle وdie meisten وviele وeinige وwenige فعلًا في الجمع: Viele Menschen wohnen im Zentrum. أما niemand فيأخذ فعلًا مفردًا: Niemand wohnt gern an einer lauten Straße.",
+      "satzbau": "[alle / die meisten / viele / einige / wenige] + Verb (Plural) | niemand + Verb (Singular)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Die meisten Touristen",
+            "labelAr": "فاعل جمع مع كلمة كمية (die meisten)"
+          },
+          {
+            "role": "verb",
+            "de": "fotografieren",
+            "labelAr": "فعل مُصرّف في الجمع (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "bekannte Sehenswürdigkeiten,",
+            "labelAr": "مفعول به في الوسط"
+          },
+          {
+            "role": "extra",
+            "de": "aber niemand vergisst das Smartphone.",
+            "labelAr": "جملة ثانية مع niemand + فعل مفرد (vergisst)"
+          }
+        ],
+        "ar": "معظم السياح يصورون المعالم الشهيرة، لكن لا أحد ينسى هاتفه الذكي."
+      },
+      "table": {
+        "headers": [
+          "Zahlwort / Indefinitpronomen",
+          "Menge / Anteil",
+          "Verbform",
+          "Beispiel aus Kapitel 11"
+        ],
+        "rows": [
+          [
+            "alle",
+            "100 % (الجميع)",
+            "Plural",
+            "Alle Teilnehmer machen auf Reisen Fotos."
+          ],
+          [
+            "die meisten",
+            "ca. 70–80 % (المعظم)",
+            "Plural",
+            "Die meisten Menschen wohnen zur Miete."
+          ],
+          [
+            "viele",
+            "ca. 50 % (الكثير)",
+            "Plural",
+            "Viele Studenten suchen eine Wohngemeinschaft."
+          ],
+          [
+            "einige",
+            "ca. 30 % (البعض)",
+            "Plural",
+            "Einige Nachbarn helfen beim Renovieren."
+          ],
+          [
+            "wenige",
+            "ca. 10 % (القليل)",
+            "Plural",
+            "Nur wenige Wohnungen haben eine Garage."
+          ],
+          [
+            "niemand",
+            "0 % (لا أحد)",
+            "Singular (!)",
+            "Niemand macht gern allein den Umzug."
+          ]
+        ]
+      },
+      "shortcut": "alle/meisten/viele/einige/wenige = فعل في الجمع؛ بينما niemand = فعل في المفرد (Singular) دائمًا.",
+      "examples": [
+        {
+          "de": "**Die meisten** Touristen **fotografieren** historische Gebäude.",
+          "ar": "معظم السياح يصورون المباني التاريخية (فعل في الجمع)."
+        },
+        {
+          "de": "**Niemand** **macht** auf Reisen gern schlechte Erfahrungen.",
+          "ar": "لا أحد يحب أن يمر بتجارب سيئة أثناء السفر (فعل في المفرد مع niemand)."
+        },
+        {
+          "de": "**Viele** Studenten **wohnen** in einer WG, aber **einige** **haben** eine eigene Wohnung.",
+          "ar": "كثير من الطلاب يسكنون في سكن مشترك، لكن بعضهم يمتلك شقة خاصة."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "titleDe": "Aussprache: Der h-Laut und Vokale am Wortanfang (Knacklaut)",
+      "titleAr": "النطق الصوتي: صوت الهاء [h] وصوت الهمزة الألمانية قبل حروف العلة في أول الكلمة (Knacklaut)",
+      "deExplanation": "1. Der Buchstabe „h“ am Wort- oder Silbenanfang wird als stimmhafter Hauchlaut [h] deutlich ausgesprochen (z. B. das Haus, die Hose, die Hand, hier, heute, die Hochzeit). Im Wortinnern nach einem Vokal ist das „h“ stumm und dient als Dehnungs-h (z. B. wohnen, die Bahn, das Jahr). 2. Wörter, die mit einem Vokal beginnen, werden mit einem stimmlosen Glottisschlag (Knacklaut [ʔ]) mit kurzem Absatz angesetzt (z. B. der Ausflug [ʔaʊs...], die Insel [ʔɪnzl̩], umziehen [ʔʊm...]).",
+      "arExplanation": "هناك ظاهرتان في النطق:\n- **h** في بداية الكلمة أو المقطع يُنطق بوضوح: Haus، Hose، hören. وبعد حرف علة في وسط الكلمة قد يكون صامتًا ويطيل حرف العلة السابق: wohnen، Bahn، Jahr.\n- **Knacklaut [ʔ]:** تبدأ الكلمات التي تبدأ بحرف علة غالبًا بوقفة صوتية خفيفة تشبه الهمزة: Ausflug، Insel، Altstadt، einziehen.",
+      "satzbau": "Anlaut: [h] hörbar | Inlaut nach Vokal: h stumm (Dehnung) | Vokal im Anlaut: Knacklaut [ʔ]",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Hans",
+            "labelAr": "بداية بحرف [h] منطوق بوضوح"
+          },
+          {
+            "role": "verb",
+            "de": "wohnt",
+            "labelAr": "حرف h صامت في الوسط يمد حرف o الطويل"
+          },
+          {
+            "role": "rest",
+            "de": "in einem alten Haus.",
+            "labelAr": "همزة خفيفة [ʔ] في alten + هاء منطوقة في Haus"
+          }
+        ],
+        "ar": "يسكن هانز في منزل قديم."
+      },
+      "table": {
+        "headers": [
+          "Lauterscheinung",
+          "Position / Regel",
+          "Beispiele aus Kapitel 11"
+        ],
+        "rows": [
+          [
+            "Hauchlaut [h]",
+            "Wortanfang / Silbenanfang (منطوق بوضوح)",
+            "das Haus, der Herd, die Hand, die Heizung, heute"
+          ],
+          [
+            "Dehnungs-h (stumm)",
+            "nach Vokal im Wortinneren (صامت للمد فقط)",
+            "wohnen, die Glühbirne, das Jahr, die Bahn"
+          ],
+          [
+            "Knacklaut [ʔ]",
+            "Vokal am Wortanfang (همزة خفيفة في البداية)",
+            "der Ausflug, die Altstadt, die Insel, umziehen"
+          ]
+        ]
+      },
+      "shortcut": "h في أول الكلمة تنطق هاءً؛ وفي وسط الكلمة بعد العلة صامتة للمد؛ وحرف العلة في الأول يبدأ بهمزة خفيفة.",
+      "examples": [
+        {
+          "de": "Hans **wohnt** in einem großen **Haus**.",
+          "ar": "يسكن هانز في منزل كبير (h في wohnen صامتة للمد، وفي Haus هاء صريحة)."
+        },
+        {
+          "de": "Wir **ziehen** bald in eine neue Wohnung **um**.",
+          "ar": "سننتقل قريبًا إلى شقة جديدة (h في ziehen للمد، وum تبدأ بـ Knacklaut)."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Gespräch über Städtereisen und Fotografieren",
+      "de": "Interviewer: Guten Tag! Erzählen Sie uns bitte: Reisen Sie gern in fremde Städte, und fotografieren Sie auf Reisen oft?\nTeilnehmer 1: Ja, sehr gern! Ich mache regelmäßig Städtereisen. Wenn ich in einer neuen Stadt bin, übernachte ich meistens in einem zentralen Hotel, besuche berühmte Museen und gehe durch die historische Altstadt spazieren. Ich fotografiere unglaublich gern mit meinem Smartphone: Vor allem Landschaften, alte Bauwerke und Denkmäler. Die schönsten Fotos poste ich später auf Social Media oder verschicke sie an meine Familie.\nInterviewer: Und wie ist das bei Ihnen? Welche Rolle spielt das Fotografieren für Ihre Erinnerungen?\nTeilnehmer 2: Ich fotografiere nur manchmal, denn ich möchte die Atmosphäre intensiv und ohne Kamera erleben. Manche Leute machen hunderte Fotos und schauen sich die Sehenswürdigkeiten nur noch durch das Display an. Ich wähle lieber wenige besondere Motive aus, mache zu Hause ein schönes Fotoalbum und zeige es meinen Freunden. Am längsten erinnere ich mich sowieso an das leckere lokale Essen in den Markthallen und die netten Gespräche mit den Menschen vor Ort.\nInterviewer: Das ist ein interessanter Gedanke. Vielen Dank für das Gespräch!",
+      "ar": "المحاور: يومك سعيد! حبذا لو تخبرنا: هل تحب السفر إلى مدن جديدة، وهل تلتقط صورًا كثيرة أثناء رحلاتك؟\nالمشارك الأول: نعم، بكل سرور! أقوم برحلات استكشافية للمدن بانتظام. وعندما أتواجد في مدينة جديدة، أبيت في الغالب في فندق قريب من المركز، وأزور المتاحف الشهيرة، وأتنزه في أزقة البلدة القديمة التاريخية. وأحب التقاط الصور بشغف عبر هاتفي الذكي؛ خاصة المناظر الطبيعية والصروح المعمارية القديمة والنصب التذكارية. وأنشر أجمل الصور لاحقًا على وسائل التواصل الاجتماعي أو أرسلها إلى عائلتي.\nالمحاور: وكيف يبدو الأمر بالنسبة لك؟ ما هو الدور الذي يلعبه التصوير في تخليد ذكرياتك؟\nالمشارك الثاني: أنا لا أصور إلا نادرًا؛ لأنني أريد معايشة الأجواء بكل حواسي دون الانشغال المستمر بالكاميرا. فالبعض يلتقط مئات الصور ولا يرى المعالم إلا من خلال شاشة الهاتف. أما أنا فأفضل اختيار لقطات معدودة مميزة، وأصنع في البيت ألبوم صور أنيقًا أطلِع أصدقائي عليه. وعلى أية حال، فإن ما يرسخ في ذاكرتي لأطول فترة هو المذاق الطيب للأطعمة المحلية في الأسواق الشعبية المغطاة والأحاديث اللطيفة مع السكان المحليين.\nالمحاور: هذه فكرة رائعة وتأمل عميق. شكرًا جزيلاً لكما على هذا الحديث!"
+    },
+    {
+      "title": "Gemeinsame Ausflugsplanung: Höfliche Vorschläge mit Konjunktiv II",
+      "de": "Mira: Hallo David! Unser Wochenende in Erfurt rückt näher. Wollen wir schon mal überlegen, was wir dort besichtigen wollen?\nDavid: Ja, sehr gerne! Wie wäre es, wenn wir am Samstagvormittag mit einer geführten Stadtrundfahrt beginnen? Dann bekommen wir sofort einen perfekten Überblick über die wichtigsten Sehenswürdigkeiten.\nMira: Das ist eine ausgezeichnete Idee. Und ich würde am liebsten die berühmte Krämerbrücke und den Erfurter Dom besichtigen. Die Universität wurde ja schon 1379 gegründet und Martin Luther war der bekannteste Student, der hier studiert hat.\nDavid: Stimmt, die Geschichte der Stadt ist faszinierend! Wir könnten am Nachmittag auch ein Museum besuchen oder in einer alten Markthalle zu Mittag essen. Kennst du dort ein gutes Lokal?\nMira: Ja, ich habe im Reiseführer von einem kleinen traditionellen Gasthaus gelesen, das direkt an der Stadtmauer liegt. Da könnten wir typische Thüringer Spezialitäten probieren.\nDavid: Wunderbar, das klingt fantastisch! Und am Abend würde ich gern noch gemütlich durch die beleuchteten Gassen laufen und Andenken für unsere Freunde kaufen.\nMira: Abgemacht! Das wird bestimmt ein herrlicher Ausflug.",
+      "ar": "ميرا: مرحبًا يا ديفيد! عطلة نهاية الأسبوع التي سنقضيها في إرفورت اقترب موعدها. هل نخطط معًا لما نريد زيارته هناك؟\nديفيد: نعم، بكل سرور! ما رأيك لو بدأنا صباح السبت بجولة إرشادية بحافلة سياحية في المدينة؟ فهذا يمنحنا نظرة شاملة ممتازة على أبرز المعالم.\nميرا: هذه فكرة رائعة. وأنا أود بشدة أن أزور جسر الكريمر الشهير وكاتدرائية إرفورت؛ فالجامعة تأسست هناك عام 1379 وكان مارتن لوثر أشهر طالب درس فيها.\nديفيد: صحيح، تاريخ المدينة آسر ومبهر! ويمكننا أيضًا بعد الظهر زيارة أحد المتاحف أو تناول الغداء في سوق شعبي مغطى. هل تعرفين مطعمًا جيدًا هناك؟\nميرا: نعم، قرأت في دليل السفر عن نزل ريفي تقليدي يقع مباشرة بمحاذاة سور المدينة القديمة، ويمكننا هناك تذوق الأطباق الإقليمية الأصيلة.\nديفيد: رائع جدًا، هذا يبدو ممتعًا! وفي المساء أودّ التجول في هدوء بين الأزقة المضاءة وشراء هدايا تذكارية لأصدقائنا.\nميرا: اتفقنا! ستكون بلا شك رحلة استثنائية وبديعة."
+    },
+    {
+      "title": "Wohnungsanzeige, Wohnungsbeschreibung und Mietkosten",
+      "de": "Makler: Guten Tag, Herr Farag! Schön, dass Sie zur Wohnungsbesichtigung kommen konnten. Hier ist die Wohnung, die ich Ihnen am Telefon beschrieben habe.\nInteressent: Guten Tag! Vielen Dank für den Termin. Erzählen Sie mir bitte zuerst die wichtigsten Eckdaten zur Wohnung.\nMakler: Sehr gern. Die Wohnung befindet sich in einem gepflegten Mehrfamilienhaus, das 1985 gebaut und vor zwei Jahren komplett neu renoviert wurde. Sie liegt in der zweiten Etage und ist insgesamt 65 Quadratmeter groß. Es gibt zwei helle Zimmer, eine geräumige Küche, ein modernes Bad mit Dusche sowie einen sonnigen Südbalkon und einen eigenen Kellerraum. Zur Wohnung gehört auch ein PKW-Stellplatz in der Tiefgarage.\nInteressent: Das klingt sehr ansprechend. Und wie hoch sind die monatlichen Kosten für Miete und Nebenkosten?\nMakler: Die Kaltmiete beträgt 450 Euro pro Monat. Dazu kommen noch 130 Euro Nebenkosten für Heizung, Wasser, Müllabfuhr und Treppenhausreinigung. Die Warmmiete beträgt also insgesamt 580 Euro im Monat.\nInteressent: Und wie ist die Wohnumgebung hier im Viertel?\nMakler: Die Lage ist hervorragend: Die Wohnung liegt in einer sehr ruhigen Gegend mit vielen Grünflächen und einem schönen Park direkt um die Ecke. Trotzdem sind Supermärkte, Bäckereien und die Straßenbahnhaltestelle in nur fünf Minuten zu Fuß erreichbar. Man ist in zehn Minuten an der Universität und im Stadtzentrum.\nInteressent: Die Wohnung gefällt mir außerordentlich gut! Ich würde sie sehr gern mieten und gebe Ihnen heute noch alle Unterlagen.",
+      "ar": "الوسيط العقاري: يومك سعيد دكتور فرج! يسعدني حضورك لمعاينة الشقة. هذه هي الشقة التي وصفتها لحضرتك عبر الهاتف.\nالمستأجر المهتم: يومك سعيد! شكرًا جزيلاً على الموعد. حبذا لو تطلعني أولاً على أهم البيانات والمواصفات الأساسية للشقة.\nالوسيط العقاري: بكل سرور. تقع الشقة في عمارة سكنية راقية تم بناؤها عام 1985 وجُددت بالكامل قبل عامين. الشقة في الطابق الثاني وتبلغ مساحتها الإجمالية 65 مترًا مربعًا، وتتكون من غرفتين مضيئتين، ومطبخ واسع، وحمام عصري مجهز، وشرفة مشمسة، ومخزن خاص بالقبو. كما يشمل العرض موقفًا خاصًا للسيارة في المرآب السفلي.\nالمستأجر المهتم: هذا يبدو جذابًا ومناسبًا للغاية. وكم تبلغ التكلفة الشهرية للإيجار والمصاريف الإضافية؟\nالوسيط العقاري: الإيجار الأساسي بدون تدفئة وخدمات (Kaltmiete) يبلغ 450 يورو شهريًا، ويُضاف إليه 130 يورو مصاريف إضافية (Nebenkosten) تشمل التدفئة والمياه والنظافة. وبذلك يكون الإيجار الإجمالي الشامل (Warmmiete) 580 يورو شهريًا.\nالمستأجر المهتم: وكيف تبدو المنطقة والبيئة السكنية المحيطة هنا في الحي؟\nالوسيط العقاري: الموقع ممتاز وهادئ للغاية؛ فالشقة تقع في منطقة تفيض بالمساحات الخضراء وبجانبها متنزه بديع، ومع ذلك تقع المتاجر ومحطة الترام على بُعد خمس دقائق فقط سيرًا، ويمكن الوصول للجامعة ومركز المدينة في عشر دقائق.\nالمستأجر المهتم: الشقة نالت إعجابي الشديد! أود استئجارها وسأقدم لحضرتك كافة الوثائق المطلوبة اليوم."
+    },
+    {
+      "title": "Aktivitäten im Haus, Heimwerken und gute Nachbarschaft",
+      "de": "Nachbar A: Hallo Herr Schmidt! Wie ich sehe, sind Sie fleißig am Heimwerken. Brauchen Sie vielleicht Hilfe beim Renovieren?\nNachbar B: Hallo Herr Müller! Das ist wirklich sehr aufmerksam von Ihnen. Ich habe gerade die Wände im Wohnzimmer frisch gestrichen und baue jetzt ein großes Bücherregal für meine Fachbücher zusammen. Aber mir fehlt leider die passende Bohrmaschine, um die Regale stabil an der Wand zu befestigen.\nNachbar A: Kein Problem! Ich habe eine hochwertige Bohrmaschine im Keller, die leihe ich Ihnen sehr gern. Ich kann Ihnen auch beim Anschließen der Deckenlampen helfen, wenn Sie die Glühbirnen wechseln wollen.\nNachbar B: Das wäre eine gewaltige Hilfe, vielen Dank! Wissen Sie, ich schätze die hilfsbereite Nachbarschaft in unserem Haus sehr. Die Hilfsbereitschaft unter den Nachbarn steigt von Jahr zu Jahr: Man leiht sich gegenseitig Werkzeuge, nimmt Pakete an und gießt im Urlaub die Blumen.\nNachbar A: Genauso soll es sein! Wenn man gut miteinander auskommt, fühlt sich jeder im Haus wohl. Wenn Sie mit dem Einrichten fertig sind, müssen Sie unbedingt mal zum Kaffee vorbeikommen!\nNachbar B: Sehr gern! Sobald das Sofa an seinem Platz steht und die Bilder an der Wand hängen, lade ich Sie und Ihre Familie herzlich zu einer kleinen Einweihungsfeier ein.",
+      "ar": "الجار أ: مرحبًا سيد شميت! أراك منهمكًا بجد في أعمال الصيانة والتجديد المنزلي. هل تحتاج إلى يد المساعدة في أعمال الطلاء والتركيب؟\nالجار ب: أهلاً سيد مولر! هذا لطف كبير وكرم بالغ منك. لقد انتهيت لتوي من طلاء جدران غرفة المعيشة، وأقوم الآن بتجميع رفوف كتب ضخمة لمراجعي العلمية، لكن تنقصني للأسف آلة ثقب مناسبة (Bohrmaschine) لتثبيت الرفوف بإحكام على الجدار.\nالجار أ: لا تشغل بالك إطلاقًا! لديّ مثقاب كهربائي ممتاز في القبو، يسعدني جدًا أن أعيرك إياه، كما يمكنني مساعدتك في تركيب مصابيح السقف عند تغيير المصابيح.\nالجار ب: ستكون هذه مساعدة عظيمة أقدرها عاليًا، شكرًا جزيلاً! تعلم كم أعتز بروح التعاون والجيرة الطيبة في بنايتنا؛ فالتعاون بين الجيران يزداد عامًا بعد عام: يتبادل الجيران الأدوات، ويستلمون الطرود البريدية نيابة عن بعضهم، ويسقون النباتات أثناء العطلات.\nالجار أ: هكذا ينبغي أن تكون الجيرة دائمًا! فعندما يسود التفاهم يشعر الجميع بالراحة والأمان. وبمجرد أن تنتهي من ترتيب أثاث شقتك، يجب حتمًا أن تشرفنا لتناول القهوة معًا!\nالجار ب: بكل سرور وتأكيد! وبمجرد أن تستقر الأريكة في مكانها وتُعلق اللوحات على الجدران، سأدعو حضرتك وعائلتك الكريمة لحفل تدشين الشقة الجديدة."
+    }
+  ],
+  "structures": [
+    {
+      "de": "in einem Hotel übernachten – ein Museum besuchen – Sehenswürdigkeiten und historische Gebäude besichtigen/bewundern",
+      "ar": "يبيت ويقيم في فندق – يزور متحفًا – يتفقد ويتأمل المعالم السياحية والمباني التاريخية.",
+      "ex": "Bei einer Städtereise übernachten wir im Hotel und besichtigen berühmte historische Gebäude."
+    },
+    {
+      "de": "durch die Innenstadt / Altstadt laufen – an einer Stadtrundfahrt teilnehmen – in einer Markthalle zu Mittag essen",
+      "ar": "يتجول في وسط المدينة أو البلدة القديمة سيرًا – يشارك في جولة بحافلة سياحية – يتناول الغداء في سوق مغطى.",
+      "ex": "Wir nehmen an einer Stadtrundfahrt teil und essen anschließend in einer traditionellen Markthalle zu Mittag."
+    },
+    {
+      "de": "Fotos machen / betrachten / löschen / posten / verschicken – Objekte im Museum fotografieren",
+      "ar": "يلتقط / يشاهد ويتأمل / يحذف / ينشر على وسائل التواصل / يرسل صورًا – يصور مقتنيات المتحف.",
+      "ex": "Ich mache auf Reisen viele Fotos mit dem Smartphone und poste die schönsten Bilder online."
+    },
+    {
+      "de": "Wir könnten / Ich würde gern (eine Stadtrundfahrt machen). – Wie wäre es, wenn wir (ins Museum gehen)?",
+      "ar": "يمكننا أن / أودّ بكل سرور أن (نقوم بجولة بالمدينة) – ما رأيك لو (ذهبنا إلى المتحف)؟ صيغ بالغة اللباقة للاقتراح.",
+      "ex": "Wie wäre es, wenn wir heute die Altstadt besichtigen? Ich würde gern den Dom sehen."
+    },
+    {
+      "de": "auf eine lange Geschichte zurückblicken – aus dem (13.) Jahrhundert stammen – die Universität wurde (1379) gegründet",
+      "ar": "يستعرض تاريخًا عريقًا – يعود تاريخه إلى القرن (الثالث عشر) – تأسست الجامعة في عام كذا.",
+      "ex": "Die historische Stadt blickt auf eine lange Geschichte zurück, und ihre Universität wurde 1379 gegründet."
+    },
+    {
+      "de": "ein bedeutendes Bildungszentrum sein – sich innerhalb der Stadtmauer / des Zentrums befinden",
+      "ar": "يكون مركزًا تعليميًا وتنويريًا بارزًا – يقع ويتواجد داخل أسوار المدينة التاريخية أو مركزها.",
+      "ex": "Die Altstadt befindet sich komplett innerhalb der Stadtmauer und ist ein bedeutendes Bildungszentrum."
+    },
+    {
+      "de": "Die Wohnung ist (60) Quadratmeter groß und hat (zwei) Zimmer. – Das Haus wurde (1980) gebaut.",
+      "ar": "تبلغ مساحة الشقة (60) مترًا مربعًا وتتكون من غرفتين – تم بناء المنزل في عام (1980).",
+      "ex": "Die Wohnung ist 75 Quadratmeter groß, hat drei Zimmer und das Haus wurde 1995 gebaut."
+    },
+    {
+      "de": "Die Kaltmiete beträgt (400) Euro. – Außerdem muss man noch Nebenkosten zahlen. – Die Wohnung kostet insgesamt (530) Euro.",
+      "ar": "تبلغ الأجرة الأساسية بدون تدفئة وخدمات (400) يورو – ويجب دفع تكاليف الخدمات الإضافية – التكلفة الإجمالية للشقة (530) يورو شهريًا.",
+      "ex": "Die Kaltmiete beträgt 500 Euro, und mit den Nebenkosten kostet die Wohnung insgesamt 680 Euro warm."
+    },
+    {
+      "de": "Die Wohnung liegt in einer ruhigen Gegend / in der Nähe der Universität / im Zentrum.",
+      "ar": "تقع الشقة في منطقة هادئة / بالقرب من الجامعة / في قلب ووسط المدينة.",
+      "ex": "Die Wohnung liegt in einer sehr ruhigen Gegend, aber trotzdem ganz in der Nähe der Universität."
+    },
+    {
+      "de": "in einer Wohngemeinschaft (WG) wohnen – Mitbewohner gesucht!",
+      "ar": "يسكن في سكن شبابي/طلابي مشترك (WG) – مطلوب شريك سكن!",
+      "ex": "Viele Studenten wohnen in einer WG, teilen sich die Küche und suchen einen netten Mitbewohner."
+    },
+    {
+      "de": "das Zimmer aufräumen / sauber machen – die Wände streichen – die Glühbirne wechseln – den Herd anschließen",
+      "ar": "يرتب وينظف الغرفة – يدهن ويطلي الجدران – يغير المصباح الكهربائي – يوصل البوتاجاز/الموقد بالكهرباء.",
+      "ex": "Am Wochenende streichen wir die Wände neu, wechseln die Glühbirne und der Elektriker schließt den Herd an."
+    },
+    {
+      "de": "Blumen pflanzen / den Rasen mähen – ein Bücherregal bauen – das Waschbecken reparieren lassen",
+      "ar": "يزرع الزهور / يقص العشب – يبني أو يركب رف كتب – يستدعي فنيًا لإصلاح حوض الغسيل.",
+      "ex": "Im Garten pflanzt er Blumen und mäht den Rasen, während wir das Waschbecken reparieren lassen."
+    },
+    {
+      "de": "den Nachbarn etwas leihen – die Nachbarn einladen – Kinder betreuen – die Hilfsbereitschaft steigt",
+      "ar": "يعير الجيران غرضًا أو أداة – يدعو الجيران – يرعى أطفال الجيران – ترتفع روح التعاون والمساعدة.",
+      "ex": "Gute Nachbarn leihen sich Werkzeuge, laden sich gegenseitig ein und die Hilfsbereitschaft im Haus steigt."
+    },
+    {
+      "de": "in eine neue Wohnung umziehen / einziehen – Möbel transportieren",
+      "ar": "ينتقل إلى شقة جديدة / يدخل ويسكن الشقة الجديدة – ينقل الأثاث والعفش.",
+      "ex": "Nächsten Monat ziehen wir in eine modernere Wohnung um und freuen uns auf das Einziehen."
+    }
+  ],
+  "schemaVersion": 1,
+  "type": "spektrum-lesson"
+}

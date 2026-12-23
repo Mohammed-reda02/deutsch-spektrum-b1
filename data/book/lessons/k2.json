@@ -1,0 +1,650 @@
+{
+  "id": "k2",
+  "code": "K2",
+  "titleDe": "Kapitel 2: Ausflugsziele",
+  "titleAr": "الفصل الثاني: وجهات الرحلات والنزهات",
+  "curriculumTopics": "Informationen und Berichte über Ausflugsziele verstehen; Landschaften und Bauwerke benennen; Über Ausflugsziele sprechen; Angebote vergleichen; Richtungen und Orte angeben; Einen Ausflug planen und über einen Ausflug berichten; Informationen am Telefon erfragen; Einige Tiere benennen und über Tiere sprechen; Ein Gedicht lesen; Adjektive im Komparativ und Superlativ; Vergleiche mit wie und als; Genitiv der Nomen; Lokale Präpositionen (Orts- und Richtungsangaben mit an, in, auf, nach, zu, bei); Der Wortakzent bei Komposita",
+  "introAr": "مرحبًا بك في الفصل الثاني (Ausflugsziele) من منهج Spektrum Deutsch A2+. في هذا الدرس نتعلّم كيفية التخطيط للرحلات والنزهات، ووصف المعالم السياحية والطبيعية والآثار التاريخية والمباني المعمارية، وتسمية الحيوانات والحديث عنها، وطلب الاستفسارات السياحية عبر الهاتف وحجز الرحلات. ومن الناحية النحوية يغطي الدرس درجات مقارنة الصفات (Komparativ وSuperlativ)، والمقارنة باستخدام wie وals، وحالة المجرور بالإضافة (Genitiv)، وحروف الجر المكانية الدالة على الاتجاه (Wohin?) والمكان الثابت (Wo?)، بالإضافة إلى النبر الصوتي في الكلمات المركبة (Komposita).",
+  "rules": [
+    {
+      "num": 1,
+      "titleDe": "Adjektive: Komparation (Positiv, Komparativ, Superlativ)",
+      "titleAr": "مقارنة وتصعيد الصفات (الدرجة الإيجابية، والمقارنة، والتفضيل المطلق)",
+      "deExplanation": "Adjektive können gesteigert werden: Positiv (Grundform), Komparativ (Adjektiv + -er) und Superlativ (am ...-(e)sten oder mit bestimmtem Artikel der/die/das ...-(e)ste). Einsilbige Adjektive mit a, o, u erhalten oft einen Umlaut (ä, ö, ü). Adjektive auf -d, -t, -s, -ß, -sch, -z bilden den Superlativ auf -esten. Bei Adjektiven auf -el oder -er entfällt im Komparativ oft das unbetonte -e-.",
+      "arExplanation": "للصفات ثلاث درجات: Positiv (الشكل الأساسي)، Komparativ (المقارنة) بإضافة -er، وSuperlativ (التفضيل) بصيغة am + -sten أو der/die/das + -ste قبل الاسم.\nقد يتحول a/o/u إلى ä/ö/ü في بعض الصفات القصيرة: alt → älter، groß → größer، jung → jünger. والصفات المنتهية بـ -d, -t, -s, -ß, -sch, -z تأخذ غالبًا -esten لتسهيل النطق: am schlechtesten، am heißesten.\nفي الصفات المنتهية بـ -el أو -er يُحذف e غالبًا في Komparativ: dunkel → dunkler، teuer → teurer. احفظ الصيغ الشاذة: gut → besser → am besten، viel → mehr → am meisten، gern → lieber → am liebsten، hoch → höher → am höchsten، nah → näher → am nächsten.",
+      "satzbau": "Komparativ: Nomen 1 + Verb + [Adjektiv + -er] | Superlativ: Nomen + Verb + am [Adjektiv + -(e)sten] / der/die/das [Adjektiv + -(e)ste] + Nomen",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Neuschwanstein",
+            "labelAr": "الفاعل / المبتدأ"
+          },
+          {
+            "role": "verb",
+            "de": "gilt",
+            "labelAr": "الفعل (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "als das schönste Schloss in Bayern.",
+            "labelAr": "مجرور الوصف مع صيغة التفضيل المقترنة باسم"
+          }
+        ],
+        "ar": "تُعدّ قلعة نويشفانشتاين أجمل قصر في بافاريا."
+      },
+      "table": {
+        "headers": [
+          "Kategorie",
+          "Positiv",
+          "Komparativ",
+          "Superlativ (am ...sten / der-die-das ...ste)"
+        ],
+        "rows": [
+          [
+            "Normalform",
+            "billig",
+            "billiger",
+            "am billigsten / der billigste"
+          ],
+          [
+            "Endung auf -d/-t/-s/-ß/-sch/-z",
+            "schlecht",
+            "schlechter",
+            "am schlechtesten / der schlechteste"
+          ],
+          [
+            "Endung auf -sch",
+            "frisch",
+            "frischer",
+            "am frischesten / der frischeste"
+          ],
+          [
+            "Endung auf -er (Ausfall von -e-)",
+            "teuer",
+            "teurer",
+            "am teuersten / der teuerste"
+          ],
+          [
+            "Endung auf -el (Ausfall von -e-)",
+            "dunkel",
+            "dunkler",
+            "am dunkelsten / der dunkelste"
+          ],
+          [
+            "Umlaut a -> ä",
+            "warm / alt",
+            "wärmer / älter",
+            "am wärmsten / am ältesten"
+          ],
+          [
+            "Umlaut o -> ö",
+            "groß",
+            "größer",
+            "am größten / der größte"
+          ],
+          [
+            "Umlaut u -> ü",
+            "jung / klug",
+            "jünger / klüger",
+            "am jüngsten / am klügsten"
+          ],
+          [
+            "Sonderform (gut)",
+            "gut",
+            "besser",
+            "am besten / der beste"
+          ],
+          [
+            "Sonderform (viel)",
+            "viel",
+            "mehr",
+            "am meisten / der meiste"
+          ],
+          [
+            "Sonderform (gern)",
+            "gern",
+            "lieber",
+            "am liebsten / der liebste"
+          ],
+          [
+            "Sonderform (hoch: c entfällt)",
+            "hoch",
+            "höher",
+            "am höchsten / der höchste"
+          ],
+          [
+            "Sonderform (nah: ch im Superlativ)",
+            "nah",
+            "näher",
+            "am nächsten / der nächste"
+          ]
+        ]
+      },
+      "shortcut": "المقارنة +er وأوملاوت للحروف القصيرة؛ والتفضيل am + sten أو der/die/das + ste؛ واحذر teurer وdunkler وbesser وhöher.",
+      "examples": [
+        {
+          "de": "Der Ausflug nach Salzburg gefällt mir **am besten**.",
+          "ar": "رحلة سالزبورغ تعجبني أكثر من غيرها (على أفضل نحو)."
+        },
+        {
+          "de": "Der **höchste** Berg heißt Berg Sinai und liegt im Süden des Landes.",
+          "ar": "أعلى جبل يسمى جبل سيناء ويقع في جنوب البلاد."
+        },
+        {
+          "de": "Heute ist es **wärmer** als gestern.",
+          "ar": "اليوم الجو أدفأ من الأمس."
+        },
+        {
+          "de": "Mein neues Smartphone war **teurer** als das alte Modell.",
+          "ar": "كان هاتفي الذكي الجديد أغلى من الموديل القديم."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titleDe": "Adjektive: Vergleiche mit „so ... wie“ und „Komparativ + als“",
+      "titleAr": "جمل المقارنة: التساوي بـ „so ... wie“ والتباين بـ „Komparativ + als“",
+      "deExplanation": "Vergleiche bei Gleichheit bildet man mit (genauso / so) + Adjektiv im Positiv + wie. Vergleiche bei Ungleichheit bildet man mit dem Komparativ (Adjektiv + -er) + als. Bei Verneinung (nicht so ... wie) drückt man ebenfalls Ungleichheit aus.",
+      "arExplanation": "للتعبير عن التساوي نستخدم الصفة في شكلها الأساسي مع so أو genauso ... wie: so interessant wie، genauso schön wie.\nللمقارنة بين شيئين غير متساويين نستخدم Komparativ المنتهي بـ -er ثم als: größer als، interessanter als.\nولنفي التساوي نستخدم nicht so + الصفة الأساسية + wie: Anna ist nicht so alt wie Lisa. لا نستخدم wie بعد Komparativ، ولا als مع الصفة الأساسية في تركيب التساوي.",
+      "satzbau": "Gleichheit: Subjekt + Verb + (genauso / so) + Positiv + wie + Bezugswort | Ungleichheit: Subjekt + Verb + Komparativ (-er) + als + Bezugswort",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Ich",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "verb",
+            "de": "finde",
+            "labelAr": "الفعل (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "den Ausflug zum Schloss Neuschwanstein interessanter als eine Reise nach Salzburg.",
+            "labelAr": "المفعول + صفة المقارنة بـ als مع الطرف المقارن به"
+          }
+        ],
+        "ar": "أجد الرحلة إلى قصر نويشفانشتاين أكثر إثارة للاهتمام من رحلة إلى سالزبورغ."
+      },
+      "table": {
+        "headers": [
+          "Vergleichsart",
+          "Signalwörter & Struktur",
+          "Bedeutung",
+          "Beispielsatz"
+        ],
+        "rows": [
+          [
+            "Gleichheit (تساوي)",
+            "(genauso / so) + Positiv + wie",
+            "الطرفان متطابقان في الصفة",
+            "Ich finde den Ausflug genauso interessant wie eine Reise nach Salzburg."
+          ],
+          [
+            "Ungleichheit (اختلاف وتفوق)",
+            "Komparativ (-er) + als",
+            "أحد الطرفين يفوق الآخر في الصفة",
+            "Ich finde den Ausflug interessanter als eine Reise nach Salzburg."
+          ],
+          [
+            "Ungleichheit durch Negation (نفي التساوي)",
+            "nicht so + Positiv + wie",
+            "الطرف الأول لا يبلغ درجة الثاني",
+            "Der Rhein ist nicht so lang wie der Nil."
+          ]
+        ]
+      },
+      "shortcut": "تطابق = (so ... wie)؛ اختلاف وتفاضل = (Komparativ -er + als). إياك أن تجمع بين -er وwie!",
+      "examples": [
+        {
+          "de": "Ich finde den Ausflug zum Schloss Neuschwanstein **genauso interessant wie** eine Reise nach Salzburg.",
+          "ar": "أجد الرحلة إلى قصر نويشفانشتاين مثيرة للاهتمام تمامًا مثل رحلة إلى سالزبورغ."
+        },
+        {
+          "de": "Ich finde den Ausflug zum Schloss Neuschwanstein **interessanter als** eine Reise nach Salzburg.",
+          "ar": "أجد الرحلة إلى قصر نويشفانشتاين أكثر إثارة للاهتمام من رحلة إلى سالزبورغ."
+        },
+        {
+          "de": "Der Film ist **so spannend wie** das Buch.",
+          "ar": "الفيلم مشوّق تمامًا مثل الكتاب."
+        },
+        {
+          "de": "Anna ist 20 Jahre alt, Lisa ist 22 Jahre alt; also ist Anna **jünger als** Lisa.",
+          "ar": "آنا عمرها 20 عامًا، وليزا 22 عامًا؛ إذن آنا أصغر سنًا من ليزا."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "titleDe": "Nomen: Kasus und der Genitiv (Besitz und Zugehörigkeit)",
+      "titleAr": "إعراب الأسماء وحالة المجرور بالإضافة (Genitiv)",
+      "deExplanation": "Der Genitiv drückt Besitz, Zugehörigkeit oder nähere Bestimmung aus und antwortet auf die Frage „Wessen?“. Die Artikel lauten: Maskulin: des (+ -s/-es), Feminin: der, Neutrum: des (+ -s/-es), Plural: der. Auch feste Präpositionen wie trotz, während, wegen, (an)statt, innerhalb, außerhalb fordern den Genitiv.",
+      "arExplanation": "يُستخدم Genitiv للسؤال عن الملكية أو الانتماء (Wessen?). مع المذكر والمحايد نستخدم des ونضيف للاسم -s أو -es: des Parks، des Mannes، des Schlosses. نستخدم -es وجوبًا غالبًا مع النهايات -s, -ß, -z, -x, -sch، وكثيرًا مع الأسماء أحادية المقطع. مع المؤنث والجمع نستخدم der دون تغيير الاسم: der Stadt، der Freunde.\nمن حروف الجر التي تطلب Genitiv: während، wegen، trotz، (an)statt، innerhalb، außerhalb، aufgrund، infolge. وفي الكلام اليومي قد يُستعاض عنه بـ von + Dativ، لكن Genitiv مهم في النصوص المكتوبة والرسمية.",
+      "satzbau": "Hauptsatz: Nomen + [des + Nomen-s/-es | der + Nomen] | Präpositionalsatz: [während / wegen / trotz] + des/der + Nomen",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Der Bau des Doms",
+            "labelAr": "المبتدأ مضافًا إلى Genitiv (بناء الكاتدرائية)"
+          },
+          {
+            "role": "verb",
+            "de": "hat",
+            "labelAr": "فعل المساعد (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "632 Jahre",
+            "labelAr": "المدة + Partizip II في النهاية"
+          },
+          {
+            "role": "verb-final",
+            "de": "gedauert.",
+            "labelAr": "اسم المفعول (Partizip II) في نهاية الجملة"
+          }
+        ],
+        "ar": "استغرق بناء الكاتدرائية 632 عامًا."
+      },
+      "table": {
+        "headers": [
+          "Kasus",
+          "Maskulinum",
+          "Femininum",
+          "Neutrum",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "Nominativ (فاعل)",
+            "der Park / ein Park",
+            "die Stadt / eine Stadt",
+            "das Schloss / ein Schloss",
+            "die Freunde / Freunde"
+          ],
+          [
+            "Akkusativ (مفعول به)",
+            "den Park / einen Park",
+            "die Stadt / eine Stadt",
+            "das Schloss / ein Schloss",
+            "die Freunde / Freunde"
+          ],
+          [
+            "Dativ (مجرور)",
+            "dem Park / einem Park",
+            "der Stadt / einer Stadt",
+            "dem Schloss / einem Schloss",
+            "den Freunden / Freunden"
+          ],
+          [
+            "Genitiv (إضافة/ملكية)",
+            "des Parks / eines Parks",
+            "der Stadt / einer Stadt",
+            "des Schlosses / eines Schlosses",
+            "der Freunde / meiner Freunde"
+          ]
+        ]
+      },
+      "shortcut": "في الإضافة (Genitiv): المذكر والمحايد يأخذان des + (s/es للاسم)، بينما المؤنث والجمع يأخذان der والاسم يبقى دون تغيير.",
+      "examples": [
+        {
+          "de": "Der Bau **des Doms** hat 632 Jahre gedauert.",
+          "ar": "استغرق بناء الكاتدرائية 632 عامًا."
+        },
+        {
+          "de": "Das ist das Auto **meines Bruders**.",
+          "ar": "هذه سيارة أخي."
+        },
+        {
+          "de": "**Trotz des Regens** gehen wir spazieren.",
+          "ar": "على الرغم من المطر، نخرج للتنزه."
+        },
+        {
+          "de": "**Wegen des Unfalls** kam er zu spät zur Besprechung.",
+          "ar": "بسبب الحادث وصل متأخرًا إلى الاجتماع."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "titleDe": "Lokale Präpositionen: Ortsangaben (Wo? + Dativ) und Richtungsangaben (Wohin? + Akkusativ / Dativ)",
+      "titleAr": "حروف الجر المكانية: تحديد المكان الثابت (Wo? + Dativ) والاتجاه والحركة (Wohin? + Akkusativ / Dativ)",
+      "deExplanation": "Lokale Präpositionen geben Orte (Wo? + Dativ) oder Richtungen (Wohin?) an. Die Wechselpräpositionen an, in und auf stehen bei Bewegung (Wohin?) mit Akkusativ und bei Lage/Stillstand (Wo?) mit Dativ. Die Präpositionen nach und zu stehen für Richtungen und werden mit dem Dativ verwendet. Die Präposition bei steht für einen Ort und wird ebenfalls mit dem Dativ verwendet. Verschmelzungen: an + dem = am, an + das = ans, in + dem = im, in + das = ins, auf + das = aufs, zu + dem = zum, zu + der = zur, bei + dem = beim.",
+      "arExplanation": "مع حروف الجر المشتركة an, auf, in نستخدم Akkusativ عند الحركة إلى مكان (Wohin?)، وDativ عند تحديد مكان ثابت (Wo?).\n- an: عند الماء أو الحافة؛ Wohin? an den Strand، Wo? am Strand.\n- auf: للمساحات المفتوحة والجزر والفعاليات؛ auf die Insel / auf der Insel.\n- in: للأماكن المغلقة والدول ذات الأداة؛ in die Schweiz / in der Schweiz.\nللاتجاه نستخدم nach مع المدن والدول التي بلا أداة (nach Berlin)، وzu + Dativ للأشخاص والمؤسسات والوجهات المحددة (zum Chef، zur Arbeit). ويُستخدم bei + Dativ للموقع عند شخص أو مؤسسة (beim Chef، bei der Polizei).\nاختصارات شائعة: an dem = am، an das = ans، in dem = im، in das = ins، auf das = aufs، zu dem = zum، zu der = zur، bei dem = beim.",
+      "satzbau": "Wohin? (Richtung): Subjekt + Bewegungsverb + [an/in/auf + Akk. | nach/zu + Dat.] | Wo? (Ort): Subjekt + Positionsverb + [an/in/auf/bei + Dat.]",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Beate",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "verb",
+            "de": "ist",
+            "labelAr": "الفعل المساعد sein (Pos. 2)"
+          },
+          {
+            "role": "extra",
+            "de": "an den Bodensee",
+            "labelAr": "اتجاه بحري (an + Akk) + حركة"
+          },
+          {
+            "role": "verb-final",
+            "de": "gefahren",
+            "labelAr": "اسم المفعول (Partizip II) في نهاية الجملة التابعة الأولى"
+          },
+          {
+            "role": "rest",
+            "de": "und war danach auf der Insel Mainau.",
+            "labelAr": "موقع ثابت على جزيرة (auf + Dat)"
+          }
+        ],
+        "ar": "سافرت بياتة إلى بحيرة بودنزي وكانت بعدها في جزيرة مايناو."
+      },
+      "table": {
+        "headers": [
+          "Präposition",
+          "Wohin? (Richtung / Bewegung)",
+          "Wo? (Ort / Stillstand)",
+          "Besonderheit / Verschmelzung"
+        ],
+        "rows": [
+          [
+            "an (ماء / حافة / شاطئ)",
+            "an den Bodensee / ans Meer fahren (Akk.)",
+            "am Meer sein / am Strand liegen (Dat.)",
+            "an + dem = am | an + das = ans"
+          ],
+          [
+            "auf (جزيرة / سطح / فعالية)",
+            "auf die Insel Mainau / auf die Party (Akk.)",
+            "auf der Insel Mainau / auf dem Markt (Dat.)",
+            "auf + das = aufs"
+          ],
+          [
+            "in (داخل مكان / دولة بأداة)",
+            "in die Schweiz / in den Zoo / ins Kino (Akk.)",
+            "in der Schweiz / im Zoo / im Kino (Dat.)",
+            "in + dem = im | in + das = ins"
+          ],
+          [
+            "nach (مدن / دول بلا أداة / اتجاهات)",
+            "nach Spanien / nach Berlin / nach Norden (Dat.)",
+            "— (wird bei Ort durch in ersetzt: in Berlin)",
+            "ohne Artikel"
+          ],
+          [
+            "zu (أشخاص / مؤسسات / محطات)",
+            "zum Chef / zur Polizei / zum Bahnhof (Dat.)",
+            "— (wird bei Ort durch bei ersetzt)",
+            "zu + dem = zum | zu der = zur"
+          ],
+          [
+            "bei (عند شخص / في جهة)",
+            "— (nur Ort)",
+            "beim Chef / bei der Polizei sein (Dat.)",
+            "bei + dem = beim"
+          ]
+        ]
+      },
+      "shortcut": "سؤال Wo؟ = سكون ومكان = Dativ دائمًا؛ سؤال Wohin؟ مع an/in/auf = حركة = Akkusativ؛ ومع nach/zu/bei = دائمًا Dativ (zum Chef / zur Arbeit / beim Arzt).",
+      "examples": [
+        {
+          "de": "Ich fahre **an den Bodensee** und Susanne war **am Meer**.",
+          "ar": "أنا مسافر إلى بحيرة بودنزي (حركة/Akk.)، وسوزانه كانت عند البحر (ثبات/Dat.)."
+        },
+        {
+          "de": "Ich fahre **auf die Insel Mainau**, denn ich liebe die Blumen **auf der Insel**.",
+          "ar": "أنا مسافر إلى جزيرة مايناو (حركة/Akk.)، لأنني أحب الأزهار الموجودة على الجزيرة (ثبات/Dat.)."
+        },
+        {
+          "de": "Wir fahren **in die Schweiz**, aber morgen gehen wir **in den Zoo**.",
+          "ar": "نحن مسافرون إلى سويسرا، لكن غدًا نذهب إلى حديقة الحيوان."
+        },
+        {
+          "de": "Ich gehe **zum Chef** und Klaus ist schon **beim Chef**.",
+          "ar": "أنا ذاهب إلى المدير (حركة/zu + Dat.)، وكلاوس موجود بالفعل عند المدير (ثبات/bei + Dat.)."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "titleDe": "Der Wortakzent bei Komposita (Zusammengesetzte Nomen)",
+      "titleAr": "النبر الصوتي في الأسماء المركبة (Komposita)",
+      "deExplanation": "Bei zusammengesetzten Nomen (Komposita) liegt der Hauptakzent fast immer auf dem ersten Wortbestandteil (dem Bestimmungswort), während das Grundwort das grammatische Geschlecht und die Endung bestimmt.",
+      "arExplanation": "في الأسماء المركبة (Komposita) يقع النبر الرئيسي غالبًا على الجزء الأول الذي يحدد المعنى: **Aus**flugsziel، **Mär**chenschloss، **Dampf**lokomotive. أما جنس الاسم وأداته فيتبعان الجزء الأخير (Grundwort): das Schloss → das Märchenschloss، die Lokomotive → die Dampflokomotive.",
+      "satzbau": "Betonung: ['Bestimmungswort] + [Grundwort] -> Artikel richtet sich nach dem Grundwort",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Das Ausflugsziel",
+            "labelAr": "اسم مركب (النبر على Aus- والأداة من das Ziel)"
+          },
+          {
+            "role": "verb",
+            "de": "ist",
+            "labelAr": "الفعل (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "ein beliebtes Märchenschloss.",
+            "labelAr": "اسم مركب آخر (النبر على Mär- والأداة من das Schloss)"
+          }
+        ],
+        "ar": "وجهة الرحلة هي قصر خيالي محبوب كقصص الخيال."
+      },
+      "table": {
+        "headers": [
+          "Kompositum",
+          "Wort 1 (Bestimmungswort - betont)",
+          "Wort 2 (Grundwort - Artikelgeber)",
+          "Bedeutung"
+        ],
+        "rows": [
+          [
+            "das Ausflugsziel",
+            "der Ausflug (مشدد)",
+            "das Ziel",
+            "وجهة الرحلة والنزهة"
+          ],
+          [
+            "das Märchenschloss",
+            "das Märchen (مشدد)",
+            "das Schloss",
+            "قصر خرافي / قصر من قصص الخيال"
+          ],
+          [
+            "die Dampflokomotive",
+            "der Dampf (مشدد)",
+            "die Lokomotive",
+            "قاطرة بخارية"
+          ],
+          [
+            "die Seilbahn",
+            "das Seil (مشدد)",
+            "die Bahn",
+            "تلفريك / قطار معلق بالحبال"
+          ],
+          [
+            "das Technikmuseum",
+            "die Technik (مشدد)",
+            "das Museum",
+            "متحف التكنولوجيا والتقنيات"
+          ],
+          [
+            "das Lieblingstier",
+            "die Liebe / liebling (مشدد)",
+            "das Tier",
+            "الحيوان المفضل"
+          ]
+        ]
+      },
+      "shortcut": "شَدّد دائمًا على الكلمة الأولى في الاسم المركب، وخُذ الأداة من الكلمة الأخيرة.",
+      "examples": [
+        {
+          "de": "Neuschwanstein sieht wie ein **Märchenschloss** aus.",
+          "ar": "تبدو نويشفانشتاين مثل قصر من قصص الخيال (النبر على Mär-)."
+        },
+        {
+          "de": "Wir fahren mit einer alten **Dampflokomotive**.",
+          "ar": "نحن نركب قاطرة بخارية قديمة (النبر على Dampf-)."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Informationen erfragen bei der Touristeninformation (Auskunft am Telefon)",
+      "de": "A: Touristeninformation Leipzig, mein Name ist Schneider. Was kann ich für Sie tun?\nB: Guten Tag! Ich hätte gern ein paar Informationen über den Zoo Leipzig. Bin ich da bei Ihnen richtig?\nA: Ja, natürlich! Da sind Sie bei mir genau richtig. Welche Auskunft brauchen Sie?\nB: Ich brauche bitte eine Auskunft zu den Öffnungszeiten und Preisen. Wann hat der Zoo geöffnet? Hat der Zoo jeden Tag geöffnet?\nA: Der Zoo hat jeden Tag von 9:00 bis 18:00 Uhr geöffnet, auch an Sonn- und Feiertagen.\nB: Wunderbar. Und wie viel kostet eine Eintrittskarte für Erwachsene und für Kinder?\nA: Eine Eintrittskarte für Erwachsene kostet 22 Euro, und für Kinder von 6 bis 16 Jahren kostet sie 14 Euro. Für Kinder unter 6 Jahren ist der Eintritt frei.\nB: Was gibt es im Moment für besondere Attraktionen im Zoo? Gibt es eine Sonderausstellung?\nA: Ja, im Moment haben wir eine Sonderausstellung über die Tierwelt Afrikas. Außerdem können Sie das berühmte Tropenhaus besuchen.\nB: Gibt es im Zoo auch ein Restaurant?\nA: Ja, es gibt mehrere Restaurants und Cafés mit verschiedenen Angeboten.\nB: Wie lange dauert die Führung durch den Zoo, und was kann man genau erleben und sehen?\nA: Die geführte Tour dauert ungefähr zwei Stunden. Man kann seltene Tiere aus aller Welt beobachten und viel über ihren Lebensraum erfahren.\nB: Gibt es Parkplätze direkt vor Ort?\nA: Ja, wir haben ausreichend Parkplätze im großen Parkhaus direkt am Haupteingang.\nB: Eine letzte Frage noch: Darf man Hunde mitnehmen?\nA: Nein, das Mitbringen von Hunden ist aus Sicherheitsgründen leider nicht gestattet.\nB: Das klingt sehr gut. Vielen Dank für die vielen hilfreichen Informationen!\nA: Sehr gern geschehen. Ich wünsche Ihnen einen wunderschönen Ausflug!",
+      "ar": "أ: مكتب المعلومات السياحية في لايبزيغ، اسمي شنايدر. ما الذي يمكنني فعله لمساعدتك؟\nب: يومك سعيد! أودّ الحصول على بعض المعلومات عن حديقة حيوان لايبزيغ. هل أنا في المكان الصحيح لديك؟\nأ: نعم، بالطبع! أنت في المكان الصحيح تماماً معي. ما هي المعلومة التي تحتاج إليها؟\nب: أحتاج من فضلك إلى استفسار عن مواعيد الفتح والأسعار. متى تفتح الحديقة أبوابها؟ وهل تفتح كل يوم؟\nأ: تفتح حديقة الحيوان يومياً من الساعة التاسعة صباحاً حتى السادسة مساءً، بما في ذلك أيام الأحد والعطلات الرسمية.\nب: رائع. وكم ثمن تذكرة الدخول للبالغين وللأطفال؟\nأ: تذكرة البالغين تكلف 22 يورو، وللأطفال من عمر 6 حتى 16 عاماً تكلف 14 يورو، ودخول الأطفال دون السادسة مجاني.\nب: وما هي المعالم والأنشطة الخاصة الموجودة حالياً في الحديقة؟ هل يوجد معرض خاص (Sonderausstellung)؟\nأ: نعم، لدينا حالياً معرض خاص عن عالم الحيوانات الإفريقية، كما يمكنك زيارة بيت الغابات الاستوائية الشهير.\nب: وهل يوجد مطعم أيضاً داخل حديقة الحيوان؟\nأ: نعم، هناك العديد من المطاعم والمقاهي التي تقدم وجبات ومشروبات متنوعة.\nب: كم تستغرق الجولة الإرشادية في الحديقة، وما الذي يمكن للمرء معايشته ورؤيته بالتحديد؟\nأ: تستغرق الجولة مع مرشد حوالي ساعتين. يمكن للمرء مشاهدة حيوانات نادرة من كل العالم والتعرف على بيئاتها الطبيعية.\nب: وهل تتوفر مواقف للسيارات في الموقع مباشرة؟\nأ: نعم، يتوفر لدينا عدد كافٍ من أماكن الاصطفاف في مبنى المواقف الكبير عند المدخل الرئيسي مباشرة.\nب: سؤال أخير لو سمحت: هل يُسمح باصطحاب الكلاب؟\nأ: لا، للأسف لا يُسمح بإدخال الكلاب لأسباب تتعلق بسلامة وأمان الحيوانات.\nب: هذا يبدو ممتازاً جداً. شكراً جزيلاً على هذه المعلومات المفيدة والوافرة!\nأ: على الرحب والسعة بكل سرور. أتمنى لكم نزهة رائعة وممتعة!"
+    },
+    {
+      "title": "Über Ausflugsziele sprechen und vergleichen (Neuschwanstein und Salzburg)",
+      "de": "A: Hallo Thomas! Hast du am kommenden Wochenende schon etwas vor? Wollen wir einen Ausflug buchen?\nB: Hallo Lisa! Das ist eine tolle Idee. Ich möchte unbedingt ein berühmtes Ausflugsziel vorstellen: Schloss Neuschwanstein in Bayern.\nA: Schloss Neuschwanstein? Erzähl mal, wie sieht es dort aus?\nB: Es sieht wie ein echtes Märchenschloss aus! Es stammt aus dem 19. Jahrhundert und gilt als das schönste Schloss in ganz Bayern. Es ist ein weltweites Wahrzeichen und ein Magnet für Touristen aus aller Welt. Jährlich besuchen über eine Million Menschen das Schloss.\nA: Das klingt beeindruckend! Aber ich finde auch eine Reise nach Österreich sehr interessant. Salzburg zählt zu den beliebtesten Städten in Europa und hat eine wunderschöne Altstadt mit vielen historischen Burgen.\nB: Welcher Ausflug gefällt dir denn persönlich am besten?\nA: Der Ausflug nach Salzburg gefällt mir am besten, weil man dort die Festung besichtigen und durch die alten Gassen laufen kann. Ich finde Salzburg genauso interessant wie Neuschwanstein.\nB: Ich finde aber den Ausflug zum Schloss Neuschwanstein noch interessanter als eine Reise nach Salzburg. Man hat dort eine fantastische Aussicht auf die Alpen und die wunderschönen Seen.\nA: Gibt es dort auch Möglichkeiten zur Übernachtung?\nB: Ja, die umliegenden Hotels und Pensionen bieten hervorragende Möglichkeiten zur Übernachtung. Man kann auch mit der Seilbahn auf die Berge fahren.\nA: Und wie ist das Wetter dort oben?\nB: Die durchschnittliche Jahrestemperatur beträgt in den Hochlagen nur wenige Grad, deshalb muss man unbedingt warme Kleidung tragen.\nA: Abgemacht! Das müssen wir unbedingt sehen. Lass uns den Ausflug nach Neuschwanstein buchen!",
+      "ar": "أ: مرحباً توماس! هل لديك خطط في عطلة نهاية الأسبوع القادمة؟ هل نودّ حجز رحلة سياحية معاً؟\nب: أهلاً ليزا! هذه فكرة ممتازة. أودّ بشدة أن أقترح وجهة سياحية شهيرة: قصر نويشفانشتاين في بافاريا.\nأ: قصر نويشفانشتاين؟ أخبرني، كيف يبدو المكان هناك؟\nب: إنه يبدو تماماً مثل قصر خرافي من قصص الخيال! يعود تاريخ بنائه إلى القرن التاسع عشر ويُعتبر أجمل قصر في بافاريا بأكملها. إنه رمز تاريخي ومغناطيس حقيقي للسياح من جميع أنحاء العالم ويزوره سنوياً أكثر من مليون زائر.\nأ: هذا يبدو مذهلاً ومبهراً! لكنني أجد أيضاً السفر إلى النمسا مثيراً للاهتمام جداً. فمدينة سالزبورغ تُعدّ من أكثر المدن شعبية في أوروبا، ولديها بلدة قديمة ساحرة وقلاع تاريخية ضخمة.\nب: وما هي الرحلة التي تعجبكِ أكثر على المستوى الشخصي؟\nأ: رحلة سالزبورغ تعجبني أكثر، لأنه يمكن هناك زيارة القلعة الحصينة والتجول في الأزقة العريقة. أجد سالزبورغ مثيرة للاهتمام تماماً مثل نويشفانشتاين.\nب: لكنني أجد الرحلة إلى قصر نويشفانشتاين أكثر تشويقاً وجاذبية من السفر إلى سالزبورغ؛ فالمرء يحظى هناك بإطلالة خيالية بديعة على جبال الألب والبحيرات الطبيعية الخلابة.\nأ: وهل تتوفر خيارات للمبيت هناك؟\nب: نعم، توفر الفنادق والنزل المجاورة إمكانيات ممتازة للإقامة والمبيت، كما يمكن الصعود بالتلفريك إلى قمم الجبال.\nأ: وكيف يبدو الطقس هناك في الأعلى؟\nب: يبلغ متوسط درجة الحرارة السنوية في المرتفعات درجات قليلة فقط، ولهذا يجب حتماً ارتداء ملابس دافئة.\nأ: اتفقنا! هذا معلم يجب أن نراه بالتأكيد دون تردد. دعنا نحجز رحلة نويشفانشتاين الآن!"
+    },
+    {
+      "title": "Eine Krimitour in Münster (Erfahrungsbericht)",
+      "de": "Am letzten Wochenende ist Birgit nach Münster gefahren. Sie hat die Stadt Münster schon oft in bekannten TV-Krimis im Fernsehen gesehen, deshalb wollte sie die Stadt mit eigenen Augen erleben. Für ihren Ausflug hat sie im Voraus eine geführte Krimitour gebucht. Die Tour war ein voller Erfolg: Die Teilnehmer sind zu Fuß durch die Altstadt gelaufen und haben verschiedene historische Tatorte besichtigt. Der erfahrene Stadtführer hat die alten Kriminalfälle und spannenden Krimigeschichten sehr lebendig erzählt. Auf diese Weise hat Birgit die Stadt auf eine ganz neue und interessante Art kennengelernt. Diese Tour hat nur 12 Euro gekostet und war garantiert überhaupt nicht langweilig. Birgit war von der Geschichte der Stadt und den alten Gebäuden absolut begeistert.",
+      "ar": "في عطلة نهاية الأسبوع الماضي سافرت بيرغيت إلى مدينة مونستر. كانت قد شاهدت مونستر مراراً وتكراراً في المسلسلات البوليسية التلفزيونية الشهيرة، ولذلك أرادت استكشاف المدينة بنفسها على أرض الواقع. ومن أجل رحلتها، قامت بحجز جولة بوليسية إرشادية مسبقاً. حققت الجولة نجاحاً باهراً: سار المشاركون على الأقدام عبر أحياء البلدة القديمة وتفقدوا مسارح جرائم تاريخية مختلفة. وقد سرد المرشد السياحي الخبير القصص والقضايا الجنائية المشوقة بأسلوب حماسي آسر. وبهذه الطريقة استطاعت بيرغيت التعرف على معالم المدينة بأسلوب فريد ومثير للاهتمام. لم تكلف هذه الجولة سوى 12 يورو، وكانت تجربة مضمونة بعيدة كل البعد عن الملل، حيث شعرت بيرغيت بإعجاب وانبهار شديدين بتاريخ المدينة ومبانيها العريقة."
+    },
+    {
+      "title": "Ausflug in den Tiergarten Schönbrunn und Tiere",
+      "de": "A: Hallo Klaus! Wohin bist du am Samstag mit deiner Familie gefahren?\nB: Hallo Mira! Ich bin mit meiner Frau und den Kindern in den berühmten Tiergarten Schönbrunn nach Wien gefahren.\nA: Wie hat es euch dort gefallen?\nB: Es war großartig! Der Tiergarten hat bereits viermal den begehrten Titel „Bester Zoo Europas“ gewonnen. Wir haben viele faszinierende Tiere gesehen: den mächtigen Bären, den afrikanischen Löwen, bunte Fische und die lustigen Affen.\nA: Was war das absolute Highlight für dich und die Kinder?\nB: Die seltenen Pandabären haben mir und den Kindern am besten gefallen! Sie beim Fressen zu beobachten, war fantastisch. Meine Tochter hat an einer interaktiven Tour teilgenommen und durfte den Tierpflegern Fragen stellen.\nA: Habt ihr auch Haustiere zu Hause?\nB: Ja, wir haben einen kleinen Hund und eine Katze als Haustiere. Meine Tochter liebt Tiere sehr, aber vor Schlangen und Spinnen hat sie große Angst.\nA: Und war der Ausflug in den Tiergarten teuer?\nB: Die Eintrittskarten und das Essen im Zoo-Restaurant waren nicht ganz billig; wir haben insgesamt über 100 Euro ausgegeben. Aber dieser wunderschöne Tag war jeden Cent wert!",
+      "ar": "أ: مرحباً كلاوس! إلى أين توجهت يوم السبت بصحبة عائلتك؟\nب: أهلاً ميرا! لقد سافرت مع زوجتي وأطفالي إلى حديقة حيوان شونبرون الشهيرة في العاصمة فيينا.\nأ: وكيف كانت تجربتكم وانطباعكم هناك؟\nب: كانت رائعة للغاية! فقد فازت حديقة الحيوان بالفعل أربع مرات بلقب «أفضل حديقة حيوان في أوروبا». شاهدنا العديد من الحيوانات المدهشة: الدب القوي، والأسد الإفريقي، والأسماك الزاهية، والقرود المرحة.\nأ: وما هو المشهد الأبرز والأكثر تفضيلاً بالنسبة لك وللأبناء؟\nب: دببة الباندا النادرة هي التي نالت إعجابنا الأكبر على الإطلاق! كانت رؤيتها وهي تتناول طعامها تجربة ساحرة. كما شاركت ابنتي في جولة تفاعلية وسُمح لها بطرح الأسئلة على مشرفي رعاية الحيوانات.\nأ: وهل تقتنون حيوانات أليفة في منزلكم؟\nب: نعم، لدينا كلب صغير وقطة كحيوانات أليفة. ابنتي تعشق الحيوانات بجنون، غير أنها تخاف بشدة من الثعابين والعناكب.\nأ: وهل كانت تكلفة الرحلة إلى حديقة الحيوان مرتفعة؟\nب: لم تكن تذاكر الدخول والوجبات في مطعم الحديقة رخيصة؛ حيث أنفقنا في المجمل أكثر من 100 يورو، إلا أن هذا اليوم الجميل كان يستحق كل يورو أنفقناه!"
+    },
+    {
+      "title": "Ausflugsziele und Rekorde im Heimatland (Die Pyramiden von Gizeh)",
+      "de": "Ich möchte ein weltbekanntes Ausflugsziel in meinem Heimatland vorstellen: die Pyramiden von Gizeh. Die Pyramiden sind ein sehr bekanntes historisches Wahrzeichen und liegen im Norden von Ägypten, ganz in der Nähe der Hauptstadt Kairo. Jedes Jahr kommen viele Millionen Besucher aus aller Welt dorthin, denn die Pyramiden sind vor allem bei internationalen Touristen überaus beliebt. Hier kann man die jahrtausendealten Bauwerke bestaunen, unvergessliche Fotos machen, auf einem Kamel durch die Wüste reiten oder das neue Museum besuchen. Ich war schon mehrmals dort, weil dieser geschichtsträchtige Ort unglaublich faszinierend ist. In Ägypten gibt es viele beeindruckende Rekorde: Der höchste Berg ist der Berg Sinai im Süden des Landes mit einer Höhe von 2.285 Metern, wo man den schönsten Sonnenaufgang erleben kann. Die größte Stadt ist Kairo mit über 20 Millionen Einwohnern, und das höchste moderne Bauwerk ist der Iconic Tower. Wenn meine Freunde Ägypten besuchen, möchte ich ihnen diese einzigartigen Orte unbedingt persönlich zeigen.",
+      "ar": "أودّ أن أقدّم وجهة سياحية ذائعة الصيت عالمياً في بلدي الحبيب: أهرامات الجيزة. تُعد الأهرامات معلماً تاريخياً ورمزياً بارزاً وتقع في شمال مصر على مقربة من العاصمة القاهرة. وفي كل عام يتوافد ملايين الزوار من شتى أصقاع الأرض إلى هناك، حيث تحظى الأهرامات بإقبال وشعبية جارفة لا سيما بين السياح الدوليين. يمكن للزائر هنا تأمل روعة هذه الصروح المعمارية القائمة منذ آلاف السنين، والتقاط صور تذكارية لا تُنسى، وركوب الجمال في الصحراء، أو زيارة المتحف الجديد. لقد زرت هذا الموقع مراراً وتكراراً لأنه يفيض بسحر تاريخي أخاذ. وتزخر مصر بالعديد من الأرقام القياسية الجغرافية: فأعلى قمة جبلية هي جبل سيناء الواقع في جنوب البلاد بارتفاع يبلغ 2285 متراً حيث يتسنى للمرء مشاهدة أروع شروق للشمس، وأكبر المدن هي القاهرة التي يتجاوز عدد سكانها عشرين مليون نسمة، وأعلى مبنى معماري حديث هو البرج الأيقوني. وعندما يزور أصدقائي مصر، سأحرص بكل تأكيد على أن أصحبهم لرؤية هذه المعالم الاستثنائية بأنفسهم."
+    },
+    {
+      "title": "Im Restaurant: Speisen, Bestellen und nach Informationen fragen",
+      "de": "Kellner: Guten Abend! Haben Sie schon gewählt, oder kann ich Ihnen etwas zu trinken bringen?\nGast: Guten Abend! Ich hätte gern die Speisekarte, bitte. Können Sie mir ein gutes Gericht empfehlen?\nKellner: Sehr gern! Das Antipasto ist unser absoluter Favorit, das ist eine große und frische Vorspeisenplatte. Was möchten Sie trinken?\nGast: Ich hätte gern ein Glas Mineralwasser, und für meine Begleitung bitte ein Glas italienischen Weißwein.\nKellner: Sehr wohl, kommt sofort.\nGast: Entschuldigung, eine kurze Frage noch: Wie viel kostet das Risotto mit Pilzen?\nKellner: Ein Risotto kostet 12,50 Euro, und das Glas Weißwein kostet 4,20 Euro.\nGast: Das klingt hervorragend. Dann nehmen wir zweimal das Antipasto und einmal das Risotto. Und könnten Sie uns bitte etwas Salz und Pfeffer an den Tisch bringen?\nKellner: Natürlich, sehr gerne! Einen Moment bitte, ich bringe Ihnen das Salz und den Pfeffer gleich an den Tisch.",
+      "ar": "النادل: مساء الخير! هل قمتم باختيار طلبكم، أم يمكنني تقديم مشروب لحضرتكم أولاً؟\nالضيف: مساء الخير! أودّ الحصول على قائمة الطعام من فضلك. هل لك أن تقترح عليّ طبقاً مميزاً ولذيذاً؟\nالنادل: بكل سرور! طبق المقبلات (Antipasto) هو الطبق الأكثر تفضيلاً لدينا بلا منازع، وهو عبارة عن طبق مقبلات كبير ومنوع وطازج. وماذا تحبون أن تشربوا؟\nالضيف: أودّ كوباً من الماء المعدني، ولك رفيقتي من فضلك كأساً من النبيذ الأبيض الإيطالي.\nالنادل: تحت أمرك، سأحضره في الحال.\nالضيف: معذرة، سؤال سريع آخر: كم يكلف طبق أرز الريزوتو بالفطر؟\nالنادل: طبق الريزوتو يكلف 12.50 يورو، وكأس النبيذ الأبيض يكلف 4.20 يورو.\nالضيف: هذا يبدو ممتازاً جداً. إذن نطلب طبقين من المقبلات وطبقاً واحداً من الريزوتو. وهل بإمكانك من فضلك إحضار قليل من الملح والفلفل إلى طاولتنا؟\nالنادل: بالطبع، بكل سرور! لحظة واحدة من فضلك، وسأحضر الملح والفلفل إلى طاولتكم في الحال."
+    }
+  ],
+  "structures": [
+    {
+      "de": "wie ein Märchenschloss aussehen",
+      "ar": "يبدو كقصر من قصص الخيال؛ يُستخدم لوصف روعة وفخامة القلاع والقصور القديمة المعمارية.",
+      "ex": "Schloss Neuschwanstein sieht wie ein Märchenschloss aus."
+    },
+    {
+      "de": "aus dem (19.) Jahrhundert stammen",
+      "ar": "يعود تاريخه أو يرجع أصله إلى القرن (التاسع عشر مثلاً)؛ يُستخدم لتحديد الحقبة التاريخية للمعالم.",
+      "ex": "Die historische Burg stammt aus dem 11. Jahrhundert."
+    },
+    {
+      "de": "als das schönste Schloss gelten",
+      "ar": "يُعتبر / يُصنّف كأجمل قصر؛ يُستخدم لبيان الشهرة والمكانة الاستثنائية.",
+      "ex": "Neuschwanstein gilt als das schönste Schloss in Bayern."
+    },
+    {
+      "de": "ein Wahrzeichen der Stadt sein / ein Magnet für Touristen aus aller Welt sein",
+      "ar": "يكون معلماً رمزياً للمدينة / يكون نقطة جذب ومغناطيساً للسياح من كل أنحاء العالم.",
+      "ex": "Die Pyramiden von Gizeh sind ein Wahrzeichen des Landes und ein Magnet für Touristen aus aller Welt."
+    },
+    {
+      "de": "berühmt für (die wunderschönen Gärten) sein",
+      "ar": "مشهور بـ / ذائع الصيت بـ (يأتي مع für + Akkusativ).",
+      "ex": "Die Insel Mainau ist berühmt für ihre wunderschönen Gärten und Blumen."
+    },
+    {
+      "de": "zu den größten / beliebtesten ... zählen",
+      "ar": "يُعدّ أو يندرج ضمن أكبر أو أكثر الأماكن تفضيلاً.",
+      "ex": "Die Stadt Salzburg zählt zu den beliebtesten Städten in Österreich."
+    },
+    {
+      "de": "den Titel (Bester Zoo Europas) gewinnen",
+      "ar": "يفوز بلقب أو جائزة (مثل أفضل حديقة حيوان في أوروبا).",
+      "ex": "Der Tiergarten hat viermal den Titel Bester Zoo Europas gewonnen."
+    },
+    {
+      "de": "südlich / westlich / nördlich / östlich von ... liegen | im Süden / Westen / Norden / Osten von ... liegen",
+      "ar": "يقع جنوب / غرب / شمال / شرق كذا؛ يُستخدم لتحديد الموقع الجغرافي للمدن والمعالم.",
+      "ex": "Der Park liegt im Osten von München, und Gizeh liegt südlich von Kairo."
+    },
+    {
+      "de": "Möglichkeiten zur Übernachtung bieten",
+      "ar": "يوفر إمكانيات وخيارات للمبيت والإقامة الفندقية.",
+      "ex": "Die Berghütte bietet bequeme Möglichkeiten zur Übernachtung."
+    },
+    {
+      "de": "Die durchschnittliche Jahrestemperatur beträgt (minus 4,2 Grad)",
+      "ar": "يبلغ متوسط درجة الحرارة السنوية كذا؛ يُستخدم للحديث عن مناخ وطقس المناطق الجبلية والسياحية.",
+      "ex": "Die durchschnittliche Jahrestemperatur auf dem Berg beträgt minus 4,2 Grad."
+    },
+    {
+      "de": "einen Ausflug machen / buchen",
+      "ar": "يقوم برحلة قصيرة / يحجز رحلة سياحية.",
+      "ex": "Für das Wochenende haben wir einen spannenden Ausflug nach Münster gebucht."
+    },
+    {
+      "de": "Der Ausflug gefällt mir am besten",
+      "ar": "هذه النزهة تعجبني أكثر من غيرها (صيغة تفضيل مع فعل gefallen + Dativ).",
+      "ex": "Der Ausflug nach Salzburg gefällt mir am besten."
+    },
+    {
+      "de": "vor allem bei (jungen Menschen / Touristen) sehr beliebt sein",
+      "ar": "يحظى بشعبية كبيرة وإقبال خاص لدى (الشباب أو السياح).",
+      "ex": "Die Krimitour ist vor allem bei jungen Menschen sehr beliebt."
+    },
+    {
+      "de": "eine Stadt auf eine interessante Art kennenlernen",
+      "ar": "يتعرف على مدينة بطريقة شيقة ومثيرة للاهتمام.",
+      "ex": "Birgit hat die Stadt Münster auf eine sehr interessante Art kennengelernt."
+    },
+    {
+      "de": "eine fantastische Aussicht bieten / die Aussicht genießen",
+      "ar": "يمنح إطلالة ومنظراً رائعاً / يستمتع بالإطلالة والمنظر الطبيعي.",
+      "ex": "Vom Berggipfel kann man eine fantastische Aussicht genießen."
+    },
+    {
+      "de": "mit der Seilbahn / einer Dampflokomotive fahren",
+      "ar": "يركب التلفريك (القطار المعلق) / يركب قاطرة بخارية قديمة.",
+      "ex": "Wir sind mit einer alten Dampflokomotive durch das Tal gefahren."
+    },
+    {
+      "de": "warme Kleidung tragen müssen",
+      "ar": "يجب عليه ارتداء ملابس دافئة؛ يُستخدم عند التنبيه على برودة الطقس في المرتفعات.",
+      "ex": "Auf dem Berggipfel ist es sehr kalt, deshalb muss man warme Kleidung tragen."
+    },
+    {
+      "de": "Ich hätte gern ein paar Informationen über ... / Ich brauche bitte eine Auskunft zu ...",
+      "ar": "أودّ الحصول على بعض المعلومات عن... / أحتاج من فضلك إلى استفسار/معلومة بخصوص...؛ صيغة غاية في الأدب عند الاستعلام السياحي.",
+      "ex": "Guten Tag, ich hätte gern ein paar Informationen über den Zoo Leipzig."
+    },
+    {
+      "de": "Bin ich da bei Ihnen richtig?",
+      "ar": "هل أنا في المكان الصحيح لديكم؟ / هل حضرتك الشخص المعني بهذا الأمر؟ سؤال للتأكد من الجهة المناسبة عبر الهاتف.",
+      "ex": "Guten Tag, ich suche Auskünfte zu den Preisen – bin ich da bei Ihnen richtig?"
+    },
+    {
+      "de": "Wann hat (das Museum) geöffnet? / Hat das Museum jeden Tag geöffnet?",
+      "ar": "متى يفتح المتحف أبوابه؟ / هل يفتح المتحف كل يوم؟ صيغة الاستفسار عن مواعيد العمل.",
+      "ex": "Wann hat das Technikmuseum am Sonntag geöffnet?"
+    },
+    {
+      "de": "Wie viel kostet eine Eintrittskarte (für Erwachsene / für Kinder)?",
+      "ar": "كم ثمن تذكرة الدخول (للبالغين / للأطفال)؟ سؤال عن أسعار التذاكر.",
+      "ex": "Wie viel kostet eine Eintrittskarte für zwei Erwachsene und ein Kind?"
+    },
+    {
+      "de": "Das klingt sehr gut. Vielen Dank für die Informationen!",
+      "ar": "هذا يبدو ممتازاً ورائعاً جداً. شكراً جزيلاً على هذه المعلومات! ختام مهذب لمحادثات الاستعلام السياحي.",
+      "ex": "Das klingt sehr gut! Vielen Dank für die freundliche Auskunft und auf Wiederhören."
+    },
+    {
+      "de": "vor Tieren Angst haben / ein Haustier oder Lieblingstier haben",
+      "ar": "يخاف من الحيوانات (Angst vor + Dat.) / يقتني حيواناً أليفاً أو يمتلك حيواناً مفضلاً.",
+      "ex": "Mein kleiner Bruder hat große Angst vor Schlangen, aber mein Lieblingstier ist der Pandabär."
+    }
+  ],
+  "schemaVersion": 1,
+  "type": "spektrum-lesson"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "k1",
+  "code": "K1",
+  "titleDe": "TEST — Draft Lesson",
+  "titleAr": "درس تجريبي لاختبار المسودات",
+  "curriculumTopics": "Admin Dashboard Test",
+  "introAr": "تم تعديل المحتوى لاختبار تحديث المسودة بنجاح.",
+  "rules": [
+    {
+      "num": 1,
+      "titleDe": "Test Rule",
+      "titleAr": "قاعدة تجريبية",
+      "deExplanation": "Das ist ein Test.",
+      "arExplanation": "هذه قاعدة تجريبية.",
+      "examples": [
+        {
+          "de": "Ich lerne Deutsch.",
+          "ar": "أنا أتعلم الألمانية."
+        }
+      ]
+    }
+  ],
+  "dialogues": [],
+  "structures": [],
+  "schemaVersion": 1,
+  "type": "spektrum-lesson"
+}

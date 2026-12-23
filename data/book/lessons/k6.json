@@ -1,0 +1,528 @@
+{
+  "id": "k6",
+  "code": "K6",
+  "titleDe": "Kapitel 6: Was uns glücklich macht",
+  "titleAr": "الفصل السادس: ما يجعلنا سعداء / السعادة والأسرة والاحتفالات",
+  "curriculumTopics": "Texte zu den Themen Glück und Heiraten verstehen; Eine Umfrage zum Thema Glück/Zufriedenheit durchführen; Über die Familie und Familienfeste sprechen; Gründe angeben; Auf Einladungen reagieren und Glückwünsche formulieren; Geschenke benennen; Ein Verkaufsgespräch verstehen und führen; Texte über berühmte Kaufhäuser verstehen; Sich auf einen gemeinsamen Termin einigen; Zufriedenheit und Glücksfaktoren; Familie; Hochzeit; Einladungen und Glückwünsche; Geschenke und Produkte; Kaufhäuser; Verben mit Präpositionen (2); Unbestimmter Artikel ohne Nomen (Pronomen); Kausale Nebensätze mit weil; Stellung der Ergänzungen im Satz; Aussprache: Die Laute [d] und [t]",
+  "introAr": "مرحبًا بك في الفصل السادس (Was uns glücklich macht) من منهج Spektrum Deutsch A2+. يركز هذا الدرس على مفاهيم السعادة وعوامل الرضا في الحياة (الصحة، الأسرة، الأصدقاء، المال والأمان المادي، العمل المفيد، وأوقات الفراغ)، والحديث عن أفراد العائلة والعلاقات الأسرية والقرابة، وتقاليد الخطوبة والزواج وحفلات الزفاف والاحتفالات العائلية، وصياغة التهاني والرد على الدعوات الرسمية والشخصية، واختيار وتقديم الهدايا المناسبة، بالإضافة إلى محادثات الشراء في المتاجر والمراكز التجارية الكبرى (Kaufhäuser). ومن الناحية النحوية يغطي الدرس: الأفعال المرتبطة بحروف جر محددة (الجزء الثاني)، استخدام أدوات التنكير بدون اسم كضمائر (Unbestimmter Artikel ohne Nomen: einer, eins, eine, welche)، الجمل السببية التابعة بأداة الربط weil، وترتيب المفاعيل والمتممات في الجملة الألمانية (Stellung der Ergänzungen im Satz)، مع التمييز الصوتي بين صوتي [d] و[t].",
+  "rules": [
+    {
+      "num": 1,
+      "titleDe": "Verben mit Präpositionen (Teil 2)",
+      "titleAr": "الأفعال المرتبطة بحروف الجر (الجزء الثاني)",
+      "deExplanation": "Viele Verben verbinden sich mit festen Präpositionen. In Kapitel 6 stehen besonders Verben im Fokus, die mit „zu“ (+ Dativ) oder „auf“ (+ Akkusativ) verbunden werden: einladen zu (+ Dativ), gehören zu (+ Dativ), gratulieren zu (+ Dativ), zählen zu (+ Dativ) sowie zurückblicken auf (+ Akkusativ).",
+      "arExplanation": "ترتبط هذه الأفعال بحروف جر ثابتة يجب حفظها مع Dativ أو Akkusativ:\n**zu + Dativ:** einladen zu، gehören zu، gratulieren zu، zählen zu: zum Geburtstag، zur Hochzeit، zu den Freunden.\n**auf + Akkusativ:** zurückblicken auf، مثل: Das Unternehmen blickt auf eine lange Geschichte zurück.\nانتبه إلى الاختصارات: zu dem = zum، وzu der = zur. وفي جمع Dativ نستخدم den وغالبًا نضيف -n إلى الاسم.",
+      "satzbau": "Subjekt + Verb (Pos. 2) + Ergänzungen + [zu + Dativ | auf + Akkusativ] (+ trennbares Präfix am Ende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Wir",
+            "labelAr": "الفاعل (نحن)"
+          },
+          {
+            "role": "verb",
+            "de": "laden",
+            "labelAr": "الفعل المنفصل المُصرّف (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "dich zu unserer Hochzeit",
+            "labelAr": "مفعول به (dich) + جار ومجرور مع zu + Dativ"
+          },
+          {
+            "role": "verb-final",
+            "de": "ein.",
+            "labelAr": "البادئة المنفصلة للفعل einladen في النهاية"
+          }
+        ],
+        "ar": "نحن ندعوك إلى حفل زفافنا."
+      },
+      "table": {
+        "headers": [
+          "Verb mit Präposition",
+          "Kasus",
+          "Bedeutung auf Arabisch",
+          "Typisches Beispiel"
+        ],
+        "rows": [
+          [
+            "einladen zu",
+            "Dativ",
+            "يدعو إلى (مناسبة/حفل)",
+            "Wir laden dich zu unserer Hochzeit ein."
+          ],
+          [
+            "gehören zu",
+            "Dativ",
+            "ينتمي إلى / يُعد جزءًا من",
+            "Das Kaufhaus gehört zur Karstadt-Gruppe."
+          ],
+          [
+            "gratulieren zu",
+            "Dativ",
+            "يهنئ بمناسبة",
+            "Ich gratuliere dir von Herzen zum Geburtstag."
+          ],
+          [
+            "zählen zu",
+            "Dativ",
+            "يُعدّ ضمن / يُصنف من بين",
+            "Das KaDeWe zählt zu den größten Kaufhäusern Europas."
+          ],
+          [
+            "zurückblicken auf",
+            "Akkusativ",
+            "يستعرض تاريخًا / ينظر للماضي",
+            "Das Unternehmen blickt auf eine lange Geschichte zurück."
+          ]
+        ]
+      },
+      "shortcut": "gratulieren zu / einladen zu / gehören zu / zählen zu = دائمًا Dativ (zum / zur)؛ وzurückblicken auf = Akkusativ.",
+      "examples": [
+        {
+          "de": "Ich **gratuliere dir zum** Geburtstag und wünsche dir viel Glück.",
+          "ar": "أهنئك بعيد ميلادك وأتمنى لك الكثير من التوفيق والخير."
+        },
+        {
+          "de": "Wir **laden** euch herzlich **zu** unserer Hochzeit **ein**.",
+          "ar": "ندعوكم من صميم قلوبنا إلى حفل زفافنا."
+        },
+        {
+          "de": "Das Kaufhaus **zählt zu den** berühmtesten Gebäuden der Stadt.",
+          "ar": "يُعد المتجر الكبير من بين أشهر مباني المدينة."
+        },
+        {
+          "de": "Das traditionsreiche Kaufhaus **blickt auf eine** lange Geschichte **zurück**.",
+          "ar": "يستعرض هذا المتجر العريق تاريخًا طويلًا وحافلًا."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "titleDe": "Unbestimmter Artikel ohne Nomen (Pronomen für Sachen und Personen)",
+      "titleAr": "أدوات التنكير بدون اسم (استخدام أدوات التنكير كضمائر تعويضية)",
+      "deExplanation": "Wenn ein Nomen bereits genannt wurde oder aus dem Kontext klar ist, kann der unbestimmte Artikel als Stellvertreter (Pronomen) allein stehen. Da kein Nomen folgt, muss der Artikel die Kasus- und Genus-Endung deutlich anzeigen: Maskulin Nominativ: einer, Akkusativ: einen; Feminin Nominativ und Akkusativ: eine; Neutrum Nominativ und Akkusativ: eins (seltener eines). Im Plural gibt es keinen unbestimmten Artikel, daher verwendet man als Ersatz das Pronomen „welche“.",
+      "arExplanation": "يمكن استخدام أداة التنكير كضمير مستقل بدل تكرار الاسم، وتختلف صيغتها حسب الجنس والحالة:\n- المذكر: einer في Nominativ، وeinen في Akkusativ.\n- المؤنث: eine في Nominativ وAkkusativ.\n- المحايد: eins في Nominativ وAkkusativ.\n- الجمع: welche؛ لأن ein ليس لها صيغة جمع.\nأمثلة: Brauchst du einen Stift? – Ja, ich habe einen. / Hast du ein Handy? – Hier ist eins. / Hast du Stifte? – Hier sind welche.",
+      "satzbau": "Frage mit Nomen -> Antwort mit Pronomen: Hier ist / Ich habe + [einer / einen / eine / eins / welche]",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "extra",
+            "de": "Ich habe keinen Laptop,",
+            "labelAr": "الجملة التمهيدية مع ذكر الاسم النكرة المنفي"
+          },
+          {
+            "role": "rest",
+            "de": "aber hier im Regal steht",
+            "labelAr": "المكان والفعل"
+          },
+          {
+            "role": "subjekt",
+            "de": "einer.",
+            "labelAr": "ضمير التنكير للمذكر المرفوع تعويضًا عن der Laptop"
+          }
+        ],
+        "ar": "ليس معي حاسوب محمول، ولكن يوجد واحد هنا على الرف."
+      },
+      "table": {
+        "headers": [
+          "Genus / Numerus",
+          "Bezugswort (Beispiel)",
+          "Nominativ (als Pronomen)",
+          "Akkusativ (als Pronomen)"
+        ],
+        "rows": [
+          [
+            "Maskulinum",
+            "der Laptop / der Stift",
+            "Hier ist einer.",
+            "Ich habe einen."
+          ],
+          [
+            "Femininum",
+            "die Lampe / die Tasche",
+            "Hier ist eine.",
+            "Ich habe eine."
+          ],
+          [
+            "Neutrum",
+            "das Handy / das Buch",
+            "Hier ist eins.",
+            "Ich habe eins."
+          ],
+          [
+            "Plural",
+            "die Stifte / die Bücher",
+            "Hier sind welche.",
+            "Ich habe welche."
+          ]
+        ]
+      },
+      "shortcut": "المذكر المرفوع einer، والمنصوب einen، والمحايد دائمًا eins، والمؤنث eine، والجمع welche.",
+      "examples": [
+        {
+          "de": "Hast du einen Laptop? – Nein, ich habe keinen, aber Peter hat **einen**.",
+          "ar": "هل معك حاسوب محمول؟ – لا، ليس معي، ولكن مع بيتر واحد (منصوب مذكر)."
+        },
+        {
+          "de": "Suchst du ein Handy? – Ja, hier auf dem Tisch liegt **eins**.",
+          "ar": "هل تبحث عن هاتف محمول؟ – نعم، يوجد واحد هنا على الطاولة (محايد)."
+        },
+        {
+          "de": "Brauchen Sie eine neue Lampe? – Ja, ich kaufe mir heute **eine**.",
+          "ar": "هل تحتاجون إلى مصباح جديد؟ – نعم، سأشتري لنفسي واحدًا اليوم (مؤنث)."
+        },
+        {
+          "de": "Haben wir noch Stifte für das Büro? – Ja, im Schrank liegen noch **welche**.",
+          "ar": "هل ما زال لدينا أقلام للمكتب؟ – نعم، يوجد بعض منها في الخزانة (جمع)."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "titleDe": "Kausale Nebensätze mit „weil“",
+      "titleAr": "الجمل السببية التابعة المبدوءة بـ weil (التعليل وذكر الأسباب)",
+      "deExplanation": "Sätze mit „weil“ geben einen Grund an und beantworten die Frage „Warum?“. „Weil“ ist eine Subjunktion und leitet einen Nebensatz ein. Das konjugierte Verb steht immer an letzter Stelle im Nebensatz. Steht der Nebensatz vor dem Hauptsatz, beginnt der Hauptsatz direkt mit dem konjugierten Verb.",
+      "arExplanation": "توضح weil السبب وتجيب عن Warum? وهي أداة ربط فرعية، لذلك يأتي الفعل المُصرّف في نهاية جملة weil.\nإذا جاءت جملة السبب بعد الرئيسية: Wir bleiben zu Hause, weil wir krank sind. وإذا تقدمت: Weil wir krank sind, bleiben wir zu Hause؛ أي يبدأ الشق الرئيسي بعد الفاصلة بالفعل ثم الفاعل.\nلا تضع الفعل في المركز الثاني داخل جملة weil.",
+      "satzbau": "Hauptsatz + , weil + Subjekt + Mittelfeld + konjugiertes Verb (Satzende)",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Wir",
+            "labelAr": "الفاعل في الجملة الرئيسية"
+          },
+          {
+            "role": "verb",
+            "de": "heiraten,",
+            "labelAr": "فعل الجملة الرئيسية (Pos. 2) متبوعًا بفاصلة"
+          },
+          {
+            "role": "extra",
+            "de": "weil",
+            "labelAr": "أداة الربط السببية (لأن)"
+          },
+          {
+            "role": "rest",
+            "de": "wir uns von ganzem Herzen",
+            "labelAr": "الفاعل + المفعول في الجملة التابعة"
+          },
+          {
+            "role": "verb-final",
+            "de": "lieben.",
+            "labelAr": "الفعل المُصرّف في نهاية جملة weil تمامًا"
+          }
+        ],
+        "ar": "نحن نتزوج لأننا نحب بعضنا البعض من صميم قلوبنا."
+      },
+      "table": {
+        "headers": [
+          "Stellung",
+          "Hauptsatz",
+          "Kausalsatz mit weil (Verb am Ende)"
+        ],
+        "rows": [
+          [
+            "Hauptsatz zuerst",
+            "Wir heiraten,",
+            "weil wir uns lieben."
+          ],
+          [
+            "Nebensatz zuerst",
+            "Weil wir uns lieben,",
+            "heiraten wir."
+          ],
+          [
+            "Grund für Zufriedenheit",
+            "Ich bin heute sehr zufrieden,",
+            "weil ich die schwierige Prüfung bestanden habe."
+          ],
+          [
+            "Absage einer Einladung",
+            "Ich kann leider nicht zur Hochzeit kommen,",
+            "weil ich an diesem Wochenende arbeiten muss."
+          ]
+        ]
+      },
+      "shortcut": "فاصلة + weil = الفعل المُصرّف دائمًا آخر كلمة في الجملة التابعة.",
+      "examples": [
+        {
+          "de": "Wir heiraten, **weil** wir uns **lieben**.",
+          "ar": "نحن نتزوج لأننا نحب بعضنا البعض."
+        },
+        {
+          "de": "Ich fühle mich heute sehr gut, **weil** ich viel Sport **getrieben habe**.",
+          "ar": "أشعر اليوم بحالة ممتازة للغاية لأنني مارست الكثير من الرياضة."
+        },
+        {
+          "de": "Leider kann ich nicht kommen, **weil** ich schon einen wichtigen Termin **habe**.",
+          "ar": "للأسف لا يمكنني الحضور لأن لديّ بالفعل موعدًا مهمًا."
+        },
+        {
+          "de": "Viele Ehen halten nicht, **weil** die Partner nicht offen miteinander **sprechen**.",
+          "ar": "كثير من الزيجات لا تصمد لأن الشريكين لا يتحدثان بانفتاح مع بعضهما البعض."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "titleDe": "Stellung der Ergänzungen im Satz (Wortfolge im Mittelfeld)",
+      "titleAr": "ترتيب المفاعيل والمتممات في الجملة الألمانية (قواعد الوسط Mittelfeld)",
+      "deExplanation": "Im Mittelfeld eines deutschen Satzes gibt es feste Regeln für die Reihenfolge der Objekte und Ergänzungen: 1. Stehen Dativ- und Akkusativobjekt als Nomen, steht das Dativobjekt (die Person) vor dem Akkusativobjekt (der Sache): Dativ vor Akkusativ. 2. Stehen beide Ergänzungen als Personalpronomen, steht das Akkusativpronomen immer vor dem Dativpronomen: Akkusativ vor Dativ. 3. Steht ein Dativ- oder Akkusativobjekt zusammen mit einer präpositionalen Ergänzung, steht das Dativ- bzw. Akkusativobjekt vor der Präposition. 4. Bei einer Kombination aus Dativobjekt, Akkusativobjekt und Präposition kann die Präpositionalergänzung zwischen Dativ und Akkusativ stehen (z. B. Wir schenken dem Brautpaar zur Hochzeit eine Lampe).",
+      "arExplanation": "ترتيب العناصر في Mittelfeld يعتمد على نوع المفعول:\n- إذا كان المفعولان اسمين: Dativ ثم Akkusativ: Ich zeige meinem Bruder das Haus.\n- إذا كانا ضميرين: Akkusativ ثم Dativ: Ich gebe es dir.\n- إذا اجتمع اسم مع ضمير: يتقدم الضمير على الاسم.\n- المفعول الصريح يسبق المتمم بحرف الجر: Wir gratulieren dir zum Geburtstag.\n- إذا اجتمع Dativ ومتمم بحرف جر وAkkusativ، يمكن أن يأتي المتمم بحرف الجر بينهما: Wir schenken dem Brautpaar zur Hochzeit eine Lampe.",
+      "satzbau": "Nomen: Dativ vor Akkusativ | Pronomen: Akkusativ vor Dativ | Mit Präposition: Dativ + Präposition + Akkusativ",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Paul",
+            "labelAr": "الفاعل"
+          },
+          {
+            "role": "verb",
+            "de": "hat",
+            "labelAr": "فعل المساعد (Pos. 2)"
+          },
+          {
+            "role": "rest",
+            "de": "es ihnen schon gestern",
+            "labelAr": "ضمير Akkusativ (es) يسبق ضمير Dativ (ihnen)"
+          },
+          {
+            "role": "verb-final",
+            "de": "gezeigt.",
+            "labelAr": "اسم المفعول Partizip II في نهاية الجملة"
+          }
+        ],
+        "ar": "لقد أراهم إياه بالفعل بالأمس."
+      },
+      "table": {
+        "headers": [
+          "Konstellation",
+          "Regel",
+          "Beispielsatz im Mittelfeld"
+        ],
+        "rows": [
+          [
+            "Zwei Nomen (اسمان)",
+            "Dativ vor Akkusativ",
+            "Martina will [den Gästen: Dat.] [die Maschine: Akk.] erklären."
+          ],
+          [
+            "Zwei Pronomen (ضميران)",
+            "Akkusativ vor Dativ",
+            "Paul hat [es: Akk.] [ihnen: Dat.] schon gezeigt."
+          ],
+          [
+            "Dativ + Präposition",
+            "Dativ vor Präposition",
+            "Wir gratulieren [dir: Dat.] [zum Geburtstag: Präp.]."
+          ],
+          [
+            "Akkusativ + Präposition",
+            "Akkusativ vor Präposition",
+            "Martina erinnert [ihren Mann: Akk.] [an den Tag: Präp.]."
+          ],
+          [
+            "Dativ + Präposition + Akkusativ",
+            "Präposition zwischen Dativ und Akkusativ",
+            "Wir schenken [dem Brautpaar: Dat.] [zur Hochzeit: Präp.] [eine Lampe: Akk.]."
+          ]
+        ]
+      },
+      "shortcut": "اسمان = داتيف يسبق؛ ضميران = أكوزاتيف يسبق (es ihm/es ihr)؛ وهدية المناسبة = داتيف الشخص + zur المناسبة + أكوزاتيف الهدية.",
+      "examples": [
+        {
+          "de": "Martina will **den Gästen** **die neue Kaffeemaschine** erklären.",
+          "ar": "تريد مارتينا أن تشرح للضيوف طريقة عمل آلة القهوة الجديدة (اسم Dativ قبل اسم Akkusativ)."
+        },
+        {
+          "de": "Paul hat **es** **ihnen** aber schon gestern gezeigt.",
+          "ar": "لكن بول أراهم إياها بالفعل بالأمس (ضمير Akkusativ قبل ضمير Dativ)."
+        },
+        {
+          "de": "Wir gratulieren **dir** **zum Geburtstag** von ganzem Herzen.",
+          "ar": "نهنئك بعيد ميلادك من صميم قلوبنا (Dativ قبل حرف الجر)."
+        },
+        {
+          "de": "Wir schenken **dem Brautpaar** **zur Hochzeit** **eine schöne Lampe**.",
+          "ar": "نهدي العروسين بمناسبة الزفاف مصباحًا جميلاً (Dativ ثم Präposition ثم Akkusativ)."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "titleDe": "Aussprache: Die Laute [d] und [t]",
+      "titleAr": "النطق الصوتي: التمييز بين صوت الدال [d] وصوت التاء [t] في الألمانية",
+      "deExplanation": "Der Laut [d] ist stimmhaft und weich (z. B. du, dein, danken, Dativ, Bruder). Der Laut [t] ist stimmlos, hart und wird oft behaucht gesprochen (z. B. Tag, Tante, Tochter, trauen, Terminkalender). Am Wortende oder vor stimmlosen Konsonanten wird „d“ im Deutschen verhärtet (Auslautverhärtung) und wie ein stimmloses [t] ausgesprochen (z. B. Bild [bɪlt], und [ʊnt], Geld [ɡɛlt]).",
+      "arExplanation": "يُنطق [d] مجهورًا مع اهتزاز الأوتار الصوتية في بداية المقطع، مثل du وDatum وBruder. أما [t] فهو مهموس ويخرج معه هواء أوضح، مثل Tag وTante وTisch.\nفي نهاية الكلمة أو المقطع يتحول d إلى صوت [t] (Auslautverhärtung): und، Geld، Bild، Abend.",
+      "satzbau": "Anlaut: stimmhaftes [d] | stimmloses [t] | Auslaut: verhärtetes „d“ klingt wie [t]",
+      "satzbauDemo": {
+        "parts": [
+          {
+            "role": "subjekt",
+            "de": "Der Bräutigam",
+            "labelAr": "بداية بحرف [d] رنان ثم [t] مهموسة في الوسط"
+          },
+          {
+            "role": "verb",
+            "de": "tanzt",
+            "labelAr": "بداية بـ [t] مهموسة حادة"
+          },
+          {
+            "role": "rest",
+            "de": "am Abend.",
+            "labelAr": "حرف d في نهاية Abend يُنطق تاءً صريحة [t]"
+          }
+        ],
+        "ar": "يرقص العريس في المساء."
+      },
+      "table": {
+        "headers": [
+          "Laut",
+          "Artikulation",
+          "Schreibweise",
+          "Beispiele aus Kapitel 6"
+        ],
+        "rows": [
+          [
+            "[d] (stimmhaft)",
+            "رنان ناعم باهتزاز صوتي في بداية المقطع",
+            "d",
+            "du, danken, die Daten, der Bruder, das Datum"
+          ],
+          [
+            "[t] (stimmlos)",
+            "مهموس حاد بنفخة هواء واضحة",
+            "t, tt, th",
+            "der Tag, die Tante, die Trauung, die Torte, das Theater"
+          ],
+          [
+            "Auslautverhärtung",
+            "حرف d في آخر الكلمة ينقلب إلى صوت [t]",
+            "d am Ende",
+            "und [ʊnt], Geld [ɡɛlt], das Bild [bɪlt], der Abend [ˈaːbənt]"
+          ]
+        ]
+      },
+      "shortcut": "في أول الكلمة d رنانة وt مهموسة بهواء؛ وفي آخر الكلمة كل d تنطق t (Geld / und / Abend).",
+      "examples": [
+        {
+          "de": "**Der** Vater und **die** **Tante** trinken **Tee**.",
+          "ar": "يشرب الأب والعمة شايًا (تمييز بين d الرنانة وt المهموسة)."
+        },
+        {
+          "de": "Am Aben**d** hat er kein Gel**d** mehr.",
+          "ar": "في المساء لم يعد يملك أي نقود (نطق d الأخيرة كصوت t)."
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "title": "Umfrage und Gespräch über Glück und Zufriedenheit",
+      "de": "Interviewer: Guten Tag! Wir führen heute eine kurze Umfrage im Sprachkurs durch. Was macht Sie im Leben eigentlich glücklich und zufrieden? Wann fühlen Sie sich am glücklichsten?\nTeilnehmer 1: Für mich steht die Gesundheit an erster Stelle. Wenn man gesund ist, fühlt man sich gut und hat deutlich weniger Sorgen im Alltag. Außerdem macht mich glücklich, wenn ich nach der Arbeit Zeit mit meiner Familie und guten Freunden verbringen kann.\nInterviewer: Und welche Rolle spielt Geld für Ihre Zufriedenheit?\nTeilnehmer 1: Natürlich ist eine materielle Absicherung wichtig; man muss Miete zahlen und Lebensmittel einkaufen. Aber Studien zeigen, dass Geld allein auf Dauer nicht glücklich macht. Eine sinnvolle Tätigkeit und nette Menschen sind viel wichtiger.\nInterviewer: Und wie ist das bei Ihnen? Wann fühlen Sie sich unzufrieden oder schlecht?\nTeilnehmer 2: Ich fühle mich unzufrieden, wenn ich zu viel Hektik und Stress bei der Arbeit habe und keine Freizeit mehr bleibt. Mich macht glücklich, wenn ich am Wochenende in Ruhe ein schönes Buch lesen, Sport treiben oder meine Lieblingsmusik hören kann. Zufrieden bin ich auch, wenn ich jemandem helfen kann und mich für eine ehrenamtliche Aufgabe engagiere.",
+      "ar": "المحاور: يومك سعيد! نحن نجري اليوم استطلاعًا سريعًا للرأي داخل دورة اللغة. ما الذي يجعلك في واقع الأمر سعيدًا وراضيًا في هذه الحياة؟ ومتى تشعر بأقصى درجات السعادة؟\nالمشارك الأول: بالنسبة لي تأتي الصحة في المقام الأول بلا منازع. فعندما يكون المرء صحيح المعافى يشعر بارتياح وتكون همومه وأعباؤه اليومية أقل بكثير. كما يغمرني شعور بالسعادة عندما يتسنى لي بعد عناء العمل قضاء أوقات طيبة بصحبة أسرتي وأصدقائي المخلصين.\nالمحاور: وما هو الدور الذي يلعبه المال في تحقيق رضاك وسعادتك؟\nالمشارك الأول: لا شك أن الأمان المادي ضروري وأساسي؛ فالمرء يحتاج إلى سداد الإيجار وتأمين احتياجات المعيشة. إلا أن الدراسات تثبت بوضوح أن المال بمفرده لا يصنع السعادة المستدامة. فالعمل ذو القيمة الإنسانية والرفقة الطيبة أهم من ذلك بكثير.\nالمحاور: وكيف يبدو الأمر بالنسبة لك؟ متى يتسلل إليك الشعور بالاستياء أو الضيق؟\nالمشارك الثاني: ينتابني الاستياء والضيق عندما يتراكم ضغط العمل والتوتر العصبي ولا يتبقى لديّ متسع لأوقات الفراغ. بينما يسعدني كثيرًا أن أنعم في عطلة نهاية الأسبوع بقراءة كتاب شيق في هدوء، أو ممارسة الرياضة، أو الاستماع إلى موسيقاي المفضلة. كما يغمرني الرضا الحقيقي عندما أستطيع مساعدة غيري أو التطوع في عمل خيري نافع."
+    },
+    {
+      "title": "Familie, Verwandtschaft und Familientreffen",
+      "de": "A: Erzähl mal von deiner Familie! Hast du eine große Verwandtschaft?\nB: Ja, meine Familie ist wirklich sehr groß! Mein Vater hat drei Brüder und meine Mutter zwei Schwestern. Ich habe also drei Onkel und zwei Tanten, und dazu kommen noch vier Cousins und zwei Cousinen. Meine Schwägerin und mein Schwager gehören natürlich auch zur Familie.\nA: Habt ihr regelmäßig Familientreffen oder gemeinsame Familienfeiern?\nB: Ja, wir haben sehr regelmäßig Familientreffen. Wir feiern zusammen Geburtstage, Hochzeiten und religiöse Feste wie Weihnachten oder Ostern. Zu großen Feiern kommen alle zusammen: meine Eltern, meine Großeltern, die Geschwister, die Enkelkinder und manchmal auch enge Freunde der Familie.\nA: Und wer ist eigentlich die Schwester deiner Mutter oder die Tochter deines Onkels?\nB: Die Schwester meiner Mutter ist meine Tante, und die Tochter meines Onkels ist meine Cousine. Der Vater meines Mannes ist mein Schwiegervater, und die Mutter meines Mannes ist meine Schwiegermutter. Bei unseren Feiern kochen wir gemeinsam riesige Menüs, lachen viel und tauschen die neuesten Familiengeschichten aus. Das Zusammensein mit der Familie bedeutet mir unglaublich viel.",
+      "ar": "أ: حدثني عن عائلتك! هل لديك قرابة وأسرة كبيرة؟\nب: نعم، عائلتي كبيرة ومترابطة بحق! والدي له ثلاثة أشقاء ووالدتي لها أختان. إذن لديّ ثلاثة أعمام وخالتان، ويُضاف إليهم أربعة أبناء عمومة وابنتا عم. كما أن زوجة أخي وزوج أختي يُعدان بالطبع ركنًا أصيلاً في عائلتنا.\nأ: وهل تعقدون لقاءات واحتفالات عائلية منتظمة؟\nب: نعم، لدينا تجمعات عائلية دورية بانتظام. نحتفل سويًا بأعياد الميلاد، وحفلات الزفاف، والأعياد الدينية كعيد الميلاد أو الفصح. وفي المناسبات الكبرى يلتقي الجميع: والداي، وجدّاي، وإخوتي، وأحفاد الأسرة، وأحيانًا يشاركنا الأصدقاء المقربون.\nأ: ومن تكون في مصطلحات القرابة أخت والدتك، أو ابنة عمك؟\nب: أخت والدتي هي خالتي، وابنة عمي هي ابنة العم (Cousine)، ووالد زوجي هو حماي (Schwiegervater)، ووالدة زوجي هي حماتي (Schwiegermutter). وفي احتفالاتنا نتشارك طهي ولائم ضخمة، ونضحك كثيرًا ونتبادل أحدث أخبار العائلة. إن التواجد مع الأسرة يعني لي الكثير جدًا."
+    },
+    {
+      "title": "Hochzeit, Heiraten und Glückwünsche",
+      "de": "A: Hast du gehört? Katharina und Tobias heiraten nächsten Monat! Sie haben mich zur Hochzeit eingeladen.\nB: Wie schön! Die beiden sind schon seit fünf Jahren zusammen und haben sich vor einem halben Jahr verlobt. Jetzt folgt endlich die offizielle Trauung im Standesamt und danach die große Feier mit allen Freunden und Verwandten.\nA: Ich habe schon eine Antwort auf die Einladung geschrieben: „Liebe Katharina, lieber Tobias, vielen Dank für die herzliche Einladung zu eurer Hochzeit. Ich komme sehr gern und freue mich auf diesen besonderen Tag mit euch!“\nB: Das ist wunderbar. Weißt du schon, was du den beiden schenkst?\nA: Ich überlege noch. Zur Hochzeit schenkt man dem Brautpaar meistens etwas Praktisches für den Haushalt, zum Beispiel eine schöne Wohnzimmerlampe, hochwertige Gläser oder Geld für die Flitterwochen. Was meinst du?\nB: Eine edle Lampe oder ein Geldgeschenk ist immer eine hervorragende Idee. Und auf die Glückwunschkarte schreiben wir: „Herzlichen Glückwunsch zur Hochzeit! Wir wünschen euch von ganzem Herzen viel Glück, Liebe und eine wunderschöne gemeinsame Zukunft!“\nA: Hoffentlich hält ihre Ehe ein Leben lang. In den Nachrichten liest man ja oft, dass die Scheidungsquote bei fast 45 Prozent liegt, weil viele Paare nicht offen miteinander reden oder finanzielle Probleme haben.\nB: Bei den beiden mache ich mir überhaupt keine Sorgen: Sie heiraten aus wahrer Liebe, haben gemeinsame Hobbys und können über alles offen sprechen.",
+      "ar": "أ: هل سمعت الخبر السار؟ كاتارينا وتوبياس سيتزوجان الشهر القادم! لقد وجّها لي دعوة لحضور حفل زفافهما.\nب: يا له من خبر رائع! كلاهما معًا منذ خمس سنوات وقد احتفلا بخطوبتهما قبل ستة أشهر. والآن ستقام أخيرًا مراسم عقد القران الرسمية في السجل المدني تليها حفلة الزفاف الكبرى بحضور كافة الأهل والأصدقاء.\nأ: لقد كتبت بالفعل ردًا على بطاقة الدعوة: «عزيزتي كاتارينا، عزيزي توبياس، شكرًا جزيلاً على هذه الدعوة الكريمة لحفل زفافكما. يسعدني ويشرفني الحضور بكل سرور، وأتطلع بشغف لمشاركتكما هذا اليوم الاستثنائي!»\nب: رائع جدًا. وهل استقر رأيك على الهدية التي ستقدمها للعروسين؟\nأ: ما زلت أفاضل بين الخيارات؛ ففي حفلات الزفاف جرت العادة أن يُهدى العروسان أجهزة وأدوات منزلية نافعة كإضاءة أنيقة لغرفة المعيشة، أو كؤوس فاخرة، أو مبلغًا نقديًا للمساهمة في رحلة شهر العسل. فما رأيك؟\nب: اختيار مصباح راقٍ أو هدية مالية أنيقة فكرة صائبة ومثالية دائمًا. وسندبج بطاقة التهنئة بعبارة: «ألف مبروك وأصدق التهاني بمناسبة الزواج المبارك! نتمنى لكما من أعماق قلوبنا وافر السعادة ودوام المودة ومستقبلاً مشتركًا مشرقًا!»\nأ: نرجو من الله أن يدوم زواجهما مدى الحياة؛ فنحن نطالع في الأخبار مرارًا أن نسبة الطلاق تقارب 45 بالمائة بسبب غياب الحوار الصريح أو الخلافات المالية بين الشركاء.\nب: بالنسبة لهما لا يساورني أدنى قلق؛ فهما يتزوجان عن حب حقيقي عميق، وتجمعهما اهتمامات مشتركة وتواصل شفاف في شتى أمور الحياة."
+    },
+    {
+      "title": "Verkaufsgespräch im Kaufhaus: Schuhe und Geschenke kaufen",
+      "de": "Verkäuferin: Guten Tag! Kann ich Ihnen behilflich sein?\nKunde: Guten Tag! Ja, bitte. Ich suche ein Paar bequeme Sportschuhe für meine Joggingrunden.\nVerkäuferin: Sehr gern. Welche Größe haben Sie denn?\nKunde: Normalerweise habe ich Schuhgröße 43. Haben Sie dieses weiße Modell da?\nVerkäuferin: Ja, hier ist ein weißes Paar in Größe 43. Möchten Sie die Schuhe gleich einmal anprobieren?\nKunde: Ja, gerne. (probiert die Schuhe an) Mmh, die Schuhe sehen zwar klasse aus, aber sie passen mir leider nicht richtig. Sie sind vorne etwas zu eng. Haben Sie das Modell vielleicht auch eine Nummer größer?\nVerkäuferin: Einen Augenblick, ich schaue sofort im Lager nach ... Ja, hier habe ich noch eins in Größe 44. Probieren Sie diese bitte mal an!\nKunde: Ah, wunderbar, diese Größe passt perfekt und drückt überhaupt nicht! Wie viel kosten die Schuhe?\nVerkäuferin: Die Sportschuhe kosten regulär 89 Euro. Da wir aber gerade Jubiläumswoche feiern, erhalten Sie einen Sonderrabatt von 15 Prozent.\nKunde: Das klingt großartig! Die nehme ich sofort. Und sagen Sie bitte: Wo finde ich Geschenke für ein Brautpaar?\nVerkäuferin: Wohnaccessoires und schöne Lampen finden Sie auf der zweiten Etage in der Haushaltswarenabteilung. Delikatessen und Champagner gibt es im Untergeschoss.\nKunde: Vielen herzlichen Dank für Ihre freundliche und kompetente Beratung!\nVerkäuferin: Sehr gern geschehen. Bezahlen können Sie bequem an der Hauptkasse drüben. Einen schönen Tag noch!",
+      "ar": "البائعة: يومك سعيد ومرحبًا بك! هل يمكنني تقديم المساعدة لحضرتك؟\nالزبون: يومك سعيد! نعم لو تكرمتِ، أنا أبحث عن حذاء رياضي مريح لممارسة رياضة الجري.\nالبائعة: بكل سرور. ما هو مقاس حذائك بالتحديد؟\nالزبون: مقاسي المعتاد هو 43. هل يتوفر لديكم هذا الموديل الأبيض المعروض؟\nالبائعة: نعم، تفضل هذا زوج أبيض بالمقاس 43. هل ترغب في قياس الحذاء وتجربته في الحال؟\nالزبون: بكل سرور. (يقيس الحذاء) ممم، مظهر الحذاء رائع وأنيق حقًا، لكنه للأسف غير مريح على قدمي تمامًا؛ فهو ضيق بعض الشيء من الأمام. فهل يتوفر لديكم هذا الموديل بنمرة أكبر؟\nالبائعة: لحظة واحدة من فضلك، سأفحص المخزن فورًا ... نعم، ها هو زوج آخر بمقاس 44. تفضل بتجربته الآن!\nالزبون: رائع وممتاز، هذا المقاس مريح تمامًا ولا يضغط على القدم على الإطلاق! كم يبلغ ثمن هذا الحذاء؟\nالبائعة: السعر الأساسي للحذاء 89 يورو، ولكن بمناسبة أسبوع احتفالات المتجر بذكراه السنوية ستحصل على خصم خاص قدره 15 بالمائة.\nالزبون: هذا عرض ممتاز ومغرٍ! سآخذه دون تردد. ودليني لو سمحتِ: أين أجد قسم هدايا الأعراس والزواج؟\nالبائعة: إكسسوارات الديكور المنزلي والمصابيح الفاخرة متوفرة في الطابق الثاني بقسم الأدوات المنزلية، بينما تجد تشكيلة الأطعمة والحلويات الفاخرة في الطابق السفلي.\nالزبون: شكرًا جزيلاً على حسن تعاونك ومشورتك المتميزة!\nالبائعة: العفو على الرحب والسعة. يمكنك سداد الحساب بكل سهولة عند الخزينة الرئيسية هناك. أتمنى لك بقية يوم سعيدة!"
+    },
+    {
+      "title": "Berühmte Kaufhäuser: Das KaDeWe in Berlin",
+      "de": "Berühmte Kaufhäuser wie das KaDeWe (Kaufhaus des Westens) in Berlin blicken auf eine lange und faszinierende Geschichte zurück. Gegründet vor über hundert Jahren im Herzen der Hauptstadt, befindet sich das historische Warenhaus noch heute im lebendigen Zentrum von Berlin und gehört mittlerweile zur renommierten Karstadt-Gruppe. Nach zahlreichen Umbauten, Erweiterungen und historischen Herausforderungen zählt das Haus heute unbestritten zu den größten und exklusivsten Kaufhäusern in ganz Europa. Auf mehreren weitläufigen Etagen werden vielfältige Waren aus aller Welt angeboten: von eleganter Damen- und Herrenbekleidung über modernste Unterhaltungselektronik und Kosmetik bis hin zu edlem Schmuck und edlen Lederwaren. Ein weltberühmter Magnet ist die sechste Etage: die legendäre Feinschmecker- und Delikatessenabteilung. Mit hunderten Spezialitäten, frischen Austern, erlesenen Käsesorten und meisterhaften Pâtisserie-Kreationen ist dieser Ort ein wahres Paradies für Gourmets und zieht alljährlich Millionen Touristen sowie Einheimische in seinen Bann.",
+      "ar": "تستعرض المتاجر الكبرى الشهيرة مثل متجر كاديفي (KaDeWe) العريق في العاصمة الألمانية برلين تاريخًا طويلاً حافلاً بالروعة والتميز. تأسس هذا المعلم التجاري قبل ما يزيد عن قرن من الزمان في قلب العاصمة، ولا يزال شامخًا حتى يومنا هذا في مركز برلين النابض بالحياة، وينتمي حاليًا إلى مجموعة كارشتات التجارية المرموقة. وبعد أعمال تجديد وتوسعات متعاقبة ومحطات تاريخية مفصلية، بات المتجر يُصنف بلا منازع ضمن أضخم وأرقى المتاجر والمجمعات التجارية في القارة الأوروبية بأسرها. فعبر عدة طوابق فسيحة، يتم تقديم وعرض آلاف البضائع والسلع الفاخرة المستوردة من شتى أنحاء العالم: بدءًا من أزياء الرجال والنساء الفاخرة، مرورًا بأحدث الأجهزة الإلكترونية ومستحضرات التجميل، وصولاً إلى المجوهرات الثمينة والمنتجات الجلدية المتقنة. وتظل درة تاج المتجر ونقطة جذبه العالمية هي الطابق السادس: قسم الأطعمة والمأكولات الرفيعة الأسطوري؛ فبما يضمه من مئات الأصناف الحصرية، والمحار الطازج، وأندر أصناف الجبن، والمخبوزات الفرنسية المتقنة، يمثل هذا الطابق جنة حقيقية لعشاق الذوق الرفيع، ويجتذب سنويًا ملايين الزوار والسياح وأبناء المدينة على حد سواء."
+    }
+  ],
+  "structures": [
+    {
+      "de": "sich gut / glücklich / am glücklichsten fühlen – zufrieden sein mit + Dativ",
+      "ar": "يشعر بحالة جيدة / بالسعادة / بأقصى درجات السعادة – يكون راضيًا وقنوعًا بـ (مع Dativ).",
+      "ex": "Ich fühle mich am glücklichsten, wenn ich Zeit mit meiner Familie verbringe und mit meinem Leben zufrieden bin."
+    },
+    {
+      "de": "großen Einfluss auf das Glück haben / zu den Glücksfaktoren zählen / eine wichtige Rolle spielen",
+      "ar": "يمتلك تأثيرًا كبيرًا على السعادة / يُعد ضمن مقومات وعوامل السعادة / يلعب دورًا مهمًا وحيويًا.",
+      "ex": "Gesundheit und Freunde spielen eine große Rolle und zählen zu den wichtigsten Glücksfaktoren."
+    },
+    {
+      "de": "materiell abgesichert sein / eine sinnvolle Tätigkeit ausüben / Geld macht nicht glücklich",
+      "ar": "يكون مؤمنًا ماديًا ويمتلك كفايته المالية / يمارس عملاً أو نشاطًا ذا معنى وقيمة / المال لا يصنع السعادة وحده.",
+      "ex": "Man muss materiell abgesichert sein, aber viele Menschen sagen zu Recht: Geld allein macht nicht glücklich."
+    },
+    {
+      "de": "jemandem einen Heiratsantrag machen / zusammenleben / ein alter Brauch sein",
+      "ar": "يطلب يد شخص للزواج / يعيشان معًا في منزل واحد / يكون تقليدًا وعرفًا متوارثًا وقديمًا.",
+      "ex": "Er hat seiner Freundin einen romantischen Heiratsantrag gemacht; das gemeinsame Feiern ist ein wunderschöner Brauch."
+    },
+    {
+      "de": "das Standesamt / die Trauung / die Trauzeugen / die Braut und der Bräutigam",
+      "ar": "مكتب السجل المدني للزواج الرسمي / مراسم عقد القران / شاهدا الزواج / العروس والعريس.",
+      "ex": "Die offizielle Trauung fand im Standesamt statt, und die Trauzeugen unterschrieben die Heiratsurkunde für Braut und Bräutigam."
+    },
+    {
+      "de": "aus Liebe / aus finanziellen Gründen heiraten – bei der Hochzeitsfeier die Hochzeitstorte anschneiden",
+      "ar": "يتزوج بدافع الحب الصادق / يتزوج لدوافع وأسباب مالية – يقطع تورتة الزفاف الكبرى في حفل الزفاف.",
+      "ex": "Sie heiraten aus Liebe, und um Mitternacht schneidet das Brautpaar gemeinsam die traditionelle Hochzeitstorte an."
+    },
+    {
+      "de": "Viele Ehen halten nicht / die Scheidungsquote liegt bei 45 Prozent / sich von jemandem scheiden lassen",
+      "ar": "كثير من الزيجات لا تصمد ولا تستمر / معدل الطلاق يبلغ 45 بالمائة / ينفصل ويحصل على الطلاق من شريكه.",
+      "ex": "Fast die Hälfte der Ehen hält heute nicht, und viele Paare lassen sich nach wenigen Jahren wieder scheiden."
+    },
+    {
+      "de": "Familienstand: ledig / verlobt / verheiratet / zusammenlebend / geschieden",
+      "ar": "الحالة الاجتماعية الرسمية: أعزب / أعزب مرتبط بخطوبة / متزوج / يعيشان معًا دون عقد / مُطلّق.",
+      "ex": "Mein Familienstand ist noch ledig, aber meine Schwester ist seit fünf Jahren glücklich verheiratet."
+    },
+    {
+      "de": "Vielen Dank für die Einladung zur Hochzeit / zum Geburtstag – Ich komme sehr gern / Ich kann leider nicht kommen",
+      "ar": "شكرًا جزيلاً على الدعوة الكريمة لحفل الزفاف / لعيد الميلاد – يسعدني الحضور جدًا / للأسف لا أستطيع الحضور.",
+      "ex": "Vielen Dank für die Einladung zu eurer Hochzeit! Wir kommen sehr gern und freuen uns auf euch."
+    },
+    {
+      "de": "Herzlichen Glückwunsch zur Hochzeit / zum Geburtstag / zur bestandenen Prüfung / zur Beförderung!",
+      "ar": "أجمل وأحر التهاني بمناسبة الزفاف / عيد الميلاد / اجتياز الامتحان بتفوق / الترقية المهنية الجديدة!",
+      "ex": "Herzlichen Glückwunsch zur bestandenen Deutschprüfung! Wir wünschen dir weiterhin viel Erfolg und alles Gute."
+    },
+    {
+      "de": "Ich hätte gern / Ich suche ... – Welche Größe haben Sie? – Ich habe Größe ...",
+      "ar": "أود شراء / أبحث عن (حذاء أو ملابس مثلاً) – ما هو مقاس حضرتك؟ – مقاسي هو كذا.",
+      "ex": "Ich suche ein Paar Sportschuhe. – Welche Größe haben Sie? – Ich habe Größe 43."
+    },
+    {
+      "de": "Kann ich die Schuhe einmal anprobieren? – Sie passen mir nicht richtig / Sie sind zu groß / zu klein",
+      "ar": "هل يمكنني قياس الحذاء وتجربته؟ – المقاس لا يناسبني تمامًا / إنه واسع جدًا / إنه ضيق جدًا.",
+      "ex": "Kann ich diese Schuhe anprobieren? – Leider passen sie mir nicht richtig, sie sind eine Nummer zu klein."
+    },
+    {
+      "de": "Haben Sie die Schuhe in einer anderen Größe / Nummer? – Geben Sie auch einen Rabatt?",
+      "ar": "هل يتوفر هذا الموديل بمقاس آخر (نمرة أكبر أو أصغر)؟ – هل تمنحون خصمًا أو تخفيضًا على السعر؟",
+      "ex": "Haben Sie die Schuhe eine Nummer größer? Und geben Sie eventuell einen kleinen Rabatt auf diesen Artikel?"
+    },
+    {
+      "de": "ein wahres Paradies (für Gourmets) sein / im Herzen von Berlin liegen / sich im Zentrum befinden",
+      "ar": "يُعد جنة حقيقية ومقصدًا رائعًا (لعشاق الأطعمة الرفيعة) / يقع في قلب برلين / يتواجد في وسط المدينة النابض.",
+      "ex": "Das berühmte Kaufhaus KaDeWe liegt im Herzen von Berlin und ist ein wahres Paradies für Feinschmecker."
+    },
+    {
+      "de": "auf fünf Etagen Waren anbieten / aus einem großen Angebot auswählen können",
+      "ar": "يعرض ويطرح بضائع وسلعًا عبر خمسة طوابق فسيحة / يتيح للزبائن الاختيار من تشكيلة واسعة للغاية.",
+      "ex": "Das Einkaufszentrum bietet Waren auf fünf Etagen an, sodass die Kunden aus einem riesigen Angebot auswählen können."
+    }
+  ],
+  "schemaVersion": 1,
+  "type": "spektrum-lesson"
+}

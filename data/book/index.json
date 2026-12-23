@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "type": "spektrum-book-index",
+  "level": "B1",
+  "updatedAt": "2026-12-23",
+  "lessons": [
+    {
+      "id": "k1",
+      "order": 1,
+      "code": "K1",
+      "titleDe": "TEST — Draft Lesson",
+      "titleAr": "درس تجريبي لاختبار المسودات",
+      "curriculumTopics": "Admin Dashboard Test",
+      "contentPath": "data/book/lessons/k1.json",
+      "questionsPath": "data/quiz/lessons/k1.json",
+      "counts": {
+        "rules": 1,
+        "dialogues": 0,
+        "structures": 0
+      }
+    },
+    {
+      "id": "k2",
+      "order": 2,
+      "code": "K2",
+      "titleDe": "Kapitel 2: Ausflugsziele",
+      "titleAr": "الفصل الثاني: وجهات الرحلات والنزهات",
+      "curriculumTopics": "Informationen und Berichte über Ausflugsziele verstehen; Landschaften und Bauwerke benennen; Über Ausflugsziele sprechen; Angebote vergleichen; Richtungen und Orte angeben; Einen Ausflug planen und über einen Ausflug berichten; Informationen am Telefon erfragen; Einige Tiere benennen und über Tiere sprechen; Ein Gedicht lesen; Adjektive im Komparativ und Superlativ; Vergleiche mit wie und als; Genitiv der Nomen; Lokale Präpositionen (Orts- und Richtungsangaben mit an, in, auf, nach, zu, bei); Der Wortakzent bei Komposita",
+      "contentPath": "data/book/lessons/k2.json",
+      "questionsPath": "data/quiz/lessons/k2.json",
+      "counts": {
+        "rules": 5,
+        "dialogues": 6,
+        "structures": 23
+      }
+    },
+    {
+      "id": "k3",
+      "order": 3,
+      "code": "K3",
+      "titleDe": "Kapitel 3: Essen mit Genuss",
+      "titleAr": "الفصل الثالث: متعة الطعام / الأكل باستمتاع",
+      "curriculumTopics": "Über Lebensmittel und Ernährung sprechen; Texte zum Thema Essen verstehen und wichtige Informationen wiedergeben; Ein Einkaufsgespräch führen; Tätigkeiten beim Kochen beschreiben; Restaurants und Spezialitäten vorstellen; Im Restaurant bestellen und etwas reklamieren; Eine Postkarte schreiben; Verben im Präteritum; Modalverben im Präteritum; Gebrauch der Zeitformen; Deklination der Adjektive nach bestimmtem Artikel und ohne Artikel; Dass-Sätze; Aussprache: e-Laute",
+      "contentPath": "data/book/lessons/k3.json",
+      "questionsPath": "data/quiz/lessons/k3.json",
+      "counts": {
+        "rules": 5,
+        "dialogues": 4,
+        "structures": 16
+      }
+    },
+    {
+      "id": "k4",
+      "order": 4,
+      "code": "K4",
+      "titleDe": "Kapitel 4: Im Büro",
+      "titleAr": "الفصل الرابع: في المكتب / بيئة العمل والمراسلات",
+      "curriculumTopics": "Über Tätigkeiten im Büro berichten; Einen Text über Büroarbeit verstehen; Zeitangaben machen; Über die eigene Zeitplanung sprechen; Telefongespräche und Gespräche im Büro führen; Termine vereinbaren oder verschieben; Jemandem etwas ausrichten; Fragen formulieren und beantworten; Tipps für Geschäftsleute verstehen; Über Umgangsformen im Heimatland berichten; Verben mit Dativ und Akkusativ; Personalpronomen im Akkusativ und Dativ; Temporale Präpositionen; Datumsangaben; Indirekte Fragesätze; Aussprache: f-Laut und w-Laut",
+      "contentPath": "data/book/lessons/k4.json",
+      "questionsPath": "data/quiz/lessons/k4.json",
+      "counts": {
+        "rules": 6,
+        "dialogues": 5,
+        "structures": 17
+      }
+    },
+    {
+      "id": "k5",
+      "order": 5,
+      "code": "K5",
+      "titleDe": "Kapitel 5: Tagesablauf und Ausbildung",
+      "titleAr": "الفصل الخامس: الروتين اليومي والتدريب المهني والدراسة",
+      "curriculumTopics": "Tagesabläufe von Personen, Radiointerviews und einen Text über Schulen in Deutschland verstehen; Über den eigenen Tagesablauf berichten; Ein Interview führen und die Ergebnisse zusammenfassen; Bedingungen formulieren; Informationen über Berufe verstehen und über die eigene Ausbildung sprechen; Informationen über ein Studium erfragen; Eine E-Mail und eine SMS schreiben; Tagesablauf; Schulzeit; Schulen in Deutschland; Ausbildungsberufe und Studiengänge; Lebenslauf; Studieren in Österreich; Reflexive Verben; Verben mit Präpositionen (1); Konditionale Nebensätze mit wenn; Aussprache: Der ang-Laut",
+      "contentPath": "data/book/lessons/k5.json",
+      "questionsPath": "data/quiz/lessons/k5.json",
+      "counts": {
+        "rules": 4,
+        "dialogues": 3,
+        "structures": 12
+      }
+    },
+    {
+      "id": "k6",
+      "order": 6,
+      "code": "K6",
+      "titleDe": "Kapitel 6: Was uns glücklich macht",
+      "titleAr": "الفصل السادس: ما يجعلنا سعداء / السعادة والأسرة والاحتفالات",
+      "curriculumTopics": "Texte zu den Themen Glück und Heiraten verstehen; Eine Umfrage zum Thema Glück/Zufriedenheit durchführen; Über die Familie und Familienfeste sprechen; Gründe angeben; Auf Einladungen reagieren und Glückwünsche formulieren; Geschenke benennen; Ein Verkaufsgespräch verstehen und führen; Texte über berühmte Kaufhäuser verstehen; Sich auf einen gemeinsamen Termin einigen; Zufriedenheit und Glücksfaktoren; Familie; Hochzeit; Einladungen und Glückwünsche; Geschenke und Produkte; Kaufhäuser; Verben mit Präpositionen (2); Unbestimmter Artikel ohne Nomen (Pronomen); Kausale Nebensätze mit weil; Stellung der Ergänzungen im Satz; Aussprache: Die Laute [d] und [t]",
+      "contentPath": "data/book/lessons/k6.json",
+      "questionsPath": "data/quiz/lessons/k6.json",
+      "counts": {
+        "rules": 5,
+        "dialogues": 5,
+        "structures": 15
+      }
+    },
+    {
+      "id": "k7",
+      "order": 7,
+      "code": "K7",
+      "titleDe": "Kapitel 7: Sprachen und Reisen",
+      "titleAr": "الفصل السابع: اللغات والسفر / وسائل المواصلات والرحلات",
+      "curriculumTopics": "Interviews zu den Kapitelthemen führen; Gründe und Ziele zum Thema Sprachenlernen nennen; Einen Bericht über ein Sprachgenie verstehen; Tipps zum Sprachenlernen formulieren; Über Reiseziele, Aktivitäten im Urlaub und Verkehrsmittel sprechen; Verkehrsdurchsagen verstehen; Eine Urlaubskarte schreiben; Ein Gedicht lesen; Sprachen; Sprachenlernen; Urlaub und Reisen; Länder; Landschaft und Natur; Verkehrsmittel und Verkehr; Empfehlungen mit sollte-; Deklination der Adjektive nach bestimmtem und unbestimmtem Artikel; Genus der Länder; Lokale Präpositionen; Finale Nebensätze mit damit; Aussprache: r-Laute",
+      "contentPath": "data/book/lessons/k7.json",
+      "questionsPath": "data/quiz/lessons/k7.json",
+      "counts": {
+        "rules": 5,
+        "dialogues": 5,
+        "structures": 16
+      }
+    },
+    {
+      "id": "k8",
+      "order": 8,
+      "code": "K8",
+      "titleDe": "Kapitel 8: Medien und Politik",
+      "titleAr": "الفصل الثامن: الإعلام والسياسة / الأحداث الجارية والمجتمع",
+      "curriculumTopics": "Über die Nutzung von Medien sprechen; Gleichzeitige Handlungen beschreiben; Nachrichten und einen Text zum Thema Multitasking verstehen; Über Fernsehen und beliebte Fernsehsendungen berichten und diskutieren; Eine Entscheidung treffen und begründen; Ein Interview zum Thema Nachrichten führen; Aktuelle Ereignisse formulieren; Einige Fakten über die deutsche Politik kennen; Mediennutzung; Multitasking; Fernsehen und Fernsehsendungen; Aktuelles und Nachrichten; Fakten über deutsche Politik; Passiv Präsens (und Vergangenheitsformen im Passiv: Präteritum, Perfekt); Genus der Nomen; Temporale Nebensätze mit wenn; Nominalstrukturen; Präpositionen (bei + Dativ, laut + Genitiv); Aussprache: Informationen zur Aussprache in Wörterbüchern",
+      "contentPath": "data/book/lessons/k8.json",
+      "questionsPath": "data/quiz/lessons/k8.json",
+      "counts": {
+        "rules": 6,
+        "dialogues": 4,
+        "structures": 10
+      }
+    },
+    {
+      "id": "k9",
+      "order": 9,
+      "code": "K9",
+      "titleDe": "Kapitel 9: Ideen und Produkte",
+      "titleAr": "الفصل التاسع: أفكار ومنتجات / الاختراعات والتكنولوجيا والشركات",
+      "curriculumTopics": "Über Erfindungen, Produkte und Technik sprechen; Lesetexte zu Erfindungen und einer Firmengeschichte verstehen; Ein Verkaufsgespräch verstehen; Etwas reklamieren; Über den Nutzen neuer Geräte diskutieren; Telefongespräche führen; Höfliche Bitten formulieren; Eine Firma präsentieren; Vorgänge in der Vergangenheit beschreiben; Eine schriftliche Empfehlung formulieren; Erfindungen; Technik und Geräte; Einkaufsgespräche; Reklamation; Telefonieren; Firmen; Passiv Präteritum; Höfliche Fragen und Bitten (Konjunktiv II mit hätte- und könnte-); Temporale Nebensätze mit wenn und als; Aussprache: Höflich sprechen",
+      "contentPath": "data/book/lessons/k9.json",
+      "questionsPath": "data/quiz/lessons/k9.json",
+      "counts": {
+        "rules": 3,
+        "dialogues": 5,
+        "structures": 12
+      }
+    },
+    {
+      "id": "k10",
+      "order": 10,
+      "code": "K10",
+      "titleDe": "Kapitel 10: Fit und gesund",
+      "titleAr": "الفصل العاشر: لائق بدنيًا وصحي / الصحة والرياضة والتفكير الإيجابي",
+      "curriculumTopics": "Über Sportarten und Sport sprechen; Lesetexte zu den Themen Sport, Gesundheit und positives Denken verstehen; Empfehlungen geben; Über das Gesundheitssystem im Heimatland berichten; Ein Gespräch im Büro verstehen; Bedingungen, Gründe und Gegengründe formulieren; Über Freude und Ärger sprechen; Eine E-Mail an eine Freundin/einen Freund schreiben; Sport und Sportarten; Bewegung und Gesundheit; Körperteile; Gesundheitssystem; Positives Denken; Gefühle; Fragewörter bei Verben und Wendungen mit Präpositionen (wo(r)- vs. Präposition + wen/wem); Pronominaladverbien (da(r)-); Infinitiv mit zu; Konzessive Nebensätze mit obwohl; Redepartikeln (denn, doch); Aussprache: Satzmelodie",
+      "contentPath": "data/book/lessons/k10.json",
+      "questionsPath": "data/quiz/lessons/k10.json",
+      "counts": {
+        "rules": 5,
+        "dialogues": 4,
+        "structures": 13
+      }
+    },
+    {
+      "id": "k11",
+      "order": 11,
+      "code": "K11",
+      "titleDe": "Kapitel 11: Städte und Wohnungen",
+      "titleAr": "الفصل الحادي عشر: المدن والمساكن / رحلات المدن والسكن والأنشطة المنزلية",
+      "curriculumTopics": "Über Städtereisen und das Fotografieren sprechen; Texte über historische Städte verstehen und inhaltlich wiedergeben; Eine Stadt präsentieren; Über einen Ausflug diskutieren und höfliche Vorschläge unterbreiten; Wohnungen und die Wohnumgebung beschreiben; E-Mails an Freunde schreiben; Orts- und Richtungsangaben formulieren; Über Arbeiten in der Wohnung und über Nachbarn sprechen; Städtereisen; Fotografieren; Historische Städte; Wohnen und Wohnungen; Heimwerkertätigkeiten; Nachbarn; Indefinitpronomen und unbestimmte Zahlwörter; Relativsätze (Nominativ, Akkusativ, Dativ); Verben mit lokalen Ergänzungen (Positions- und Richtungsverben: liegen/legen, stehen/stellen, sitzen/setzen, hängen); Höfliche Vorschläge und Meinungsäußerungen (Konjunktiv II mit würde- und wäre); Aussprache: Der h-Laut und Vokale am Wortanfang",
+      "contentPath": "data/book/lessons/k11.json",
+      "questionsPath": "data/quiz/lessons/k11.json",
+      "counts": {
+        "rules": 5,
+        "dialogues": 4,
+        "structures": 14
+      }
+    },
+    {
+      "id": "k12",
+      "order": 12,
+      "code": "K12",
+      "titleDe": "Kapitel 12: Feste und Festivals",
+      "titleAr": "الفصل الثاني عشر: الأعياد والمهرجانات والفعاليات الثقافية",
+      "curriculumTopics": "Über Familienfeste im Heimatland und Geschenke sprechen; Texte über Weihnachten inhaltlich wiedergeben; Eine Weihnachtskarte schreiben; Berichte über Volksfeste und ein Musikfestival verstehen; Eine Auswahl treffen und begründen; Über Festivals und Volksfeste berichten; Interviews zu Kunst und Kultur führen; Gemeinsam einen Termin finden; Eine Einladung formulieren; Familienfeste; Weihnachten; Geschenke; Volksfeste; Musikfestivals; Kunst und Kultur; Kausale Hauptsätze mit deshalb; Konzessive Hauptsätze mit trotzdem; Gesamtwiederholung Strukturen; Aussprache: Sprechmelodie in Fragen",
+      "contentPath": "data/book/lessons/k12.json",
+      "questionsPath": "data/quiz/lessons/k12.json",
+      "counts": {
+        "rules": 4,
+        "dialogues": 4,
+        "structures": 8
+      }
+    }
+  ]
+}

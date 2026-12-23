@@ -122,3 +122,12 @@ These are candidate bundles to inspect for code actually needed at first paint. 
 - The generated files are syntax-checked in CI and are not referenced by `index.html` in this experiment. Therefore this step does not change runtime behavior.
 - `firebase-init.js` is a module and is intentionally excluded from this first pass.
 - Next decision depends on actual source/minified byte comparisons and successful CI. No claim of PageSpeed improvement is made before an approved browser preview and fresh PSI measurements.
+
+
+## 9. JavaScript minification comparison results — 2026-12-23
+
+- Generated minified copies for 11 classic external scripts with Terser 5.39.0 (--compress --mangle, without top-level name mangling). Original source files were retained.
+- UTF-8 byte comparison for this repository: **640,874 bytes original → 426,019 bytes minified**, a raw source reduction of **214,855 bytes (33.5%)**.
+- All generated minified files passed node --check; the existing JavaScript checks and Tailwind build also passed in the final CI run.
+- These figures are uncompressed source bytes. Actual HTTP transfer savings will be smaller/different after Brotli or gzip, and runtime performance has not been measured.
+- The generated files are not referenced by index.html yet. This comparison therefore does not alter application runtime. Switching the script references is a separate controlled implementation step requiring browser regression checks and a fresh PageSpeed run.

@@ -110,3 +110,9 @@
 - `firebase-init.js` remains a module and is excluded from this first comparison pass.
 - The generated copies are for size comparison only. No performance improvement is claimed until their sizes are measured and the served versions are later verified in an approved preview.
 - No merge, deployment, production change, or browser automation was performed.
+
+
+### Minification workflow correction
+- The first workflow attempt exposed a shell line-continuation escaping error in the generated loop before any minification or application build step ran.
+- Corrected the YAML shell block to use single line-continuation characters and pushed the fix to `V8-audit`.
+- The corrected CI run is being checked separately; no generated minified files have been switched into the live HTML.

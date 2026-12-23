@@ -116,3 +116,11 @@
 - The first workflow attempt exposed a shell line-continuation escaping error in the generated loop before any minification or application build step ran.
 - Corrected the YAML shell block to use single line-continuation characters and pushed the fix to `V8-audit`.
 - The corrected CI run is being checked separately; no generated minified files have been switched into the live HTML.
+
+
+### Minification comparison results
+- Corrected the workflow's shell continuation and generated-asset commit checks. The final audit run completed successfully: https://github.com/Mohammed-reda02/deutsch-spektrum-b1/actions/runs/51350015924
+- Original JavaScript syntax checks, minified-copy syntax checks, and Tailwind CSS compilation all passed.
+- Across the 11 classic external scripts compared: 640,874 raw UTF-8 bytes original versus 426,019 bytes minified; 214,855 bytes saved (33.5%). These are source asset bytes before HTTP compression, not measured transfer savings.
+- The minified files remain comparison artifacts only. index.html still points to the original scripts, so this experiment has not changed what the sites serve.
+- No browser regression test or PageSpeed re-measurement was possible because Preview access remained behind Vercel SSO. No merge or production deployment.

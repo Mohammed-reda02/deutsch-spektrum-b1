@@ -10,6 +10,7 @@ on:
       - "assets/**/*.css"
       - "!assets/**/*.min.js"
       - "!assets/**/*.min.css"
+      - "assets/fontawesome-subset.min.css"
       - "!assets/tailwind.generated.css"
       - "data/**/*.json"
       - "assets/tailwind.input.css"
@@ -75,6 +76,8 @@ jobs:
           for file in assets/*.min.js; do
             node --check "$file"
           done
+      - name: Validate Font Awesome subset CSS
+        run: npx --yes clean-css-cli@5.6.3 assets/fontawesome-subset.min.css -o /tmp/fontawesome-subset.checked.css
       - name: Compile Tailwind CSS
         run: npx --yes tailwindcss@3.4.17 -c tailwind.config.cjs -i ./assets/tailwind.input.css -o ./assets/tailwind.generated.css --minify
       - name: Commit generated CSS

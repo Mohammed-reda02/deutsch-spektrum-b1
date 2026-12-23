@@ -190,3 +190,11 @@ These are candidate bundles to inspect for code actually needed at first paint. 
 - Removed the reveal candidate's `getBoundingClientRect().height` check because it was not required for eligibility and forced a geometry read during registration.
 - Removed explicit `offsetWidth` layout flushes from B1 page/search transition replay and progress-completion animation replay. Reapplication is scheduled across animation frames instead.
 - These are source-level reductions in avoidable synchronous layout work; they do not prove the Lighthouse long-task count or TBT has improved. Confirm with browser traces and a fresh comparable Lighthouse run.
+
+
+## 2026-12-23 — Self-hosted fonts (supersedes the earlier Google Fonts loading notes)
+
+- Cairo, Inter and ADLaM Display are served from the repository's `fonts/` directory through `fonts/fonts.css`; font family names and variable weights are retained.
+- Removed Google Fonts stylesheet and preconnect references. Font Awesome's cdnjs dependency is unchanged.
+- The local CSS and three font binaries are included in the PWA app shell; cache version incremented to v30.
+- Added SIL Open Font License texts for Cairo, Inter and ADLaM Display. Static URL/cache checks passed. Browser visual/offline checks and fresh PageSpeed measurements are still required.

@@ -215,3 +215,12 @@
 - Preserved the reveal selector/exclusions, IntersectionObserver behavior, navigation/search callbacks, progress state, and all app features.
 - CI is expected to regenerate the corresponding `.min.js` assets from source. No CSS/font work, bundle splitting, feature removal, merge, or deployment was included.
 - Validation gate: CI syntax/minification checks and service-worker/app-shell consistency; browser interaction and Lighthouse re-measurement still require an approved accessible preview. No performance gain is claimed before measurement.
+
+
+## 2026-12-23 — Self-hosted font delivery
+
+- Switched Cairo, Inter and ADLaM Display from Google Fonts to the repository's local `fonts/` assets using `fonts/fonts.css`; existing family names and variable weight ranges are retained, with `font-display: swap`.
+- Removed Google Fonts stylesheet/preconnect requests; retained the cdnjs preconnect for Font Awesome.
+- Added the local font stylesheet and all three font binaries to the PWA app shell and incremented the cache from v29 to v30.
+- Added the upstream SIL Open Font License texts for all three font families in `fonts/OFL-LICENSES.txt`.
+- Static checks: index uses the local stylesheet and contains no Google Fonts host references; service-worker app shell contains the stylesheet and all font files. Browser rendering/offline QA and new PageSpeed measurements remain outstanding; no score gain is claimed.

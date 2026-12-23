@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deutsch-spektrum.invalid/schemas/book-index.schema.json",
+  "title": "Deutsch Spektrum lesson index",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "type",
+    "level",
+    "lessons"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "type": {
+      "const": "spektrum-book-index"
+    },
+    "level": {
+      "enum": [
+        "A1",
+        "A2",
+        "B1"
+      ]
+    },
+    "updatedAt": {
+      "type": "string"
+    },
+    "lessons": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/lessonIndexEntry"
+      }
+    }
+  },
+  "$defs": {
+    "lessonIndexEntry": {
+      "type": "object",
+      "required": [
+        "id",
+        "order",
+        "code",
+        "titleDe",
+        "titleAr",
+        "curriculumTopics",
+        "contentPath",
+        "questionsPath"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "code": {
+          "type": "string"
+        },
+        "titleDe": {
+          "type": "string"
+        },
+        "titleAr": {
+          "type": "string"
+        },
+        "curriculumTopics": {
+          "type": "string"
+        },
+        "contentPath": {
+          "type": "string",
+          "pattern": "^data/book/lessons/.+\\.json$"
+        },
+        "questionsPath": {
+          "type": "string",
+          "pattern": "^data/quiz/lessons/.+\\.json$"
+        },
+        "counts": {
+          "type": "object",
+          "properties": {
+            "rules": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "dialogues": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "structures": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

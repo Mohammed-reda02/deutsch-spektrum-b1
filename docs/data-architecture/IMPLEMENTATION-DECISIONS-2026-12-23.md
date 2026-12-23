@@ -79,3 +79,8 @@ Applies to: A1, A2, B1
 5. Migrate exam distribution and Model 6 selection.
 6. Rewire the existing Admin CRUD/GitHub batch writer to the manifest and per-lesson files.
 7. Run runtime regression and offline acceptance tests before considering the migration complete.
+
+
+## Implementation progress — 2026-12-23
+
+Per-lesson data files and the ordered manifest have now been generated from the legacy aggregates. The existing Admin GitHub save path mirrors its current in-memory lesson and question state into the new manifest and per-lesson files in the same batch commit, while retaining legacy writes during migration. A new IndexedDB background downloader prioritizes the active lesson/questions and then downloads the remaining content sequentially; Service Worker caching supports ordinary browser and installed-PWA offline use. Runtime rendering still uses the legacy aggregate loader at this stage; manifest-first runtime reads and browser/offline acceptance tests remain required before migration is considered complete. B1's temporary k1 fixture data was preserved.

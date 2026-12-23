@@ -40,7 +40,7 @@
           const exam = detail.toLowerCase();
           const quizChapter = !exam || exam === "all" ? "ALL"
             : /^model-[1-5]$/.test(exam) ? exam.replace("-", "_").toUpperCase()
-            : exam === "model-6" ? (parts[2] ? "MODEL_6:" + parts[2].split(",").join(",") : "MODEL_6")
+            : exam === "model-6" ? (parts[2] ? "MODEL_6:" + parts[2].split(",").join(",") + (parts[3] ? ":" + parts[3] : "") : "MODEL_6")
             : exam;
           return { view: "quiz", chapter: null, chapterIndex: true, quizChapter };
         }
@@ -62,10 +62,12 @@
         }
         if (view === "quiz") {
           const exam = String(state.quizChapter || "ALL");
+          if (exam.startsWith("MODEL_6:")) {
+            const [ids, count] = exam.slice("MODEL_6:".length).split(":");
+            return "#/exams/model-6/" + encodeURIComponent(ids) + (count ? "/" + count : "");
+          }
           const segment = exam === "ALL" ? "all"
-            : /^MODEL_[1-5]$/.test(exam) ? exam.toLowerCase().replace("_", "-")
-            : exam === "MODEL_6" ? "model-6"
-            : exam.startsWith("MODEL_6:") ? "model-6/" + encodeURIComponent(exam.slice("MODEL_6:".length))
+            : /^MODEL_[1-6]$/.test(exam) ? exam.toLowerCase().replace("_", "-")
             : exam.toLowerCase();
           return "#/exams/" + encodeURIComponent(segment);
         }
@@ -125,9 +127,17 @@
         currentChapterId = chapterExists(saved.chapter)
           ? saved.chapter
           : bookData[0]?.id || "k1";
-        const quizExists = (id) => id === "ALL" || /^MODEL_[1-6]$/.test(String(id || "")) ||
-          (String(id || "").startsWith("MODEL_6:") && String(id).slice(8).split(",").length >= 2 &&
-            String(id).slice(8).split(",").every(chapterExists)) || chapterExists(id);
+        const quizExists = (id) => {
+          const value = String(id || "");
+          if (value === "ALL" || value === "MODEL_6" || /^MODEL_[1-5]$/.test(value)) return true;
+          if (value.startsWith("MODEL_6:")) {
+            const [idsValue, countValue] = value.slice("MODEL_6:".length).split(":");
+            const ids = (idsValue || "").split(",").filter(Boolean);
+            const validCount = !countValue || [10,20,30,40,50,60,70].includes(Number(countValue));
+            return ids.length >= 1 && validCount && ids.every(chapterExists);
+          }
+          return chapterExists(value);
+        };
         selectedQuizChapter = quizExists(saved.quizChapter) ? saved.quizChapter : currentChapterId;
         isChapterIndexView = saved.chapterIndex !== false;
 
@@ -3411,28 +3421,67 @@ function normalizeMixedDirectionSubtree(root) {
         overlay.innerHTML = `
           <section role="dialog" aria-modal="true" aria-labelledby="model6PickerTitle" style="position:relative;z-index:1;isolation:isolate;opacity:1;" class="w-full max-w-xl max-h-[88vh] overflow-hidden rounded-2xl bg-white dark:bg-slate-800 shadow-2xl border border-slate-200 dark:border-slate-700 flex flex-col">
             <header class="p-4 border-b border-slate-200 dark:border-slate-700">
-              <h3 id="model6PickerTitle" class="font-extrabold text-base text-slate-900 dark:text-white">Modelltest 6 — اختيار الدروس</h3>
-              <p class="text-sm text-slate-500 dark:text-slate-300 mt-1">اختار درسين على الأقل. درسين = 40 سؤال، وأكثر من درسين = 60 سؤال.</p>
+              <h3 id="model6PickerTitle" class="font-extrabold text-base text-slate-900 dark:text-white">Modelltest 6 — اختيار الدروس وعدد الأسئلة</h3>
+              <p class="text-sm text-slate-500 dark:text-slate-300 mt-1">اختار درسًا واحدًا أو أكثر، ثم حدد عدد الأسئلة من 10 إلى 70.</p>
             </header>
-            <div class="p-3 overflow-y-auto grid grid-cols-2 gap-2">
-              ${bookData.map((ch) => `<label class="flex items-center gap-3 rounded-lg border border-slate-200 dark:border-slate-700 p-2 min-h-[58px] cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-700/60">
-                <input type="checkbox" class="model6-chapter-choice w-4 h-4 accent-teal-600" value="${escapeText(ch.id)}">
-                <span class="min-w-0"><strong class="block text-xs">${escapeText(ch.code || ch.id)}</strong><span class="block text-xs text-slate-500 dark:text-slate-300 truncate">${escapeText(ch.titleDe || ch.title || "")}</span></span>
-              </label>`).join("")}
+            <div class="p-3 border-b border-slate-200 dark:border-slate-700 space-y-2">
+              <label for="model6QuestionCount" class="block text-sm font-bold text-slate-800 dark:text-slate-100">عدد الأسئلة</label>
+              <select id="model6QuestionCount" class="w-full p-2.5 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-sm">
+                ${[10,20,30,40,50,60,70].map((n) => `<option value="${n}">${n} سؤال</option>`).join("")}
+              </select>
+              <p id="model6Availability" class="text-xs text-slate-500 dark:text-slate-300" aria-live="polite">اختار درسًا واحدًا أو أكثر لعرض عدد الأسئلة المتاحة.</p>
+            </div>
+            <div class="p-3 overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-2">
+              ${bookData.map((ch) => {
+                const available = (quizBank[ch.id] || []).length;
+                return `<label class="flex items-center gap-3 rounded-lg border border-slate-200 dark:border-slate-700 p-2 min-h-[58px] cursor-pointer hover:bg-slate-50 dark:hover:bg-slate-700/60">
+                  <input type="checkbox" class="model6-chapter-choice w-4 h-4 accent-teal-600" value="${escapeText(ch.id)}">
+                  <span class="min-w-0 flex-1"><strong class="block text-xs">${escapeText(ch.code || ch.id)}</strong><span class="block text-xs text-slate-500 dark:text-slate-300 truncate">${escapeText(ch.titleDe || ch.title || "")}</span></span>
+                  <span class="shrink-0 text-[11px] text-slate-500 dark:text-slate-400">${available} سؤال</span>
+                </label>`;
+              }).join("")}
             </div>
             <footer class="p-4 border-t border-slate-200 dark:border-slate-700 flex items-center justify-between gap-2">
               <button type="button" id="model6Cancel" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-bold">إلغاء</button>
-              <button type="button" id="model6Start" class="px-4 py-2 rounded-xl bg-brand-700 text-white text-sm font-bold">ابدأ الامتحان</button>
+              <button type="button" id="model6Start" class="px-4 py-2 rounded-xl bg-brand-700 text-white text-sm font-bold disabled:opacity-40 disabled:cursor-not-allowed">ابدأ الامتحان</button>
             </footer>
           </section>`;
         document.body.appendChild(overlay);
+        const countSelect = overlay.querySelector("#model6QuestionCount");
+        const availability = overlay.querySelector("#model6Availability");
+        const startButton = overlay.querySelector("#model6Start");
+        const getSelectedIds = () => [...overlay.querySelectorAll(".model6-chapter-choice:checked")].map((input) => input.value);
+        const updateAvailability = () => {
+          const ids = getSelectedIds();
+          const total = getModel6AvailableCount(ids);
+          const maxFeasible = Math.min(70, Math.floor(total / 10) * 10);
+          [...countSelect.options].forEach((option) => {
+            option.disabled = Number(option.value) > maxFeasible;
+          });
+          if (Number(countSelect.value) > maxFeasible) {
+            countSelect.value = String(maxFeasible || 10);
+          }
+          availability.textContent = ids.length
+            ? `المتاح في الدروس المختارة: ${total} سؤال. الحد الأقصى الممكن: ${maxFeasible} سؤال.`
+            : "اختار درسًا واحدًا أو أكثر لعرض عدد الأسئلة المتاحة.";
+          startButton.disabled = ids.length === 0 || maxFeasible < 10;
+        };
         overlay.addEventListener("click", (event) => { if (event.target === overlay) overlay.remove(); });
         overlay.querySelector("#model6Cancel").addEventListener("click", () => overlay.remove());
-        overlay.querySelector("#model6Start").addEventListener("click", () => {
-          const ids = [...overlay.querySelectorAll(".model6-chapter-choice:checked")].map((input) => input.value);
-          if (ids.length < 2) { showToast("لازم تختار درسين على الأقل."); return; }
+        overlay.querySelectorAll(".model6-chapter-choice").forEach((input) => input.addEventListener("change", updateAvailability));
+        updateAvailability();
+        startButton.addEventListener("click", () => {
+          const ids = getSelectedIds();
+          const count = Number(countSelect.value);
+          const available = getModel6AvailableCount(ids);
+          if (!ids.length) { showToast("اختار درسًا واحدًا على الأقل."); return; }
+          if (!Number.isInteger(count) || count < 10 || count > 70 || count > available) {
+            showToast("عدد الأسئلة المختار أكبر من المتاح في الدروس المحددة.");
+            updateAvailability();
+            return;
+          }
           overlay.remove();
-          selectQuizChapter("MODEL_6:" + ids.join(","));
+          selectQuizChapter("MODEL_6:" + ids.join(",") + ":" + count);
         });
       }
 
@@ -3488,18 +3537,64 @@ function normalizeMixedDirectionSubtree(root) {
         return allQ;
       }
 
+      function getModel6AvailableCount(chapterIds) {
+        return (chapterIds || []).reduce((total, id) => total + (quizBank[id] || []).length, 0);
+      }
+
+      function getModelExamQuestions(allQ, modelIndex) {
+        const result = [];
+        let remainderRotation = 0;
+        bookData.forEach((chapter) => {
+          const lessonQuestions = allQ.filter((question) => String(question.origChapterId) === String(chapter.id));
+          lessonQuestions.forEach((question, index) => {
+            if ((index + remainderRotation) % 5 === modelIndex) result.push(question);
+          });
+          remainderRotation = (remainderRotation + (lessonQuestions.length % 5)) % 5;
+        });
+        return result;
+      }
+
+      function getModel6ExamQuestions(allQ, chapterIds, requestedCount) {
+        const lessonPools = chapterIds.map((id) =>
+          shuffleExamList(allQ.filter((question) => String(question.origChapterId) === String(id)))
+        );
+        const selected = [];
+        while (selected.length < requestedCount) {
+          let added = false;
+          for (const pool of lessonPools) {
+            if (!pool.length) continue;
+            selected.push(pool.shift());
+            added = true;
+            if (selected.length >= requestedCount) break;
+          }
+          if (!added) break;
+        }
+        return shuffleExamList(selected);
+      }
+
       function initQuizSession(chId) {
         selectedQuizChapter = chId;
         const allQ = getAllOrderedQuestions();
         if (chId === "ALL") activeQuizQuestions = allQ;
         else if (String(chId).startsWith("MODEL_6:")) {
-          const chapterIds = chId.slice("MODEL_6:".length).split(",");
-          const pool = shuffleExamList(allQ.filter((q) => chapterIds.includes(String(q.origChapterId))));
-          const count = chapterIds.length === 2 ? 40 : 60;
-          activeQuizQuestions = pool.slice(0, Math.min(count, pool.length)).map(shuffleExamOptions);
+          const [idsValue, countValue] = chId.slice("MODEL_6:".length).split(":");
+          const chapterIds = idsValue.split(",").filter(Boolean);
+          const totalAvailable = getModel6AvailableCount(chapterIds);
+          const requestedCount = Number(countValue) || (chapterIds.length === 2 ? 40 : 60);
+          const feasibleCount = Math.min(70, Math.floor(totalAvailable / 10) * 10);
+          if (feasibleCount < 10) {
+            activeQuizQuestions = [];
+            selectedQuizChapter = "MODEL_6";
+          } else {
+            const count = Math.min(requestedCount, feasibleCount);
+            activeQuizQuestions = getModel6ExamQuestions(allQ, chapterIds, count).map(shuffleExamOptions);
+            if (countValue && Number(countValue) !== count) {
+              selectedQuizChapter = "MODEL_6:" + chapterIds.join(",") + ":" + count;
+            }
+          }
         } else if (chId.startsWith("MODEL_")) {
           const modelIndex = parseInt(chId.split("_")[1], 10) - 1;
-          activeQuizQuestions = shuffleExamList(allQ.filter((_, idx) => idx % 5 === modelIndex)).map(shuffleExamOptions);
+          activeQuizQuestions = shuffleExamList(getModelExamQuestions(allQ, modelIndex)).map(shuffleExamOptions);
         } else {
           const chObj = bookData.find((c) => c.id === chId), list = quizBank[chId] || [];
           activeQuizQuestions = list.map((item, idx) => ({
@@ -3509,7 +3604,7 @@ function normalizeMixedDirectionSubtree(root) {
             origChapterId:chId, origIdx:idx
           }));
         }
-        examRestore(chId);
+        examRestore(selectedQuizChapter);
       }
 
       function answerQuizQuestion(qIndex, optIndex, event) {

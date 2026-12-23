@@ -6,7 +6,10 @@ on:
     paths:
       - "index.html"
       - "assets/**/*.js"
+      - "assets/**/*.css"
       - "!assets/**/*.min.js"
+      - "!assets/**/*.min.css"
+      - "!assets/tailwind.generated.css"
       - "data/**/*.json"
       - "assets/tailwind.input.css"
       - "tailwind.config.cjs"
@@ -50,6 +53,19 @@ jobs:
               npx --yes terser@5.39.0 "$file" --compress --mangle --output "${file%.js}.min.js"
             fi
           done
+      - name: Generate minified comparison copies of local stylesheets
+        run: |
+          set -euo pipefail
+          for file in \\
+            assets/page-shell.css \\
+            assets/spektrum-redesign.css \\
+            assets/b1-motion-fixes.css \\
+            assets/navigation.css \\
+            assets/reveal-on-scroll.css; do
+            if [ -f "$file" ]; then
+              npx --yes clean-css-cli@5.6.3 "$file" -o "${file%.css}.min.css"
+            fi
+          done
       - name: Validate generated minified JavaScript
         run: |
           set -euo pipefail
@@ -60,8 +76,8 @@ jobs:
         run: npx --yes tailwindcss@3.4.17 -c tailwind.config.cjs -i ./assets/tailwind.input.css -o ./assets/tailwind.generated.css --minify
       - name: Commit generated CSS
         run: |
-          git add assets/tailwind.generated.css assets/*.min.js
-          if git diff --cached --quiet -- assets/tailwind.generated.css assets/*.min.js; then
+          git add assets/tailwind.generated.css assets/*.min.js assets/*.min.css
+          if git diff --cached --quiet -- assets/tailwind.generated.css assets/*.min.js assets/*.min.css; then
             echo "Generated CSS is already up to date."
             exit 0
           fi

@@ -5,12 +5,12 @@ html { scroll-behavior: smooth; }
 body { background: var(--sp-paper); color: var(--sp-ink); }
 body, button, input { -webkit-font-smoothing: antialiased; }
 header.no-print {
-  background: var(--sp-theme primary) !important;
+  background: var(--sp-primary) !important;
   border-color: rgba(255,178,157,.18) !important;
   box-shadow: 0 8px 28px rgba(53,16,22,.14) !important;
 }
 header.no-print > div { max-width: none !important; padding-inline: clamp(14px,2vw,28px) !important; }
-#siteLogo { background: var(--sp-light) !important; color: var(--sp-theme primary) !important; }
+#siteLogo { background: var(--sp-light) !important; color: var(--sp-primary) !important; }
 #siteBadge { background: var(--sp-crimson) !important; }
 header.no-print #globalSearchInput { }
 header #themeIcon { }
@@ -190,7 +190,7 @@ body.redesign-sidebar-collapsed #sidebarNav {
 #contentViewport .book-page h1 { letter-spacing:-.025em; }
 #homeLoginBtn {
   display:inline-flex; align-items:center; gap:8px; margin:10px 0 0 12px;
-  padding:9px 15px; border-radius:12px; background:var(--sp-theme primary); color:white;
+  padding:9px 15px; border-radius:12px; background:var(--sp-primary); color:white;
   font-size:12px; font-weight:800; box-shadow:0 5px 14px rgba(53,16,22,.15);
 }
 #homeLoginBtn:hover { background:var(--sp-crimson); }
@@ -684,12 +684,12 @@ body { background:var(--sp-paper) !important; color:var(--sp-ink) !important; }
 }
 #sidebarNav { }
 header.no-print {
-  background:var(--sp-theme primary) !important;
+  background:var(--sp-primary) !important;
   border-color:var(--sp-crimson) !important;
 }
 #siteLogo, #siteBadge {
   background:#FFFFFF !important;
-  color:var(--sp-theme primary) !important;
+  color:var(--sp-primary) !important;
   border-color:rgba(255,255,255,.22) !important;
 }
 .redesign-nav-btn { }
@@ -709,7 +709,7 @@ header.no-print {
 .redesign-index-link:hover {
   background:#FFF0EC !important;
   border-color:#F1C9C1 !important;
-  color:var(--sp-theme primary) !important;
+  color:var(--sp-primary) !important;
 }
 .redesign-index-link-main > i { color:var(--sp-crimson) !important; }
 .redesign-index-link-meta { color:#80696A !important; }/* Chapter title chips: solid dark theme primary, never a pale fill or gradient. */
@@ -720,9 +720,9 @@ header.no-print {
 
 /* Home hero: a single, consistent dark-theme primary surface. */
 #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
-  background:var(--sp-theme primary) !important;
+  background:var(--sp-primary) !important;
   background-image:none !important;
-  border:1px solid var(--sp-theme primary) !important;
+  border:1px solid var(--sp-primary) !important;
   color:#FFFFFF !important;
 }
 #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r * { color:#FFFFFF !important; }
@@ -754,7 +754,7 @@ header.no-print {
 }
 .exam-index-count {
   background:var(--sp-pink) !important;
-  color:var(--sp-theme primary) !important;
+  color:var(--sp-primary) !important;
 }
 .redesign-chapter-metric {
 }
@@ -766,7 +766,7 @@ header.no-print {
 /* Dark mode: true charcoal surfaces with the same theme primary/coral accents. */
 .dark body { background:#101010 !important; color:#F5F5F5 !important; }
 .dark header.no-print { background:#171012 !important; border-color:var(--sp-dark-border) !important; }
-.dark #siteLogo, .dark #siteBadge { background:#FFFFFF !important; color:var(--sp-theme primary) !important; }
+.dark #siteLogo, .dark #siteBadge { background:#FFFFFF !important; color:var(--sp-primary) !important; }
 .dark #sidebarNav, .dark #sidebarAccountActions, .dark #sidebarFooter {
 }
 .dark .redesign-nav-btn { }
@@ -814,7 +814,7 @@ header.no-print {
 .dark .redesign-chapter-metric i{ }
 .dark .redesign-chapter-metric strong{ }
 .dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r {
-  background:var(--sp-theme primary) !important;
+  background:var(--sp-primary) !important;
   background-image:none !important;
 }
 .dark #contentViewport > .space-y-6 > .book-page.bg-gradient-to-r * { color:#FFFFFF !important; }
@@ -867,7 +867,7 @@ header.no-print {
 
 /* Search results use the same restrained palette and a very short entrance. */
 #contentViewport .space-y-6 > .bg-brand-800 {
-  background:var(--sp-theme primary) !important;
+  background:var(--sp-primary) !important;
   background-image:none !important;
   color:#FFFFFF !important;
 }
@@ -877,7 +877,7 @@ header.no-print {
 #contentViewport .bg-orange-100,
 #contentViewport .bg-purple-100 { background:var(--sp-pink) !important; }
 #contentViewport .text-orange-800,
-#contentViewport .text-purple-800 { color:var(--sp-theme primary) !important; }
+#contentViewport .text-purple-800 { color:var(--sp-primary) !important; }
 .dark #contentViewport .bg-orange-100,
 .dark #contentViewport .bg-purple-100 { background:var(--sp-dark-surface) !important; }
 .dark #contentViewport .text-orange-800,
@@ -2663,7 +2663,7 @@ header.no-print #siteBadge {
   --sp-dark-secondary-soft:var(--dark-structure-bg);
   --sp-dark-accent-soft:#3A2D18;
   --sp-dark-border:var(--dark-border-color);
-  --sp-theme primary:var(--sp-primary);
+  --sp-primary:var(--sp-primary);
   --sp-crimson:var(--sp-primary);
   --sp-coral:var(--badge-pink-text);
   --sp-bright:var(--sp-dark-primary);

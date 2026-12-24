@@ -166,6 +166,24 @@
       });
       tasks.push("data/shortcuts/shortcuts.json", "data/dictionary/additions.json", "data/lesetexte/index.json");
       tasks.push("data/book/Kapitel.json", "data/quiz/Fragen.json");
+
+      // Lesetexte: keep the complete reading library available offline.
+      // Topic manifests are small; read them first to discover every independent text file.
+      const lesetexteIndex = await loadJson("data/lesetexte/index.json", false);
+      if (lesetexteIndex && Array.isArray(lesetexteIndex.topics)) {
+        tasks.push("data/lesetexte/themenkatalog.json", "data/lesetexte/b1-inhaltsverzeichnis.json");
+        for (const topicMeta of lesetexteIndex.topics) {
+          const topicPath = topicMeta.path || ("data/lesetexte/topics/" + topicMeta.id + ".json");
+          const topicData = await loadJson(topicPath, false);
+          if (topicData && Array.isArray(topicData.textFiles)) {
+            topicData.textFiles.forEach(function (entry) {
+              if (entry && typeof entry.path === "string" && entry.path.startsWith("data/lesetexte/texts/") && entry.path.endsWith(".json")) {
+                tasks.push(entry.path);
+              }
+            });
+          }
+        }
+      }
       queue = tasks.filter(function (path, index) { return tasks.indexOf(path) === index; });
       state.total = queue.length;
       if (active) {

@@ -6,7 +6,31 @@
   const state=()=>{const raw=window.PROGRESS_APP?.load?.()?.lesetexteState||{},attempts=raw.attempts&&typeof raw.attempts==="object"&&!Array.isArray(raw.attempts)?raw.attempts:{};return{...raw,completed:Array.isArray(raw.completed)?raw.completed.filter(x=>typeof x==="string"):[],bookmarks:Array.isArray(raw.bookmarks)?raw.bookmarks.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[],sentenceBookmarks:Array.isArray(raw.sentenceBookmarks)?raw.sentenceBookmarks.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[],attempts:Object.fromEntries(Object.entries(attempts).map(([key,value])=>[key,Array.isArray(value)?value.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[]]))};};
   function saveState(next){if(window.PROGRESS_APP?.saveLesetexteState)window.PROGRESS_APP.saveLesetexteState(next);else localStorage.setItem((window.SITE_CONFIG?.ID||"site")+"_LESETEXTE",JSON.stringify(next));}
   async function getIndex(force=false){if(indexData&&!force)return indexData;const r=await fetch(INDEX+(force?"?t="+Date.now():""),{cache:"no-cache"});if(!r.ok)throw Error("تعذر تحميل فهرس Lesetexte.");const d=await r.json();if(d.type!=="lesetexte-index"||!Array.isArray(d.topics))throw Error("صيغة فهرس Lesetexte غير صحيحة.");indexData=d;return d;}
-  async function getTopic(meta){if(topicData?.topicId===meta.id)return topicData;const r=await fetch(meta.path||("data/lesetexte/topics/"+meta.id+".json"),{cache:"no-cache"});if(!r.ok)throw Error("تعذر تحميل الموضوع.");const d=await r.json();if(d.topicId!==meta.id||!Array.isArray(d.texts))throw Error("ملف الموضوع غير صالح.");topicData=d;return d;}
+  async function getTopic(meta){
+    if(topicData?.topicId===meta.id)return topicData;
+    const r=await fetch(meta.path||("data/lesetexte/topics/"+meta.id+".json"),{cache:"no-cache"});
+    if(!r.ok)throw Error("تعذر تحميل الموضوع.");
+    const d=await r.json();
+    if(d.topicId!==meta.id)throw Error("ملف الموضوع غير صالح.");
+    // New storage: the topic file is a lightweight manifest; each lesson is fetched separately.
+    if(Array.isArray(d.textFiles)){
+      const texts=await Promise.all(d.textFiles.map(async entry=>{
+        if(!entry||typeof entry.id!=="string"||typeof entry.path!=="string")throw Error("قائمة ملفات النصوص غير صالحة.");
+        const response=await fetch(entry.path,{cache:"no-cache"});
+        if(!response.ok)throw Error("تعذر تحميل النص: "+entry.id);
+        const text=await response.json();
+        if(text.id!==entry.id)throw Error("معرّف النص لا يطابق اسم الملف: "+entry.id);
+        return text;
+      }));
+      topicData={...d,texts};
+    }else if(Array.isArray(d.texts)){
+      // Backward compatibility for topic files created before per-text storage.
+      topicData=d;
+    }else{
+      throw Error("ملف الموضوع لا يحتوي على قائمة نصوص صالحة.");
+    }
+    return topicData;
+  }
   async function getCatalog(force=false){
     if(catalogData&&!force)return catalogData;
     const r=await fetch(CATALOG+(force?"?t="+Date.now():""),{cache:"no-cache"});

@@ -67,6 +67,46 @@ jobs:
           }
           console.log('Validated ' + manifest.lessons.length + ' lessons and ' + questionCount + ' questions.');
           NODE
+      - name: Validate Lesetexte topic manifests and independent text files
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          const index = JSON.parse(fs.readFileSync('data/lesetexte/index.json', 'utf8'));
+          if (index.type !== 'lesetexte-index' || !Array.isArray(index.topics)) throw new Error('Invalid Lesetexte index.');
+          const seenTopics = new Set();
+          const seenTexts = new Set();
+          let totalTexts = 0;
+          for (const entry of index.topics) {
+            if (!entry.id || seenTopics.has(entry.id)) throw new Error('Missing or duplicate Lesetexte topic id: ' + entry.id);
+            seenTopics.add(entry.id);
+            const topicPath = entry.path || ('data/lesetexte/topics/' + entry.id + '.json');
+            if (!fs.existsSync(topicPath)) throw new Error('Missing Lesetexte topic manifest: ' + topicPath);
+            const topic = JSON.parse(fs.readFileSync(topicPath, 'utf8'));
+            if (topic.topicId !== entry.id) throw new Error('Lesetexte topic identity mismatch: ' + entry.id);
+            const refs = Array.isArray(topic.textFiles)
+              ? topic.textFiles
+              : (Array.isArray(topic.texts) ? topic.texts.map(text => ({ id: text.id, legacyText: text })) : null);
+            if (!refs) throw new Error('Topic has no textFiles list: ' + entry.id);
+            const localIds = new Set();
+            for (const ref of refs) {
+              if (!ref?.id || localIds.has(ref.id) || seenTexts.has(ref.id)) throw new Error('Missing or duplicate Lesetexte text id: ' + ref?.id);
+              localIds.add(ref.id);
+              let text;
+              if (ref.legacyText) {
+                text = ref.legacyText;
+              } else {
+                if (!ref.path || !fs.existsSync(ref.path)) throw new Error('Missing Lesetexte text file: ' + ref.path);
+                text = JSON.parse(fs.readFileSync(ref.path, 'utf8'));
+              }
+              if (text.id !== ref.id) throw new Error('Lesetexte text identity mismatch: ' + ref.id);
+              seenTexts.add(ref.id);
+              totalTexts++;
+            }
+            if (Number.isInteger(entry.textCount) && entry.textCount !== refs.length) throw new Error('Lesetexte textCount mismatch: ' + entry.id);
+          }
+          console.log('Validated ' + seenTopics.size + ' Lesetexte topics and ' + totalTexts + ' texts.');
+          NODE
       - name: Generate minified comparison copies of classic scripts
         run: |
           set -euo pipefail

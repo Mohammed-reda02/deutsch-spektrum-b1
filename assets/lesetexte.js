@@ -5,26 +5,43 @@
   let indexData=null,catalogData=null,b1IndexData=null,topicData=null,currentText=null,quizSession=null,showAll=false;
   const state=()=>{const raw=window.PROGRESS_APP?.load?.()?.lesetexteState||{},attempts=raw.attempts&&typeof raw.attempts==="object"&&!Array.isArray(raw.attempts)?raw.attempts:{};return{...raw,completed:Array.isArray(raw.completed)?raw.completed.filter(x=>typeof x==="string"):[],bookmarks:Array.isArray(raw.bookmarks)?raw.bookmarks.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[],sentenceBookmarks:Array.isArray(raw.sentenceBookmarks)?raw.sentenceBookmarks.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[],attempts:Object.fromEntries(Object.entries(attempts).map(([key,value])=>[key,Array.isArray(value)?value.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[]]))};};
   function saveState(next){if(window.PROGRESS_APP?.saveLesetexteState)window.PROGRESS_APP.saveLesetexteState(next);else localStorage.setItem((window.SITE_CONFIG?.ID||"site")+"_LESETEXTE",JSON.stringify(next));}
-  async function getIndex(force=false){if(indexData&&!force)return indexData;const r=await fetch(INDEX+(force?"?t="+Date.now():""),{cache:"no-cache"});if(!r.ok)throw Error("تعذر تحميل فهرس Lesetexte.");const d=await r.json();if(d.type!=="lesetexte-index"||!Array.isArray(d.topics))throw Error("صيغة فهرس Lesetexte غير صحيحة.");indexData=d;return d;}
+  async function getLearningJson(path,force=false){
+    const offline=window.SPEKTRUM_OFFLINE_CONTENT;
+    if(!force&&offline?.get){
+      const cached=await offline.get(path);
+      if(cached!==null&&cached!==undefined)return cached;
+    }
+    try{
+      const response=await fetch(path+(force?"?t="+Date.now():""),{cache:"no-cache"});
+      if(!response.ok)throw Error("HTTP "+response.status);
+      return await response.json();
+    }catch(error){
+      const cached=await offline?.get?.(path);
+      if(cached!==null&&cached!==undefined)return cached;
+      throw error;
+    }
+  }
+  async function getIndex(force=false){
+    if(indexData&&!force)return indexData;
+    const d=await getLearningJson(INDEX,force);
+    if(d.type!=="lesetexte-index"||!Array.isArray(d.topics))throw Error("صيغة فهرس Lesetexte غير صحيحة.");
+    indexData=d;return d;
+  }
   async function getTopic(meta){
     if(topicData?.topicId===meta.id)return topicData;
-    const r=await fetch(meta.path||("data/lesetexte/topics/"+meta.id+".json"),{cache:"no-cache"});
-    if(!r.ok)throw Error("تعذر تحميل الموضوع.");
-    const d=await r.json();
+    const path=meta.path||("data/lesetexte/topics/"+meta.id+".json");
+    const d=await getLearningJson(path,false);
     if(d.topicId!==meta.id)throw Error("ملف الموضوع غير صالح.");
-    // New storage: the topic file is a lightweight manifest; each lesson is fetched separately.
+    // Independent lesson files are prefetched and stored by the shared offline-content manager.
     if(Array.isArray(d.textFiles)){
       const texts=await Promise.all(d.textFiles.map(async entry=>{
         if(!entry||typeof entry.id!=="string"||typeof entry.path!=="string"||!entry.path.startsWith("data/lesetexte/texts/")||!entry.path.endsWith(".json"))throw Error("قائمة ملفات النصوص غير صالحة.");
-        const response=await fetch(entry.path,{cache:"no-cache"});
-        if(!response.ok)throw Error("تعذر تحميل النص: "+entry.id);
-        const text=await response.json();
+        const text=await getLearningJson(entry.path,false);
         if(text.id!==entry.id)throw Error("معرّف النص لا يطابق اسم الملف: "+entry.id);
         return text;
       }));
       topicData={...d,texts};
     }else if(Array.isArray(d.texts)){
-      // Backward compatibility for topic files created before per-text storage.
       topicData=d;
     }else{
       throw Error("ملف الموضوع لا يحتوي على قائمة نصوص صالحة.");
@@ -33,17 +50,13 @@
   }
   async function getCatalog(force=false){
     if(catalogData&&!force)return catalogData;
-    const r=await fetch(CATALOG+(force?"?t="+Date.now():""),{cache:"no-cache"});
-    if(!r.ok)throw Error("تعذر تحميل الفهرس العام.");
-    const d=await r.json();
+    const d=await getLearningJson(CATALOG,force);
     if(d.type!=="lesetexte-themenkatalog"||!Array.isArray(d.mainTopics))throw Error("صيغة الفهرس العام غير صحيحة.");
     catalogData=d;return d;
   }
   async function getB1Index(force=false){
     if(b1IndexData&&!force)return b1IndexData;
-    const r=await fetch(B1_INDEX+(force?"?t="+Date.now():""),{cache:"no-cache"});
-    if(!r.ok)throw Error("تعذر تحميل فهرس B1 Inhaltsverzeichnis.");
-    const d=await r.json();
+    const d=await getLearningJson(B1_INDEX,force);
     if(d.type!=="spektrum-b1-book-index"||!Array.isArray(d.chapters)||d.chapters.length!==12)throw Error("ملف فهرس B1 غير صالح.");
     b1IndexData=d;return d;
   }

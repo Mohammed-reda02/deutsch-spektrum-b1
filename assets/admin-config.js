@@ -16,6 +16,8 @@
 
   const chapterState = (id) => config.chapters?.[id];
   const viewState = (mode) => (VIEWS.includes(mode) ? config.views?.[mode] : undefined);
+  // A hidden or "soon" chapter also keeps its questions out of the quizzes and model tests.
+  const locked = (id) => chapterState(id) === "hidden" || chapterState(id) === "soon";
   const off = (flag) => config.flags?.[flag] === false;
 
   function hiddenSelectors() {
@@ -23,6 +25,9 @@
     for (const mode of VIEWS) if (viewState(mode) === "hidden") list.push(`[onclick*="switchViewMode('${mode}'"]`);
     for (const id of Object.keys(config.chapters || {})) {
       if (/^k\d+$/.test(id) && chapterState(id) === "hidden") list.push(`[onclick*="ChapterClick('${id}')"]`, `[onclick*="Index('${id}')"]`, `[onclick*="selectChapter('${id}')"]`);
+    }
+    for (const id of Object.keys(config.chapters || {})) {
+      if (/^k\d+$/.test(id) && locked(id)) list.push(`[onclick*="selectQuizChapter('${id}')"]`, `[onclick*="openChapterQuizDirectly('${id}')"]`);
     }
     if (off("darkMode")) list.push('[onclick="toggleDarkMode()"]');
     if (off("liveEdit")) list.push("#editModeBtn");
@@ -59,6 +64,11 @@
   wrap("openQuizModal", (tab) => off("questionImport") && tab === "bulk");
   wrap("switchQuizModalTab", (tab) => off("questionImport") && tab === "bulk");
 
+  const allQuestions = window.getAllOrderedQuestions;
+  if (typeof allQuestions === "function") window.getAllOrderedQuestions = () => allQuestions().filter((item) => !locked(item.origChapterId));
+  const startQuiz = window.initQuizSession;
+  if (typeof startQuiz === "function") window.initQuizSession = (id) => startQuiz(locked(id) ? "ALL" : id);
+
   function apply(next) {
     if (!next || typeof next !== "object") return;
     config = next;
@@ -66,6 +76,10 @@
     rules.textContent = selectors.length ? selectors.join(",") + "{display:none!important}" : "";
     if (off("liveEdit") && typeof isEditMode !== "undefined" && isEditMode) window.toggleEditMode?.();
     gate();
+    if (typeof currentViewMode === "string" && currentViewMode === "quiz" && locked(selectedQuizChapter)) {
+      window.initQuizSession?.(selectedQuizChapter);
+      window.renderQuizView?.();
+    }
   }
 
   try { apply(JSON.parse(localStorage.getItem(cacheKey))); } catch { /* no saved settings */ }

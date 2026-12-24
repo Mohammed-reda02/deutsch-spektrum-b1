@@ -27,6 +27,8 @@ const APP_SHELL = [
   "assets/lesson-translation-controls.min.js?v=20261223-minify-r1",
   "assets/lesetexte.min.js?v=20261223-minify-r1",
   "data/lesetexte/index.json",
+  "data/lesetexte/themenkatalog.json",
+  "data/lesetexte/b1-inhaltsverzeichnis.json",
   "assets/visit-counter.min.js?v=20261223-minify-r1",
   "assets/firebase-init.js?v=20261222-v8-lesetexte-r2",
   "assets/spektrum-redesign.min.js?v=20261223-minify-r1",

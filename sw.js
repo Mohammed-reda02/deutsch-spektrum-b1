@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v43";
+const CACHE_NAME = "spektrum-pwa-shell-v44";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -14,7 +14,7 @@ const APP_SHELL = [
   "fonts/Inter-VariableFont_opsz,wght.ttf",
   "assets/fontawesome-subset.min.css?v=20261223-fa-subset-r1",
   "assets/page-shell.min.css?v=20261223-minify-r1",
-  "assets/spektrum-redesign.min.css?v=20261223-minify-r1",
+  "assets/spektrum-redesign.min.css?v=20261224-darkmotion-r2",
   "assets/b1-theme.min.css?v=20261223-minify-r1",
   "assets/b1-motion-fixes.min.css?v=20261223-minify-r1",
   "assets/navigation.min.css?v=20261223-minify-r1",

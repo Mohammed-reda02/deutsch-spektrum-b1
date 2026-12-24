@@ -233,7 +233,7 @@ body.redesign-sidebar-collapsed #sidebarNav {
 .dark .border-brand-700 { border-color:var(--sp-dark-border) !important; }
 
 @media (prefers-reduced-motion:reduce) {
-  *,*::before,*::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; }
+  *,*::before,*::after { scroll-behavior:auto !important; transition-duration:1ms !important; animation-duration:1ms !important; }
 }
 
 
@@ -862,7 +862,7 @@ header.no-print {
 @media (prefers-reduced-motion:reduce) {
   #contentViewport.sp-page-enter > :first-child,
   .redesign-section-submenu:not([hidden]) { animation:none !important; }
-  *,*::before,*::after { scroll-behavior:auto !important; transition-duration:.01ms !important; }
+  *,*::before,*::after { scroll-behavior:auto !important; transition-duration:1ms !important; }
 }
 
 /* Search results use the same restrained palette and a very short entrance. */
@@ -6134,7 +6134,7 @@ html.dark .exam-attempts-chart polyline { stroke:var(--sp-dark-secondary,#3ba7f2
 #sidebarNav.sp-nav-rail .redesign-nav-label,#sidebarNav.sp-nav-rail .redesign-nav-btn > span,#sidebarNav.sp-nav-rail .sp-nav-state-toggle > span,#sidebarNav.sp-nav-rail .sp-nav-tool-label,#sidebarNav.sp-nav-mobile-compact .redesign-nav-label,#sidebarNav.sp-nav-mobile-compact .redesign-nav-btn > span,#sidebarNav.sp-nav-mobile-compact .sp-nav-state-toggle > span,#sidebarNav.sp-nav-mobile-compact .sp-nav-tool-label { display:block !important; width:0; max-width:0; max-height:0; padding:0; margin:0; opacity:0; overflow:hidden; visibility:hidden; white-space:nowrap; }
 #sidebarNav.sp-nav-rail .redesign-nav-btn,#sidebarNav.sp-nav-mobile-compact .redesign-nav-btn { justify-content:center; gap:0; }
 #sidebarNav.sp-nav-rail .redesign-nav-btn > i,#sidebarNav.sp-nav-mobile-compact .redesign-nav-btn > i { transform:translateX(0); }
-@media (prefers-reduced-motion:reduce) { #sidebarNav,.redesign-nav-btn,.redesign-nav-btn > i,.redesign-nav-btn > span,.sp-nav-tool-label,.sp-nav-state-toggle > span { transition-duration:.01ms !important; animation-duration:.01ms !important; } }
+@media (prefers-reduced-motion:reduce) { #sidebarNav,.redesign-nav-btn,.redesign-nav-btn > i,.redesign-nav-btn > span,.sp-nav-tool-label,.sp-nav-state-toggle > span { transition-duration:1ms !important; animation-duration:1ms !important; } }
 
 
 /* Unified compact navigation and bottom utility group (A1/A2/B1). */

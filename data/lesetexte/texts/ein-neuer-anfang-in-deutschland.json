@@ -1,0 +1,271 @@
+{
+  "id": "ein-neuer-anfang-in-deutschland",
+  "titleDe": "Ein neuer Anfang in Deutschland",
+  "titleAr": "بداية جديدة في ألمانيا",
+  "introAr": "كيف تقدم نفسك وتتحدث عن أصلك ومكان إقامتك واللغات التي تتحدثها.",
+  "category": {
+    "mainId": "01",
+    "mainDe": "Person und Identität",
+    "mainAr": "الشخص والهوية",
+    "subId": "01-01",
+    "subDe": "Fragen und Antworten zur Person",
+    "subAr": ""
+  },
+  "level": {
+    "text": "B1",
+    "explanation": "A1"
+  },
+  "source": {
+    "source_items": []
+  },
+  "blocks": [
+    {
+      "id": "main-text",
+      "type": "paragraph",
+      "title": "Lesetext",
+      "de": "Als ich vor einem Jahr nach Deutschland gezogen bin, begann für mich ein neuer Lebensabschnitt. Mein Name ist Karim Hassan, ich bin 27 Jahre alt und komme ursprünglich aus Ägypten. Früher habe ich in Alexandria gelebt, einer großen Stadt am Mittelmeer. Heute wohne ich in Leipzig, wo ich eine Ausbildung mache und gleichzeitig Deutsch lerne.\n\nAm Anfang fiel es mir nicht leicht, mich in einem neuen Land zurechtzufinden. Ich musste nicht nur eine Wohnung finden, sondern auch neue Menschen kennenlernen und mich an eine andere Kultur gewöhnen. Besonders schwierig war es, Gespräche auf Deutsch zu führen. Obwohl ich schon einige Monate Deutsch gelernt hatte, fehlten mir im Alltag oft die richtigen Wörter.\n\nWenn ich neue Menschen treffe, stellen sie mir häufig ähnliche Fragen: Woher kommst du? Wie lange lebst du schon in Deutschland? Welche Sprachen sprichst du? Meine Muttersprache ist Arabisch. Außerdem spreche ich Englisch und lerne seit einiger Zeit Deutsch. Inzwischen kann ich mich im Alltag gut verständigen und auch längere Gespräche führen.\n\nIch finde es interessant, Menschen aus verschiedenen Ländern kennenzulernen. Jeder hat seine eigene Geschichte und andere Erfahrungen gemacht. Durch diese Begegnungen habe ich viel über unterschiedliche Lebensweisen gelernt. Außerdem habe ich verstanden, wie wichtig es ist, offen zu sein und keine Angst davor zu haben, Fehler zu machen.\n\nWenn mich heute jemand fragt, ob ich mich in Deutschland wohlfühle, antworte ich meistens mit Ja. Natürlich vermisse ich meine Familie und meine Freunde in Ägypten. Trotzdem bin ich froh, dass ich diesen Schritt gewagt habe. Ich habe neue Ziele, lerne jeden Tag etwas dazu und freue mich auf meine Zukunft.",
+      "ar": "عندما انتقلت إلى ألمانيا منذ عام، بدأت مرحلة جديدة في حياتي. اسمي كريم حسن، وعمري 27 عامًا، وأصلي من مصر. كنت أعيش سابقًا في الإسكندرية، وهي مدينة كبيرة على البحر المتوسط. أما الآن فأعيش في لايبزيغ، حيث أتدرب مهنيًا وأتعلم الألمانية في الوقت نفسه.\n\nفي البداية، لم يكن من السهل عليّ التأقلم مع الحياة في بلد جديد. لم يكن عليّ فقط أن أجد شقة، بل كان عليّ أيضًا أن أتعرف على أشخاص جدد وأن أعتاد على ثقافة مختلفة. وكان من الصعب بشكل خاص إجراء محادثات باللغة الألمانية. رغم أنني كنت قد تعلمت الألمانية لعدة أشهر، فإنني كنت أفتقد كثيرًا الكلمات المناسبة في الحياة اليومية.\n\nعندما أقابل أشخاصًا جددًا، يطرحون عليّ غالبًا أسئلة متشابهة: من أين أنت؟ منذ متى تعيش في ألمانيا؟ ما اللغات التي تتحدثها؟ لغتي الأم هي العربية. بالإضافة إلى ذلك، أتحدث الإنجليزية وأتعلم الألمانية منذ فترة. والآن أستطيع التواصل بشكل جيد في الحياة اليومية وإجراء محادثات أطول أيضًا.\n\nأجد أنه من الممتع التعرف على أشخاص من بلدان مختلفة. فلكل شخص قصته الخاصة وتجارب مختلفة. ومن خلال هذه اللقاءات تعلمت الكثير عن طرق الحياة المختلفة. كما فهمت مدى أهمية أن يكون الإنسان منفتحًا وألا يخاف من ارتكاب الأخطاء.\n\nعندما يسألني أحد اليوم إذا كنت أشعر بالراحة في ألمانيا، تكون إجابتي غالبًا نعم. بالطبع أفتقد عائلتي وأصدقائي في مصر. ومع ذلك، أنا سعيد لأنني اتخذت هذه الخطوة. لدي أهداف جديدة، وأتعلم شيئًا جديدًا كل يوم، وأتطلع إلى مستقبلي.",
+      "comment": ""
+    },
+    {
+      "id": "sentence-1",
+      "type": "sentence_analysis",
+      "title": "Satz für Satz • الجملة 1",
+      "sentenceDe": "Als ich vor einem Jahr nach Deutschland gezogen bin, begann für mich ein neuer Lebensabschnitt.",
+      "translationAr": "استخدام Als مع الماضي للتعبير عن حدث وقع مرة واحدة في الماضي.",
+      "explanationAr": "",
+      "keyItems": [],
+      "newExamples": []
+    },
+    {
+      "id": "sentence-2",
+      "type": "sentence_analysis",
+      "title": "Satz für Satz • الجملة 2",
+      "sentenceDe": "Obwohl ich schon einige Monate Deutsch gelernt hatte, fehlten mir im Alltag oft die richtigen Wörter.",
+      "translationAr": "Obwohl تعني رغم أن، وتربط بين فكرتين متعارضتين، ويأتي الفعل في نهاية الجملة التابعة.",
+      "explanationAr": "",
+      "keyItems": [],
+      "newExamples": []
+    },
+    {
+      "id": "sentence-3",
+      "type": "sentence_analysis",
+      "title": "Satz für Satz • الجملة 3",
+      "sentenceDe": "Ich lerne seit einiger Zeit Deutsch.",
+      "translationAr": "Seit تُستخدم للتعبير عن شيء بدأ في الماضي وما زال مستمرًا حتى الآن.",
+      "explanationAr": "",
+      "keyItems": [],
+      "newExamples": []
+    },
+    {
+      "id": "sentence-4",
+      "type": "sentence_analysis",
+      "title": "Satz für Satz • الجملة 4",
+      "sentenceDe": "Durch diese Begegnungen habe ich viel gelernt.",
+      "translationAr": "Durch تعني من خلال، وتُستخدم لتوضيح الوسيلة أو السبب.",
+      "explanationAr": "",
+      "keyItems": [],
+      "newExamples": []
+    },
+    {
+      "id": "sentence-5",
+      "type": "sentence_analysis",
+      "title": "Satz für Satz • الجملة 5",
+      "sentenceDe": "Ich bin froh, dass ich diesen Schritt gewagt habe.",
+      "translationAr": "Dass تدخل جملة فرعية يأتي الفعل المصرف في نهايتها.",
+      "explanationAr": "",
+      "keyItems": [],
+      "newExamples": []
+    },
+    {
+      "id": "vocabulary",
+      "type": "vocabulary",
+      "title": "Wortschatz • المفردات",
+      "words": [
+        {
+          "word": "der Lebensabschnitt",
+          "wordType": "",
+          "meaningAr": "مرحلة من الحياة"
+        },
+        {
+          "word": "ursprünglich",
+          "wordType": "",
+          "meaningAr": "في الأصل"
+        },
+        {
+          "word": "zurechtfinden",
+          "wordType": "",
+          "meaningAr": "يتأقلم / يجد طريقه"
+        },
+        {
+          "word": "sich gewöhnen an",
+          "wordType": "",
+          "meaningAr": "يعتاد على"
+        },
+        {
+          "word": "die Herkunft",
+          "wordType": "",
+          "meaningAr": "الأصل"
+        },
+        {
+          "word": "die Muttersprache",
+          "wordType": "",
+          "meaningAr": "اللغة الأم"
+        },
+        {
+          "word": "sich verständigen",
+          "wordType": "",
+          "meaningAr": "يتواصل / يتفاهم"
+        },
+        {
+          "word": "die Begegnung",
+          "wordType": "",
+          "meaningAr": "اللقاء"
+        },
+        {
+          "word": "die Lebensweise",
+          "wordType": "",
+          "meaningAr": "أسلوب الحياة"
+        },
+        {
+          "word": "offen sein",
+          "wordType": "",
+          "meaningAr": "يكون منفتحًا"
+        },
+        {
+          "word": "etwas wagen",
+          "wordType": "",
+          "meaningAr": "يجرؤ على فعل شيء"
+        },
+        {
+          "word": "sich wohlfühlen",
+          "wordType": "",
+          "meaningAr": "يشعر بالراحة"
+        }
+      ],
+      "wordRelations": []
+    }
+  ],
+  "quiz": [
+    {
+      "questionDe": "Woher kommt Karim ursprünglich?",
+      "options": [
+        "Aus Deutschland",
+        "Aus Ägypten",
+        "Aus Österreich",
+        "Aus der Schweiz"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Aus Ägypten",
+      "explanationAr": "Karim kommt ursprünglich aus Ägypten. Er hat früher in Alexandria gelebt."
+    },
+    {
+      "questionDe": "In welcher Stadt lebt Karim heute?",
+      "options": [
+        "In Berlin",
+        "In München",
+        "In Leipzig",
+        "In Hamburg"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "In Leipzig",
+      "explanationAr": "Im Text steht: Heute wohne ich in Leipzig."
+    },
+    {
+      "questionDe": "Was macht Karim in Deutschland?",
+      "options": [
+        "Er studiert Medizin.",
+        "Er macht eine Ausbildung und lernt Deutsch.",
+        "Er arbeitet als Lehrer.",
+        "Er besucht seine Familie."
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Er macht eine Ausbildung und lernt Deutsch.",
+      "explanationAr": "Karim macht eine Ausbildung und lernt gleichzeitig Deutsch."
+    },
+    {
+      "questionDe": "Was war für Karim am Anfang besonders schwierig?",
+      "options": [
+        "Eine Arbeit zu finden.",
+        "Gespräche auf Deutsch zu führen.",
+        "Englisch zu lernen.",
+        "Eine Reise zu organisieren."
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Gespräche auf Deutsch zu führen.",
+      "explanationAr": "Besonders schwierig war es für ihn, Gespräche auf Deutsch zu führen."
+    },
+    {
+      "questionDe": "Was ist Karims Muttersprache?",
+      "options": [
+        "Deutsch",
+        "Englisch",
+        "Arabisch",
+        "Französisch"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Arabisch",
+      "explanationAr": "Karim sagt ausdrücklich: Meine Muttersprache ist Arabisch."
+    },
+    {
+      "questionDe": "Was bedeutet ursprünglich?",
+      "options": [
+        "في المستقبل",
+        "في الأصل",
+        "بسرعة",
+        "بشكل يومي"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "في الأصل",
+      "explanationAr": "Ursprünglich bedeutet im ursprünglichen Zustand oder von Anfang an."
+    },
+    {
+      "questionDe": "Was bedeutet sich an etwas gewöhnen?",
+      "options": [
+        "يترك شيئًا",
+        "ينسى شيئًا",
+        "يعتاد على شيء",
+        "يبحث عن شيء"
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "يعتاد على شيء",
+      "explanationAr": "Sich an etwas gewöhnen bedeutet, etwas nach einer gewissen Zeit als normal zu empfinden."
+    },
+    {
+      "questionDe": "Welche Präposition steht normalerweise mit sich verständigen?",
+      "options": [
+        "mit",
+        "für",
+        "ohne",
+        "gegen"
+      ],
+      "correctIndex": 0,
+      "correctAnswer": "mit",
+      "explanationAr": "Sich mit jemandem verständigen bedeutet, mit einer Person zu kommunizieren."
+    },
+    {
+      "questionDe": "Was vermisst Karim?",
+      "options": [
+        "Seine Arbeit",
+        "Seine Familie und Freunde",
+        "Seine Wohnung",
+        "Seine Ausbildung"
+      ],
+      "correctIndex": 1,
+      "correctAnswer": "Seine Familie und Freunde",
+      "explanationAr": "Er vermisst seine Familie und seine Freunde in Ägypten."
+    },
+    {
+      "questionDe": "Was hat Karim durch seine Erfahrungen verstanden?",
+      "options": [
+        "Man sollte keine Fehler machen.",
+        "Man sollte nur seine Muttersprache sprechen.",
+        "Man sollte offen sein und keine Angst vor Fehlern haben.",
+        "Man sollte keine neuen Menschen kennenlernen."
+      ],
+      "correctIndex": 2,
+      "correctAnswer": "Man sollte offen sein und keine Angst vor Fehlern haben.",
+      "explanationAr": "Karim erklärt, wie wichtig Offenheit ist und dass man keine Angst vor Fehlern haben sollte."
+    }
+  ]
+}

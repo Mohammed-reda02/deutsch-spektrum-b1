@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v39";
+const CACHE_NAME = "spektrum-pwa-shell-v42";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -21,12 +21,14 @@ const APP_SHELL = [
   "assets/reveal-on-scroll.min.css?v=20261223-minify-r1",
   "assets/dictionary-data.min.js?v=20261223-minify-r1",
   "assets/dictionary-manager.min.js?v=20261223-minify-r1",
-  "assets/app-core.min.js?v=20261223-exam-r5",
-  "assets/offline-content.min.js?v=20261223-offline-r1",
+  "assets/app-core.min.js?v=20261224-escape-fix-r1",
+  "assets/offline-content.min.js?v=20261224-offline-r2",
   "assets/auto-update-check.min.js?v=20261223-minify-r1",
   "assets/lesson-translation-controls.min.js?v=20261223-minify-r1",
-  "assets/lesetexte.min.js?v=20261223-minify-r1",
+  "assets/lesetexte.min.js?v=20261224-lesetexte-offline-r2",
   "data/lesetexte/index.json",
+  "data/lesetexte/themenkatalog.json",
+  "data/lesetexte/b1-inhaltsverzeichnis.json",
   "assets/visit-counter.min.js?v=20261223-minify-r1",
   "assets/firebase-init.js?v=20261222-v8-lesetexte-r2",
   "assets/spektrum-redesign.min.js?v=20261223-minify-r1",

@@ -1911,6 +1911,20 @@
         return String(str).replace(/"/g, "&quot;").replace(/'/g, "&#39;");
       }
 
+      function escapeA2Html(str) {
+        return String(str).replace(
+          /[&<>"']/g,
+          (m) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[m],
+        );
+      }
+
       function updateModeButtonsUI() {
         const modes = {
           book: document.getElementById("modeBookBtn"),

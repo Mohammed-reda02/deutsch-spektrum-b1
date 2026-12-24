@@ -15,7 +15,7 @@
     // New storage: the topic file is a lightweight manifest; each lesson is fetched separately.
     if(Array.isArray(d.textFiles)){
       const texts=await Promise.all(d.textFiles.map(async entry=>{
-        if(!entry||typeof entry.id!=="string"||typeof entry.path!=="string")throw Error("قائمة ملفات النصوص غير صالحة.");
+        if(!entry||typeof entry.id!=="string"||typeof entry.path!=="string"||!entry.path.startsWith("data/lesetexte/texts/")||!entry.path.endsWith(".json"))throw Error("قائمة ملفات النصوص غير صالحة.");
         const response=await fetch(entry.path,{cache:"no-cache"});
         if(!response.ok)throw Error("تعذر تحميل النص: "+entry.id);
         const text=await response.json();

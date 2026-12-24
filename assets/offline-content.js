@@ -104,6 +104,7 @@
   function enqueue(path, front) {
     if (!path || queue.indexOf(path) >= 0 || state.active === path) return;
     if (front) queue.unshift(path); else queue.push(path);
+    state.total += 1;
   }
   function prioritize(id) {
     if (!manifest || !Array.isArray(manifest.lessons)) return;
@@ -119,7 +120,30 @@
       while (queue.length) {
         if (!navigator.onLine) { state.paused = true; break; }
         state.paused = false;
-        await fetchAndCache(queue.shift(), false);
+        const path = queue.shift();
+        await fetchAndCache(path, false);
+        // Discover Lesetexte files progressively from the same central index and
+        // lightweight topic manifests used by the app. Each fetched JSON request
+        // also passes through the Service Worker, which keeps an offline CacheStorage copy.
+        if (path === "data/lesetexte/index.json") {
+          const savedIndex = await read(path);
+          const topics = savedIndex && savedIndex.value && Array.isArray(savedIndex.value.topics)
+            ? savedIndex.value.topics : [];
+          topics.forEach(function (topic) {
+            if (topic && typeof topic.path === "string") enqueue(topic.path, false);
+            else if (topic && typeof topic.id === "string") enqueue("data/lesetexte/topics/" + topic.id + ".json", false);
+          });
+        } else if (path.indexOf("data/lesetexte/topics/") === 0) {
+          const savedTopic = await read(path);
+          const topic = savedTopic && savedTopic.value;
+          if (topic && Array.isArray(topic.textFiles)) {
+            topic.textFiles.forEach(function (item) {
+              if (item && typeof item.path === "string" && item.path.indexOf("data/lesetexte/texts/") === 0 && item.path.endsWith(".json")) enqueue(item.path, false);
+            });
+          } else if (topic && Array.isArray(topic.texts)) {
+            // Legacy embedded texts remain supported until all old topic files are migrated.
+          }
+        }
         await new Promise(function (resolve) { setTimeout(resolve, 450); });
       }
     } finally {

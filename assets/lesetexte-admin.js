@@ -406,37 +406,58 @@
         let data;
         if (oldResponse.ok) {
           data = await oldResponse.json();
-          if (data.topicId !== topicId || !Array.isArray(data.texts)) {
+          if (data.topicId !== topicId) {
             throw new Error("ملف الموضوع الحالي غير صالح: "+category.subDe);
           }
         } else if (oldResponse.status === 404 && !meta) {
           data = {schemaVersion:1,topicId,titleDe:category.subDe,titleAr:category.subAr,category:{
             mainId:category.mainId,mainDe:category.mainDe,mainAr:category.mainAr,
             subId:category.subId,subDe:category.subDe,subAr:category.subAr
-          },texts:[]};
+          },textFiles:[]};
         } else {
           throw new Error("تعذر قراءة ملف الموضوع "+category.subDe+"؛ أوقفنا الحفظ لحماية البيانات.");
         }
 
-        const known = new Set(data.texts.map(text => text.id));
+        const textFiles = Array.isArray(data.textFiles) ? data.textFiles.slice() : [];
+        const known = new Set(textFiles.map(entry => entry?.id).filter(Boolean));
+
+        // One-time compatibility migration: split any legacy embedded texts into files.
+        if (Array.isArray(data.texts)) {
+          for (const legacyText of data.texts) {
+            if (!legacyText?.id) throw new Error("يوجد نص قديم بلا معرّف داخل "+category.subDe+".");
+            if (known.has(legacyText.id)) throw new Error("تكرار معرّف نص داخل "+category.subDe+": "+legacyText.id);
+            const legacyPath = "data/lesetexte/texts/"+legacyText.id+".json";
+            writes.set(legacyPath, JSON.stringify(legacyText,null,2));
+            textFiles.push({id:legacyText.id,path:legacyPath});
+            known.add(legacyText.id);
+          }
+        }
+
         for (const item of group.items) {
           if (known.has(item.text.id)) throw new Error("النص موجود بالفعل ولن يتم استبداله: "+item.text.id);
-          data.texts.push(item.text);
+          const textPath = "data/lesetexte/texts/"+item.text.id+".json";
+          writes.set(textPath, JSON.stringify(item.text,null,2));
+          textFiles.push({id:item.text.id,path:textPath});
           known.add(item.text.id);
         }
+
+        data.schemaVersion = 1;
+        data.topicId = topicId;
         data.titleDe = category.subDe;
         data.titleAr = category.subAr || data.titleAr || "";
         data.category = {
           mainId:category.mainId,mainDe:category.mainDe,mainAr:category.mainAr,
           subId:category.subId,subDe:category.subDe,subAr:category.subAr
         };
+        data.textFiles = textFiles;
+        delete data.texts;
         writes.set(path, JSON.stringify(data,null,2));
 
         const nextMeta = {
           id:topicId,
           titleDe:category.subDe,
           titleAr:category.subAr || "",
-          textCount:data.texts.length,
+          textCount:textFiles.length,
           path,
           mainTopicId:category.mainId,
           mainTitleDe:category.mainDe,
@@ -459,7 +480,7 @@
       if (!window.SPEKTRUM_GH_SYNC?.saveFiles) throw new Error("آلية الحفظ على GitHub غير جاهزة.");
       await window.SPEKTRUM_GH_SYNC.saveFiles(Array.from(writes, ([path,content])=>({path,content})));
       status.dataset.valid = "1";
-      status.textContent = "تم استيراد "+items.length+" نص بنجاح، وتصنيفها تلقائيًا وحفظها على GitHub. صفحة الإدارة ما زالت مفتوحة؛ المحتوى الجديد سيظهر بعد تحديث عرض Lesetexte لاحقًا.";
+      status.textContent = "تم استيراد "+items.length+" نص بنجاح. حُفظ كل نص في ملف مستقل، وتم تحديث ملفات الموضوع والفهرس المركزي ضمن دفعة واحدة.";
     } catch (error) {
       status.dataset.valid = "0";
       status.textContent = "فشل الاستيراد: "+error.message;

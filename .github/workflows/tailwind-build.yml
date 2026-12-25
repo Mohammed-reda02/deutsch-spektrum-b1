@@ -17,6 +17,10 @@ on:
       - "tailwind.config.cjs"
       - ".github/workflows/tailwind-build.yml"
 
+concurrency:
+  group: tailwind-${{ github.repository }}-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -161,4 +165,23 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Build generated CSS and minified JS"
-          git push
+
+          # Rebase generated artifacts onto the latest branch tip before pushing.
+          # Retry if another commit lands between fetch/rebase and push.
+          branch="${GITHUB_REF_NAME}"
+          for attempt in 1 2 3; do
+            git fetch origin "${branch}"
+            if ! git rebase "origin/${branch}"; then
+              git rebase --abort || true
+              echo "Could not rebase generated assets onto origin/${branch}."
+              exit 1
+            fi
+            if git push origin "HEAD:${branch}"; then
+              echo "Generated assets pushed successfully."
+              exit 0
+            fi
+            echo "Push attempt ${attempt} failed; retrying after refreshing the branch."
+            sleep $((attempt * 2))
+          done
+          echo "Failed to push generated assets after 3 attempts."
+          exit 1

@@ -2095,7 +2095,7 @@
             ${cards
               .map(
                 (c) => `
-              <button onclick="${c.mode === "quiz" ? "renderExamIndexPage()" : "switchViewMode(\'" + c.mode + "\')"}" class="${c.wide ? "sm:col-span-2" : ""} text-left book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 hover:border-brand-600 dark:hover:border-amber-400 hover:-translate-y-0.5 transition flex flex-col items-stretch gap-3 min-w-0">
+              <button onclick="${c.mode === "quiz" ? "renderExamIndexPage()" : "switchViewMode('" + c.mode + "\')"}" class="${c.wide ? "sm:col-span-2" : ""} text-left book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 hover:border-brand-600 dark:hover:border-amber-400 hover:-translate-y-0.5 transition flex flex-col items-stretch gap-3 min-w-0">
                 <div class="flex items-start justify-between gap-3 min-w-0 w-full">
                   <div class="flex items-center gap-3.5 min-w-0 flex-1">
                     <div class="w-11 h-11 rounded-xl ${badgeCls[c.color]} flex items-center justify-center text-lg shrink-0">

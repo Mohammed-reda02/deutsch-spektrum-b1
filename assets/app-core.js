@@ -2095,17 +2095,19 @@
             ${cards
               .map(
                 (c) => `
-              <button onclick="${c.mode === "quiz" ? "renderExamIndexPage()" : "switchViewMode('" + c.mode + "')"}" class="${c.wide ? "sm:col-span-2" : ""} text-left book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 hover:border-brand-600 dark:hover:border-amber-400 hover:-translate-y-0.5 transition flex items-start justify-between gap-4">
-                <div class="flex items-start gap-3.5">
-                  <div class="w-11 h-11 rounded-xl ${badgeCls[c.color]} flex items-center justify-center text-lg shrink-0">
-                    <i class="fa-solid ${c.icon}"></i>
+              <button onclick="${c.mode === "quiz" ? "renderExamIndexPage()" : "switchViewMode(\'" + c.mode + "\')"}" class="${c.wide ? "sm:col-span-2" : ""} text-left book-page rounded-2xl p-5 border border-slate-200 dark:border-slate-700 hover:border-brand-600 dark:hover:border-amber-400 hover:-translate-y-0.5 transition flex flex-col items-stretch gap-3 min-w-0">
+                <div class="flex items-start justify-between gap-3 min-w-0 w-full">
+                  <div class="flex items-center gap-3.5 min-w-0 flex-1">
+                    <div class="w-11 h-11 rounded-xl ${badgeCls[c.color]} flex items-center justify-center text-lg shrink-0">
+                      <i class="fa-solid ${c.icon}"></i>
+                    </div>
+                    <div class="min-w-0 flex-1">
+                      <h2 class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white break-words">${c.title}</h2>
+                    </div>
                   </div>
-                  <div>
-                    <h2 class="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white">${c.title}</h2>
-                    <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-0.5">${c.desc}</p>
-                  </div>
+                  <span class="px-2.5 py-1 rounded-full text-xs font-extrabold text-center leading-tight whitespace-normal break-words max-w-[48%] min-w-0 shrink ${badgeCls[c.color]}">${c.count}</span>
                 </div>
-                <span class="px-2.5 py-1 rounded-full text-xs font-extrabold shrink-0 ${badgeCls[c.color]}">${c.count}</span>
+                <p class="w-full text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">${c.desc}</p>
               </button>
             `,
               )

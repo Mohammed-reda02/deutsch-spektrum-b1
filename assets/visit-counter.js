@@ -801,9 +801,19 @@
             .replace(/^\s*(?:STRUCTURES|REDEMITTEL|التعبيرات|العبارات)\s*$/gim, "=== STRUCTURES ===")
             .replace(/^\s*(?:QUESTIONS|QUIZ|FRAGEN|الأسئلة)\s*$/gim, "=== QUESTIONS ===");
         }
-        if (kind === "rule") raw = raw.replace(/^([^\n:][^\n]*)$/m, "TITLE_DE: $1").replace(/^\s*(?:شرح|EXPLANATION)\s*:/gim, "AR_EXP:");
-        if (kind === "shortcut") raw = raw.replace(/^([^\n:][^\n]*)$/m, "TITLE: $1").replace(/^\s*(?:BODY|CONTENT|المحتوى)\s*:/gim, "BODY:");
-        if (kind === "dialogue") raw = raw.replace(/^([^\n:][^\n]*)$/m, "TITLE: $1").replace(/^\s*(?:GERMAN|DEUTSCH|الألمانية)\s*$/gim, "DE:").replace(/^\s*(?:ARABIC|العربية)\s*$/gim, "AR:");
+        if (kind === "rule") raw = raw.replace(/^([^\n:][^\n]*)$/m, "TITLE_DE: $1")
+          .replace(/^\s*(?:EXPLANATION|ERKLÄRUNG|الشرح|شرح)\s*$/gim, "AR_EXP:")
+          .replace(/^\s*(?:GERMAN EXPLANATION|DEUTSCHE ERKLÄRUNG|الشرح الألماني)\s*$/gim, "DE_EXP:")
+          .replace(/^\s*(?:EXAMPLES|BEISPIELE|أمثلة)\s*$/gim, "EX:")
+          .replace(/^\s*(?:SHORTCUT|MERKTIPP|تلميح)\s*$/gim, "SHORTCUT:")
+          .replace(/^\s*(?:شرح|EXPLANATION)\s*:/gim, "AR_EXP:");
+        if (kind === "shortcut") raw = raw.replace(/^([^\n:][^\n]*)$/m, "TITLE: $1")
+          .replace(/^\s*(?:BODY|CONTENT|TEXT|INHALT|المحتوى|النص)\s*$/gim, "BODY:")
+          .replace(/^\s*(?:EXAMPLE|BEISPIEL|مثال)\s*$/gim, "EX:")
+          .replace(/^\s*(?:BODY|CONTENT|المحتوى)\s*:/gim, "BODY:");
+        if (kind === "dialogue") raw = raw.replace(/^([^\n:][^\n]*)$/m, "TITLE: $1")
+          .replace(/^\s*(?:GERMAN|DEUTSCH|الألمانية)\s*$/gim, "DE:")
+          .replace(/^\s*(?:ARABIC|العربية)\s*$/gim, "AR:");
         if (kind === "structure") raw = raw.split("\n").map(line => line.trim().startsWith("|") ? line.trim().replace(/^\|/,"").replace(/\|$/,"").replace(/\s*\|\s*/g," | ") : line).join("\n");
         return raw.trim();
       }

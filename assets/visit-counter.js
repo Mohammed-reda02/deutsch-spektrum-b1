@@ -824,6 +824,19 @@
         event.target.value = "";
       }
 
+      (function installMarkdownQuestionImport() {
+        const original = window.parseAndImportBulkQuestions;
+        if (typeof original !== "function" || original.__markdownCompat) return;
+        const wrapped = function () {
+          const input = document.getElementById("bulkQuestionsInput");
+          if (input) input.value = normalizeMarkdownImport(input.value, "questions")
+            .replace(/^\s*[-*+]\s+(?=[ABC]\s*[).:-])/gim, "")
+            .replace(/^\s*#{1,6}\s*/gm, "");
+          return original.apply(this, arguments);
+        };
+        wrapped.__markdownCompat = true;
+        window.parseAndImportBulkQuestions = wrapped;
+      })();
       function parseRawSubItems(kind, rawInput) {
         let raw = normalizeMarkdownImport(rawInput, kind);
         if (!raw) return [];
@@ -1464,7 +1477,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       function handleDictionaryFileUpload(event) {
         const file = event.target.files && event.target.files[0]; if (!file) return;
         const reader = new FileReader();
-        reader.onload = (e) => { document.getElementById("dictionaryImportInput").value = e.target.result || ""; previewDictionaryImport(); };
+        reader.onload = (e) => { document.getElementById("dictionaryImportInput").value = normalizeMarkdownImport(e.target.result || "", "dictionary"); previewDictionaryImport(); };
         reader.onerror = () => showToast("تعذر قراءة الملف.");
         reader.readAsText(file); event.target.value = "";
       }

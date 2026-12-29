@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "type": "spektrum-book-index",
   "level": "B1",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-29",
   "lessons": [
     {
       "id": "k1",
@@ -14,7 +14,7 @@
       "contentPath": "data/book/lessons/k1.json",
       "questionsPath": "data/quiz/lessons/k1.json",
       "counts": {
-        "rules": 1,
+        "rules": 0,
         "dialogues": 0,
         "structures": 0
       }
@@ -29,9 +29,9 @@
       "contentPath": "data/book/lessons/k2.json",
       "questionsPath": "data/quiz/lessons/k2.json",
       "counts": {
-        "rules": 5,
-        "dialogues": 6,
-        "structures": 23
+        "rules": 0,
+        "dialogues": 0,
+        "structures": 0
       }
     },
     {
@@ -44,9 +44,9 @@
       "contentPath": "data/book/lessons/k3.json",
       "questionsPath": "data/quiz/lessons/k3.json",
       "counts": {
-        "rules": 5,
-        "dialogues": 4,
-        "structures": 16
+        "rules": 0,
+        "dialogues": 0,
+        "structures": 0
       }
     },
     {
@@ -59,9 +59,9 @@
       "contentPath": "data/book/lessons/k4.json",
       "questionsPath": "data/quiz/lessons/k4.json",
       "counts": {
-        "rules": 6,
-        "dialogues": 5,
-        "structures": 17
+        "rules": 0,
+        "dialogues": 0,
+        "structures": 0
       }
     },
     {
@@ -74,9 +74,9 @@
       "contentPath": "data/book/lessons/k5.json",
       "questionsPath": "data/quiz/lessons/k5.json",
       "counts": {
-        "rules": 4,
-        "dialogues": 3,
-        "structures": 12
+        "rules": 0,
+        "dialogues": 0,
+        "structures": 0
       }
     },
     {
@@ -89,9 +89,9 @@
       "contentPath": "data/book/lessons/k6.json",
       "questionsPath": "data/quiz/lessons/k6.json",
       "counts": {
-        "rules": 5,
-        "dialogues": 5,
-        "structures": 15
+        "rules": 0,
+        "dialogues": 0,
+        "structures": 0
       }
     },
     {
@@ -104,9 +104,9 @@
       "contentPath": "data/book/lessons/k7.json",
       "questionsPath": "data/quiz/lessons/k7.json",
       "counts": {
-        "rules": 5,
-        "dialogues": 5,
-        "structures": 16
+        "rules": 0,
+        "dialogues": 0,
+        "structures": 0
       }
     },
     {
@@ -119,9 +119,9 @@
       "contentPath": "data/book/lessons/k8.json",
       "questionsPath": "data/quiz/lessons/k8.json",
       "counts": {
-        "rules": 6,
-        "dialogues": 4,
-        "structures": 10
+        "rules": 0,
+        "dialogues": 0,
+        "structures": 0
       }
     },
     {
@@ -134,9 +134,9 @@
       "contentPath": "data/book/lessons/k9.json",
       "questionsPath": "data/quiz/lessons/k9.json",
       "counts": {
-        "rules": 3,
-        "dialogues": 5,
-        "structures": 12
+        "rules": 0,
+        "dialogues": 0,
+        "structures": 0
       }
     },
     {
@@ -149,9 +149,9 @@
       "contentPath": "data/book/lessons/k10.json",
       "questionsPath": "data/quiz/lessons/k10.json",
       "counts": {
-        "rules": 5,
-        "dialogues": 4,
-        "structures": 13
+        "rules": 0,
+        "dialogues": 0,
+        "structures": 0
       }
     },
     {
@@ -164,9 +164,9 @@
       "contentPath": "data/book/lessons/k11.json",
       "questionsPath": "data/quiz/lessons/k11.json",
       "counts": {
-        "rules": 5,
-        "dialogues": 4,
-        "structures": 14
+        "rules": 0,
+        "dialogues": 0,
+        "structures": 0
       }
     },
     {
@@ -179,9 +179,9 @@
       "contentPath": "data/book/lessons/k12.json",
       "questionsPath": "data/quiz/lessons/k12.json",
       "counts": {
-        "rules": 4,
-        "dialogues": 4,
-        "structures": 8
+        "rules": 0,
+        "dialogues": 0,
+        "structures": 0
       }
     }
   ]

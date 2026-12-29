@@ -808,7 +808,7 @@
           .replace(/^\s*(?:SHORTCUT|MERKTIPP|تلميح)\s*$/gim, "SHORTCUT:")
           .replace(/^\s*(?:شرح|EXPLANATION)\s*:/gim, "AR_EXP:");
         if (kind === "rule") raw = raw.replace(/^(DE_EXP|SHORTCUT|EX):\s*\n([^\n]+)/gim, "$1: $2");
-        if (kind === "shortcut") raw = raw.replace(/^([^\n:][^\n]*)$/m, "TITLE: $1")
+        if (kind === "shortcut") raw = raw.replace(/^EX:\s*\n([^\n]+)/gim, "EX: $1").replace(/^([^\n:][^\n]*)$/m, "TITLE: $1")
           .replace(/^\s*(?:BODY|CONTENT|TEXT|INHALT|المحتوى|النص)\s*$/gim, "BODY:")
           .replace(/^\s*(?:EXAMPLE|BEISPIEL|مثال)\s*$/gim, "EX:")
           .replace(/^\s*(?:BODY|CONTENT|المحتوى)\s*:/gim, "BODY:");

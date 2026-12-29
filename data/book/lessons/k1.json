@@ -1,13 +1,14 @@
 {
   "id": "k1",
   "code": "K1",
-  "titleDe": "TEST — Draft Lesson",
-  "titleAr": "درس تجريبي لاختبار المسودات",
-  "curriculumTopics": "Admin Dashboard Test",
+  "titleDe": "Kapitel 1: Alltag",
+  "titleAr": "الفصل 1: الحياة اليومية",
+  "curriculumTopics": "Sprachhandlungen und Lernziele: Sich und andere vorstellen; Alltagsberichte verstehen und über den eigenen Alltag berichten; Über Freude und Ärger im Alltag diskutieren; Eine Umfrage durchführen und Umfrageergebnisse vergleichen; Verschiedene Texte zur Freizeitgestaltung verstehen und wiedergeben; Über Aktivitäten in der Vergangenheit berichten; Veränderungen beschreiben; Über Freizeitaktivitäten sprechen und einen schriftlichen Diskussionsbeitrag zum Thema verfassen; Eine Kurzbiografie verstehen; Themen und Wortschatz: Sich kennenlernen; Alltagsaktivitäten; Freude und Ärger im Alltag; Freizeit und Freizeitverhalten; Krimis; Biografisches; Strukturen: Vergangenheitsformen der Verben; Verben mit Präpositionen",
   "introAr": "",
   "rules": [],
   "dialogues": [],
   "structures": [],
   "schemaVersion": 1,
-  "type": "spektrum-lesson"
+  "type": "spektrum-lesson",
+  "page": 9
 }

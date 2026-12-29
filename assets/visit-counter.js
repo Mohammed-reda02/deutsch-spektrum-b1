@@ -1679,9 +1679,9 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
         }
 
         if (type === "chapter") {
-          const raw = document
+          const raw = normalizeMarkdownImport(document
             .getElementById("newLessonDataInput")
-            .value.trim();
+            .value.trim(), "lesson");
           if (!raw) {
             showToast(
               "Bitte zuerst die Kapitel-Daten einfügen oder eine Datei hochladen!",

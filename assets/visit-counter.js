@@ -1665,7 +1665,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
             const isGeneral = !!document.getElementById("dictionaryIsGeneral")?.checked;
             const ruleLinks = getSelectedDictionaryRuleLinks();
             const result = window.SPEKTRUM_DICTIONARY_MANAGER.importText(
-              document.getElementById("dictionaryImportInput").value,
+              normalizeMarkdownImport(document.getElementById("dictionaryImportInput").value, "dictionary"),
               targetChapterId,
               { chapterIds, isGeneral, ruleLinks }
             );

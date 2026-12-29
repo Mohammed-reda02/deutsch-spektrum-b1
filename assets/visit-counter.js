@@ -783,8 +783,50 @@
               : `TITLE: Im Reisebüro\nDE:\nKunde: Ich möchte eine Reise nach Berlin buchen.\nBerater: Gerne, wann möchten Sie fahren?\nAR:\nالعميل: أود حجز رحلة إلى برلين.\nالمستشار: بكل سرور، متى ترغب في السفر؟`;
         }
       }
+
+      function normalizeMarkdownImport(rawInput, kind) {
+        let raw = String(rawInput || "").replace(/\r/g, "").trim();
+        const fencedJson = raw.match(/```(?:json|javascript|js)?\s*([\s\S]*?)```/i);
+        if (fencedJson && /^[\s]*[\[{]/.test(fencedJson[1])) return fencedJson[1].trim();
+        raw = raw.replace(/^```(?:markdown|md|text|txt)?\s*/i, "").replace(/\s*```$/i, "");
+        raw = raw.replace(/^---\s*\n[\s\S]*?\n---\s*\n/, "");
+        raw = raw.replace(/^\s{0,3}#{1,6}\s*/gm, "");
+        raw = raw.replace(/^\s*[-*+]\s+(?=[A-Z_]+\s*:)/gim, "");
+        raw = raw.replace(/^\s*>\s?/gm, "");
+        raw = raw.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/__([^_]+)__/g, "$1").replace(/(?<!\*)\*([^*]+)\*(?!\*)/g, "$1").replace(/`([^`]+)`/g, "$1");
+        raw = raw.replace(/^\s*\|?\s*:?-{3,}:?\s*(?:\|\s*:?-{3,}:?\s*)+\|?\s*$/gm, "");
+        if (kind === "lesson") {
+          raw = raw.replace(/^\s*(?:#{1,6}\s*)?(?:GRAMMAR|RULES|GRAMMATIK|القواعد|قواعد)\s*$/gim, "=== RULES ===")
+            .replace(/^\s*(?:DIALOGUES|DIALOGE|DIALOG|الحوارات|الحوار)\s*$/gim, "=== DIALOGUES ===")
+            .replace(/^\s*(?:STRUCTURES|REDEMITTEL|التعبيرات|العبارات)\s*$/gim, "=== STRUCTURES ===")
+            .replace(/^\s*(?:QUESTIONS|QUIZ|FRAGEN|الأسئلة)\s*$/gim, "=== QUESTIONS ===");
+          raw = raw.replace(/^\s*\*\*(ID|CODE|TITLE_DE|TITLE_AR|TOPICS|INTRO|RULE|DE_EXP|AR_EXP|SATZBAU|SHORTCUT|EX|TITLE|DE|AR)\*\*\s*:/gim, "$1:");
+        }
+        if (kind === "rule") raw = raw.replace(/^\s*#\s*/gm, "TITLE_DE: ").replace(/^\s*(?:شرح|EXPLANATION)\s*:/gim, "AR_EXP:");
+        if (kind === "shortcut") raw = raw.replace(/^\s*#\s*/gm, "TITLE: ").replace(/^\s*(?:BODY|CONTENT|المحتوى)\s*:/gim, "BODY:");
+        if (kind === "dialogue") raw = raw.replace(/^\s*#\s*/gm, "TITLE: ").replace(/^\s*(?:GERMAN|DEUTSCH|الألمانية)\s*$/gim, "DE:").replace(/^\s*(?:ARABIC|العربية)\s*$/gim, "AR:");
+        if (kind === "structure") raw = raw.split("\n").map(line => line.trim().startsWith("|") ? line.trim().replace(/^\|/,"").replace(/\|$/,"").replace(/\s*\|\s*/g," | ") : line).join("\n");
+        return raw.trim();
+      }
+      function handleAdminImportFile(event, targetId) {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function () {
+          const target = document.getElementById(targetId);
+          if (!target) return showToast("تعذر تحديد حقل الاستيراد.");
+          target.value = String(reader.result || "");
+          if (targetId === "rawShortcutJsonText") previewShortcutJson();
+          if (targetId === "dictionaryImportInput" && typeof previewDictionaryImport === "function") previewDictionaryImport();
+          showToast("تمت قراءة الملف. راجع المعاينة ثم اضغط تطبيق/استيراد.");
+        };
+        reader.onerror = function () { showToast("تعذر قراءة الملف."); };
+        reader.readAsText(file);
+        event.target.value = "";
+      }
+
       function parseRawSubItems(kind, rawInput) {
-        let raw = (rawInput || "").trim();
+        let raw = normalizeMarkdownImport(rawInput, kind);
         if (!raw) return [];
         raw = raw
           .replace(/^```(?:json|js|javascript|text|txt)?\s*/i, "")
@@ -1258,6 +1300,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       }
 
       function parseStructuredTextLesson(rawText) {
+        rawText = normalizeMarkdownImport(rawText, "lesson");
         const nextNum = bookData.length + 1;
         const lesson = {
           id: `k${nextNum}`,

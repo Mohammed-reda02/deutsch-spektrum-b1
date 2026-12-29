@@ -409,12 +409,18 @@
             if (!item || typeof item !== "object") return;
             const chapId = (item.id || `k${idx + 1}`).toLowerCase();
             const chapNum = parseInt(chapId.replace(/\D/g, ""), 10) || idx + 1;
+            // The branch-local book index is the canonical source for chapter
+            // identity and course-overview metadata. Lesson files own lesson content.
+            const manifestEntry = manifestSnapshotReady && lessonIndexJson
+              ? lessonIndexJson.lessons.find((entry) => String(entry.id).toLowerCase() === chapId)
+              : null;
             const newChap = {
               id: chapId,
-              code: item.code || `K${chapNum}`,
-              titleDe: item.titleDe || `Kapitel ${chapNum}`,
-              titleAr: item.titleAr || "",
-              curriculumTopics: item.curriculumTopics || "",
+              code: manifestEntry?.code || item.code || `K${chapNum}`,
+              titleDe: manifestEntry?.titleDe || item.titleDe || `Kapitel ${chapNum}`,
+              titleAr: manifestEntry?.titleAr || item.titleAr || "",
+              curriculumTopics: manifestEntry?.curriculumTopics || item.curriculumTopics || "",
+              page: manifestEntry?.page ?? item.page,
               introAr: item.introAr || "",
               rules: Array.isArray(item.rules) ? item.rules : [],
               dialogues: Array.isArray(item.dialogues) ? item.dialogues : [],

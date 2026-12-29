@@ -820,6 +820,7 @@ C) am besser
 Antwort: A"
                 class="w-full p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-300 dark:border-slate-700 font-mono text-xs"
               ></textarea>
+<label class="inline-flex items-center gap-1.5 mt-2 px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold cursor-pointer"><i class="fa-solid fa-upload"></i>رفع ملف — JSON / MD / TXT<input type="file" accept=".json,.md,.txt,application/json,text/markdown,text/plain" class="hidden" onchange="handleAdminImportFile(event,'bulkQuestionsInput')"></label>
             </div>
 
             <div>
@@ -997,10 +998,10 @@ Antwort: A"
                   class="px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs cursor-pointer shadow transition flex items-center gap-1.5"
                 >
                   <i class="fa-solid fa-upload"></i
-                  ><span>ملف .json / .txt</span>
+                  ><span>ملف .json / .md / .txt</span>
                   <input
                     type="file"
-                    accept=".json,.txt"
+                    accept=".json,.md,.txt,application/json,text/markdown,text/plain"
                     onchange="handleLessonFileUpload(event)"
                     class="hidden"
                   />
@@ -1083,6 +1084,7 @@ Antwort: A"
                 placeholder='{"titleDe":"Verben mit Präpositionen","titleAr":"الأفعال بحروف الجر","arExplanation":"...","shortcut":"...","exDe":"Ich warte auf dich.","exAr":"أنتظرك."}'
                 class="w-full p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-mono text-xs"
               ></textarea>
+<label class="inline-flex items-center gap-1.5 mt-2 px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold cursor-pointer"><i class="fa-solid fa-upload"></i>رفع ملف — JSON / MD / TXT<input type="file" accept=".json,.md,.txt,application/json,text/markdown,text/plain" class="hidden" onchange="handleAdminImportFile(event,'rawRuleJsonText')"></label>
             </div>
 
             <input
@@ -1174,6 +1176,7 @@ Antwort: A"
                 placeholder='[{"de":"einen Vorschlag machen","ar":"تقديم اقتراح","ex":"Ich möchte einen Vorschlag machen."}]'
                 class="w-full p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-mono text-xs"
               ></textarea>
+<label class="inline-flex items-center gap-1.5 mt-2 px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold cursor-pointer"><i class="fa-solid fa-upload"></i>رفع ملف — JSON / MD / TXT<input type="file" accept=".json,.md,.txt,application/json,text/markdown,text/plain" class="hidden" onchange="handleAdminImportFile(event,'rawStructureJsonText')"></label>
             </div>
 
             <input
@@ -1242,6 +1245,7 @@ Antwort: A"
                 placeholder='{"title":"Im Café","de":"A: Hallo!\nB: Was darf es sein?","ar":"أ: مرحباً!\nب: ماذا تحب؟"}'
                 class="w-full p-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-mono text-xs"
               ></textarea>
+<label class="inline-flex items-center gap-1.5 mt-2 px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold cursor-pointer"><i class="fa-solid fa-upload"></i>رفع ملف — JSON / MD / TXT<input type="file" accept=".json,.md,.txt,application/json,text/markdown,text/plain" class="hidden" onchange="handleAdminImportFile(event,'rawDialogueJsonText')"></label>
             </div>
 
             <input
@@ -1285,10 +1289,10 @@ Antwort: A"
                     class="px-2.5 py-1 rounded-lg bg-purple-600 hover:bg-purple-500 text-white font-bold text-[11px] cursor-pointer shadow transition flex items-center gap-1"
                   >
                     <i class="fa-solid fa-upload"></i
-                    ><span>رفع ملف .json / .txt</span>
+                    ><span>رفع ملف .json / .md / .txt</span>
                     <input
                       type="file"
-                      accept=".json,.txt"
+                      accept=".json,.md,.txt,application/json,text/markdown,text/plain"
                       onchange="handleShortcutFileUpload(event)"
                       class="hidden"
                     />
@@ -1382,7 +1386,7 @@ Antwort: A"
               <p class="text-xs text-slate-500 dark:text-slate-400">JSON هو الأفضل. ملف TXT يقبل الصيغة المنظمة الموضحة في القالب. الموقع لا يستخرج كلمات ولا يفسر المعاني.</p>
               <div class="flex flex-wrap gap-2">
                 <label class="px-3 py-2 rounded-lg bg-brand-600 text-white text-xs font-bold cursor-pointer">رفع JSON / TXT
-                  <input type="file" accept=".json,.txt,application/json,text/plain" onchange="handleDictionaryFileUpload(event)" class="hidden" />
+                  <input type="file" accept=".json,.md,.txt,application/json,text/markdown,text/plain" onchange="handleDictionaryFileUpload(event)" class="hidden" />
                 </label>
                 <button type="button" onclick="insertDictionaryTemplate()" class="px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold">قالب JSON</button>
                 <button type="button" onclick="insertDictionaryTextTemplate()" class="px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold">قالب TXT</button>
@@ -1723,7 +1727,7 @@ Antwort: A"
     </div>
 
     <!-- Visitor counter & Admin logic -->
-    <script defer src="assets/visit-counter.min.js?v=20261223-admin-page-r3"></script>
+    <script defer src="assets/visit-counter.js?v=20261229-json-md-txt-r1"></script>
     <script type="module" src="assets/firebase-init.js?v=20261222-v8-lesetexte-r2"></script>
     <script defer src="assets/spektrum-redesign.min.js?v=20261223-minify-r1"></script>
         <script defer src="assets/student-navigation.min.js?v=20261223-minify-r1"></script>

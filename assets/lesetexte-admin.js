@@ -360,9 +360,20 @@
       sentence_analysis:[],adjective_analysis:[],grammar:[],vocabulary:{items:[],word_relations:[]},redemittel:[],quiz:[],reading:null,speaking:null
     };
   }
+  function normalizeMarkdownPayload(raw){
+    let value=String(raw||"").replace(/\r/g,"").trim();
+    const fenced=value.match(/```(?:json|javascript|js)?\s*([\s\S]*?)```/i);
+    if(fenced&&/^[\s]*[\[{]/.test(fenced[1]))return fenced[1].trim();
+    value=value.replace(/^```(?:markdown|md|text|txt)?\s*/i,"").replace(/\s*```$/i,"");
+    value=value.replace(/^---\s*\n[\s\S]*?\n---\s*\n/,"");
+    value=value.replace(/^\s{0,3}#{1,6}\s*/gm,"");
+    value=value.replace(/\*\*([^*]+)\*\*/g,"$1").replace(/__([^_]+)__/g,"$1").replace(/`([^`]+)`/g,"$1");
+    value=value.replace(/^\s*[-*+]\s+(?=[A-Z_]+\s*:)/gim,"");
+    return value.trim();
+  }
   function parsePayload(){
     const input=$("lesetexteSchemaJson")||$("lesetexteJson");
-    const value=String(input?.value||"").trim();
+    const value=normalizeMarkdownPayload(String(input?.value||"").trim());
     if(!value)throw new Error("أدخل JSON أو نصًا منظمًا قبل التحقق.");
     if(!value.startsWith("{")&&!value.startsWith("["))return [normalizePlainText(value)];
     const raw=JSON.parse(value);
@@ -584,7 +595,7 @@ function enforceNoLessonSelection(){
     const section=document.createElement("section");
     section.id="lesetexteV9Importer";
     section.className="space-y-3 rounded-xl border border-slate-200 dark:border-slate-700 p-3";
-    section.innerHTML='<div><b>إضافة نص مستقل — Lesetexte</b><p class="text-xs text-slate-500 mt-1">ارفع JSON كاملًا لإضافة التحليل والمفردات والأسئلة، أو TXT منظمًا لإضافة النص والترجمة فقط. لا تختار درسًا؛ التصنيف يتم تلقائيًا من MAIN_DE وSUB_DE.</p></div><div class="flex flex-wrap items-center gap-2"><label class="px-3 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold cursor-pointer"><i class="fa-solid fa-upload mr-1"></i>اختيار JSON / TXT<input id="lesetexteSchemaUpload" type="file" accept=".json,.txt,application/json,text/plain" class="hidden"></label><button type="button" id="lesetexteSchemaTemplate" class="px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold">قالب TXT</button></div><textarea id="lesetexteSchemaJson" rows="12" dir="ltr" class="w-full p-3 rounded-xl border bg-slate-50 dark:bg-slate-900 font-mono text-xs" placeholder="الصق JSON كاملًا حسب deutsch_lesson_schema_v1.json أو نص TXT منظمًا."></textarea><div class="flex flex-wrap gap-2"><button type="button" id="lesetexteSchemaValidate" class="px-4 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold">معاينة والتحقق</button><button type="button" id="lesetexteSchemaSave" class="px-4 py-2 rounded-lg bg-emerald-700 text-white text-xs font-bold">استيراد وحفظ</button></div><div id="lesetexteSchemaStatus" class="text-xs" aria-live="polite"></div>';
+    section.innerHTML='<div><b>إضافة نص مستقل — Lesetexte</b><p class="text-xs text-slate-500 mt-1">ارفع JSON أو MD يحتويان على التحليل والمفردات والأسئلة، أو TXT/MD منظم لإضافة النص والترجمة فقط. لا تختار درسًا؛ التصنيف يتم تلقائيًا من MAIN_DE وSUB_DE.</p></div><div class="flex flex-wrap items-center gap-2"><label class="px-3 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold cursor-pointer"><i class="fa-solid fa-upload mr-1"></i>اختيار JSON / MD / TXT<input id="lesetexteSchemaUpload" type="file" accept=".json,.md,.txt,application/json,text/markdown,text/plain" class="hidden"></label><button type="button" id="lesetexteSchemaTemplate" class="px-3 py-2 rounded-lg bg-slate-200 dark:bg-slate-700 text-xs font-bold">قالب TXT</button></div><textarea id="lesetexteSchemaJson" rows="12" dir="ltr" class="w-full p-3 rounded-xl border bg-slate-50 dark:bg-slate-900 font-mono text-xs" placeholder="الصق JSON حسب المخطط، أو Markdown/MD أو نص TXT منظمًا. ويمكن وضع JSON كامل داخل كتلة ```json في ملف MD."></textarea><div class="flex flex-wrap gap-2"><button type="button" id="lesetexteSchemaValidate" class="px-4 py-2 rounded-lg bg-indigo-600 text-white text-xs font-bold">معاينة والتحقق</button><button type="button" id="lesetexteSchemaSave" class="px-4 py-2 rounded-lg bg-emerald-700 text-white text-xs font-bold">استيراد وحفظ</button></div><div id="lesetexteSchemaStatus" class="text-xs" aria-live="polite"></div>';
     pane.insertBefore(section,firstManagementRow);
     pane.dataset.v9ImporterInstalled="1";
     $("lesetexteSchemaUpload").addEventListener("change",event=>{

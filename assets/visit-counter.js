@@ -796,15 +796,14 @@
         raw = raw.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/__([^_]+)__/g, "$1").replace(/(?<!\*)\*([^*]+)\*(?!\*)/g, "$1").replace(/`([^`]+)`/g, "$1");
         raw = raw.replace(/^\s*\|?\s*:?-{3,}:?\s*(?:\|\s*:?-{3,}:?\s*)+\|?\s*$/gm, "");
         if (kind === "lesson") {
-          raw = raw.replace(/^\s*(?:#{1,6}\s*)?(?:GRAMMAR|RULES|GRAMMATIK|القواعد|قواعد)\s*$/gim, "=== RULES ===")
+          raw = raw.replace(/^\s*(?:RULES|GRAMMAR|GRAMMATIK|القواعد|قواعد)\s*$/gim, "=== RULES ===")
             .replace(/^\s*(?:DIALOGUES|DIALOGE|DIALOG|الحوارات|الحوار)\s*$/gim, "=== DIALOGUES ===")
             .replace(/^\s*(?:STRUCTURES|REDEMITTEL|التعبيرات|العبارات)\s*$/gim, "=== STRUCTURES ===")
             .replace(/^\s*(?:QUESTIONS|QUIZ|FRAGEN|الأسئلة)\s*$/gim, "=== QUESTIONS ===");
-          raw = raw.replace(/^\s*\*\*(ID|CODE|TITLE_DE|TITLE_AR|TOPICS|INTRO|RULE|DE_EXP|AR_EXP|SATZBAU|SHORTCUT|EX|TITLE|DE|AR)\*\*\s*:/gim, "$1:");
         }
-        if (kind === "rule") raw = raw.replace(/^\s*#\s*/gm, "TITLE_DE: ").replace(/^\s*(?:شرح|EXPLANATION)\s*:/gim, "AR_EXP:");
-        if (kind === "shortcut") raw = raw.replace(/^\s*#\s*/gm, "TITLE: ").replace(/^\s*(?:BODY|CONTENT|المحتوى)\s*:/gim, "BODY:");
-        if (kind === "dialogue") raw = raw.replace(/^\s*#\s*/gm, "TITLE: ").replace(/^\s*(?:GERMAN|DEUTSCH|الألمانية)\s*$/gim, "DE:").replace(/^\s*(?:ARABIC|العربية)\s*$/gim, "AR:");
+        if (kind === "rule") raw = raw.replace(/^([^\n:][^\n]*)$/m, "TITLE_DE: $1").replace(/^\s*(?:شرح|EXPLANATION)\s*:/gim, "AR_EXP:");
+        if (kind === "shortcut") raw = raw.replace(/^([^\n:][^\n]*)$/m, "TITLE: $1").replace(/^\s*(?:BODY|CONTENT|المحتوى)\s*:/gim, "BODY:");
+        if (kind === "dialogue") raw = raw.replace(/^([^\n:][^\n]*)$/m, "TITLE: $1").replace(/^\s*(?:GERMAN|DEUTSCH|الألمانية)\s*$/gim, "DE:").replace(/^\s*(?:ARABIC|العربية)\s*$/gim, "AR:");
         if (kind === "structure") raw = raw.split("\n").map(line => line.trim().startsWith("|") ? line.trim().replace(/^\|/,"").replace(/\|$/,"").replace(/\s*\|\s*/g," | ") : line).join("\n");
         return raw.trim();
       }
@@ -1300,6 +1299,7 @@ Erklärung: Die feste Verbindung ist eine Frage stellen.`;
       }
 
       function parseStructuredTextLesson(rawText) {
+        rawText = normalizeMarkdownImport(rawText, "lesson");
         rawText = normalizeMarkdownImport(rawText, "lesson");
         const nextNum = bookData.length + 1;
         const lesson = {

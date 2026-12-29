@@ -197,7 +197,7 @@
       const configuredBranch = String(window.SPEKTRUM_DEPLOY_CONFIG?.BRANCH || "").trim();
       const isLocalHost = deployHost === "localhost" || deployHost === "127.0.0.1";
       const isHashedPreview = /-[a-z0-9]{8,}-reda-ae55\.vercel\.app$/.test(deployHost) && !previewBranchMatch;
-      const resolvedGitBranch = configuredBranch || previewBranchMatch?.[1] || (isLocalHost ? "v8-redemittel-edition" : isHashedPreview ? "" : "main");
+      const resolvedGitBranch = configuredBranch || previewBranchMatch?.[1] || (isHashedPreview ? "" : "main");
       const isResolvedGitBranchExplicit = Boolean(configuredBranch || previewBranchMatch || isLocalHost);
       const GH_CONFIG = {
         OWNER: "Mohammed-reda02",
@@ -295,10 +295,15 @@
         };
 
         async function fetchDirectJson(path) {
-          const urls = [
-            `./${encodePath(path)}`,
-            ...(GH_CONFIG.BRANCH ? [`https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${encodePath(path)}`] : []),
-          ];
+          const localUrl = `./${encodePath(path)}`;
+          const branchUrl = GH_CONFIG.BRANCH
+            ? `https://raw.githubusercontent.com/${GH_CONFIG.OWNER}/${GH_CONFIG.REPO}/${GH_CONFIG.BRANCH}/${encodePath(path)}`
+            : null;
+          // Local development must read the same branch as the deployed student
+          // site. Prefer the canonical branch payload before any stale local copy.
+          const urls = isLocalHost && branchUrl
+            ? [branchUrl, localUrl]
+            : [localUrl, ...(branchUrl ? [branchUrl] : [])];
           for (const u of urls) {
             try {
               // Revalidate cached files instead of forcing a unique URL on every load.

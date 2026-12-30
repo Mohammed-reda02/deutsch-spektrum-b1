@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v48";
+const CACHE_NAME = "spektrum-pwa-shell-v49";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -36,7 +36,7 @@ const APP_SHELL = [
   "assets/student-navigation.min.js?v=20261223-minify-r1",
   "assets/b1-motion-fixes.min.js?v=20261223-minify-r1",
   "assets/reveal-on-scroll.min.js?v=20261223-minify-r1",
-  "assets/admin-config.js?v=20261230-live-r1"
+  "assets/admin-config.js?v=20261230-message-r1"
 ];
 
 async function fetchWithTimeout(request, timeoutMs = 3000) {

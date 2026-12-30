@@ -84,6 +84,64 @@
 
   try { apply(JSON.parse(localStorage.getItem(cacheKey))); } catch { /* no saved settings */ }
   window.addEventListener("load", gate);
+  // The dashboard message. Shown from a live response only, so a stopped one never comes back from storage.
+  const closed = new Set();
+  let banner = null;
+  const stored = (key) => { try { return localStorage.getItem(key); } catch { return null; } };
+  const store = (key, value) => { try { value ? localStorage.setItem(key, value) : localStorage.removeItem(key); } catch { /* private mode */ } };
+
+  function countRead(id) {
+    const key = `${project}_MSG_READ_${id}`;
+    if (stored(key)) return;
+    store(key, "1");
+    fetch(endpoint.replace(/site-config.*$/, "message"), {
+      method: "POST", keepalive: true, headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ op: "read", project, id }),
+    }).then((response) => { if (!response.ok) store(key, ""); }).catch(() => store(key, ""));
+  }
+
+  function showMessage(message) {
+    if (banner && banner.dataset.id === message?.id) return;
+    banner?.remove();
+    banner = null;
+    if (!message?.id || !message.text || closed.has(message.id)) return;
+    const seen = `${project}_MSG_SEEN_${message.id}`;
+    if (message.repeat === "once" && stored(seen)) return;
+
+    const box = document.createElement("div");
+    box.id = "adminMessage";
+    box.className = "no-print";
+    box.dataset.id = message.id;
+    box.setAttribute("role", "status");
+    box.style.cssText = "position:fixed;z-index:65;top:calc(12px + env(safe-area-inset-top));left:12px;right:12px;max-width:560px;margin:auto;" +
+      "display:flex;flex-direction:column;gap:10px;padding:14px 16px;border-radius:16px;background:#1e293b;color:#fff;border:1px solid #64748b;box-shadow:0 10px 30px #0006";
+    const text = document.createElement("p");
+    text.dir = "auto";
+    text.textContent = message.text;
+    text.style.cssText = "margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font-weight:700;max-height:40vh;overflow-y:auto";
+    const actions = document.createElement("div");
+    actions.style.cssText = "display:flex;gap:8px;justify-content:flex-end";
+    const button = (label, style, onClick) => {
+      const element = document.createElement("button");
+      element.type = "button";
+      element.textContent = label;
+      element.style.cssText = "min-height:40px;padding:0 18px;border-radius:12px;font-weight:800;cursor:pointer;" + style;
+      element.addEventListener("click", () => {
+        closed.add(message.id);
+        if (message.repeat === "once") store(seen, "1");
+        onClick?.();
+        box.remove();
+        banner = null;
+      });
+      actions.append(element);
+    };
+    button("إغلاق", "background:transparent;color:#fff;border:1px solid #94a3b8");
+    button("read", "background:#10b981;color:#052e16;border:0", () => countRead(message.id));
+    box.append(text, actions);
+    document.body.append(box);
+    banner = box;
+  }
+
   // Checks again while the tab is visible, so dashboard changes show without a reload.
   const POLL_MS = 30000;
   let last = "";
@@ -95,9 +153,12 @@
     try {
       const response = await fetch(endpoint, { cache: "no-store" });
       const result = response.ok ? await response.json() : null;
-      const text = JSON.stringify(result);
-      if (!result?.flags || text === last) return;
-      apply(result);
+      if (!result?.flags) return;
+      const { message, ...settings } = result;
+      showMessage(message);
+      const text = JSON.stringify(settings);
+      if (text === last) return;
+      apply(settings);
       last = text;
       try { localStorage.setItem(cacheKey, text); } catch { /* private mode */ }
     } catch { /* offline: keep the current settings */ } finally { busy = false; }

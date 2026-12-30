@@ -217,8 +217,6 @@
   }
 
   function positionAccountPopovers() {
-    const profileMenu = $("profileDropdownMenu");
-    fitAccountPopover(profileMenu, $("userPhotoButton") || $("loginBtn"));
     const adminAnchor = $("adminPageBtn") || $("adminMenuContainer");
     fitAccountPopover($("adminPasscodeBox"), adminAnchor);
     fitAccountPopover($("adminDropdownMenu"), adminAnchor);

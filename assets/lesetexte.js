@@ -222,7 +222,7 @@
     }catch(e){shell(indexHeading("B1 Inhaltsverzeichnis","الفهرس العام","openGeneralIndex")+'<p class="p-5 rounded-xl bg-red-50 text-red-700">'+esc(e.message)+'</p>');}
   }
   function filterBookIndex(query){renderBookIndexResults(query);}
-  async function render(){return renderGeneralIndex();}
+  async function render(){return renderBookIndex();}
   async function openAvailableTopic(id){
     const meta=(await getIndex()).topics.find(t=>t.id===id);
     if(!isTopicAvailable(meta))return;

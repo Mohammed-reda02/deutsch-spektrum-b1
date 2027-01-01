@@ -1,4 +1,4 @@
-const CACHE_NAME = "spektrum-pwa-shell-v52";
+const CACHE_NAME = "spektrum-pwa-shell-v53";
 const CACHE_PREFIX = "spektrum-pwa-shell-";
 const APP_SHELL = [
   "./",
@@ -23,9 +23,9 @@ const APP_SHELL = [
   "assets/dictionary-manager.min.js?v=20261223-minify-r1",
   "assets/app-core.min.js?v=20261229-course-index-r1",
   "assets/offline-content.min.js?v=20270101-network-first-r1",
-  "assets/auto-update-check.min.js?v=20261223-minify-r1",
+  "assets/auto-update-check.min.js?v=20270101-live-r1",
   "assets/lesson-translation-controls.min.js?v=20261223-minify-r1",
-  "assets/lesetexte.min.js?v=20270101-md-r1",
+  "assets/lesetexte.min.js?v=20270101-live-r1",
   "assets/lesetexte-admin.js?v=20261229-md-r1",
   "data/lesetexte/index.json",
   "data/lesetexte/themenkatalog.json",

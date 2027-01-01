@@ -6,6 +6,24 @@
   function canReload() {
     return typeof window.SPEKTRUM_CAN_APPLY_PWA_UPDATE !== "function" || window.SPEKTRUM_CAN_APPLY_PWA_UPDATE() === true;
   }
+  // Vercel: reload when a new deployment goes live, but never in the middle of a quiz or while typing.
+  let loadedSha = "";
+  async function checkVercel() {
+    if (checking || !navigator.onLine || document.visibilityState === "hidden") return;
+    checking = true;
+    try {
+      const r = await fetch("/api/version", { cache: "no-store" });
+      const sha = r.ok ? String((await r.json()).sha || "") : "";
+      if (!sha) return;
+      if (!loadedSha) loadedSha = sha;
+      const typing = document.activeElement && document.activeElement.matches("input, textarea, select, [contenteditable='true']");
+      if (sha === loadedSha || !canReload() || typing || document.querySelector(".lese-quiz-question")) return;
+      window.LESETEXTE?.rememberOpen?.();
+      location.reload();
+    } catch (e) {
+      // Offline or unavailable: retry later.
+    } finally { checking = false; }
+  }
   function getIdentity() {
     const c = window.SPEKTRUM_UPDATE_CONFIG || {};
     const branch = String(c.BRANCH || "").trim(), owner = String(c.OWNER || "").trim(), repo = String(c.REPO || "").trim();
@@ -19,6 +37,7 @@
     return r.json();
   }
   async function checkForUpdate() {
+    if (/vercel\.app$/i.test(location.hostname)) return checkVercel();
     if (checking || !navigator.onLine || document.visibilityState === "hidden") return;
     const id = getIdentity(); if (!id) return;
     checking = true;
@@ -50,7 +69,7 @@
       // Keep the working offline copy and retry later.
     } finally { checking = false; }
   }
-  function schedule() { if (timer) clearInterval(timer); timer = setInterval(checkForUpdate, CHECK_INTERVAL); }
+  function schedule() { if (timer) clearInterval(timer); timer = setInterval(checkForUpdate, /vercel\.app$/i.test(location.hostname) ? 60000 : CHECK_INTERVAL); }
   window.addEventListener("online", checkForUpdate);
   window.addEventListener("focus", checkForUpdate);
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") checkForUpdate(); });

@@ -168,301 +168,6 @@
           ]
         },
         {
-          "id": "vocabulary",
-          "type": "vocabulary",
-          "title": "Wortschatz • المفردات",
-          "words": [
-            {
-              "word": "der Anfang",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "البداية",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "ankommen",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "يصل",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "der Koffer",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "حقيبة السفر",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "der Brief",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "الخطاب / الرسالة",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "die Firma",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "الشركة",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "die Woche",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "الأسبوع",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "die Stadt",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "المدينة",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "kennen",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "يعرف (شخصًا أو مكانًا)",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "übersetzen",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "يترجم",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "der Satz",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "الجملة",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "der Kopf",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "الرأس",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "die Sprachschule",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "مدرسة اللغة",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "kennenlernen",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "يتعرّف على",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "der Mensch / die Menschen",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "الإنسان / الناس",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "die Nachbarin",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "الجارة",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "üben",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "يتدرّب على",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "der Abend",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "المساء",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "der Balkon",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "الشرفة",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "das Wort / die Wörter",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "الكلمة / الكلمات",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "sich fühlen",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "يشعر (بنفسه)",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "sicher",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "واثق / آمن",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "finden",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "يجد",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "der Job",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "العمل",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "das Café",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "المقهى",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "hart",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "قاسٍ / صعب",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "langsam",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "ببطء / تدريجيًا",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "das Zuhause",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "الوطن / البيت",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "werden",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "يصبح",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "die Muttersprache",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "اللغة الأم",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "die Sprache",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "اللغة",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "der Beruf",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "المهنة",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            },
-            {
-              "word": "arbeiten als",
-              "wordType": "",
-              "meaningDe": "",
-              "meaningAr": "يعمل كـ",
-              "exampleDe": "",
-              "exampleAr": "",
-              "usageNote": ""
-            }
-          ]
-        },
-        {
           "id": "word-relations",
           "type": "redemittel",
           "title": "Wortverbindungen • تعبيرات مهمة",
@@ -666,7 +371,7 @@
           "wordOrderAr": ""
         },
         {
-          "id": "grammar-11",
+          "id": "grammar-10",
           "type": "grammar",
           "title": "A. Präteritum",
           "nameDe": "A. Präteritum",
@@ -675,7 +380,7 @@
           "wordOrderAr": ""
         },
         {
-          "id": "grammar-12",
+          "id": "grammar-11",
           "type": "grammar",
           "title": "B. Nebensätze mit weil und dass",
           "nameDe": "B. Nebensätze mit weil und dass",
@@ -684,7 +389,7 @@
           "wordOrderAr": ""
         },
         {
-          "id": "grammar-13",
+          "id": "grammar-12",
           "type": "grammar",
           "title": "C. Präpositionen mit Dativ",
           "nameDe": "C. Präpositionen mit Dativ",
@@ -693,7 +398,7 @@
           "wordOrderAr": ""
         },
         {
-          "id": "grammar-14",
+          "id": "grammar-13",
           "type": "grammar",
           "title": "D. Trennbare Verben",
           "nameDe": "D. Trennbare Verben",

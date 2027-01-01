@@ -222,7 +222,14 @@
     }catch(e){shell(indexHeading("B1 Inhaltsverzeichnis","الفهرس العام","openGeneralIndex")+'<p class="p-5 rounded-xl bg-red-50 text-red-700">'+esc(e.message)+'</p>');}
   }
   function filterBookIndex(query){renderBookIndexResults(query);}
-  async function render(){return renderBookIndex();}
+  // The open lesson survives an automatic update reload.
+  const RESUME="spektrum-lese-resume";
+  function rememberOpen(){if(!document.querySelector('[onclick="LESETEXTE.saveText()"]'))return;try{sessionStorage.setItem(RESUME,JSON.stringify([topicData.topicId,currentText.id,window.scrollY]));}catch{}}
+  async function render(){
+    let saved=null;try{saved=JSON.parse(sessionStorage.getItem(RESUME));sessionStorage.removeItem(RESUME);}catch{}
+    if(saved)try{await openText(saved[0],saved[1]);if(document.querySelector('[onclick="LESETEXTE.saveText()"]'))return window.scrollTo(0,saved[2]);}catch{}
+    return renderBookIndex();
+  }
   async function openAvailableTopic(id){
     const meta=(await getIndex()).topics.find(t=>t.id===id);
     if(!isTopicAvailable(meta))return;
@@ -672,6 +679,6 @@
       box.textContent="تم حفظ الملفات على GitHub بنجاح.";
     }catch(e){box.textContent="فشل الحفظ: "+e.message;}
   }
-  window.LESETEXTE={render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,refreshIndex,filterBookIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,chooseAnswer,submitQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
+  window.LESETEXTE={rememberOpen,render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,refreshIndex,filterBookIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,chooseAnswer,submitQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
   function onReady(){installAdmin();setTimeout(()=>{const btn=$("modeLesetexteBtn");if(btn?.classList.contains("bg-white")){setSidebarControl(true);render();}},0);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",onReady);else onReady();
 })();

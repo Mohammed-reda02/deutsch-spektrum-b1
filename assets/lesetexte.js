@@ -240,11 +240,27 @@
     shell(heading(d.titleDe||meta.titleDe,'LESETEXTE.render()')+'<button onclick="LESETEXTE.printTopic(\''+esc(id)+'\')" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-xs">طباعة كل نصوص الموضوع</button><div class="grid sm:grid-cols-2 gap-3">'+cards+'</div>');
   }
   function trans(ar,id){return ar?'<div data-lese-trans="'+esc(id)+'" class="'+(showAll?"":"hidden ")+'ar-text text-sm text-slate-500 dark:text-slate-400 mt-2">'+esc(ar)+'</div>':"";}
+  // Markdown exactly as written in the lesson file. Everything is escaped before any tag is added.
+  // ponytail: headings, lists, tables, bold and italic only (no links, images or nesting).
+  function renderMarkdown(md){
+    const inline=t=>esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\*([^*]+)\*/g,"<em>$1</em>");
+    const cells=l=>l.trim().replace(/^\||\|$/g,"").split("|").map(x=>x.trim());
+    let html="",open="";
+    const into=tag=>{if(open===tag)return;if(open)html+=open==="table"?"</table></div>":"</ul>";open=tag;if(tag)html+=tag==="table"?'<div class="overflow-x-auto"><table class="w-full text-sm">':'<ul class="list-disc list-inside space-y-1">';};
+    for(const raw of String(md||"").split("\n")){
+      const line=raw.trim(),h=line.match(/^#{1,6}\s+(.*)$/),li=line.match(/^[-*]\s+(.*)$/);
+      if(line.startsWith("|")){into("table");const c=cells(line);if(!c.every(x=>/^:?-{2,}:?$/.test(x)))html+='<tr class="border-b border-slate-200 dark:border-slate-700">'+c.map(x=>'<td class="p-2" dir="auto">'+inline(x)+'</td>').join("")+"</tr>";}
+      else if(li){into("ul");html+='<li dir="auto">'+inline(li[1])+"</li>";}
+      else{into("");if(h)html+='<h4 class="font-bold pt-2" dir="auto">'+inline(h[1])+"</h4>";else if(line)html+='<p dir="auto">'+inline(line)+"</p>";else html+='<div class="h-1"></div>';}
+    }
+    into("");return html;
+  }
   function renderBlock(b,i,allBlocks){
-    const id=b.id||("block-"+i),type=b.type||"paragraph",palette=({paragraph:"text",text:"text",sentence_analysis:"sentence",vocabulary:"vocab",vocab:"vocab",adjective_analysis:"adjective",grammar:"grammar",redemittel:"redemittel",reading:"reading",speaking:"speaking"})[type]||"text",sentenceTone=type==="sentence_analysis"?" lese-sentence-tone-"+(((allBlocks||[]).slice(0,i).filter(x=>x.type==="sentence_analysis").length%6)+1):"",card="lese-block lese-block--"+palette+sentenceTone+" p-4 sm:p-5 rounded-2xl border bg-white dark:bg-slate-800 break-inside-avoid";
+    const id=b.id||("block-"+i),type=b.type||"paragraph",palette=({paragraph:"text",text:"text",sentence_analysis:"sentence",vocabulary:"vocab",vocab:"vocab",adjective_analysis:"adjective",grammar:"grammar",redemittel:"redemittel",reading:"reading",speaking:"speaking"})[type==="markdown"?b.style:type]||"text",sentenceTone=type==="sentence_analysis"?" lese-sentence-tone-"+(((allBlocks||[]).slice(0,i).filter(x=>x.type==="sentence_analysis").length%6)+1):"",card="lese-block lese-block--"+palette+sentenceTone+" p-4 sm:p-5 rounded-2xl border bg-white dark:bg-slate-800 break-inside-avoid";
     const headingText=title=>title?'<h3 class="font-extrabold text-base mb-3">'+esc(title)+'</h3>':"";
     const transButton=key=>'<button aria-label="إظهار الترجمة" title="إظهار/إخفاء الترجمة" onclick="LESETEXTE.toggleOne(\''+esc(key)+'\')" class="w-8 h-8 rounded-lg border shrink-0"><i class="fa-solid fa-language"></i></button>';
     const transText=(value,key)=>value?'<div data-lese-trans="'+esc(key)+'" class="ar-text text-sm text-slate-500 dark:text-slate-400 mt-2 '+(showAll?"":"hidden")+'">'+esc(value)+'</div>':"";
+    if(type==="markdown")return '<section class="'+card+'">'+headingText(b.title)+'<div class="space-y-1 leading-relaxed" style="text-align:start">'+renderMarkdown(b.markdown)+'</div></section>';
     if(type==="vocabulary"||type==="vocab"){
       const rows=(b.words||b.items||[]).map(w=>{
         const details=[w.article,w.wordType,w.genus,w.plural?("Plural: "+w.plural):""].filter(Boolean).join(" · ");
@@ -424,7 +440,7 @@
         }).join("");
         return '<section data-admin-block="'+i+'" class="rounded-xl border border-slate-200 dark:border-slate-700 p-3 space-y-2"><h4 class="font-bold text-sm">قسم مفردات '+(i+1)+'</h4>'+adminField("عنوان القسم",b.title,'data-admin-field="title"')+'<div class="grid gap-2">'+words+'</div></section>';
       }
-      if(["sentence_analysis","adjective_analysis","grammar","redemittel","reading","speaking"].includes(b.type)){
+      if(["sentence_analysis","adjective_analysis","grammar","redemittel","reading","speaking","markdown"].includes(b.type)){
         return '<section data-admin-block="'+i+'" class="rounded-xl border border-slate-200 dark:border-slate-700 p-3 space-y-2"><h4 class="font-bold text-sm">قسم '+esc(b.title||b.nameDe||b.type)+' — JSON</h4><p class="text-xs text-slate-500">حرّر بيانات هذا القسم مع الحفاظ على أسماء الحقول.</p><textarea data-admin-block-json="'+i+'" rows="10" dir="ltr" class="w-full p-3 rounded-lg border bg-slate-50 dark:bg-slate-900 font-mono text-xs">'+esc(JSON.stringify(b,null,2))+'</textarea></section>';
       }
       const deKey=Object.prototype.hasOwnProperty.call(b,"de")?"de":Object.prototype.hasOwnProperty.call(b,"textDe")?"textDe":"sentenceDe";
@@ -568,7 +584,7 @@
   function validateTextObject(x){
     if(!x||typeof x!=="object"||!x.id||!Array.isArray(x.blocks))throw Error("كل نص يحتاج id وblocks.");
     if(!Array.isArray(x.quiz)||x.quiz.length!==10)throw Error("كل نص يجب أن يحتوي على 10 أسئلة بالضبط.");
-    const blockIds=new Set(),allowedBlocks=new Set(["paragraph","vocabulary","vocab","sentence_analysis","adjective_analysis","grammar","redemittel","reading","speaking"]);
+    const blockIds=new Set(),allowedBlocks=new Set(["paragraph","vocabulary","vocab","sentence_analysis","adjective_analysis","grammar","redemittel","reading","speaking","markdown"]);
     x.blocks.forEach((b,i)=>{
       if(!b||typeof b!=="object")throw Error("أحد أجزاء النص غير صالح.");
       const blockId=b.id||("block-"+i),blockType=b.type||"paragraph";
@@ -576,6 +592,7 @@
       if(blockIds.has(blockId))throw Error("معرّف جزء مكرر: "+blockId);blockIds.add(blockId);
       if(blockType==="sentence_analysis"&&(!b.sentenceDe||!b.translationAr||!Array.isArray(b.newExamples)||b.newExamples.length<1||b.newExamples.length>2))throw Error("بيانات تحليل الجملة غير مكتملة في الجزء "+(i+1)+".");
       if((blockType==="vocabulary"||blockType==="vocab")&&!Array.isArray(b.words||b.items))throw Error("قسم المفردات يحتاج قائمة كلمات.");
+      if(blockType==="markdown"&&typeof b.markdown!=="string")throw Error("نص القسم غير موجود في الجزء "+(i+1)+".");
       if(blockType==="redemittel"&&b.items!==undefined&&!Array.isArray(b.items))throw Error("قائمة Redemittel غير صالحة.");
       if(blockType==="grammar"&&Object.prototype.hasOwnProperty.call(b,"explanationAr")&&!b.explanationAr)throw Error("شرح القاعدة غير موجود في الجزء "+(i+1)+".");
     });

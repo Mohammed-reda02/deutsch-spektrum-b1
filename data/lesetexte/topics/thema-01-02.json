@@ -1,0 +1,1444 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-01-02",
+  "titleDe": "Länder und Sprachen (Auswahl)",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zwolf-lander-an-einem-tisch",
+      "titleDe": "Zwölf Länder an einem Tisch",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Jeden Donnerstag treffen sich im Leipziger Sprachcafé Menschen aus zwölf verschiedenen Ländern, um miteinander zu reden. Am Nebentisch sitzt Fatima aus Marokko, die seit zwei Jahren in Deutschland lebt und zu Hause Arabisch mit ihren Kindern spricht. Ihr gegenüber sitzt ein junger Mann aus Ungarn, der neben Deutsch auch Englisch und ein bisschen Französisch spricht. Wer eine fremde Sprache noch nicht gut kann, darf sie hier trotzdem benutzen, weil die Runde offen ist und niemand über Fehler lacht. Die Leiterin des Cafés stammt aus den Niederlanden und erzählt gern, dass sie selbst erst mit dreißig richtig Deutsch gelernt hat. Am Ende des Abends schreibt jeder seinen Namen und seine Muttersprache auf eine große Karte, und die Karte hängt dann ein Jahr lang an der Wand.",
+          "ar": "كل يوم خميس يلتقي في مقهى اللغات في لايبزيغ أناس من اثني عشر بلدًا مختلفًا، ليتحدثوا مع بعضهم بعضًا. على الطاولة المجاورة تجلس فاطمة من المغرب، التي تعيش في ألمانيا منذ سنتين وتتحدث في البيت العربية مع أطفالها. مقابلها يجلس شاب من هنغاريا، يتحدث إلى جانب الألمانية الإنجليزية أيضًا وقليلًا من الفرنسية. من لا يتقن لغة غريبة جيدًا بعد، يُسمح له مع ذلك باستخدامها هنا، لأن الجو منفتح ولا يضحك أحد على الأخطاء. مديرة المقهى من هولندا، وتحب أن تحكي أنها هي نفسها لم تتعلم الألمانية جيدًا إلا في سن الثلاثين. في نهاية الأمسية يكتب كل واحد اسمه ولغته الأم على بطاقة كبيرة، وتبقى البطاقة بعد ذلك معلقة على الحائط سنة كاملة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Jeden Donnerstag treffen sich im Leipziger Sprachcafé Menschen aus zwölf verschiedenen Ländern, um miteinander zu reden.",
+          "translationAr": "كل يوم خميس يلتقي في مقهى اللغات في لايبزيغ أناس من اثني عشر بلدًا مختلفًا، ليتحدثوا مع بعضهم بعضًا.",
+          "keyItems": [
+            "كل خميس في مقهى اللغات في لايبزيغ بيتجمعوا ناس من 12 بلد مختلف عشان يتكلموا مع بعض.",
+            "jeden Donnerstag تعبير زمني في حالة النصب، معناه «كل خميس» وبيتكرر.",
+            "treffen sich فعل انعكاسي: الناس بيتقابلوا مع بعض، مش حد بيلاقي حد.",
+            "um ... zu reden جملة هدف، والـzu + المصدر بيروحوا لآخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Jeden Samstag treffen sich im kleinen Park Kinder aus verschiedenen Straßen, um zusammen Fußball zu spielen.",
+              "ar": "كل سبت بيتجمع في الحديقة الصغيرة ولاد من شوارع مختلفة عشان يلعبوا كورة مع بعض.",
+              "focus": ""
+            },
+            {
+              "de": "Jeden Freitag treffen sich in der Bibliothek Schüler aus zwei Schulen, um gemeinsam zu lernen.",
+              "ar": "كل جمعة بيتجمع في المكتبة طلبة من مدرستين عشان يذاكروا مع بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am Nebentisch sitzt Fatima aus Marokko, die seit zwei Jahren in Deutschland lebt und zu Hause Arabisch mit ihren Kindern spricht.",
+          "translationAr": "على الطاولة المجاورة تجلس فاطمة من المغرب، التي تعيش في ألمانيا منذ سنتين وتتحدث في البيت العربية مع أطفالها.",
+          "keyItems": [
+            "على الطاولة اللي جنبها قاعدة فاطمة من المغرب، عايشة في ألمانيا من سنتين وبتتكلم عربي مع ولادها في البيت.",
+            "die هنا مش أداة تعريف عادية، دي جملة وصفية بترجع على Fatima.",
+            "seit zwei Jahren يعني «من سنتين لحد دلوقتي»، وseit بتاخد الداتيف دايمًا.",
+            "zu Hause معناها «في البيت»، لكن nach Hause معناها «للبيت»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Fenster sitzt Ahmed aus Ägypten, der seit einem Jahr in Berlin lebt und zu Hause nur Arabisch spricht.",
+              "ar": "عند الشباك قاعد أحمد من مصر، اللي عايش في برلين من سنة وبيتكلم عربي بس في البيت.",
+              "focus": ""
+            },
+            {
+              "de": "Am Eingang steht Elena aus Griechenland, die seit drei Jahren in Hamburg arbeitet und zu Hause Griechisch mit ihrer Mutter spricht.",
+              "ar": "عند الباب واقفة إيلينا من اليونان، اللي بتشتغل في هامبورغ من تلات سنين وبتتكلم يوناني مع مامتها في البيت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Ihr gegenüber sitzt ein junger Mann aus Ungarn, der neben Deutsch auch Englisch und ein bisschen Französisch spricht.",
+          "translationAr": "مقابلها يجلس شاب من هنغاريا، يتحدث إلى جانب الألمانية الإنجليزية أيضًا وقليلًا من الفرنسية.",
+          "keyItems": [
+            "قصادها قاعد شاب من المجر، بيتكلم غير الألماني إنجليزي وكمان شوية فرنساوي.",
+            "gegenüber بتيجي بعد الضمير في الآخر: ihr gegenüber يعني «قصادها».",
+            "ein junger Mann: بعد أداة النكرة المذكر في المرفوع الصفة بتاخد -er.",
+            "neben Deutsch auch Englisch: neben هنا معناها «إلى جانب»، وبتاخد الداتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Mir gegenüber sitzt eine junge Frau aus Polen, die neben Deutsch auch Russisch und ein bisschen Italienisch spricht.",
+              "ar": "قصادي قاعدة ست شابة من بولندا، بتتكلم غير الألماني روسي وكمان شوية إيطالي.",
+              "focus": ""
+            },
+            {
+              "de": "Ihm gegenüber sitzt ein älterer Herr aus Österreich, der neben Deutsch auch Ungarisch und ein bisschen Tschechisch spricht.",
+              "ar": "قصاده قاعد راجل كبير من النمسا، بيتكلم غير الألماني هنغاري وكمان شوية تشيكي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Wer eine fremde Sprache noch nicht gut kann, darf sie hier trotzdem benutzen, weil die Runde offen ist und niemand über Fehler lacht.",
+          "translationAr": "من لا يتقن لغة غريبة جيدًا بعد، يُسمح له مع ذلك باستخدامها هنا، لأن الجو منفتح ولا يضحك أحد على الأخطاء.",
+          "keyItems": [
+            "اللي لسه ما بيعرفش لغة غريبة كويس، مسموح له يستخدمها هنا برضه، لأن الجو مفتوح ومحدش بيضحك على الغلط.",
+            "Wer ... في الأول معناها «اللي ...»، والجملة كلها بتبقى فاعل الجملة الرئيسية.",
+            "darf ... benutzen: الفعل المساعد في المكان التاني والمصدر في الآخر.",
+            "weil بتبعت الفعل لآخر الجملة (ist, lacht)، وüber Fehler بتاخد النصب."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer eine neue Stadt noch nicht gut kennt, darf trotzdem allein spazieren, weil die Wege sicher sind und niemand etwas dagegen sagt.",
+              "ar": "اللي لسه ما يعرفش مدينة جديدة كويس، مسموح له يتمشى لوحده برضه، لأن الطرق آمنة ومحدش بيقول حاجة.",
+              "focus": ""
+            },
+            {
+              "de": "Wer noch nicht gut kochen kann, darf hier trotzdem mitmachen, weil die Gruppe geduldig ist und niemand über Fehler lacht.",
+              "ar": "اللي لسه ما بيعرفش يطبخ كويس، مسموح له يشارك هنا برضه، لأن الجروب صبور ومحدش بيضحك على الغلط.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Die Leiterin des Cafés stammt aus den Niederlanden und erzählt gern, dass sie selbst erst mit dreißig richtig Deutsch gelernt hat.",
+          "translationAr": "مديرة المقهى من هولندا، وتحب أن تحكي أنها هي نفسها لم تتعلم الألمانية جيدًا إلا في سن الثلاثين.",
+          "keyItems": [
+            "صاحبة المقهى من هولندا، وبتحب تحكي إنها هي نفسها ما اتعلمتش ألماني مظبوط غير لما بقى عندها تلاتين سنة.",
+            "des Cafés إضافة بالجنيتيف، والاسم بياخد -s في الآخر.",
+            "aus den Niederlanden: دول زي هولندا بتيجي دايمًا بأداة جمع: die Niederlande.",
+            "في جملة dass الفعل المصرّف بيروح للآخر، ومع الـPerfekt بيبقى hat بعد gelernt."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Lehrerin des Kurses stammt aus der Schweiz und erzählt gern, dass sie selbst erst mit vierzig richtig Englisch gelernt hat.",
+              "ar": "مدرّسة الكورس من سويسرا، وبتحب تحكي إنها هي نفسها ما اتعلمتش إنجليزي مظبوط غير لما بقى عندها أربعين سنة.",
+              "focus": ""
+            },
+            {
+              "de": "Der Chef der Firma stammt aus der Türkei und erzählt gern, dass er selbst erst mit fünfundzwanzig richtig Deutsch gelernt hat.",
+              "ar": "مدير الشركة من تركيا، وبيحب يحكي إنه هو نفسه ما اتعلمش ألماني مظبوط غير لما بقى عنده خمسة وعشرين سنة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende des Abends schreibt jeder seinen Namen und seine Muttersprache auf eine große Karte, und die Karte hängt dann ein Jahr lang an der Wand.",
+          "translationAr": "في نهاية الأمسية يكتب كل واحد اسمه ولغته الأم على بطاقة كبيرة، وتبقى البطاقة بعد ذلك معلقة على الحائط سنة كاملة.",
+          "keyItems": [
+            "في آخر الأمسية كل واحد بيكتب اسمه ولغته الأم على كارت كبير، والكارت بيفضل معلق على الحيطة سنة كاملة.",
+            "jeder فاعل مفرد، والضمير seinen / seine بيتغير حسب الاسم اللي بعده.",
+            "auf eine große Karte حركة (Wohin؟) وبتاخد النصب.",
+            "an der Wand مكان ثابت (Wo؟) وبياخد الداتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende des Kurses schreibt jeder seinen Namen und seine Adresse auf ein kleines Blatt, und das Blatt hängt dann einen Monat lang an der Tür.",
+              "ar": "في آخر الكورس كل واحد بيكتب اسمه وعنوانه على ورقة صغيرة، والورقة بتفضل معلقة على الباب شهر كامل.",
+              "focus": ""
+            },
+            {
+              "de": "Am Anfang des Jahres schreibt jeder sein Ziel und seinen Wunsch auf eine bunte Karte, und die Karte hängt dann ein Jahr lang über dem Schreibtisch.",
+              "ar": "في أول السنة كل واحد بيكتب هدفه وأمنيته على كارت ملون، والكارت بيفضل معلق فوق المكتب سنة كاملة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "vocabulary",
+          "title": "Wortschatz • المفردات",
+          "words": [
+            {
+              "word": "das Land / die Länder",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "البلد / البلاد",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Sprache",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "اللغة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Muttersprache",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "اللغة الأم",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Fremdsprache",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "اللغة الأجنبية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "sprechen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يتحدث",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "reden",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يتكلم",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "sagen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يقول",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "verstehen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يفهم",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "lernen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يتعلم",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "sich treffen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يتقابل (مع بعض)",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "das Sprachcafé",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "مقهى اللغات",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Tisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الطاولة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Nebentisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الطاولة المجاورة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "gegenüber",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "مقابل / قصاد",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "sitzen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يجلس",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "stehen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يقف",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "seit",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "منذ",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "zu Hause",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "في البيت",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Mensch / die Menschen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الإنسان / الناس",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "fremd",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "غريب",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "verschieden",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "مختلف",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "jung",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "صغير السن",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "offen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "منفتح",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Runde",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الجلسة / المجموعة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "benutzen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يستخدم",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "trotzdem",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "مع ذلك / برضه",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "lachen über",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يضحك على",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Fehler",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الخطأ",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Leiterin",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المديرة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "stammen aus",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يعود أصله إلى",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "erzählen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يحكي",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "richtig",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "صحيح / بشكل صحيح",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Deutschland",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "ألمانيا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Niederlande",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "هولندا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Schweiz",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "سويسرا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Türkei",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "تركيا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Österreich",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "النمسا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Ungarn",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "هنغاريا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Polen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "بولندا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Marokko",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المغرب",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Griechenland",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "اليونان",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Schweden",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "السويد",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Dänemark",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الدنمارك",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Portugal",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "البرتغال",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Tschechien",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "التشيك",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Großbritannien",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "بريطانيا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Russland",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "روسيا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Frankreich",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "فرنسا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Spanien",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "إسبانيا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Italien",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "إيطاليا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Arabisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "العربية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Deutsch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الألمانية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Englisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الإنجليزية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Französisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الفرنسية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Italienisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الإيطالية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Spanisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الإسبانية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Russisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الروسية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Polnisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "البولندية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Türkisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "التركية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Griechisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "اليونانية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Ungarisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الهنغارية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Tschechisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "التشيكية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Niederländisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الهولندية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Schwedisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "السويدية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Dänisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الدنماركية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "Portugiesisch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "البرتغالية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Karte",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "البطاقة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Wand",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الحائط",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "hängen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يكون معلقًا / يعلق",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "schreiben",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يكتب",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "das Ende",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "النهاية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Abend",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المساء",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "ein bisschen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "قليلًا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "miteinander",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "مع بعض",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            }
+          ]
+        },
+        {
+          "id": "word-relations",
+          "type": "redemittel",
+          "title": "Wortverbindungen • تعبيرات مهمة",
+          "items": [
+            {
+              "expressionDe": "eine Sprache sprechen",
+              "meaningAr": "يتحدث لغة",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "eine Sprache lernen",
+              "meaningAr": "يتعلم لغة",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "die Muttersprache sprechen",
+              "meaningAr": "يتحدث اللغة الأم",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "zu Hause Arabisch sprechen",
+              "meaningAr": "يتحدث العربية في البيت",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "aus Marokko kommen",
+              "meaningAr": "يكون من المغرب",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "aus den Niederlanden stammen",
+              "meaningAr": "يعود أصله إلى هولندا",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "neben Deutsch auch Englisch sprechen",
+              "meaningAr": "يتحدث الإنجليزية إلى جانب الألمانية",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "ein bisschen Französisch sprechen",
+              "meaningAr": "يتحدث قليلًا من الفرنسية",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "miteinander reden",
+              "meaningAr": "يتكلموا مع بعض",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "einen Fehler machen",
+              "meaningAr": "يعمل خطأ",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "über Fehler lachen",
+              "meaningAr": "يضحك على الأخطاء",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "den Namen aufschreiben",
+              "meaningAr": "يكتب الاسم",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "an der Wand hängen",
+              "meaningAr": "يكون معلقًا على الحائط",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "sich mit jemandem treffen",
+              "meaningAr": "يتقابل مع شخص",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "eine Sprache benutzen",
+              "meaningAr": "يستخدم لغة",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            }
+          ]
+        },
+        {
+          "id": "adjectives",
+          "type": "adjective_analysis",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "items": [
+            {
+              "surfaceForm": "verschieden",
+              "meaningAr": "مختلف",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "aus zwölf verschiedenen Ländern"
+            },
+            {
+              "surfaceForm": "fremd",
+              "meaningAr": "غريب / غير مألوف",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "eine fremde Sprache"
+            },
+            {
+              "surfaceForm": "jung",
+              "meaningAr": "صغير السن",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "ein junger Mann"
+            },
+            {
+              "surfaceForm": "offen",
+              "meaningAr": "منفتح",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "die Runde ist offen"
+            },
+            {
+              "surfaceForm": "gut",
+              "meaningAr": "جيد",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "noch nicht gut können"
+            },
+            {
+              "surfaceForm": "richtig",
+              "meaningAr": "صحيح / بشكل سليم",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "richtig Deutsch lernen"
+            },
+            {
+              "surfaceForm": "groß",
+              "meaningAr": "كبير",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "eine große Karte"
+            },
+            {
+              "surfaceForm": "zweisprachig",
+              "meaningAr": "ثنائي اللغة",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "zweisprachig aufwachsen"
+            }
+          ]
+        },
+        {
+          "id": "adjective-declension",
+          "type": "grammar",
+          "title": "Adjektivdeklination • تصريف الصفات",
+          "nameDe": "Adjektivdeklination",
+          "explanationAr": "1. بعد أداة التعريف (der / die / das): النهاية -e في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية -en في كل الحالات الأخرى.\n- die fremde Sprache (مؤنث، Nominativ ← -e)\n- der junge Mann (مذكر، Nominativ ← -e)\n- im Leipziger Sprachcafé (محايد، Dativ ← -en)\n- die große Karte (مؤنث، Akkusativ ← -e)\n\n2. بعد أداة النكرة (ein / eine / einen): الصفة بتاخد العلامة اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة «مش شايلة» العلامة كاملة.\n- ein junger Mann (مذكر، Nominativ ← -er)\n- eine fremde Sprache (مؤنث، Nominativ ← -e)\n- eine große Karte (مؤنث، Akkusativ ← -e)\n- mit einem kleinen Kind (محايد، Dativ ← -en)\n\n3. بدون أداة (الجمع أو بعد كلمات زي viele, einige): الصفة بتاخد نهاية قوية.\n- aus zwölf verschiedenen Ländern (جمع، Dativ ← -en)\n- viele fremde Sprachen (جمع، Akkusativ ← -e)\n- gute Freunde (جمع، Nominativ ← -e)\n\n4. المقارنة (Komparativ): الصفة القصيرة بتاخد -er، والتأكيد بيبقى بـviel مش mehr، والمقارنة بـals.\n- gut ← besser ← am besten\n- gern ← lieber ← am liebsten\n- Deutsch ist für mich schwerer als Englisch. (الألماني أصعب من الإنجليزي بالنسبة لي)\n- Meine Schwester spricht viel besser Arabisch als ich. (أختي بتتكلم عربي أحسن مني بكتير)\n\n5. صفة المكان (Herkunftsadjektiv): الصفة اللي جاية من اسم مدينة بتاخد -er وبتفضل زي ما هي من غير تصريف.\n- das Leipziger Sprachcafé (مقهى لايبزيغ)\n- die Berliner Straße (شارع برلين)\n- ein Hamburger Student (طالب من هامبورغ)",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "grammar-11",
+          "type": "grammar",
+          "title": "A. Relativsätze mit der, die, das",
+          "nameDe": "A. Relativsätze mit der, die, das",
+          "explanationAr": "الجملة الوصفية بتوصف اسم قبلها، وأداة الوصف بتاخد الجنس والعدد من الاسم اللي بترجع عليه، والحالة من وظيفتها في الجملة. الفعل المصرّف بيروح لآخر الجملة الوصفية.\n- Fatima, die seit zwei Jahren in Deutschland lebt, ... — فاطمة، اللي عايشة في ألمانيا من سنتين، ...\n- ein junger Mann, der neben Deutsch auch Englisch spricht — شاب بيتكلم الإنجليزية كمان غير الألماني\n- die Karte, die an der Wand hängt — الكارت اللي معلق على الحيطة\n- Menschen, die eine fremde Sprache lernen — ناس بيتعلموا لغة غريبة\nHinweis: الجملة الوصفية بتيجي بعد الاسم على طول، وبينهم فاصلة. في الألماني المكتوب الفاصلة إلزامية، عكس الإنجليزي.",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "grammar-12",
+          "type": "grammar",
+          "title": "B. um ... zu + Infinitiv",
+          "nameDe": "B. um ... zu + Infinitiv",
+          "explanationAr": "عشان نقول «هدف» بنستخدم um ... zu + المصدر في آخر الجملة. لو الفاعل في الجملتين واحد، بنستخدم um ... zu. لو الفاعل مختلف، بنستخدم damit + فعل مصرّف.\n- Sie treffen sich, um miteinander zu reden. — بيتقابلوا عشان يتكلموا مع بعض.\n- Ich lerne Deutsch, um in Deutschland zu arbeiten. — بتعلم ألماني عشان أشتغل في ألمانيا.\n- Ich spreche langsam, damit du mich verstehst. — بتكلم بالراحة عشان إنت تفهمني.\nHinweis: الفعل المنفصل بيرجع كامل في الآخر: um einzukaufen, um anzurufen.",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "grammar-13",
+          "type": "grammar",
+          "title": "C. Länder, Sprachen und Nationalitäten",
+          "nameDe": "C. Länder, Sprachen und Nationalitäten",
+          "explanationAr": "معظم أسماء البلاد بتيجي بدون أداة: Deutschland, Frankreich, Marokko, Ungarn, Polen, Österreich. لكن فيه بلاد بتيجي بأداة وبتاخد الداتيف مع in: die Niederlande, die Schweiz, die Türkei, die USA, der Iran.\n- Ich lebe in Deutschland. — بعيش في ألمانيا (بدون أداة)\n- Sie stammt aus den Niederlanden. — أصلها من هولندا (جمع + Dativ)\n- Er kommt aus der Türkei. — هو من تركيا (مؤنث + Dativ)\n- Wir fahren in die Schweiz. — إحنا رايحين سويسرا (حركة ← Akkusativ)\nأسماء اللغات بتيجي بدون أداة، وبنقول auf + اللغة لما نتكلم عن طريقة الكلام:\n- Ich spreche Arabisch und ein bisschen Deutsch. — بتكلم عربي وشوية ألماني.\n- Wie sagt man das auf Deutsch? — بنقول ده إزاي بالألماني؟\n- Das Buch ist auf Englisch. — الكتاب بالإنجليزي.\nHinweis: nach بتيجي مع البلاد اللي بدون أداة (nach Deutschland), وin بتيجي مع البلاد اللي بأداة (in die Türkei).",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "grammar-14",
+          "type": "grammar",
+          "title": "D. Wechselpräpositionen: Wo? und Wohin?",
+          "nameDe": "D. Wechselpräpositionen: Wo? und Wohin?",
+          "explanationAr": "حروف المكان زي in, an, auf, über, unter, vor, hinter, neben, zwischen بتاخد الداتيف لو المكان ثابت (Wo?) والنصب لو فيه حركة (Wohin?).\n- Die Karte hängt an der Wand. — الكارت معلق على الحيطة (Wo? ← Dativ)\n- Sie schreibt den Namen auf eine Karte. — بتكتب الاسم على كارت (Wohin? ← Akkusativ)\n- Im Sprachcafé sitzen Menschen aus zwölf Ländern. — في مقهى اللغات قاعدين ناس من 12 بلد (Wo? ← Dativ)\n- Ich gehe ins Sprachcafé. — بروح مقهى اللغات (Wohin? ← Akkusativ)\nHinweis: im = in + dem، وins = in + das، وam = an + dem، وans = an + das.",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "redemittel",
+          "type": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "items": [
+            {
+              "expressionDe": "Welche Sprachen sprichst du?",
+              "meaningAr": "ما اللغات اللي بتتكلمها؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich spreche Arabisch und ein bisschen Englisch.",
+              "meaningAr": "بتكلم عربي وشوية إنجليزي.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Was ist deine Muttersprache?",
+              "meaningAr": "ما لغتك الأم؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Meine Muttersprache ist Arabisch.",
+              "meaningAr": "لغتي الأم هي العربية.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Woher kommst du?",
+              "meaningAr": "إنت منين؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich komme aus Ägypten.",
+              "meaningAr": "أنا من مصر.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich lebe seit zwei Jahren in Deutschland.",
+              "meaningAr": "عايش في ألمانيا من سنتين.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Sprichst du auch Französisch?",
+              "meaningAr": "بتتكلم فرنساوي كمان؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich lerne gerade Deutsch.",
+              "meaningAr": "بتعلم ألماني دلوقتي.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Deutsch ist meine zweite Fremdsprache.",
+              "meaningAr": "الألماني هي لغتي الأجنبية التانية.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich kann schon ganz gut Deutsch lesen.",
+              "meaningAr": "بقيت أعرف أقرأ ألماني كويس.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich verstehe nur ein bisschen.",
+              "meaningAr": "بفهم شوية بس.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Kannst du das bitte wiederholen?",
+              "meaningAr": "ممكن تعيد ده من فضلك؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Wie sagt man das auf Deutsch?",
+              "meaningAr": "بنقول ده إزاي بالألماني؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Was bedeutet dieses Wort?",
+              "meaningAr": "الكلمة دي معناها إيه؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich spreche drei Sprachen.",
+              "meaningAr": "بتكلم تلات لغات.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Meine Kinder wachsen zweisprachig auf.",
+              "meaningAr": "ولادي بيتربوا على لغتين.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "In meinem Kurs sind Leute aus zwölf Ländern.",
+              "meaningAr": "في الكورس بتاعي ناس من 12 بلد.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich habe Angst, Fehler zu machen.",
+              "meaningAr": "بخاف أغلط.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Man lernt eine Sprache, wenn man sie jeden Tag benutzt.",
+              "meaningAr": "الواحد بيتعلم لغة لما يستخدمها كل يوم.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            }
+          ]
+        },
+        {
+          "id": "reading",
+          "type": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "mainIdea": "",
+          "detailQuestions": [
+            "Worum geht es im Text hauptsächlich?",
+            "A. Im Sprachcafé schreiben die Gäste nur Grammatiktests und bezahlen für jeden Fehler.",
+            "B. Im Sprachcafé treffen sich Menschen aus vielen Ländern und sprechen offen miteinander.",
+            "C. Im Sprachcafé arbeiten nur Leute aus den Niederlanden, und Gäste gibt es keine.",
+            "D. Im Sprachcafé lernen die Gäste eine Woche lang nur Zahlen und Adressen.",
+            "Wann und wo treffen sich die Menschen im Text?",
+            "Woher kommt Fatima, und welche Sprache spricht sie mit ihren Kindern?",
+            "Welche Sprachen spricht der junge Mann aus Ungarn?",
+            "Warum darf man hier auch eine Sprache benutzen, die man noch nicht gut kann?",
+            "Woher stammt die Leiterin, und wann hat sie richtig Deutsch gelernt?",
+            "Was schreiben die Gäste am Ende auf, und was passiert mit der Karte?"
+          ],
+          "contextClues": [
+            {
+              "word": "Runde",
+              "contextMeaningAr": "من السياق: مجموعة الناس القاعدين مع بعض على الطاولة، مش «دايرة» بالمعنى الحرفي.",
+              "clue": ""
+            },
+            {
+              "word": "stammt",
+              "contextMeaningAr": "من السياق: فعل مرتبط بالأصل والبلد اللي الإنسان جاي منه.",
+              "clue": ""
+            },
+            {
+              "word": "trotzdem",
+              "contextMeaningAr": "من السياق: بتربط بين مشكلة (اللسان مش كويس) ونتيجة عكس المتوقع (برضه مسموح).",
+              "clue": ""
+            },
+            {
+              "word": "ein bisschen",
+              "contextMeaningAr": "من السياق: كمية صغيرة من اللغة، عكس «بطلاقة».",
+              "clue": ""
+            }
+          ]
+        },
+        {
+          "id": "speaking",
+          "type": "speaking",
+          "title": "Sprechen • المحادثة",
+          "questions": [
+            "Welche Sprachen sprichst du, und welche lernst du gerade?",
+            "Was ist deine Muttersprache, und sprichst du sie jeden Tag?",
+            "Woher kommst du, und seit wann lebst du in Deutschland?",
+            "Welche Sprache sprichst du mit deinen Kindern oder mit deiner Familie?",
+            "Wo hast du Deutsch gelernt, und wer hat dir dabei geholfen?",
+            "Hast du Angst, Fehler zu machen? Warum?",
+            "Was ist für dich beim Sprachenlernen am schwierigsten?"
+          ],
+          "requiredPoints": [
+            "Deutsch: Erzähl in 1–2 Minuten über deine Sprachen. Welche Sprache ist deine Muttersprache? Wo und wann sprichst du sie? Welche Fremdsprachen sprichst du, und wie gut? Seit wann lernst du Deutsch, und wo benutzt du es jeden Tag? Sprich in ganzen Sätzen, benutze mindestens zwei Relativsätze mit der / die / das und einen Satz mit um ... zu.",
+            "بالعربية: احكِ في دقيقة إلى دقيقتين عن لغاتك. إيه لغتك الأم؟ بتتكلمها فين وامتى؟ إيه اللغات الأجنبية اللي بتتكلمها ومستواك فيها إيه؟ من امتى بتتعلم ألماني، وبتستخدمه فين كل يوم؟ اتكلم بجمل كاملة، واستخدم جملتين وصفيّتين على الأقل بـder / die / das وجملة واحدة بـum ... zu."
+          ],
+          "supportPhrases": [
+            "Meine Muttersprache ist ...",
+            "Ich spreche ... und ein bisschen ...",
+            "Ich komme aus ..., aber ich lebe seit ... in ...",
+            "Ich lerne Deutsch, um ... zu ...",
+            "Zu Hause spreche ich ..., auf der Arbeit spreche ich ...",
+            "Am schwierigsten ist für mich die Aussprache.",
+            "Ich habe keine Angst mehr, Fehler zu machen, weil ..."
+          ],
+          "instructionDe": "Erzähl in 1–2 Minuten über deine Sprachen. Welche Sprache ist deine Muttersprache? Wo und wann sprichst du sie? Welche Fremdsprachen sprichst du, und wie gut? Seit wann lernst du Deutsch, und wo benutzt du es jeden Tag? Sprich in ganzen Sätzen, benutze mindestens zwei Relativsätze mit der / die / das und einen Satz mit um ... zu.",
+          "instructionAr": "احكِ في دقيقة إلى دقيقتين عن لغاتك. إيه لغتك الأم؟ بتتكلمها فين وامتى؟ إيه اللغات الأجنبية اللي بتتكلمها ومستواك فيها إيه؟ من امتى بتتعلم ألماني، وبتستخدمه فين كل يوم؟ اتكلم بجمل كاملة، واستخدم جملتين وصفيّتين على الأقل بـder / die / das وجملة واحدة بـum ... zu.",
+          "targetDuration": "1–2 Minuten"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Muttersprache“?",
+          "options": [
+            "اللغة الأجنبية",
+            "اللغة الأم",
+            "اللهجة",
+            "الكلمة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "اللغة الأم"
+        },
+        {
+          "questionDe": "Was bedeutet „der Fehler“?",
+          "options": [
+            "الخطأ",
+            "الحائط",
+            "البطاقة",
+            "البلد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الخطأ"
+        },
+        {
+          "questionDe": "Was bedeutet „stammen aus“?",
+          "options": [
+            "يسكن في",
+            "يعود أصله إلى",
+            "يتحدث",
+            "يتعلم"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يعود أصله إلى"
+        },
+        {
+          "questionDe": "„Ihr gegenüber sitzt ein ___ Mann aus Ungarn.“",
+          "options": [
+            "junge",
+            "jungen",
+            "junger",
+            "junges"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "junger"
+        },
+        {
+          "questionDe": "„Sie schreibt ihren Namen auf eine ___ Karte.“",
+          "options": [
+            "großen",
+            "große",
+            "großer",
+            "großes"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "große"
+        },
+        {
+          "questionDe": "„..., dass sie selbst erst mit dreißig richtig Deutsch gelernt hat.“ In welcher Zeitform steht „gelernt hat“?",
+          "options": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt",
+            "Futur"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Perfekt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Nebentisch sitzt Fatima, die lebt seit zwei Jahren in Deutschland.",
+            "Am Nebentisch sitzt Fatima, die seit zwei Jahren in Deutschland lebt.",
+            "Am Nebentisch sitzt Fatima, die seit zwei Jahren lebt in Deutschland.",
+            "Am Nebentisch sitzt Fatima, die seit zwei Jahren in Deutschland leben."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Am Nebentisch sitzt Fatima, die seit zwei Jahren in Deutschland lebt."
+        },
+        {
+          "questionDe": "„Die Karte hängt an ___ Wand.“",
+          "options": [
+            "die",
+            "der",
+            "dem",
+            "den"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "„Ich lerne Deutsch, ___ ich in Deutschland arbeiten will.“",
+          "options": [
+            "dass",
+            "weil",
+            "denn",
+            "wenn"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "weil"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Jeden Donnerstag treffen sich im Sprachcafé Menschen aus zwölf Ländern.",
+            "Jeden Donnerstag treffen im Sprachcafé sich Menschen aus zwölf Ländern.",
+            "Jeden Donnerstag sich treffen im Sprachcafé Menschen aus zwölf Ländern.",
+            "Jeden Donnerstag treffen Menschen aus zwölf Ländern sich im Sprachcafé."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Jeden Donnerstag treffen sich im Sprachcafé Menschen aus zwölf Ländern."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "01",
+    "mainDe": "Person und Identität",
+    "mainAr": "الشخص والهوية",
+    "subId": "01-02",
+    "subDe": "Länder und Sprachen (Auswahl)",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,1045 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-01-01",
+  "titleDe": "Fragen und Antworten zur Person",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-neuer-anfang-in-deutschland",
+      "titleDe": "Ein neuer Anfang in Deutschland",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Amir im September in Hannover ankam, hatte er nur einen Koffer und einen Brief von seiner neuen Firma dabei. Die erste Woche war schwierig, weil er die Stadt noch nicht kannte und jeden Satz im Kopf übersetzen musste. In der Sprachschule lernte er schnell andere Menschen aus Syrien, Polen und der Türkei kennen. Mit seiner Nachbarin Frau Krüger übte er jeden Abend auf dem Balkon ein paar neue Wörter. Nach drei Monaten fühlte er sich schon viel sicherer und fand einen kleinen Job in einem Café. Heute sagt er, dass der Anfang hart war, aber dass Deutschland für ihn langsam ein Zuhause wird.",
+          "ar": "عندما وصل أمير إلى هانوفر في سبتمبر، لم يكن معه إلا حقيبة سفر واحدة وخطاب من شركته الجديدة. كان الأسبوع الأول صعبًا، لأنه لم يكن يعرف المدينة بعد، وكان عليه أن يترجم كل جملة في رأسه. في مدرسة اللغة تعرّف بسرعة على أشخاص آخرين من سوريا وبولندا وتركيا. ومع جارته السيدة كروغر كان يتدرب كل مساء على الشرفة على بضع كلمات جديدة. بعد ثلاثة أشهر شعر بأنه أصبح أكثر ثقة بنفسه بكثير، ووجد عملًا صغيرًا في مقهى. واليوم يقول إن البداية كانت قاسية، لكن ألمانيا تصبح له ببطء وطنًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Amir im September in Hannover ankam, hatte er nur einen Koffer und einen Brief von seiner neuen Firma dabei.",
+          "translationAr": "عندما وصل أمير إلى هانوفر في سبتمبر، لم يكن معه إلا حقيبة سفر واحدة وخطاب من شركته الجديدة.",
+          "keyItems": [
+            "أمير وصل هانوفر في سبتمبر ومعاه حقيبة وخطاب من شركته الجديدة وبس. البداية من الصفر.",
+            "als تفتح حكاية حاجة حصلت مرة واحدة في الماضي.",
+            "hatte ... dabei يعني «كان معه»، والشيء اللي معه بيقف بين الكلمتين.",
+            "nur صغيرة لكنها بتغيّر الإحساس: حقيبة واحدة فقط."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Sara im März in Hamburg ankam, hatte sie nur eine Tasche und ein Handy dabei.",
+              "ar": "لما وصلت سارة هامبورغ في مارس، كان معها شنطة وموبايل بس.",
+              "focus": ""
+            },
+            {
+              "de": "Als Omar im Oktober in München ankam, hatte er nur ein Fahrrad und einen Rucksack dabei.",
+              "ar": "لما وصل عمر ميونخ في أكتوبر، كان معه عجلة وشنطة ظهر بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Die erste Woche war schwierig, weil er die Stadt noch nicht kannte und jeden Satz im Kopf übersetzen musste.",
+          "translationAr": "كان الأسبوع الأول صعبًا، لأنه لم يكن يعرف المدينة بعد، وكان عليه أن يترجم كل جملة في رأسه.",
+          "keyItems": [
+            "أول أسبوع كان صعب: لسه ما يعرفش المدينة، وكان لازم يترجم كل جملة في دماغه قبل ما يفهمها.",
+            "noch nicht معناها «لسه ما…»، مش نفي عادي.",
+            "im Kopf übersetzen صورة كلامية: يترجم في دماغه الأول.",
+            "musste في الآخر بتقول إن ده كان اضطرار مش اختيار."
+          ],
+          "newExamples": [
+            {
+              "de": "Die erste Woche war ruhig, weil sie die Nachbarn noch nicht kannte und jeden Tag zu Hause bleiben musste.",
+              "ar": "الأسبوع الأول كان هادي، لأنها لسه ما تعرفش الجيران وكان لازم تفضل في البيت كل يوم.",
+              "focus": ""
+            },
+            {
+              "de": "Der erste Monat war anstrengend, weil er den Weg noch nicht kannte und jeden Morgen früh aufstehen musste.",
+              "ar": "الشهر الأول كان متعب، لأنه لسه ما يعرفش الطريق وكان لازم يصحى بدري كل صباح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "In der Sprachschule lernte er schnell andere Menschen aus Syrien, Polen und der Türkei kennen.",
+          "translationAr": "في مدرسة اللغة تعرّف بسرعة على أشخاص آخرين من سوريا وبولندا وتركيا.",
+          "keyItems": [
+            "في مدرسة اللغة اتعرّف بسرعة على ناس تانيين من سوريا وبولندا وتركيا.",
+            "kennenlernen بيتقسم لنصين: lernte في مكانه وkennen في آخر الجملة.",
+            "andere Menschen aus … يعني «ناس تانيين من …»، وaus بتقول البلد الأصل.",
+            "الفاعل er جاي بعد الفعل، لأن الجملة بدأت بالمكان."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Deutschkurs lernte sie schnell andere Studenten aus Ägypten und Tunesien kennen.",
+              "ar": "في كورس الألماني اتعرّفت بسرعة على طلبة تانيين من مصر وتونس.",
+              "focus": ""
+            },
+            {
+              "de": "Im Sportverein lernte er schnell andere Spieler aus Spanien und Italien kennen.",
+              "ar": "في نادي الرياضة اتعرّف بسرعة على لاعبين تانيين من إسبانيا وإيطاليا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Mit seiner Nachbarin Frau Krüger übte er jeden Abend auf dem Balkon ein paar neue Wörter.",
+          "translationAr": "ومع جارته السيدة كروغر كان يتدرب كل مساء على الشرفة على بضع كلمات جديدة.",
+          "keyItems": [
+            "مع جارته السيدة كروغر كان بيتدرب كل مساء على الشرفة على كام كلمة جديدة.",
+            "Frau Krüger جاية بعد seiner Nachbarin لتوضيح مين هي.",
+            "jeden Abend يعني «كل مساء»، وبتتكرر بنفس الشكل دايمًا.",
+            "ein paar معناها «كام / بضع»، والاسم بعدها بيجي جمع."
+          ],
+          "newExamples": [
+            {
+              "de": "Mit seinem Kollegen Herrn Bauer übte er jeden Morgen im Büro ein paar neue Sätze.",
+              "ar": "مع زميله السيد باور كان بيتدرب كل صباح في المكتب على كام جملة جديدة.",
+              "focus": ""
+            },
+            {
+              "de": "Mit ihrer Schwester Leila übte sie jeden Samstag in der Küche ein paar neue Wörter.",
+              "ar": "مع أختها ليلى كانت بتتدرب كل سبت في المطبخ على كام كلمة جديدة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Nach drei Monaten fühlte er sich schon viel sicherer und fand einen kleinen Job in einem Café.",
+          "translationAr": "بعد ثلاثة أشهر شعر بأنه أصبح أكثر ثقة بنفسه بكثير، ووجد عملًا صغيرًا في مقهى.",
+          "keyItems": [
+            "بعد 3 شهور حس إنه بقى واثق أكتر في نفسه بكتير، ولقى شغل صغير في مقهى.",
+            "sich fühlen بتيجي معاها ضمير بيرجع على الفاعل: er fühlte sich.",
+            "schon هنا معناها «بقى / بالفعل»، وبتدّي إحساس التقدم.",
+            "viel sicherer: بنقول viel مش mehr."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach zwei Wochen fühlte sie sich schon viel ruhiger und fand eine kleine Wohnung in der Stadt.",
+              "ar": "بعد أسبوعين حسّت إنها بقيت أهدى بكتير، ولقت شقة صغيرة في المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Nach einem Jahr fühlte er sich schon viel wohler und fand einen besseren Platz im Kurs.",
+              "ar": "بعد سنة حس إنه بقى مرتاح أكتر بكتير، ولقى مكان أحسن في الكورس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Heute sagt er, dass der Anfang hart war, aber dass Deutschland für ihn langsam ein Zuhause wird.",
+          "translationAr": "واليوم يقول إن البداية كانت قاسية، لكن ألمانيا تصبح له ببطء وطنًا.",
+          "keyItems": [
+            "دلوقتي بيقول إن البداية كانت صعبة، لكن ألمانيا بقت ببطء وطن بالنسبة له.",
+            "dass اتكررت بعد aber، والاتنين الفعل فيهم في الآخر.",
+            "für ihn معناها «بالنسبة له»، وهي اللي بتحوّل Zuhause من مكان لواحد.",
+            "langsam هنا معناها «ببطء / بالتدريج»، مش «بطيء»."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute sagt sie, dass die Arbeit schwer war, aber dass die Kollegen für sie langsam wie Familie werden.",
+              "ar": "دلوقتي بتقول إن الشغل كان صعب، لكن الزمايل بقوا ليها بالتدريج زي العيلة.",
+              "focus": ""
+            },
+            {
+              "de": "Heute sagt er, dass die Sprache am Anfang fremd war, aber dass die Stadt für ihn langsam eine Heimat wird.",
+              "ar": "دلوقتي بيقول إن اللغة في الأول كانت غريبة، لكن المدينة بقت له بالتدريج وطن.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "vocabulary",
+          "title": "Wortschatz • المفردات",
+          "words": [
+            {
+              "word": "der Anfang",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "البداية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "ankommen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يصل",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Koffer",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "حقيبة السفر",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Brief",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الخطاب / الرسالة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Firma",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الشركة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Woche",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الأسبوع",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Stadt",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المدينة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "kennen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يعرف (شخصًا أو مكانًا)",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "übersetzen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يترجم",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Satz",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الجملة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Kopf",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الرأس",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Sprachschule",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "مدرسة اللغة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "kennenlernen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يتعرّف على",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Mensch / die Menschen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الإنسان / الناس",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Nachbarin",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الجارة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "üben",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يتدرّب على",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Abend",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المساء",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Balkon",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الشرفة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "das Wort / die Wörter",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الكلمة / الكلمات",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "sich fühlen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يشعر (بنفسه)",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "sicher",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "واثق / آمن",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "finden",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يجد",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Job",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "العمل",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "das Café",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المقهى",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "hart",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "قاسٍ / صعب",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "langsam",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "ببطء / تدريجيًا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "das Zuhause",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الوطن / البيت",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "werden",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يصبح",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Muttersprache",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "اللغة الأم",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Sprache",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "اللغة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Beruf",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المهنة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "arbeiten als",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يعمل كـ",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            }
+          ]
+        },
+        {
+          "id": "word-relations",
+          "type": "redemittel",
+          "title": "Wortverbindungen • تعبيرات مهمة",
+          "items": [
+            {
+              "expressionDe": "einen Koffer dabei haben",
+              "meaningAr": "يكون معه حقيبة سفر",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "einen Brief dabei haben",
+              "meaningAr": "يكون معه خطاب",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "jemanden kennenlernen",
+              "meaningAr": "يتعرّف على شخص",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "im Kopf übersetzen",
+              "meaningAr": "يترجم في رأسه",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "ein paar Wörter üben",
+              "meaningAr": "يتدرّب على بضع كلمات",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "sich sicherer fühlen",
+              "meaningAr": "يشعر بأنه أكثر ثقة",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "einen Job finden",
+              "meaningAr": "يجد عملًا",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "ein Zuhause werden",
+              "meaningAr": "يصبح وطنًا",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "eine Sprache sprechen",
+              "meaningAr": "يتحدث لغة",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Deutsch lernen",
+              "meaningAr": "يتعلّم الألمانية",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Was sind Sie von Beruf?",
+              "meaningAr": "ما مهنتك؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich arbeite als ...",
+              "meaningAr": "أعمل كـ ...",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            }
+          ]
+        },
+        {
+          "id": "adjectives",
+          "type": "adjective_analysis",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "items": [
+            {
+              "surfaceForm": "neu",
+              "meaningAr": "جديد",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "eine neue Firma / ein neues Zuhause"
+            },
+            {
+              "surfaceForm": "erst",
+              "meaningAr": "الأول",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "die erste Woche"
+            },
+            {
+              "surfaceForm": "schwierig",
+              "meaningAr": "صعب",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "eine schwierige Woche"
+            },
+            {
+              "surfaceForm": "klein",
+              "meaningAr": "صغير",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "ein kleiner Job"
+            },
+            {
+              "surfaceForm": "ander",
+              "meaningAr": "آخر",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "andere Menschen"
+            },
+            {
+              "surfaceForm": "sicher",
+              "meaningAr": "واثق / آمن",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "er fühlt sich sicherer"
+            },
+            {
+              "surfaceForm": "hart",
+              "meaningAr": "قاسٍ",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "der Anfang war hart"
+            },
+            {
+              "surfaceForm": "langsam",
+              "meaningAr": "بطيء / تدريجي",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "langsam ein Zuhause"
+            }
+          ]
+        },
+        {
+          "id": "adjective-declension",
+          "type": "grammar",
+          "title": "Adjektivdeklination • تصريف الصفات",
+          "nameDe": "Adjektivdeklination",
+          "explanationAr": "1. بعد أداة التعريف (der / die / das): النهاية -e في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية -en في كل الحالات الأخرى.\n- die erste Woche (مؤنث، Nominativ ← -e)\n- der neue Job (مذكر، Nominativ ← -e)\n- in der neuen Stadt (مؤنث، Dativ ← -en)\n- den kleinen Job (مذكر، Akkusativ ← -en)\n\n2. بعد أداة النكرة (ein / eine / einen): يأخذ الصفة النهاية التي كانت ستأخذها أداة التعريف، أي أن الأداة النكرة «لا تحمل» العلامة كاملة.\n- ein neuer Job (مذكر، Nominativ ← -er)\n- ein neues Zuhause (محايد، Nominativ ← -es)\n- eine neue Firma (مؤنث، Nominativ ← -e)\n- einen kleinen Job (مذكر، Akkusativ ← -en)\n- in einem kleinen Café (محايد، Dativ ← -en)\n\n3. بدون أداة (الجمع أو الكلمات مثل ein paar, viele): تأخذ الصفة نهاية قوية.\n- andere Menschen (جمع، Akkusativ ← -e)\n- ein paar neue Wörter (جمع، Akkusativ ← -e)\n- viele neue Wörter (جمع، Nominativ ← -e)\n\n4. المقارنة (Komparativ): الصفة القصيرة تأخذ -er، ونستخدم viel للتأكيد ولا نستخدم mehr.\n- sicher ← sicherer ← am sichersten\n- Er fühlt sich viel sicherer. (أشعر بأنه أكثر ثقة بكثير)\n- Das Leben hier ist teurer als in Damaskus. (الحياة هنا أغلى من دمشق)",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "grammar-11",
+          "type": "grammar",
+          "title": "A. Präteritum",
+          "nameDe": "A. Präteritum",
+          "explanationAr": "في النصوص المكتوبة (الحكاية، الخبر، التقرير) نستخدم الماضي البسيط Präteritum بدل الماضي المركب Perfekt. الأفعال المنتظمة تأخذ جذع الفعل + te، والأفعال القوية تغيّر جذعها.\n- Er lernte schnell Deutsch. — تعلّم الألمانية بسرعة.\n- Er übte jeden Abend auf dem Balkon. — كان يتدرب كل مساء على الشرفة.\n- Er fand einen kleinen Job. — وجد عملًا صغيرًا.\n- Er kam im September an. — وصل في سبتمبر.\nHinweis: في الكلام اليومي يفضّل الألمان Perfekt: Ich habe Deutsch gelernt. لكن في النص المكتوب يبقى Präteritum هو الأصل.",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "grammar-12",
+          "type": "grammar",
+          "title": "B. Nebensätze mit weil und dass",
+          "nameDe": "B. Nebensätze mit weil und dass",
+          "explanationAr": "في الجملة الثانوية يذهب الفعل المصرّف إلى آخر الجملة. weil تعطي السبب، وdass تعني «أنّ» وتأتي بعد أفعال مثل sagen, denken, glauben, wissen.\n- Ich lerne Deutsch, weil ich in Deutschland arbeiten will. — أتعلم الألمانية لأنني أريد العمل في ألمانيا.\n- Die erste Woche war schwierig, weil er die Stadt nicht kannte. — كان الأسبوع الأول صعبًا لأنه لم يكن يعرف المدينة.\n- Er sagt, dass der Anfang hart war. — يقول إن البداية كانت قاسية.\n- Ich glaube, dass er bald neue Freunde findet. — أعتقد أنه سيجد أصدقاء جددًا قريبًا.\nHinweis: إذا بدأت الجملة الثانوية أولًا، تأتي بعدها الجملة الرئيسية والفعل مباشرة: Weil ich arbeiten will, lerne ich Deutsch.",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "grammar-13",
+          "type": "grammar",
+          "title": "C. Präpositionen mit Dativ",
+          "nameDe": "C. Präpositionen mit Dativ",
+          "explanationAr": "حروف الجر mit, nach, aus, von, bei, zu, seit تأخذ الداتيف دائمًا. وحروف المكان in, an, auf, über, unter, vor, hinter, neben, zwischen تأخذ الداتيف مع المكان الثابت (Wo?) والنصب مع الحركة (Wohin?).\n- mit seiner Nachbarin — مع جارته\n- nach drei Monaten — بعد ثلاثة أشهر\n- aus Syrien — من سوريا\n- von seiner neuen Firma — من شركته الجديدة\n- in einem Café — في مقهى (Wo? ← Dativ)\n- auf dem Balkon — على الشرفة (Wo? ← Dativ)\n- Ich gehe in die Sprachschule. — أذهب إلى مدرسة اللغة (Wohin? ← Akkusativ)\nHinweis: im = in + dem، وzur = zu + der، وvom = von + dem.",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "grammar-14",
+          "type": "grammar",
+          "title": "D. Trennbare Verben",
+          "nameDe": "D. Trennbare Verben",
+          "explanationAr": "أفعال مثل ankommen, kennenlernen, einkaufen, aufstehen لها بادئة تنفصل في الجملة الرئيسية: الجزء المصرّف في الموضع الثاني، والبادئة في آخر الجملة.\n- Er kam im September in Hannover an. — وصل إلى هانوفر في سبتمبر.\n- Ich stehe jeden Tag um sieben Uhr auf. — أستيقظ كل يوم الساعة السابعة.\n- Sie lernte ihn in der Sprachschule kennen. — تعرّفت عليه في مدرسة اللغة.\nHinweis: في الجملة الثانوية يبقى الفعل متصلًا: ..., weil er im September in Hannover ankam. وفي الماضي المركب يذهب ge- إلى وسط الفعل: Er ist angekommen.",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "redemittel",
+          "type": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "items": [
+            {
+              "expressionDe": "Wer sind Sie?",
+              "meaningAr": "من أنت؟ (رسمي)",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Wie heißen Sie?",
+              "meaningAr": "ما اسمك؟ (رسمي)",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich heiße ...",
+              "meaningAr": "اسمي ...",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Mein Name ist ...",
+              "meaningAr": "اسمي ...",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Woher kommen Sie?",
+              "meaningAr": "من أين أنت؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich komme aus ...",
+              "meaningAr": "أنا من ...",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Wo wohnen Sie?",
+              "meaningAr": "أين تسكن؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich wohne in ...",
+              "meaningAr": "أسكن في ...",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Welche Sprachen sprechen Sie?",
+              "meaningAr": "ما اللغات التي تتحدثها؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich spreche ...",
+              "meaningAr": "أتحدث ...",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Was ist Ihre Muttersprache?",
+              "meaningAr": "ما لغتك الأم؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Meine Muttersprache ist ...",
+              "meaningAr": "لغتي الأم هي ...",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Was sind Sie von Beruf?",
+              "meaningAr": "ما مهنتك؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Was machen Sie beruflich?",
+              "meaningAr": "ماذا تعمل؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich arbeite als ...",
+              "meaningAr": "أعمل كـ ...",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich lerne jetzt Deutsch.",
+              "meaningAr": "أتعلم الألمانية الآن.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich bin im September nach Deutschland gekommen.",
+              "meaningAr": "وصلت إلى ألمانيا في سبتمبر.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich fühle mich hier schon sicherer.",
+              "meaningAr": "أشعر أنني أكثر ثقة هنا بالفعل.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich habe einen kleinen Job gefunden.",
+              "meaningAr": "وجدت عملًا صغيرًا.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Am Anfang war alles neu für mich.",
+              "meaningAr": "في البداية كان كل شيء جديدًا بالنسبة لي.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            }
+          ]
+        },
+        {
+          "id": "reading",
+          "type": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "mainIdea": "",
+          "detailQuestions": [
+            "Worum geht es im Text hauptsächlich?",
+            "A. Amir macht zwei Wochen Urlaub in Hannover und fährt dann zurück.",
+            "B. Amir beginnt ein neues Leben in Deutschland und lernt, sich zurechtzufinden.",
+            "C. Amir arbeitet seit zehn Jahren in derselben Firma in Hannover.",
+            "D. Amir sucht eine Wohnung in Syrien für seine Familie.",
+            "Wann und wo ist Amir angekommen?",
+            "Warum war die erste Woche schwierig?",
+            "Wen hat er in der Sprachschule kennengelernt?",
+            "Mit wem hat er jeden Abend auf dem Balkon geübt?",
+            "Was hat er nach drei Monaten gefunden?",
+            "Was sagt Amir heute über den Anfang?"
+          ],
+          "contextClues": [
+            {
+              "word": "ankam",
+              "contextMeaningAr": "من السياق: الفعل المرتبط بالسفر والوصول إلى مدينة جديدة.",
+              "clue": ""
+            },
+            {
+              "word": "schwierig",
+              "contextMeaningAr": "من السياق: عكس einfach، ويصف الأسبوع الأول قبل أن يتعلم اللغة.",
+              "clue": ""
+            },
+            {
+              "word": "übte",
+              "contextMeaningAr": "من السياق: فعل يتكرر كل مساء من أجل تعلّم كلمات جديدة.",
+              "clue": ""
+            },
+            {
+              "word": "Zuhause",
+              "contextMeaningAr": "من السياق: المكان الذي يشعر فيه الإنسان بالأمان، وليس مجرد بيت.",
+              "clue": ""
+            }
+          ]
+        },
+        {
+          "id": "speaking",
+          "type": "speaking",
+          "title": "Sprechen • المحادثة",
+          "questions": [
+            "Wie heißt du, und woher kommst du?",
+            "Wann bist du nach Deutschland gekommen?",
+            "Was war in deiner ersten Woche am schwierigsten?",
+            "Wer hat dir am Anfang geholfen?",
+            "Welche Sprachen sprichst du, und welche lernst du noch?",
+            "Was machst du von Beruf, oder was möchtest du werden?",
+            "Was bedeutet für dich „Zuhause“?"
+          ],
+          "requiredPoints": [
+            "Deutsch: Erzähl in 1–2 Minuten von deinem eigenen Anfang an einem neuen Ort. Wann bist du angekommen? Wie war die erste Woche? Wer hat dir geholfen? Was hat sich nach ein paar Monaten verändert? Sprich in ganzen Sätzen, benutze das Präteritum und mindestens zwei Nebensätze mit weil und dass.",
+            "بالعربية: احكِ في دقيقة إلى دقيقتين عن بدايتك أنت في مكان جديد. متى وصلت؟ كيف كان الأسبوع الأول؟ من ساعدك؟ وما الذي تغيّر بعد بضعة أشهر؟ تحدث بجمل كاملة، واستخدم الماضي البسيط (Präteritum) وجملتين ثانويتين على الأقل مع weil وdass."
+          ],
+          "supportPhrases": [
+            "Ich bin im ... nach ... gekommen.",
+            "Am Anfang war alles neu für mich.",
+            "Die erste Woche war schwierig, weil ...",
+            "Meine Nachbarin / mein Kollege hat mir geholfen.",
+            "Nach drei Monaten fühlte ich mich viel sicherer.",
+            "Heute kann ich sagen, dass ...",
+            "Für mich bedeutet Zuhause ..."
+          ],
+          "instructionDe": "Erzähl in 1–2 Minuten von deinem eigenen Anfang an einem neuen Ort. Wann bist du angekommen? Wie war die erste Woche? Wer hat dir geholfen? Was hat sich nach ein paar Monaten verändert? Sprich in ganzen Sätzen, benutze das Präteritum und mindestens zwei Nebensätze mit weil und dass.",
+          "instructionAr": "احكِ في دقيقة إلى دقيقتين عن بدايتك أنت في مكان جديد. متى وصلت؟ كيف كان الأسبوع الأول؟ من ساعدك؟ وما الذي تغيّر بعد بضعة أشهر؟ تحدث بجمل كاملة، واستخدم الماضي البسيط (Präteritum) وجملتين ثانويتين على الأقل مع weil وdass.",
+          "targetDuration": "1–2 Minuten"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Koffer“?",
+          "options": [
+            "الخطاب",
+            "حقيبة السفر",
+            "الشركة",
+            "الشرفة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "حقيبة السفر"
+        },
+        {
+          "questionDe": "Was bedeutet „ankommen“?",
+          "options": [
+            "يترجم",
+            "يجد",
+            "يصل",
+            "يعرف"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يصل"
+        },
+        {
+          "questionDe": "Was bedeutet „die Nachbarin“?",
+          "options": [
+            "الجارة",
+            "الكلمة",
+            "البداية",
+            "اللغة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الجارة"
+        },
+        {
+          "questionDe": "„Die ___ Woche war schwierig.“",
+          "options": [
+            "erstes",
+            "erste",
+            "erster",
+            "ersten"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "erste"
+        },
+        {
+          "questionDe": "„Er fand einen ___ Job in einem Café.“",
+          "options": [
+            "kleiner",
+            "kleines",
+            "kleine",
+            "kleinen"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "kleinen"
+        },
+        {
+          "questionDe": "„In der Sprachschule lernte er andere Menschen kennen.“ In welcher Zeitform steht dieser Satz?",
+          "options": [
+            "Präsens",
+            "Perfekt",
+            "Präteritum",
+            "Futur"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Präteritum"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die erste Woche war schwierig, weil er noch nicht kannte die Stadt.",
+            "Die erste Woche war schwierig, weil er die Stadt noch nicht kannte.",
+            "Die erste Woche war schwierig, weil kannte er die Stadt noch nicht.",
+            "Die erste Woche war schwierig, weil er hat die Stadt noch nicht gekannt."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Die erste Woche war schwierig, weil er die Stadt noch nicht kannte."
+        },
+        {
+          "questionDe": "„___ drei Monaten fühlte er sich viel sicherer.“",
+          "options": [
+            "Vor",
+            "Seit",
+            "Nach",
+            "In"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Nach"
+        },
+        {
+          "questionDe": "„Heute sagt er, ___ der Anfang hart war.“",
+          "options": [
+            "weil",
+            "ob",
+            "wenn",
+            "dass"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "dass"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Mit seiner Nachbarin er übte jeden Abend auf dem Balkon.",
+            "Mit seiner Nachbarin übte er jeden Abend auf dem Balkon.",
+            "Mit seiner Nachbarin übte jeden Abend er auf dem Balkon.",
+            "Mit seiner Nachbarin er jeden Abend auf dem Balkon übte."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Mit seiner Nachbarin übte er jeden Abend auf dem Balkon."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "01",
+    "mainDe": "Person und Identität",
+    "mainAr": "الشخص والهوية",
+    "subId": "01-01",
+    "subDe": "Fragen und Antworten zur Person",
+    "subAr": ""
+  }
+}

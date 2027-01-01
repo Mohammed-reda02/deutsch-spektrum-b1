@@ -1,0 +1,1255 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-01-03",
+  "titleDe": "Zahlen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zahlen-die-man-nie-vergisst",
+      "titleDe": "Zahlen, die man nie vergisst",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In seinem ersten Deutschkurs hatte Karim große Probleme mit den Zahlen, weil die Deutschen die Einer vor den Zehnern nennen. Seine Telefonnummer musste er dreimal wiederholen, und bei der Zahl siebenundsiebzig hat er sich jedes Mal verhört. Später zeigte ihm die Lehrerin, dass man große Zahlen mit Millionen und Milliarden genauso einfach lesen kann wie kleine. Deutschland ist 357.375 Quadratkilometer groß und hat über 84 Millionen Einwohner, aber in der Hauptstadt Berlin wohnen nur etwa 3,8 Millionen Menschen. Auf Platz zehn der meistgesprochenen Sprachen der Welt liegt Deutsch, denn ungefähr 130 Millionen Menschen sprechen es als Mutter- oder Fremdsprache. Heute lacht Karim über seine Angst von damals und sagt, dass Zahlen für ihn nur am Anfang ein Problem waren.",
+          "ar": "في أول كورس ألماني له، واجه كريم مشاكل كبيرة مع الأرقام، لأن الألمان يذكرون الآحاد قبل العشرات. اضطر أن يعيد رقم هاتفه ثلاث مرات، وعند الرقم سبعة وسبعين كان يسمع غلط في كل مرة. وبعد ذلك أوضحت له المعلمة أنه يستطيع قراءة الأرقام الكبيرة بالملايين والمليارات بنفس سهولة الأرقام الصغيرة. ألمانيا مساحتها 357.375 كيلومترًا مربعًا وعدد سكانها أكثر من 84 مليون نسمة، لكن في العاصمة برلين يعيش فقط حوالي 3.8 مليون إنسان. وفي المرتبة العاشرة بين أكثر لغات العالم تحدثًا تأتي الألمانية، لأن حوالي 130 مليون إنسان يتحدثونها كلغة أم أو كلغة أجنبية. واليوم يضحك كريم على خوفه وقتها ويقول إن الأرقام كانت بالنسبة له مشكلة في البداية فقط."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In seinem ersten Deutschkurs hatte Karim große Probleme mit den Zahlen, weil die Deutschen die Einer vor den Zehnern nennen.",
+          "translationAr": "في أول كورس ألماني له، واجه كريم مشاكل كبيرة مع الأرقام، لأن الألمان يذكرون الآحاد قبل العشرات.",
+          "keyItems": [
+            "في أول كورس ألماني ليه، كريم كان عنده مشاكل كبيرة مع الأرقام، لأن الألمان بيقولوا الآحاد قبل العشرات.",
+            "seinem ersten Deutschkurs: بعد حرف الجر in بنستخدم الداتيف، والصفة بتاخد -en.",
+            "Probleme mit + Dativ: التركيبة الثابتة اللي بنقول بيها «عندي مشكلة مع...».",
+            "weil بتبعت الفعل nennen لآخر الجملة، والفاعل die Deutschen جاي بعدها على طول."
+          ],
+          "newExamples": [
+            {
+              "de": "In seinem ersten Monat in Berlin hatte Omar große Probleme mit dem Wetter, weil der Winter dort sehr kalt ist.",
+              "ar": "في أول شهر ليه في برلين، عمر كان عنده مشاكل كبيرة مع الجو، لأن الشتا هناك بارد جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "In ihrem ersten Jahr in Deutschland hatte Sara große Probleme mit der Aussprache, weil manche Laute im Arabischen fehlen.",
+              "ar": "في أول سنة ليها في ألمانيا، سارة كان عندها مشاكل كبيرة مع النطق، لأن فيه أصوات مش موجودة في العربي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Seine Telefonnummer musste er dreimal wiederholen, und bei der Zahl siebenundsiebzig hat er sich jedes Mal verhört.",
+          "translationAr": "اضطر أن يعيد رقم هاتفه ثلاث مرات، وعند الرقم سبعة وسبعين كان يسمع غلط في كل مرة.",
+          "keyItems": [
+            "كان لازم يعيد رقم تليفونه تلات مرات، وعند رقم سبعة وسبعين كان بيسمع غلط كل مرة.",
+            "musste ... wiederholen: الفعل المساعد في المكان التاني والمصدر في الآخر.",
+            "bei der Zahl + Dativ: معناها «عند الرقم / في حالة الرقم ده».",
+            "sich verhören فعل انعكاسي معناه «يسمع غلط»، مش «يسأل»."
+          ],
+          "newExamples": [
+            {
+              "de": "Seine Adresse musste er zweimal wiederholen, und bei der Zahl dreiundvierzig hat er sich jedes Mal verhört.",
+              "ar": "عنوانه كان لازم يعيده مرتين، وعند رقم تلاتة وأربعين كان بيسمع غلط كل مرة.",
+              "focus": ""
+            },
+            {
+              "de": "Ihren Namen musste sie dreimal buchstabieren, und bei dem Buchstaben K hat sie sich jedes Mal vertan.",
+              "ar": "اسمها كان لازم تتهجّاه تلات مرات، وعند حرف الكاف كانت بتغلط كل مرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Später zeigte ihm die Lehrerin, dass man große Zahlen mit Millionen und Milliarden genauso einfach lesen kann wie kleine.",
+          "translationAr": "وبعد ذلك أوضحت له المعلمة أنه يستطيع قراءة الأرقام الكبيرة بالملايين والمليارات بنفس سهولة الأرقام الصغيرة.",
+          "keyItems": [
+            "بعدين ورّته المعلمة إن الواحد يقدر يقرأ الأرقام الكبيرة بالملايين والمليارات بنفس سهولة الأرقام الصغيرة.",
+            "zeigte ihm: الفعل zeigen بياخد مفعول غير مباشر في الداتيف (ihm).",
+            "genauso ... wie: مقارنة متساوية، معناها «بنفس القد / بنفس السهولة».",
+            "man فاعل عام معناه «الواحد / الناس»، والفعل بيبقى مفرد."
+          ],
+          "newExamples": [
+            {
+              "de": "Später zeigte ihm der Kollege, dass man kleine Fehler genauso schnell finden kann wie große.",
+              "ar": "بعدين ورّاه الزميل إن الواحد يقدر يلاقي الأخطاء الصغيرة بنفس سرعة الكبيرة.",
+              "focus": ""
+            },
+            {
+              "de": "Später erklärte ihr die Nachbarin, dass man kurze Briefe genauso gut schreiben kann wie lange.",
+              "ar": "بعدين شرحت لها الجارة إن الواحد يقدر يكتب الخطابات القصيرة بنفس كفاءة الطويلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Deutschland ist 357.375 Quadratkilometer groß und hat über 84 Millionen Einwohner, aber in der Hauptstadt Berlin wohnen nur etwa 3,8 Millionen Menschen.",
+          "translationAr": "ألمانيا مساحتها 357.375 كيلومترًا مربعًا وعدد سكانها أكثر من 84 مليون نسمة، لكن في العاصمة برلين يعيش فقط حوالي 3.8 مليون إنسان.",
+          "keyItems": [
+            "ألمانيا مساحتها 357.375 كم² وعندها أكتر من 84 مليون ساكن، بس في برلين العاصمة عايش حوالي 3.8 مليون إنسان بس.",
+            "357.375: النقطة في الألماني بتفصل الآلاف، والـ357 هنا مش فاصلة عشرية.",
+            "über 84 Millionen: über قبل الرقم معناها «أكثر من»، والاسم بعدها في النصب.",
+            "aber بتبدأ جملة جديدة، والفعل wohnen بيروح للمكان التاني بعد Berlin."
+          ],
+          "newExamples": [
+            {
+              "de": "Österreich ist 83.879 Quadratkilometer groß und hat über 9 Millionen Einwohner, aber in Wien wohnen nur etwa 2 Millionen Menschen.",
+              "ar": "النمسا مساحتها 83.879 كم² وعندها أكتر من 9 مليون ساكن، بس في فيينا عايش حوالي 2 مليون بس.",
+              "focus": ""
+            },
+            {
+              "de": "Ägypten ist über eine Million Quadratkilometer groß und hat mehr als 100 Millionen Einwohner, aber im Niltal wohnen fast alle Menschen.",
+              "ar": "مصر مساحتها أكتر من مليون كم² وعندها أكتر من 100 مليون ساكن، بس في وادي النيل عايش تقريبًا كل الناس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Auf Platz zehn der meistgesprochenen Sprachen der Welt liegt Deutsch, denn ungefähr 130 Millionen Menschen sprechen es als Mutter- oder Fremdsprache.",
+          "translationAr": "وفي المرتبة العاشرة بين أكثر لغات العالم تحدثًا تأتي الألمانية، لأن حوالي 130 مليون إنسان يتحدثونها كلغة أم أو كلغة أجنبية.",
+          "keyItems": [
+            "الألماني في المركز العاشر بين أكتر لغات العالم انتشارًا، لأن حوالي 130 مليون إنسان بيتكلموه كلغة أم أو كلغة أجنبية.",
+            "Auf Platz zehn ... liegt Deutsch: الجملة بدأت بالمركز، فالفعل liegt جه قبله والفاعل بعده.",
+            "denn بتجيب سبب، وبعدها ترتيب عادي: فاعل + فعل + باقي الجملة.",
+            "als Mutter- oder Fremdsprache: als هنا معناها «بصفة / كلغة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf Platz eins der größten Städte Deutschlands liegt Berlin, denn dort wohnen fast vier Millionen Menschen.",
+              "ar": "في المركز الأول بين أكبر مدن ألمانيا برلين، لأن هناك عايش تقريبًا 4 مليون إنسان.",
+              "focus": ""
+            },
+            {
+              "de": "Auf Platz drei der größten Städte Ägyptens liegt Alexandria, denn dort leben über fünf Millionen Menschen.",
+              "ar": "في المركز التالت بين أكبر مدن مصر الإسكندرية، لأن هناك عايش أكتر من 5 مليون إنسان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Heute lacht Karim über seine Angst von damals und sagt, dass Zahlen für ihn nur am Anfang ein Problem waren.",
+          "translationAr": "واليوم يضحك كريم على خوفه وقتها ويقول إن الأرقام كانت بالنسبة له مشكلة في البداية فقط.",
+          "keyItems": [
+            "دلوقتي كريم بيضحك على خوفه القديم ده، وبيقول إن الأرقام كانت مشكلة عنده في الأول بس.",
+            "lachen über + Akkusativ: بنضحك «على» حاجة، والفعل بياخد النصب.",
+            "von damals: تعبير معناه «من الزمن ده / القديم»، ومش بيتصرف.",
+            "في جملة dass الفعل بيروح للآخر: ein Problem waren، والفعل بياخد صيغة الجمع لأنه بيرجع على Zahlen."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute lacht sie über ihre Angst von damals und sagt, dass die Prüfung nur am Anfang schwer war.",
+              "ar": "دلوقتي هي بتضحك على خوفها القديم، وبتقول إن الامتحان كان صعب في الأول بس.",
+              "focus": ""
+            },
+            {
+              "de": "Heute lachen wir über unsere Angst von damals und sagen, dass die erste Woche nur am Anfang schlimm war.",
+              "ar": "دلوقتي إحنا بنضحك على خوفنا القديم، وبنقول إن الأسبوع الأول كان وحش في الأول بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "vocabulary",
+          "title": "Wortschatz • المفردات",
+          "words": [
+            {
+              "word": "die Zahl / die Zahlen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الرقم / الأرقام",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Ziffer",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الرقم المفرد (0-9)",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Nummer",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "النمرة / الرقم",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Telefonnummer",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "رقم التليفون",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "zählen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يعد",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "lesen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يقرأ",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "schreiben",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يكتب",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "nennen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يذكر / يسمّي",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "wiederholen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يعيد",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "dreimal",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "ثلاث مرات",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "das Mal / jedes Mal",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المرة / كل مرة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "sich verhören",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يسمع غلط",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Einer",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الآحاد",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Zehner",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "العشرات",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "hundert",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "مئة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "tausend",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "ألف",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Million",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المليون",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Milliarde",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المليار",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Quadratkilometer",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الكيلومتر المربع",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Fläche",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المساحة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Einwohner / die Einwohner",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الساكن / السكان",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Einwohnerzahl",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "عدد السكان",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Hauptstadt",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "العاصمة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "wohnen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يسكن",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "über",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "أكثر من / فوق",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "etwa / ungefähr",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "تقريبًا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "genau",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "بالضبط",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Platz",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المركز / المكان",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "meistgesprochen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الأكثر تحدثًا",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Welt",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "العالم",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Muttersprache",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "اللغة الأم",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Fremdsprache",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "اللغة الأجنبية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "das Kennzeichen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "لوحة السيارة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "das Auto",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "العربية / السيارة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Zahl aufschreiben",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يكتب الرقم",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "zeigen",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "يوضح / يورّي",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Lehrerin",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المعلمة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "einfach",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "سهل / بسيط",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "groß",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "كبير",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "klein",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "صغير",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "richtig",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "صحيح",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "falsch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "غلط",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "hoch",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "عالي",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "das Problem",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "المشكلة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Angst",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الخوف",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "damals",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "وقتها / زمان",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Kurs",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الكورس",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Anfang",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "البداية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "am Anfang",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "في البداية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "das Ende",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "النهاية",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Prüfung",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الامتحان",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "die Antwort",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الإجابة",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            },
+            {
+              "word": "der Unterschied",
+              "wordType": "",
+              "meaningDe": "",
+              "meaningAr": "الفرق",
+              "exampleDe": "",
+              "exampleAr": "",
+              "usageNote": ""
+            }
+          ]
+        },
+        {
+          "id": "word-relations",
+          "type": "redemittel",
+          "title": "Wortverbindungen • تعبيرات مهمة",
+          "items": [
+            {
+              "expressionDe": "eine Zahl nennen",
+              "meaningAr": "يذكر رقمًا",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "eine Zahl aufschreiben",
+              "meaningAr": "يكتب رقمًا",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "die Telefonnummer wiederholen",
+              "meaningAr": "يعيد رقم التليفون",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "sich verhören",
+              "meaningAr": "يسمع غلط",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "ein Problem mit den Zahlen haben",
+              "meaningAr": "عنده مشكلة مع الأرقام",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "die Einer vor den Zehnern nennen",
+              "meaningAr": "يذكر الآحاد قبل العشرات",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "große Zahlen lesen",
+              "meaningAr": "يقرأ الأرقام الكبيرة",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "über 84 Millionen Einwohner haben",
+              "meaningAr": "عنده أكثر من 84 مليون ساكن",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "357.375 Quadratkilometer groß sein",
+              "meaningAr": "مساحته 357.375 كيلومتر مربع",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "auf Platz zehn liegen",
+              "meaningAr": "في المركز العاشر",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "als Muttersprache sprechen",
+              "meaningAr": "يتحدثها كلغة أم",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "etwa 3,8 Millionen Menschen",
+              "meaningAr": "حوالي 3.8 مليون إنسان",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "ein Kennzeichen haben",
+              "meaningAr": "عنده لوحة سيارة",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "das Kennzeichen L-ZB 6168",
+              "meaningAr": "لوحة السيارة L-ZB 6168",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "genau 8,7 Millionen",
+              "meaningAr": "8.7 مليون بالضبط",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            }
+          ]
+        },
+        {
+          "id": "adjectives",
+          "type": "adjective_analysis",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "items": [
+            {
+              "surfaceForm": "groß",
+              "meaningAr": "كبير",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "große Probleme / große Zahlen"
+            },
+            {
+              "surfaceForm": "klein",
+              "meaningAr": "صغير",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "kleine Zahlen"
+            },
+            {
+              "surfaceForm": "einfach",
+              "meaningAr": "سهل / بسيط",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "eine einfache Zahl"
+            },
+            {
+              "surfaceForm": "richtig",
+              "meaningAr": "صحيح",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "die richtige Zahl"
+            },
+            {
+              "surfaceForm": "falsch",
+              "meaningAr": "غلط",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "eine falsche Zahl sagen"
+            },
+            {
+              "surfaceForm": "hoch",
+              "meaningAr": "عالي",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "eine hohe Zahl"
+            },
+            {
+              "surfaceForm": "meistgesprochen",
+              "meaningAr": "الأكثر تحدثًا",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "die meistgesprochenen Sprachen"
+            },
+            {
+              "surfaceForm": "genau",
+              "meaningAr": "دقيق / بالضبط",
+              "noun": "",
+              "genus": "",
+              "case": "",
+              "article": "",
+              "declensionType": "",
+              "ending": "",
+              "reasonAr": "",
+              "usage": "eine genaue Zahl"
+            }
+          ]
+        },
+        {
+          "id": "adjective-declension",
+          "type": "grammar",
+          "title": "Adjektivdeklination • تصريف الصفات",
+          "nameDe": "Adjektivdeklination",
+          "explanationAr": "1. بعد أداة التعريف (der / die / das): النهاية -e في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية -en في كل الحالات الأخرى.\n- die große Zahl (مؤنث، Nominativ ← -e)\n- der erste Deutschkurs (مذكر، Nominativ ← -e)\n- in seinem ersten Deutschkurs (مذكر، Dativ ← -en)\n- die kleinen Zahlen (جمع، Akkusativ ← -en)\n\n2. بعد أداة النكرة (ein / eine / einen): الصفة بتاخد العلامة اللي كانت هتاخدها أداة التعريف.\n- ein großes Problem (محايد، Nominativ ← -es)\n- eine einfache Zahl (مؤنث، Nominativ ← -e)\n- eine richtige Antwort (مؤنث، Akkusativ ← -e)\n- mit einer falschen Zahl (مؤنث، Dativ ← -en)\n\n3. بدون أداة (الجمع أو بعد viele, manche): الصفة بتاخد نهاية قوية.\n- große Zahlen (جمع، Akkusativ ← -e)\n- viele richtige Antworten (جمع، Akkusativ ← -e)\n- aus zwei verschiedenen Städten (جمع، Dativ ← -en)\n\n4. المقارنة (Komparativ): الصفة القصيرة بتاخد -er، والتأكيد بيبقى بـviel، والمقارنة بـals، والمساواة بـgenauso ... wie.\n- einfach ← einfacher ← am einfachsten\n- groß ← größer ← am größten\n- hoch ← höher ← am höchsten\n- Große Zahlen sind genauso einfach wie kleine. (الأرقام الكبيرة سهلة زي الصغيرة بالظبط)\n- Deutsch ist schwerer als Englisch. (الألماني أصعب من الإنجليزي)\n\n5. الأرقام كصفات (Ordinalzahlen): أرقام الترتيب بتاخد نفس نهايات الصفة، وبنستخدمها في التاريخ والترتيب.\n- der erste Deutschkurs (أول كورس ألماني)\n- am zehnten Tag (في اليوم العاشر)\n- im dritten Stock wohnen (يسكن في الدور الثالث)\n- Heute ist der erste Januar. (النهارده أول يناير)",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "grammar-11",
+          "type": "grammar",
+          "title": "A. Zahlen lesen und schreiben",
+          "nameDe": "A. Zahlen lesen und schreiben",
+          "explanationAr": "من 21 لفوق الألماني بيقول الآحاد قبل العشرات وبيوصلهم بـund: 21 = einundzwanzig، 77 = siebenundsiebzig. من 100 بنقول المئات الأول: 357 = dreihundertsiebenundfünfzig.\n- 21 – einundzwanzig | 43 – dreiundvierzig | 77 – siebenundsiebzig\n- 100 – hundert | 357 – dreihundertsiebenundfünfzig\n- 1.000 – tausend | 357.375 – dreihundertsiebenundfünfzigtausenddreihundertfünfundsiebzig\nفي الأرقام الكبيرة النقطة (.) بتفصل الآلاف، والكومّا (,) هي الفاصلة العشرية، عكس الإنجليزي بالظبط:\n- 1.000.000 = eine Million\n- 2.000.000 = zwei Millionen\n- 1.000.000.000 = eine Milliarde\n- 3,8 Millionen = drei Komma acht Millionen (3.8 مليون)\nHinweis: Million وMilliarde اسماء مؤنثة، فبياخدوا جمع: zwei Millionen Einwohner, drei Milliarden Menschen. لكن hundert وtausend مش بيتجمعوا: zwei hundert, drei tausend.",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "grammar-12",
+          "type": "grammar",
+          "title": "B. Nebensätze mit weil, dass und denn",
+          "nameDe": "B. Nebensätze mit weil, dass und denn",
+          "explanationAr": "weil وdass بيبعتوا الفعل المصرّف لآخر الجملة. denn معناها نفس معنى weil، لكن بعدها ترتيب عادي (فاعل + فعل)، لأنها مش بتعمل جملة ثانوية.\n- Er hatte Probleme, weil die Deutschen die Einer vor den Zehnern nennen. — كان عنده مشاكل لأن الألمان بيقولوا الآحاد قبل العشرات.\n- Sie zeigte ihm, dass man große Zahlen einfach lesen kann. — ورّته إن الواحد يقدر يقرأ الأرقام الكبيرة بسهولة.\n- Deutsch liegt auf Platz zehn, denn viele Menschen sprechen es als Fremdsprache. — الألماني في المركز العاشر، لأن ناس كتير بتتكلمه كلغة أجنبية.\nHinweis: لو جملة weil جت الأول، الجملة الرئيسية بعدها بتبدأ بالفعل: Weil die Zahlen schwer sind, lernt er jeden Tag.",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "grammar-13",
+          "type": "grammar",
+          "title": "C. Vergleiche: genauso ... wie, als, Komparativ",
+          "nameDe": "C. Vergleiche: genauso ... wie, als, Komparativ",
+          "explanationAr": "لما نتكلم عن التساوي بنستخدم genauso + صفة + wie. ولما نقارن بنستخدم صفة المقارنة + als.\n- Große Zahlen sind genauso einfach wie kleine. — الأرقام الكبيرة سهلة زي الصغيرة.\n- Berlin ist größer als Hamburg. — برلين أكبر من هامبورغ.\n- Er liest langsamer als seine Frau. — هو بيقرأ أبطأ من مراته.\n- Das ist viel einfacher, als ich dachte. — ده أسهل بكتير مما كنت فاكر.\nHinweis: متقولش als في التساوي ولا wie في المقارنة. so ... wie أو genauso ... wie للتساوي، وKomparativ + als للمقارنة.",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "grammar-14",
+          "type": "grammar",
+          "title": "D. Präpositionen mit Zahlen",
+          "nameDe": "D. Präpositionen mit Zahlen",
+          "explanationAr": "فيه تركيبات ثابتة بتيجي مع الأرقام: bei + Dativ، mit + Dativ، über + Akkusativ، auf + Dativ، وetwa / ungefähr قبل الرقم للتقريب.\n- bei der Zahl siebenundsiebzig — عند الرقم 77\n- mit dreißig Jahren — في سن الثلاثين\n- über 84 Millionen Einwohner — أكثر من 84 مليون ساكن\n- auf Platz zehn — في المركز العاشر\n- etwa 3,8 Millionen Menschen / ungefähr 130 Millionen — حوالي 3.8 مليون / حوالي 130 مليون\nHinweis: über قبل الرقم معناها «أكثر من» ومش معناها «فوق» هنا، والاسم بعدها في النصب: über 84 Millionen Einwohner.",
+          "structure": "",
+          "wordOrderAr": ""
+        },
+        {
+          "id": "redemittel",
+          "type": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "items": [
+            {
+              "expressionDe": "Wie ist deine Telefonnummer?",
+              "meaningAr": "رقم تليفونك كام؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Meine Nummer ist ...",
+              "meaningAr": "نمرتي هي ...",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Die Telefonnummer von Martina ist 1234567.",
+              "meaningAr": "رقم تليفون مارتينا هو 1234567.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Mein Auto hat das Kennzeichen L-ZB 6168.",
+              "meaningAr": "عربيتي لوحتها L-ZB 6168.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Können Sie das bitte wiederholen?",
+              "meaningAr": "ممكن تعيد ده من فضلك؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Sprich bitte langsamer, ich verstehe die Zahl nicht.",
+              "meaningAr": "اتكلم بالراحة، أنا مش فاهم الرقم.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Wie schreibt man diese Zahl?",
+              "meaningAr": "الرقم ده بيتكتب إزاي؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Wie sagt man diese Zahl auf Deutsch?",
+              "meaningAr": "الرقم ده بيتقال إزاي بالألماني؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich habe mich verhört.",
+              "meaningAr": "أنا سمعت غلط.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Deutschland ist 357.375 km² groß.",
+              "meaningAr": "ألمانيا مساحتها 357.375 كم².",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Österreich hat 8,7 Millionen Einwohner.",
+              "meaningAr": "النمسا عندها 8.7 مليون ساكن.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "In der Hauptstadt Wien wohnen 1,8 Millionen Menschen.",
+              "meaningAr": "في العاصمة فيينا عايش 1.8 مليون إنسان.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Wie viele Einwohner hat ...?",
+              "meaningAr": "عدد سكان ... كام؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Wie groß ist ...?",
+              "meaningAr": "مساحة ... قد إيه؟",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "375 Millionen Menschen sprechen Englisch als Muttersprache.",
+              "meaningAr": "375 مليون إنسان بيتكلموا الإنجليزي كلغة أم.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Deutsch liegt auf Platz 10.",
+              "meaningAr": "الألماني في المركز العاشر.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Das sind ungefähr ...",
+              "meaningAr": "ده حوالي ...",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich wohne im dritten Stock.",
+              "meaningAr": "بسكن في الدور الثالث.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Heute ist der erste Januar.",
+              "meaningAr": "النهارده أول يناير.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            },
+            {
+              "expressionDe": "Ich habe ein Problem mit den Zahlen.",
+              "meaningAr": "عندي مشكلة مع الأرقام.",
+              "whenToUseAr": "",
+              "exampleDe": "",
+              "exampleAr": ""
+            }
+          ]
+        },
+        {
+          "id": "reading",
+          "type": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "mainIdea": "",
+          "detailQuestions": [
+            "Worum geht es im Text hauptsächlich?",
+            "A. Karim hatte im Deutschkurs nie Probleme mit den Zahlen und macht bis heute keine Fehler.",
+            "B. Karim hatte am Anfang Angst vor den deutschen Zahlen, aber heute ist das für ihn kein Problem mehr.",
+            "C. Karim arbeitet heute in einem Statistikamt und schreibt jeden Tag nur Zahlen auf.",
+            "D. Karim will in Deutschland keine Telefonnummer mehr haben und spricht nur noch Englisch.",
+            "Warum hatte Karim Probleme mit den Zahlen?",
+            "Was musste er dreimal wiederholen, und bei welcher Zahl hat er sich verhört?",
+            "Was hat ihm die Lehrerin später gezeigt?",
+            "Wie groß ist Deutschland, und wie viele Einwohner hat es?",
+            "Wie viele Menschen wohnen in der Hauptstadt Berlin?",
+            "Wo liegt Deutsch in der Liste der meistgesprochenen Sprachen, und warum?"
+          ],
+          "contextClues": [
+            {
+              "word": "Einer / Zehner",
+              "contextMeaningAr": "من السياق: أجزاء الرقم؛ الآحاد (1-9) والعشرات (10-90)، والجملة بتشرح إن الألمان بيقولوا الآحاد الأول.",
+              "clue": ""
+            },
+            {
+              "word": "verhört",
+              "contextMeaningAr": "من السياق: حصل معاه في التليفون وعند رقم معين، فالمعنى إنه سمع الرقم غلط.",
+              "clue": ""
+            },
+            {
+              "word": "Einwohner",
+              "contextMeaningAr": "من السياق: رقم كبير مرتبط ببلد ومدينة، يعني عدد الناس اللي ساكنين فيها.",
+              "clue": ""
+            },
+            {
+              "word": "meistgesprochen",
+              "contextMeaningAr": "من السياق: وصف للغات ومرتبط بـPlatz zehn، يعني الأكثر استخدامًا في الكلام.",
+              "clue": ""
+            }
+          ]
+        },
+        {
+          "id": "speaking",
+          "type": "speaking",
+          "title": "Sprechen • المحادثة",
+          "questions": [
+            "Wie ist deine Telefonnummer, und kannst du sie langsam auf Deutsch sagen?",
+            "Wie viele Einwohner hat deine Stadt, und wie groß ist sie?",
+            "Welche Zahlen findest du auf Deutsch schwierig?",
+            "Wie sagt man dein Geburtsdatum auf Deutsch?",
+            "Wie viele Sprachen sprichst du, und wie viele Menschen sprechen sie auf der Welt?",
+            "Hast du dich schon einmal am Telefon verhört? Erzähl davon.",
+            "Welche Zahl vergisst du nie, und warum?"
+          ],
+          "requiredPoints": [
+            "Deutsch: Erzähl in 1–2 Minuten über Zahlen in deinem Alltag. Sag deine Telefonnummer und dein Geburtsdatum langsam auf Deutsch, nenne die Einwohnerzahl deiner Stadt und vergleiche sie mit Berlin. Erzähl dann eine kleine Geschichte: Wann hast du dich verhört, und was ist danach passiert? Benutze mindestens zwei Zahlen mit Punkt oder Komma und einen Nebensatz mit weil.",
+            "بالعربية: احكِ في دقيقة إلى دقيقتين عن الأرقام في يومك. قول رقم تليفونك وتاريخ ميلادك بالألماني وبالراحة، اذكر عدد سكان مدينتك وقارنه ببرلين. وبعدين احكي حكاية صغيرة: امتى سمعت رقم غلط، وإيه اللي حصل بعدها؟ استخدم رقمين على الأقل فيهما نقطة أو فاصلة، وجملة ثانوية واحدة بـweil."
+          ],
+          "supportPhrases": [
+            "Meine Telefonnummer ist ...",
+            "Ich bin am ... geboren.",
+            "Meine Stadt hat ungefähr ... Einwohner.",
+            "Das sind mehr als in ...",
+            "Bei der Zahl ... habe ich mich verhört.",
+            "Ich verwechsle oft ... und ...",
+            "Kannst du die Zahl bitte wiederholen?"
+          ],
+          "instructionDe": "Erzähl in 1–2 Minuten über Zahlen in deinem Alltag. Sag deine Telefonnummer und dein Geburtsdatum langsam auf Deutsch, nenne die Einwohnerzahl deiner Stadt und vergleiche sie mit Berlin. Erzähl dann eine kleine Geschichte: Wann hast du dich verhört, und was ist danach passiert? Benutze mindestens zwei Zahlen mit Punkt oder Komma und einen Nebensatz mit weil.",
+          "instructionAr": "احكِ في دقيقة إلى دقيقتين عن الأرقام في يومك. قول رقم تليفونك وتاريخ ميلادك بالألماني وبالراحة، اذكر عدد سكان مدينتك وقارنه ببرلين. وبعدين احكي حكاية صغيرة: امتى سمعت رقم غلط، وإيه اللي حصل بعدها؟ استخدم رقمين على الأقل فيهما نقطة أو فاصلة، وجملة ثانوية واحدة بـweil.",
+          "targetDuration": "1–2 Minuten"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Einwohner“?",
+          "options": [
+            "الساكن",
+            "المساحة",
+            "الرقم",
+            "العاصمة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الساكن"
+        },
+        {
+          "questionDe": "Was bedeutet „sich verhören“?",
+          "options": [
+            "يعيد",
+            "يسمع غلط",
+            "يكتب",
+            "يسأل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يسمع غلط"
+        },
+        {
+          "questionDe": "Was bedeutet „ungefähr“?",
+          "options": [
+            "بالضبط",
+            "تقريبًا",
+            "أكثر من",
+            "أقل من"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "تقريبًا"
+        },
+        {
+          "questionDe": "„Das ist ein ___ Problem für mich.“",
+          "options": [
+            "großes",
+            "große",
+            "großer",
+            "großen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "großes"
+        },
+        {
+          "questionDe": "„Ich lese die ___ Zahlen laut.“",
+          "options": [
+            "klein",
+            "kleine",
+            "kleinen",
+            "kleiner"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "kleinen"
+        },
+        {
+          "questionDe": "„..., weil die Deutschen die Einer vor den Zehnern nennen.“ Wo steht das konjugierte Verb im Nebensatz?",
+          "options": [
+            "an erster Stelle",
+            "an zweiter Stelle",
+            "am Ende des Satzes",
+            "direkt nach dem Subjekt"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "am Ende des Satzes"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Später zeigte ihm die Lehrerin, dass man große Zahlen einfach lesen kann.",
+            "Später zeigte ihm die Lehrerin, dass man kann große Zahlen einfach lesen.",
+            "Später zeigte ihm die Lehrerin, dass man große Zahlen einfach kann lesen.",
+            "Später zeigte die Lehrerin ihm dass, man große Zahlen einfach lesen kann."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Später zeigte ihm die Lehrerin, dass man große Zahlen einfach lesen kann."
+        },
+        {
+          "questionDe": "„___ der Zahl siebenundsiebzig hat er sich verhört.“",
+          "options": [
+            "Bei",
+            "Mit",
+            "Auf",
+            "Über"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Bei"
+        },
+        {
+          "questionDe": "„Deutsch liegt auf Platz zehn, ___ viele Menschen sprechen es als Fremdsprache.“",
+          "options": [
+            "weil",
+            "dass",
+            "denn",
+            "ob"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "denn"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Auf Platz zehn der meistgesprochenen Sprachen der Welt liegt Deutsch.",
+            "Auf Platz zehn der meistgesprochenen Sprachen der Welt Deutsch liegt.",
+            "Auf Platz zehn liegt der meistgesprochenen Sprachen der Welt Deutsch.",
+            "Auf Platz zehn der meistgesprochenen Sprachen liegt der Welt Deutsch."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Auf Platz zehn der meistgesprochenen Sprachen der Welt liegt Deutsch."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "01",
+    "mainDe": "Person und Identität",
+    "mainAr": "الشخص والهوية",
+    "subId": "01-03",
+    "subDe": "Zahlen",
+    "subAr": ""
+  }
+}

@@ -196,7 +196,7 @@
   }
   window.SPEKTRUM_OFFLINE_CONTENT = {
     prioritize: prioritize,
-    get: async function (path) { const item = await read(path); return item ? item.value : null; },
+    get: async function (path) { const cached = await read(path); if (navigator.onLine) { const latest = await fetchAndStore(path); if (latest !== null) return latest; } return cached ? cached.value : null; },
     status: function () { return { total: state.total, completed: state.completed, active: state.active, ready: state.ready, paused: state.paused }; },
     refresh: function () { return start(); }
   };

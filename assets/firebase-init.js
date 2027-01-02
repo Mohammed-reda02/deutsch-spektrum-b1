@@ -515,8 +515,13 @@
           [...arr(left), ...arr(right)].forEach((item) => { if (item) map.set(keyOf(item), item); });
           return [...map.values()];
         };
-        const leseBookmarks = mergeLeseList(leseA.bookmarks, leseB.bookmarks, (x) => x.key || (x.topicId + ":" + x.textId));
-        const leseSentenceBookmarks = mergeLeseList(leseA.sentenceBookmarks, leseB.sentenceBookmarks, (x) => x.topicId + ":" + x.textId + ":" + x.blockId);
+        // The newer save list wins, otherwise a removed bookmark returns from the other copy.
+        const leseASavedAt = time(leseA.bookmarksUpdatedAt);
+        const leseBSavedAt = time(leseB.bookmarksUpdatedAt);
+        const leseSaved = leseASavedAt || leseBSavedAt ? (leseBSavedAt > leseASavedAt ? leseB : leseA) : null;
+        // ponytail: whole-list last write wins; per-item tombstones if two devices save at once.
+        const leseBookmarks = leseSaved ? arr(leseSaved.bookmarks) : mergeLeseList(leseA.bookmarks, leseB.bookmarks, (x) => x.key || (x.topicId + ":" + x.textId));
+        const leseSentenceBookmarks = leseSaved ? arr(leseSaved.sentenceBookmarks) : mergeLeseList(leseA.sentenceBookmarks, leseB.sentenceBookmarks, (x) => x.topicId + ":" + x.textId + ":" + x.blockId);
         const leseAttempts = {};
         for (const source of [leseA.attempts || {}, leseB.attempts || {}]) {
           for (const [key, attempts] of Object.entries(source)) {
@@ -529,6 +534,7 @@
           completedUpdatedAt: Math.max(leseACompletedAt, leseBCompletedAt),
           bookmarks: leseBookmarks,
           sentenceBookmarks: leseSentenceBookmarks,
+          bookmarksUpdatedAt: Math.max(leseASavedAt, leseBSavedAt),
           attempts: leseAttempts,
         };
         const lesetexteStateUpdatedAt = Math.max(time(a.lesetexteStateUpdatedAt), time(b.lesetexteStateUpdatedAt));

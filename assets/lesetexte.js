@@ -437,9 +437,9 @@
   
   
   // Print choices as [name, label, default, allowed values or [min, max]]; remembered per browser.
-  const PRINT_KEY="lesetextePrint",PRINT_FIELDS=[
-    ["orientation","اتجاه الصفحة","landscape",{portrait:"بالطول",landscape:"بالعرض"}],
-    ["columns","عدد الأعمدة","2",{1:"1",2:"2",3:"3"}],
+  const PRINT_KEY="lesetextePrint2",PRINT_FIELDS=[
+    ["orientation","اتجاه الصفحة","portrait",{portrait:"بالطول",landscape:"بالعرض"}],
+    ["columns","عدد الأعمدة","1",{1:"1",2:"2",3:"3"}],
     ["text","خط النص العادي (pt)",11,[7,20]],
     ["sub","خط العناوين الفرعية (pt)",13,[8,26]],
     ["main","خط العنوان الرئيسي (pt)",18,[10,36]]];
@@ -458,6 +458,7 @@
     const sheet=doc.body.firstChild,page=sheet.querySelector("main"),width=page.offsetWidth,gap=width*7/w,count=Math.max(1,Math.ceil((page.scrollWidth+gap-1)/(width+gap)));
     for(let n=1;n<count;n++){const copy=sheet.cloneNode(true);copy.querySelector("main").style.transform="translateX(-"+n*(width+gap)+"px)";doc.body.appendChild(copy);}
     doc.body.style.zoom=Math.min(1,frame.clientWidth*.94/sheet.offsetWidth);
+    frame.style.height="0";frame.style.height=doc.documentElement.scrollHeight+"px";
     return count;
   }
   function askPrint(source){
@@ -467,7 +468,7 @@
     // ponytail: no URL of its own, so a reload returns to the text; add a route if that matters.
     dialog.style.cssText="width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0";
     dialog.className="bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100";dialog.dir="rtl";dialog.setAttribute("aria-label","إعدادات الطباعة");
-    dialog.innerHTML='<form method="dialog" style="display:flex;flex-direction:column;height:100%;box-sizing:border-box;padding:12px;gap:8px"><div class="flex items-center justify-between gap-2"><button value="cancel" formnovalidate class="px-4 py-2 rounded-lg border">رجوع</button><h2 class="font-extrabold">معاينة الطباعة</h2><button value="print" class="px-4 py-2 rounded-lg bg-brand-700 text-white font-bold">طباعة</button></div><div class="text-xs" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px">'+PRINT_FIELDS.map(([name,label,,allowed])=>'<label class="flex items-center justify-between gap-2"><span>'+label+'</span>'+(Array.isArray(allowed)?'<input type="number" name="'+name+'" min="'+allowed[0]+'" max="'+allowed[1]+'" value="'+now[name]+'" class="'+box+'">':'<select name="'+name+'" class="'+box+'">'+Object.entries(allowed).map(([v,text])=>'<option value="'+v+'"'+(v===now[name]?" selected":"")+'>'+text+'</option>').join("")+'</select>')+'</label>').join("")+'</div><p class="text-xs text-slate-500" aria-live="polite">جاري تجهيز المعاينة…</p><iframe title="معاينة الطباعة" class="w-full rounded-lg border" style="flex:1;min-height:0"></iframe></form>';
+    dialog.innerHTML='<form method="dialog" style="display:flex;flex-direction:column;height:100%;box-sizing:border-box;padding:12px;gap:8px"><div class="flex items-center justify-between gap-2"><button value="cancel" formnovalidate class="px-4 py-2 rounded-lg border">رجوع</button><h2 class="font-extrabold">معاينة الطباعة</h2><button value="print" class="px-4 py-2 rounded-lg bg-brand-700 text-white font-bold">طباعة</button></div><div class="text-xs" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:6px">'+PRINT_FIELDS.map(([name,label,,allowed])=>'<label class="flex items-center justify-between gap-2"><span>'+label+'</span>'+(Array.isArray(allowed)?'<input type="number" name="'+name+'" min="'+allowed[0]+'" max="'+allowed[1]+'" value="'+now[name]+'" class="'+box+'">':'<select name="'+name+'" class="'+box+'">'+Object.entries(allowed).map(([v,text])=>'<option value="'+v+'"'+(v===now[name]?" selected":"")+'>'+text+'</option>').join("")+'</select>')+'</label>').join("")+'</div><p class="text-xs text-slate-500" aria-live="polite">جاري تجهيز المعاينة…</p><div data-lese-scroll tabindex="0" class="rounded-lg border" style="flex:1;min-height:0;overflow:auto;touch-action:pan-y;overscroll-behavior:contain"><iframe title="معاينة الطباعة" scrolling="no" tabindex="-1" style="display:block;width:100%;border:0;pointer-events:none"></iframe></div></form>';
     const form=dialog.querySelector("form"),frame=dialog.querySelector("iframe"),info=dialog.querySelector("p");
     const chosen=()=>printSettings(Object.fromEntries(new FormData(form)));
     let html="",loaded=false,timer;

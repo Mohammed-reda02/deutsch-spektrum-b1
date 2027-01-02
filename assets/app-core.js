@@ -5431,6 +5431,7 @@ function normalizeMixedDirectionSubtree(root) {
         let restoring = false;
         let appDepth = 0;
         let rootReady = false;
+        let backing = false;
 
         function snapshot() {
           return {
@@ -5459,7 +5460,8 @@ function normalizeMixedDirectionSubtree(root) {
         }
 
         function recordCurrentView() {
-          if (restoring || !rootReady) return;
+          // history.back() is asynchronous, so a second record must not step back again.
+          if (restoring || backing || !rootReady) return;
           const next = snapshot();
           if (next.mode === "home") {
             if (appDepth > 0) {
@@ -5473,7 +5475,7 @@ function normalizeMixedDirectionSubtree(root) {
           }
           if (sameState(history.state && history.state.view, next)) return;
           // An in-page "back" button walks back instead of stacking a copy.
-          if (history.state && history.state.prev === getSpektrumRouteHash(next)) { history.back(); return; }
+          if (history.state && history.state.prev === getSpektrumRouteHash(next)) { backing = true; history.back(); return; }
           appDepth += 1;
           writeState(next, false);
         }
@@ -5524,6 +5526,7 @@ function normalizeMixedDirectionSubtree(root) {
 
         window.addEventListener("popstate", function (event) {
           const state = event.state;
+          backing = false;
           if (!state || state[HISTORY_KEY] !== true) return;
           appDepth = state.depth || 0;
           restoreView(state.view);

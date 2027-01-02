@@ -173,7 +173,17 @@
     "einfuehrung des frauenwahlrechts":"Frauenwahlrecht",
     "sehenswuerdigkeiten in berlin":"Informationen über Berliner Sehenswürdigkeiten",
     "forschung und forschungsfoerderung":"Geld für die Forschung",
-    "erfinderinnen":"Erfinder und Erfindungen"
+    "erfinderinnen":"Erfinder und Erfindungen",
+    "wichtige faktoren im berufsleben":"Wichtig im Job",
+    "lernformen":"Wie wir lernen",
+    "gesund und fit":"Fit und gesund",
+    "mittagsruhe":"Power-Nap",
+    "koerperteile":"Der Körper",
+    "nationalitaeten":"Länder und Sprachen (Auswahl)",
+    "eigentum":"Besitz/Eigentum",
+    "lotto und geld":"Im Lotto gewinnen",
+    "eigenschaften von politikern":"Politik und Politiker",
+    "bewerbungsschreiben":"Bewerbung um ein Praktikum"
   };
   function findBookTopic(item,catalog){
     const wanted=BOOK_ITEM_ALIASES[normTitle(item)]||item,key=normTitle(wanted);
@@ -219,21 +229,15 @@
     const q=normTitle(query);
     const chapters=b1IndexData.chapters.map(chapter=>{
       const chapterMatch=!q||normTitle(chapter.title).includes(q);
-      const sections=chapter.sections.map(section=>{
-        const sectionMatch=!q||normTitle(section.title).includes(q);
-        const matched=section.items.filter(item=>!q||normTitle(item).includes(q));
-        if(q&&!chapterMatch&&!sectionMatch&&!matched.length)return "";
-        const visible=chapterMatch||sectionMatch?section.items:matched;
-        const items=visible.map(item=>{
-          const match=findBookTopic(item,catalogData),meta=match?topicMetaForSubtopic(match.main,match.sub,indexData):null,active=isTopicAvailable(meta);
-          return active
-            ? '<button type="button" onclick="LESETEXTE.openAvailableTopic(&#39;'+esc(meta.id)+'&#39;)" class="w-full text-left rounded-lg px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 hover:border-amber-400" dir="ltr">'+esc(item)+'<span class="float-right text-xs text-emerald-600 dark:text-emerald-400">●</span></button>'
-            : '<div aria-disabled="true" class="w-full rounded-lg px-3 py-2 bg-slate-100/70 dark:bg-slate-900/60 border border-slate-200/70 dark:border-slate-800 text-slate-400 dark:text-slate-600 cursor-not-allowed" dir="ltr">'+esc(item)+'</div>';
-        }).join("");
-        return '<details class="rounded-xl border border-slate-200 dark:border-slate-700 p-3" '+(q?"open":"")+'><summary class="cursor-pointer font-bold text-sm">'+esc(section.title)+' <span class="text-xs text-slate-500">('+visible.length+')</span></summary><div class="mt-2 grid gap-1.5">'+items+'</div></details>';
-      }).filter(Boolean).join("");
-      if(q&&!chapterMatch&&!sections)return "";
-      return '<details class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 p-3" '+(q?"open":"")+'><summary class="cursor-pointer flex justify-between gap-3 font-extrabold"><span dir="ltr">Kapitel '+chapter.number+': '+esc(chapter.title)+'</span><span class="text-xs text-slate-500">S. '+(chapter.page||"–")+'</span></summary><div class="mt-3 grid gap-2">'+sections+'</div></details>';
+      const topics=chapter.sections.filter(section=>section.title==="Themen und Wortschatz").flatMap(section=>section.items);
+      const items=topics.filter(item=>chapterMatch||normTitle(item).includes(q)).map(item=>{
+        const match=findBookTopic(item,catalogData),meta=match?topicMetaForSubtopic(match.main,match.sub,indexData):null,active=isTopicAvailable(meta);
+        return active
+          ? '<button type="button" onclick="LESETEXTE.openAvailableTopic(&#39;'+esc(meta.id)+'&#39;)" class="w-full text-left rounded-lg px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 hover:border-amber-400" dir="ltr">'+esc(item)+'<span class="float-right text-xs text-emerald-600 dark:text-emerald-400">●</span></button>'
+          : '<div aria-disabled="true" class="w-full rounded-lg px-3 py-2 bg-slate-100/70 dark:bg-slate-900/60 border border-slate-200/70 dark:border-slate-800 text-slate-400 dark:text-slate-600 cursor-not-allowed" dir="ltr">'+esc(item)+'</div>';
+      }).join("");
+      if(q&&!items)return "";
+      return '<details class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 p-3" '+(q?"open":"")+'><summary class="cursor-pointer flex justify-between gap-3 font-extrabold"><span dir="ltr">Kapitel '+chapter.number+': '+esc(chapter.title)+'</span><span class="text-xs text-slate-500">S. '+(chapter.page||"–")+'</span></summary><div class="mt-3 grid gap-1.5">'+items+'</div></details>';
     }).filter(Boolean).join("");
     host.innerHTML=chapters||'<p class="p-4 text-center text-sm text-slate-500">لا توجد نتائج مطابقة.</p>';
   }
@@ -343,7 +347,7 @@
     return '<article class="'+card+(type==="paragraph"?" lese-main-text":"")+'"><h3 class="font-extrabold text-base mb-3 flex items-center justify-between gap-2"><span>'+esc(b.title||"")+'</span>'+bookmarkButton(marked,'LESETEXTE.saveSentence(\''+esc(id)+'\',this)',"حفظ الفقرة")+'</h3>'+'<div class="flex gap-2 items-start"><div class="min-w-0 flex-1"><p class="de-text text-lg sm:text-xl font-semibold leading-relaxed" dir="ltr" lang="de">'+esc(de)+'</p>'+transText(ar,id)+(b.comment?'<div class="mt-3 p-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 text-sm">'+esc(b.comment)+'</div>':"")+'</div>'+(ar?transButton(id):"")+'</div></article>';
   }
   async function openText(topicId,textId,draw=true){const meta=(await getIndex()).topics.find(t=>t.id===topicId);const d=await getTopic(meta);currentText=d.texts.find(t=>t.id===textId);if(!currentText){await renderBookIndex();return;}if(draw)renderText();}
-  function renderText(){at(topicData.topicId+"/"+currentText.id);const s=state(),key=topicData.topicId+":"+currentText.id,done=s.completed.includes(key),blocks=(currentText.blocks||[]).map(renderBlock).join("");shell(heading(currentText.titleDe||currentText.id,'LESETEXTE.openTopic(\''+esc(topicData.topicId)+'\')',bookmarkButton(s.bookmarks.some(x=>x.key===key),'LESETEXTE.saveText(this)',"حفظ النص"))+''+(currentText.introAr?'<p class="ar-text p-4 rounded-xl bg-slate-50 dark:bg-slate-900">'+esc(currentText.introAr)+'</p>':"")+'<div class="space-y-3">'+blocks+'</div><div class="p-4 rounded-xl border flex flex-wrap items-center justify-center gap-3" dir="ltr"><button type="button" onclick="LESETEXTE.startQuiz()" class="px-4 py-2 rounded-lg bg-brand-700 text-white font-bold">'+(s.attempts[key]?.length?"Test wiederholen":"Test starten")+'</button><button onclick="LESETEXTE.complete()" class="px-4 py-2 rounded-lg '+(done?"bg-emerald-700 text-white":"bg-slate-100 dark:bg-slate-700")+'">'+(done?"Erledigt ✓":"Als erledigt markieren")+'</button></div>');}
+  function renderText(){at(topicData.topicId+"/"+currentText.id);const s=state(),key=topicData.topicId+":"+currentText.id,done=s.completed.includes(key),blocks=(currentText.blocks||[]).map(renderBlock).join("");shell(heading(currentText.titleDe||currentText.id,'',bookmarkButton(s.bookmarks.some(x=>x.key===key),'LESETEXTE.saveText(this)',"حفظ النص"))+''+(currentText.introAr?'<p class="ar-text p-4 rounded-xl bg-slate-50 dark:bg-slate-900">'+esc(currentText.introAr)+'</p>':"")+'<div class="space-y-3">'+blocks+'</div><div class="p-4 rounded-xl border flex flex-wrap items-center justify-center gap-3" dir="ltr"><button type="button" onclick="LESETEXTE.startQuiz()" class="px-4 py-2 rounded-lg bg-brand-700 text-white font-bold">'+(s.attempts[key]?.length?"Test wiederholen":"Test starten")+'</button><button onclick="LESETEXTE.complete()" class="px-4 py-2 rounded-lg '+(done?"bg-emerald-700 text-white":"bg-slate-100 dark:bg-slate-700")+'">'+(done?"Erledigt ✓":"Als erledigt markieren")+'</button></div>');}
   function toggleOne(id){document.querySelectorAll('[data-lese-trans="'+CSS.escape(id)+'"]').forEach(el=>el.classList.toggle("hidden"));}
   function updateGlobalTranslationButton(){const btn=$("lesetexteSidebarTranslations");if(!btn)return;const label=showAll?"Übersetzung ausblenden":"Übersetzung anzeigen";btn.title=label;btn.setAttribute("aria-label",label);const text=btn.querySelector(".lesetexte-translation-label");if(text)text.textContent=label;}function setSidebarControl(active){const btn=$("lesetexteSidebarTranslations");if(!btn)return;btn.classList.toggle("hidden",!active);updateGlobalTranslationButton();}function toggleAll(){showAll=!showAll;document.querySelectorAll("[data-lese-trans]").forEach(el=>el.classList.toggle("hidden",!showAll));updateGlobalTranslationButton();if(currentText)renderText();}
   function complete(){const s=state(),k=topicData.topicId+":"+currentText.id,i=s.completed.indexOf(k);if(i<0)s.completed.push(k);else s.completed.splice(i,1);s.completedUpdatedAt=Date.now();saveState(s);renderText();}

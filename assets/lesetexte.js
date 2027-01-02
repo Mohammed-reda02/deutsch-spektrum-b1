@@ -112,6 +112,29 @@
       .dark #contentViewport .lesetexte-root .lese-quiz-result-correct{background:#20392b;border-color:#477857;color:#e7f8ec}
       .dark #contentViewport .lesetexte-root .lese-quiz-result-wrong{background:#442a2d;border-color:#8e4d55;color:#ffe7e7}
       #contentViewport .lesetexte-root .lese-quiz-option:disabled{cursor:default;opacity:1}
+      /* Book Maker reader look: white cards, one colour per section in turn */
+      #contentViewport .lesetexte-root .lese-block.lese-block{--c:#2f6fd6;background:#fff!important;border:1.5px solid color-mix(in srgb,var(--c) 35%,#fff)!important;border-top:4px solid var(--c)!important;border-radius:14px;box-shadow:0 4px 12px -10px var(--c);text-align:start}
+      #contentViewport .lesetexte-root .lese-block:nth-child(6n+2){--c:#1f8a5f}
+      #contentViewport .lesetexte-root .lese-block:nth-child(6n+3){--c:#c2621d}
+      #contentViewport .lesetexte-root .lese-block:nth-child(6n+4){--c:#7b4fc4}
+      #contentViewport .lesetexte-root .lese-block:nth-child(6n+5){--c:#c23b63}
+      #contentViewport .lesetexte-root .lese-block:nth-child(6n){--c:#0d8591}
+      #contentViewport .lesetexte-root .lese-block>h3{color:var(--c);border-bottom:1px solid color-mix(in srgb,var(--c) 18%,#fff)}
+      #contentViewport .lesetexte-root .lese-block h4{color:var(--c);border-inline-start:3px solid var(--c);padding-inline-start:8px;font-weight:800;font-size:1.05rem;margin:.9rem 0 .4rem}
+      #contentViewport .lesetexte-root .lese-block ul{list-style:disc;padding:.4rem 1.4rem;border:1px solid color-mix(in srgb,var(--c) 18%,#fff);border-radius:10px;margin:.3rem 0}
+      #contentViewport .lesetexte-root .lese-block li{list-style-position:outside;margin-block:4px}
+      #contentViewport .lesetexte-root .lese-block li::marker{color:var(--c);font-size:1.2em}
+      #contentViewport .lesetexte-root .lese-block [dir=rtl]{direction:rtl;text-align:right}
+      #contentViewport .lesetexte-root .lese-block [dir=ltr]{direction:ltr;text-align:left}
+      #contentViewport .lesetexte-root .lese-block table{border-collapse:collapse;width:100%}
+      #contentViewport .lesetexte-root .lese-block td{border:1px solid color-mix(in srgb,var(--c) 30%,#fff);padding:4px 6px;vertical-align:top}
+      #contentViewport .lesetexte-root .lese-block tr:first-child td{background:color-mix(in srgb,var(--c) 10%,#fff);color:var(--c);font-weight:800}
+      #contentViewport .lesetexte-root .lese-note{background:color-mix(in srgb,var(--c) 9%,#fff);border-inline-start:4px solid var(--c);border-radius:10px;padding:.6rem .8rem;margin:.4rem 0}
+      #contentViewport .lesetexte-root .lese-hl{font-style:normal;font-weight:800;color:inherit;background:var(--hl);padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+      .hl-0{--hl:#ffe69a}.hl-1{--hl:#bfe8cf}.hl-2{--hl:#ffc9d2}.hl-3{--hl:#c9dcff}.hl-4{--hl:#dfcffb}.hl-5{--hl:#ffdab5}
+      .dark #contentViewport .lesetexte-root .lese-block{background:#292f32!important}
+      .dark #contentViewport .lesetexte-root .lese-block tr:first-child td,.dark #contentViewport .lesetexte-root .lese-note{background:#343b3f}
+      .dark .hl-0{--hl:#66521d}.dark .hl-1{--hl:#24563b}.dark .hl-2{--hl:#67313b}.dark .hl-3{--hl:#29466f}.dark .hl-4{--hl:#49356c}.dark .hl-5{--hl:#704222}
     `;
     document.head.appendChild(style);
   }
@@ -249,16 +272,19 @@
   function trans(ar,id){return ar?'<div data-lese-trans="'+esc(id)+'" class="'+(showAll?"":"hidden ")+'ar-text text-sm text-slate-500 dark:text-slate-400 mt-2">'+esc(ar)+'</div>':"";}
   // Markdown exactly as written in the lesson file. Everything is escaped before any tag is added.
   // ponytail: headings, lists, tables, bold and italic only (no links, images or nesting).
+  // A line reads right-to-left when it is mostly Arabic, even if it starts with a German word.
+  function dirOf(t){const s=String(t||"");return (s.match(/[\u0600-\u06FF]/g)||[]).length>(s.match(/[A-Za-zÀ-ɏ]/g)||[]).length?"rtl":"ltr";}
   function renderMarkdown(md){
-    const inline=t=>esc(t).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\*([^*]+)\*/g,"<em>$1</em>");
+    let shade=0; // Book Maker look: every bold or italic phrase gets the next highlighter colour
+    const inline=t=>esc(t).replace(/\*\*(.+?)\*\*|\*([^*]+)\*/g,(_,b,i)=>'<'+(b?"b":"em")+' class="lese-hl hl-'+(shade++%6)+'" dir="auto">'+(b||i)+'</'+(b?"b":"em")+'>');
     const cells=l=>l.trim().replace(/^\||\|$/g,"").split("|").map(x=>x.trim());
     let html="",open="";
     const into=tag=>{if(open===tag)return;if(open)html+=open==="table"?"</table></div>":"</ul>";open=tag;if(tag)html+=tag==="table"?'<div class="overflow-x-auto"><table class="w-full text-sm">':'<ul class="list-disc list-inside space-y-1">';};
     for(const raw of String(md||"").split("\n")){
       const line=raw.trim(),h=line.match(/^#{1,6}\s+(.*)$/),li=line.match(/^[-*]\s+(.*)$/);
-      if(line.startsWith("|")){into("table");const c=cells(line);if(!c.every(x=>/^:?-{2,}:?$/.test(x)))html+='<tr class="border-b border-slate-200 dark:border-slate-700">'+c.map(x=>'<td class="p-2" dir="auto">'+inline(x)+'</td>').join("")+"</tr>";}
-      else if(li){into("ul");html+='<li dir="auto">'+inline(li[1])+"</li>";}
-      else{into("");if(h)html+='<h4 class="font-bold pt-2" dir="auto">'+inline(h[1])+"</h4>";else if(line)html+='<p dir="auto">'+inline(line)+"</p>";else html+='<div class="h-1"></div>';}
+      if(line.startsWith("|")){into("table");const c=cells(line);if(!c.every(x=>/^:?-{2,}:?$/.test(x)))html+='<tr>'+c.map(x=>'<td dir="'+dirOf(x)+'">'+inline(x)+'</td>').join("")+"</tr>";}
+      else if(li){into("ul");html+='<li dir="'+dirOf(li[1])+'">'+inline(li[1])+"</li>";}
+      else{into("");if(h)html+='<h4 dir="'+dirOf(h[1])+'">'+esc(h[1])+"</h4>";else if(line)html+='<p'+(/^\*\*(Hinweis|Merke|Tipp|Achtung|ملاحظة|تنبيه)/i.test(line)?' class="lese-note"':"")+' dir="'+dirOf(line)+'">'+inline(line)+"</p>";else html+='<div class="h-1"></div>';}
     }
     into("");return html;
   }
@@ -277,7 +303,7 @@
     }
     if(type==="sentence_analysis"){
       const examples=(b.newExamples||[]).map((x,n)=>'<div class="mt-3 rounded-xl bg-slate-50 dark:bg-slate-900 p-3"><p class="de-text" dir="ltr">'+esc(x.de)+'</p><p class="ar-text text-sm text-slate-500">'+esc(x.ar)+'</p><p class="text-xs text-brand-700 dark:text-amber-300 mt-1">'+esc(x.focus)+'</p></div>').join("");
-      return '<section class="'+card+'">'+headingText(b.title||("Satz für Satz • الجملة "+(i+1)))+'<div class="flex items-start gap-2"><p class="de-text text-lg font-semibold leading-relaxed flex-1" dir="ltr" lang="de">'+esc(b.sentenceDe||"")+'</p>'+(b.translationAr?transButton(id+"-translation"):"")+'</div>'+transText(b.translationAr,id+"-translation")+(b.keyItems?.length?'<div class="mt-3"><b class="text-sm">كلمات مهمة</b><ul class="list-disc list-inside text-sm mt-1 space-y-1">'+b.keyItems.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>':"")+examples+'</section>';
+      return '<section class="'+card+'">'+headingText(b.title||("Satz für Satz • الجملة "+(i+1)))+'<div class="flex items-start gap-2"><p class="de-text text-lg font-semibold leading-relaxed flex-1" dir="ltr" lang="de">'+esc(b.sentenceDe||"")+'</p>'+(b.translationAr?transButton(id+"-translation"):"")+'</div>'+transText(b.translationAr,id+"-translation")+(b.keyItems?.length?'<div class="mt-3"><h4>الشرح</h4><ul class="lese-list">'+b.keyItems.map(x=>'<li dir="'+dirOf(x)+'">'+esc(x)+'</li>').join("")+'</ul></div>':"")+examples+'</section>';
     }
     if(type==="adjective_analysis"){
       const rows=(b.items||[]).map(x=>'<tr class="border-b border-slate-200 dark:border-slate-700"><td class="p-2 de-text font-bold" dir="ltr">'+esc(x.surfaceForm)+'</td><td class="p-2">'+esc(x.meaningAr)+'</td><td class="p-2">'+esc(x.noun)+' · '+esc(x.genus)+' · '+esc(x.case)+'</td><td class="p-2">'+esc(x.article)+' / '+esc(x.declensionType)+' / '+esc(x.ending)+'</td><td class="p-2">'+esc(x.reasonAr)+' '+esc(x.usage)+'</td></tr>').join("");

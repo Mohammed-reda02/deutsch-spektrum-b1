@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-24",
+  "titleDe": "Herausforderungen im Alltag",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-vormittag-im-burgeramt",
+      "titleDe": "Ein Vormittag im Bürgeramt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Montag muss Ahmed zum Bürgeramt in Dortmund, weil er einen neuen Termin für seinen Aufenthaltstitel braucht. Dort müssen mehrere Formulare ausgefüllt werden, und ein Antrag muss persönlich abgegeben werden. Er wartet fast zwei Stunden, bis er an der Reihe ist, und dabei stört ihn besonders die laute Musik im Wartesaal. Als er endlich an den Schalter kommt, fehlt ein Dokument, deshalb muss er am Donnerstag noch einmal kommen. Er findet das Verfahren ziemlich unprofessionell, versucht aber, die Situation positiv zu sehen, und macht mit der Beamtin ein paar Witze. Was ihn am meisten ärgert, ist nicht das Warten, sondern dass niemand ihm vorher gesagt hat, welche Papiere er mitbringen muss.",
+          "ar": "يوم الاثنين يجب أن يذهب أحمد إلى مكتب البلدية في دورتموند، لأنه يحتاج موعدًا جديدًا لتصريح إقامته. وهناك يجب تعبئة عدة استمارات، ويجب تسليم طلب واحد بنفسه. وينتظر قرابة ساعتين حتى يأتي دوره، وفي هذه الأثناء يضايقه بشكل خاص الموسيقى العالية في قاعة الانتظار. وعندما يصل أخيرًا إلى الشباك، تكون هناك ورقة ناقصة، ولذلك يجب أن يأتي مرة أخرى يوم الخميس. هو يرى الإجراء غير احترافي إلى حد كبير، لكنه يحاول أن ينظر إلى الموقف بشكل إيجابي، ويتبادل بعض النكات مع الموظفة. وأكثر ما يضايقه ليس الانتظار، بل أن أحدًا لم يخبره من قبل بالأوراق التي يجب أن يحضرها."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Montag muss Ahmed zum Bürgeramt in Dortmund, weil er einen neuen Termin für seinen Aufenthaltstitel braucht.",
+          "translationAr": "يوم الاثنين يجب أن يذهب أحمد إلى مكتب البلدية في دورتموند، لأنه يحتاج موعدًا جديدًا لتصريح إقامته.",
+          "keyItems": [
+            "يوم الاتنين أحمد لازم يروح مكتب البلدية في دورتموند، لأنه محتاج ميعاد جديد لتصريح الإقامة بتاعه.",
+            "zum Bürgeramt معناها «لمكتب البلدية»، وzu + dem بتبقى zum.",
+            "brauchen فعل عادي مش ناقص، ومفعوله في النصب.",
+            "weil بتبعت الفعل braucht لآخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Dienstag muss Sara zum Standesamt in Bochum, weil sie eine neue Urkunde für ihre Heirat braucht.",
+              "ar": "يوم التلات سارة لازم تروح مكتب الأحوال في بوخوم، لأنها محتاجة شهادة جديدة لجوازها.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag muss Omar zur Ausländerbehörde in Essen, weil er eine Verlängerung für seine Arbeitserlaubnis braucht.",
+              "ar": "يوم الجمعة عمر لازم يروح مكتب الأجانب في إيسن، لأنه محتاج تجديد لتصريح شغله.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Dort müssen mehrere Formulare ausgefüllt werden, und ein Antrag muss persönlich abgegeben werden.",
+          "translationAr": "وهناك يجب تعبئة عدة استمارات، ويجب تسليم طلب واحد بنفسه.",
+          "keyItems": [
+            "هناك لازم تتعمّر كام استمارة، وطلب واحد لازم يتسلّم بإيدك.",
+            "müssen ... ausgefüllt werden مبني للمجهول مع فعل ناقص.",
+            "ausfüllen فعل بينفصل، والمركب ausgefüllt.",
+            "persönlich abgeben معناها «يسلّم بنفسه»، مش بالبريد."
+          ],
+          "newExamples": [
+            {
+              "de": "Dort müssen zwei Formulare ausgefüllt werden, und ein Foto muss persönlich abgegeben werden.",
+              "ar": "هناك لازم تتعمّر استمارتين، وصورة واحدة لازم تتسلّم بإيدك.",
+              "focus": ""
+            },
+            {
+              "de": "Dort müssen alle Angaben geprüft werden, und der Antrag muss unterschrieben werden.",
+              "ar": "هناك لازم كل البيانات تتراجع، والطلب لازم يتمضى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Er wartet fast zwei Stunden, bis er an der Reihe ist, und dabei stört ihn besonders die laute Musik im Wartesaal.",
+          "translationAr": "وينتظر قرابة ساعتين حتى يأتي دوره، وفي هذه الأثناء يضايقه بشكل خاص الموسيقى العالية في قاعة الانتظار.",
+          "keyItems": [
+            "استنى تقريبًا ساعتين لحد ما يجي دوره، وفي الوقت ده المزيكا العالية في قاعة الانتظار ضايقته أوي.",
+            "warten, bis معناها «يستنى لحد ما»، والفعل في الآخر.",
+            "an der Reihe sein تعبير ثابت معناه «يجي دوره».",
+            "stören فعل بمعنى «يزعج»، والمفعول في النصب قبل الفاعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie wartet fast eine Stunde, bis sie an der Reihe ist, und dabei stört sie besonders der laute Fernseher im Raum.",
+              "ar": "استنت تقريبًا ساعة لحد ما جه دورها، وفي الوقت ده التلفزيون العالي في الأوضة ضايقها أوي.",
+              "focus": ""
+            },
+            {
+              "de": "Er wartet über drei Stunden, bis er an der Reihe ist, und dabei stört ihn besonders das ständige Klingeln.",
+              "ar": "استنى أكتر من تلات ساعات لحد ما جه دوره، وفي الوقت ده الرن المستمر ضايقه أوي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Als er endlich an den Schalter kommt, fehlt ein Dokument, deshalb muss er am Donnerstag noch einmal kommen.",
+          "translationAr": "وعندما يصل أخيرًا إلى الشباك، تكون هناك ورقة ناقصة، ولذلك يجب أن يأتي مرة أخرى يوم الخميس.",
+          "keyItems": [
+            "لما وصل أخيرًا للشباك، لقى ورقة ناقصة، عشان كده لازم ييجي تاني يوم الخميس.",
+            "als لحاجة واحدة في الماضي، والفعل بيروح الآخر.",
+            "an den Schalter نصب، لأن فيه حركة ناحية المكان.",
+            "deshalb بتحط الفعل بعدها فورًا: deshalb muss er."
+          ],
+          "newExamples": [
+            {
+              "de": "Als sie endlich an den Schalter kommt, fehlt eine Unterschrift, deshalb muss sie am Freitag noch einmal kommen.",
+              "ar": "لما وصلت أخيرًا للشباك، كان فيه توقيع ناقص، عشان كده لازم تيجي تاني يوم الجمعة.",
+              "focus": ""
+            },
+            {
+              "de": "Als er endlich an die Kasse kommt, funktioniert die Karte nicht, deshalb muss er am nächsten Tag noch einmal kommen.",
+              "ar": "لما وصل أخيرًا للكاشير، الكارت مش شغال، عشان كده لازم ييجي تاني اليوم اللي بعده.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Er findet das Verfahren ziemlich unprofessionell, versucht aber, die Situation positiv zu sehen, und macht mit der Beamtin ein paar Witze.",
+          "translationAr": "هو يرى الإجراء غير احترافي إلى حد كبير، لكنه يحاول أن ينظر إلى الموقف بشكل إيجابي، ويتبادل بعض النكات مع الموظفة.",
+          "keyItems": [
+            "هو شايف الإجراء مش احترافي خالص، بس بيحاول يشوف الموقف بشكل إيجابي، وبيقول كام نكتة مع الموظفة.",
+            "ziemlich معناها «إلى حد كبير / خالص»، وبتخفف الحكم شوية.",
+            "versuchen ... zu sehen: مصدر بـ zu بعد الفعل.",
+            "Witze machen mit معناها «يهزر مع»."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie findet den Ablauf ziemlich seltsam, versucht aber, die Situation positiv zu sehen, und macht mit dem Kollegen ein paar Witze.",
+              "ar": "هي شايفة الإجراء غريب خالص، بس بتحاول تشوف الموقف بشكل إيجابي، وبتقول كام نكتة مع الزميل.",
+              "focus": ""
+            },
+            {
+              "de": "Er findet die Regeln ziemlich kompliziert, versucht aber, ruhig zu bleiben, und macht mit den anderen ein paar Witze.",
+              "ar": "هو شايف القواعد معقدة خالص، بس بيحاول يفضل هادي، وبيقول كام نكتة مع التانيين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Was ihn am meisten ärgert, ist nicht das Warten, sondern dass niemand ihm vorher gesagt hat, welche Papiere er mitbringen muss.",
+          "translationAr": "وأكثر ما يضايقه ليس الانتظار، بل أن أحدًا لم يخبره من قبل بالأوراق التي يجب أن يحضرها.",
+          "keyItems": [
+            "أكتر حاجة ضايقته مش الاستنى، لكن إن محدش قاله قبلها إيه الأوراق اللي لازم يجيبها.",
+            "Was ... ärgert جملة في أول الجملة، والفعل ist بييجي بعدها.",
+            "nicht ..., sondern ... بتصلّح المقارنة: «مش ... لكن ...».",
+            "welche Papiere سؤال غير مباشر، والفعل muss في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Was sie am meisten ärgert, ist nicht die Wartezeit, sondern dass niemand ihr vorher gesagt hat, welche Unterlagen sie braucht.",
+              "ar": "أكتر حاجة ضايقتها مش وقت الاستنى، لكن إن محدش قالها قبلها إيه الأوراق اللي محتاجاها.",
+              "focus": ""
+            },
+            {
+              "de": "Was ihn am meisten stört, ist nicht der Preis, sondern dass niemand ihm erklärt hat, welche Kosten noch dazukommen.",
+              "ar": "أكتر حاجة ضايقته مش السعر، لكن إن محدش شرح له إيه التكاليف اللي هتتضاف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Bürgeramt — مكتب الأحوال\n- **Erklärung:** die Behörde einer Stadt, wo man Papiere und Ausweise bekommt\n- **Beispiel:** Am Montag muss Ahmed zum Bürgeramt in Dortmund.\n\n##### das Formular — الاستمارة\n- **Synonyme:** der Vordruck, das Blatt\n- **Beispiel:** Dort müssen mehrere Formulare ausgefüllt werden.\n\n##### ausfüllen — يملأ\n- **Synonyme:** ergänzen, eintragen\n- **Beispiel:** Ein Formular muss ausgefüllt werden.\n\n##### der Antrag — الطلب\n- **Synonyme:** das Gesuch, die Anfrage\n- **Beispiel:** Ein Antrag muss persönlich abgegeben werden.\n\n##### abgeben — يسلّم\n- **Synonyme:** einreichen, übergeben\n- **Beispiel:** Er muss den Antrag persönlich abgeben.\n\n##### der Aufenthaltstitel — تصريح الإقامة\n- **Synonyme:** die Aufenthaltserlaubnis, das Visum\n- **Beispiel:** Er braucht einen neuen Termin für seinen Aufenthaltstitel.\n\n##### an der Reihe sein — يأتي دوره\n- **Synonyme:** dran sein, an die Reihe kommen\n- **Beispiel:** Er wartet fast zwei Stunden, bis er an der Reihe ist.\n\n##### der Wartesaal — قاعة الانتظار\n- **Synonyme:** das Wartezimmer, der Wartebereich\n- **Beispiel:** Die laute Musik im Wartesaal stört ihn besonders.\n\n##### stören — يزعج\n- **Synonyme:** belästigen, irritieren\n- **Beispiel:** Besonders die laute Musik im Wartesaal stört ihn.\n\n##### das Dokument — الوثيقة\n- **Synonyme:** die Unterlage, das Papier\n- **Beispiel:** Als er an den Schalter kommt, fehlt ein Dokument.\n\n##### fehlen — ينقص\n- **Synonyme:** nicht da sein, mangeln\n- **Beispiel:** Ein Dokument fehlt.\n\n##### das Verfahren — الإجراء\n- **Synonyme:** der Vorgang, die Prozedur\n- **Beispiel:** Er findet das Verfahren ziemlich unprofessionell.\n\n##### unprofessionell — غير احترافي\n- **Synonyme:** unfachmännisch, nachlässig\n- **Beispiel:** Er findet das Verfahren ziemlich unprofessionell.\n\n##### die Unterlage — المستند\n- **Synonyme:** das Dokument, der Beleg\n- **Beispiel:** Er muss alle Unterlagen mitbringen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Behördengänge erledigen | يُنجز الإجراءات الإدارية |\n| ein Formular ausfüllen | يعبّئ استمارة |\n| einen Antrag abgeben | يسلّم طلبًا |\n| warten, bis man an der Reihe ist | ينتظر حتى يأتي دوره |\n| etwas kritisch sehen | يرى شيئًا بشكل ناقد |\n| etwas positiv sehen | يرى شيئًا بشكل إيجابي |\n| etwas kann schiefgehen | شيء قد يسير بشكل سيئ |\n| etwas stört jemanden | شيء يزعج شخصًا |\n| etwas seltsam finden | يجد شيئًا غريبًا |\n| etwas unprofessionell finden | يجد شيئًا غير احترافي |\n| ein bisschen Humor vermissen | يفتقد قليلًا من روح الفكاهة |\n| einen Termin vereinbaren | يتفق على موعد |\n| Unterlagen mitbringen | يُحضر الأوراق |\n| sich beschweren über | يشتكي من |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| laut | عالٍ | laute Musik |\n| lang | طويل | eine lange Wartezeit |\n| unprofessionell | غير احترافي | ein unprofessionelles Verfahren |\n| positiv | إيجابي | die Situation positiv sehen |\n| kritisch | ناقد | etwas kritisch sehen |\n| seltsam | غريب | ein seltsames System |\n| freundlich | ودود | eine freundliche Beamtin |\n| nötig | ضروري | alle nötigen Papiere |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die laute Musik (مؤنث، Nominativ ← -e)\n- der lange Weg (مذكر، Nominativ ← -e)\n- an dem kleinen Schalter (مذكر، Dativ ← -en)\n- den nötigen Antrag (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة.\n- eine laute Musik (مؤنث، Nominativ ← -e)\n- ein langer Weg (مذكر، Nominativ ← -er)\n- ein seltsames System (محايد، Nominativ ← -es)\n- mit einem freundlichen Kollegen (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- viele lange Gespräche (جمع، Akkusativ ← -e)\n- mehrere wichtige Papiere (جمع، Nominativ ← -e)\n- mit wenigen freundlichen Worten (جمع، Dativ ← -en)\n\n**4. المقارنة:** *lang ← länger ← am längsten*، و*hoch ← höher*.\n- Die Wartezeit ist heute länger als letzte Woche. (وقت الاستنى النهاردة أطول من الأسبوع اللي فات)\n- Das ist der längste Vormittag in diesem Monat. (ده أطول صباح في الشهر ده)\n- Der Weg zum Amt ist kürzer als gedacht. (الطريق للمكتب أقصر من اللي كنت فاكره)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv mit Modalverben\n*Modalverb + Partizip II + werden*: بيقول إن حاجة لازم تتعمل، مش مين هيعملها.\n- Die Formulare müssen ausgefüllt werden. — الاستمارات لازم تتعمّر.\n- Der Antrag muss persönlich abgegeben werden. — الطلب لازم يتسلّم بنفسه.\n- Die Papiere können später nachgereicht werden. — الأوراق ممكن تتقدّم بعدين.\n**Hinweis:** ترتيب الجملة: *muss* في المكان التاني، و*werden* في الآخر، والـ Partizip قبله.\n\n##### B. Sätze mit bis und solange\n*bis* معناها «لحد ما»، و*solange* معناها «طالما».\n- Er wartet, bis er an der Reihe ist. — بيستنى لحد ما يجي دوره.\n- Solange man wartet, kann man die Formulare ausfüllen. — طالما إنت مستني، تقدر تعمّر الاستمارات.\n- Ich bleibe hier, bis du zurückkommst. — هفضل هنا لحد ما ترجع.\n**Hinweis:** في الجملتين الفعل المصرّف بيروح آخر الجملة الثانوية.\n\n##### C. Nominalisierung: das Warten, das Ausfüllen\nمصدر الفعل ممكن يبقى اسم محايد: *das Warten*, *das Ausfüllen*, *das Anstehen*. وده شائع في الكلام الرسمي.\n- Das Warten ärgert ihn am meisten. — الانتظار هو أكتر حاجة بتضايقه.\n- Das Ausfüllen der Formulare dauert lange. — تعبئة الاستمارات بتاخد وقت طويل.\n- Beim Anstehen lernt man andere Leute kennen. — وإنت واقف في الطابور بتتعرف على ناس تانية.\n**Hinweis:** الاسم ده محايد دايمًا: *das*. ولو جه بعده مضاف إليه، بياخد Genitiv: *das Ausfüllen der Formulare*.\n\n##### D. Trennbare Verben mit Präfixen\nأفعال زي *ausfüllen, abgeben, mitbringen, anstehen, nachreichen* البادئة بتنفصل في الجملة الرئيسية، وفي الماضي المركب بترجع مكانها.\n- Ich fülle das Formular aus. — أنا بعمّر الاستمارة.\n- Er gibt den Antrag am Schalter ab. — بيسلّم الطلب عند الشباك.\n- Sie hat alle Papiere mitgebracht. — هي جابت كل الأوراق معاها.\n- Ich stehe seit einer Stunde an. — أنا واقف في الطابور من ساعة.\n**Hinweis:** في جملة *dass* أو *weil* الفعل بيفضل متصل: *..., weil ich das Formular ausfülle.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich muss heute zum Bürgeramt. | لازم أروح مكتب البلدية النهاردة. |\n| Ich muss einen Termin vereinbaren. | لازم أحدد موعدًا. |\n| Ich habe einen Termin um zehn Uhr. | عندي موعد الساعة عشرة. |\n| Ich möchte ein Formular ausfüllen. | أريد تعبئة استمارة. |\n| Welche Unterlagen muss ich mitbringen? | إيه الأوراق اللي لازم أجيبها؟ |\n| Ich warte, bis ich an der Reihe bin. | أنا مستني لحد ما يجي دوري. |\n| Ich finde das ziemlich unprofessionell. | أنا شايف ده غير احترافي خالص. |\n| Das stört mich sehr. | ده بيضايقني جدًا. |\n| Das kann leider schiefgehen. | للأسف ده ممكن يمشي بشكل وحش. |\n| Ich versuche, die Situation positiv zu sehen. | أنا بحاول أشوف الموقف بشكل إيجابي. |\n| Ein bisschen Humor fehlt hier. | ناقص هنا شوية هزار. |\n| Ich möchte mich beschweren. | أنا عايز أشتكي. |\n| Könnten Sie mir bitte helfen? | ممكن حضرتك تساعدني لو سمحت؟ |\n| Ich habe noch eine Frage. | عندي سؤال كمان. |\n| Das ist mir nicht klar. | ده مش واضح بالنسبة لي. |\n| Vielen Dank für Ihre Hilfe. | شكرًا جزيلًا على مساعدتك. |\n| Nächstes Mal bringe ich alles mit. | المرة الجاية هجيب كل حاجة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ahmed sucht eine neue Wohnung in Dortmund und spricht mit dem Vermieter.\nB. Ahmed erlebt einen langen und komplizierten Behördengang im Bürgeramt.\nC. Ahmed arbeitet selbst im Bürgeramt und hilft anderen Menschen.\nD. Ahmed macht Urlaub und besucht ein Museum in Dortmund.\n\n##### Aufgabe 2: Detailfragen\n- Warum muss Ahmed zum Bürgeramt?\n- Was muss dort ausgefüllt und abgegeben werden?\n- Wie lange wartet er, und was stört ihn dabei?\n- Was passiert, als er an den Schalter kommt?\n- Wie versucht er, mit der Situation umzugehen?\n- Was ärgert ihn am meisten?\n\n##### Context Clues\n- **Bürgeramt** – من السياق: مكان حكومي مرتبط بالأوراق والمواعيد والإقامة.\n- **an der Reihe sein** – من السياق: التعبير اللي بييجي بعد *warten, bis*، معناه «يجي دوره».\n- **fehlt** – من السياق: الفعل اللي بيقول إن الورقة مش موجودة.\n- **unprofessionell** – من السياق: وصف سلبي للإجراء، مع *ziemlich*."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Warst du schon einmal bei einer Behörde in Deutschland?\n- Wie lange musstest du das letzte Mal warten?\n- Was stört dich an Ämtern oder an Formularen?\n- Was machst du, wenn etwas schiefgeht?\n- Wie bleibst du ruhig, wenn du lange warten musst?\n- Findest du, dass man im Alltag genug Humor hat?\n- Was würdest du an diesem Verfahren ändern?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer schwierigen Situation im Alltag, zum Beispiel bei einer Behörde, im Verkehr oder beim Einkaufen. Was ist passiert? Wie hast du reagiert? Benutze mindestens zwei Passivsätze mit Modalverb (*muss ... werden*), einen Satz mit *bis* oder *solange* und einen Satz mit *nicht ..., sondern ...*.\n\n**بالعربية:** احكي في دقيقة إلى دقيقتين عن موقف صعب في يومك، مثلاً في جهة إدارية أو في الزحمة أو في السوق. إيه اللي حصل؟ وإنت عملت إيه؟ استخدم جملتين على الأقل مبني للمجهول مع فعل ناقص (*muss ... werden*)، وجملة بـ *bis* أو *solange*، وجملة بـ *nicht ..., sondern ...*.\n\n##### Hilfreiche Sätze\n- Ich musste fast zwei Stunden warten.\n- Die Formulare müssen zuerst ausgefüllt werden.\n- Das hat mich sehr gestört.\n- Ich habe versucht, ruhig zu bleiben.\n- Ein bisschen Humor hat mir geholfen.\n- Beim nächsten Mal bringe ich alle Papiere mit.\n- Was mich am meisten geärgert hat, war ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „erledigen“?",
+          "options": [
+            "يُنجز",
+            "ينتظر",
+            "يسلّم",
+            "يزعج"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يُنجز"
+        },
+        {
+          "questionDe": "Was bedeutet „die Unterlage“?",
+          "options": [
+            "الشباك",
+            "المستند",
+            "الموعد",
+            "الشكوى"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المستند"
+        },
+        {
+          "questionDe": "Was bedeutet „schiefgehen“?",
+          "options": [
+            "يسير بشكل سيئ",
+            "ينقص",
+            "يعبّئ",
+            "يحضر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يسير بشكل سيئ"
+        },
+        {
+          "questionDe": "„Die Formulare müssen ausgefüllt ___“",
+          "options": [
+            "werden",
+            "wird",
+            "worden",
+            "sein"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "„Er wartet, ___ er an der Reihe ist.“",
+          "options": [
+            "bis",
+            "bevor",
+            "damit",
+            "weil"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "bis"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich fülle das Formular aus.",
+            "Ich ausfülle das Formular.",
+            "Ich fülle aus das Formular.",
+            "Ich das Formular fülle aus."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich fülle das Formular aus."
+        },
+        {
+          "questionDe": "„Was ihn am meisten ärgert, ___ nicht das Warten.“",
+          "options": [
+            "ist",
+            "sind",
+            "war es",
+            "hat"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ist"
+        },
+        {
+          "questionDe": "„Er findet das Verfahren ___ unprofessionell.“",
+          "options": [
+            "sehr",
+            "ziemlich",
+            "viel",
+            "mehr"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ziemlich"
+        },
+        {
+          "questionDe": "„Das Ausfüllen ___ Formulare dauert lange.“",
+          "options": [
+            "der",
+            "die",
+            "den",
+            "dem"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Als er an den Schalter kommt, fehlt ein Dokument.",
+            "Als er an den Schalter kommt, ein Dokument fehlt.",
+            "Als kommt er an den Schalter, fehlt ein Dokument.",
+            "Als er an den Schalter, fehlt ein Dokument, kommt."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Als er an den Schalter kommt, fehlt ein Dokument."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-24",
+    "subDe": "Herausforderungen im Alltag",
+    "subAr": ""
+  }
+}

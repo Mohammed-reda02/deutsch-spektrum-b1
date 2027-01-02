@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-19",
+  "titleDe": "Veränderungen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "die-stadt-wachst-die-preise-steigen",
+      "titleDe": "Die Stadt wächst, die Preise steigen",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Erfurt ist in den letzten zehn Jahren deutlich gewachsen, und besonders die Zahl der jungen Familien hat stark zugenommen. Die kleinen Läden in der Altstadt zählen zu den Verlierern dieser Entwicklung, denn viele Menschen kaufen heute im Internet. Das Interesse an persönlichen Treffen ist in dieser Zeit gesunken, während die Nachfrage nach Wohnungen in der Innenstadt weiter steigt. Je teurer die Mieten werden, desto mehr Familien ziehen in die Dörfer am Stadtrand. Fahrradfahren liegt gerade im Trend, und die Stadt hat deshalb in den letzten Jahren viele neue Wege gebaut. Die Stadtverwaltung will das Zentrum attraktiver machen, damit Erfurt auch in Zukunft zu den Gewinnern zählt.",
+          "ar": "إرفورت كبرت بشكل واضح في السنوات العشر الأخيرة، وخاصة عدد الأسر الشابة ازداد بقوة. المتاجر الصغيرة في البلدة القديمة تُعدّ من الخاسرين في هذا التطور، لأن كثيرًا من الناس يشترون اليوم عبر الإنترنت. وقد انخفض الاهتمام باللقاءات الشخصية في هذه الفترة، بينما يستمر الطلب على الشقق في وسط المدينة في الارتفاع. وكلما أصبحت الإيجارات أغلى، انتقل عدد أكبر من الأسر إلى القرى على أطراف المدينة. وركوب الدراجة في الموضة حاليًا، ولذلك بنت المدينة في السنوات الأخيرة طرقًا جديدة كثيرة. وتريد إدارة المدينة أن تجعل المركز أكثر جذبًا، حتى تبقى إرفورت من الفائزين في المستقبل أيضًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Erfurt ist in den letzten zehn Jahren deutlich gewachsen, und besonders die Zahl der jungen Familien hat stark zugenommen.",
+          "translationAr": "إرفورت كبرت بشكل واضح في السنوات العشر الأخيرة، وخاصة عدد الأسر الشابة ازداد بقوة.",
+          "keyItems": [
+            "إرفورت كبرت في آخر عشر سنين، وأكتر حاجة زادت هي عدد العيل الصغيرة.",
+            "wachsen فعل قوي، والماضي المركب بتاعه ist gewachsen مع sein.",
+            "in den letzten zehn Jahren معناها «في آخر عشر سنين»، وبعدها داتيف جمع.",
+            "zunehmen فعل بينفصل، والماضي المركب hat zugenommen."
+          ],
+          "newExamples": [
+            {
+              "de": "Leipzig ist in den letzten fünf Jahren stark gewachsen, und besonders die Zahl der Studenten hat zugenommen.",
+              "ar": "لايبزيغ كبرت بقوة في آخر خمس سنين، وخاصة عدد الطلبة زاد.",
+              "focus": ""
+            },
+            {
+              "de": "Die Stadt ist in den letzten Jahren schnell gewachsen, und besonders die Zahl der kleinen Firmen hat stark zugenommen.",
+              "ar": "المدينة كبرت بسرعة في آخر سنين، وخاصة عدد الشركات الصغيرة زاد بقوة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Die kleinen Läden in der Altstadt zählen zu den Verlierern dieser Entwicklung, denn viele Menschen kaufen heute im Internet.",
+          "translationAr": "المتاجر الصغيرة في البلدة القديمة تُعدّ من الخاسرين في هذا التطور، لأن كثيرًا من الناس يشترون اليوم عبر الإنترنت.",
+          "keyItems": [
+            "الدكاكين الصغيرة في البلد القديمة من الخسرانين في الحكاية دي، لأن ناس كتير بتشتري من النت.",
+            "zählen zu معناها «يتحسب ضمن»، وبعدها داتيف.",
+            "denn بتربط سبب، وبعدها ترتيب الجملة عادي (فعل في المكان التاني).",
+            "dieser Entwicklung داتيف مؤنث، بيرجع على التغيير اللي اتكلمنا عنه."
+          ],
+          "newExamples": [
+            {
+              "de": "Die kleinen Kinos am Rand zählen zu den Verlierern dieser Entwicklung, denn viele Menschen schauen Filme heute zu Hause.",
+              "ar": "السينمات الصغيرة على الطرف من الخسرانين، لأن ناس كتير بتتفرج على أفلام في البيت.",
+              "focus": ""
+            },
+            {
+              "de": "Die alten Bäckereien im Dorf zählen zu den Verlierern dieser Entwicklung, denn die jungen Leute kaufen im Supermarkt.",
+              "ar": "الأفران القديمة في القرية من الخسرانين، لأن الشباب بيشتروا من السوبر ماركت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Das Interesse an persönlichen Treffen ist in dieser Zeit gesunken, während die Nachfrage nach Wohnungen in der Innenstadt weiter steigt.",
+          "translationAr": "وقد انخفض الاهتمام باللقاءات الشخصية في هذه الفترة، بينما يستمر الطلب على الشقق في وسط المدينة في الارتفاع.",
+          "keyItems": [
+            "الاهتمام بالقعدات الحقيقية قل في الفترة دي، وفي نفس الوقت الطلب على شقق وسط البلد لسه بيزيد.",
+            "das Interesse an + داتيف: الاهتمام بحاجة معينة.",
+            "sinken فعل قوي، والماضي المركب ist gesunken.",
+            "während بتربط حاجتين بيحصلوا في نفس الوقت، والفعل بيروح آخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Interesse an Konzerten ist in dieser Zeit gesunken, während die Nachfrage nach Kinokarten weiter steigt.",
+              "ar": "الاهتمام بالحفلات قل في الفترة دي، بينما الطلب على تذاكر السينما لسه بيزيد.",
+              "focus": ""
+            },
+            {
+              "de": "Das Interesse an Zeitungen ist stark gesunken, während die Nachfrage nach Nachrichten im Internet weiter wächst.",
+              "ar": "الاهتمام بالجرايد قل بقوة، بينما الطلب على الأخبار من النت لسه بيكبر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Je teurer die Mieten werden, desto mehr Familien ziehen in die Dörfer am Stadtrand.",
+          "translationAr": "وكلما أصبحت الإيجارات أغلى، انتقل عدد أكبر من الأسر إلى القرى على أطراف المدينة.",
+          "keyItems": [
+            "كل ما الإيجار يغلى، عدد أكتر من العيل بينقل لقرى على طرف المدينة.",
+            "je + Komparativ ... desto + Komparativ: «كل ما ... كل ما ...».",
+            "بعد je الجملة بترتيب عادي والفعل في الآخر، وبعد desto الفعل بييجي فورًا.",
+            "am Stadtrand معناها «على طرف المدينة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Je älter die Kinder werden, desto größer wird die Wohnung.",
+              "ar": "كل ما الولاد يكبروا، كل ما الشقة تبقى أكبر.",
+              "focus": ""
+            },
+            {
+              "de": "Je länger die Wartezeit ist, desto weniger Gäste kommen.",
+              "ar": "كل ما وقت الاستنى يطول، كل ما الزباين يقلوا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Fahrradfahren liegt gerade im Trend, und die Stadt hat deshalb in den letzten Jahren viele neue Wege gebaut.",
+          "translationAr": "وركوب الدراجة في الموضة حاليًا، ولذلك بنت المدينة في السنوات الأخيرة طرقًا جديدة كثيرة.",
+          "keyItems": [
+            "العجلة بقت ترند دلوقتي، عشان كده المدينة بنت طرق جديدة كتير في آخر سنين.",
+            "im Trend liegen تعبير ثابت معناه «يكون ترند / مطلوب».",
+            "gerade هنا معناها «دلوقتي / حاليًا»، مش «مستقيم».",
+            "deshalb بتحط الفعل في المكان التاني: hat die Stadt ... gebaut."
+          ],
+          "newExamples": [
+            {
+              "de": "Secondhand-Kleidung liegt gerade im Trend, und viele Geschäfte haben deshalb neue Abteilungen geöffnet.",
+              "ar": "هدوم المستعمل بقت ترند دلوقتي، وعشان كده محلات كتير فتحت أقسام جديدة.",
+              "focus": ""
+            },
+            {
+              "de": "Kleine Cafés liegen gerade im Trend, und die Stadt hat deshalb mehr Plätze in der Fußgängerzone erlaubt.",
+              "ar": "الكافيهات الصغيرة بقت ترند، وعشان كده المدينة سمحت بمقاعد أكتر في المنطقة المخصصة للمشاة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Die Stadtverwaltung will das Zentrum attraktiver machen, damit Erfurt auch in Zukunft zu den Gewinnern zählt.",
+          "translationAr": "وتريد إدارة المدينة أن تجعل المركز أكثر جذبًا، حتى تبقى إرفورت من الفائزين في المستقبل أيضًا.",
+          "keyItems": [
+            "البلدية عايزة تخلي وسط البلد أحلى وأجذب، عشان إرفورت تفضل من الكسبانين في المستقبل كمان.",
+            "damit معناها «حتى / عشان»، والفعل بيروح آخر الجملة.",
+            "attraktiver machen: صفة في المقارنة + machen، يعني «يخليها أكتر جذبًا».",
+            "auch in Zukunft معناها «في المستقبل كمان»، مش «في المستقبل» وبس."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Stadt will die Parks schöner machen, damit die Familien auch am Wochenende in der Stadt bleiben.",
+              "ar": "المدينة عايزة تخلي الحدائق أحلى، عشان العيل تفضل في المدينة في الويك إند كمان.",
+              "focus": ""
+            },
+            {
+              "de": "Die Universität will mehr Kurse am Abend anbieten, damit die Studenten auch neben der Arbeit lernen können.",
+              "ar": "الجامعة عايزة تقدم كورسات أكتر بالليل، عشان الطلبة يقدروا يتعلموا جنب الشغل كمان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### wachsen — ينمو\n- **Synonyme:** größer werden, zunehmen\n- **Beispiel:** Erfurt ist in den letzten zehn Jahren deutlich gewachsen.\n\n##### zunehmen — يزداد\n- **Synonyme:** steigen, wachsen\n- **Beispiel:** Die Zahl der jungen Familien hat stark zugenommen.\n\n##### steigen — يرتفع\n- **Synonyme:** zunehmen, klettern\n- **Beispiel:** Die Nachfrage nach Wohnungen steigt weiter.\n\n##### sinken — ينخفض\n- **Synonyme:** fallen, zurückgehen\n- **Beispiel:** Das Interesse an persönlichen Treffen ist gesunken.\n\n##### die Entwicklung — التطور\n- **Synonyme:** der Wandel, die Veränderung\n- **Beispiel:** Die kleinen Läden zählen zu den Verlierern dieser Entwicklung.\n\n##### der Verlierer — الخاسر\n- **Erklärung:** jemand, der bei einer Entwicklung verliert\n- **Beispiel:** Die kleinen Läden zählen zu den Verlierern dieser Entwicklung.\n\n##### die Nachfrage — الطلب\n- **Synonyme:** der Bedarf, das Interesse\n- **Beispiel:** Die Nachfrage nach Wohnungen in der Innenstadt steigt.\n\n##### die Miete — الإيجار\n- **Synonyme:** der Mietpreis, die Pacht\n- **Beispiel:** Je teurer die Mieten werden, desto mehr Familien ziehen in die Dörfer.\n\n##### der Stadtrand — طرف المدينة\n- **Synonyme:** der Außenbezirk, die Peripherie\n- **Beispiel:** Familien ziehen in die Dörfer am Stadtrand.\n\n##### das Dorf — القرية\n- **Synonyme:** die Landgemeinde, der Ort\n- **Beispiel:** Viele Familien ziehen in die Dörfer am Stadtrand.\n\n##### die Stadtverwaltung — إدارة المدينة\n- **Synonyme:** die Verwaltung, das Rathaus\n- **Beispiel:** Die Stadtverwaltung will das Zentrum attraktiver machen.\n\n##### deutlich — بوضوح\n- **Synonyme:** klar, merklich\n- **Beispiel:** Erfurt ist deutlich gewachsen.\n\n##### stark — بقوة\n- **Synonyme:** kräftig, deutlich\n- **Beispiel:** Die Zahl der Familien hat stark zugenommen.\n\n##### damit — كي\n- **Synonyme:** sodass, um zu\n- **Beispiel:** Die Stadt will das Zentrum attraktiver machen, damit Erfurt zu den Gewinnern zählt.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| stark zunehmen | يزداد بقوة |\n| deutlich abnehmen | ينقص بشكل واضح |\n| der große Gewinner sein | يكون الفائز الأكبر |\n| zu den Gewinnern zählen | يُعدّ من الفائزين |\n| an Attraktivität gewinnen | يكسب جاذبية |\n| an Attraktivität verlieren | يفقد جاذبية |\n| Das Interesse an etwas steigt. | الاهتمام بشيء يرتفع. |\n| Das Interesse geht zurück. | الاهتمام يتراجع. |\n| gerade im Trend liegen | يكون في الموضة الآن |\n| im Trend bleiben | يبقى في الموضة |\n| die Zahl der Familien | عدد الأسر |\n| in die Dörfer ziehen | ينتقل إلى القرى |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| deutlich | واضح | deutlich gewachsen |\n| stark | قوي | stark zugenommen |\n| jung | شاب | junge Familien |\n| klein | صغير | kleine Läden |\n| persönlich | شخصي | persönliche Treffen |\n| teuer | غالٍ | teurere Mieten |\n| neu | جديد | neue Wege |\n| attraktiv | جاذب | attraktiver machen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die junge Familie (مؤنث، Nominativ ← -e)\n- der kleine Laden (مذكر، Nominativ ← -e)\n- in der alten Altstadt (مؤنث، Dativ ← -en)\n- den neuen Weg (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الناقصة.\n- eine junge Familie (مؤنث، Nominativ ← -e)\n- ein kleiner Laden (مذكر، Nominativ ← -er)\n- ein neues Zentrum (محايد، Nominativ ← -es)\n- in einem kleinen Dorf (محايد، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية، وكتير بتيجي بعد *viele*, *wenige*, *mehr*.\n- viele junge Familien (جمع، Nominativ ← -e)\n- mehr neue Wohnungen (جمع، Akkusativ ← -e)\n- aus ganz kleinen Dörfern (جمع، Dativ ← -en)\n\n**4. المقارنة:** *teuer ← teurer* (بنشيل الـ e)، و*hoch ← höher*.\n- Die Mieten werden teurer. (الإيجارات بتبقى أغلى)\n- Erfurt ist heute größer als vor zehn Jahren. (إرفورت النهاردة أكبر من عشر سنين)\n- Die Mieten in Erfurt sind niedriger als in München. (الإيجارات في إرفورت أقل من ميونخ)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Veränderungen mit werden + Komparativ\nلما نتكلم عن تغيير، بنستخدم *werden* + صفة في المقارنة. ومع *immer* بنقول إن التغيير مستمر.\n- Die Stadt wird größer. — المدينة بتكبر.\n- Die Mieten werden immer teurer. — الإيجارات بتبقى أغلى وأغلى.\n- Das Zentrum wird attraktiver. — المركز بقى أكتر جذبًا.\n**Hinweis:** *werden* فعل تغيير، مش مجرد «يكون». الماضي: *wurde*, الماضي المركب: *ist geworden*.\n\n##### B. zunehmen, abnehmen, steigen, sinken\nدي الأفعال الأساسية للتغيير في الأرقام. *zunehmen* و*steigen* بيرتفعوا، *abnehmen* و*sinken* بينزلوا.\n- Die Zahl der Familien hat stark zugenommen. — عدد العيل زاد بقوة.\n- Das Interesse ist gesunken. — الاهتمام قل.\n- Die Preise steigen weiter. — الأسعار لسه بتزيد.\n**Hinweis:** *um* مع الفرق، و*auf* مع الرقم النهائي: *um 10 Prozent steigen*, *auf 500 steigen*.\n\n##### C. je ... desto\n*Je* + مقارنة في أول الجملة الثانوية، و*destö* + مقارنة في الجملة الرئيسية. الفعل بعد *desto* بييجي فورًا.\n- Je teurer die Mieten werden, desto mehr Familien ziehen weg. — كل ما الإيجار يغلى، عيل أكتر بتنقل.\n- Je mehr Läden schließen, desto leerer wird die Altstadt. — كل ما دكاكين أكتر تقفل، البلد القديمة تفضى أكتر.\n- Je früher man anfängt, desto leichter wird es. — كل ما تبدأ بدري، كل ما يبقى أسهل.\n**Hinweis:** بعد *je* ترتيب الجملة الثانوية عادي: الفعل المصرّف في الآخر.\n\n##### D. Nomen aus Verben: -ung und -e\nكتير من أسماء التغيير بتتعمل من الفعل: *entwickeln → die Entwicklung*, *verändern → die Veränderung*, *wachsen → das Wachstum*, *steigen → der Anstieg*.\n- Die Entwicklung der Stadt ist positiv. — تطور المدينة إيجابي.\n- Die Veränderung ist deutlich. — التغيير واضح.\n- Der Anstieg der Mieten ist ein Problem. — ارتفاع الإيجارات مشكلة.\n**Hinweis:** الأسماء دي مؤنث غالبًا لما تنتهي بـ *-ung*، وبتاخد *der* في المضاف إليه: *die Entwicklung der Stadt*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Die Zahl ist stark gestiegen. | العدد ارتفع بقوة. |\n| Die Zahl hat deutlich abgenommen. | العدد قل بشكل واضح. |\n| Die Preise nehmen weiter zu. | الأسعار لسه بتزيد. |\n| Die Stadt ist der große Gewinner. | المدينة هي الفائز الأكبر. |\n| Die kleinen Läden zählen zu den Verlierern. | المتاجر الصغيرة من الخاسرين. |\n| Das Viertel gewinnt an Attraktivität. | الحي بيكسب جاذبية. |\n| Die Altstadt hat an Attraktivität verloren. | البلدة القديمة فقدت جاذبيتها. |\n| Das Interesse an persönlichen Treffen steigt. | الاهتمام باللقاءات الشخصية بيزيد. |\n| Das Interesse an Konzerten sinkt. | الاهتمام بالحفلات بيقل. |\n| Das Interesse geht zurück. | الاهتمام بيتراجع. |\n| Fahrradfahren liegt gerade im Trend. | ركوب الدراجة في الموضة الآن. |\n| Das ist ein deutlicher Unterschied zu früher. | ده فرق واضح عن الأول. |\n| Früher war das ganz anders. | زمان كانت الحكاية مختلفة خالص. |\n| Die Situation hat sich verändert. | الوضع اتغير. |\n| Ich merke diese Veränderung auch. | أنا كمان حاسس بالتغيير ده. |\n| Man muss etwas dagegen tun. | لازم نعمل حاجة ضد ده. |\n| Die Stadt sollte mehr in ... investieren. | المدينة لازم تستثمر أكتر في ... |\n| Ich hoffe, dass es besser wird. | أنا أتمنى إن الوضع يبقى أحسن. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Erfurt hat eine neue Universität gebaut und sucht Studenten.\nB. Erfurt verändert sich, und nicht alle Menschen profitieren davon.\nC. Die Stadt Erfurt will alle Dörfer am Stadtrand vergrößern.\nD. Die Mieten in Erfurt sind billiger als in allen anderen Städten.\n\n##### Aufgabe 2: Detailfragen\n- Wie hat sich Erfurt in den letzten zehn Jahren verändert?\n- Wer zählt zu den Verlierern dieser Entwicklung, und warum?\n- Was ist mit dem Interesse an persönlichen Treffen passiert?\n- Warum ziehen viele Familien in die Dörfer?\n- Was liegt gerade im Trend, und was hat die Stadt deshalb gemacht?\n- Was will die Stadtverwaltung erreichen?\n\n##### Context Clues\n- **gewachsen** – من السياق: الفعل المرتبط بحجم المدينة وعدد الناس.\n- **Verlierer** – من السياق: عكس *Gewinner*، وبيوصف اللي خسر من التغيير.\n- **Nachfrage** – من السياق: الكلمة اللي بتيجي مع *steigt* عن الشقق والإيجار.\n- **im Trend liegen** – من السياق: تعبير كامل معناه إن الحاجة مطلوبة دلوقتي."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was hat sich in deiner Stadt in den letzten Jahren verändert?\n- Wer sind in deiner Stadt die Gewinner und die Verlierer dieser Entwicklung?\n- Sind die Mieten bei dir auch gestiegen?\n- Welche Geschäfte in deinem Viertel sind geschlossen?\n- Was liegt bei jungen Leuten gerade im Trend?\n- Wie oft fährst du Fahrrad, und warum?\n- Was sollte die Stadtverwaltung deiner Meinung nach ändern?\n\n##### Sprechaufgabe\n**Deutsch:** Berichte in 1–2 Minuten über eine Veränderung in deinem Viertel oder in deiner Stadt. Was ist gestiegen, was ist gesunken? Wer profitiert davon, und wer nicht? Benutze mindestens zwei Sätze mit *je ... desto*, zwei Verben wie *zunehmen*, *abnehmen*, *steigen* oder *sinken* und einen Satz mit *damit*.\n\n**بالعربية:** احكي في دقيقة إلى دقيقتين عن تغيير في حيّك أو مدينتك. إيه اللي زاد وإيه اللي قل؟ ومين المستفيد ومين الخاسر؟ استخدم جملتين على الأقل بـ *je ... desto*، وفعلين من *zunehmen* أو *abnehmen* أو *steigen* أو *sinken*، وجملة بـ *damit*.\n\n##### Hilfreiche Sätze\n- In den letzten Jahren hat sich viel verändert.\n- Die Mieten sind stark gestiegen, deshalb ...\n- Je größer die Stadt wird, desto ...\n- Das Interesse an ... geht zurück.\n- Für die kleinen Läden ist das ein Problem.\n- Ich finde diese Entwicklung positiv, weil ...\n- Die Stadt sollte mehr für die Familien tun."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „zunehmen“?",
+          "options": [
+            "ينقص",
+            "يزداد",
+            "ينخفض",
+            "ينتقل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يزداد"
+        },
+        {
+          "questionDe": "Was bedeutet „die Miete“?",
+          "options": [
+            "المتجر",
+            "القرية",
+            "الإيجار",
+            "الترند"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "الإيجار"
+        },
+        {
+          "questionDe": "Was bedeutet „der Stadtrand“?",
+          "options": [
+            "طرف المدينة",
+            "وسط المدينة",
+            "البلدة القديمة",
+            "إدارة المدينة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "طرف المدينة"
+        },
+        {
+          "questionDe": "„Je teurer die Mieten werden, ___ mehr Familien ziehen weg.“",
+          "options": [
+            "desto",
+            "dass",
+            "damit",
+            "weil"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "desto"
+        },
+        {
+          "questionDe": "„Die kleinen Läden zählen ___ den Verlierern.“",
+          "options": [
+            "zu",
+            "in",
+            "auf",
+            "für"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "„Die Zahl der Familien hat stark ___.“",
+          "options": [
+            "zunehmen",
+            "zugenommen",
+            "zunimmt",
+            "zunehmend"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zugenommen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Während die Nachfrage steigt, ist das Interesse gesunken.",
+            "Während die Nachfrage steigt, das Interesse ist gesunken.",
+            "Während steigt die Nachfrage, das Interesse gesunken ist.",
+            "Während die Nachfrage, das Interesse ist gesunken, steigt."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Während die Nachfrage steigt, ist das Interesse gesunken."
+        },
+        {
+          "questionDe": "„Fahrradfahren liegt gerade ___ Trend.“",
+          "options": [
+            "auf",
+            "in",
+            "im",
+            "am"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "im"
+        },
+        {
+          "questionDe": "„Die Stadt will das Zentrum attraktiver machen, ___ Erfurt zu den Gewinnern zählt.“",
+          "options": [
+            "damit",
+            "trotzdem",
+            "deshalb",
+            "obwohl"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "damit"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Mieten werden immer teuer.",
+            "Die Mieten werden immer teurer.",
+            "Die Mieten werden immer teuerer.",
+            "Die Mieten werden immer mehr teuer."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Die Mieten werden immer teurer."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-19",
+    "subDe": "Veränderungen",
+    "subAr": ""
+  }
+}

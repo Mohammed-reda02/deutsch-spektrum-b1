@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-23",
+  "titleDe": "Wie wir leben",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "die-bergers-und-ihr-ruhiges-leben",
+      "titleDe": "Die Bergers und ihr ruhiges Leben",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Familie Berger lebt seit zwanzig Jahren in einem kleinen Haus am Rand von Kassel, wo beide Eltern aufgewachsen sind. Herr Berger verdient etwa 3.400 Euro im Monat, und die Familie geht vorsichtig mit dem Geld um, weil sie von einem eigenen Haus träumen. Obwohl beide Vollzeit arbeiten, machen sie vieles selbst: Sie reparieren das Dach, bauen Gemüse im Garten an und werfen fast nichts weg. Frau Berger leidet seit zwei Jahren unter Rückenschmerzen, trotzdem erscheint sie jeden Morgen pünktlich im Büro. Am Wochenende fahren alle zusammen in den Wald, um Ruhe und Kraft zu tanken und die Natur zu schützen. Die Kinder sollen später einmal studieren, deshalb sucht die Familie immer nach dem günstigsten Angebot und hat bis heute keinen Kredit aufgenommen.",
+          "ar": "تعيش عائلة بيرغر منذ عشرين عامًا في بيت صغير على أطراف كاسل، حيث كبر الوالدان. ويكسب السيد بيرغر حوالي 3400 يورو في الشهر، وتتعامل الأسرة مع المال بحذر، لأنها تحلم ببيت ملكها. ورغم أن الاثنين يعملان بدوام كامل، فإنهما يفعلان أشياء كثيرة بنفسيهما: يصلحان السطح، ويزرعان الخضروات في الحديقة، ولا يرميان شيئًا تقريبًا. وتعاني السيدة بيرغر منذ عامين من آلام في الظهر، ومع ذلك تظهر كل صباح في المكتب في الموعد. وفي نهاية الأسبوع يذهب الجميع معًا إلى الغابة، ليجمعوا الهدوء والقوة ويحموا الطبيعة. ومن المفترض أن يدرس الأطفال لاحقًا، ولذلك تبحث الأسرة دائمًا عن أرخص عرض ولم تأخذ حتى اليوم أي قرض."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Familie Berger lebt seit zwanzig Jahren in einem kleinen Haus am Rand von Kassel, wo beide Eltern aufgewachsen sind.",
+          "translationAr": "تعيش عائلة بيرغر منذ عشرين عامًا في بيت صغير على أطراف كاسل، حيث كبر الوالدان.",
+          "keyItems": [
+            "عيلة بيرغر ساكنة من عشرين سنة في بيت صغير على طرف كاسل، وهو نفس المكان اللي الأب والأم كبروا فيه.",
+            "seit zwanzig Jahren معناها «من عشرين سنة»، والفعل في المضارع.",
+            "am Rand von معناها «على طرف»، وبعدها اسم المكان.",
+            "wo جملة وصف للمكان، والفعل sind في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Familie Weber lebt seit fünfzehn Jahren in einer Wohnung am Rand von Leipzig, wo beide Eltern aufgewachsen sind.",
+              "ar": "عيلة فيبر ساكنة من خمسة عشر سنة في شقة على طرف لايبزيغ، وهو نفس المكان اللي الأب والأم كبروا فيه.",
+              "focus": ""
+            },
+            {
+              "de": "Familie Yilmaz lebt seit zehn Jahren in einem Dorf bei Hannover, wo die Großeltern noch heute wohnen.",
+              "ar": "عيلة يلماز ساكنة من عشر سنين في قرية جنب هانوفر، ولسه الجدود ساكنين فيها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Herr Berger verdient etwa 3.400 Euro im Monat, und die Familie geht vorsichtig mit dem Geld um, weil sie von einem eigenen Haus träumen.",
+          "translationAr": "ويكسب السيد بيرغر حوالي 3400 يورو في الشهر، وتتعامل الأسرة مع المال بحذر، لأنها تحلم ببيت ملكها.",
+          "keyItems": [
+            "مستر بيرغر بياخد حوالي 3400 يورو في الشهر، والعيلة بتتعامل مع الفلوس بحرص، لأنهم بيحلموا ببيت ملكهم.",
+            "verdienen معناه «يكسب / يقبض»، وetwa معناها «حوالي».",
+            "mit dem Geld umgehen تعبير ثابت معناه «يتعامل مع الفلوس».",
+            "von einem Haus träumen: الحلم بييجي مع von + داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Frau Sahin verdient etwa 2.100 Euro im Monat, und die Familie geht sparsam mit dem Geld um, weil sie von einer Reise träumen.",
+              "ar": "مدام شاهين بتاخد حوالي 2100 يورو في الشهر، والعيلة بتتعامل مع الفلوس باقتصاد، لأنهم بيحلموا بسفرة.",
+              "focus": ""
+            },
+            {
+              "de": "Herr Klein verdient etwa 2.800 Euro im Monat, und er geht vorsichtig mit dem Geld um, weil er von einem kleinen Laden träumt.",
+              "ar": "مستر كلاين بياخد حوالي 2800 يورو في الشهر، وبيتعامل مع الفلوس بحرص، لأنه بيحلم بدكان صغير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Obwohl beide Vollzeit arbeiten, machen sie vieles selbst: Sie reparieren das Dach, bauen Gemüse im Garten an und werfen fast nichts weg.",
+          "translationAr": "ورغم أن الاثنين يعملان بدوام كامل، فإنهما يفعلان أشياء كثيرة بنفسيهما: يصلحان السطح، ويزرعان الخضروات في الحديقة، ولا يرميان شيئًا تقريبًا.",
+          "keyItems": [
+            "رغم إن الاتنين بيشتغلوا طول اليوم، بيعملوا حاجات كتير بإيديهم: بيصلّحوا السطح، وبيزرعوا خضار في الجنينة، ومش بيرموا حاجة تقريبًا.",
+            "obwohl معناها «رغم إن»، والفعل بيروح آخر الجملة.",
+            "anbauen فعل بينفصل: bauen ... an.",
+            "nichts wegwerfen: wegwerfen فعل بينفصل، وweg بيروح الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Obwohl beide Schicht arbeiten, machen sie vieles selbst: Sie renovieren die Küche, bauen Kräuter auf dem Balkon an und kaufen fast nichts Neues.",
+              "ar": "رغم إن الاتنين بيشتغلوا شيفتات، بيعملوا حاجات كتير بإيديهم: بيجدّدوا المطبخ، وبيزرعوا أعشاب على الشرفة، ومش بيشتروا حاجة جديدة تقريبًا.",
+              "focus": ""
+            },
+            {
+              "de": "Obwohl sie drei Kinder haben, machen sie vieles selbst: Sie backen Brot, reparieren Fahrräder und werfen fast keine Kleidung weg.",
+              "ar": "رغم إن عندهم تلات ولاد، بيعملوا حاجات كتير بإيديهم: بيخبزوا عيش، بيصلّحوا عجل، ومش بيرموا هدوم تقريبًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Frau Berger leidet seit zwei Jahren unter Rückenschmerzen, trotzdem erscheint sie jeden Morgen pünktlich im Büro.",
+          "translationAr": "وتعاني السيدة بيرغر منذ عامين من آلام في الظهر، ومع ذلك تظهر كل صباح في المكتب في الموعد.",
+          "keyItems": [
+            "مدام بيرغر بتعاني من سنتين من وجع في الضهر، ورغم كده بتيجي المكتب كل صباح في معادها.",
+            "leiden unter + داتيف: «يعاني من».",
+            "trotzdem معناها «رغم كده»، والفعل بييجي بعدها فورًا.",
+            "pünktlich erscheinen معناها «يوصل في المعاد بالظبط»."
+          ],
+          "newExamples": [
+            {
+              "de": "Herr Özdemir leidet seit einem Jahr unter Kopfschmerzen, trotzdem erscheint er jeden Morgen pünktlich in der Werkstatt.",
+              "ar": "مستر أوزدمير بيعاني من سنة من وجع في الراس، ورغم كده بييجي الورشة كل صباح في معاده.",
+              "focus": ""
+            },
+            {
+              "de": "Sie leidet seit Monaten unter Problemen mit den Knien, trotzdem geht sie jeden Abend pünktlich zum Kurs.",
+              "ar": "هي بتعاني من شهور من مشاكل في الركب، ورغم كده بتروح الكورس كل مساء في معادها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Wochenende fahren alle zusammen in den Wald, um Ruhe und Kraft zu tanken und die Natur zu schützen.",
+          "translationAr": "وفي نهاية الأسبوع يذهب الجميع معًا إلى الغابة، ليجمعوا الهدوء والقوة ويحموا الطبيعة.",
+          "keyItems": [
+            "في الويك إند كلهم بيروحوا الغابة عشان يرتاحوا وياخدوا طاقة، وكمان عشان يحافظوا على الطبيعة.",
+            "um ... zu + Infinitiv بتقول الهدف: «عشان».",
+            "Kraft tanken تعبير معناه «ياخد طاقة / يتشحن».",
+            "in den Wald نصب، لأن فيه حركة (Wohin?)."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Wochenende fahren alle zusammen an den See, um Ruhe zu finden und die Kinder draußen spielen zu lassen.",
+              "ar": "في الويك إند كلهم بيروحوا البحيرة عشان يلاقوا هدوء ويخلّوا الولاد يلعبوا بره.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntag gehen sie zusammen in den Park, um Sport zu machen und frische Luft zu bekommen.",
+              "ar": "يوم الحد بيروحوا الجنينة مع بعض عشان يعملوا رياضة وياخدوا هوا نضيف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Die Kinder sollen später einmal studieren, deshalb sucht die Familie immer nach dem günstigsten Angebot und hat bis heute keinen Kredit aufgenommen.",
+          "translationAr": "ومن المفترض أن يدرس الأطفال لاحقًا، ولذلك تبحث الأسرة دائمًا عن أرخص عرض ولم تأخذ حتى اليوم أي قرض.",
+          "keyItems": [
+            "الولاد المفروض يدرسوا في الجامعة بعدين، عشان كده العيلة دايمًا بتدوّر على أرخص عرض، ولحد النهاردة ما خدوش قرض.",
+            "sollen هنا معناها «المفروض / مخطط له».",
+            "suchen nach + داتيف: «يبحث عن».",
+            "keinen Kredit aufnehmen: aufnehmen فعل بينفصل، والمركب hat aufgenommen."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Tochter soll später einmal Ärztin werden, deshalb sucht die Familie immer nach dem günstigsten Kurs und hat bis heute keinen Kredit aufgenommen.",
+              "ar": "البنت المفروض تبقى دكتورة بعدين، عشان كده العيلة دايمًا بتدوّر على أرخص كورس، ولحد النهاردة ما خدوش قرض.",
+              "focus": ""
+            },
+            {
+              "de": "Der Sohn soll später einmal im Ausland lernen, deshalb spart die Familie jeden Monat und hat bis heute kein Auto gekauft.",
+              "ar": "الابن المفروض يتعلم بره بعدين، عشان كده العيلة بتوفّر كل شهر، ولحد النهاردة ما اشتروش عربية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### aufwachsen — يكبر\n- **Synonyme:** groß werden, heranwachsen\n- **Beispiel:** Beide Eltern sind in Kassel aufgewachsen.\n\n##### verdienen — يكسب\n- **Synonyme:** einnehmen, bekommen\n- **Beispiel:** Herr Berger verdient etwa 3.400 Euro im Monat.\n\n##### vorsichtig — حذر\n- **Synonyme:** behutsam, achtsam\n- **Beispiel:** Die Familie geht vorsichtig mit dem Geld um.\n\n##### umgehen mit — يتعامل مع\n- **Synonyme:** behandeln, handhaben\n- **Beispiel:** Sie geht vorsichtig mit dem Geld um.\n\n##### träumen von — يحلم بـ\n- **Synonyme:** sich sehnen nach, hoffen auf\n- **Beispiel:** Die Familie träumt von einem eigenen Haus.\n\n##### Vollzeit — دوام كامل\n- **Synonyme:** die Ganztagsarbeit, voll berufstätig\n- **Beispiel:** Obwohl beide Vollzeit arbeiten, machen sie vieles selbst.\n\n##### das Dach — السطح\n- **Synonyme:** das Hausdach, die Hausdecke\n- **Beispiel:** Sie reparieren das Dach selbst.\n\n##### anbauen — يزرع\n- **Synonyme:** pflanzen, kultivieren\n- **Beispiel:** Sie bauen Gemüse im Garten an.\n\n##### wegwerfen — يرمي\n- **Synonyme:** entsorgen, fortwerfen\n- **Beispiel:** Sie werfen fast nichts weg.\n\n##### leiden unter — يعاني من\n- **Synonyme:** geplagt werden von, zu kämpfen haben mit\n- **Beispiel:** Frau Berger leidet seit zwei Jahren unter Rückenschmerzen.\n\n##### erscheinen — يحضر\n- **Synonyme:** kommen, auftauchen\n- **Beispiel:** Trotzdem erscheint sie jeden Morgen pünktlich im Büro.\n\n##### die Ruhe — الهدوء\n- **Synonyme:** die Stille, die Erholung\n- **Beispiel:** Im Wald tanken sie Ruhe und Kraft.\n\n##### die Kraft — القوة\n- **Synonyme:** die Energie, die Stärke\n- **Beispiel:** Im Wald können sie neue Kraft tanken.\n\n##### schützen — يحمي\n- **Synonyme:** bewahren, verteidigen\n- **Beispiel:** Sie fahren in den Wald, um die Natur zu schützen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| in einer Region aufwachsen | يكبر في منطقة |\n| pünktlich im Büro erscheinen | يظهر في المكتب في الموعد |\n| Dienst nach Vorschrift machen | يعمل بالحد الأدنى المطلوب فقط |\n| unter Rückenschmerzen leiden | يعاني من آلام الظهر |\n| Probleme mit den Gelenken haben | عنده مشاكل في المفاصل |\n| 3.400 Euro im Monat verdienen | يكسب 3400 يورو في الشهر |\n| vorsichtig mit Geld umgehen | يتعامل مع المال بحذر |\n| mit Bargeld bezahlen | يدفع نقدًا |\n| mit Bankkarte zahlen | يدفع بالبطاقة |\n| sparsam leben | يعيش مقتصدًا |\n| von einem Eigenheim träumen | يحلم ببيت ملكه |\n| einen Kredit aufnehmen | يأخذ قرضًا |\n| nichts wegwerfen | لا يرمي شيئًا |\n| Ruhe und Kraft tanken | يجمع الهدوء والقوة |\n| die Natur schützen | يحمي الطبيعة |\n| sich für den Umweltschutz engagieren | يشارك في حماية البيئة |\n| auf Ordnung Wert legen | يهتم بالترتيب |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | ein kleines Haus |\n| eigen | ملك | ein eigenes Haus |\n| vorsichtig | حذر | vorsichtig mit dem Geld |\n| sparsam | مقتصد | eine sparsame Familie |\n| pünktlich | في الموعد | pünktlich im Büro |\n| günstig | رخيص / مناسب | das günstigste Angebot |\n| ruhig | هادئ | ein ruhiges Leben |\n| voll | كامل | Vollzeit |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- das kleine Haus (محايد، Nominativ ← -e)\n- die ruhige Familie (مؤنث، Nominativ ← -e)\n- in dem eigenen Garten (مذكر، Dativ ← -en)\n- den günstigsten Preis (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة.\n- ein kleines Haus (محايد، Nominativ ← -es)\n- ein eigenes Zimmer (محايد، Nominativ ← -es)\n- eine ruhige Straße (مؤنث، Nominativ ← -e)\n- in einem alten Dorf (محايد، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- ruhige Abende (جمع، Nominativ ← -e)\n- viele kleine Gärten (جمع، Akkusativ ← -e)\n- mit frischen Kräutern (جمع، Dativ ← -en)\n\n**4. المقارنة:** *günstig ← günstiger ← am günstigsten*، و*hoch ← höher*.\n- Das ist das günstigste Angebot. (ده أرخص عرض)\n- Sie leben heute ruhiger als früher. (هما عايشين النهاردة أهدى من الأول)\n- Ein Haus auf dem Land ist billiger als in der Stadt. (بيت في الريف أرخص من المدينة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Infinitivsätze mit zu\nبعد أفعال زي *versuchen, anfangen, vergessen, vorhaben* بنستخدم *zu + Infinitiv*. ولو الفعل بينفصل، *zu* بتدخل بين الجزئين.\n- Sie versuchen, sparsam zu leben. — هم بيحاولوا يعيشوا مقتصدين.\n- Die Familie hat vor, ein Haus zu kaufen. — العيلة ناوية تشتري بيت.\n- Er vergisst oft, das Licht auszuschalten. — هو بينسى يطفي النور.\n**Hinweis:** *zu* بتيجي بعد الفعل الأساسي، والجملة كلها مصدر مش جملة كاملة.\n\n##### B. um ... zu + Infinitiv\n*um ... zu* بتقول الهدف، وبتُستخدم لما الفاعل واحد في الجملتين.\n- Sie fahren in den Wald, um Ruhe zu tanken. — بيروحوا الغابة عشان يرتاحوا.\n- Er arbeitet viel, um Geld zu sparen. — بيشتغل كتير عشان يوفّر فلوس.\n- Wir treffen uns früh, um alles zu schaffen. — بنتقابل بدري عشان نخلّص كل حاجة.\n**Hinweis:** لو الفاعل مختلف، بنستخدم *damit*: *Ich rufe an, damit du es weißt.*\n\n##### C. ohne ... zu und statt ... zu\n*ohne ... zu* معناها «من غير ما»، و*statt ... zu* معناها «بدل ما».\n- Sie kaufen vieles, ohne lange zu überlegen. — بيشتروا حاجات كتير من غير ما يفكروا كتير.\n- Er ging, ohne sich zu verabschieden. — مشي من غير ما يسلّم.\n- Statt im Hotel zu schlafen, campen sie im Garten. — بدل ما يناموا في فندق، بينصبوا خيمة في الجنينة.\n**Hinweis:** *ohne* و*statt* بياخدوا *zu* مع المصدر في الآخر.\n\n##### D. Konzessive Sätze: obwohl, trotzdem, trotz\n*Obwohl* جملة ثانوية (الفعل في الآخر)، و*trotzdem* كلمة ربط في الجملة الرئيسية (الفعل بعدها)، و*trotz* حرف جر مع الاسم (Genitiv).\n- Obwohl sie viel arbeiten, machen sie vieles selbst. — رغم إنهم بيشتغلوا كتير، بيعملوا حاجات كتير بنفسهم.\n- Sie arbeiten viel, trotzdem machen sie vieles selbst. — بيشتغلوا كتير، ورغم كده بيعملوا حاجات كتير بنفسهم.\n- Trotz der Arbeit machen sie vieles selbst. — رغم الشغل، بيعملوا حاجات كتير بنفسهم.\n**Hinweis:** متجمعش *obwohl* و*trotzdem* في نفس الجملة."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wir leben seit ... Jahren in ... | إحنا عايشين من ... سنة في ... |\n| Ich bin in einer kleinen Stadt aufgewachsen. | أنا كبرت في مدينة صغيرة. |\n| Wir gehen vorsichtig mit dem Geld um. | إحنا بنتعامل مع الفلوس بحذر. |\n| Wir leben ziemlich sparsam. | إحنا عايشين مقتصدين إلى حد ما. |\n| Ich mag stabile Verhältnisse. | أنا بحب الاستقرار. |\n| Ich hasse Unsicherheit. | أنا بكره عدم الاستقرار. |\n| Wir machen vieles selbst. | إحنا بنعمل حاجات كتير بإيدينا. |\n| Ich suche immer nach dem günstigsten Angebot. | أنا دايمًا بدوّر على أرخص عرض. |\n| Ich kann mich von vielem nicht trennen. | أنا مش بعرف أستغنى عن حاجات كتير. |\n| Wir träumen von einem Eigenheim. | إحنا بنحلم ببيت ملكنا. |\n| Ordnung ist mir wichtig. | الترتيب مهم بالنسبة لي. |\n| Ich habe eine große Liebe zur Natur. | عندي حب كبير للطبيعة. |\n| Am Wochenende erhole ich mich im Wald. | في الويك إند برتاح في الغابة. |\n| Ich engagiere mich für den Umweltschutz. | أنا بشارك في حماية البيئة. |\n| Ich fühle mich vom Lärm genervt. | أنا بتضايق من الدوشة. |\n| Das ist mir zu viel. | ده كتير عليّا. |\n| Wir versuchen, weniger zu kaufen. | إحنا بنحاول نشتري أقل. |\n| So leben wir seit vielen Jahren. | إحنا عايشين كده من سنين كتير. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Familie in Kassel lebt sparsam und selbstständig, obwohl beide Eltern arbeiten.\nB. Eine Familie zieht nach Kassel und sucht eine neue Wohnung.\nC. Herr Berger kündigt seinen Job und eröffnet ein Geschäft.\nD. Die Kinder der Familie wollen nicht studieren.\n\n##### Aufgabe 2: Detailfragen\n- Wo lebt Familie Berger, und wie lange schon?\n- Wie viel verdient Herr Berger im Monat?\n- Warum geht die Familie vorsichtig mit dem Geld um?\n- Was machen die Eltern selbst, obwohl beide Vollzeit arbeiten?\n- Welches gesundheitliche Problem hat Frau Berger?\n- Warum fährt die Familie am Wochenende in den Wald?\n\n##### Context Clues\n- **sparsam** – من السياق: وصف للتعامل مع المال، عكس الإنفاق الكثير.\n- **leidet unter** – من السياق: الفعل اللي بعده *Rückenschmerzen*، يعني «بيعاني من».\n- **trotzdem** – من السياق: كلمة بتبدأ جملة جديدة بعد حاجة سلبية.\n- **aufgenommen** – من السياق: الفعل المرتبط بـ *Kredit*، معناه «أخد قرض»."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie lebt deine Familie, und was ist euch wichtig?\n- Gehst du vorsichtig mit Geld um, oder gibst du es schnell aus?\n- Was machst du selbst, statt es zu kaufen?\n- Leidest du manchmal unter Rückenschmerzen oder Kopfschmerzen?\n- Wie oft bist du in der Natur, und was machst du dort?\n- Möchtest du später ein eigenes Haus haben?\n- Was steht auf deiner Werteskala an erster Stelle?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten, wie du lebst. Wo wohnst du, wie gehst du mit Geld um, und was machst du selbst? Benutze zwei Infinitivsätze mit *zu*, einen Satz mit *um ... zu*, und einen konzessiven Satz mit *obwohl* oder *trotzdem*.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين إنت عايش إزاي. ساكن فين؟ بتتعامل مع الفلوس إزاي؟ وبتعمل إيه بنفسك؟ استخدم جملتين مصدر بـ *zu*، وجملة بـ *um ... zu*، وجملة تنازلية بـ *obwohl* أو *trotzdem*.\n\n##### Hilfreiche Sätze\n- Ich lebe mit meiner Familie in ...\n- Wir gehen vorsichtig mit dem Geld um, weil ...\n- Ich versuche, weniger zu kaufen.\n- Ich fahre oft in den Wald, um Ruhe zu tanken.\n- Obwohl ich wenig Zeit habe, ...\n- Ich mache vieles selbst, trotzdem ...\n- Ordnung ist mir sehr wichtig."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „sparsam“?",
+          "options": [
+            "مقتصد",
+            "حذر",
+            "هادئ",
+            "رخيص"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "مقتصد"
+        },
+        {
+          "questionDe": "Was bedeutet „aufwachsen“?",
+          "options": [
+            "يكبر / ينشأ",
+            "يصلح",
+            "يزرع",
+            "يحمي"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يكبر / ينشأ"
+        },
+        {
+          "questionDe": "Was bedeutet „der Kredit“?",
+          "options": [
+            "العرض",
+            "القرض",
+            "السطح",
+            "الغابة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "القرض"
+        },
+        {
+          "questionDe": "„Sie fahren in den Wald, ___ Ruhe zu tanken.“",
+          "options": [
+            "um",
+            "damit",
+            "dass",
+            "weil"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "„___ beide Vollzeit arbeiten, machen sie vieles selbst.“",
+          "options": [
+            "Trotzdem",
+            "Obwohl",
+            "Deshalb",
+            "Damit"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Obwohl"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie versuchen, sparsam leben.",
+            "Sie versuchen, sparsam zu leben.",
+            "Sie versuchen zu sparsam leben.",
+            "Sie versuchen, zu sparsam leben."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Sie versuchen, sparsam zu leben."
+        },
+        {
+          "questionDe": "„Frau Berger leidet ___ Rückenschmerzen.“",
+          "options": [
+            "an",
+            "auf",
+            "unter",
+            "über"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "unter"
+        },
+        {
+          "questionDe": "„Er geht vorsichtig ___ dem Geld um.“",
+          "options": [
+            "mit",
+            "für",
+            "von",
+            "zu"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "mit"
+        },
+        {
+          "questionDe": "„Sie machen vieles selbst, ___ sie wenig Zeit haben.“",
+          "options": [
+            "obwohl",
+            "trotzdem",
+            "deshalb",
+            "damit"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "obwohl"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Statt im Hotel zu schlafen, campen sie im Garten.",
+            "Statt im Hotel schlafen zu, campen sie im Garten.",
+            "Statt zu im Hotel schlafen, campen sie im Garten.",
+            "Statt im Hotel zu schlafen, sie campen im Garten."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Statt im Hotel zu schlafen, campen sie im Garten."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-23",
+    "subDe": "Wie wir leben",
+    "subAr": ""
+  }
+}

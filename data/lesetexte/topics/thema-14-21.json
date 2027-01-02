@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-21",
+  "titleDe": "Informationen zu Städten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "jena-die-stadt-des-lichts",
+      "titleDe": "Jena: die Stadt des Lichts",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Jena gehört seit vielen Jahren zu den boomenden Städten in Ostdeutschland und besitzt eine hohe Anziehungskraft für junge Menschen. Als offizielles Gründungsjahr der Universität gilt das Jahr 1558, und bis heute wird an ihr in vielen Fächern gelehrt und geforscht. Berühmt wurde die Stadt durch Unternehmen, die hier Brillen und optische Geräte herstellten und damit die Optik revolutionierten. Im Zweiten Weltkrieg wurden viele Gebäude zerstört, doch in den Jahren danach entstanden neue Betriebe und ganze Wohnviertel. Heute ist Jena ein wichtiger Wirtschaftsstandort, der Menschen aus dem ganzen Land anlockt und zugleich als Forschungszentrum dient. Weil die Preise für Wohnungen steigen, sucht die Stadt nach Lösungen, damit Familien hier eine neue Heimat finden können.",
+          "ar": "تعتبر يينا منذ سنوات طويلة من المدن المزدهرة في شرق ألمانيا، وتمتلك جذبًا كبيرًا للشباب. ويُعدّ عام 1558 السنة الرسمية لتأسيس الجامعة، وحتى اليوم يُدرَّس فيها ويُجرى البحث في كثير من التخصصات. وقد اشتهرت المدينة بشركات كانت تصنع هنا النظارات والأجهزة البصرية، فأحدثت بذلك ثورة في علم البصريات. وفي الحرب العالمية الثانية دُمّرت مبانٍ كثيرة، لكن في السنوات التي تلت ذلك ظهرت مصانع جديدة وأحياء سكنية كاملة. واليوم تُعدّ يينا موقعًا اقتصاديًا مهمًا يجذب الناس من كل البلاد، ويعمل في الوقت نفسه كمركز للبحث. ولأن أسعار الشقق ترتفع، تبحث المدينة عن حلول كي تتمكن الأسر من إيجاد وطن جديد هنا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Jena gehört seit vielen Jahren zu den boomenden Städten in Ostdeutschland und besitzt eine hohe Anziehungskraft für junge Menschen.",
+          "translationAr": "تعتبر يينا منذ سنوات طويلة من المدن المزدهرة في شرق ألمانيا، وتمتلك جذبًا كبيرًا للشباب.",
+          "keyItems": [
+            "يينا من سنين طويلة من المدن اللي بتكبر بسرعة في شرق ألمانيا، وبتحبها الناس، خصوصًا الشباب.",
+            "gehören zu معناها «يُعدّ من»، وبعدها داتيف.",
+            "seit vielen Jahren معناها «من سنين طويلة»، والفعل بيفضل في المضارع.",
+            "boomend اسم فاعل من boomen: «مزدهر / بيكبر بسرعة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Leipzig gehört seit vielen Jahren zu den beliebtesten Städten in Ostdeutschland und besitzt eine hohe Anziehungskraft für Studenten.",
+              "ar": "لايبزيغ من سنين طويلة من المدن المحبوبة في شرق ألمانيا، وبتمتلك جذب كبير للطلبة.",
+              "focus": ""
+            },
+            {
+              "de": "Weimar gehört seit langem zu den bekanntesten Städten in Thüringen und besitzt eine hohe Anziehungskraft für Touristen.",
+              "ar": "فايمار من زمان من أشهر مدن تورينغن، وبتمتلك جذب كبير للسياح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Als offizielles Gründungsjahr der Universität gilt das Jahr 1558, und bis heute wird an ihr in vielen Fächern gelehrt und geforscht.",
+          "translationAr": "ويُعدّ عام 1558 السنة الرسمية لتأسيس الجامعة، وحتى اليوم يُدرَّس فيها ويُجرى البحث في كثير من التخصصات.",
+          "keyItems": [
+            "سنة التأسيس الرسمية للجامعة هي 1558، ولسه لحد النهاردة بيدرّسوا ويعملوا أبحاث فيها في تخصصات كتير.",
+            "gelten als معناها «يُعدّ / يُعتبر».",
+            "wird ... gelehrt und geforscht مبني للمجهول، والفاعل مش مهم.",
+            "an ihr بيرجع على الجامعة، لأن an der Universität."
+          ],
+          "newExamples": [
+            {
+              "de": "Als offizielles Gründungsjahr der Schule gilt das Jahr 1902, und bis heute wird an ihr in vielen Fächern unterrichtet.",
+              "ar": "سنة التأسيس الرسمية للمدرسة هي 1902، ولسه لحد النهاردة بيدرّسوا فيها في تخصصات كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Als offizielles Gründungsjahr des Museums gilt das Jahr 1878, und bis heute werden dort viele Bilder gezeigt.",
+              "ar": "سنة التأسيس الرسمية للمتحف هي 1878، ولسه لحد النهاردة بيعرضوا فيه صور كتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Berühmt wurde die Stadt durch Unternehmen, die hier Brillen und optische Geräte herstellten und damit die Optik revolutionierten.",
+          "translationAr": "وقد اشتهرت المدينة بشركات كانت تصنع هنا النظارات والأجهزة البصرية، فأحدثت بذلك ثورة في علم البصريات.",
+          "keyItems": [
+            "المدينة بقت مشهورة بسبب شركات كانت بتعمل هنا نضارات وأجهزة بصرية، وغيّرت مجال البصريات كله.",
+            "berühmt werden durch معناها «يشتهر بسبب»، والجملة بدأت بالصفة للتأكيد.",
+            "die ... herstellten جملة وصف بترجع على Unternehmen (جمع).",
+            "damit هنا معناها «وبكده»، مش «عشان»."
+          ],
+          "newExamples": [
+            {
+              "de": "Berühmt wurde die Stadt durch Betriebe, die hier Schuhe produzierten und damit den Markt veränderten.",
+              "ar": "المدينة بقت مشهورة بسبب مصانع كانت بتعمل هنا جزم وغيّرت السوق.",
+              "focus": ""
+            },
+            {
+              "de": "Berühmt wurde das Dorf durch Familien, die hier Käse herstellten und damit die Region bekannt machten.",
+              "ar": "القرية بقت مشهورة بسبب عيل كانت بتعمل هنا جبنة وخلّت المنطقة معروفة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Im Zweiten Weltkrieg wurden viele Gebäude zerstört, doch in den Jahren danach entstanden neue Betriebe und ganze Wohnviertel.",
+          "translationAr": "وفي الحرب العالمية الثانية دُمّرت مبانٍ كثيرة، لكن في السنوات التي تلت ذلك ظهرت مصانع جديدة وأحياء سكنية كاملة.",
+          "keyItems": [
+            "في الحرب العالمية التانية اتهدّت مباني كتير، بس في السنين اللي بعدها ظهرت مصانع جديدة وأحياء سكنية كاملة.",
+            "wurden zerstört مبني للمجهول في الماضي مع الجمع.",
+            "entstehen فعل قوي: entstanden، ومعناه «ينشأ / يظهر».",
+            "in den Jahren danach معناها «في السنين اللي بعدها»."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Krieg wurden viele Häuser zerstört, doch in den Jahren danach entstanden neue Schulen und ein modernes Krankenhaus.",
+              "ar": "في الحرب اتهدّت بيوت كتير، بس في السنين اللي بعدها ظهرت مدارس جديدة ومستشفى حديث.",
+              "focus": ""
+            },
+            {
+              "de": "Bei dem Brand wurden zwei Werkstätten zerstört, doch in den Jahren danach entstanden größere Betriebe am Stadtrand.",
+              "ar": "في الحريقة اتهدّت ورشتين، بس في السنين اللي بعدها ظهرت مصانع أكبر على طرف المدينة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Heute ist Jena ein wichtiger Wirtschaftsstandort, der Menschen aus dem ganzen Land anlockt und zugleich als Forschungszentrum dient.",
+          "translationAr": "واليوم تُعدّ يينا موقعًا اقتصاديًا مهمًا يجذب الناس من كل البلاد، ويعمل في الوقت نفسه كمركز للبحث.",
+          "keyItems": [
+            "النهاردة يينا مكان مهم للاقتصاد، وبيجذب ناس من كل البلد، وفي نفس الوقت بيشتغل كمركز أبحاث.",
+            "der ... anlockt جملة وصف في المرفوع (مذكر)، وترتيبها زي الجملة الثانوية.",
+            "zugleich معناها «في نفس الوقت».",
+            "als Forschungszentrum dienen معناها «يعمل كمركز بحث»."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute ist Weimar ein wichtiger Kulturstandort, der Touristen aus der ganzen Welt anlockt und zugleich als Museumsstadt dient.",
+              "ar": "النهاردة فايمار مكان مهم للثقافة، وبيجذب سياح من كل العالم، وفي نفس الوقت بتشتغل كمدينة متاحف.",
+              "focus": ""
+            },
+            {
+              "de": "Heute ist Erfurt ein wichtiges Handelszentrum, das Firmen aus vielen Ländern anlockt und zugleich als Messestadt dient.",
+              "ar": "النهاردة إرفورت مركز تجاري مهم، بيجذب شركات من بلاد كتير، وفي نفس الوقت بيشتغل كمدينة معارض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Weil die Preise für Wohnungen steigen, sucht die Stadt nach Lösungen, damit Familien hier eine neue Heimat finden können.",
+          "translationAr": "ولأن أسعار الشقق ترتفع، تبحث المدينة عن حلول كي تتمكن الأسر من إيجاد وطن جديد هنا.",
+          "keyItems": [
+            "عشان أسعار الشقق بتزيد، المدينة بتدوّر على حلول تخلّي العيل تلاقي هنا بيت ووطن جديد.",
+            "suchen nach معناها «يبحث عن»، وبعدها داتيف.",
+            "damit ... können: الفعل المصرّف können في الآخر.",
+            "eine neue Heimat finden تعبير معناه «يلاقي وطن جديد»."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil die Mieten steigen, sucht die Stadt nach Lösungen, damit Studenten hier ein Zimmer finden können.",
+              "ar": "عشان الإيجارات بتزيد، المدينة بتدوّر على حلول تخلّي الطلبة يلاقوا أوضة هنا.",
+              "focus": ""
+            },
+            {
+              "de": "Weil die Plätze knapp sind, sucht die Gemeinde nach Lösungen, damit Kinder hier einen Kindergartenplatz bekommen können.",
+              "ar": "عشان الأماكن قليلة، البلدية بتدوّر على حلول تخلّي الولاد يلاقوا مكان في الحضانة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Anziehungskraft — قوة الجذب\n- **Synonyme:** die Attraktivität, die Ausstrahlung\n- **Beispiel:** Jena besitzt eine hohe Anziehungskraft für junge Menschen.\n\n##### gehören zu — ينتمي إلى\n- **Synonyme:** zählen zu, Teil sein von\n- **Beispiel:** Jena gehört zu den boomenden Städten in Ostdeutschland.\n\n##### das Gründungsjahr — سنة التأسيس\n- **Synonyme:** das Jahr der Gründung\n- **Beispiel:** Als offizielles Gründungsjahr der Universität gilt 1558.\n\n##### gelten als — يُعتبر\n- **Synonyme:** angesehen werden als, zählen als\n- **Beispiel:** 1558 gilt als Gründungsjahr der Universität.\n\n##### die Universität — الجامعة\n- **Synonyme:** die Hochschule, die Uni\n- **Beispiel:** An der Universität wird in vielen Fächern gelehrt und geforscht.\n\n##### lehren — يُدرّس\n- **Synonyme:** unterrichten, vermitteln\n- **Beispiel:** An der Universität wird in vielen Fächern gelehrt.\n\n##### forschen — يقوم بالبحث العلمي\n- **Synonyme:** untersuchen, studieren\n- **Beispiel:** Bis heute wird an der Universität geforscht.\n\n##### das Unternehmen — الشركة\n- **Synonyme:** die Firma, der Betrieb\n- **Beispiel:** Unternehmen stellten hier Brillen und optische Geräte her.\n\n##### das Gerät — الجهاز\n- **Synonyme:** die Maschine, das Instrument\n- **Beispiel:** Die Unternehmen stellten optische Geräte her.\n\n##### zerstören — يدمّر\n- **Synonyme:** kaputt machen, vernichten\n- **Beispiel:** Im Zweiten Weltkrieg wurden viele Gebäude zerstört.\n\n##### entstehen — ينشأ\n- **Synonyme:** gebildet werden, sich entwickeln\n- **Beispiel:** Danach entstanden neue Betriebe und Wohnviertel.\n\n##### der Betrieb — المنشأة\n- **Synonyme:** das Unternehmen, die Firma\n- **Beispiel:** In den Jahren danach entstanden neue Betriebe.\n\n##### anlocken — يجذب\n- **Synonyme:** anziehen, hineinziehen\n- **Beispiel:** Jena lockt Menschen aus dem ganzen Land an.\n\n##### dienen als — يعمل كـ\n- **Synonyme:** fungieren als, genutzt werden als\n- **Beispiel:** Jena dient zugleich als Forschungszentrum.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| eine hohe Anziehungskraft besitzen | يمتلك جذبًا كبيرًا |\n| zu den boomenden Städten gehören | يُعدّ من المدن المزدهرة |\n| als Universitätsstadt berühmt sein | مشهور كمدينة جامعية |\n| Als offizielles Gründungsjahr gilt ... | السنة الرسمية للتأسيس هي ... |\n| an einer Universität lehren | يُدرّس في جامعة |\n| ein wichtiger Wirtschaftsstandort sein | موقع اقتصادي مهم |\n| wirtschaftliche Gewinne erzielen | يحقق أرباحًا اقتصادية |\n| die Optik revolutionieren | يُحدث ثورة في البصريات |\n| Einfluss auf die Entwicklung haben | له تأثير على التطور |\n| Menschen anlocken | يجذب الناس |\n| als Forschungszentrum dienen | يعمل كمركز بحث |\n| eine neue Heimat finden | يجد وطنًا جديدًا |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| hoch | عالٍ | eine hohe Anziehungskraft |\n| boomend | مزدهر | boomende Städte |\n| offiziell | رسمي | das offizielle Gründungsjahr |\n| berühmt | مشهور | eine berühmte Stadt |\n| optisch | بصري | optische Geräte |\n| wichtig | مهم | ein wichtiger Standort |\n| neu | جديد | eine neue Heimat |\n| ganz | كامل | ganze Wohnviertel |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die hohe Anziehungskraft (مؤنث، Nominativ ← -e)\n- das offizielle Gründungsjahr (محايد، Nominativ ← -e)\n- in der ganzen Stadt (مؤنث، Dativ ← -en)\n- den wichtigen Standort (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة.\n- eine hohe Anziehungskraft (مؤنث، Nominativ ← -e)\n- ein wichtiger Standort (مذكر، Nominativ ← -er)\n- ein neues Wohnviertel (محايد، Nominativ ← -es)\n- in einem kleinen Betrieb (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- boomende Städte (جمع، Nominativ ← -e)\n- viele berühmte Gebäude (جمع، Akkusativ ← -e)\n- mit alten Geräten (جمع، Dativ ← -en)\n\n**4. المقارنة:** *hoch ← höher ← am höchsten*.\n- Jena ist kleiner als Leipzig. (يينا أصغر من لايبزيغ)\n- Die Anziehungskraft ist heute höher als früher. (الجذب النهاردة أعلى من الأول)\n- Das ist der wichtigste Standort in der Region. (ده أهم موقع في المنطقة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv im Präsens\nالمبني للمجهول في المضارع: *wird / werden + Partizip II*. بنستخدمه لما اللي بيعمل الحاجة مش مهم أو معروف.\n- An der Universität wird viel geforscht. — في الجامعة بيتم بحث كتير.\n- Viele neue Wohnungen werden gebaut. — شقق جديدة كتير بتتبني.\n- Die Stadt wird oft besucht. — المدينة بيتزارها كتير.\n**Hinweis:** *von* للشخص اللي بيعمل الفعل: *Die Stadt wird von Touristen besucht.*\n\n##### B. Relativsätze\nجملة الوصف بتيجي بعد الاسم وبتوصفه. الضمير بياخد الجنس والعدد من الاسم، والحالة من وظيفته في الجملة.\n- Das ist die Stadt, die für ihre Universität berühmt ist. (فاعل ← die)\n- Das ist der Betrieb, den viele Menschen kennen. (مفعول ← den)\n- Das ist das Unternehmen, dem die Stadt viel verdankt. (داتيف ← dem)\n- Das sind die Firmen, die hier gegründet wurden. (جمع ← die)\n**Hinweis:** الفعل المصرّف بيروح آخر جملة الوصف.\n\n##### C. Genitiv: der, des, dem\nالمضاف إليه في الألمانية بياخد Genitiv، وده شائع جدًا في وصف المدن.\n- die Entwicklung der Stadt — تطور المدينة\n- das Gründungsjahr der Universität — سنة تأسيس الجامعة\n- die Preise des Wohnens — أسعار السكن\n- die Geschichte einer Region — تاريخ منطقة\n**Hinweis:** المذكر والمحايد بياخدوا *-s* أو *-es*: *des Jahres*, *des Betriebs*.\n\n##### D. als + Nominativ\nبعد *als* مفيش تغيير في الحالة لو الكلام عن وظيفة أو صفة ثابتة، و*gelten als* تعبير مهم.\n- Jena gilt als Universitätsstadt. — يينا بتُعتبر مدينة جامعية.\n- Sie arbeitet als Lehrerin. — هي بتشتغل مدرّسة.\n- Die Stadt ist als Forschungszentrum bekannt. — المدينة معروفة كمركز بحث.\n**Hinweis:** *als* هنا مش للمقارنة. المقارنة بتيجي مع *als* + نفس الحالة: *größer als Leipzig*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Die Stadt besitzt eine hohe Anziehungskraft. | المدينة تمتلك جذبًا كبيرًا. |\n| Sie gehört zu den boomenden Städten. | هي من المدن المزدهرة. |\n| Als offizielles Gründungsjahr gilt ... | السنة الرسمية للتأسيس هي ... |\n| Die Stadt ist als Universitätsstadt berühmt. | المدينة مشهورة كمدينة جامعية. |\n| Hier entstehen neue Bauten und Unternehmen. | هنا تنشأ مبانٍ وشركات جديدة. |\n| Viele Gebäude wurden zerstört. | مبانٍ كثيرة دُمّرت. |\n| An der Universität wird gelehrt und geforscht. | في الجامعة يُدرَّس ويُجرى البحث. |\n| Die Stadt ist ein wichtiger Wirtschaftsstandort. | المدينة موقع اقتصادي مهم. |\n| Das Unternehmen erzielt wirtschaftliche Gewinne. | الشركة تحقق أرباحًا اقتصادية. |\n| Die Stadt unterstützt junge Firmen. | المدينة تدعم الشركات الشابة. |\n| Die Preise steigen seit Jahren. | الأسعار ترتفع منذ سنوات. |\n| Die Stadt sucht nach Lösungen. | المدينة تبحث عن حلول. |\n| Viele Menschen finden hier eine neue Heimat. | ناس كثيرون يجدون هنا وطنًا جديدًا. |\n| Die Stadt hat Einfluss auf die Region. | المدينة لها تأثير على المنطقة. |\n| Ich würde gern nach ... fahren. | أودّ السفر إلى ... |\n| Besonders interessant finde ich ... | أجد ... مثيرًا للاهتمام بشكل خاص. |\n| Die Altstadt sollte man unbedingt sehen. | البلدة القديمة يجب زيارتها بالتأكيد. |\n| Am besten besucht man die Stadt im Sommer. | الأفضل زيارة المدينة في الصيف. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Student erzählt von seinem ersten Semester in Jena.\nB. Der Text stellt die Stadt Jena vor: Geschichte, Wirtschaft und heutige Probleme.\nC. Der Text erklärt, wie man in Jena eine Brille kauft.\nD. Der Text beschreibt einen Ausflug nach Weimar.\n\n##### Aufgabe 2: Detailfragen\n- Zu welchen Städten gehört Jena, und für wen ist die Stadt attraktiv?\n- Wann wurde die Universität offiziell gegründet?\n- Wodurch wurde die Stadt berühmt?\n- Was passierte im Zweiten Weltkrieg, und was entstand danach?\n- Warum kommen heute viele Menschen nach Jena?\n- Welches Problem hat die Stadt im Moment?\n\n##### Context Clues\n- **Anziehungskraft** – من السياق: كلمة بتيجي مع *hohe* و*besitzen*، ومعناها إن المدينة بتجذب الناس.\n- **Gründungsjahr** – من السياق: الكلمة اللي بتيجي مع سنة 1558 والجامعة.\n- **zerstört** – من السياق: كلمة مرتبطة بالحرب والمباني.\n- **Wirtschaftsstandort** – من السياق: كلمة مركبة من *Wirtschaft* و*Standort*، وبتوصف قوة المدينة الاقتصادية."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Stadt in Deutschland würdest du gern besuchen, und warum?\n- Was macht eine Stadt für dich attraktiv?\n- Ist deine Stadt ein wichtiger Standort für Arbeit oder Studium?\n- Was ist in deiner Stadt berühmt?\n- Welche Probleme hat deine Stadt im Moment?\n- Wie hat sich deine Stadt in den letzten Jahren entwickelt?\n- Was sollte man in deiner Stadt unbedingt sehen?\n\n##### Sprechaufgabe\n**Deutsch:** Stell in 1–2 Minuten eine Stadt vor, die du gut kennst. Wo liegt sie? Wofür ist sie berühmt? Was wird dort produziert oder gelehrt? Welche Probleme gibt es? Benutze mindestens zwei Relativsätze, zwei Passivsätze mit *wird* oder *werden* und einen Satz mit *als*.\n\n**بالعربية:** قدّم في دقيقة إلى دقيقتين مدينة تعرفها كويس. هي فين؟ ومشهورة بإيه؟ وإيه اللي بيتصنع أو بيتدرّس فيها؟ وإيه المشاكل اللي عندها؟ استخدم جملتين وصف على الأقل، وجملتين مبني للمجهول بـ *wird* أو *werden*، وجملة بـ *als*.\n\n##### Hilfreiche Sätze\n- Die Stadt liegt im Osten / im Süden von Deutschland.\n- Sie ist als Universitätsstadt berühmt.\n- Hier werden viele Autos produziert.\n- Die Stadt besitzt eine hohe Anziehungskraft.\n- In den letzten Jahren sind die Preise gestiegen.\n- Besonders bekannt ist die Altstadt, die ...\n- Am besten besucht man die Stadt im Frühling."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Anziehungskraft“?",
+          "options": [
+            "سنة التأسيس",
+            "الجذب",
+            "المصنع",
+            "الحل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الجذب"
+        },
+        {
+          "questionDe": "Was bedeutet „zerstören“?",
+          "options": [
+            "يبني",
+            "يُدمّر",
+            "يجذب",
+            "ينشأ"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يُدمّر"
+        },
+        {
+          "questionDe": "Was bedeutet „der Betrieb“?",
+          "options": [
+            "المصنع / المنشأة",
+            "النظارة",
+            "الجامعة",
+            "الحي السكني"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المصنع / المنشأة"
+        },
+        {
+          "questionDe": "„Als offizielles Gründungsjahr ___ das Jahr 1558.“",
+          "options": [
+            "gilt",
+            "gelten",
+            "gegolten",
+            "gilt es"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "gilt"
+        },
+        {
+          "questionDe": "„Jena gehört ___ den boomenden Städten.“",
+          "options": [
+            "in",
+            "zu",
+            "auf",
+            "für"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "„Heute ist Jena ein wichtiger Standort, ___ Menschen aus dem ganzen Land anlockt.“",
+          "options": [
+            "das",
+            "den",
+            "der",
+            "dem"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "An der Universität wird viel geforscht.",
+            "An der Universität wird viel forschen.",
+            "An der Universität viel geforscht wird.",
+            "An der Universität hat viel geforscht."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "An der Universität wird viel geforscht."
+        },
+        {
+          "questionDe": "„Im Zweiten Weltkrieg ___ viele Gebäude zerstört.“",
+          "options": [
+            "wurde",
+            "wurden",
+            "wird",
+            "waren"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wurden"
+        },
+        {
+          "questionDe": "„die Entwicklung ___ Stadt“",
+          "options": [
+            "der",
+            "die",
+            "dem",
+            "den"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Weil die Preise steigen, sucht die Stadt nach Lösungen.",
+            "Weil die Preise steigen, die Stadt sucht nach Lösungen.",
+            "Weil steigen die Preise, sucht die Stadt nach Lösungen.",
+            "Weil die Preise steigen, nach Lösungen sucht die Stadt."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Weil die Preise steigen, sucht die Stadt nach Lösungen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-21",
+    "subDe": "Informationen zu Städten",
+    "subAr": ""
+  }
+}

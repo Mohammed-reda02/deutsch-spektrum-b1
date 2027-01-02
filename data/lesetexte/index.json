@@ -1951,6 +1951,84 @@
       "subtopicId": "14-18",
       "subtopicTitleDe": "Umfrage-/Studienergebnisse",
       "subtopicTitleAr": ""
+    },
+    {
+      "id": "thema-14-19",
+      "titleDe": "Veränderungen",
+      "titleAr": "",
+      "textCount": 1,
+      "path": "data/lesetexte/topics/thema-14-19.json",
+      "mainTopicId": "14",
+      "mainTitleDe": "Alltag, Zeit und Lebensgestaltung",
+      "mainTitleAr": "الحياة اليومية والوقت وتنظيم الحياة",
+      "subtopicId": "14-19",
+      "subtopicTitleDe": "Veränderungen",
+      "subtopicTitleAr": ""
+    },
+    {
+      "id": "thema-14-20",
+      "titleDe": "Eine Biografie",
+      "titleAr": "",
+      "textCount": 1,
+      "path": "data/lesetexte/topics/thema-14-20.json",
+      "mainTopicId": "14",
+      "mainTitleDe": "Alltag, Zeit und Lebensgestaltung",
+      "mainTitleAr": "الحياة اليومية والوقت وتنظيم الحياة",
+      "subtopicId": "14-20",
+      "subtopicTitleDe": "Eine Biografie",
+      "subtopicTitleAr": ""
+    },
+    {
+      "id": "thema-14-21",
+      "titleDe": "Informationen zu Städten",
+      "titleAr": "",
+      "textCount": 1,
+      "path": "data/lesetexte/topics/thema-14-21.json",
+      "mainTopicId": "14",
+      "mainTitleDe": "Alltag, Zeit und Lebensgestaltung",
+      "mainTitleAr": "الحياة اليومية والوقت وتنظيم الحياة",
+      "subtopicId": "14-21",
+      "subtopicTitleDe": "Informationen zu Städten",
+      "subtopicTitleAr": ""
+    },
+    {
+      "id": "thema-14-22",
+      "titleDe": "Vorschläge für gemeinsame Aktivitäten",
+      "titleAr": "",
+      "textCount": 1,
+      "path": "data/lesetexte/topics/thema-14-22.json",
+      "mainTopicId": "14",
+      "mainTitleDe": "Alltag, Zeit und Lebensgestaltung",
+      "mainTitleAr": "الحياة اليومية والوقت وتنظيم الحياة",
+      "subtopicId": "14-22",
+      "subtopicTitleDe": "Vorschläge für gemeinsame Aktivitäten",
+      "subtopicTitleAr": ""
+    },
+    {
+      "id": "thema-14-23",
+      "titleDe": "Wie wir leben",
+      "titleAr": "",
+      "textCount": 1,
+      "path": "data/lesetexte/topics/thema-14-23.json",
+      "mainTopicId": "14",
+      "mainTitleDe": "Alltag, Zeit und Lebensgestaltung",
+      "mainTitleAr": "الحياة اليومية والوقت وتنظيم الحياة",
+      "subtopicId": "14-23",
+      "subtopicTitleDe": "Wie wir leben",
+      "subtopicTitleAr": ""
+    },
+    {
+      "id": "thema-14-24",
+      "titleDe": "Herausforderungen im Alltag",
+      "titleAr": "",
+      "textCount": 1,
+      "path": "data/lesetexte/topics/thema-14-24.json",
+      "mainTopicId": "14",
+      "mainTitleDe": "Alltag, Zeit und Lebensgestaltung",
+      "mainTitleAr": "الحياة اليومية والوقت وتنظيم الحياة",
+      "subtopicId": "14-24",
+      "subtopicTitleDe": "Herausforderungen im Alltag",
+      "subtopicTitleAr": ""
     }
   ]
 }

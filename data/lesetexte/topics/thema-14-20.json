@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-20",
+  "titleDe": "Eine Biografie",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-leben-fur-die-musik",
+      "titleDe": "Ein Leben für die Musik",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Marlene Krüger wurde 1958 in einem kleinen Dorf bei Leipzig geboren, wo ihre Eltern eine Bäckerei hatten. Mit achtzehn Jahren verließ sie das Dorf und zog nach Dresden, um dort Musik zu studieren. Nachdem sie ihr Studium abgeschlossen hatte, arbeitete sie zehn Jahre lang als Lehrerin an einer Musikschule. Im Jahr 1991 übernahm sie ein kleines Kabarett im Zentrum, das sie bis 2015 leitete. In dieser Zeit schrieb sie drei Bücher über das Leben auf dem Land und erhielt mehrere Preise. Heute ist sie achtundsechzig Jahre alt, gibt noch einmal pro Woche Kurse und sagt, dass sie nie aufgehört hat zu lernen.",
+          "ar": "وُلدت مارلين كروغر عام 1958 في قرية صغيرة قرب لايبزيغ، حيث كان والداها يملكان مخبزًا. وفي سن الثامنة عشرة تركت القرية وانتقلت إلى دريسدن لتدرس الموسيقى هناك. وبعد أن أنهت دراستها، عملت عشر سنوات مدرّسة في مدرسة موسيقى. وفي عام 1991 تولّت مسرحًا صغيرًا للكوميديا في وسط المدينة، وأدارته حتى عام 2015. وفي هذه الفترة كتبت ثلاثة كتب عن الحياة في الريف وحصلت على عدة جوائز. وهي اليوم في الثامنة والستين من عمرها، وما زالت تعطي دروسًا مرة في الأسبوع، وتقول إنها لم تتوقف عن التعلّم أبدًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Marlene Krüger wurde 1958 in einem kleinen Dorf bei Leipzig geboren, wo ihre Eltern eine Bäckerei hatten.",
+          "translationAr": "وُلدت مارلين كروغر عام 1958 في قرية صغيرة قرب لايبزيغ، حيث كان والداها يملكان مخبزًا.",
+          "keyItems": [
+            "مارلين اتولدت سنة 1958 في قرية صغيرة جنب لايبزيغ، وكان أبوها وأمها عندهم فرن هناك.",
+            "wurde ... geboren مبني للمجهول في الماضي: «اتولد».",
+            "wo بترجع على المكان (القرية)، والفعل بيروح آخر الجملة.",
+            "bei Leipzig معناها «جنب لايبزيغ»، مش «عند»."
+          ],
+          "newExamples": [
+            {
+              "de": "Thomas Weber wurde 1971 in einem kleinen Dorf bei Kassel geboren, wo seine Großeltern einen Bauernhof hatten.",
+              "ar": "توماس فيبر اتولد سنة 1971 في قرية صغيرة جنب كاسل، وكان جدوده عندهم مزرعة.",
+              "focus": ""
+            },
+            {
+              "de": "Anna Richter wurde 1985 in einer Kleinstadt bei Erfurt geboren, wo ihr Vater als Arzt arbeitete.",
+              "ar": "آنا ريختر اتولدت سنة 1985 في مدينة صغيرة جنب إرفورت، وكان أبوها بيشتغل دكتور هناك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Mit achtzehn Jahren verließ sie das Dorf und zog nach Dresden, um dort Musik zu studieren.",
+          "translationAr": "وفي سن الثامنة عشرة تركت القرية وانتقلت إلى دريسدن لتدرس الموسيقى هناك.",
+          "keyItems": [
+            "وهي عندها 18 سنة سابت القرية ونقلت دريسدن عشان تدرس مزيكا.",
+            "verlassen فعل قوي: verließ، ومعناه «يسيب / يترك».",
+            "ziehen هنا معناه «ينتقل للسكن»، وماضيه zog.",
+            "um ... zu + Infinitiv بتقول الهدف: «عشان»."
+          ],
+          "newExamples": [
+            {
+              "de": "Mit zwanzig Jahren verließ er sein Dorf und zog nach Hamburg, um dort eine Ausbildung zu machen.",
+              "ar": "وهو عنده 20 سنة ساب قريته ونقل هامبورغ عشان يعمل تدريب مهني.",
+              "focus": ""
+            },
+            {
+              "de": "Mit neunzehn Jahren verließ sie ihr Elternhaus und zog nach Berlin, um dort Architektur zu studieren.",
+              "ar": "وهي عندها 19 سنة سابت بيت أهلها ونقلت برلين عشان تدرس عمارة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Nachdem sie ihr Studium abgeschlossen hatte, arbeitete sie zehn Jahre lang als Lehrerin an einer Musikschule.",
+          "translationAr": "وبعد أن أنهت دراستها، عملت عشر سنوات مدرّسة في مدرسة موسيقى.",
+          "keyItems": [
+            "بعد ما خلّصت دراستها، اشتغلت عشر سنين مدرّسة في مدرسة مزيكا.",
+            "nachdem بتيجي مع Plusquamperfekt في الجملة اللي حصلت الأول.",
+            "abschließen فعل بينفصل: schloss ... ab، والمركب hat abgeschlossen.",
+            "als Lehrerin معناها «كمدرّسة»، وبعد als مفيش أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Nachdem er seine Ausbildung abgeschlossen hatte, arbeitete er fünf Jahre lang als Mechaniker in einer Werkstatt.",
+              "ar": "بعد ما خلّص تدريبه، اشتغل خمس سنين ميكانيكي في ورشة.",
+              "focus": ""
+            },
+            {
+              "de": "Nachdem sie ihre Prüfung abgeschlossen hatte, arbeitete sie zwei Jahre lang als Übersetzerin in einer Firma.",
+              "ar": "بعد ما خلّصت امتحانها، اشتغلت سنتين مترجمة في شركة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Im Jahr 1991 übernahm sie ein kleines Kabarett im Zentrum, das sie bis 2015 leitete.",
+          "translationAr": "وفي عام 1991 تولّت مسرحًا صغيرًا للكوميديا في وسط المدينة، وأدارته حتى عام 2015.",
+          "keyItems": [
+            "سنة 1991 خدت مسرح صغير للكوميديا في وسط البلد، وفضلت تديره لحد 2015.",
+            "übernehmen فعل بينفصل وبيروح لـ übernahm في الماضي.",
+            "das هنا ضمير وصل بيرجع على Kabarett.",
+            "bis 2015 معناها «لحد 2015»، وبعد bis مفيش أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Jahr 2003 übernahm er ein kleines Café am Markt, das er bis 2020 führte.",
+              "ar": "سنة 2003 خد كافيه صغير في السوق، وفضل يديره لحد 2020.",
+              "focus": ""
+            },
+            {
+              "de": "Im Jahr 1998 übernahm sie eine kleine Buchhandlung in der Altstadt, die sie bis 2012 leitete.",
+              "ar": "سنة 1998 خدت مكتبة صغيرة في البلد القديمة، وفضلت تديرها لحد 2012.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "In dieser Zeit schrieb sie drei Bücher über das Leben auf dem Land und erhielt mehrere Preise.",
+          "translationAr": "وفي هذه الفترة كتبت ثلاثة كتب عن الحياة في الريف وحصلت على عدة جوائز.",
+          "keyItems": [
+            "في الفترة دي كتبت تلات كتب عن الحياة في الريف وخدت كام جايزة.",
+            "schreiben فعل قوي: schrieb.",
+            "über das Leben معناها «عن الحياة»، وüber هنا مش مكان.",
+            "erhalten فعل رسمي معناه «يحصل على»، وماضيه erhielt."
+          ],
+          "newExamples": [
+            {
+              "de": "In dieser Zeit schrieb er zwei Bücher über das Leben in der Großstadt und erhielt einen wichtigen Preis.",
+              "ar": "في الفترة دي كتب كتابين عن الحياة في المدينة الكبيرة وخد جايزة مهمة.",
+              "focus": ""
+            },
+            {
+              "de": "In dieser Zeit schrieb sie mehrere Artikel über Musik und erhielt eine Einladung nach Wien.",
+              "ar": "في الفترة دي كتبت مقالات كتير عن المزيكا وخدت دعوة لفيينا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Heute ist sie achtundsechzig Jahre alt, gibt noch einmal pro Woche Kurse und sagt, dass sie nie aufgehört hat zu lernen.",
+          "translationAr": "وهي اليوم في الثامنة والستين من عمرها، وما زالت تعطي دروسًا مرة في الأسبوع، وتقول إنها لم تتوقف عن التعلّم أبدًا.",
+          "keyItems": [
+            "النهاردة عندها 68 سنة، ولسه بتدي كورسات مرة في الأسبوع، وبتقول إنها عمرها ما بطّلت تتعلم.",
+            "noch einmal pro Woche معناها «لسه مرة في الأسبوع»، وفيها إحساس الاستمرار.",
+            "aufhören zu معناها «يبطّل / يتوقف عن»، وبعدها مصدر.",
+            "dass معناها «إن»، والفعل بيروح آخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute ist er zweiundsiebzig Jahre alt, spielt noch einmal pro Woche Tennis und sagt, dass er nie aufgehört hat zu trainieren.",
+              "ar": "النهاردة عنده 72 سنة، ولسه بيلعب تنس مرة في الأسبوع، وبيقول إنه عمره ما بطّل يتمرن.",
+              "focus": ""
+            },
+            {
+              "de": "Heute ist sie siebzig Jahre alt, unterrichtet noch einmal pro Woche an der Volkshochschule und sagt, dass sie nie aufgehört hat zu unterrichten.",
+              "ar": "النهاردة عندها 70 سنة، ولسه بتدرّس مرة في الأسبوع في مدرسة الكبار، وبتقول إنها عمرها ما بطّلت تدرّس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### geboren werden — يُولد\n- **Synonyme:** zur Welt kommen, das Licht der Welt erblicken\n- **Beispiel:** Marlene Krüger wurde 1958 in einem kleinen Dorf geboren.\n\n##### die Bäckerei — المخبز\n- **Synonyme:** die Backstube, das Brotgeschäft\n- **Beispiel:** Ihre Eltern hatten eine Bäckerei.\n\n##### verlassen — يترك\n- **Synonyme:** weggehen von, aufgeben\n- **Beispiel:** Mit achtzehn Jahren verließ sie das Dorf.\n\n##### ziehen — ينتقل\n- **Synonyme:** umziehen, wegziehen\n- **Beispiel:** Mit achtzehn Jahren zog sie nach Dresden.\n\n##### das Studium — الدراسة الجامعية\n- **Synonyme:** die Ausbildung, das Lernen an der Universität\n- **Beispiel:** Nachdem sie ihr Studium abgeschlossen hatte, arbeitete sie als Lehrerin.\n\n##### abschließen — يُنهي\n- **Synonyme:** beenden, fertigstellen\n- **Beispiel:** Sie schloss ihr Studium in Dresden ab.\n\n##### die Lehrerin — المدرّسة\n- **Synonyme:** die Pädagogin, die Lehrkraft\n- **Beispiel:** Sie arbeitete zehn Jahre als Lehrerin an einer Musikschule.\n\n##### übernehmen — يتولّى\n- **Erklärung:** etwas Neues anfangen und dafür verantwortlich sein\n- **Beispiel:** Im Jahr 1991 übernahm sie ein kleines Kabarett.\n\n##### das Kabarett — المسرح الساخر\n- **Erklärung:** eine kleine Bühne mit politischen und lustigen Programmen\n- **Beispiel:** Sie übernahm ein kleines Kabarett im Zentrum.\n\n##### leiten — يدير\n- **Synonyme:** führen, managen\n- **Beispiel:** Sie leitete das Kabarett bis 2015.\n\n##### das Land — الريف\n- **Synonyme:** der ländliche Raum, das Landleben\n- **Beispiel:** Sie schrieb drei Bücher über das Leben auf dem Land.\n\n##### erhalten — يحصل على\n- **Synonyme:** bekommen, gewinnen\n- **Beispiel:** Sie erhielt mehrere Preise.\n\n##### der Preis — الجائزة\n- **Synonyme:** die Auszeichnung, der Award\n- **Beispiel:** Sie erhielt mehrere Preise.\n\n##### aufhören — يتوقف\n- **Synonyme:** stoppen, beenden\n- **Beispiel:** Sie hat nie aufgehört zu lernen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| geboren werden | يُولد |\n| einen Ort verlassen | يترك مكانًا |\n| die Schule abschließen | يُنهي المدرسة |\n| das Studium abschließen | يُنهي الدراسة الجامعية |\n| als Lehrer arbeiten | يعمل مدرّسًا |\n| ein Kabarett leiten | يدير مسرح كوميديا |\n| ein Buch schreiben | يكتب كتابًا |\n| Preise erhalten | يحصل على جوائز |\n| einen Preis bekommen | ينال جائزة |\n| eine Ausbildung machen | يعمل تدريبًا مهنيًا |\n| an einer Universität lehren | يُدرّس في جامعة |\n| in Rente gehen | يتقاعد |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | ein kleines Dorf |\n| jung | شاب | junge Leute |\n| alt | قديم / عجوز | ein altes Haus |\n| lang | طويل | zehn Jahre lang |\n| berühmt | مشهور | ein berühmtes Kabarett |\n| wichtig | مهم | ein wichtiger Preis |\n| ruhig | هادئ | ein ruhiges Leben |\n| letzt | الأخير | im letzten Jahr |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- das kleine Dorf (محايد، Nominativ ← -e)\n- die junge Lehrerin (مؤنث، Nominativ ← -e)\n- in dem alten Haus (محايد، Dativ ← -en)\n- den wichtigen Preis (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة.\n- ein kleines Dorf (محايد، Nominativ ← -es)\n- eine junge Lehrerin (مؤنث، Nominativ ← -e)\n- ein berühmter Musiker (مذكر، Nominativ ← -er)\n- nach einem langen Tag (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- kleine Dörfer (جمع، Nominativ ← -e)\n- viele junge Schüler (جمع، Akkusativ ← -e)\n- mit großen Erfolgen (جمع، Dativ ← -en)\n\n**4. المقارنة:** *alt ← älter*, *jung ← jünger*.\n- Sie ist heute älter als ihr Bruder. (هي النهاردة أكبر من أخوها)\n- Das Dorf war früher kleiner als heute. (القرية زمان كانت أصغر من النهاردة)\n- Er wurde der bekannteste Musiker der Stadt. (بقى أشهر موسيقي في المدينة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv im Präteritum\nفي السيرة بنستخدم المبني للمجهول في الماضي: *wurde + Partizip II*. مهم جدًا مع *geboren werden*.\n- Sie wurde 1958 geboren. — هي اتولدت سنة 1958.\n- Das Kabarett wurde 1991 eröffnet. — المسرح اتفتح سنة 1991.\n- Viele Preise wurden verliehen. — جوايز كتير اتوزعت.\n**Hinweis:** *wurde* للمفرد و*wurden* للجمع، والـ Partizip II في آخر الجملة.\n\n##### B. Plusquamperfekt mit nachdem\nلما نتكلم عن حاجتين في الماضي، اللي حصلت الأول بتاخد Plusquamperfekt: *hatte + Partizip II*.\n- Nachdem sie ihr Studium abgeschlossen hatte, arbeitete sie als Lehrerin. — بعد ما خلّصت دراستها، اشتغلت مدرّسة.\n- Nachdem er das Dorf verlassen hatte, zog er nach Dresden. — بعد ما ساب القرية، نقل دريسدن.\n- Nachdem sie den Preis erhalten hatte, schrieb sie ihr erstes Buch. — بعد ما خدت الجايزة، كتبت أول كتاب.\n**Hinweis:** *nachdem* دايمًا معاها فرق زمني: الأول Plusquamperfekt، وبعده Präteritum.\n\n##### C. Temporale Nebensätze: als, bevor, während\n*Als* لحاجة واحدة في الماضي، *bevor* لحاجة قبل حاجة، *während* لحاجتين في نفس الوقت.\n- Als sie achtzehn war, verließ sie das Dorf. — لما كان عندها 18 سنة، سابت القرية.\n- Bevor sie nach Dresden zog, arbeitete sie in der Bäckerei ihrer Eltern. — قبل ما تنقل دريسدن، اشتغلت في فرن أهلها.\n- Während sie in Dresden studierte, lernte sie ihren Mann kennen. — وهي بتدرس في دريسدن، اتعرّفت على جوزها.\n**Hinweis:** الفعل في الجملة الثانوية بيروح الآخر، والجملة الرئيسية بتبدأ بالفعل.\n\n##### D. Zeitangaben in einer Biografie\nالزمن في السيرة بيتقال بأشكال مختلفة: سنة، سن، مدة، نقطة بداية ونهاية.\n- 1958, im Jahr 1991, mit achtzehn Jahren — سنة 1958، في عام 1991، في سن 18\n- zehn Jahre lang, von 1991 bis 2015 — عشر سنوات، من 1991 لحد 2015\n- Danach, später, in dieser Zeit, heute — بعد كده، بعدين، في الفترة دي، النهاردة\n**Hinweis:** *Jahre lang* بتيجي بعد المدة، و*seit* مع حاجة لسه مستمرة: *seit 2015*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Er wurde 1958 in ... geboren. | اتولد سنة 1958 في ... |\n| Sie wuchs in einem kleinen Dorf auf. | كبرت في قرية صغيرة. |\n| Mit achtzehn Jahren verließ er ... | في سن 18 ترك ... |\n| Er zog nach ... | انتقل إلى ... |\n| Sie schloss ihr Studium ab. | أنهت دراستها. |\n| Danach arbeitete er als ... | بعد كده اشتغل كـ ... |\n| Sie leitete zehn Jahre lang ... | أدارت عشر سنوات ... |\n| Er schrieb mehrere Bücher. | كتب عدة كتب. |\n| Sie erhielt einen wichtigen Preis. | حصلت على جائزة مهمة. |\n| In dieser Zeit ... | في هذه الفترة ... |\n| Bis 2015 arbeitete sie ... | حتى 2015 عملت ... |\n| Heute lebt er in ... | اليوم يعيش في ... |\n| Er ist heute ... Jahre alt. | هو اليوم ... سنة. |\n| Sie hat nie aufgehört zu lernen. | لم تتوقف عن التعلّم أبدًا. |\n| Das war ein wichtiger Moment in ihrem Leben. | كانت لحظة مهمة في حياتها. |\n| Er hat viel erreicht. | حقّق الكثير. |\n| Ich bewundere diese Person. | أنا معجب بهذا الشخص. |\n| Ihre Geschichte hat mich berührt. | قصتها أثّرت فيّ. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Marlene Krüger sucht eine neue Lehrerin für ihre Musikschule.\nB. Der Text beschreibt das Leben von Marlene Krüger von der Geburt bis heute.\nC. Marlene Krüger will ein Kabarett in Leipzig kaufen.\nD. Der Text erklärt, wie man in Deutschland eine Bäckerei eröffnet.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo wurde Marlene Krüger geboren?\n- Was hatten ihre Eltern?\n- Warum zog sie nach Dresden?\n- Wie lange arbeitete sie als Lehrerin?\n- Was übernahm sie 1991, und wie lange leitete sie es?\n- Was macht sie heute noch jede Woche?\n\n##### Context Clues\n- **verließ** – من السياق: فعل مرتبط بترك المكان والانتقال، وماضيه من *verlassen*.\n- **übernahm** – من السياق: الفعل اللي بعده *ein kleines Kabarett*، يعني «خد مسؤولية».\n- **erhielt** – من السياق: الفعل اللي بييجي مع *Preise*، ومعناه «حصل على».\n- **aufgehört** – من السياق: مع *nie* بيقول إنها لسه مستمرة في التعلّم."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wo bist du geboren, und wie war dein Dorf oder deine Stadt?\n- Wann hast du dein Elternhaus verlassen?\n- Was hast du nach der Schule gemacht?\n- Wer hat dich in deiner Kindheit am meisten beeinflusst?\n- Was war der wichtigste Moment in deinem Leben?\n- Welche Person bewunderst du, und warum?\n- Was möchtest du in deinem Leben noch erreichen?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten die Biografie einer Person aus deiner Familie oder eine kurze Version deiner eigenen. Wo wurde sie geboren? Was hat sie gemacht? Was war wichtig? Benutze mindestens zwei Sätze im Präteritum, einen Satz mit *nachdem* und eine Zeitangabe mit *Jahre lang* oder *bis*.\n\n**بالعربية:** احكي في دقيقة إلى دقيقتين سيرة شخص من عيلتك، أو نسخة قصيرة من سيرتك أنت. اتولد فين؟ عمل إيه؟ وإيه اللي كان مهم؟ استخدم جملتين على الأقل في الماضي البسيط، وجملة بـ *nachdem*، وتعبير زمني بـ *Jahre lang* أو *bis*.\n\n##### Hilfreiche Sätze\n- Er wurde in ... geboren und wuchs in ... auf.\n- Mit ... Jahren verließ sie ...\n- Danach arbeitete er als ...\n- Nachdem sie ... hatte, ...\n- Sie leitete ... Jahre lang ...\n- In dieser Zeit schrieb er ...\n- Heute lebt sie in ... und ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Dorf“?",
+          "options": [
+            "المدينة",
+            "القرية",
+            "المخبز",
+            "الجائزة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "القرية"
+        },
+        {
+          "questionDe": "Was bedeutet „leiten“?",
+          "options": [
+            "يدير",
+            "يترك",
+            "يكتب",
+            "يتوقف"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يدير"
+        },
+        {
+          "questionDe": "Was bedeutet „erhalten“?",
+          "options": [
+            "ينتقل",
+            "يحصل على",
+            "يُنهي",
+            "يُدرّس"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يحصل على"
+        },
+        {
+          "questionDe": "„Marlene Krüger ___ 1958 geboren.“",
+          "options": [
+            "wurde",
+            "wird",
+            "ist",
+            "hat"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wurde"
+        },
+        {
+          "questionDe": "„Nachdem sie ihr Studium ___ hatte, arbeitete sie als Lehrerin.“",
+          "options": [
+            "abschließen",
+            "abgeschlossen",
+            "abschloss",
+            "abschließt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "abgeschlossen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Mit achtzehn Jahren sie verließ das Dorf.",
+            "Mit achtzehn Jahren verließ sie das Dorf.",
+            "Mit achtzehn Jahren verließ das Dorf sie.",
+            "Mit achtzehn Jahren sie das Dorf verließ."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Mit achtzehn Jahren verließ sie das Dorf."
+        },
+        {
+          "questionDe": "„Das Kabarett ___ 1991 eröffnet.“",
+          "options": [
+            "wurde",
+            "wurden",
+            "hat",
+            "war"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wurde"
+        },
+        {
+          "questionDe": "„___ sie achtzehn war, verließ sie das Dorf.“",
+          "options": [
+            "Wenn",
+            "Als",
+            "Nachdem",
+            "Damit"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Als"
+        },
+        {
+          "questionDe": "„Sie arbeitete zehn Jahre ___ als Lehrerin.“",
+          "options": [
+            "lange",
+            "lang",
+            "langer",
+            "längst"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "lang"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie sagt, dass sie nie aufgehört hat zu lernen.",
+            "Sie sagt, dass sie hat nie aufgehört zu lernen.",
+            "Sie sagt, dass nie sie aufgehört hat zu lernen.",
+            "Sie sagt, sie hat nie aufgehört dass zu lernen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie sagt, dass sie nie aufgehört hat zu lernen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-20",
+    "subDe": "Eine Biografie",
+    "subAr": ""
+  }
+}

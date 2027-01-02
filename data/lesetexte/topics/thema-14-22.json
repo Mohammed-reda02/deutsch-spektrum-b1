@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-22",
+  "titleDe": "Vorschläge für gemeinsame Aktivitäten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "was-machen-wir-am-samstag",
+      "titleDe": "Was machen wir am Samstag?",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Samstag wollen Lena, Jonas und Aylin etwas zusammen unternehmen, aber sie haben nur vier Stunden Zeit. Jonas möchte gerne die Gemäldegalerie sehen, weil er sich für alte Bilder interessiert. Aylin würde am liebsten eine Bootsfahrt auf der Elbe machen, denn sie war noch nie auf dem Wasser. Lena schlägt vor, dass sie sich um zehn Uhr vor dem Bahnhof treffen und danach gemeinsam frühstücken. Jonas findet den Plan gut, meint aber, dass es besser wäre, zuerst zu essen und erst dann ins Museum zu gehen. Am Ende entscheiden sie sich für die Bootsfahrt und verschieben das Museum auf den nächsten Monat.",
+          "ar": "يوم السبت تريد لينا ويوناس وأيلين أن يفعلوا شيئًا معًا، لكن لديهم أربع ساعات فقط. يوناس يرغب في رؤية معرض اللوحات، لأنه مهتم بالصور القديمة. أما أيلين فتودّ أكثر شيء أن تقوم برحلة بالقارب على نهر الإلبه، لأنها لم تكن يومًا على الماء. وتقترح لينا أن يلتقوا الساعة العاشرة أمام محطة القطار وأن يفطروا معًا بعد ذلك. يجد يوناس الخطة جيدة، لكنه يرى أنه سيكون أفضل أن يأكلوا أولًا ثم يذهبوا إلى المتحف بعد ذلك. وفي النهاية يختارون رحلة القارب ويؤجّلون المتحف إلى الشهر القادم."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Samstag wollen Lena, Jonas und Aylin etwas zusammen unternehmen, aber sie haben nur vier Stunden Zeit.",
+          "translationAr": "يوم السبت تريد لينا ويوناس وأيلين أن يفعلوا شيئًا معًا، لكن لديهم أربع ساعات فقط.",
+          "keyItems": [
+            "يوم السبت التلاتة عايزين يعملوا حاجة مع بعض، بس عندهم أربع ساعات بس.",
+            "unternehmen فعل بينفصل: etwas unternehmen يعني «يعمل حاجة / يخرج».",
+            "wollen في المكان التاني، والفعل unternehmen في الآخر.",
+            "nur vier Stunden Zeit haben تعبير ثابت معناه «عنده أربع ساعات بس»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Sonntag wollen Tom und Sara etwas zusammen unternehmen, aber sie haben nur zwei Stunden Zeit.",
+              "ar": "يوم الحد توم وسارة عايزين يعملوا حاجة مع بعض، بس عندهم ساعتين بس.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag will die ganze Familie etwas zusammen unternehmen, aber die Kinder haben nur bis fünf Uhr Zeit.",
+              "ar": "يوم الجمعة العيلة كلها عايزة تعمل حاجة مع بعض، بس الولاد عندهم وقت لحد خمسة بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Jonas möchte gerne die Gemäldegalerie sehen, weil er sich für alte Bilder interessiert.",
+          "translationAr": "يوناس يرغب في رؤية معرض اللوحات، لأنه مهتم بالصور القديمة.",
+          "keyItems": [
+            "يوناس نفسه يشوف جاليري اللوحات، لأنه بيحب الصور القديمة ومهتم بيها.",
+            "möchte gerne تهذيب في الطلب: «نفسي / ياريت».",
+            "sich interessieren für فعل انعكاسي مع حرف جر ثابت.",
+            "weil بتبعت الفعل للآخر: interessiert."
+          ],
+          "newExamples": [
+            {
+              "de": "Omar möchte gerne das Museum sehen, weil er sich für Geschichte interessiert.",
+              "ar": "عمر نفسه يشوف المتحف، لأنه مهتم بالتاريخ.",
+              "focus": ""
+            },
+            {
+              "de": "Sie möchte gerne die Ausstellung sehen, weil sie sich für moderne Kunst interessiert.",
+              "ar": "هي نفسها تشوف المعرض، لأنها مهتمة بالفن الحديث.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Aylin würde am liebsten eine Bootsfahrt auf der Elbe machen, denn sie war noch nie auf dem Wasser.",
+          "translationAr": "أما أيلين فتودّ أكثر شيء أن تقوم برحلة بالقارب على نهر الإلبه، لأنها لم تكن يومًا على الماء.",
+          "keyItems": [
+            "أيلين نفسها أوي تعمل رحلة بالمركب على الإلبه، لأنها عمرها ما كانت على الماء.",
+            "würde ... machen صيغة Konjunktiv II للرغبة المؤدبة.",
+            "am liebsten معناها «أكتر حاجة»، وبتيجي بعد الفعل.",
+            "noch nie معناها «ولا مرة لحد دلوقتي»."
+          ],
+          "newExamples": [
+            {
+              "de": "Karim würde am liebsten eine Fahrradtour am Fluss machen, denn er war noch nie mit dem Rad unterwegs.",
+              "ar": "كريم نفسه أوي يعمل رحلة بالعجلة على النهر، لأنه عمره ما خرج بالعجلة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie würde am liebsten den ganzen Tag im Park sitzen, denn sie war noch nie so lange draußen.",
+              "ar": "هي نفسها أوي تقعد طول اليوم في الجنينة، لأنها عمرها ما قعدت بره كل ده.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Lena schlägt vor, dass sie sich um zehn Uhr vor dem Bahnhof treffen und danach gemeinsam frühstücken.",
+          "translationAr": "وتقترح لينا أن يلتقوا الساعة العاشرة أمام محطة القطار وأن يفطروا معًا بعد ذلك.",
+          "keyItems": [
+            "لينا اقترحت إنهم يتقابلوا الساعة عشرة قدام محطة القطر وبعدها يفطروا مع بعض.",
+            "vorschlagen فعل بينفصل: schlägt ... vor.",
+            "sich treffen فعل انعكاسي: sie treffen sich.",
+            "danach معناها «بعد كده»، وبتنظم ترتيب الحاجات."
+          ],
+          "newExamples": [
+            {
+              "de": "Nils schlägt vor, dass sie sich um neun Uhr vor dem Kino treffen und danach gemeinsam essen.",
+              "ar": "نيلس اقترح إنهم يتقابلوا الساعة تسعة قدام السينما وبعدها ياكلوا مع بعض.",
+              "focus": ""
+            },
+            {
+              "de": "Sara schlägt vor, dass sie sich am Eingang treffen und danach zusammen spazieren gehen.",
+              "ar": "سارة اقترحت إنهم يتقابلوا عند المدخل وبعدها يتمشوا مع بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Jonas findet den Plan gut, meint aber, dass es besser wäre, zuerst zu essen und erst dann ins Museum zu gehen.",
+          "translationAr": "يجد يوناس الخطة جيدة، لكنه يرى أنه سيكون أفضل أن يأكلوا أولًا ثم يذهبوا إلى المتحف بعد ذلك.",
+          "keyItems": [
+            "يوناس شايف الخطة حلوة، بس رأيه إن الأحسن ياكلوا الأول وبعدين يروحوا المتحف.",
+            "aber بعد الفعل بترتيب غريب: meint aber، والفاعل بعده.",
+            "es wäre besser صيغة مؤدبة للنصيحة.",
+            "zuerst ... und erst dann معناها «الأول ... وبعدين»."
+          ],
+          "newExamples": [
+            {
+              "de": "Aylin findet den Vorschlag gut, meint aber, dass es besser wäre, zuerst die Tickets zu kaufen und erst dann zu fahren.",
+              "ar": "أيلين شايفة الاقتراح حلو، بس رأيها إن الأحسن يشتروا التذاكر الأول وبعدين يمشوا.",
+              "focus": ""
+            },
+            {
+              "de": "Der Lehrer findet die Idee gut, meint aber, dass es besser wäre, zuerst zu fragen und erst dann zu buchen.",
+              "ar": "المدرس شايف الفكرة حلوة، بس رأيه إن الأحسن يسألوا الأول وبعدين يحجزوا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende entscheiden sie sich für die Bootsfahrt und verschieben das Museum auf den nächsten Monat.",
+          "translationAr": "وفي النهاية يختارون رحلة القارب ويؤجّلون المتحف إلى الشهر القادم.",
+          "keyItems": [
+            "في الآخر اختاروا رحلة المركب، وأجّلوا المتحف للشهر الجاي.",
+            "sich entscheiden für معناها «يختار»، وبعدها نصب.",
+            "verschieben معناه «يؤجّل»، وماضيه verschoben.",
+            "auf den nächsten Monat معناها «للشهر الجاي»، وبعد auf نصب لأن فيه حركة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende entscheiden sie sich für das Konzert und verschieben das Essen auf den nächsten Freitag.",
+              "ar": "في الآخر اختاروا الحفلة، وأجّلوا الأكل للجمعة الجاية.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende entscheiden sie sich für den Ausflug und verschieben die Besprechung auf den nächsten Dienstag.",
+              "ar": "في الآخر اختاروا الرحلة، وأجّلوا الاجتماع للتلات الجاي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### unternehmen — يقوم بنشاط\n- **Synonyme:** machen, erleben\n- **Beispiel:** Am Samstag wollen sie etwas zusammen unternehmen.\n\n##### gemeinsam — معًا\n- **Synonyme:** zusammen, miteinander\n- **Beispiel:** Sie wollen etwas gemeinsam unternehmen.\n\n##### sich interessieren für — يهتم بـ\n- **Synonyme:** sich begeistern für, Interesse haben an\n- **Beispiel:** Jonas interessiert sich für alte Bilder.\n\n##### die Gemäldegalerie — معرض اللوحات\n- **Erklärung:** ein Museum mit vielen gemalten Bildern\n- **Beispiel:** Jonas möchte die Gemäldegalerie sehen.\n\n##### die Bootsfahrt — جولة بالقارب\n- **Synonyme:** die Fahrt mit dem Boot, die Kahnfahrt\n- **Beispiel:** Aylin würde am liebsten eine Bootsfahrt auf der Elbe machen.\n\n##### vorschlagen — يقترح\n- **Synonyme:** anregen, empfehlen\n- **Beispiel:** Lena schlägt vor, dass sie sich um zehn Uhr treffen.\n\n##### der Vorschlag — الاقتراح\n- **Synonyme:** die Anregung, die Idee\n- **Beispiel:** Jonas findet den Vorschlag gut.\n\n##### sich entscheiden für — يختار\n- **Synonyme:** sich entschließen zu, wählen\n- **Beispiel:** Am Ende entscheiden sie sich für die Bootsfahrt.\n\n##### verschieben — يؤجّل\n- **Synonyme:** aufschieben, vertagen\n- **Beispiel:** Sie verschieben das Museum auf den nächsten Monat.\n\n##### am liebsten — أكثر شيء\n- **Synonyme:** am meisten, vor allem\n- **Beispiel:** Aylin würde am liebsten eine Bootsfahrt machen.\n\n##### meinen — يرى\n- **Synonyme:** denken, sagen wollen\n- **Beispiel:** Jonas meint, dass es besser wäre, zuerst zu essen.\n\n##### zuerst — أولًا\n- **Synonyme:** anfangs, zu Beginn\n- **Beispiel:** Zuerst sollte man essen, dann ins Museum gehen.\n\n##### sich treffen — يتقابل\n- **Synonyme:** zusammenkommen, sich verabreden\n- **Beispiel:** Sie treffen sich um zehn Uhr vor dem Bahnhof.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| etwas zusammen unternehmen | يفعلان شيئًا معًا |\n| sich für etwas interessieren | يهتم بشيء |\n| einen Vorschlag machen | يقدّم اقتراحًا |\n| Ich schlage vor, dass ... | أقترح أن ... |\n| Wie wäre es, wenn ...? | إيه رأيك لو ...؟ |\n| Wir könnten doch ... | نقدر برضه ... |\n| Ich würde am liebsten ... | أنا أودّ أكثر شيء ... |\n| einen Termin verschieben | يؤجّل موعدًا |\n| sich für etwas entscheiden | يختار شيئًا |\n| Zeit haben | يكون عنده وقت |\n| um zehn Uhr | الساعة العاشرة |\n| gemeinsam frühstücken | يفطرون معًا |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| alt | قديم | alte Bilder |\n| gut | جيد | ein guter Plan |\n| besser | أفضل | es wäre besser |\n| gemeinsam | مشترك | ein gemeinsamer Plan |\n| frei | حر | freie Zeit |\n| interessant | مثير للاهتمام | eine interessante Ausstellung |\n| günstig | مناسب السعر | eine günstige Fahrt |\n| letzt | الأخير | am letzten Samstag |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der gute Plan (مذكر، Nominativ ← -e)\n- die interessante Ausstellung (مؤنث، Nominativ ← -e)\n- den guten Vorschlag (مذكر، Akkusativ ← -en)\n- in der freien Zeit (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة.\n- ein guter Plan (مذكر، Nominativ ← -er)\n- ein gutes Frühstück (محايد، Nominativ ← -es)\n- eine günstige Fahrt (مؤنث، Nominativ ← -e)\n- mit einem kleinen Boot (محايد، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- alte Bilder (جمع، Akkusativ ← -e)\n- viele interessante Ideen (جمع، Akkusativ ← -e)\n- aus freien Stücken (جمع، Dativ ← -en)\n\n**4. المقارنة:** *gut ← besser ← am besten*، *gern ← lieber ← am liebsten*.\n- Das ist besser als das Museum. (ده أحسن من المتحف)\n- Ich gehe lieber am Morgen. (أنا أفضل أروح الصبح)\n- Am liebsten bleibe ich zu Hause. (أكتر حاجة بحب أقعد في البيت)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Konjunktiv II mit würde\nلما نقترح أو نتخيل حاجة، بنستخدم *würde + Infinitiv*. ده أخف وأسهل في الكلام.\n- Ich würde lieber ins Kino gehen. — أنا أفضل أروح السينما.\n- Wir würden gern zusammen essen. — إحنا نحب ناكل مع بعض.\n- Das würde ich nicht machen. — أنا مش هعمل ده.\n**Hinweis:** الأفعال القوية عندها صيغة خاصة: *wäre*, *hätte*, *könnte*, *müsste*.\n\n##### B. Modalverben im Konjunktiv II\n*könnte, müsste, sollte, dürfte* بتخفف الطلب والاقتراح وبتخلّيه مؤدب.\n- Wir könnten doch ins Museum gehen. — ممكن نروح المتحف.\n- Du solltest früher anfangen. — الأفضل تبدأ بدري.\n- Ich müsste zuerst fragen. — لازم أسأل الأول.\n**Hinweis:** *könnte* هي اللي بنستخدمها كتير في الاقتراحات.\n\n##### C. wäre und hätte\n*sein* و*haben* في Konjunktiv II بييجوا كتير في الاقتراح والنصيحة.\n- Es wäre besser, zuerst zu essen. — الأحسن ناكل الأول.\n- Das wäre schön. — ده هيكون حلو.\n- Ich hätte gern zwei Karten. — عايز تذكرتين لو سمحت.\n**Hinweis:** *hätte gern* هي الطريقة المؤدبة للطلب في المطعم أو المحل.\n\n##### D. Vorschläge machen und reagieren\nفي اقتراحات بنستخدم جمل جاهزة، وكل واحدة ليها شكلها.\n- Ich schlage vor, dass wir uns um zehn treffen. — أقترح نتقابل الساعة عشرة.\n- Wie wäre es, wenn wir eine Bootsfahrt machen würden? — إيه رأيكم نعمل رحلة مركب؟\n- Ich finde das eine gute Idee. — أنا شايف دي فكرة حلوة.\n- Das ist keine schlechte Idee, aber ... — مش فكرة وحشة، بس ...\n- Einverstanden! — موافق!\n**Hinweis:** بعد *Ich schlage vor, dass* الفعل بيروح الآخر، ومع *wenn* بنستخدم *würde* في الآخر."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Also, ich möchte gerne ... | يعني، أنا نفسي ... |\n| Ich würde am liebsten ... | أنا أودّ أكثر شيء ... |\n| Ich würde lieber ... | أنا أفضل ... |\n| Ich finde ... interessant. | أنا شايف ... مثير للاهتمام. |\n| Mich interessiert am meisten ... | أكثر ما يهمني ... |\n| Wir könnten doch alle ... | كلنا نقدر برضه ... |\n| Ich schlage vor, dass wir ... | أقترح إننا ... |\n| Wie wäre es, wenn wir ...? | إيه رأيكم لو ...؟ |\n| Das ist eine gute Idee. | دي فكرة حلوة. |\n| Das finde ich auch. | أنا كمان شايف كده. |\n| Das ist keine schlechte Idee, aber ... | مش فكرة وحشة، بس ... |\n| Einverstanden. | موافق. |\n| Was hältst du davon? | إيه رأيك في ده؟ |\n| Wann treffen wir uns? | إمتى نتقابل؟ |\n| Wo treffen wir uns? | فين نتقابل؟ |\n| Sollen wir zuerst ...? | نعمل ... الأول؟ |\n| Es wäre besser, zuerst ... | الأحسن نعمل ... الأول. |\n| Schade, dass du keine Zeit hast. | خسارة إن معندكش وقت. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Drei Freunde planen, was sie am Samstag zusammen machen können.\nB. Drei Freunde streiten sich und sprechen danach nicht mehr miteinander.\nC. Lena kauft Karten für ein Museum und fährt allein nach Hause.\nD. Aylin erklärt, wie man ein Boot baut.\n\n##### Aufgabe 2: Detailfragen\n- Wie viel Zeit haben die drei Freunde am Samstag?\n- Was möchte Jonas sehen, und warum?\n- Was würde Aylin am liebsten machen?\n- Was schlägt Lena vor?\n- Was meint Jonas zu Lenas Plan?\n- Wofür entscheiden sie sich am Ende?\n\n##### Context Clues\n- **unternehmen** – من السياق: فعل مع *etwas zusammen*، يعني الخروج وعمل نشاط.\n- **am liebsten** – من السياق: تعبير بيدي أقوى رغبة، وبييجي مع *würde*.\n- **schlägt vor** – من السياق: الفعل اللي بعده *dass* والخطة، يعني «يقترح».\n- **verschieben** – من السياق: الفعل اللي بيقول إن المتحف هيتأجل لشهر جاي."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was machst du gern am Wochenende?\n- Mit wem verbringst du deine Freizeit am liebsten?\n- Wie viele Stunden Zeit hast du am Samstag?\n- Was würdest du am liebsten in Deutschland besuchen?\n- Interessierst du dich mehr für Museen oder für Sport?\n- Wie machst du Vorschläge, wenn du mit Freunden etwas planst?\n- Was machst du, wenn deine Freunde eine andere Idee haben?\n\n##### Sprechaufgabe\n**Deutsch:** Plane in 1–2 Minuten einen Samstag mit Freunden. Du hast nur vier Stunden. Mach zwei Vorschläge, reagiere auf einen anderen Vorschlag und entscheide am Ende. Benutze *Ich schlage vor, dass ...*, *Wie wäre es, wenn ...?*, mindestens zwei Formen im Konjunktiv II (*würde*, *könnte*, *wäre*) und einen Satz mit *am liebsten*.\n\n**بالعربية:** خطّط في دقيقة إلى دقيقتين ليوم سبت مع أصحابك، وعندك أربع ساعات بس. قدّم اقتراحين، وردّ على اقتراح تاني، وقرار في الآخر. استخدم *Ich schlage vor, dass ...* و*Wie wäre es, wenn ...?*، وشكلين على الأقل من Konjunktiv II (*würde*، *könnte*، *wäre*)، وجملة فيها *am liebsten*.\n\n##### Hilfreiche Sätze\n- Ich würde am liebsten zuerst essen.\n- Wie wäre es, wenn wir uns um elf treffen würden?\n- Wir könnten doch mit dem Fahrrad fahren.\n- Das ist eine gute Idee, aber ich habe nur wenig Zeit.\n- Ich schlage vor, dass wir das Museum verschieben.\n- Was hältst du davon?\n- Einverstanden, dann machen wir das so."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Vorschlag“?",
+          "options": [
+            "الاقتراح",
+            "القارب",
+            "المدخل",
+            "الوقت"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الاقتراح"
+        },
+        {
+          "questionDe": "Was bedeutet „verschieben“?",
+          "options": [
+            "يؤجّل",
+            "يقرر",
+            "يتقابل",
+            "يقترح"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يؤجّل"
+        },
+        {
+          "questionDe": "Was bedeutet „am liebsten“?",
+          "options": [
+            "نادرًا",
+            "أكثر شيء",
+            "أولًا",
+            "معًا"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "أكثر شيء"
+        },
+        {
+          "questionDe": "„Wir ___ doch ins Museum gehen.“",
+          "options": [
+            "können",
+            "könnten",
+            "konnten",
+            "gekonnt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "könnten"
+        },
+        {
+          "questionDe": "„Es ___ besser, zuerst zu essen.“",
+          "options": [
+            "wäre",
+            "war",
+            "wird",
+            "ist gewesen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wäre"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich schlage vor, dass wir treffen uns um zehn.",
+            "Ich schlage vor, dass wir uns um zehn treffen.",
+            "Ich schlage vor, dass treffen wir uns um zehn.",
+            "Ich schlage vor, wir uns um zehn treffen dass."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Ich schlage vor, dass wir uns um zehn treffen."
+        },
+        {
+          "questionDe": "„Aylin ___ am liebsten eine Bootsfahrt machen.“",
+          "options": [
+            "wird",
+            "würde",
+            "wurde",
+            "ist"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "würde"
+        },
+        {
+          "questionDe": "„Jonas interessiert sich ___ alte Bilder.“",
+          "options": [
+            "an",
+            "auf",
+            "für",
+            "über"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "für"
+        },
+        {
+          "questionDe": "„Am Ende entscheiden sie ___ für die Bootsfahrt.“",
+          "options": [
+            "sich",
+            "ihn",
+            "ihnen",
+            "ihm"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "sich"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Wie wäre es, wenn wir früher treffen würden?",
+            "Wie wäre es, wenn wir uns früher treffen würden?",
+            "Wie wäre es, wenn wir uns früher würden treffen?",
+            "Wie wäre es, wenn würden wir uns früher treffen?"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Wie wäre es, wenn wir uns früher treffen würden?"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-22",
+    "subDe": "Vorschläge für gemeinsame Aktivitäten",
+    "subAr": ""
+  }
+}

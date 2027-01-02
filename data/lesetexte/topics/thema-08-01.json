@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-01",
+  "titleDe": "Verkehrsmittel",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ohne-auto-in-freiburg",
+      "titleDe": "Ohne Auto in Freiburg",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Leila vor zwei Jahren nach Freiburg zog, verkaufte sie ihr altes Auto. Seitdem fährt sie jeden Morgen mit der Straßenbahn zur Arbeit. Die Monatskarte kostet weniger als das Benzin für ihr altes Auto. Manchmal nimmt sie auch den Bus, weil sie im Berufsverkehr nicht Rad fahren will. Am Wochenende fährt sie mit dem Zug zu ihrer Schwester nach Basel. Sie sagt, dass sie ohne Auto viel ruhiger lebt und dass sie das Fahrradfahren liebt.",
+          "ar": "لما ليلى انتقلت لفريبورغ من سنتين، باعت عربيتها القديمة. من وقتها وهي بتروح الشغل كل صباح بالترام. تذكرة الشهر بتتكلف أقل من البنزين بتاع عربيتها القديمة. ساعات بتركب الأتوبيس كمان، لأنها مش عايزة تركب العجلة في زحمة الشغل. في الويكند بتروح بالقطر لأختها في بازل. بتقول إنها من غير عربية عايشة أهدى بكتير، وإنها بتحب ركوب العجلة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Leila vor zwei Jahren nach Freiburg zog, verkaufte sie ihr altes Auto.",
+          "translationAr": "لما ليلى انتقلت لفريبورغ من سنتين، باعت عربيتها القديمة.",
+          "keyItems": [
+            "ليلى سابت مكانها وراحت تعيش في فريبورغ من سنتين، وفي نفس الفترة باعت العربية القديمة بتاعتها. يعني ساب العربية وراح لمدينة جديدة.",
+            "als تفتح حكاية حاجة حصلت مرة واحدة في الماضي، والفعل بعدها بيروح آخر الجملة.",
+            "vor zwei Jahren معناها «من سنتين»، وvor هنا وقت مش «أمام».",
+            "zog ماضي ziehen ومعناها «انتقل»، مش «شد»."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Karim vor drei Jahren nach Leipzig zog, verkaufte er sein altes Motorrad.",
+              "ar": "لما كريم انتقل لليبزيغ من 3 سنين، باع الموتوسيكل القديم بتاعه.",
+              "focus": ""
+            },
+            {
+              "de": "Als Nour vor einem Jahr nach Kiel zog, verkaufte sie ihr kleines Boot.",
+              "ar": "لما نور انتقلت لكيل من سنة، باعت المركب الصغير بتاعها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Seitdem fährt sie jeden Morgen mit der Straßenbahn zur Arbeit.",
+          "translationAr": "من وقتها وهي بتروح الشغل كل صباح بالترام.",
+          "keyItems": [
+            "من يوم ما باعت العربية، وهي بتروح الشغل كل صباح بالترام. الحاجة بقت عادة يومية.",
+            "seitdem معناها «من وقتها»، وبعدها الفعل في المكان التاني مباشرة.",
+            "mit der Straßenbahn: وسيلة المواصلات بتيجي مع mit + داتيف.",
+            "zur Arbeit = zu der Arbeit، وzu دايمًا بتاخد داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Seitdem fährt er jeden Abend mit dem Bus zum Sport.",
+              "ar": "من وقتها بيروح النادي كل مساء بالأتوبيس.",
+              "focus": ""
+            },
+            {
+              "de": "Seitdem fliegt sie jedes Jahr mit dem Flugzeug nach Wien.",
+              "ar": "من وقتها بتسافر فيينا كل سنة بالطيارة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Monatskarte kostet weniger als das Benzin für ihr altes Auto.",
+          "translationAr": "تذكرة الشهر بتتكلف أقل من البنزين بتاع عربيتها القديمة.",
+          "keyItems": [
+            "تذكرة المواصلات للشهر أرخص من فلوس البنزين اللي كانت بتدفعها للعربية القديمة. يعني الحاجة الجديدة أرخص.",
+            "weniger als هي صيغة المقارنة بالنقص: «أقل من».",
+            "die Monatskarte: أي حاجة بتتكرر كل شهر بتبدأ بـ Monats-.",
+            "für ihr altes Auto: für بتاخد نصب، وihr altes Auto محايد في النصب فبياخد -es."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Wochenkarte kostet weniger als das Taxi zum Bahnhof.",
+              "ar": "تذكرة الأسبوع بتتكلف أقل من التاكسي للمحطة.",
+              "focus": ""
+            },
+            {
+              "de": "Ein gutes Fahrrad kostet weniger als ein neues Motorrad.",
+              "ar": "العجلة الكويسة بتتكلف أقل من موتوسيكل جديد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Manchmal nimmt sie auch den Bus, weil sie im Berufsverkehr nicht Rad fahren will.",
+          "translationAr": "ساعات بتركب الأتوبيس كمان، لأنها مش عايزة تركب العجلة في زحمة الشغل.",
+          "keyItems": [
+            "أحيانًا بتستعمل الأتوبيس كمان، لأن وقت الزحمة مش بتحب تركب العجلة. يعني بتختار الأسهل في وقت الزحمة.",
+            "بنقول den Bus nehmen مش mit den Bus، وnehmen بتاخد نصب.",
+            "Berufsverkehr كلمة مركبة: Beruf + Verkehr = زحمة الناس اللي رايحة وجاية من الشغل.",
+            "will في الآخر، والفعل Rad fahren فضل في صيغة المصدر قبله."
+          ],
+          "newExamples": [
+            {
+              "de": "Manchmal nimmt er auch das Taxi, weil er im Regen nicht laufen will.",
+              "ar": "ساعات بيركب التاكسي كمان، لأنه مش عايز يمشي في المطر.",
+              "focus": ""
+            },
+            {
+              "de": "Manchmal nimmt sie auch die U-Bahn, weil sie morgens nicht Auto fahren will.",
+              "ar": "ساعات بتركب المترو كمان، لأنها مش عايزة تسوق الصبح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Wochenende fährt sie mit dem Zug zu ihrer Schwester nach Basel.",
+          "translationAr": "في الويكند بتروح بالقطر لأختها في بازل.",
+          "keyItems": [
+            "آخر الأسبوع بتاخد القطر وتروح عند أختها اللي ساكنة في بازل.",
+            "am Wochenende تعبير ثابت، وam = an + dem.",
+            "ترتيب الأماكن: zu ihrer Schwester (عند مين) بييجي قبل nach Basel (فين).",
+            "mit dem Zug داتيف، وzu ihrer Schwester داتيف كمان، وihrer للداتيف المؤنث."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Wochenende fährt er mit dem Auto zu seinen Eltern nach Köln.",
+              "ar": "في الويكند بيروح بالعربية لأهله في كولونيا.",
+              "focus": ""
+            },
+            {
+              "de": "Am Wochenende fährt sie mit der Fähre zu ihrer Freundin nach Konstanz.",
+              "ar": "في الويكند بتروح بالمركب لصاحبتها في كونستانس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Sie sagt, dass sie ohne Auto viel ruhiger lebt und dass sie das Fahrradfahren liebt.",
+          "translationAr": "بتقول إنها من غير عربية عايشة أهدى بكتير، وإنها بتحب ركوب العجلة.",
+          "keyItems": [
+            "بتقول إن حياتها من غير عربية بقت أهدى بكتير، وإنها بقت بتحب تركب العجلة. رأيها في الآخر.",
+            "dass اتكررت مرتين، وكل مرة الفعل بيروح آخر الجملة.",
+            "viel ruhiger: بنقوّي المقارنة بـ viel مش mehr.",
+            "das Fahrradfahren اسم متكوّن من الفعل، وبياخد أداة تعريف محايدة."
+          ],
+          "newExamples": [
+            {
+              "de": "Er sagt, dass er ohne Fernseher viel ruhiger lebt und dass er mehr liest.",
+              "ar": "بيقول إنه من غير تلفزيون عايش أهدى بكتير، وإنه بيقرا أكتر.",
+              "focus": ""
+            },
+            {
+              "de": "Sie sagt, dass sie ohne Stress viel besser schläft und dass sie die Ruhe liebt.",
+              "ar": "بتقول إنها من غير توتر بتنم أحسن بكتير، وإنها بتحب الهدوء.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Verkehrsmittel — وسيلة المواصلات\n- **Erklärung:** Bus, Bahn, Auto oder Fahrrad: etwas, mit dem man von A nach B fährt\n- **Beispiel:** Die Straßenbahn ist ein billiges Verkehrsmittel.\n\n##### die Straßenbahn — الترام\n- **Erklärung:** ein Zug, der in der Stadt auf der Straße fährt\n- **Beispiel:** Seitdem fährt sie jeden Morgen mit der Straßenbahn zur Arbeit.\n\n##### die Monatskarte — تذكرة الشهر\n- **Erklärung:** eine Fahrkarte, die einen ganzen Monat gilt\n- **Beispiel:** Die Monatskarte kostet weniger als das Benzin.\n\n##### das Benzin — البنزين\n- **Erklärung:** der Kraftstoff für das Auto\n- **Beispiel:** Das Benzin für ihr altes Auto war teurer.\n\n##### der Berufsverkehr — زحمة وقت الشغل\n- **Erklärung:** der viele Verkehr morgens und abends, wenn alle zur Arbeit fahren\n- **Beispiel:** Im Berufsverkehr will sie nicht Rad fahren.\n\n##### umsteigen — يغيّر الوسيلة\n- **Erklärung:** aus einem Zug oder Bus aussteigen und in einen anderen einsteigen\n- **Beispiel:** Am Bahnhof muss sie in den Bus umsteigen.\n\n##### einsteigen — يركب\n- **Erklärung:** in einen Zug, Bus oder ein Auto gehen\n- **Beispiel:** Sie steigt in den Zug nach Basel ein.\n\n##### die Haltestelle — موقف الأتوبيس أو الترام\n- **Erklärung:** der Ort, wo Busse und Straßenbahnen halten\n- **Beispiel:** Sie geht zu Fuß zur Haltestelle.\n\n##### die Verspätung — التأخير\n- **Synonyme:** Verzögerung\n- **Beispiel:** Der Zug hat heute zehn Minuten Verspätung.\n\n##### die Fahrkarte — تذكرة السفر\n- **Synonyme:** Ticket\n- **Beispiel:** Sie kauft am Automaten eine Fahrkarte.\n\n##### der Fahrgast — الراكب\n- **Synonyme:** Reisender, Passagier\n- **Beispiel:** Im Zug sitzen viele Fahrgäste.\n\n##### pünktlich — في الميعاد\n- **Synonyme:** rechtzeitig, termingerecht\n- **Beispiel:** Der Zug kommt pünktlich an.\n\n##### sparen — يوفّر\n- **Erklärung:** weniger Geld ausgeben, als man hat\n- **Beispiel:** Sie spart Geld, weil sie kein Auto mehr hat.\n\n##### die Fähre — العبّارة\n- **Erklärung:** ein Schiff, das Menschen und Autos über das Wasser bringt\n- **Beispiel:** Mit der Fähre fährt man ans andere Ufer.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| mit dem Zug fahren | يسافر بالقطر |\n| mit der Straßenbahn fahren | يروح بالترام |\n| den Bus nehmen | يركب الأتوبيس |\n| Rad fahren | يركب العجلة |\n| Auto fahren | يسوق عربية |\n| zu Fuß gehen | يمشي على رجله |\n| zur Arbeit fahren | يروح الشغل |\n| eine Fahrkarte kaufen | يشتري تذكرة |\n| Verspätung haben | يكون متأخر |\n| in den Zug einsteigen | يركب القطر |\n| am Bahnhof umsteigen | يغيّر القطر في المحطة |\n| öffentliche Verkehrsmittel nutzen | يستعمل المواصلات العامة |\n| auf Platz eins liegen | يبقى في المركز الأول |\n| zur Haltestelle gehen | يروح محطة الوقوف |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| alt | قديم | ihr altes Auto |\n| neu | جديد | ein neues Motorrad |\n| teuer | غالي | eine teure Fahrkarte |\n| günstig | رخيص / مناسب | ein günstiger Bus |\n| ruhig | هادي | ein ruhiges Leben |\n| beliebt | محبوب | das beliebteste Verkehrsmittel |\n| pünktlich | في الميعاد | die Züge sind pünktlich |\n| voll | مليان | der Bus ist voll |\n| bequem | مريح | eine bequeme Fahrt |\n| schnell | سريع | eine schnelle Verbindung |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die schnelle Straßenbahn (مؤنث، Nominativ ← -e)\n- der volle Bus (مذكر، Nominativ ← -e)\n- mit der alten Straßenbahn (مؤنث، Dativ ← -en)\n- den neuen Zug (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة مش شايلة العلامة كاملة.\n- ein günstiger Bus (مذكر، Nominativ ← -er)\n- ein schnelles Taxi (محايد، Nominativ ← -es)\n- eine bequeme Fahrt (مؤنث، Nominativ ← -e)\n- einen vollen Bus (مذكر، Akkusativ ← -en)\n- in einem alten Zug (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات مثل viele, manche):** الصفة بتاخد نهاية قوية.\n- öffentliche Verkehrsmittel (جمع، Akkusativ ← -e)\n- viele junge Fahrgäste (جمع، Nominativ ← -e)\n- manche schnelle Züge (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل بـ am + -sten. وللتأكيد بنستخدم *viel* مش *mehr*.\n- billig ← billiger ← am billigsten\n- Die Monatskarte ist billiger als das Benzin. (تذكرة الشهر أرخص من البنزين)\n- Das Fahrrad ist das billigste Verkehrsmittel. (العجلة أرخص وسيلة مواصلات)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Modalverben\nأفعال مثل *können, müssen, wollen, dürfen, sollen* بتاخد الفعل التاني في صيغة المصدر في آخر الجملة، والفعل المصرّف بييجي في المكان التاني.\n- Sie will im Berufsverkehr nicht Rad fahren. — هي مش عايزة تركب العجلة في زحمة الشغل.\n- Ich muss heute mit dem Bus zur Arbeit fahren. — لازم أروح الشغل بالأتوبيس النهاردة.\n- Man kann am Bahnhof leicht umsteigen. — الواحد يقدر يغيّر القطر بسهولة في المحطة.\n- Du darfst hier nicht mit dem Fahrrad fahren. — مش مسموح لك تركب العجلة هنا.\n**Hinweis:** *müssen* في النفي بتبقى *nicht müssen* ومعناها «مش لازم»، مش «ممنوع». الممنوع بيتقال بـ *nicht dürfen*.\n\n##### B. Verkehrsmittel: mit + Dativ oder nehmen + Akkusativ\nفيه طريقتين تقول بتروح إزاي: *mit* + وسيلة في الداتيف، أو *nehmen* + وسيلة في النصب. لكن *zu Fuß* بتيجي لوحدها.\n- mit dem Zug / mit der Straßenbahn / mit dem Fahrrad — بالقطر / بالترام / بالعجلة\n- Ich nehme den Bus. — أنا بركب الأتوبيس.\n- Sie nimmt die U-Bahn. — هي بتركب المترو.\n- Ich gehe zu Fuß zur Haltestelle. — أنا ماشي على رجلي لمحطة الوقوف.\n**Hinweis:** بنقول *mit dem Auto* لكن *Auto fahren* من غير حرف جر. وممنوع نقول *mit den Bus*.\n\n##### C. Temporale Nebensätze mit als, wenn und seitdem\n*als* للمرة الواحدة في الماضي، *wenn* للتكرار، *seitdem* من وقت حاجة بتحصل لحد دلوقتي. وفي التلاتة الفعل بيروح آخر الجملة.\n- Als sie nach Freiburg zog, verkaufte sie ihr Auto. — لما انتقلت لفريبورغ باعت عربيتها.\n- Wenn es regnet, nimmt sie den Bus. — لما بتمطر بتركب الأتوبيس.\n- Seitdem sie hier wohnt, fährt sie mit der Straßenbahn. — من وقت ما سكنت هنا وهي بتروح بالترام.\n- Ich warte, bis der nächste Zug kommt. — أنا مستني لحد ما القطر الجاي يوصل.\n**Hinweis:** الجملة الثانوية لو جت الأول، بتيجي بعدها الجملة الرئيسية والفعل على طول: *Wenn es regnet, nimmt sie den Bus.*\n\n##### D. Nomen-Verb-Verbindungen: Rad fahren, Auto fahren\nفيه تعبيرات فيها اسم + فعل، والاسم بيفضل في صيغة المفرد من غير أداة.\n- Rad fahren — يركب عجلة\n- Auto fahren — يسوق عربية\n- Ski fahren — يتزحلق على التلج\n- Boot fahren — يسوق مركب\n- zu Fuß gehen — يمشي على رجله\n**Hinweis:** في الجملة الرئيسية الفعل بيتصرّف والاسم بيفضل زي ما هو: *Sie fährt jeden Tag Rad.* وفي المصدر بيفضلوا جنب بعض: *Ich will heute nicht Auto fahren.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Womit fährst du zur Arbeit? | بتروح الشغل بإيه؟ |\n| Womit fahren Sie zur Arbeit? | حضرتك بتروح الشغل بإيه؟ |\n| Ich fahre mit dem Auto. | أنا بروح بالعربية. |\n| Ich fahre mit dem Zug. | أنا بروح بالقطر. |\n| Ich nehme den Bus. | أنا بركب الأتوبيس. |\n| Ich gehe zu Fuß. | أنا بروح على رجلي. |\n| Was machst du im Zug? | بتعمل إيه في القطر؟ |\n| Im Zug lese ich Zeitung oder höre Musik. | في القطر بقرا جرنال أو بسمع موسيقى. |\n| Das beliebteste Verkehrsmittel ist das Auto. | أشهر وسيلة مواصلات هي العربية. |\n| Viele Menschen nehmen den Bus. | ناس كتير بتركب الأتوبيس. |\n| Bei Urlaubsreisen liegt das Flugzeug auf Platz eins. | في رحلات المصيف الطيارة في المركز الأول. |\n| Viele Menschen fahren mit dem Auto in den Urlaub. | ناس كتير بتسافر بالعربية في الأجازة. |\n| 16 Prozent der Deutschen nutzen öffentliche Verkehrsmittel. | 16 في المية من الألمان بيستعملوا المواصلات العامة. |\n| Der Zug hat zehn Minuten Verspätung. | القطر متأخر عشر دقايق. |\n| Die Züge sind meistens pünktlich. | القطارات غالبًا في الميعاد. |\n| Ich muss am Hauptbahnhof umsteigen. | لازم أغيّر القطر في المحطة الرئيسية. |\n| Eine Monatskarte ist günstiger. | تذكرة الشهر أرخص. |\n| Ich steige am Marktplatz aus. | أنا بنزل عند ساحة السوق. |\n| Der Bus ist heute sehr voll. | الأتوبيس النهاردة مليان جدًا. |\n| Ich fahre lieber mit dem Fahrrad. | أنا بفضّل أروح بالعجلة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Leila kauft sich ein neues Auto und fährt damit jeden Tag zur Arbeit.\nB. Leila lebt ohne Auto und nutzt verschiedene Verkehrsmittel in ihrem Alltag.\nC. Leila macht zwei Wochen Urlaub in Basel bei ihrer Schwester.\nD. Leila arbeitet als Fahrerin bei der Straßenbahn in Freiburg.\n\n##### Aufgabe 2: Detailfragen\n- Wann ist Leila nach Freiburg gezogen, und was hat sie damals verkauft?\n- Womit fährt sie jeden Morgen zur Arbeit?\n- Warum ist die Monatskarte für sie günstiger als das Auto?\n- Wann nimmt sie den Bus, und warum?\n- Wie fährt sie am Wochenende zu ihrer Schwester?\n- Was sagt sie heute über ihr Leben ohne Auto?\n\n##### Context Clues\n- **zog** – من السياق: فعل مرتبط بتغيير المدينة والسكن، ومعناه انتقل.\n- **Berufsverkehr** – من السياق: كلمة مركبة من Beruf وVerkehr، والمقصود وقت الزحمة.\n- **Monatskarte** – من السياق: تذكرة بتتجدد كل شهر.\n- **ruhiger** – من السياق: مقارنة بين حالتين، والمراد حياة أهدى من الأول."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Womit fährst du normalerweise zur Arbeit oder zur Schule?\n- Hast du ein Auto, oder fährst du lieber mit dem Bus?\n- Wie viel kostet eine Fahrkarte in deiner Stadt?\n- Was machst du gern im Zug oder im Bus?\n- Welches Verkehrsmittel magst du überhaupt nicht, und warum?\n- Wie oft hast du Verspätung, und was machst du dann?\n- Was ist für dich das beste Verkehrsmittel in Deutschland?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, wie du dich in deiner Stadt bewegst. Welche Verkehrsmittel benutzt du jeden Tag? Wie lange dauert dein Weg? Was ist billiger und was ist bequemer für dich? Sprich in ganzen Sätzen und benutze mindestens drei Sätze mit Modalverben (*können, müssen, wollen*) und zwei Nebensätze mit *weil* oder *dass*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين إزاي بتتحرك في مدينتك. بتستعمل أنهي مواصلات كل يوم؟ طريقك بياخد وقت قد إيه؟ إيه الأرخص وإيه الأريح بالنسبة لك؟ اتكلم بجمل كاملة، واستخدم على الأقل تلات جمل فيها أفعال مساعدة (können, müssen, wollen) وجملتين ثانويتين بـ weil أو dass.\n\n##### Hilfreiche Sätze\n- Ich fahre jeden Tag mit ...\n- Mein Weg dauert etwa ... Minuten.\n- Ich nehme meistens den Bus, weil ...\n- Eine Monatskarte kostet hier ...\n- Ich muss einmal umsteigen.\n- Der Zug hat oft Verspätung.\n- Für mich ist das Fahrrad am bequemsten."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Straßenbahn“?",
+          "options": [
+            "الترام",
+            "الطيارة",
+            "المركب",
+            "الموتوسيكل"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الترام"
+        },
+        {
+          "questionDe": "Was bedeutet „die Verspätung“?",
+          "options": [
+            "التذكرة",
+            "الزحمة",
+            "التأخير",
+            "المحطة"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "التأخير"
+        },
+        {
+          "questionDe": "Was bedeutet „umsteigen“?",
+          "options": [
+            "ينزل",
+            "يغيّر الوسيلة",
+            "يبيع",
+            "يوصل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يغيّر الوسيلة"
+        },
+        {
+          "questionDe": "„Sie fährt mit ___ Zug zur Arbeit.“",
+          "options": [
+            "der",
+            "dem",
+            "den",
+            "das"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "dem"
+        },
+        {
+          "questionDe": "„Er nimmt einen ___ Bus.“",
+          "options": [
+            "voller",
+            "volles",
+            "volle",
+            "vollen"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "vollen"
+        },
+        {
+          "questionDe": "„Die Monatskarte ___ weniger als das Benzin.“",
+          "options": [
+            "kostet",
+            "kosten",
+            "kostete nicht",
+            "gekostet"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "kostet"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Seitdem sie hier wohnt, sie fährt mit der Straßenbahn.",
+            "Seitdem sie hier wohnt, fährt sie mit der Straßenbahn.",
+            "Seitdem wohnt sie hier, fährt mit der Straßenbahn sie.",
+            "Seitdem sie hier wohnt, mit der Straßenbahn fährt sie."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seitdem sie hier wohnt, fährt sie mit der Straßenbahn."
+        },
+        {
+          "questionDe": "„Ich fahre ___ Fahrrad zur Haltestelle.“",
+          "options": [
+            "mit dem",
+            "mit der",
+            "mit den",
+            "mit das"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "mit dem"
+        },
+        {
+          "questionDe": "„Sie sagt, ___ sie ohne Auto viel ruhiger lebt.“",
+          "options": [
+            "weil",
+            "ob",
+            "dass",
+            "wenn"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "dass"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie will im Berufsverkehr nicht Rad fahren.",
+            "Sie will nicht Rad fahren im Berufsverkehr.",
+            "Sie will im Berufsverkehr nicht fahren Rad.",
+            "Sie will im Berufsverkehr nicht Rad fährt."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie will im Berufsverkehr nicht Rad fahren."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-01",
+    "subDe": "Verkehrsmittel",
+    "subAr": ""
+  }
+}

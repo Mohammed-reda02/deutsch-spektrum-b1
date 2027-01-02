@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-12",
+  "titleDe": "Urlaub und Reisen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "urlaub-mit-dem-wohnmobil",
+      "titleDe": "Urlaub mit dem Wohnmobil",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Im letzten Sommer haben wir unseren Urlaub zum ersten Mal selbst geplant. Zuerst haben wir eine App heruntergeladen und eine Liste mit allem gemacht, was wir brauchen. Meine Frau hat ihre Kollegen nach ihren Erfahrungen gefragt, und ich habe im Internet nach einem ruhigen Campingplatz gesucht. Am ersten Tag sind wir mit dem Wohnmobil an die Ostsee gefahren und haben erst am Abend gemerkt, dass die Fahrräder noch in der Garage standen. Trotzdem haben wir uns in dieser Woche richtig erholt und viel Zeit am Strand verbracht. Nächsten Sommer wollen wir wieder hinfahren, aber dann nehmen wir weniger Gepäck mit.",
+          "ar": "الصيف اللي فات خططنا إجازتنا بنفسنا لأول مرة. الأول نزّلنا تطبيق وعملنا ليستة بكل اللي محتاجينه. مراتي سألت زمايلها عن تجاربهم، وأنا دوّرت على النت على مكان تخييم هادي. أول يوم رحنا بالكارافان على بحر البلطيق، وما خدناش بالنا غير بالليل إن العجل لسه في الجراج. ورغم كده ارتحنا في الأسبوع ده بجد وقضينا وقت طويل على الشط. الصيف الجاي عايزين نروح تاني، لكن المرة دي هناخد شنط أقل."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Im letzten Sommer haben wir unseren Urlaub zum ersten Mal selbst geplant.",
+          "translationAr": "في الصيف الماضي خططنا إجازتنا بأنفسنا لأول مرة.",
+          "keyItems": [
+            "الصيف اللي فات إحنا اللي خططنا الإجازة بنفسنا، لأول مرة، من غير مكتب سياحة.",
+            "haben ... geplant الماضي المركب، والفعل الثالث في آخر الجملة.",
+            "zum ersten Mal معناها «لأول مرة»، وselbst معناها «بنفسي / إحنا نفسنا».",
+            "Im letzten Sommer في الأول، فالفعل haben قبل الفاعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Im letzten Winter haben wir unseren Urlaub zum ersten Mal allein gebucht.",
+              "ar": "الشتا اللي فات حجزنا إجازتنا لوحدنا لأول مرة.",
+              "focus": ""
+            },
+            {
+              "de": "Im letzten Jahr hat er seine Reise zum ersten Mal selbst organisiert.",
+              "ar": "السنة اللي فاتت نظّم رحلته بنفسه لأول مرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Zuerst haben wir eine App heruntergeladen und eine Liste mit allem gemacht, was wir brauchen.",
+          "translationAr": "في البداية نزّلنا تطبيقًا وعملنا قائمة بكل ما نحتاجه.",
+          "keyItems": [
+            "في الأول نزّلنا أبلكيشن وعملنا ليستة بكل حاجة محتاجينها.",
+            "heruntergeladen فعل منفصل، وherunter جزء من الفعل رجع لآخر الكلمة.",
+            "mit allem: all بعد حرف الجر بياخد نهاية -em في الداتيف.",
+            "was wir brauchen جملة وصفية بعد allem، والفعل في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Zuerst haben wir eine Karte gekauft und eine Liste mit allem gemacht, was wir sehen wollen.",
+              "ar": "الأول اشترينا خريطة وعملنا ليستة بكل اللي عايزين نشوفه.",
+              "focus": ""
+            },
+            {
+              "de": "Zuerst hat sie die Tickets heruntergeladen und eine Liste mit allem gemacht, was die Kinder brauchen.",
+              "ar": "الأول نزّلت التذاكر وعملت ليستة بكل اللي العيال محتاجينه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Meine Frau hat ihre Kollegen nach ihren Erfahrungen gefragt, und ich habe im Internet nach einem ruhigen Campingplatz gesucht.",
+          "translationAr": "سألت مراتي زملاءها عن تجاربهم، وأنا بحثت في الإنترنت عن مكان تخييم هادئ.",
+          "keyItems": [
+            "مراتي سألت زمايلها عن تجاربهم، وأنا دوّرت على النت على مكان تخييم هادي.",
+            "nach etwas fragen = يسأل عن حاجة، وnach etwas suchen = يبحث عن حاجة. نفس الحرف، معنيين مختلفين.",
+            "جملتين رئيسيتين مربوطتين بـ und، وكل واحدة فيها ماضي مركب.",
+            "einem ruhigen Campingplatz داتيف بعد nach، والصفة بتاخد -en."
+          ],
+          "newExamples": [
+            {
+              "de": "Mein Bruder hat seine Freunde nach ihren Erfahrungen gefragt, und ich habe nach einem billigen Hotel gesucht.",
+              "ar": "أخويا سأل صحابه عن تجاربهم، وأنا دوّرت على فندق رخيص.",
+              "focus": ""
+            },
+            {
+              "de": "Meine Schwester hat die Nachbarn nach ihren Erfahrungen gefragt, und ich habe nach einer guten Reise-App gesucht.",
+              "ar": "أختي سألت الجيران عن تجاربهم، وأنا دوّرت على أبلكيشن سفر كويس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Am ersten Tag sind wir mit dem Wohnmobil an die Ostsee gefahren und haben erst am Abend gemerkt, dass die Fahrräder noch in der Garage standen.",
+          "translationAr": "في اليوم الأول سافرنا بالكارافان إلى بحر البلطيق، ولم نلاحظ إلا في المساء أن الدراجات كانت لا تزال في الجراج.",
+          "keyItems": [
+            "أول يوم رحنا بالكارافان على البحر، وما خدناش بالنا غير بالليل إن العجل سايبه في الجراج.",
+            "sind ... gefahren بالماضي المركب مع sein، لأن fahren حركة من مكان لمكان.",
+            "erst am Abend معناها «مش غير بالليل»، وكلمة erst بتغيّر الإحساس.",
+            "جملة dass في الآخر، والفعل standen في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Am zweiten Tag sind wir mit dem Zug an den See gefahren und haben erst am Abend gemerkt, dass die Karten zu Hause lagen.",
+              "ar": "تاني يوم رحنا بالقطر على البحيرة، وما خدناش بالنا غير بالليل إن التذاكر في البيت.",
+              "focus": ""
+            },
+            {
+              "de": "Am ersten Morgen sind sie mit dem Bus in die Berge gefahren und haben erst mittags gemerkt, dass die Jacken im Auto lagen.",
+              "ar": "أول الصبح راحوا بالأتوبيس للجبال، وما خدوش بالهم غير الضهر إن الجواكت في العربية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Trotzdem haben wir uns in dieser Woche richtig erholt und viel Zeit am Strand verbracht.",
+          "translationAr": "ورغم ذلك ارتحنا في هذا الأسبوع بشكل حقيقي، وقضينا وقتًا طويلًا على الشاطئ.",
+          "keyItems": [
+            "ورغم المشكلة دي، ارتحنا الأسبوع ده بجد وقعدنا وقت طويل على الشط.",
+            "Trotzdem في الأول معناها «رغم كده»، والفعل بعدها مباشرة.",
+            "sich erholen فعل انعكاسي معناه «يرتاح / يستعيد نشاطه».",
+            "viel Zeit verbringen تعبير ثابت معناه «يقضي وقتًا كثيرًا»."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotzdem haben wir uns in diesem Urlaub richtig erholt und viel Zeit am Meer verbracht.",
+              "ar": "ورغم كده ارتحنا في الإجازة دي بجد وقضينا وقت طويل على البحر.",
+              "focus": ""
+            },
+            {
+              "de": "Trotzdem hat er sich in dieser Woche gut erholt und viel Zeit mit der Familie verbracht.",
+              "ar": "ورغم كده ارتاح الأسبوع ده كويس وقضى وقت طويل مع العيلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Nächsten Sommer wollen wir wieder hinfahren, aber dann nehmen wir weniger Gepäck mit.",
+          "translationAr": "الصيف القادم نريد أن نذهب إلى هناك مرة أخرى، لكننا في هذه المرة سنأخذ أمتعة أقل.",
+          "keyItems": [
+            "الصيف الجاي عايزين نرجع تاني، لكن المرة دي هناخد شنط أقل.",
+            "wollen + مصدر في الآخر: hinfahren فعل منفصل والمصدر في آخر الجملة.",
+            "Nächsten Sommer في الأول، فالفعل wollen قبل الفاعل.",
+            "weniger Gepäck: المقارنة من wenig، وGepäck مفرد هنا."
+          ],
+          "newExamples": [
+            {
+              "de": "Nächsten Winter wollen wir wieder in die Berge fahren, aber dann nehmen wir mehr warme Kleidung mit.",
+              "ar": "الشتا الجاي عايزين نروح الجبال تاني، لكن المرة دي هناخد هدوم دافية أكتر.",
+              "focus": ""
+            },
+            {
+              "de": "Nächsten Monat will sie wieder an die Küste fahren, aber dann bucht sie früher.",
+              "ar": "الشهر الجاي عايزة تروح الساحل تاني، لكن المرة دي هتحجز بدري.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### sich vorbereiten auf — يستعد لـ\n- **Erklärung:** vorher alles für etwas machen\n- **Beispiel:** Wir haben unseren Urlaub zum ersten Mal selbst geplant.\n\n##### herunterladen — ينزّل\n- **Synonyme:** downloaden\n- **Beispiel:** Zuerst haben wir eine App heruntergeladen.\n\n##### die Erfahrung — الخبرة / التجربة\n- **Erklärung:** was man in einem Gebiet schon erlebt und gelernt hat\n- **Beispiel:** Sie fragte ihre Kollegen nach ihren Erfahrungen.\n\n##### das Wohnmobil — الكارافان\n- **Erklärung:** ein Auto, in dem man auch schlafen und kochen kann\n- **Beispiel:** Mit dem Wohnmobil fuhren sie an die Ostsee.\n\n##### der Campingplatz — مكان التخييم\n- **Erklärung:** ein Platz im Freien, wo man mit dem Zelt wohnt\n- **Beispiel:** Er suchte im Internet nach einem ruhigen Campingplatz.\n\n##### trotzdem — رغم ذلك\n- **Synonyme:** dennoch\n- **Beispiel:** Trotzdem haben wir uns in dieser Woche richtig erholt.\n\n##### sich erholen — يرتاح\n- **Synonyme:** ausruhen\n- **Beispiel:** In dieser Woche haben wir uns richtig erholt.\n\n##### verbringen — يقضي وقتًا\n- **Synonyme:** zubringen\n- **Beispiel:** Wir haben viel Zeit am Strand verbracht.\n\n##### das Gepäck — الأمتعة\n- **Erklärung:** alle Taschen und Koffer, die man mitnimmt\n- **Beispiel:** Nächsten Sommer nehmen wir weniger Gepäck mit.\n\n##### entdecken — يكتشف\n- **Synonyme:** finden\n- **Beispiel:** Mit dem Auto haben sie das Land entdeckt.\n\n##### erkunden — يستكشف\n- **Synonyme:** erforschen\n- **Beispiel:** Die Insel erkundeten sie mit dem Fahrrad.\n\n##### die Insel — الجزيرة\n- **Erklärung:** Land, das rundherum von Wasser umgeben ist\n- **Beispiel:** Sie machten Urlaub auf einer kleinen Insel.\n\n##### das Geschenk — الهدية\n- **Synonyme:** Präsent, Mitbringsel\n- **Beispiel:** Sie brachte ein Geschenk aus dem Urlaub mit.\n\n##### der Abenteuerurlaub — إجازة مغامرات\n- **Erklärung:** ein Urlaub mit viel Bewegung und neuen Erlebnissen\n- **Beispiel:** Ein Abenteuerurlaub ist nichts für mich.\n\n##### Wortverbindungen\n\n| التعبير | معنى |\n|---|---|\n| den Urlaub planen | يخطط للإجازة |\n| sich auf eine Reise vorbereiten | يستعد لرحلة |\n| eine App herunterladen | ينزّل تطبيقًا |\n| eine Liste erstellen | يعمل قائمة |\n| andere Leute nach ihren Erfahrungen fragen | يسأل ناس تانية عن تجاربهم |\n| einen Abenteuerurlaub machen | يعمل إجازة مغامرات |\n| im Sommer nach Kanada fliegen | يسافر لكندا في الصيف |\n| am liebsten in ein warmes Land fahren | يفضل يروح بلد دافي |\n| Abenteuer erleben | يخوض مغامرات |\n| das Land mit dem Auto entdecken | يكتشف البلد بالعربية |\n| die Insel mit dem Fahrrad erkunden | يستكشف الجزيرة بالعجلة |\n| sich im Urlaub erholen | يرتاح في الإجازة |\n| am Pool liegen | يستلقي على حمام السباحة |\n| nichts tun | ما يعملش حاجة |\n| Städte besichtigen | يزور المدن |\n| sich über das Urlaubsland informieren | يستعلم عن بلد الإجازة |\n| wenig Gepäck mitnehmen | ياخد أمتعة قليلة |\n| jemandem aus dem Urlaub ein Geschenk mitbringen | يجيب لحد هدية من الإجازة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| ruhig | هادئ | ein ruhiger Campingplatz |\n| letzt | الماضي | im letzten Sommer |\n| richtig | حقيقي | sich richtig erholen |\n| viel | كثير | viel Zeit |\n| wenig | قليل | weniger Gepäck |\n| warm | دافئ | ein warmes Land |\n| langweilig | ممل | etwas langweilig finden |\n| billig | رخيص | ein billiges Hotel |\n| frei | حر / متاح | freie Tage |\n| voll | ممتلئ | ein voller Strand |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- im letzten Sommer (مذكر، Dativ ← -en)\n- der ruhige Campingplatz (مذكر، Nominativ ← -e)\n- die schöne Insel (مؤنث، Nominativ ← -e)\n- am ersten Tag (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الناقصة من الأداة.\n- ein ruhiger Campingplatz (مذكر، Nominativ ← -er)\n- ein warmes Land (محايد، Akkusativ ← -es)\n- eine lange Reise (مؤنث، Nominativ ← -e)\n- mit einem kleinen Wohnmobil (محايد، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية.\n- mit viel Gepäck (بدون نهاية، لأن *viel* في المفرد)\n- viele schöne Tage (جمع، Akkusativ ← -e)\n- nach anstrengenden Wochen (جمع، Dativ ← -en)\n- warme Kleidung (مؤنث ← -e)\n\n**4. المقارنة:** *viel / wenig* ليهم شكل خاص.\n- viel ← mehr ← am meisten\n- wenig ← weniger ← am wenigsten\n- gut ← besser ← am besten\n- Dann nehmen wir weniger Gepäck mit. (بعدها هناخد شنط أقل)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Perfekt mit haben und sein\nالماضي المركب بيتكوّن من *haben* أو *sein* + Partizip II. الأفعال اللي بتاخد *sein* هي أفعال الحركة والتحول: *fahren, gehen, kommen, fliegen, aufstehen, werden, bleiben*.\n- Wir haben den Urlaub geplant. — خططنا الإجازة.\n- Ich habe nach einem Campingplatz gesucht. — دوّرت على مكان تخييم.\n- Wir sind an die Ostsee gefahren. — رحنا بحر البلطيق.\n- Sie ist zu Hause geblieben. — هي قعدت في البيت.\n**Hinweis:** *bleiben* و*sein* و*werden* بياخدوا *sein* رغم إنهم مش حركة واضحة.\n\n##### B. Partizip II bilden\nالمنتظم: *ge-* + الجذع + *-t*: *planen → geplant*, *suchen → gesucht*. غير المنتظم بيغيّر الجذع: *fahren → gefahren*, *finden → gefunden*, *nehmen → genommen*. الأفعال المنفصلة بيدخل *ge-* بين البادئة والفعل: *mitnehmen → mitgenommen*, *herunterladen → heruntergeladen*.\n- gefragt, gemerkt, verbracht (منتظم / شبه منتظم)\n- gefahren, gestanden, gesucht, gefunden\n- mitgebracht, heruntergeladen, mitgenommen\n**Hinweis:** الأفعال اللي بتبدأ بـ *be-, ver-, er-, ge-* ما بتاخدش *ge-*: *besucht, verbracht, erzählt*.\n\n##### C. Präteritum: wo und wann\nفي الكلام اليومي بنحكي بالماضي المركب. لكن *sein, haben* والأفعال المساعدة *wollen, müssen, können* بيفضلوا في الماضي البسيط حتى في الكلام. وفي النصوص المكتوبة الماضي البسيط هو الأصل.\n- Ich war im Sommer am Meer. — كنت على البحر في الصيف.\n- Wir hatten wenig Gepäck. — كان معانا شنط قليلة.\n- Wir wollten am ersten Tag fahren. — كنا عايزين نسافر أول يوم.\n- Die Fahrräder standen in der Garage. — العجل كان واقف في الجراج.\n**Hinweis:** متخلطش الاتنين في نفس الجملة القصيرة: *Ich habe gewollt* غلط في الكلام العادي، الصح *Ich wollte*.\n\n##### D. Über die Zukunft sprechen\nمش لازم *werden* للتكلم عن المستقبل. المضارع + ظرف زمن مستقبلي كفاية، وده اللي بيتعمل في الكلام العادي.\n- Nächsten Sommer fahren wir wieder an die Ostsee. — الصيف الجاي هنروح بحر البلطيق تاني.\n- Nächste Woche buchen wir den Campingplatz. — الأسبوع الجاي هنحجز مكان التخييم.\n- Dann nehmen wir weniger Gepäck mit. — وبعدها هناخد شنط أقل.\n**Hinweis:** *werden* + مصدر بتيجي للتوقع أو الوعد: *Wir werden sicher wiederkommen.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich plane gerade meinen Urlaub. | بخطط لإجازتي دلوقتي. |\n| Ich muss mich auf die Reise vorbereiten. | لازم أستعد للرحلة. |\n| Ich habe eine Liste erstellt. | عملت ليستة. |\n| Ich habe meine Kollegen nach ihren Erfahrungen gefragt. | سألت زمايلي عن تجاربهم. |\n| Dieses Jahr machen wir einen Abenteuerurlaub. | السنة دي هنعمل إجازة مغامرات. |\n| Am liebsten fahre ich in ein warmes Land. | أنا بفضل أروح بلد دافي. |\n| Wir haben das Land mit dem Auto entdeckt. | اكتشفنا البلد بالعربية. |\n| Wir haben die Insel mit dem Fahrrad erkundet. | استكشفنا الجزيرة بالعجلة. |\n| Im Urlaub möchte ich mich nur erholen. | في الإجازة عايز أرتاح بس. |\n| Ich liege gern am Pool und lese. | بحب أستلقي على حمام السباحة وأقرا. |\n| Ich finde es langweilig, nichts zu tun. | بشوف إن مفيش حاجة أعملها ده ممل. |\n| Wir besichtigen jeden Tag eine Stadt. | بنزور مدينة كل يوم. |\n| Ich habe mich über das Urlaubsland informiert. | استعلمت عن بلد الإجازة. |\n| Dieses Jahr bleiben wir zu Hause. | السنة دي هنقعد في البيت. |\n| Ich nehme nur wenig Gepäck mit. | هاخد شنط قليلة بس. |\n| Ich bringe dir ein Geschenk aus dem Urlaub mit. | هجيبلك هدية من الإجازة. |\n| Die Reise hat drei Wochen gedauert. | الرحلة خدت تلات أسابيع. |\n| Das war der schönste Urlaub meines Lebens. | دي كانت أحلى إجازة في حياتي. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Familie hat ihren Urlaub selbst organisiert und trotz eines Fehlers eine schöne Woche gehabt.\nB. Eine Familie hat ihren Urlaub im Reisebüro gebucht und war unzufrieden.\nC. Eine Familie hat das Wohnmobil verkauft und fährt nie wieder an die Ostsee.\nD. Eine Familie hat den ganzen Urlaub in der Garage gearbeitet.\n\n##### Aufgabe 2: Detailfragen\n- Wann hat die Familie den Urlaub zum ersten Mal selbst geplant?\n- Was haben sie zuerst heruntergeladen und gemacht?\n- Wonach hat der Erzähler im Internet gesucht?\n- Was haben sie am ersten Abend gemerkt?\n- Wie war die Woche trotzdem?\n- Was wollen sie nächsten Sommer anders machen?\n\n##### Context Clues\n- **heruntergeladen** – من السياق: فعل مرتبط بالتطبيق على الموبايل.\n- **gemerkt** – من السياق: الفعل اللي بيخليك تكتشف حاجة نسيتها.\n- **erholt** – من السياق: نتيجة إيجابية للوقت اللي قعدوه على الشط.\n- **Gepäck** – من السياق: الحاجات اللي بتتاخد في السفر، والكلام هنا عن التقليل منها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wo warst du in deinem letzten Urlaub?\n- Planst du deine Reisen selbst oder buchst du im Reisebüro?\n- Was nimmst du immer mit, und was vergisst du oft?\n- Erholst du dich lieber am Strand oder besichtigst du lieber Städte?\n- Welche App benutzt du für Reisen?\n- Wen fragst du nach Erfahrungen, bevor du eine Reise buchst?\n- Wohin möchtest du nächsten Sommer fahren?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deinem letzten Urlaub. Wohin bist du gefahren? Mit wem? Wie hast du die Reise geplant? Was ist gut gelaufen, und was ist schiefgegangen? Benutze das Perfekt für deine Erlebnisse und das Präteritum für *sein*, *haben* und die Modalverben.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن آخر إجازة ليك. رحت فين؟ مع مين؟ خططت الرحلة إزاي؟ إيه اللي مشي تمام وإيه اللي اتلخبط؟ استخدم الماضي المركب (Perfekt) لحكاية اللي حصل، والماضي البسيط مع *sein* و*haben* والأفعال المساعدة.\n\n##### Hilfreiche Sätze\n- Letzten Sommer bin ich nach ... gefahren.\n- Ich habe die Reise selbst geplant.\n- Wir haben zuerst eine Liste gemacht.\n- Ich hatte nur wenig Gepäck dabei.\n- Am Abend haben wir gemerkt, dass ...\n- Trotzdem war es ein schöner Urlaub.\n- Nächsten Sommer möchte ich wieder hinfahren."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Urlaub“?",
+          "options": [
+            "الإجازة",
+            "الأمتعة",
+            "الشاطئ",
+            "الهدية"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الإجازة"
+        },
+        {
+          "questionDe": "Was bedeutet „sich erholen“?",
+          "options": [
+            "يخطط",
+            "يرتاح",
+            "يلاحظ",
+            "يستكشف"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يرتاح"
+        },
+        {
+          "questionDe": "Was bedeutet „mitnehmen“?",
+          "options": [
+            "يجيب معاه",
+            "ياخد معاه",
+            "ينسى",
+            "ينزّل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ياخد معاه"
+        },
+        {
+          "questionDe": "„Am ersten Tag ___ wir an die Ostsee gefahren.“",
+          "options": [
+            "haben",
+            "sind",
+            "ist",
+            "hatte"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sind"
+        },
+        {
+          "questionDe": "„Im letzten Sommer ___ wir unseren Urlaub selbst geplant.“",
+          "options": [
+            "sind",
+            "haben",
+            "hatten",
+            "werden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "haben"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Wir haben erst am Abend gemerkt, dass die Fahrräder in der Garage standen.",
+            "Wir haben erst am Abend gemerkt, dass die Fahrräder in der Garage gestanden haben.",
+            "Wir haben erst am Abend gemerkt, dass standen die Fahrräder in der Garage.",
+            "Wir haben erst am Abend gemerkt, dass die Fahrräder in der Garage stehen haben."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Wir haben erst am Abend gemerkt, dass die Fahrräder in der Garage standen."
+        },
+        {
+          "questionDe": "Was ist das Partizip II von „mitnehmen“?",
+          "options": [
+            "mitgenehmt",
+            "genommen mit",
+            "mitgenommen",
+            "mitnahm"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "mitgenommen"
+        },
+        {
+          "questionDe": "„Nächsten Sommer ___ wir wieder hinfahren.“",
+          "options": [
+            "wollen",
+            "will",
+            "wollt",
+            "gewollt"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wollen"
+        },
+        {
+          "questionDe": "„Die Fahrräder standen noch in der Garage. ___ haben wir uns in dieser Woche richtig erholt.“",
+          "options": [
+            "Weil",
+            "Trotzdem",
+            "Deshalb",
+            "Obwohl"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Trotzdem"
+        },
+        {
+          "questionDe": "Welche Form passt? „Wir haben im Internet nach einem ___ Campingplatz gesucht.“",
+          "options": [
+            "ruhige",
+            "ruhiger",
+            "ruhigen",
+            "ruhiges"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ruhigen"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-12",
+    "subDe": "Urlaub und Reisen",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-03",
+  "titleDe": "Jahreszeiten und Wetter",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-wochenende-im-schnee",
+      "titleDe": "Ein Wochenende im Schnee",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Im Februar fuhr Familie Yildiz für drei Tage nach Garmisch-Partenkirchen, weil der Winter in den Bergen am schönsten ist. Am ersten Morgen war es sehr kalt, und es schneite schon seit der Nacht. Die Kinder wollten sofort nach draußen, aber die Mutter sagte, dass sie zuerst warme Jacken anziehen müssen. Am Nachmittag schien endlich die Sonne, und die Berge sahen viel heller aus als am Morgen. Am Abend war es draußen windig und neblig, deshalb blieben alle im Hotel und tranken heiße Schokolade. Der Vater sagt, dass der Sommer auch schön ist, aber dass der Schnee für die Kinder etwas Besonderes bleibt.",
+          "ar": "في فبراير سافرت عيلة يلدز تلات أيام لجارميش-بارتنكيرشن، لأن الشتا في الجبال أجمل حاجة. أول يوم الصبح كان الجو بارد جدًا، وكانت بتتلج من بالليل. الأطفال كانوا عايزين ينزلوا بره على طول، لكن الأم قالت إنهم لازم يلبسوا جاكيتات دافية الأول. بعد الضهر الشمس طلعت أخيرًا، والجبال بانت أفتح بكتير من الصبح. بالليل كان الجو بره فيه هوا وشبورة، وعشان كده فضلوا كلهم في الفندق وشربوا شوكولاتة سخنة. الأب بيقول إن الصيف حلو كمان، لكن التلج بالنسبة للأطفال بيفضل حاجة مميزة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Im Februar fuhr Familie Yildiz für drei Tage nach Garmisch-Partenkirchen, weil der Winter in den Bergen am schönsten ist.",
+          "translationAr": "في فبراير سافرت عيلة يلدز تلات أيام لجارميش-بارتنكيرشن، لأن الشتا في الجبال أجمل حاجة.",
+          "keyItems": [
+            "العيلة سافرت في فبراير تلات أيام لمدينة في الجبال، والسبب إن الشتا هناك أحلى من أي وقت تاني.",
+            "am schönsten صيغة التفضيل، وبتيجي مع am ونهاية -en.",
+            "weil بتنقل الفعل ist لآخر الجملة الثانوية.",
+            "für drei Tage معناها «لمدة تلات أيام»، وin den Bergen جمع داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Januar fuhr Familie Ali für vier Tage nach Oberstdorf, weil der Winter im Allgäu am schönsten ist.",
+              "ar": "في يناير سافرت عيلة علي أربع أيام لأوبرستدورف، لأن الشتا في منطقة الألغاو أجمل حاجة.",
+              "focus": ""
+            },
+            {
+              "de": "Im Dezember fuhr Familie Hassan für zwei Tage in den Harz, weil der Schnee dort am tiefsten ist.",
+              "ar": "في ديسمبر سافرت عيلة حسن يومين لهارتس، لأن التلج هناك أعمق حاجة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am ersten Morgen war es sehr kalt, und es schneite schon seit der Nacht.",
+          "translationAr": "أول يوم الصبح كان الجو بارد جدًا، وكانت بتتلج من بالليل.",
+          "keyItems": [
+            "أول صباح كان الجو بارد جدًا، والتلج كان بدأ ينزل من وقت الليل ولسه بينزل.",
+            "es هنا ضمير ثابت للجو، مش معناه «هو».",
+            "war es kalt: es بييجي بعد الفعل لأنه مكمّل للجملة.",
+            "seit der Nacht معناها «من الليل»، وseit بتاخد داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Am ersten Abend war es sehr windig, und es regnete schon seit dem Nachmittag.",
+              "ar": "أول ليلة كان الجو فيه هوا جدًا، وكانت بتمطر من بعد الضهر.",
+              "focus": ""
+            },
+            {
+              "de": "Am zweiten Morgen war es sehr neblig, und es schneite schon seit dem Abend.",
+              "ar": "تاني يوم الصبح كان الجو فيه شبورة جدًا، وكانت بتتلج من بالليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Kinder wollten sofort nach draußen, aber die Mutter sagte, dass sie zuerst warme Jacken anziehen müssen.",
+          "translationAr": "الأطفال كانوا عايزين ينزلوا بره على طول، لكن الأم قالت إنهم لازم يلبسوا جاكيتات دافية الأول.",
+          "keyItems": [
+            "الأطفال كانوا مستعجلين ينزلوا بره، لكن الأم قالت لازم الأول يلبسوا حاجة دافية.",
+            "nach draußen معناها «لبره»، وعكسها nach drinnen.",
+            "anziehen فعل ببادئة منفصلة، لكن في الجملة الثانوية بيفضل متصل.",
+            "warme Jacken: الصفة من غير أداة في الجمع بتاخد -e."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Kinder wollten sofort in den Schnee, aber der Vater sagte, dass sie zuerst ihre Mützen anziehen müssen.",
+              "ar": "الأطفال كانوا عايزين ينزلوا التلج على طول، لكن الأب قال إنهم لازم يلبسوا الطواقي الأول.",
+              "focus": ""
+            },
+            {
+              "de": "Die Kinder wollten sofort zum See, aber die Mutter sagte, dass sie zuerst ihre Schuhe wechseln müssen.",
+              "ar": "الأطفال كانوا عايزين يروحوا البحيرة على طول، لكن الأم قالت إنهم لازم يغيّروا جزمهم الأول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Am Nachmittag schien endlich die Sonne, und die Berge sahen viel heller aus als am Morgen.",
+          "translationAr": "بعد الضهر الشمس طلعت أخيرًا، والجبال بانت أفتح بكتير من الصبح.",
+          "keyItems": [
+            "بعد الضهر الشمس ظهرت أخيرًا، والجبال بقت واضحة ولامعة أكتر بكتير من الصبح.",
+            "die Sonne scheint تعبير ثابت، ومعناه الشمس طالعة.",
+            "aussehen فعل ببادئة منفصلة، وهنا sahen ... aus.",
+            "viel heller als: المقارنة بتتقوى بـ viel، وبعدها als."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Vormittag schien endlich die Sonne, und der See sah viel blauer aus als am Abend.",
+              "ar": "قبل الضهر الشمس طلعت أخيرًا، والبحيرة بانت أزرق بكتير من بالليل.",
+              "focus": ""
+            },
+            {
+              "de": "Am Nachmittag schien endlich die Sonne, und die Straßen sahen viel sauberer aus als am Morgen.",
+              "ar": "بعد الضهر الشمس طلعت أخيرًا، والشوارع بانت أنضف بكتير من الصبح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Abend war es draußen windig und neblig, deshalb blieben alle im Hotel und tranken heiße Schokolade.",
+          "translationAr": "بالليل كان الجو بره فيه هوا وشبورة، وعشان كده فضلوا كلهم في الفندق وشربوا شوكولاتة سخنة.",
+          "keyItems": [
+            "بالليل الجو بره كان صعب، فيه هوا وشبورة، فكلهم فضلوا جوه الفندق وشربوا حاجة سخنة.",
+            "deshalb معناها «عشان كده»، وبعدها الفعل بييجي على طول في المكان التاني.",
+            "windig وneblig صفات من اسم Wind وNebel بنهاية -ig.",
+            "im Hotel = in dem Hotel، داتيف للمكان الثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Morgen war es draußen regnerisch und kalt, deshalb blieben alle im Haus und tranken heißen Tee.",
+              "ar": "الصبح كان الجو بره مطرة وبرد، وعشان كده فضلوا كلهم في البيت وشربوا شاي سخن.",
+              "focus": ""
+            },
+            {
+              "de": "Am Nachmittag war es draußen stürmisch und nass, deshalb blieben alle im Café und aßen warme Suppe.",
+              "ar": "بعد الضهر كان الجو بره عاصف ومبلول، وعشان كده فضلوا كلهم في القهوة وأكلوا شوربة سخنة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Der Vater sagt, dass der Sommer auch schön ist, aber dass der Schnee für die Kinder etwas Besonderes bleibt.",
+          "translationAr": "الأب بيقول إن الصيف حلو كمان، لكن التلج بالنسبة للأطفال بيفضل حاجة مميزة.",
+          "keyItems": [
+            "الأب رأيه إن الصيف حلو برضه، لكن التلج بالنسبة للأطفال ليه طعم خاص ومش زي أي حاجة.",
+            "dass اتكررت بعد aber، وكل مرة الفعل بيروح الآخر.",
+            "etwas Besonderes: بعد etwas الصفة بتاخد نهاية -es وبتتكتب بحرف كبير.",
+            "bleibt هنا معناها «يفضل / يستمر»، مش «يبقى في مكان»."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Mutter sagt, dass der Herbst auch schön ist, aber dass der Frühling für die Kinder etwas Besonderes bleibt.",
+              "ar": "الأم بتقول إن الخريف حلو كمان، لكن الربيع بالنسبة للأطفال بيفضل حاجة مميزة.",
+              "focus": ""
+            },
+            {
+              "de": "Der Lehrer sagt, dass der Sommer auch anstrengend ist, aber dass der erste Schnee für die Kinder etwas Besonderes bleibt.",
+              "ar": "المدرس بيقول إن الصيف متعب كمان، لكن أول تلج بالنسبة للأطفال بيفضل حاجة مميزة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Jahreszeit — الفصل\n- **Erklärung:** Winter, Frühling, Sommer oder Herbst\n- **Beispiel:** Der Winter ist in den Bergen die schönste Jahreszeit.\n\n##### schneien — تتلج\n- **Erklärung:** Schnee fällt vom Himmel\n- **Beispiel:** Es schneite schon seit der Nacht.\n\n##### der Schnee — التلج\n- **Erklärung:** gefrorenes Wasser, das weiß vom Himmel fällt\n- **Beispiel:** Der Schnee bleibt für die Kinder etwas Besonderes.\n\n##### scheinen — تطلع / تنوّر\n- **Erklärung:** von der Sonne: hell am Himmel stehen\n- **Beispiel:** Am Nachmittag schien endlich die Sonne.\n\n##### windig — فيه هوا\n- **Erklärung:** mit viel Wind\n- **Beispiel:** Am Abend war es draußen windig.\n\n##### neblig — فيه شبورة\n- **Erklärung:** mit viel Nebel, man sieht nicht weit\n- **Beispiel:** Am Abend war es neblig.\n\n##### der Nebel — الشبورة\n- **Erklärung:** viele kleine Wassertropfen in der Luft, die die Sicht schlecht machen\n- **Beispiel:** Im Nebel sahen wir die Berge nicht.\n\n##### anziehen — يلبس\n- **Synonyme:** anlegen, überziehen\n- **Beispiel:** Sie müssen zuerst warme Jacken anziehen.\n\n##### draußen — بره\n- **Synonyme:** im Freien\n- **Beispiel:** Die Kinder wollten sofort nach draußen.\n\n##### frieren — يبردان من البرد\n- **Erklärung:** vor Kälte zittern\n- **Beispiel:** Bei diesem Wetter frieren wir ohne Handschuhe.\n\n##### die Temperatur — درجة الحرارة\n- **Erklärung:** wie warm oder kalt es ist, gemessen in Grad\n- **Beispiel:** Die Temperaturen liegen bei zwanzig Grad.\n\n##### der Berg — الجبل\n- **Erklärung:** eine hohe Erhebung aus Stein und Erde\n- **Beispiel:** Im Winter sind die Berge am schönsten.\n\n##### etwas Besonderes — حاجة مميزة\n- **Erklärung:** etwas, das anders und besonders schön ist\n- **Beispiel:** Der Schnee bleibt für die Kinder etwas Besonderes.\n\n##### hell — منوّر\n- **Synonyme:** klar, leuchtend\n- **Beispiel:** Die Berge sahen viel heller aus als am Morgen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Es ist kalt / warm / heiß. | الجو بارد / دافي / حر. |\n| Die Sonne scheint. | الشمس طالعة. |\n| Es regnet oft / nie. | بتمطر كتير / أبدًا. |\n| Es schneit. | بتتلج. |\n| Es ist windig. | فيه هوا. |\n| Morgens ist es neblig. | الصبح فيه شبورة. |\n| Die Temperaturen liegen bei 20 Grad. | درجات الحرارة حوالي 20 درجة. |\n| Die Tage sind lang / kurz. | الأيام طويلة / قصيرة. |\n| Ich mag den Schnee. | أنا بحب التلج. |\n| Ich mag die Sonne nicht. | أنا مش بحب الشمس. |\n| warme Jacken anziehen | يلبس جاكيتات دافية |\n| nach draußen gehen | ينزل بره |\n| im Hotel bleiben | يفضل في الفندق |\n| etwas Besonderes bleiben | يفضل حاجة مميزة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| kalt | بارد | ein kalter Morgen |\n| warm | دافي | warme Jacken |\n| heiß | حر / سخن | heiße Schokolade |\n| schön | حلو | der schönste Tag |\n| hell | فاتح / منوّر | viel heller |\n| dunkel | ضلمة / غامق | dunkle Wolken |\n| windig | فيه هوا | ein windiger Abend |\n| neblig | فيه شبورة | ein nebliger Morgen |\n| nass | مبلول | nasse Schuhe |\n| lang | طويل | lange Tage |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der kalte Morgen (مذكر، Nominativ ← -e)\n- das schöne Wetter (محايد، Nominativ ← -e)\n- am ersten Morgen (مذكر، Dativ ← -en)\n- den langen Winter (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة النكرة مش شايلاها.\n- ein kalter Winter (مذكر، Nominativ ← -er)\n- ein warmes Zimmer (محايد، Nominativ ← -es)\n- eine schöne Woche (مؤنث، Nominativ ← -e)\n- einen windigen Abend (مذكر، Akkusativ ← -en)\n- in einem kleinen Hotel (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige, manche):** الصفة بتاخد نهاية قوية.\n- warme Jacken (جمع، Akkusativ ← -e)\n- viele kalte Tage (جمع، Nominativ ← -e)\n- einige dunkle Wolken (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل بـ am + -sten. وكلمات زي *gut* و*hoch* بتتغير.\n- kalt ← kälter ← am kältesten\n- gut ← besser ← am besten\n- Im Winter ist es kälter als im Herbst. (في الشتا الجو أبرد من الخريف)\n- Der Februar ist hier der kälteste Monat. (فبراير أبرد شهر هنا)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Wetterausdrücke mit „es\"\nأغلب كلام الجو بيبدأ بـ *es*، والضمير هنا مالوش معنى، هو بس بيكمّل الجملة.\n- Es ist kalt. — الجو بارد.\n- Es regnet. — بتمطر.\n- Es schneit. — بتتلج.\n- Es gibt viel Wind. — فيه هوا كتير.\n- Es wird wärmer. — الجو بيبقى أدفى.\n**Hinweis:** بنقول *Es ist kalt*, مش *Es kalt ist*. و*es* هنا مينفعش يتشال من الجملة.\n\n##### B. Komparativ und Superlativ\nالمقارنة بين حاجتين بـ *-er ... als*، والتفضيل بـ *am ... -sten*. الصفات القصيرة بتيجي بحركة (a ← ä).\n- kalt ← kälter ← am kältesten\n- hell ← heller ← am hellsten\n- schön ← schöner ← am schönsten\n- Die Berge sahen viel heller aus als am Morgen. — الجبال بانت أفتح بكتير من الصبح.\n- Der Winter in den Bergen ist am schönsten. — الشتا في الجبال أجمل حاجة.\n**Hinweis:** بنستخدم *viel* للتأكيد و*etwas* للتخفيف، وممنوع *mehr heller*. وفي المقارنة بنستخدم *als*، مش *wie*.\n\n##### C. wenn und deshalb\n* wenn* بتعبر عن شرط أو تكرار، و*deshalb / deswegen / darum* بتعبر عن النتيجة. بعد *deshalb* الفعل بييجي على طول.\n- Wenn es schneit, bleiben die Kinder zu Hause. — لما بتتلج، الأطفال بيفضلوا في البيت.\n- Wenn die Sonne scheint, gehen wir nach draußen. — لما الشمس تطلع، بننزل بره.\n- Es war sehr windig, deshalb blieben alle im Hotel. — كان فيه هوا جدًا، وعشان كده فضلوا كلهم في الفندق.\n- Es regnete den ganzen Tag, deswegen machten wir keinen Ausflug. — كانت بتمطر طول اليوم، وعشان كده معملناش خروجة.\n**Hinweis:** *deshalb* مش بتبدأ جملة ثانوية، والفعل بعدها في المكان التاني: *deshalb blieben alle*.\n\n##### D. Zeitangaben für Tageszeiten\nكلام التوقيت اليومي بييجي في صورة ظرف من غير حرف جر: morgens, vormittags, mittags, nachmittags, abends, nachts.\n- Morgens ist es neblig. — الصبح فيه شبورة.\n- Am Nachmittag schien die Sonne. — بعد الضهر الشمس طلعت.\n- Nachts war es sehr kalt. — بالليل كان الجو بارد جدًا.\n- Am Abend tranken alle heiße Schokolade. — بالليل كله شرب شوكولاتة سخنة.\n**Hinweis:** *morgens* = كل صباح بشكل عام، لكن *am Morgen* = صباح يوم معيّن. الفرق بسيط لكن مهم."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wie ist das Wetter heute? | الجو النهاردة عامل إيه؟ |\n| Es ist kalt und windig. | الجو بارد وفيه هوا. |\n| Die Sonne scheint. | الشمس طالعة. |\n| Es regnet leider. | للأسف بتمطر. |\n| Es schneit seit heute Nacht. | بتتلج من ليلة النهاردة. |\n| Morgens ist es neblig. | الصبح فيه شبورة. |\n| Die Temperaturen liegen bei 20 Grad. | درجات الحرارة حوالي 20 درجة. |\n| Die Tage sind im Winter kurz. | الأيام في الشتا قصيرة. |\n| Ich mag den Schnee sehr. | أنا بحب التلج جدًا. |\n| Ich mag den Regen nicht. | أنا مش بحب المطر. |\n| Im Sommer ist es hier sehr heiß. | في الصيف الجو هنا حر جدًا. |\n| Im Herbst ist es oft windig. | في الخريف الجو كتير بيبقى فيه هوا. |\n| Wie wird das Wetter morgen? | الجو بكرة هيبقى عامل إيه؟ |\n| Der Wetterbericht sagt Regen. | نشرة الجو بتقول مطر. |\n| Zieh eine warme Jacke an! | البس جاكيت دافي! |\n| Wir bleiben heute drinnen. | إحنا هنفضل جوه النهاردة. |\n| Bei gutem Wetter machen wir einen Ausflug. | لو الجو حلو هنعمل خروجة. |\n| Im Frühling ist es am schönsten. | في الربيع الجو أجمل حاجة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Familie verbringt ein Winterwochenende in den Bergen und erlebt verschiedene Wetterlagen.\nB. Eine Familie zieht im Februar nach Garmisch-Partenkirchen und sucht ein Hotel.\nC. Eine Familie macht im Sommer Urlaub am Meer und schwimmt jeden Tag.\nD. Eine Familie kauft warme Jacken und Mützen für den Winter in Hamburg.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wie lange fuhr die Familie nach Garmisch-Partenkirchen?\n- Warum war der Winter in den Bergen für die Familie wichtig?\n- Wie war das Wetter am ersten Morgen?\n- Was wollten die Kinder, und was sagte die Mutter dazu?\n- Wie sahen die Berge am Nachmittag aus, und warum?\n- Was machte die Familie am Abend, und warum?\n\n##### Context Clues\n- **schneite** – من السياق: فعل مرتبط بالتلج والجو البارد.\n- **neblig** – من السياق: وصف للجو اللي مش بيشوف فيه حاجة، وبيمنع الخروج.\n- **deshalb** – من السياق: كلمة تربط السبب بالنتيجة.\n- **etwas Besonderes** – من السياق: حاجة مش عادية، ليها قيمة زيادة عند الأطفال."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie ist das Wetter heute in deiner Stadt?\n- Welche Jahreszeit magst du am liebsten, und warum?\n- Was machst du gern, wenn es regnet?\n- Hast du schon einmal Schnee gesehen? Wo war das?\n- Wie ist das Wetter im Sommer in deinem Land?\n- Was ziehst du an, wenn es kalt ist?\n- Was machst du bei sehr heißem Wetter?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten über das Wetter in deinem Land und über deine Lieblingsjahreszeit. Wie ist das Wetter im Winter und im Sommer? Was machst du bei Regen, und was bei Sonne? Benutze mindestens vier Wetterausdrücke mit *es*, zwei Vergleiche mit *als* und einen Satz mit *deshalb*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن الجو في بلدك وعن الفصل اللي بتحبه أكتر. الجو عامل إيه في الشتا وفي الصيف؟ بتعمل إيه لما تمطر ولما الشمس تطلع؟ استخدم على الأقل أربع تعبيرات عن الجو بـ es، ومقارنتين بـ als، وجملة واحدة بـ deshalb.\n\n##### Hilfreiche Sätze\n- Bei uns ist es im Sommer sehr heiß.\n- Im Winter regnet es oft.\n- Ich mag den Herbst, weil ... .\n- Wenn es kalt ist, ziehe ich ... an.\n- Die Temperaturen liegen bei ... Grad.\n- Der Sommer ist bei uns heißer als in Deutschland.\n- Deshalb bleibe ich im Sommer lieber drinnen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Nebel“?",
+          "options": [
+            "الشبورة",
+            "الشمس",
+            "التلج",
+            "الهوا"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الشبورة"
+        },
+        {
+          "questionDe": "Was bedeutet „frieren“?",
+          "options": [
+            "يلبس",
+            "يبردان من البرد",
+            "يطلع",
+            "يستنى"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يبردان من البرد"
+        },
+        {
+          "questionDe": "Welche Jahreszeit kommt nach dem Winter?",
+          "options": [
+            "der Sommer",
+            "der Herbst",
+            "der Frühling",
+            "der Dezember"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "der Frühling"
+        },
+        {
+          "questionDe": "„Es ___ seit heute Nacht.“",
+          "options": [
+            "schneien",
+            "schneit",
+            "geschneit",
+            "schneite nicht"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "schneit"
+        },
+        {
+          "questionDe": "„Die Berge sahen viel ___ aus als am Morgen.“",
+          "options": [
+            "hell",
+            "heller",
+            "am hellsten",
+            "helle"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "heller"
+        },
+        {
+          "questionDe": "„Der Februar ist hier der ___ Monat.“",
+          "options": [
+            "kalt",
+            "kälter",
+            "kälteste",
+            "kältesten"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "kälteste"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Es ist sehr kalt heute.",
+            "Es sehr kalt ist heute.",
+            "Heute es ist sehr kalt.",
+            "Sehr kalt heute ist es."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Es ist sehr kalt heute."
+        },
+        {
+          "questionDe": "„Es war windig, ___ blieben alle im Hotel.“",
+          "options": [
+            "weil",
+            "deshalb",
+            "dass",
+            "obwohl"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "deshalb"
+        },
+        {
+          "questionDe": "„___ die Sonne scheint, gehen wir nach draußen.“",
+          "options": [
+            "Dass",
+            "Ob",
+            "Wenn",
+            "Weil"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Wenn"
+        },
+        {
+          "questionDe": "„Sie sagte, dass sie zuerst warme Jacken ___ müssen.“",
+          "options": [
+            "anziehen",
+            "anzieht",
+            "angezogen",
+            "anziehen haben"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "anziehen"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-03",
+    "subDe": "Jahreszeiten und Wetter",
+    "subAr": ""
+  }
+}

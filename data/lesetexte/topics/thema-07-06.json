@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-07-06",
+  "titleDe": "Tätigkeiten zu Hause/im Haushalt",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "erst-faulenzen-dann-alles-auf-einmal",
+      "titleDe": "Erst faulenzen, dann alles auf einmal",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Samstag habe ich bis elf Uhr geschlafen, weil ich die ganze Woche früh aufstehen musste. Danach habe ich in der Küche Kaffee getrunken und mit meiner Schwester gefrühstückt, die zufällig vorbeigekommen ist. Gegen Mittag sind wir zusammen Lebensmittel einkaufen gegangen, und ich habe für den Abend frisches Gemüse gekauft. Zu Hause habe ich die Wäsche gewaschen, die Wohnung aufgeräumt und das Geschirr gespült, aber gestaubsaugt habe ich erst am Abend. Um sieben sind drei Freunde gekommen, und wir haben zusammen gekocht und bis Mitternacht geredet. Heute sage ich, dass der Samstag der einzige Tag ist, an dem ich wirklich faulenzen kann.",
+          "ar": "يوم السبت نمت حتى الساعة الحادية عشرة، لأنني كنت مضطرًا للاستيقاظ مبكرًا طوال الأسبوع. بعد ذلك شربت قهوة في المطبخ وأفطرت مع أختي التي جاءت صدفة. حوالي الظهر ذهبنا معًا لشراء مواد غذائية، واشتريت خضارًا طازجًا للمساء. في البيت غسلت الغسيل، ورتبت الشقة، وغسلت المواعين، لكنني شفطت التراب بالمكنسة الكهربائية في المساء فقط. في الساعة السابعة جاء ثلاثة أصدقاء، وطبخنا معًا وتحدثنا حتى منتصف الليل. واليوم أقول إن السبت هو اليوم الوحيد الذي أستطيع فيه أن أسترخي فعلًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Samstag habe ich bis elf Uhr geschlafen, weil ich die ganze Woche früh aufstehen musste.",
+          "translationAr": "يوم السبت نمت حتى الساعة الحادية عشرة، لأنني كنت مضطرًا للاستيقاظ مبكرًا طوال الأسبوع.",
+          "keyItems": [
+            "السبت نمت لحد الساعة ١١، لأني طول الأسبوع كنت مضطر أصحى بدري.",
+            "habe … geschlafen: الماضي المركب بـ haben، والتصريف الثاني في آخر الجملة.",
+            "bis elf Uhr معناها «لحد الساعة ١١»، وUhr بتيجي بعد الرقم.",
+            "aufstehen musste: في جملة weil الفعل المصرّف musste في الآخر، والمصدر قبله."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Sonntag habe ich bis zehn Uhr geschlafen, weil ich die ganze Woche sehr früh arbeiten musste.",
+              "ar": "الحد نمت لحد الساعة ١٠، لأني طول الأسبوع كنت مضطر أشتغل بدري.",
+              "focus": ""
+            },
+            {
+              "de": "Am Montag habe ich bis neun Uhr geschlafen, weil ich am Wochenende lange aufbleiben musste.",
+              "ar": "الاثنين نمت لحد الساعة ٩، لأني في الويك إند كنت مضطر أسهر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Danach habe ich in der Küche Kaffee getrunken und mit meiner Schwester gefrühstückt, die zufällig vorbeigekommen ist.",
+          "translationAr": "بعد ذلك شربت قهوة في المطبخ وأفطرت مع أختي التي جاءت صدفة.",
+          "keyItems": [
+            "بعد كده شربت قهوة في المطبخ وفطرت مع أختي اللي جت بالصدفة.",
+            "gefrühstückt فعل من غير بادئة وبدون مفعول، يعني «أفطر» بس.",
+            "die … vorbeigekommen ist جملة وصفية، والفعل ist في الآخر.",
+            "vorbeikommen فعل منفصل، والتصريف الثاني بتاعه vorbeigekommen."
+          ],
+          "newExamples": [
+            {
+              "de": "Danach habe ich im Wohnzimmer Tee getrunken und mit meinem Bruder gefrühstückt, der zufällig vorbeigekommen ist.",
+              "ar": "بعد كده شربت شاي في الصالة وفطرت مع أخويا اللي جت بالصدفة.",
+              "focus": ""
+            },
+            {
+              "de": "Danach habe ich auf dem Balkon Kaffee getrunken und mit meiner Nachbarin gesprochen, die zufällig vorbeigekommen ist.",
+              "ar": "بعد كده شربت قهوة على البلكونة واتكلمت مع جارتي اللي جت بالصدفة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Gegen Mittag sind wir zusammen Lebensmittel einkaufen gegangen, und ich habe für den Abend frisches Gemüse gekauft.",
+          "translationAr": "حوالي الظهر ذهبنا معًا لشراء مواد غذائية، واشتريت خضارًا طازجًا للمساء.",
+          "keyItems": [
+            "حوالي الضهر رحنا نشتري أكل مع بعض، واشتريت خضار طازة لليل.",
+            "sind … gegangen: فعل الحركة gehen بياخد sein مش haben.",
+            "einkaufen gegangen: فعلين في الآخر، الأول مصدر والتاني تصريف ثاني.",
+            "für den Abend معناها «للمساء»، يعني الأكل اللي هيتعمل بالليل."
+          ],
+          "newExamples": [
+            {
+              "de": "Gegen zehn sind wir zusammen Brot kaufen gegangen, und ich habe für das Frühstück frische Eier gekauft.",
+              "ar": "حوالي الساعة ١٠ رحنا نشتري عيش مع بعض، واشتريت بيض طازة للفطار.",
+              "focus": ""
+            },
+            {
+              "de": "Gegen sechs sind sie zusammen Gemüse einkaufen gegangen, und er hat für die Suppe Kartoffeln gekauft.",
+              "ar": "حوالي ٦ راحوا يشتروا خضار مع بعض، وهو اشترى بطاطس للشوربة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Zu Hause habe ich die Wäsche gewaschen, die Wohnung aufgeräumt und das Geschirr gespült, aber gestaubsaugt habe ich erst am Abend.",
+          "translationAr": "في البيت غسلت الغسيل، ورتبت الشقة، وغسلت المواعين، لكنني شفطت التراب بالمكنسة الكهربائية في المساء فقط.",
+          "keyItems": [
+            "في البيت غسلت الغسيل ورتبت الشقة وغسلت المواعين، بس المكنسة عملتها بالليل بس.",
+            "aufgeräumt فعل منفصل: ge- بتروح بين البادئة والجذر.",
+            "الجملة التانية بتبدأ بالتصريف الثاني gestaubsaugt للتأكيد، والفعل بعدها.",
+            "erst am Abend معناها «بالليل بس»، يعني متأخر عن المتوقع."
+          ],
+          "newExamples": [
+            {
+              "de": "Zu Hause habe ich das Bad geputzt, die Küche aufgeräumt und die Betten gemacht, aber die Fenster habe ich erst am Sonntag geputzt.",
+              "ar": "في البيت نضفت الحمام ورتبت المطبخ وظبطت السراير، بس الشبابيك نضفتها الحد بس.",
+              "focus": ""
+            },
+            {
+              "de": "Zu Hause hat er den Müll rausgebracht, den Flur gefegt und die Blumen gegossen, aber die Wäsche hat er erst am Abend aufgehängt.",
+              "ar": "في البيت طلّع الزبالة وكنس المدخل وسقى الورد، بس الغسيل علّقه بالليل بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Um sieben sind drei Freunde gekommen, und wir haben zusammen gekocht und bis Mitternacht geredet.",
+          "translationAr": "في الساعة السابعة جاء ثلاثة أصدقاء، وطبخنا معًا وتحدثنا حتى منتصف الليل.",
+          "keyItems": [
+            "الساعة ٧ جه ٣ أصحاب، وطبخنا مع بعض واتكلمنا لحد نص الليل.",
+            "sind … gekommen فعل حركة، عشان كده sein.",
+            "zusammen kochen وreden هنا بـ haben، لأنهم مش حركة.",
+            "bis Mitternacht معناها «لحد نص الليل»، وبعدها اسم من غير حرف جر."
+          ],
+          "newExamples": [
+            {
+              "de": "Um acht sind zwei Kollegen gekommen, und wir haben zusammen gegessen und bis elf Uhr geredet.",
+              "ar": "الساعة ٨ جه ٢ زمايل، وأكلنا مع بعض واتكلمنا لحد ١١.",
+              "focus": ""
+            },
+            {
+              "de": "Um sechs ist meine Familie gekommen, und wir haben zusammen Tee getrunken und bis zum Abend gespielt.",
+              "ar": "الساعة ٦ جت عيلتي، وشربنا شاي مع بعض ولعبنا لحد بالليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Heute sage ich, dass der Samstag der einzige Tag ist, an dem ich wirklich faulenzen kann.",
+          "translationAr": "واليوم أقول إن السبت هو اليوم الوحيد الذي أستطيع فيه أن أسترخي فعلًا.",
+          "keyItems": [
+            "النهارده بقول إن السبت هو اليوم الوحيد اللي أقدر فيه أرتاح وأعمل حاجة.",
+            "der einzige Tag معناها «اليوم الوحيد»، وeinzig صفة لازم تاخد أداة تعريف.",
+            "an dem جملة وصفية لليوم، والفعل kann في الآخر.",
+            "faulenzen فعل عامي بمعنى «يسترخي / يضيّع الوقت»."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute sage ich, dass der Sonntag der einzige Tag ist, an dem ich lange schlafen kann.",
+              "ar": "النهارده بقول إن الحد هو اليوم الوحيد اللي أقدر أنام فيه كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Heute sagt sie, dass der Freitagabend der einzige Moment ist, an dem sie wirklich abschalten kann.",
+              "ar": "النهارده بتقول إن ليلة الجمعة هي اللحظة الوحيدة اللي تقدر فيها تفصل فعلًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### faulenzen — يسترخي بلا عمل\n- **Synonyme:** nichts tun, sich entspannen\n- **Beispiel:** Der Samstag ist der einzige Tag, an dem ich faulenzen kann.\n\n##### frühstücken — يفطر\n- **Erklärung:** am Morgen sein erstes Essen essen\n- **Beispiel:** Ich habe mit meiner Schwester gefrühstückt.\n\n##### vorbeikommen — يمر\n- **Synonyme:** hereinschauen, besuchen\n- **Beispiel:** Meine Schwester ist zufällig vorbeigekommen.\n\n##### einkaufen gehen — يذهب للتسوق\n- **Synonyme:** Besorgungen machen, shoppen\n- **Beispiel:** Wir sind zusammen Lebensmittel einkaufen gegangen.\n\n##### die Wäsche waschen — يغسل الملابس\n- **Erklärung:** Kleidung mit Wasser und Seife sauber machen\n- **Beispiel:** Ich habe die Wäsche gewaschen.\n\n##### aufräumen — يرتب\n- **Synonyme:** ordnen, wegräumen\n- **Beispiel:** Ich habe die Wohnung aufgeräumt.\n\n##### das Geschirr — الأطباق\n- **Erklärung:** Teller, Tassen und Besteck\n- **Beispiel:** Ich habe das Geschirr gespült.\n\n##### spülen — يغسل الأطباق\n- **Synonyme:** abwaschen, reinigen\n- **Beispiel:** Das Geschirr habe ich am Mittag gespült.\n\n##### staubsaugen — ينظف بالمكنسة الكهربائية\n- **Erklärung:** den Staub mit einem Gerät vom Boden entfernen\n- **Beispiel:** Gestaubsaugt habe ich erst am Abend.\n\n##### das Gemüse — الخضار\n- **Erklärung:** Pflanzen wie Karotten oder Tomaten, die man isst\n- **Beispiel:** Ich habe frisches Gemüse gekauft.\n\n##### frisch — طازج\n- **Synonyme:** neu, unverbraucht\n- **Beispiel:** Ich habe für den Abend frisches Gemüse gekauft.\n\n##### zufällig — بالصدفة\n- **Synonyme:** unerwartet, überraschend\n- **Beispiel:** Meine Schwester ist zufällig vorbeigekommen.\n\n##### reden — يتكلم\n- **Synonyme:** sprechen, sich unterhalten\n- **Beispiel:** Wir haben bis Mitternacht geredet.\n\n##### die Mitternacht — منتصف الليل\n- **Erklärung:** zwölf Uhr nachts\n- **Beispiel:** Wir haben bis Mitternacht geredet.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Lebensmittel einkaufen | يشتري مواد غذائية |\n| gern kochen | يحب الطبخ |\n| mit Freunden essen | ياكل مع أصحابه |\n| Kaffee trinken | يشرب قهوة |\n| die Wäsche waschen und bügeln | يغسل الغسيل ويكويه |\n| Staub saugen | يشطف بالمكنسة |\n| die Wohnung aufräumen | يرتب الشقة |\n| das Geschirr spülen | يغسل المواعين |\n| sauber machen | ينظف |\n| lange schlafen | ينام كتير |\n| oft faulenzen | يسترخي كتير |\n| am Abend fernsehen | يتفرج على التلفزيون بالليل |\n| früh aufstehen | يصحى بدري |\n| bis Mitternacht reden | يتكلم لحد نص الليل |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| frisch | طازج | frisches Gemüse |\n| einzig | وحيد | der einzige Tag |\n| zufällig | بالصدفة | zufällig vorbeikommen |\n| früh | مبكر | früh aufstehen |\n| spät | متأخر | spät nach Hause kommen |\n| müde | تعبان | sehr müde sein |\n| gemütlich | مريح | ein gemütlicher Samstag |\n| voll | ممتلئ | eine volle Woche |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- der einzige Tag (مذكر، Nominativ ← -e)\n- die ganze Woche (مؤنث، Nominativ ← -e)\n- das frische Gemüse (محايد، Akkusativ ← -e)\n- in der kleinen Küche (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein gemütlicher Samstag (مذكر، Nominativ ← -er)\n- eine volle Woche (مؤنث، Nominativ ← -e)\n- einen frischen Salat (مذكر، Akkusativ ← -en)\n- nach einem langen Tag (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, drei):** الصفة بتاخد النهاية القوية.\n- frische Lebensmittel (جمع، Akkusativ ← -e)\n- drei gute Freunde (جمع، Nominativ ← -e)\n- mit alten Freunden (جمع، Dativ ← -en)\n\n**4. المقارنة والوصف:** الصفة بعد الفعل بترجع لشكلها الأساسي، وفي المقارنة بتاخد -er.\n- Der Tag war sehr lang. (اليوم كان طويل جدًا)\n- Heute bin ich weniger müde als gestern. (النهارده تعبان أقل من امبارح)\n- Am Samstag schlafe ich am längsten. (السبت بنام أطول مدة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Perfekt mit haben\nمعظم الأفعال بتاخد *haben* في الماضي المركب: *habe/hast/hat/haben/habt/haben* + التصريف الثاني في آخر الجملة.\n- Ich habe die Wäsche gewaschen. — غسلت الغسيل.\n- Wir haben zusammen gekocht. — طبخنا مع بعض.\n- Er hat das Geschirr gespült. — غسل المواعين.\n**Hinweis:** التصريف الثاني للأفعال المنتظمة *ge-* + جذر + *-t*: *kochen ← gekocht*, *putzen ← geputzt*. والأفعال القوية بتتغير: *trinken ← getrunken*, *waschen ← gewaschen*.\n\n##### B. Perfekt mit sein\nالأفعال اللي بتعبر عن حركة من مكان لمكان أو تغيير حالة بتاخد *sein*: *gehen, kommen, fahren, aufstehen, umziehen*.\n- Wir sind einkaufen gegangen. — رحنا نشتري.\n- Drei Freunde sind gekommen. — جه ٣ أصحاب.\n- Ich bin früh aufgestanden. — صحيت بدري.\n**Hinweis:** *bleiben* و*sein* كمان بياخدوا *sein*: *Ich bin zu Hause geblieben.*\n\n##### C. Trennbare Verben im Perfekt\nالفعل المنفصل في الماضي المركب بيرجع مع بعض، و*ge-* بتروح بين البادئة والجذر.\n- aufräumen ← aufgeräumt: Ich habe die Wohnung aufgeräumt.\n- einkaufen ← eingekauft: Wir haben gestern eingekauft.\n- fernsehen ← ferngesehen: Am Abend habe ich ferngesehen.\n- vorbeikommen ← vorbeigekommen: Sie ist zufällig vorbeigekommen.\n**Hinweis:** الأفعال اللي بادئتها مش مشددة زي *besuchen, verstehen, erzählen* مابتاخدش *ge-*: *Ich habe dich besucht.*\n\n##### D. Häufigkeit und Zeitangaben\nبنقول قد إيه بنعمل الحاجة: *jeden Tag*, *zweimal pro Woche*, *oft*, *manchmal*, *selten*, *nie*. و*erst* معناها «بس / متأخر»، و*schon* معناها «بقى / بدري».\n- Ich putze zweimal pro Woche. — بنضف مرتين في الأسبوع.\n- Am Abend sehe ich oft fern. — بالليل بتفرج على التلفزيون كتير.\n- Ich habe erst um zehn gefrühstückt. — فطرت الساعة ١٠ بس.\n- Ich habe schon um sieben gefrühstückt. — فطرت الساعة ٧ خلاص.\n**Hinweis:** *jeden* بتاخد شكل الأكوزاتيف: *jeden Tag*, *jede Woche*, *jedes Jahr*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich kaufe jeden Samstag Lebensmittel ein. | بشتري أكل كل سبت. |\n| Ich koche gern, aber ich spüle nicht gern. | بحب أطبخ، بس مش بحب أغسل المواعين. |\n| Ich muss noch die Wäsche waschen. | لسه لازم أغسل الغسيل. |\n| Ich habe die Wohnung aufgeräumt. | رتبت الشقة. |\n| Ich habe lange geschlafen. | نمت كتير. |\n| Am Abend sehe ich oft fern. | بالليل بتفرج على التلفزيون كتير. |\n| Ich faulenze gern am Wochenende. | بحب أرتاح في الويك إند. |\n| Ich stehe jeden Tag um sechs auf. | بصحى كل يوم الساعة ٦. |\n| Ich putze zweimal pro Woche. | بنضف مرتين في الأسبوع. |\n| Ich habe das Bad schon geputzt. | نضفت الحمام خلاص. |\n| Ich habe das Geschirr noch nicht gespült. | لسه مغسلتش المواعين. |\n| Wir essen oft mit Freunden. | بناكل كتير مع أصحابنا. |\n| Nach der Arbeit mache ich die Küche sauber. | بعد الشغل بنضف المطبخ. |\n| Am Sonntag mache ich gar nichts. | الحد بعمل ولا حاجة. |\n| Ich habe bis elf Uhr geschlafen. | نمت لحد الساعة ١١. |\n| Am Samstag koche ich für die ganze Woche. | السبت بطبخ للأسبوع كله. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Wie der Erzähler seinen Samstag mit Schlafen, Hausarbeit und Freunden verbracht hat.\nB. Warum der Erzähler am Samstag arbeiten musste.\nC. Wie man eine Wohnung renoviert.\nD. Warum die Schwester des Erzählers umziehen will.\n\n##### Aufgabe 2: Detailfragen\n- Bis wann hat der Erzähler am Samstag geschlafen, und warum?\n- Mit wem hat er gefrühstückt, und wie ist diese Person gekommen?\n- Was haben sie gegen Mittag gemacht, und was hat er gekauft?\n- Welche Arbeiten hat er zu Hause gemacht, und was hat er erst am Abend gemacht?\n- Wann sind die Freunde gekommen, und was haben sie bis Mitternacht gemacht?\n- Was sagt er heute über den Samstag?\n\n##### Context Clues\n- **faulenzen** – من السياق: حاجة الواحد بيعملها لما يكون فاضي ومش عايز يشتغل.\n- **gestaubsaugt** – من السياق: التنضيف بالمكنسة الكهربائية على الأرض.\n- **vorbeigekommen** – من السياق: جت من غير ميعاد، بالصدفة.\n- **erst am Abend** – من السياق: اتعملت متأخر، مش في وقتها المتوقع."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was machst du am Wochenende im Haushalt?\n- Wann stehst du normalerweise auf, und wann schläfst du lange?\n- Kochst du gern, und was kochst du am liebsten?\n- Wie oft putzt du deine Wohnung, und wie oft wäschst du Wäsche?\n- Was machst du am Abend: fernsehen, lesen oder mit Freunden reden?\n- Faulenzt du gern, oder brauchst du immer einen Plan?\n- Was hast du letztes Wochenende gemacht?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deinem letzten Wochenende. Was hast du gemacht, und wann? Benutze mindestens sechs Sätze im Perfekt, davon zwei mit *sein*, und drei Häufigkeitsangaben wie *oft*, *zweimal pro Woche* oder *selten*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن الويك إند اللي فات. عملت إيه وإمتى؟ استخدم على الأقل ٦ جمل في الماضي المركب (Perfekt)، منهم جملتين بـ *sein*، و٣ تعبيرات عن التكرار زي *oft* و*zweimal pro Woche* و*selten*.\n\n##### Hilfreiche Sätze\n- Am Samstag habe ich lange geschlafen.\n- Danach habe ich gefrühstückt und die Wohnung aufgeräumt.\n- Ich habe die Wäsche gewaschen.\n- Wir sind zusammen einkaufen gegangen.\n- Am Abend habe ich ferngesehen.\n- Ich putze normalerweise zweimal pro Woche.\n- Das Wochenende war viel zu kurz."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „faulenzen“?",
+          "options": [
+            "يسترخي / يضيّع الوقت",
+            "يطبخ",
+            "يرتب",
+            "يشتري"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يسترخي / يضيّع الوقت"
+        },
+        {
+          "questionDe": "Was bedeutet „die Lebensmittel“?",
+          "options": [
+            "الغسيل",
+            "المواد الغذائية",
+            "المواعين",
+            "وقت الفراغ"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المواد الغذائية"
+        },
+        {
+          "questionDe": "Was bedeutet „zufällig“?",
+          "options": [
+            "طازج",
+            "بالصدفة",
+            "مبكر",
+            "وحيد"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "بالصدفة"
+        },
+        {
+          "questionDe": "„Ich habe die Wohnung ___ .“",
+          "options": [
+            "aufgeräumt",
+            "aufgeräumen",
+            "geräumt auf",
+            "aufräumte"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "aufgeräumt"
+        },
+        {
+          "questionDe": "„Wir ___ einkaufen gegangen.“",
+          "options": [
+            "haben",
+            "sind",
+            "haben gehabt",
+            "waren"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sind"
+        },
+        {
+          "questionDe": "„Ich habe das Geschirr ___ .“",
+          "options": [
+            "spülen",
+            "gespült",
+            "gespülen",
+            "spülte"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "gespült"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich habe am Abend ferngesehen.",
+            "Ich habe am Abend gesehen fern.",
+            "Ich habe ferngesehen am Abend.",
+            "Ich habe am Abend fernsehen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich habe am Abend ferngesehen."
+        },
+        {
+          "questionDe": "„Ich putze ___ pro Woche.“",
+          "options": [
+            "zwei",
+            "zweimal",
+            "zweite",
+            "zweiten"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zweimal"
+        },
+        {
+          "questionDe": "„Ich habe ___ um zehn gefrühstückt, sonst esse ich immer um sieben.“",
+          "options": [
+            "schon",
+            "erst",
+            "noch",
+            "immer"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "erst"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Samstag habe ich bis elf Uhr geschlafen.",
+            "Am Samstag ich habe bis elf Uhr geschlafen.",
+            "Am Samstag habe bis elf Uhr ich geschlafen.",
+            "Am Samstag habe geschlafen ich bis elf Uhr."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Am Samstag habe ich bis elf Uhr geschlafen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "07",
+    "mainDe": "Wohnen und Haushalt",
+    "mainAr": "السكن والمنزل",
+    "subId": "07-06",
+    "subDe": "Tätigkeiten zu Hause/im Haushalt",
+    "subAr": ""
+  }
+}

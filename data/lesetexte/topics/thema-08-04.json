@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-04",
+  "titleDe": "Verkehr",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zwanzig-minuten-verspatung",
+      "titleDe": "Zwanzig Minuten Verspätung",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Freitagabend stand Herr Beck mit vielen anderen Fahrgästen am Gleis drei in Stuttgart. Über den Lautsprecher wurde gesagt, dass der Zug nach Mannheim etwa zwanzig Minuten später kommt. Weil auf der Strecke ein Zug liegen geblieben war, wurde die Fahrbahn gesperrt und der Verkehr wurde umgeleitet. Viele Fahrgäste wurden nervös, aber eine Frau erklärte ihnen ruhig, wo sie in den Bus umsteigen können. Am Ende fuhr der Zug doch noch, und alle wurden im Wagen von der Schaffnerin begrüßt. Herr Beck sagt, dass solche Tage anstrengend sind, aber dass er sich inzwischen daran gewöhnt hat.",
+          "ar": "يوم الجمعة بالليل كان السيد بيك واقف مع ركاب كتير على رصيف رقم تلاتة في شتوتغارت. في الميكروفون اتقال إن القطر المتجه لمانهايم جاي متأخر حوالي عشرين دقيقة. ولأن قطر كان واقف على الخط ومش قادر يتحرك، الطريق اتقفل والمرور اتحوّل لطريق تاني. ركاب كتير اتوتروا، لكن ست شرحتلهم بهدوء يغيّروا إزاي للأتوبيس. في الآخر القطر مشي برضه، وكلهم استقبلتهم المضيفة جوه العربية. السيد بيك بيقول إن الأيام دي متعبة، لكنه اتعوّد عليها خلاص."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Freitagabend stand Herr Beck mit vielen anderen Fahrgästen am Gleis drei in Stuttgart.",
+          "translationAr": "يوم الجمعة بالليل كان السيد بيك واقف مع ركاب كتير على رصيف رقم تلاتة في شتوتغارت.",
+          "keyItems": [
+            "يوم الجمعة بالليل السيد بيك كان واقف في محطة شتوتغارت على رصيف تلاتة، ومعاه ركاب كتير.",
+            "الجملة بدأت بالوقت، فالفعل stand جيه في المكان التاني والفاعل بعده.",
+            "mit vielen anderen Fahrgästen داتيف بعد mit، وanderen بتاخد -en.",
+            "am Gleis drei: المكان بالداتيف، والرقم بييجي بعد الاسم."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Samstagmorgen stand Frau Kern mit vielen anderen Reisenden am Gleis fünf in Köln.",
+              "ar": "يوم السبت الصبح كانت السيدة كيرن واقفة مع مسافرين كتير على رصيف خمسة في كولونيا.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntagabend stand er mit zwei anderen Kollegen am Flugsteig B in Frankfurt.",
+              "ar": "يوم الأحد بالليل كان واقف مع زميلين تانيين عند بوابة B في فرانكفورت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Über den Lautsprecher wurde gesagt, dass der Zug nach Mannheim etwa zwanzig Minuten später kommt.",
+          "translationAr": "في الميكروفون اتقال إن القطر المتجه لمانهايم جاي متأخر حوالي عشرين دقيقة.",
+          "keyItems": [
+            "من الميكروفون سمعوا إعلان بيقول إن القطر اللي رايح مانهايم هيتأخر حوالي عشرين دقيقة.",
+            "wurde gesagt مبني للمجهول في الماضي: werden + التصريف التالت.",
+            "المهم هنا الإعلان نفسه، مش مين قاله، وعشان كده استخدمنا المجهول.",
+            "etwa معناها «حوالي»، وبتيجي قبل الرقم."
+          ],
+          "newExamples": [
+            {
+              "de": "Über den Lautsprecher wurde gesagt, dass der Bus nach Bonn etwa zehn Minuten später kommt.",
+              "ar": "في الميكروفون اتقال إن الأتوبيس المتجه لبون جاي متأخر حوالي عشر دقايق.",
+              "focus": ""
+            },
+            {
+              "de": "Über den Lautsprecher wurde gesagt, dass das Flugzeug nach Berlin etwa eine Stunde später startet.",
+              "ar": "في الميكروفون اتقال إن الطيارة المتجهة لبرلين هتقلع متأخرة حوالي ساعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Weil auf der Strecke ein Zug liegen geblieben war, wurde die Fahrbahn gesperrt und der Verkehr wurde umgeleitet.",
+          "translationAr": "ولأن قطر كان واقف على الخط ومش قادر يتحرك، الطريق اتقفل والمرور اتحوّل لطريق تاني.",
+          "keyItems": [
+            "السبب إن قطر عطل على الخط، فالطريق اتقفل والمرور اتوجّه لطريق تاني. كل حاجة حصلت من غير ما نقول مين عملها.",
+            "liegen geblieben war ماضي تام، يعني حصل قبل الحدث الأساسي.",
+            "wurde gesperrt وwurde umgeleitet الاتنين مجهول في الماضي.",
+            "umleiten فعل ببادئة منفصلة، وفي المجهول بيفضل متصل في صيغة التصريف التالت."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil auf der Autobahn ein Auto liegen geblieben war, wurde die Fahrbahn gesperrt und der Verkehr wurde umgeleitet.",
+              "ar": "لأن عربية عطلت على الأوتوستراد، الطريق اتقفل والمرور اتحوّل.",
+              "focus": ""
+            },
+            {
+              "de": "Weil auf der Strecke ein Signal kaputt war, wurde die Strecke gesperrt und der Verkehr wurde umgeleitet.",
+              "ar": "لأن إشارة على الخط باظت، الخط اتقفل والمرور اتحوّل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Viele Fahrgäste wurden nervös, aber eine Frau erklärte ihnen ruhig, wo sie in den Bus umsteigen können.",
+          "translationAr": "ركاب كتير اتوتروا، لكن ست شرحتلهم بهدوء يغيّروا إزاي للأتوبيس.",
+          "keyItems": [
+            "ناس كتير قلقت، لكن واحدة ست هدّتهم وشرحتلهم مكان تغيير الأتوبيس.",
+            "wurden nervös هنا werden + صفة، يعني «بقوا متوترين»، مش مجهول.",
+            "erklärte ihnen: الفعل erklären بياخد داتيف للشخص (ihnen) ونصب للحاجة.",
+            "wo sie umsteigen können جملة ثانوية جوه سؤال غير مباشر، والفعل في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Viele Reisende wurden unruhig, aber ein Mann erklärte ihnen freundlich, wo sie ein Taxi finden können.",
+              "ar": "مسافرين كتير قلقوا، لكن راجل شرحدلهم بلطف يلاقوا تاكسي فين.",
+              "focus": ""
+            },
+            {
+              "de": "Viele Studenten wurden müde, aber die Lehrerin erklärte ihnen geduldig, wie sie die Aufgabe lösen können.",
+              "ar": "طلبة كتير تعبوا، لكن المدرسة شرحتلهم بصبر يحلوا الواجب إزاي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Ende fuhr der Zug doch noch, und alle wurden im Wagen von der Schaffnerin begrüßt.",
+          "translationAr": "في الآخر القطر مشي برضه، وكلهم استقبلتهم المضيفة جوه العربية.",
+          "keyItems": [
+            "آخر حاجة القطر مشي بعد التأخير، والمضيفة رحّبت بكل الركاب جوه العربية.",
+            "doch noch معناها «برضه في الآخر»، وبتدي إحساس إن الحاجة كانت هتتعطل.",
+            "wurden ... begrüßt مجهول، والفاعل الحقيقي جيه بـ von.",
+            "im Wagen داتيف للمكان، وWagen هنا معناه عربية القطر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende fuhr der Bus doch noch, und alle wurden im Fahrzeug vom Fahrer begrüßt.",
+              "ar": "في الآخر الأتوبيس مشي برضه، والسواق رحّب بكل الناس جوه العربية.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende startete das Flugzeug doch noch, und alle wurden an Bord von der Crew begrüßt.",
+              "ar": "في الآخر الطيارة قلعت برضه، والطاقم رحّب بكل الناس على متنها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Herr Beck sagt, dass solche Tage anstrengend sind, aber dass er sich inzwischen daran gewöhnt hat.",
+          "translationAr": "السيد بيك بيقول إن الأيام دي متعبة، لكنه اتعوّد عليها خلاص.",
+          "keyItems": [
+            "السيد بيك رأيه إن الأيام اللي فيها تأخير متعبة، لكنه بقى متعوّد على الوضع ده.",
+            "solche معناها «زي دي»، وبتيجي قبل الاسم في الجمع.",
+            "sich gewöhnen an فعل بيرجع للفاعل وبياخد an + نصب.",
+            "inzwischen معناها «في الوقت الحالي / خلاص»، وبتدل على تغيير حصل مع الوقت."
+          ],
+          "newExamples": [
+            {
+              "de": "Frau Kern sagt, dass solche Fahrten stressig sind, aber dass sie sich inzwischen daran gewöhnt hat.",
+              "ar": "السيدة كيرن بتقول إن الرحلات دي مضغوطة، لكنها اتعوّدت عليها خلاص.",
+              "focus": ""
+            },
+            {
+              "de": "Er sagt, dass solche Probleme ärgerlich sind, aber dass er sich inzwischen daran gewöhnt hat.",
+              "ar": "بيقول إن المشاكل دي تزعّل، لكنه اتعوّد عليها خلاص.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Verkehr — المرور / الحركة\n- **Erklärung:** alle Fahrzeuge, die auf den Straßen fahren\n- **Beispiel:** Der Verkehr wurde umgeleitet.\n\n##### die Fahrbahn — الطريق\n- **Erklärung:** der Teil der Straße, auf dem Autos fahren\n- **Beispiel:** Weil ein Zug liegen geblieben war, wurde die Fahrbahn gesperrt.\n\n##### sperren — يقفل\n- **Synonyme:** blockieren, schließen\n- **Beispiel:** Die Polizei sperrte die Straße.\n\n##### umleiten — يحوّل الطريق\n- **Erklärung:** den Verkehr auf einen anderen Weg schicken\n- **Beispiel:** Der Verkehr wurde umgeleitet.\n\n##### der Lautsprecher — الميكروفون / مكبر الصوت\n- **Erklärung:** ein Gerät, aus dem man Durchsagen hört\n- **Beispiel:** Über den Lautsprecher wurde gesagt, dass der Zug später kommt.\n\n##### die Durchsage — الإعلان الصوتي\n- **Erklärung:** eine Ansage am Bahnhof oder im Zug\n- **Beispiel:** Die Durchsage war gut zu verstehen.\n\n##### ansagen — يعلن\n- **Synonyme:** bekannt geben, mitteilen\n- **Beispiel:** Am Gleis drei wurde eine Verspätung angesagt.\n\n##### liegen bleiben — يعطل\n- **Erklärung:** nicht weiterfahren können\n- **Beispiel:** Auf der Strecke war ein Zug liegen geblieben.\n\n##### nervös — متوتر\n- **Synonyme:** unruhig, aufgeregt\n- **Beispiel:** Viele Fahrgäste wurden nervös.\n\n##### sich gewöhnen an — يتعوّد على\n- **Erklärung:** etwas wird für einen normal\n- **Beispiel:** Er hat sich inzwischen daran gewöhnt.\n\n##### begrüßen — يرحّب بـ\n- **Synonyme:** willkommen heißen\n- **Beispiel:** Die Schaffnerin begrüßte alle im Wagen.\n\n##### die Schaffnerin — المضيفة في القطر\n- **Erklärung:** die Frau im Zug, die die Fahrkarten kontrolliert\n- **Beispiel:** Im Wagen wurden alle von der Schaffnerin begrüßt.\n\n##### anstrengend — متعب\n- **Synonyme:** stressig, kräftezehrend\n- **Beispiel:** Solche Tage sind anstrengend.\n\n##### das Gleis — رصيف القطر\n- **Erklärung:** der Platz am Bahnhof, wo der Zug hält\n- **Beispiel:** Herr Beck stand am Gleis drei.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Verspätung haben | يتأخر |\n| pünktlich sein | يبقى في الميعاد |\n| am Gleis drei ankommen | يوصل على رصيف تلاتة |\n| aussteigen müssen | يضطر ينزل |\n| Informationen über die Abfahrt bekommen | يعرف معلومات عن القيام |\n| auf der Autobahn stehen | يقف على الأوتوستراد |\n| die Fahrbahn sperren | يقفل الطريق |\n| den Verkehr umleiten | يحوّل المرور |\n| zu Flugsteig B 15 gehen | يروح بوابة B15 |\n| langsam fahren | يسوق بالراحة |\n| sich an etwas gewöhnen | يتعوّد على حاجة |\n| im Stau stehen | يبقى في الزحمة |\n| die Fahrkarte zeigen | يوري التذكرة |\n| im Wagen Platz nehmen | يقعد في العربية |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| pünktlich | في الميعاد | ein pünktlicher Zug |\n| verspätet | متأخر | ein verspäteter Bus |\n| voll | مليان | ein voller Wagen |\n| leer | فاضي | ein leerer Bahnsteig |\n| sauber | نضيف | ein sauberer Zug |\n| schmutzig | وسخ | schmutzige Fenster |\n| nervös | متوتر | nervöse Fahrgäste |\n| ruhig | هادي | eine ruhige Stimme |\n| anstrengend | متعب | ein anstrengender Tag |\n| langsam | بطيء | bitte langsam fahren |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der volle Zug (مذكر، Nominativ ← -e)\n- die nervösen Fahrgäste (جمع، Nominativ ← -en)\n- am dritten Gleis (محايد، Dativ ← -en)\n- den verspäteten Bus (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة النكرة مش شايلاها.\n- ein pünktlicher Zug (مذكر، Nominativ ← -er)\n- ein leeres Gleis (محايد، Nominativ ← -es)\n- eine ruhige Stimme (مؤنث، Nominativ ← -e)\n- einen vollen Wagen (مذكر، Akkusativ ← -en)\n- in einem schmutzigen Zug (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige, manche):** الصفة بتاخد نهاية قوية.\n- viele nervöse Fahrgäste (جمع، Nominativ ← -e)\n- einige verspätete Züge (جمع، Akkusativ ← -e)\n- saubere Fenster (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل بـ am + -sten.\n- voll ← voller ← am vollsten\n- Der Zug um acht ist voller als der Zug um neun. (قطر التمانية مليان أكتر من قطر التسعة)\n- Am Freitagabend ist der Bahnhof am vollsten. (يوم الجمعة بالليل المحطة بتكون أكتر زحمة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens\nالمجهول بنستخدمه لما المهم هو الحادثة نفسها مش اللي عملها. التكوين: *werden* + التصريف التالت في آخر الجملة.\n- Die Fahrbahn wird gesperrt. — الطريق بيتقفل.\n- Der Verkehr wird umgeleitet. — المرور بيتحوّل.\n- Die Fahrkarten werden am Automaten gekauft. — التذاكر بتتشتري من الماكينة.\n- Die Durchsage wird dreimal wiederholt. — الإعلان بيتكرر تلات مرات.\n**Hinweis:** الفاعل الحقيقي لو جه، بييجي بـ *von* + داتيف: *Die Fahrbahn wird von der Polizei gesperrt.*\n\n##### B. Passiv Präteritum\nفي الحكاية الماضية بنستخدم *wurde* بدل *wird*، والتصريف التالت بيفضل في الآخر.\n- Über den Lautsprecher wurde gesagt, dass der Zug später kommt. — في الميكروفون اتقال إن القطر جاي متأخر.\n- Die Fahrbahn wurde gesperrt. — الطريق اتقفل.\n- Alle wurden von der Schaffnerin begrüßt. — كلهم استقبلتهم المضيفة.\n**Hinweis:** الفرق بين *wurde gesperrt* (اتقفل) و*war gesperrt* (كان مقفول) إن التانية حالة مش حادثة.\n\n##### C. Passiv mit Modalverben\nلو فيه فعل مساعد، الترتيب بيبقى: الفعل المساعد + التصريف التالت + werden في الآخر.\n- Der Bus muss heute umgeleitet werden. — الأتوبيس لازم يتحوّل النهاردة.\n- Die Fahrkarte kann am Automaten gekauft werden. — التذكرة ينفع تتشترى من الماكينة.\n- Die Strecke soll morgen gesperrt werden. — الخط المفروض يتقفل بكرة.\n**Hinweis:** *werden* بيفضل في صيغة المصدر في آخر الجملة، ومينفعش يتصرّف.\n\n##### D. man statt Passiv\nبدل المجهول، كتير بنستخدم *man* والفعل في الشكل العادي. المعنى قريب جدًا.\n- Man sagt, dass der Zug zwanzig Minuten später kommt. — بيقولوا إن القطر جاي متأخر عشرين دقيقة.\n- Man sperrt die Fahrbahn. — بيقفلوا الطريق.\n- Man leitet den Verkehr um. — بيحوّلوا المرور.\n**Hinweis:** *man* بتيجي مع الفعل في صيغة هو (المفرد الغايب): *man sagt*, *man fährt*. لكن *Leute* جمع وبتاخد *sagen*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Der Zug hat zwanzig Minuten Verspätung. | القطر متأخر عشرين دقيقة. |\n| Die Züge sind meistens pünktlich. | القطارات غالبًا في الميعاد. |\n| Ich brauche Informationen über die Abfahrt. | محتاج معلومات عن ميعاد القيام. |\n| Der Zug kommt am Gleis drei an. | القطر بيوصل على رصيف تلاتة. |\n| Die Züge sind heute sehr voll. | القطارات النهاردة مليانة جدًا. |\n| Die Fahrkarten für die S-Bahn sind nicht so teuer. | تذاكر القطر السريع مش غالية أوي. |\n| Der Bus fährt nicht weiter. | الأتوبيس مش مكمّل. |\n| Alle Fahrgäste müssen aussteigen. | كل الركاب لازم ينزلوا. |\n| Auf dem Flughafen starten und landen viele Flugzeuge. | في المطار طيارات كتير بتقلع وتهبط. |\n| Passagiere nach London gehen bitte zu Flugsteig B 15. | ركاب لندن يروحوا بوابة B15 لو سمحتم. |\n| Auf der Autobahn sind Personen auf der Fahrbahn. | في ناس على الأوتوستراد. |\n| Bitte fahren Sie langsam! | من فضلك اسوق بالراحة! |\n| In den Großstädten gibt es viele Staus. | في المدن الكبيرة زحمة كتير. |\n| Ich finde Autofahren toll. | أنا بحب السواقة جدًا. |\n| Ich fahre lieber mit dem Zug. | أنا بفضّل القطر. |\n| Wegen des Regens fährt der Bus langsamer. | بسبب المطر الأتوبيس بيمشي أبطأ. |\n| Entschuldigung, wo muss ich umsteigen? | لو سمحت، أغيّر فين؟ |\n| Das ist heute leider nicht möglich. | للأسف ده مش ممكن النهاردة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Herr Beck kauft eine Fahrkarte und fährt mit dem Bus nach Mannheim.\nB. Ein Zug hat Verspätung wegen eines Problems auf der Strecke, und die Fahrgäste warten.\nC. Die Polizei sperrt die Autobahn, weil es einen Unfall gab.\nD. Herr Beck arbeitet als Schaffner bei der Bahn in Stuttgart.\n\n##### Aufgabe 2: Detailfragen\n- Wo stand Herr Beck am Freitagabend, und wohin wollte er fahren?\n- Was wurde über den Lautsprecher gesagt?\n- Warum wurde die Fahrbahn gesperrt?\n- Wie haben die Fahrgäste reagiert, und wer hat ihnen geholfen?\n- Wie endete die Situation am Gleis?\n- Was sagt Herr Beck heute über solche Tage?\n\n##### Context Clues\n- **Durchsage / Lautsprecher** – من السياق: حاجة بتتسمع في المحطة وبتقول معلومات للركاب.\n- **liegen geblieben** – من السياق: تعبير عن قطر أو عربية وقفت ومش قادرة تكمل.\n- **umgeleitet** – من السياق: المرور بيتغير لمكان تاني بدل الطريق المقفول.\n- **gewöhnt** – من السياق: الفعل اللي بيوصف إن الواحد بقى متقبّل حاجة مع الوقت."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Hast du in deiner Stadt oft Probleme mit dem Verkehr?\n- Wie lange wartest du normalerweise, wenn ein Bus oder ein Zug Verspätung hat?\n- Was machst du, wenn du zu spät zur Arbeit kommst?\n- Welche Informationen brauchst du, wenn du in einer neuen Stadt ankommst?\n- Bist du schon einmal mit dem Flugzeug geflogen? Wie war das?\n- Was ist in deiner Stadt die häufigste Ursache für Staus?\n- Wie findest du die öffentlichen Verkehrsmittel in Deutschland?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer Situation mit Verspätung oder Verkehrsproblemen. Wo warst du? Was wurde gesagt oder angekündigt? Was hast du gemacht? Benutze mindestens drei Passivsätze im Präteritum mit *wurde* und einen Satz mit *man*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن موقف حصل لك فيه تأخير أو مشكلة في المواصلات. كنت فين؟ اتقال أو اتعلن إيه؟ عملت إيه؟ استخدم على الأقل تلات جمل بالمجهول في الماضي بـ wurde، وجملة واحدة بـ man.\n\n##### Hilfreiche Sätze\n- Der Zug hatte ... Minuten Verspätung.\n- Über den Lautsprecher wurde gesagt, dass ... .\n- Die Fahrbahn wurde gesperrt, weil ... .\n- Ich musste ... Minuten warten.\n- Alle Fahrgäste mussten aussteigen.\n- Am Ende fuhr der Zug doch noch.\n- Inzwischen habe ich mich daran gewöhnt."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Verspätung“?",
+          "options": [
+            "الوصول",
+            "التأخير",
+            "الرصيف",
+            "التذكرة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "التأخير"
+        },
+        {
+          "questionDe": "Was bedeutet „die Fahrbahn“?",
+          "options": [
+            "الطريق",
+            "المطار",
+            "الميكروفون",
+            "العربية"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الطريق"
+        },
+        {
+          "questionDe": "Was bedeutet „umleiten“?",
+          "options": [
+            "يقفل",
+            "يحوّل الطريق",
+            "يعلن",
+            "يشرح"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يحوّل الطريق"
+        },
+        {
+          "questionDe": "„Die Fahrbahn ___ heute gesperrt.“",
+          "options": [
+            "werden",
+            "sind",
+            "wird",
+            "worden"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "wird"
+        },
+        {
+          "questionDe": "„Der Bus ___ heute umgeleitet.“",
+          "options": [
+            "wurden",
+            "werden",
+            "worden",
+            "wurde"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "wurde"
+        },
+        {
+          "questionDe": "„Die Fahrkarte muss am Automaten gekauft ___“",
+          "options": [
+            "sein",
+            "werden",
+            "wird",
+            "worden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Über den Lautsprecher wurde gesagt, dass kommt der Zug später.",
+            "Über den Lautsprecher wurde gesagt, dass der Zug später kommt.",
+            "Über den Lautsprecher gesagt wurde, dass der Zug später kommt.",
+            "Über den Lautsprecher wurde gesagt, dass der Zug später kommen wird ist."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Über den Lautsprecher wurde gesagt, dass der Zug später kommt."
+        },
+        {
+          "questionDe": "„___ vielen anderen Fahrgästen stand er am Gleis.“",
+          "options": [
+            "Von",
+            "Bei",
+            "Mit",
+            "Aus"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Mit"
+        },
+        {
+          "questionDe": "„Der Zug hat zwanzig Minuten ___“",
+          "options": [
+            "verspätet",
+            "Verspätungen",
+            "verspäten",
+            "Verspätung"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Verspätung"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Man sagen, dass der Bus heute nicht fährt.",
+            "Man sagt, dass der Bus heute nicht fährt.",
+            "Man sagt, dass der Bus heute nicht fahren.",
+            "Man sagt, der Bus heute nicht fährt."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Man sagt, dass der Bus heute nicht fährt."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-04",
+    "subDe": "Verkehr",
+    "subAr": ""
+  }
+}

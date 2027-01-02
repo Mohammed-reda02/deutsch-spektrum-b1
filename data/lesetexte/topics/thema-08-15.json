@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-15",
+  "titleDe": "Reisen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-reisebericht-im-stadtmuseum",
+      "titleDe": "Ein Reisebericht im Stadtmuseum",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Mittwochabend saß Ralf in einem kleinen Saal in Görlitz, in dem etwa dreißig Leute auf ihn warteten. Er hatte ein Buch geschrieben, das von seiner Reise durch Georgien erzählt. „Ich war damals mit einem Rucksack unterwegs, den ich schon seit Jahren benutze“, sagte er. Am meisten beeindruckt hat ihn ein Dorf, in dem ihn eine Familie drei Tage lang beherbergte. Er zeigte Fotos von Flüssen, die er zu Fuß überquert hatte, und von Bergen, auf die er geklettert war. Am Ende sagte eine Frau, die selbst viel reist, dass sie nach diesem Abend unbedingt nach Georgien fahren möchte.",
+          "ar": "مساء الأربع، قعد رالف في قاعة صغيرة في غورليتس، كان مستنيه فيها حوالي تلاتين واحد. هو كان كتب كتاب بيحكي عن رحلته في جورجيا. وقال: «أنا كنت وقتها ماشي بشنطة ضهر، ودي بستخدمها من سنين». وأكتر حاجة أثرت فيه كانت قرية، قعدت فيها عيلة تستضيفه تلات أيام. وراهم صور لأنهار كان عدّاها على رجليه، وجبال كان طلعها. وفي الآخر قالت ست بتسافر كتير بنفسها إنها لازم تروح جورجيا بعد الليلة دي من غير كلام."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Mittwochabend saß Ralf in einem kleinen Saal in Görlitz, in dem etwa dreißig Leute auf ihn warteten.",
+          "translationAr": "مساء الأربعاء جلس رالف في قاعة صغيرة في غورليتس، كان فيها نحو ثلاثين شخصًا ينتظرونه.",
+          "keyItems": [
+            "مساء الأربع قعد رالف في قاعة صغيرة في غورليتس، وكان فيها تلاتين واحد مستنيينه.",
+            "in dem ضمير وصل في الداتيف، بيرجع على Saal، والفعل warteten في آخر الجملة.",
+            "etwa قبل الرقم معناها «حوالي».",
+            "auf ihn warten = يستنى حد، وحرف auf هنا معناها انتظار مش مكان."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Montagabend saß Sara in einem kleinen Café in Leipzig, in dem etwa zwanzig Leute auf sie warteten.",
+              "ar": "مساء الاتنين قعدت سارة في كافيه صغير في لايبزيغ، كان فيه حوالي عشرين واحد مستنيينها.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntag saß er in einem großen Saal in Dresden, in dem viele Besucher auf den Vortrag warteten.",
+              "ar": "يوم الحد قعد في قاعة كبيرة في دريسدن، كان فيها زوار كتير مستنيين المحاضرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Er hatte ein Buch geschrieben, das von seiner Reise durch Georgien erzählt.",
+          "translationAr": "كان قد كتب كتابًا يحكي عن رحلته عبر جورجيا.",
+          "keyItems": [
+            "هو كان كتب كتاب بيحكي عن رحلته في جورجيا.",
+            "das ضمير وصل للمحايد، بيرجع على Buch، والفعل erzählt في آخر الجملة.",
+            "von etwas erzählen = يحكي عن حاجة، والحرف von ثابت مع الفعل.",
+            "durch Georgien: durch + Akkusativ للطريق اللي بتعدي فيه."
+          ],
+          "newExamples": [
+            {
+              "de": "Er hatte einen Bericht geschrieben, der von seiner Reise durch Marokko erzählt.",
+              "ar": "كان كتب تقرير بيحكي عن رحلته في المغرب.",
+              "focus": ""
+            },
+            {
+              "de": "Sie hatte ein Buch geschrieben, das von ihrer Reise durch Indien erzählt.",
+              "ar": "كانت كتبت كتاب بيحكي عن رحلتها في الهند.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "„Ich war damals mit einem Rucksack unterwegs, den ich schon seit Jahren benutze“, sagte er.",
+          "translationAr": "«كنت وقتها مسافرًا بحقيبة ظهر أستخدمها منذ سنوات»، قال.",
+          "keyItems": [
+            "قال: «أنا كنت ماشي بشنطة ضهر، ودي بستخدمها من سنين».",
+            "den ضمير وصل في النصب، بيرجع على Rucksack.",
+            "unterwegs sein = يكون في الطريق / مسافر.",
+            "seit Jahren معناها «من سنين» ومعاها المضارع في الألماني."
+          ],
+          "newExamples": [
+            {
+              "de": "„Ich war damals mit einem Koffer unterwegs, den ich schon seit Jahren benutze“, sagte sie.",
+              "ar": "«كنت وقتها ماشية بشنطة، ودي بستخدمها من سنين»، قالت.",
+              "focus": ""
+            },
+            {
+              "de": "„Ich war damals mit einem Fahrrad unterwegs, das ich schon lange habe“, sagte er.",
+              "ar": "«كنت وقتها ماشي بعجلة، ودي عندي من زمان»، قال.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Am meisten beeindruckt hat ihn ein Dorf, in dem ihn eine Familie drei Tage lang beherbergte.",
+          "translationAr": "أكثر ما أثّر فيه كانت قرية استضافته فيها عائلة ثلاثة أيام.",
+          "keyItems": [
+            "أكتر حاجة أثرت فيه قرية، قعدت فيها عيلة تستضيفه تلات أيام.",
+            "in dem ضمير وصل في الداتيف، بيرجع على Dorf.",
+            "beeindrucken = يأثر في حد / يبهره، والفاعل هنا هو القرية.",
+            "drei Tage lang بتضيف lang لتأكيد المدة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am meisten beeindruckt hat ihn ein Haus, in dem er zwei Wochen lang gewohnt hat.",
+              "ar": "أكتر حاجة أثرت فيه بيت قعد فيه أسبوعين.",
+              "focus": ""
+            },
+            {
+              "de": "Am meisten beeindruckt hat sie eine Stadt, in der sie zehn Tage lang bleiben konnte.",
+              "ar": "أكتر حاجة أثرت فيها مدينة قدرت تقعد فيها عشر أيام.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Er zeigte Fotos von Flüssen, die er zu Fuß überquert hatte, und von Bergen, auf die er geklettert war.",
+          "translationAr": "عرض صورًا لأنهار كان قد عبرَها على قدميه، وجبال كان قد تسلّقها.",
+          "keyItems": [
+            "وراهم صور لأنهار عدّاها على رجليه، وجبال طلعها.",
+            "die وauf die ضمائر وصل للجمع، وكل واحدة شكلها بيتبع مكانها في الجملة.",
+            "überqueren فعل بيتاخد مفعول به مباشر من غير حرف جر.",
+            "klettern auf + Akkusativ = يتسلق على حاجة."
+          ],
+          "newExamples": [
+            {
+              "de": "Er zeigte Fotos von Dörfern, die er besucht hatte, und von Tälern, durch die er gewandert war.",
+              "ar": "وراهم صور لقرى زارها، ووديان مشي فيها.",
+              "focus": ""
+            },
+            {
+              "de": "Sie zeigte Fotos von Brücken, die sie überquert hatte, und von Türmen, auf die sie gestiegen war.",
+              "ar": "ورّتهم صور لجسور عدّتها، وأبراج طلعتها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende sagte eine Frau, die selbst viel reist, dass sie nach diesem Abend unbedingt nach Georgien fahren möchte.",
+          "translationAr": "في النهاية قالت سيدة تسافر كثيرًا بنفسها إنها تريد أن تسافر إلى جورجيا بلا شك بعد هذا المساء.",
+          "keyItems": [
+            "في الآخر قالت ست بتسافر كتير، إنها لازم تروح جورجيا بعد الليلة دي.",
+            "die ضمير وصل للمؤنث في المرفوع، بيرجع على eine Frau.",
+            "die selbst viel reist جملة وصفية بين الفاعل والفعل، والفعل الرئيسي sagte بييجي بعدها.",
+            "nach Georgien: البلدان والمدن بتاخد nach من غير أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende sagte ein Mann, der selbst viel reist, dass er nach diesem Abend unbedingt nach Nepal fahren möchte.",
+              "ar": "في الآخر قال راجل بيسافر كتير إنه لازم يروح نيبال بعد الليلة دي.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende sagte eine Studentin, die gerade Deutsch lernt, dass sie nach diesem Vortrag mehr lesen möchte.",
+              "ar": "في الآخر قالت طالبة بتتعلم ألماني دلوقتي إنها عايزة تقرا أكتر بعد المحاضرة دي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Reisebericht — تقرير الرحلة\n- **Synonyme:** Reisebeschreibung, Reisetagebuch\n- **Beispiel:** Ralf las aus seinem Reisebericht über Georgien vor.\n\n##### der Rucksack — حقيبة الظهر\n- **Erklärung:** eine Tasche, die man auf dem Rücken trägt\n- **Beispiel:** Ich war damals mit einem Rucksack unterwegs.\n\n##### unterwegs sein — يكون على الطريق\n- **Synonyme:** auf Reisen sein, auf dem Weg sein\n- **Beispiel:** Er war drei Wochen mit dem Rucksack unterwegs.\n\n##### beeindrucken — يبهر / يؤثر في\n- **Synonyme:** Eindruck machen, begeistern\n- **Beispiel:** Am meisten beeindruckt hat ihn ein kleines Dorf.\n\n##### der Eindruck — الانطباع\n- **Synonyme:** Wirkung, Gefühl\n- **Beispiel:** Das Dorf machte einen starken Eindruck auf ihn.\n\n##### beherbergen — يستضيف\n- **Synonyme:** aufnehmen, unterbringen\n- **Beispiel:** Eine Familie beherbergte ihn drei Tage lang.\n\n##### überqueren — يعبر\n- **Synonyme:** hinübergehen, passieren\n- **Beispiel:** Er überquerte Flüsse zu Fuß.\n\n##### klettern — يتسلق\n- **Synonyme:** steigen, hochsteigen\n- **Beispiel:** Er kletterte auf hohe Berge.\n\n##### der Fluss — النهر\n- **Erklärung:** ein großes Gewässer, das ins Meer fließt\n- **Beispiel:** Er zeigte Fotos von Flüssen und Bergen.\n\n##### unbedingt — من غير شرط / لازم\n- **Synonyme:** auf jeden Fall, auf alle Fälle\n- **Beispiel:** Nach diesem Abend möchte sie unbedingt nach Georgien fahren.\n\n##### der Saal — القاعة\n- **Synonyme:** Raum, Halle\n- **Beispiel:** Ralf saß in einem kleinen Saal in Görlitz.\n\n##### beschreiben — يصف\n- **Synonyme:** schildern, darstellen\n- **Beispiel:** In dem Buch beschreibt er seine Reise durch Georgien.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| über Reiseerlebnisse berichten | يحكي عن تجارب السفر |\n| Reiseberichte lesen | يقرأ تقارير السفر |\n| sich auf den Weg in fremde Länder machen | ينطلق لبلاد غريبة |\n| gefährlich sein | يكون خطيرًا |\n| einen Fluss überqueren | يعبر نهرًا |\n| gefahrlos übernachten | يبيت بدون خطر |\n| 15 km am Tag schaffen | يقطع 15 كيلو في اليوم |\n| andere Länder kennenlernen wollen | يريد معرفة بلاد أخرى |\n| seine Kenntnisse erweitern | يوسّع معرفته |\n| Eindrücke in einem Buch beschreiben | يوصف انطباعاته في كتاب |\n| etwas Aufregendes erleben | يعيش شيئًا مثيرًا |\n| eine Reiseapotheke mitnehmen | ياخد صيدلية سفر معاه |\n| unbekannte Gebiete entdecken | يكتشف مناطق مجهولة |\n| auf Berge klettern | يتسلق جبالًا |\n| durch die Wüste wandern | يمشي في الصحراء |\n| verschiedene Angebote vergleichen | يقارن عروضًا مختلفة |\n| die nächste Reise im Internet buchen | يحجز الرحلة الجاية على النت |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| fremd | غريب | fremde Länder |\n| gefährlich | خطير | eine gefährliche Reise |\n| gefahrlos | بدون خطر | gefahrlos übernachten |\n| aufregend | مثير | etwas Aufregendes |\n| unbekannt | مجهول | unbekannte Gebiete |\n| exotisch | بعيد وغريب | exotische Ziele |\n| beeindruckend | مثير للإعجاب | ein beeindruckendes Dorf |\n| klein | صغير | ein kleiner Saal |\n| alt | قديم | ein altes Buch |\n| selbstständig | مستقل | selbstständig reisen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der kleine Saal (مذكر، Nominativ ← -e)\n- die lange Reise (مؤنث، Nominativ ← -e)\n- das alte Buch (محايد، Nominativ ← -e)\n- in dem kleinen Dorf (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الناقصة من الأداة.\n- ein kleines Dorf (محايد، Nominativ ← -es)\n- eine gefährliche Reise (مؤنث، Nominativ ← -e)\n- ein aufregendes Erlebnis (محايد، Akkusativ ← -es)\n- mit einem alten Rucksack (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية، وبتظهر في النصب للمحايد.\n- etwas Aufregendes erleben (محايد، Akkusativ ← -es)\n- fremde Länder (جمع، Akkusativ ← -e)\n- mit guten Kenntnissen (جمع، Dativ ← -en)\n\n**4. المقارنة:**\n- viel ← mehr ← am meisten\n- Am meisten beeindruckt hat ihn das Dorf. (أكتر حاجة أثرت فيه كانت القرية)\n- Die Reise war anstrengender als gedacht. (الرحلة كانت أتعب مما توقعنا)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Relativsätze: Nominativ und Akkusativ\nالجملة الوصفية بتوصف اسم قبلها، وضمير الوصل بياخد جنس الاسم وعدده، وحالته بتيجي من وظيفته في الجملة الوصفية نفسها.\n- Das ist der Mann, der viel reist. — ده الراجل اللي بيسافر كتير.\n- Das ist das Buch, das er geschrieben hat. — ده الكتاب اللي كتبه.\n- Die Frau, die ich gestern getroffen habe, kommt aus Polen. — الست اللي قابلتها امبارح من بولندا.\n**Hinweis:** الفعل المصرّف بيروح لآخر الجملة الوصفية دايمًا.\n\n##### B. Relativsätze mit Präposition\nلو الفعل في الجملة الوصفية محتاج حرف جر، الحرف بييجي قبل ضمير الوصل، والضمير بياخد حالة الحرف.\n- ein Dorf, in dem er gewohnt hat — قرية سكن فيها (in + Dativ)\n- Fotos von Flüssen, die er überquert hat — صور لأنهار عبرّها\n- Berge, auf die er geklettert ist — جبال طلعها (auf + Akkusativ)\n- die Frau, mit der er gesprochen hat — الست اللي اتكلم معاها\n**Hinweis:** *wo* بتستخدم مع الأماكن بدل *in dem / in der* في الكلام: *das Dorf, wo er gewohnt hat*.\n\n##### C. Relativpronomen: wer, was, wo\n*wer* بتستخدم لما نتكلم عن شخص غير محدد، و*was* عن حاجة غير محددة أو بعد *alles, nichts, etwas*، و*wo* عن المكان.\n- Wer viel reist, lernt viele Menschen kennen. — اللي بيسافر كتير بيتعرف على ناس كتير.\n- Das ist etwas, was mich sehr interessiert. — ده حاجة بتهمني جدًا.\n- Das ist die Stadt, wo ich geboren bin. — دي المدينة اللي اتولدت فيها.\n**Hinweis:** *was* بتيجي كمان بعد *das Schönste, das Beste*: *Das Schönste, was ich gesehen habe.*\n\n##### D. Präteritum der starken Verben\nفي الحكاية المكتوبة الأفعال القوية بتتغير في الماضي: *schreiben → schrieb*, *zeigen* منتظم، *klettern* منتظم، *überqueren* منتظم.\n- Er schrieb ein Buch. — كتب كتابًا.\n- Sie saßen im Saal. — قعدوا في القاعة.\n- Er zeigte Fotos. — ورّى صور.\n- Wir waren drei Wochen unterwegs. — كنا مسافرين تلات أسابيع.\n**Hinweis:** الجدول بيتحفظ: *fahren → fuhr*, *gehen → ging*, *kommen → kam*, *sehen → sah*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich habe ein Buch über meine Reise geschrieben. | كتبت كتاب عن رحلتي. |\n| Ich war drei Wochen mit dem Rucksack unterwegs. | كنت ماشي بشنطة الضهر تلات أسابيع. |\n| Wir haben einen Fluss zu Fuß überquert. | عبرنا نهر على رجلينا. |\n| Wir sind auf einen Berg geklettert. | طلعنا جبل. |\n| Am meisten beeindruckt hat mich ... | أكتر حاجة أثرت فيّ ... |\n| Das war ein aufregendes Erlebnis. | دي كانت تجربة مثيرة. |\n| Ich möchte andere Länder kennenlernen. | عايز أتعرف على بلاد تانية. |\n| Ich will meine Kenntnisse erweitern. | عايز أوسّع معرفتي. |\n| Ich habe eine Reiseapotheke mitgenommen. | خدت صيدلية سفر معايا. |\n| Die Reise war manchmal gefährlich. | الرحلة كانت خطيرة أحيانًا. |\n| Wir haben gefahrlos übernachtet. | نمنا من غير خطر. |\n| Ich habe verschiedene Angebote verglichen. | قارنت عروض مختلفة. |\n| Ich habe die Reise im Internet gebucht. | حجزت الرحلة على النت. |\n| Das war eine Pauschalreise. | دي كانت رحلة شاملة. |\n| Ich träume von exotischen Zielen. | بحلم بأماكن بعيدة. |\n| Ich reise lieber allein als in einer Gruppe. | بفضل أسافر لوحدي أكتر من مع مجموعة. |\n| Der Reisebericht war sehr interessant. | تقرير الرحلة كان مثير جدًا. |\n| Beim nächsten Mal bleibe ich länger. | المرة الجاية هقعد أكتر. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Mann berichtet in einer Kleinstadt von einer Reise, die seine Zuhörer begeistert.\nB. Ein Mann verkauft in Görlitz Fotos von Bergen und Flüssen.\nC. Eine Familie sucht eine Unterkunft für drei Tage in Georgien.\nD. Ein Museum in Görlitz schließt, weil zu wenige Leute kommen.\n\n##### Aufgabe 2: Detailfragen\n- Wo und wann hat Ralf seinen Vortrag gehalten?\n- Wie viele Leute warteten auf ihn?\n- Worüber hat er ein Buch geschrieben?\n- Was trug er auf der Reise?\n- Wie lange hat ihn eine Familie in einem Dorf beherbergt?\n- Was möchte die Frau am Ende machen?\n\n##### Context Clues\n- **Saal** – من السياق: قاعة كبيرة بيتجمع فيها ناس لسماع حاجة.\n- **beherbergte** – من السياق: فعل مرتبط بمكان نوم واستضافة لمدة أيام.\n- **überquert** – من السياق: فعل بيحصل مع الأنهار والطرق.\n- **beeindruckt** – من السياق: إحساس قوي بالانبهار من مكان أو تجربة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Warst du schon einmal in einem Land, das ganz anders ist als Ägypten?\n- Reist du lieber allein oder mit anderen?\n- Was nimmst du auf eine lange Reise immer mit?\n- Hast du schon einmal etwas Aufregendes erlebt?\n- Liest du Reiseberichte oder schaust du Reisevideos?\n- Welches Land möchtest du unbedingt kennenlernen?\n- Würdest du lieber eine Städtereise oder eine Abenteuerreise machen?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer Reise, die dich verändert hat. Wohin bist du gefahren? Was war besonders? Wen hast du kennengelernt? Was hat dich am meisten beeindruckt? Benutze mindestens drei Relativsätze, davon einen mit einer Präposition.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن رحلة غيرتك. رحت فين؟ إيه اللي كان مميز؟ تعرفت على مين؟ إيه أكتر حاجة أثرت فيك؟ استخدم على الأقل تلات جمل وصفية، واحدة منهم بحرف جر.\n\n##### Hilfreiche Sätze\n- Ich war mit dem Rucksack unterwegs.\n- Das Land, das ich besucht habe, war sehr anders.\n- Ich habe einen Fluss überquert, der sehr breit war.\n- Am meisten beeindruckt hat mich eine Familie, die mich eingeladen hat.\n- Das war etwas, was ich nie vergessen werde.\n- Ich möchte meine Kenntnisse erweitern.\n- Beim nächsten Mal würde ich länger bleiben."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „überqueren“?",
+          "options": [
+            "يتسلق",
+            "يعبر",
+            "يقارن",
+            "يبيت"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يعبر"
+        },
+        {
+          "questionDe": "Was bedeutet „der Reisebericht“?",
+          "options": [
+            "تقرير الرحلة",
+            "حقيبة السفر",
+            "تذكرة السفر",
+            "صيدلية السفر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "تقرير الرحلة"
+        },
+        {
+          "questionDe": "Was bedeutet „gefahrlos“?",
+          "options": [
+            "خطير",
+            "بدون خطر",
+            "غريب",
+            "مثير"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "بدون خطر"
+        },
+        {
+          "questionDe": "„Das ist das Buch, ___ er geschrieben hat.“",
+          "options": [
+            "der",
+            "die",
+            "das",
+            "dem"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "das"
+        },
+        {
+          "questionDe": "„Das ist ein Dorf, in ___ er drei Tage gewohnt hat.“",
+          "options": [
+            "das",
+            "dem",
+            "den",
+            "der"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "dem"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Ende sagte eine Frau, die selbst viel reist, dass sie nach Georgien fahren möchte.",
+            "Am Ende sagte eine Frau, die reist selbst viel, dass sie nach Georgien fahren möchte.",
+            "Am Ende sagte eine Frau, der selbst viel reist, dass sie nach Georgien fahren möchte.",
+            "Am Ende sagte eine Frau, die selbst viel reist, dass sie möchte nach Georgien fahren."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Am Ende sagte eine Frau, die selbst viel reist, dass sie nach Georgien fahren möchte."
+        },
+        {
+          "questionDe": "„Wer viel reist, ___ viele Menschen kennen.“",
+          "options": [
+            "lernt",
+            "lernen",
+            "gelernt",
+            "lerne"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "lernt"
+        },
+        {
+          "questionDe": "„Er zeigte Fotos von Bergen, auf ___ er geklettert war.“",
+          "options": [
+            "der",
+            "die",
+            "dem",
+            "das"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "die"
+        },
+        {
+          "questionDe": "„Ich war drei Wochen mit dem Rucksack ___ .“",
+          "options": [
+            "unterwegs",
+            "unterwegs sein",
+            "weg",
+            "gereist"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "unterwegs"
+        },
+        {
+          "questionDe": "Welche Form passt? „Das war ein ___ Erlebnis.“",
+          "options": [
+            "aufregende",
+            "aufregender",
+            "aufregendes",
+            "aufregenden"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "aufregendes"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-15",
+    "subDe": "Reisen",
+    "subAr": ""
+  }
+}

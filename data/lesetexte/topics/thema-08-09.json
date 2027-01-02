@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-09",
+  "titleDe": "Informationen erfragen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-anruf-bei-der-touristeninformation",
+      "titleDe": "Ein Anruf bei der Touristeninformation",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Montag rief Frau Özdemir bei der Touristeninformation in Leipzig an, weil sie einen Ausflug mit ihren Kindern planen wollte. Sie fragte, ob der Zoo jeden Tag geöffnet ist und wie viel eine Eintrittskarte für Erwachsene kostet. Die Frau am Telefon sagte, dass es im Moment eine Sonderausstellung über Elefanten gibt. Frau Özdemir wollte außerdem wissen, ob man Hunde mitnehmen darf und ob es genug Parkplätze gibt. Am Ende fragte sie noch, wie lange die Führung dauert und was man im Zoo erleben kann. Sie bedankte sich herzlich und sagte, dass sie die Informationen sehr hilfreich findet.",
+          "ar": "يوم الاثنين السيدة أوزدمير اتصلت بمكتب المعلومات السياحية في ليبزيغ، لأنها كانت عايزة ترتب خروجة مع ولادها. سألت إذا كانت حديقة الحيوان فاتحة كل يوم، وكام سعر التذكرة للكبار. الست اللي على التليفون قالت إن فيه دلوقتي معرض خاص عن الفيلة. السيدة أوزدمير كمان كانت عايزة تعرف إذا كان مسموح تدخل كلاب، وإذا كان فيه باركينج كفاية. في الآخر سألت كمان الجولة بتاخد قد إيه، والواحد يقدر يشوف إيه في الحديقة. شكرتها من قلبها وقالت إن المعلومات دي ساعدتها جدًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Montag rief Frau Özdemir bei der Touristeninformation in Leipzig an, weil sie einen Ausflug mit ihren Kindern planen wollte.",
+          "translationAr": "يوم الاثنين السيدة أوزدمير اتصلت بمكتب المعلومات السياحية في ليبزيغ، لأنها كانت عايزة ترتب خروجة مع ولادها.",
+          "keyItems": [
+            "يوم الاثنين السيدة اتصلت بمكتب المعلومات السياحية، والسبب إنها كانت بتحضّر خروجة مع أولادها.",
+            "rief ... an فعل منفصل: anrufen، والبادئة راحت آخر الجملة الرئيسية.",
+            "bei der Touristeninformation: bei بتاخد داتيف، ومعناها عند/في مكتب.",
+            "planen wollte: فعل مساعد + مصدر، وفي الجملة الثانوية الاتنين في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Dienstag rief Herr Klein beim Verkehrsamt in Dresden an, weil er eine Reise mit seinen Eltern planen wollte.",
+              "ar": "يوم التلات السيد كلاين اتصل بمكتب المواصلات في درسدن، لأنه كان عايز يرتب رحلة مع أهله.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag rief Sara beim Hotel in Hamburg an, weil sie ein Zimmer für zwei Nächte buchen wollte.",
+              "ar": "يوم الجمعة سارة اتصلت بفندق في هامبورغ، لأنها كانت عايزة تحجز أوضة لليلتين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie fragte, ob der Zoo jeden Tag geöffnet ist und wie viel eine Eintrittskarte für Erwachsene kostet.",
+          "translationAr": "سألت إذا كانت حديقة الحيوان فاتحة كل يوم، وكام سعر التذكرة للكبار.",
+          "keyItems": [
+            "سألت إذا الحديقة فاتحة كل يوم، وكام التذكرة بتتكلف للكبار.",
+            "ob بتفتح سؤال غير مباشر من غير أداة استفهام، والفعل بيروح الآخر.",
+            "wie viel في السؤال غير المباشر التاني، والفعل kostet في الآخر.",
+            "für Erwachsene: für + نصب، والجمع هنا Erwachsene بنهاية -e."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie fragte, ob das Museum jeden Tag geöffnet ist und wie viel eine Eintrittskarte für Kinder kostet.",
+              "ar": "سألت إذا كان المتحف فاتح كل يوم، وكام تذكرة الأطفال.",
+              "focus": ""
+            },
+            {
+              "de": "Er fragte, ob der Park kostenlos ist und wie viel ein Parkplatz für einen Tag kostet.",
+              "ar": "سأل إذا كانت الجنينة ببلاش، وكام الباركينج لليوم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Frau am Telefon sagte, dass es im Moment eine Sonderausstellung über Elefanten gibt.",
+          "translationAr": "الست اللي على التليفون قالت إن فيه دلوقتي معرض خاص عن الفيلة.",
+          "keyItems": [
+            "الموظفة قالت إن فيه دلوقتي معرض خاص عن الفيلة، يعني فيه حاجة زيادة تتشاف.",
+            "es ... gibt تعبير ثابت معناه «فيه»، والفعل في الآخر لأن الجملة ثانوية.",
+            "im Moment معناها «دلوقتي / في الوقت الحالي».",
+            "über Elefanten: über + نصب، ومعناها «عن»."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Frau am Telefon sagte, dass es im Moment eine Sonderausstellung über Vögel gibt.",
+              "ar": "الموظفة قالت إن فيه دلوقتي معرض خاص عن الطيور.",
+              "focus": ""
+            },
+            {
+              "de": "Der Mann am Empfang sagte, dass es im Moment eine Führung durch die Altstadt gibt.",
+              "ar": "الموظف في الاستقبال قال إن فيه دلوقتي جولة في البلدة القديمة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Frau Özdemir wollte außerdem wissen, ob man Hunde mitnehmen darf und ob es genug Parkplätze gibt.",
+          "translationAr": "السيدة أوزدمير كمان كانت عايزة تعرف إذا كان مسموح تدخل كلاب، وإذا كان فيه باركينج كفاية.",
+          "keyItems": [
+            "كمان سألت إذا مسموح الكلاب تدخل، وإذا كان الباركينج كفاية ولا لأ.",
+            "wissen wollte: wollen + مصدر في الآخر، ومعناها «كان عايز يعرف».",
+            "ob ... darf: الفعل المساعد darf في آخر الجملة الثانوية.",
+            "genug معناها «كفاية»، وبتيجي قبل الاسم من غير تغيير."
+          ],
+          "newExamples": [
+            {
+              "de": "Herr Klein wollte außerdem wissen, ob man Fahrräder mitnehmen darf und ob es genug Sitzplätze gibt.",
+              "ar": "السيد كلاين كمان كان عايز يعرف إذا كان مسموح تدخل عجل، وإذا كان فيه كراسي كفاية.",
+              "focus": ""
+            },
+            {
+              "de": "Die Familie wollte außerdem wissen, ob man Essen mitbringen darf und ob es genug Toiletten gibt.",
+              "ar": "العيلة كمان كانت عايزة تعرف إذا كان مسموح تجيب أكل، وإذا كان فيه حمامات كفاية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Ende fragte sie noch, wie lange die Führung dauert und was man im Zoo erleben kann.",
+          "translationAr": "في الآخر سألت كمان الجولة بتاخد قد إيه، والواحد يقدر يشوف إيه في الحديقة.",
+          "keyItems": [
+            "آخر حاجة سألت عن مدة الجولة، وعن الحاجات اللي الواحد يقدر يعيشها جوه الحديقة.",
+            "wie lange وwas بيفتحوا سؤال غير مباشر، والفعل بيروح الآخر.",
+            "dauert معناها «بياخد وقت»، وبتستخدم مع المدة.",
+            "erleben أقوى من sehen، معناها يعيش التجربة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende fragte er noch, wie lange die Fahrt dauert und was man im Museum erleben kann.",
+              "ar": "في الآخر سأل كمان الرحلة بتاخد قد إيه، والواحد يقدر يشوف إيه في المتحف.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende fragte sie noch, wie lange der Ausflug dauert und was man am See machen kann.",
+              "ar": "في الآخر سألت كمان الخروجة بتاخد قد إيه، والواحد يقدر يعمل إيه عند البحيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Sie bedankte sich herzlich und sagte, dass sie die Informationen sehr hilfreich findet.",
+          "translationAr": "شكرتها من قلبها وقالت إن المعلومات دي ساعدتها جدًا.",
+          "keyItems": [
+            "شكرت الموظفة بشدة، وقالت إن المعلومات اللي خدتها مفيدة جدًا.",
+            "sich bedanken bei فعل بيرجع للفاعل، وبياخد bei + داتيف للشخص.",
+            "herzlich معناها «من القلب / بحرارة»، وبتستخدم كتير في الشكر.",
+            "hilfreich finden تعبير معناه «يلاقي حاجة مفيدة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Er bedankte sich herzlich und sagte, dass er die Auskunft sehr hilfreich findet.",
+              "ar": "شكرها من قلبه وقال إن المعلومات دي ساعدته جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Sie bedankte sich freundlich und sagte, dass sie den Tipp sehr nützlich findet.",
+              "ar": "شكرته بلطف وقالت إن النصيحة دي مفيدة جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Auskunft — المعلومة / الاستعلام\n- **Synonyme:** Information\n- **Beispiel:** Ich brauche eine Auskunft über den Zoo.\n\n##### sich erkundigen — يستفسر\n- **Synonyme:** nachfragen\n- **Beispiel:** Sie erkundigt sich bei der Touristeninformation.\n\n##### die Touristeninformation — مكتب المعلومات السياحية\n- **Erklärung:** eine Stelle, wo man Fragen zu einer Stadt oder Region stellt\n- **Beispiel:** Frau Özdemir rief bei der Touristeninformation an.\n\n##### geöffnet — مفتوح\n- **Synonyme:** offen\n- **Beispiel:** Sie fragte, ob der Zoo jeden Tag geöffnet ist.\n\n##### die Öffnungszeiten — مواعيد الفتح\n- **Erklärung:** die Zeiten, in denen ein Museum oder Geschäft offen ist\n- **Beispiel:** Die Öffnungszeiten stehen im Internet.\n\n##### der Eintritt — الدخول\n- **Erklärung:** das Geld, das man bezahlt, um hineinzugehen\n- **Beispiel:** Der Eintritt kostet für Erwachsene acht Euro.\n\n##### kostenlos — ببلاش\n- **Synonyme:** gratis, umsonst\n- **Beispiel:** Für Kinder ist der Eintritt kostenlos.\n\n##### die Sonderausstellung — معرض خاص\n- **Erklärung:** eine Ausstellung, die nur eine Zeit lang zu sehen ist\n- **Beispiel:** Im Moment gibt es eine Sonderausstellung über Elefanten.\n\n##### die Führung — الجولة مع مرشد\n- **Erklärung:** ein Rundgang, bei dem ein Guide erklärt\n- **Beispiel:** Wie lange dauert die Führung?\n\n##### erleben — يعيش تجربة\n- **Synonyme:** erfahren\n- **Beispiel:** Im Zoo kann man viel erleben.\n\n##### der Parkplatz — الباركينج\n- **Erklärung:** ein Platz, wo man das Auto hinstellen kann\n- **Beispiel:** Sie wollte wissen, ob es genug Parkplätze gibt.\n\n##### erlaubt — مسموح\n- **Synonyme:** gestattet\n- **Beispiel:** Ist es erlaubt, Hunde mitzunehmen?\n\n##### hilfreich — مفيد\n- **Synonyme:** nützlich\n- **Beispiel:** Sie findet die Informationen sehr hilfreich.\n\n##### sich bedanken — يشكر\n- **Synonyme:** danken\n- **Beispiel:** Sie bedankte sich herzlich.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Ich hätte gern ein paar Informationen über ... | عايز شوية معلومات عن ... |\n| Bin ich da bei Ihnen richtig? | أنا في المكان الصح؟ |\n| Ich brauche eine Auskunft zu ... | محتاج معلومة عن ... |\n| Wann hat das Museum geöffnet? | المتحف فاتح إمتى؟ |\n| Hat das Museum jeden Tag geöffnet? | المتحف فاتح كل يوم؟ |\n| Wie viel kostet eine Eintrittskarte? | التذكرة بكام؟ |\n| Gibt es eine Sonderausstellung? | فيه معرض خاص؟ |\n| Wie lange dauert die Führung? | الجولة بتاخد قد إيه؟ |\n| Was kann man erleben? | الواحد يقدر يشوف إيه؟ |\n| Gibt es Parkplätze? | فيه باركينج؟ |\n| Darf man Hunde mitnehmen? | مسموح أدخل كلاب؟ |\n| Das klingt sehr gut. | ده يبان حلو جدًا. |\n| Vielen Dank für die Informationen. | شكرًا جزيلًا على المعلومات. |\n| sich nach etwas erkundigen | يستفسر عن حاجة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| geöffnet | مفتوح | der Zoo ist geöffnet |\n| geschlossen | مقفول | am Montag geschlossen |\n| hilfreich | مفيد | hilfreiche Informationen |\n| nützlich | مفيد | ein nützlicher Tipp |\n| freundlich | ودود | eine freundliche Frau |\n| herzlich | من القلب | sich herzlich bedanken |\n| kostenlos | ببلاش | ein kostenloser Parkplatz |\n| teuer | غالي | eine teure Eintrittskarte |\n| ermäßigt | مخفّض | eine ermäßigte Karte |\n| besondere | خاص / مميز | eine besondere Ausstellung |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der freundliche Mann (مذكر، Nominativ ← -e)\n- die hilfreiche Information (مؤنث، Nominativ ← -e)\n- in der kleinen Ausstellung (مؤنث، Dativ ← -en)\n- den kostenlosen Parkplatz (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة النكرة مش شايلاها.\n- ein freundlicher Kollege (مذكر، Nominativ ← -er)\n- ein nützliches Buch (محايد، Nominativ ← -es)\n- eine ermäßigte Karte (مؤنث، Nominativ ← -e)\n- einen freundlichen Führer (مذكر، Akkusativ ← -en)\n- in einem kleinen Zoo (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige, manche):** الصفة بتاخد نهاية قوية.\n- hilfreiche Informationen (جمع، Akkusativ ← -e)\n- viele freundliche Mitarbeiter (جمع، Nominativ ← -e)\n- einige ermäßigte Karten (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل بـ am + -sten.\n- freundlich ← freundlicher ← am freundlichsten\n- Die Mitarbeiterin am Telefon war freundlicher als der Mann am Empfang. (الموظفة على التليفون كانت ألطف من الراجل اللي في الاستقبال)\n- Der Dienstag ist am ruhigsten. (التلات أهدى يوم)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Höfliche Bitten mit Konjunktiv II\nعشان تبقى مؤدب، بنستخدم *hätte, könnte, würde* بدل *habe, kann, will*.\n- Ich hätte gern ein paar Informationen. — عايز شوية معلومات لو سمحت.\n- Könnten Sie mir bitte helfen? — تقدر تساعدني لو سمحت؟\n- Ich würde gern eine Führung buchen. — عايز أحجز جولة.\n- Ich möchte bitte wissen, wann der Zoo öffnet. — عايز أعرف إمتى الحديقة بتفتح لو سمحت.\n**Hinweis:** *möchte* شكلها ماضي، لكنها تستخدم للطلب المهذب في الحاضر: *Ich möchte...*.\n\n##### B. Indirekte Fragen mit ob\nالسؤال اللي من غير أداة استفهام بيتحول لسؤال غير مباشر بـ *ob*، والفعل بيروح آخر الجملة.\n- Ist der Zoo geöffnet? ← Ich frage, ob der Zoo geöffnet ist.\n- Darf man Hunde mitnehmen? ← Ich frage, ob man Hunde mitnehmen darf.\n- Gibt es Parkplätze? ← Ich möchte wissen, ob es Parkplätze gibt.\n- Kostet der Eintritt zehn Euro? ← Ich weiß nicht, ob der Eintritt zehn Euro kostet.\n**Hinweis:** في السؤال غير المباشر بنشيل علامة الاستفهام، والفعل المصرّف بيروح الآخر.\n\n##### C. Indirekte Fragen mit W-Wörtern\nلو السؤال بأداة استفهام، الأداة بتفضل زي ما هي، والفعل بيروح آخر الجملة.\n- Wann öffnet der Zoo? ← Ich frage, wann der Zoo öffnet.\n- Wie viel kostet die Karte? ← Können Sie mir sagen, wie viel die Karte kostet?\n- Wie lange dauert die Führung? ← Ich möchte wissen, wie lange die Führung dauert.\n- Was kann man erleben? ← Ich frage, was man erleben kann.\n**Hinweis:** الترتيب بعد الأداة: فاعل + باقي الجملة + فعل في الآخر، مش فعل في المكان التاني زي السؤال العادي.\n\n##### D. Höflich am Telefon\nفي التليفون بنستخدم *Sie* مع الغرباء، وبنبدأ بجملة تعريف وننهي بالشكر.\n- Guten Tag, hier spricht Frau Özdemir. — نهارك سعيد، أنا السيدة أوزدمير.\n- Bin ich da bei Ihnen richtig? — أنا في المكان الصح؟\n- Entschuldigung, könnten Sie das bitte wiederholen? — لو سمحت، تقدر تعيد تاني؟\n- Vielen Dank für Ihre Hilfe. — شكرًا جزيلًا على مساعدتك.\n- Auf Wiederhören! — مع السلامة (في التليفون).\n**Hinweis:** *Auf Wiedersehen* للوجه لوجه، لكن في التليفون بنقول *Auf Wiederhören*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich hätte gern ein paar Informationen über den Zoo. | عايز شوية معلومات عن حديقة الحيوان. |\n| Bin ich da bei Ihnen richtig? | أنا في المكان الصح؟ |\n| Ich brauche bitte eine Auskunft zu den Öffnungszeiten. | محتاج معلومة عن مواعيد الفتح لو سمحت. |\n| Wann hat das Museum geöffnet? | المتحف فاتح إمتى؟ |\n| Hat das Museum jeden Tag geöffnet? | المتحف فاتح كل يوم؟ |\n| Wie viel kostet eine Eintrittskarte für Erwachsene? | التذكرة للكبار بكام؟ |\n| Was gibt es im Moment für besondere Attraktionen? | فيه دلوقتي إيه حاجات مميزة؟ |\n| Gibt es eine Sonderausstellung? | فيه معرض خاص؟ |\n| Gibt es auch ein Restaurant? | فيه مطعم كمان؟ |\n| Wie lange dauert der Ausflug? | الخروجة بتاخد قد إيه؟ |\n| Wie lange dauert die Führung? | الجولة بتاخد قد إيه؟ |\n| Was kann man erleben? | الواحد يقدر يشوف إيه؟ |\n| Gibt es Parkplätze? | فيه باركينج؟ |\n| Darf man Hunde mitnehmen? | مسموح أدخل كلاب؟ |\n| Könnten Sie mir das bitte wiederholen? | تقدر تعيد لي تاني لو سمحت؟ |\n| Das klingt sehr gut. | ده يبان حلو جدًا. |\n| Vielen Dank für die Informationen. | شكرًا جزيلًا على المعلومات. |\n| Auf Wiederhören! | مع السلامة (في التليفون). |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Özdemir ruft bei der Touristeninformation an und fragt nach Informationen für einen Ausflug.\nB. Frau Özdemir arbeitet bei der Touristeninformation in Leipzig und berät Touristen.\nC. Frau Özdemir besucht mit ihren Kindern den Zoo und kauft dort ein Eis.\nD. Frau Özdemir sucht eine neue Wohnung in der Nähe des Zoos.\n\n##### Aufgabe 2: Detailfragen\n- Wann und warum rief Frau Özdemir bei der Touristeninformation an?\n- Welche zwei Fragen hat sie zuerst gestellt?\n- Was sagte die Frau am Telefon über die Sonderausstellung?\n- Was wollte sie über Hunde und Parkplätze wissen?\n- Was fragte sie am Ende über die Führung?\n- Wie reagierte sie am Ende des Gesprächs?\n\n##### Context Clues\n- **Auskunft** – من السياق: معلومة بتتطلب من مكتب أو خدمة.\n- **Sonderausstellung** – من السياق: معرض مؤقت مش دايم، وبيكون حاجة زيادة.\n- **Führung** – من السياق: مشي مع مرشد بيشرح.\n- **hilfreich** – من السياق: وصف للمعلومات اللي ساعدت فعلًا."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wen rufst du an, wenn du Informationen über eine Stadt brauchst?\n- Warst du schon einmal in einer Touristeninformation? Wie war es?\n- Welche Fragen stellst du normalerweise, bevor du einen Ausflug machst?\n- Was ist dir wichtiger: der Preis oder die Öffnungszeiten?\n- Fragst du lieber am Telefon oder im Internet?\n- Was machst du, wenn du eine Antwort nicht verstehst?\n- Welche Attraktion in deiner Stadt würdest du einem Touristen empfehlen?\n\n##### Sprechaufgabe\n**Deutsch:** Ruf in 1–2 Minuten bei einer Touristeninformation an und frag nach einem Ausflugsziel. Frag nach den Öffnungszeiten, dem Preis, einer Führung und Parkplätzen. Benutze mindestens vier höfliche Formen mit *hätte, könnte* oder *würde* und drei indirekte Fragen mit *ob* oder einem W-Wort.\n\n**بالعربية:** اتصل في دقيقة إلى دقيقتين بمكتب معلومات سياحية واسأل عن مكان خروجة. اسأل عن مواعيد الفتح والسعر والجولة والباركينج. استخدم على الأقل أربع صيغ مؤدبة بـ hätte أو könnte أو würde، وتلات أسئلة غير مباشرة بـ ob أو أداة استفهام.\n\n##### Hilfreiche Sätze\n- Guten Tag, ich hätte gern ein paar Informationen über ... .\n- Könnten Sie mir bitte sagen, wann ... ?\n- Ich möchte wissen, ob ... .\n- Wie viel kostet ... ?\n- Gibt es auch ... ?\n- Vielen Dank für Ihre Hilfe.\n- Auf Wiederhören!"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Öffnungszeiten“?",
+          "options": [
+            "السعر",
+            "مواعيد الفتح",
+            "العنوان",
+            "التذكرة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "مواعيد الفتح"
+        },
+        {
+          "questionDe": "Was bedeutet „kostenlos“?",
+          "options": [
+            "غالي",
+            "مخفّض",
+            "ببلاش",
+            "ممنوع"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ببلاش"
+        },
+        {
+          "questionDe": "Was bedeutet „verboten“?",
+          "options": [
+            "مسموح",
+            "مفتوح",
+            "مفيد",
+            "ممنوع"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "ممنوع"
+        },
+        {
+          "questionDe": "„Ich ___ gern ein paar Informationen.“",
+          "options": [
+            "hatte",
+            "habe",
+            "hätte",
+            "haben"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "hätte"
+        },
+        {
+          "questionDe": "„Könnten Sie mir bitte ___?“",
+          "options": [
+            "hilft",
+            "geholfen",
+            "zu helfen",
+            "helfen"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "helfen"
+        },
+        {
+          "questionDe": "„Ich frage, ___ der Zoo heute geöffnet ist.“",
+          "options": [
+            "dass",
+            "weil",
+            "ob",
+            "wenn"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ob"
+        },
+        {
+          "questionDe": "„Können Sie mir sagen, wie viel die Karte ___?“",
+          "options": [
+            "kosten",
+            "kostet",
+            "kostete nicht",
+            "gekostet"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "kostet"
+        },
+        {
+          "questionDe": "„Ich möchte wissen, wie lange die Führung ___“",
+          "options": [
+            "dauern",
+            "gedauert",
+            "dauert nicht",
+            "dauert"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "dauert"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich möchte wissen, ob gibt es Parkplätze.",
+            "Ich möchte wissen, gibt es Parkplätze.",
+            "Ich möchte wissen, ob es Parkplätze gibt.",
+            "Ich möchte wissen, ob es Parkplätze geben ist."
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Ich möchte wissen, ob es Parkplätze gibt."
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich hätte gern eine Eintrittskarte für zwei Erwachsen.",
+            "Ich hätte gern eine Eintrittskarte für zwei Erwachsene.",
+            "Ich hätte gern eine Eintrittskarte für zwei erwachsene.",
+            "Ich hätte gern eine Eintrittskarte für zwei Erwachsener."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Ich hätte gern eine Eintrittskarte für zwei Erwachsene."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-09",
+    "subDe": "Informationen erfragen",
+    "subAr": ""
+  }
+}

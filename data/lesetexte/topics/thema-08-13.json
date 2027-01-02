@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-13",
+  "titleDe": "Verkehr und Verkehrsmittel",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "vierzig-minuten-am-gleis-7",
+      "titleDe": "Vierzig Minuten am Gleis 7",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Freitagabend wollte Jonas mit dem Zug von Hamburg nach München fahren, doch am Hauptbahnhof war alles anders. Am Gleis 7 wurde eine Verspätung von vierzig Minuten angekündigt. Über die Lautsprecher wurde dann erklärt, dass ein Gepäckstück ausgeladen werden musste. Viele Reisende stiegen deshalb in den nächsten Zug ein, der über Hannover fuhr. Jonas ließ seinen Koffer nicht unbeaufsichtigt und fragte einen Mitarbeiter der Bahn nach einer anderen Verbindung. Am Ende kam er mit zwei Stunden Verspätung in München an, und er sagte, dass die Fahrt trotzdem ruhig und angenehm war.",
+          "ar": "مساء الجمعة كان يوناس عايز يسافر بالقطر من هامبورغ لميونخ، لكن في المحطة الرئيسية كل حاجة كانت غير. على رصيف 7 اتعلن عن تأخير أربعين دقيقة. وبعدها اتشرح عبر مكبرات الصوت إن لازم تتنزّل شنطة من القطر. عشان كده ركاب كتير طلعوا القطر اللي بعده، اللي كان بيمر على هانوفر. يوناس ما سابش شنطته من غير رقابة، وسأل موظف من السكة الحديد عن وصلة تانية. وفي الآخر وصل ميونخ بتأخير ساعتين، وقال إن المشوار رغم كده كان هادي ومريح."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Freitagabend wollte Jonas mit dem Zug von Hamburg nach München fahren, doch am Hauptbahnhof war alles anders.",
+          "translationAr": "مساء الجمعة أراد يوناس أن يسافر بالقطار من هامبورغ إلى ميونخ، لكن في المحطة الرئيسية كان كل شيء مختلفًا.",
+          "keyItems": [
+            "مساء الجمعة كان يوناس ناوي يسافر بالقطر من هامبورغ لميونخ، لكن في المحطة لقى كل حاجة اتغيرت.",
+            "wollte ماضي wollen، والفعل المساعد بيبعت المصدر fahren لآخر الجملة.",
+            "von ... nach ... الثنائي الثابت للسفر بين مدينتين.",
+            "doch رابط معناه «لكن»، وأقوى شوية من aber في الحكاية."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Sonntagmorgen wollte Sara mit dem Bus von Berlin nach Dresden fahren, doch am Bahnhof war alles anders.",
+              "ar": "صباح الحد كان سارة عايزة تسافر بالأتوبيس من برلين لدريسدن، لكن في المحطة كل حاجة كانت غير.",
+              "focus": ""
+            },
+            {
+              "de": "Am Montag wollte er mit dem Auto von Köln nach Bonn fahren, doch die Straße war gesperrt.",
+              "ar": "الاتنين كان عايز يسافر بالعربية من كولونيا لبون، لكن الطريق كان مقفول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am Gleis 7 wurde eine Verspätung von vierzig Minuten angekündigt.",
+          "translationAr": "على رصيف 7 أُعلن عن تأخير قدره أربعون دقيقة.",
+          "keyItems": [
+            "على رصيف 7 اتعلن إن القطر متأخر أربعين دقيقة.",
+            "wurde ... angekündigt مبني للمجهول في الماضي، والفاعل مش مهم هنا.",
+            "eine Verspätung von vierzig Minuten: von + مدة بتقول حجم التأخير.",
+            "am Gleis معناها «على الرصيف»، وحرف an مع الداتيف للمكان الثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Gleis 3 wurde eine Verspätung von zwanzig Minuten angekündigt.",
+              "ar": "على رصيف 3 اتعلن عن تأخير عشرين دقيقة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Flugsteig B wurde ein neuer Abflug angekündigt.",
+              "ar": "على بوابة الطيران B اتعلن عن إقلاع جديد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Über die Lautsprecher wurde dann erklärt, dass ein Gepäckstück ausgeladen werden musste.",
+          "translationAr": "ثم شُرح عبر مكبرات الصوت أنه كان لا بد من إنزال إحدى قطع الأمتعة.",
+          "keyItems": [
+            "وبعدها قالوا في المكبر إنه لازم تتنزّل شنطة من القطر.",
+            "wurde ... erklärt مبني للمجهول، واللي قال مش معروف أو مش مهم.",
+            "dass + werden musste: مبني للمجهول مع الفعل المساعد في الآخر.",
+            "ausgeladen فعل منفصل، والـ aus جزء من الفعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Über die Lautsprecher wurde erklärt, dass der Zug ausfallen musste.",
+              "ar": "في المكبر اتشرح إن القطر لازم يتلغي.",
+              "focus": ""
+            },
+            {
+              "de": "Über die Anzeige wurde mitgeteilt, dass alle Fahrspuren gesperrt werden mussten.",
+              "ar": "على الشاشة اتقال إن كل الحارات لازم تتقفل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Viele Reisende stiegen deshalb in den nächsten Zug ein, der über Hannover fuhr.",
+          "translationAr": "لذلك ركب كثير من المسافرين القطار التالي الذي كان يمر عبر هانوفر.",
+          "keyItems": [
+            "عشان كده ركاب كتير طلعوا القطر اللي بعده، اللي كان بيمر على هانوفر.",
+            "stiegen ... ein فعل منفصل: einsteigen، والبادئة ein رجعت لآخر الجملة.",
+            "in den Zug حركة (Wohin?) فبتاخد Akkusativ.",
+            "der über Hannover fuhr جملة وصفية للقطر، والفعل في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Viele Fahrgäste stiegen deshalb in den nächsten Bus ein, der zum Flughafen fuhr.",
+              "ar": "عشان كده ركاب كتير طلعوا الأتوبيس اللي بعده، اللي كان رايح المطار.",
+              "focus": ""
+            },
+            {
+              "de": "Zwei Frauen stiegen deshalb in die Straßenbahn ein, die in die Innenstadt fuhr.",
+              "ar": "ستين ركبوا الترام اللي بعده، اللي كان رايح وسط البلد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Jonas ließ seinen Koffer nicht unbeaufsichtigt und fragte einen Mitarbeiter der Bahn nach einer anderen Verbindung.",
+          "translationAr": "لم يترك يوناس حقيبته دون مراقبة، وسأل أحد موظفي السكة الحديد عن وصلة أخرى.",
+          "keyItems": [
+            "يوناس ما سابش شنطته لوحدها، وسأل موظف من السكة الحديد على وصلة تانية.",
+            "lassen + صفة: etwas unbeaufsichtigt lassen يعني «يسيب حاجة من غير رقابة».",
+            "fragen nach = يسأل عن معلومة، وeinen Mitarbeiter مفعول به في النصب.",
+            "der Bahn جاي في الداتيف بعد Mitarbeiter، لأنه مضاف إليه."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie ließ ihren Rucksack nicht unbeaufsichtigt und fragte eine Mitarbeiterin nach dem Ausgang.",
+              "ar": "ما سابتش شنطة ضهرها لوحدها، وسألت موظفة على المخرج.",
+              "focus": ""
+            },
+            {
+              "de": "Er ließ das Auto nicht stehen und fragte einen Fahrer nach dem Weg.",
+              "ar": "ما سابش العربية واقفة، وسأل سواق على الطريق.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende kam er mit zwei Stunden Verspätung in München an, und er sagte, dass die Fahrt trotzdem ruhig und angenehm war.",
+          "translationAr": "في النهاية وصل إلى ميونخ بتأخير ساعتين، وقال إن الرحلة كانت مع ذلك هادئة ومريحة.",
+          "keyItems": [
+            "في الآخر وصل ميونخ متأخر ساعتين، وقال إن المشوار رغم كده كان هادي ومريح.",
+            "kam ... an فعل منفصل: ankommen، والبادىء an في آخر الجملة.",
+            "mit zwei Stunden Verspätung: التأخير بيتقال بـ mit + المدة.",
+            "جملة dass في الآخر، والفعل war في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende kam sie mit einer Stunde Verspätung in Berlin an, und sie sagte, dass die Fahrt trotzdem schön war.",
+              "ar": "في الآخر وصلت برلين متأخرة ساعة، وقالت إن المشوار رغم كده كان جميل.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend kam der Bus mit zwanzig Minuten Verspätung in Köln an, und alle Fahrgäste waren trotzdem zufrieden.",
+              "ar": "بالليل وصل الأتوبيس كولونيا متأخر عشرين دقيقة، وكل الركاب كانوا رغم كده راضيين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Hauptbahnhof — المحطة الرئيسية\n- **Erklärung:** der größte Bahnhof einer Stadt\n- **Beispiel:** Am Hauptbahnhof war alles anders.\n\n##### das Gleis — الرصيف / السكة\n- **Erklärung:** der Platz am Bahnhof, wo der Zug hält\n- **Beispiel:** Am Gleis 7 wurde eine Verspätung angekündigt.\n\n##### ankündigen — يعلن\n- **Synonyme:** bekannt geben\n- **Beispiel:** Am Gleis 7 wurde eine Verspätung von vierzig Minuten angekündigt.\n\n##### das Gepäckstück — قطعة الأمتعة\n- **Erklärung:** ein einzelnes Stück Gepäck, zum Beispiel ein Koffer\n- **Beispiel:** Ein Gepäckstück musste ausgeladen werden.\n\n##### ausladen — ينزّل / يفرّغ\n- **Synonyme:** entladen\n- **Beispiel:** Ein Koffer musste aus dem Zug ausgeladen werden.\n\n##### die Verbindung — الوصلة / الربط\n- **Erklärung:** ein Zug oder Bus, mit dem man weiterkommt\n- **Beispiel:** Er fragte nach einer anderen Verbindung.\n\n##### unbeaufsichtigt — دون رقابة\n- **Erklärung:** ohne dass jemand aufpasst\n- **Beispiel:** Er ließ seinen Koffer nicht unbeaufsichtigt.\n\n##### der Reisende — المسافر\n- **Synonyme:** Fahrgast\n- **Beispiel:** Viele Reisende stiegen in den nächsten Zug ein.\n\n##### umsteigen — يغيّر المركبة\n- **Erklärung:** aus einem Zug aussteigen und in einen anderen einsteigen\n- **Beispiel:** In Hannover musste er in einen anderen Zug umsteigen.\n\n##### angenehm — مريح\n- **Synonyme:** schön, gut\n- **Beispiel:** Die Fahrt war trotzdem ruhig und angenehm.\n\n##### abfahren — يقوم / يتحرك\n- **Synonyme:** losfahren\n- **Beispiel:** Der Zug fährt von Gleis 4 ab.\n\n##### mieten — يستأجر\n- **Synonyme:** anmieten\n- **Beispiel:** Am Bahnhof kann man ein Auto mieten.\n\n##### der Ersatzbus — الأتوبيس البديل\n- **Erklärung:** ein Bus, der fährt, wenn der Zug ausfällt\n- **Beispiel:** Ersatzbusse stehen zur Weiterfahrt bereit.\n\n##### der Flugsteig — بوابة الطيران\n- **Synonyme:** Gate\n- **Beispiel:** Wir gehen zu Flugsteig B 15.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| das beliebteste Verkehrsmittel sein | يكون وسيلة المواصلات الأكثر شعبية |\n| das Flugzeug benutzen | يستخدم الطيارة |\n| einen Linienflug buchen | يحجز رحلة منتظمة |\n| mit der Fähre nach Schweden fahren | يسافر بالعبّارة للسويد |\n| ein Auto mieten | يستأجر عربية |\n| das Auto stehen lassen | يسيب العربية واقفة |\n| stundenlang im Stau stehen | يقف في الزحمة ساعات |\n| Verspätung haben | عنده تأخير |\n| das Gepäck nicht unbeaufsichtigt lassen | ما يسيبش الشنط من غير رقابة |\n| zu einem Gate gehen | يروح لبوابة الطيران |\n| sich am Ausgang befinden | يكون عند المخرج |\n| von Gleis 4 abfahren | يقوم من رصيف 4 |\n| Ersatzbusse stehen zur Weiterfahrt bereit | أتوبيسات بديلة جاهزة لتكملة الطريق |\n| in den Zug einsteigen | يركب القطر |\n| am Bahnhof ankommen | يوصل المحطة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| ruhig | هادئ | eine ruhige Fahrt |\n| angenehm | مريح | eine angenehme Reise |\n| pünktlich | في الموعد | ein pünktlicher Zug |\n| unbeaufsichtigt | دون رقابة | das Gepäck unbeaufsichtigt lassen |\n| voll | ممتلئ | ein voller Bahnhof |\n| nächste | التالي | der nächste Zug |\n| berühmt | مشهور | die berühmte S-Bahn |\n| beliebt | محبوب | ein beliebtes Verkehrsmittel |\n| frei | متاح | freie Plätze |\n| schnell | سريع | der schnellste Zug |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der nächste Zug (مذكر، Nominativ ← -e)\n- die ruhige Fahrt (مؤنث، Nominativ ← -e)\n- den nächsten Zug (مذكر، Akkusativ ← -en)\n- am Hauptbahnhof der kleinen Stadt (مؤنث، Genitiv ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الناقصة من الأداة.\n- ein pünktlicher Zug (مذكر، Nominativ ← -er)\n- ein angenehmes Erlebnis (محايد، Nominativ ← -es)\n- eine lange Fahrt (مؤنث، Nominativ ← -e)\n- mit einem kleinen Koffer (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية، وخاصة في الجمع.\n- viele Reisende (جمع ← -e)\n- bei pünktlichen Zügen (جمع، Dativ ← -en)\n- mit ruhiger Stimme (مؤنث، Dativ ← -er)\n\n**4. المقارنة:**\n- schnell ← schneller ← am schnellsten\n- lang ← länger ← am längsten\n- Der Zug war schneller als der Bus. (القطر كان أسرع من الأتوبيس)\n- Das ist die angenehmste Verbindung. (دي أريح وصلة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens und Präteritum\nالمبني للمجهول بيتكوّن من *werden* + Partizip II. بنستخدمه لما الفاعل مش مهم أو مش معروف. في الماضي *wurde* + Partizip II.\n- Eine Verspätung wird angekündigt. — بيتعلن عن تأخير.\n- Am Gleis 7 wurde eine Verspätung angekündigt. — على رصيف 7 اتعلن عن تأخير.\n- Das Gepäck muss ausgeladen werden. — الشنط لازم تتنزّل.\n- Alle Fahrspuren wurden gesperrt. — كل الحارات اتقفلت.\n**Hinweis:** الفاعل الحقيقي لو جه، بييجي بـ *von*: *Die Information wurde von der Bahn gegeben.*\n\n##### B. Trennbare Verben im Verkehr\nأفعال زي *einsteigen, aussteigen, umsteigen, abfahren, ankommen, mitnehmen* البادئة فيها بتنفصل وتروح لآخر الجملة في المضارع والماضي البسيط.\n- Ich steige in den Zug ein. — بركب القطر.\n- Der Zug fährt von Gleis 4 ab. — القطر بيقوم من رصيف 4.\n- Wir steigen in Hannover um. — بنغيّر القطر في هانوفر.\n- Er kam mit Verspätung an. — وصل متأخر.\n**Hinweis:** في جملة *dass* الفعل بيرجع متصل: *..., dass er mit Verspätung ankam.*\n\n##### C. Präpositionen bei Verkehrsmitteln\nوسائل المواصلات بتيجي مع *mit* + Dativ لما نكون راكبينها. والمكان اللي بنركب فيه أو بننزل فيه بياخد *in / an* + Akkusativ للحركة وDativ للسكون.\n- mit dem Zug, mit dem Bus, mit der Fähre, mit dem Flugzeug\n- in den Zug einsteigen (حركة ← Akkusativ)\n- im Zug sitzen (سكون ← Dativ)\n- am Gleis warten (سكون ← Dativ)\n- zum Flughafen fahren (اتجاه ← zu + Dativ)\n**Hinweis:** *zu Fuß* استثناء: بنقول *Ich gehe zu Fuß* من غير أداة.\n\n##### D. lassen + Infinitiv / Adjektiv\n* lassen* معناها «يخلي حد يعمل حاجة» أو «يسيب حاجة بحالة معينة». المفعول بييجي بعد *lassen* والفعل التاني في آخر الجملة.\n- Ich lasse das Auto in der Garage. — بسيب العربية في الجراج.\n- Er ließ den Koffer nicht unbeaufsichtigt. — ما سابش الشنطة من غير رقابة.\n- Wir lassen das Gepäck am Bahnhof. — بنسيب الشنط في المحطة.\n- Sie lässt sich Zeit. — بتاخد وقتها.\n**Hinweis:** *sich lassen* + مصدر معناها «يمكن»: *Das lässt sich leicht ändern.* (ده يتغير بسهولة)."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Womit fahren Sie zur Arbeit? | بتروح الشغل بإيه؟ |\n| Ich fahre mit dem Zug. | بروح بالقطر. |\n| Der Zug hat zwanzig Minuten Verspätung. | القطر متأخر عشرين دقيقة. |\n| Von welchem Gleis fährt der Zug ab? | القطر بيقوم من أنهي رصيف؟ |\n| Der Zug fährt von Gleis 4 ab. | القطر بيقوم من رصيف 4. |\n| Muss ich in Hannover umsteigen? | لازم أغيّر القطر في هانوفر؟ |\n| Wo ist der Ausgang? | المخرج فين؟ |\n| Gehen Sie zu einem Gate. | روح لبوابة الطيران. |\n| Ich habe einen Linienflug gebucht. | حجزت رحلة طيران منتظمة. |\n| Wir fahren mit der Fähre nach Schweden. | بنسافر بالعبّارة للسويد. |\n| Ich möchte ein Auto mieten. | عايز أستأجر عربية. |\n| Wir standen zwei Stunden im Stau. | قعدنا ساعتين في الزحمة. |\n| Lassen Sie das Gepäck nicht unbeaufsichtigt. | ما تسيبش الشنط من غير رقابة. |\n| Ersatzbusse stehen zur Weiterfahrt bereit. | أتوبيسات بديلة جاهزة لتكملة الطريق. |\n| Bitte um Verständnis für die Verspätung. | من فضلكم تفهموا التأخير. |\n| Die Durchsage war sehr leise. | الإعلان كان واطي جدًا. |\n| Ich nehme lieber die Straßenbahn. | أنا بفضل أركب الترام. |\n| Das Auto ist das beliebteste Verkehrsmittel. | العربية هي وسيلة المواصلات الأكثر شعبية. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Reisender muss mit einer Verspätung umgehen und findet trotzdem eine ruhige Fahrt.\nB. Ein Bahnmitarbeiter erklärt, wie man Fahrkarten kauft.\nC. Eine Gruppe von Touristen verliert ihr Gepäck am Flughafen.\nD. Jonas verpasst den Zug und bleibt eine Woche in Hamburg.\n\n##### Aufgabe 2: Detailfragen\n- Wohin wollte Jonas am Freitagabend fahren?\n- Wie lang war die Verspätung am Gleis 7?\n- Warum musste der Zug länger warten?\n- Was machten viele Reisende?\n- Was machte Jonas mit seinem Koffer?\n- Wie kam Jonas am Ende in München an?\n\n##### Context Clues\n- **Gleis** – من السياق: المكان اللي القطر بيقف فيه في المحطة.\n- **Verspätung** – من السياق: عكس الوصول في الموعد، ومربوطة بأربعين دقيقة.\n- **ausgeladen** – من السياق: فعل بيحصل للشنط قبل ما القطر يمشي.\n- **unbeaufsichtigt** – من السياق: حال الشنطة لما صاحبها يسيبها لوحدها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Womit fährst du normalerweise zur Arbeit oder zum Kurs?\n- Hast du in Deutschland schon einmal eine große Verspätung gehabt?\n- Was machst du, wenn der Zug ausfällt?\n- Fährst du lieber mit dem Zug oder mit dem Auto?\n- Hast du schon einmal ein Auto gemietet?\n- Was machst du mit deinem Gepäck, wenn du am Bahnhof wartest?\n- Welche Verkehrsmittel findest du in Deutschland am besten?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer Fahrt, die nicht gut gelaufen ist. Wohin wolltest du fahren? Was war das Problem? Was hast du dann gemacht? Wie bist du am Ende angekommen? Benutze das Passiv mindestens einmal und zwei trennbare Verben wie *einsteigen*, *abfahren* oder *ankommen*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن مشوار مشي وحش. كنت عايز تروح فين؟ المشكلة كانت إيه؟ عملت إيه بعدها؟ وصلت إزاي في الآخر؟ استخدم المبني للمجهول (Passiv) مرة على الأقل، وفعلين منفصلين زي *einsteigen* و*abfahren* و*ankommen*.\n\n##### Hilfreiche Sätze\n- Ich wollte mit dem Zug nach ... fahren.\n- Der Zug hatte leider vierzig Minuten Verspätung.\n- Am Gleis ... wurde eine Verspätung angekündigt.\n- Ich bin in ... umgestiegen.\n- Ich habe mein Gepäck nicht unbeaufsichtigt gelassen.\n- Am Ende kam ich mit zwei Stunden Verspätung an.\n- Trotzdem war die Fahrt ruhig und angenehm."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Verspätung“?",
+          "options": [
+            "الرصيف",
+            "التأخير",
+            "المخرج",
+            "الحقيبة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "التأخير"
+        },
+        {
+          "questionDe": "Was bedeutet „einsteigen“?",
+          "options": [
+            "ينزل",
+            "يركب",
+            "يغيّر",
+            "يستأجر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يركب"
+        },
+        {
+          "questionDe": "Was bedeutet „der Stau“?",
+          "options": [
+            "الزحمة",
+            "العبّارة",
+            "المحطة",
+            "البوابة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الزحمة"
+        },
+        {
+          "questionDe": "„Am Gleis 7 ___ eine Verspätung angekündigt.“",
+          "options": [
+            "hat",
+            "wurde",
+            "ist",
+            "waren"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wurde"
+        },
+        {
+          "questionDe": "„Er ließ seinen Koffer nicht ___ .“",
+          "options": [
+            "unbeaufsichtigt",
+            "unbeaufsichtigte",
+            "unbeaufsichtigten",
+            "unbeaufsichtigter"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "unbeaufsichtigt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Viele Reisende stiegen in den nächsten Zug ein.",
+            "Viele Reisende einstiegen in den nächsten Zug.",
+            "Viele Reisende stiegen ein in den nächsten Zug.",
+            "Viele Reisende stiegen in den nächsten Zug."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Viele Reisende stiegen in den nächsten Zug ein."
+        },
+        {
+          "questionDe": "„Ich fahre ___ Zug zur Arbeit.“",
+          "options": [
+            "in dem",
+            "mit dem",
+            "mit der",
+            "auf dem"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "mit dem"
+        },
+        {
+          "questionDe": "„Der Zug fährt von Gleis 4 ___ .“",
+          "options": [
+            "fahren",
+            "gefahren",
+            "ab",
+            "an"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ab"
+        },
+        {
+          "questionDe": "„Ich ___ das Auto in der Garage.“",
+          "options": [
+            "lasse",
+            "lässt",
+            "lassen",
+            "lasst"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "lasse"
+        },
+        {
+          "questionDe": "Welche Form passt? „Das ist die ___ Verbindung nach Berlin.“",
+          "options": [
+            "schnellste",
+            "schnellsten",
+            "schnellster",
+            "schnellstes"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "schnellste"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-13",
+    "subDe": "Verkehr und Verkehrsmittel",
+    "subAr": ""
+  }
+}

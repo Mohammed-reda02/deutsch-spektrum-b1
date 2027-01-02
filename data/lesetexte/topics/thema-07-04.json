@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-07-04",
+  "titleDe": "Tätigkeiten im Haushalt, Hausordnung",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-putzplan-im-treppenhaus",
+      "titleDe": "Der Putzplan im Treppenhaus",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In unserem Haus hängt seit Januar ein Putzplan im Treppenhaus, denn niemand wollte die Treppe mehr freiwillig putzen. Jede Wohnung muss einmal im Monat den Flur fegen und die Fenster im Treppenhaus sauber machen. Man darf keine Fahrräder im Flur stehen lassen und keine Möbel vor die Wohnungstür stellen. Frau Berger, unsere Vermieterin, sagt, dass wir die Mülltonnen erst am Abend rausstellen sollen. Weil ich am Wochenende oft arbeiten muss, tausche ich meinen Putztag manchmal mit dem Nachbarn aus dem dritten Stock. Seitdem ist das Haus viel sauberer, und bisher hat sich noch niemand beschwert.",
+          "ar": "في بيتنا معلّق منذ يناير جدول تنظيم للتنظيف في السلم، لأن لا أحد أراد أن ينظف السلم بمحض إرادته بعد ذلك. كل شقة يجب أن تكنس المدخل مرة في الشهر وتنظف نوافذ السلم. لا يجوز ترك دراجات في المدخل ولا وضع أثاث أمام باب الشقة. السيدة بيرغر، صاحبة البيت، تقول إننا يجب أن نخرج حاويات القمامة في المساء فقط. ولأنني كثيرًا ما أعمل في نهاية الأسبوع، أبدّل يوم تنظيفي أحيانًا مع الجار من الطابق الثالث. ومنذ ذلك الحين أصبح البيت أنظف بكثير، وحتى الآن لم يشتكِ أحد."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In unserem Haus hängt seit Januar ein Putzplan im Treppenhaus, denn niemand wollte die Treppe mehr freiwillig putzen.",
+          "translationAr": "في بيتنا معلّق منذ يناير جدول تنظيم للتنظيف في السلم، لأن لا أحد أراد أن ينظف السلم بمحض إرادته بعد ذلك.",
+          "keyItems": [
+            "من يناير فيه جدول تنضيف معلّق في سلم البيت، لأن محدش بقى عايز ينضف السلم بمزاجه.",
+            "hängt هنا معناها «معلّق»، مش «بيعلّق».",
+            "seit + داتيف معناها «منذ»، وبتستخدم مع حاجة بدأت ولسه مستمرة.",
+            "niemand معناها «محدش»، وهي نفي في نفسها ومش محتاجة nicht."
+          ],
+          "newExamples": [
+            {
+              "de": "In unserem Büro hängt seit Montag eine Liste an der Wand, denn niemand wollte den Kaffee mehr allein kochen.",
+              "ar": "في مكتبنا معلّق من الاثنين ليستة على الحيطة، لأن محدش بقى عايز يعمل القهوة لوحده.",
+              "focus": ""
+            },
+            {
+              "de": "In unserer Küche hängt seit einer Woche ein Plan, denn niemand wollte das Geschirr mehr allein spülen.",
+              "ar": "في مطبخنا معلّق من أسبوع جدول، لأن محدش بقى عايز يغسل المواعين لوحده.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Jede Wohnung muss einmal im Monat den Flur fegen und die Fenster im Treppenhaus sauber machen.",
+          "translationAr": "كل شقة يجب أن تكنس المدخل مرة في الشهر وتنظف نوافذ السلم.",
+          "keyItems": [
+            "كل شقة لازم تكنس المدخل مرة في الشهر وتنضف نوافذ السلم.",
+            "muss مودال بمعنى «لازم»، والفعل الأساسي fegen بيروح آخر الجملة في صيغة المصدر.",
+            "jede Wohnung فاعل مفرد، عشان كده muss في المفرد.",
+            "einmal im Monat معناها «مرة في الشهر»، وim هنا للزمن."
+          ],
+          "newExamples": [
+            {
+              "de": "Jede Wohnung muss einmal in der Woche den Müll rausbringen und die Tonnen sauber machen.",
+              "ar": "كل شقة لازم تطلع الزبالة مرة في الأسبوع وتنضف الحاويات.",
+              "focus": ""
+            },
+            {
+              "de": "Jeder Mieter muss zweimal im Jahr die Heizung prüfen und die Fenster putzen.",
+              "ar": "كل مستأجر لازم يكشف على التدفئة مرتين في السنة وينضف الشبابيك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Man darf keine Fahrräder im Flur stehen lassen und keine Möbel vor die Wohnungstür stellen.",
+          "translationAr": "لا يجوز ترك دراجات في المدخل ولا وضع أثاث أمام باب الشقة.",
+          "keyItems": [
+            "ممنوع تسيب عجل في المدخل، وممنوع تحط أثاث قدام باب الشقة.",
+            "man darf nicht معناها «ممنوع / مش مسموح»، وهي طريقة رسمية للقواعد.",
+            "keine نفي للاسم: keine Fahrräder, keine Möbel.",
+            "lassen + مصدر معناها «يسيب حد/حاجة تعمل حاجة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Man darf keine Sachen im Treppenhaus liegen lassen und keine Bilder in den Flur hängen.",
+              "ar": "ممنوع تسيب حاجات مرمية في السلم، وممنوع تعلّق صور في المدخل.",
+              "focus": ""
+            },
+            {
+              "de": "Man darf keine Haustiere in die Wohnung bringen und keine Partys nach zehn Uhr feiern.",
+              "ar": "ممنوع تدخل حيوانات أليفة الشقة، وممنوع تعمل حفلات بعد الساعة عشرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Frau Berger, unsere Vermieterin, sagt, dass wir die Mülltonnen erst am Abend rausstellen sollen.",
+          "translationAr": "السيدة بيرغر، صاحبة البيت، تقول إننا يجب أن نخرج حاويات القمامة في المساء فقط.",
+          "keyItems": [
+            "السيدة بيرغر صاحبة البيت بتقول إننا نطلّع الزبالة بالليل بس.",
+            "sollen هنا معناها «المفروض / مطلوب مننا»، مش «لازم» بالقوة.",
+            "dass بترمي الفعل المصرّف sollen للآخر.",
+            "erst am Abend معناها «بالليل بس»، يعني مش قبل كده."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Hausmeister, unser Nachbar, sagt, dass wir die Fahrräder erst am Morgen aus dem Keller holen sollen.",
+              "ar": "البواب، جارنا، بيقول إننا نطلّع العجل من القبو الصبح بس.",
+              "focus": ""
+            },
+            {
+              "de": "Die Vermieterin sagt, dass wir die Heizung erst im Oktober anmachen sollen.",
+              "ar": "صاحبة البيت بتقول إننا نشغّل التدفئة في أكتوبر بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Weil ich am Wochenende oft arbeiten muss, tausche ich meinen Putztag manchmal mit dem Nachbarn aus dem dritten Stock.",
+          "translationAr": "ولأنني كثيرًا ما أعمل في نهاية الأسبوع، أبدّل يوم تنظيفي أحيانًا مع الجار من الطابق الثالث.",
+          "keyItems": [
+            "عشان بشتغل كتير في الويك إند، ببدّل يوم التنضيف بتاعي ساعات مع الجار اللي في التالت.",
+            "weil في الأول، وبعد الجملة الثانوية بييجي الفعل tausche على طول.",
+            "tauschen mit + داتيف: mit dem Nachbarn.",
+            "manchmal معناها «ساعات / أحيانًا»، وبتيجي بعد الفعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil ich früh anfangen muss, tausche ich meinen Termin manchmal mit der Kollegin aus dem zweiten Büro.",
+              "ar": "عشان لازم أبدأ بدري، ببدّل موعدي ساعات مع الزميلة اللي في المكتب التاني.",
+              "focus": ""
+            },
+            {
+              "de": "Weil er am Samstag arbeitet, tauscht er seinen Putzdienst oft mit dem Mieter aus dem Erdgeschoss.",
+              "ar": "عشان بيشتغل السبت، بيبدّل نوبته في التنضيف كتير مع المستأجر اللي في الأرضي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Seitdem ist das Haus viel sauberer, und bisher hat sich noch niemand beschwert.",
+          "translationAr": "ومنذ ذلك الحين أصبح البيت أنظف بكثير، وحتى الآن لم يشتكِ أحد.",
+          "keyItems": [
+            "من ساعتها البيت بقى أنضف بكتير، ومحدش اشتكى لحد دلوقتي.",
+            "seitdem معناها «من ساعتها»، وبعدها الفعل على طول: Seitdem ist …",
+            "viel sauberer: المقارنة بتاخد viel للتأكيد، مش mehr.",
+            "bisher noch niemand = «محدش لحد دلوقتي»، وnoch بتدّي إحساس «لسه»."
+          ],
+          "newExamples": [
+            {
+              "de": "Seitdem ist die Küche viel ordentlicher, und bisher hat sich noch niemand beschwert.",
+              "ar": "من ساعتها المطبخ بقى أظم بكتير، ومحدش اشتكى لحد دلوقتي.",
+              "focus": ""
+            },
+            {
+              "de": "Seitdem ist es im Haus viel ruhiger, und bisher hat noch kein Nachbar etwas gesagt.",
+              "ar": "من ساعتها البيت بقى أهدى بكتير، ومحدش من الجيران قال حاجة لحد دلوقتي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Putzplan — جدول التنظيف\n- **Erklärung:** eine Liste, die zeigt, wer wann putzen muss\n- **Beispiel:** Seit Januar hängt ein Putzplan im Treppenhaus.\n\n##### das Treppenhaus — سلم العمارة\n- **Erklärung:** der Raum im Haus, in dem die Treppe ist\n- **Beispiel:** Der Putzplan hängt im Treppenhaus.\n\n##### putzen — ينظف\n- **Synonyme:** reinigen, säubern\n- **Beispiel:** Niemand wollte die Treppe mehr freiwillig putzen.\n\n##### fegen — يكنس\n- **Synonyme:** kehren, sauber machen\n- **Beispiel:** Jede Wohnung muss einmal im Monat den Flur fegen.\n\n##### die Mülltonne — حاوية القمامة\n- **Erklärung:** ein großer Behälter für Müll\n- **Beispiel:** Wir sollen die Mülltonnen erst am Abend rausstellen.\n\n##### rausstellen — يضع بالخارج\n- **Synonyme:** nach draußen stellen, hinstellen\n- **Beispiel:** Die Mülltonnen werden erst am Abend rausgestellt.\n\n##### die Vermieterin — صاحبة العقار\n- **Erklärung:** die Person, der das Haus gehört und die Miete bekommt\n- **Beispiel:** Frau Berger ist unsere Vermieterin.\n\n##### tauschen — يبادل\n- **Synonyme:** wechseln, austauschen\n- **Beispiel:** Ich tausche meinen Putztag mit dem Nachbarn.\n\n##### sich beschweren — يشتكي\n- **Synonyme:** klagen, sich beklagen\n- **Beispiel:** Bisher hat sich noch niemand beschwert.\n\n##### freiwillig — طوعًا\n- **Synonyme:** von selbst, unaufgefordert\n- **Beispiel:** Niemand putzte die Treppe freiwillig.\n\n##### die Hausordnung — لائحة البيت\n- **Erklärung:** die Regeln, die für alle Bewohner eines Hauses gelten\n- **Beispiel:** Die Hausordnung hängt im Treppenhaus.\n\n##### die Möbel — الأثاث\n- **Synonyme:** Einrichtung, Möbelstücke\n- **Beispiel:** Man darf keine Möbel vor die Wohnungstür stellen.\n\n##### die Treppe — السلم\n- **Synonyme:** Stufen, Aufgang\n- **Beispiel:** Niemand wollte die Treppe mehr putzen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| das Geschirr spülen | يغسل المواعين |\n| die Wäsche waschen | يغسل الغسيل |\n| die Wäsche bügeln | يكوي الغسيل |\n| Staub saugen | يشطف بالمكنسة |\n| das Bad putzen | ينظف الحمام |\n| das Zimmer aufräumen | يرتب الأوضة |\n| die Wohnung sauber machen | ينظف الشقة |\n| den Flur fegen | يكنس المدخل |\n| den Müll rausbringen | يطلّع الزبالة |\n| die Fenster putzen | ينظف الشبابيك |\n| Kannst du mir helfen? | تقدر تساعدني؟ |\n| keine Haustiere mitbringen | ممنوع تجيب حيوانات أليفة |\n| keine Partys feiern | ممنوع تعمل حفلات |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| sauber | نظيف | ein sauberes Treppenhaus |\n| schmutzig | وسخ | schmutzige Fenster |\n| freiwillig | بمحض الإرادة | freiwillig putzen |\n| ordentlich | مرتب | eine ordentliche Küche |\n| ruhig | هادئ | ruhige Nachbarn |\n| pünktlich | في الموعد | pünktliche Mieter |\n| gemeinsam | مشترك | die gemeinsame Treppe |\n| leise | هادي (صوت) | leise Musik |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- das saubere Treppenhaus (محايد، Nominativ ← -e)\n- die schmutzigen Fenster (جمع، Akkusativ ← -en)\n- der neue Putzplan (مذكر، Nominativ ← -e)\n- mit dem freundlichen Nachbarn (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein sauberes Haus (محايد، Nominativ ← -es)\n- eine ruhige Wohnung (مؤنث، Nominativ ← -e)\n- einen kleinen Flur (مذكر، Akkusativ ← -en)\n- in einem alten Haus (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, keine):** الصفة بتاخد النهاية القوية.\n- saubere Fenster (جمع، Nominativ ← -e)\n- keine lauten Partys (جمع، Akkusativ ← -e)\n- viele freundliche Nachbarn (جمع، Nominativ ← -e)\n- mit lauten Musikern (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، و*als* بتيجي بعدها للمقارنة.\n- sauber ← sauberer ← am saubersten\n- Seitdem ist das Haus viel sauberer. (من ساعتها البيت بقى أنضف بكتير)\n- Unser Flur ist kleiner als der Flur im dritten Stock. (مدخلنا أصغر من مدخل التالت)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Modalverben\nالمودال بيغيّر معنى الجملة: *müssen* = لازم، *dürfen* = مسموح، *sollen* = المفروض، *können* = يقدر، *wollen* = عايز. الفعل المصرّف في المكان التاني، والفعل الأساسي في الآخر في صيغة المصدر.\n- Jede Wohnung muss den Flur fegen. — كل شقة لازم تكنس المدخل.\n- Man darf hier nicht rauchen. — ممنوع التدخين هنا.\n- Du sollst die Mülltonnen rausstellen. — المفروض تطلّع الزبالة.\n- Kannst du mir helfen? — تقدر تساعدني؟\n**Hinweis:** *müssen* و*dürfen* و*sollen* مفيش فيهم *-t* في آخر *ich/er*: *ich muss*, *er darf*, *sie soll*.\n\n##### B. Negation: nicht, kein, niemand, nichts\n*kein* بتنفي الاسم اللي معاه أداة نكرة أو بدون أداة. *nicht* بتنفي الفعل أو الصفة أو الاسم المعرّف. *niemand* و*nichts* و*nie* نفي في نفسهم.\n- Man darf keine Fahrräder im Flur lassen. — ممنوع تسيب عجل في المدخل.\n- Die Treppe ist nicht sauber. — السلم مش نظيف.\n- Niemand wollte die Treppe putzen. — محدش عايز ينضف السلم.\n- Ich habe nichts gehört. — مسألتش حاجة.\n**Hinweis:** *kein* بتتصرف زي *ein*: *keinen Flur*, *keine Möbel*, *kein Fahrrad*.\n\n##### C. lassen + Infinitiv\n*lassen* + مصدر معناها «يسيب حد يعمل حاجة» أو «يسيب حاجة زي ما هي».\n- Man darf keine Fahrräder im Flur stehen lassen. — ممنوع تسيب عجل واقف في المدخل.\n- Ich lasse die Fenster am Wochenende putzen. — بخلّي حد ينضف الشبابيك في الويك إند.\n- Wir lassen die Tür offen. — بنسيب الباب مفتوح.\n**Hinweis:** في الماضي المركب: *Ich habe die Fenster putzen lassen.*\n\n##### D. seit, seitdem und bis\n*seit* بتيجي مع اسم أو ظرف (منذ). *seitdem* بتربط جملتين وتحكي إن حاجة بدأت في الماضي ومستمرة. *bis* معناها «لحد».\n- Seit Januar hängt ein Putzplan im Treppenhaus. — من يناير فيه جدول تنضيف معلّق في السلم.\n- Seitdem ist das Haus viel sauberer. — من ساعتها البيت بقى أنضف بكتير.\n- Ich putze bis zwölf Uhr. — بنضف لحد الساعة ١٢.\n**Hinweis:** *seit* + داتيف دايماً: *seit einem Monat*, *seit dem Januar*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Kannst du mir bitte helfen? | تقدر تساعدني لو سمحت؟ |\n| Ich muss noch das Geschirr spülen. | لسه لازم أغسل المواعين. |\n| Ich muss die Wäsche waschen und bügeln. | لازم أغسل الغسيل وأكويه. |\n| Ich muss noch Staub saugen. | لسه لازم أشطف بالمكنسة. |\n| Ich räume heute das Zimmer auf. | النهارده هرتب الأوضة. |\n| Ich putze das Bad am Samstag. | بنضف الحمام السبت. |\n| Wer fegt heute den Flur? | مين هيكنس المدخل النهارده؟ |\n| Heute bin ich mit Putzen dran. | النهارده دوري في التنضيف. |\n| Man darf keine Haustiere mitbringen. | ممنوع تجيب حيوانات أليفة. |\n| Man darf keine Partys feiern. | ممنوع تعمل حفلات. |\n| Die Hausordnung hängt im Treppenhaus. | لائحة البيت معلقة في السلم. |\n| Bitte stell die Fahrräder in den Keller. | حط العجل في القبو لو سمحت. |\n| Die Mülltonnen kommen am Abend raus. | حاويات الزبالة بتطلع بالليل. |\n| Ich tausche meinen Putztag mit ... | ببدّل يوم التنضيف بتاعي مع ... |\n| Können wir das später machen? | نقدر نعمل ده بعدين؟ |\n| Ich habe mich beim Vermieter beschwert. | اشتكيت عند صاحب البيت. |\n| Seitdem ist alles viel besser. | من ساعتها كل حاجة بقت أحسن بكتير. |\n| Die Treppe ist wieder schmutzig. | السلم بقى وسخ تاني. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Wie die Bewohner eines Hauses die Reinigung und die Regeln im Haus organisieren.\nB. Wie man eine neue Wohnung in Deutschland mietet.\nC. Warum der Nachbar aus dem dritten Stock ausziehen will.\nD. Wie man Möbel im Treppenhaus repariert.\n\n##### Aufgabe 2: Detailfragen\n- Seit wann hängt ein Putzplan im Treppenhaus, und warum?\n- Was muss jede Wohnung einmal im Monat machen?\n- Was darf man im Flur nicht lassen?\n- Was sagt die Vermieterin über die Mülltonnen?\n- Warum tauscht der Erzähler manchmal seinen Putztag?\n- Wie ist die Situation im Haus heute?\n\n##### Context Clues\n- **Putzplan** – من السياق: جدول معلّق بيقول كل شقة تنضف إمتى.\n- **Hausordnung** – من السياق: قواعد البيت، زي ممنوع العجل في المدخل.\n- **Vermieterin** – من السياق: صاحبة البيت اللي بتحدد القواعد للمستأجرين.\n- **freiwillig** – من السياق: من غير ما حد يجبرك، وده اللي محدش عمله."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wer macht bei dir zu Hause die Hausarbeit?\n- Welche Arbeit im Haushalt machst du gern, und welche gar nicht?\n- Wie oft putzt du deine Wohnung?\n- Gibt es bei euch im Haus eine Hausordnung, und was steht darin?\n- Was darf man bei euch im Haus nicht machen?\n- Hast du dich schon einmal über einen Nachbarn beschwert?\n- Wie teilst du die Hausarbeit mit anderen auf?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, wie die Hausarbeit in deiner Wohnung organisiert ist. Wer macht was, und wie oft? Was ist erlaubt und was nicht? Benutze mindestens vier Modalverben (*müssen, dürfen, sollen, können*) und zwei Sätze mit *kein* oder *niemand*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين شغل البيت عندك بيتنظّم إزاي. مين بيعمل إيه وقد إيه؟ وإيه المسموح وإيه الممنوع؟ استخدم على الأقل ٤ أفعال مودال (*müssen, dürfen, sollen, können*) وجملتين بـ *kein* أو *niemand*.\n\n##### Hilfreiche Sätze\n- Bei uns putze ich am Samstag.\n- Ich muss noch das Geschirr spülen.\n- Meine Schwester kümmert sich um die Wäsche.\n- Man darf bei uns nicht ...\n- Ich darf am Abend keine Musik hören.\n- Wir tauschen die Aufgaben oft.\n- Seitdem ist es bei uns viel ruhiger."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Hausordnung“?",
+          "options": [
+            "جدول التنظيف",
+            "لائحة البيت",
+            "حاوية الزبالة",
+            "السلم"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "لائحة البيت"
+        },
+        {
+          "questionDe": "Was bedeutet „fegen“?",
+          "options": [
+            "يكوي",
+            "يغسل",
+            "يكنس",
+            "يعلّق"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يكنس"
+        },
+        {
+          "questionDe": "Was bedeutet „sich beschweren“?",
+          "options": [
+            "يشتكي",
+            "يساعد",
+            "يبدّل",
+            "ينظف"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يشتكي"
+        },
+        {
+          "questionDe": "„Jede Wohnung ___ den Flur fegen.“",
+          "options": [
+            "muss",
+            "müssen",
+            "musst",
+            "müsst"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "muss"
+        },
+        {
+          "questionDe": "„Man darf keine Fahrräder im Flur ___ lassen.“",
+          "options": [
+            "stehen",
+            "steht",
+            "stellte",
+            "gestanden"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "stehen"
+        },
+        {
+          "questionDe": "„Ich habe ___ Zeit heute.“",
+          "options": [
+            "nicht",
+            "kein",
+            "keine",
+            "nichts"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "keine"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Seitdem ist das Haus viel sauberer.",
+            "Seitdem das Haus ist viel sauberer.",
+            "Seitdem viel sauberer ist das Haus.",
+            "Seitdem ist viel sauberer das Haus."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Seitdem ist das Haus viel sauberer."
+        },
+        {
+          "questionDe": "„___ Januar hängt ein Putzplan im Treppenhaus.“",
+          "options": [
+            "Vor",
+            "Seit",
+            "Für",
+            "Bis"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seit"
+        },
+        {
+          "questionDe": "„Frau Berger sagt, dass wir die Mülltonnen am Abend ___ sollen.“",
+          "options": [
+            "rausstellen",
+            "rausstellt",
+            "rausstellten",
+            "rausgestellt"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "rausstellen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Weil ich am Wochenende arbeite, tausche ich meinen Putztag.",
+            "Weil ich am Wochenende arbeite, ich tausche meinen Putztag.",
+            "Weil ich arbeite am Wochenende, tausche ich meinen Putztag.",
+            "Weil am Wochenende ich arbeite, tausche ich meinen Putztag."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Weil ich am Wochenende arbeite, tausche ich meinen Putztag."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "07",
+    "mainDe": "Wohnen und Haushalt",
+    "mainAr": "السكن والمنزل",
+    "subId": "07-04",
+    "subDe": "Tätigkeiten im Haushalt, Hausordnung",
+    "subAr": ""
+  }
+}

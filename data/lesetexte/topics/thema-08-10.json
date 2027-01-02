@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-10",
+  "titleDe": "Über Ausflugsziele sprechen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-ausflug-in-die-sachsische-schweiz",
+      "titleDe": "Ein Ausflug in die Sächsische Schweiz",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am letzten Samstag machte unsere Abteilung einen Ausflug in die Sächsische Schweiz. Unser Chef hatte drei Ziele vorgeschlagen, aber die Basteibrücke fanden wir am interessantesten. Mit der S-Bahn fuhren wir bis Kurort Rathen und dann mit der Fähre über die Elbe. Der Weg zur Brücke war steiler und länger, als ich gedacht hatte. Von oben hatten wir eine fantastische Aussicht auf die Elbe und die Berge. Am Abend sagte Frau Weber, dass dieser Ausflug für sie fast wie ein Kurzurlaub war und dass sie im nächsten Jahr unbedingt wiederkommen möchte.",
+          "ar": "يوم السبت اللي فات عمل قسمنا رحلة إلى ساكسونيا السويسرية. مديرنا كان اقترح تلات أماكن، لكن جسر باستاي كان الأكثر إثارة للاهتمام بالنسبة لنا. بركوب قطار S-Bahn رحنا لحد كورأورت راتن، وبعدين بالعبّارة عبر نهر الإلبه. الطريق للجسر كان أشد انحدارًا وأطول مما كنت متوقع. ومن فوق كان عندنا منظر رائع على الإلبه والجبال. وفي المساء قالت السيدة فيبر إن الرحلة دي كانت ليها تقريبًا زي إجازة قصيرة، وإنها عايزة ترجع تاني السنة الجاية من غير كلام."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am letzten Samstag machte unsere Abteilung einen Ausflug in die Sächsische Schweiz.",
+          "translationAr": "يوم السبت الماضي قام قسمنا برحلة إلى ساكسونيا السويسرية.",
+          "keyItems": [
+            "القسم بتاعنا عمل رحلة يوم السبت اللي فات لساكسونيا السويسرية. جملة بسيطة بتقول مين عمل إيه وامتى وفين.",
+            "Am letzten Samstag في الأول، فالفعل machte جاي قبله الفاعل مباشرة.",
+            "einen Ausflug machen تعبير ثابت معناه «يعمل رحلة»، مش nehmen.",
+            "in die Sächsische Schweiz حركة (Wohin?) فبتاخد Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Am letzten Freitag machte unsere Gruppe einen Ausflug in den Harz.",
+              "ar": "يوم الجمعة اللي فات عملت مجموعتنا رحلة لهارتس.",
+              "focus": ""
+            },
+            {
+              "de": "Am letzten Sonntag machte seine Familie einen Ausflug an die Ostsee.",
+              "ar": "يوم الأحد اللي فات عملت عيلته رحلة على بحر البلطيق.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Unser Chef hatte drei Ziele vorgeschlagen, aber die Basteibrücke fanden wir am interessantesten.",
+          "translationAr": "كان مديرنا قد اقترح ثلاثة أماكن، لكن جسر باستاي وجدناه الأكثر إثارة للاهتمام.",
+          "keyItems": [
+            "المدير اقترح تلات أماكن، وإحنا شفنا إن جسر باستاي أحلى وأغرب واحد فيهم كلهم.",
+            "hatte ... vorgeschlagen: ماضي مركب بالماضي المساعد، عشان الاقتراح كان قبل الرحلة نفسها.",
+            "am interessantesten أعلى درجة في المقارنة، وبتاخد am + نهاية -en.",
+            "aber بترجع الفعل للموضع التاني بعدها، مش زي und."
+          ],
+          "newExamples": [
+            {
+              "de": "Unsere Lehrerin hatte zwei Museen vorgeschlagen, aber das Technikmuseum fanden wir am besten.",
+              "ar": "مدرستنا كانت اقترحت متحفين، لكن متحف التكنولوجيا شفناه الأحسن.",
+              "focus": ""
+            },
+            {
+              "de": "Sein Bruder hatte drei Restaurants vorgeschlagen, aber das kleine am Hafen fanden wir am gemütlichsten.",
+              "ar": "أخوه كان اقترح تلات مطاعم، لكن الصغير اللي على المينا شفناه الأدفأ.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Mit der S-Bahn fuhren wir bis Kurort Rathen und dann mit der Fähre über die Elbe.",
+          "translationAr": "بركوب قطار S-Bahn ذهبنا حتى كورأورت راتن، ثم بالعبّارة عبر نهر الإلبه.",
+          "keyItems": [
+            "ركبنا القطار السريع لحد محطة راتن، وبعد كده عبرنا النهر بالمركب.",
+            "الجملة بدأت بـ Mit der S-Bahn، فالفاعل wir جاي بعد الفعل.",
+            "bis بتحدد نهاية المكان، وüber هنا معناها «عبر / من فوق».",
+            "fuhren ماضي fahren، وفيه تغيير في حرف العلة."
+          ],
+          "newExamples": [
+            {
+              "de": "Mit dem Bus fuhren wir bis zum Hauptbahnhof und dann mit dem Taxi zum Hotel.",
+              "ar": "بالأتوبيس رحنا لمحطة القطر الرئيسية وبعدين بالتاكسي للفندق.",
+              "focus": ""
+            },
+            {
+              "de": "Mit dem Fahrrad fuhren sie bis zum See und dann mit dem Boot über den See.",
+              "ar": "بالعجلة راحوا لحد البحيرة وبعدين بالمركب عبر البحيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Der Weg zur Brücke war steiler und länger, als ich gedacht hatte.",
+          "translationAr": "كان الطريق إلى الجسر أشد انحدارًا وأطول مما كنت متوقعًا.",
+          "keyItems": [
+            "الطريق طلع أشد انحدار وأطول بكتير من اللي كنت فاكره.",
+            "steiler وlänger صفتين في المقارنة، والاتنين بيرجعوا لنفس الاسم der Weg.",
+            "als بعد المقارنة معناها «من»، وals ich gedacht hatte يعني «مما كنت متوقع».",
+            "als مش wie: wie بتقارن بالتساوي، وals بالفرق."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Fahrt zum Museum war kürzer und billiger, als wir gedacht hatten.",
+              "ar": "المشوار للمتحف كان أقصر وأرخص مما كنا متوقعين.",
+              "focus": ""
+            },
+            {
+              "de": "Der Aufstieg war schwieriger und gefährlicher, als der Reiseführer geschrieben hatte.",
+              "ar": "الطلعة كانت أصعب وأخطر مما كتب المرشد السياحي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Von oben hatten wir eine fantastische Aussicht auf die Elbe und die Berge.",
+          "translationAr": "من الأعلى كان عندنا منظر رائع على نهر الإلبه والجبال.",
+          "keyItems": [
+            "من فوق شفنا منظر جميل جدًا على النهر والجبال، منظر يستاهل التعب كله.",
+            "Von oben ظرف مكان في الأول، فالفعل hatten بييجي قبل الفاعل.",
+            "eine Aussicht auf + Akkusativ تعبير ثابت للمنظر على حاجة معينة.",
+            "fantastisch صفة قوية، مش محتاجة sehr قبلها."
+          ],
+          "newExamples": [
+            {
+              "de": "Von oben hatten wir einen wunderbaren Blick auf den See und die Altstadt.",
+              "ar": "من فوق كان عندنا منظر بديع على البحيرة والبلدة القديمة.",
+              "focus": ""
+            },
+            {
+              "de": "Vom Turm hatten die Besucher eine fantastische Aussicht auf die Stadt.",
+              "ar": "من البرج كان للزوار منظر رائع على المدينة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend sagte Frau Weber, dass dieser Ausflug für sie fast wie ein Kurzurlaub war und dass sie im nächsten Jahr unbedingt wiederkommen möchte.",
+          "translationAr": "وفي المساء قالت السيدة فيبر إن هذه الرحلة كانت لها تقريبًا مثل إجازة قصيرة، وإنها تريد أن تعود بلا شك في السنة القادمة.",
+          "keyItems": [
+            "بالليل قالت السيدة فيبر إن الرحلة دي كانت ليها زي إجازة صغيرة، وإنها لازم ترجع تاني السنة الجاية.",
+            "جملتين بـ dass، وكل واحدة الفعل المصرّف فيها في الآخر.",
+            "für sie معناها «بالنسبة لها»، وfast wie بتقارن من غير تطابق كامل.",
+            "möchte جاية في آخر الجملة التانية بعد dass، وunbedingt معناها «لازم / من غير نقاش»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend sagte Herr Klein, dass dieser Tag für ihn wie ein kleines Fest war und dass er gern öfter mitkommen würde.",
+              "ar": "بالليل قال السيد كلاين إن اليوم ده كان له زي عيد صغير، وإنه يحب يجي معاهم كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende sagte die Gruppe, dass der Ausflug für alle ein großes Erlebnis war und dass sie im Sommer wieder wandern möchte.",
+              "ar": "في الآخر قالت المجموعة إن الرحلة كانت للكل تجربة كبيرة، وإنها عايزة تمشي تاني في الصيف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Abteilung — القسم في الشركة\n- **Erklärung:** ein Teil einer Firma\n- **Beispiel:** Am letzten Samstag machte unsere Abteilung einen Ausflug.\n\n##### vorschlagen — يقترح\n- **Synonyme:** empfehlen\n- **Beispiel:** Unser Chef hatte drei Ziele vorgeschlagen.\n\n##### die Aussicht — المنظر\n- **Synonyme:** Blick, Panorama\n- **Beispiel:** Von oben hatten wir eine fantastische Aussicht.\n\n##### steil — شديد الانحدار\n- **Synonyme:** abschüssig\n- **Beispiel:** Der Weg zur Brücke war steiler als gedacht.\n\n##### die Fähre — العبّارة\n- **Erklärung:** ein Schiff, das Menschen und Autos über das Wasser bringt\n- **Beispiel:** Mit der Fähre fuhren wir über die Elbe.\n\n##### wandern — يمشي في الطبيعة\n- **Erklärung:** lange in der Natur zu Fuß gehen\n- **Beispiel:** Wir wanderten drei Stunden bis zur Brücke.\n\n##### die Seilbahn — التلفريك\n- **Erklärung:** Kabinen, die an einem Seil über den Berg fahren\n- **Beispiel:** Mit der Seilbahn kommt man schneller nach oben.\n\n##### besichtigen — يزور للمشاهدة\n- **Synonyme:** anschauen\n- **Beispiel:** Wir besichtigten die Basteibrücke.\n\n##### beliebt — محبوب\n- **Synonyme:** gefragt\n- **Beispiel:** Die Sächsische Schweiz ist bei Touristen beliebt.\n\n##### beeindruckend — مثير للإعجاب\n- **Synonyme:** eindrucksvoll\n- **Beispiel:** Die Brücke ist sehr beeindruckend.\n\n##### unbedingt — لازم / بلا شك\n- **Synonyme:** auf jeden Fall\n- **Beispiel:** Sie möchte im nächsten Jahr unbedingt wiederkommen.\n\n##### der Kurzurlaub — إجازة قصيرة\n- **Erklärung:** eine kurze Reise von zwei oder drei Tagen\n- **Beispiel:** Dieser Ausflug war fast wie ein Kurzurlaub.\n\n##### das Denkmal — النصب التذكاري\n- **Erklärung:** ein Stein oder eine Figur, die an eine Person oder ein Ereignis erinnert\n- **Beispiel:** Am Ende des Weges steht ein Denkmal.\n\n##### wiederkommen — يعود مرة أخرى\n- **Synonyme:** zurückkommen\n- **Beispiel:** Im nächsten Jahr will sie wiederkommen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Ausflug machen | يقوم برحلة قصيرة |\n| einen Ausflug buchen | يحجز رحلة |\n| ein berühmtes Ausflugsziel sein | يكون مكان رحلة مشهور |\n| drei Ziele vorschlagen | يقترح ثلاثة أماكن |\n| eine fantastische Aussicht bieten | يوفر منظرًا رائعًا |\n| vor allem bei jungen Menschen beliebt sein | محبوب خاصة عند الشباب |\n| eine Stadt auf eine interessante Art kennenlernen | يتعرّف على مدينة بطريقة ممتعة |\n| etwas Besonderes kaufen können | يستطيع شراء شيء مميز |\n| ein Denkmal besichtigen | يزور نصبًا تذكاريًا |\n| mit der Seilbahn fahren | يركب التلفريك |\n| warme Kleidung tragen müssen | يجب أن يلبس ملابس دافئة |\n| Ich war schon mehrmals dort. | كنت هناك عدة مرات. |\n| Das musst du unbedingt sehen! | لازم تشوف ده من غير كلام! |\n| eine Wanderung machen | يقوم بمشية في الطبيعة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| interessant | مثير للاهتمام | die interessanteste Brücke |\n| steil | شديد الانحدار | ein steiler Weg |\n| lang | طويل | eine lange Wanderung |\n| fantastisch | رائع | eine fantastische Aussicht |\n| berühmt | مشهور | ein berühmtes Ausflugsziel |\n| beliebt | محبوب | bei jungen Menschen beliebt |\n| sehenswert | يستحق المشاهدة | eine sehenswerte Stadt |\n| beeindruckend | مثير للإعجاب | ein beeindruckender Berg |\n| warm | دافئ | warme Kleidung |\n| anstrengend | متعب | eine anstrengende Tour |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، و*-en* في كل الحالات الأخرى.\n- die schönste Aussicht (مؤنث، Nominativ ← -e)\n- der steile Weg (مذكر، Nominativ ← -e)\n- den steilen Weg (مذكر، Akkusativ ← -en)\n- mit der kleinen Fähre (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة النكرة ما خدتهاش.\n- ein berühmtes Ausflugsziel (محايد، Nominativ ← -es)\n- ein steiler Weg (مذكر، Nominativ ← -er)\n- eine fantastische Aussicht (مؤنث، Nominativ ← -e)\n- einen langen Weg (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد النهاية القوية، ودي بتبان كويس في الجمع.\n- warme Kleidung (مؤنث، بدون أداة ← -e)\n- interessante Ziele (جمع، Akkusativ ← -e)\n- bei jungen Menschen (جمع، Dativ ← -en)\n\n**4. المقارنة والتفضيل (Komparativ / Superlativ):**\n- steil ← steiler ← am steilsten\n- lang ← länger ← am längsten\n- interessant ← interessanter ← am interessantesten\n- Die Basteibrücke fanden wir am interessantesten. (شفنا جسر باستاي الأكثر إثارة)\n- Der Weg war länger als gedacht. (الطريق كان أطول مما توقعنا)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Komparativ und Superlativ\nالمقارنة في الألماني ليها تلات درجات: الصفة العادية، و*Komparativ* بـ *-er*، و*Superlativ* بـ *am ... -sten*. الصفات القصيرة بتاخد Umlaut كتير: *lang → länger*, *warm → wärmer*, *groß → größer*.\n- Der Weg war lang. — الطريق كان طويل.\n- Der Weg war länger. — الطريق كان أطول.\n- Der Weg war am längsten. — الطريق كان الأطول.\n- Die Basteibrücke fanden wir am interessantesten. — شفنا جسر باستاي الأكثر إثارة للاهتمام.\n- Der Ausflug nach Salzburg gefällt mir am besten. — رحلة سالزبورغ هي اللي عجبتني أكتر واحد.\n\n##### B. Vergleiche mit als und wie\n*als* بتيجي مع المقارنة اللي فيها فرق، و*wie* بتيجي مع التساوي. لو غلطت بينهم المعنى بيتقلب.\n- Der Weg war länger, als ich gedacht hatte. — الطريق كان أطول مما كنت متوقع.\n- Dieser Ausflug war genauso schön wie ein Kurzurlaub. — الرحلة دي كانت جميلة زي إجازة قصيرة بالظبط.\n- Die Fahrt mit der Fähre war billiger als die Fahrt mit dem Taxi. — العبّارة كانت أرخص من التاكسي.\n- Der Berg ist nicht so hoch wie die Zugspitze. — الجبل مش عالي زي تسوغشبيتسه.\n**Hinweis:** *so ... wie* للتساوي، و*als* لوحدها للفرق، وممنوع *als wie* مع بعض.\n\n##### C. Superlativ mit am\nفي الوصف بنستخدم *am* + الصفة + *-sten*. لو الصفة آخرها *-t* أو *-d* بنزود *-esten*: *am interessantesten*.\n- am besten — الأفضل\n- am schönsten — الأجمل\n- am interessantesten — الأكثر إثارة\n- am anstrengendsten — الأكثر تعبًا\n**Hinweis:** لو الصفة قبل الاسم بنستخدم *der / die / das* + *-ste*: *die schönste Aussicht*.\n\n##### D. Wortstellung: Zeit oder Ort am Satzanfang\nلو الجملة بدأت بزمن أو مكان، الفعل بييجي في الموضع التاني والفاعل بعده. القاعدة دي بتظهر في النص في أكتر من جملة.\n- Am letzten Samstag machte unsere Abteilung einen Ausflug. — السبت اللي فات عمل قسمنا رحلة.\n- Mit der S-Bahn fuhren wir bis Kurort Rathen. — بالقطار السريع رحنا لحد راتن.\n- Von oben hatten wir eine fantastische Aussicht. — من فوق كان عندنا منظر رائع.\n**Hinweis:** الغلط الشائع إن الفاعل ييجي قبل الفعل بعد ظرف البداية: *Am Samstag unsere Abteilung machte ...* ده غلط."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| einen Ausflug machen | يقوم برحلة قصيرة |\n| einen Ausflug buchen | يحجز رحلة |\n| Ich hätte gern Informationen über ... | كنت عايز معلومات عن ... |\n| Der Ausflug nach Salzburg gefällt mir am besten. | رحلة سالزبورغ عجبتني أكتر واحد. |\n| Das ist ein berühmtes Ausflugsziel. | ده مكان رحلة مشهور. |\n| Das Museum hat drei Millionen Besucher im Jahr. | المتحف عنده تلات مليون زائر في السنة. |\n| Das ist vor allem bei jungen Menschen sehr beliebt. | ده محبوب جدًا خاصة عند الشباب. |\n| So lernt man die Stadt auf eine interessante Art kennen. | كده تتعرّف على المدينة بطريقة ممتعة. |\n| Die Brücke bietet eine fantastische Aussicht. | الجسر بيوفر منظر رائع. |\n| Dort kann man etwas Besonderes kaufen. | هناك تقدر تشتري حاجة مميزة. |\n| Wir können ein Denkmal besichtigen. | نقدر نزور نصب تذكاري. |\n| Mit der Seilbahn fährt man auf den Berg. | بالتلفريك تطلع الجبل. |\n| Man muss warme Kleidung tragen. | لازم تلبس ملابس دافئة. |\n| Ich war schon mehrmals dort. | كنت هناك أكتر من مرة. |\n| Das musst du unbedingt sehen! | لازم تشوف ده من غير كلام! |\n| Wie lange dauert der Ausflug? | الرحلة بتاخد قد إيه؟ |\n| Was kann man dort erleben? | إيه اللي تقدر تعمله هناك؟ |\n| Das klingt sehr gut. | ده يبان جميل جدًا. |\n| Ich finde den Ausflug interessant. | أنا شايف الرحلة مثيرة للاهتمام. |\n| Der Ausflug war langweilig. | الرحلة كانت مملة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Firma macht einen Ausflug, der bei allen besser ankommt als erwartet.\nB. Eine Familie zieht in die Sächsische Schweiz und sucht eine Wohnung.\nC. Ein Chef verbietet seinen Mitarbeitern den Ausflug wegen des Wetters.\nD. Eine Gruppe von Studenten schreibt einen Bericht über die Elbe.\n\n##### Aufgabe 2: Detailfragen\n- Wohin machte die Abteilung am Samstag einen Ausflug?\n- Wie viele Ziele hatte der Chef vorgeschlagen?\n- Welches Ziel fanden die Kollegen am interessantesten?\n- Wie kamen die Leute bis Kurort Rathen?\n- Wie war der Weg zur Brücke?\n- Was sagte Frau Weber am Abend?\n\n##### Context Clues\n- **vorgeschlagen** – من السياق: فعل مرتبط بالاختيار بين أماكن قبل الرحلة.\n- **steiler** – من السياق: وصف للطريق الصاعد في الجبال، عكس مستوي.\n- **Aussicht** – من السياق: الشيء الذي تراه من مكان عالٍ.\n- **Kurzurlaub** – من السياق: مقارنة الرحلة القصيرة بإجازة، لأنها كانت ممتعة ومريحة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welchen Ausflug hast du in Deutschland schon gemacht?\n- Welche Ausflugsziele findest du interessant, und welche findest du langweilig?\n- Fährst du lieber mit der Bahn oder mit dem Auto zu einem Ausflugsziel?\n- Warst du schon einmal auf einem Berg oder an einem See?\n- Was muss man auf so einer Wanderung unbedingt mitnehmen?\n- Welche Stadt in Deutschland möchtest du unbedingt sehen?\n- Mit wem machst du am liebsten Ausflüge?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Ausflug, den du gemacht hast. Wohin bist du gefahren? Wer war dabei? Wie war der Weg? Was hat dir am besten gefallen, und was fandest du weniger gut? Benutze mindestens zwei Vergleiche mit *als* und einen Superlativ mit *am ... -sten*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن رحلة عملتها. رحت فين؟ مين كان معاك؟ الطريق كان عامل إيه؟ إيه اللي عجبك أكتر، وإيه اللي ما عجبكش؟ استخدم على الأقل مقارنتين بـ *als* ومقارنة من أعلى درجة بـ *am ... -sten*.\n\n##### Hilfreiche Sätze\n- Am letzten Wochenende habe ich einen Ausflug nach ... gemacht.\n- Wir sind mit der Bahn / mit dem Auto gefahren.\n- Der Weg war länger, als ich gedacht hatte.\n- Die Aussicht war fantastisch.\n- Am besten hat mir ... gefallen.\n- Das Museum fand ich langweilig, aber die Altstadt war sehenswert.\n- Das musst du unbedingt auch machen!"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Ausflug“?",
+          "options": [
+            "الجسر",
+            "الرحلة القصيرة",
+            "المنظر",
+            "الطريق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الرحلة القصيرة"
+        },
+        {
+          "questionDe": "Was bedeutet „vorschlagen“?",
+          "options": [
+            "يقترح",
+            "يزور",
+            "يمشي",
+            "يعود"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يقترح"
+        },
+        {
+          "questionDe": "Was bedeutet „die Aussicht“?",
+          "options": [
+            "العبّارة",
+            "الجبل",
+            "المنظر",
+            "النصب التذكاري"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "المنظر"
+        },
+        {
+          "questionDe": "„Die Basteibrücke fanden wir am ___ .“",
+          "options": [
+            "interessant",
+            "interessanter",
+            "interessantesten",
+            "interessanteste"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "interessantesten"
+        },
+        {
+          "questionDe": "„Der Weg war ___ , als ich gedacht hatte.“",
+          "options": [
+            "steil",
+            "steiler",
+            "am steilsten",
+            "steile"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "steiler"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am letzten Samstag unsere Abteilung machte einen Ausflug.",
+            "Am letzten Samstag machte unsere Abteilung einen Ausflug.",
+            "Am letzten Samstag machte einen Ausflug unsere Abteilung.",
+            "Am letzten Samstag einen Ausflug machte unsere Abteilung."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Am letzten Samstag machte unsere Abteilung einen Ausflug."
+        },
+        {
+          "questionDe": "„Dieser Ausflug war ___ schön wie ein Kurzurlaub.“",
+          "options": [
+            "als",
+            "genauso",
+            "mehr",
+            "sehr"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "mehr"
+        },
+        {
+          "questionDe": "„Mit der S-Bahn ___ wir bis Kurort Rathen.“",
+          "options": [
+            "fahren",
+            "gefahren",
+            "fuhren",
+            "fährt"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "fuhren"
+        },
+        {
+          "questionDe": "„Am Abend sagte Frau Weber, ___ dieser Ausflug für sie fast wie ein Kurzurlaub war.“",
+          "options": [
+            "weil",
+            "ob",
+            "dass",
+            "wenn"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "dass"
+        },
+        {
+          "questionDe": "Welches Adjektiv passt? „Ein ___ Ausflugsziel ist bei Touristen sehr bekannt.“",
+          "options": [
+            "berühmter",
+            "berühmte",
+            "berühmtes",
+            "berühmten"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "berühmtes"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-10",
+    "subDe": "Über Ausflugsziele sprechen",
+    "subAr": ""
+  }
+}

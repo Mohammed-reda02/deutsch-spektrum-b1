@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-02",
+  "titleDe": "Monate",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zwolf-monate-zwolf-ziele",
+      "titleDe": "Zwölf Monate, zwölf Ziele",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Tobias arbeitet seit fünf Jahren in Hamburg und plant seine kleinen Reisen immer im Januar. Seitdem er ein kleines Notizbuch hat, schreibt er jeden Monat ein neues Ziel hinein. Im März war er schon in Dresden, und im April ist er mit dem Zug nach Heidelberg gefahren. Im Juli fährt er mit seiner Schwester an die Ostsee, weil dort im Sommer nicht so viel los ist. Am ersten Oktoberwochenende will er nach München fahren, und bis zum Dezember hat er noch zwei freie Wochenenden. Er sagt, dass der Plan am Anfang nur ein Spiel war und dass er jetzt jedes Jahr weiterreist.",
+          "ar": "توبياس بيشتغل في هامبورغ من خمس سنين، وبيرتب رحلاته الصغيرة دايمًا في يناير. من وقت ما بقى معاه نوتة صغيرة، وهو بيكتب فيها كل شهر هدف جديد. في مارس كان راح درسدن، وفي أبريل سافر بالقطر لهايدلبرغ. في يوليو هيروح مع أخته على بحر البلطيق، لأن المكان هناك في الصيف مش زحمة أوي. في أول ويكند من أكتوبر عايز يروح ميونخ، ولحد ديسمبر لسه عنده ويكندين فاضيين. بيقول إن الخطة في الأول كانت مجرد لعبة، وإنه دلوقتي بيسافر كل سنة كمان."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Tobias arbeitet seit fünf Jahren in Hamburg und plant seine kleinen Reisen immer im Januar.",
+          "translationAr": "توبياس بيشتغل في هامبورغ من خمس سنين، وبيرتب رحلاته الصغيرة دايمًا في يناير.",
+          "keyItems": [
+            "توبياس شغال في هامبورغ من خمس سنين، ودايمًا في شهر يناير بيرتب رحلاته الصغيرة. يعني عنده عادة سنوية.",
+            "seit fünf Jahren: seit بتاخد داتيف، والجملة معاها بتيجي في المضارع مش الماضي.",
+            "im Januar: الشهور بتاخد im (= in dem) في الداتيف.",
+            "plant ... Reisen: planen فعل عادي، ومفعوله في النصب seine kleinen Reisen."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara arbeitet seit drei Jahren in Bremen und plant ihre kurzen Reisen immer im Februar.",
+              "ar": "سارة بتشتغل في بريمن من تلات سنين، وبترتب رحلاتها القصيرة دايمًا في فبراير.",
+              "focus": ""
+            },
+            {
+              "de": "Omar arbeitet seit einem Jahr in Kassel und plant seine Wochenenden immer am Montag.",
+              "ar": "عمر بيشتغل في كاسل من سنة، وبيرتب ويكنداته دايمًا يوم الاثنين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Seitdem er ein kleines Notizbuch hat, schreibt er jeden Monat ein neues Ziel hinein.",
+          "translationAr": "من وقت ما بقى معاه نوتة صغيرة، وهو بيكتب فيها كل شهر هدف جديد.",
+          "keyItems": [
+            "من يوم ما جاب نوتة صغيرة، بقى كل شهر يكتب فيها مكان جديد عايز يروحه.",
+            "seitdem معناها «من وقت ما»، والجملة اللي بعدها فعلها بيروح الآخر.",
+            "jeden Monat في النصب، وبتعبر عن التكرار المنتظم.",
+            "hinein جزء من الفعل hineinschreiben، وبييجي في آخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Seitdem er einen kleinen Kalender hat, schreibt er jede Woche einen neuen Termin hinein.",
+              "ar": "من وقت ما بقى معاه كالندر صغير، وهو بيكتب فيه كل أسبوع موعد جديد.",
+              "focus": ""
+            },
+            {
+              "de": "Seitdem sie ein neues Handy hat, notiert sie jeden Tag ihre Aufgaben hinein.",
+              "ar": "من وقت ما بقى معاها موبايل جديد، وهي بتسجل فيه كل يوم مهامها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Im März war er schon in Dresden, und im April ist er mit dem Zug nach Heidelberg gefahren.",
+          "translationAr": "في مارس كان راح درسدن، وفي أبريل سافر بالقطر لهايدلبرغ.",
+          "keyItems": [
+            "في مارس زار درسدن، وفي أبريل سافر بالقطر لهايدلبرغ. جملة بتحكي حاجتين حصلوا في شهرين مختلفين.",
+            "war ماضي sein، وist ... gefahren ماضي مركب بفعل الحركة مع sein.",
+            "الجملة الأولى بـ war (حالة) والتانية بـ ist gefahren (حركة)، وده الفرق المهم.",
+            "nach Heidelberg: المدن بتاخد nach من غير أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Mai war er schon in Weimar, und im Juni ist er mit dem Bus nach Erfurt gefahren.",
+              "ar": "في مايو كان راح فايمار، وفي يونيو سافر بالأتوبيس لإرفورت.",
+              "focus": ""
+            },
+            {
+              "de": "Im September war sie schon in Lübeck, und im November ist sie mit dem Auto nach Rostock gefahren.",
+              "ar": "في سبتمبر كانت راحت لوبيك، وفي نوفمبر سافرت بالعربية لروستوك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Im Juli fährt er mit seiner Schwester an die Ostsee, weil dort im Sommer nicht so viel los ist.",
+          "translationAr": "في يوليو هيروح مع أخته على بحر البلطيق، لأن المكان هناك في الصيف مش زحمة أوي.",
+          "keyItems": [
+            "في يوليو هيسافر مع أخته على البحر، والسبب إن المنطقة في الصيف هادية ومش مليانة ناس.",
+            "an die Ostsee: البحر بياخد an + نصب مع الحركة، وفي الداتيف بتبقى an der Ostsee.",
+            "nicht so viel los sein تعبير معناها «مش فيه حاجة كتير / مش زحمة».",
+            "weil بتنقل الفعل ist لآخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Im August fährt sie mit ihrem Bruder an den Bodensee, weil dort im Sommer nicht so viel los ist.",
+              "ar": "في أغسطس هتروح مع أخوها على بحيرة بودن، لأن المكان هناك في الصيف مش زحمة أوي.",
+              "focus": ""
+            },
+            {
+              "de": "Im Mai fährt er mit seinen Freunden an die Nordsee, weil dort im Frühling nicht so viel los ist.",
+              "ar": "في مايو هيروح مع أصحابه على بحر الشمال، لأن المكان هناك في الربيع مش زحمة أوي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am ersten Oktoberwochenende will er nach München fahren, und bis zum Dezember hat er noch zwei freie Wochenenden.",
+          "translationAr": "في أول ويكند من أكتوبر عايز يروح ميونخ، ولحد ديسمبر لسه عنده ويكندين فاضيين.",
+          "keyItems": [
+            "أول ويكند في أكتوبر عايز يسافر ميونخ، ولسه باقي له ويكندين فاضيين لحد شهر ديسمبر.",
+            "Am ersten Oktoberwochenende: التاريخ بياخد am + رقم ترتيبي + -en.",
+            "bis zum Dezember = bis zu dem Dezember، ومعناها «لحد ديسمبر».",
+            "noch هنا معناها «لسه باقي»، وwill ... fahren فعل مساعد + مصدر في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am zweiten Maiwochenende will sie nach Leipzig fahren, und bis zum August hat sie noch drei freie Tage.",
+              "ar": "في تاني ويكند من مايو عايزة تروح ليبزيغ، ولحد أغسطس لسه عندها تلات أيام فاضيين.",
+              "focus": ""
+            },
+            {
+              "de": "Am letzten Juniwochenende will er nach Freiburg fahren, und bis zum Oktober hat er noch vier freie Wochenenden.",
+              "ar": "في آخر ويكند من يونيو عايز يروح فريبورغ، ولحد أكتوبر لسه عنده أربع ويكندات فاضية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Er sagt, dass der Plan am Anfang nur ein Spiel war und dass er jetzt jedes Jahr weiterreist.",
+          "translationAr": "بيقول إن الخطة في الأول كانت مجرد لعبة، وإنه دلوقتي بيسافر كل سنة كمان.",
+          "keyItems": [
+            "بيقول إن الحكاية بدأت كلعبة صغيرة، وإنه بقى دلوقتي بيكمل سفر كل سنة.",
+            "dass اتكررت مرتين، وكل مرة الفعل المصرّف بيروح آخر الجملة.",
+            "am Anfang تعبير ثابت معناه «في البداية».",
+            "weiterreisen فعل ببادئة weiter- بتفيد الاستمرار، وهنا مش منفصلة لأنه في جملة ثانوية."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie sagt, dass die Idee am Anfang nur ein Traum war und dass sie jetzt jedes Jahr weiterlernt.",
+              "ar": "بتقول إن الفكرة في الأول كانت مجرد حلم، وإنها دلوقتي بتكمل تعلّم كل سنة.",
+              "focus": ""
+            },
+            {
+              "de": "Er sagt, dass das Projekt am Anfang nur ein Test war und dass er jetzt jedes Jahr weitermacht.",
+              "ar": "بيقول إن المشروع في الأول كان مجرد تجربة، وإنه دلوقتي بيكمل كل سنة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Notizbuch — النوتة\n- **Erklärung:** ein kleines Heft, in das man etwas schreibt\n- **Beispiel:** Seitdem er ein kleines Notizbuch hat, schreibt er jeden Monat ein Ziel hinein.\n\n##### das Ziel — الهدف / المكان المقصود\n- **Erklärung:** der Ort, den man erreichen will\n- **Beispiel:** Im März war sein Ziel Dresden.\n\n##### planen — يخطط\n- **Synonyme:** vorbereiten, organisieren\n- **Beispiel:** Tobias plant seine kleinen Reisen immer im Januar.\n\n##### der Termin — الموعد\n- **Erklärung:** ein festes Datum oder eine feste Uhrzeit für etwas\n- **Beispiel:** Er macht für jedes Ziel einen Termin.\n\n##### notieren — يسجّل\n- **Synonyme:** aufschreiben, festhalten\n- **Beispiel:** Er notiert jeden Monat ein neues Ziel.\n\n##### der Feiertag — يوم الإجازة الرسمي\n- **Erklärung:** ein Tag, an dem man nicht arbeiten muss\n- **Beispiel:** Der erste Mai ist ein Feiertag.\n\n##### der Geburtstag — عيد الميلاد\n- **Erklärung:** der Tag, an dem jemand geboren wurde\n- **Beispiel:** Sein Geburtstag ist im Juli.\n\n##### weiterreisen — يكمل السفر\n- **Erklärung:** nach einer Pause weiterfahren\n- **Beispiel:** Jetzt reist er jedes Jahr weiter.\n\n##### frei — فاضي / متاح\n- **Erklärung:** ohne Termin, ohne Arbeit\n- **Beispiel:** Bis zum Dezember hat er noch zwei freie Wochenenden.\n\n##### buchen — يحجز\n- **Synonyme:** reservieren\n- **Beispiel:** Er bucht die Fahrkarten im Voraus.\n\n##### stattfinden — يقام\n- **Erklärung:** zu einer Zeit an einem Ort sein\n- **Beispiel:** Das Konzert findet im Juli statt.\n\n##### dauern — يستغرق وقت\n- **Erklärung:** eine bestimmte Zeit lang sein\n- **Beispiel:** Die Reise dauert drei Tage.\n\n##### das Ende — النهاية\n- **Synonyme:** Schluss\n- **Beispiel:** Am Ende des Jahres hat er zwölf Ziele besucht.\n\n##### der Kalender — الكالندر\n- **Erklärung:** eine Tabelle mit allen Tagen des Jahres\n- **Beispiel:** Er schaut jeden Monat in den Kalender.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| im Januar / im Juli | في يناير / في يوليو |\n| am ersten Mai | في أول مايو |\n| seit fünf Jahren | من خمس سنين |\n| vor zwei Wochen | من أسبوعين |\n| bis zum Dezember | لحد ديسمبر |\n| ab nächstem Monat | من الشهر الجاي |\n| einen Termin machen | يعمل موعد |\n| eine Reise planen | يرتب رحلة |\n| ein Ziel besuchen | يزور مكان |\n| ein Wochenende frei haben | يكون عنده ويكند فاضي |\n| am Anfang | في البداية |\n| am Ende | في الآخر |\n| jedes Jahr weiterreisen | يكمل سفر كل سنة |\n| im Sommer nicht so viel los sein | ما يكونش زحمة في الصيف |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| frei | فاضي / متاح | zwei freie Wochenenden |\n| klein | صغير | ein kleines Notizbuch |\n| neu | جديد | ein neues Ziel |\n| letzt | الأخير | am letzten Juniwochenende |\n| nächst | الجاي | ab nächstem Monat |\n| erst | الأول | am ersten Oktoberwochenende |\n| besonders | مميز | ein besonderer Plan |\n| ruhig | هادي | ein ruhiger Monat |\n| voll | مليان | ein voller Kalender |\n| ganz | كامل | das ganze Jahr |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der erste Monat (مذكر، Nominativ ← -e)\n- das ganze Jahr (محايد، Nominativ ← -e)\n- im zweiten Monat (مذكر، Dativ ← -en)\n- am letzten Wochenende (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة النكرة مش قادرة تشيلها.\n- ein besonderer Plan (مذكر، Nominativ ← -er)\n- ein kleines Notizbuch (محايد، Nominativ ← -es)\n- eine freie Woche (مؤنث، Nominativ ← -e)\n- einen neuen Termin (مذكر، Akkusativ ← -en)\n- in einem ruhigen Monat (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, manche, einige):** الصفة بتاخد نهاية قوية.\n- zwei freie Wochenenden (جمع، Akkusativ ← -e)\n- viele neue Ziele (جمع، Nominativ ← -e)\n- einige ruhige Tage (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل بـ am + -sten.\n- voll ← voller ← am vollsten\n- Im Juli ist der Kalender voller als im Januar. (في يوليو الكالندر مليان أكتر من يناير)\n- Der Dezember ist für ihn der vollste Monat. (ديسمبر أكتر شهر مليان بالنسبة له)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Temporale Präpositionen\nالشهور بتاخد *im*، والأيام والتواريخ بتاخد *am*، والساعات بتاخد *um*. و*seit* و*vor* و*ab* و*bis zu* ليهم معاني مختلفة.\n- im Januar, im Sommer — في يناير، في الصيف\n- am Montag, am ersten Mai — يوم الاثنين، في أول مايو\n- um acht Uhr — الساعة تمانية\n- seit fünf Jahren — من خمس سنين (بدأ في الماضي ولسه مستمر)\n- vor zwei Wochen — من أسبوعين (حصل وانتهى)\n- ab nächstem Monat — من الشهر الجاي\n- bis zum Dezember — لحد ديسمبر\n**Hinweis:** *im* للشهور والفصول والسنين، و*am* للأيام والتواريخ، و*um* للساعة. ممنوع نقول *in Januar*.\n\n##### B. Ordinalzahlen und Datum\nأرقام الترتيب بنستخدمها مع التواريخ والترتيب: der erste, der zweite, der dritte, der vierte. وقبلها *am* بتيجي بنهاية *-en*.\n- am ersten Mai — في أول مايو\n- am zweiten Oktoberwochenende — في تاني ويكند من أكتوبر\n- Der wievielte ist heute? – Heute ist der fünfte März. — النهاردة كام؟ النهاردة خامس مارس.\n- Mein Geburtstag ist am sechsten Juni. — عيد ميلادي في سادس يونيو.\n**Hinweis:** الكتابة الرقمية بتستخدم نقطة: *am 1. Mai*. وفي الكلام بننطق *am ersten Mai*.\n\n##### C. seit und seitdem\n*seit* بتيجي قبل اسم في الداتيف، و*seitdem* بتيجي قبل جملة كاملة. الاتنين معناهم إن الحاجة بدأت في الماضي ولسه مستمرة، والفعل بيفضل في المضارع.\n- seit fünf Jahren — من خمس سنين\n- Seitdem er das Notizbuch hat, schreibt er jeden Monat ein Ziel. — من وقت ما معاه النوتة، بيكتب كل شهر هدف.\n- Seit einem Jahr lernt sie Deutsch. — بتتعلم ألماني من سنة.\n- Seitdem sie in Hamburg wohnt, fährt sie jeden Tag Fahrrad. — من وقت ما سكنت هامبورغ، بتروح كل يوم بالعجلة.\n**Hinweis:** في الألماني بنقول *Seit einem Jahr lerne ich Deutsch* في المضارع، مش الماضي، لأن الحاجة لسه مستمرة.\n\n##### D. Satzbau: Zeit vor Ort (TeKaMoLo)\nلو الجملة فيها أكتر من معلومة إضافية، الترتيب المعتاد: الزمن (Temporal)، السبب (Kausal)، الطريقة (Modal)، المكان (Lokal).\n- Er fährt im Juli mit dem Zug an die Ostsee. — في يوليو هيروح بالقطر على البحر. (Zeit ← Modal ← Ort)\n- Sie fährt heute wegen der Arbeit mit dem Bus nach Hause. — النهاردة بتروح البيت بالأتوبيس بسبب الشغل. (Zeit ← Kausal ← Modal ← Ort)\n- Ich war im März mit meiner Schwester in Dresden. — كنت في مارس مع أختي في درسدن.\n**Hinweis:** لو حبينا نأكد حاجة، بنحطها في أول الجملة: *Im Juli fährt er an die Ostsee.* والفعل بيفضل في المكان التاني."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| In welchem Monat fährst du in den Urlaub? | بتسافر الأجازة في شهر إيه؟ |\n| Ich fahre im Juli. | أنا بسافر في يوليو. |\n| Wann hast du Zeit? | إمتى عندك وقت؟ |\n| Am ersten Mai habe ich frei. | أول مايو أنا فاضي. |\n| Seit wann lernst du Deutsch? | بتتعلم ألماني من إمتى؟ |\n| Seit drei Monaten. | من تلات شهور. |\n| Vor zwei Wochen war ich in Berlin. | من أسبوعين كنت في برلين. |\n| Ab nächstem Monat arbeite ich in Köln. | من الشهر الجاي هشتغل في كولونيا. |\n| Bis zum Dezember muss ich warten. | لازم أستنى لحد ديسمبر. |\n| Der wievielte ist heute? | النهاردة كام في الشهر؟ |\n| Heute ist der dritte März. | النهاردة تالت مارس. |\n| Mein Geburtstag ist am sechsten Juni. | عيد ميلادي في سادس يونيو. |\n| Ich habe im August zwei Wochen Urlaub. | عندي في أغسطس أسبوعين أجازة. |\n| Das Wochenende ist schon voll. | الويكند بقى مليان. |\n| Ich plane meine Reisen im Januar. | أنا برتب رحلاتي في يناير. |\n| Im Sommer ist es hier sehr voll. | في الصيف المكان هنا مليان جدًا. |\n| Der Termin ist am Montag um zehn Uhr. | الموعد يوم الاثنين الساعة عشرة. |\n| Im Winter bleibe ich lieber zu Hause. | في الشتا بفضّل أستنى في البيت. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Tobias sucht eine neue Arbeit in München und zieht im Oktober um.\nB. Tobias reist jedes Jahr in einem anderen Monat an ein anderes Ziel in Deutschland.\nC. Tobias schreibt ein Buch über die schönsten Städte in Deutschland.\nD. Tobias fährt jeden Monat mit seiner Schwester an die Ostsee.\n\n##### Aufgabe 2: Detailfragen\n- Seit wann arbeitet Tobias in Hamburg, und wann plant er seine Reisen?\n- Was schreibt er jeden Monat in sein Notizbuch?\n- Wo war er im März, und wohin ist er im April gefahren?\n- Warum fährt er im Juli an die Ostsee?\n- Wann will er nach München fahren?\n- Wie viele freie Wochenenden hat er bis zum Dezember?\n\n##### Context Clues\n- **Notizbuch** – من السياق: حاجة صغيرة بنكتب فيها، وبيحط فيها أهدافه.\n- **Ziel** – من السياق: المكان اللي عايز يروحه، مش الهدف بمعنى النية بس.\n- **los sein** – من السياق: تعبير عن الزحمة والناس، و«nicht so viel los» يعني هادي.\n- **weiterreisen** – من السياق: البادئة *weiter-* بتقول إنه مكمل مش واقف."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- In welchem Monat hast du Geburtstag?\n- Wann hast du in diesem Jahr Urlaub oder Ferien?\n- Was machst du gern im Januar und was im Juli?\n- Seit wann wohnst du in deiner Stadt?\n- Vor wie vielen Jahren warst du zum letzten Mal in einer anderen Stadt?\n- Planst du deine Reisen im Voraus, oder entscheidest du spontan?\n- Welcher Monat ist für dich der schönste, und warum?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deinem Jahr. Wann hast du Urlaub? Welche Monate magst du am liebsten, und was machst du in diesen Monaten? Wohin willst du in diesem Jahr fahren? Benutze mindestens fünf Zeitangaben mit *im*, *am*, *seit*, *vor* oder *bis* und zwei Ordinalzahlen für Daten.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن سنتك. إمتى عندك أجازة؟ بتحب أنهي شهور أكتر، وبتعمل إيه فيها؟ عايز تروح فين السنة دي؟ استخدم على الأقل خمس تعبيرات زمنية بـ im وam وseit وvor أو bis، ورقمين ترتيبيين للتواريخ.\n\n##### Hilfreiche Sätze\n- Ich habe im ... Urlaub.\n- Mein Geburtstag ist am ... .\n- Seit ... lerne ich Deutsch.\n- Vor ... Jahren war ich in ... .\n- Am ... Wochenende fahre ich nach ... .\n- Bis zum ... habe ich keine Zeit.\n- Der schönste Monat für mich ist ... ."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Termin“?",
+          "options": [
+            "الموعد",
+            "الشهر",
+            "الرحلة",
+            "النهاية"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الموعد"
+        },
+        {
+          "questionDe": "Welcher Monat kommt nach dem Mai?",
+          "options": [
+            "der April",
+            "der Juni",
+            "der Juli",
+            "der März"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "der Juni"
+        },
+        {
+          "questionDe": "Was bedeutet „das Ziel“?",
+          "options": [
+            "الخطة",
+            "المكان المقصود",
+            "النوتة",
+            "الأسبوع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المكان المقصود"
+        },
+        {
+          "questionDe": "„___ Januar plant er seine Reisen.“",
+          "options": [
+            "Am",
+            "Um",
+            "Im",
+            "In"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Im"
+        },
+        {
+          "questionDe": "„Am ___ Oktoberwochenende fährt er nach München.“",
+          "options": [
+            "erste",
+            "erster",
+            "ersten",
+            "erstes"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ersten"
+        },
+        {
+          "questionDe": "„Er hat noch zwei ___ Wochenenden.“",
+          "options": [
+            "freier",
+            "freies",
+            "freien",
+            "freie"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "freie"
+        },
+        {
+          "questionDe": "Welche Präposition passt? „Ich lerne ___ drei Monaten Deutsch.“",
+          "options": [
+            "vor",
+            "seit",
+            "bis",
+            "ab"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "seit"
+        },
+        {
+          "questionDe": "„Ich war ___ zwei Wochen in Dresden.“",
+          "options": [
+            "seit",
+            "ab",
+            "vor",
+            "bis"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "vor"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er fährt im Juli mit dem Zug an die Ostsee.",
+            "Er fährt mit dem Zug im Juli an die Ostsee mit.",
+            "Er im Juli fährt mit dem Zug an die Ostsee.",
+            "Er fährt an die Ostsee im Juli mit dem Zug fährt."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Er fährt im Juli mit dem Zug an die Ostsee."
+        },
+        {
+          "questionDe": "„Seitdem er ein Notizbuch ___, schreibt er jeden Monat ein Ziel hinein.“",
+          "options": [
+            "hat",
+            "hatte",
+            "haben",
+            "gehabt"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "hat"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-02",
+    "subDe": "Monate",
+    "subAr": ""
+  }
+}

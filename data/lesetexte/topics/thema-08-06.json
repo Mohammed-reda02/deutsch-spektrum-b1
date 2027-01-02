@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-06",
+  "titleDe": "Wichtige Dinge für die Reise (Auswahl)",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-koffer-ist-zu-schwer",
+      "titleDe": "Der Koffer ist zu schwer",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Abend vor der Reise stand Nora in ihrem Zimmer und packte ihren Koffer. Sie brauchte ihren Reisepass, ihren Führerschein und ihre Kreditkarte, aber sie fand den Reisepass nicht. Ihr Mann suchte in der Küche und fand ihn endlich zwischen den alten Rechnungen. Danach legte sie ihre Sonnencreme, ihren Fotoapparat und ihr Kopfkissen in den Rucksack. Sie wollte auch ihre Sportkleidung mitnehmen, aber der Koffer war schon zu schwer. Am nächsten Morgen sagte sie, dass sie das Wichtigste eingepackt hatte und dass sie nichts mehr brauchte.",
+          "ar": "بالليل قبل السفر، نور كانت واقفة في أوضتها بتحضّر شنطتها. كانت محتاجة جواز سفرها ورخصتها والكارت بتاعها، لكنها ملقيتش جواز السفر. جوزها دور في المطبخ ولقاه في الآخر بين الفواتير القديمة. بعد كده حطت كريم الشمس والكاميرا والمخدة بتاعتها في شنطة الظهر. كانت عايزة تاخد هدوم الرياضة كمان، لكن الشنطة كانت بقت تقيلة أوي. تاني يوم الصبح قالت إنها حطّت أهم حاجة، وإنها مش محتاجة حاجة تاني."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Abend vor der Reise stand Nora in ihrem Zimmer und packte ihren Koffer.",
+          "translationAr": "بالليل قبل السفر، نور كانت واقفة في أوضتها بتحضّر شنطتها.",
+          "keyItems": [
+            "ليلة السفر نور كانت في أوضتها بتلمّ حاجتها وتحطها في الشنطة.",
+            "Am Abend vor der Reise: حرفين مكان قدام بعض، vor هنا معناها «قبل».",
+            "ihrem Zimmer داتيف بعد in لأن المكان ثابت.",
+            "ihren Koffer نصب، لأنه مفعول packen، والمذكر بياخد -en."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Morgen vor der Abfahrt stand Karim in seinem Zimmer und packte seinen Rucksack.",
+              "ar": "صباح يوم القيام كريم كان واقف في أوضته بيحضّر شنطة ظهره.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend vor dem Flug stand Sara in ihrer Küche und packte ihre Tasche.",
+              "ar": "ليلة الطيارة سارة كانت واقفة في مطبخها بتحضّر شنطتها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie brauchte ihren Reisepass, ihren Führerschein und ihre Kreditkarte, aber sie fand den Reisepass nicht.",
+          "translationAr": "كانت محتاجة جواز سفرها ورخصتها والكارت بتاعها، لكنها ملقيتش جواز السفر.",
+          "keyItems": [
+            "كانت محتاجة الجواز والرخصة والكارت، لكن الجواز بالذات مش لاقياه.",
+            "ihren للمذكر في النصب، وihre للمؤنث، والاتنين بضمير الملكية.",
+            "fand ... nicht نفي في الآخر، وده الطبيعي مع الأفعال.",
+            "التكرار den Reisepass بعد ihren Reisepass مقصود لتأكيد الحاجة المفقودة."
+          ],
+          "newExamples": [
+            {
+              "de": "Er brauchte seinen Ausweis, seinen Terminkalender und seine Fahrkarte, aber er fand den Ausweis nicht.",
+              "ar": "كان محتاج بطاقته والأجندة بتاعته والتذكرة، لكنه ملقاش البطاقة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie brauchte ihren Schlüssel, ihren Geldbeutel und ihr Handy, aber sie fand den Schlüssel nicht.",
+              "ar": "كانت محتاجة مفتاحها والمحفظة والموبايل، لكنها ملقيتش المفتاح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Ihr Mann suchte in der Küche und fand ihn endlich zwischen den alten Rechnungen.",
+          "translationAr": "جوزها دور في المطبخ ولقاه في الآخر بين الفواتير القديمة.",
+          "keyItems": [
+            "جوزها فتّش في المطبخ، وفي الآخر لاقى الجواز بين الفواتير القديمة.",
+            "ihn ضمير للمذكر في النصب، وبيرجع على Reisepass.",
+            "zwischen den alten Rechnungen: zwischen + داتيف، والجمع بياخد -en على الصفة.",
+            "endlich معناها «في الآخر / أخيرًا»، وبتدي إحساس بالانتظار."
+          ],
+          "newExamples": [
+            {
+              "de": "Seine Frau suchte im Wohnzimmer und fand ihn endlich zwischen den alten Zeitungen.",
+              "ar": "مراته فتّشت في الصالة ولقيته في الآخر بين الجرانين القديمة.",
+              "focus": ""
+            },
+            {
+              "de": "Sein Bruder suchte im Auto und fand ihn endlich zwischen den alten Karten.",
+              "ar": "أخوه فتّش في العربية ولقاه في الآخر بين الخرايط القديمة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Danach legte sie ihre Sonnencreme, ihren Fotoapparat und ihr Kopfkissen in den Rucksack.",
+          "translationAr": "بعد كده حطت كريم الشمس والكاميرا والمخدة بتاعتها في شنطة الظهر.",
+          "keyItems": [
+            "بعد ما لقت الجواز، حطت كريم الشمس والكاميرا والمخدة في شنطة الظهر.",
+            "in den Rucksack نصب، لأن فيه حركة لحاجة معينة (Wohin?).",
+            "ihr Kopfkissen محايد، فبياخد ihr في النصب زي المرفوع.",
+            "Danach في أول الجملة، والفعل legte جيه بعدها على طول."
+          ],
+          "newExamples": [
+            {
+              "de": "Danach legte er seine Sportschuhe, seinen Fotoapparat und sein Handy in den Rucksack.",
+              "ar": "بعد كده حط جزمة الرياضة والكاميرا والموبايل في شنطة الظهر.",
+              "focus": ""
+            },
+            {
+              "de": "Danach legte sie ihre Jacke, ihren Schal und ihr Buch in den Koffer.",
+              "ar": "بعد كده حطت الجاكيت والكوفية والكتاب في الشنطة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Sie wollte auch ihre Sportkleidung mitnehmen, aber der Koffer war schon zu schwer.",
+          "translationAr": "كانت عايزة تاخد هدوم الرياضة كمان، لكن الشنطة كانت بقت تقيلة أوي.",
+          "keyItems": [
+            "كانت عايزة تحط هدوم الرياضة كمان، لكن الشنطة خلاص بقت تقيلة.",
+            "mitnehmen فعل منفصل، وmit بتروح آخر الجملة في الصورة الأساسية.",
+            "zu schwer معناها «تقيل زيادة»، وzu قبل الصفة بتعني «أكتر من اللازم».",
+            "schon هنا معناها «خلاص»، مش «فعلًا» في بداية الكلام."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie wollte auch ihren Fotoapparat mitnehmen, aber die Tasche war schon zu voll.",
+              "ar": "كانت عايزة تاخد الكاميرا كمان، لكن الشنطة كانت بقت مليانة أوي.",
+              "focus": ""
+            },
+            {
+              "de": "Er wollte auch seinen Laptop mitnehmen, aber der Rucksack war schon zu schwer.",
+              "ar": "كان عايز ياخد اللابتوب كمان، لكن شنطة الظهر كانت بقت تقيلة أوي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am nächsten Morgen sagte sie, dass sie das Wichtigste eingepackt hatte und dass sie nichts mehr brauchte.",
+          "translationAr": "تاني يوم الصبح قالت إنها حطّت أهم حاجة، وإنها مش محتاجة حاجة تاني.",
+          "keyItems": [
+            "تاني يوم الصبح قالت إنها خلصت أهم حاجة في الشنطة، وإنها مش محتاجة حاجة كمان.",
+            "das Wichtigste: بعد أداة التعريف الصفة بتتحول لاسم وبتاخد -e.",
+            "eingepackt hatte: الماضي التام، لأن الحكاية عن حاجة حصلت قبل الكلام.",
+            "nichts mehr معناها «مفيش حاجة كمان»، وmehr هنا للزمن مش للكمية."
+          ],
+          "newExamples": [
+            {
+              "de": "Am nächsten Abend sagte er, dass er das Nötigste eingepackt hatte und dass er nichts mehr suchte.",
+              "ar": "تاني يوم بالليل قال إنه حط أهم الحاجات، وإنه مش بيدور على حاجة كمان.",
+              "focus": ""
+            },
+            {
+              "de": "Am nächsten Tag sagte sie, dass sie das Schönste eingepackt hatte und dass sie nichts mehr kaufen musste.",
+              "ar": "تاني يوم قالت إنها حطّت أحلى حاجة، وإنها مش محتاجة تشتري حاجة كمان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Reisepass — جواز السفر\n- **Erklärung:** das Dokument, mit dem man in andere Länder reist\n- **Beispiel:** Sie fand den Reisepass nicht.\n\n##### der Führerschein — رخصة السواقة\n- **Erklärung:** das Dokument, das erlaubt, ein Auto zu fahren\n- **Beispiel:** Sie brauchte ihren Führerschein und ihre Kreditkarte.\n\n##### die Kreditkarte — كارت الفيزا\n- **Erklärung:** eine Karte, mit der man ohne Bargeld bezahlt\n- **Beispiel:** Sie bezahlt das Hotel mit der Kreditkarte.\n\n##### der Rucksack — شنطة الظهر\n- **Erklärung:** eine Tasche, die man auf dem Rücken trägt\n- **Beispiel:** Sie legte den Fotoapparat in den Rucksack.\n\n##### das Kopfkissen — المخدة\n- **Erklärung:** das weiche Kissen für den Kopf im Bett\n- **Beispiel:** Sie nimmt ihr Kopfkissen immer mit.\n\n##### die Sonnencreme — كريم الشمس\n- **Erklärung:** eine Creme, die die Haut vor der Sonne schützt\n- **Beispiel:** Im Sommer braucht man Sonnencreme.\n\n##### der Fotoapparat — الكاميرا\n- **Synonyme:** Kamera\n- **Beispiel:** Sie packte ihren Fotoapparat ein.\n\n##### packen — يحضّر الشنطة\n- **Erklärung:** die Sachen in den Koffer legen\n- **Beispiel:** Am Abend vor der Reise packte Nora ihren Koffer.\n\n##### einpacken — يحط في الشنطة\n- **Erklärung:** etwas in den Koffer oder die Tasche legen\n- **Beispiel:** Sie hatte das Wichtigste eingepackt.\n\n##### mitnehmen — ياخد معاه\n- **Erklärung:** etwas auf die Reise mit sich nehmen\n- **Beispiel:** Sie wollte ihre Sportkleidung mitnehmen.\n\n##### wiegen — يوزن\n- **Erklärung:** das Gewicht von etwas messen\n- **Beispiel:** Am Flughafen wird der Koffer gewogen.\n\n##### schwer — تقيل\n- **Synonyme:** gewichtig\n- **Beispiel:** Der Koffer ist zu schwer.\n\n##### endlich — أخيرًا\n- **Synonyme:** schließlich\n- **Beispiel:** Ihr Mann fand den Pass endlich zwischen den alten Rechnungen.\n\n##### die Rechnung — الفاتورة\n- **Erklärung:** ein Papier, auf dem steht, was man bezahlen muss\n- **Beispiel:** Der Pass lag zwischen den alten Rechnungen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| den Pass einpacken | يحط الجواز في الشنطة |\n| den Koffer packen | يحضّر الشنطة |\n| (keine) Sonnencreme brauchen | يحتاج كريم شمس (أو مش محتاجه) |\n| das Handy mitnehmen | ياخد الموبايل معاه |\n| nicht ohne sein Kopfkissen fahren | ما يسافرش من غير مخدته |\n| Sportkleidung mitnehmen | ياخد هدوم الرياضة |\n| das Wichtigste einpacken | يحط أهم حاجة |\n| etwas in den Rucksack legen | يحط حاجة في شنطة الظهر |\n| eine Liste machen | يعمل قائمة |\n| etwas suchen | يدوّر على حاجة |\n| etwas finden | يلاقي حاجة |\n| den Koffer wiegen | يوزن الشنطة |\n| zu schwer sein | يبقى تقيل أوي |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| wichtig | مهم | der wichtige Pass |\n| schwer | تقيل | ein schwerer Koffer |\n| leicht | خفيف | eine leichte Tasche |\n| voll | مليان | ein voller Rucksack |\n| alt | قديم | alte Rechnungen |\n| neu | جديد | eine neue Kreditkarte |\n| klein | صغير | ein kleines Kissen |\n| groß | كبير | ein großer Koffer |\n| nötig | ضروري | das Nötigste |\n| sportlich | رياضي | sportliche Kleidung |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der neue Reisepass (مذكر، Nominativ ← -e)\n- das kleine Kissen (محايد، Nominativ ← -e)\n- in der alten Tasche (مؤنث، Dativ ← -en)\n- den schweren Koffer (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة النكرة مش شايلاها.\n- ein wichtiger Pass (مذكر، Nominativ ← -er)\n- ein leichtes Handy (محايد، Nominativ ← -es)\n- eine neue Sonnencreme (مؤنث، Nominativ ← -e)\n- einen schweren Koffer (مذكر، Akkusativ ← -en)\n- in einem kleinen Rucksack (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige, manche):** الصفة بتاخد نهاية قوية.\n- wichtige Dokumente (جمع، Akkusativ ← -e)\n- viele schwere Sachen (جمع، Nominativ ← -e)\n- einige alte Rechnungen (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل بـ am + -sten.\n- schwer ← schwerer ← am schwersten\n- leicht ← leichter ← am leichtesten\n- Mein Koffer ist schwerer als deiner. (شنطتي أتقل من شنطتك)\n- Das Kopfkissen ist das leichteste Ding im Rucksack. (المخدة أخف حاجة في شنطة الظهر)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Akkusativ: bestimmter und unbestimmter Artikel\nالمفعول المباشر بياخد النصب. المذكر هو اللي بيتغير: *der* ← *den*، *ein* ← *einen*. المؤنث والمحايد والجمع مش بيتغيروا.\n- Ich brauche den Reisepass. — أنا محتاج الجواز.\n- Ich brauche einen Reisepass. — أنا محتاج جواز.\n- Ich brauche die Kreditkarte. — أنا محتاج الكارت.\n- Ich brauche eine Fahrkarte. — أنا محتاج تذكرة.\n- Ich brauche das Kissen. — أنا محتاج المخدة.\n**Hinweis:** *es gibt* و*ich habe* و*ich brauche* كلهم بياخدوا نصب، فبنقول *Ich habe einen Koffer*، مش *ein Koffer*.\n\n##### B. Possessivartikel im Akkusativ\nضمائر الملكية بتاخد نفس نهايات أداة النكرة: *meinen, deinen, seinen, ihren, unseren, euren* للمذكر.\n- Ich packe meinen Koffer. — أنا بحضّر شنطتي.\n- Sie braucht ihren Reisepass. — هي محتاجة جواز سفرها.\n- Er nimmt seinen Rucksack mit. — هو بياخد شنطة ظهره.\n- Wir brauchen unsere Karten. — إحنا محتاجين تذاكرنا.\n**Hinweis:** المؤنث والمحايد مش بيتغيروا في النصب: *meine Tasche*, *mein Handy*.\n\n##### C. Verben mit Akkusativ\nأفعال كتير بتحتاج مفعول في النصب من غير حرف جر: brauchen, suchen, finden, nehmen, packen, legen, wiegen.\n- Ich brauche eine Sonnencreme. — محتاج كريم شمس.\n- Sie sucht den Schlüssel. — هي بتدوّر على المفتاح.\n- Er legt das Kissen in den Rucksack. — هو بيحط المخدة في شنطة الظهر.\n- Wir wiegen den Koffer am Flughafen. — إحنا بنوزن الشنطة في المطار.\n**Hinweis:** بعض الأفعال زي *helfen, danken, gehören* بتاخد داتيف مش نصب، فخلي بالك من الفعل قبل المفعول.\n\n##### D. Trennbare Verben: mitnehmen, einpacken, mitbringen\nالأفعال دي بادئتها بتنفصل في الجملة الرئيسية وتروح الآخر. وفي المصدر بتبقى كلمة واحدة.\n- Ich nehme meinen Fotoapparat mit. — أنا باخد الكاميرا معايا.\n- Sie packt die Sonnencreme ein. — هي بتحط كريم الشمس في الشنطة.\n- Er bringt ein Geschenk mit. — هو جايبه معاه هدية.\n- Ich muss noch das Handy mitnehmen. — لسه لازم آخد الموبايل معايا.\n**Hinweis:** في الماضي المركب البادئة بترجع مكانها وبيدخل *ge* في النص: *mitgenommen, eingepackt, mitgebracht*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Was nimmst du in den Urlaub mit? | بتاخد إيه معاك في الأجازة؟ |\n| Ich nehme meinen Koffer mit. | أنا باخد شنطتي معايا. |\n| Ich brauche meinen Reisepass. | أنا محتاج جواز سفري. |\n| Hast du deine Kreditkarte? | معاك الكارت بتاعك؟ |\n| Ich habe meinen Führerschein vergessen. | نسيت الرخصة بتاعتي. |\n| Ich fahre nicht ohne mein Kopfkissen in den Urlaub. | أنا مش بسافر من غير مخدتي. |\n| Brauchst du Sonnencreme? | محتاج كريم شمس؟ |\n| Ich brauche keine Sonnencreme. | أنا مش محتاج كريم شمس. |\n| Der Koffer ist zu schwer. | الشنطة تقيلة أوي. |\n| Wie viel wiegt dein Koffer? | شنطتك وزنها كام؟ |\n| Ich muss noch das Handy einpacken. | لسه لازم أحط الموبايل في الشنطة. |\n| Hast du alles eingepackt? | حطيت كل حاجة؟ |\n| Ich habe eine Liste gemacht. | عملت قائمة. |\n| Nimm lieber einen Rucksack mit. | خد شنطة ظهر أحسن. |\n| Das Wichtigste ist der Pass. | أهم حاجة الجواز. |\n| Ich habe nichts vergessen. | أنا مانسيتش حاجة. |\n| Wo ist mein Schlüssel? | فين مفتاحي؟ |\n| Ich habe ihn endlich gefunden. | لقيته أخيرًا. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Nora kauft im Internet einen neuen Koffer und eine Kreditkarte.\nB. Nora packt am Abend vor der Reise und sucht ihre wichtigsten Sachen.\nC. Nora fährt mit ihrem Mann in die Küche und kocht das Abendessen.\nD. Nora vergisst ihren Koffer am Flughafen und muss zurückfahren.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo stand Nora, und was machte sie?\n- Welche drei Dinge brauchte sie für die Reise?\n- Was fand sie nicht, und wer hat es gefunden?\n- Wo war der Reisepass?\n- Was legte sie danach in den Rucksack?\n- Warum nahm sie ihre Sportkleidung nicht mit?\n\n##### Context Clues\n- **packte** – من السياق: فعل مرتبط بالشنطة والسفر، معناه يحضّر.\n- **Rechnungen** – من السياق: أوراق قديمة بتتحفظ في المطبخ، والجواز كان بينها.\n- **zu schwer** – من السياق: *zu* قبل الصفة بتعني أكتر من اللازم.\n- **das Wichtigste** – من السياق: الصفة اتحولت لاسم بعد أداة التعريف."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was nimmst du immer in den Urlaub mit?\n- Machst du vor der Reise eine Liste?\n- Was hast du einmal vergessen, und was hast du dann gemacht?\n- Wie viele Koffer nimmst du normalerweise mit?\n- Brauchst du im Urlaub dein Kopfkissen oder deine eigene Decke?\n- Was ist für dich das Wichtigste in der Reisetasche?\n- Packst du am Abend vorher oder schon eine Woche vorher?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, wie du für eine Reise packst. Was nimmst du immer mit? Was brauchst du unbedingt? Was hast du schon einmal vergessen? Benutze mindestens fünf Akkusativ-Formen mit *meinen*, *meine* oder *mein* und drei trennbare Verben (*mitnehmen, einpacken, mitbringen*).\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين إزاي بتحضّر شنطتك للسفر. بتاخد إيه دايمًا معاك؟ محتاج إيه بشكل ضروري؟ نسيت إيه قبل كده؟ استخدم على الأقل خمس صيغ في النصب بـ meinen أو meine أو mein، وتلات أفعال منفصلة (mitnehmen, einpacken, mitbringen).\n\n##### Hilfreiche Sätze\n- Ich nehme immer ... mit.\n- Ich brauche unbedingt ... .\n- Ich habe eine Liste gemacht, weil ... .\n- Einmal habe ich ... vergessen.\n- Der Koffer ist zu schwer, deshalb ... .\n- Das Wichtigste ist ... .\n- Ich packe am Abend vorher, weil ... ."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Führerschein“?",
+          "options": [
+            "جواز السفر",
+            "رخصة السواقة",
+            "الأجندة",
+            "الكاميرا"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "رخصة السواقة"
+        },
+        {
+          "questionDe": "Was bedeutet „einpacken“?",
+          "options": [
+            "يحط في الشنطة",
+            "يفضّي الشنطة",
+            "يوزن",
+            "يدوّر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يحط في الشنطة"
+        },
+        {
+          "questionDe": "Was bedeutet „das Kopfkissen“?",
+          "options": [
+            "المخدة",
+            "الفاتورة",
+            "المفتاح",
+            "الشنطة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المخدة"
+        },
+        {
+          "questionDe": "„Ich brauche ___ Reisepass.“",
+          "options": [
+            "ein",
+            "einem",
+            "eines",
+            "einen"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "einen"
+        },
+        {
+          "questionDe": "„Sie packt ___ Koffer.“",
+          "options": [
+            "ihren",
+            "ihr",
+            "ihre",
+            "ihres"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ihren"
+        },
+        {
+          "questionDe": "„Er legt das Kissen in ___ Rucksack.“",
+          "options": [
+            "der",
+            "den",
+            "dem",
+            "des"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "den"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich nehme mit meinen Fotoapparat.",
+            "Ich mitnehme meinen Fotoapparat.",
+            "Ich nehme meinen Fotoapparat mit.",
+            "Ich nehme meinen Fotoapparat mitnehmen."
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Ich nehme meinen Fotoapparat mit."
+        },
+        {
+          "questionDe": "„Ich brauche ___ Kreditkarte.“",
+          "options": [
+            "einen",
+            "eine",
+            "ein",
+            "einer"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "eine"
+        },
+        {
+          "questionDe": "„Der Koffer ist ___ schwer.“",
+          "options": [
+            "zu",
+            "sehr zu",
+            "mehr",
+            "viel"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie sagt, dass sie das Wichtigste eingepackt hatte.",
+            "Sie sagt, dass sie hatte das Wichtigste eingepackt.",
+            "Sie sagt, dass sie das Wichtigste eingepackt hatte gehabt.",
+            "Sie sagt, dass das Wichtigste sie eingepackt hatte."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie sagt, dass sie das Wichtigste eingepackt hatte."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-06",
+    "subDe": "Wichtige Dinge für die Reise (Auswahl)",
+    "subAr": ""
+  }
+}

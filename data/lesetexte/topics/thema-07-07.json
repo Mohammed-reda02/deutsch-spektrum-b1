@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-07-07",
+  "titleDe": "Angaben zu einer Wohnung",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "eine-anzeige-mit-vielen-lucken",
+      "titleDe": "Eine Anzeige mit vielen Lücken",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Frau Weber die Anzeige in der Zeitung las, standen dort nur wenige Angaben zu der Wohnung in der Inselstraße. Das Haus wurde 1980 gebaut und vor zwei Jahren komplett renoviert, deshalb sieht es von außen noch sehr modern aus. Die Wohnung ist 60 Quadratmeter groß, hat zwei Zimmer und liegt in der zweiten Etage ohne Aufzug. Die Kaltmiete beträgt 400 Euro, und zusammen mit den Nebenkosten kostet sie 530 Euro im Monat. Seit dem Sommer steht die Wohnung leer, weil der Vermieter keinen Mieter mit Haustieren haben wollte. Bei der Besichtigung fragte Frau Weber nach dem Baujahr und nach den Grünflächen in der Nähe, denn beides stand nicht in der Anzeige.",
+          "ar": "عندما قرأت السيدة فيبر الإعلان في الجريدة، لم يكن فيه سوى معلومات قليلة عن الشقة في شارع إنزِل. البيت بُني عام 1980 وجُدِّد بالكامل قبل سنتين، ولهذا يبدو من الخارج ما زال حديثًا جدًا. الشقة مساحتها 60 مترًا مربعًا، وفيها غرفتان، وتقع في الطابق الثاني بدون مصعد. الإيجار الأساسي 400 يورو، ومع المصاريف الإضافية تكلف 530 يورو في الشهر. منذ الصيف والشقة فارغة، لأن صاحب البيت لم يكن يريد مستأجرًا عنده حيوانات أليفة. وفي المعاينة سألت السيدة فيبر عن سنة البناء وعن المساحات الخضراء القريبة، لأن الاثنين لم يكونا مذكورين في الإعلان."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Frau Weber die Anzeige in der Zeitung las, standen dort nur wenige Angaben zu der Wohnung in der Inselstraße.",
+          "translationAr": "عندما قرأت السيدة فيبر الإعلان في الجريدة، لم يكن فيه سوى معلومات قليلة عن الشقة في شارع إنزِل.",
+          "keyItems": [
+            "لما السيدة فيبر قرأت الإعلان في الجورنال، كان فيه معلومات قليلة بس عن الشقة اللي في شارع إنزل.",
+            "Angaben zu + داتيف معناها «معلومات عن»، وحرف الجر ثابت.",
+            "standen هنا معناها «كان مكتوب»، مش «كان واقف».",
+            "nur wenige معناها «قليل بس»، والاسم بعدها في الجمع."
+          ],
+          "newExamples": [
+            {
+              "de": "Als er die Anzeige im Internet las, standen dort nur wenige Angaben zu dem Haus am Stadtrand.",
+              "ar": "لما قرا الإعلان على النت، كان فيه معلومات قليلة بس عن البيت اللي على طرف المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Als sie den Brief las, standen dort nur wenige Angaben zu der neuen Wohnung.",
+              "ar": "لما قرأت الجواب، كان فيه معلومات قليلة بس عن الشقة الجديدة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Das Haus wurde 1980 gebaut und vor zwei Jahren komplett renoviert, deshalb sieht es von außen noch sehr modern aus.",
+          "translationAr": "البيت بُني عام 1980 وجُدِّد بالكامل قبل سنتين، ولهذا يبدو من الخارج ما زال حديثًا جدًا.",
+          "keyItems": [
+            "البيت اتبنى سنة ١٩٨٠ واتجدد كله من سنتين، عشان كده من برة لسه شكله مودرن أوي.",
+            "wurde … gebaut المبني للمجهول في الماضي: wurde + تصريف ثانٍ.",
+            "vor zwei Jahren معناها «من سنتين»، وvor + داتيف للزمن اللي فات.",
+            "aussehen فعل منفصل: sieht … aus، وmodern aussehen = شكله حديث."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Wohnung wurde 1995 gebaut und vor einem Jahr komplett renoviert, deshalb sieht sie von innen sehr neu aus.",
+              "ar": "الشقة اتبنت سنة ١٩٩٥ واتجددت كلها من سنة، عشان كده من جوه شكلها جديد أوي.",
+              "focus": ""
+            },
+            {
+              "de": "Das Bad wurde 2010 gebaut und letztes Jahr neu gemacht, deshalb sieht es noch sehr sauber aus.",
+              "ar": "الحمام اتبنى سنة ٢٠١٠ واتعمل من جديد السنة اللي فاتت، عشان كده لسه شكله نضيف أوي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Wohnung ist 60 Quadratmeter groß, hat zwei Zimmer und liegt in der zweiten Etage ohne Aufzug.",
+          "translationAr": "الشقة مساحتها 60 مترًا مربعًا، وفيها غرفتان، وتقع في الطابق الثاني بدون مصعد.",
+          "keyItems": [
+            "الشقة ٦٠ متر، فيها أوضتين، وفي الدور التاني ومن غير أسانسير.",
+            "ist … groß تركيبة ثابتة للمقاس: Die Wohnung ist 60 Quadratmeter groß.",
+            "in der zweiten Etage: داتيف بعد in، والعدد الترتيبي بيتصرف.",
+            "ohne Aufzug معناها «من غير أسانسير»، وohne + أكوزاتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Wohnung ist 85 Quadratmeter groß, hat drei Zimmer und liegt in der vierten Etage mit Aufzug.",
+              "ar": "الشقة ٨٥ متر، فيها ٣ أوض، وفي الدور الرابع وفيه أسانسير.",
+              "focus": ""
+            },
+            {
+              "de": "Das Zimmer ist 14 Quadratmeter groß, hat ein Fenster und liegt im Erdgeschoss ohne Balkon.",
+              "ar": "الأوضة ١٤ متر، فيها شباك واحد، وفي الأرضي ومن غير بلكونة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Kaltmiete beträgt 400 Euro, und zusammen mit den Nebenkosten kostet sie 530 Euro im Monat.",
+          "translationAr": "الإيجار الأساسي 400 يورو، ومع المصاريف الإضافية تكلف 530 يورو في الشهر.",
+          "keyItems": [
+            "الإيجار الأساسي ٤٠٠ يورو، ومع المصاريف الإضافية بتبقى ٥٣٠ يورو في الشهر.",
+            "beträgt فعل رسمي معناها «يبلغ / يساوي»، وبيستخدم كتير في الإعلانات.",
+            "Kaltmiete = الإيجار من غير المصاريف، وWarmmiete = بالإضافات.",
+            "sie بترجع على die Kaltmiete، والفاعل الحقيقي في الجملة التانية."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Kaltmiete beträgt 550 Euro, und zusammen mit den Nebenkosten kostet sie 680 Euro im Monat.",
+              "ar": "الإيجار الأساسي ٥٥٠ يورو، ومع المصاريف الإضافية بيبقى ٦٨٠ يورو في الشهر.",
+              "focus": ""
+            },
+            {
+              "de": "Die Miete beträgt 300 Euro, und zusammen mit dem Strom kostet die Wohnung 360 Euro im Monat.",
+              "ar": "الإيجار ٣٠٠ يورو، ومع الكهربا الشقة بتكلف ٣٦٠ يورو في الشهر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Seit dem Sommer steht die Wohnung leer, weil der Vermieter keinen Mieter mit Haustieren haben wollte.",
+          "translationAr": "منذ الصيف والشقة فارغة، لأن صاحب البيت لم يكن يريد مستأجرًا عنده حيوانات أليفة.",
+          "keyItems": [
+            "من الصيف والشقة فاضية، لأن صاحب البيت مكانش عايز مستأجر عنده حيوانات.",
+            "seit dem Sommer داتيف، وseit بتيجي مع حاجة بدأت ولسه مستمرة.",
+            "leer stehen معناها «تكون فاضية»، وleer صفة بترجع لشكلها الأساسي بعد الفعل.",
+            "keinen Mieter أكوزاتيف للمذكر، لأن haben بتاخد مفعول مباشر."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit dem Winter steht das Büro leer, weil die Firma keinen Mieter mit Hunden haben wollte.",
+              "ar": "من الشتا والمكتب فاضي، لأن الشركة مكانتش عايزة مستأجر عنده كلاب.",
+              "focus": ""
+            },
+            {
+              "de": "Seit dem Frühling steht das Zimmer leer, weil die Vermieterin keinen Mieter mit Kindern haben wollte.",
+              "ar": "من الربيع والأوضة فاضية، لأن صاحبة البيت مكانتش عايزة مستأجر عنده عيال.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Bei der Besichtigung fragte Frau Weber nach dem Baujahr und nach den Grünflächen in der Nähe, denn beides stand nicht in der Anzeige.",
+          "translationAr": "وفي المعاينة سألت السيدة فيبر عن سنة البناء وعن المساحات الخضراء القريبة، لأن الاثنين لم يكونا مذكورين في الإعلان.",
+          "keyItems": [
+            "وقت المعاينة السيدة فيبر سألت عن سنة البنا وعن المساحات الخضراء اللي قريبة، لأن الاتنين مكانوش مكتوبين في الإعلان.",
+            "fragen nach + داتيف معناها «يسأل عن»، وحرف الجر nach ثابت.",
+            "beides معناها «الاتنين»، وبتستخدم للمحايد لما نتكلم عن حاجتين.",
+            "stand nicht: stehen هنا بمعنى «مكتوب»، والفعل في المفرد لأن beides مفرد."
+          ],
+          "newExamples": [
+            {
+              "de": "Bei der Besichtigung fragte er nach den Nebenkosten und nach dem Baujahr, denn beides stand nicht im Vertrag.",
+              "ar": "وقت المعاينة سأل عن المصاريف الإضافية وعن سنة البنا، لأن الاتنين مكانوش في العقد.",
+              "focus": ""
+            },
+            {
+              "de": "Bei der Besichtigung fragte sie nach dem Aufzug und nach dem Garten, denn beides stand nicht in der Anzeige.",
+              "ar": "وقت المعاينة سألت عن الأسانسير وعن الجنينه، لأن الاتنين مكانوش في الإعلان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Anzeige — الإعلان\n- **Synonyme:** Inserat, Annonce\n- **Beispiel:** Frau Weber las die Anzeige in der Zeitung.\n\n##### die Angabe — البيان\n- **Synonyme:** Information, Datum\n- **Beispiel:** In der Anzeige standen nur wenige Angaben.\n\n##### renovieren — يجدد\n- **Synonyme:** erneuern, modernisieren\n- **Beispiel:** Das Haus wurde vor zwei Jahren komplett renoviert.\n\n##### modern — حديث\n- **Synonyme:** neu, zeitgemäß\n- **Beispiel:** Das Haus sieht von außen noch sehr modern aus.\n\n##### der Aufzug — الأسانسير\n- **Synonyme:** Lift, Fahrstuhl\n- **Beispiel:** Die Wohnung liegt in der zweiten Etage ohne Aufzug.\n\n##### die Kaltmiete — الإيجار الأساسي\n- **Erklärung:** die Miete ohne Kosten für Wasser und Heizung\n- **Beispiel:** Die Kaltmiete beträgt 400 Euro.\n\n##### betragen — يبلغ\n- **Synonyme:** ausmachen, sich belaufen auf\n- **Beispiel:** Die Kaltmiete beträgt 400 Euro.\n\n##### der Vermieter — المالك المؤجر\n- **Erklärung:** die Person, der die Wohnung gehört und die sie vermietet\n- **Beispiel:** Der Vermieter wollte keinen Mieter mit Haustieren.\n\n##### der Mieter — المستأجر\n- **Erklärung:** die Person, die eine Wohnung mietet und Miete zahlt\n- **Beispiel:** Der Vermieter sucht einen neuen Mieter.\n\n##### das Haustier — حيوان أليف\n- **Erklärung:** ein Tier wie Hund oder Katze, das mit Menschen im Haus lebt\n- **Beispiel:** Der Vermieter wollte keinen Mieter mit Haustieren.\n\n##### die Besichtigung — المعاينة\n- **Synonyme:** Besuch, Termin zur Ansicht\n- **Beispiel:** Bei der Besichtigung fragte sie nach dem Baujahr.\n\n##### das Baujahr — سنة البناء\n- **Erklärung:** das Jahr, in dem ein Haus gebaut wurde\n- **Beispiel:** Sie fragte nach dem Baujahr.\n\n##### die Grünfläche — المساحة الخضراء\n- **Erklärung:** ein Stück Land mit Gras und Bäumen in der Stadt\n- **Beispiel:** Sie fragte nach den Grünflächen in der Nähe.\n\n##### leer stehen — يبقى فاضي\n- **Erklärung:** ohne Mieter sein, niemand wohnt darin\n- **Beispiel:** Seit dem Sommer steht die Wohnung leer.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| das Haus wurde 1980 gebaut | البيت اتبنى سنة 1980 |\n| neu renoviert sein | يكون متجدد من جديد |\n| 60 Quadratmeter groß sein | مساحته 60 متر |\n| in der zweiten Etage liegen | يقع في الطابق الثاني |\n| die Kaltmiete beträgt ... | الإيجار الأساسي يبلغ ... |\n| Nebenkosten zahlen | يدفع مصاريف إضافية |\n| insgesamt ... Euro kosten | يكلف ... يورو في المجموع |\n| einen Balkon und eine Garage haben | عنده شرفة وجراج |\n| Es gibt keine Angaben zum Baujahr. | مفيش معلومات عن سنة البناء. |\n| in einer ruhigen Gegend liegen | يقع في منطقة هادية |\n| in der Nähe der Universität | بالقرب من الجامعة |\n| Mitbewohner gesucht | مطلوب شريك في السكن |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| neu | جديد | neu renoviert |\n| alt | قديم | ein altes Haus |\n| modern | حديث | ein modernes Haus |\n| ruhig | هادئ | eine ruhige Gegend |\n| komplett | كامل | komplett renoviert |\n| leer | فارغ | eine leere Wohnung |\n| günstig | مناسب السعر | eine günstige Wohnung |\n| zentral | في المركز | eine zentrale Lage |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die ruhige Gegend (مؤنث، Nominativ ← -e)\n- das alte Haus (محايد، Nominativ ← -e)\n- in der zweiten Etage (مؤنث، Dativ ← -en)\n- den kleinen Balkon (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- eine günstige Wohnung (مؤنث، Nominativ ← -e)\n- ein modernes Haus (محايد، Nominativ ← -es)\n- einen großen Garten (مذكر، Akkusativ ← -en)\n- mit einem kleinen Aufzug (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, keine):** الصفة بتاخد النهاية القوية.\n- gute Einkaufsmöglichkeiten (جمع، Nominativ ← -e)\n- viele Grünflächen (جمع، Nominativ ← -e)\n- keine Angaben (جمع، Nominativ ← -e)\n- in ruhigen Straßen (جمع، Dativ ← -en)\n\n**4. الأعداد والمساحات:** الصفة بعد الأرقام والمساحات بترجع لشكلها الأساسي، والعدد الترتيبي بيتصرف زي الصفة.\n- Die Wohnung ist 60 Quadratmeter groß. (الشقة 60 متر)\n- Sie liegt in der zweiten Etage. (في الدور التاني)\n- Die Miete ist 30 Euro teurer als im letzten Jahr. (الإيجار أغلى بـ 30 يورو من السنة اللي فاتت)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv im Präteritum\nالمبني للمجهول في الماضي: *wurde* (أو *wurden* للجمع) + التصريف الثاني في آخر الجملة.\n- Das Haus wurde 1980 gebaut. — البيت اتبنى سنة 1980.\n- Die Wohnung wurde vor zwei Jahren renoviert. — الشقة اتجددت من سنتين.\n- Die Fenster wurden letztes Jahr ausgetauscht. — الشبابيك اتغيرت السنة اللي فاتت.\n**Hinweis:** *wurde* للمفرد و*wurden* للجمع. والفاعل اللي عمل الحاجة ممكن ييجي بـ *von*: *Das Haus wurde von meinem Großvater gebaut.*\n\n##### B. seit + Dativ\n*seit* بتيجي مع الداتيف، ومعناها إن حاجة بدأت في وقت معين ولسه مستمرة.\n- Seit dem Sommer steht die Wohnung leer. — من الصيف والشقة فاضية.\n- Seit zwei Jahren wohne ich hier. — ساكن هنا من سنتين.\n- Seit dem ersten Mai ist die Miete höher. — من أول مايو الإيجار أعلى.\n**Hinweis:** *seit* بتيجي مع المضارع في الألماني، حتى لو الكلام عن الماضي: *Seit 2020 wohnt er hier.*\n\n##### C. Angaben machen: betragen, groß sein, kosten\nلما بنوصف شقة، بنستخدم تركيبات ثابتة: *betragen* للمبلغ، *groß sein* للمساحة، *kosten* للسعر الكلي، *liegen in* للمكان.\n- Die Kaltmiete beträgt 400 Euro. — الإيجار الأساسي 400 يورو.\n- Die Wohnung ist 60 Quadratmeter groß. — الشقة 60 متر.\n- Sie kostet insgesamt 530 Euro. — تكلف 530 يورو في المجموع.\n- Sie liegt in der zweiten Etage. — في الدور التاني.\n**Hinweis:** *betragen* فعل رسمي، وفي الكلام العادي بنقول *Die Miete ist 400 Euro.*\n\n##### D. Fragen mit „nach\" und Angaben mit „zu\"\nلما بنسأل عن معلومة، بنستخدم *fragen nach* + داتيف. ولما بنتكلم عن المعلومات نفسها، بنستخدم *Angaben zu* + داتيف.\n- Ich frage nach dem Baujahr. — بسأل عن سنة البناء.\n- Es gibt keine Angaben zu den Nebenkosten. — مفيش معلومات عن المصاريف الإضافية.\n- Er fragt nach dem Preis und nach der Lage. — بيسأل عن السعر وعن الموقع.\n**Hinweis:** *nach* هنا مش للاتجاه، لكن بمعنى «عن». خد بالك من الفرق: *Ich frage nach dem Weg* (بسأل عن الطريق)."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Die Wohnung ist in der Inselstraße. | الشقة في شارع إنزل. |\n| Das Haus wurde 1980 gebaut. | البيت اتبنى سنة 1980. |\n| Die Wohnung ist neu renoviert. | الشقة متجددة من جديد. |\n| Die Wohnung ist 60 Quadratmeter groß. | الشقة 60 متر. |\n| Sie hat zwei Zimmer, eine Küche und ein Bad. | فيها أوضتين ومطبخ وحمام. |\n| Sie liegt in der zweiten Etage. | في الدور التاني. |\n| Die Kaltmiete beträgt 400 Euro. | الإيجار الأساسي 400 يورو. |\n| Außerdem muss man Nebenkosten zahlen. | وكمان لازم تدفع مصاريف إضافية. |\n| Die Wohnung kostet insgesamt 530 Euro im Monat. | الشقة بتكلف 530 يورو في الشهر بالإجمال. |\n| Die Wohnung hat einen Balkon und eine Garage. | فيها بلكونة وجراج. |\n| Es gibt keine Angaben zum Baujahr. | مفيش معلومات عن سنة البناء. |\n| Die Wohnung liegt in einer ruhigen Gegend. | الشقة في منطقة هادية. |\n| Sie liegt in der Nähe der Universität. | قريبة من الجامعة. |\n| Es gibt viele Grünflächen und einen Park. | فيه مساحات خضراء كتير وجنينه. |\n| Wann kann ich die Wohnung besichtigen? | أقدر أعاين الشقة إمتى؟ |\n| Ich interessiere mich für die Wohnung. | مهتم بالشقة. |\n| Ist die Wohnung noch frei? | الشقة لسه فاضية؟ |\n| In einer WG wohnen, Mitbewohner gesucht. | سكن مشترك، مطلوب شريك. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Wie Frau Weber die Angaben zu einer Wohnung liest und bei der Besichtigung nach fehlenden Informationen fragt.\nB. Wie Frau Weber ein Haus baut.\nC. Warum der Vermieter die Wohnung verkaufen will.\nD. Wie man eine Zeitungsanzeige schreibt.\n\n##### Aufgabe 2: Detailfragen\n- Wo steht die Wohnung, und wie viele Angaben gab es in der Anzeige?\n- Wann wurde das Haus gebaut, und wann wurde es renoviert?\n- Wie groß ist die Wohnung, und wie viele Zimmer hat sie?\n- Wie hoch ist die Kaltmiete, und was kostet die Wohnung insgesamt?\n- Seit wann steht die Wohnung leer, und warum?\n- Wonach fragte Frau Weber bei der Besichtigung?\n\n##### Context Clues\n- **Anzeige** – من السياق: نص في الجريدة أو على النت فيه معلومات عن شقة للإيجار.\n- **Kaltmiete** – من السياق: مبلغ الإيجار قبل ما نضيف المصاريف.\n- **Besichtigung** – من السياق: لما تروح تشوف الشقة قبل ما تأجرها.\n- **Grünflächen** – من السياق: مساحات فيها نبات وشجر قريبة من البيت."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie groß ist deine Wohnung, und wie viele Zimmer hat sie?\n- In welcher Etage wohnst du, und gibt es einen Aufzug?\n- Wie hoch ist deine Miete, und was zahlst du insgesamt?\n- Wann wurde das Haus gebaut, in dem du wohnst?\n- Wonach fragst du, wenn du eine neue Wohnung besichtigst?\n- Was ist dir bei einer Wohnung wichtiger: die Größe oder die Lage?\n- Was steht meistens nicht in einer Anzeige, obwohl es wichtig ist?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten eine Wohnung, die du kennst, wie in einer Anzeige. Nenne die Lage, die Größe, die Zimmer, die Etage und die Miete. Benutze mindestens zwei Sätze im Passiv mit *wurde*, einmal *beträgt* und einmal *seit* mit Dativ.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين شقة تعرفها، زي إعلان. اذكر المكان والمساحة والأوض والدور والإيجار. استخدم على الأقل جملتين بالمبني للمجهول مع *wurde*، و*beträgt* مرة، و*seit* مع الداتيف مرة.\n\n##### Hilfreiche Sätze\n- Die Wohnung ist ... Quadratmeter groß.\n- Sie liegt im ... Stock.\n- Das Haus wurde ... gebaut.\n- Die Miete beträgt ... Euro.\n- Dazu kommen noch ... Euro Nebenkosten.\n- Seit ... steht die Wohnung leer.\n- In der Nähe gibt es ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Kaltmiete“?",
+          "options": [
+            "الإيجار شامل المصاريف",
+            "الإيجار الأساسي",
+            "المصاريف الإضافية",
+            "التأمين"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الإيجار الأساسي"
+        },
+        {
+          "questionDe": "Was bedeutet „betragen“?",
+          "options": [
+            "يبني",
+            "يجدد",
+            "يبلغ",
+            "يسأل"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يبلغ"
+        },
+        {
+          "questionDe": "Was bedeutet „die Besichtigung“?",
+          "options": [
+            "المعاينة",
+            "الإعلان",
+            "الطابق",
+            "الجراج"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المعاينة"
+        },
+        {
+          "questionDe": "„Das Haus ___ 1980 gebaut.“",
+          "options": [
+            "wurde",
+            "wurden",
+            "wird",
+            "war"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wurde"
+        },
+        {
+          "questionDe": "„Die Wohnung ist 60 Quadratmeter ___ .“",
+          "options": [
+            "groß",
+            "große",
+            "großer",
+            "großen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "groß"
+        },
+        {
+          "questionDe": "„___ dem Sommer steht die Wohnung leer.“",
+          "options": [
+            "Vor",
+            "Seit",
+            "Für",
+            "Bis"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seit"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er fragt nach dem Baujahr.",
+            "Er fragt für das Baujahr.",
+            "Er fragt an das Baujahr.",
+            "Er fragt zu dem Baujahr."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Er fragt nach dem Baujahr."
+        },
+        {
+          "questionDe": "„Die Wohnung liegt in der ___ Etage.“",
+          "options": [
+            "zweite",
+            "zweiten",
+            "zweiter",
+            "zweites"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zweiten"
+        },
+        {
+          "questionDe": "„Es gibt keine Angaben ___ Baujahr.“",
+          "options": [
+            "zum",
+            "zur",
+            "auf",
+            "für"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zum"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Kaltmiete beträgt 400 Euro, und mit den Nebenkosten kostet sie 530 Euro.",
+            "Die Kaltmiete beträgt 400 Euro, und mit den Nebenkosten sie kostet 530 Euro.",
+            "Die Kaltmiete beträgt 400 Euro, und kostet mit den Nebenkosten sie 530 Euro.",
+            "Die Kaltmiete beträgt 400 Euro, und mit den Nebenkosten kostet 530 Euro sie."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Kaltmiete beträgt 400 Euro, und mit den Nebenkosten kostet sie 530 Euro."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "07",
+    "mainDe": "Wohnen und Haushalt",
+    "mainAr": "السكن والمنزل",
+    "subId": "07-07",
+    "subDe": "Angaben zu einer Wohnung",
+    "subAr": ""
+  }
+}

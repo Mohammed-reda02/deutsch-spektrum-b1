@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-07-08",
+  "titleDe": "Tätigkeiten in einer Wohnung/einem Haus",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "wer-leiht-mir-eine-bohrmaschine",
+      "titleDe": "Wer leiht mir eine Bohrmaschine?",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Wenn am Samstag im Hinterhof gearbeitet wird, treffen sich fast alle Nachbarn aus dem Haus. Herr Özdemir streicht die Wände im Flur, während seine Frau Blumen vor dem Eingang pflanzt. Frau Klein hat sich eine Bohrmaschine von uns geliehen und dafür versprochen, später beim Rasenmähen zu helfen. Weil das Waschbecken in der Küche tropft, lässt Tom es nächste Woche von einem Handwerker reparieren. Außerdem haben wir die Nachbarn aus dem Erdgeschoss zum Kaffee eingeladen, damit sie die neuen Leute im Haus besser kennenlernen. Seitdem grüßen sich alle im Treppenhaus, und die Hilfsbereitschaft ist deutlich größer als früher.",
+          "ar": "عندما يُعمل في الفناء الخلفي يوم السبت، يتقابل تقريبًا كل جيران البيت. السيد أوزدمير يدهن حوائط المدخل، بينما تزرع زوجته وردًا أمام المدخل. السيدة كلاين استعارت منا مثقابًا ووعدت مقابل ذلك بأن تساعد لاحقًا في جزّ العشب. ولأن حوض المطبخ يقطّر، سيجعل توم سبّاكًا يصلحه الأسبوع القادم. بالإضافة إلى ذلك دعونَا جيران الطابق الأرضي على قهوة، حتى يتعرفوا على الناس الجدد في البيت بشكل أفضل. ومنذ ذلك الحين يسلّم الجميع على بعضهم في السلم، والاستعداد للمساعدة أكبر بكثير من قبل."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Wenn am Samstag im Hinterhof gearbeitet wird, treffen sich fast alle Nachbarn aus dem Haus.",
+          "translationAr": "عندما يُعمل في الفناء الخلفي يوم السبت، يتقابل تقريبًا كل جيران البيت.",
+          "keyItems": [
+            "لما بيبقى فيه شغل في الحوش يوم السبت، كل جيران البيت بيتقابلوا تقريبًا.",
+            "wenn بتيجي للحكاية المتكررة، والفعل المصرّف بيروح الآخر.",
+            "wird gearbeitet مبني للمجهول، والفاعل مش مهم.",
+            "treffen sich فعل انعكاسي، والضمير sich جزء من الفعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn am Sonntag im Garten gearbeitet wird, treffen sich fast alle Familien aus der Straße.",
+              "ar": "لما بيبقى فيه شغل في الجنينه يوم الحد، كل عائلات الشارع بتتقابل تقريبًا.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn im Sommer im Hof gefeiert wird, kommen alle Nachbarn aus dem Haus zusammen.",
+              "ar": "لما بيتعمل حفلة في الحوش في الصيف، كل جيران البيت بيتجمعوا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Herr Özdemir streicht die Wände im Flur, während seine Frau Blumen vor dem Eingang pflanzt.",
+          "translationAr": "السيد أوزدمير يدهن حوائط المدخل، بينما تزرع زوجته وردًا أمام المدخل.",
+          "keyItems": [
+            "الأستاذ أوزدمير بيدهن حيطة المدخل، وفي نفس الوقت مراته بتزرع ورد قدام الباب.",
+            "streichen معناها «يدهن»، مش «يمسح».",
+            "während معناها «بينما»، والفعل المصرّف بيروح الآخر.",
+            "vor dem Eingang داتيف، لأن الزرع مكان ثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Herr Bauer streicht die Wände im Wohnzimmer, während seine Tochter die Fenster putzt.",
+              "ar": "الأستاذ باور بيدهن حيطة الصالة، وفي نفس الوقت بنته بتنضف الشبابيك.",
+              "focus": ""
+            },
+            {
+              "de": "Sie pflanzt Blumen auf dem Balkon, während ihr Mann den Rasen mäht.",
+              "ar": "هي بتزرع ورد على البلكونة، وفي نفس الوقت جوزها بيجز النجيلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Frau Klein hat sich eine Bohrmaschine von uns geliehen und dafür versprochen, später beim Rasenmähen zu helfen.",
+          "translationAr": "السيدة كلاين استعارت منا مثقابًا ووعدت مقابل ذلك بأن تساعد لاحقًا في جزّ العشب.",
+          "keyItems": [
+            "الست كلاين خدت مننا دريل بالاستعارة، ووعدت إنها تساعد بعد كده في جز النجيلة.",
+            "sich etwas leihen معناها «يستعير»، والشخص اللي بياخد الحاجة في الداتيف.",
+            "dafür معناها «مقابل ده»، وبتربط الوعد بالخدمة.",
+            "beim Rasenmähen = وقت جز النجيلة، وbeim = bei + dem."
+          ],
+          "newExamples": [
+            {
+              "de": "Mein Nachbar hat sich einen Schraubenzieher von mir geliehen und dafür versprochen, mir beim Umzug zu helfen.",
+              "ar": "جاري استعار مني مفك، ووعد إنه يساعدني في النقلة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie hat sich einen Bohrer von der Nachbarin geliehen und dafür versprochen, beim Einkaufen zu helfen.",
+              "ar": "هي استعارت دريل من جارتها، ووعدت إنها تساعد في التسويق.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Weil das Waschbecken in der Küche tropft, lässt Tom es nächste Woche von einem Handwerker reparieren.",
+          "translationAr": "ولأن حوض المطبخ يقطّر، سيجعل توم سبّاكًا يصلحه الأسبوع القادم.",
+          "keyItems": [
+            "عشان حوض المطبخ بينقط، توم هيسيب صنايعي يصلحه الأسبوع الجاي.",
+            "lässt … reparieren معناها «يسيب حد يصلح»، يعني مش هو اللي بيصلح.",
+            "es بترجع على das Waschbecken، والترتيب: lässt es … reparieren.",
+            "von einem Handwerker داتيف، وبتقول مين اللي هيعمل الشغل."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil die Heizung nicht funktioniert, lässt er sie morgen von einem Fachmann reparieren.",
+              "ar": "عشان التدفئة مش شغالة، هيسيب فني يصلحها بكره.",
+              "focus": ""
+            },
+            {
+              "de": "Weil der Herd kaputt ist, lässt sie ihn am Freitag von einem Handwerker anschließen.",
+              "ar": "عشان البوتاجاز باظ، هتسيبه الصنايعي يوصله يوم الجمعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Außerdem haben wir die Nachbarn aus dem Erdgeschoss zum Kaffee eingeladen, damit sie die neuen Leute im Haus besser kennenlernen.",
+          "translationAr": "بالإضافة إلى ذلك دعونَا جيران الطابق الأرضي على قهوة، حتى يتعرفوا على الناس الجدد في البيت بشكل أفضل.",
+          "keyItems": [
+            "وكمان عزمنا جيران الأرضي على قهوة، عشان يتعرفوا على الناس الجديدة في البيت أحسن.",
+            "außerdem معناها «وكمان»، وبتضيف معلومة جديدة، والفعل بعدها على طول.",
+            "damit معناها «عشان / حتى»، والفعل المصرّف بيروح الآخر.",
+            "zum Kaffee einladen تعبير ثابت: jemanden zu etwas einladen."
+          ],
+          "newExamples": [
+            {
+              "de": "Außerdem haben wir die Kollegen aus dem Büro zum Essen eingeladen, damit sie die neuen Leute besser kennenlernen.",
+              "ar": "وكمان عزمنا زمايل المكتب على أكل، عشان يتعرفوا على الناس الجديدة أحسن.",
+              "focus": ""
+            },
+            {
+              "de": "Außerdem haben sie die Familie aus dem ersten Stock zum Tee eingeladen, damit die Kinder zusammen spielen können.",
+              "ar": "وكمان عزمنا العيلة اللي في الأول على شاي، عشان العيال يلعبوا مع بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Seitdem grüßen sich alle im Treppenhaus, und die Hilfsbereitschaft ist deutlich größer als früher.",
+          "translationAr": "ومنذ ذلك الحين يسلّم الجميع على بعضهم في السلم، والاستعداد للمساعدة أكبر بكثير من قبل.",
+          "keyItems": [
+            "من ساعتها كلهم بيسلّموا على بعض في السلم، والمساعدة بقت أكتر بكتير من الأول.",
+            "sich grüßen فعل انعكاسي، والضمير بيرجع على الجمع alle.",
+            "deutlich größer معناها «أكبر بشكل واضح»، وdeutlich بتقوّي المقارنة.",
+            "als früher معناها «من قبل / من الأول»، وتعبير ثابت للمقارنة بالزمن."
+          ],
+          "newExamples": [
+            {
+              "de": "Seitdem helfen sich alle im Haus, und die Stimmung ist deutlich besser als früher.",
+              "ar": "من ساعتها كلهم بيساعدوا بعض في البيت، والجو بقى أحسن بكتير من الأول.",
+              "focus": ""
+            },
+            {
+              "de": "Seitdem sprechen alle mehr miteinander, und das Leben im Haus ist deutlich ruhiger als früher.",
+              "ar": "من ساعتها كلهم بيتكلموا مع بعض أكتر، والحياة في البيت بقت أهدى بكتير من الأول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Hinterhof — الفناء الخلفي\n- **Erklärung:** ein Hof hinter dem Haus\n- **Beispiel:** Wenn am Samstag im Hinterhof gearbeitet wird, treffen sich fast alle Nachbarn.\n\n##### streichen — يدهن\n- **Synonyme:** anstreichen, bemalen\n- **Beispiel:** Herr Özdemir streicht die Wände im Flur.\n\n##### pflanzen — يزرع\n- **Synonyme:** einsetzen, setzen\n- **Beispiel:** Seine Frau pflanzt Blumen vor dem Eingang.\n\n##### der Rasen — النجيلة\n- **Erklärung:** das kurze grüne Gras im Garten\n- **Beispiel:** Frau Klein hilft später beim Rasenmähen.\n\n##### mähen — يجز العشب\n- **Synonyme:** schneiden, kürzen\n- **Beispiel:** Am Samstag wird der Rasen gemäht.\n\n##### das Waschbecken — حوض الغسيل\n- **Erklärung:** das Becken, aus dem das Wasser kommt\n- **Beispiel:** Das Waschbecken in der Küche tropft.\n\n##### tropfen — ينقط\n- **Erklärung:** Wasser fällt langsam in kleinen Tropfen herunter\n- **Beispiel:** Weil das Waschbecken tropft, lässt Tom es reparieren.\n\n##### der Handwerker — الصنايعي\n- **Erklärung:** eine Person, die beruflich repariert und baut\n- **Beispiel:** Tom lässt das Waschbecken von einem Handwerker reparieren.\n\n##### reparieren — يصلح\n- **Synonyme:** in Ordnung bringen, beheben\n- **Beispiel:** Der Handwerker repariert das Waschbecken nächste Woche.\n\n##### sich etwas leihen — يستعير شيئًا\n- **Erklärung:** sich etwas von jemandem nehmen und später zurückgeben\n- **Beispiel:** Frau Klein hat sich eine Bohrmaschine von uns geliehen.\n\n##### die Bohrmaschine — المثقاب / الدريل\n- **Erklärung:** ein elektrisches Gerät, mit dem man Löcher in die Wand macht\n- **Beispiel:** Wer leiht mir eine Bohrmaschine?\n\n##### versprechen — يوعد\n- **Synonyme:** zusagen, zusichern\n- **Beispiel:** Sie hat versprochen, später beim Rasenmähen zu helfen.\n\n##### die Hilfsbereitschaft — الاستعداد للمساعدة\n- **Erklärung:** die Bereitschaft, anderen zu helfen\n- **Beispiel:** Die Hilfsbereitschaft ist deutlich größer als früher.\n\n##### das Treppenhaus — سلم العمارة\n- **Erklärung:** der Raum im Haus, in dem die Treppe ist\n- **Beispiel:** Seitdem grüßen sich alle im Treppenhaus.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| die Wände streichen | يدهن الحيطة |\n| die Glühbirne wechseln | يغيّر اللمبة |\n| den Herd anschließen | يوصل البوتاجاز |\n| Blumen pflanzen | يزرع ورد |\n| den Rasen mähen | يجز النجيلة |\n| ein Bücherregal bauen | يعمل رف كتب |\n| Fenster putzen | ينضف الشبابيك |\n| das Waschbecken reparieren lassen | يسيّب حد يصلح الحوض |\n| dem Nachbarn etwas leihen | يعير الجار حاجة |\n| sich etwas leihen | يستعير حاجة |\n| die Nachbarn einladen | يعزم الجيران |\n| Kinder betreuen | يعتني بالأطفال |\n| beim Umzug helfen | يساعد في النقلة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| hilfsbereit | مستعد للمساعدة | hilfsbereite Nachbarn |\n| deutlich | واضح | deutlich größer |\n| kaputt | خربان | ein kaputter Herd |\n| neu | جديد | die neuen Leute |\n| praktisch | عملي | eine praktische Idee |\n| fleißig | مجتهد | fleißige Nachbarn |\n| laut | دوشة | laute Musik |\n| gemeinsam | مشترك | ein gemeinsamer Hof |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- der neue Nachbar (مذكر، Nominativ ← -e)\n- die alten Fenster (جمع، Akkusativ ← -en)\n- das kaputte Waschbecken (محايد، Nominativ ← -e)\n- mit dem freundlichen Handwerker (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein hilfsbereiter Nachbar (مذكر، Nominativ ← -er)\n- eine praktische Idee (مؤنث، Nominativ ← -e)\n- einen kaputten Herd (مذكر، Akkusativ ← -en)\n- von einem guten Handwerker (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, alle):** الصفة بتاخد النهاية القوية.\n- hilfsbereite Nachbarn (جمع، Nominativ ← -e)\n- alle neuen Leute (جمع، Akkusativ ← -en بعد alle)\n- viele praktische Ideen (جمع، Nominativ ← -e)\n- mit freundlichen Nachbarn (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** الصفة بتاخد -er وبعدها *als*، و*deutlich* أو*viel* بتقوّي المقارنة.\n- groß ← größer ← am größten\n- Die Hilfsbereitschaft ist deutlich größer als früher. (الاستعداد للمساعدة أكبر بكتير من الأول)\n- Das Haus ist jetzt viel ruhiger als im letzten Jahr. (البيت بقى أهدى بكتير من السنة اللي فاتت)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. lassen + Infinitiv\n*lassen* معناها «يسيب / يخلّي حد يعمل حاجة»، والفعل التاني بييجي مصدر في آخر الجملة.\n- Ich lasse das Waschbecken reparieren. — بسيّب حد يصلح الحوض.\n- Er lässt den Herd anschließen. — بيسيّب حد يوصل البوتاجاز.\n- Wir lassen die Fenster nächste Woche putzen. — هنسيّب حد ينضف الشبابيك الأسبوع الجاي.\n**Hinweis:** لو عايزين نقول مين اللي هيعمل الشغل، بنستخدم *von* + داتيف: *Ich lasse es von einem Handwerker reparieren.*\n\n##### B. Nebensätze mit während und damit\n*während* معناها «بينما» وبتقارن حاجتين بيحصلوا في نفس الوقت. *damit* معناها «عشان / حتى» وبتوضح الهدف. في الحالتين الفعل المصرّف بيروح الآخر.\n- Während seine Frau Blumen pflanzt, streicht er die Wände. — بينما مراته بتزرع ورد، هو بيدهن الحيطة.\n- Ich lade die Nachbarn ein, damit sie die neuen Leute kennenlernen. — بعزم الجيران عشان يتعرفوا على الناس الجديدة.\n- Wir helfen ihm, damit er schneller fertig wird. — بنساعده عشان يخلص أسرع.\n**Hinweis:** لو الفاعل واحد في الجملتين، الأفضل *um … zu*: *Ich lade sie ein, um sie kennenzulernen.*\n\n##### C. Konnektoren: außerdem, deshalb, trotzdem\n*außerdem* بتضيف معلومة. *deshalb* بتقول النتيجة. *trotzdem* بتقول حاجة عكس المتوقع. التلاتة في أول الجملة والفعل بعدهم على طول.\n- Außerdem haben wir die Nachbarn eingeladen. — وكمان عزمنا الجيران.\n- Das Waschbecken tropft, deshalb lassen wir es reparieren. — الحوض بينقط، وعشان كده هنسيّب حد يصلحه.\n- Die Wohnung ist klein, trotzdem fühlen wir uns wohl. — الشقة صغيرة، ومع ذلك مرتاحين فيها.\n**Hinweis:** بعد *deshalb* و*trotzdem* الترتيب: كلمة الربط + فعل + فاعل.\n\n##### D. Verben mit Dativ: leihen, helfen, danken\nبعض الأفعال بتحتاج مفعول في الداتيف: *jemandem etwas leihen*, *jemandem helfen*, *jemandem danken*, *jemandem gehören*.\n- Ich leihe dem Nachbarn meine Bohrmaschine. — بعير الجار الدريل بتاعي.\n- Er hilft seiner Nachbarin beim Rasenmähen. — بيساعد جارته في جز النجيلة.\n- Die Wohnung gehört meiner Tante. — الشقة بتاعة خالتي.\n**Hinweis:** *leihen* معناها الاتنين: «يعير» و«يستعير». الفرق من الترتيب: *Ich leihe ihm etwas* (باعيره) / *Ich leihe mir etwas von ihm* (بستعير منه)."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Kannst du mir bitte helfen? | تقدر تساعدني لو سمحت؟ |\n| Ich muss die Wände streichen. | لازم أدهن الحيطة. |\n| Die Glühbirne muss gewechselt werden. | اللمبة لازم تتغير. |\n| Kannst du mir eine Bohrmaschine leihen? | تقدر تعيرني دريل؟ |\n| Ich habe mir einen Bohrer geliehen. | استعرت دريل. |\n| Ich lasse das Waschbecken reparieren. | هسيّب حد يصلح الحوض. |\n| Wir laden die Nachbarn zum Kaffee ein. | بنعزم الجيران على قهوة. |\n| Der Rasen muss gemäht werden. | النجيلة لازم تتجز. |\n| Ich pflanze Blumen vor dem Haus. | بزرع ورد قدام البيت. |\n| Er hilft mir beim Umzug. | بيساعدني في النقلة. |\n| Vielen Dank für deine Hilfe! | شكرًا جزيلًا على مساعدتك! |\n| Das ist sehr nett von dir. | ده لطف كبير منك. |\n| Die Nachbarn sind sehr hilfsbereit. | الجيران بيساعدوا جدًا. |\n| Außerdem müssen die Fenster geputzt werden. | وكمان الشبابيك لازم تتنضف. |\n| Trotzdem hat alles gut geklappt. | ومع ذلك كل حاجة مشيت تمام. |\n| Seitdem ist die Nachbarschaft viel besser. | من ساعتها الجيرة بقت أحسن بكتير. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Wie die Nachbarn eines Hauses am Samstag zusammen arbeiten und sich gegenseitig helfen.\nB. Wie man einen Handwerker für das ganze Haus findet.\nC. Warum Tom aus dem Haus ausziehen möchte.\nD. Wie man einen Garten plant.\n\n##### Aufgabe 2: Detailfragen\n- Was machen die Nachbarn am Samstag im Hinterhof?\n- Was macht Herr Özdemir, und was macht seine Frau?\n- Was hat Frau Klein sich geliehen, und was hat sie versprochen?\n- Warum lässt Tom das Waschbecken reparieren, und wer macht die Arbeit?\n- Wen haben die Nachbarn zum Kaffee eingeladen, und warum?\n- Wie ist die Stimmung im Haus seitdem?\n\n##### Context Clues\n- **Hinterhof** – من السياق: الفناء اللي ورا البيت، فيه شغل وزرع.\n- **Bohrmaschine** – من السياق: أداة كهربائية بنستخدمها في الشغل في البيت، وبتتستعار من الجيران.\n- **Handwerker** – من السياق: الشخص اللي بيتم استدعاؤه لما حاجة تتصلح.\n- **Hilfsbereitschaft** – من السياق: استعداد الجيران للمساعدة، وبقت أكبر من الأول."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Hilfst du deinen Nachbarn manchmal, und wobei?\n- Hast du dir schon einmal etwas von einem Nachbarn geliehen?\n- Was machst du selbst in der Wohnung, und was lässt du machen?\n- Wer hilft dir, wenn etwas in der Wohnung kaputt ist?\n- Kennst du deine Nachbarn gut, oder grüßt ihr euch nur?\n- Was könnte man tun, damit die Nachbarschaft besser wird?\n- Was hast du zuletzt in deiner Wohnung repariert?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, wie die Nachbarschaft in deinem Haus funktioniert. Wer hilft wem, und was machst du selbst? Benutze zweimal *lassen* mit Infinitiv, einmal *damit* und einmal *während*, und nenne drei Arbeiten im Haus.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين الجيرة في بيتك شغالة إزاي. مين بيساعد مين، وإنت بتعمل إيه بنفسك؟ استخدم *lassen* مع المصدر مرتين، و*damit* مرة، و*während* مرة، واذكر ٣ شغلانات في البيت.\n\n##### Hilfreiche Sätze\n- Mein Nachbar hilft mir oft.\n- Ich habe mir einen Bohrer geliehen.\n- Ich lasse die Heizung reparieren.\n- Wir laden die Nachbarn manchmal ein.\n- Während ich koche, putzt mein Bruder die Küche.\n- Ich helfe gern, wenn jemand etwas braucht.\n- Bei uns ist die Nachbarschaft sehr freundlich."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „streichen“?",
+          "options": [
+            "يدهن",
+            "يزرع",
+            "يجز",
+            "يغيّر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يدهن"
+        },
+        {
+          "questionDe": "Was bedeutet „leihen“?",
+          "options": [
+            "يوعد",
+            "يستعير / يعير",
+            "يصلح",
+            "يعزم"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يستعير / يعير"
+        },
+        {
+          "questionDe": "Was bedeutet „die Hilfsbereitschaft“?",
+          "options": [
+            "الجيرة",
+            "النقلة",
+            "الاستعداد للمساعدة",
+            "الفناء"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "الاستعداد للمساعدة"
+        },
+        {
+          "questionDe": "„Ich lasse das Waschbecken ___ .“",
+          "options": [
+            "reparieren",
+            "repariert",
+            "reparierte",
+            "zu reparieren"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "reparieren"
+        },
+        {
+          "questionDe": "„Er hilft ___ Nachbarin.“",
+          "options": [
+            "die",
+            "der",
+            "den",
+            "das"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "„___ seine Frau Blumen pflanzt, streicht er die Wände.“",
+          "options": [
+            "Während",
+            "Damit",
+            "Weil",
+            "Dass"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Während"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Außerdem haben wir die Nachbarn eingeladen.",
+            "Außerdem wir haben die Nachbarn eingeladen.",
+            "Außerdem haben eingeladen wir die Nachbarn.",
+            "Außerdem haben die Nachbarn wir eingeladen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Außerdem haben wir die Nachbarn eingeladen."
+        },
+        {
+          "questionDe": "„Wir laden die Nachbarn ein, ___ sie die neuen Leute kennenlernen.“",
+          "options": [
+            "damit",
+            "deshalb",
+            "trotzdem",
+            "außerdem"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "damit"
+        },
+        {
+          "questionDe": "„Die Glühbirne muss ___ werden.“",
+          "options": [
+            "wechseln",
+            "gewechselt",
+            "wechselte",
+            "zu wechseln"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "gewechselt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Hilfsbereitschaft ist deutlich größer als früher.",
+            "Die Hilfsbereitschaft ist deutlich größer wie früher.",
+            "Die Hilfsbereitschaft ist deutlich mehr groß als früher.",
+            "Die Hilfsbereitschaft ist am größer als früher."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Hilfsbereitschaft ist deutlich größer als früher."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "07",
+    "mainDe": "Wohnen und Haushalt",
+    "mainAr": "السكن والمنزل",
+    "subId": "07-08",
+    "subDe": "Tätigkeiten in einer Wohnung/einem Haus",
+    "subAr": ""
+  }
+}

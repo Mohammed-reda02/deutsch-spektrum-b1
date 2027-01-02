@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-14",
+  "titleDe": "Städtereisen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-wochenende-in-leipzig",
+      "titleDe": "Ein Wochenende in Leipzig",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Donnerstagabend saßen Mia und Tom in ihrer Küche und suchten Ideen für das Wochenende. „Wir könnten nach Leipzig fahren“, sagte Mia, „dort gibt es viele Museen und eine schöne Altstadt.“ „Wie wäre es, wenn wir zuerst durch die Innenstadt laufen und dann in einer Markthalle zu Mittag essen?“, fragte Tom. Mia würde gern in die Oper gehen, aber sie fand, dass die Karten zu teuer wären. Am Samstag nahmen die beiden an einer Stadtrundfahrt teil und besichtigten danach ein historisches Gebäude. Am Sonntag kauften sie Andenken für die Familie, und beide sagten, dass sie öfter solche kurzen Reisen machen sollten.",
+          "ar": "مساء الخميس قعدت ميا وتوم في مطبخهم ويدوّروا على أفكار للويك إند. قالت ميا: «نقدر نروح لايبزيغ، هناك متاحف كتير وبلدة قديمة جميلة». وسأل توم: «إيه رأيكم لو نمشي الأول في وسط البلد وبعدين ناكل الغدا في سوق مغطى؟». ميا كانت عايزة تروح الأوبرا، لكنها شافت إن التذاكر غالية أوي. يوم السبت الاتنين راحوا في جولة بالمدينة، وبعدها زاروا مبنى تاريخي. ويوم الحد اشتروا تذكارات للعيلة، والاتنين قالوا إنهم لازم يعملوا رحلات قصيرة زي دي أكتر."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Donnerstagabend saßen Mia und Tom in ihrer Küche und suchten Ideen für das Wochenende.",
+          "translationAr": "مساء الخميس جلس ميا وتوم في مطبخهما وكانا يبحثان عن أفكار لعطلة نهاية الأسبوع.",
+          "keyItems": [
+            "مساء الخميس قعدوا في المطبخ بتاعهم ويدوّروا على أفكار يعملوا إيه في الويك إند.",
+            "saßen ماضي sitzen، وsuchten ماضي suchen، والاتنين في نفس الجملة.",
+            "für das Wochenende: für + Akkusativ، معناها «لعطلة نهاية الأسبوع».",
+            "in ihrer Küche: in + Dativ لأنها مكان ثابت، والضمير بيرجع على الاتنين."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Freitagabend saßen Ali und Sara in ihrem Wohnzimmer und suchten Ideen für den Urlaub.",
+              "ar": "مساء الجمعة قعد علي وسارة في الصالة بتاعتهم ويدوّروا على أفكار للإجازة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntagmorgen saß die Familie im Garten und plante einen Ausflug für den Nachmittag.",
+              "ar": "صباح الحد قعدت العيلة في الجنينة وخططوا لرحلة بعد الضهر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "„Wir könnten nach Leipzig fahren“, sagte Mia, „dort gibt es viele Museen und eine schöne Altstadt.“",
+          "translationAr": "«يمكننا أن نسافر إلى لايبزيغ»، قالت ميا، «هناك متاحف كثيرة وبلدة قديمة جميلة».",
+          "keyItems": [
+            "ميا قالت: «إحنا نقدر نروح لايبزيغ، فيها متاحف كتير وبلدة قديمة حلوة».",
+            "könnten صيغة مهذبة من können، بتستخدم للاقتراح مش للقدرة.",
+            "gibt es: الترتيب الثابت في الألماني، والفعل قبل es.",
+            "nach Leipzig: المدن بتاخد nach من غير أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "„Wir könnten nach Dresden fahren“, sagte er, „dort gibt es eine berühmte Altstadt.“",
+              "ar": "«نقدر نروح دريسدن»، قال، «هناك بلدة قديمة مشهورة».",
+              "focus": ""
+            },
+            {
+              "de": "„Wir könnten ins Museum gehen“, sagte sie, „dort gibt es eine Sonderausstellung.“",
+              "ar": "«نقدر نروح المتحف»، قالت، «هناك معرض خاص».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "„Wie wäre es, wenn wir zuerst durch die Innenstadt laufen und dann in einer Markthalle zu Mittag essen?“, fragte Tom.",
+          "translationAr": "«ما رأيكم لو نمشي أولًا في وسط المدينة ثم نأكل الغداء في سوق مغطى؟»، سأل توم.",
+          "keyItems": [
+            "توم سأل: «إيه رأيكم لو نمشي الأول في وسط البلد وبعدين ناكل الغدا في السوق المغطى؟».",
+            "Wie wäre es, wenn ...? هي أشهر صيغة اقتراح مهذبة، والفعل في جملة wenn بيروح للآخر.",
+            "durch die Innenstadt: durch + Akkusativ دائمًا.",
+            "zu Mittag essen تعبير ثابت معناه «يتغدى»، مش Mittagessen machen."
+          ],
+          "newExamples": [
+            {
+              "de": "„Wie wäre es, wenn wir zuerst ins Museum gehen und dann am Fluss spazieren?“, fragte sie.",
+              "ar": "«إيه رأيكم لو نروح المتحف الأول وبعدين نتمشى على النهر؟»، سألت.",
+              "focus": ""
+            },
+            {
+              "de": "„Wie wäre es, wenn wir heute Abend ins Konzert gehen?“, fragte er.",
+              "ar": "«إيه رأيكم لو نروح حفلة الليلة؟»، سأل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Mia würde gern in die Oper gehen, aber sie fand, dass die Karten zu teuer wären.",
+          "translationAr": "كانت ميا ترغب في الذهاب إلى الأوبرا، لكنها رأت أن التذاكر ستكون غالية جدًا.",
+          "keyItems": [
+            "ميا كانت نفسها تروح الأوبرا، لكنها شافت إن التذاكر غالية أوي.",
+            "würde ... gehen = صيغة الرغبة المهذبة بـ würden + مصدر في الآخر.",
+            "in die Oper حركة (Wohin?) فبتاخد Akkusativ، ومش ins Oper.",
+            "wären صيغة Konjunktiv II من sein، لأن الكلام عن احتمال مش حقيقة."
+          ],
+          "newExamples": [
+            {
+              "de": "Tom würde gern ins Konzert gehen, aber er fand, dass die Karten zu teuer wären.",
+              "ar": "توم كان نفسه يروح الحفلة، لكنه شاف إن التذاكر غالية.",
+              "focus": ""
+            },
+            {
+              "de": "Sie würde gern im Hotel übernachten, aber sie fand, dass die Zimmer zu klein wären.",
+              "ar": "كانت نفسها تنام في فندق، لكنها شافت إن الأوض صغيرة أوي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Samstag nahmen die beiden an einer Stadtrundfahrt teil und besichtigten danach ein historisches Gebäude.",
+          "translationAr": "يوم السبت شارك الاثنان في جولة بالمدينة، ثم زارا مبنى تاريخيًا.",
+          "keyItems": [
+            "السبت الاتنين راحوا في جولة بالمدينة، وبعدها زاروا مبنى تاريخي.",
+            "teilnehmen an + Dativ فعل منفصل: nahmen ... teil، ومعناه «يشارك في».",
+            "besichtigten فعل ماضي عادي، وbesichtigen للمباني والمعالم مش للناس.",
+            "ein historisches Gebäude نصب، والصفة بعد أداة النكرة بتاخد -es."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Freitag nahmen die beiden an einer Führung durch das Museum teil und besichtigten danach den Dom.",
+              "ar": "الجمعة الاتنين شاركوا في جولة في المتحف وبعدها زاروا الكاتدرائية.",
+              "focus": ""
+            },
+            {
+              "de": "Am Samstag nahm die Gruppe an einer Stadtrundfahrt teil und bewunderte danach die historischen Gebäude.",
+              "ar": "السبت المجموعة شاركت في جولة بالمدينة وبعدها اتبسطوا بالمباني التاريخية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Sonntag kauften sie Andenken für die Familie, und beide sagten, dass sie öfter solche kurzen Reisen machen sollten.",
+          "translationAr": "يوم الأحد اشتروا تذكارات للعائلة، وقال الاثنان إنهما يجب أن يقومَا بمثل هذه الرحلات القصيرة أكثر.",
+          "keyItems": [
+            "يوم الحد اشتروا تذكارات للعيلة، والاتنين قالوا إنهم لازم يعملوا رحلات قصيرة زي دي أكتر.",
+            "Andenken für die Familie: für + Akkusativ، والجمع Andenken زي المفرد.",
+            "sollten صيغة Konjunktiv II من sollen، بتدي نصيحة مش أمر.",
+            "solche kurzen Reisen: solche + صفة + جمع، والصفة بتاخد -en في النصب."
+          ],
+          "newExamples": [
+            {
+              "de": "Am letzten Tag kauften sie Andenken für die Freunde, und beide sagten, dass sie öfter solche Ausflüge machen sollten.",
+              "ar": "آخر يوم اشتروا تذكارات للصحاب، والاتنين قالوا إنهم لازم يعملوا رحلات زي دي أكتر.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend schickten sie Fotos an die Familie, und alle sagten, dass sie mehr Zeit zusammen verbringen sollten.",
+              "ar": "بالليل بعتوا صور للعيلة، والكل قال إنهم لازم يقضوا وقت أكتر مع بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Städtereise — رحلة قصيرة إلى مدينة\n- **Erklärung:** eine kurze Reise in eine Stadt, oft nur für ein Wochenende\n- **Beispiel:** Am Wochenende machen Mia und Tom eine kurze Städtereise nach Leipzig.\n\n##### die Altstadt — البلدة القديمة\n- **Synonyme:** historisches Zentrum, alte Stadt\n- **Beispiel:** In Leipzig gibt es viele Museen und eine schöne Altstadt.\n\n##### die Innenstadt — وسط المدينة\n- **Synonyme:** Stadtzentrum, City\n- **Beispiel:** Zuerst wollten sie durch die Innenstadt laufen.\n\n##### die Markthalle — السوق المغطى\n- **Erklärung:** eine große Halle, in der viele Händler Lebensmittel verkaufen\n- **Beispiel:** Tom schlug vor, in einer Markthalle zu Mittag zu essen.\n\n##### besichtigen — يزور للمشاهدة\n- **Synonyme:** anschauen, ansehen\n- **Beispiel:** Am Samstag besichtigten sie ein historisches Gebäude.\n\n##### die Stadtrundfahrt — جولة في المدينة\n- **Erklärung:** eine Fahrt mit dem Bus durch die Stadt, um sie kennenzulernen\n- **Beispiel:** Die beiden nahmen an einer Stadtrundfahrt teil.\n\n##### teilnehmen — يشارك\n- **Synonyme:** mitmachen, dabei sein\n- **Beispiel:** Am Samstag nahmen die beiden an einer Stadtrundfahrt teil.\n\n##### der Vorschlag — الاقتراح\n- **Synonyme:** Idee, Anregung\n- **Beispiel:** Mias Vorschlag war ein Wochenende in Leipzig.\n\n##### vorschlagen — يقترح\n- **Synonyme:** anregen, empfehlen\n- **Beispiel:** Mia schlug vor, am Wochenende nach Leipzig zu fahren.\n\n##### das Andenken — التذكار\n- **Synonyme:** Souvenir, Erinnerungsstück\n- **Beispiel:** Am Sonntag kauften sie Andenken für die Familie.\n\n##### das Gebäude — المبنى\n- **Synonyme:** Bau, Bauwerk\n- **Beispiel:** Sie besichtigten ein historisches Gebäude.\n\n##### die Oper — الأوبرا\n- **Synonyme:** Musiktheater\n- **Beispiel:** Mia würde gern in die Oper gehen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| in einem Hotel übernachten | يقيم في فندق |\n| ein Museum besuchen | يزور متحفًا |\n| in die Oper gehen | يروح الأوبرا |\n| ins Theater gehen | يروح المسرح |\n| Sehenswürdigkeiten besichtigen | يزور المعالم السياحية |\n| historische Gebäude bewundern | يتأمل المباني التاريخية |\n| durch die Innenstadt laufen | يمشي في وسط المدينة |\n| an einer Stadtrundfahrt teilnehmen | يشارك في جولة بالمدينة |\n| in einer Markthalle zu Mittag essen | يتغدى في سوق مغطى |\n| Andenken für Freunde kaufen | يشتري تذكارات للصحاب |\n| Fotos machen und posten | يصور وينشر |\n| Fotos an Freunde verschicken | يبعت صور للصحاب |\n| mehr Spaß haben | يتبسط أكتر |\n| Aktivitäten intensiver erleben | يعيش الأنشطة بشكل أعمق |\n| Wir könnten eine Stadtrundfahrt machen. | نقدر نعمل جولة بالمدينة. |\n| Ich würde gern ins Museum gehen. | نفسي أروح المتحف. |\n| Wie wäre es, wenn wir ...? | إيه رأيكم لو ...؟ |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| schön | جميل | eine schöne Altstadt |\n| historisch | تاريخي | ein historisches Gebäude |\n| teuer | غالي | teure Karten |\n| günstig | مناسب السعر | ein günstiges Zimmer |\n| berühmt | مشهور | eine berühmte Kirche |\n| kurz | قصير | eine kurze Reise |\n| voll | ممتلئ | eine volle Markthalle |\n| interessant | مثير للاهتمام | ein interessantes Museum |\n| alt | قديم | die alte Stadt |\n| ruhig | هادئ | ein ruhiger Platz |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die schöne Altstadt (مؤنث، Nominativ ← -e)\n- der historische Dom (مذكر، Nominativ ← -e)\n- das berühmte Museum (محايد، Nominativ ← -e)\n- in der alten Innenstadt (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الناقصة من الأداة.\n- ein historisches Gebäude (محايد، Akkusativ ← -es)\n- eine schöne Stadt (مؤنث، Nominativ ← -e)\n- ein günstiges Hotel (محايد، Nominativ ← -es)\n- in einem kleinen Café (محايد، Dativ ← -en)\n\n**3. بعد *solche* و*viele*:** النهاية زي بعد أداة التعريف، وغالبًا *-en* في النصب.\n- solche kurzen Reisen (جمع، Akkusativ ← -en)\n- viele berühmte Museen (جمع، Akkusativ ← -e)\n- mit solchen teuren Karten (جمع، Dativ ← -en)\n\n**4. المقارنة:**\n- teuer ← teurer ← am teuersten\n- schön ← schöner ← am schönsten\n- Die Karten wären zu teuer. (التذاكر هتبقى غالية أوي)\n- Leipzig ist kleiner als Berlin. (لايبزيغ أصغر من برلين)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Konjunktiv II für Vorschläge\nصيغة *Konjunktiv II* بتستخدم للاقتراح المهذب، مش للكلام عن الماضي. أشهر أشكالها: *könnte, würde, wäre, hätte, sollte*.\n- Wir könnten nach Leipzig fahren. — نقدر نروح لايبزيغ.\n- Ich würde gern in die Oper gehen. — نفسي أروح الأوبرا.\n- Das wäre schön. — ده هيبقى جميل.\n- Du solltest das Museum besuchen. — الأحسن تزور المتحف.\n**Hinweis:** *könnten* هنا مش قدرة، دي دعوة: «إيه رأيك نروح؟».\n\n##### B. Wie wäre es, wenn ...?\nالاقتراح بييجي في جملة *wenn* ثانوية، والفعل المصرّف في آخرها. *wäre* في الجملة الرئيسية بيفضل في الموضع التاني.\n- Wie wäre es, wenn wir zuerst essen? — إيه رأيكم ناكل الأول؟\n- Wie wäre es, wenn wir morgen ins Museum gehen? — إيه رأيكم نروح المتحف بكرة؟\n- Es wäre schön, wenn du mitkommst. — هيبقى جميل لو تيجي معانا.\n**Hinweis:** في الكلام السريع بيقولوا كمان: *Wie wär's mit einem Kaffee?*\n\n##### C. würde + Infinitiv\nمعظم الأفعال ماعندهاش شكل خاص لـ Konjunktiv II، فبنستخدم *würde* + مصدر. الأفعال المساعدة *sein, haben, werden* والمساعدات *können, müssen, sollen* عندها شكل خاص وبتستخدم من غير *würde*.\n- Ich würde gern mitkommen. — نفسي أروح معاكم.\n- Wir würden lieber im Hotel übernachten. — إحنا نفضل ننام في فندق.\n- Er hätte gern eine Karte. — هو نفسه في تذكرة.\n- Sie wäre gern dabei. — هي كانت نفسها تبقى معاهم.\n**Hinweis:** *Ich würde gern ...* هي أسهل طريقة للتعبير عن الرغبة المهذبة.\n\n##### D. Zeitangaben mit Präpositionen\nالوقت بيتقال بـ *am* مع الأيام، و*im* مع الشهور والفصول، و*um* مع الساعة. و*vor / nach / während* بتحدد الترتيب.\n- am Donnerstagabend — مساء الخميس\n- im Sommer — في الصيف\n- um acht Uhr — الساعة تمانية\n- nach dem Frühstück — بعد الفطار\n- vor der Reise — قبل الرحلة\n- während der Fahrt — أثناء المشوار\n**Hinweis:** *am Wochenende* و*am Samstag* دايمًا بـ *am*، مش *in*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wir könnten eine Stadtrundfahrt machen. | نقدر نعمل جولة بالمدينة. |\n| Ich würde gern ins Museum gehen. | نفسي أروح المتحف. |\n| Wie wäre es, wenn wir ins Theater gehen? | إيه رأيكم نروح المسرح؟ |\n| Das ist ein guter Vorschlag. | ده اقتراح كويس. |\n| Ich bin einverstanden. | أنا موافق. |\n| Ich weiß nicht, ob das passt. | مش عارف إذا كان ده يناسب. |\n| Wir haben in einem kleinen Hotel übernachtet. | نمنا في فندق صغير. |\n| Wir haben Sehenswürdigkeiten besichtigt. | زرنا معالم سياحية. |\n| Wir sind durch die Altstadt gelaufen. | مشينا في البلدة القديمة. |\n| Wir haben Andenken für die Familie gekauft. | اشترينا تذكارات للعيلة. |\n| Wir haben an einer Stadtrundfahrt teilgenommen. | شاركنا في جولة بالمدينة. |\n| Wir haben in einer Markthalle zu Mittag gegessen. | اتغدينا في سوق مغطى. |\n| Darf man im Museum fotografieren? | ينفع نصوّر في المتحف؟ |\n| Ich habe viele Fotos gemacht. | عملت صور كتير. |\n| Ich schicke dir die Fotos per Smartphone. | هبعتلك الصور بالموبايل. |\n| Die Stadt hat mir sehr gut gefallen. | المدينة عجبتني جدًا. |\n| Die Reise hat sich gelohnt. | الرحلة كانت تستاهل. |\n| Beim nächsten Mal bleiben wir länger. | المرة الجاية هنقعد أكتر. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Zwei Personen planen gemeinsam ein Wochenende in Leipzig und verbringen dort zwei schöne Tage.\nB. Zwei Personen suchen eine neue Wohnung in Leipzig.\nC. Zwei Personen arbeiten in einem Museum und führen Touristen.\nD. Zwei Personen streiten sich und fahren am Ende nicht weg.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo haben Mia und Tom ihre Ideen gesucht?\n- Welche Stadt hat Mia vorgeschlagen, und warum?\n- Was schlägt Tom für den ersten Tag vor?\n- Warum gehen sie nicht in die Oper?\n- Was haben sie am Samstag gemacht?\n- Was haben sie am Sonntag für die Familie gekauft?\n\n##### Context Clues\n- **Altstadt** – من السياق: الجزء القديم من المدينة، ومربوط بالمباني التاريخية.\n- **Markthalle** – من السياق: مكان مغطى بيتباع فيه أكل، وبيتكلموا عنه وقت الغدا.\n- **teil** – من السياق: جزء من فعل معناه المشاركة في نشاط مع مجموعة.\n- **Andenken** – من السياق: حاجة بتتشرى من مكان جميل وبتتدي لحد في البيت."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Warst du schon einmal in einer deutschen Stadt für ein Wochenende?\n- Was machst du am liebsten in einer neuen Stadt?\n- Gehst du lieber ins Museum oder in die Oper?\n- Übernachtest du lieber im Hotel oder in einer Ferienwohnung?\n- Kaufst du Andenken, wenn du reist?\n- Machst du viele Fotos im Urlaub, und postest du sie?\n- Welche Stadt in Deutschland möchtest du als Nächstes besuchen?\n\n##### Sprechaufgabe\n**Deutsch:** Mach deinem Gesprächspartner drei Vorschläge für ein Wochenende in einer deutschen Stadt. Was könnte man dort machen? Wann würde man fahren? Benutze *Wir könnten ...*, *Ich würde gern ...* und mindestens einmal *Wie wäre es, wenn ...?*\n\n**بالعربية:** اعمل للي قدامك تلات اقتراحات لويك إند في مدينة ألمانية. نعمل إيه هناك؟ نسافر امتى؟ استخدم *Wir könnten ...* و*Ich würde gern ...*، ومرة على الأقل *Wie wäre es, wenn ...?*\n\n##### Hilfreiche Sätze\n- Wir könnten am Samstagmorgen fahren.\n- Ich würde gern die Altstadt sehen.\n- Wie wäre es, wenn wir zuerst ins Museum gehen?\n- Das wäre schön.\n- Wir könnten in einer Markthalle zu Mittag essen.\n- Ich hätte gern zwei Karten für das Konzert.\n- Am Sonntag sollten wir früher zurückfahren."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „übernachten“?",
+          "options": [
+            "يزور",
+            "ينام / يقيم الليل",
+            "يشتري",
+            "يمشي"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ينام / يقيم الليل"
+        },
+        {
+          "questionDe": "Was bedeutet „die Sehenswürdigkeit“?",
+          "options": [
+            "المعلم السياحي",
+            "التذكرة",
+            "التذكار",
+            "المبنى الجديد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المعلم السياحي"
+        },
+        {
+          "questionDe": "Was bedeutet „der Vorschlag“?",
+          "options": [
+            "الاقتراح",
+            "الرحلة",
+            "الصورة",
+            "الأثر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الاقتراح"
+        },
+        {
+          "questionDe": "„Wir ___ nach Leipzig fahren.“ (Vorschlag)",
+          "options": [
+            "können",
+            "könnten",
+            "konnten",
+            "gekonnt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "könnten"
+        },
+        {
+          "questionDe": "„Wie wäre es, wenn wir ins Museum ___ ?“",
+          "options": [
+            "gehen",
+            "geht",
+            "gegangen",
+            "zu gehen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "gehen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Samstag nahmen die beiden an einer Stadtrundfahrt teil.",
+            "Am Samstag nahmen die beiden teil an einer Stadtrundfahrt.",
+            "Am Samstag teilnahmen die beiden an einer Stadtrundfahrt.",
+            "Am Samstag nahmen die beiden an einer Stadtrundfahrt."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Am Samstag nahmen die beiden an einer Stadtrundfahrt teil."
+        },
+        {
+          "questionDe": "„Ich würde gern in die Oper ___ .“",
+          "options": [
+            "gehe",
+            "gehen",
+            "gegangen",
+            "geht"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "gehen"
+        },
+        {
+          "questionDe": "„Sie fand, dass die Karten zu teuer ___ .“",
+          "options": [
+            "sind",
+            "waren",
+            "wären",
+            "werden"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "wären"
+        },
+        {
+          "questionDe": "„Wir haben Andenken ___ die Familie gekauft.“",
+          "options": [
+            "für",
+            "über",
+            "von",
+            "an"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "für"
+        },
+        {
+          "questionDe": "Welche Form passt? „Wir haben ein ___ Gebäude besichtigt.“",
+          "options": [
+            "historische",
+            "historischer",
+            "historisches",
+            "historischen"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "historisches"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-14",
+    "subDe": "Städtereisen",
+    "subAr": ""
+  }
+}

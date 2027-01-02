@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-08",
+  "titleDe": "Ausflugsziele",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "das-marchenschloss-im-suden",
+      "titleDe": "Das Märchenschloss im Süden",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Neuschwanstein liegt südlich von München in den Bergen und sieht wie ein Märchenschloss aus. Das Schloss, das aus dem 19. Jahrhundert stammt, gilt heute als das bekannteste Bauwerk in Bayern. Jedes Jahr kommen Millionen von Touristen, die die wunderschönen Räume sehen wollen. Wer zu Fuß gehen möchte, kann den Berg hinaufwandern, der im Winter oft gesperrt ist. Im Süden des Schlosses liegt ein See, an dem man im Sommer schwimmen kann. Die Führerin sagt, dass der Bau des Schlosses über zwanzig Jahre gedauert hat und dass es ein Wahrzeichen der Region bleibt.",
+          "ar": "قصر نويشفانشتاين موجود جنوب ميونخ في الجبال، وشكله زي قصر من القصص الخيالية. القصر، اللي بيرجع للقرن التسعتاشر، بيتعد دلوقتي أشهر مبنى في بافاريا. كل سنة بييجي ملايين السياح اللي عايزين يشوفوا الأوض الحلوة جدًا. واللي عايز يمشي على رجله يقدر يطلع الجبل، اللي بيتقفل كتير في الشتا. جنوب القصر فيه بحيرة، الواحد يقدر يعوم فيها في الصيف. المرشدة بتقول إن بناء القصر أخد أكتر من عشرين سنة، وإنه بيفضل علامة مميزة للمنطقة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Neuschwanstein liegt südlich von München in den Bergen und sieht wie ein Märchenschloss aus.",
+          "translationAr": "قصر نويشفانشتاين موجود جنوب ميونخ في الجبال، وشكله زي قصر من القصص الخيالية.",
+          "keyItems": [
+            "القصر موجود في الجبال جنوب ميونخ، وشكله بيشبه قصور القصص الخيالية.",
+            "südlich von München: الاتجاه + von + داتيف، ومعناها جنوب ميونخ.",
+            "aussehen wie تعبير معناه «يبان زي»، والفعل منفصل: sieht ... aus.",
+            "in den Bergen جمع داتيف، لأن المكان ثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Dom liegt westlich von Köln in der Altstadt und sieht wie ein altes Denkmal aus.",
+              "ar": "الكاتدرائية موجودة غرب كولونيا في البلدة القديمة، وشكلها زي أثر قديم.",
+              "focus": ""
+            },
+            {
+              "de": "Das Dorf liegt nördlich von Hamburg an der Küste und sieht wie ein Urlaubsort aus.",
+              "ar": "القرية موجودة شمال هامبورغ على الساحل، وشكلها زي مكان مصيف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Das Schloss, das aus dem 19. Jahrhundert stammt, gilt heute als das bekannteste Bauwerk in Bayern.",
+          "translationAr": "القصر، اللي بيرجع للقرن التسعتاشر، بيتعد دلوقتي أشهر مبنى في بافاريا.",
+          "keyItems": [
+            "القصر بني في القرن التسعتاشر، ودلوقتي الناس بتعتبره أشهر مبنى في بافاريا.",
+            "das ... stammt جملة وصف (Relativsatz) جوه الجملة، والفعل راح آخرها.",
+            "stammen aus معناها «يرجع لأصل / عصر معين».",
+            "gelten als معناها «يتعد / يعتبر»، وals بعدها الاسم في النصب."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Kirche, die aus dem 12. Jahrhundert stammt, gilt heute als das älteste Gebäude der Stadt.",
+              "ar": "الكنيسة، اللي بترجع للقرن الاتناشر، بتتعد دلوقتي أقدم مبنى في المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Der Turm, der aus dem 15. Jahrhundert stammt, gilt heute als ein Wahrzeichen des Dorfes.",
+              "ar": "البرج، اللي بيرجع للقرن الخمستاشر، بيتعد دلوقتي علامة مميزة للقرية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Jedes Jahr kommen Millionen von Touristen, die die wunderschönen Räume sehen wollen.",
+          "translationAr": "كل سنة بييجي ملايين السياح اللي عايزين يشوفوا الأوض الحلوة جدًا.",
+          "keyItems": [
+            "كل سنة بييجي ملايين الزوار، وكلهم عايزين يشوفوا الأوض الجميلة اللي جوه القصر.",
+            "die ... sehen wollen جملة وصف بترجع على Touristen، والفعل في الآخر.",
+            "Millionen von Touristen: Millionen + von + داتيف.",
+            "wunderschönen صفة طويلة، وschön اتقوّت بـ wunder-."
+          ],
+          "newExamples": [
+            {
+              "de": "Jedes Jahr kommen Tausende von Besuchern, die die berühmten Gärten sehen wollen.",
+              "ar": "كل سنة بييجي آلاف الزوار اللي عايزين يشوفوا الجناين المشهورة.",
+              "focus": ""
+            },
+            {
+              "de": "Jeden Sommer kommen viele Familien, die den See besuchen wollen.",
+              "ar": "كل صيف بييجي عيلات كتير عايزين يزوروا البحيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Wer zu Fuß gehen möchte, kann den Berg hinaufwandern, der im Winter oft gesperrt ist.",
+          "translationAr": "واللي عايز يمشي على رجله يقدر يطلع الجبل، اللي بيتقفل كتير في الشتا.",
+          "keyItems": [
+            "اللي بيحب يمشي على رجله يقدر يطلع الجبل، بس الجبل بيتقفل كتير في الشتا.",
+            "Wer ... möchte جملة ثانوية بتبدأ بـ wer، والفعل في آخرها.",
+            "der im Winter oft gesperrt ist جملة وصف بترجع على Berg.",
+            "hinaufwandern فعل منفصل، والبادئة hinauf- بتقول الحركة لفوق."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer früh aufstehen möchte, kann den Bus nehmen, der um sechs Uhr fährt.",
+              "ar": "اللي عايز يصحى بدري يقدر ياخد الأتوبيس اللي بيمشي الساعة ستة.",
+              "focus": ""
+            },
+            {
+              "de": "Wer schwimmen möchte, kann an den Strand gehen, der im Sommer sehr voll ist.",
+              "ar": "اللي عايز يعوم يقدر يروح الشط، اللي بيكون مليان جدًا في الصيف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Im Süden des Schlosses liegt ein See, an dem man im Sommer schwimmen kann.",
+          "translationAr": "جنوب القصر فيه بحيرة، الواحد يقدر يعوم فيها في الصيف.",
+          "keyItems": [
+            "في الجنوب من القصر فيه بحيرة، والناس بتعوم فيها في الصيف.",
+            "Im Süden des Schlosses: des جينيتيف، لأنها إضافة.",
+            "an dem حرف جر + ضمير وصل، وبيرجع على See.",
+            "man ... schwimmen kann: man للفاعل العام، والفعل المساعد في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Norden der Stadt liegt ein Park, in dem man im Sommer spazieren gehen kann.",
+              "ar": "شمال المدينة فيه جنينة، الواحد يقدر يتمشى فيها في الصيف.",
+              "focus": ""
+            },
+            {
+              "de": "Im Westen des Dorfes liegt ein kleiner Wald, durch den man im Herbst wandern kann.",
+              "ar": "غرب القرية فيه غابة صغيرة، الواحد يقدر يتمشى فيها في الخريف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Die Führerin sagt, dass der Bau des Schlosses über zwanzig Jahre gedauert hat und dass es ein Wahrzeichen der Region bleibt.",
+          "translationAr": "المرشدة بتقول إن بناء القصر أخد أكتر من عشرين سنة، وإنه بيفضل علامة مميزة للمنطقة.",
+          "keyItems": [
+            "المرشدة بتقول إن بناء القصر خد وقت أكتر من عشرين سنة، وإنه لسه علامة مميزة للمنطقة.",
+            "der Bau des Schlosses: الإضافة بالجينيتيف، وdes للمذكر.",
+            "über zwanzig Jahre معناها «أكتر من عشرين سنة»، وüber قبل الرقم بتعني الزيادة.",
+            "dass اتكررت مرتين، وكل مرة الفعل بيروح الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Führer sagt, dass der Bau der Kirche über fünfzig Jahre gedauert hat und dass sie ein Wahrzeichen der Stadt bleibt.",
+              "ar": "المرشد بيقول إن بناء الكنيسة أخد أكتر من خمسين سنة، وإنها لسه علامة مميزة للمدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Die Lehrerin sagt, dass der Bau der Brücke zehn Jahre gedauert hat und dass sie ein Teil der Geschichte bleibt.",
+              "ar": "المدرسة بتقول إن بناء الكوبري أخد عشر سنين، وإنه لسه جزء من التاريخ.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Ausflugsziel — مكان الخروجة\n- **Erklärung:** ein Ort, den man auf einem Ausflug besucht\n- **Beispiel:** Neuschwanstein ist ein berühmtes Ausflugsziel.\n\n##### das Schloss — القصر\n- **Synonyme:** Palast\n- **Beispiel:** Neuschwanstein sieht wie ein Märchenschloss aus.\n\n##### das Märchen — القصة الخيالية\n- **Erklärung:** eine erfundene Geschichte mit Zauberern und Prinzen\n- **Beispiel:** Das Schloss sieht wie aus einem Märchen aus.\n\n##### stammen aus — يرجع إلى\n- **Erklärung:** seinen Ursprung in etwas haben\n- **Beispiel:** Das Schloss stammt aus dem 19. Jahrhundert.\n\n##### das Jahrhundert — القرن\n- **Erklärung:** ein Zeitraum von hundert Jahren\n- **Beispiel:** Der Bau des Schlosses dauerte über zwanzig Jahre.\n\n##### gelten als — يُعتبر\n- **Erklärung:** für etwas gehalten werden\n- **Beispiel:** Das Schloss gilt heute als das bekannteste Bauwerk in Bayern.\n\n##### das Bauwerk — المبنى\n- **Synonyme:** Gebäude\n- **Beispiel:** Neuschwanstein ist das bekannteste Bauwerk in Bayern.\n\n##### das Wahrzeichen — العلامة المميزة\n- **Erklärung:** ein Bauwerk oder Symbol, das zu einer Stadt gehört\n- **Beispiel:** Das Schloss ist ein Wahrzeichen der Region.\n\n##### berühmt — مشهور\n- **Synonyme:** bekannt\n- **Beispiel:** Die wunderschönen Räume sind berühmt.\n\n##### südlich von — جنوب\n- **Erklärung:** auf der Karte unterhalb von etwas\n- **Beispiel:** Neuschwanstein liegt südlich von München.\n\n##### die Führung — الجولة مع مرشد\n- **Erklärung:** ein Rundgang, bei dem ein Guide erklärt\n- **Beispiel:** Die Führerin sagt, dass der Bau über zwanzig Jahre gedauert hat.\n\n##### der Eintritt — الدخول\n- **Synonyme:** Eintrittsgeld\n- **Beispiel:** Der Eintritt kostet zwölf Euro.\n\n##### die Sehenswürdigkeit — المكان الأثري\n- **Erklärung:** ein Ort, den man unbedingt sehen sollte\n- **Beispiel:** Das Schloss ist die bekannteste Sehenswürdigkeit Bayerns.\n\n##### zählen zu — يُعدّ من\n- **Erklärung:** zu einer Gruppe gehören\n- **Beispiel:** Neuschwanstein zählt zu den größten Burgen Europas.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| wie ein Märchenschloss aussehen | يبان زي قصر خيالي |\n| aus dem 19. Jahrhundert stammen | يرجع للقرن التسعتاشر |\n| als das schönste Schloss gelten | يتعد أجمل قصر |\n| ein Wahrzeichen der Stadt sein | يبقى علامة مميزة للمدينة |\n| ein Magnet für Touristen sein | يجذب السياح |\n| berühmt für die Gärten sein | مشهور بالجناين |\n| zu den größten Burgen zählen | يتعد من أكبر القلاع |\n| den Titel gewinnen | يكسب اللقب |\n| eine wunderschöne Altstadt haben | عنده بلدة قديمة جميلة |\n| südlich von München liegen | يقع جنوب ميونخ |\n| Möglichkeiten zur Übernachtung bieten | يوفر أماكن للمبيت |\n| eine Führung machen | يعمل جولة مع مرشد |\n| Eintritt bezahlen | يدفع الدخول |\n| einen Ausflug machen | يعمل خروجة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| berühmt | مشهور | ein berühmtes Schloss |\n| wunderschön | جميل جدًا | wunderschöne Räume |\n| alt | قديم | eine alte Burg |\n| bekannt | معروف | das bekannteste Bauwerk |\n| groß | كبير | eine große Anlage |\n| mittelalterlich | من العصور الوسطى | eine mittelalterliche Burg |\n| durchschnittlich | في المتوسط | die durchschnittliche Temperatur |\n| ruhig | هادي | eine ruhige Gegend |\n| hoch | عالي | ein hoher Turm |\n| malerisch | زي الصورة / جميل | eine malerische Altstadt |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- das berühmte Schloss (محايد، Nominativ ← -e)\n- die alte Burg (مؤنث، Nominativ ← -e)\n- im südlichen Teil (مذكر، Dativ ← -en)\n- den hohen Turm (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة النكرة مش شايلاها.\n- ein hoher Turm (مذكر، Nominativ ← -er)\n- ein altes Dorf (محايد، Nominativ ← -es)\n- eine malerische Altstadt (مؤنث، Nominativ ← -e)\n- einen langen Weg (مذكر، Akkusativ ← -en)\n- in einem kleinen Dorf (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige, manche):** الصفة بتاخد نهاية قوية.\n- wunderschöne Räume (جمع، Akkusativ ← -e)\n- viele berühmte Burgen (جمع، Nominativ ← -e)\n- einige alte Häuser (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل بـ am + -sten.\n- bekannt ← bekannter ← am bekanntesten\n- Das Schloss gilt als das bekannteste Bauwerk in Bayern. (القصر بيتعد أشهر مبنى في بافاريا)\n- Der Weg ist im Sommer kürzer als im Winter. (الطريق في الصيف أقصر من الشتا)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Relativsätze im Nominativ und Akkusativ\nجملة الوصف بتوصف اسم قبلها وبتاخد نفس جنسه وعدده. الفعل بيروح آخر الجملة.\n- Das Schloss, das aus dem 19. Jahrhundert stammt, ist berühmt. — القصر، اللي بيرجع للقرن التسعتاشر، مشهور.\n- Die Touristen, die das Schloss sehen wollen, kommen aus aller Welt. — السياح اللي عايزين يشوفوا القصر جايين من كل الدنيا.\n- Der Berg, den viele Wanderer besuchen, ist im Winter gesperrt. — الجبل اللي بيزوره مشاة كتير بيتقفل في الشتا.\n- Das ist der Turm, den wir gestern gesehen haben. — ده البرج اللي شفناه امبارح.\n**Hinweis:** في حالة النصب المذكر *der* بتبقى *den*: *der Berg, den ...*. وده الفرق اللي بيتنسى أكتر حاجة.\n\n##### B. Relativsätze mit Präposition\nلو الفعل محتاج حرف جر، الحرف بييجي قبل ضمير الوصل.\n- der See, an dem man schwimmen kann — البحيرة اللي الواحد يقدر يعوم فيها\n- das Dorf, in dem wir gewohnt haben — القرية اللي سكنا فيها\n- der Weg, auf dem viele Touristen gehen — الطريق اللي سياح كتير بيمشوا عليه\n- die Stadt, über die alle sprechen — المدينة اللي كل الناس بتتكلم عنها\n**Hinweis:** الحرف بيفضل زي ما هو، وضمير الوصل بياخد الحالة اللي الحرف بيطلبها: *an dem* (داتيف)، *über die* (نصب).\n\n##### C. gelten als, stammen aus, zählen zu\nشوية أفعال ثابتة بتيجي مع حروف جر معينة، وده اللي بيميّز الكلام الطبيعي.\n- Neuschwanstein gilt als das bekannteste Bauwerk in Bayern. — بيتعد أشهر مبنى في بافاريا.\n- Das Schloss stammt aus dem 19. Jahrhundert. — القصر بيرجع للقرن التسعتاشر.\n- Die Burg zählt zu den größten in Europa. — القلعة بتتعد من أكبر القلاع في أوروبا.\n- Die Stadt ist berühmt für ihre Altstadt. — المدينة مشهورة ببلدتها القديمة.\n**Hinweis:** بعد *als* بنستخدم النصب في الغالب، وبعد *aus* و*zu* بنستخدم الداتيف.\n\n##### D. Genitiv\nالإضافة في الألماني بتيجي بـ *des* للمذكر والمحايد (+ *-s* أو *-es*) و*der* للمؤنث والجمع.\n- der Bau des Schlosses — بناء القصر\n- die Geschichte der Region — تاريخ المنطقة\n- die Türen des Hauses — أبواب البيت\n- wegen des Regens — بسبب المطر\n**Hinweis:** في الكلام بيستخدموا *von* + داتيف بدل الجينيتيف كتير: *der Bau von dem Schloss*. الاتنين مفهومين، لكن الجينيتيف أفصح في الكتابة."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich hätte gern ein paar Informationen über den Zoo. | عايز شوية معلومات عن حديقة الحيوان. |\n| Was kann man dort erleben? | الواحد يقدر يعيش إيه هناك؟ |\n| Das Schloss sieht wie ein Märchenschloss aus. | القصر شكله زي قصر خيالي. |\n| Es stammt aus dem 19. Jahrhundert. | بيرجع للقرن التسعتاشر. |\n| Es gilt als das schönste Schloss in Bayern. | بيتعد أجمل قصر في بافاريا. |\n| Es ist ein Wahrzeichen der Stadt. | ده علامة مميزة للمدينة. |\n| Es ist ein Magnet für Touristen aus aller Welt. | بيجذب سياح من كل الدنيا. |\n| Die Stadt ist berühmt für ihre Gärten. | المدينة مشهورة بجناينها. |\n| Die Burg zählt zu den größten in Europa. | القلعة بتتعد من أكبر القلاع في أوروبا. |\n| Sie hat eine wunderschöne Altstadt. | عندها بلدة قديمة جميلة جدًا. |\n| Das Dorf liegt südlich von München. | القرية موجودة جنوب ميونخ. |\n| Es gibt viele Möglichkeiten zur Übernachtung. | فيه أماكن كتير للمبيت. |\n| Der Bau hat 632 Jahre gedauert. | البناء أخد 632 سنة. |\n| Die durchschnittliche Jahrestemperatur beträgt minus 4,2 Grad. | متوسط حرارة السنة سالب 4.2 درجة. |\n| Das ist ein guter Tipp für einen Ausflug. | دي نصيحة حلوة لخروجة. |\n| Wir machen am Samstag einen Ausflug. | إحنا هنعمل خروجة السبت. |\n| Der Eintritt kostet zehn Euro. | الدخول بعشرة يورو. |\n| Die Führung dauert eine Stunde. | الجولة بتاخد ساعة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Tourist sucht ein Hotel in München und fragt nach den Preisen.\nB. Das Schloss Neuschwanstein wird als berühmtes Ausflugsziel in Bayern vorgestellt.\nC. Eine Familie zieht in ein Dorf südlich von München und baut ein Haus.\nD. Ein Museum in Bayern zeigt Bilder aus dem 19. Jahrhundert.\n\n##### Aufgabe 2: Detailfragen\n- Wo liegt Neuschwanstein, und wie sieht es aus?\n- Aus welchem Jahrhundert stammt das Schloss?\n- Warum kommen jedes Jahr Millionen von Touristen?\n- Was passiert im Winter mit dem Berg?\n- Was kann man im Süden des Schlosses machen?\n- Wie lange hat der Bau gedauert, und was bleibt das Schloss heute?\n\n##### Context Clues\n- **stammt** – من السياق: فعل مرتبط بتاريخ المبنى وعصره.\n- **gilt als** – من السياق: تعبير معناه الناس بتعتبره كذا.\n- **Wahrzeichen** – من السياق: الحاجة اللي بتعرف بيها المكان.\n- **gesperrt** – من السياق: مقفول، وده سبب إن الطريق مش متاح في الشتا."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Warst du schon einmal in einem Schloss oder in einer Burg?\n- Welche Ausflugsziele in deiner Nähe kannst du empfehlen?\n- Was ist für dich das wichtigste Wahrzeichen in deinem Land?\n- Machst du lieber Ausflüge in die Berge oder in eine Stadt?\n- Was brauchst du für einen guten Ausflug?\n- Wie lange dauert es bei dir, bis du an einem Ausflugsziel bist?\n- Was würdest du einem Touristen in deiner Stadt zeigen?\n\n##### Sprechaufgabe\n**Deutsch:** Stell in 1–2 Minuten ein Ausflugsziel in deiner Nähe vor. Wo liegt es? Wie sieht es aus? Warum ist es bekannt? Was kann man dort machen? Benutze mindestens drei Relativsätze mit *der, die* oder *das*, einen Satz mit *gelten als* und einen Satz mit *liegen südlich/nördlich von*.\n\n**بالعربية:** قدّم في دقيقة إلى دقيقتين مكان خروجة قريب منك. هو فين؟ شكله عامل إيه؟ مشهور ليه؟ الواحد يقدر يعمل إيه هناك؟ استخدم على الأقل تلات جمل وصف بـ der أو die أو das، وجملة واحدة بـ gelten als، وجملة واحدة بـ liegen südlich/nördlich von.\n\n##### Hilfreiche Sätze\n- In meiner Nähe gibt es ... .\n- Es liegt ... von meiner Stadt.\n- Es sieht wie ... aus.\n- Es gilt als ... .\n- Man kann dort ... .\n- Besonders schön ist der Teil, der ... .\n- Ich empfehle einen Ausflug am Wochenende, weil ... ."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Wahrzeichen“?",
+          "options": [
+            "القصر",
+            "الجولة",
+            "العلامة المميزة",
+            "التذكرة"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "العلامة المميزة"
+        },
+        {
+          "questionDe": "Was bedeutet „stammen aus“?",
+          "options": [
+            "يبان زي",
+            "يتعد",
+            "يستغرق",
+            "يرجع لأصل / عصر"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "يرجع لأصل / عصر"
+        },
+        {
+          "questionDe": "Was bedeutet „die Führung“?",
+          "options": [
+            "الدخول",
+            "الجولة مع مرشد",
+            "المبيت",
+            "البناء"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الجولة مع مرشد"
+        },
+        {
+          "questionDe": "„Das Schloss, ___ aus dem 19. Jahrhundert stammt, ist berühmt.“",
+          "options": [
+            "der",
+            "die",
+            "das",
+            "den"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "das"
+        },
+        {
+          "questionDe": "„Der Berg, ___ viele Wanderer besuchen, ist im Winter gesperrt.“",
+          "options": [
+            "der",
+            "den",
+            "dem",
+            "das"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "den"
+        },
+        {
+          "questionDe": "„Der See, ___ man schwimmen kann, ist sehr tief.“",
+          "options": [
+            "an den",
+            "an der",
+            "an dem",
+            "an das"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "an dem"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Das Schloss gilt für das bekannteste Bauwerk in Bayern.",
+            "Das Schloss gilt wie das bekannteste Bauwerk in Bayern.",
+            "Das Schloss gilt das bekannteste Bauwerk in Bayern.",
+            "Das Schloss gilt als das bekannteste Bauwerk in Bayern."
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Das Schloss gilt als das bekannteste Bauwerk in Bayern."
+        },
+        {
+          "questionDe": "„Die Türen ___ Hauses sind alt.“",
+          "options": [
+            "dem",
+            "des",
+            "der",
+            "den"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "des"
+        },
+        {
+          "questionDe": "„Neuschwanstein liegt ___ von München.“",
+          "options": [
+            "süd",
+            "im Süd",
+            "südlich",
+            "Süden"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "südlich"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Touristen, die wollen das Schloss sehen, kommen aus aller Welt.",
+            "Die Touristen, das Schloss sehen wollen, kommen aus aller Welt.",
+            "Die Touristen, die das Schloss sehen will, kommen aus aller Welt.",
+            "Die Touristen, die das Schloss sehen wollen, kommen aus aller Welt."
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Die Touristen, die das Schloss sehen wollen, kommen aus aller Welt."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-08",
+    "subDe": "Ausflugsziele",
+    "subAr": ""
+  }
+}

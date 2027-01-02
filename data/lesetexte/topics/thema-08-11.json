@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-11",
+  "titleDe": "Sprachen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-vortrag-auf-deutsch",
+      "titleDe": "Ein Vortrag auf Deutsch",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit zwei Jahren arbeitet Aylin in einer Spedition in Duisburg, und dort spricht sie jeden Tag Deutsch. Weil sie in der Türkei aufgewachsen ist, hat sie am Anfang viele Wörter im Wörterbuch nachgeschlagen. Um ihre Chancen auf dem Arbeitsmarkt zu verbessern, macht sie jetzt abends einen Kurs an der Volkshochschule. Ihre Kollegin gibt ihr kleine Tipps, damit sie keine Angst vor Fehlern hat. Außerdem sieht sie Filme in der Originalsprache, weil sie sich so neue Wörter besser merken kann. Nächste Woche hält sie zum ersten Mal einen kurzen Vortrag auf Deutsch, und sie sagt, dass sie sich schon darauf freut.",
+          "ar": "من سنتين بتشتغل أيلين في شركة شحن في دويسبورغ، وهناك بتتكلم ألماني كل يوم. ولأنها اتربتت في تركيا، في الأول كانت بتدوّر على كلمات كتير في القاموس. وعشان تحسّن فرصها في سوق العمل، بقت بتاخد كورس بالليل في مدرسة الكبار. زميلتها بتديها نصايح صغيرة عشان ما يبقاش عندها خوف من الغلط. وكمان بتتفرج على أفلام باللغة الأصلية، لأنها كده بتفتكر الكلمات الجديدة أحسن. الأسبوع الجاي هتقدّم أول مرة عرض قصير بالألماني، وبتقول إنها مستنية اليوم ده بفارغ الصبر."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit zwei Jahren arbeitet Aylin in einer Spedition in Duisburg, und dort spricht sie jeden Tag Deutsch.",
+          "translationAr": "منذ سنتين تعمل أيلين في شركة شحن في دويسبورغ، وهناك تتحدث الألمانية كل يوم.",
+          "keyItems": [
+            "أيلين شغالة في شركة شحن في دويسبورغ من سنتين، وكل يوم بتتكلم ألماني هناك.",
+            "Seit معناها «من / منذ» وبتيجي مع المضارع، مش الماضي.",
+            "Seit zwei Jahren في الأول، فالفعل arbeitet قبل الفاعل.",
+            "und dort رابط + ظرف مكان، والفعل spricht بيرجع قبل الفاعل تاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit drei Jahren arbeitet Karim in einer Bank in Frankfurt, und dort spricht er jeden Tag Englisch.",
+              "ar": "كريم بيشتغل في بنك في فرانكفورت من تلات سنين، وهناك بيتكلم إنجليزي كل يوم.",
+              "focus": ""
+            },
+            {
+              "de": "Seit einem Jahr lernt Sara in einer Schule in Köln, und dort spricht sie jeden Tag Deutsch.",
+              "ar": "سارة بتدرس في مدرسة في كولونيا من سنة، وهناك بتتكلم ألماني كل يوم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Weil sie in der Türkei aufgewachsen ist, hat sie am Anfang viele Wörter im Wörterbuch nachgeschlagen.",
+          "translationAr": "ولأنها نشأت في تركيا، فقد بحثت في البداية عن كلمات كثيرة في القاموس.",
+          "keyItems": [
+            "هي اتربتت في تركيا، عشان كده في الأول كانت بتدوّر على كلمات كتير في القاموس.",
+            "جملة weil جاية في الأول، وبعدها الجملة الرئيسية والفعل hat مباشرة.",
+            "aufgewachsen اسم الفعل الثالث لـ aufwachsen (ينشأ/يتربى).",
+            "nachschlagen فعل منفصل، وnach بترجع لآخر الجملة في الماضي المركب."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil er in Spanien aufgewachsen ist, hat er am Anfang viele Sätze im Kurs nicht verstanden.",
+              "ar": "لأنه اتربى في إسبانيا، في الأول ما فهمش جمل كتير في الكورس.",
+              "focus": ""
+            },
+            {
+              "de": "Weil sie zu Hause nur Arabisch gesprochen hat, hat sie die Aussprache lange geübt.",
+              "ar": "لأنها كانت بتتكلم عربي بس في البيت، فضلت تتدرب على النطق فترة طويلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Um ihre Chancen auf dem Arbeitsmarkt zu verbessern, macht sie jetzt abends einen Kurs an der Volkshochschule.",
+          "translationAr": "لكي تحسّن فرصها في سوق العمل، فهي تذهب الآن مساءً إلى كورس في مدرسة تعليم الكبار.",
+          "keyItems": [
+            "عشان تحسّن فرصها في الشغل، بقت بتاخد كورس بالليل في مدرسة الكبار.",
+            "um ... zu + Infinitiv بتقول الهدف، والفعل المستقل بييجي في الآخر.",
+            "Chancen verbessern تعبير ثابت معناه «يحسّن الفرص».",
+            "an der Volkshochschule: حرف جر مع الداتيف لأنه مكان ثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Um seine Sprachkenntnisse zu verbessern, macht er jeden Tag eine halbe Stunde Hausaufgaben.",
+              "ar": "عشان يحسّن معرفته باللغات، بيعمل نص ساعة واجب كل يوم.",
+              "focus": ""
+            },
+            {
+              "de": "Um besser zu kommunizieren, spricht sie mit ihren Kollegen nur auf Deutsch.",
+              "ar": "عشان تتواصل أحسن، بتتكلم مع زمايلها بالألماني بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ihre Kollegin gibt ihr kleine Tipps, damit sie keine Angst vor Fehlern hat.",
+          "translationAr": "زميلتها تعطيها نصائح صغيرة كي لا تخاف من الأخطاء.",
+          "keyItems": [
+            "زميلتها بتديها نصايح صغيرة عشان ما تخافش من الغلط.",
+            "damit بتيجي لما الفاعل في الجملتين مختلف: الكوليجا بتدي، وأيلين هي اللي ما تخافش.",
+            "Angst vor + Dativ تعبير ثابت معناه «خوف من».",
+            "الفعل hat في آخر الجملة الثانوية بعد damit."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Lehrer gibt den Schülern Beispiele, damit sie die Grammatik besser verstehen.",
+              "ar": "المدرس بيدي الطلبة أمثلة عشان يفهموا القواعد أحسن.",
+              "focus": ""
+            },
+            {
+              "de": "Die Firma schickt eine E-Mail, damit alle Mitarbeiter die neue Regel kennen.",
+              "ar": "الشركة بتبعت إيميل عشان كل الموظفين يعرفوا القاعدة الجديدة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Außerdem sieht sie Filme in der Originalsprache, weil sie sich so neue Wörter besser merken kann.",
+          "translationAr": "بالإضافة إلى ذلك، تشاهد أفلامًا باللغة الأصلية، لأنها بهذه الطريقة تستطيع أن تتذكر الكلمات الجديدة بشكل أفضل.",
+          "keyItems": [
+            "وكمان بتتفرج على أفلام بلغتها الأصلية، لأنها كده بتفتكر الكلمات الجديدة أحسن.",
+            "Außerdem ظرف ربط في الأول، والفعل بعده مباشرة.",
+            "sich merken فعل انعكاسي معناه «يفتكر / يحفظ في دماغه».",
+            "so هنا معناها «بهذه الطريقة»، وبترجع على فكرة الفيلم الأصلي."
+          ],
+          "newExamples": [
+            {
+              "de": "Außerdem hört er Nachrichten auf Deutsch, weil er so die Aussprache besser lernt.",
+              "ar": "وكمان بيسمع أخبار بالألماني، لأنه كده بيتعلم النطق أحسن.",
+              "focus": ""
+            },
+            {
+              "de": "Außerdem liest sie Texte über interessante Themen, weil sie sich so mehr Wörter merken kann.",
+              "ar": "وكمان بتقرا نصوص عن مواضيع مثيرة، لأنها كده بتقدر تفتكر كلمات أكتر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Nächste Woche hält sie zum ersten Mal einen kurzen Vortrag auf Deutsch, und sie sagt, dass sie sich schon darauf freut.",
+          "translationAr": "الأسبوع القادم ستقدّم لأول مرة عرضًا قصيرًا بالألمانية، وهي تقول إنها تنتظره بالفعل بشوق.",
+          "keyItems": [
+            "الأسبوع الجاي هتعمل أول عرض قصير بالألماني، وبتقول إنها مستنياها ومبسوطة من دلوقتي.",
+            "einen Vortrag halten تعبير ثابت، الفعل هنا halten مش machen.",
+            "zum ersten Mal معناها «لأول مرة»، وتعبير بيتكرر كتير في الحكاية.",
+            "sich freuen auf + Akkusativ معناه «يستنى حاجة بشوق»، والضمير sich بيرجع على أيلين."
+          ],
+          "newExamples": [
+            {
+              "de": "Nächste Woche hält er zum ersten Mal einen Vortrag auf Englisch, und er sagt, dass er sich darauf freut.",
+              "ar": "الأسبوع الجاي هيعمل أول عرض بالإنجليزي، وبيقول إنه مستنيه.",
+              "focus": ""
+            },
+            {
+              "de": "Im Sommer macht sie zum ersten Mal eine Prüfung auf Deutsch, und sie sagt, dass sie keine Angst davor hat.",
+              "ar": "في الصيف هتعمل أول امتحان بالألماني، وبتقول إن ماعندهاش خوف منه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Fremdsprache — اللغة الأجنبية\n- **Erklärung:** eine Sprache, die man nicht als Kind gelernt hat\n- **Beispiel:** Englisch ist für sie eine Fremdsprache.\n\n##### fließend — بطلاقة\n- **Synonyme:** geläufig\n- **Beispiel:** Sie spricht fließend Deutsch.\n\n##### der Vortrag — العرض / المحاضرة\n- **Synonyme:** Referat\n- **Beispiel:** Nächste Woche hält sie einen kurzen Vortrag auf Deutsch.\n\n##### übersetzen — يترجم\n- **Synonyme:** übertragen\n- **Beispiel:** Am Anfang übersetzte sie jeden Satz.\n\n##### sich unterhalten — يتحدث\n- **Synonyme:** sich verständigen\n- **Beispiel:** Sie unterhält sich jeden Tag auf Deutsch mit ihren Kollegen.\n\n##### die Sprachkenntnisse — المعرفة اللغوية\n- **Erklärung:** die Fähigkeiten, die man in einer Sprache hat\n- **Beispiel:** Gute Sprachkenntnisse helfen auf dem Arbeitsmarkt.\n\n##### der Arbeitsmarkt — سوق العمل\n- **Erklärung:** alle Arbeitsplätze, die es in einem Land gibt\n- **Beispiel:** Sie möchte ihre Chancen auf dem Arbeitsmarkt verbessern.\n\n##### die Originalsprache — اللغة الأصلية\n- **Erklärung:** die Sprache, in der ein Film gedreht wurde\n- **Beispiel:** Sie sieht Filme in der Originalsprache.\n\n##### die Angst vor — الخوف من\n- **Erklärung:** ein Gefühl, wenn man sich vor etwas fürchtet\n- **Beispiel:** Sie hat keine Angst vor Fehlern.\n\n##### nachschlagen — يبحث في القاموس\n- **Synonyme:** nachsehen\n- **Beispiel:** Am Anfang hat sie viele Wörter nachgeschlagen.\n\n##### das Wörterbuch — القاموس\n- **Erklärung:** ein Buch, in dem man Wörter nachschlagen kann\n- **Beispiel:** Das Wörterbuch steht im Regal.\n\n##### aufwachsen — ينشأ / يتربى\n- **Synonyme:** groß werden\n- **Beispiel:** Sie ist in der Türkei aufgewachsen.\n\n##### die Volkshochschule — مدرسة تعليم الكبار\n- **Erklärung:** eine Schule für Erwachsene, oft für Sprachen\n- **Beispiel:** Sie macht abends einen Kurs an der Volkshochschule.\n\n##### sich freuen auf — ينتظر بشوق\n- **Erklärung:** mit Freude an etwas denken, das noch kommt\n- **Beispiel:** Sie freut sich schon auf den Vortrag.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| eine Fremdsprache fließend sprechen | يتحدث لغة أجنبية بطلاقة |\n| aus Spaß eine Sprache lernen | يتعلم لغة من باب التسلية |\n| einen Vortrag auf Deutsch halten | يقدّم عرضًا بالألماني |\n| ein Dokument ins Englische übersetzen | يترجم مستندًا إلى الإنجليزية |\n| als Übersetzer arbeiten | يعمل كمترجم |\n| einen Auftrag übernehmen | يتولى مهمة |\n| drei Amtssprachen sprechen müssen | يجب أن يتحدث ثلاث لغات رسمية |\n| sich auf Deutsch unterhalten | يتحدث بالألمانية |\n| die Chancen auf dem Arbeitsmarkt verbessern | يحسّن فرصه في سوق العمل |\n| besser kommunizieren können | يستطيع التواصل بشكل أفضل |\n| Filme in der Originalsprache sehen | يشاهد أفلامًا باللغة الأصلية |\n| keine Angst vor Fehlern haben | لا يخاف من الأخطاء |\n| den persönlichen Lernstil finden | يجد أسلوب التعلم المناسب له |\n| sich über lange Wörter ärgern | يضايق من الكلمات الطويلة |\n| nach Informationen auf Deutsch suchen | يبحث عن معلومات بالألمانية |\n| sich Wörter besser merken | يتذكر الكلمات بشكل أفضل |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| fließend | بطلاقة | fließend Deutsch sprechen |\n| beruflich | مهني | aus beruflichen Gründen |\n| persönlich | شخصي | der persönliche Lernstil |\n| lang | طويل | lange Wörter |\n| interessant | مثير للاهتمام | interessante Themen |\n| kurz | قصير | ein kurzer Vortrag |\n| vertraulich | سري | ein vertrauliches Dokument |\n| gut | جيد | mit guten Sprachkenntnissen |\n| neu | جديد | neue Wörter |\n| wichtig | مهم | etwas wichtig finden |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der kurze Vortrag (مذكر، Nominativ ← -e)\n- die neue Sprache (مؤنث، Nominativ ← -e)\n- den kurzen Vortrag (مذكر، Akkusativ ← -en)\n- mit dem neuen Wörterbuch (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة اللي الأداة ما حمّلتهاش.\n- ein kurzer Vortrag (مذكر، Nominativ ← -er)\n- ein vertrauliches Dokument (محايد، Nominativ ← -es)\n- eine neue Sprache (مؤنث، Nominativ ← -e)\n- einen langen Text (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة:** النهاية القوية، وبتظهر واضحة في الجمع والداتيف.\n- mit guten Sprachkenntnissen (جمع، Dativ ← -en)\n- aus beruflichen Gründen (جمع، Dativ ← -en)\n- interessante Themen (جمع، Akkusativ ← -e)\n\n**4. المقارنة:** الصفات القصيرة بتاخد Umlaut.\n- gut ← besser ← am besten\n- viel ← mehr ← am meisten\n- gern ← lieber ← am liebsten\n- Ich spreche lieber Deutsch als Englisch. (بتكلم ألماني أحب من الإنجليزي)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Finalsätze: um ... zu und damit\n*um ... zu + Infinitiv* بتقول الهدف لما الفاعل واحد في الجملتين. لو الفاعل مختلف بنستخدم *damit* وجملة ثانوية كاملة.\n- Um ihre Chancen zu verbessern, macht sie einen Kurs. — عشان تحسّن فرصها، بتاخد كورس.\n- Sie lernt Deutsch, um in Deutschland zu arbeiten. — بتتعلم ألماني عشان تشتغل في ألمانيا.\n- Ihre Kollegin hilft ihr, damit sie keine Angst hat. — زميلتها بتساعدها عشان ما تخافش.\n**Hinweis:** مع الأفعال المنفصلة *zu* بيدخل بين البادئة والفعل: *einzukaufen*, *anzurufen*.\n\n##### B. Kausalsätze mit weil und denn\n*weil* بترمي الفعل لآخر الجملة، و*denn* بتسيب الترتيب العادي بعدها. الاتنين معناهم «لأن».\n- Weil sie in der Türkei aufgewachsen ist, spricht sie Türkisch. — لأنها اتربتت في تركيا، بتتكلم تركي.\n- Sie macht einen Kurs, weil sie mehr lernen will. — بتاخد كورس لأنها عايزة تتعلم أكتر.\n- Ich lerne Deutsch, denn ich brauche die Sprache für die Arbeit. — بتعلم ألماني لأني محتاج اللغة للشغل.\n**Hinweis:** *weil* في الكلام أكتر شيوعًا، و*denn* بتحل مكانها في الكتابة.\n\n##### C. Infinitiv mit zu\nأفعال وأفكار زي *versuchen, anfangen, hoffen, vergessen* وصفات زي *wichtig, schwierig, leicht* بتاخد *zu* + مصدر في الآخر.\n- Sie versucht, jeden Tag zehn Wörter zu lernen. — بتحاول تتعلم عشر كلمات كل يوم.\n- Es ist wichtig, keine Angst vor Fehlern zu haben. — من المهم إنك ما تخافش من الغلط.\n- Er hat vergessen, das Wörterbuch mitzunehmen. — نسي ياخد القاموس معاه.\n**Hinweis:** لو الجملة فيها *dass* ممكن نستخدمها بدل *zu*: *Sie versucht, dass sie jeden Tag lernt.*\n\n##### D. Verben mit Präpositionen\nكتير من أفعال اللغة بتيجي مع حرف جر ثابت وحالة ثابتة. لازم تتحفظ مع بعضها.\n- sich für eine Sprache interessieren — يهتم بلغة (für + Akkusativ)\n- Angst vor Fehlern haben — يخاف من الأخطاء (vor + Dativ)\n- sich über lange Wörter ärgern — يضايق من الكلمات الطويلة (über + Akkusativ)\n- nach Informationen suchen — يبحث عن معلومات (nach + Dativ)\n- sich mit Sprachen beschäftigen — ينشغل باللغات (mit + Dativ)\n- von einer Reise träumen — يحلم برحلة (von + Dativ)\n**Hinweis:** السؤال عن الحاجة بيكون *Worauf? Woran? Wovor?*، والضمير بيرجع بـ *da-*: *darauf, daran, davor*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Welche Sprachen sprechen Sie? | ما اللغات التي تتحدثها؟ |\n| Ich spreche fließend Arabisch und ein bisschen Deutsch. | بتكلم عربي بطلاقة وألماني شوية. |\n| Ich lerne Deutsch aus beruflichen Gründen. | بتعلم ألماني لأسباب مهنية. |\n| Ich lerne die Sprache aus Interesse. | بتعلم اللغة من باب الاهتمام. |\n| Ich möchte einen Vortrag auf Deutsch halten. | عايز أقدّم عرض بالألماني. |\n| Ich arbeite als Übersetzer. | بشتغل كمترجم. |\n| Können Sie das ins Englische übersetzen? | تقدر تترجم ده للإنجليزي؟ |\n| Wir müssen drei Amtssprachen sprechen. | لازم نتكلم تلات لغات رسمية. |\n| Ich habe keine Angst vor Fehlern. | ماعنديش خوف من الغلط. |\n| Ich habe den persönlichen Lernstil noch nicht gefunden. | لسه ما لقيتش أسلوب التعلم المناسب ليا. |\n| Ich ärgere mich über lange Wörter. | بتضايق من الكلمات الطويلة. |\n| Ich suche Informationen auf Deutsch im Internet. | ببحث عن معلومات بالألماني على الإنترنت. |\n| Ich sehe Filme in der Originalsprache. | بتفرج على أفلام باللغة الأصلية. |\n| Ich merke mir Wörter besser, wenn ich sie schreibe. | بفتكر الكلمات أحسن لما أكتبها. |\n| Meine Sprachkenntnisse sind jetzt besser. | معرفتي باللغة بقت أحسن دلوقتي. |\n| Mit guten Sprachkenntnissen habe ich bessere Chancen. | بمعرفة لغوية كويسة عندي فرص أحسن. |\n| Ich möchte besser kommunizieren können. | عايز أقدر أتواصل أحسن. |\n| Ich beschäftige mich in der Freizeit mit Sprachen. | بنشغل باللغات في وقت الفراغ. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Aylin verbessert ihre Deutschkenntnisse Schritt für Schritt und bereitet sich auf einen Vortrag vor.\nB. Aylin sucht eine neue Arbeit in der Türkei und schreibt viele Bewerbungen.\nC. Aylin besucht einen Kurs, weil sie die Prüfung nicht bestanden hat.\nD. Aylin arbeitet als Übersetzerin und verdient viel Geld mit Filmen.\n\n##### Aufgabe 2: Detailfragen\n- Wo arbeitet Aylin, und seit wann?\n- Wo ist Aylin aufgewachsen?\n- Was hat sie am Anfang oft gemacht?\n- Warum macht sie einen Kurs an der Volkshochschule?\n- Was gibt ihr die Kollegin?\n- Was macht sie nächste Woche zum ersten Mal?\n\n##### Context Clues\n- **Spedition** – من السياق: شركة، والشغل فيها يومي مع اللغة الألمانية.\n- **nachgeschlagen** – من السياق: فعل مرتبط بالقاموس والكلمات الجديدة.\n- **damit** – من السياق: كلمة تربط نصيحة بالهدف منها.\n- **freut** – من السياق: إحساس إيجابي قبل حدث جديد، عكس الخوف."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Sprachen sprichst du, und welche lernst du gerade?\n- Warum lernst du Deutsch?\n- Was findest du beim Sprachenlernen am schwierigsten?\n- Hast du Angst vor Fehlern beim Sprechen?\n- Wie merkst du dir neue Wörter am besten?\n- Siehst du Filme oder Serien in der Originalsprache?\n- Möchtest du irgendwann einen Vortrag auf Deutsch halten?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, wie du Deutsch lernst. Warum lernst du die Sprache? Was machst du jeden Tag dafür? Was ist schwierig, und was macht dir Spaß? Benutze mindestens zwei Sätze mit *um ... zu* und einen Satz mit *damit*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين إزاي بتتعلم ألماني. بتتعلم اللغة ليه؟ بتعمل إيه كل يوم عشانها؟ إيه الصعب وإيه اللي بتبسطك؟ استخدم على الأقل جملتين بـ *um ... zu* وجملة واحدة بـ *damit*.\n\n##### Hilfreiche Sätze\n- Ich lerne Deutsch, weil ich in Deutschland arbeite.\n- Um besser zu sprechen, übe ich jeden Tag zehn Minuten.\n- Ich habe keine Angst vor Fehlern, denn Fehler helfen beim Lernen.\n- Ich sehe Serien in der Originalsprache.\n- Ich merke mir Wörter besser, wenn ich sie laut lese.\n- Meine Kollegin hilft mir, damit ich schneller lerne.\n- Nächste Woche möchte ich zum ersten Mal einen Vortrag halten."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Fremdsprache“?",
+          "options": [
+            "اللغة الأم",
+            "اللغة الأجنبية",
+            "اللغة الرسمية",
+            "القاموس"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "اللغة الأجنبية"
+        },
+        {
+          "questionDe": "Was bedeutet „übersetzen“?",
+          "options": [
+            "يترجم",
+            "ينطق",
+            "ينسى",
+            "يبحث"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يترجم"
+        },
+        {
+          "questionDe": "Was bedeutet „die Sprachkenntnisse“?",
+          "options": [
+            "المعرفة اللغوية",
+            "الفرصة",
+            "المحاضرة",
+            "النص"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المعرفة اللغوية"
+        },
+        {
+          "questionDe": "„Ich lerne Deutsch, ___ in Deutschland zu arbeiten.“",
+          "options": [
+            "damit",
+            "dass",
+            "um",
+            "weil"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "„Sie hat keine Angst ___ Fehlern.“",
+          "options": [
+            "über",
+            "für",
+            "vor",
+            "an"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "vor"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Weil sie in der Türkei aufgewachsen ist, hat sie am Anfang viel nachgeschlagen.",
+            "Weil sie ist in der Türkei aufgewachsen, hat sie am Anfang viel nachgeschlagen.",
+            "Weil sie in der Türkei aufgewachsen hat, ist sie am Anfang viel nachgeschlagen.",
+            "Weil in der Türkei sie aufgewachsen ist, hat sie am Anfang viel nachgeschlagen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Weil sie in der Türkei aufgewachsen ist, hat sie am Anfang viel nachgeschlagen."
+        },
+        {
+          "questionDe": "„Um ihre Chancen zu verbessern, ___ sie einen Kurs.“",
+          "options": [
+            "macht",
+            "machen",
+            "gemacht",
+            "mache"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "macht"
+        },
+        {
+          "questionDe": "„Nächste Woche ___ sie einen Vortrag auf Deutsch.“",
+          "options": [
+            "macht",
+            "hält",
+            "spricht",
+            "gibt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "hält"
+        },
+        {
+          "questionDe": "„Es ist wichtig, keine Angst vor Fehlern ___ .“",
+          "options": [
+            "haben",
+            "habt",
+            "zu haben",
+            "gehabt"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "zu haben"
+        },
+        {
+          "questionDe": "Welche Form passt? „Sie möchte mit guten ___ die Chancen auf dem Arbeitsmarkt verbessern.“",
+          "options": [
+            "Sprachkenntnisse",
+            "Sprachkenntnissen",
+            "Sprachkenntnis",
+            "Sprachkenntniss"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Sprachkenntnissen"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-11",
+    "subDe": "Sprachen",
+    "subAr": ""
+  }
+}

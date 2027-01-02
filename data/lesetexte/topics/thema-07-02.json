@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-07-02",
+  "titleDe": "Beschreibung von Wohnung und Lage",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "vier-zimmer-ein-balkon-und-ein-weiter-weg",
+      "titleDe": "Vier Zimmer, ein Balkon und ein weiter Weg",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Familie Yilmaz vor drei Jahren nach Köln kam, suchte sie zuerst eine Wohnung im Stadtzentrum, aber dort waren die Mieten einfach zu hoch. Heute wohnen sie am Stadtrand im Westen, in einem ruhigen Haus mit vier Zimmern, einer großen Küche und zwei Bädern. Ihre Wohnung liegt in der dritten Etage und hat hohe Fenster, einen langen Balkon und eine gute Aussicht auf den Rhein. In ihrer Gegend gibt es viele Parkplätze, gute Einkaufsmöglichkeiten und einen Park, in dem die Kinder jeden Nachmittag spielen. Ein Vorteil ist die Ruhe am Abend, ein Nachteil ist der lange Weg zur Arbeit. Trotzdem möchten sie nicht mehr umziehen, weil die Nachbarn freundlich sind und die Miete für sie noch bezahlbar ist.",
+          "ar": "عندما وصلت عائلة يلماز إلى كولونيا قبل ثلاث سنوات، بحثت أولًا عن شقة في وسط المدينة، لكن الإيجارات هناك كانت ببساطة عالية جدًا. اليوم يسكنون على طرف المدينة في الغرب، في بيت هادئ فيه أربع غرف ومطبخ كبير وحمامان. شقتهم في الطابق الثالث، وفيها نوافذ عالية وشرفة طويلة ومنظر جميل على نهر الراين. في منطقتهم توجد أماكن كثيرة للسيارات، وإمكانيات تسوق جيدة، وحديقة يلعب فيها الأطفال كل بعد الظهر. من المزايا الهدوء في المساء، ومن العيوب الطريق الطويل إلى العمل. ومع ذلك لا يريدون الانتقال مرة أخرى، لأن الجيران لطفاء والإيجار ما زال في متناولهم."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Familie Yilmaz vor drei Jahren nach Köln kam, suchte sie zuerst eine Wohnung im Stadtzentrum, aber dort waren die Mieten einfach zu hoch.",
+          "translationAr": "عندما وصلت عائلة يلماز إلى كولونيا قبل ثلاث سنوات، بحثت أولًا عن شقة في وسط المدينة، لكن الإيجارات هناك كانت ببساطة عالية جدًا.",
+          "keyItems": [
+            "لما العيلة وصلت كولونيا من ٣ سنين، دوّرت الأول على شقة في وسط البلد، بس هناك الإيجار كان غالي أوي ببساطة.",
+            "als بتربط حكاية حصلت مرة واحدة في الماضي، والفعل بيروح الآخر.",
+            "Familie Yilmaz فاعل مفرد، عشان كده الفعل kam وsuchte في المفرد.",
+            "zuerst … aber معناها «في الأول… لكن»، وبتوضح إن الخطة اتغيرت."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Familie Klein vor fünf Jahren nach Bonn kam, suchte sie zuerst ein Haus auf dem Land, aber dort waren die Wege zu lang.",
+              "ar": "لما عيلة كلاين وصلت بون من ٥ سنين، دوّرت الأول على بيت في الريف، بس هناك الطرق كانت طويلة أوي.",
+              "focus": ""
+            },
+            {
+              "de": "Als Sara vor zwei Jahren nach Hamburg kam, suchte sie zuerst ein Zimmer im Zentrum, aber dort war alles zu laut.",
+              "ar": "لما سارة وصلت هامبورغ من سنتين، دوّرت الأول على أوضة في الوسط، بس هناك كل حاجة كانت دوشة أوي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Heute wohnen sie am Stadtrand im Westen, in einem ruhigen Haus mit vier Zimmern, einer großen Küche und zwei Bädern.",
+          "translationAr": "اليوم يسكنون على طرف المدينة في الغرب، في بيت هادئ فيه أربع غرف ومطبخ كبير وحمامان.",
+          "keyItems": [
+            "دلوقتي ساكنين على طرف المدينة من ناحية الغرب، في بيت هادي فيه ٤ أوض ومطبخ كبير وحمامين.",
+            "am Stadtrand = على طرف المدينة؛ am هي اختصار an + dem.",
+            "im Westen = في الغرب، وحروف الجهات بتاخد im.",
+            "mit بتاخد الداتيف: mit vier Zimmern, mit einer großen Küche."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute wohnen sie am Stadtrand im Norden, in einem kleinen Haus mit drei Zimmern und einem Garten.",
+              "ar": "دلوقتي ساكنين على طرف المدينة من ناحية الشمال، في بيت صغير فيه ٣ أوض وجنينه.",
+              "focus": ""
+            },
+            {
+              "de": "Heute wohnt er im Zentrum im Osten, in einer modernen Wohnung mit zwei Zimmern und einem Balkon.",
+              "ar": "دلوقتي ساكن في وسط البلد من ناحية الشرق، في شقة مودرن فيها أوضتين وبلكونة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Ihre Wohnung liegt in der dritten Etage und hat hohe Fenster, einen langen Balkon und eine gute Aussicht auf den Rhein.",
+          "translationAr": "شقتهم في الطابق الثالث، وفيها نوافذ عالية وشرفة طويلة ومنظر جميل على نهر الراين.",
+          "keyItems": [
+            "شقتهم في الدور التالت، وفيه نوافذ عالية وبلكونة طويلة ومنظر حلو على النهر.",
+            "liegt هنا معناها «موجودة / واقعة»، مش «بتنام».",
+            "in der dritten Etage داتيف، والعدد الترتيبي بياخد تصريف الصفة.",
+            "Aussicht auf + نصب: المنظر بيكون على حاجة، وauf هنا معاها أكوزاتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Ihre Wohnung liegt in der ersten Etage und hat kleine Fenster, einen kurzen Balkon und eine Aussicht auf den Hof.",
+              "ar": "شقتهم في الدور الأول، وفيه نوافذ صغيرة وبلكونة قصيرة ومنظر على الحوش.",
+              "focus": ""
+            },
+            {
+              "de": "Unsere Wohnung liegt in der fünften Etage und hat große Fenster, eine Terrasse und eine Aussicht auf den Park.",
+              "ar": "شقتنا في الدور الخامس، وفيه نوافذ كبيرة وتيراس ومنظر على الجنينة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "In ihrer Gegend gibt es viele Parkplätze, gute Einkaufsmöglichkeiten und einen Park, in dem die Kinder jeden Nachmittag spielen.",
+          "translationAr": "في منطقتهم توجد أماكن كثيرة للسيارات، وإمكانيات تسوق جيدة، وحديقة يلعب فيها الأطفال كل بعد الظهر.",
+          "keyItems": [
+            "في منطقتهم فيه باركات كتير، وأماكن تسوق حلوة، وجنينه العيال بيلعبوا فيها كل بعد الضهر.",
+            "es gibt معناها «يوجد»، والاسم بعدها دايماً في الأكوزاتيف: einen Park.",
+            "in dem جملة وصفية للحديقة، والفعل بيروح الآخر.",
+            "jeden Nachmittag معناها «كل بعد الضهر»، وjeden بتاخد شكل الأكوزاتيف للمذكر."
+          ],
+          "newExamples": [
+            {
+              "de": "In unserer Gegend gibt es einen Supermarkt, eine Apotheke und eine Schule, in der mein Sohn lernt.",
+              "ar": "في منطقتنا فيه سوبر ماركت وصيدلية ومدرسة ابني بيتعلم فيها.",
+              "focus": ""
+            },
+            {
+              "de": "In dieser Straße gibt es viele Cafés, einen kleinen Markt und einen Spielplatz, auf dem die Kinder spielen.",
+              "ar": "في الشارع ده فيه كافيهات كتير وسوق صغير وملعب العيال بيلعبوا فيه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Ein Vorteil ist die Ruhe am Abend, ein Nachteil ist der lange Weg zur Arbeit.",
+          "translationAr": "من المزايا الهدوء في المساء، ومن العيوب الطريق الطويل إلى العمل.",
+          "keyItems": [
+            "الميزة إن البلد هادية بالليل، والعيب إن الطريق للشغل طويل.",
+            "ein Vorteil ist … وein Nachteil ist … تركيبة ثابتة للتقييم.",
+            "am Abend معناها «في المساء»، وam جاية من an + dem.",
+            "Weg zur Arbeit: zu + der بقت zur، والاسم بعدها داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Vorteil ist der Garten, ein Nachteil ist der Lärm von der Straße.",
+              "ar": "الميزة إن فيه جنينة، والعيب دوشة الشارع.",
+              "focus": ""
+            },
+            {
+              "de": "Ein Vorteil ist die gute Lage, ein Nachteil sind die hohen Nebenkosten.",
+              "ar": "الميزة إن المكان حلو، والعيوب إن المصاريف الإضافية عالية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Trotzdem möchten sie nicht mehr umziehen, weil die Nachbarn freundlich sind und die Miete für sie noch bezahlbar ist.",
+          "translationAr": "ومع ذلك لا يريدون الانتقال مرة أخرى، لأن الجيران لطفاء والإيجار ما زال في متناولهم.",
+          "keyItems": [
+            "ومع كل ده مش عايزين ينقلوا تاني، لأن الجيران طيبين والإيجار لسه في مقدرتهم.",
+            "nicht mehr معناها «مش تاني / مبقاش»، مش نفي عادي.",
+            "möchten ألطف من wollen، وبتناسب الكلام المهذب.",
+            "für sie معناها «بالنسبة لهم»، وbezahlbar = في المتناول."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotzdem möchte er nicht mehr wechseln, weil die Kollegen nett sind und die Arbeit für ihn noch interessant ist.",
+              "ar": "ومع كده مش عايز يغيّر تاني، لأن الزمايل لطفاء والشغل لسه ممتع بالنسبة له.",
+              "focus": ""
+            },
+            {
+              "de": "Trotzdem möchten wir nicht mehr suchen, weil die Wohnung ruhig ist und der Preis für uns noch bezahlbar ist.",
+              "ar": "ومع كده مش عايزين ندور تاني، لأن الشقة هادية والسعر لسه في مقدرتنا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Stadtzentrum — وسط المدينة\n- **Synonyme:** Innenstadt, City\n- **Beispiel:** Zuerst suchte die Familie eine Wohnung im Stadtzentrum.\n\n##### der Stadtrand — طرف المدينة\n- **Synonyme:** Peripherie, Vorort\n- **Beispiel:** Heute wohnen sie am Stadtrand im Westen.\n\n##### die Etage — الطابق\n- **Synonyme:** Stock, Stockwerk\n- **Beispiel:** Ihre Wohnung liegt in der dritten Etage.\n\n##### der Balkon — الشرفة\n- **Erklärung:** ein kleiner offener Platz an der Wohnung im Freien\n- **Beispiel:** Die Wohnung hat einen langen Balkon.\n\n##### die Aussicht — المنظر\n- **Synonyme:** Blick, Panorama\n- **Beispiel:** Die Wohnung hat eine gute Aussicht auf den Rhein.\n\n##### die Gegend — المنطقة\n- **Synonyme:** Umgebung, Viertel\n- **Beispiel:** In ihrer Gegend gibt es viele Parkplätze.\n\n##### der Parkplatz — مكان انتظار السيارات\n- **Erklärung:** eine Fläche, auf der man sein Auto hinstellen kann\n- **Beispiel:** In ihrer Gegend gibt es viele Parkplätze.\n\n##### die Einkaufsmöglichkeit — إمكانية التسوق\n- **Erklärung:** ein Laden in der Nähe, in dem man Dinge kaufen kann\n- **Beispiel:** Es gibt gute Einkaufsmöglichkeiten in der Nähe.\n\n##### die Ruhe — الهدوء\n- **Synonyme:** Stille, Gelassenheit\n- **Beispiel:** Ein Vorteil ist die Ruhe am Abend.\n\n##### umziehen — ينتقل للسكن\n- **Synonyme:** den Wohnort wechseln, übersiedeln\n- **Beispiel:** Trotzdem möchten sie nicht mehr umziehen.\n\n##### bezahlbar — في المتناول\n- **Synonyme:** günstig, erschwinglich\n- **Beispiel:** Die Miete ist für sie noch bezahlbar.\n\n##### ruhig — هادئ\n- **Synonyme:** still, gelassen\n- **Beispiel:** Sie wohnen in einem ruhigen Haus.\n\n##### das Bad — الحمام\n- **Erklärung:** das Zimmer mit Dusche oder Badewanne\n- **Beispiel:** Die Wohnung hat vier Zimmer und zwei Bäder.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| die Wohnung liegt im Zentrum | الشقة في وسط المدينة |\n| am Stadtrand wohnen | يسكن على طرف المدينة |\n| auf dem Land wohnen | يسكن في الريف |\n| eine gute Aussicht haben | عنده منظر حلو |\n| eine Aussicht auf den Fluss | منظر على النهر |\n| es gibt viele Parkplätze | فيه باركات كتير |\n| gute Einkaufsmöglichkeiten haben | عنده إمكانيات تسوق حلوة |\n| ein Vorteil ist ... | الميزة هي ... |\n| ein Nachteil ist ... | العيب هو ... |\n| der Lärm stört mich nicht | الدوشة مش مضايقاني |\n| in eine Wohnung einziehen | ينتقل للسكن في شقة |\n| in eine andere Stadt umziehen | ينتقل إلى مدينة أخرى |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| ruhig | هادئ | ein ruhiges Haus |\n| groß | كبير | eine große Küche |\n| hoch | عالٍ | hohe Fenster |\n| lang | طويل | ein langer Balkon |\n| gut | جيد | eine gute Aussicht |\n| freundlich | لطيف | freundliche Nachbarn |\n| bezahlbar | في المتناول | eine bezahlbare Miete |\n| dritte | الثالث | in der dritten Etage |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- das ruhige Haus (محايد، Nominativ ← -e)\n- die große Küche (مؤنث، Nominativ ← -e)\n- in der dritten Etage (مؤنث، Dativ ← -en)\n- den langen Balkon (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة مش شايلة العلامة كاملة.\n- ein ruhiges Haus (محايد، Nominativ ← -es)\n- eine große Küche (مؤنث، Nominativ ← -e)\n- einen langen Balkon (مذكر، Akkusativ ← -en)\n- mit einem kleinen Garten (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, gute):** الصفة بتاخد النهاية القوية.\n- hohe Fenster (جمع، Nominativ ← -e)\n- viele Parkplätze (جمع، Nominativ ← -e)\n- gute Einkaufsmöglichkeiten (جمع، Nominativ ← -e)\n- mit freundlichen Nachbarn (جمع، Dativ ← -en)\n\n**4. الأعداد الترتيبية (Ordinalzahlen):** بتتصرف زي الصفة، والعدد الترتيبي بياخد نهاية الصفة.\n- im ersten Stock / in der ersten Etage (في الدور الأول)\n- in der dritten Etage (في الدور الثالث)\n- im vierten Stock (في الدور الرابع)\n- Am dritten Tag war alles fertig. (في اليوم الثالث كان كل حاجة خلصت)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Lokale Präpositionen mit Dativ (Wo?)\nلما بنقول مكان ثابت (Wo?) بنستخدم الداتيف مع *in, an, auf, über, unter, vor, hinter, neben, zwischen*. و*im* = in + dem، *am* = an + dem، *beim* = bei + dem.\n- im Stadtzentrum — في وسط المدينة\n- am Stadtrand — على طرف المدينة\n- in der dritten Etage — في الدور الثالث\n- in ihrer Gegend — في منطقتهم\n- auf dem Balkon — على الشرفة\n**Hinweis:** لو فيه حركة واتجاه (Wohin?) بنستخدم الأكوزاتيف: *Wir ziehen an den Stadtrand.* / *Ich gehe auf den Balkon.*\n\n##### B. es gibt + Akkusativ\n*es gibt* معناها «يوجد / فيه»، والاسم بعدها دايماً أكوزاتيف، والجملة بتبدأ بيه كتير.\n- In ihrer Gegend gibt es viele Parkplätze. — في منطقتهم فيه باركات كتير.\n- Es gibt einen Park und eine Schule. — فيه جنينة ومدرسة.\n- Gibt es hier eine Apotheke? — فيه هنا صيدلية؟\n**Hinweis:** *es gibt* بتيجي في المفرد دايماً، حتى لو اللي بعدها جمع: *Es gibt viele Wohnungen.*\n\n##### C. Wortstellung: das Vorfeld\nلو بدأنا الجملة بمكان أو وقت، الفعل بيفضل في المكان التاني والفاعل بييجي بعده. يعني المكان بياخد مكان الفاعل في الأول.\n- Heute wohnen sie am Stadtrand. — النهارده ساكنين على طرف المدينة.\n- In ihrer Gegend gibt es viele Parkplätze. — في منطقتهم فيه باركات كتير.\n- Am Abend ist es hier sehr ruhig. — بالليل هنا هادي جدًا.\n**Hinweis:** الترتيب دايماً: Vorfeld + Verb + Subjekt. مينفعش نقول *Heute sie wohnen …*\n\n##### D. Präpositionalergänzungen: auf, zu, mit\nبعض الأفعال والأسماء بتحتاج حرف جر ثابت. *Aussicht auf* + أكوزاتيف، *Weg zu* + داتيف، و*mit* + داتيف للصحبة أو الوسيلة.\n- eine gute Aussicht auf den Rhein — منظر حلو على النهر\n- der Weg zur Arbeit — الطريق إلى العمل\n- mit vier Zimmern — بأربع غرف\n- Ich freue mich auf den Balkon. — متشوق للشرفة.\n**Hinweis:** *zur* = zu + der، *zum* = zu + dem: *zum Bahnhof*, *zur Schule*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Die Wohnung liegt im Stadtzentrum. | الشقة في وسط المدينة. |\n| Das Haus ist auf dem Land. | البيت في الريف. |\n| Wir wohnen am Stadtrand. | إحنا ساكنين على طرف المدينة. |\n| Die Wohnung liegt im Osten von Berlin. | الشقة في شرق برلين. |\n| Die Wohnung hat vier Zimmer. | الشقة فيها أربع غرف. |\n| Sie hat einen Balkon und einen Garten. | فيها شرفة وجنينه. |\n| Wir haben eine gute Aussicht. | عندنا منظر حلو. |\n| In unserer Gegend gibt es viele Parkplätze. | في منطقتنا فيه باركات كتير. |\n| Es gibt gute Einkaufsmöglichkeiten. | فيه إمكانيات تسوق حلوة. |\n| Ein Vorteil ist die Ruhe. | الميزة هي الهدوء. |\n| Ein Nachteil ist der Lärm. | العيب هو الدوشة. |\n| Der Lärm stört mich nicht. | الدوشة مش مضايقاني. |\n| Die Wohnung liegt in der dritten Etage. | الشقة في الدور الثالث. |\n| Wir wollen in eine größere Wohnung umziehen. | عايزين ننتقل لشقة أكبر. |\n| Wann können wir einziehen? | إمتى نقدر ننتقل؟ |\n| Die Lage ist sehr praktisch. | الموقع عملي جدًا. |\n| Die Wohnung ist hell und ruhig. | الشقة منوّرة وهادية. |\n| Der Weg zur Arbeit ist lang. | الطريق للشغل طويل. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Wie Familie Yilmaz eine Wohnung im Zentrum gekauft hat.\nB. Wie Familie Yilmaz wohnt, nachdem sie eine Wohnung am Stadtrand gefunden hat.\nC. Warum Familie Yilmaz nach Köln gefahren ist, um Urlaub zu machen.\nD. Wie man in Köln ein Haus baut.\n\n##### Aufgabe 2: Detailfragen\n- Wann ist Familie Yilmaz nach Köln gekommen?\n- Warum hat die Familie keine Wohnung im Stadtzentrum genommen?\n- Wo wohnt die Familie heute?\n- Wie viele Zimmer hat die Wohnung, und in welcher Etage liegt sie?\n- Was gibt es in der Gegend?\n- Was ist der Vorteil und was der Nachteil der Wohnung?\n\n##### Context Clues\n- **Stadtrand** – من السياق: عكس Stadtzentrum، يعني الجزء البعيد من المدينة.\n- **Gegend** – من السياق: المنطقة اللي حوالي البيت، وفيها باركات ومحلات.\n- **Aussicht** – من السياق: الحاجة اللي بتشوفها من الشباك أو الشرفة.\n- **bezahlbar** – من السياق: وصف للإيجار اللي العيلة تقدر تدفعه."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wo liegt deine Wohnung: im Zentrum oder am Stadtrand?\n- Wie viele Zimmer hat deine Wohnung, und welche Zimmer gibt es?\n- Wie ist die Aussicht aus deinem Fenster?\n- Was gibt es in deiner Gegend?\n- Was ist der größte Vorteil deiner Wohnung?\n- Was stört dich an deiner Wohnung oder an der Gegend?\n- Würdest du lieber im Zentrum oder am Stadtrand wohnen, und warum?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten deine Wohnung und ihre Lage. Wo liegt sie, in welcher Etage, und welche Zimmer hat sie? Was gibt es in der Gegend? Nenne einen Vorteil und einen Nachteil. Benutze mindestens drei Ortsangaben im Dativ und einmal *es gibt*.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين شقتك ومكانها. فين، في أي دور، وفيها إيه من أوض؟ وفيه إيه في المنطقة؟ اذكر ميزة وعيب. استخدم على الأقل ٣ تعبيرات مكان بالداتيف، و*es gibt* مرة.\n\n##### Hilfreiche Sätze\n- Meine Wohnung liegt in ...\n- Sie liegt in der ... Etage.\n- Die Wohnung hat ... Zimmer, eine Küche und ein Bad.\n- In meiner Gegend gibt es ...\n- Von meinem Fenster aus sehe ich ...\n- Ein Vorteil ist ..., ein Nachteil ist ...\n- Ich wohne gern hier, weil ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Stadtrand“?",
+          "options": [
+            "وسط المدينة",
+            "طرف المدينة",
+            "الطابق الأرضي",
+            "الجراج"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "طرف المدينة"
+        },
+        {
+          "questionDe": "Was bedeutet „die Aussicht“?",
+          "options": [
+            "المنظر",
+            "النافذة",
+            "الطريق",
+            "الجار"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المنظر"
+        },
+        {
+          "questionDe": "Was bedeutet „der Lärm“?",
+          "options": [
+            "الهدوء",
+            "الدوشة",
+            "الميزة",
+            "المنطقة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الدوشة"
+        },
+        {
+          "questionDe": "„Sie wohnen in einem ___ Haus.“",
+          "options": [
+            "ruhiges",
+            "ruhige",
+            "ruhigen",
+            "ruhiger"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ruhigen"
+        },
+        {
+          "questionDe": "„Ihre Wohnung liegt in der ___ Etage.“",
+          "options": [
+            "dritte",
+            "dritter",
+            "dritten",
+            "drittes"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "dritten"
+        },
+        {
+          "questionDe": "„In ihrer Gegend ___ es viele Parkplätze.“",
+          "options": [
+            "hat",
+            "ist",
+            "gibt",
+            "sind"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "gibt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Heute sie wohnen am Stadtrand.",
+            "Heute wohnen sie am Stadtrand.",
+            "Heute wohnen am Stadtrand sie.",
+            "Heute am Stadtrand sie wohnen."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Heute wohnen sie am Stadtrand."
+        },
+        {
+          "questionDe": "„Die Wohnung hat eine gute Aussicht ___ den Rhein.“",
+          "options": [
+            "auf",
+            "in",
+            "von",
+            "bei"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "auf"
+        },
+        {
+          "questionDe": "„Ein Vorteil ist die Ruhe, ein ___ ist der lange Weg.“",
+          "options": [
+            "Vorteil",
+            "Nachteil",
+            "Wohnung",
+            "Etage"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Nachteil"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "In der Wohnung gibt es einen großen Balkon.",
+            "In der Wohnung gibt es ein großer Balkon.",
+            "In der Wohnung gibt es großer Balkon.",
+            "In der Wohnung gibt einen großen Balkon."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "In der Wohnung gibt es einen großen Balkon."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "07",
+    "mainDe": "Wohnen und Haushalt",
+    "mainAr": "السكن والمنزل",
+    "subId": "07-02",
+    "subDe": "Beschreibung von Wohnung und Lage",
+    "subAr": ""
+  }
+}

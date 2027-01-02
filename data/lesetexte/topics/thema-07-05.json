@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-07-05",
+  "titleDe": "Wegbeschreibung",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "funf-haltestellen-bis-zur-haustur",
+      "titleDe": "Fünf Haltestellen bis zur Haustür",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Sara zum ersten Mal zu Besuch kam, schickte ihr Jonas am Morgen eine lange Nachricht mit dem Weg zu seiner neuen Wohnung. „Nimm am Hauptbahnhof die Linie 4 Richtung Nordpark und steig an der fünften Haltestelle aus“, schrieb er. „Geh dann geradeaus bis zur ersten Ampel, dort biegst du nach links in die Gartenstraße ein.“ An der Kreuzung mit dem kleinen Kiosk soll sie weitergehen bis zum Kreisverkehr und danach die zweite Straße rechts nehmen. Weil Sara kein Internet auf dem Handy hatte, fragte sie unterwegs eine ältere Dame, die ihr den Rest des Weges genau erklärte. Am Ende stand sie zehn Minuten zu früh vor der Tür und lachte, weil der Weg viel einfacher war als gedacht.",
+          "ar": "عندما جاءت سارة للزيارة لأول مرة، أرسل لها يوناس في الصباح رسالة طويلة فيها الطريق إلى شقته الجديدة. كتب: «خُذي من المحطة الرئيسية خط 4 في اتجاه حديقة الشمال، وانزلي عند المحطة الخامسة». «ثم سيري على طول الطريق حتى أول إشارة مرور، وهناك انعطي يسارًا إلى شارع الحديقة». عند التقاطع الذي فيه الكشك الصغير يجب أن تكمل حتى الدوار، وبعدها تأخذ الشارع الثاني على اليمين. ولأن سارة لم يكن لديها إنترنت على الموبايل، سألت في الطريق سيدة أكبر سنًا شرحَت لها بقية الطريق بدقة. وفي النهاية وقفت أمام الباب قبل الموعد بعشر دقائق وضحكت، لأن الطريق كان أسهل بكثير مما توقعت."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Sara zum ersten Mal zu Besuch kam, schickte ihr Jonas am Morgen eine lange Nachricht mit dem Weg zu seiner neuen Wohnung.",
+          "translationAr": "عندما جاءت سارة للزيارة لأول مرة، أرسل لها يوناس في الصباح رسالة طويلة فيها الطريق إلى شقته الجديدة.",
+          "keyItems": [
+            "لما سارة جت تزور أول مرة، يوناس بعت لها الصبح رسالة طويلة فيها الطريق لشقته الجديدة.",
+            "zu Besuch kommen معناها «يجي في زيارة»، مش «يجي البيت».",
+            "ihr في المكان التالت: مين اللي وصلته الرسالة (داتيف).",
+            "zum ersten Mal معناها «لأول مرة»، وzu + dem بقت zum."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Tom zum ersten Mal zu Besuch kam, schickte ihm Sara am Abend eine kurze Nachricht mit dem Weg zum Bahnhof.",
+              "ar": "لما توم جت يزور أول مرة، سارة بعتتله بالليل رسالة قصيرة فيها الطريق للمحطة.",
+              "focus": ""
+            },
+            {
+              "de": "Als die Eltern zum ersten Mal zu Besuch kamen, schickte ihnen Nora eine genaue Beschreibung mit dem Weg zum Haus.",
+              "ar": "لما الأهل جم يزوروا أول مرة، نورا بعتتلهم وصف دقيق للطريق للبيت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "„Nimm am Hauptbahnhof die Linie 4 Richtung Nordpark und steig an der fünften Haltestelle aus“, schrieb er.",
+          "translationAr": "كتب: «خُذي من المحطة الرئيسية خط 4 في اتجاه حديقة الشمال، وانزلي عند المحطة الخامسة».",
+          "keyItems": [
+            "كتب لها: خدي من المحطة الرئيسية خط ٤ ناحية حديقة الشمال، وانزلي عند المحطة الخامسة.",
+            "Nimm وsteig … aus صيغة أمر لشخص واحد (du)، وبتبدأ بالفعل من غير du.",
+            "an der fünften Haltestelle: بعد an داتيف، والعدد الترتيبي بياخد نهاية الصفة.",
+            "Richtung معناها «في اتجاه»، وبعدها الاسم على طول من غير حرف جر."
+          ],
+          "newExamples": [
+            {
+              "de": "Nimm am Marktplatz die Linie 2 Richtung Süden und steig an der dritten Haltestelle aus.",
+              "ar": "خد من ساحة السوق خط ٢ ناحية الجنوب، وانزل عند المحطة التالتة.",
+              "focus": ""
+            },
+            {
+              "de": "Nimm am Bahnhof den Bus 15 Richtung Zentrum und steig an der zweiten Haltestelle aus.",
+              "ar": "خد من المحطة الأتوبيس ١٥ ناحية الوسط، وانزل عند المحطة التانية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "„Geh dann geradeaus bis zur ersten Ampel, dort biegst du nach links in die Gartenstraße ein.“",
+          "translationAr": "«ثم سيري على طول الطريق حتى أول إشارة مرور، وهناك انعطي يسارًا إلى شارع الحديقة».",
+          "keyItems": [
+            "بعد كده امشي على طول لحد أول إشارة، وهناك تلفّ شمال على شارع الجنينة.",
+            "bis zur معناها «لحد»، وzu + der بقت zur.",
+            "biegst … ein فعل منفصل: البادئة ein بتروح الآخر.",
+            "nach links معناها «ناحية الشمال»، وlinks/rechts ثابتين بعد nach."
+          ],
+          "newExamples": [
+            {
+              "de": "Geh dann geradeaus bis zur zweiten Ampel, dort biegst du nach rechts in die Bahnhofstraße ein.",
+              "ar": "بعد كده امشي على طول لحد تاني إشارة، وهناك تلفّ يمين على شارع المحطة.",
+              "focus": ""
+            },
+            {
+              "de": "Geh geradeaus bis zum Kreisverkehr, dort biegst du nach links in die kleine Seitenstraße ein.",
+              "ar": "امشي على طول لحد الدوار، وهناك تلفّ شمال على الشارع الجانبي الصغير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "An der Kreuzung mit dem kleinen Kiosk soll sie weitergehen bis zum Kreisverkehr und danach die zweite Straße rechts nehmen.",
+          "translationAr": "عند التقاطع الذي فيه الكشك الصغير يجب أن تكمل حتى الدوار، وبعدها تأخذ الشارع الثاني على اليمين.",
+          "keyItems": [
+            "عند التقاطع اللي فيه الكشك الصغير المفروض تكمل لحد الدوار، وبعدها تاخد تاني شارع يمين.",
+            "soll هنا بتقول «المفروض»، يعني تعليمات مش أمر قوي.",
+            "weitergehen فعل منفصل، وweiter بترجع لآخر الجملة في المصدر.",
+            "die zweite Straße rechts nehmen ترتيب ثابت: الشارع، وبعده الاتجاه، وبعدهم nehmen."
+          ],
+          "newExamples": [
+            {
+              "de": "An der Kreuzung mit dem Supermarkt soll er weitergehen bis zur Schule und danach die erste Straße links nehmen.",
+              "ar": "عند التقاطع اللي فيه السوبر ماركت المفروض يكمل لحد المدرسة، وبعدها ياخد أول شارع شمال.",
+              "focus": ""
+            },
+            {
+              "de": "An der Ampel soll sie weitergehen bis zum Park und danach den Weg rechts nehmen.",
+              "ar": "عند الإشارة المفروض تكمل لحد الجنينة، وبعدها تاخد الطريق اليمين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Weil Sara kein Internet auf dem Handy hatte, fragte sie unterwegs eine ältere Dame, die ihr den Rest des Weges genau erklärte.",
+          "translationAr": "ولأن سارة لم يكن لديها إنترنت على الموبايل، سألت في الطريق سيدة أكبر سنًا شرحَت لها بقية الطريق بدقة.",
+          "keyItems": [
+            "عشان سارة ماكانش عندها نت على الموبايل، سألت في السكة ست كبيرة شرحَت لها باقي الطريق بالتفصيل.",
+            "kein Internet نفي للاسم، مش nicht Internet.",
+            "die … erklärte جملة وصفية للسيدة، والفعل بيروح الآخر.",
+            "der Rest des Weges: المضاف ليه في الألماني، وdes في المضاف إليه."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil er kein Geld in der Tasche hatte, fragte er unterwegs einen jungen Mann, der ihm den Weg zum Bahnhof zeigte.",
+              "ar": "عشان ماكانش معاه فلوس في جيبه، سأل في السكة شاب وراه الطريق للمحطة.",
+              "focus": ""
+            },
+            {
+              "de": "Weil sie keine Karte hatte, fragte sie unterwegs eine Frau, die ihr den Rest der Straße beschrieb.",
+              "ar": "عشان ماكانش معاها خريطة، سألت في السكة ست وصفت لها باقي الشارع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende stand sie zehn Minuten zu früh vor der Tür und lachte, weil der Weg viel einfacher war als gedacht.",
+          "translationAr": "وفي النهاية وقفت أمام الباب قبل الموعد بعشر دقائق وضحكت، لأن الطريق كان أسهل بكثير مما توقعت.",
+          "keyItems": [
+            "وفي الآخر وقفت قدام الباب قبل الميعاد بـ ١٠ دقايق وضحكت، لأن الطريق كان أسهل بكتير مما كانت متوقعة.",
+            "zu früh معناها «قبل الموعد»، وzu spät معناها «متأخر».",
+            "vor der Tür داتيف لأن المكان ثابت: واقفة قدام الباب.",
+            "als gedacht معناها «مما كان متوقع»، وتعبير ثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende stand er fünf Minuten zu früh vor dem Büro und lachte, weil der Weg viel kürzer war als gedacht.",
+              "ar": "وفي الآخر وقف قدام المكتب قبل الميعاد بـ ٥ دقايق وضحك، لأن الطريق كان أقصر بكتير مما كان متوقع.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende kam sie zwanzig Minuten zu spät an und lachte, weil die Verbindung schwieriger war als gedacht.",
+              "ar": "وفي الآخر وصلت متأخرة ٢٠ دقيقة وضحكت، لأن المواصلات كانت أصعب مما كان متوقع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Haltestelle — المحطة\n- **Erklärung:** die Stelle, an der Bus oder Bahn halten\n- **Beispiel:** Steig an der fünften Haltestelle aus.\n\n##### die Linie — الخط\n- **Erklärung:** eine Bus- oder Bahnverbindung mit einer Nummer\n- **Beispiel:** Nimm am Hauptbahnhof die Linie 4.\n\n##### einsteigen — يركب\n- **Synonyme:** zusteigen, hineingehen\n- **Beispiel:** Du steigst am Hauptbahnhof in die Linie 4 ein.\n\n##### aussteigen — ينزل\n- **Synonyme:** verlassen, rausgehen\n- **Beispiel:** Steig an der fünften Haltestelle aus.\n\n##### geradeaus — على طول\n- **Synonyme:** direkt nach vorn, schnurgerade\n- **Beispiel:** Geh dann geradeaus bis zur ersten Ampel.\n\n##### die Ampel — إشارة المرور\n- **Erklärung:** das Licht an der Straße, das rot, gelb oder grün zeigt\n- **Beispiel:** Geh geradeaus bis zur ersten Ampel.\n\n##### einbiegen — ينعطف\n- **Synonyme:** abbiegen, einlenken\n- **Beispiel:** Dort biegst du nach links in die Gartenstraße ein.\n\n##### die Kreuzung — التقاطع\n- **Synonyme:** Straßenkreuzung, Knotenpunkt\n- **Beispiel:** An der Kreuzung mit dem Kiosk soll sie weitergehen.\n\n##### der Kreisverkehr — الدوار\n- **Erklärung:** eine runde Stelle, an der mehrere Straßen zusammentreffen\n- **Beispiel:** Danach soll sie bis zum Kreisverkehr gehen.\n\n##### erklären — يشرح\n- **Synonyme:** erläutern, beschreiben\n- **Beispiel:** Die ältere Dame erklärte ihr den Rest des Weges.\n\n##### unterwegs — في الطريق\n- **Synonyme:** auf dem Weg, während der Fahrt\n- **Beispiel:** Unterwegs fragte sie eine ältere Dame.\n\n##### der Hauptbahnhof — المحطة الرئيسية\n- **Erklärung:** der größte Bahnhof einer Stadt\n- **Beispiel:** Nimm am Hauptbahnhof die Linie 4.\n\n##### der Kiosk — الكشك\n- **Erklärung:** ein kleiner Laden, in dem man Zeitungen und Getränke kauft\n- **Beispiel:** An der Kreuzung mit dem kleinen Kiosk geht sie weiter.\n\n##### die Richtung — الاتجاه\n- **Synonyme:** Weg, Kurs\n- **Beispiel:** Nimm die Linie 4 Richtung Nordpark.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| die Linie 4 nehmen | ياخد خط ٤ |\n| an der fünften Haltestelle aussteigen | ينزل عند المحطة الخامسة |\n| geradeaus gehen | يمشي على طول |\n| nach links abbiegen | يلف شمال |\n| in die Gartenstraße einbiegen | يدخل في شارع الحديقة |\n| bis zur Ampel gehen | يمشي لحد الإشارة |\n| an der Kreuzung | عند التقاطع |\n| über den Platz gehen | يعدي الساحة |\n| den Weg erklären | يشرح الطريق |\n| zu Fuß gehen | يمشي على رجله |\n| Wie komme ich zu ...? | أوصل لـ ... إزاي؟ |\n| Wo ist hier die nächste Haltestelle? | أقرب محطة فين هنا؟ |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| erste | الأول | die erste Ampel |\n| zweite | الثاني | die zweite Straße |\n| fünfte | الخامس | die fünfte Haltestelle |\n| älter | أكبر سنًا | eine ältere Dame |\n| genau | دقيق | genau erklären |\n| einfach | سهل | ein einfacher Weg |\n| klein | صغير | ein kleiner Kiosk |\n| lang | طويل | eine lange Nachricht |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die erste Ampel (مؤنث، Nominativ ← -e)\n- der kleine Kiosk (مذكر، Nominativ ← -e)\n- an der fünften Haltestelle (مؤنث، Dativ ← -en)\n- die zweite Straße (مؤنث، Akkusativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- eine ältere Dame (مؤنث، Nominativ ← -e)\n- ein langer Weg (مذكر، Nominativ ← -er)\n- einen kleinen Kiosk (مذكر، Akkusativ ← -en)\n- mit einem genauen Plan (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, zehn):** الصفة بتاخد النهاية القوية.\n- zehn Minuten zu früh (جمع، Akkusativ ← لا نهاية، لأنها أرقام)\n- viele lange Straßen (جمع، Akkusativ ← -e)\n- gute Wege (جمع، Nominativ ← -e)\n\n**4. الأعداد الترتيبية (Ordinalzahlen):** بنضيف *-te* للأرقام لحد 19 و*-ste* من 20، وبيتصرفوا زي الصفة.\n- der erste, die zweite, das dritte, der vierte\n- an der fünften Haltestelle (عند المحطة الخامسة)\n- die zweite Straße rechts (تاني شارع يمين)\n- Am dritten Tag war ich wieder da. (في اليوم الثالث كنت رجعت)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Imperativ\nفي الأمر: *du* بياخد الفعل من غير *-st* ومن غير الضمير، و*Sie* بيحط الفعل قبل *Sie*، و*ihr* بياخد الفعل من غير *-t*.\n- Nimm die Linie 4! (أنت) — خد خط ٤!\n- Steig hier aus! (أنت) — انزل هنا!\n- Nehmen Sie den Bus! (حضرتك) — خد الأتوبيس!\n- Geht geradeaus! (أنتم) — امشوا على طول!\n**Hinweis:** أفعال فيها *e* في الجذر بتغيّرها في الأمر: *nehmen ← nimm*, *geben ← gib*. و*sein* أمرها *Sei!*\n\n##### B. Trennbare Verben\nأفعال زي *aussteigen, einbiegen, weitergehen, abbiegen, umsteigen* البادئة بتنفصل في الجملة العادية وتروح الآخر. في صيغة المصدر وفي الجملة الثانوية تفضل مع بعض.\n- Ich steige an der dritten Haltestelle aus. — بنزل عند المحطة التالتة.\n- Du biegst nach links ein. — بتلف شمال.\n- Sie soll bis zum Kreisverkehr weitergehen. — المفروض تكمل لحد الدوار.\n- ..., weil er dort umsteigt. — ..., لأنه بيغيّر هناك.\n**Hinweis:** في الماضي المركب البادئة بترجع مع التصريف الثاني: *Ich bin ausgestiegen.*\n\n##### C. Präpositionen der Richtung\nلوصف الطريق بنستخدم: *geradeaus*, *nach links/rechts*, *bis zur/zum*, *an ... vorbei*, *über den Platz*, *in die Straße*.\n- Gehen Sie geradeaus bis zur Ampel. — امشي على طول لحد الإشارة.\n- Biegen Sie nach rechts ab. — لف يمين.\n- Gehen Sie an der Kirche vorbei. — عدّي جنب الكنيسة.\n- Nehmen Sie die zweite Straße links. — خد تاني شارع شمال.\n**Hinweis:** *bis* بتيجي مع حرف جر تاني: *bis zur Ampel*, *bis zum Park*, *bis an die Ecke*.\n\n##### D. Sätze mit „soll\" und „muss\" für Anweisungen\nلما بنشرح الطريق، بنستخدم *sollen* للتعليمات الودّية و*müssen* لما تكون إجبارية.\n- Du sollst an der fünften Haltestelle aussteigen. — المفروض تنزل عند المحطة الخامسة.\n- Sie müssen hier rechts abbiegen. — لازم تلف يمين هنا.\n- Man muss an der Kreuzung aufpassen. — لازم تاخد بالك عند التقاطع.\n**Hinweis:** الفعل المصرّف في المكان التاني، والمصدر في الآخر: *Du sollst … aussteigen.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wie komme ich am besten zu ...? | أوصل لـ ... أحسن إزاي؟ |\n| Entschuldigung, wo ist der Bahnhof? | لو سمحت، المحطة فين؟ |\n| Nehmen Sie am besten die Linie 4. | الأفضل تاخد خط ٤. |\n| Steigen Sie an der fünften Haltestelle aus. | انزل عند المحطة الخامسة. |\n| Gehen Sie dann geradeaus. | بعد كده امشي على طول. |\n| Biegen Sie nach links ab. | لف شمال. |\n| Gehen Sie bis zur ersten Ampel. | امشي لحد أول إشارة. |\n| Dann kommt eine Kreuzung. | بعد كده فيه تقاطع. |\n| An der Kreuzung gehen Sie nach rechts. | عند التقاطع تروح يمين. |\n| Nehmen Sie die zweite Straße rechts. | خد تاني شارع يمين. |\n| Es ist gleich um die Ecke. | هو على الناصية على طول. |\n| Es sind etwa zehn Minuten zu Fuß. | حوالي ١٠ دقايق مشي. |\n| Ich kenne den Weg auch nicht. | أنا كمان مش عارف الطريق. |\n| Kannst du mir den Weg erklären? | تقدر تشرح لي الطريق؟ |\n| Ich bin zu früh angekommen. | وصلت قبل الموعد. |\n| Der Weg war einfacher als gedacht. | الطريق كان أسهل مما توقعت. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Wie Sara den Weg zu Jonas' neuer Wohnung findet.\nB. Wie Jonas eine Fahrkarte am Hauptbahnhof kauft.\nC. Warum Sara kein Handy mehr hat.\nD. Wie man in Deutschland einen Kreisverkehr baut.\n\n##### Aufgabe 2: Detailfragen\n- Wer hat Sara eine Nachricht mit dem Weg geschickt, und wann?\n- Welche Linie soll Sara am Hauptbahnhof nehmen?\n- An welcher Haltestelle soll sie aussteigen?\n- Wohin soll sie an der ersten Ampel gehen?\n- Warum hat Sara unterwegs jemanden gefragt?\n- Wann ist Sara vor der Tür angekommen, und warum hat sie gelacht?\n\n##### Context Clues\n- **Haltestelle** – من السياق: مكان بينزل فيه الناس من الأتوبيس أو المترو.\n- **Kreuzung** – من السياق: مكان بيتقابل فيه شارعين، وفيه إشارة أو كشك.\n- **Kiosk** – من السياق: كشك صغير على الناصية بستخدمه علامة في الطريق.\n- **zu früh** – من السياق: وصلت قبل الميعاد، عكس *zu spät*."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie kommst du normalerweise zu deiner Arbeit oder zur Uni?\n- Wie erklärst du einem Gast den Weg zu dir nach Hause?\n- Benutzt du lieber die Karte oder fragst du Leute?\n- Hast du dich in einer fremden Stadt schon einmal verlaufen?\n- Wie viele Minuten brauchst du zu Fuß bis zur nächsten Haltestelle?\n- Was ist in deiner Gegend ein gutes Zeichen, um den Weg zu erklären?\n- Bist du lieber zu früh oder zu spät?\n\n##### Sprechaufgabe\n**Deutsch:** Erklär in 1–2 Minuten den Weg von deiner Haustür bis zu einem Ort in deiner Nähe, zum Beispiel bis zur nächsten Haltestelle oder zum Supermarkt. Benutze den Imperativ mit *Sie* oder *du*, mindestens drei trennbare Verben und zwei Ordinalzahlen.\n\n**بالعربية:** اشرح في دقيقة إلى دقيقتين الطريق من باب بيتك لحد مكان قريب، مثلاً أقرب محطة أو السوبر ماركت. استخدم صيغة الأمر مع *Sie* أو *du*، وعلى الأقل ٣ أفعال منفصلة، ورقمين ترتيبيين.\n\n##### Hilfreiche Sätze\n- Gehen Sie aus dem Haus und dann nach rechts.\n- Nehmen Sie die erste Straße links.\n- Steigen Sie an der dritten Haltestelle aus.\n- Gehen Sie bis zur Ampel und dann geradeaus.\n- Es ist gleich um die Ecke.\n- Es dauert etwa fünf Minuten.\n- Wenn Sie den Kiosk sehen, sind Sie fast da."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Haltestelle“?",
+          "options": [
+            "الخط",
+            "المحطة",
+            "الدوار",
+            "الاتجاه"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المحطة"
+        },
+        {
+          "questionDe": "Was bedeutet „aussteigen“?",
+          "options": [
+            "يركب",
+            "ينزل",
+            "يلف",
+            "يكمل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ينزل"
+        },
+        {
+          "questionDe": "Was bedeutet „geradeaus“?",
+          "options": [
+            "شمال",
+            "يمين",
+            "على طول",
+            "ورا"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "على طول"
+        },
+        {
+          "questionDe": "„Geh ___ bis zur Ampel.“",
+          "options": [
+            "geradeaus",
+            "gerade",
+            "links",
+            "rechts"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "geradeaus"
+        },
+        {
+          "questionDe": "„Steig an der ___ Haltestelle aus.“",
+          "options": [
+            "fünfte",
+            "fünfter",
+            "fünften",
+            "fünftes"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "fünften"
+        },
+        {
+          "questionDe": "„Du ___ nach links in die Gartenstraße ein.“",
+          "options": [
+            "biegst",
+            "bieg",
+            "biegen",
+            "biegte"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "biegst"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Nehmen Sie den Bus Richtung Zentrum.",
+            "Nehmen Sie den Bus Richtung Zentrum zu.",
+            "Sie nehmen den Bus Richtung Zentrum!",
+            "Nehmt Sie den Bus Richtung Zentrum."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Nehmen Sie den Bus Richtung Zentrum."
+        },
+        {
+          "questionDe": "„Ich gehe ___ der Kirche vorbei.“",
+          "options": [
+            "an",
+            "in",
+            "auf",
+            "zu"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "an"
+        },
+        {
+          "questionDe": "„Es sind etwa zehn Minuten ___ Fuß.“",
+          "options": [
+            "mit",
+            "zu",
+            "per",
+            "auf"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Weil sie kein Internet hatte, fragte sie eine Frau.",
+            "Weil sie hatte kein Internet, fragte sie eine Frau.",
+            "Weil kein Internet sie hatte, fragte sie eine Frau.",
+            "Weil sie kein Internet hatte, sie fragte eine Frau."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Weil sie kein Internet hatte, fragte sie eine Frau."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "07",
+    "mainDe": "Wohnen und Haushalt",
+    "mainAr": "السكن والمنزل",
+    "subId": "07-05",
+    "subDe": "Wegbeschreibung",
+    "subAr": ""
+  }
+}

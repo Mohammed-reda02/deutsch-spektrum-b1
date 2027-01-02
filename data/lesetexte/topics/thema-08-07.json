@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-07",
+  "titleDe": "Vor dem Urlaub",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "die-liste-vor-der-reise",
+      "titleDe": "Die Liste vor der Reise",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Eine Woche vor dem Urlaub setzte sich Jonas mit einem Kaffee an den Küchentisch und schrieb eine Liste. Er musste noch die Fahrkarten buchen und das Hotel bestätigen lassen. Seine Nachbarin hatte versprochen, die Blumen zu gießen und den Briefkasten zu leeren. Er beschloss, die Zeitung für zwei Wochen abzubestellen, statt sie jeden Tag zu sammeln. Am letzten Abend packte er alles ein, ohne seinen Reisepass noch einmal zu prüfen. Im Zug merkte er, dass er vergessen hatte, den Herd auszuschalten, und er rief sofort die Nachbarin an.",
+          "ar": "قبل الأجازة بأسبوع، يونس قعد على طرابيزة المطبخ بفنجان قهوة وكتب قائمة. كان لسه لازم يحجز التذاكر ويخلّي الفندق يأكد الحجز. جارته كانت وعدته إنها تسقي الزرع وتفضّي صندوق البريد. قرر يوقف الجرنال أسبوعين بدل ما يجمّعهم كل يوم. آخر ليلة حط كل حاجة في الشنطة من غير ما يراجع جواز سفره تاني. في القطر افتكر إنه نسي يطفي البوتاجاز، فاتصل بجارته على طول."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Eine Woche vor dem Urlaub setzte sich Jonas mit einem Kaffee an den Küchentisch und schrieb eine Liste.",
+          "translationAr": "قبل الأجازة بأسبوع، يونس قعد على طرابيزة المطبخ بفنجان قهوة وكتب قائمة.",
+          "keyItems": [
+            "قبل السفر بأسبوع، يونس قعد في المطبخ مع قهوة وبدأ يكتب كل اللي لازم يعمله.",
+            "Eine Woche vor dem Urlaub: المدة قبل الحدث بتتقاس بـ vor + داتيف.",
+            "setzte sich: الفعل sich setzen بيرجع للفاعل، ومعناه يقعد.",
+            "an den Küchentisch نصب، لأن فيه حركة لجهة (Wohin?)."
+          ],
+          "newExamples": [
+            {
+              "de": "Zwei Tage vor der Reise setzte sich Sara mit einem Tee an den Wohnzimmertisch und schrieb eine Liste.",
+              "ar": "قبل السفر بيومين سارة قعدت على طرابيزة الصالة بكوباية شاي وكتبت قائمة.",
+              "focus": ""
+            },
+            {
+              "de": "Eine Woche vor dem Flug setzte sich Karim mit einem Wasser an den Balkontisch und schrieb eine Liste.",
+              "ar": "قبل الطيارة بأسبوع كريم قعد على طرابيزة البلكونة بكوباية ماية وكتب قائمة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Er musste noch die Fahrkarten buchen und das Hotel bestätigen lassen.",
+          "translationAr": "كان لسه لازم يحجز التذاكر ويخلّي الفندق يأكد الحجز.",
+          "keyItems": [
+            "لسه كان لازم يحجز التذاكر، وكمان يخلي الفندق يأكد له الحجز.",
+            "musste ... buchen: الفعل المساعد في المكان التاني والمصدر في الآخر.",
+            "bestätigen lassen: lassen معناها «يخلي حد يعمل حاجة»، وبتيجي في المصدر.",
+            "noch هنا معناها «لسه»، وبتدل إن الشغل ناقص."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie musste noch die Koffer wiegen und die Tickets ausdrucken lassen.",
+              "ar": "لسه كان لازم توزن الشنط وتخلي حد يطبع التذاكر.",
+              "focus": ""
+            },
+            {
+              "de": "Er musste noch das Auto reparieren lassen und den Schlüssel abgeben.",
+              "ar": "لسه كان لازم يخلي حد يصلّح العربية ويسلّم المفتاح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Seine Nachbarin hatte versprochen, die Blumen zu gießen und den Briefkasten zu leeren.",
+          "translationAr": "جارته كانت وعدته إنها تسقي الزرع وتفضّي صندوق البريد.",
+          "keyItems": [
+            "جارته وعدته إنها هتسقي الزرع وتفضّي صندوق البريد وهو مسافر.",
+            "hatte versprochen ماضي تام، لأن الوعد حصل قبل الحدث الأساسي.",
+            "zu gießen وzu leeren: بعد versprechen بنستخدم zu + المصدر.",
+            "den Briefkasten leeren تعبير ثابت معناه يفضّي صندوق البريد."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Nachbar hatte versprochen, die Katze zu füttern und die Zeitung zu holen.",
+              "ar": "جاره كان واعده إنه يأكل القطة ويجيب الجرنال.",
+              "focus": ""
+            },
+            {
+              "de": "Ihre Freundin hatte versprochen, die Post zu öffnen und die Blumen zu gießen.",
+              "ar": "صاحبتها كانت واعداها إنها تفتح البريد وتسقي الزرع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Er beschloss, die Zeitung für zwei Wochen abzubestellen, statt sie jeden Tag zu sammeln.",
+          "translationAr": "قرر يوقف الجرنال أسبوعين بدل ما يجمّعهم كل يوم.",
+          "keyItems": [
+            "قرر يوقف اشتراك الجرنال أسبوعين، بدل ما يخليهم يتجمعوا كل يوم في الباب.",
+            "beschloss ... abzubestellen: بعد beschließen بنستخدم zu + المصدر، والفعل المنفصل بيفضل متصل.",
+            "statt ... zu معناها «بدل ما».",
+            "für zwei Wochen معناها «لمدة أسبوعين»، وab جوه الفعل معناها يلغي."
+          ],
+          "newExamples": [
+            {
+              "de": "Er beschloss, das Internet für zwei Wochen abzubestellen, statt es weiter zu bezahlen.",
+              "ar": "قرر يوقف الإنترنت أسبوعين بدل ما يفضل يدفع.",
+              "focus": ""
+            },
+            {
+              "de": "Sie beschloss, die Zeitschrift für einen Monat abzubestellen, statt sie wegzuwerfen.",
+              "ar": "قررت توقف المجلة شهر بدل ما ترميها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am letzten Abend packte er alles ein, ohne seinen Reisepass noch einmal zu prüfen.",
+          "translationAr": "آخر ليلة حط كل حاجة في الشنطة من غير ما يراجع جواز سفره تاني.",
+          "keyItems": [
+            "آخر ليلة حط كل حاجته في الشنطة، لكنه ما راجعش الجواز تاني قبل ما يقفلها.",
+            "ohne ... zu prüfen معناها «من غير ما يراجع».",
+            "packte ... ein فعل منفصل، وein راحت آخر الجملة الرئيسية.",
+            "noch einmal معناها «تاني / مرة كمان»، وprüfen هنا معناها يراجع."
+          ],
+          "newExamples": [
+            {
+              "de": "Am letzten Abend packte sie alles ein, ohne die Fahrkarten noch einmal zu prüfen.",
+              "ar": "آخر ليلة حطت كل حاجة من غير ما تراجع التذاكر تاني.",
+              "focus": ""
+            },
+            {
+              "de": "Am letzten Morgen packte er alles ein, ohne das Handy noch einmal aufzuladen.",
+              "ar": "آخر صباح حط كل حاجة من غير ما يشحن الموبايل تاني.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Im Zug merkte er, dass er vergessen hatte, den Herd auszuschalten, und er rief sofort die Nachbarin an.",
+          "translationAr": "في القطر افتكر إنه نسي يطفي البوتاجاز، فاتصل بجارته على طول.",
+          "keyItems": [
+            "وهو في القطر افتكر إنه نسي البوتاجاز شغال، فاتصل بجارته على طول.",
+            "merkte معناها «لاحظ / افتكر فجأة»، مش «يعمل علامة».",
+            "vergessen hatte, ... auszuschalten: الماضي التام + zu + المصدر.",
+            "rief ... an فعل منفصل، وan راحت آخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Bus merkte sie, dass sie vergessen hatte, das Fenster zu schließen, und sie rief sofort ihren Bruder an.",
+              "ar": "في الأتوبيس افتكرت إنها نسيت تقفل الشباك، فاتصلت بأخوها على طول.",
+              "focus": ""
+            },
+            {
+              "de": "Im Flugzeug merkte er, dass er vergessen hatte, das Licht auszuschalten, und er schrieb sofort eine Nachricht.",
+              "ar": "في الطيارة افتكر إنه نسي يطفي النور، فبعت رسالة على طول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Vorbereitung — التحضير\n- **Erklärung:** alles, was man vorher macht, damit etwas klappt\n- **Beispiel:** Die Vorbereitung auf den Urlaub dauert eine Woche.\n\n##### buchen — يحجز\n- **Synonyme:** reservieren\n- **Beispiel:** Er musste noch die Fahrkarten buchen.\n\n##### bestätigen — يأكد\n- **Synonyme:** zusagen, bejahen\n- **Beispiel:** Er ließ das Hotel bestätigen.\n\n##### beschließen — يقرر\n- **Synonyme:** entscheiden, festlegen\n- **Beispiel:** Er beschloss, die Zeitung abzubestellen.\n\n##### vergessen — ينسى\n- **Erklärung:** sich nicht mehr an etwas erinnern\n- **Beispiel:** Im Zug merkte er, dass er vergessen hatte, den Herd auszuschalten.\n\n##### merken — يلاحظ\n- **Synonyme:** bemerken, feststellen\n- **Beispiel:** Erst im Zug merkte er seinen Fehler.\n\n##### prüfen — يراجع\n- **Synonyme:** kontrollieren, überprüfen\n- **Beispiel:** Er prüfte seinen Reisepass nicht noch einmal.\n\n##### abbestellen — يوقف الاشتراك\n- **Erklärung:** sagen, dass man eine Zeitung nicht mehr bekommen will\n- **Beispiel:** Er bestellte die Zeitung für zwei Wochen ab.\n\n##### gießen — يسقي\n- **Synonyme:** bewässern\n- **Beispiel:** Die Nachbarin hatte versprochen, die Blumen zu gießen.\n\n##### der Briefkasten — صندوق البريد\n- **Erklärung:** der Kasten an der Tür, in den die Post kommt\n- **Beispiel:** Sie leert den Briefkasten jeden Tag.\n\n##### leeren — يفضّي\n- **Synonyme:** ausleeren\n- **Beispiel:** Die Nachbarin leert den Briefkasten.\n\n##### ausschalten — يطفي\n- **Synonyme:** abstellen, ausmachen\n- **Beispiel:** Hat er den Herd ausgeschaltet?\n\n##### rechtzeitig — في الوقت المناسب\n- **Synonyme:** früh genug\n- **Beispiel:** Er bucht die Fahrkarten rechtzeitig.\n\n##### sammeln — يجمّع\n- **Synonyme:** anhäufen\n- **Beispiel:** Statt die Zeitung zu sammeln, bestellt er sie ab.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| den Pass einpacken | يحط الجواز في الشنطة |\n| keine Sonnencreme brauchen | مش محتاج كريم شمس |\n| das Handy mitnehmen | ياخد الموبايل |\n| eine Liste schreiben | يكتب قائمة |\n| eine Fahrkarte buchen | يحجز تذكرة |\n| das Hotel bestätigen lassen | يخلي الفندق يأكد |\n| die Blumen gießen | يسقي الزرع |\n| den Briefkasten leeren | يفضّي صندوق البريد |\n| die Zeitung abbestellen | يوقف الجرنال |\n| den Herd ausschalten | يطفي البوتاجاز |\n| die Tür abschließen | يقفل الباب |\n| jemanden anrufen | يتصل بحد |\n| rechtzeitig anfangen | يبدأ في الوقت المناسب |\n| alles noch einmal prüfen | يراجع كل حاجة تاني |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| letzt | الأخير | am letzten Abend |\n| erst | الأول | am ersten Tag |\n| wichtig | مهم | die wichtigen Papiere |\n| ruhig | هادي | ein ruhiger Abend |\n| rechtzeitig | في الوقت المناسب | rechtzeitig anfangen |\n| voll | مليان | ein voller Briefkasten |\n| leer | فاضي | ein leerer Kühlschrank |\n| sicher | مطمّن | eine sichere Lösung |\n| nötig | ضروري | das Nötigste |\n| pünktlich | في الميعاد | pünktlich losfahren |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der letzte Abend (مذكر، Nominativ ← -e)\n- die wichtige Liste (مؤنث، Nominativ ← -e)\n- am letzten Abend (مذكر، Dativ ← -en)\n- den vollen Briefkasten (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة النكرة مش شايلاها.\n- ein wichtiger Termin (مذكر، Nominativ ← -er)\n- ein ruhiges Wochenende (محايد، Nominativ ← -es)\n- eine sichere Lösung (مؤنث، Nominativ ← -e)\n- einen leeren Kühlschrank (مذكر، Akkusativ ← -en)\n- in einem kleinen Dorf (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige, manche):** الصفة بتاخد نهاية قوية.\n- wichtige Papiere (جمع، Akkusativ ← -e)\n- viele kleine Sachen (جمع، Nominativ ← -e)\n- einige leere Flaschen (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل بـ am + -sten.\n- früh ← früher ← am frühesten\n- ruhig ← ruhiger ← am ruhigsten\n- Je früher man anfängt, desto ruhiger ist der letzte Abend. (كل ما تبدأ بدري، آخر ليلة تبقى أهدى)\n- Am ruhigsten ist es, wenn alles vorher erledigt ist. (أهدى حاجة إن كل حاجة تخلص من الأول)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Infinitiv mit zu\nبعد أفعال زي *versprechen, beschließen, vergessen, hoffen, vorhaben, versuchen* بنستخدم *zu* + المصدر في آخر الجملة.\n- Sie hatte versprochen, die Blumen zu gießen. — كانت وعدت إنها تسقي الزرع.\n- Er beschloss, die Zeitung abzubestellen. — قرر يوقف الجرنال.\n- Ich hoffe, dich bald zu sehen. — أتمنى أشوفك قريب.\n- Sie versucht, alles rechtzeitig zu machen. — بتحاول تعمل كل حاجة في وقتها.\n**Hinweis:** في الأفعال المنفصلة *zu* بتدخل بين البادئة والفعل: *abzubestellen, einzupacken, anzurufen*.\n\n##### B. um ... zu, ohne ... zu, statt ... zu\n*um ... zu* للهدف، *ohne ... zu* للحاجة اللي محصلتش، *statt ... zu* للبديل.\n- Er fährt früh los, um den Zug zu bekommen. — بيمشي بدري عشان يلحق القطر.\n- Er packte alles ein, ohne den Pass zu prüfen. — حط كل حاجة من غير ما يراجع الجواز.\n- Er bestellte die Zeitung ab, statt sie zu sammeln. — وقّف الجرنال بدل ما يجمّعه.\n- Sie rief die Nachbarin an, um ihr den Schlüssel zu geben. — اتصلت بجارتها عشان تدّيها المفتاح.\n**Hinweis:** *um ... zu* بتشتغل بس لو الفاعل واحد في الجملتين. لو الفاعل مختلف بنستخدم *damit*.\n\n##### C. lassen für Aufträge\n* lassen* معناها «يخلي حد يعمل حاجة»، وبتيجي مع المصدر في الآخر. وفي الماضي المركب بتبقى *lassen* من غير *ge-*.\n- Er lässt das Hotel bestätigen. — بيخلي الفندق يأكد.\n- Sie lässt die Blumen gießen. — بتخلي حد يسقي الزرع.\n- Ich habe das Auto reparieren lassen. — خليت حد يصلّح العربية.\n- Wir lassen die Koffer am Bahnhof stehen. — بنسيب الشنط في المحطة.\n**Hinweis:** *lassen* في الماضي المركب بيفضل *lassen*: *Ich habe es machen lassen*، مش *gelassen*.\n\n##### D. während, vor und nach mit Genitiv\n* während* و*vor* و*nach* بتيجي قبل اسم في الحالة المضاف إليه (Genitiv). بس في الكلام كتير بيستخدموا الداتيف.\n- während des Urlaubs — أثناء الأجازة\n- vor dem Urlaub — قبل الأجازة\n- nach dem Urlaub — بعد الأجازة\n- während der Reise — أثناء الرحلة\n- nach der Ankunft — بعد الوصول\n**Hinweis:** *vor* و*nach* في الغالب بياخدوا داتيف في الكلام العادي، لكن *während* الأصل بتاعها الجينيتيف."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich muss noch die Fahrkarten buchen. | لسه لازم أحجز التذاكر. |\n| Ich habe schon alles vorbereitet. | أنا جهّزت كل حاجة خلاص. |\n| Kannst du die Blumen gießen? | تقدر تسقي الزرع؟ |\n| Ich habe versprochen, den Briefkasten zu leeren. | وعدت إن أفضّي صندوق البريد. |\n| Ich habe die Zeitung abbestellt. | أوقفت الجرنال. |\n| Hast du den Herd ausgeschaltet? | طفيت البوتاجاز؟ |\n| Ich muss noch das Hotel bestätigen lassen. | لسه لازم أخلي الفندق يأكد. |\n| Ich habe eine Liste gemacht, damit ich nichts vergesse. | عملت قائمة عشان مانساش حاجة. |\n| Ich fahre früh los, um den Zug zu bekommen. | بمشي بدري عشان ألحق القطر. |\n| Ich habe den Schlüssel bei der Nachbarin gelassen. | سيبت المفتاح عند جارتي. |\n| Vor dem Urlaub muss ich noch viel machen. | قبل الأجازة لسه لازم أعمل حاجات كتير. |\n| Während des Urlaubs rufe ich dich an. | أثناء الأجازة هتصل بيك. |\n| Nach dem Urlaub fange ich wieder an. | بعد الأجازة هرجع أشتغل تاني. |\n| Ich habe alles rechtzeitig gemacht. | عملت كل حاجة في وقتها. |\n| Ich habe vergessen, das Fenster zu schließen. | نسيت أقفل الشباك. |\n| Ich habe gemerkt, dass etwas fehlt. | لاحظت إن فيه حاجة ناقصة. |\n| Alles ist vorbereitet. | كل حاجة جاهزة. |\n| Ich fahre nicht ohne mein Kopfkissen. | أنا مش بسافر من غير مخدتي. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Jonas sucht eine neue Wohnung, weil er umziehen will.\nB. Jonas bereitet seine Reise vor und organisiert alles für die Zeit, in der er weg ist.\nC. Jonas arbeitet bei einer Zeitung und schreibt über Reisen.\nD. Jonas fährt mit seiner Nachbarin in den Urlaub.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo schrieb Jonas seine Liste?\n- Was musste er noch buchen und bestätigen lassen?\n- Was hatte seine Nachbarin versprochen?\n- Warum bestellte er die Zeitung ab?\n- Was machte er am letzten Abend nicht?\n- Was merkte er im Zug, und was machte er dann?\n\n##### Context Clues\n- **bestätigen lassen** – من السياق: تخلّي حد تاني يأكد الحجز بدل ما تعمله بنفسك.\n- **abbestellen** – من السياق: عكس الاشتراك، يعني توقف الخدمة.\n- **leeren** – من السياق: تفضي حاجة مليانة، وبتستخدم مع صندوق البريد.\n- **merkte** – من السياق: إن الواحد يفتكر حاجة فجأة بعد ما نساها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was machst du vor einer Reise alles?\n- Machst du eine Liste, oder merkst du dir alles?\n- Wer passt auf deine Wohnung oder deine Pflanzen auf, wenn du weg bist?\n- Was hast du schon einmal vergessen zu erledigen?\n- Fängst du früh mit den Vorbereitungen an, oder machst du alles am letzten Tag?\n- Was lässt du zu Hause, und was nimmst du unbedingt mit?\n- Wen rufst du an, wenn unterwegs ein Problem passiert?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, wie du dich auf eine Reise vorbereitest. Was machst du eine Woche vorher? Was musst du noch erledigen? Was hast du schon einmal vergessen? Benutze mindestens drei Infinitive mit *zu*, einen Satz mit *um ... zu* und einen Satz mit *ohne ... zu*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين إزاي بتجهّز نفسك للسفر. بتعمل إيه قبل السفر بأسبوع؟ لسه لازم تخلّص إيه؟ نسيت إيه قبل كده؟ استخدم على الأقل تلات جمل فيها مصدر بـ zu، وجملة واحدة بـ um ... zu، وجملة واحدة بـ ohne ... zu.\n\n##### Hilfreiche Sätze\n- Eine Woche vorher fange ich an, ... .\n- Ich muss noch ... buchen.\n- Ich habe versprochen, ... zu ... .\n- Ich mache eine Liste, um nichts zu vergessen.\n- Ich bin losgefahren, ohne ... zu ... .\n- Ich habe ... bei meiner Nachbarin gelassen.\n- Nach dem Urlaub muss ich ... ."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „abbestellen“?",
+          "options": [
+            "يحجز",
+            "يوقف الاشتراك",
+            "يؤكد",
+            "يجمّع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يوقف الاشتراك"
+        },
+        {
+          "questionDe": "Was bedeutet „der Herd“?",
+          "options": [
+            "البوتاجاز",
+            "صندوق البريد",
+            "الزرعة",
+            "المفتاح"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "البوتاجاز"
+        },
+        {
+          "questionDe": "Was bedeutet „rechtzeitig“?",
+          "options": [
+            "في الوقت المناسب",
+            "بسرعة",
+            "متأخر",
+            "أبدًا"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "في الوقت المناسب"
+        },
+        {
+          "questionDe": "„Sie hatte versprochen, die Blumen ___ gießen.“",
+          "options": [
+            "um",
+            "zu",
+            "statt",
+            "ohne"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "„Er packte alles ein, ___ den Pass zu prüfen.“",
+          "options": [
+            "um",
+            "ohne",
+            "zu",
+            "statt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ohne"
+        },
+        {
+          "questionDe": "„Er fährt früh los, ___ den Zug zu bekommen.“",
+          "options": [
+            "ohne",
+            "statt",
+            "um",
+            "dass"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich habe das Auto lassen reparieren.",
+            "Ich habe das Auto reparieren gelassen.",
+            "Ich habe das Auto reparieren lassen.",
+            "Ich lasse reparieren habe das Auto."
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Ich habe das Auto reparieren lassen."
+        },
+        {
+          "questionDe": "„___ des Urlaubs rufe ich dich an.“",
+          "options": [
+            "Vor",
+            "Nach",
+            "Während",
+            "Seit"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Während"
+        },
+        {
+          "questionDe": "„Er beschloss, die Zeitung ___, statt sie zu sammeln.“",
+          "options": [
+            "abbestellen",
+            "abzubestellen",
+            "zu abbestellen",
+            "abbestellt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "abzubestellen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er merkte, dass er hatte vergessen, den Herd auszuschalten.",
+            "Er merkte, dass er vergessen hatte, auszuschalten den Herd.",
+            "Er merkte, dass er vergessen hatte den Herd auszuschalten zu.",
+            "Er merkte, dass er vergessen hatte, den Herd auszuschalten."
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Er merkte, dass er vergessen hatte, den Herd auszuschalten."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-07",
+    "subDe": "Vor dem Urlaub",
+    "subAr": ""
+  }
+}

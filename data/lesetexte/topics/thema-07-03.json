@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-07-03",
+  "titleDe": "Zimmer und Möbel (Auswahl)",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-regal-fur-die-neue-wohnung",
+      "titleDe": "Ein Regal für die neue Wohnung",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Samstagmorgen stand Nora in ihrem neuen Wohnzimmer und wusste nicht, wo sie anfangen sollte, denn zwischen den vielen Kisten war kaum noch Platz. Ihr Freund Tom stellte die Couch an die Wand, hängte den Spiegel in den Flur und legte den Teppich vor das Sofa. Im Schlafzimmer stand schon der Kleiderschrank, aber die Kartons lagen noch auf dem Bett. In der Küche fehlte nur noch ein Stuhl am Esstisch, und der neue Kühlschrank musste erst angeschlossen werden. Als das Bücherregal endlich an der Wand stand, setzten sich beide in den Sessel und tranken eine Tasse Kaffee. Am Abend sagte Nora, dass sie sich zum ersten Mal in dieser Wohnung richtig zu Hause fühlte.",
+          "ar": "في صباح السبت وقفت نورا في غرفة المعيشة الجديدة ولم تكن تعرف من أين تبدأ، لأن المساحة بين الصناديق الكثيرة كانت ضيقة جدًا. صديقها توم وضع الكنبة عند الحائط، وعلّق المرآة في المدخل، وفرش السجادة أمام الكنبة. في غرفة النوم كانت خزانة الملابس موجودة بالفعل، لكن الصناديق كانت ما زالت ملقاة على السرير. في المطبخ لم يكن ينقص سوى كرسي واحد عند طاولة الطعام، والثلاجة الجديدة كان لا بد أن تُوصَل أولًا. عندما وقف رف الكتب أخيرًا عند الحائط، جلس الاثنان في الكرسي المريح وشربا فنجان قهوة. وفي المساء قالت نورا إنها شعرت لأول مرة في هذه الشقة بأنها في بيتها فعلًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Samstagmorgen stand Nora in ihrem neuen Wohnzimmer und wusste nicht, wo sie anfangen sollte, denn zwischen den vielen Kisten war kaum noch Platz.",
+          "translationAr": "في صباح السبت وقفت نورا في غرفة المعيشة الجديدة ولم تكن تعرف من أين تبدأ، لأن المساحة بين الصناديق الكثيرة كانت ضيقة جدًا.",
+          "keyItems": [
+            "صباح السبت نورا كانت واقفة في الصالة الجديدة ومش عارفة تبدأ منين، لأن المكان بين الكراتين بقى ضيق خلاص.",
+            "stand فعل الموقف: «كانت واقفة»، مش «وقفت» بمعنى الحركة.",
+            "wo sie anfangen sollte: السؤال غير المباشر، والفعل المصرّف في الآخر.",
+            "kaum noch Platz معناها «مبقاش فيه مكان تقريبًا»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Sonntagmorgen stand Sara in ihrer neuen Küche und wusste nicht, wo sie zuerst putzen sollte, denn auf dem Tisch war kaum noch Platz.",
+              "ar": "صباح الحد نورا كانت واقفة في المطبخ الجديد ومش عارفة تنضف منين الأول، لأن على الترابيزة مبقاش فيه مكان تقريبًا.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitagabend stand Tom im Flur und wusste nicht, wo er die Schuhe hinstellen sollte, denn im Schrank war kaum noch Platz.",
+              "ar": "ليلة الجمعة توم كان واقف في المدخل ومش عارف يحط الجزم فين، لأن في الدولاب مبقاش فيه مكان تقريبًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Ihr Freund Tom stellte die Couch an die Wand, hängte den Spiegel in den Flur und legte den Teppich vor das Sofa.",
+          "translationAr": "صديقها توم وضع الكنبة عند الحائط، وعلّق المرآة في المدخل، وفرش السجادة أمام الكنبة.",
+          "keyItems": [
+            "توم صاحبها حط الكنبة على الحيطة، وعلّق المراية في المدخل، وفرش السجادة قدام الكنبة.",
+            "stellen, hängen, legen أفعال حركة، عشان كده بعدها أكوزاتيف: an die Wand, in den Flur.",
+            "الفعل المصرّف في المكان التاني، وباقي الجملة بعد الفاعل.",
+            "vor das Sofa معناها «قدام الكنبة»، والاتجاه بياخد أكوزاتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Mein Bruder stellte den Schrank ins Schlafzimmer, hängte die Lampe über den Tisch und legte den Teppich ins Wohnzimmer.",
+              "ar": "أخويا حط الدولاب في أوضة النوم، وعلّق اللمبة فوق الترابيزة، وفرش السجادة في الصالة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie stellte die Blumen auf den Balkon, hängte das Bild an die Wand und legte die Kissen auf die Couch.",
+              "ar": "هي حطت الورد على البلكونة، وعلّقت الصورة على الحيطة، وحطت الكراكن على الكنبة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Im Schlafzimmer stand schon der Kleiderschrank, aber die Kartons lagen noch auf dem Bett.",
+          "translationAr": "في غرفة النوم كانت خزانة الملابس موجودة بالفعل، لكن الصناديق كانت ما زالت ملقاة على السرير.",
+          "keyItems": [
+            "في أوضة النوم الدولاب كان واقف خلاص، بس الكراتين كانت لسه مرمية على السرير.",
+            "stand وlagen أفعال موقف، عشان كده بعدها داتيف: auf dem Bett.",
+            "schon … aber … noch بتبيّن إن حاجة خلصت وحاجة لسه.",
+            "liegen (ملقي) عكس legen (يحط شيئًا ملقى)."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Wohnzimmer stand schon das Sofa, aber die Kissen lagen noch auf dem Boden.",
+              "ar": "في الصالة الكنبة كانت واقفة خلاص، بس الكراكن كانت لسه على الأرض.",
+              "focus": ""
+            },
+            {
+              "de": "In der Küche stand schon der Tisch, aber die Stühle lagen noch im Flur.",
+              "ar": "في المطبخ الترابيزة كانت واقفة خلاص، بس الكراسي كانت لسه مرمية في المدخل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "In der Küche fehlte nur noch ein Stuhl am Esstisch, und der neue Kühlschrank musste erst angeschlossen werden.",
+          "translationAr": "في المطبخ لم يكن ينقص سوى كرسي واحد عند طاولة الطعام، والثلاجة الجديدة كان لا بد أن تُوصَل أولًا.",
+          "keyItems": [
+            "في المطبخ ناقص كرسي واحد بس على ترابيزة الأكل، والثلاجة الجديدة كان لازم تتوصل بالكهربا الأول.",
+            "fehlen معناها «ينقص»، والفاعل هو الحاجة الناقصة.",
+            "musste … angeschlossen werden: مودال + مبني للمجهول + تصريف ثانٍ.",
+            "erst هنا معناها «الأول / قبل أي حاجة تانية»."
+          ],
+          "newExamples": [
+            {
+              "de": "In der Küche fehlte nur noch eine Lampe über dem Tisch, und der Herd musste erst repariert werden.",
+              "ar": "في المطبخ ناقصة لمبة واحدة بس فوق الترابيزة، والبوتاجاز كان لازم يتصلح الأول.",
+              "focus": ""
+            },
+            {
+              "de": "Im Bad fehlte nur noch ein Spiegel über dem Waschbecken, und die Dusche musste erst geputzt werden.",
+              "ar": "في الحمام ناقصة مراية واحدة بس فوق الحوض، والدش كان لازم يتنضف الأول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Als das Bücherregal endlich an der Wand stand, setzten sich beide in den Sessel und tranken eine Tasse Kaffee.",
+          "translationAr": "عندما وقف رف الكتب أخيرًا عند الحائط، جلس الاثنان في الكرسي المريح وشربا فنجان قهوة.",
+          "keyItems": [
+            "لما رف الكتب وقف على الحيطة أخيرًا، الاتنين قعدوا على الكرسي وشربوا فنجان قهوة.",
+            "als بتربط حكاية واحدة في الماضي، والفعل بيروح الآخر.",
+            "setzten sich فعل حركة مع ضمير، والفاعل بعده: setzten sich beide.",
+            "an der Wand stand: مكان ثابت، عشان كده داتيف بعد an."
+          ],
+          "newExamples": [
+            {
+              "de": "Als der Tisch endlich im Wohnzimmer stand, setzten sich alle auf die Stühle und aßen zusammen.",
+              "ar": "لما الترابيزة وقفت في الصالة أخيرًا، كلهم قعدوا على الكراسي وأكلوا مع بعض.",
+              "focus": ""
+            },
+            {
+              "de": "Als die Lampe endlich über dem Esstisch hing, setzte sich Nora auf die Couch und las ein Buch.",
+              "ar": "لما اللمبة علّقت فوق ترابيزة الأكل أخيرًا، نورا قعدت على الكنبة وقعدت تقرا كتاب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend sagte Nora, dass sie sich zum ersten Mal in dieser Wohnung richtig zu Hause fühlte.",
+          "translationAr": "وفي المساء قالت نورا إنها شعرت لأول مرة في هذه الشقة بأنها في بيتها فعلًا.",
+          "keyItems": [
+            "بالليل نورا قالت إنها أول مرة حست إنها في بيتها بجد في الشقة دي.",
+            "sich fühlen معاها ضمير بيرجع على الفاعل: sie fühlte sich.",
+            "zum ersten Mal معناها «لأول مرة»، وzu + dem بقت zum.",
+            "richtig zu Hause معناها «في البيت بجد»، مش بس موجودة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend sagte Tom, dass er sich zum ersten Mal in diesem Büro richtig wohl fühlte.",
+              "ar": "بالليل توم قال إنه أول مرة حس إنه مرتاح بجد في المكتب ده.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend sagte sie, dass sie sich zum ersten Mal in dieser Stadt wirklich zu Hause fühlte.",
+              "ar": "بالليل قالت إنها أول مرة حست إنها في بيتها بجد في المدينة دي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Wohnzimmer — غرفة المعيشة\n- **Erklärung:** das Zimmer, in dem man mit Gästen sitzt und fernsieht\n- **Beispiel:** Nora stand am Samstagmorgen in ihrem neuen Wohnzimmer.\n\n##### die Kiste — الصندوق\n- **Synonyme:** Karton, Box\n- **Beispiel:** Zwischen den vielen Kisten war kaum noch Platz.\n\n##### der Kleiderschrank — دولاب الملابس\n- **Erklärung:** ein großes Möbelstück für Kleidung\n- **Beispiel:** Im Schlafzimmer stand schon der Kleiderschrank.\n\n##### die Couch — الكنبة\n- **Synonyme:** Sofa, Sitzbank\n- **Beispiel:** Tom stellte die Couch an die Wand.\n\n##### der Spiegel — المرآة\n- **Erklärung:** eine Glasfläche, in der man sich selbst sieht\n- **Beispiel:** Er hängte den Spiegel in den Flur.\n\n##### der Flur — المدخل\n- **Synonyme:** Korridor, Diele\n- **Beispiel:** Der Spiegel hängt jetzt im Flur.\n\n##### der Teppich — السجادة\n- **Erklärung:** ein Stoffstück, das auf dem Boden liegt\n- **Beispiel:** Er legte den Teppich vor das Sofa.\n\n##### der Esstisch — طاولة الطعام\n- **Erklärung:** der Tisch, an dem man isst\n- **Beispiel:** In der Küche fehlte nur noch ein Stuhl am Esstisch.\n\n##### der Kühlschrank — الثلاجة\n- **Erklärung:** ein Gerät, in dem Essen kalt bleibt\n- **Beispiel:** Der neue Kühlschrank musste erst angeschlossen werden.\n\n##### anschließen — يوصل\n- **Synonyme:** verbinden, installieren\n- **Beispiel:** Der Kühlschrank muss noch angeschlossen werden.\n\n##### das Bücherregal — رف الكتب\n- **Erklärung:** ein Regal, in dem Bücher stehen\n- **Beispiel:** Als das Bücherregal an der Wand stand, setzten sie sich in den Sessel.\n\n##### der Sessel — الكرسي المريح\n- **Erklärung:** ein bequemer Stuhl mit Armlehnen\n- **Beispiel:** Beide setzten sich in den Sessel.\n\n##### die Wand — الحائط\n- **Erklärung:** die senkrechte Fläche eines Zimmers\n- **Beispiel:** Tom stellte die Couch an die Wand.\n\n##### fehlen — ينقص\n- **Synonyme:** mangeln, nicht vorhanden sein\n- **Beispiel:** In der Küche fehlte nur noch ein Stuhl.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| die Couch an die Wand stellen | يضع الكنبة عند الحائط |\n| den Spiegel in den Flur hängen | يعلّق المرآة في المدخل |\n| den Teppich vor das Sofa legen | يفرش السجادة أمام الكنبة |\n| im Schrank hängen | يكون معلقًا في الدولاب |\n| auf dem Schreibtisch liegen | يكون ملقى على المكتب |\n| auf dem Stuhl sitzen | يجلس على الكرسي |\n| sich auf den Stuhl setzen | يجلس على الكرسي (حركة) |\n| im Regal stehen | يكون واقفًا في الرف |\n| ein Regal bauen | يبني رفًا |\n| den Kühlschrank anschließen | يوصل الثلاجة |\n| die Wohnung aufräumen | يرتب الشقة |\n| das Zimmer sauber machen | ينظف الغرفة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| neu | جديد | die neue Wohnung |\n| groß | كبير | ein großes Wohnzimmer |\n| klein | صغير | eine kleine Küche |\n| alt | قديم | der alte Schrank |\n| gemütlich | مريح / دافي | ein gemütlicher Sessel |\n| voll | ممتلئ | volle Kisten |\n| endlich | أخيرًا | endlich an der Wand |\n| richtig | حقيقي | richtig zu Hause |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- das neue Wohnzimmer (محايد، Nominativ ← -e)\n- die große Küche (مؤنث، Nominativ ← -e)\n- der alte Schrank (مذكر، Nominativ ← -e)\n- in dem kleinen Flur (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein neues Regal (محايد، Nominativ ← -es)\n- eine gemütliche Couch (مؤنث، Nominativ ← -e)\n- einen kleinen Tisch (مذكر، Akkusativ ← -en)\n- auf einem alten Stuhl (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, zwei):** الصفة بتاخد النهاية القوية.\n- volle Kisten (جمع، Nominativ ← -e)\n- zwei neue Stühle (جمع، Akkusativ ← -e)\n- mit alten Möbeln (جمع، Dativ ← -en)\n\n**4. المقارنة والوصف القوي:** الصفة في المقارنة بتاخد -er، ولو واقفة بعد الفعل بترجع لشكلها الأساسي.\n- Die Wohnung ist jetzt viel gemütlicher. (الشقة دلوقتي مريحة أكتر بكتير)\n- Der Flur ist kleiner als das Wohnzimmer. (المدخل أصغر من الصالة)\n- Das Bett ist am bequemsten. (السرير هو الأريح)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Wechselpräpositionen: Wo? oder Wohin?\n*in, an, auf, vor, hinter, über, unter, neben, zwischen* بتاخد الداتيف لو المكان ثابت (Wo?) والأكوزاتيف لو فيه حركة واتجاه (Wohin?).\n- Der Schrank steht im Schlafzimmer. (Wo? ← Dativ)\n- Ich stelle den Schrank ins Schlafzimmer. (Wohin? ← Akkusativ)\n- Der Teppich liegt auf dem Boden. (Wo? ← Dativ)\n- Ich lege den Teppich auf den Boden. (Wohin? ← Akkusativ)\n**Hinweis:** السؤال *wo?* بيرد عليه بـ *in/im/am/auf dem*, والسؤال *wohin?* بيرد عليه بـ *ins/ans/auf den*.\n\n##### B. Positionsverben und Richtungsverben\nفيه أزواج من الأفعال: واحد بيوصف الموقف وواحد بيوصف الحركة. الموقف بياخد داتيف، والحركة أكوزاتيف.\n- stehen / stellen: Das Regal steht an der Wand. ← Ich stelle das Regal an die Wand.\n- liegen / legen: Das Buch liegt auf dem Tisch. ← Ich lege das Buch auf den Tisch.\n- sitzen / setzen: Sie sitzt im Sessel. ← Sie setzt sich in den Sessel.\n- hängen / hängen: Das Bild hängt an der Wand. ← Ich hänge das Bild an die Wand.\n**Hinweis:** *hängen* شكله واحد في المضارع، لكن في الماضي بيتفرّق: *hing* (موقف، فعل قوي) و*hängte* (حركة، فعل ضعيف).\n\n##### C. Passiv mit Modalverben\nلو عايزين نقول إن حاجة لازم تتعمل، بنستخدم مودال + تصريف ثانٍ + *werden*. *werden* بيروح آخر الجملة في صيغة المصدر.\n- Der Kühlschrank muss angeschlossen werden. — الثلاجة لازم تتوصل.\n- Der Herd musste repariert werden. — البوتاجاز كان لازم يتصلح.\n- Die Wände müssen neu gestrichen werden. — الحيطة لازم تتدهن من جديد.\n**Hinweis:** الترتيب ثابت: Modalverb في المكان التاني، والتصريف الثاني قبل *werden* في الآخر.\n\n##### D. Temporale Nebensätze mit als und wenn\n*als* بتيجي لحكاية واحدة حصلت مرة في الماضي، و*wenn* بتيجي للحكايات المتكررة أو للمستقبل. في الحالتين الفعل بيروح آخر الجملة.\n- Als das Regal an der Wand stand, setzten sie sich in den Sessel. — لما الرف وقف على الحيطة، قعدوا على الكرسي.\n- Wenn ich am Samstag Zeit habe, räume ich die Wohnung auf. — لما بيكون عندي وقت السبت، برتب الشقة.\n- Immer wenn sie umzog, kaufte sie neue Möbel. — كل مرة كانت بتنتقل، كانت بتشتري أثاث جديد.\n**Hinweis:** *als* مش بتتكرر في الحاضر. في الحاضر بنستخدم *wenn*: *Wenn ich nach Hause komme, …*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Im Wohnzimmer stehen eine Couch und ein Sessel. | في الصالة كنبة وكرسي مريح. |\n| Der Teppich liegt vor dem Sofa. | السجادة قدام الكنبة. |\n| Das Bild hängt an der Wand. | الصورة معلقة على الحيطة. |\n| Die Bücher stehen im Regal. | الكتب واقفة في الرف. |\n| Ich stelle die Stühle an den Tisch. | بحط الكراسي عند الترابيزة. |\n| Ich lege die Kissen auf die Couch. | بحط الكراكن على الكنبة. |\n| Ich hänge die Garderobe in den Flur. | بعلّق الشماعة في المدخل. |\n| Im Schlafzimmer gibt es einen Kleiderschrank. | في أوضة النوم فيه دولاب. |\n| Die Küche hat einen Kühlschrank und einen Esstisch. | المطبخ فيه تلاجة وترابيزة أكل. |\n| Das Bad hat eine Dusche und eine Badewanne. | الحمام فيه دش وبانيو. |\n| Hier fehlt noch ein Stuhl. | هنا ناقص كرسي. |\n| Der Schrank muss noch aufgebaut werden. | الدولاب لسه لازم يتركب. |\n| Wir müssen die Wohnung noch aufräumen. | لسه لازم نرتب الشقة. |\n| Wo soll das Regal stehen? | الرف يقف فين؟ |\n| Stell die Kiste bitte in die Ecke. | حط الكرتونة في الركن لو سمحت. |\n| Ich habe die Möbel gebraucht gekauft. | اشتريت الأثاث مستعمل. |\n| Die Wohnung ist schon fast fertig. | الشقة خلصت تقريبًا. |\n| Jetzt fühle ich mich hier zu Hause. | دلوقتي حاسة إني في بيتي هنا. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Wie Nora und Tom am Samstag ihre neue Wohnung mit Möbeln einrichten.\nB. Wie Nora und Tom neue Möbel im Geschäft kaufen.\nC. Warum Nora aus ihrer alten Wohnung ausziehen muss.\nD. Wie man einen Kleiderschrank selbst baut.\n\n##### Aufgabe 2: Detailfragen\n- Wo stand Nora am Samstagmorgen, und warum wusste sie nicht, wo sie anfangen sollte?\n- Was hat Tom mit der Couch, dem Spiegel und dem Teppich gemacht?\n- Was stand im Schlafzimmer, und was lag noch auf dem Bett?\n- Was fehlte in der Küche, und was musste mit dem Kühlschrank passieren?\n- Wann setzten sich Nora und Tom in den Sessel?\n- Was sagte Nora am Abend?\n\n##### Context Clues\n- **Kisten** – من السياق: حاجات مليانة بنستخدمها وقت الانتقال، وبتاخد مكان في الصالة.\n- **Esstisch** – من السياق: ترابيزة في المطبخ بنحط عليها الأكل، والكرسي جنبها.\n- **fehlte** – من السياق: ناقص حاجة، عكس «موجود».\n- **angeschlossen** – من السياق: حاجة كهربائية محتاجة تتوصل بالكهربا قبل ما تشتغل."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie viele Zimmer hat deine Wohnung, und wie heißen sie?\n- Welche Möbel stehen in deinem Wohnzimmer?\n- Was hängt bei dir an der Wand?\n- Wo stehen deine Bücher: im Regal oder auf dem Boden?\n- Was fehlt noch in deiner Wohnung?\n- Was war beim Einrichten am schwierigsten?\n- Wann hast du dich in deiner Wohnung zum ersten Mal zu Hause gefühlt?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten ein Zimmer in deiner Wohnung. Welche Möbel stehen dort, und wo genau stehen sie? Was hängt an der Wand, und was liegt auf dem Boden? Benutze mindestens vier Wechselpräpositionen, zwei davon mit Dativ und zwei mit Akkusativ.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين أوضة في شقتك. إيه الأثاث اللي فيها وهو واقف فين بالظبط؟ إيه اللي معلق على الحيطة وإيه اللي على الأرض؟ استخدم على الأقل ٤ حروف جر مكان، اتنين بالداتيف واتنين بالأكوزاتيف.\n\n##### Hilfreiche Sätze\n- In meinem Wohnzimmer stehen ...\n- Der Schrank steht an der Wand.\n- Ich habe ... an die Wand gehängt.\n- Auf dem Boden liegt ein Teppich.\n- Neben dem Bett steht ein kleiner Tisch.\n- Bei mir fehlt noch ...\n- Am liebsten sitze ich in ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Kleiderschrank“?",
+          "options": [
+            "الثلاجة",
+            "دولاب الملابس",
+            "المرآة",
+            "السجادة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "دولاب الملابس"
+        },
+        {
+          "questionDe": "Was bedeutet „das Waschbecken“?",
+          "options": [
+            "الحوض",
+            "الدش",
+            "البانيو",
+            "الكرسي"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الحوض"
+        },
+        {
+          "questionDe": "Was bedeutet „fehlen“?",
+          "options": [
+            "يرتب",
+            "يعلّق",
+            "ينقص",
+            "يوصل"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ينقص"
+        },
+        {
+          "questionDe": "„Die Couch steht ___ Wohnzimmer.“",
+          "options": [
+            "ins",
+            "im",
+            "in den",
+            "an"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "im"
+        },
+        {
+          "questionDe": "„Ich stelle die Couch ___ Wand.“",
+          "options": [
+            "an der",
+            "an die",
+            "in der",
+            "auf dem"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "an die"
+        },
+        {
+          "questionDe": "„Das Bild ___ an der Wand.“",
+          "options": [
+            "legt",
+            "steht",
+            "hängt",
+            "setzt"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "hängt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Der Teppich liegt auf dem Boden.",
+            "Der Teppich liegt auf den Boden.",
+            "Der Teppich legt auf dem Boden.",
+            "Der Teppich steht auf dem Boden."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Der Teppich liegt auf dem Boden."
+        },
+        {
+          "questionDe": "„Der Kühlschrank muss noch ___ werden.“",
+          "options": [
+            "angeschlossen",
+            "anschließen",
+            "angeschließt",
+            "anschloss"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "angeschlossen"
+        },
+        {
+          "questionDe": "„___ das Regal an der Wand stand, setzten sie sich in den Sessel.“",
+          "options": [
+            "Wenn",
+            "Als",
+            "Dass",
+            "Weil"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Als"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich lege das Buch auf dem Tisch.",
+            "Ich liege das Buch auf den Tisch.",
+            "Ich lege das Buch auf den Tisch.",
+            "Ich liege das Buch auf dem Tisch."
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Ich lege das Buch auf den Tisch."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "07",
+    "mainDe": "Wohnen und Haushalt",
+    "mainAr": "السكن والمنزل",
+    "subId": "07-03",
+    "subDe": "Zimmer und Möbel (Auswahl)",
+    "subAr": ""
+  }
+}

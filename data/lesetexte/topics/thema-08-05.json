@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-05",
+  "titleDe": "Urlaub",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zwei-wochen-in-osterreich",
+      "titleDe": "Zwei Wochen in Österreich",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Letzten Sommer hat Familie Saleh zwei Wochen Urlaub in Österreich gemacht. Sie sind mit dem Auto gefahren und haben unterwegs eine Nacht in Bayern übernachtet. Am ersten Tag haben sie einen kleinen Berg bestiegen und sind abends sehr müde ins Hotel zurückgekommen. Die Kinder haben jeden Morgen im See geschwommen und haben nachmittags ein Boot gefahren. Einmal hat es drei Tage lang geregnet, deshalb haben sie einen Ausflug nach Salzburg gemacht. Die Mutter sagt, dass sie noch nie so einen schönen Urlaub gehabt haben und dass sie nächstes Jahr wieder hinfahren wollen.",
+          "ar": "الصيف اللي فات عيلة صالح عملت أجازة أسبوعين في النمسا. سافروا بالعربية وباتوا ليلة في الطريق في بافاريا. أول يوم طلعوا جبل صغير، وبالليل رجعوا الفندق تعبانين جدًا. الأطفال كانوا بيعوموا كل صباح في البحيرة، وبعد الضهر كانوا بيسوقوا مركب. مرة المطر نزل تلات أيام ورا بعض، وعشان كده عملوا خروجة لسالزبورغ. الأم بتقول إنهم عمرهم ما أخدوا أجازة حلوة كده، وإنهم عايزين يروحوا تاني السنة الجاية."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Letzten Sommer hat Familie Saleh zwei Wochen Urlaub in Österreich gemacht.",
+          "translationAr": "الصيف اللي فات عيلة صالح عملت أجازة أسبوعين في النمسا.",
+          "keyItems": [
+            "الصيف اللي فات العيلة أخدت أجازة أسبوعين في النمسا. الحكاية خلصت وبتتكلم عن الماضي.",
+            "hat ... gemacht الماضي المركب: haben + التصريف التالت في الآخر.",
+            "Urlaub machen تعبير ثابت، ومن غيره الجملة مش طبيعية.",
+            "Letzten Sommer في النصب من غير حرف جر، لأنها مساحة زمنية."
+          ],
+          "newExamples": [
+            {
+              "de": "Letzten Winter hat Familie Nabil drei Wochen Urlaub in der Schweiz gemacht.",
+              "ar": "الشتا اللي فات عيلة نبيل أخدت أجازة تلات أسابيع في سويسرا.",
+              "focus": ""
+            },
+            {
+              "de": "Letzten Herbst hat Familie Mostafa eine Woche Urlaub an der Nordsee gemacht.",
+              "ar": "الخريف اللي فات عيلة مصطفى أخدت أجازة أسبوع على بحر الشمال.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie sind mit dem Auto gefahren und haben unterwegs eine Nacht in Bayern übernachtet.",
+          "translationAr": "سافروا بالعربية وباتوا ليلة في الطريق في بافاريا.",
+          "keyItems": [
+            "ركبوا العربية وسافروا، وفي نص الطريق باتوا ليلة في بافاريا.",
+            "sind ... gefahren: أفعال الحركة بتاخد sein في الماضي المركب.",
+            "haben ... übernachtet: übernachten مش فعل حركة، فبياخد haben.",
+            "unterwegs معناها «في الطريق / أثناء السفر»، وبتيجي من غير حرف جر."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie sind mit dem Zug gefahren und haben unterwegs eine Nacht in Nürnberg übernachtet.",
+              "ar": "سافروا بالقطر وباتوا ليلة في الطريق في نورنبرغ.",
+              "focus": ""
+            },
+            {
+              "de": "Sie sind mit dem Bus gefahren und haben unterwegs zwei Stunden in Ulm gewartet.",
+              "ar": "سافروا بالأتوبيس واستنوا ساعتين في الطريق في أولم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Am ersten Tag haben sie einen kleinen Berg bestiegen und sind abends sehr müde ins Hotel zurückgekommen.",
+          "translationAr": "أول يوم طلعوا جبل صغير، وبالليل رجعوا الفندق تعبانين جدًا.",
+          "keyItems": [
+            "أول يوم طلعوا جبل صغير، وبالليل رجعوا الفندق وكانوا تعبانين جدًا.",
+            "bestiegen تصريف تالت غير منتظم من besteigen، والفعل مش بادئة منفصلة.",
+            "zurückgekommen: البادئة zurück- بتدخل جوه التصريف التالت بين ge والفعل.",
+            "ins Hotel = in das Hotel، نصب لأن فيه حركة لجهة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am ersten Tag haben sie einen langen Weg gemacht und sind abends sehr spät ins Dorf zurückgekommen.",
+              "ar": "أول يوم عملوا طريق طويل، وبالليل رجعوا القرية متأخرين جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Am zweiten Tag haben sie einen hohen Turm bestiegen und sind mittags sehr hungrig ins Restaurant gegangen.",
+              "ar": "تاني يوم طلعوا برج عالي، والضهر راحوا المطعم جعانين جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Kinder haben jeden Morgen im See geschwommen und haben nachmittags ein Boot gefahren.",
+          "translationAr": "الأطفال كانوا بيعوموا كل صباح في البحيرة، وبعد الضهر كانوا بيسوقوا مركب.",
+          "keyItems": [
+            "كل صباح الأطفال كانوا بيعوموا في البحيرة، وبعد الضهر كانوا بياخدوا مركب ويتمشوا بيه.",
+            "geschwommen تصريف تالت من schwimmen، وبياخد haben لأن المكان ثابت.",
+            "Boot fahren تعبير اسم + فعل، والتصريف التالت بيبقى gefahren.",
+            "im See = in dem See، داتيف لأن السباحة جوّه مش حركة لجهة."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Kinder haben jeden Tag im Meer geschwommen und haben abends ein Fahrrad gefahren.",
+              "ar": "الأطفال كانوا بيعوموا كل يوم في البحر، وبالليل كانوا بيركبوا عجلة.",
+              "focus": ""
+            },
+            {
+              "de": "Die Kinder haben jeden Nachmittag im Fluss geschwommen und haben danach ein Boot gefahren.",
+              "ar": "الأطفال كانوا بيعوموا كل بعد ضهر في النهر، وبعدها كانوا بيسوقوا مركب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Einmal hat es drei Tage lang geregnet, deshalb haben sie einen Ausflug nach Salzburg gemacht.",
+          "translationAr": "مرة المطر نزل تلات أيام ورا بعض، وعشان كده عملوا خروجة لسالزبورغ.",
+          "keyItems": [
+            "في مرة الجو مطر تلات أيام، فقرروا يعملوا خروجة لسالزبورغ بدل ما يقعدوا.",
+            "drei Tage lang: lang بعد المدة معناها «لمدة».",
+            "deshalb بعدها الفعل على طول، والجملة مش ثانوية.",
+            "einen Ausflug machen تعبير ثابت معناه «يعمل خروجة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Einmal hat es zwei Tage lang geschneit, deshalb haben sie einen Ausflug nach Innsbruck gemacht.",
+              "ar": "مرة التلج نزل يومين، وعشان كده عملوا خروجة لإنسبروك.",
+              "focus": ""
+            },
+            {
+              "de": "Einmal hat es einen Tag lang gestürmt, deshalb haben sie einen Ausflug ins Museum gemacht.",
+              "ar": "مرة فيه عاصفة يوم كامل، وعشان كده عملوا خروجة للمتحف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Die Mutter sagt, dass sie noch nie so einen schönen Urlaub gehabt haben und dass sie nächstes Jahr wieder hinfahren wollen.",
+          "translationAr": "الأم بتقول إنهم عمرهم ما أخدوا أجازة حلوة كده، وإنهم عايزين يروحوا تاني السنة الجاية.",
+          "keyItems": [
+            "الأم بتقول إن دي أحلى أجازة أخدوها في حياتهم، وإنهم ناويين يرجعلها تاني السنة الجاية.",
+            "noch nie معناها «عمره ما»، وبتيجي مع الماضي المركب.",
+            "so einen schönen Urlaub: so + einen + صفة بنهاية -en في النصب.",
+            "wieder hinfahren: hin- بتقول الحركة بعيد عن المتكلم، والفعل في الآخر لأن الجملة ثانوية."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Vater sagt, dass sie noch nie so eine lange Reise gemacht haben und dass sie im Sommer wieder hinfahren wollen.",
+              "ar": "الأب بيقول إنهم عمرهم ما عملوا رحلة طويلة كده، وإنهم عايزين يروحوا تاني في الصيف.",
+              "focus": ""
+            },
+            {
+              "de": "Die Kinder sagen, dass sie noch nie so einen tollen Tag gehabt haben und dass sie nächstes Jahr wiederkommen wollen.",
+              "ar": "الأطفال بيقولوا إنهم عمرهم ما مرّ عليهم يوم حلو كده، وإنهم عايزين يرجعوا السنة الجاية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### übernachten — يبيت\n- **Erklärung:** eine Nacht an einem Ort schlafen\n- **Beispiel:** Sie haben unterwegs eine Nacht in Bayern übernachtet.\n\n##### besteigen — يطلع / يتسلق\n- **Synonyme:** erklimmen, hochsteigen\n- **Beispiel:** Am ersten Tag haben sie einen kleinen Berg bestiegen.\n\n##### wandern — يتمشى في الجبال\n- **Erklärung:** lange in der Natur zu Fuß gehen\n- **Beispiel:** Im Urlaub wandern wir jeden Tag zwei Stunden.\n\n##### der Ausflug — الخروجة\n- **Erklärung:** eine kurze Reise, die einen Tag oder ein paar Stunden dauert\n- **Beispiel:** Sie haben einen Ausflug nach Salzburg gemacht.\n\n##### herrlich — رائع\n- **Synonyme:** wunderbar, fantastisch\n- **Beispiel:** Das Wetter war herrlich.\n\n##### die Landschaft — المنظر الطبيعي\n- **Erklärung:** die Natur einer Gegend, zum Beispiel Berge, Wälder und Seen\n- **Beispiel:** Die Landschaft in Österreich ist wunderschön.\n\n##### sich erholen — يستريح\n- **Synonyme:** ausruhen, entspannen\n- **Beispiel:** Im Urlaub erholt sie sich sehr gut.\n\n##### genießen — يستمتع بـ\n- **Erklärung:** etwas Schönes ganz bewusst erleben\n- **Beispiel:** Die Kinder genießen die Ferien.\n\n##### die Unterkunft — مكان الإقامة\n- **Synonyme:** Quartier, Bleibe\n- **Beispiel:** Das Hotel war eine gute Unterkunft.\n\n##### unterwegs — في الطريق\n- **Erklärung:** auf dem Weg, noch nicht am Ziel\n- **Beispiel:** Sie haben unterwegs eine Nacht in Bayern übernachtet.\n\n##### müde — تعبان\n- **Synonyme:** erschöpft, schläfrig\n- **Beispiel:** Abends kamen sie sehr müde ins Hotel zurück.\n\n##### hinfahren — يروح هناك\n- **Erklärung:** an ein Ziel fahren\n- **Beispiel:** Nächstes Jahr wollen sie wieder hinfahren.\n\n##### der Strand — الشط\n- **Erklärung:** der Sand am Meer oder am See, wo man baden kann\n- **Beispiel:** Die Kinder spielten den ganzen Tag am Strand.\n\n##### die Erholung — الراحة\n- **Synonyme:** Entspannung\n- **Beispiel:** Nach dem Urlaub braucht sie noch eine Woche Erholung.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| in den Urlaub fahren | يسافر الأجازة |\n| Urlaub machen | ياخد أجازة |\n| zwei Wochen Urlaub haben | عنده أجازة أسبوعين |\n| in Österreich / in der Schweiz | في النمسا / في سويسرا |\n| eine Nacht übernachten | يبيت ليلة |\n| einen Berg besteigen | يطلع جبل |\n| im See schwimmen | يعوم في البحيرة |\n| Ski fahren | يتزحلق على التلج |\n| Sport treiben | يعمل رياضة |\n| abends ausgehen | يخرج بالليل |\n| einen Ausflug machen | يعمل خروجة |\n| wieder hinfahren | يروح تاني |\n| sich erholen | يستريح |\n| einen Tisch reservieren | يحجز ترابيزة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| schön | حلو | ein schöner Urlaub |\n| herrlich | رائع | es war herrlich |\n| müde | تعبان | sehr müde |\n| hungrig | جعان | hungrig ins Restaurant |\n| klein | صغير | ein kleiner Berg |\n| lang | طويل | drei Tage lang |\n| ruhig | هادي | ein ruhiges Dorf |\n| teuer | غالي | ein teures Hotel |\n| frei | فاضي / حر | freie Tage |\n| letzt | اللي فات | letzten Sommer |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der schöne Urlaub (مذكر، Nominativ ← -e)\n- das ruhige Dorf (محايد، Nominativ ← -e)\n- am ersten Tag (مذكر، Dativ ← -en)\n- den kleinen Berg (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة النكرة مش شايلاها.\n- ein langer Tag (مذكر، Nominativ ← -er)\n- ein ruhiges Hotel (محايد، Nominativ ← -es)\n- eine schöne Reise (مؤنث، Nominativ ← -e)\n- einen kleinen Berg (مذكر، Akkusativ ← -en)\n- in einem teuren Hotel (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige, manche):** الصفة بتاخد نهاية قوية.\n- schöne Tage (جمع، Akkusativ ← -e)\n- viele müde Kinder (جمع، Nominativ ← -e)\n- einige ruhige Dörfer (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل بـ am + -sten.\n- schön ← schöner ← am schönsten\n- teuer ← teurer ← am teuersten\n- Der Urlaub in den Bergen war schöner als am Meer. (الأجازة في الجبال كانت أحلى من البحر)\n- Das war der schönste Urlaub überhaupt. (كانت أحلى أجازة خالص)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Perfekt mit haben und sein\nالماضي المركب بيتكوّن من فعل مساعد + التصريف التالت. أغلب الأفعال بتاخد *haben*، وأفعال الحركة والتغيير بتاخد *sein*.\n- Sie hat zwei Wochen Urlaub gemacht. — أخدت أجازة أسبوعين.\n- Sie sind mit dem Auto gefahren. — سافروا بالعربية.\n- Wir haben im See geschwommen. — عومنا في البحيرة.\n- Er ist sehr müde ins Hotel zurückgekommen. — رجع الفندق تعبان جدًا.\n**Hinweis:** *bleiben, sein, werden* بتاخد *sein* برضه: *Wir sind zwei Wochen geblieben.* و*schwimmen* هنا بياخد *haben* لأن فيه حركة في مكان مش انتقال.\n\n##### B. Partizip II: regelmäßig, unregelmäßig, trennbar\nالمنتظم: *ge-* + الجذر + *-t*. غير المنتظم ليه شكله الخاص. والأفعال المنفصلة بتحط *-ge-* بين البادئة والفعل.\n- machen ← gemacht / kaufen ← gekauft / warten ← gewartet\n- fahren ← gefahren / schwimmen ← geschwommen / besteigen ← bestiegen\n- übernachten ← übernachtet (البادئة *über-* مش منفصلة، فمفيش *ge-*)\n- zurückkommen ← zurückgekommen / einpacken ← eingepackt / ankommen ← angekommen\n**Hinweis:** الأفعال اللي بتبدأ بـ *be-, ver-, er-, ge-, ent-* مش بتاخد *ge-*: *besucht, verstanden, erzählt*.\n\n##### C. Perfekt oder Präteritum?\nفي الكلام بنستخدم Perfekt، وفي الحكاية المكتوبة والقطرات الإخبارية بنستخدم Präteritum. أفعال زي *sein, haben, werden, können* بتيجي في الماضي البسيط حتى في الكلام.\n- Wir haben einen Ausflug gemacht. (كلام) — عملنا خروجة.\n- Wir machten einen Ausflug. (كتابة) — عملنا خروجة.\n- Ich war letztes Jahr in Österreich. (حتى في الكلام) — كنت في النمسا السنة اللي فاتت.\n- Sie hatten viel Spaß. — كانوا مستمتعين.\n**Hinweis:** متخلطش النوعين في نفس الحكاية من غير سبب، والا الكلام هيبان مش طبيعي.\n\n##### D. Länder mit und ohne Artikel\nأغلب البلاد بتاخد *nach* من غير أداة. بس شوية بلاد مؤنثة أو جمع بتحتاج أداة في الداتيف.\n- nach Österreich, nach Bayern, nach Italien — من غير أداة\n- in die Schweiz, in die Türkei, in die Slowakei — مؤنث\n- in den Iran, in die USA, in die Niederlande — مذكر أو جمع\n- Ich fahre in die Schweiz. — أنا مسافر سويسرا.\n- Wir waren im Sommer in der Türkei. — كنا في الصيف في تركيا.\n**Hinweis:** في حالة المكان الثابت بنستخدم *in* + داتيف: *in der Schweiz*. وفي الحركة *in* + نصب: *in die Schweiz*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wann fährst du in den Urlaub? | بتسافر الأجازة إمتى؟ |\n| Wohin willst du fahren? | عايز تسافر فين؟ |\n| Wir fahren nach Österreich. | إحنا مسافرين النمسا. |\n| Wir fahren in die Schweiz. | إحنا مسافرين سويسرا. |\n| Warst du schon mal in Bayern? | رحت بافاريا قبل كده؟ |\n| Ja, es war herrlich! | أيوه، كانت رائعة! |\n| Nein, leider noch nicht. | لأ، للأسف لسه. |\n| Wie lange willst du bleiben? | عايز تقعد قد إيه؟ |\n| Zwei Wochen. | أسبوعين. |\n| Was machst du im Urlaub? | بتعمل إيه في الأجازة؟ |\n| Im Urlaub fahre ich Ski. | في الأجازة بتزحلق على التلج. |\n| Im Urlaub treibe ich viel Sport. | في الأجازة بعمل رياضة كتير. |\n| Ich gehe oft schwimmen. | بروح أعوم كتير. |\n| Abends gehe ich gern aus. | بالليل بحب أخرج. |\n| In Achenkirch gibt es ein Wellnesshotel. | في أخنكيرش فيه فندق استجمام. |\n| Das klingt gut! | ده يبان حلو! |\n| Ich habe ein Hotel gebucht. | حجزت فندق. |\n| Der Urlaub war leider zu kurz. | الأجازة للأسف كانت قصيرة أوي. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Familie berichtet über ihren zweiwöchigen Urlaub in Österreich.\nB. Eine Familie zieht nach Österreich und sucht eine Wohnung.\nC. Eine Familie fährt jeden Sommer für einen Tag nach Salzburg.\nD. Eine Familie arbeitet im Sommer in einem Hotel in Bayern.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wie lange war Familie Saleh in Österreich?\n- Wie sind sie gefahren, und wo haben sie unterwegs übernachtet?\n- Was haben sie am ersten Tag gemacht?\n- Was haben die Kinder morgens und nachmittags gemacht?\n- Warum haben sie einen Ausflug nach Salzburg gemacht?\n- Was will die Familie nächstes Jahr machen?\n\n##### Context Clues\n- **übernachtet** – من السياق: الفعل اللي بيوصف النوم في مكان أثناء السفر.\n- **besteigen** – من السياق: فعل مرتبط بالجبل والطلوع عليه.\n- **Ausflug** – من السياق: خروجة ليوم واحد مش أجازة كاملة.\n- **herrlich** – من السياق: كلمة مدح قوية للجو أو المكان."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wohin bist du in deinem letzten Urlaub gefahren?\n- Wie lange warst du dort, und mit wem bist du gefahren?\n- Was hast du im Urlaub gemacht?\n- Fährst du lieber ans Meer oder in die Berge, und warum?\n- Was nimmst du immer in den Urlaub mit?\n- Wo möchtest du nächstes Jahr hinfahren?\n- Was war dein schönster Urlaub, und warum?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deinem letzten Urlaub. Wohin bist du gefahren? Wie lange warst du dort? Was hast du jeden Tag gemacht, und was hat dir am besten gefallen? Benutze mindestens sechs Sätze im Perfekt, davon zwei mit *sein*, und einen Satz mit *deshalb*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن آخر أجازة ليك. سافرت فين؟ قعدت قد إيه؟ كنت بتعمل إيه كل يوم، وإيه اللي عجبك أكتر؟ استخدم على الأقل ست جمل في الماضي المركب (Perfekt)، منهم جملتين بـ sein، وجملة واحدة بـ deshalb.\n\n##### Hilfreiche Sätze\n- Letzten Sommer bin ich nach ... gefahren.\n- Ich war ... Tage dort.\n- Wir haben in einem kleinen Hotel übernachtet.\n- Am ersten Tag haben wir ... .\n- Das Wetter war ... .\n- Am besten hat mir ... gefallen.\n- Nächstes Jahr möchte ich wieder hinfahren."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „übernachten“?",
+          "options": [
+            "يسافر",
+            "يحجز",
+            "يبيت",
+            "يستريح"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يبيت"
+        },
+        {
+          "questionDe": "Was bedeutet „der Ausflug“?",
+          "options": [
+            "الفندق",
+            "الشط",
+            "الجبل",
+            "الخروجة"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "الخروجة"
+        },
+        {
+          "questionDe": "Was bedeutet „herrlich“?",
+          "options": [
+            "تعبان",
+            "رائع",
+            "غالي",
+            "بعيد"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "رائع"
+        },
+        {
+          "questionDe": "„Sie ___ mit dem Auto gefahren.“",
+          "options": [
+            "haben",
+            "sind",
+            "hat",
+            "ist"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sind"
+        },
+        {
+          "questionDe": "„Wir ___ zwei Wochen Urlaub gemacht.“",
+          "options": [
+            "sind",
+            "haben",
+            "waren",
+            "ist"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "haben"
+        },
+        {
+          "questionDe": "„Er ist abends ins Hotel ___“",
+          "options": [
+            "zurückgekommen",
+            "zurückkommen",
+            "zurückkommt",
+            "kommen zurück"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zurückgekommen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich habe letztes Jahr in Österreich gewesen.",
+            "Ich bin letztes Jahr in Österreich gewesen.",
+            "Ich war letztes Jahr in Österreich.",
+            "Ich habe letztes Jahr in Österreich gewest."
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Ich war letztes Jahr in Österreich."
+        },
+        {
+          "questionDe": "„Wir fahren ___ Schweiz.“",
+          "options": [
+            "nach",
+            "in die",
+            "in der",
+            "zu der"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "in die"
+        },
+        {
+          "questionDe": "„Die Kinder haben im See ___“",
+          "options": [
+            "geschwimmt",
+            "geschwommen",
+            "geschwimmen",
+            "schwimmen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "geschwommen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie sagt, dass sie nächstes Jahr wieder hinfahren wollen.",
+            "Sie sagt, dass sie wollen nächstes Jahr wieder hinfahren.",
+            "Sie sagt, dass sie nächstes Jahr wieder hinfahren wollen werden ist.",
+            "Sie sagt, dass wollen sie nächstes Jahr wieder hinfahren."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie sagt, dass sie nächstes Jahr wieder hinfahren wollen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-05",
+    "subDe": "Urlaub",
+    "subAr": ""
+  }
+}

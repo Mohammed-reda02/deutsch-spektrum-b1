@@ -137,6 +137,8 @@
       .dark #contentViewport .lesetexte-root .lese-block tr:first-child td,.dark #contentViewport .lesetexte-root .lese-note{background:#343b3f}
       .dark .hl-0{--hl:#66521d}.dark .hl-1{--hl:#24563b}.dark .hl-2{--hl:#67313b}.dark .hl-3{--hl:#29466f}.dark .hl-4{--hl:#49356c}.dark .hl-5{--hl:#704222}
     `;
+    // The print copy lives outside #contentViewport and must look the same.
+    style.textContent=style.textContent.replaceAll("#contentViewport",":is(#contentViewport,.lese-print)");
     document.head.appendChild(style);
   }
   function shell(html){ensureLesetexteStyles();const el=$("contentViewport");if(el)el.innerHTML='<section class="space-y-4 lesetexte-root">'+html+'</section>';}
@@ -347,7 +349,7 @@
     return '<article class="'+card+(type==="paragraph"?" lese-main-text":"")+'"><h3 class="font-extrabold text-base mb-3 flex items-center justify-between gap-2"><span>'+esc(b.title||"")+'</span>'+bookmarkButton(marked,'LESETEXTE.saveSentence(\''+esc(id)+'\',this)',"حفظ الفقرة")+'</h3>'+'<div class="flex gap-2 items-start"><div class="min-w-0 flex-1"><p class="de-text text-lg sm:text-xl font-semibold leading-relaxed" dir="ltr" lang="de">'+esc(de)+'</p>'+transText(ar,id)+(b.comment?'<div class="mt-3 p-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 text-sm">'+esc(b.comment)+'</div>':"")+'</div>'+(ar?transButton(id):"")+'</div></article>';
   }
   async function openText(topicId,textId,draw=true){const meta=(await getIndex()).topics.find(t=>t.id===topicId);const d=await getTopic(meta);currentText=d.texts.find(t=>t.id===textId);if(!currentText){await renderBookIndex();return;}if(draw)renderText();}
-  function renderText(){at(topicData.topicId+"/"+currentText.id);const s=state(),key=topicData.topicId+":"+currentText.id,done=s.completed.includes(key),blocks=(currentText.blocks||[]).map(renderBlock).join("");shell(heading(currentText.titleDe||currentText.id,'',bookmarkButton(s.bookmarks.some(x=>x.key===key),'LESETEXTE.saveText(this)',"حفظ النص"))+''+(currentText.introAr?'<p class="ar-text p-4 rounded-xl bg-slate-50 dark:bg-slate-900">'+esc(currentText.introAr)+'</p>':"")+'<div class="space-y-3">'+blocks+'</div><div class="p-4 rounded-xl border flex flex-wrap items-center justify-center gap-3" dir="ltr"><button type="button" onclick="LESETEXTE.startQuiz()" class="px-4 py-2 rounded-lg bg-brand-700 text-white font-bold">'+(s.attempts[key]?.length?"Test wiederholen":"Test starten")+'</button><button onclick="LESETEXTE.complete()" class="px-4 py-2 rounded-lg '+(done?"bg-emerald-700 text-white":"bg-slate-100 dark:bg-slate-700")+'">'+(done?"Erledigt ✓":"Als erledigt markieren")+'</button></div>');}
+  function renderText(){at(topicData.topicId+"/"+currentText.id);const s=state(),key=topicData.topicId+":"+currentText.id,done=s.completed.includes(key),blocks=(currentText.blocks||[]).map(renderBlock).join("");shell(heading(currentText.titleDe||currentText.id,'',bookmarkButton(s.bookmarks.some(x=>x.key===key),'LESETEXTE.saveText(this)',"حفظ النص"))+''+(currentText.introAr?'<p class="ar-text p-4 rounded-xl bg-slate-50 dark:bg-slate-900">'+esc(currentText.introAr)+'</p>':"")+'<div class="space-y-3">'+blocks+'</div><div class="no-print p-4 rounded-xl border flex flex-wrap items-center justify-center gap-3" dir="ltr"><button type="button" onclick="LESETEXTE.startQuiz()" class="px-4 py-2 rounded-lg bg-brand-700 text-white font-bold">'+(s.attempts[key]?.length?"Test wiederholen":"Test starten")+'</button><button onclick="LESETEXTE.complete()" class="px-4 py-2 rounded-lg '+(done?"bg-emerald-700 text-white":"bg-slate-100 dark:bg-slate-700")+'">'+(done?"Erledigt ✓":"Als erledigt markieren")+'</button></div>');}
   function toggleOne(id){document.querySelectorAll('[data-lese-trans="'+CSS.escape(id)+'"]').forEach(el=>el.classList.toggle("hidden"));}
   function updateGlobalTranslationButton(){const btn=$("lesetexteSidebarTranslations");if(!btn)return;const label=showAll?"Übersetzung ausblenden":"Übersetzung anzeigen";btn.title=label;btn.setAttribute("aria-label",label);const text=btn.querySelector(".lesetexte-translation-label");if(text)text.textContent=label;}function setSidebarControl(active){const btn=$("lesetexteSidebarTranslations");if(!btn)return;btn.classList.toggle("hidden",!active);updateGlobalTranslationButton();}function toggleAll(){showAll=!showAll;document.querySelectorAll("[data-lese-trans]").forEach(el=>el.classList.toggle("hidden",!showAll));updateGlobalTranslationButton();if(currentText)renderText();}
   function complete(){const s=state(),k=topicData.topicId+":"+currentText.id,i=s.completed.indexOf(k);if(i<0)s.completed.push(k);else s.completed.splice(i,1);s.completedUpdatedAt=Date.now();saveState(s);renderText();}
@@ -442,24 +444,38 @@
     ["columns","عدد الأعمدة","1",{1:"1",2:"2",3:"3"}],
     ["text","خط النص العادي (pt)",11,[7,20]],
     ["sub","خط العناوين الفرعية (pt)",13,[8,26]],
-    ["main","خط العنوان الرئيسي (pt)",18,[10,36]]];
+    ["main","خط العنوان الرئيسي (pt)",18,[10,36]],
+    ["pages","ادمج في عدد صفحات (0 = بدون)",0,[0,20]]];
   function printSettings(raw){
     return Object.fromEntries(PRINT_FIELDS.map(([name,,fallback,allowed])=>{const v=raw?.[name];
       if(Array.isArray(allowed))return [name,Number(v)?Math.min(allowed[1],Math.max(allowed[0],Number(v))):fallback];
       return [name,Object.hasOwn(allowed,v)?String(v):fallback];}));
   }
   // Lays the print CSS out on sheets: a fixed-height column box spills extra columns sideways, one box width per page.
-  function drawPreview(frame,html,o){
+  function drawPreview(frame,html,o,measureOnly){
     const doc=frame.contentDocument,wide=o.orientation==="landscape",w=(wide?297:210)-18,h=(wide?210:297)-18;
     if(!doc?.getElementById("lesePreviewCss"))return;
     doc.getElementById("lesePreviewCss").textContent=printCss(o).replace(/@page\{[^}]*\}/,"").replace("body.lesetexte-printing>.lese-print{",".lese-print{").replace("@media print","@media all")
       +'html,body{margin:0;height:auto!important;overflow:auto!important;background:#94a3b8!important}.sheet{width:'+(w+18)+'mm;height:'+(h+18)+'mm;padding:9mm;box-sizing:border-box;background:#fff;margin:0 auto 5mm;direction:ltr}.clip{width:'+w+'mm;height:'+h+'mm;overflow:hidden}.clip>.lese-print{display:block!important;width:'+w+'mm;height:'+h+'mm;column-fill:auto}';
     doc.body.style.zoom=1;doc.body.innerHTML='<div class="sheet"><div class="clip"><main class="lese-print">'+html+'</main></div></div>';
     const sheet=doc.body.firstChild,page=sheet.querySelector("main"),width=page.offsetWidth,gap=width*7/w,count=Math.max(1,Math.ceil((page.scrollWidth+gap-1)/(width+gap)));
+    if(measureOnly)return count;
     for(let n=1;n<count;n++){const copy=sheet.cloneNode(true);copy.querySelector("main").style.transform="translateX(-"+n*(width+gap)+"px)";doc.body.appendChild(copy);}
     doc.body.style.zoom=Math.min(1,frame.clientWidth*.94/sheet.offsetWidth);
     frame.style.height="0";frame.style.height=doc.documentElement.scrollHeight+"px";
     return count;
+  }
+  // Largest font that fits the wanted page count, trying 1 to 3 columns (fewer wins a tie).
+  function fitToPages(frame,html,o){
+    const sized=(columns,text)=>({...o,columns:String(columns),text,sub:Math.round(text*13/11*2)/2,main:Math.round(text*18/11*2)/2});
+    let best=null;
+    for(const columns of [1,2,3]){
+      // half-point steps from 6pt to 20pt
+      let low=12,high=40,found=0;
+      while(low<=high){const mid=(low+high)>>1;if(drawPreview(frame,html,sized(columns,mid/2),true)<=o.pages){found=mid/2;low=mid+1;}else high=mid-1;}
+      if(found&&(!best||found>best.text))best=sized(columns,found);
+    }
+    return best||sized(3,6);
   }
   function askPrint(source){
     let saved;try{saved=JSON.parse(localStorage.getItem(PRINT_KEY));}catch{}
@@ -472,30 +488,36 @@
     const form=dialog.querySelector("form"),frame=dialog.querySelector("iframe"),info=dialog.querySelector("p");
     const chosen=()=>printSettings(Object.fromEntries(new FormData(form)));
     let html="",loaded=false,timer;
-    const draw=()=>{if(!html||!loaded||!dialog.isConnected)return;const pages=drawPreview(frame,html,chosen());if(pages)info.textContent="معاينة تقريبية • عدد الصفحات: "+pages;};
-    form.addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(draw,250);});
+    let used=null;
+    const draw=()=>{if(!html||!loaded||!dialog.isConnected)return;const wanted=chosen();used=wanted.pages?fitToPages(frame,html,wanted):wanted;const pages=drawPreview(frame,html,used);
+      if(pages)info.textContent="معاينة تقريبية • عدد الصفحات: "+pages+(wanted.pages?" • أعمدة: "+used.columns+" • خط: "+used.text+(pages>wanted.pages?" • المحتوى أكبر من العدد المطلوب":""):"");};
+    form.addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(draw,400);});
     frame.addEventListener("load",()=>{loaded=true;draw();frame.contentDocument?.fonts?.ready.then(draw);});
-    frame.srcdoc='<!doctype html><meta charset="utf-8">'+[...document.querySelectorAll('link[rel="stylesheet"],style')].map(e=>e.outerHTML).join("")+'<style id="lesePreviewCss"></style><body></body>';
+    frame.srcdoc='<!doctype html><html '+[...document.documentElement.attributes].map(a=>a.name+'="'+esc(a.name==="class"?a.value.replace(/\bdark\b/g,""):a.value)+'"').join(" ")+'><meta charset="utf-8">'+[...document.querySelectorAll('link[rel="stylesheet"],style')].map(e=>e.outerHTML).join("")+'<style id="lesePreviewCss"></style><body></body>';
     Promise.resolve(source()).then(raw=>{const box=document.createElement("div");box.innerHTML=raw;box.querySelectorAll("button,.no-print").forEach(e=>e.remove());html=box.innerHTML;draw();}).catch(()=>{info.textContent="تعذر تجهيز المعاينة.";});
+    // Apply a change still waiting on the timer while the preview is visible and measurable.
+    form.addEventListener("submit",e=>{if(e.submitter?.value==="print"){clearTimeout(timer);draw();}});
     dialog.addEventListener("close",()=>{
       const options=chosen(),ok=dialog.returnValue==="print";
       clearTimeout(timer);dialog.remove();if(!ok||!html)return;
       try{localStorage.setItem(PRINT_KEY,JSON.stringify(options));}catch{}
-      printHtml(html,options);
+      printHtml(html,options.pages&&used?used:options);
     });
     document.body.appendChild(dialog);dialog.showModal();
   }
   // Blocks may break across columns and pages so the text flows without gaps.
-  function printCss(o){return '@page{size:A4 '+o.orientation+';margin:9mm}body.lesetexte-printing>*:not(.lese-print){display:none!important}.lese-print{display:none;box-sizing:border-box;width:100%;font-family:Inter,Arial,sans-serif;color:#111;font-size:'+o.text+'pt}.lese-print *{font-size:inherit!important;line-height:1.45!important;break-inside:auto!important;page-break-inside:auto!important}.lese-print h1,.lese-print .lese-print-block>h2{font-size:'+o.main+'pt!important}.lese-print h2,.lese-print h3,.lese-print h4{font-size:'+o.sub+'pt!important;break-after:avoid;page-break-after:avoid}.lese-print .ar-text{font-size:.9em!important}.lese-print .lese-print-block{margin:0 0 7px}.lese-print article,.lese-print .lese-block{border:1px solid #ddd;border-radius:7px;padding:8px;margin:0 0 7px}.lese-print p{orphans:2;widows:2}.lese-print .reveal-on-scroll{transform:none!important;opacity:1!important;will-change:auto!important;transition:none!important;animation:none!important}.lese-print table{width:100%;border-collapse:collapse}.lese-print thead{display:table-header-group}.lese-print tr{break-inside:avoid!important;page-break-inside:avoid!important}.lese-print td,.lese-print th{border:1px solid #ddd;padding:3px}.lese-print [data-lese-trans]{display:block!important}@media print{body.lesetexte-printing>.lese-print{display:block;column-count:'+o.columns+';column-gap:7mm}.lese-print,.lese-print *{color:#111!important;background-color:transparent!important;box-shadow:none!important}.lese-print .ar-text{color:#555!important}body.lesetexte-printing{font-family:Inter,Arial,sans-serif;color:#111}}';}
+  function printCss(o){return '@page{size:A4 '+o.orientation+';margin:9mm}body.lesetexte-printing>*:not(.lese-print){display:none!important}.lese-print{display:none;box-sizing:border-box;width:100%;font-family:Inter,Arial,sans-serif;color:#111;background:#fff;font-size:'+o.text+'pt}.lese-print *{font-size:inherit!important;line-height:1.45!important;break-inside:auto!important;page-break-inside:auto!important}.lese-print h1,.lese-print .lese-print-block>h2{font-size:'+o.main+'pt!important}.lese-print h2,.lese-print h3,.lese-print h4{font-size:'+o.sub+'pt!important;break-after:avoid;page-break-after:avoid}.lese-print .ar-text{font-size:.9em!important}.lese-print .lese-print-block{margin:0 0 .6em}.lese-print article,.lese-print .lese-block{padding:.6em!important;margin:0 0 .6em!important}.lese-print p,.lese-print h1,.lese-print h2,.lese-print h3,.lese-print h4,.lese-print ul,.lese-print div{margin-top:.15em!important;margin-bottom:.15em!important}.lese-print ul{padding:.2em 1.4em!important}.lese-print li{margin:0!important}.lese-print h3,.lese-print h4{padding-bottom:0!important}.lese-print .lese-note{padding:.3em .6em!important}.lese-print p{orphans:2;widows:2}.lese-print .reveal-on-scroll{transform:none!important;opacity:1!important;will-change:auto!important;transition:none!important;animation:none!important}.lese-print table{width:100%;border-collapse:collapse}.lese-print thead{display:table-header-group}.lese-print tr{break-inside:avoid!important;page-break-inside:avoid!important}.lese-print td,.lese-print th{padding:3px}.lese-print [data-lese-trans]{display:block!important}@media print{body.lesetexte-printing>.lese-print{display:block;column-count:'+o.columns+';column-gap:7mm}.lese-print,.lese-print *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;box-shadow:none!important}html,body.lesetexte-printing{background:#fff!important}}';}
   function printHtml(html,options){
     const root=document.createElement("main");root.className="lese-print";root.innerHTML=html;root.querySelectorAll("button").forEach(b=>b.remove());
     const style=document.createElement("style");
     style.textContent=printCss(options);
     document.head.appendChild(style);document.body.appendChild(root);document.body.classList.add("lesetexte-printing");
-    const cleanup=()=>{document.body.classList.remove("lesetexte-printing");root.remove();style.remove();window.removeEventListener("afterprint",cleanup);clearTimeout(cleanupTimer);};
+    // paper is always light
+    const dark=document.documentElement.classList.contains("dark");document.documentElement.classList.remove("dark");
+    const cleanup=()=>{document.body.classList.remove("lesetexte-printing");root.remove();style.remove();if(dark)document.documentElement.classList.add("dark");window.removeEventListener("afterprint",cleanup);clearTimeout(cleanupTimer);};
     window.addEventListener("afterprint",cleanup);const cleanupTimer=setTimeout(cleanup,60000);window.print();
   }
-  function currentHtml(){const root=$("contentViewport").cloneNode(true);root.querySelectorAll("button").forEach(b=>b.remove());root.querySelectorAll("[data-lese-trans]").forEach(e=>e.classList.remove("hidden"));return root.innerHTML;}
+  function currentHtml(){const root=$("contentViewport").cloneNode(true);root.querySelectorAll("button,.no-print").forEach(b=>b.remove());root.querySelectorAll("[data-lese-trans]").forEach(e=>e.classList.remove("hidden"));return root.innerHTML;}
   // Called by the sidebar "Als PDF speichern" button; false lets the site print the index pages.
   function printView(){const [topic,text]=(window.SPEKTRUM_LESSON||"").split("/");if(text&&currentText){askPrint(currentHtml);return true;}if(topic&&topic!=="all"){askPrint(()=>topicHtml(topic));return true;}return false;}
   async function topicHtml(id){const meta=(await getIndex()).topics.find(t=>t.id===id);if(!meta)throw new Error("topic");const d=await getTopic(meta);return d.texts.map(t=>'<section class="lese-print-block"><h2 class="de-text text-xl font-extrabold mb-3">'+esc(t.titleDe||t.id)+'</h2>'+((t.blocks||[]).map((b,i,allBlocks)=>renderBlock(b,i,allBlocks)).join(""))+'</section>').join("");}

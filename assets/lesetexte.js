@@ -198,7 +198,7 @@
           : '<div aria-disabled="true" class="w-full rounded-lg px-3 py-2 bg-slate-100/70 dark:bg-slate-900/60 border border-slate-200/70 dark:border-slate-800 text-slate-400 dark:text-slate-600 cursor-not-allowed" dir="ltr">'+esc(item)+'</div>';
       }).join("");
       if(q&&!items)return "";
-      return '<details class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 p-3" '+(q?"open":"")+'><summary class="cursor-pointer flex justify-between gap-3 font-extrabold"><span dir="ltr">Kapitel '+chapter.number+': '+esc(chapter.title)+'</span><span class="text-xs text-slate-500">S. '+(chapter.page||"–")+'</span></summary><div class="mt-3 grid gap-1.5">'+items+'</div></details>';
+      return '<details class="rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/50 p-3" '+(q?"open":"")+'><summary class="cursor-pointer flex justify-between gap-3 font-extrabold"><span dir="ltr">Kapitel '+chapter.number+': '+esc(chapter.title)+'</span></summary><div class="mt-3 grid gap-1.5">'+items+'</div></details>';
     }).filter(Boolean).join("");
     host.innerHTML=chapters||'<p class="p-4 text-center text-sm text-slate-500">لا توجد نتائج مطابقة.</p>';
   }

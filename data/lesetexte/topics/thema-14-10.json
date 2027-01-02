@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-10",
+  "titleDe": "Technische Probleme",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "wenn-die-technik-streikt",
+      "titleDe": "Wenn die Technik streikt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Dienstagmorgen gab es im Büro in Dortmund zum ersten Mal seit Jahren ein großes Problem: Die Internetverbindung war weg, und der Drucker war kaputt. Weil die Technik nicht mehr funktionierte, wurde sofort die IT-Abteilung angerufen, die im selben Gebäude arbeitet. Eine Stunde später wurde ein Techniker geschickt, der das Problem zuerst nicht lösen konnte, weil ein Kabel im Keller beschädigt worden war. Am Mittag mussten die Kolleginnen und Kollegen ohne Computer arbeiten, und einige Kunden wurden deshalb zu spät informiert. Gegen drei Uhr wurde ein neues Kabel verlegt, und der alte Drucker wurde von dem Techniker repariert. Am Abend sagte Herr Yilmaz, dass die Technik wieder funktioniere, dass aber eine schnelle Reparatur in Zukunft besser geplant werden müsse.",
+          "ar": "في صباح يوم الثلاثاء ظهرت في المكتب في دورتموند مشكلة كبيرة لأول مرة منذ سنوات: كان الاتصال بالإنترنت مقطوعًا، وكانت الطابعة معطّلة. ولأن التقنية لم تعد تعمل، تم الاتصال بقسم تقنية المعلومات فورًا، وهو يعمل في المبنى نفسه. وبعد ساعة تم إرسال فنّي، لم يستطع حلّ المشكلة في البداية، لأن كابلًا في القبو كان قد تضرّر. وعند الظهر اضطر الزملاء والزميلات إلى العمل من دون حاسوب، ولهذا أُبلغ بعض الزبائن متأخرين. ونحو الساعة الثالثة مُدَّ كابل جديد، وأُصلحت الطابعة القديمة على يد الفنّي. وفي المساء قال السيد يلماز إن التقنية تعمل من جديد، لكن يجب التخطيط لإصلاح سريع بشكل أفضل في المستقبل."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Dienstagmorgen gab es im Büro in Dortmund zum ersten Mal seit Jahren ein großes Problem: Die Internetverbindung war weg, und der Drucker war kaputt.",
+          "translationAr": "في صباح يوم الثلاثاء ظهرت في المكتب في دورتموند مشكلة كبيرة لأول مرة منذ سنوات: كان الاتصال بالإنترنت مقطوعًا، وكانت الطابعة معطّلة.",
+          "keyItems": [
+            "صباح الثلاثاء حصلت مشكلة كبيرة في المكتب في دورتموند لأول مرة من سنين: النت مقطوع والطابعة باظت.",
+            "es gab تعبير ثابت معناه «كان فيه / حصل»، ومفيهوش فاعل عادي.",
+            "zum ersten Mal seit Jahren باقة كاملة معناها «لأول مرة من سنين».",
+            "الجملة بعد النقطتين بتشرح المشكلة بالتفصيل، مش جملة جديدة مستقلة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Montagabend gab es im Haus in Essen zum ersten Mal seit Wochen ein lautes Geräusch: Die Heizung war kaputt.",
+              "ar": "مساء الاثنين حصل في البيت في إيسن صوت عالي لأول مرة من أسابيع: التدفئة باظت.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntagmorgen gab es im Verein in Kassel zum ersten Mal seit Monaten ein kleines Problem: Der Schlüssel war weg.",
+              "ar": "صباح الأحد حصل في النادي في كاسل مشكلة صغيرة لأول مرة من شهور: المفتاح ضاع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Weil die Technik nicht mehr funktionierte, wurde sofort die IT-Abteilung angerufen, die im selben Gebäude arbeitet.",
+          "translationAr": "ولأن التقنية لم تعد تعمل، تم الاتصال بقسم تقنية المعلومات فورًا، وهو يعمل في المبنى نفسه.",
+          "keyItems": [
+            "وبما إن التقنية بطلت تشتغل، اتصلوا بقسم الـ IT على طول، وهو في نفس المبنى.",
+            "weil بتفتح الجملة، والفعل funktionierte بييجي في آخرها.",
+            "wurde … angerufen مبني للمجهول: المهم إنهم اتصلوا، مش مين اتصل.",
+            "die im selben Gebäude arbeitet جملة وصف للقسم، والفعل في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil der Kopierer nicht mehr funktionierte, wurde sofort der Hausmeister gerufen, der im Erdgeschoss wohnt.",
+              "ar": "وبما إن ماكينة التصوير بطلت تشتغل، نادوا على الفرّاش على طول، وهو ساكن في الدور الأرضي.",
+              "focus": ""
+            },
+            {
+              "de": "Weil das WLAN nicht mehr funktionierte, wurde schnell die Chefin informiert, die gerade im Urlaub war.",
+              "ar": "وبما إن الواي فاي بطل يشتغل، بلّغوا المديرة بسرعة، وهي كانت في أجازة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Eine Stunde später wurde ein Techniker geschickt, der das Problem zuerst nicht lösen konnte, weil ein Kabel im Keller beschädigt worden war.",
+          "translationAr": "وبعد ساعة تم إرسال فنّي، لم يستطع حلّ المشكلة في البداية، لأن كابلًا في القبو كان قد تضرّر.",
+          "keyItems": [
+            "بعد ساعة بعتوا فنّي، ما قدرش يحل المشكلة في الأول، لأن كابل في القبو كان اتضرر قبل كده.",
+            "wurde … geschickt مبني للمجهول في الماضي: «اتبعت».",
+            "beschädigt worden war مبني للمجهول في الأسبق: الضرر حصل قبل ما الفنّي يجي.",
+            "der das Problem … lösen konnte جملة وصف للفنّي، والفعلين في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Zwei Tage später wurde ein Elektriker geschickt, der den Fehler zuerst nicht finden konnte, weil das Kabel im Garten vergraben worden war.",
+              "ar": "بعد يومين بعتوا كهربائي، ما قدرش يلاقي العطل في الأول، لأن الكابل كان مدفون في الجنينة.",
+              "focus": ""
+            },
+            {
+              "de": "Am nächsten Morgen wurde ein Kollege geschickt, der die Datei zuerst nicht öffnen konnte, weil sie falsch gespeichert worden war.",
+              "ar": "صباح اليوم اللي بعده بعتوا زميل، ما قدرش يفتح الملف في الأول، لأنه كان اتحفظ غلط.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Am Mittag mussten die Kolleginnen und Kollegen ohne Computer arbeiten, und einige Kunden wurden deshalb zu spät informiert.",
+          "translationAr": "وعند الظهر اضطر الزملاء والزميلات إلى العمل من دون حاسوب، ولهذا أُبلغ بعض الزبائن متأخرين.",
+          "keyItems": [
+            "وقت الضهر الزمايل والزميلات كان لازم يشتغلوا من غير كمبيوتر، وبالتالي بعض الزباين اتبلّغوا متأخر.",
+            "mussten … arbeiten فعل مساعد + مصدر في الآخر.",
+            "wurden … informiert مبني للمجهول، والزباين هنا هم اللي اتبلّغوا.",
+            "deshalb بتربط النتيجة بالسبب، والفعل بعدها بييجي مباشرة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Nachmittag mussten die Schüler ohne Bücher arbeiten, und einige Eltern wurden deshalb zu spät informiert.",
+              "ar": "بعد الضهر التلامذة كان لازم يشتغلوا من غير كتب، وبالتالي بعض الأهل اتبلّغوا متأخر.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend mussten die Fahrgäste ohne Information warten, und viele Leute wurden deshalb sehr ärgerlich.",
+              "ar": "بالليل الركاب كان لازم يستنوا من غير معلومات، وبالتالي ناس كتير اتضايقت جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Gegen drei Uhr wurde ein neues Kabel verlegt, und der alte Drucker wurde von dem Techniker repariert.",
+          "translationAr": "ونحو الساعة الثالثة مُدَّ كابل جديد، وأُصلحت الطابعة القديمة على يد الفنّي.",
+          "keyItems": [
+            "حوالي الساعة 3 اتمدد كابل جديد، والطابعة القديمة الفنّي صلّحها.",
+            "wurde … verlegt وwurde … repariert: جملتين مبني للمجهول في نفس السطر.",
+            "von dem Techniker بتقول مين عمل الفعل، ومعاها داتيف.",
+            "verlegen فعل مناسب للكابلات والأرضيات، مش لكل حاجة."
+          ],
+          "newExamples": [
+            {
+              "de": "Gegen vier Uhr wurde ein neuer Boden verlegt, und die alten Stühle wurden von zwei Kollegen repariert.",
+              "ar": "حوالي الساعة 4 اتحط أرضية جديدة، والكراسي القديمة صلّحها زميلين.",
+              "focus": ""
+            },
+            {
+              "de": "Gegen fünf Uhr wurde eine neue Leitung gelegt, und die kaputten Lampen wurden von dem Hausmeister ausgetauscht.",
+              "ar": "حوالي الساعة 5 اتمدد خط جديد، واللمبات الباظت الفرّاش غيّرها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend sagte Herr Yilmaz, dass die Technik wieder funktioniere, dass aber eine schnelle Reparatur in Zukunft besser geplant werden müsse.",
+          "translationAr": "وفي المساء قال السيد يلماز إن التقنية تعمل من جديد، لكن يجب التخطيط لإصلاح سريع بشكل أفضل في المستقبل.",
+          "keyItems": [
+            "بالليل السيد يلماز قال إن التقنية رجعت تشتغل، لكن لازم يخططوا لإصلاح سريع بشكل أحسن بعد كده.",
+            "funktioniere وmüsse صيغة أولى (Konjunktiv I)، لأن الكلام منقول عن حد.",
+            "dass … dass aber جملتين ثانويين، والفعل في الآخر في الاتنين.",
+            "geplant werden müsse مبني للمجهول مع فعل مساعد في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend sagte die Lehrerin, dass die Heizung wieder funktioniere, dass aber ein neues Fenster bald bestellt werden müsse.",
+              "ar": "بالليل المدرسة قالت إن التدفئة رجعت تشتغل، لكن لازم يطلبوا شباك جديد قريب.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend sagte der Chef, dass das System wieder laufe, dass aber die alten Geräte endlich ersetzt werden müssten.",
+              "ar": "بالليل المدير قال إن النظام رجع يشتغل، لكن لازم يستبدلوا الأجهزة القديمة خلاص.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Problem — المشكلة\n- **Synonyme:** die Schwierigkeit, die Störung\n- **Beispiel:** Im Büro gab es ein großes Problem.\n\n##### die Technik — التقنية\n- **Synonyme:** die Technologie, die Geräte\n- **Beispiel:** Die Technik funktionierte nicht mehr.\n\n##### funktionieren — يعمل\n- **Synonyme:** arbeiten, laufen\n- **Beispiel:** Die Technik funktionierte nicht mehr.\n\n##### die Internetverbindung — الاتصال بالإنترنت\n- **Erklärung:** die Verbindung vom Computer zum Internet\n- **Beispiel:** Die Internetverbindung war weg.\n\n##### kaputt — معطّل\n- **Synonyme:** defekt, beschädigt\n- **Beispiel:** Der Drucker war kaputt.\n\n##### die IT-Abteilung — قسم تقنية المعلومات\n- **Erklärung:** die Abteilung, die sich um Computer kümmert\n- **Beispiel:** Die IT-Abteilung wurde sofort angerufen.\n\n##### der Techniker — الفنّي\n- **Synonyme:** der Fachmann, der Mechaniker\n- **Beispiel:** Eine Stunde später wurde ein Techniker geschickt.\n\n##### lösen — يحلّ\n- **Synonyme:** klären, beheben\n- **Beispiel:** Der Techniker konnte das Problem zuerst nicht lösen.\n\n##### das Kabel — الكابل\n- **Erklärung:** eine lange Leitung, die Strom oder Daten bringt\n- **Beispiel:** Ein Kabel im Keller war beschädigt.\n\n##### beschädigen — يُتلف\n- **Synonyme:** kaputt machen, zerstören\n- **Beispiel:** Ein Kabel im Keller war beschädigt worden.\n\n##### verlegen — يمدّ\n- **Erklärung:** ein Kabel oder einen Boden an einer Stelle fest einbauen\n- **Beispiel:** Gegen drei Uhr wurde ein neues Kabel verlegt.\n\n##### reparieren — يصلّح\n- **Synonyme:** wiederherstellen, in Ordnung bringen\n- **Beispiel:** Der alte Drucker wurde von dem Techniker repariert.\n\n##### die Reparatur — الإصلاح\n- **Synonyme:** die Behebung, die Instandsetzung\n- **Beispiel:** Eine schnelle Reparatur muss besser geplant werden.\n\n##### der Kollege — الزميل\n- **Synonyme:** der Mitarbeiter, der Arbeitspartner\n- **Beispiel:** Am Mittag mussten die Kollegen ohne Computer arbeiten.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Problem mit der Waschmaschine haben | عنده مشكلة في الغسالة |\n| keine Internetverbindung haben | ماعندهوش اتصال بالإنترنت |\n| Probleme mit dem Kopierer haben | عنده مشاكل في ماكينة التصوير |\n| die Technik funktioniert nicht | التقنية لا تعمل |\n| der Drucker ist kaputt | الطابعة معطّلة |\n| alles geht schief | كل حاجة بتمشي غلط |\n| nicht zufrieden sein | مش راضي |\n| das Problem lösen | يحلّ المشكلة |\n| eine schnelle Reparatur brauchen | محتاج إصلاحًا سريعًا |\n| die IT-Abteilung anrufen | يتصل بقسم تقنية المعلومات |\n| einen Techniker schicken | يرسل فنّيًا |\n| ein Kabel verlegen | يمدّ كابلًا |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| kaputt | معطّل | der kaputte Drucker |\n| schnell | سريع | eine schnelle Reparatur |\n| groß | كبير | ein großes Problem |\n| alt | قديم | der alte Drucker |\n| neu | جديد | ein neues Kabel |\n| beschädigt | متضرر | ein beschädigtes Kabel |\n| zufrieden | راضٍ | die Kunden sind zufrieden |\n| technisch | تقني | ein technisches Problem |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der kaputte Drucker (مذكر، Nominativ ← -e)\n- die schnelle Reparatur (مؤنث، Nominativ ← -e)\n- das große Problem (محايد، Nominativ ← -e)\n- mit dem alten Gerät (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein großes Problem (محايد، Nominativ ← -es)\n- ein neues Kabel (محايد، Akkusativ ← -es)\n- eine schnelle Reparatur (مؤنث، Nominativ ← -e)\n- nach einer kurzen Pause (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات زي einige, viele):** الصفة بتاخد نهاية قوية.\n- einige zufriedene Kunden (جمع، Nominativ ← -e)\n- viele technische Probleme (جمع، Akkusativ ← -e)\n- mit alten Geräten (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، وبعدها *als* للمقارنة.\n- schnell ← schneller ← am schnellsten\n- Die Reparatur war schneller als geplant. (الإصلاح كان أسرع من المخطط)\n- Der neue Drucker ist viel besser als der alte. (الطابعة الجديدة أحسن بكتير من القديمة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv im Präsens und Präteritum\nالمبني للمجهول بيتكوّن من *werden* + التصريف الثاني (Partizip II). بنستخدمه لما المهم هو الفعل نفسه، مش اللي عمله.\n- Die IT-Abteilung wird angerufen. — يتم الاتصال بقسم تقنية المعلومات.\n- Ein Techniker wurde geschickt. — تم إرسال فنّي.\n- Der Drucker wurde repariert. — تم إصلاح الطابعة.\n- Die Kunden werden informiert. — يتم إبلاغ الزبائن.\n**Hinweis:** الفاعل القديم لو ظهر بييجي بـ *von* + داتيف: *Der Drucker wurde von dem Techniker repariert.*\n\n##### B. Passiv mit Modalverben\nمع الأفعال المساعدة *müssen, können, sollen* الترتيب كده: الفعل المساعد + … + Partizip II + werden.\n- Das Problem muss schnell gelöst werden. — المشكلة لازم تتحل بسرعة.\n- Das Kabel konnte nicht gefunden werden. — الكابل ما قدرش يتلاقى.\n- Die Kunden sollen heute informiert werden. — الزباين لازم يتبلّغوا النهارده.\n**Hinweis:** في الماضي: *Das Problem musste gelöst werden.* وفي الأسبق: *… hatte gelöst werden müssen.*\n\n##### C. Passiv Perfekt und Plusquamperfekt\nفي التام والمضارع الأسبق بنستخدم *sein* + Partizip II + *worden* (مش *geworden*).\n- Ein Kabel ist verlegt worden. — تم مدّ كابل.\n- Der Drucker ist repariert worden. — تم إصلاح الطابعة.\n- Das Kabel war beschädigt worden. — الكابل كان قد تضرّر.\n**Hinweis:** *worden* بتيجي بدون *ge-*، ودي حاجة بيلخبط فيها كتير من الدارسين.\n\n##### D. Kausale und konsekutive Verbindung: weil, denn, deshalb\n*weil* بتبعتها الجملة الثانوية والفعل في الآخر، *denn* بيفضل ترتيبها عادي، و*deshalb* بتبدأ الجملة والنتيجة بعدها.\n- Weil die Technik nicht funktionierte, wurde die IT-Abteilung angerufen. — لأن التقنية ما اشتغلتش، اتصلوا بقسم الـ IT.\n- Die Technik funktionierte nicht, denn das Kabel war kaputt. — التقنية ما اشتغلتش، لأن الكابل كان باظ.\n- Das Kabel war kaputt, deshalb wurden die Kunden zu spät informiert. — الكابل كان باظ، وعشان كده الزباين اتبلّغوا متأخر.\n**Hinweis:** *deshalb* بتحتل المكان الأول، وبعدها الفعل مباشرة."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich habe ein Problem mit meiner Waschmaschine. | عندي مشكلة في الغسالة. |\n| Wir haben keine Internetverbindung. | ماعندناش اتصال بالإنترنت. |\n| Manchmal gibt es Probleme mit dem Kopierer. | أحيانًا توجد مشاكل في ماكينة التصوير. |\n| Die Technik funktioniert nicht. | التقنية لا تعمل. |\n| Der Drucker ist kaputt. | الطابعة معطّلة. |\n| Alles geht schief. | كل شيء يسير بشكل خاطئ. |\n| Wir sind nicht zufrieden. | نحن غير راضين. |\n| Kannst du das Problem irgendwie lösen? | هل يمكنك حل المشكلة بطريقة ما؟ |\n| Wir brauchen eine schnelle Reparatur. | نحتاج إصلاحًا سريعًا. |\n| Ich rufe die IT-Abteilung an. | سأتصل بقسم تقنية المعلومات. |\n| Wann kommt der Techniker? | متى يأتي الفنّي؟ |\n| Es ist wieder in Ordnung. | الأمر عاد سليمًا. |\n| Vielen Dank für die schnelle Hilfe. | شكرًا جزيلًا على المساعدة السريعة. |\n| Das dauert leider zwei Tage. | للأسف يستغرق ذلك يومين. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Büro in Dortmund hat einen Tag lang technische Probleme, und die Störung wird repariert.\nB. Herr Yilmaz kauft einen neuen Drucker für sein Büro.\nC. Eine Firma in Dortmund sucht neue Techniker.\nD. Die IT-Abteilung macht jeden Dienstag eine Pause.\n\n##### Aufgabe 2: Detailfragen\n- Was war am Dienstagmorgen im Büro in Dortmund kaputt?\n- Warum wurde die IT-Abteilung sofort angerufen?\n- Warum konnte der Techniker das Problem zuerst nicht lösen?\n- Wie mussten die Kolleginnen und Kollegen am Mittag arbeiten?\n- Was wurde gegen drei Uhr gemacht?\n- Was sagte Herr Yilmaz am Abend?\n\n##### Context Clues\n- **die Internetverbindung** – من السياق: الحاجة اللي بتخلي الكمبيوتر يوصل بالنت، ولما تكون *weg* الشغل بيقف.\n- **beschädigt** – من السياق: وصف لكابل في القبو، وده سبب إن النت قطع.\n- **verlegt** – من السياق: فعل بيتعمل على الكابل، معناه «اتمدّ».\n- **müsse** – من السياق: صيغة كلام منقول، لأن الكلام جاي بعد *sagte*."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Hattest du in letzter Zeit ein technisches Problem zu Hause?\n- Was machst du, wenn das Internet nicht funktioniert?\n- Wen rufst du an, wenn etwas kaputt ist?\n- Warum gehen technische Geräte so oft kaputt?\n- Wie lange wartest du normalerweise auf eine Reparatur?\n- Was ist schlimmer: kein Internet oder kein Warmwasser?\n- Wie könnte man Probleme mit der Technik im Alltag besser lösen?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem technischen Problem, das du selbst erlebt hast. Was war kaputt? Wer wurde angerufen? Wie lange hat die Reparatur gedauert? Erkläre am Ende, was du beim nächsten Mal anders machen würdest. Benutze mindestens drei Sätze im Passiv und einen Satz mit *deshalb*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن مشكلة تقنية حصلتلك بنفسك. إيه اللي كان باظ؟ مين اللي اتصلتوا بيه؟ والإصلاح خد قد إيه؟ وفي الآخر اشرح إيه اللي هتعمله بشكل مختلف المرة الجاية. استخدم 3 جمل على الأقل في المبني للمجهول وجملة واحدة بـ *deshalb*.\n\n##### Hilfreiche Sätze\n- Ich habe ein Problem mit ...\n- Die Technik funktioniert nicht, weil ...\n- Der ... ist kaputt.\n- Ich habe die IT-Abteilung angerufen.\n- Ein Techniker wurde geschickt.\n- Das Problem wurde schnell gelöst.\n- Beim nächsten Mal würde ich ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Reparatur“?",
+          "options": [
+            "الإصلاح",
+            "الطابعة",
+            "الكابل",
+            "الزبون"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الإصلاح"
+        },
+        {
+          "questionDe": "Was bedeutet „beschädigen“?",
+          "options": [
+            "يصلّح",
+            "يُتلف",
+            "يرسل",
+            "يبلغ"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يُتلف"
+        },
+        {
+          "questionDe": "Was bedeutet „schiefgehen“?",
+          "options": [
+            "يمشي غلط",
+            "يمشي بسرعة",
+            "يعمل جيدًا",
+            "ينتهي باكرًا"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يمشي غلط"
+        },
+        {
+          "questionDe": "„Der Drucker ___ von dem Techniker repariert.“",
+          "options": [
+            "hat",
+            "ist",
+            "wurde",
+            "wird sein"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "wurde"
+        },
+        {
+          "questionDe": "„Das Problem muss schnell ___ werden.“",
+          "options": [
+            "lösen",
+            "gelöst",
+            "löst",
+            "zu lösen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "gelöst"
+        },
+        {
+          "questionDe": "„Ein Kabel ist im Keller verlegt ___.”",
+          "options": [
+            "geworden",
+            "gewerden",
+            "worden",
+            "wird"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "worden"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Weil die Technik nicht funktionierte, wurde die IT-Abteilung angerufen.",
+            "Weil die Technik nicht funktionierte, die IT-Abteilung wurde angerufen.",
+            "Weil funktionierte die Technik nicht, wurde die IT-Abteilung angerufen.",
+            "Weil die Technik nicht funktionierte, wurde angerufen die IT-Abteilung."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Weil die Technik nicht funktionierte, wurde die IT-Abteilung angerufen."
+        },
+        {
+          "questionDe": "„Die Kunden wurden deshalb zu spät ___.”",
+          "options": [
+            "informieren",
+            "informiert",
+            "informierte",
+            "informieren worden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "informiert"
+        },
+        {
+          "questionDe": "„Ich habe ein Problem ___ meiner Waschmaschine.“",
+          "options": [
+            "mit",
+            "für",
+            "von",
+            "auf"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "mit"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Alles geht schief, deshalb wir brauchen eine schnelle Reparatur.",
+            "Alles geht schief, deshalb brauchen wir eine schnelle Reparatur.",
+            "Alles geht schief, deshalb brauchen eine schnelle Reparatur wir.",
+            "Alles geht schief, weil brauchen wir eine schnelle Reparatur."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Alles geht schief, deshalb brauchen wir eine schnelle Reparatur."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-10",
+    "subDe": "Technische Probleme",
+    "subAr": ""
+  }
+}

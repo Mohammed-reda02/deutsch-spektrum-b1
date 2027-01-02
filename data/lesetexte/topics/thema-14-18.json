@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-18",
+  "titleDe": "Umfrage-/Studienergebnisse",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "was-die-menschen-in-freiburg-wirklich-denken",
+      "titleDe": "Was die Menschen in Freiburg wirklich denken",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Einer Umfrage zufolge, die das Institut für Stadtforschung in Freiburg durchgeführt hat, fühlen sich fast 80 Prozent der Menschen in ihrem Viertel wohl. Laut einer zweiten Studie verbringen die Befragten aber durchschnittlich nur zwei Stunden pro Tag draußen. Eine Umfrage zum Thema Freizeit ergab, dass knapp die Hälfte der Menschen mehr Zeit mit der Familie verbringen möchte. Das sind die Ergebnisse einer Befragung unter 600 Personen zwischen zwanzig und fünfundsechzig Jahren. Etwa ein Drittel der Teilnehmer gab an, dass es zu wenige Treffpunkte im Viertel gibt. Die Forscher erklären diese Zahlen damit, dass viele Menschen heute im Homeoffice arbeiten und abends nur noch selten ausgehen.",
+          "ar": "وفقًا لاستطلاع أجراه معهد أبحاث المدينة في فرايبورغ، فإن قرابة 80 بالمئة من الناس يشعرون بالراحة في حيّهم. وبحسب دراسة ثانية، يقضي المشاركون في المتوسط ساعتين فقط في اليوم في الهواء الطلق. وقد أظهر استطلاع عن موضوع وقت الفراغ أن ما يقارب نصف الناس يرغبون في قضاء وقت أطول مع الأسرة. هذه هي نتائج استقصاء شمل 600 شخص تتراوح أعمارهم بين عشرين وخمسة وستين عامًا. وحوالي ثلث المشاركين أفادوا بأن أماكن اللقاء في الحي قليلة جدًا. والمختصون يفسّرون هذه الأرقام بأن كثيرًا من الناس يعملون اليوم من البيت ولا يخرجون مساءً إلا نادرًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Einer Umfrage zufolge, die das Institut für Stadtforschung in Freiburg durchgeführt hat, fühlen sich fast 80 Prozent der Menschen in ihrem Viertel wohl.",
+          "translationAr": "وفقًا لاستطلاع أجراه معهد أبحاث المدينة في فرايبورغ، فإن قرابة 80 بالمئة من الناس يشعرون بالراحة في حيّهم.",
+          "keyItems": [
+            "في استطلاع عملوه معهد أبحاث المدينة في فرايبورغ، تقريبًا 80% من الناس مرتاحين في حيّهم.",
+            "einer Umfrage zufolge معناها «حسب الاستطلاع»، والكلمتين جايين قبل الفعل.",
+            "die ... durchgeführt hat جملة وصف بترجع على Umfrage، وفعلها في الآخر.",
+            "sich wohlfühlen فعل بينفصل: fühlen ... wohl."
+          ],
+          "newExamples": [
+            {
+              "de": "Einer Umfrage zufolge, die ein Institut in Berlin durchgeführt hat, fühlen sich fast 60 Prozent der Jugendlichen in ihrer Schule wohl.",
+              "ar": "حسب استطلاع عمله معهد في برلين، تقريبًا 60% من الشباب مرتاحين في مدرستهم.",
+              "focus": ""
+            },
+            {
+              "de": "Einer Studie zufolge, die eine Universität in Mainz durchgeführt hat, fühlen sich viele alte Menschen in ihrer Wohnung wohl.",
+              "ar": "حسب دراسة عملتها جامعة في ماينتس، ناس كتير كبار مرتاحين في شققهم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Laut einer zweiten Studie verbringen die Befragten aber durchschnittlich nur zwei Stunden pro Tag draußen.",
+          "translationAr": "وبحسب دراسة ثانية، يقضي المشاركون في المتوسط ساعتين فقط في اليوم في الهواء الطلق.",
+          "keyItems": [
+            "بس دراسة تانية بتقول إن اللي اتسألوا بيقعدوا بره ساعتين بس في اليوم في المتوسط.",
+            "laut معناها «حسب / وفقًا لـ»، وبعدها داتيف: laut einer Studie.",
+            "durchschnittlich معناها «في المتوسط»، وبتيجي قبل الرقم.",
+            "draußen معناها «بره»، عكس drinnen."
+          ],
+          "newExamples": [
+            {
+              "de": "Laut einer zweiten Umfrage lesen die Befragten aber durchschnittlich nur zwanzig Minuten pro Tag.",
+              "ar": "بس حسب استطلاع تاني، اللي اتسألوا بيقروا 20 دقيقة بس في اليوم في المتوسط.",
+              "focus": ""
+            },
+            {
+              "de": "Laut einer neuen Studie schlafen die Teilnehmer aber durchschnittlich nur sechs Stunden pro Nacht.",
+              "ar": "بس حسب دراسة جديدة، المشاركين بيناموا 6 ساعات بس في الليلة في المتوسط.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Eine Umfrage zum Thema Freizeit ergab, dass knapp die Hälfte der Menschen mehr Zeit mit der Familie verbringen möchte.",
+          "translationAr": "وقد أظهر استطلاع عن موضوع وقت الفراغ أن ما يقارب نصف الناس يرغبون في قضاء وقت أطول مع الأسرة.",
+          "keyItems": [
+            "استطلاع عن وقت الفراغ طلّع إن قريب من نص الناس عايزين يقعدوا وقت أكتر مع العيلة.",
+            "zum Thema معناها «عن موضوع»، وzu + dem بتبقى zum.",
+            "ergab ماضي ergeben: «أظهر / طلّع نتيجة».",
+            "knapp die Hälfte معناها «قريب من النص»، مش «بالظبط النص»."
+          ],
+          "newExamples": [
+            {
+              "de": "Eine Umfrage zum Thema Arbeit ergab, dass knapp die Hälfte der Menschen weniger Stunden arbeiten möchte.",
+              "ar": "استطلاع عن موضوع الشغل طلّع إن قريب من نص الناس عايزين يشتغلوا ساعات أقل.",
+              "focus": ""
+            },
+            {
+              "de": "Eine Umfrage zum Thema Sport ergab, dass fast ein Drittel der Menschen mehr Bewegung möchte.",
+              "ar": "استطلاع عن الرياضة طلّع إن تقريبًا التلت عايزين حركة أكتر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Das sind die Ergebnisse einer Befragung unter 600 Personen zwischen zwanzig und fünfundsechzig Jahren.",
+          "translationAr": "هذه هي نتائج استقصاء شمل 600 شخص تتراوح أعمارهم بين عشرين وخمسة وستين عامًا.",
+          "keyItems": [
+            "دي نتايج استقصاء اتعمل مع 600 واحد، أعمارهم من 20 لـ 65 سنة.",
+            "Das sind بالجمع، لأن اللي بعدها جمع: die Ergebnisse.",
+            "unter 600 Personen معناها «بين / ضمن 600 شخص».",
+            "zwischen ... und ... للفترة بين رقمين."
+          ],
+          "newExamples": [
+            {
+              "de": "Das sind die Ergebnisse einer Befragung unter 250 Personen zwischen achtzehn und dreißig Jahren.",
+              "ar": "دي نتايج استقصاء مع 250 واحد أعمارهم من 18 لـ 30 سنة.",
+              "focus": ""
+            },
+            {
+              "de": "Das sind die Ergebnisse einer Befragung unter 90 Familien zwischen April und Juni.",
+              "ar": "دي نتايج استقصاء مع 90 عيلة بين أبريل ويونيو.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Etwa ein Drittel der Teilnehmer gab an, dass es zu wenige Treffpunkte im Viertel gibt.",
+          "translationAr": "وحوالي ثلث المشاركين أفادوا بأن أماكن اللقاء في الحي قليلة جدًا.",
+          "keyItems": [
+            "حوالي التلت من اللي شاركوا قالوا إن أماكن التجمع في الحي قليلة أوي.",
+            "angeben فعل بينفصل: gab ... an، ومعناه هنا «أفاد / ذكر».",
+            "es gibt بتيجي دايمًا بـ es، حتى لو اللي بعدها جمع.",
+            "zu wenige معناها «أقل من اللازم»، مش «قليل» وبس."
+          ],
+          "newExamples": [
+            {
+              "de": "Etwa ein Viertel der Teilnehmer gab an, dass es zu wenige Busse am Abend gibt.",
+              "ar": "حوالي الربع من المشاركين قالوا إن الباصات بالليل قليلة أوي.",
+              "focus": ""
+            },
+            {
+              "de": "Etwa die Hälfte der Befragten gab an, dass es zu wenige Parkplätze in der Stadt gibt.",
+              "ar": "حوالي نص اللي اتسألوا قالوا إن أماكن الركن في المدينة قليلة أوي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Die Forscher erklären diese Zahlen damit, dass viele Menschen heute im Homeoffice arbeiten und abends nur noch selten ausgehen.",
+          "translationAr": "والمختصون يفسّرون هذه الأرقام بأن كثيرًا من الناس يعملون اليوم من البيت ولا يخرجون مساءً إلا نادرًا.",
+          "keyItems": [
+            "الباحثين بيفسّروا الأرقام دي بأن ناس كتير بقوا يشتغلوا من البيت، وبالليل نادرًا ما بيخرجوا.",
+            "erklären ... damit, dass معناها «يفسّر بكده إن».",
+            "im Homeoffice arbeiten تعبير ثابت معناه «يشتغل من البيت».",
+            "nur noch selten معناها «بقى نادر جدًا»، وفيها إحساس التغيير."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Lehrer erklären diese Zahlen damit, dass viele Schüler heute zu Hause lernen und nur noch selten in die Bibliothek gehen.",
+              "ar": "المدرسين بيفسّروا الأرقام دي بأن طلبة كتير بقوا يتعلموا في البيت ونادرًا ما يروحوا المكتبة.",
+              "focus": ""
+            },
+            {
+              "de": "Die Ärzte erklären diese Zahlen damit, dass viele Menschen heute mehr sitzen und sich nur noch selten bewegen.",
+              "ar": "الدكاترة بيفسّروا الأرقام دي بأن ناس كتير بقوا يقعدوا أكتر وبيتحركوا نادر جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Umfrage — الاستطلاع\n- **Synonyme:** die Befragung, die Erhebung\n- **Beispiel:** Einer Umfrage zufolge fühlen sich 80 Prozent der Menschen wohl.\n\n##### die Studie — الدراسة\n- **Synonyme:** die Untersuchung, die Forschung\n- **Beispiel:** Laut einer zweiten Studie verbringen die Befragten nur zwei Stunden draußen.\n\n##### das Ergebnis — النتيجة\n- **Synonyme:** der Befund, das Resultat\n- **Beispiel:** Das sind die Ergebnisse einer Befragung unter 600 Personen.\n\n##### die Befragung — الاستقصاء\n- **Synonyme:** die Umfrage, das Interview\n- **Beispiel:** Die Befragung wurde unter 600 Personen durchgeführt.\n\n##### der Teilnehmer — المشارك\n- **Synonyme:** der Befragte, der Mitwirkende\n- **Beispiel:** Etwa ein Drittel der Teilnehmer gab an, dass es zu wenige Treffpunkte gibt.\n\n##### zufolge — وفقًا لـ\n- **Synonyme:** laut, nach Angaben von\n- **Beispiel:** Einer Umfrage zufolge fühlen sich fast 80 Prozent wohl.\n\n##### laut — بحسب\n- **Synonyme:** zufolge, nach Angaben von\n- **Beispiel:** Laut einer zweiten Studie sind die Menschen selten draußen.\n\n##### durchführen — يُجري\n- **Synonyme:** machen, realisieren\n- **Beispiel:** Das Institut hat die Umfrage durchgeführt.\n\n##### ergeben — يُسفر عن\n- **Synonyme:** zeigen, herauskommen\n- **Beispiel:** Eine Umfrage ergab, dass die Hälfte mehr Zeit mit der Familie möchte.\n\n##### angeben — يُفيد\n- **Synonyme:** nennen, erklären\n- **Beispiel:** Ein Drittel der Teilnehmer gab an, dass es zu wenige Treffpunkte gibt.\n\n##### die Hälfte — النصف\n- **Erklärung:** genau die Mitte von etwas, 50 Prozent\n- **Beispiel:** Knapp die Hälfte der Menschen möchte mehr Zeit mit der Familie.\n\n##### das Drittel — الثلث\n- **Erklärung:** einer von drei gleichen Teilen\n- **Beispiel:** Etwa ein Drittel der Teilnehmer gab an, dass es zu wenige Treffpunkte gibt.\n\n##### durchschnittlich — في المتوسط\n- **Synonyme:** im Schnitt, normalerweise\n- **Beispiel:** Die Befragten verbringen durchschnittlich zwei Stunden pro Tag draußen.\n\n##### der Treffpunkt — مكان اللقاء\n- **Synonyme:** der Sammelpunkt, der Ort zum Treffen\n- **Beispiel:** Es gibt zu wenige Treffpunkte im Viertel.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| eine Umfrage durchführen | يجري استطلاعًا |\n| einer Umfrage zufolge | وفقًا لاستطلاع |\n| laut einer Studie | حسب دراسة |\n| Das sind die Ergebnisse einer Umfrage. | هذه نتائج استطلاع. |\n| Eine Umfrage zum Thema ergab, dass ... | استطلاع عن الموضوع أظهر أنّ ... |\n| die Hälfte der Befragten | نصف من شملهم الاستقصاء |\n| ein Drittel der Teilnehmer | ثلث المشاركين |\n| durchschnittlich zwei Stunden | ساعتين في المتوسط |\n| im Homeoffice arbeiten | يعمل من البيت |\n| Angaben machen | يقدم بيانات |\n| etwas mit Zahlen erklären | يفسّر شيئًا بالأرقام |\n| sich wohlfühlen | يشعر بالراحة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| zweit | الثاني | eine zweite Studie |\n| durchschnittlich | متوسط | durchschnittlich zwei Stunden |\n| knapp | قرابة | knapp die Hälfte |\n| wenig | قليل | zu wenige Treffpunkte |\n| viele | كثير | viele Menschen |\n| persönlich | شخصي | persönliche Treffen |\n| deutlich | واضح | ein deutlicher Unterschied |\n| alt | كبير في السن | ältere Menschen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die zweite Studie (مؤنث، Nominativ ← -e)\n- die knappe Hälfte (مؤنث، Nominativ ← -e)\n- in dem kleinen Viertel (محايد، Dativ ← -en)\n- den letzten Treffpunkt (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة اللي الأداة مش حاملة.\n- eine zweite Studie (مؤنث، Nominativ ← -e)\n- ein großes Problem (محايد، Nominativ ← -es)\n- ein wichtiger Treffpunkt (مذكر، Nominativ ← -er)\n- mit einer neuen Studie (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (بعد Zahlen و viele, wenige, einige):** نهاية قوية.\n- viele junge Menschen (جمع، Nominativ ← -e)\n- zu wenige offene Treffpunkte (جمع، Akkusativ ← -e)\n- einige ältere Teilnehmer (جمع، Nominativ ← -e)\n\n**4. المقارنة:** *-er* للمقارنة و*am ... -sten* للأعلى.\n- alt ← älter ← am ältesten\n- Die Älteren gehen seltener aus als die Jüngeren. (الكبار بيخرجوا أقل من الشباب)\n- Freiburg ist kleiner als Berlin. (فرايبورغ أصغر من برلين)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Angaben zur Quelle: zufolge und laut\n*Zufolge* بتيجي بعد الاسم (Dativ) وغالبًا في أول الجملة. *Laut* بتيجي قبله وبتاخد الداتيف كمان.\n- Einer Umfrage zufolge sind die Menschen zufrieden. — وفقًا لاستطلاع، الناس راضية.\n- Laut einer Studie verbringen sie wenig Zeit draußen. — حسب دراسة، هم بيقضوا وقت قليل بره.\n- Laut den Forschern ist das Problem bekannt. — حسب الباحثين، المشكلة معروفة.\n**Hinweis:** بعد *laut* و*zufolge* مفيش أداة تعريف للجملة، وبنجيب الكلام من غير تغيير.\n\n##### B. Zahlen und Anteile ausdrücken\nنسب وأجزاء: *die Hälfte*, *ein Drittel*, *ein Viertel*, *zwei Drittel*، وقبلها بنستخدم *fast*, *knapp*, *etwa*, *rund*, *mehr als*.\n- Fast 80 Prozent der Menschen sind zufrieden. — قرابة 80% من الناس راضية.\n- Knapp die Hälfte möchte mehr Zeit mit der Familie. — قريب من النص عايزين وقت أكتر مع العيلة.\n- Mehr als ein Drittel der Befragten arbeitet im Homeoffice. — أكتر من التلت بيشتغلوا من البيت.\n**Hinweis:** بعد *die Hälfte*, *ein Drittel* بنستخدم *der + Genitiv*: *die Hälfte der Menschen*.\n\n##### C. Indirekte Rede mit dass\nلما ننقل كلام الناس أو نتيجة استطلاع، بنستخدم *dass* والفعل بيروح الآخر. ولو الجملة في الماضي بنحول الفعل للماضي كمان.\n- Eine Umfrage ergab, dass die Menschen zufrieden sind. — استطلاع أظهر إن الناس راضية.\n- Ein Teilnehmer gab an, dass es zu wenige Treffpunkte gibt. — مشارك أفاد إن أماكن اللقاء قليلة.\n- Die Forscher sagten, dass viele Menschen nur selten ausgehen. — الباحثين قالوا إن ناس كتير نادرًا ما بيخرجوا.\n**Hinweis:** في الأخبار الرسمية بنشوف كمان صيغة *sei* و*habe*، لكن في B1 *dass* مع الفعل العادي كفاية.\n\n##### D. Passiv bei Umfragen\nالاستطلاعات بتتحكي غالبًا بالمبني للمجهول، لأن اللي عمل الحاجة مش مهم.\n- 600 Personen wurden befragt. — 600 شخص اتعمل معاهم استقصاء.\n- Die Fragen wurden im Internet gestellt. — الأسئلة اتحطت على النت.\n- Die Ergebnisse werden nächste Woche veröffentlicht. — النتايج هتتنشر الأسبوع الجاي.\n**Hinweis:** *werden + Partizip II*. الماضي: *wurden befragt*، والمستقبل: *werden veröffentlicht*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Einer Umfrage zufolge ... | وفقًا لاستطلاع ... |\n| Laut einer Umfrage ... | حسب استطلاع ... |\n| Laut einer Studie ... | حسب دراسة ... |\n| Das sind die Ergebnisse einer Umfrage. | هذه نتائج استطلاع. |\n| Eine Umfrage zum Thema ergab, dass ... | استطلاع عن الموضوع أظهر أنّ ... |\n| Die Studie zeigt, dass ... | الدراسة بتوضح إن ... |\n| Fast die Hälfte der Befragten ... | قرابة نص اللي اتسألوا ... |\n| Etwa ein Drittel der Teilnehmer ... | حوالي تلث المشاركين ... |\n| Mehr als 80 Prozent ... | أكتر من 80% ... |\n| Die Zahl der Befragten war ... | عدد اللي اتسألوا كان ... |\n| Viele Menschen gaben an, dass ... | ناس كتير أفادوا بأن ... |\n| Die Forscher erklären das damit, dass ... | الباحثين بيفسّروا ده بأن ... |\n| Das überrascht mich nicht. | ده مش بيفاجئني. |\n| Das finde ich interessant. | أنا شايف ده مثير للاهتمام. |\n| Ich glaube, die Zahlen stimmen. | أنا أعتقد إن الأرقام صح. |\n| Ich bin anderer Meinung. | أنا رأيي مختلف. |\n| In meinem Alltag sehe ich das auch. | في يومي أنا كمان بشوف ده. |\n| Bei uns ist das anders. | عندنا الحكاية مختلفة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Institut in Freiburg sucht neue Mitarbeiter für eine Studie.\nB. Zwei Umfragen zeigen, wie die Menschen in Freiburg ihren Alltag erleben.\nC. Die Stadt Freiburg will alle Treffpunkte im Viertel schließen.\nD. Die Forscher erklären, warum Freiburg größer als Berlin ist.\n\n##### Aufgabe 2: Detailfragen\n- Wie viele Menschen fühlen sich in ihrem Viertel wohl?\n- Wie lange sind die Befragten durchschnittlich draußen?\n- Was wünscht sich knapp die Hälfte der Menschen?\n- Wie viele Personen haben an der Befragung teilgenommen?\n- Welche Altersgruppe wurde befragt?\n- Wie erklären die Forscher die Zahlen?\n\n##### Context Clues\n- **durchgeführt** – من السياق: فعل مرتبط بالدراسة والاستطلاع، يعني «اتعمل».\n- **ergab** – من السياق: الفعل اللي بييجي بعد ذكر الاستطلاع وقبل النتيجة.\n- **knapp** – من السياق: بتقول إن الرقم قريب من النص لكن مش بالظبط.\n- **gab an** – من السياق: فعل منفصل بيدخل كلام المشاركين."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Glaubst du den Ergebnissen von Umfragen?\n- Wie viel Zeit verbringst du durchschnittlich draußen?\n- Möchtest du mehr Zeit mit deiner Familie verbringen?\n- Gibt es in deinem Viertel genug Treffpunkte?\n- Arbeitest du manchmal im Homeoffice?\n- Was würdest du in deiner Stadt gern ändern?\n- Wie oft gehst du abends aus?\n\n##### Sprechaufgabe\n**Deutsch:** Stell dir vor, du hast eine kleine Umfrage in deinem Viertel gemacht. Berichte in 1–2 Minuten über die Ergebnisse: Wie viele Menschen haben mitgemacht? Was war das wichtigste Ergebnis? Benutze *einer Umfrage zufolge* oder *laut einer Umfrage*, mindestens zwei *dass*-Sätze und zwei Zahlen mit *fast*, *knapp* oder *etwa*.\n\n**بالعربية:** تخيّل إنك عملت استطلاع صغير في حيّك. احكي في دقيقة إلى دقيقتين عن النتايج: كام واحد شارك؟ وإيه أهم نتيجة؟ استخدم *einer Umfrage zufolge* أو *laut einer Umfrage*، وجملتين على الأقل بـ *dass*، ورقمين مع *fast* أو *knapp* أو *etwa*.\n\n##### Hilfreiche Sätze\n- Ich habe eine kleine Umfrage gemacht.\n- Laut meiner Umfrage ...\n- Fast die Hälfte der Menschen hat gesagt, dass ...\n- Etwa ein Drittel möchte ...\n- Das Ergebnis hat mich überrascht.\n- Die meisten Menschen sind damit zufrieden.\n- Ich denke, die Zahlen zeigen ein echtes Problem."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Umfrage“?",
+          "options": [
+            "الدراسة",
+            "الاستطلاع",
+            "النتيجة",
+            "المشارك"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الاستطلاع"
+        },
+        {
+          "questionDe": "Was bedeutet „durchschnittlich“?",
+          "options": [
+            "في المتوسط",
+            "نادرًا",
+            "قرابة",
+            "في الخارج"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "في المتوسط"
+        },
+        {
+          "questionDe": "Was bedeutet „der Treffpunkt“?",
+          "options": [
+            "مكان اللقاء",
+            "الحي",
+            "الثلث",
+            "الباحث"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "مكان اللقاء"
+        },
+        {
+          "questionDe": "„___ einer Studie verbringen die Menschen wenig Zeit draußen.“",
+          "options": [
+            "Zufolge",
+            "Laut",
+            "Nachdem",
+            "Trotz"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Laut"
+        },
+        {
+          "questionDe": "„Etwa ein Drittel der Teilnehmer ___ an, dass es zu wenige Treffpunkte gibt.“",
+          "options": [
+            "gab",
+            "gaben",
+            "gebe",
+            "gegeben"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "gab"
+        },
+        {
+          "questionDe": "„600 Personen ___ befragt.“ Welche Form passt?",
+          "options": [
+            "wurden",
+            "wurde",
+            "werden befragt worden",
+            "hat befragt"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wurden"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Eine Umfrage ergab, dass die Menschen sind zufrieden.",
+            "Eine Umfrage ergab, dass die Menschen zufrieden sind.",
+            "Eine Umfrage ergab, dass sind die Menschen zufrieden.",
+            "Eine Umfrage ergab, die Menschen zufrieden sind."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Eine Umfrage ergab, dass die Menschen zufrieden sind."
+        },
+        {
+          "questionDe": "„Knapp ___ Hälfte der Menschen möchte mehr Zeit mit der Familie.“",
+          "options": [
+            "der",
+            "die",
+            "dem",
+            "den"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "die"
+        },
+        {
+          "questionDe": "„Die Forscher erklären diese Zahlen ___, dass viele im Homeoffice arbeiten.“",
+          "options": [
+            "damit",
+            "womit",
+            "dafür",
+            "darum"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "damit"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Laut einer Studie die Menschen fühlen sich wohl.",
+            "Laut einer Studie fühlen sich die Menschen wohl.",
+            "Laut eine Studie fühlen die Menschen sich wohl.",
+            "Laut einer Studie die Menschen sich wohl fühlen."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Laut einer Studie fühlen sich die Menschen wohl."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-18",
+    "subDe": "Umfrage-/Studienergebnisse",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-04",
+  "titleDe": "Tagesablauf, alltägliche Aktivitäten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-tag-der-gut-funktioniert",
+      "titleDe": "Ein Tag, der gut funktioniert",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Marlene steht jeden Werktag um fünf Uhr auf, weil die kleine Bäckerei schon um sechs öffnet. Sie wäscht sich schnell, zieht ihre weiße Schürze an und beeilt sich mit dem Fahrrad. Im Laden bedient sie die ersten Kunden, räumt die Regale auf und ruft manchmal die Lieferanten an. Um zwei Uhr macht sie Feierabend, kauft im Supermarkt ein und ruht sich zu Hause eine halbe Stunde aus. Am Nachmittag trifft sie sich mit ihrer Schwester im Park, und beide freuen sich auf einen ruhigen Kaffee. Abends sieht sie eine Serie im Fernsehen an, doch meistens schläft sie schon vor dem Ende ein.",
+          "ar": "تستيقظ مارلينه كل يوم عمل في الساعة الخامسة، لأن المخبز الصغير يفتح في السادسة. تغسل وجهها بسرعة، وترتدي مريولها الأبيض، وتُسرع بالدراجة. في المحل تخدم أول العملاء، وترتّب الرفوف، وأحيانًا تتصل بالمورّدين. في الساعة الثانية تنتهي من العمل، وتشتري من السوبر ماركت، وتستريح في البيت نصف ساعة. بعد الظهر تلتقي بأختها في الحديقة، وكلتاهما تتشوّق لقهوة هادئة. وفي المساء تشاهد مسلسلًا في التلفاز، لكنها غالبًا ما تنام قبل النهاية."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Marlene steht jeden Werktag um fünf Uhr auf, weil die kleine Bäckerei schon um sechs öffnet.",
+          "translationAr": "تستيقظ مارلينه كل يوم عمل في الساعة الخامسة، لأن المخبز الصغير يفتح في السادسة.",
+          "keyItems": [
+            "مارلينه بتصحى كل يوم شغل الساعة 5، لأن المخبز الصغير بيفتح الساعة 6.",
+            "aufstehen فعل منفصل: steht ... auf، والبادئة رجعت آخر الجملة الرئيسية.",
+            "jeden Werktag في النصب، لأنها زمن متكرر، ومعناها «كل يوم شغل».",
+            "في جملة weil الفعل بيرجع متصل تاني: öffnet في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Karim steht jeden Werktag um sechs Uhr auf, weil sein Büro schon um sieben öffnet.",
+              "ar": "كريم بيصحى كل يوم شغل الساعة 6، لأن مكتبه بيفتح الساعة 7.",
+              "focus": ""
+            },
+            {
+              "de": "Frau Lang steht jeden Werktag um vier Uhr auf, weil ihr Café schon um halb fünf öffnet.",
+              "ar": "مس لانج بتصحى كل يوم شغل الساعة 4، لأن الكافيه بتاعها بيفتح 4:30.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie wäscht sich schnell, zieht ihre weiße Schürze an und beeilt sich mit dem Fahrrad.",
+          "translationAr": "تغسل وجهها بسرعة، وترتدي مريولها الأبيض، وتُسرع بالدراجة.",
+          "keyItems": [
+            "بتغسل وشها بسرعة، وبتلبس المريول الأبيض، وبتسرّع بالعجلة.",
+            "sich waschen فعل انعكاسي، والضمير sich بيرجع على الفاعل.",
+            "anziehen فعل منفصل: zieht ... an، وihre weiße Schürze في النصب.",
+            "sich beeilen mit + Dativ، ومعناها «يستعجل في حاجة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Er wäscht sich schnell, zieht seine blaue Jacke an und beeilt sich mit dem Bus.",
+              "ar": "بيغسل وشه بسرعة، ويلبس جاكيته الزرقاء، ويسرّع بالباص.",
+              "focus": ""
+            },
+            {
+              "de": "Sie wäscht sich kurz, zieht ihre schwarzen Schuhe an und beeilt sich mit der U-Bahn.",
+              "ar": "بتغسل وشها بسرعة، وتلبس جزمتها السودا، وتسرّع بالمترو.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Im Laden bedient sie die ersten Kunden, räumt die Regale auf und ruft manchmal die Lieferanten an.",
+          "translationAr": "في المحل تخدم أول العملاء، وترتّب الرفوف، وأحيانًا تتصل بالمورّدين.",
+          "keyItems": [
+            "في المحل بتخدم أول الزباين، وبترتب الرفوف، وساعات بتتصل بالموردين.",
+            "aufräumen وanrufen منفصلين: räumt ... auf وruft ... an.",
+            "die ersten Kunden جمع في النصب، والصفة خدت -en.",
+            "manchmal ظرف تكرار، بييجي عادة قبل الفعل أو بعده."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Büro beantwortet er die ersten E-Mails, ordnet die Unterlagen und ruft manchmal die Kunden an.",
+              "ar": "في المكتب بيرد على أول الإيميلات، ويرتب الأوراق، وساعات بيتصل بالزباين.",
+              "focus": ""
+            },
+            {
+              "de": "Im Café bedient sie die ersten Gäste, putzt die Tische und ruft manchmal den Chef an.",
+              "ar": "في الكافيه بتخدم أول الضيوف، وبتنضف الترابيزات، وساعات بتتصل بالمدير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Um zwei Uhr macht sie Feierabend, kauft im Supermarkt ein und ruht sich zu Hause eine halbe Stunde aus.",
+          "translationAr": "في الساعة الثانية تنتهي من العمل، وتشتري من السوبر ماركت، وتستريح في البيت نصف ساعة.",
+          "keyItems": [
+            "الساعة 2 بتخلص شغل، وبتشتري من السوبر ماركت، وبعدين بتستريح في البيت نص ساعة.",
+            "Feierabend machen تعبير ثابت معناه «يخلص شغل اليوم».",
+            "einkaufen منفصل: kauft ... ein.",
+            "sich ausruhen انعكاسي، وzu Hause معناها «في البيت» مش «للبيت»."
+          ],
+          "newExamples": [
+            {
+              "de": "Um vier Uhr macht er Feierabend, kauft im Bioladen ein und ruht sich zu Hause eine Stunde aus.",
+              "ar": "الساعة 4 بيخلص شغل، وبيشتري من محل الأورجانيك، وبيستريح في البيت ساعة.",
+              "focus": ""
+            },
+            {
+              "de": "Um eins macht sie Feierabend, kauft auf dem Markt ein und ruht sich im Garten eine Viertelstunde aus.",
+              "ar": "الساعة 1 بتخلص شغل، وبتشتري من السوق، وبتستريح في الجنينة ربع ساعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Nachmittag trifft sie sich mit ihrer Schwester im Park, und beide freuen sich auf einen ruhigen Kaffee.",
+          "translationAr": "بعد الظهر تلتقي بأختها في الحديقة، وكلتاهما تتشوّق لقهوة هادئة.",
+          "keyItems": [
+            "بعد الضهر بتقابل أختها في الجنينة، والاتنين مستمتعين بمجرد التفكير في قهوة هادية.",
+            "sich treffen mit + Dativ: trifft sie sich mit ihrer Schwester.",
+            "sich freuen auf + Akkusativ = متشوق لحاجة جاية.",
+            "beide معناها «الاتنين»، وبتستخدم للفاعل المشترك."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend trifft er sich mit seinem Bruder im Café, und beide freuen sich auf ein langes Gespräch.",
+              "ar": "بالليل بيقابل أخوه في القهوة، والاتنين متشوقين لكلام طويل.",
+              "focus": ""
+            },
+            {
+              "de": "Am Wochenende trifft sie sich mit ihrer Freundin am See, und beide freuen sich auf einen warmen Tag.",
+              "ar": "في الويك إند بتقابل صاحبتها على البحيرة، والاتنين متشوقين ليوم دافي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Abends sieht sie eine Serie im Fernsehen an, doch meistens schläft sie schon vor dem Ende ein.",
+          "translationAr": "وفي المساء تشاهد مسلسلًا في التلفاز، لكنها غالبًا ما تنام قبل النهاية.",
+          "keyItems": [
+            "بالليل بتتفرج على مسلسل، لكن غالبًا بتنام قبل ما يخلص.",
+            "fernsehen وansehen: هنا sieht ... an (يشاهد) مع im Fernsehen (في التلفاز).",
+            "einschlafen منفصل: schläft ... ein، ومعناه «يغلب عليه النوم».",
+            "doch هنا بمعنى «لكن»، أقوى شوية من aber في الكلام."
+          ],
+          "newExamples": [
+            {
+              "de": "Abends sieht er einen Film im Fernsehen an, doch meistens schläft er schon nach zehn Minuten ein.",
+              "ar": "بالليل بيتفرج على فيلم، لكن غالبًا بينام بعد 10 دقايق.",
+              "focus": ""
+            },
+            {
+              "de": "Abends sieht sie eine Reportage im Internet an, doch meistens schläft sie schon auf dem Sofa ein.",
+              "ar": "بالليل بتتفرج على ريبورتاج على النت، لكن غالبًا بتنام على الكنبة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Werktag — يوم العمل\n- **Erklärung:** ein Tag von Montag bis Freitag, an dem man arbeitet\n- **Beispiel:** Marlene steht jeden Werktag um fünf Uhr auf.\n\n##### aufstehen — يستيقظ\n- **Synonyme:** sich erheben, aus dem Bett steigen\n- **Beispiel:** Marlene steht jeden Werktag um fünf Uhr auf.\n\n##### die Schürze — المريلة\n- **Erklärung:** ein Kleidungsstück, das die Kleidung beim Arbeiten schützt\n- **Beispiel:** Sie zieht ihre weiße Schürze an.\n\n##### sich beeilen — يستعجل\n- **Synonyme:** sich sputen, eilen\n- **Beispiel:** Sie beeilt sich mit dem Fahrrad.\n\n##### bedienen — يخدم (عميلًا)\n- **Erklärung:** einem Kunden helfen und ihm etwas bringen\n- **Beispiel:** Im Laden bedient sie die ersten Kunden.\n\n##### aufräumen — يرتب\n- **Synonyme:** Ordnung machen, zusammenräumen\n- **Beispiel:** Sie räumt die Regale auf.\n\n##### das Regal — الرف\n- **Erklärung:** ein Brett an der Wand oder im Schrank für Sachen\n- **Beispiel:** Sie räumt die Regale auf.\n\n##### der Lieferant — المورّد\n- **Erklärung:** eine Firma oder Person, die Waren bringt\n- **Beispiel:** Manchmal ruft sie die Lieferanten an.\n\n##### Feierabend machen — ينتهي من العمل\n- **Erklärung:** mit der Arbeit für den Tag aufhören\n- **Beispiel:** Um zwei Uhr macht sie Feierabend.\n\n##### sich ausruhen — يستريح\n- **Synonyme:** sich erholen, ausspannen\n- **Beispiel:** Sie ruht sich zu Hause eine halbe Stunde aus.\n\n##### sich freuen auf — يتطلع إلى\n- **Synonyme:** sich auf etwas freuen\n- **Beispiel:** Beide freuen sich auf einen ruhigen Kaffee.\n\n##### einschlafen — يغلبه النوم\n- **Synonyme:** in den Schlaf fallen\n- **Beispiel:** Meistens schläft sie schon vor dem Ende ein.\n\n##### die Serie — المسلسل\n- **Erklärung:** eine Fernsehsendung in vielen Folgen\n- **Beispiel:** Abends sieht sie eine Serie im Fernsehen an.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| um sieben Uhr aufstehen | يصحى الساعة 7 |\n| frühstücken | يفطر |\n| Gymnastik machen | يعمل رياضة صباحية |\n| ins Büro fahren | يروح المكتب |\n| eine Besprechung haben | عنده اجتماع |\n| Kollegen anrufen | يتصل بالزمايل |\n| Mittagspause machen | ياخد بريك الغدا |\n| einkaufen gehen | يروح يشتري |\n| ein Praktikum machen | يعمل تدريب |\n| in der Bibliothek sitzen | يقعد في المكتبة |\n| ausgehen | يخرج |\n| ins Bett gehen | يروح ينام |\n| sich Zeit nehmen | يخصص وقت |\n| den Tag planen | يخطط اليوم |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| weiß | أبيض | ihre weiße Schürze |\n| erst | الأول | die ersten Kunden |\n| halb | نص | eine halbe Stunde |\n| klein | صغير | eine kleine Bäckerei |\n| ruhig | هادي | ein ruhiger Kaffee |\n| voll | كامل | ein voller Tag |\n| müde | تعبان | sie ist müde |\n| letzt | الأخير | die letzte Stunde |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، و*-en* في الحالات التانية.\n- die weiße Schürze (مؤنث، Akkusativ ← -e)\n- der letzte Kunde (مذكر، Nominativ ← -e)\n- den kleinen Laden (مذكر، Akkusativ ← -en)\n- in der kleinen Bäckerei (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein voller Tag (مذكر، Nominativ ← -er)\n- eine halbe Stunde (مؤنث، Akkusativ ← -e)\n- einen ruhigen Abend (مذكر، Akkusativ ← -en)\n- mit einem kleinen Fahrrad (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige):** الصفة بتاخد نهاية قوية.\n- viele kleine Läden (جمع، Nominativ ← -e)\n- einige ruhige Minuten (جمع، Akkusativ ← -e)\n- weiße Schürzen (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والمقارنة بـ*als*، والتفضيل بـ*am ... -sten*.\n- früh ← früher ← am frühesten\n- Marlene steht früher auf als ihre Schwester. (مارلينه بتصحى بدري أكتر من أختها)\n- Der Samstag ist der ruhigste Tag in der Bäckerei. (السبت أهدى يوم في المخبز)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Trennbare Verben im Präsens\nالأفعال اللي بتبدأ بـ*auf-, an-, ein-, aus-, fern-, mit-* بتفصل في الجملة الرئيسية.\n- aufstehen → **steht ... auf**: *Sie steht um fünf Uhr auf.*\n- anziehen → **zieht ... an**: *Sie zieht ihre Schürze an.*\n- aufräumen → **räumt ... auf**: *Sie räumt die Regale auf.*\n- anrufen → **ruft ... an**: *Sie ruft die Lieferanten an.*\n- einkaufen → **kauft ... ein**: *Sie kauft im Supermarkt ein.*\n- einschlafen → **schläft ... ein**: *Sie schläft vor dem Ende ein.*\n**Hinweis:** في الجملة الثانوية الفعل بيرجع متصل: *..., weil die Bäckerei früh öffnet* و*..., weil sie um fünf Uhr aufsteht.*\n\n##### B. Reflexive Verben\nالأفعال الانعكاسية بتحتاج ضمير بيرجع على الفاعل، وده بيتغير حسب الشخص.\n- ich wasche **mich** – du wäschst **dich** – er/sie wäscht **sich**\n- wir beeilen **uns** – ihr beeilt **euch** – sie beeilen **sich**\n- Sie wäscht **sich** schnell. — بتغسل وشها بسرعة.\n- Sie ruht **sich** eine halbe Stunde aus. — بتستريح نص ساعة.\n- Wir treffen **uns** im Park. — بنتقابل في الجنينة.\n**Hinweis:** بعض الأفعال بتاخد ضمير في الداتيف: *Ich wasche **mir** die Hände.* (بغسل إيديا)\n\n##### C. Verben mit festen Präpositionen\nبعض الأفعال بتيجي مع حرف جر ثابت، والحرف ده هو اللي بيحدد الحالة.\n- **sich freuen auf** + Akkusativ: *Ich freue mich auf den Urlaub.* — متشوق للأجازة.\n- **sich beeilen mit** + Dativ: *Sie beeilt sich mit dem Fahrrad.* — بتسرّع بالعجلة.\n- **sich treffen mit** + Dativ: *Er trifft sich mit seinem Bruder.* — بيتقابل مع أخوه.\n- **warten auf** + Akkusativ: *Ich warte auf den Bus.* — مستني الباص.\n- **sprechen über** + Akkusativ: *Wir sprechen über den Tag.* — بنتكلم عن اليوم.\n**Hinweis:** في السؤال بنستخدم *worauf* أو *auf wen*: *Worauf freust du dich?*\n\n##### D. Reihenfolge im Tagesablauf\nعشان تحكي يومك بالترتيب، في كلمات ربط جاهزة بتحل مكان كتير من الشرح.\n- **zuerst** — في الأول: *Zuerst stehe ich auf.*\n- **dann / danach** — بعدين: *Danach frühstücke ich.*\n- **anschließend** — بعد كده على طول: *Anschließend fahre ich zur Arbeit.*\n- **mittags / nachmittags / abends** — الضهر / بعد الضهر / بالليل.\n- **schließlich / zum Schluss** — في الآخر: *Zum Schluss gehe ich ins Bett.*\n**Hinweis:** *dann* و*danach* بيخلّوا الفعل في الموضع التاني: *Danach **frühstücke** ich.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Martina steht meistens um 7 Uhr auf. | مارتينا بتصحى غالبًا الساعة 7. |\n| Um 7.30 Uhr frühstückt sie. | الساعة 7:30 بتفطر. |\n| Danach macht sie Gymnastik. | بعد كده بتعمل رياضة. |\n| Um 8 Uhr fährt sie ins Büro. | الساعة 8 بتروح المكتب. |\n| Von 8.30 bis 12 Uhr arbeitet sie. | من 8:30 لـ12 بتشتغل. |\n| Sie schreibt viele E-Mails und Berichte. | بتكتب إيميلات وتقارير كتير. |\n| Sie hat jeden Tag eine Besprechung. | عندها اجتماع كل يوم. |\n| Sie ruft manchmal Kollegen an. | ساعات بتتصل بالزمايل. |\n| Um 12 Uhr macht sie Mittagspause. | الساعة 12 بتاخد بريك الغدا. |\n| Dort kauft sie ein. | بتشتري من هناك. |\n| Er besucht Vorlesungen und Seminare. | بيحضر محاضرات وسيمينارات. |\n| Er macht auch ein Praktikum. | بيعمل تدريب كمان. |\n| Abends sitzt er in der Bibliothek. | بالليل بيقعد في المكتبة. |\n| Danach geht er aus. | بعد كده بيخرج. |\n| Um 24 Uhr geht er ins Bett. | الساعة 12 بالليل بيروح ينام. |\n| Sie treibt viel Sport. | بتعمل رياضة كتير. |\n| Sie hören Radio. | بيسمعوا راديو. |\n| Abends sehen sie fern. | بالليل بيتفرجوا على التلفاز. |\n| Ich räume mein Zimmer auf. | برتب أوضتي. |\n| Ich ruhe mich eine Stunde aus. | بستريح ساعة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Marlene sucht eine neue Wohnung in der Nähe der Bäckerei.\nB. Marlene beschreibt ihren regelmäßigen Tagesablauf mit Arbeit, Einkaufen und Familie.\nC. Marlene erklärt, wie man Brot zu Hause backt.\nD. Marlene fährt jeden Abend zu ihrer Schwester in eine andere Stadt.\n\n##### Aufgabe 2: Detailfragen\n- Wann steht Marlene auf, und warum so früh?\n- Was zieht sie an, und wie fährt sie zur Arbeit?\n- Welche drei Dinge macht sie im Laden?\n- Wann macht sie Feierabend, und was macht sie danach?\n- Mit wem trifft sie sich am Nachmittag, und worauf freuen sich beide?\n- Was macht sie am Abend, und was passiert meistens dabei?\n\n##### Context Clues\n- **Werktag** – من السياق: يوم فيه شغل، عكس الويك إند، وبيبدأ بدري.\n- **bedient** – من السياق: الفعل مرتبط بالزباين في محل، يعني يخدمهم.\n- **Feierabend** – من السياق: الكلمة بتيجي مع الساعة 2 وبعدها راحة، يعني نهاية الشغل.\n- **einschlafen** – من السياق: حاجة بتحصل قبل نهاية المسلسل، يعني النوم بيغلبها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wann stehst du an einem normalen Tag auf?\n- Was machst du zuerst am Morgen: duschen, frühstücken oder Kaffee trinken?\n- Wie fährst du zur Arbeit oder zur Schule?\n- Was machst du in der Mittagspause?\n- Wann machst du Feierabend, und was machst du danach?\n- Triffst du dich am Nachmittag oft mit Freunden oder mit deiner Familie?\n- Was machst du am Abend, bevor du ins Bett gehst?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten deinen Tagesablauf von morgens bis abends. Benutze mindestens vier trennbare Verben (*aufstehen, anziehen, einkaufen, anrufen, einschlafen*) und zwei reflexive Verben (*sich waschen, sich beeilen, sich ausruhen*). Ordne die Sätze mit *zuerst, dann, danach* und *zum Schluss*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن يومك من الصبح لحد بالليل. استخدم أربعة أفعال منفصلة على الأقل (*aufstehen, anziehen, einkaufen, anrufen, einschlafen*) وفعلين انعكاسيين (*sich waschen, sich beeilen, sich ausruhen*)، ورتّب الكلام بـ*zuerst, dann, danach, zum Schluss*.\n\n##### Hilfreiche Sätze\n- Ich stehe jeden Tag um ... auf.\n- Zuerst wasche ich mich und ziehe mich an.\n- Danach fahre ich mit dem Bus zur Arbeit.\n- In der Mittagspause ruhe ich mich ein bisschen aus.\n- Um ... mache ich Feierabend und kaufe noch ein.\n- Am Nachmittag treffe ich mich mit ...\n- Abends sehe ich fern und schlafe schnell ein."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Lieferant“?",
+          "options": [
+            "المورّد",
+            "الرف",
+            "المريول",
+            "الزبون"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المورّد"
+        },
+        {
+          "questionDe": "Was bedeutet „sich beeilen“?",
+          "options": [
+            "يستريح",
+            "يستعجل",
+            "يرتب",
+            "يفتح"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يستعجل"
+        },
+        {
+          "questionDe": "Was bedeutet „Feierabend machen“?",
+          "options": [
+            "يبدأ الشغل",
+            "يخلص الشغل",
+            "ياخد بريك",
+            "يروح ينام"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يخلص الشغل"
+        },
+        {
+          "questionDe": "„Sie zieht ihre ___ Schürze an.“",
+          "options": [
+            "weiß",
+            "weiße",
+            "weißer",
+            "weißes"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "weiße"
+        },
+        {
+          "questionDe": "„Sie kauft in einem ___ Laden ein.“",
+          "options": [
+            "kleinen",
+            "kleiner",
+            "kleines",
+            "kleine"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "kleinen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie steht jeden Werktag um fünf Uhr auf.",
+            "Sie aufsteht jeden Werktag um fünf Uhr.",
+            "Sie steht auf jeden Werktag um fünf Uhr.",
+            "Sie steht jeden Werktag um fünf Uhr."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie steht jeden Werktag um fünf Uhr auf."
+        },
+        {
+          "questionDe": "„Danach ___ sie sich eine halbe Stunde aus.“",
+          "options": [
+            "ruht",
+            "ausruht",
+            "ruht aus",
+            "sich ruht"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ruht aus"
+        },
+        {
+          "questionDe": "„Sie freut sich ___ einen ruhigen Kaffee.“",
+          "options": [
+            "auf",
+            "an",
+            "mit",
+            "von"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "auf"
+        },
+        {
+          "questionDe": "„..., weil die Bäckerei schon um sechs ___.“",
+          "options": [
+            "öffnet",
+            "aufmacht",
+            "öffnen",
+            "geöffnet"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "öffnet"
+        },
+        {
+          "questionDe": "Welche Reihenfolge passt zu einem Tagesablauf?",
+          "options": [
+            "Zuerst gehe ich ins Bett, dann stehe ich auf.",
+            "Zuerst stehe ich auf, dann fahre ich zur Arbeit.",
+            "Zuerst fahre ich zur Arbeit, dann stehe ich auf.",
+            "Zuerst schlafe ich ein, dann frühstücke ich."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Zuerst stehe ich auf, dann fahre ich zur Arbeit."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-04",
+    "subDe": "Tagesablauf, alltägliche Aktivitäten",
+    "subAr": ""
+  }
+}

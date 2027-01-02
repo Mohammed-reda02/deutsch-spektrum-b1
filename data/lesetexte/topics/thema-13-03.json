@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-13-03",
+  "titleDe": "Städte vorstellen/präsentieren",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-vortrag-uber-jena",
+      "titleDe": "Ein Vortrag über Jena",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Montag hielt Aylin in ihrem Deutschkurs einen kurzen Vortrag über die Stadt Jena, in der sie seit zwei Jahren studiert. Jena liegt im Bundesland Thüringen und hat etwa 110 000 Einwohner, von denen viele an der Universität arbeiten oder lernen. Die Stadt wurde im Jahr 1230 zum ersten Mal urkundlich erwähnt und erhielt nur wenige Jahre später das Stadtrecht. Wichtig für die Entwicklung der Stadt war die Gründung der Firma Carl Zeiss, die bis heute eine große Rolle spielt. Zu den Sehenswürdigkeiten zählen der Uniturm, die Stadtkirche und das Bauhaus-Museum, das als Geheimtipp gilt. Am Ende zeigte Aylin Fotos vom Saaletal und sagte, dass Jena für sie längst eine zweite Heimat geworden ist.",
+          "ar": "يوم الاثنين قدّمت أيلين في درس الألمانية عرضًا قصيرًا عن مدينة ينا، التي تدرس فيها منذ عامين. تقع ينا في ولاية تورينغن ويبلغ عدد سكانها نحو 110 آلاف نسمة، كثير منهم يعملون أو يدرسون في الجامعة. ذُكرت المدينة لأول مرة في وثيقة عام 1230، وحصلت بعد سنوات قليلة فقط على حق المدينة. وكان تأسيس شركة كارل تسايس مهمًا لتطور المدينة، ولا يزال يلعب دورًا كبيرًا حتى اليوم. ومن المعالم السياحية برج يوني والكنيسة المدينة ومتحف الباوهاوس، الذي يُعد نصيحة سرية. وفي النهاية عرضت أيلين صورًا من وادي زاله وقالت إن ينا أصبحت منذ زمن طويل وطنًا ثانيًا لها."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Montag hielt Aylin in ihrem Deutschkurs einen kurzen Vortrag über die Stadt Jena, in der sie seit zwei Jahren studiert.",
+          "translationAr": "يوم الاثنين قدّمت أيلين في درس الألمانية عرضًا قصيرًا عن مدينة ينا، التي تدرس فيها منذ عامين.",
+          "keyItems": [
+            "يوم الاثنين أيلين عملت عرض قصير عن ينا في كورس الألماني، وهي بتدرس هناك بقالها سنتين.",
+            "Am Montag في الأول، فالفعل hielt جاي على طول بعده.",
+            "in der: حرف جر + ضمير بيشاور على المدينة، والجملة اللي بعده بتوصفها.",
+            "hielt ... einen Vortrag: الفعل والفعل الاسمي بينهم مفعول، وده تعبير ثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Dienstag hielt Omar in seinem Kurs einen langen Vortrag über die Stadt Leipzig, in der er seit drei Jahren arbeitet.",
+              "ar": "يوم التلات عمر عمل عرض طويل عن مدينة لايبزيغ في الكورس بتاعه، وهو بيشتغل هناك بقاله تلات سنين.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag hielt Sara in ihrer Klasse einen kurzen Vortrag über die Stadt Weimar, in der sie seit einem Jahr wohnt.",
+              "ar": "يوم الجمعة سارة عملت عرض قصير عن مدينة فايمار في فصلها، وهي عايشة هناك بقالها سنة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Jena liegt im Bundesland Thüringen und hat etwa 110 000 Einwohner, von denen viele an der Universität arbeiten oder lernen.",
+          "translationAr": "تقع ينا في ولاية تورينغن ويبلغ عدد سكانها نحو 110 آلاف نسمة، كثير منهم يعملون أو يدرسون في الجامعة.",
+          "keyItems": [
+            "ينا في ولاية تورينغن، وعدد سكانها حوالي 110 ألف، وكثير منهم بيشتغل أو بيدرس في الجامعة.",
+            "liegt im Bundesland: تعبير ثابت لتحديد مكان المدينة، ومعاه داتيف.",
+            "etwa قبل الرقم معناها «حوالي».",
+            "von denen: حرف جر + ضمير جمع، بيرجع على السكان، والجملة بعده بتوصفهم."
+          ],
+          "newExamples": [
+            {
+              "de": "Halle liegt im Bundesland Sachsen-Anhalt und hat etwa 240 000 Einwohner, von denen viele in der Chemieindustrie arbeiten.",
+              "ar": "هاله في ولاية ساكسونيا-أنهالت، وعدد سكانها حوالي 240 ألف، وكثير منهم بيشتغل في صناعة الكيماويات.",
+              "focus": ""
+            },
+            {
+              "de": "Tanta liegt im Nildelta und hat etwa 500 000 Einwohner, von denen viele im Handel arbeiten.",
+              "ar": "طنطا في دلتا النيل، وعدد سكانها حوالي 500 ألف، وكثير منهم بيشتغل في التجارة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Stadt wurde im Jahr 1230 zum ersten Mal urkundlich erwähnt und erhielt nur wenige Jahre später das Stadtrecht.",
+          "translationAr": "ذُكرت المدينة لأول مرة في وثيقة عام 1230، وحصلت بعد سنوات قليلة فقط على حق المدينة.",
+          "keyItems": [
+            "المدينة اتذكرت أول مرة في ورقة رسمية سنة 1230، وبعد كام سنة بس خدت حق إنها تبقى مدينة.",
+            "wurde ... erwähnt: المبني للمجهول في الماضي، يعني «اتذكرت» من غير ما نقول مين ذكرها.",
+            "zum ersten Mal تعبير ثابت معناه «أول مرة».",
+            "im Jahr 1230: بنقول im Jahr قبل السنة، وبعدها الرقم من غير حرف جر."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Stadt wurde im Jahr 1150 zum ersten Mal urkundlich erwähnt und erhielt nur wenige Jahre später das Stadtrecht.",
+              "ar": "المدينة اتذكرت أول مرة في وثيقة سنة 1150، وبعد كام سنة بس خدت حق المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Die Kirche wurde im Jahr 1400 zum ersten Mal schriftlich erwähnt und bekam nur wenige Jahre später einen neuen Turm.",
+              "ar": "الكنيسة اتذكرت أول مرة في كتابة سنة 1400، وبعد كام سنة بس خدت برج جديد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Wichtig für die Entwicklung der Stadt war die Gründung der Firma Carl Zeiss, die bis heute eine große Rolle spielt.",
+          "translationAr": "وكان تأسيس شركة كارل تسايس مهمًا لتطور المدينة، ولا يزال يلعب دورًا كبيرًا حتى اليوم.",
+          "keyItems": [
+            "اللي كان مهم لتطور المدينة هو تأسيس شركة كارل تسايس، ولسه لحد النهارده ليها دور كبير.",
+            "Wichtig ... war die Gründung: الجملة بتبدأ بالصفة، والفاعل بييجي بعد الفعل.",
+            "die بعد الفاصلة ضمير بيشاور على الشركة، والجملة اللي بعده بتوصفها.",
+            "bis heute معناها «لحد النهارده»، ومش معناها «لغاية بكرة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Wichtig für die Entwicklung der Region war die Gründung der Universität, die bis heute eine große Rolle spielt.",
+              "ar": "اللي كان مهم لتطور المنطقة هو تأسيس الجامعة، ولسه ليها دور كبير لحد النهارده.",
+              "focus": ""
+            },
+            {
+              "de": "Wichtig für die Wirtschaft der Stadt war der Bau des Hafens, der bis heute viele Arbeitsplätze schafft.",
+              "ar": "اللي كان مهم لاقتصاد المدينة هو بناء المينا، ولسه بيوفر وظايف كتير لحد النهارده.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Zu den Sehenswürdigkeiten zählen der Uniturm, die Stadtkirche und das Bauhaus-Museum, das als Geheimtipp gilt.",
+          "translationAr": "ومن المعالم السياحية برج يوني والكنيسة المدينة ومتحف الباوهاوس، الذي يُعد نصيحة سرية.",
+          "keyItems": [
+            "من المعالم هناك برج يوني والكنيسة ومتحف الباوهاوس، والمتحف ده الناس بتعتبره حاجة مش معروفة كفاية.",
+            "Zu ... zählen تعبير معناه «من ضمن ...»، والفاعل بييجي بعده.",
+            "das بعد الفاصلة بيرجع على المتحف، والجملة بعده بتوصفه.",
+            "als Geheimtipp gelten معناها «يتعتبر نصيحة سرية / حاجة مش مشهورة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Zu den Sehenswürdigkeiten zählen der Dom, das Rathaus und das kleine Stadtmuseum, das als Geheimtipp gilt.",
+              "ar": "من المعالم الكاتدرائية والبلدية والمتحف الصغير، والمتحف ده بيتعتبر حاجة مش مشهورة.",
+              "focus": ""
+            },
+            {
+              "de": "Zu den Sehenswürdigkeiten zählen der Marktplatz, die alte Brücke und das Theater, das als Geheimtipp gilt.",
+              "ar": "من المعالم الميدان والكوبري القديم والمسرح، والمسرح ده بيتعتبر حاجة مش مشهورة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende zeigte Aylin Fotos vom Saaletal und sagte, dass Jena für sie längst eine zweite Heimat geworden ist.",
+          "translationAr": "وفي النهاية عرضت أيلين صورًا من وادي زاله وقالت إن ينا أصبحت منذ زمن طويل وطنًا ثانيًا لها.",
+          "keyItems": [
+            "في الآخر أيلين ورّت صور من وادي زاله وقالت إن ينا بقالها فترة وطن تاني ليها.",
+            "vom = von + dem، والجملة بتقول الصور جاية منين.",
+            "dass بعد sagte، والفعل ist راح لآخر الجملة.",
+            "längst معناها «من زمان / بقالها فترة طويلة»، مش «طويل»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende zeigte er Fotos vom Rhein und sagte, dass Köln für ihn längst eine zweite Heimat geworden ist.",
+              "ar": "في الآخر ورّى صور من نهر الراين وقال إن كولونيا بقالها فترة وطن تاني ليه.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende zeigte sie Bilder vom Marktplatz und sagte, dass die Stadt für sie längst ein Zuhause geworden ist.",
+              "ar": "في الآخر ورّت صور من الميدان وقالت إن المدينة بقالها فترة بقت بيت ليها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Vortrag — المحاضرة / العرض\n- **Synonyme:** die Präsentation, die Rede\n- **Beispiel:** Am Montag hielt Aylin einen kurzen Vortrag über die Stadt Jena.\n\n##### einen Vortrag halten — يُلقي محاضرة\n- **Erklärung:** vor einer Gruppe über ein Thema sprechen\n- **Beispiel:** Aylin hielt in ihrem Deutschkurs einen Vortrag.\n\n##### das Bundesland — الولاية (في ألمانيا)\n- **Erklärung:** ein großer Teil Deutschlands mit eigener Regierung\n- **Beispiel:** Jena liegt im Bundesland Thüringen.\n\n##### der Einwohner — الساكن\n- **Synonyme:** der Bewohner\n- **Beispiel:** Jena hat etwa 110 000 Einwohner.\n\n##### die Gründung — التأسيس\n- **Synonyme:** die Errichtung, das Entstehen\n- **Beispiel:** Wichtig für die Entwicklung war die Gründung der Firma Carl Zeiss.\n\n##### eine Rolle spielen — يلعب دورًا\n- **Erklärung:** wichtig sein für etwas\n- **Beispiel:** Die Firma spielt bis heute eine große Rolle.\n\n##### die Sehenswürdigkeit — المعلم السياحي\n- **Erklärung:** ein Ort, den Touristen gern besuchen\n- **Beispiel:** Zu den Sehenswürdigkeiten zählen der Uniturm und das Bauhaus-Museum.\n\n##### der Geheimtipp — مكان لا يعرفه إلا القليل\n- **Erklärung:** etwas Schönes, das nur wenige kennen\n- **Beispiel:** Das Bauhaus-Museum gilt als Geheimtipp.\n\n##### als ... gelten — يُعتبر\n- **Synonyme:** angesehen sein als, zählen zu\n- **Beispiel:** Das Museum gilt als Geheimtipp.\n\n##### erwähnen — يذكر\n- **Synonyme:** nennen, ansprechen\n- **Beispiel:** Die Stadt wurde 1230 zum ersten Mal urkundlich erwähnt.\n\n##### urkundlich — موثّق في وثيقة\n- **Erklärung:** in einer alten schriftlichen Urkunde\n- **Beispiel:** Jena wurde im Jahr 1230 zum ersten Mal urkundlich erwähnt.\n\n##### besichtigen — يزور / يتفقد\n- **Synonyme:** ansehen, besuchen\n- **Beispiel:** Touristen besichtigen den Uniturm und die Stadtkirche.\n\n##### längst — منذ زمن بعيد\n- **Synonyme:** schon lange, seit Langem\n- **Beispiel:** Jena ist für sie längst eine zweite Heimat geworden.\n\n##### die Heimat — الوطن\n- **Synonyme:** das Zuhause, der Heimatort\n- **Beispiel:** Jena ist für sie längst eine zweite Heimat geworden.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Vortrag halten | يقدّم عرضًا |\n| im Bundesland Thüringen liegen | تقع في ولاية تورينغن |\n| 110 000 Einwohner haben | يبلغ عدد سكانها 110 آلاف |\n| zum ersten Mal erwähnt werden | تُذكر لأول مرة |\n| das Stadtrecht erhalten | تحصل على حق المدينة |\n| eine große Rolle spielen | تلعب دورًا كبيرًا |\n| zu den Sehenswürdigkeiten zählen | تُعد من المعالم السياحية |\n| als Geheimtipp gelten | تُعتبر نصيحة سرية |\n| ein Wahrzeichen der Stadt sein | يكون رمزًا للمدينة |\n| Besucher sollten ... besichtigen | على الزوار أن يزوروا ... |\n| kulturell viel zu bieten haben | لديها الكثير ثقافيًا |\n| über viele Museen verfügen | تتوفر على متاحف كثيرة |\n| ein wichtiger Wirtschaftsfaktor sein | يكون عاملًا اقتصاديًا مهمًا |\n| an Attraktivität verloren haben | فقدت من جاذبيتها |\n| Probleme auf dem Wohnungsmarkt haben | لديها مشاكل في سوق السكن |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| kurz | قصير | ein kurzer Vortrag |\n| wichtig | مهم | wichtig für die Entwicklung |\n| bedeutend | بارز / مهم | bedeutende Bauwerke |\n| sehenswert | جدير بالمشاهدة | besonders sehenswert |\n| historisch | تاريخي | historische Bauwerke |\n| kulturell | ثقافي | kulturell viel zu bieten |\n| bekannt | معروف | eine bekannte Universitätsstadt |\n| zweit | الثاني | eine zweite Heimat |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der kurze Vortrag (مذكر، Nominativ ← -e)\n- die bekannte Universitätsstadt (مؤنث، Nominativ ← -e)\n- das historische Bauwerk (محايد، Nominativ ← -e)\n- zu den bedeutenden Bauwerken (جمع، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي كانت هتاخدها أداة التعريف.\n- ein kurzer Vortrag (مذكر، Nominativ ← -er)\n- ein wichtiger Wirtschaftsfaktor (مذكر، Nominativ ← -er)\n- eine bekannte Stadt (مؤنث، Nominativ ← -e)\n- einen kleinen Vortrag (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة (الجمع أو مع كلمات زي viele, einige, zwei):** الصفة بتاخد النهاية القوية.\n- bedeutende Bauwerke (جمع، Nominativ ← -e)\n- viele historische Gebäude (جمع، Akkusativ ← -e)\n- mit einigen wichtigen Informationen (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة الطويلة بتاخد *mehr* في المقارنة و*am ... -sten* في التفضيل، والقصيرة بتاخد -er.\n- bekannt ← bekannter ← am bekanntesten\n- wichtig ← wichtiger ← am wichtigsten\n- Jena ist kleiner als Berlin. (ينا أصغر من برلين)\n- Besonders sehenswert ist das Bauhaus-Museum. (أكتر حاجة تستاهل الزيارة هو متحف الباوهاوس)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens\nالمبني للمجهول بنعمله بـ *werden + Partizip II*. بنستخدمه لما المهم هو الفعل نفسه، مش اللي عمله.\n- Viele Museen werden jeden Tag besucht. — متاحف كتير بتتزار كل يوم.\n- In Jena werden viele Häuser gebaut. — في ينا بيتبني بيوت كتير.\n- Die Stadt wird oft als Universitätsstadt bezeichnet. — المدينة كتير بتتسمى مدينة جامعية.\n**Hinweis:** الفاعل في المبني للمجهول ممكن يتشال خالص، أو ييجي بـ *von + Dativ*: *Die Kirche wird von vielen Touristen besucht.*\n\n##### B. Passiv Präteritum\nفي الماضي بنستخدم *wurde + Partizip II*.\n- Die Stadt wurde im Jahr 1230 erwähnt. — المدينة اتذكرت سنة 1230.\n- Die Firma wurde 1846 gegründet. — الشركة اتأسست سنة 1846.\n- Die ersten Dokumente wurden im Archiv gefunden. — أول وثايق اتلقت في الأرشيف.\n**Hinweis:** *wurde* للمفرد و*wurden* للجمع. والـPartizip II للفعل الضعيف *ge...t*، وللقوي *ge...en*.\n\n##### C. Relativsätze\nالجملة الوصفية بتوصف اسم قبلها، والضمير بياخد جنس الاسم وحالته في الجملة الوصفية: *der, die, das, den, dem, denen*.\n- die Stadt, in der sie studiert — المدينة اللي هي بتدرس فيها\n- die Firma, die bis heute eine Rolle spielt — الشركة اللي لسه ليها دور لحد النهارده\n- das Museum, das als Geheimtipp gilt — المتحف اللي بيتعتبر نصيحة سرية\n- die Einwohner, von denen viele an der Universität arbeiten — السكان اللي كتير منهم بيشتغلوا في الجامعة\n**Hinweis:** في الجملة الوصفية الفعل بيروح لآخر الجملة، والضمير بياخد حالته من دوره جوّه الجملة الوصفية، مش من الجملة الرئيسية.\n\n##### D. Jahreszahlen und Zeitangaben\nبنقول *im Jahr 1230* أو *1230*، و*seit zwei Jahren* (من سنتين لحد دلوقتي)، و*vor zwei Jahren* (من سنتين في الماضي)، و*lange* و*längst*.\n- Die Stadt wurde im Jahr 1230 zum ersten Mal erwähnt. — المدينة اتذكرت أول مرة سنة 1230.\n- Sie studiert seit zwei Jahren in Jena. — هي بتدرس في ينا بقالها سنتين.\n- Vor zwei Jahren kam sie nach Deutschland. — من سنتين هي جت ألمانيا.\n- Jena ist für sie längst eine zweite Heimat. — ينا بقالها فترة وطن تاني ليها.\n**Hinweis:** *seit* بتاخد الداتيف ومعاها المضارع، و*vor* بتاخد الداتيف ومعاها الماضي."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Jena liegt im Bundesland Thüringen. | تقع ينا في ولاية تورينغن. |\n| Die Stadt hat etwa 110 000 Einwohner. | عدد سكان المدينة نحو 110 آلاف. |\n| Die Stadt wurde 1230 zum ersten Mal erwähnt. | ذُكرت المدينة أول مرة سنة 1230. |\n| Die ersten Dokumente stammen aus dem Jahr 1230. | أول الوثائق تعود إلى سنة 1230. |\n| 1230 erhielt die Stadt das Stadtrecht. | في 1230 حصلت المدينة على حق المدينة. |\n| Die Stadt war schon früher eine bekannte Universitätsstadt. | كانت المدينة من قبل مدينة جامعية معروفة. |\n| Wichtig für die Entwicklung war die Gründung der Firma Carl Zeiss. | المهم للتطور كان تأسيس شركة كارل تسايس. |\n| Die Firma spielte eine große Rolle. | لعبت الشركة دورًا كبيرًا. |\n| Bedeutende Bauwerke sind die Stadtkirche und das Schloss. | من المباني المهمة الكنيسة والقصر. |\n| Besonders sehenswert ist die Bibliothek. | المكتبة جديرة بالمشاهدة بشكل خاص. |\n| Zu den Sehenswürdigkeiten zählen viele historische Bauwerke. | من المعالم كثير من المباني التاريخية. |\n| Ein Wahrzeichen der Stadt ist der Uniturm. | رمز المدينة هو برج يوني. |\n| Besucher sollten unbedingt die Bibliothek besichtigen. | على الزوار أن يزوروا المكتبة بالتأكيد. |\n| Als Geheimtipp gilt das Bauhaus-Museum. | يُعد متحف الباوهاوس نصيحة سرية. |\n| Kulturell hat die Stadt viel zu bieten. | ثقافيًا لديها الكثير لتقدمه. |\n| Die Stadt verfügt über viele Museen. | المدينة تتوفر على متاحف كثيرة. |\n| Die Universität ist ein wichtiger Wirtschaftsfaktor. | الجامعة عامل اقتصادي مهم. |\n| Probleme gibt es auf dem Wohnungsmarkt. | هناك مشاكل في سوق السكن. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Aylin stellt in einem Vortrag die Stadt Jena vor, in der sie studiert.\nB. Aylin erklärt, warum sie ihr Studium in Jena beenden möchte.\nC. Ein Lehrer vergleicht die Einwohnerzahlen von Jena und Weimar.\nD. Eine Firma in Jena sucht neue Mitarbeiter für das Bauhaus-Museum.\n\n##### Aufgabe 2: Detailfragen\n- Wer hält den Vortrag, und in welchem Kurs?\n- Seit wann studiert Aylin in Jena?\n- In welchem Bundesland liegt Jena, und wie viele Einwohner hat die Stadt?\n- Wann wurde die Stadt zum ersten Mal erwähnt, und wann erhielt sie das Stadtrecht?\n- Welche Firma war wichtig für die Entwicklung der Stadt?\n- Welche Sehenswürdigkeiten nennt sie, und was zeigt sie am Ende?\n\n##### Context Clues\n- **urkundlich erwähnt** – من السياق: أول ذكر رسمي للمدينة في ورقة قديمة، مش كلام ناس.\n- **Stadtrecht** – من السياق: حق قانوني خدته المدينة في سنة معينة، وبييجي بعد أول ذكر.\n- **Sehenswürdigkeiten** – من السياق: الحاجات اللي الزوار بيروحوا يشوفوها في المدينة.\n- **Geheimtipp** – من السياق: حاجة حلوة بس مش كل الناس عارفاها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Aus welcher Stadt kommst du, und wie groß ist sie?\n- Was sollte ein Besucher in deiner Stadt unbedingt sehen?\n- Welche Stadt in Deutschland möchtest du einmal besuchen, und warum?\n- Was macht eine Stadt für dich attraktiv?\n- Wie hat sich deine Stadt in den letzten Jahren verändert?\n- Welche Probleme haben große Städte heute?\n- Würdest du lieber in einer kleinen Stadt oder in einer Großstadt leben?\n\n##### Sprechaufgabe\n**Deutsch:** Präsentiere in 1–2 Minuten eine Stadt, die du gut kennst. Wo liegt sie? Wie viele Einwohner hat sie? Was ist historisch wichtig? Welche Sehenswürdigkeiten gibt es, und was ist dein Geheimtipp? Sprich in ganzen Sätzen, benutze das Passiv und mindestens zwei Relativsätze.\n\n**بالعربية:** اعمل عرض في دقيقة إلى دقيقتين عن مدينة تعرفها كويس. هي فين؟ عدد سكانها كام؟ إيه المهم تاريخيًا؟ إيه المعالم اللي فيها، وإيه نصيحتك السرية؟ اتكلم بجمل كاملة، واستخدم المبني للمجهول (Passiv) وجملتين وصفيّتين على الأقل (Relativsätze).\n\n##### Hilfreiche Sätze\n- Die Stadt liegt im Bundesland ...\n- Sie hat etwa ... Einwohner.\n- Die Stadt wurde im Jahr ... zum ersten Mal erwähnt.\n- Besonders sehenswert ist ...\n- Ein Wahrzeichen der Stadt ist ...\n- Als Geheimtipp gilt ...\n- Besucher sollten unbedingt ... besichtigen.\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Einwohner“?",
+          "options": [
+            "الزائر",
+            "الساكن",
+            "المبنى",
+            "البرج"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الساكن"
+        },
+        {
+          "questionDe": "Was bedeutet „die Sehenswürdigkeit“?",
+          "options": [
+            "المعلم السياحي",
+            "الولاية",
+            "التأسيس",
+            "الوثيقة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المعلم السياحي"
+        },
+        {
+          "questionDe": "Was bedeutet „gegründet“?",
+          "options": [
+            "ذُكر",
+            "أُسس",
+            "زار",
+            "ازدهر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "أُسس"
+        },
+        {
+          "questionDe": "„Die Stadt ___ im Jahr 1230 zum ersten Mal erwähnt.“",
+          "options": [
+            "wurde",
+            "wurde geworden",
+            "ist",
+            "wird geworden"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wurde"
+        },
+        {
+          "questionDe": "„Jena liegt ___ Bundesland Thüringen.“",
+          "options": [
+            "im",
+            "in den",
+            "ins",
+            "in der"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "im"
+        },
+        {
+          "questionDe": "„Zu den Sehenswürdigkeiten ___ der Uniturm und das Museum.“",
+          "options": [
+            "zählt",
+            "zählen",
+            "zähle",
+            "gezählt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zählen"
+        },
+        {
+          "questionDe": "„Das Museum, ___ als Geheimtipp gilt, ist klein.“",
+          "options": [
+            "der",
+            "die",
+            "das",
+            "dem"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "das"
+        },
+        {
+          "questionDe": "„Sie studiert ___ zwei Jahren in Jena.“",
+          "options": [
+            "vor",
+            "seit",
+            "für",
+            "in"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "seit"
+        },
+        {
+          "questionDe": "„Die Firma spielt bis heute eine große ___ .“",
+          "options": [
+            "Rolle",
+            "Stelle",
+            "Zeit",
+            "Art"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Rolle"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Stadt wurde 1230 zum ersten Mal urkundlich erwähnt.",
+            "Die Stadt wurde 1230 zum ersten Mal urkundlich erwähnen.",
+            "Die Stadt ist 1230 zum ersten Mal urkundlich erwähnt geworden.",
+            "Die Stadt hat 1230 zum ersten Mal urkundlich erwähnt."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Stadt wurde 1230 zum ersten Mal urkundlich erwähnt."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "13",
+    "mainDe": "Natur, Umwelt und Wetter",
+    "mainAr": "الطبيعة والبيئة والطقس",
+    "subId": "13-03",
+    "subDe": "Städte vorstellen/präsentieren",
+    "subAr": ""
+  }
+}

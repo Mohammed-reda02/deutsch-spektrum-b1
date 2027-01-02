@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-07",
+  "titleDe": "Einkaufen im Internet",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-paket-kommt-selten-allein",
+      "titleDe": "Ein Paket kommt selten allein",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit Lena in einer kleinen Wohnung in Bonn lebt, bestellt sie fast alles im Internet. Kleidung und Sportartikel kauft sie online, weil sie dort oft billiger sind und man die Preise schnell vergleichen kann. Lebensmittel kauft sie lieber im Geschäft, denn sie möchte das Gemüse vorher sehen und anfassen. E-Books kann man in wenigen Sekunden herunterladen, und ihre Reisen bucht sie meistens am Sonntagabend. Letzte Woche hat sie ein Regal bestellt, aber die Lieferung kam erst nach zehn Tagen. Trotzdem sagt sie: „Ein Klick ist bequemer, aber im Laden einkaufen ist besser.“",
+          "ar": "منذ أن تعيش لينا في شقة صغيرة في بون، تطلب كل شيء تقريبًا عبر الإنترنت. الملابس والأدوات الرياضية تشتريها عبر الإنترنت، لأنها غالبًا أرخص هناك ويمكن مقارنة الأسعار بسرعة. أما المواد الغذائية فتشتريها في المحل، لأنها تريد أن ترى الخضار وتلمسها قبل ذلك. الكتب الإلكترونية يمكن تحميلها في ثوانٍ قليلة، وهي تحجز رحلاتها غالبًا مساء الأحد. الأسبوع الماضي طلبت رفًا، لكن التوصيل وصل فقط بعد عشرة أيام. ومع ذلك تقول: «نقرة واحدة أسهل، لكن الشراء في المحل أفضل»."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit Lena in einer kleinen Wohnung in Bonn lebt, bestellt sie fast alles im Internet.",
+          "translationAr": "منذ أن تعيش لينا في شقة صغيرة في بون، تطلب كل شيء تقريبًا عبر الإنترنت.",
+          "keyItems": [
+            "من ساعة ما لينا سكنت شقة صغيرة في بون، بقت تطلب كل حاجة تقريبًا من النت.",
+            "seit في أول الجملة بتعمل جملة ثانوية، والفعل lebt بيروح الآخر.",
+            "الجملة الرئيسية بعدها بتبدأ بالفعل: bestellt sie.",
+            "in einer kleinen Wohnung بعد in + Dativ (مكان ثابت)، والصفة خدت -en."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit Karim in einer kleinen Wohnung in Leipzig lebt, bestellt er fast alle Möbel im Internet.",
+              "ar": "من ساعة ما كريم سكن شقة صغيرة في لايبزيج، بقى يطلب كل الأثاث من النت.",
+              "focus": ""
+            },
+            {
+              "de": "Seit Sara in einer großen Wohnung in Köln lebt, kauft sie fast alle Bücher online.",
+              "ar": "من ساعة ما سارة سكنت شقة كبيرة في كولونيا، بقت تشتري كل الكتب أونلاين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Kleidung und Sportartikel kauft sie online, weil sie dort oft billiger sind und man die Preise schnell vergleichen kann.",
+          "translationAr": "الملابس والأدوات الرياضية تشتريها عبر الإنترنت، لأنها غالبًا أرخص هناك ويمكن مقارنة الأسعار بسرعة.",
+          "keyItems": [
+            "الهدوم والأدوات الرياضية بتشتريها أونلاين، لأنها هناك أرخص غالبًا وبتقدر تقارن الأسعار بسرعة.",
+            "Kleidung und Sportartikel في أول الجملة، والفعل kauft بعده فورًا.",
+            "billiger sind مقارنة، والصفة هنا في خبر كان.",
+            "man ... kann = «الواحد يقدر»، وبعدها الفعل في المصدر في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Schuhe und Taschen kauft er online, weil sie dort oft günstiger sind und man die Größen schnell vergleichen kann.",
+              "ar": "الجزم والشنط بيشتريهم أونلاين، لأنهم هناك أرخص غالبًا وبيتقدر يقارن المقاسات بسرعة.",
+              "focus": ""
+            },
+            {
+              "de": "Bücher und Filme kauft sie online, weil sie dort oft preiswerter sind und man die Bewertungen schnell lesen kann.",
+              "ar": "الكتب والأفلام بتشتريها أونلاين، لأنها هناك أرخص غالبًا وبيتقدر يقرا التقييمات بسرعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Lebensmittel kauft sie lieber im Geschäft, denn sie möchte das Gemüse vorher sehen und anfassen.",
+          "translationAr": "أما المواد الغذائية فتشتريها في المحل، لأنها تريد أن ترى الخضار وتلمسها قبل ذلك.",
+          "keyItems": [
+            "الأكل بتشتريه أحسن في المحل، لأنها عايزة تشوف الخضار وتلمسه قبل ما تشتري.",
+            "lieber = «بيفضّل»، وهي مقارنة من gern، ومش بنقول mehr gern.",
+            "denn بتيجي بعدها جملة عادية: الفعل في المكان التاني (möchte).",
+            "vorher معناها «قبل كده»، وعكسها nachher."
+          ],
+          "newExamples": [
+            {
+              "de": "Brot kauft er lieber beim Bäcker, denn er möchte es frisch riechen und anfassen.",
+              "ar": "العيش بيشتريه أحسن من الفرن، لأنه عايز يشمه ويلمسه طازة.",
+              "focus": ""
+            },
+            {
+              "de": "Obst kauft sie lieber auf dem Markt, denn sie möchte die Qualität selbst prüfen.",
+              "ar": "الفاكهة بتشتريها أحسن من السوق، لأنها عايزة تتأكد من الجودة بنفسها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "E-Books kann man in wenigen Sekunden herunterladen, und ihre Reisen bucht sie meistens am Sonntagabend.",
+          "translationAr": "الكتب الإلكترونية يمكن تحميلها في ثوانٍ قليلة، وهي تحجز رحلاتها غالبًا مساء الأحد.",
+          "keyItems": [
+            "الكتب الإلكترونية بتتحمل في ثواني، ورحلاتها بتحجزها غالبًا مساء الحد.",
+            "kann man ... herunterladen: المودال في المكان التاني، والمصدر المنفصل في الآخر.",
+            "in wenigen Sekunden بعد in + Dativ، ومعناها «في خلال ثواني».",
+            "buchen = «يحجز» (رحلة أو فندق)، مش bestellen (يطلب حاجة)."
+          ],
+          "newExamples": [
+            {
+              "de": "Filme kann man in wenigen Minuten herunterladen, und seine Tickets bucht er meistens am Freitagabend.",
+              "ar": "الأفلام بتتحمل في دقايق، وتذاكره بيحجزها غالبًا مساء الجمعة.",
+              "focus": ""
+            },
+            {
+              "de": "Musik kann man in wenigen Sekunden herunterladen, und ihre Hotels bucht sie meistens am Monatsanfang.",
+              "ar": "الموسيقى بتتحمل في ثواني، وفنادقها بتحجزها غالبًا أول الشهر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Letzte Woche hat sie ein Regal bestellt, aber die Lieferung kam erst nach zehn Tagen.",
+          "translationAr": "الأسبوع الماضي طلبت رفًا، لكن التوصيل وصل فقط بعد عشرة أيام.",
+          "keyItems": [
+            "الأسبوع اللي فات طلبت رف، لكن التوصيل وصل بعد 10 أيام بس.",
+            "hat ... bestellt = Perfekt، وletzte Woche زمن ماضي محدد.",
+            "die Lieferung kam = Präteritum، وerst هنا معناها «بس / لحد».",
+            "nach zehn Tagen بعد nach + Dativ، ومعناها «بعد 10 أيام»."
+          ],
+          "newExamples": [
+            {
+              "de": "Letzte Woche hat er einen Tisch bestellt, aber die Lieferung kam erst nach zwei Wochen.",
+              "ar": "الأسبوع اللي فات طلب ترابيزة، لكن التوصيل وصل بعد أسبوعين بس.",
+              "focus": ""
+            },
+            {
+              "de": "Letzten Monat hat sie einen Schrank bestellt, aber die Lieferung kam erst nach drei Tagen.",
+              "ar": "الشهر اللي فات طلبت دولاب، لكن التوصيل وصل بعد 3 أيام بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Trotzdem sagt sie: „Ein Klick ist bequemer, aber im Laden einkaufen ist besser.“",
+          "translationAr": "ومع ذلك تقول: «نقرة واحدة أسهل، لكن الشراء في المحل أفضل».",
+          "keyItems": [
+            "ومع كده بتقول: «كليك واحد أسهل، لكن الشراء من المحل أحسن».",
+            "trotzdem = «ومع ذلك»، وبعدها الفعل فورًا (sagt sie).",
+            "bequemer وbesser مقارنة، وbequem معناها «مريح / سهل».",
+            "im Laden einkaufen = مصدر كفاعل، والفعل بعده في المكان التاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotzdem sagt er: „Online bestellen ist schneller, aber im Geschäft beraten werden ist besser.“",
+              "ar": "ومع كده بيقول: «الطلب أونلاين أسرع، لكن إن حد ينصحك في المحل أحسن».",
+              "focus": ""
+            },
+            {
+              "de": "Trotzdem sagt sie: „Ein Angebot ist günstiger, aber gute Qualität ist wichtiger.“",
+              "ar": "ومع كده بتقول: «العرض أرخص، لكن الجودة الكويسة أهم».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### bestellen — يطلب\n- **Synonyme:** ordern, in Auftrag geben\n- **Beispiel:** Seit Lena in Bonn lebt, bestellt sie fast alles im Internet.\n\n##### die Bestellung — الطلب\n- **Erklärung:** die Ware, die man bei einem Geschäft anfordert\n- **Beispiel:** Letzte Woche hat sie eine Bestellung aufgegeben.\n\n##### buchen — يحجز\n- **Synonyme:** reservieren, ordern\n- **Beispiel:** Ihre Reisen bucht sie meistens am Sonntagabend.\n\n##### herunterladen — يحمّل (ملفًا)\n- **Synonyme:** downloaden, abrufen\n- **Beispiel:** E-Books kann man in wenigen Sekunden herunterladen.\n\n##### die Lieferung — التوصيل / الشحنة\n- **Synonyme:** die Zustellung, die Sendung\n- **Beispiel:** Die Lieferung kam erst nach zehn Tagen.\n\n##### liefern — يوصّل\n- **Synonyme:** zustellen, bringen\n- **Beispiel:** Die Firma lieferte das Regal erst nach zehn Tagen.\n\n##### vergleichen — يقارن\n- **Synonyme:** gegenüberstellen, abwägen\n- **Beispiel:** Online kann man die Preise schnell vergleichen.\n\n##### bequem — مريح\n- **Synonyme:** angenehm, praktisch\n- **Beispiel:** „Ein Klick ist bequemer, aber im Laden einkaufen ist besser.“\n\n##### anfassen — يلمس\n- **Synonyme:** berühren, anfühlen\n- **Beispiel:** Sie möchte das Gemüse vorher sehen und anfassen.\n\n##### das Gemüse — الخضروات\n- **Erklärung:** frische Pflanzen, die man isst, zum Beispiel Tomaten\n- **Beispiel:** Sie möchte das Gemüse vorher sehen.\n\n##### der Klick — النقرة\n- **Erklärung:** das Drücken der Maustaste\n- **Beispiel:** Ein Klick ist bequemer, als in die Stadt zu fahren.\n\n##### umtauschen — يستبدل\n- **Synonyme:** tauschen, zurückgeben\n- **Beispiel:** Manche Ware kann man online schlecht umtauschen.\n\n##### die Bewertung — التقييم\n- **Synonyme:** die Rezension, das Urteil\n- **Beispiel:** Vor dem Kauf liest sie die Bewertungen anderer Kunden.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| im Internet kaufen | يشتري من النت |\n| online bestellen | يطلب أونلاين |\n| im Geschäft kaufen | يشتري من المحل |\n| Preise vergleichen | يقارن الأسعار |\n| etwas herunterladen | يحمّل حاجة |\n| eine Reise buchen | يحجز رحلة |\n| ein Hotel buchen | يحجز فندق |\n| die Lieferung kommt | التوصيل يوصل |\n| im Warenkorb liegen | في سلة المشتريات |\n| mit Karte bezahlen | يدفع بالكارت |\n| etwas zurückgeben | يرجّع حاجة |\n| etwas umtauschen | يستبدل حاجة |\n| gute Qualität haben | عنده جودة كويسة |\n| ein Angebot nutzen | يستفيد من عرض |\n| zu Hause ankommen | يوصل البيت |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | eine kleine Wohnung |\n| billig | رخيص | billigere Preise |\n| teuer | غالي | teure Schuhe |\n| bequem | مريح | bequemer einkaufen |\n| schnell | سريع | schnell vergleichen |\n| frisch | طازج | frisches Gemüse |\n| günstig | مناسب | günstige Angebote |\n| letzt | اللي فات | letzte Woche |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، و*-en* في الحالات التانية.\n- die blaue Bluse (مؤنث، Nominativ ← -e)\n- die kleinen Preise (جمع، Akkusativ ← -en)\n- den bequemen Weg (مذكر، Akkusativ ← -en)\n- in einer kleinen Wohnung (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein kleiner Laden (مذكر، Nominativ ← -er)\n- eine günstige Reise (مؤنث، Akkusativ ← -e)\n- einen neuen Schrank (مذكر، Akkusativ ← -en)\n- in einem großen Geschäft (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige):** الصفة بتاخد نهاية قوية.\n- viele günstige Angebote (جمع، Nominativ ← -e)\n- frische Lebensmittel (جمع، Akkusativ ← -e)\n- teure Kleidung (مفرد مؤنث بدون أداة، Nominativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والمقارنة بـ*als*، والتفضيل بـ*am ... -sten*.\n- billig ← billiger ← am billigsten\n- Online ist es billiger als im Geschäft. (أونلاين أرخص من المحل)\n- Der bequemste Weg ist ein Klick. (أسهل طريقة هي كليك واحد)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Kaufen, bestellen, buchen\nالأفعال دي قريبة لكن مش زي بعض، والفرق بينهم مهم في الحياة اليومية.\n- **kaufen** = يشتري (حاجة، في محل أو أونلاين): *Ich kaufe Brot.*\n- **bestellen** = يطلب (حاجة توصل لك): *Ich bestelle ein Buch online.*\n- **buchen** = يحجز (رحلة، فندق، تذكرة): *Ich buche eine Reise.*\n- **herunterladen** = يحمّل ملف من النت: *Ich lade das E-Book herunter.*\n- **liefern** = يوصّل: *Die Firma liefert morgen.*\n**Hinweis:** *Ich bestelle ein Hotel* غلط في الغالب، الصح *Ich buche ein Hotel*.\n\n##### B. man + Verb / Passiv mit können\nلما الفاعل مش مهم أو معروف، بنستخدم *man* أو صيغة الإمكانية.\n- **man kann ...**: *Man kann alles online bestellen.* — الواحد يقدر يطلب كل حاجة أونلاين.\n- **kann ... werden**: *Das Buch kann schnell geliefert werden.* — الكتاب يقدر يتوصل بسرعة.\n- **wird ... geliefert**: *Die Ware wird morgen geliefert.* — البضاعة بتتوصل بكرة.\n- *Man vergleicht die Preise im Internet.* — الواحد بيقارن الأسعار على النت.\n**Hinweis:** *man* دايمًا مع الفعل في المفرد: *man kauft*, مش *man kaufen*.\n\n##### C. Vergleiche: lieber, besser, billiger\nالمقارنة في الألماني بسيطة، لكن فيها كلمات لازم تتقال صح.\n- **gern → lieber → am liebsten**: *Ich kaufe lieber im Geschäft.* — بفضّل أشتري من المحل.\n- **gut → besser → am besten**: *Online ist es besser.*\n- **billig → billiger → am billigsten**: *Das ist billiger als im Laden.*\n- **viel → mehr → am meisten**: *Ich kaufe mehr online als früher.*\n- المقارنة دايمًا بـ**als**: *schneller als*, *teurer als*.\n**Hinweis:** *wie* بتيجي مع التساوي: *so schnell wie*, مش مع المقارنة.\n\n##### D. Satzklammer mit Modalverben\nمع المودال، الفعل المصرّف في المكان التاني، والمصدر في آخر الجملة.\n- *Ich **kann** alles online **bestellen**.* — أقدر أطلب كل حاجة أونلاين.\n- *Sie **möchte** das Gemüse **sehen** und **anfassen**.* — عايزة تشوف الخضار وتلمسه.\n- *Man **kann** die Preise schnell **vergleichen**.* — الواحد يقدر يقارن الأسعار بسرعة.\n- *Er **will** morgen das Regal **aufbauen**.* — عايز يركّب الرف بكرة.\n**Hinweis:** الأفعال المنفصلة بترجع متصلة في آخر الجملة: *herunterladen*, *einkaufen*, *aufbauen*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich kaufe im Internet oft Bücher. | بشتري كتب من النت كتير. |\n| Ich bestelle gern Kleidung online. | بحب أطلب هدوم أونلاين. |\n| Lebensmittel kaufe ich lieber im Geschäft. | الأكل بفضّل أشتريه من المحل. |\n| E-Books kann man schnell herunterladen. | الكتب الإلكترونية بتتحمل بسرعة. |\n| Albert bucht seine Reisen online. | ألبرت بيحجز رحلاته أونلاين. |\n| Die Lieferung kommt in drei Tagen. | التوصيل بيوصل في 3 أيام. |\n| Das ist zu teuer für mich. | ده غالي عليّا. |\n| Gibt es das auch in einer anderen Größe? | فيه منه مقاس تاني؟ |\n| Ich möchte das zurückgeben. | عايز أرجّع ده. |\n| Kann ich mit Karte bezahlen? | أقدر أدفع بالكارت؟ |\n| Wie hoch sind die Versandkosten? | مصاريف الشحن كام؟ |\n| Das Angebot gilt bis Sonntag. | العرض ساري لحد الحد. |\n| Ich habe die Bestellung schon bezahlt. | أنا دفعت الطلب خلاص. |\n| Wo ist meine Bestellung? | فين طلبي؟ |\n| Die Qualität ist sehr gut. | الجودة كويسة جدًا. |\n| Online ist es billiger. | أونلاين أرخص. |\n| Im Geschäft kann man die Ware anfassen. | في المحل الواحد يقدر يلمس البضاعة. |\n| Ich vergleiche immer die Preise. | أنا دايمًا بقارن الأسعار. |\n| Das Paket ist heute angekommen. | الباكدج وصل النهارده. |\n| Ich kaufe lieber im Laden. | بفضّل أشتري من المحل. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Lena eröffnet ein neues Geschäft für Kleidung in Bonn.\nB. Lena kauft vieles online, aber bei Lebensmitteln bevorzugt sie den Laden.\nC. Lena beschwert sich über die Preise in deutschen Supermärkten.\nD. Lena arbeitet bei einer Firma für Lieferungen.\n\n##### Aufgabe 2: Detailfragen\n- Wo wohnt Lena, und was bestellt sie im Internet?\n- Warum kauft sie Kleidung und Sportartikel online?\n- Warum kauft sie Lebensmittel lieber im Geschäft?\n- Was macht sie mit E-Books und mit Reisen?\n- Was hat sie letzte Woche bestellt, und wie lange hat die Lieferung gedauert?\n- Was sagt sie am Ende über den Unterschied zwischen Klick und Laden?\n\n##### Context Clues\n- **vergleichen** – من السياق: الفعل مرتبط بالأسعار، يعني يقارن بينهم قبل ما يشتري.\n- **lieber** – من السياق: بتيجي في موقف تفضيل، يعني «أفضّل».\n- **Lieferung** – من السياق: الحاجة اللي بتوصل بعد الطلب.\n- **bequemer** – من السياق: وصف لكليك واحد، يعني أسهل وأسرع من الروحة للمحل."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Kaufst du Kleidung lieber online oder im Geschäft, und warum?\n- Was hast du in den letzten Monaten online bestellt?\n- Wie wichtig ist dir der Preis, wenn du etwas kaufst?\n- Wie lange wartest du normalerweise auf eine Lieferung?\n- Was kaufst du nie im Internet?\n- Verglichst du die Preise, bevor du etwas kaufst?\n- Was machst du, wenn eine Bestellung zu spät kommt?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten über deine Erfahrungen beim Einkaufen im Internet. Was bestellst du oft, und was kaufst du lieber im Geschäft? Warum? Benutze mindestens zwei Vergleiche mit *als* (*billiger als*, *schneller als*) und zwei Sätze mit *man kann*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن تجربتك في الشراء من النت. بتطلب إيه كتير، وبتشتري إيه أحسن من المحل؟ وليه؟ استخدم مقارنتين بـ*als* على الأقل (*billiger als*, *schneller als*) وجملتين بـ*man kann*.\n\n##### Hilfreiche Sätze\n- Ich bestelle oft Kleidung online, weil es billiger ist.\n- Lebensmittel kaufe ich lieber im Geschäft.\n- Man kann die Preise im Internet schnell vergleichen.\n- Die Lieferung dauert normalerweise drei Tage.\n- Ich bezahle am liebsten mit Karte.\n- Online ist es bequemer, aber im Laden ist die Qualität besser.\n- Wenn die Bestellung zu spät kommt, schreibe ich eine E-Mail."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Lieferung“?",
+          "options": [
+            "التوصيل",
+            "الطلب",
+            "الرف",
+            "الجودة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "التوصيل"
+        },
+        {
+          "questionDe": "Was bedeutet „herunterladen“?",
+          "options": [
+            "يحجز",
+            "يحمّل",
+            "يقارن",
+            "يرجّع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يحمّل"
+        },
+        {
+          "questionDe": "Was bedeutet „buchen“?",
+          "options": [
+            "يشتري",
+            "يحجز",
+            "يوصّل",
+            "يستبدل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يحجز"
+        },
+        {
+          "questionDe": "„Seit Lena in einer ___ Wohnung lebt, bestellt sie viel online.“",
+          "options": [
+            "kleine",
+            "kleinen",
+            "kleiner",
+            "kleines"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "kleinen"
+        },
+        {
+          "questionDe": "„Ich kaufe ___ im Geschäft als im Internet.“",
+          "options": [
+            "gern",
+            "lieber",
+            "am liebsten",
+            "viel"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "lieber"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Man kann die Preise schnell vergleichen.",
+            "Man können die Preise schnell vergleichen.",
+            "Man kann vergleichen die Preise schnell.",
+            "Man die Preise schnell vergleichen kann."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Man kann die Preise schnell vergleichen."
+        },
+        {
+          "questionDe": "„Die Lieferung kam erst ___ zehn Tagen.“",
+          "options": [
+            "vor",
+            "in",
+            "nach",
+            "seit"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "nach"
+        },
+        {
+          "questionDe": "„Lebensmittel kaufe ich ___ im Geschäft.“",
+          "options": [
+            "lieber",
+            "liebst",
+            "gern",
+            "mehr gern"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "lieber"
+        },
+        {
+          "questionDe": "„Das Regal ist billiger ___ im Laden.“",
+          "options": [
+            "wie",
+            "als",
+            "von",
+            "zu"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "als"
+        },
+        {
+          "questionDe": "Welches Verb passt: „Ich ___ eine Reise nach Berlin.“",
+          "options": [
+            "bestelle",
+            "buche",
+            "kaufe",
+            "liefere"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "buche"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-07",
+    "subDe": "Einkaufen im Internet",
+    "subAr": ""
+  }
+}

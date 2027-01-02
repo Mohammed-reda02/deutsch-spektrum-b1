@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-02",
+  "titleDe": "Reaktionen im Gespräch",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "so-eine-uberraschung",
+      "titleDe": "So eine Überraschung!",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Petra ihren alten Freund Andreas zufällig im Café sieht, ruft sie überrascht: „So eine Überraschung!“ Andreas erzählt, dass er seit einem halben Jahr Griechisch lernt, und Petra antwortet nur: „Interessant!“ „Ich koche übrigens jeden Sonntag für meine ganze Familie“, sagt er, und sie lacht: „Wirklich? Das hätte ich nicht gedacht.“ Petra war im Sommer in München, aber sie weiß bis heute nicht, ob die Stadt teuer ist: „Keine Ahnung“, sagt sie. Als Andreas vorschlägt, am Wochenende zusammen ins Museum zu gehen, antwortet sie sofort: „Prima Idee! Das machen wir!“ Zum Abschied sagt er: „Dann bis Samstag!“, und Petra nickt: „Ja, genau, bis Samstag!“",
+          "ar": "عندما ترى بيترا صديقها القديم أندرياس بالصدفة في المقهى، تنادي بدهشة: «يا لها من مفاجأة!». يحكي أندرياس أنه يتعلم اليونانية منذ نصف سنة، فترد بيترا فقط: «مثير للاهتمام!». يقول: «بالمناسبة، أنا أطبخ كل يوم أحد لعائلتي كلها»، فتضحك: «حقًا؟ لم أكن أتوقع ذلك». كانت بيترا في ميونخ في الصيف، لكنها حتى اليوم لا تعرف هل المدينة غالية: «لا فكرة لدي»، تقول. وعندما يقترح أندرياس أن يذهبا معًا إلى المتحف في نهاية الأسبوع، ترد على الفور: «فكرة ممتازة! سنفعل ذلك!». وعند الوداع يقول: «إذًا إلى السبت!»، وتوافق بيترا بإيماءة: «نعم، بالضبط، إلى السبت!»"
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Petra ihren alten Freund Andreas zufällig im Café sieht, ruft sie überrascht: „So eine Überraschung!“",
+          "translationAr": "عندما ترى بيترا صديقها القديم أندرياس بالصدفة في المقهى، تنادي بدهشة: «يا لها من مفاجأة!».",
+          "keyItems": [
+            "بيترا شافت صاحبها القديم أندرياس في القهوة بالصدفة، فقالت على طول: «يا سلام! إيه المفاجأة دي!».",
+            "als هنا لحدث واحد في الحاضر أو الماضي، والفعل بيروح آخر الجملة (sieht).",
+            "ihren alten Freund في النصب (Akkusativ) لأنه مفعول، والصفة خدت -en.",
+            "So eine Überraschung! تعبير جاهز للدهشة، من غير فعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Sara ihren alten Lehrer Herrn Bauer zufällig im Park sieht, ruft sie überrascht: „So eine Überraschung!“",
+              "ar": "لما شافت سارة مدرّسها القديم مستر باور في الجنينة بالصدفة، قالت: «يا سلام! إيه المفاجأة دي!».",
+              "focus": ""
+            },
+            {
+              "de": "Als Tom seinen alten Nachbarn Herrn Wolf zufällig im Supermarkt sieht, ruft er überrascht: „So ein Zufall!“",
+              "ar": "لما شاف توم جاره القديم مستر فولف في السوبر ماركت بالصدفة، قال: «يا سلام! إيه الصدفة دي!».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Andreas erzählt, dass er seit einem halben Jahr Griechisch lernt, und Petra antwortet nur: „Interessant!“",
+          "translationAr": "يحكي أندرياس أنه يتعلم اليونانية منذ نصف سنة، فترد بيترا فقط: «مثير للاهتمام!».",
+          "keyItems": [
+            "أندرياس قال إنه بيتعلم يوناني من نص سنة، وبيترا ردت بكلمة واحدة: «مثير للاهتمام!».",
+            "dass الجملة الثانوية، والفعل lernt في الآخر.",
+            "seit einem halben Jahr بعد seit دايمًا Dativ، ومعناها «من مدة».",
+            "nur بتصغّر الرد: رد بكلمة واحدة، مش شرح طويل."
+          ],
+          "newExamples": [
+            {
+              "de": "Markus erzählt, dass er seit einem Jahr Arabisch lernt, und Lea antwortet nur: „Interessant!“",
+              "ar": "ماركوس قال إنه بيتعلم عربي من سنة، وليا ردت: «مثير للاهتمام!».",
+              "focus": ""
+            },
+            {
+              "de": "Nina erzählt, dass sie seit zwei Monaten Klavier spielt, und Paul antwortet nur: „Toll!“",
+              "ar": "نينا قالت إنها بتعزف بيانو من شهرين، وبول رد: «جامد!».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "„Ich koche übrigens jeden Sonntag für meine ganze Familie“, sagt er, und sie lacht: „Wirklich? Das hätte ich nicht gedacht.“",
+          "translationAr": "يقول: «بالمناسبة، أنا أطبخ كل يوم أحد لعائلتي كلها»، فتضحك: «حقًا؟ لم أكن أتوقع ذلك».",
+          "keyItems": [
+            "قال: «بالمناسبة، أنا بطبخ كل يوم حد لعيلتي كلها»، فضحكت: «بجد؟ ما كنتش أتوقع كده».",
+            "übrigens كلمة بتحوّل الموضوع بهدوء، معناها «بالمناسبة».",
+            "jeden Sonntag في النصب، لأنها زمن متكرر، والصفة ganze خدت -e.",
+            "hätte ... gedacht = Konjunktiv II في الماضي، للتعبير عن حاجة ما كنتش متوقعها."
+          ],
+          "newExamples": [
+            {
+              "de": "„Ich backe übrigens jeden Samstag für meine ganze Nachbarschaft“, sagt sie, und er lacht: „Wirklich? Das hätte ich nicht gedacht.“",
+              "ar": "«بالمناسبة، أنا بخبز كل سبت لجيراني كلهم»، فقال وهو يضحك: «بجد؟ ما كنتش أتوقع كده».",
+              "focus": ""
+            },
+            {
+              "de": "„Ich jogge übrigens jeden Morgen vor der Arbeit“, sagt er, und sie staunt: „Wirklich? Das hätte ich nicht gedacht.“",
+              "ar": "«بالمناسبة، أنا بجري كل صباح قبل الشغل»، فاستغربت: «بجد؟ ما كنتش أتوقع كده».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Petra war im Sommer in München, aber sie weiß bis heute nicht, ob die Stadt teuer ist: „Keine Ahnung“, sagt sie.",
+          "translationAr": "كانت بيترا في ميونخ في الصيف، لكنها حتى اليوم لا تعرف هل المدينة غالية: «لا فكرة لدي»، تقول.",
+          "keyItems": [
+            "بيترا كانت في ميونخ في الصيف، لكن لحد دلوقتي مش عارفة إذا كانت المدينة غالية ولا لأ: «معرفش»، بتقول.",
+            "ob معناها «إذا / هل»، وبتيجي في السؤال غير المباشر والفعل في الآخر.",
+            "bis heute nicht معناها «لحد النهارده ما...»، وبتدي إحساس الاستمرار.",
+            "Keine Ahnung تعبير عامي قصير، معناه «معرفش»، وفي الرسمي بنقول Ich weiß es nicht."
+          ],
+          "newExamples": [
+            {
+              "de": "Tom war im Winter in Berlin, aber er weiß bis heute nicht, ob das Museum montags offen ist: „Keine Ahnung“, sagt er.",
+              "ar": "توم كان في برلين في الشتا، لكن لحد النهارده مش عارف إذا كان المتحف بيفتح الاتنين: «معرفش»، بيقول.",
+              "focus": ""
+            },
+            {
+              "de": "Lea war im Herbst in Wien, aber sie weiß bis heute nicht, ob das Konzert ausverkauft ist: „Keine Ahnung“, sagt sie.",
+              "ar": "ليا كانت في فيينا في الخريف، لكن لحد النهارده مش عارفة إذا كان الحفلة خلصت تذاكر: «معرفش»، بتقول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Als Andreas vorschlägt, am Wochenende zusammen ins Museum zu gehen, antwortet sie sofort: „Prima Idee! Das machen wir!“",
+          "translationAr": "وعندما يقترح أندرياس أن يذهبا معًا إلى المتحف في نهاية الأسبوع، ترد على الفور: «فكرة ممتازة! سنفعل ذلك!».",
+          "keyItems": [
+            "لما أندرياس اقترح إنهم يروحوا المتحف مع بعض في الويك إند، ردت على طول: «فكرة جامدة! نعملها!».",
+            "vorschlagen, ... zu gehen: الفعل vorschlagen بياخد جملة zu، وzu قبل الفعل في الآخر.",
+            "ins Museum = in + das، وحركة (Wohin؟) عشان كده النصب.",
+            "Prima Idee! Das machen wir! رد حماسي جاهز، وDas machen wir بتأكد القرار."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Paul vorschlägt, am Freitag zusammen ins Kino zu gehen, antwortet sie sofort: „Prima Idee! Das machen wir!“",
+              "ar": "لما بول اقترح إنهم يروحوا السينما مع بعض يوم الجمعة، ردت على طول: «فكرة جامدة! نعملها!».",
+              "focus": ""
+            },
+            {
+              "de": "Als Nina vorschlägt, am Sonntag zusammen zu kochen, antwortet er sofort: „Toll! Das machen wir!“",
+              "ar": "لما نينا اقترحت إنهم يطبخوا مع بعض يوم الحد، رد على طول: «جامد! نعملها!».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Zum Abschied sagt er: „Dann bis Samstag!“, und Petra nickt: „Ja, genau, bis Samstag!“",
+          "translationAr": "وعند الوداع يقول: «إذًا إلى السبت!»، وتوافق بيترا بإيماءة: «نعم، بالضبط، إلى السبت!»",
+          "keyItems": [
+            "وقت الوداع قال: «يبقى لبكرة السبت!»، وبيترا قالت وهي بتوافق براسها: «أيوه، بالظبط، يوم السبت!».",
+            "Zum Abschied = zu + dem، ومعناها «وقت الوداع».",
+            "Dann هنا مش «بعدين»، معناها «يبقى / إذًا» في سياق الاتفاق.",
+            "genau كلمة تأكيد قوية، معناها «بالظبط»."
+          ],
+          "newExamples": [
+            {
+              "de": "Zum Abschied sagt sie: „Dann bis Montag!“, und Tom nickt: „Ja, genau, bis Montag!“",
+              "ar": "وقت الوداع قالت: «يبقى ل يوم الاتنين!»، وتوم وافق: «أيوه، بالظبط، يوم الاتنين!».",
+              "focus": ""
+            },
+            {
+              "de": "Zum Abschied sagt er: „Dann bis nächste Woche!“, und Sara nickt: „Ja, genau, bis nächste Woche!“",
+              "ar": "وقت الوداع قال: «يبقى للأسبوع الجاي!»، وسارة وافقت: «أيوه، بالظبط، الأسبوع الجاي!».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### zufällig — بالمصادفة\n- **Synonyme:** durch Zufall, ungeplant\n- **Beispiel:** Petra sieht ihren alten Freund Andreas zufällig im Café.\n\n##### überrascht — مندهش\n- **Synonyme:** erstaunt, verblüfft\n- **Beispiel:** Sie ruft überrascht: „So eine Überraschung!“\n\n##### übrigens — بالمناسبة\n- **Synonyme:** nebenbei gesagt, apropos\n- **Beispiel:** „Ich koche übrigens jeden Sonntag für meine ganze Familie“, sagt er.\n\n##### die Ahnung — العلم / الفكرة\n- **Synonyme:** die Idee, das Wissen\n- **Beispiel:** „Keine Ahnung“, sagt sie.\n\n##### der Vorschlag — الاقتراح\n- **Synonyme:** die Anregung, die Idee\n- **Beispiel:** Andreas macht einen Vorschlag für das Wochenende.\n\n##### vorschlagen — يقترح\n- **Synonyme:** anregen, empfehlen\n- **Beispiel:** Als Andreas vorschlägt, ins Museum zu gehen, antwortet sie sofort.\n\n##### nicken — يومئ برأسه\n- **Erklärung:** den Kopf auf und ab bewegen, um Ja zu sagen\n- **Beispiel:** Petra nickt: „Ja, genau, bis Samstag!“\n\n##### sofort — فورًا\n- **Synonyme:** gleich, unverzüglich\n- **Beispiel:** Sie antwortet sofort: „Prima Idee!“\n\n##### prima — ممتاز\n- **Synonyme:** toll, super, ausgezeichnet\n- **Beispiel:** „Prima Idee! Das machen wir!“\n\n##### genau — بالضبط\n- **Synonyme:** exakt, richtig\n- **Beispiel:** „Ja, genau, bis Samstag!“\n\n##### wirklich — حقًا\n- **Synonyme:** tatsächlich, echt\n- **Beispiel:** „Wirklich? Das hätte ich nicht gedacht.“\n\n##### der Abschied — الوداع\n- **Synonyme:** das Verabschieden, der Schluss\n- **Beispiel:** Zum Abschied sagt er: „Dann bis Samstag!“\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| So eine Überraschung! | يا لها من مفاجأة! |\n| Das stimmt! | ده صح! |\n| Keine Ahnung. | معرفش. |\n| Prima Idee! | فكرة ممتازة! |\n| Das machen wir! | نعملها! |\n| Wirklich? | بجد؟ |\n| Interessant! | مثير للاهتمام! |\n| Toll! Super! | جامد! ممتاز! |\n| Warst du schon mal in ...? | رحت ... قبل كده؟ |\n| Ja, da war ich schon. | أيوه، رحت هناك قبل كده. |\n| Nein, da war ich noch nicht. | لأ، ما رحتش هناك لسه. |\n| einen Vorschlag machen | يقدم اقتراح |\n| zufällig treffen | يقابل بالصدفة |\n| zum Abschied sagen | يقول وقت الوداع |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| alt | قديم | ihr alter Freund |\n| überrascht | متفاجئ | sie ruft überrascht |\n| ganz | كل | meine ganze Familie |\n| interessant | مثير للاهتمام | eine interessante Idee |\n| teuer | غالي | die Stadt ist teuer |\n| zufällig | بالصدفة | zufällig im Café |\n| prima | ممتاز | eine prima Idee |\n| offen | مفتوح | das Museum ist offen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، و*-en* في كل الحالات التانية.\n- der alte Freund (مذكر، Nominativ ← -e)\n- die ganze Familie (مؤنث، Akkusativ ← -e)\n- mit dem alten Freund (مذكر، Dativ ← -en)\n- den alten Freund (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein alter Freund (مذكر، Nominativ ← -er)\n- eine prima Idee (مؤنث، Nominativ ← -e)\n- einen alten Freund (مذكر، Akkusativ ← -en)\n- in einem kleinen Café (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige):** الصفة بتاخد نهاية قوية.\n- alte Freunde (جمع، Nominativ ← -e)\n- viele interessante Ideen (جمع، Akkusativ ← -e)\n- teure Städte (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والمقارنة بـ*als*، والتفضيل بـ*am ... -sten*.\n- teuer ← teurer ← am teuersten\n- München ist teurer als Leipzig. (ميونخ أغلى من لايبزيج)\n- Das ist die beste Idee! (دي أحسن فكرة!)\n- Interessanter als das Museum finde ich das Konzert. (المتحف أقل إثارة من الحفلة بالنسبة لي)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Reaktionen und Ausrufe\nالرد في الكلام اليومي غالبًا قصير جدًا، ومش جملة كاملة، وده طبيعي في الألماني.\n- **So eine Überraschung!** — يا لها من مفاجأة!\n- **Wirklich?** — بجد؟\n- **Interessant!** — مثير للاهتمام!\n- **Toll! Super!** — جامد! ممتاز!\n- **Das stimmt!** — ده صح!\n- **Keine Ahnung.** — معرفش.\n- **Prima Idee!** — فكرة ممتازة!\n**Hinweis:** الردود دي بتتقال بنبرة، ومش محتاجة فعل. لو عايز ترد بأدب أكتر: *Das stimmt, aber ...*\n\n##### B. Fragen im Gespräch\nأسئلة الرد السريع بتبدأ بالفعل، ومفيش كلمة استفهام.\n- Warst du schon mal in München? — رحت ميونخ قبل كده؟\n- Ist es schön in München? — ميونخ حلوة؟\n- Lernst du Griechisch? — بتتعلم يوناني؟\n- Hast du am Samstag Zeit? — عندك وقت السبت؟\n**Hinweis:** السؤال غير المباشر بياخد *ob* والفعل في الآخر: *Ich weiß nicht, ob die Stadt teuer ist.*\n\n##### C. Modalpartikeln: doch, übrigens, mal, ja\nالكلمات الصغيرة دي مش بتترجم حرفيًا، لكنها بتغيّر نبرة الكلام.\n- *übrigens* = بالمناسبة، بتفتح موضوع جديد بهدوء: *Ich koche übrigens jeden Sonntag.*\n- *doch* = بتأكد أو بتفاجئ: *Das war doch früher dein Lieblingsmaler!*\n- *ja* = بتأكد حاجة معروفة: *Das ist ja toll!*\n- *mal* = بتخفف الطلب: *Komm mal her!*\n**Hinweis:** من غير الكلمات دي الجملة صح، لكنها بتبان جافة أو رسمية زيادة.\n\n##### D. Konjunktiv II für höfliche Reaktionen\n*Konjunktiv II* بنستخدمه للتعبير عن حاجة مش حقيقية أو عن أدب.\n- Das hätte ich nicht gedacht. — ما كنتش أتوقع كده.\n- Das wäre schön. — دي هتبقى حاجة حلوة.\n- Könnten wir am Samstag ins Museum gehen? — ممكن نروح المتحف السبت؟\n- Ich würde lieber ins Kino gehen. — أنا أفضل السينما.\n**Hinweis:** أشهر صيغة: *hätte, wäre, würde, könnte, müsste* — ودي بتتقال كتير في الكلام اليومي."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich koche gern. – Ich auch. | أنا بحب أطبخ. – وأنا كمان. |\n| Ich lerne jetzt Griechisch. – Interessant! | بتعلم يوناني دلوقتي. – مثير للاهتمام! |\n| Sie spricht ein bisschen Russisch. – Toll! Super! | بتتكلم روسي شوية. – جامد! ممتاز! |\n| Er tanzt gern. – Wirklich? | بيحب يرقص. – بجد؟ |\n| So eine Überraschung! | يا لها من مفاجأة! |\n| Ja, das stimmt! | أيوه، ده صح! |\n| Prima Idee! Das machen wir! | فكرة ممتازة! نعملها! |\n| Warst du schon mal in München? | رحت ميونخ قبل كده؟ |\n| Ja, da war ich schon. | أيوه، رحت هناك قبل كده. |\n| Nein, da war ich noch nicht. | لأ، ما رحتش هناك لسه. |\n| Ist es schön in München? | ميونخ حلوة؟ |\n| Keine Ahnung. | معرفش. |\n| Das hätte ich nicht gedacht. | ما كنتش أتوقع كده. |\n| Das ist ja toll! | دي حاجة جامدة! |\n| Das war doch früher dein Lieblingsmaler. | ما ده كان رسامك المفضل زمان! |\n| Genau! | بالظبط! |\n| Stimmt das? | ده صح؟ |\n| Ich bin anderer Meinung. | أنا عندي رأي تاني. |\n| Das finde ich auch. | أنا كمان شايف كده. |\n| Echt? Das wusste ich nicht. | بجد؟ ما كنتش أعرف ده. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Petra und Andreas planen eine lange Reise nach Griechenland.\nB. Petra und Andreas treffen sich zufällig und reagieren aufeinander im Gespräch.\nC. Petra erklärt Andreas, wie man in München einkauft.\nD. Andreas sucht einen neuen Job in einem Museum.\n\n##### Aufgabe 2: Detailfragen\n- Wo treffen sich Petra und Andreas, und wie reagiert Petra?\n- Was lernt Andreas seit einem halben Jahr?\n- Was macht Andreas jeden Sonntag?\n- Warum sagt Petra „Keine Ahnung“?\n- Was schlägt Andreas am Ende vor?\n- Wie reagiert Petra auf den Vorschlag?\n\n##### Context Clues\n- **zufällig** – من السياق: اللقاء مش مخطط، حصل في المقهى من غير موعد.\n- **übrigens** – من السياق: الكلمة بتفتح معلومة جديدة في وسط الكلام.\n- **Keine Ahnung** – من السياق: رد قصير على سؤال، معناه إن الشخص مش عارف الإجابة.\n- **nickt** – من السياق: حركة بالراس معناها الموافقة، وبعدها *Ja, genau*."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie reagierst du, wenn du einen alten Freund zufällig triffst?\n- Was sagst du, wenn dir jemand etwas Interessantes erzählt?\n- Sagst du oft „Wirklich?“ oder „Echt?“, wenn du überrascht bist?\n- Wie sagst du auf Deutsch, dass du etwas nicht weißt?\n- Was machst du gern in deiner Freizeit, und was antwortest du, wenn jemand dasselbe sagt?\n- Wie reagierst du, wenn jemand dir einen Vorschlag macht?\n- Welche deutschen Reaktionen findest du schwierig?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Gespräch, das du in dieser Woche geführt hast. Wen hast du getroffen? Worüber habt ihr gesprochen? Wie hast du reagiert, und was hat die andere Person gesagt? Benutze mindestens drei Reaktionen wie *Wirklich?*, *Toll!* oder *Keine Ahnung* und zwei Sätze mit *dass* oder *ob*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن محادثة عملتها الأسبوع ده. قابلت مين؟ اتكلمتوا في إيه؟ إنت رديت إزاي والتاني قال إيه؟ استخدم على الأقل ثلاث ردود زي *Wirklich?* و*Toll!* و*Keine Ahnung*، وجملتين بـ*dass* أو *ob*.\n\n##### Hilfreiche Sätze\n- So eine Überraschung! Wie geht es dir?\n- Wirklich? Das wusste ich nicht.\n- Interessant, erzähl mir mehr davon.\n- Das stimmt, das sehe ich auch so.\n- Keine Ahnung, ich muss erst nachdenken.\n- Prima Idee! Das machen wir am Samstag.\n- Ich bin anderer Meinung, aber ich verstehe dich."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Überraschung“?",
+          "options": [
+            "المفاجأة",
+            "الفكرة",
+            "الوداع",
+            "المتحف"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المفاجأة"
+        },
+        {
+          "questionDe": "Was bedeutet „übrigens“?",
+          "options": [
+            "على الفور",
+            "بالمناسبة",
+            "مع بعض",
+            "بالظبط"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "بالمناسبة"
+        },
+        {
+          "questionDe": "Was bedeutet „vorschlagen“?",
+          "options": [
+            "يرد",
+            "يقترح",
+            "يحكي",
+            "يوافق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يقترح"
+        },
+        {
+          "questionDe": "„Petra sieht ihren ___ Freund im Café.“",
+          "options": [
+            "alter",
+            "altes",
+            "alten",
+            "alte"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "alten"
+        },
+        {
+          "questionDe": "„Das ist eine ___ Idee.“",
+          "options": [
+            "prima",
+            "primer",
+            "primes",
+            "primen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "prima"
+        },
+        {
+          "questionDe": "Welche Zeitform steht in „Das hätte ich nicht gedacht“?",
+          "options": [
+            "Präsens",
+            "Perfekt",
+            "Konjunktiv II der Vergangenheit",
+            "Futur"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Konjunktiv II der Vergangenheit"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich weiß nicht, ob ist die Stadt teuer.",
+            "Ich weiß nicht, ob die Stadt teuer ist.",
+            "Ich weiß nicht, ob teuer die Stadt ist.",
+            "Ich weiß nicht, ob die Stadt ist teuer."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Ich weiß nicht, ob die Stadt teuer ist."
+        },
+        {
+          "questionDe": "„___ einem halben Jahr lernt er Griechisch.“",
+          "options": [
+            "Vor",
+            "Seit",
+            "In",
+            "Nach"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seit"
+        },
+        {
+          "questionDe": "„Sie lacht und sagt: „___, das stimmt!““",
+          "options": [
+            "Keine Ahnung",
+            "Ja, genau",
+            "So eine Überraschung",
+            "Wirklich nicht"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Ja, genau"
+        },
+        {
+          "questionDe": "Welche Reaktion passt: „Ich koche gern.“",
+          "options": [
+            "Ich auch.",
+            "Keine Ahnung.",
+            "Bis Samstag.",
+            "So eine Überraschung."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich auch."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-02",
+    "subDe": "Reaktionen im Gespräch",
+    "subAr": ""
+  }
+}

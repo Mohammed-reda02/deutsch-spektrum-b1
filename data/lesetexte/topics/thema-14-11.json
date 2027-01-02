@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-11",
+  "titleDe": "Über Trends berichten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "was-gerade-mode-ist",
+      "titleDe": "Was gerade Mode ist",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Freitagabend sprach die Moderatorin im Radio über einen Trend, der seit zwei Jahren in ganz Deutschland zu sehen ist: Immer mehr Menschen fahren in ihrer Freizeit Fahrrad. Am beliebtesten ist das Radfahren bei jungen Familien, weil es nicht viel kostet und weil man dabei an die frische Luft kommt. Meiner Meinung nach ist Tanzen in Spanien viel beliebter als in Deutschland, und in Polen ist es genauso wie bei uns. Ein Hörer erzählte am Telefon, dass die meisten Italiener abends oft fernsehen und dass sie dabei lieber zu Hause bleiben. Ich glaube, dass solche Trends nicht lange bleiben, sondern sich jedes Jahr ein bisschen verändern. Zum Schluss fragte die Moderatorin, ob die Hörer das genauso sehen oder ob sie eine ganz andere Meinung haben.",
+          "ar": "في مساء يوم الجمعة تحدّثت المذيعة في الراديو عن اتجاه أصبح يُرى في كل ألمانيا منذ سنتين: عدد متزايد من الناس يركبون الدراجة في وقت فراغهم. والدراجة هي الأكثر شعبية عند العائلات الشابة، لأنها لا تكلّف كثيرًا ولأن الإنسان يكون في الهواء الطلق أثناءها. في رأيي أن الرقص في إسبانيا أكثر شعبية بكثير منه في ألمانيا، وفي بولندا هو تمامًا كما عندنا. وحكى أحد المستمعين على الهاتف أن معظم الإيطاليين يشاهدون التلفاز مساءً كثيرًا وأنهم يفضّلون البقاء في البيت أثناء ذلك. أعتقد أن مثل هذه الاتجاهات لا تبقى طويلًا، بل تتغيّر قليلًا كل سنة. وفي النهاية سألت المذيعة إن كان المستمعون يرون الأمر بالطريقة نفسها أم أن لهم رأيًا مختلفًا تمامًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Freitagabend sprach die Moderatorin im Radio über einen Trend, der seit zwei Jahren in ganz Deutschland zu sehen ist: Immer mehr Menschen fahren in ihrer Freizeit Fahrrad.",
+          "translationAr": "في مساء يوم الجمعة تحدّثت المذيعة في الراديو عن اتجاه أصبح يُرى في كل ألمانيا منذ سنتين: عدد متزايد من الناس يركبون الدراجة في وقت فراغهم.",
+          "keyItems": [
+            "مساء الجمعة المذيعة في الراديو اتكلمت عن ترند بقى ظاهر في كل ألمانيا من سنتين: ناس أكتر وأكتر بيركبوا عجلة في وقت فراغهم.",
+            "über einen Trend: über هنا بتاخد نصب، لأن الكلام عن موضوع.",
+            "der seit zwei Jahren … zu sehen ist جملة وصف للترند، والفعل في آخرها.",
+            "Immer mehr معناها «أكتر وأكتر»، مش «كتير جدًا»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Samstagabend sprach der Moderator im Fernsehen über ein Hobby, das seit drei Jahren in ganz Österreich zu sehen ist: Immer mehr Leute gehen klettern.",
+              "ar": "مساء السبت المذيع في التليفزيون اتكلم عن هواية بقت ظاهرة في كل النمسا من 3 سنين: ناس أكتر وأكتر بيروحوا يتسلقوا.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntagmorgen sprach die Lehrerin in der Schule über einen Trend, der seit einem Jahr in ihrer Klasse zu sehen ist: Immer mehr Schüler lesen zu Hause.",
+              "ar": "صباح الأحد المدرسة في المدرسة اتكلمت عن ترند بقى ظاهر في فصلها من سنة: تلامذة أكتر وأكتر بيقروا في البيت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am beliebtesten ist das Radfahren bei jungen Familien, weil es nicht viel kostet und weil man dabei an die frische Luft kommt.",
+          "translationAr": "والدراجة هي الأكثر شعبية عند العائلات الشابة، لأنها لا تكلّف كثيرًا ولأن الإنسان يكون في الهواء الطلق أثناءها.",
+          "keyItems": [
+            "العجلة أكتر حاجة محبوبة عند العيل الصغيرة، لأنها مش غالية ولأن الواحد بيكون في الهوا الطلق وهو راكب.",
+            "Am beliebtesten ist … التفضيل بييجي في أول الجملة، والفعل بعده.",
+            "bei jungen Familien: bei + داتيف، ومعناها هنا «عند».",
+            "weil اتكررت مرتين، وكل مرة الفعل في آخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am beliebtesten ist das Schwimmen bei älteren Leuten, weil es nicht viel Kraft kostet und weil man dabei den ganzen Körper bewegt.",
+              "ar": "العوم أكتر حاجة محبوبة عند الكبار، لأنه مش محتاج مجهود كبير ولأن الواحد بيحرك جسمه كله.",
+              "focus": ""
+            },
+            {
+              "de": "Am beliebtesten ist das Kochen bei jungen Paaren, weil es nicht viel Geld kostet und weil man dabei zusammen Zeit verbringt.",
+              "ar": "الطبخ أكتر حاجة محبوبة عند الجوازات الصغيرة، لأنه مش مكلف ولأنهم بيقضوا وقت مع بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Meiner Meinung nach ist Tanzen in Spanien viel beliebter als in Deutschland, und in Polen ist es genauso wie bei uns.",
+          "translationAr": "في رأيي أن الرقص في إسبانيا أكثر شعبية بكثير منه في ألمانيا، وفي بولندا هو تمامًا كما عندنا.",
+          "keyItems": [
+            "في رأيي الرقص في إسبانيا محبوب أكتر بكتير من ألمانيا، وفي بولندا نفس الحكاية بالظبط زي عندنا.",
+            "Meiner Meinung nach داتيف، وبعدها الفعل مباشرة، ومش بنقول nach meiner Meinung.",
+            "viel beliebter als: viel بتقوّي المقارنة، وals بتربط الطرفين.",
+            "genauso wie للمساواة، عكس als اللي للمقارنة."
+          ],
+          "newExamples": [
+            {
+              "de": "Meiner Meinung nach ist Lesen in Finnland viel beliebter als in Italien, und in Schweden ist es genauso wie bei uns.",
+              "ar": "في رأيي القراية في فنلندا محبوبة أكتر بكتير من إيطاليا، وفي السويد نفس الحكاية زي عندنا.",
+              "focus": ""
+            },
+            {
+              "de": "Meiner Meinung nach ist Fußball in Brasilien viel beliebter als in Kanada, und in Argentinien ist es genauso wie hier.",
+              "ar": "في رأيي الكورة في البرازيل محبوبة أكتر بكتير من كندا، وفي الأرجنتين نفس الحكاية زي هنا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ein Hörer erzählte am Telefon, dass die meisten Italiener abends oft fernsehen und dass sie dabei lieber zu Hause bleiben.",
+          "translationAr": "وحكى أحد المستمعين على الهاتف أن معظم الإيطاليين يشاهدون التلفاز مساءً كثيرًا وأنهم يفضّلون البقاء في البيت أثناء ذلك.",
+          "keyItems": [
+            "واحد من المستمعين حكى على التليفون إن معظم الإيطاليين بيتفرجوا على التليفزيون بالليل كتير، وإنهم بيفضلوا يقعدوا في البيت.",
+            "dass اتكررت مرتين بعد erzählte، والاتنين الفعل في آخرهم.",
+            "dabei بتربط المشاهدة بالبقاء في البيت: «وهو بيعمل كده».",
+            "lieber بترتّب تفضيل بين حاجتين، ومش محتاجة als لو الطرف التاني مفهوم."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Kollege erzählte in der Pause, dass die meisten Studenten abends oft Musik hören und dass sie dabei lieber allein sind.",
+              "ar": "واحد من الزمايل حكى في البريك إن معظم الطلبة بالليل بيسمعوا موسيقى كتير، وإنهم بيفضلوا يقعدوا لوحدهم.",
+              "focus": ""
+            },
+            {
+              "de": "Eine Nachbarin erzählte im Treppenhaus, dass die meisten Kinder nachmittags draußen spielen und dass sie dabei lieber barfuß laufen.",
+              "ar": "جارة حكت على السلم إن معظم الأطفال بعد الضهر بيلعبوا بره، وإنهم بيفضلوا يجروا حافيين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Ich glaube, dass solche Trends nicht lange bleiben, sondern sich jedes Jahr ein bisschen verändern.",
+          "translationAr": "أعتقد أن مثل هذه الاتجاهات لا تبقى طويلًا، بل تتغيّر قليلًا كل سنة.",
+          "keyItems": [
+            "أنا شايف إن الترندات دي مش بتفضل كتير، لكن بتتغير شوية كل سنة.",
+            "Ich glaube, dass … طريقة مهذبة تقول رأيك من غير ما تفرضه.",
+            "nicht …, sondern … بتصلّح الفكرة: مش كده، لكن كده.",
+            "sich verändern فعل انعكاسي، والضمير sich بيرجع على Trends."
+          ],
+          "newExamples": [
+            {
+              "de": "Ich glaube, dass solche Moden nicht lange bleiben, sondern sich jedes Jahr ein bisschen verändern.",
+              "ar": "أنا شايف إن الموضات دي مش بتفضل كتير، لكن بتتغير شوية كل سنة.",
+              "focus": ""
+            },
+            {
+              "de": "Ich glaube, dass solche Probleme nicht von allein verschwinden, sondern sich nur mit Geduld lösen.",
+              "ar": "أنا شايف إن المشاكل دي مش بتختفي لوحدها، لكن بتتحل بالصبر بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Zum Schluss fragte die Moderatorin, ob die Hörer das genauso sehen oder ob sie eine ganz andere Meinung haben.",
+          "translationAr": "وفي النهاية سألت المذيعة إن كان المستمعون يرون الأمر بالطريقة نفسها أم أن لهم رأيًا مختلفًا تمامًا.",
+          "keyItems": [
+            "وفي الآخر المذيعة سألت: المستمعين شايفين الموضوع كده برضه ولا عندهم رأي تاني خالص؟",
+            "ob بتفتح سؤال غير مباشر من غير كلمة استفهام، ومعناها «إذا كان».",
+            "Zum Schluss تعبير ثابت معناه «في الآخر / ختامًا».",
+            "eine ganz andere Meinung: ganz بتقوّي andere، يعني رأي مختلف تمامًا."
+          ],
+          "newExamples": [
+            {
+              "de": "Zum Schluss fragte der Lehrer, ob die Schüler das genauso sehen oder ob sie eine andere Meinung haben.",
+              "ar": "وفي الآخر المدرس سأل: التلامذة شايفين كده برضه ولا عندهم رأي تاني؟",
+              "focus": ""
+            },
+            {
+              "de": "Zum Schluss fragte die Chefin, ob das Team den Plan genauso versteht oder ob es noch Fragen gibt.",
+              "ar": "وفي الآخر المديرة سألت: الفريق فاهم الخطة كده برضه ولا لسه فيه أسئلة؟",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Trend — الاتجاه\n- **Synonyme:** die Entwicklung, die Strömung\n- **Beispiel:** Die Moderatorin sprach über einen Trend.\n\n##### die Moderatorin — المذيعة\n- **Synonyme:** die Sprecherin, die Ansagerin\n- **Beispiel:** Die Moderatorin sprach im Radio über einen Trend.\n\n##### der Hörer — المستمع\n- **Synonyme:** der Zuhörer, der Radiohörer\n- **Beispiel:** Ein Hörer erzählte am Telefon von Italien.\n\n##### beliebt — محبوب\n- **Synonyme:** geschätzt, populär\n- **Beispiel:** Am beliebtesten ist das Radfahren bei jungen Familien.\n\n##### das Radfahren — ركوب الدراجة\n- **Erklärung:** mit dem Fahrrad fahren\n- **Beispiel:** Immer mehr Menschen fahren in ihrer Freizeit Fahrrad.\n\n##### die Freizeit — وقت الفراغ\n- **Synonyme:** die freie Zeit, die Muße\n- **Beispiel:** Immer mehr Menschen fahren in ihrer Freizeit Fahrrad.\n\n##### die frische Luft — الهواء الطلق\n- **Erklärung:** Luft draußen, die gut riecht und gesund ist\n- **Beispiel:** Beim Radfahren kommt man an die frische Luft.\n\n##### die Meinung — الرأي\n- **Synonyme:** die Ansicht, die Auffassung\n- **Beispiel:** Meiner Meinung nach ist Tanzen in Spanien viel beliebter.\n\n##### fernsehen — يشاهد التلفاز\n- **Erklärung:** zu Hause Fernsehsendungen anschauen\n- **Beispiel:** Die meisten Italiener sehen abends oft fern.\n\n##### sich verändern — يتغيّر\n- **Synonyme:** sich wandeln, sich ändern\n- **Beispiel:** Solche Trends verändern sich jedes Jahr ein bisschen.\n\n##### genauso — تمامًا كذلك\n- **Synonyme:** ebenso, gleich\n- **Beispiel:** In Polen ist es genauso wie bei uns.\n\n##### zum Schluss — في النهاية\n- **Synonyme:** am Ende, schließlich\n- **Beispiel:** Zum Schluss fragte die Moderatorin die Hörer.\n\n##### ob — إذا كان\n- **Erklärung:** ein Wort für eine indirekte Ja/Nein-Frage\n- **Beispiel:** Sie fragte, ob die Hörer das genauso sehen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| über einen Trend berichten | يتحدث عن اتجاه |\n| am beliebtesten sein | يكون الأكثر شعبية |\n| in Spanien sehr beliebt sein | محبوب جدًا في إسبانيا |\n| weniger beliebt sein | أقل شعبية |\n| meiner Meinung nach | في رأيي |\n| ich glaube, dass … | أعتقد أن … |\n| genauso wie in Deutschland | تمامًا كما في ألمانيا |\n| in einer Sendung sprechen über | يتحدث في برنامج عن |\n| einen Hörer anrufen | يتصل بمستمع |\n| eine andere Meinung haben | يكون له رأي مختلف |\n| einen Trend beobachten | يراقب اتجاهًا |\n| sich jedes Jahr verändern | يتغيّر كل سنة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| beliebt | محبوب | das Radfahren ist beliebt |\n| jung | شاب / صغير | junge Familien |\n| frisch | طازج / منعش | an die frische Luft |\n| alt | قديم / كبير | ältere Leute |\n| ganz | تمامًا / كامل | eine ganz andere Meinung |\n| ander | آخر | eine andere Meinung |\n| viel | كثير | viel beliebter |\n| wenig | قليل | weniger beliebt |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der neue Trend (مذكر، Nominativ ← -e)\n- die junge Familie (مؤنث، Nominativ ← -e)\n- bei der jungen Familie (مؤنث، Dativ ← -en)\n- die frische Luft (مؤنث، Akkusativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein neuer Trend (مذكر، Nominativ ← -er)\n- eine ganz andere Meinung (مؤنث، Nominativ ← -e)\n- ein kleines Problem (محايد، Nominativ ← -es)\n- mit einer anderen Meinung (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات زي viele, die meisten):** الصفة بتاخد نهاية قوية.\n- junge Familien (جمع، Nominativ ← -e)\n- die meisten jungen Leute (جمع، Nominativ ← -en)\n- viele neue Trends (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ):** بنستخدم *viel* و*genauso* و*weniger* لتحديد قوة المقارنة.\n- beliebt ← beliebter ← am beliebtesten\n- Radfahren ist viel beliebter als Fernsehen. (العجلة محبوبة أكتر بكتير من التليفزيون)\n- Tanzen ist genauso beliebt wie Musik. (الرقص محبوب زي الموسيقى بالظبط)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Die eigene Meinung äußern\nلما تقول رأيك في الألماني، فيه صيغ ثابتة بتخلي الكلام مهذب ومفهوم. أهمها *Meiner Meinung nach* و*Ich glaube/denke/finde, dass …*.\n- Meiner Meinung nach ist Tanzen in Spanien beliebter. — في رأيي الرقص في إسبانيا أكتر شعبية.\n- Ich glaube, dass solche Trends nicht lange bleiben. — أعتقد أن مثل هذه الاتجاهات لا تبقى طويلًا.\n- Ich finde das Ergebnis überraschend. — أجد النتيجة مفاجئة.\n- Für mich ist das Radfahren der beste Trend. — بالنسبة لي ركوب الدراجة أفضل اتجاه.\n**Hinweis:** بعد *Meiner Meinung nach* الفعل بييجي مباشرة، ومش بنقول *In meiner Meinung*.\n\n##### B. Indirekte Fragen mit ob und W-Wörtern\nالسؤال غير المباشر بيبدأ بـ *ob* (إذا كان) أو بكلمة استفهام، والفعل المصرّف بيروح لآخر الجملة.\n- Die Moderatorin fragte, ob die Hörer das genauso sehen. — سألت المذيعة إن كان المستمعون يرون الأمر كذلك.\n- Ich weiß nicht, ob dieser Trend lange bleibt. — لا أعرف إن كان هذا الاتجاه سيبقى طويلًا.\n- Er fragte, wann die Sendung beginnt. — سأل متى يبدأ البرنامج.\n- Sie möchte wissen, wie viele Leute Rad fahren. — تريد أن تعرف كم شخصًا يركبون الدراجة.\n**Hinweis:** في السؤال غير المباشر مفيش علامة استفهام، والفعل في الآخر.\n\n##### C. Vergleiche: als, wie, am …-sten\n*als* بتيجي بعد المقارنة (أكبر من)، و*wie* بتيجي مع المساواة (زي)، والتفضيل بياخد *am …-sten*.\n- Radfahren ist beliebter als Fernsehen. — ركوب الدراجة أكثر شعبية من التلفاز.\n- In Polen ist es genauso wie bei uns. — في بولندا هو تمامًا كما عندنا.\n- Am beliebtesten ist das Radfahren. — الأكثر شعبية هو ركوب الدراجة.\n- Tanzen ist weniger beliebt als Fußball. — الرقص أقل شعبية من كرة القدم.\n**Hinweis:** *gern ← lieber ← am liebsten*، و*viel ← mehr ← am meisten*.\n\n##### D. Häufigkeitsadverbien\nظروف التكرار بتقول إزاي الحاجة بتتكرر، ومكانها عادة بعد الفعل المصرّف وقبل باقي الجملة.\n- Die Italiener sehen oft fern. — الإيطاليون يشاهدون التلفاز كثيرًا.\n- Manche Leute fahren manchmal mit dem Rad. — بعض الناس يركبون الدراجة أحيانًا.\n- Immer mehr Menschen bleiben lieber zu Hause. — عدد متزايد من الناس يفضّلون البقاء في البيت.\n- Selten fahren ältere Leute mit dem Lastenrad. — نادرًا ما يركب الكبار الدراجة الناقلة.\n**Hinweis:** الترتيب من الأكثر للأقل: *immer – oft – manchmal – selten – nie*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Am beliebtesten ist das Radfahren. | الأكثر شعبية هو ركوب الدراجة. |\n| Tanzen ist in Spanien sehr beliebt. | الرقص محبوب جدًا في إسبانيا. |\n| In Italien ist es weniger beliebt. | في إيطاليا هو أقل شعبية. |\n| Ich glaube, die meisten Italiener sehen oft fern. | أعتقد أن معظم الإيطاليين يشاهدون التلفاز كثيرًا. |\n| Meiner Meinung nach ist es in Polen genauso wie in Deutschland. | في رأيي الأمر في بولندا تمامًا كما في ألمانيا. |\n| Ich finde diesen Trend interessant. | أجد هذا الاتجاه مثيرًا للاهتمام. |\n| Das sehe ich ganz anders. | أنا أرى الأمر مختلفًا تمامًا. |\n| Da bin ich anderer Meinung. | أنا لي رأي آخر في ذلك. |\n| Das stimmt, aber … | هذا صحيح، لكن … |\n| Immer mehr Menschen … | عدد متزايد من الناس … |\n| Das ist ein klarer Trend. | هذا اتجاه واضح. |\n| Wie sehen Sie das? | كيف ترى ذلك؟ |\n| Was ist Ihre Meinung dazu? | ما رأيك في ذلك؟ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Radiosendung berichtet über einen Freizeittrend und sammelt Meinungen dazu.\nB. Eine Moderatorin erklärt, wie man ein Fahrrad repariert.\nC. Ein Hörer beschwert sich über zu viele Radfahrer in Köln.\nD. Eine Familie in Spanien kauft ein neues Fahrrad.\n\n##### Aufgabe 2: Detailfragen\n- Worüber spricht die Moderatorin am Freitagabend im Radio?\n- Bei wem ist das Radfahren am beliebtesten, und warum?\n- Wie vergleicht die Moderatorin Tanzen in Spanien und in Deutschland?\n- Was erzählt der Hörer über die Italiener?\n- Was glaubt die Person, die den Text erzählt, über Trends?\n- Was fragt die Moderatorin zum Schluss?\n\n##### Context Clues\n- **der Trend** – من السياق: حاجة بتستمر سنتين وبتتغير كل سنة، ومش موضة يوم واحد.\n- **Immer mehr** – من السياق: بتقول إن العدد بيزيد، مش إن العدد كبير.\n- **beliebt** – من السياق: وصف لهواية بيحبها ناس كتير، وبيتقارن بين بلاد.\n- **Hörer** – من السياق: شخص بيكلم برنامج راديو على التليفون."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was ist in deinem Land gerade ein Trend?\n- Welche Freizeitaktivität ist bei jungen Leuten am beliebtesten?\n- Was glaubst du: Warum verändern sich Trends so schnell?\n- Welchen Trend findest du sinnvoll, und welchen findest du unnötig?\n- Wie oft siehst du fern, und was siehst du dir an?\n- Gibt es einen Trend aus einem anderen Land, den du magst?\n- Wie hat sich dein Alltag in den letzten zwei Jahren verändert?\n\n##### Sprechaufgabe\n**Deutsch:** Berichte in 1–2 Minuten über einen Trend in deinem Land oder in deiner Stadt. Sag, was gerade beliebt ist, wer es macht und warum. Vergleiche ihn mit einem anderen Land und sag am Ende deine eigene Meinung dazu. Benutze *am beliebtesten*, einen Vergleich mit *als* und mindestens zwei Sätze mit *dass*.\n\n**بالعربية:** اتكلم في دقيقة إلى دقيقتين عن ترند في بلدك أو مدينتك. قول إيه اللي محبوب دلوقتي، ومين بيعمله، وليه. وقارنه ببلد تاني وقول رأيك في الآخر. استخدم *am beliebtesten* ومقارنة بـ *als* وجملتين على الأقل بـ *dass*.\n\n##### Hilfreiche Sätze\n- Bei uns ist ... am beliebtesten.\n- Immer mehr Menschen ...\n- Meiner Meinung nach ...\n- Ich glaube, dass ...\n- In ... ist es genauso wie in ...\n- Das sehe ich ganz anders, weil ...\n- Für mich ist ... der interessanteste Trend."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Trend“?",
+          "options": [
+            "الاتجاه",
+            "المذيعة",
+            "المستمع",
+            "الهواية"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الاتجاه"
+        },
+        {
+          "questionDe": "Was bedeutet „beliebt“?",
+          "options": [
+            "محبوب",
+            "غالي",
+            "صعب",
+            "قديم"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "محبوب"
+        },
+        {
+          "questionDe": "Was bedeutet „berichten“?",
+          "options": [
+            "يسأل",
+            "ينقل / يتحدث عن",
+            "يقارن",
+            "يبقى"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ينقل / يتحدث عن"
+        },
+        {
+          "questionDe": "„Am ___ ist das Radfahren.“",
+          "options": [
+            "beliebt",
+            "beliebter",
+            "beliebtesten",
+            "beliebte"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "beliebtesten"
+        },
+        {
+          "questionDe": "„Tanzen ist in Spanien ___ beliebter als in Deutschland.“",
+          "options": [
+            "viel",
+            "viele",
+            "mehr",
+            "sehr vieler"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "viel"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Meiner Meinung nach ist das Radfahren der beste Trend.",
+            "Nach meiner Meinung ist das Radfahren der beste Trend.",
+            "Meine Meinung nach ist das Radfahren der beste Trend.",
+            "In meiner Meinung nach ist das Radfahren der beste Trend."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Meiner Meinung nach ist das Radfahren der beste Trend."
+        },
+        {
+          "questionDe": "„Die Moderatorin fragte, ___ die Hörer das genauso sehen.“",
+          "options": [
+            "dass",
+            "ob",
+            "weil",
+            "wenn"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ob"
+        },
+        {
+          "questionDe": "„In Polen ist es ___ wie bei uns.“",
+          "options": [
+            "als",
+            "wie",
+            "genauso",
+            "so"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "genauso"
+        },
+        {
+          "questionDe": "„Ich glaube, ___ solche Trends nicht lange bleiben.“",
+          "options": [
+            "ob",
+            "weil",
+            "dass",
+            "wie"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "dass"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich finde, dass das Ergebnis überraschend ist.",
+            "Ich finde, dass ist das Ergebnis überraschend.",
+            "Ich finde, dass das Ergebnis ist überraschend.",
+            "Ich finde dass überraschend das Ergebnis ist."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich finde, dass das Ergebnis überraschend ist."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-11",
+    "subDe": "Über Trends berichten",
+    "subAr": ""
+  }
+}

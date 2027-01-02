@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-17",
+  "titleDe": "Freude und Ärger im Alltag",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "kleine-freuden-grosser-arger",
+      "titleDe": "Kleine Freuden, großer Ärger",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit Lena vor zwei Jahren nach Leipzig gezogen ist, ist sie mit ihrem Alltag eigentlich recht zufrieden. Sie ärgert sich nur selten über den Verkehr, aber sie regt sich jedes Mal auf, wenn sie abends noch die ganze Küche putzen muss. Wenn eine Kundin ihr dann ein kleines Kompliment macht, freut sie sich darüber noch am Abend. Ihr Chef hat sie letzte Woche vor allen Kollegen gelobt, und darüber hat sie sich mehr gefreut als über eine Gehaltserhöhung. Manchmal denkt sie an das tolle Konzert im Sommer zurück und träumt von mehr Freizeit. Trotzdem will sie ihr Leben selbst bestimmen, deshalb arbeitet sie ab nächstem Monat nur noch vier Tage pro Woche.",
+          "ar": "منذ أن انتقلت لينا إلى لايبزيغ قبل عامين، هي راضية عن حياتها اليومية في الحقيقة إلى حد كبير. هي تغضب من الزحام نادرًا فقط، لكنها تتضايق في كل مرة عندما تضطر مساءً إلى تنظيف المطبخ كله. وعندما تقول لها زبونة كلمة مديح صغيرة، تفرح بها حتى المساء. مدحها رئيسها الأسبوع الماضي أمام كل الزملاء، وفرحت بذلك أكثر من فرحها بزيادة في الراتب. أحيانًا تتذكر الحفلة الموسيقية الرائعة في الصيف وتحلم بوقت فراغ أكثر. ومع ذلك فهي تريد أن تحدد حياتها بنفسها، ولذلك ستعمل من الشهر القادم أربعة أيام في الأسبوع فقط."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit Lena vor zwei Jahren nach Leipzig gezogen ist, ist sie mit ihrem Alltag eigentlich recht zufrieden.",
+          "translationAr": "منذ أن انتقلت لينا إلى لايبزيغ قبل عامين، هي راضية عن حياتها اليومية في الحقيقة إلى حد كبير.",
+          "keyItems": [
+            "من ساعتين ما لينا نقلت لايبزيغ، هي راضية عن يومها وشايفة حياتها كويسة.",
+            "seit في أول الجملة معناها «منذ»، والفعل بيروح آخر الجملة الثانوية.",
+            "ist gezogen فعل حركة، فالمساعد بتاعه sein مش haben.",
+            "eigentlich recht zufrieden: كلمتين صغيرين بيخففوا الحكم، يعني «راضية بس مش مثالي»."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit Sara vor einem Jahr nach Bremen gezogen ist, ist sie mit ihrer Arbeit recht zufrieden.",
+              "ar": "من ساعة ما سارة نقلت بريمن قبل سنة، هي راضية عن شغلها كويس.",
+              "focus": ""
+            },
+            {
+              "de": "Seit Omar vor drei Jahren nach Köln gezogen ist, ist er mit seiner Wohnung eigentlich sehr zufrieden.",
+              "ar": "من ساعة ما عمر نقل كولونيا قبل تلات سنين، هو راضي عن شقته جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie ärgert sich nur selten über den Verkehr, aber sie regt sich jedes Mal auf, wenn sie abends noch die ganze Küche putzen muss.",
+          "translationAr": "هي تغضب من الزحام نادرًا فقط، لكنها تتضايق في كل مرة عندما تضطر مساءً إلى تنظيف المطبخ كله.",
+          "keyItems": [
+            "الزحام مش بيضايقها كتير، إنما بتنرفز كل مرة لازم تنضف المطبخ كله بالليل.",
+            "sich ärgern über فعل بيرجع لصاحبه: sie ärgert sich.",
+            "jedes Mal, wenn معناها «كل مرة لما»، والاتنين بيمشوا مع بعض.",
+            "putzen muss: الفعل اللي بيحمل التصريف راح آخر الجملة بعد wenn."
+          ],
+          "newExamples": [
+            {
+              "de": "Er ärgert sich nur selten über das Wetter, aber er regt sich jedes Mal auf, wenn er morgens den Müll rausbringen muss.",
+              "ar": "هو بيتضايق من الجو نادرًا، لكنه بيتنرفز كل مرة لازم يطلّع الزبالة الصبح.",
+              "focus": ""
+            },
+            {
+              "de": "Sie ärgert sich kaum über die Nachbarn, aber sie regt sich jedes Mal auf, wenn sie sonntags staubsaugen muss.",
+              "ar": "هي مش بتتضايق من الجيران، لكنها بتتنرفز كل مرة لازم تكنس يوم الحد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Wenn eine Kundin ihr dann ein kleines Kompliment macht, freut sie sich darüber noch am Abend.",
+          "translationAr": "وعندما تقول لها زبونة كلمة مديح صغيرة، تفرح بها حتى المساء.",
+          "keyItems": [
+            "لو زبونة قالت لها كلمة حلوة، بتفضل فرحانة بيها لآخر اليوم.",
+            "wenn هنا معناها «لما / إذا»، والفعل macht في الآخر.",
+            "darüber بيرجع على الكلام اللي اتقال: «بسبب الكلمة دي».",
+            "noch am Abend معناها «لسه لحد المساء»، مش «في المساء» وبس."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn ein Gast ihm dann ein kleines Lob gibt, freut er sich darüber noch am Abend.",
+              "ar": "لو زبون مدحه مدحة صغيرة، بيفضل مبسوط بيها لآخر اليوم.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn ein Kollege ihr dann kurz hilft, freut sie sich darüber noch in der Pause.",
+              "ar": "لو زميل ساعدها شوية، بتفضل مبسوطة بده لحد البريك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ihr Chef hat sie letzte Woche vor allen Kollegen gelobt, und darüber hat sie sich mehr gefreut als über eine Gehaltserhöhung.",
+          "translationAr": "مدحها رئيسها الأسبوع الماضي أمام كل الزملاء، وفرحت بذلك أكثر من فرحها بزيادة في الراتب.",
+          "keyItems": [
+            "المدير مدحها قدام الزمايل كلهم، والمدحة دي فرّحتها أكتر من زيادة الراتب نفسها.",
+            "loben فعل منتظم، فالماضي المركب بتاعه gelobt مع hat.",
+            "vor allen Kollegen معناها «قدام كل الزمايل»، مش «قبل».",
+            "mehr ... als هي صيغة المقارنة: أكتر من."
+          ],
+          "newExamples": [
+            {
+              "de": "Ihr Lehrer hat sie vor der ganzen Klasse gelobt, und darüber hat sie sich mehr gefreut als über eine gute Note.",
+              "ar": "مدرسها مدحها قدام الفصل كله، وفرّحها ده أكتر من الدرجة الحلوة.",
+              "focus": ""
+            },
+            {
+              "de": "Sein Chef hat ihn vor dem ganzen Team gelobt, und darüber hat er sich mehr gefreut als über einen freien Tag.",
+              "ar": "مديره مدحه قدام التيم كله، وفرّحه ده أكتر من يوم أجازة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Manchmal denkt sie an das tolle Konzert im Sommer zurück und träumt von mehr Freizeit.",
+          "translationAr": "أحيانًا تتذكر الحفلة الموسيقية الرائعة في الصيف وتحلم بوقت فراغ أكثر.",
+          "keyItems": [
+            "ساعات بتفتكر الحفلة الجامدة اللي كانت في الصيف، وبتتمنى وقت فراغ أكتر.",
+            "zurückdenken an فعل بينفصل: denkt ... zurück.",
+            "an هنا بتاخد النصب: an das Konzert.",
+            "träumen von معناها «يحلم بـ»، وبعدها داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Manchmal denkt er an das schöne Wochenende am See zurück und träumt von mehr Ruhe.",
+              "ar": "ساعات بيفتكر الويك إند الحلو على البحيرة وبيحلم براحة أكتر.",
+              "focus": ""
+            },
+            {
+              "de": "Manchmal denkt sie an die Reise nach Wien zurück und träumt von einem längeren Urlaub.",
+              "ar": "ساعات بتفتكر الرحلة لفيينا وبتتمنى أجازة أطول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Trotzdem will sie ihr Leben selbst bestimmen, deshalb arbeitet sie ab nächstem Monat nur noch vier Tage pro Woche.",
+          "translationAr": "ومع ذلك فهي تريد أن تحدد حياتها بنفسها، ولذلك ستعمل من الشهر القادم أربعة أيام في الأسبوع فقط.",
+          "keyItems": [
+            "ورغم كده هي عايزة تتحكم في حياتها بنفسها، عشان كده من الشهر الجاي هتشتغل أربع أيام بس في الأسبوع.",
+            "trotzdem في الأول معناها «رغم كده»، والفعل بييجي بعدها فورًا.",
+            "deshalb كمان بتحط الفعل في المكان التاني: deshalb arbeitet sie.",
+            "ab nächstem Monat معناها «من الشهر الجاي»، وبعد ab بنستخدم الداتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotzdem will er mehr Sport machen, deshalb geht er ab nächster Woche dreimal ins Fitnessstudio.",
+              "ar": "ورغم كده هو عايز يعمل رياضة أكتر، عشان كده من الأسبوع الجاي هيروح الجيم تلات مرات.",
+              "focus": ""
+            },
+            {
+              "de": "Trotzdem möchte sie mehr lesen, deshalb schaltet sie ab nächstem Monat das Handy am Abend aus.",
+              "ar": "ورغم كده هي عايزة تقرا أكتر، عشان كده من الشهر الجاي هتقفل الموبايل بالليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### sich ärgern über — يغضب من\n- **Synonyme:** böse sein auf, sich entrüsten über\n- **Beispiel:** Sie ärgert sich nur selten über den Verkehr.\n\n##### sich aufregen über — يتضايق من\n- **Synonyme:** sich ereifern über, sich ärgern über\n- **Beispiel:** Sie regt sich jedes Mal auf, wenn sie die Küche putzen muss.\n\n##### putzen — ينظّف\n- **Synonyme:** reinigen, sauber machen\n- **Beispiel:** Abends muss sie noch die ganze Küche putzen.\n\n##### das Kompliment — كلمة المديح\n- **Synonyme:** das Lob, die Anerkennung\n- **Beispiel:** Eine Kundin macht ihr ein kleines Kompliment.\n\n##### sich freuen über — يفرح بـ\n- **Synonyme:** glücklich sein über, Freude haben an\n- **Beispiel:** Sie freut sich über das Kompliment noch am Abend.\n\n##### loben — يمدح\n- **Synonyme:** anerkennen, belobigen\n- **Beispiel:** Ihr Chef hat sie vor allen Kollegen gelobt.\n\n##### die Gehaltserhöhung — زيادة الراتب\n- **Erklärung:** mehr Geld für die gleiche Arbeit\n- **Beispiel:** Sie hat sich mehr über das Lob gefreut als über eine Gehaltserhöhung.\n\n##### zurückdenken an — يتذكّر\n- **Synonyme:** sich erinnern an, zurückblicken auf\n- **Beispiel:** Sie denkt an das tolle Konzert im Sommer zurück.\n\n##### träumen von — يحلم بـ\n- **Synonyme:** sich sehnen nach, hoffen auf\n- **Beispiel:** Sie träumt von mehr Freizeit.\n\n##### bestimmen — يحدّد\n- **Synonyme:** festlegen, entscheiden\n- **Beispiel:** Sie will ihr Leben selbst bestimmen.\n\n##### trotzdem — رغم ذلك\n- **Synonyme:** dennoch, nichtsdestotrotz\n- **Beispiel:** Trotzdem will sie ihr Leben selbst bestimmen.\n\n##### selten — نادرًا\n- **Synonyme:** kaum, fast nie\n- **Beispiel:** Sie ärgert sich nur selten über den Verkehr.\n\n##### eigentlich — في الحقيقة\n- **Erklärung:** im Grunde, so wie es wirklich ist\n- **Beispiel:** Eigentlich ist sie mit ihrem Alltag zufrieden.\n\n##### der Verkehr — حركة المرور\n- **Synonyme:** der Straßenverkehr, die Fahrzeuge\n- **Beispiel:** Sie ärgert sich selten über den Verkehr.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| mit dem Alltag zufrieden sein | يكون راضيًا عن حياته اليومية |\n| den Alltag abwechslungsreich finden | يجد الحياة اليومية متنوعة |\n| sich über den Verkehr ärgern | يغضب من المرور |\n| die Arbeit im Haushalt machen | يقوم بعمل البيت |\n| sich über ein Kompliment freuen | يفرح بكلمة مديح |\n| ein Lob bekommen | ينال مدحًا |\n| Erfolge im Beruf feiern | يحتفل بالنجاحات في العمل |\n| an ein Konzert zurückdenken | يتذكر حفلة موسيقية |\n| von mehr Freizeit träumen | يحلم بوقت فراغ أكثر |\n| sein Leben selbst bestimmen | يحدد حياته بنفسه |\n| vier Tage pro Woche arbeiten | يعمل أربعة أيام في الأسبوع |\n| Mich nervt es, wenn ... | بيتضايقني لما ... |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| recht | إلى حد ما | recht zufrieden |\n| zufrieden | راضٍ | mit dem Alltag zufrieden |\n| selten | نادر | nur selten |\n| klein | صغير | ein kleines Kompliment |\n| toll | رائع | das tolle Konzert |\n| letzte | الماضي | letzte Woche |\n| ganz | كل | die ganze Küche |\n| frei | حر / فارغ | die freie Zeit |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die ganze Küche (مؤنث، Nominativ ← -e)\n- das tolle Konzert (محايد، Akkusativ ← -e)\n- mit ihrem neuen Job (مذكر، Dativ ← -en)\n- den kleinen Erfolg (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي كانت هتاخدها أداة التعريف.\n- ein kleines Kompliment (محايد، Nominativ ← -es)\n- eine kleine Freude (مؤنث، Nominativ ← -e)\n- ein toller Abend (مذكر، Nominativ ← -er)\n- nach einem langen Tag (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو بعد viele, manche, ein paar):** الصفة بتاخد النهاية القوية.\n- kleine Freuden (جمع، Nominativ ← -e)\n- viele nette Kollegen (جمع، Akkusativ ← -en)\n- aus ganz verschiedenen Gründen (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والمقارنة بتكمل بـ *als*.\n- zufrieden ← zufriedener ← am zufriedensten\n- Sie ist heute zufriedener als früher. (هي النهاردة راضية أكتر من الأول)\n- Das Konzert war schöner als das letzte. (الحفلة كانت أحلى من اللي قبلها)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Nebensätze mit wenn\n*Wenn* معناها «لما» أو «إذا»، والفعل المصرّف بيروح آخر الجملة. لو الجملة الثانوية جت الأول، الجملة الرئيسية بتبدأ بالفعل.\n- Wenn sie abends putzen muss, ist sie müde. — لما تضطر تنضف بالليل، بتكون تعبانة.\n- Sie freut sich, wenn eine Kundin sie lobt. — بتفرح لما زبونة تمدحها.\n- Immer wenn er im Stau steht, ärgert er sich. — كل مرة يقف في الزحمة، بيتعصب.\n**Hinweis:** *wenn* للحاجات المتكررة أو الشرط، و*als* لحاجة حصلت مرة واحدة في الماضي.\n\n##### B. Reflexive Verben mit Präpositionen\nأفعال كتير بتيجي مع ضمير بيرجع للفاعل + حرف جر ثابت: *sich ärgern über*, *sich freuen über/auf*, *sich aufregen über*, *sich interessieren für*.\n- Sie ärgert sich über den Verkehr. — هي بتغضب من المرور.\n- Ich freue mich über dein Geschenk. — أنا مبسوط بهديتك.\n- Ich freue mich auf das Wochenende. — أنا مستني الويك إند بفارغ الصبر.\n- Wir interessieren uns für Musik. — إحنا مهتمين بالمزيكا.\n**Hinweis:** *über* بتيجي مع حاجة حصلت خلاص، و*auf* مع حاجة جاية في المستقبل.\n\n##### C. Präpositionaladverbien: darüber, worüber\nلما اللي بعد حرف الجر يكون حاجة مش شخص، بنستخدم *da-* + حرف الجر. وفي السؤال بنستخدم *wo-* + حرف الجر.\n- Sie freut sich darüber. — هي مبسوطة بكده.\n- Worüber ärgerst du dich? — إنت متضايق من إيه؟\n- Er träumt davon, mehr Freizeit zu haben. — هو بيحلم إن يبقى عنده وقت فراغ أكتر.\n- Ich denke oft daran zurück. — أنا بفتكر ده كتير.\n**Hinweis:** لو اللي بعد حرف الجر شخص، بنقول *über ihn*, *an sie*، مش *darüber*.\n\n##### D. Komparativ mit als und noch\nالمقارنة بين حاجتين بتتعمل بـ *-er + als*. و*noch* بتزوّد المعنى: «أكتر من كده».\n- Sie freut sich mehr als über das Geld. — هي فرحانة أكتر من فلوس.\n- Er arbeitet jetzt weniger als früher. — هو دلوقتي بيشتغل أقل من الأول.\n- Sie ist noch zufriedener als letztes Jahr. — هي راضية أكتر من السنة اللي فاتت.\n**Hinweis:** *als* للمقارنة، و*wie* للتساوي: *so zufrieden wie früher*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich bin mit meinem Alltag (sehr) zufrieden. | أنا راضٍ عن حياتي اليومية (جدًا). |\n| Ich finde den Alltag abwechslungsreich. | أنا شايف إن حياتي اليومية متنوعة. |\n| Ich mache nicht immer das Gleiche. | أنا مش بعمل نفس الحاجة كل مرة. |\n| Ich kann mein Leben selbst bestimmen. | أنا أقدر أحدد حياتي بنفسي. |\n| Ich ärgere mich über den Verkehr. | أنا بتضايق من الزحام. |\n| Ich ärgere mich über die Arbeit im Haushalt. | أنا بتضايق من شغل البيت. |\n| Mich nervt es, wenn ich warten muss. | بيتضايقني لما أضطر أستنى. |\n| Ich mag es nicht, wenn ... | أنا مش بحب لما ... |\n| Ich freue mich über kleine Komplimente. | أنا بفرح بكلمات المديح الصغيرة. |\n| Ich habe ein Lob bekommen. | أنا نلت مدحًا. |\n| Wir haben Erfolge im Beruf gefeiert. | إحنا احتفلنا بنجاحات في الشغل. |\n| Ich denke oft an ein tolles Konzert. | أنا بفتكر كتير حفلة موسيقية رائعة. |\n| Ich träume von mehr Freizeit. | أنا بحلم بوقت فراغ أكتر. |\n| Das hat mich sehr gefreut. | ده فرّحني جدًا. |\n| Das hat mich geärgert. | ده ضايقني. |\n| So etwas passiert mir oft. | الحكاية دي بتحصل معايا كتير. |\n| Ich brauche einfach mehr Zeit für mich. | أنا محتاج ببساطة وقت أكتر لنفسي. |\n| Am Ende des Tages bin ich trotzdem zufrieden. | في آخر اليوم أنا راضٍ رغم كل حاجة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Lena sucht eine neue Wohnung in Leipzig und ärgert sich über die Miete.\nB. Lena findet eine Balance zwischen kleinen Freuden und täglichem Ärger im Alltag.\nC. Lena will ihren Beruf wechseln, weil sie ihren Chef nicht mag.\nD. Lena plant ein Konzert und sucht dafür Kollegen.\n\n##### Aufgabe 2: Detailfragen\n- Wie lange wohnt Lena schon in Leipzig?\n- Worüber ärgert sie sich nur selten?\n- Wann regt sie sich jedes Mal auf?\n- Wie reagiert sie auf ein kleines Kompliment?\n- Was hat ihr Chef letzte Woche gemacht?\n- Was will sie ab nächstem Monat ändern?\n\n##### Context Clues\n- **sich aufregen** – من السياق: تعبير قوي عن الغضب، أقوى من *sich ärgern*.\n- **gelobt** – من السياق: الكلمة اللي جاية بعد ذكر المدير والزملاء.\n- **zurückdenken** – من السياق: البادئة *zurück* بتقول إن الفعل راجع بالذاكرة للماضي.\n- **selbst bestimmen** – من السياق: عكس إن حد تاني يقرر لك، ومرتبطة بكلمة *deshalb*."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Bist du mit deinem Alltag zufrieden?\n- Was findest du an deinem Alltag abwechslungsreich?\n- Worüber ärgerst du dich im Alltag am meisten?\n- Wann hat dich das letzte Mal ein Kompliment gefreut?\n- Wer lobt dich bei der Arbeit oder im Studium?\n- Wovon träumst du, wenn du an deine Freizeit denkst?\n- Was möchtest du in deinem Alltag selbst bestimmen?\n\n##### Sprechaufgabe\n**Deutsch:** Sprich in 1–2 Minuten über deinen Alltag. Was freut dich jeden Tag, und was ärgert dich? Erzähl von einer Situation mit *wenn*, benutze mindestens zwei reflexive Verben mit Präposition (*sich freuen über*, *sich ärgern über*) und einen Vergleich mit *als*.\n\n**بالعربية:** اتكلم في دقيقة إلى دقيقتين عن يومك العادي. إيه اللي بيفرحك كل يوم، وإيه اللي بيضايقك؟ احكي موقف بجملة فيها *wenn*، واستخدم على الأقل فعلين انعكاسيين مع حرف جر (*sich freuen über*، *sich ärgern über*) ومقارنة بـ *als*.\n\n##### Hilfreiche Sätze\n- In meinem Alltag ist nicht immer alles einfach.\n- Mich ärgert es, wenn ...\n- Darüber freue ich mich sehr.\n- Ich habe ein Lob bekommen, und das hat mich gefreut.\n- Ich träume von mehr Freizeit, weil ...\n- Trotzdem bin ich mit meinem Leben zufrieden.\n- Wenn ich Zeit habe, ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Alltag“?",
+          "options": [
+            "الحياة اليومية",
+            "العطلة",
+            "الراتب",
+            "المطبخ"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الحياة اليومية"
+        },
+        {
+          "questionDe": "Was bedeutet „sich ärgern über“?",
+          "options": [
+            "يفرح بـ",
+            "يغضب من",
+            "يحلم بـ",
+            "يتذكر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يغضب من"
+        },
+        {
+          "questionDe": "Was bedeutet „die Gehaltserhöhung“?",
+          "options": [
+            "زيادة الراتب",
+            "الحفلة الموسيقية",
+            "الزميل",
+            "كلمة المديح"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "زيادة الراتب"
+        },
+        {
+          "questionDe": "„Sie ist mit ihrem Alltag ___ zufrieden.“",
+          "options": [
+            "rechtes",
+            "rechter",
+            "recht",
+            "rechten"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "recht"
+        },
+        {
+          "questionDe": "„Wenn eine Kundin ihr ein ___ Kompliment macht ...“",
+          "options": [
+            "kleinen",
+            "kleines",
+            "kleiner",
+            "kleine"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "kleines"
+        },
+        {
+          "questionDe": "„Sie ärgert sich über den Verkehr.“ Welche Ergänzung passt?",
+          "options": [
+            "Sie freut sich über den Verkehr.",
+            "Sie regt sich über den Verkehr auf.",
+            "Sie träumt über den Verkehr.",
+            "Sie bestimmt über den Verkehr."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Sie regt sich über den Verkehr auf."
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Wenn sie abends putzen muss, ist sie müde.",
+            "Wenn sie abends muss putzen, ist sie müde.",
+            "Wenn sie abends putzen, ist sie müde muss.",
+            "Wenn putzen sie abends muss, ist sie müde."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Wenn sie abends putzen muss, ist sie müde."
+        },
+        {
+          "questionDe": "„Sie freut sich ___ ein kleines Kompliment.“",
+          "options": [
+            "auf",
+            "für",
+            "über",
+            "an"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "über"
+        },
+        {
+          "questionDe": "„___ will sie ihr Leben selbst bestimmen.“",
+          "options": [
+            "Trotzdem",
+            "Weil",
+            "Damit",
+            "Obwohl"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Trotzdem"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie freut sich mehr über das Lob als über das Geld.",
+            "Sie freut sich mehr über das Lob wie über das Geld.",
+            "Sie freut sich mehr als über das Lob über das Geld.",
+            "Sie freut sich über das Lob mehr wie das Geld."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie freut sich mehr über das Lob als über das Geld."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-17",
+    "subDe": "Freude und Ärger im Alltag",
+    "subAr": ""
+  }
+}

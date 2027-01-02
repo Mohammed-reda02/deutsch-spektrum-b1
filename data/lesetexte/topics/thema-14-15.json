@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-15",
+  "titleDe": "Einkaufen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-paar-schuhe-bitte",
+      "titleDe": "Ein Paar Schuhe, bitte",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Samstagnachmittag ging Herr Demir in ein Schuhgeschäft in der Kölner Innenstadt, weil seine alten Schuhe nach zwei Jahren kaputt waren. „Ich hätte gern ein Paar Sportschuhe in Größe 43“, sagte er zu der Verkäuferin, die gerade einen anderen Kunden bediente. Sie brachte ihm zwei Paare, aber das erste war zu klein und das zweite war ihm eine Nummer zu groß. „Könnten Sie mir vielleicht noch ein anderes Modell zeigen?“, fragte er höflich, und sie brachte ihm ein Paar in Blau, das ihm sofort passte. Weil der Preis höher war als erwartet, fragte er, ob es einen Rabatt gebe, und die Verkäuferin erklärte, dass es auf diesen Artikel keinen Rabatt gibt. Am Ende kaufte er die Schuhe trotzdem, weil sie bequem waren und weil er seit Wochen nach einem passenden Paar gesucht hatte.",
+          "ar": "في بعد ظهر يوم السبت ذهب السيد دمير إلى محل أحذية في وسط مدينة كولونيا، لأن حذاءه القديم كان قد تلف بعد سنتين. قال للبائعة التي كانت تخدم زبونًا آخر: أريد من فضلك زوج أحذية رياضية مقاس 43. فأحضرت له زوجين، لكن الأول كان صغيرًا جدًا والثاني كان أكبر منه بمقاس واحد. وسأل بأدب إن كانت تستطيع أن تعرض عليه موديلًا آخر، فأحضرت له زوجًا أزرق ناسبه فورًا. ولأن السعر كان أعلى من المتوقع، سأل إن كان هناك خصم، فأوضحت البائعة أنه لا يوجد خصم على هذه السلعة. وفي النهاية اشترى الحذاء رغم ذلك، لأنه كان مريحًا ولأنه كان يبحث منذ أسابيع عن زوج مناسب."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Samstagnachmittag ging Herr Demir in ein Schuhgeschäft in der Kölner Innenstadt, weil seine alten Schuhe nach zwei Jahren kaputt waren.",
+          "translationAr": "في بعد ظهر يوم السبت ذهب السيد دمير إلى محل أحذية في وسط مدينة كولونيا، لأن حذاءه القديم كان قد تلف بعد سنتين.",
+          "keyItems": [
+            "بعد ضهر السبت السيد دمير راح محل جزمة في وسط كولونيا، لأن جزمته القديمة باظت بعد سنتين.",
+            "in ein Schuhgeschäft نصب، لأن فيه حركة ناحية المكان.",
+            "in der Kölner Innenstadt داتيف، لأن المحل جوه المنطقة دي.",
+            "weil … waren جملة ثانوية، والفعل في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Freitagabend ging Frau Yilmaz in ein Kleidungsgeschäft in der Bonner Innenstadt, weil ihre alten Jacken nach drei Jahren kaputt waren.",
+              "ar": "مساء الجمعة الست يلماز راحت محل هدوم في وسط بون، لأن جاكيتاتها القديمة باظت بعد 3 سنين.",
+              "focus": ""
+            },
+            {
+              "de": "Am Montagmorgen ging Herr Ali in ein Möbelgeschäft in der Berliner Innenstadt, weil seine alten Stühle nach vielen Jahren kaputt waren.",
+              "ar": "صباح الاثنين السيد علي راح محل أثاث في وسط برلين، لأن كراسيه القديمة باظت بعد سنين كتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "„Ich hätte gern ein Paar Sportschuhe in Größe 43“, sagte er zu der Verkäuferin, die gerade einen anderen Kunden bediente.",
+          "translationAr": "قال للبائعة التي كانت تخدم زبونًا آخر: أريد من فضلك زوج أحذية رياضية مقاس 43.",
+          "keyItems": [
+            "قال للبائعة اللي كانت بتخدم زبون تاني: عايز لو سمحتي جزمة رياضية مقاس 43.",
+            "Ich hätte gern … الصيغة المهذبة للطلب، وأدبها جاي من الشرط التاني.",
+            "in Größe 43 بتقول المقاس من غير حرف جر إضافي.",
+            "die gerade … bediente جملة وصف للبائعة، والفعل في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "„Ich hätte gern ein Paar Handschuhe in Größe 8“, sagte sie zu dem Verkäufer, der gerade einen anderen Kunden bediente.",
+              "ar": "قالت للبائع اللي كان بيخدم زبون تاني: عايزة لو سمحت جوز جوانتي مقاس 8.",
+              "focus": ""
+            },
+            {
+              "de": "„Ich hätte gern ein Paar Stiefel in Größe 40“, sagte er zu der Verkäuferin, die gerade telefonierte.",
+              "ar": "قال للبائعة اللي كانت بتتكلم في التليفون: عايز لو سمحت جزمة بوت مقاس 40.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Sie brachte ihm zwei Paare, aber das erste war zu klein und das zweite war ihm eine Nummer zu groß.",
+          "translationAr": "فأحضرت له زوجين، لكن الأول كان صغيرًا جدًا والثاني كان أكبر منه بمقاس واحد.",
+          "keyItems": [
+            "جابتله جوزين، لكن الأول كان صغير عليه، والتاني كان أكبر منه بمقاس.",
+            "ihm داتيف، لأن الحاجة بتناسب الشخص.",
+            "zu klein معناها «صغير جدًا» على حد، وzu هنا مش «إلى».",
+            "eine Nummer zu groß تعبير ثابت: أكبر بمقاس واحد."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie brachte ihr drei Kleider, aber das erste war zu lang und das zweite war ihr eine Nummer zu klein.",
+              "ar": "جابتلها 3 فساتين، لكن الأول كان طويل عليها والتاني كان أصغر منها بمقاس.",
+              "focus": ""
+            },
+            {
+              "de": "Er brachte ihnen zwei Jacken, aber die erste war zu warm und die zweite war ihnen eine Nummer zu groß.",
+              "ar": "جابلهم 2 جاكيت، لكن الأول كان حر عليهم والتاني كان أكبر منهم بمقاس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "„Könnten Sie mir vielleicht noch ein anderes Modell zeigen?“, fragte er höflich, und sie brachte ihm ein Paar in Blau, das ihm sofort passte.",
+          "translationAr": "وسأل بأدب إن كانت تستطيع أن تعرض عليه موديلًا آخر، فأحضرت له زوجًا أزرق ناسبه فورًا.",
+          "keyItems": [
+            "سألها بأدب: ممكن لو سمحتي تجيبلي موديل تاني؟ فجابتله جوز أزرق ظبط عليه على طول.",
+            "Könnten Sie … صيغة مهذبة جدًا، وهي من können في الشرط التاني.",
+            "vielleicht noch بتلطّف الطلب أكتر، ومعناها «يمكن كمان».",
+            "das ihm sofort passte جملة وصف للجوز، والفعل في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "„Könnten Sie mir vielleicht noch eine andere Farbe zeigen?“, fragte sie höflich, und er brachte ihr eine Tasche in Braun, die ihr sofort gefiel.",
+              "ar": "سألت بأدب: ممكن لو سمحت تجيبلي لون تاني؟ فجابلها شنطة بني عجبتها على طول.",
+              "focus": ""
+            },
+            {
+              "de": "„Könnten Sie mir vielleicht noch eine größere Größe zeigen?“, fragte er höflich, und sie brachte ihm ein Hemd, das ihm sofort passte.",
+              "ar": "سأل بأدب: ممكن لو سمحتي تجيبيلي مقاس أكبر؟ فجابتله قميص ظبط عليه على طول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Weil der Preis höher war als erwartet, fragte er, ob es einen Rabatt gebe, und die Verkäuferin erklärte, dass es auf diesen Artikel keinen Rabatt gibt.",
+          "translationAr": "ولأن السعر كان أعلى من المتوقع، سأل إن كان هناك خصم، فأوضحت البائعة أنه لا يوجد خصم على هذه السلعة.",
+          "keyItems": [
+            "ولأن السعر طلع أعلى من المتوقع، سأل: فيه خصم؟ والبائعة وضّحت إن مفيش خصم على الحاجة دي.",
+            "höher … als erwartet مقارنة، وals erwartet تعبير ثابت معناه «من المتوقع».",
+            "ob es einen Rabatt gebe سؤال غير مباشر بصيغة Konjunktiv I.",
+            "keinen Rabatt نصب، لأن النفي بياخد kein بنفس حالة الاسم."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil der Preis niedriger war als erwartet, fragte sie, ob es noch andere Modelle gebe, und der Verkäufer erklärte, dass es auf diesen Artikel keinen Rabatt gibt.",
+              "ar": "ولأن السعر طلع أقل من المتوقع، سألت: فيه موديلات تانية؟ والبائع وضّح إن مفيش خصم على الحاجة دي.",
+              "focus": ""
+            },
+            {
+              "de": "Weil die Jacke teurer war als geplant, fragte er, ob es einen Rabatt gebe, und die Verkäuferin sagte, dass es im Moment keine Aktion gibt.",
+              "ar": "ولأن الجاكيت غالي أكتر من المخطط، سأل: فيه خصم؟ والبائعة قالت إن مفيش عرض دلوقتي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende kaufte er die Schuhe trotzdem, weil sie bequem waren und weil er seit Wochen nach einem passenden Paar gesucht hatte.",
+          "translationAr": "وفي النهاية اشترى الحذاء رغم ذلك، لأنه كان مريحًا ولأنه كان يبحث منذ أسابيع عن زوج مناسب.",
+          "keyItems": [
+            "وفي الآخر اشترى الجزمة بالرغم من كده، لأنها كانت مريحة ولأنه كان بيدوّر من أسابيع على جوز مناسب.",
+            "trotzdem ظرف معناه «بالرغم من كده»، وبييجي بعد الفعل.",
+            "seit Wochen داتيف، والحدث لسه مستمر لحد دلوقتي.",
+            "gesucht hatte في الآخر، لأن الجملة الثانوية والفعل المركب مع بعض."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende kaufte sie die Tasche trotzdem, weil sie praktisch war und weil sie seit Monaten nach einem passenden Modell gesucht hatte.",
+              "ar": "وفي الآخر اشترت الشنطة بالرغم من كده، لأنها كانت عملية ولأنها كانت بتدوّر من شهور على موديل مناسب.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende nahm er die Jacke trotzdem, weil sie warm war und weil er seit Tagen nach einer passenden Größe gesucht hatte.",
+              "ar": "وفي الآخر خد الجاكيت بالرغم من كده، لأنه كان دافي ولأنه كان بيدوّر من أيام على مقاس مناسب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Innenstadt — وسط المدينة\n- **Synonyme:** das Zentrum, die City\n- **Beispiel:** Er ging in ein Schuhgeschäft in der Kölner Innenstadt.\n\n##### das Schuhgeschäft — متجر الأحذية\n- **Erklärung:** ein Laden, in dem man Schuhe kauft\n- **Beispiel:** Herr Demir ging in ein Schuhgeschäft in der Innenstadt.\n\n##### das Paar — الزوج من الأشياء\n- **Erklärung:** zwei gleiche Dinge, die zusammen gehören\n- **Beispiel:** Ich hätte gern ein Paar Sportschuhe.\n\n##### die Größe — المقاس\n- **Synonyme:** die Nummer, das Format\n- **Beispiel:** Ich brauche die Schuhe in Größe 43.\n\n##### die Verkäuferin — البائعة\n- **Synonyme:** die Beraterin, die Angestellte\n- **Beispiel:** Die Verkäuferin bediente gerade einen anderen Kunden.\n\n##### bedienen — يخدم الزبون\n- **Synonyme:** beraten, servieren\n- **Beispiel:** Die Verkäuferin bediente gerade einen anderen Kunden.\n\n##### das Modell — الموديل\n- **Synonyme:** die Ausführung, die Variante\n- **Beispiel:** Könnten Sie mir noch ein anderes Modell zeigen?\n\n##### höflich — مهذّب\n- **Synonyme:** freundlich, zuvorkommend\n- **Beispiel:** Er fragte höflich nach einem anderen Modell.\n\n##### passen — يناسب\n- **Synonyme:** sitzen, angemessen sein\n- **Beispiel:** Das Paar in Blau passte ihm sofort.\n\n##### der Rabatt — الخصم\n- **Synonyme:** der Preisnachlass, die Ermäßigung\n- **Beispiel:** Auf diesen Artikel gibt es keinen Rabatt.\n\n##### der Artikel — السلعة\n- **Synonyme:** die Ware, das Produkt\n- **Beispiel:** Auf diesen Artikel gibt es keinen Rabatt.\n\n##### trotzdem — رغم ذلك\n- **Synonyme:** dennoch, nichtsdestotrotz\n- **Beispiel:** Am Ende kaufte er die Schuhe trotzdem.\n\n##### bequem — مريح\n- **Synonyme:** angenehm, komfortabel\n- **Beispiel:** Die Schuhe waren bequem.\n\n##### anprobieren — يقيس\n- **Erklärung:** Kleidung oder Schuhe zur Probe anziehen\n- **Beispiel:** Er probierte die Sportschuhe im Geschäft an.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Ich hätte gern ein Paar Sportschuhe. | أريد زوج أحذية رياضية. |\n| Ich suche ein Paar Schuhe. | أبحث عن زوج أحذية. |\n| Welche Größe haben Sie? | ما مقاسك؟ |\n| Ich habe Größe 43. | مقاسي 43. |\n| In welcher Farbe? | بأي لون؟ |\n| Kann ich die Schuhe anprobieren? | هل أستطيع قياس الحذاء؟ |\n| Die Schuhe passen mir nicht. | الحذاء لا يناسبني. |\n| Sie sind zu groß. | إنها كبيرة جدًا. |\n| eine Nummer größer | أكبر بمقاس واحد |\n| Wie viel kosten die Schuhe? | كم يكلف الحذاء؟ |\n| Geben Sie einen Rabatt? | هل تعطون خصمًا؟ |\n| Ich überlege mir das noch einmal. | سأفكر في الأمر مرة أخرى. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| bequem | مريح | bequeme Schuhe |\n| passend | مناسب | ein passendes Paar |\n| teuer | غالي | ein teures Modell |\n| günstig | رخيص | ein günstiger Preis |\n| klein | صغير | zu klein |\n| groß | كبير | eine Nummer zu groß |\n| höflich | مهذب | eine höfliche Frage |\n| blau | أزرق | ein Paar in Blau |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der bequeme Schuh (مذكر، Nominativ ← -e)\n- die rote Jacke (مؤنث، Nominativ ← -e)\n- in der Kölner Innenstadt (مؤنث، Dativ ← -er بعد الاسم)\n- den passenden Schuh (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein bequemer Schuh (مذكر، Nominativ ← -er)\n- eine passende Größe (مؤنث، Nominativ ← -e)\n- ein gutes Paar (محايد، Nominativ ← -es)\n- in einem kleinen Geschäft (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات زي viele, einige):** الصفة بتاخد نهاية قوية.\n- bequeme Schuhe (جمع، Nominativ ← -e)\n- viele teure Modelle (جمع، Akkusativ ← -e)\n- mit passenden Socken (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** بنستخدم *zu* للنقص والزيادة، و*eine Nummer* لتحديد الفرق.\n- teuer ← teurer ← am teuersten\n- Der Preis war höher als erwartet. (السعر كان أعلى من المتوقع)\n- Das zweite Paar war eine Nummer zu groß. (الجوز التاني كان أكبر بمقاس)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Höfliche Bitten mit Konjunktiv II\nالطلب المهذب في المحل بيستخدم صيغة الشرط التاني: *hätte gern, könnte, würde, wäre*. دي ألطف من *ich will* أو *geben Sie mir*.\n- Ich hätte gern ein Paar Schuhe. — أريد زوج أحذية.\n- Könnten Sie mir das zeigen? — هل يمكن أن تعرض لي هذا؟\n- Ich würde gern ein anderes Modell sehen. — أود أن أرى موديلًا آخر.\n- Wäre es möglich, das zu bestellen? — هل يمكن طلب ذلك؟\n**Hinweis:** *Ich möchte* مهذبة كمان، لكن *hätte gern* هي الصيغة المعتادة في المحلات.\n\n##### B. Verben mit Dativ: passen, gefallen, stehen\nأفعال زي *passen* (يناسب المقاس)، *gefallen* (يعجب)، *stehen* (يلبق) بتاخد الشخص في الداتيف، والحاجة في المرفوع.\n- Die Schuhe passen mir. — الحذاء يناسبني.\n- Das Modell gefällt mir. — الموديل يعجبني.\n- Die Farbe steht dir gut. — اللون يليق بك.\n- Die Jacke passt ihm nicht. — الجاكيت لا يناسبه.\n**Hinweis:** الضمائر في الداتيف: *mir, dir, ihm, ihr, uns, euch, ihnen*.\n\n##### C. Vergleiche mit zu und eine Nummer\n*zu* + صفة معناها «أكثر من اللازم»، و*eine Nummer* بتحدد الفرق في المقاس.\n- Das erste Paar war zu klein. — الجوز الأول كان صغيرًا جدًا.\n- Das zweite war eine Nummer zu groß. — التاني كان أكبر بمقاس.\n- Haben Sie das noch in einer anderen Größe? — هل عندكم هذا بمقاس آخر؟\n- Hier sind die Schuhe eine Nummer kleiner. — هنا الحذاء أصغر بمقاس.\n**Hinweis:** *zu* هنا ظرف مش حرف جر، والصفة بعدها بدون نهاية.\n\n##### D. Fragen im Geschäft\nالأسئلة في المحل قصيرة ومباشرة، وبتدور حول المقاس واللون والسعر والتجربة.\n- Welche Größe haben Sie? — ما مقاسك؟\n- In welcher Farbe möchten Sie es? — بأي لون تريده؟\n- Kann ich das anprobieren? — هل أستطيع قياسه؟\n- Wie viel kostet das? — كم يكلف هذا؟\n- Gibt es das auch in Blau? — هل يوجد هذا بالأزرق أيضًا؟\n**Hinweis:** *Wie viel kostet das?* للمفرد، و*Wie viel kosten die Schuhe?* للجمع."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich hätte gern ein Paar Sportschuhe. | أريد زوج أحذية رياضية. |\n| Ich suche ein Paar Schuhe in Größe 43. | أبحث عن زوج أحذية مقاس 43. |\n| Welche Größe haben Sie? | ما مقاسك؟ |\n| Ich habe Größe 43. | مقاسي 43. |\n| In welcher Farbe? | بأي لون؟ |\n| Weiß finde ich gut. | الأبيض يعجبني. |\n| Kann ich die Schuhe einmal anprobieren? | هل أستطيع قياس الحذاء مرة؟ |\n| Ja, gerne. | نعم، بكل سرور. |\n| Die Schuhe passen mir nicht richtig. | الحذاء لا يناسبني تمامًا. |\n| Sie sind zu groß. | إنها كبيرة جدًا. |\n| Haben Sie die Schuhe noch in einer anderen Größe? | هل عندكم الحذاء بمقاس آخر؟ |\n| Wie viel kosten die Schuhe? | كم يكلف الحذاء؟ |\n| Geben Sie auch einen Rabatt? | هل تعطون خصمًا؟ |\n| Ich überlege mir das noch einmal. | سأفكر في الأمر مرة أخرى. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Herr Demir kauft in Köln ein Paar Schuhe und muss dabei mehrere Probleme lösen.\nB. Herr Demir arbeitet als Verkäufer in einem Schuhgeschäft in Köln.\nC. Eine Verkäuferin erklärt, wie man Schuhe herstellt.\nD. Herr Demir sucht eine neue Wohnung in der Kölner Innenstadt.\n\n##### Aufgabe 2: Detailfragen\n- Warum ging Herr Demir am Samstagnachmittag in das Schuhgeschäft?\n- Was sagt er zu der Verkäuferin, und welche Größe braucht er?\n- Warum passten die ersten zwei Paare nicht?\n- Wie reagiert die Verkäuferin, als er ein anderes Modell möchte?\n- Warum fragt er nach einem Rabatt, und was antwortet die Verkäuferin?\n- Warum kauft er die Schuhe am Ende trotzdem?\n\n##### Context Clues\n- **die Größe** – من السياق: رقم بيتقال مع الأحذية والملابس عشان يظبط المقاس.\n- **passte** – من السياق: فعل بيقول إن الحاجة بقت على المقاس المناسب.\n- **der Rabatt** – من السياق: حاجة بتقلل السعر، والسؤال عنها بيجي بعد معرفة الثمن.\n- **bequem** – من السياق: سبب مقنع للشراء رغم السعر الأعلى."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Kaufst du Schuhe lieber im Geschäft oder online?\n- Welche Größe hast du, und wie oft kaufst du neue Schuhe?\n- Was machst du, wenn etwas nicht passt?\n- Ist dir der Preis oder die Qualität wichtiger?\n- Fragst du im Geschäft nach einem Rabatt?\n- Welche Farbe trägst du am liebsten?\n- Was war dein letzter guter oder schlechter Einkauf?\n\n##### Sprechaufgabe\n**Deutsch:** Spiel in 1–2 Minuten ein Gespräch im Geschäft. Du möchtest ein Paar Schuhe oder eine Jacke kaufen. Frag höflich nach der Größe, der Farbe und dem Preis, probier das Stück an und sag, dass es nicht passt. Benutze mindestens drei Sätze im Konjunktiv II (*hätte, könnte, würde*) und zwei Sätze mit *zu*.\n\n**بالعربية:** مثّل في دقيقة إلى دقيقتين حوار في محل. عايز تشتري جزمة أو جاكيت. اسأل بأدب عن المقاس واللون والسعر، وقيس الحاجة وقول إنها مش على مقاسك. استخدم 3 جمل على الأقل بصيغة الشرط التاني (*hätte, könnte, würde*) وجملتين بـ *zu*.\n\n##### Hilfreiche Sätze\n- Ich hätte gern ...\n- Welche Größe haben Sie?\n- In welcher Farbe?\n- Könnte ich das anprobieren?\n- Das passt mir leider nicht.\n- Haben Sie das eine Nummer größer?\n- Wie viel kostet das?\n- Ich überlege mir das noch einmal."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Rabatt“?",
+          "options": [
+            "الخصم",
+            "السعر",
+            "المقاس",
+            "اللون"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الخصم"
+        },
+        {
+          "questionDe": "Was bedeutet „anprobieren“?",
+          "options": [
+            "يشتري",
+            "يقيس",
+            "يعرض",
+            "يناسب"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يقيس"
+        },
+        {
+          "questionDe": "Was bedeutet „bequem“?",
+          "options": [
+            "مريح",
+            "غالي",
+            "ضيق",
+            "جميل"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "مريح"
+        },
+        {
+          "questionDe": "„Ich ___ gern ein Paar Schuhe.“",
+          "options": [
+            "habe",
+            "hätte",
+            "hatte",
+            "haben"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "hätte"
+        },
+        {
+          "questionDe": "„Die Schuhe passen ___ nicht.“",
+          "options": [
+            "ich",
+            "mich",
+            "mir",
+            "mein"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "mir"
+        },
+        {
+          "questionDe": "„Das zweite Paar war ___ eine Nummer zu groß.“",
+          "options": [
+            "ihm",
+            "er",
+            "ihn",
+            "sein"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ihm"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Könnten Sie mir noch ein anderes Modell zeigen?",
+            "Könnten Sie zeigen mir noch ein anderes Modell?",
+            "Könnten Sie mir noch ein anderes Modell zeigen es?",
+            "Könnten mir Sie noch ein anderes Modell zeigen?"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Könnten Sie mir noch ein anderes Modell zeigen?"
+        },
+        {
+          "questionDe": "„Haben Sie die Schuhe noch in ___ Größe?“",
+          "options": [
+            "eine andere",
+            "einer anderen",
+            "einem anderen",
+            "anderer"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "einer anderen"
+        },
+        {
+          "questionDe": "„Ich suche ein Paar Schuhe ___ Größe 43.“",
+          "options": [
+            "auf",
+            "in",
+            "mit",
+            "bei"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "in"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich überlege mir das noch einmal.",
+            "Ich überlege das mir noch einmal.",
+            "Ich mir überlege das noch einmal.",
+            "Ich überlege mich das noch einmal."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich überlege mir das noch einmal."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-15",
+    "subDe": "Einkaufen",
+    "subAr": ""
+  }
+}

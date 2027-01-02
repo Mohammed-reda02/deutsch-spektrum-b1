@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-12",
+  "titleDe": "Fragen an die Touristeninformation",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-wochenende-in-berlin",
+      "titleDe": "Ein Wochenende in Berlin",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Samstagmorgen stand Frau Aydin in der Touristeninformation am Hauptbahnhof in Berlin und hatte einige Fragen. Zuerst fragte sie, ob es noch Karten für das Konzert am Abend gebe. Der Mann am Schalter sagte, dass eine Eintrittskarte 24 Euro koste und dass das Museum bis acht Uhr geöffnet sei. Danach wollte sie wissen, wie sie am schnellsten zum Museum kommt, und er empfahl ihr die U-Bahn, weil die Busse am Wochenende oft im Stau stehen. Zum Schluss fragte sie noch, ob es in der Nähe der Philharmonie ein Restaurant gibt, in dem man typisch deutsche Gerichte bestellen kann. Frau Aydin bedankte sich für die Auskunft und sagte, dass sie ohne diese Hilfe den ganzen Tag im Bahnhof gesucht hätte.",
+          "ar": "في صباح يوم السبت وقفت السيدة أيدن في مكتب المعلومات السياحية في محطة القطار الرئيسية في برلين وكان لديها بعض الأسئلة. سألت أولًا إن كانت هناك تذاكر متبقية لحفل المساء. وقال الرجل عند الشبّاك إن تذكرة الدخول تكلّف 24 يورو وإن المتحف مفتوح حتى الساعة الثامنة. بعد ذلك أرادت أن تعرف كيف تصل بأسرع طريق إلى المتحف، فنصحها بمترو الأنفاق، لأن الحافلات تقف كثيرًا في الزحام في نهاية الأسبوع. وفي النهاية سألت أيضًا إن كان هناك مطعم بالقرب من قاعة الفيلهارموني يمكن فيه طلب أطباق ألمانية تقليدية. وشكرت السيدة أيدن الرجل على المعلومة وقالت إنها لولا هذه المساعدة لكانت بحثت في المحطة طوال اليوم."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Samstagmorgen stand Frau Aydin in der Touristeninformation am Hauptbahnhof in Berlin und hatte einige Fragen.",
+          "translationAr": "في صباح يوم السبت وقفت السيدة أيدن في مكتب المعلومات السياحية في محطة القطار الرئيسية في برلين وكان لديها بعض الأسئلة.",
+          "keyItems": [
+            "صباح السبت السيدة أيدن وقفت في مكتب المعلومات السياحية في محطة برلين الرئيسية، وكان عندها كام سؤال.",
+            "in der Touristeninformation داتيف، لأن الواقف جوه مكان ثابت.",
+            "am Hauptbahnhof = an dem Hauptbahnhof، والمحطة هنا نقطة قريبة مش جوه.",
+            "einige Fragen جمع، والصفة بعدها مفيش، فالنهاية واضحة في الاسم نفسه."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Montagmorgen stand Herr Saleh in der Touristeninformation am Hauptbahnhof in München und hatte viele Fragen.",
+              "ar": "صباح الاثنين السيد صالح وقف في مكتب المعلومات السياحية في محطة ميونخ الرئيسية، وكان عنده أسئلة كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntagmorgen stand die Studentin in der Touristeninformation am Bahnhof in Dresden und hatte einige Fragen.",
+              "ar": "صباح الأحد الطالبة وقفت في مكتب المعلومات السياحية في محطة دريسدن، وكان عندها كام سؤال.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Zuerst fragte sie, ob es noch Karten für das Konzert am Abend gebe.",
+          "translationAr": "سألت أولًا إن كانت هناك تذاكر متبقية لحفل المساء.",
+          "keyItems": [
+            "في الأول سألت: فيه لسه تذاكر لحفلة النهارده بالليل؟",
+            "ob بتحوّل السؤال المباشر لسؤال غير مباشر، والفعل gebe في الآخر.",
+            "noch هنا معناها «لسه فيه»، وبتفرق كتير في سؤال التوفر.",
+            "gebe صيغة Konjunktiv I، لأن الكلام منقول عن السؤال."
+          ],
+          "newExamples": [
+            {
+              "de": "Zuerst fragte er, ob es noch Plätze für den Kurs am Montag gebe.",
+              "ar": "في الأول سأل: فيه لسه أماكن في الكورس يوم الاثنين؟",
+              "focus": ""
+            },
+            {
+              "de": "Zuerst fragte die Familie, ob es noch Zimmer für das Wochenende gebe.",
+              "ar": "في الأول العيلة سألت: فيه لسه أوض للويك إند؟",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Der Mann am Schalter sagte, dass eine Eintrittskarte 24 Euro koste und dass das Museum bis acht Uhr geöffnet sei.",
+          "translationAr": "وقال الرجل عند الشبّاك إن تذكرة الدخول تكلّف 24 يورو وإن المتحف مفتوح حتى الساعة الثامنة.",
+          "keyItems": [
+            "الراجل اللي على الشبّاك قال إن تذكرة الدخول بـ 24 يورو، وإن المتحف فاتح لحد الساعة 8.",
+            "am Schalter داتيف، وهو وصف للرجل مش جملة كاملة.",
+            "koste وsei صيغة Konjunktiv I، لأن الكلام منقول بعد sagte.",
+            "bis acht Uhr معناها «لحد الساعة 8»، والرقم لوحده كفاية في الكلام اليومي."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Frau am Schalter sagte, dass ein Stadtplan 3 Euro koste und dass die Führung um zehn Uhr beginne.",
+              "ar": "الست اللي على الشبّاك قالت إن خريطة المدينة بـ 3 يورو، وإن الجولة تبدأ الساعة 10.",
+              "focus": ""
+            },
+            {
+              "de": "Der Kollege am Empfang sagte, dass ein Ticket 12 Euro koste und dass der Saal bis Mitternacht geöffnet sei.",
+              "ar": "الزميل اللي على الاستقبال قال إن التذكرة بـ 12 يورو، وإن القاعة فاتحة لحد نص الليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Danach wollte sie wissen, wie sie am schnellsten zum Museum kommt, und er empfahl ihr die U-Bahn, weil die Busse am Wochenende oft im Stau stehen.",
+          "translationAr": "بعد ذلك أرادت أن تعرف كيف تصل بأسرع طريق إلى المتحف، فنصحها بمترو الأنفاق، لأن الحافلات تقف كثيرًا في الزحام في نهاية الأسبوع.",
+          "keyItems": [
+            "وبعد كده عايزة تعرف إزاي توصل المتحف بأسرع طريق، فنصحها تاخد المترو، لأن الأتوبيسات في الويك إند بتقف في الزحمة كتير.",
+            "wissen wollen فعلين مع بعض معناهم «عايز يعرف»، والفعل المصرّف هو wollte.",
+            "am schnellsten تفضيل، وwie فتحت سؤال غير مباشر.",
+            "zum Museum = zu dem Museum، ومعناها «ناحية المتحف» لأن فيه حركة."
+          ],
+          "newExamples": [
+            {
+              "de": "Danach wollte er wissen, wie er am günstigsten zum Flughafen kommt, und sie empfahl ihm den Zug, weil die Taxis am Morgen sehr teuer sind.",
+              "ar": "وبعد كده عايز يعرف إزاي يوصل المطار بأرخص طريق، فنصحته ياخد القطر، لأن التاكسي الصبح غالي جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Danach wollte die Frau wissen, wie sie am besten zum Markt kommt, und er empfahl ihr das Fahrrad, weil die Straßen am Samstag voll sind.",
+              "ar": "وبعد كده الست عايزة تعرف إزاي توصل السوق بأحسن طريق، فنصحها تاخد العجلة، لأن الشوارع يوم السبت مليانة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Zum Schluss fragte sie noch, ob es in der Nähe der Philharmonie ein Restaurant gibt, in dem man typisch deutsche Gerichte bestellen kann.",
+          "translationAr": "وفي النهاية سألت أيضًا إن كان هناك مطعم بالقرب من قاعة الفيلهارموني يمكن فيه طلب أطباق ألمانية تقليدية.",
+          "keyItems": [
+            "وفي الآخر سألت كمان: فيه مطعم قريب من الفيلهارموني، الواحد يقدر يطلب فيه أكل ألماني تقليدي؟",
+            "in der Nähe داتيف، ومعناها «قريب من»، والاسم بعدها مجرور.",
+            "in dem man … bestellen kann جملة وصف للمطعم، والفعل المساعد في الآخر.",
+            "man بتستخدم لما الفاعل عام، مش شخص معين."
+          ],
+          "newExamples": [
+            {
+              "de": "Zum Schluss fragte er noch, ob es in der Nähe des Bahnhofs ein Café gibt, in dem man gut frühstücken kann.",
+              "ar": "وفي الآخر سأل كمان: فيه كافيه قريب من المحطة، الواحد يقدر يفطر فيه كويس؟",
+              "focus": ""
+            },
+            {
+              "de": "Zum Schluss fragte die Gruppe noch, ob es in der Nähe des Hotels einen Supermarkt gibt, in dem man bis 22 Uhr einkaufen kann.",
+              "ar": "وفي الآخر الجروب سأل كمان: فيه سوبرماركت قريب من الفندق، الواحد يقدر يشتري منه لحد 10 بالليل؟",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Frau Aydin bedankte sich für die Auskunft und sagte, dass sie ohne diese Hilfe den ganzen Tag im Bahnhof gesucht hätte.",
+          "translationAr": "وشكرت السيدة أيدن الرجل على المعلومة وقالت إنها لولا هذه المساعدة لكانت بحثت في المحطة طوال اليوم.",
+          "keyItems": [
+            "السيدة أيدن شكرته على المعلومة، وقالت إنها من غير المساعدة دي كانت هتقعد تدوّر في المحطة اليوم كله.",
+            "sich bedanken für فعل انعكاسي، والضمير بيرجع على اللي بيشكر.",
+            "ohne diese Hilfe نصب، لأن ohne بتاخد نصب دايمًا.",
+            "gesucht hätte صيغة الشرط التاني في الماضي: حاجة كانت هتحصل لو مفيش المساعدة."
+          ],
+          "newExamples": [
+            {
+              "de": "Herr Saleh bedankte sich für die Auskunft und sagte, dass er ohne diese Hilfe den ganzen Nachmittag gesucht hätte.",
+              "ar": "السيد صالح شكره على المعلومة، وقال إنه من غير المساعدة دي كان هيدوّر العصر كله.",
+              "focus": ""
+            },
+            {
+              "de": "Die Touristin bedankte sich für den Tipp und sagte, dass sie ohne diese Hilfe den falschen Zug genommen hätte.",
+              "ar": "السائحة شكرته على النصيحة، وقالت إنها من غير المساعدة دي كانت هتاخد القطر الغلط.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Touristeninformation — مكتب المعلومات السياحية\n- **Erklärung:** die Stelle, wo Touristen Fragen stellen und Auskunft bekommen\n- **Beispiel:** Frau Aydin stand in der Touristeninformation am Hauptbahnhof.\n\n##### der Hauptbahnhof — محطة القطار الرئيسية\n- **Erklärung:** der größte Bahnhof einer Stadt\n- **Beispiel:** Die Touristeninformation liegt am Hauptbahnhof.\n\n##### der Schalter — الشبّاك\n- **Synonyme:** die Theke, der Serviceschalter\n- **Beispiel:** Der Mann am Schalter sagte, dass eine Karte 24 Euro kostet.\n\n##### die Eintrittskarte — تذكرة الدخول\n- **Synonyme:** das Ticket, die Karte\n- **Beispiel:** Eine Eintrittskarte kostet 24 Euro.\n\n##### geöffnet sein — يكون مفتوحًا\n- **Synonyme:** offen sein, auf sein\n- **Beispiel:** Das Museum ist bis acht Uhr geöffnet.\n\n##### empfehlen — ينصح\n- **Synonyme:** raten, vorschlagen\n- **Beispiel:** Er empfahl ihr die U-Bahn.\n\n##### die U-Bahn — مترو الأنفاق\n- **Erklärung:** der Zug, der unter der Stadt fährt\n- **Beispiel:** Er empfahl ihr die U-Bahn.\n\n##### der Stau — الزحام\n- **Erklärung:** wenn viele Autos auf der Straße stehen und nicht weiterfahren können\n- **Beispiel:** Die Busse stehen am Wochenende oft im Stau.\n\n##### in der Nähe — بالقرب\n- **Synonyme:** nahe bei, unweit\n- **Beispiel:** Gibt es in der Nähe der Philharmonie ein Restaurant?\n\n##### das Gericht — الطبق\n- **Synonyme:** die Speise, das Essen\n- **Beispiel:** Man kann dort typisch deutsche Gerichte bestellen.\n\n##### bestellen — يطلب\n- **Synonyme:** ordern, in Auftrag geben\n- **Beispiel:** In dem Restaurant kann man deutsche Gerichte bestellen.\n\n##### die Auskunft — المعلومة\n- **Synonyme:** die Information, die Antwort\n- **Beispiel:** Frau Aydin bedankte sich für die Auskunft.\n\n##### sich bedanken für — يشكر على\n- **Synonyme:** danken für, Dank sagen für\n- **Beispiel:** Sie bedankte sich für die Auskunft.\n\n##### suchen — يبحث\n- **Erklärung:** versuchen, etwas zu finden\n- **Beispiel:** Ohne diese Hilfe hätte sie den ganzen Tag im Bahnhof gesucht.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| eine Frage haben | عنده سؤال |\n| einige Fragen haben | عنده بعض الأسئلة |\n| Karten für das Konzert haben | عنده تذاكر للحفل |\n| Was kostet eine Eintrittskarte? | كم تكلّف تذكرة الدخول؟ |\n| Wann ist das Museum geöffnet? | متى يكون المتحف مفتوحًا؟ |\n| Wann beginnt die Veranstaltung? | متى تبدأ الفعالية؟ |\n| Wo kann ich die Karten kaufen? | أين أستطيع شراء التذاكر؟ |\n| Gibt es eine Führung im Museum? | هل توجد جولة إرشادية في المتحف؟ |\n| Wie komme ich zum Museum? | كيف أصل إلى المتحف؟ |\n| in der Nähe der Philharmonie | بالقرب من قاعة الفيلهارموني |\n| Kann man in der Gegend etwas essen? | هل يمكن الأكل في المنطقة؟ |\n| Danke für die Auskunft. | شكرًا على المعلومة. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| typisch | تقليدي | typisch deutsche Gerichte |\n| schnell | سريع | am schnellsten |\n| geöffnet | مفتوح | das Museum ist geöffnet |\n| teuer | غالي | ein teures Ticket |\n| voll | مليء | die Straßen sind voll |\n| nächst | أقرب | die nächste Haltestelle |\n| möglich | ممكن | eine schnelle Antwort ist möglich |\n| einige | بعض | einige Fragen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der nächste Zug (مذكر، Nominativ ← -e)\n- die typische Küche (مؤنث، Nominativ ← -e)\n- am nächsten Tag (مذكر، Dativ ← -en)\n- das kleine Café (محايد، Nominativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein guter Tipp (مذكر، Nominativ ← -er)\n- eine schnelle Antwort (مؤنث، Nominativ ← -e)\n- ein typisches Gericht (محايد، Nominativ ← -es)\n- in einem kleinen Restaurant (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات زي einige, viele):** الصفة بتاخد نهاية قوية.\n- einige wichtige Fragen (جمع، Akkusativ ← -e)\n- viele typische Gerichte (جمع، Akkusativ ← -e)\n- mit schnellen Zügen (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، و*am …-sten* للتفضيل.\n- schnell ← schneller ← am schnellsten\n- Die U-Bahn ist schneller als der Bus. (المترو أسرع من الأتوبيس)\n- Am schnellsten kommt man mit dem Fahrrad zum Museum. (أسرع طريقة للوصول للمتحف بالعجلة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. W-Fragen und Ja/Nein-Fragen\nالسؤال المباشر نوعين: سؤال بكلمة استفهام (W-Frage) والفعل في المكان التاني، أو سؤال بـ Ja/Nein والفعل في الأول.\n- Wie komme ich zum Museum? — كيف أصل إلى المتحف؟\n- Wann beginnt die Veranstaltung? — متى تبدأ الفعالية؟\n- Haben Sie noch Karten für das Konzert? — هل لديكم تذاكر للحفل؟\n- Gibt es eine Führung im Museum? — هل توجد جولة إرشادية في المتحف؟\n**Hinweis:** في السؤال المباشر الفعل المصرّف دايمًا في أول الجملة أو بعد كلمة الاستفهام.\n\n##### B. Höfliche Fragen und indirekte Fragen\nفي المواقف الرسمية بنستخدم صيغ مهذبة: *Könnten Sie mir sagen, …?* أو *Ich möchte wissen, …* وبعدها سؤال غير مباشر والفعل في الآخر.\n- Könnten Sie mir sagen, wie ich zum Museum komme? — هل يمكن أن تخبرني كيف أصل إلى المتحف؟\n- Ich möchte wissen, ob es noch Karten gibt. — أريد أن أعرف إن كانت هناك تذاكر متبقية.\n- Wissen Sie, wann das Museum geöffnet ist? — هل تعرف متى يكون المتحف مفتوحًا؟\n- Darf ich fragen, was die Führung kostet? — هل يمكنني أن أسأل كم تكلّف الجولة؟\n**Hinweis:** في السؤال غير المباشر مفيش علامة استفهام، والفعل المصرّف في الآخر.\n\n##### C. Präpositionen: zum, zur, in der Nähe von, am\n*zu* بتاخد داتيف وبندمج: *zum* = zu + dem، و*zur* = zu + der. و*in der Nähe von* بتحدد القرب.\n- zum Museum — إلى المتحف\n- zur Philharmonie — إلى قاعة الفيلهارموني\n- am Hauptbahnhof — في المحطة الرئيسية\n- in der Nähe der Philharmonie — بالقرب من قاعة الفيلهارموني\n- in der Gegend — في المنطقة\n**Hinweis:** *zu* بتيجي مع الأماكن والمباني، و*in* مع المكان اللي الواحد جواه فعلًا.\n\n##### D. Konjunktiv I in der indirekten Rede\nلما تنقل كلام حد تاني، الفعل بياخد صيغة خاصة: *sei, habe, gebe, koste, komme*. ولو الصيغة مش واضحة، بنستخدم *würde*.\n- Er sagte, dass das Museum bis acht Uhr geöffnet sei. — قال إن المتحف مفتوح حتى الثامنة.\n- Sie fragte, ob es noch Karten gebe. — سألت إن كانت هناك تذاكر متبقية.\n- Er sagte, dass die Karte 24 Euro koste. — قال إن التذكرة تكلّف 24 يورو.\n- Sie sagte, dass sie den Bus nehmen würde. — قالت إنها ستأخذ الحافلة.\n**Hinweis:** في الكلام اليومي بيستخدم كثير من الناس *dass* + صيغة عادية بدل Konjunktiv I."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich habe eine Frage. | عندي سؤال. |\n| Ich habe einige Fragen. | عندي بعض الأسئلة. |\n| Haben Sie noch Karten für das Konzert? | هل لديكم تذاكر للحفل؟ |\n| Was kostet eine Eintrittskarte? | كم تكلّف تذكرة الدخول؟ |\n| Wann hat das Museum geöffnet? | متى يفتح المتحف؟ |\n| Wann beginnt die Veranstaltung? | متى تبدأ الفعالية؟ |\n| Wo kann ich die Karten kaufen? | أين أستطيع شراء التذاكر؟ |\n| Gibt es eine Führung im Museum? | هل توجد جولة إرشادية في المتحف؟ |\n| Wie komme ich zum Museum? | كيف أصل إلى المتحف؟ |\n| Gibt es in der Nähe ein Restaurant? | هل يوجد مطعم بالقرب؟ |\n| Kann man in der Gegend etwas essen? | هل يمكن الأكل في المنطقة؟ |\n| Danke für die Auskunft. | شكرًا على المعلومة. |\n| Könnten Sie mir bitte helfen? | هل يمكن أن تساعدني من فضلك؟ |\n| Ich verstehe das nicht. Können Sie das wiederholen? | لا أفهم ذلك. هل يمكن أن تعيده؟ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Aydin kauft am Hauptbahnhof ein Zugticket nach Hause.\nB. Frau Aydin bekommt in der Touristeninformation Antworten auf ihre Fragen für ein Wochenende in Berlin.\nC. Ein Mann am Schalter erklärt, wie man in Berlin ein Museum baut.\nD. Frau Aydin sucht den ganzen Tag nach ihrem verlorenen Koffer.\n\n##### Aufgabe 2: Detailfragen\n- Wo steht Frau Aydin am Samstagmorgen?\n- Was fragt sie zuerst?\n- Wie viel kostet eine Eintrittskarte, und bis wann ist das Museum geöffnet?\n- Welches Verkehrsmittel empfiehlt ihr der Mann, und warum?\n- Was fragt sie zum Schluss über die Philharmonie?\n- Wofür bedankt sie sich am Ende?\n\n##### Context Clues\n- **der Schalter** – من السياق: المكان اللي بيقف عنده الموظف اللي بيرد على الناس ويبيع التذاكر.\n- **geöffnet** – من السياق: وصف للمتحف مرتبط بالساعة الثامنة.\n- **empfahl** – من السياق: فعل مرتبط باختيار وسيلة مواصلات، معناه «نصح».\n- **Auskunft** – من السياق: الحاجة اللي بتخلي السائحة تشكره في الآخر."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Warst du schon einmal in einer Touristeninformation?\n- Welche Fragen stellst du, wenn du in einer neuen Stadt ankommst?\n- Kaufst du Tickets lieber online oder am Schalter?\n- Wie findest du dich in einer fremden Stadt zurecht?\n- Warum besuchst du gern Museen oder lieber nicht?\n- Was fragst du, wenn du ein gutes Restaurant suchst?\n- Welchen Tipp würdest du einem Touristen in deiner Stadt geben?\n\n##### Sprechaufgabe\n**Deutsch:** Stell dir vor, du bist in einer neuen Stadt und stehst an der Touristeninformation. Stell in 1–2 Minuten fünf Fragen: nach einer Eintrittskarte, nach den Öffnungszeiten, nach einer Führung, nach dem Weg und nach einem Restaurant. Benutze mindestens zwei höfliche Fragen mit *Könnten Sie mir sagen* und zwei Fragen mit *ob*.\n\n**بالعربية:** تخيّل إنك في مدينة جديدة وواقف في مكتب المعلومات السياحية. اسأل في دقيقة إلى دقيقتين خمس أسئلة: عن تذكرة دخول، وعن مواعيد الفتح، وعن جولة إرشادية، وعن الطريق، وعن مطعم. استخدم سؤالين مهذبين على الأقل بـ *Könnten Sie mir sagen* وسؤالين بـ *ob*.\n\n##### Hilfreiche Sätze\n- Entschuldigung, ich habe eine Frage.\n- Könnten Sie mir bitte sagen, ...?\n- Haben Sie noch Karten für ...?\n- Was kostet ...?\n- Wann ist ... geöffnet?\n- Wie komme ich am besten zu ...?\n- Gibt es in der Nähe ...?\n- Danke für die Auskunft."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Eintrittskarte“?",
+          "options": [
+            "تذكرة الدخول",
+            "خريطة المدينة",
+            "الشبّاك",
+            "الجولة الإرشادية"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "تذكرة الدخول"
+        },
+        {
+          "questionDe": "Was bedeutet „empfehlen“?",
+          "options": [
+            "ينصح",
+            "يبحث",
+            "يطلب",
+            "يشكر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ينصح"
+        },
+        {
+          "questionDe": "Was bedeutet „in der Nähe“?",
+          "options": [
+            "بعيدًا",
+            "بالقرب",
+            "داخل",
+            "وراء"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "بالقرب"
+        },
+        {
+          "questionDe": "„Wie komme ich ___ Museum?“",
+          "options": [
+            "zu der",
+            "zum",
+            "zur",
+            "im"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zum"
+        },
+        {
+          "questionDe": "„___ Samstagmorgen stand Frau Aydin am Bahnhof.“",
+          "options": [
+            "In",
+            "An",
+            "Am",
+            "Auf"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Am"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich möchte wissen, ob es noch Karten gibt.",
+            "Ich möchte wissen, ob gibt es noch Karten.",
+            "Ich möchte wissen, ob es gibt noch Karten.",
+            "Ich möchte wissen, dass es noch Karten gibt."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich möchte wissen, ob es noch Karten gibt."
+        },
+        {
+          "questionDe": "„Der Mann sagte, dass die Karte 24 Euro ___.”",
+          "options": [
+            "kostet",
+            "koste",
+            "kosten",
+            "gekostet"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "koste"
+        },
+        {
+          "questionDe": "„Gibt es in der Nähe ___ Philharmonie ein Restaurant?“",
+          "options": [
+            "von der",
+            "der",
+            "dem",
+            "die"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "„Könnten Sie mir sagen, ___ das Museum geöffnet ist?“",
+          "options": [
+            "dass",
+            "wann",
+            "ob",
+            "weil"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wann"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich habe eine Frage an dem Schalter.",
+            "Ich habe eine Frage am Schalter.",
+            "Ich habe eine Frage in dem Schalter.",
+            "Ich habe eine Frage auf dem Schalter."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Ich habe eine Frage am Schalter."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-12",
+    "subDe": "Fragen an die Touristeninformation",
+    "subAr": ""
+  }
+}

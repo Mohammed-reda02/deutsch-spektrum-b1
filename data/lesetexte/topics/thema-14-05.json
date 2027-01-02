@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-05",
+  "titleDe": "Tage und Tageszeiten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "jeder-tag-hat-sein-eigenes-gesicht",
+      "titleDe": "Jeder Tag hat sein eigenes Gesicht",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Montag beginnt für Emre die Woche mit einem langen Termin, und er ist schon morgens nervös. Dienstags hat er frei, deshalb schläft er bis neun und frühstückt in Ruhe mit seiner Frau. Am Mittwochabend trifft er seinen Bruder im Fitnessstudio, denn beide trainieren zusammen. Donnerstags muss er früh raus, weil er um sieben Uhr in der Firma eine wichtige Präsentation hält. Am Freitag ist die Stimmung im Büro lockerer, und alle freuen sich auf das Wochenende. Am Samstagmorgen geht die Familie einkaufen, sonntags bleibt sie zu Hause und kocht zusammen.",
+          "ar": "يوم الاثنين يبدأ أسبوع إمره بموعد طويل، وهو متوتر منذ الصباح. يوم الثلاثاء هو يومه الحر، ولذلك ينام حتى التاسعة ويفطر على راحته مع زوجته. مساء الأربعاء يلتقي بأخيه في صالة الرياضة، لأن كليهما يتدرب معًا. يوم الخميس يجب أن يخرج مبكرًا، لأنه يقدّم عرضًا مهمًا في الشركة في الساعة السابعة. يوم الجمعة يكون المزاج في المكتب أخف، والجميع يتشوّق لنهاية الأسبوع. صباح السبت تذهب العائلة للتسوق، ويوم الأحد تبقى في البيت وتطبخ معًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Montag beginnt für Emre die Woche mit einem langen Termin, und er ist schon morgens nervös.",
+          "translationAr": "يوم الاثنين يبدأ أسبوع إمره بموعد طويل، وهو متوتر منذ الصباح.",
+          "keyItems": [
+            "يوم الاتنين أسبوع إمره بيبدأ بموعد طويل، وهو متوتر من الصبح.",
+            "Am Montag = an + dem + يوم، وam هي الأداة الأساسية مع الأيام.",
+            "beginnt ... mit الفعل beginnen بتيجي مع mit + Dativ.",
+            "schon morgens معناها «من الصبح بدري»، وschon هنا للتوكيد مش للوقت."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Montag beginnt für Sara die Woche mit einer langen Besprechung, und sie ist schon morgens nervös.",
+              "ar": "يوم الاتنين أسبوع سارة بيبدأ باجتماع طويل، وهي متوترة من الصبح.",
+              "focus": ""
+            },
+            {
+              "de": "Am Montag beginnt für Paul die Woche mit einem schweren Kurs, und er ist schon vormittags müde.",
+              "ar": "يوم الاتنين أسبوع بول بيبدأ بكورس صعب، وهو تعبان من قبل الضهر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Dienstags hat er frei, deshalb schläft er bis neun und frühstückt in Ruhe mit seiner Frau.",
+          "translationAr": "يوم الثلاثاء هو يومه الحر، ولذلك ينام حتى التاسعة ويفطر على راحته مع زوجته.",
+          "keyItems": [
+            "كل تلات بيكون عنده أجازة، عشان كده بينام لحد 9 ويفطر على مهله مع مراته.",
+            "dienstags بحرف -s في الآخر معناها «كل تلات»، مش تلات معين.",
+            "frei haben تعبير معناه «عنده أجازة / فاضي».",
+            "in Ruhe تعبير ثابت معناه «على راحته»، وبعده mit seiner Frau في الداتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Mittwochs hat sie frei, deshalb schläft sie bis zehn und frühstückt in Ruhe mit ihrer Mutter.",
+              "ar": "كل أربع عندها أجازة، عشان كده بتنام لحد 10 وبتفطر على مهلها مع أمها.",
+              "focus": ""
+            },
+            {
+              "de": "Freitags hat er frei, deshalb schläft er bis elf und liest in Ruhe mit seinem Sohn.",
+              "ar": "كل جمعة عنده أجازة، عشان كده بينام لحد 11 ويقرأ على مهله مع ابنه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Am Mittwochabend trifft er seinen Bruder im Fitnessstudio, denn beide trainieren zusammen.",
+          "translationAr": "مساء الأربعاء يلتقي بأخيه في صالة الرياضة، لأن كليهما يتدرب معًا.",
+          "keyItems": [
+            "مساء الأربع بيقابل أخوه في الجيم، لأن الاتنين بيتدربوا مع بعض.",
+            "Am Mittwochabend = يوم + جزء من اليوم في كلمة واحدة، وam بتفضل موجودة.",
+            "denn بتيجي بعدها الجملة عادية (فعل في المكان التاني)، عكس weil.",
+            "beide معناها «الاتنين»، وihren Bruder في النصب لأنه مفعول."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Donnerstagabend trifft sie ihre Schwester im Schwimmbad, denn beide schwimmen zusammen.",
+              "ar": "مساء الخميس بتقابل أختها في حمام السباحة، لأن الاتنين بيسبحوا مع بعض.",
+              "focus": ""
+            },
+            {
+              "de": "Am Samstagabend trifft er seinen Freund im Kino, denn beide lieben alte Filme.",
+              "ar": "مساء السبت بيقابل صاحبه في السينما، لأن الاتنين بيحبوا الأفلام القديمة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Donnerstags muss er früh raus, weil er um sieben Uhr in der Firma eine wichtige Präsentation hält.",
+          "translationAr": "يوم الخميس يجب أن يخرج مبكرًا، لأنه يقدّم عرضًا مهمًا في الشركة في الساعة السابعة.",
+          "keyItems": [
+            "كل خميس لازم يطلع بدري، لأنه بيعرض بريزنتيشن مهم في الشركة الساعة 7.",
+            "früh rausmüssen تعبير كلامي معناه «لازم يطلع بدري».",
+            "eine wichtige Präsentation halten = تعبير ثابت: «يقدّم عرض»، مش machen.",
+            "في جملة weil الفعل hält في الآخر، وum sieben Uhr قبله."
+          ],
+          "newExamples": [
+            {
+              "de": "Montags muss sie früh raus, weil sie um acht Uhr in der Schule eine wichtige Prüfung schreibt.",
+              "ar": "كل اتنين لازم تطلع بدري، لأنها بتعمل امتحان مهم في المدرسة الساعة 8.",
+              "focus": ""
+            },
+            {
+              "de": "Mittwochs muss er früh raus, weil er um sechs Uhr im Krankenhaus eine wichtige Operation hat.",
+              "ar": "كل أربع لازم يطلع بدري، لأن عنده عملية مهمة في المستشفى الساعة 6.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Freitag ist die Stimmung im Büro lockerer, und alle freuen sich auf das Wochenende.",
+          "translationAr": "يوم الجمعة يكون المزاج في المكتب أخف، والجميع يتشوّق لنهاية الأسبوع.",
+          "keyItems": [
+            "يوم الجمعة الجو في المكتب بيكون أهدى، وكلهم متشوقين للويك إند.",
+            "lockerer مقارنة، لأن باقي الأيام مش كده، والمقارنة هنا مع أيام الأسبوع.",
+            "sich freuen auf + Akkusativ، وauf das = aufs في الكلام السريع.",
+            "alle هنا معناها «الكل»، وبعدها الفعل في الجمع."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Donnerstag ist die Stimmung im Kurs ruhiger, und alle freuen sich auf das lange Wochenende.",
+              "ar": "يوم الخميس الجو في الكورس أهدى، وكلهم متشوقين للويك إند الطويل.",
+              "focus": ""
+            },
+            {
+              "de": "Am Samstag ist die Stimmung im Laden entspannter, und alle freuen sich auf den Feierabend.",
+              "ar": "يوم السبت الجو في المحل أهدى، وكلهم متشوقين لآخر الشغل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Samstagmorgen geht die Familie einkaufen, sonntags bleibt sie zu Hause und kocht zusammen.",
+          "translationAr": "صباح السبت تذهب العائلة للتسوق، ويوم الأحد تبقى في البيت وتطبخ معًا.",
+          "keyItems": [
+            "صباح السبت العيلة بتروح تشتري، ويوم الحد بتفضل في البيت وبيطبخوا مع بعض.",
+            "Am Samstagmorgen يوم محدد، لكن sonntags معناها «كل حد» بشكل متكرر.",
+            "einkaufen gehen فعل حركة + مصدر، وبيروح آخر الجملة.",
+            "zu Hause (في البيت) مش nach Hause (للبيت)."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Sonntagmorgen geht die Familie spazieren, montags bleibt sie zu Hause und liest zusammen.",
+              "ar": "صباح الحد العيلة بتروح تتمشى، ويوم الاتنين بتفضل في البيت وبيقرأوا مع بعض.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitagabend geht die Familie essen, samstags bleibt sie zu Hause und spielt zusammen.",
+              "ar": "مساء الجمعة العيلة بتروح تاكل برة، ويوم السبت بتفضل في البيت وبيلعبوا مع بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Stimmung — المزاج / الجو العام\n- **Synonyme:** die Atmosphäre, die Laune\n- **Beispiel:** Am Freitag ist die Stimmung im Büro lockerer.\n\n##### locker — مسترخٍ / غير متكلف\n- **Synonyme:** entspannt, gelassen\n- **Beispiel:** Am Freitag ist die Stimmung im Büro lockerer.\n\n##### nervös — متوتر\n- **Synonyme:** aufgeregt, unruhig\n- **Beispiel:** Am Montag ist er schon morgens nervös.\n\n##### die Präsentation — العرض التقديمي\n- **Synonyme:** der Vortrag, die Vorstellung\n- **Beispiel:** Um sieben Uhr hält er in der Firma eine wichtige Präsentation.\n\n##### das Fitnessstudio — صالة الألعاب الرياضية\n- **Erklärung:** ein Ort, wo man mit Geräten Sport macht\n- **Beispiel:** Am Mittwochabend trifft er seinen Bruder im Fitnessstudio.\n\n##### trainieren — يتدرب\n- **Synonyme:** üben, Sport machen\n- **Beispiel:** Beide trainieren zusammen im Fitnessstudio.\n\n##### frei haben — عنده أجازة\n- **Erklärung:** nicht arbeiten müssen\n- **Beispiel:** Dienstags hat er frei.\n\n##### in Ruhe — بهدوء / على راحته\n- **Synonyme:** gemütlich, ohne Eile\n- **Beispiel:** Er frühstückt in Ruhe mit seiner Frau.\n\n##### der Termin — الموعد\n- **Synonyme:** die Verabredung, das Treffen\n- **Beispiel:** Die Woche beginnt für Emre mit einem langen Termin.\n\n##### die Tageszeit — وقت اليوم\n- **Erklärung:** ein Teil des Tages wie Morgen, Mittag oder Abend\n- **Beispiel:** Am Morgen, am Mittag und am Abend sind verschiedene Tageszeiten.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| am Montag | يوم الاتنين |\n| montags / jeden Montag | كل اتنين |\n| am Wochenende | في الويك إند |\n| am Morgen / morgens | في الصبح / صباحًا |\n| am Abend / abends | في المساء / مساءً |\n| in der Nacht / nachts | في الليل / ليلًا |\n| eine Besprechung haben | عنده اجتماع |\n| frei haben | عنده أجازة |\n| früh rausmüssen | لازم يطلع بدري |\n| eine Präsentation halten | يقدّم عرض |\n| sich auf etwas freuen | يتشوق لحاجة |\n| zu Hause bleiben | يفضل في البيت |\n| einkaufen gehen | يروح يشتري |\n| spazieren gehen | يتمشى |\n| den Tag planen | يخطط اليوم |\n| unter der Woche | في أيام الأسبوع |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| lang | طويل | ein langer Termin |\n| nervös | متوتر | er ist nervös |\n| frei | حر / فاضي | dienstags hat er frei |\n| wichtig | مهم | eine wichtige Präsentation |\n| locker | مرتاح | die Stimmung ist lockerer |\n| letzt | الأخير | letzte Woche |\n| früh | بدري | er muss früh raus |\n| ganz | كل | die ganze Woche |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، و*-en* في الحالات التانية.\n- der lange Termin (مذكر، Nominativ ← -e)\n- die wichtige Präsentation (مؤنث، Akkusativ ← -e)\n- den ganzen Tag (مذكر، Akkusativ ← -en)\n- in der letzten Woche (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein langer Termin (مذكر، Nominativ ← -er)\n- eine wichtige Präsentation (مؤنث، Akkusativ ← -e)\n- einen freien Tag (مذكر، Akkusativ ← -en)\n- an einem ruhigen Sonntag (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige):** الصفة بتاخد نهاية قوية.\n- viele freie Tage (جمع، Nominativ ← -e)\n- an ruhigen Abenden (جمع، Dativ ← -en)\n- lange Wochen (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والمقارنة بـ*als*، والتفضيل بـ*am ... -sten*.\n- locker ← lockerer ← am lockersten\n- Der Freitag ist lockerer als der Montag. (الجمعة أهدى من الاتنين)\n- Der Sonntag ist der ruhigste Tag der Woche. (الحد أهدى يوم في الأسبوع)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Die Wochentage\nأيام الأسبوع كلها مذكرة، وبتتقال مع *am* لما تكون يوم محدد.\n- der Montag, der Dienstag, der Mittwoch, der Donnerstag, der Freitag\n- der Samstag (في الشمال كمان: der Sonnabend), der Sonntag\n- **am Montag** — يوم الاتنين (يوم محدد): *Am Montag habe ich einen Termin.*\n- **montags** — كل اتنين (متكرر): *Montags habe ich frei.*\n- **jeden Montag** — كل اتنين برضه، لكن بتوكيد: *Jeden Montag lerne ich Deutsch.*\n**Hinweis:** *der Mittwoch* هو الأربع، ومتغلطش بينه وبين *die Mitte* (الوسط).\n\n##### B. Tageszeiten und Präpositionen\nكل جزء من اليوم ليه أداة، والخلط بينهم بيعمل جمل غريبة.\n- **am Morgen / am Vormittag / am Nachmittag / am Abend** — في الصبح / قبل الضهر / بعد الضهر / بالليل.\n- **am Mittag** — وقت الضهر: *Am Mittag esse ich wenig.*\n- **in der Nacht** — في الليل (مش *am*): *In der Nacht ist die Stadt ruhig.*\n- **gegen Abend** — قرب المغرب: *Gegen Abend wird es kühl.*\n- **zum Frühstück / zum Mittagessen / zum Abendessen** — في الفطار / الغدا / العشا.\n**Hinweis:** *Gute Nacht* بس وقت النوم، لكن *in der Nacht* عن الوقت نفسه.\n\n##### C. Adverbien auf -s\nفي فرق بين اليوم المحدد والحاجة المتكررة، والـ*-s* هي اللي بتعمل الفرق.\n- **am Montag** = الاتنين الجاي أو اللي فات (يوم محدد).\n- **montags** = كل اتنين (عادة متكررة).\n- **morgens** = كل صباح / في الصبح بشكل عام.\n- **abends** = كل مساء / بالليل بشكل عام.\n- **nachts** = ليلًا.\n- *Morgens trinke ich Kaffee, abends trinke ich Tee.* — الصبح بشرب قهوة، وبالليل بشرب شاي.\n**Hinweis:** *morgens* و*am Morgen* قريبين في المعنى، لكن *morgens* أقرب للعادة اليومية.\n\n##### D. Zeitangaben im Satz\nترتيب الزمن في الجملة بيمشي من العام للخاص، وده بيساعد على الوضوح.\n- **عام ← خاص:** *Am Freitag um sieben Uhr.* (الجمعة الساعة 7)\n- **التكرار ← المدة:** *Jeden Tag zwei Stunden.* (كل يوم ساعتين)\n- *Am Samstagmorgen geht die Familie einkaufen.* — صباح السبت العيلة بتروح تشتري.\n- *Unter der Woche hat er wenig Zeit, am Wochenende hat er mehr Zeit.* — في أيام الأسبوع معندهوش وقت، وفي الويك إند عنده وقت أكتر.\n**Hinweis:** لو الزمن أول الجملة، الفعل بييجي بعده فورًا: *Am Freitag **ist** die Stimmung lockerer.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| die Arbeitstage: Montag bis Freitag | أيام العمل: من الاتنين للجمعة |\n| das Wochenende: Samstag und Sonntag | الويك إند: السبت والحد |\n| Ich habe jeden Tag eine Besprechung. | عندي اجتماع كل يوم. |\n| Am Montag habe ich keine Zeit. | يوم الاتنين معنديش وقت. |\n| Dienstags habe ich frei. | كل تلات عندي أجازة. |\n| Am Wochenende schlafe ich länger. | في الويك إند بنام أكتر. |\n| Am Morgen trinke ich Kaffee. | الصبح بشرب قهوة. |\n| Am Abend sehe ich fern. | بالليل بتفرج على التلفاز. |\n| In der Nacht ist es ruhig. | في الليل بيكون هادي. |\n| Gegen Abend komme ich nach Hause. | قرب المغرب بوصل البيت. |\n| Zum Frühstück esse ich Brot. | في الفطار باكل عيش. |\n| unter der Woche | في أيام الأسبوع |\n| am Anfang der Woche | في أول الأسبوع |\n| am Ende der Woche | في آخر الأسبوع |\n| nächste Woche | الأسبوع الجاي |\n| letzte Woche | الأسبوع اللي فات |\n| jeden zweiten Tag | كل يومين |\n| von Montag bis Freitag | من الاتنين للجمعة |\n| heute / morgen / gestern | النهارده / بكرة / إمبارح |\n| übermorgen / vorgestern | بعد بكرة / أول إمبارح |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Emre sucht einen neuen Job, weil ihm sein Büro nicht gefällt.\nB. Emre erlebt jeden Wochentag anders, und jeder Tag hat sein eigenes Programm.\nC. Emre erklärt, wie man eine Präsentation in der Firma schreibt.\nD. Emre fährt jeden Tag zu seinem Bruder in eine andere Stadt.\n\n##### Aufgabe 2: Detailfragen\n- Wie beginnt für Emre die Woche am Montag?\n- Was macht er am Dienstag, und warum?\n- Mit wem trifft er sich am Mittwochabend, und was machen beide?\n- Warum muss er am Donnerstag früh raus?\n- Wie ist die Stimmung am Freitag im Büro?\n- Was macht die Familie am Samstagmorgen und am Sonntag?\n\n##### Context Clues\n- **nervös** – من السياق: الإحساس قبل موعد مهم، وعكسه *ruhig*.\n- **frei** – من السياق: اليوم اللي مش فيه شغل، وبعدها بينام لحد 9.\n- **lockerer** – من السياق: وصف لجو المكتب يوم الجمعة، يعني أهدى وأخف من باقي الأيام.\n- **Stimmung** – من السياق: الكلمة بتوصف جو المكان والناس، مش الحاجة المادية."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welcher Tag ist für dich der stressigste, und warum?\n- Was machst du am Wochenende anders als unter der Woche?\n- Wann hast du frei, und was machst du an diesem Tag?\n- Welche Tageszeit magst du am liebsten: Morgen, Mittag oder Abend?\n- Was machst du am Morgen vor der Arbeit?\n- Was machst du am Abend mit deiner Familie oder mit Freunden?\n- Wie war deine letzte Woche: ruhig oder voll?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deiner Woche. Welcher Tag ist voll, welcher ist ruhig? Was machst du am Morgen, am Mittag und am Abend? Benutze mindestens drei Wochentage mit *am*, zwei Adverbien wie *morgens* oder *abends* und einen Satz mit *deshalb*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن أسبوعك. أنهي يوم مليان وأنهي يوم هادي؟ بتعمل إيه الصبح والضهر وبالليل؟ استخدم ثلاث أيام بـ*am*، وظرفين زي *morgens* أو *abends*، وجملة واحدة بـ*deshalb*.\n\n##### Hilfreiche Sätze\n- Am Montag habe ich immer viel zu tun.\n- Dienstags habe ich frei und schlafe länger.\n- Morgens trinke ich Kaffee, abends trinke ich Tee.\n- Am Wochenende bleibt meine Familie zu Hause.\n- In der Nacht ist es bei uns sehr ruhig.\n- Am Freitag ist die Stimmung bei uns locker.\n- Deshalb plane ich meinen Sonntag ganz ruhig."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Vormittag“?",
+          "options": [
+            "قبل الضهر",
+            "بعد الضهر",
+            "الليل",
+            "الصباح الباكر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "قبل الضهر"
+        },
+        {
+          "questionDe": "Was bedeutet „frei haben“?",
+          "options": [
+            "يشتغل كتير",
+            "عنده أجازة",
+            "يتدرب",
+            "يقدّم عرضًا"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "عنده أجازة"
+        },
+        {
+          "questionDe": "Was bedeutet „die Stimmung“?",
+          "options": [
+            "المزاج / الجو",
+            "الموعد",
+            "العرض",
+            "الامتحان"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المزاج / الجو"
+        },
+        {
+          "questionDe": "„Am Montag beginnt für Emre die Woche mit einem ___ Termin.“",
+          "options": [
+            "langen",
+            "langer",
+            "lange",
+            "langes"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "langen"
+        },
+        {
+          "questionDe": "„Er hält eine ___ Präsentation.“",
+          "options": [
+            "wichtiger",
+            "wichtige",
+            "wichtiges",
+            "wichtigen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wichtige"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Dienstags er hat frei.",
+            "Dienstags hat er frei.",
+            "Dienstags hat frei er.",
+            "Dienstags er frei hat."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Dienstags hat er frei."
+        },
+        {
+          "questionDe": "„___ der Nacht ist die Stadt ruhig.“",
+          "options": [
+            "Am",
+            "In",
+            "An",
+            "Auf"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "In"
+        },
+        {
+          "questionDe": "„Am Freitag ist die Stimmung im Büro ___.“",
+          "options": [
+            "lockerer",
+            "locker",
+            "am lockersten",
+            "lockere"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "lockerer"
+        },
+        {
+          "questionDe": "Was bedeutet „sonntags“?",
+          "options": [
+            "يوم الحد الجاي",
+            "كل حد",
+            "الحد اللي فات",
+            "قبل الحد"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "كل حد"
+        },
+        {
+          "questionDe": "Welche Präposition passt: „___ Samstagmorgen geht die Familie einkaufen.“",
+          "options": [
+            "Im",
+            "Am",
+            "Um",
+            "Beim"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Am"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-05",
+    "subDe": "Tage und Tageszeiten",
+    "subAr": ""
+  }
+}

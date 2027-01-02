@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-14",
+  "titleDe": "Berühmte Kaufhäuser",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-haus-mit-geschichte",
+      "titleDe": "Ein Haus mit Geschichte",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Mitten in Leipzig steht ein Kaufhaus, das seit über hundert Jahren zu den bekanntesten Häusern der Stadt gehört. Gegründet wurde es 1898 von einem Kaufmann, der aus Hamburg kam und hier sein erstes Geschäft eröffnete. Auf fünf Etagen werden Waren angeboten, die man in dieser Vielfalt in kleinen Läden nicht findet. Die Abteilung, in der es Delikatessen und Käse gibt, ist bei den Besuchern besonders beliebt. Im Jahr 2003 wurde das Gebäude komplett umgebaut, und seitdem können die Kunden aus einem noch größeren Angebot auswählen. Wer heute durch die alten Räume geht, spürt, dass hier eine lange Geschichte geschrieben wurde.",
+          "ar": "في وسط لايبزيغ يقف متجر كبير يعتبر منذ أكثر من مئة عام من أشهر بيوت المدينة. تأسّس عام 1898 على يد تاجر جاء من هامبورغ وافتتح هنا أول محل له. وعلى خمسة طوابق تُعرض سلع لا يجدها المرء بهذا التنوع في المتاجر الصغيرة. والقسم الذي توجد فيه المأكولات الفاخرة والجبن هو الأكثر شعبية عند الزوار. وفي عام 2003 أُعيد بناء المبنى بالكامل، ومنذ ذلك الحين يستطيع الزبائن الاختيار من عرض أكبر. ومن يمشي اليوم في القاعات القديمة يشعر أن تاريخًا طويلًا كُتب هنا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Mitten in Leipzig steht ein Kaufhaus, das seit über hundert Jahren zu den bekanntesten Häusern der Stadt gehört.",
+          "translationAr": "في وسط لايبزيغ يقف متجر كبير يعتبر منذ أكثر من مئة عام من أشهر بيوت المدينة.",
+          "keyItems": [
+            "في نص لايبزيغ فيه متجر كبير، ومن أكتر من 100 سنة وهو من أشهر بيوت المدينة.",
+            "Mitten in Leipzig بدأت بالمكان، فالفعل steht جه قبل الفاعل.",
+            "das … gehört جملة وصف للمتجر، والفعل في آخرها.",
+            "zu den bekanntesten Häusern gehören تعبير ثابت: «يعتبر من أشهر …»."
+          ],
+          "newExamples": [
+            {
+              "de": "Mitten in Dresden steht ein Museum, das seit über achtzig Jahren zu den bekanntesten Häusern der Stadt gehört.",
+              "ar": "في نص دريسدن فيه متحف، ومن أكتر من 80 سنة وهو من أشهر بيوت المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Mitten in Hamburg steht ein Hotel, das seit über fünfzig Jahren zu den beliebtesten Häusern der Stadt gehört.",
+              "ar": "في نص هامبورغ فيه فندق، ومن أكتر من 50 سنة وهو من أشهر بيوت المدينة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Gegründet wurde es 1898 von einem Kaufmann, der aus Hamburg kam und hier sein erstes Geschäft eröffnete.",
+          "translationAr": "تأسّس عام 1898 على يد تاجر جاء من هامبورغ وافتتح هنا أول محل له.",
+          "keyItems": [
+            "اتأسس سنة 1898 على إيد تاجر جه من هامبورغ وفتح هنا أول محل ليه.",
+            "Gegründet wurde es بدأت بالتصريف الثاني، وده أسلوب شائع في النصوص المكتوبة.",
+            "von einem Kaufmann بتقول مين عمل الفعل، ومعاها داتيف.",
+            "der … kam und … eröffnete جملة وصف للتاجر، وفيها فعلين في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Gegründet wurde es 1925 von einer Familie, die aus Polen kam und hier ihre erste Bäckerei eröffnete.",
+              "ar": "اتأسس سنة 1925 على إيد عيلة جت من بولندا وفتحت هنا أول فرن ليها.",
+              "focus": ""
+            },
+            {
+              "de": "Gegründet wurde es 1904 von zwei Brüdern, die aus Wien kamen und hier ihr erstes Café eröffneten.",
+              "ar": "اتأسس سنة 1904 على إيد أخوين جم من فيينا وفتحوا هنا أول كافيه ليهم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Auf fünf Etagen werden Waren angeboten, die man in dieser Vielfalt in kleinen Läden nicht findet.",
+          "translationAr": "وعلى خمسة طوابق تُعرض سلع لا يجدها المرء بهذا التنوع في المتاجر الصغيرة.",
+          "keyItems": [
+            "على 5 أدوار بيتم عرض بضائع، الواحد مش بيلاقيها بالتنوع ده في المحلات الصغيرة.",
+            "werden … angeboten مبني للمجهول في المضارع: «بتتعرض».",
+            "die man … nicht findet جملة وصف للبضائع، والفعل في آخرها.",
+            "in dieser Vielfalt داتيف، ومعناها «بالتنوع ده»."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf drei Etagen werden Möbel angeboten, die man in dieser Auswahl in kleinen Geschäften nicht findet.",
+              "ar": "على 3 أدوار بيتم عرض أثاث، الواحد مش بيلاقيه بالاختيار ده في المحلات الصغيرة.",
+              "focus": ""
+            },
+            {
+              "de": "Auf zwei Etagen werden Bücher angeboten, die man in dieser Menge in normalen Läden nicht findet.",
+              "ar": "على دورين بيتم عرض كتب، الواحد مش بيلاقيها بالكمية دي في المحلات العادية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Abteilung, in der es Delikatessen und Käse gibt, ist bei den Besuchern besonders beliebt.",
+          "translationAr": "والقسم الذي توجد فيه المأكولات الفاخرة والجبن هو الأكثر شعبية عند الزوار.",
+          "keyItems": [
+            "القسم اللي فيه المأكولات الفاخرة والجبنة، ده أكتر قسم محبوب عند الزوار.",
+            "in der ضمير وصل بعد حرف جر، والاسم اللي بيرجع عليه مؤنث.",
+            "es gibt ترتيبها ثابت، والفاعل بعدها في النصب.",
+            "bei den Besuchern داتيف جمع، ومعناها «عند الزوار»."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Abteilung, in der es Spielwaren und Bücher gibt, ist bei den Kindern besonders beliebt.",
+              "ar": "القسم اللي فيه ألعاب وكتب، ده أكتر قسم محبوب عند الأطفال.",
+              "focus": ""
+            },
+            {
+              "de": "Die Abteilung, in der es Kaffee und Tee gibt, ist bei den älteren Kunden besonders beliebt.",
+              "ar": "القسم اللي فيه قهوة وشاي، ده أكتر قسم محبوب عند الزباين الكبار.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Im Jahr 2003 wurde das Gebäude komplett umgebaut, und seitdem können die Kunden aus einem noch größeren Angebot auswählen.",
+          "translationAr": "وفي عام 2003 أُعيد بناء المبنى بالكامل، ومنذ ذلك الحين يستطيع الزبائن الاختيار من عرض أكبر.",
+          "keyItems": [
+            "سنة 2003 المبنى اتعمل ترميم كامل، ومن ساعتها الزباين بيختاروا من حاجة أكبر.",
+            "wurde … umgebaut مبني للمجهول في الماضي.",
+            "seitdem بتربط الجملة بحدث حصل في الماضي، والفعل بعدها في المضارع.",
+            "aus einem noch größeren Angebot داتيف، وnoch بتقوّي المقارنة."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Jahr 2010 wurde das Gebäude komplett renoviert, und seitdem können die Gäste aus einem noch größeren Angebot auswählen.",
+              "ar": "سنة 2010 المبنى اتعمل تجديد كامل، ومن ساعتها الضيوف بيختاروا من حاجة أكبر.",
+              "focus": ""
+            },
+            {
+              "de": "Im Jahr 2018 wurde der Saal komplett erweitert, und seitdem können die Schüler aus einem noch besseren Programm auswählen.",
+              "ar": "سنة 2018 القاعة اتوسعت بالكامل، ومن ساعتها التلامذة بيختاروا من برنامج أحسن.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Wer heute durch die alten Räume geht, spürt, dass hier eine lange Geschichte geschrieben wurde.",
+          "translationAr": "ومن يمشي اليوم في القاعات القديمة يشعر أن تاريخًا طويلًا كُتب هنا.",
+          "keyItems": [
+            "أي حد بيمشي النهارده في القاعات القديمة دي، بيحس إن تاريخ طويل اتكتب هنا.",
+            "Wer … geht جملة وصفية بتبدأ بـ wer، والفعل في آخرها.",
+            "dass … geschrieben wurde جملة ثانوية فيها مبني للمجهول في الماضي.",
+            "durch die alten Räume نصب، لأن durch بتاخد نصب دايمًا."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer heute durch die alten Straßen geht, spürt, dass hier viel gebaut wurde.",
+              "ar": "أي حد بيمشي النهارده في الشوارع القديمة دي، بيحس إن حاجات كتير اتبنت هنا.",
+              "focus": ""
+            },
+            {
+              "de": "Wer heute durch das neue Museum geht, merkt, dass hier lange gearbeitet wurde.",
+              "ar": "أي حد بيمشي النهارده في المتحف الجديد، بيلاحظ إنهم اشتغلوا هنا فترة طويلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Kaufhaus — المتجر الكبير\n- **Erklärung:** ein großes Geschäft mit vielen Abteilungen\n- **Beispiel:** Mitten in Leipzig steht ein Kaufhaus.\n\n##### berühmt — مشهور\n- **Synonyme:** bekannt, weltbekannt\n- **Beispiel:** Es gehört zu den bekanntesten Häusern der Stadt.\n\n##### mitten in — في وسط\n- **Synonyme:** im Zentrum von, in der Mitte von\n- **Beispiel:** Mitten in Leipzig steht ein Kaufhaus.\n\n##### gründen — يؤسس\n- **Synonyme:** ins Leben rufen, eröffnen\n- **Beispiel:** Gegründet wurde es 1898 von einem Kaufmann.\n\n##### der Kaufmann — التاجر\n- **Synonyme:** der Händler, der Geschäftsmann\n- **Beispiel:** Gegründet wurde das Haus von einem Kaufmann aus Hamburg.\n\n##### eröffnen — يفتتح\n- **Synonyme:** aufmachen, beginnen\n- **Beispiel:** Er eröffnete hier sein erstes Geschäft.\n\n##### die Etage — الطابق\n- **Synonyme:** das Stockwerk, der Stock\n- **Beispiel:** Auf fünf Etagen werden Waren angeboten.\n\n##### die Ware — السلعة\n- **Synonyme:** das Produkt, der Artikel\n- **Beispiel:** Auf fünf Etagen werden Waren angeboten.\n\n##### anbieten — يعرض\n- **Synonyme:** offerieren, zur Verfügung stellen\n- **Beispiel:** Hier werden Waren angeboten, die man in kleinen Läden nicht findet.\n\n##### die Vielfalt — التنوع\n- **Synonyme:** die Auswahl, die Fülle\n- **Beispiel:** In dieser Vielfalt findet man sie in kleinen Läden nicht.\n\n##### die Abteilung — القسم\n- **Synonyme:** der Bereich, das Ressort\n- **Beispiel:** Die Abteilung mit Käse ist bei den Besuchern besonders beliebt.\n\n##### umbauen — يعيد البناء\n- **Synonyme:** renovieren, umgestalten\n- **Beispiel:** Im Jahr 2003 wurde das Gebäude komplett umgebaut.\n\n##### auswählen — يختار\n- **Synonyme:** wählen, aussuchen\n- **Beispiel:** Die Kunden können aus einem großen Angebot auswählen.\n\n##### spüren — يشعر بـ\n- **Synonyme:** fühlen, merken\n- **Beispiel:** Wer durch die alten Räume geht, spürt die lange Geschichte.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Kaufhaus gründen | يؤسس متجرًا كبيرًا |\n| auf eine lange Geschichte zurückblicken | يتطلّع إلى تاريخ طويل |\n| verschiedene Eigentümer haben | له ملاك مختلفون |\n| im Zentrum liegen | يقع في المركز |\n| ein wahres Paradies sein | جنّة حقيقية |\n| zur Gruppe gehören | ينتمي إلى المجموعة |\n| zu den größten Kaufhäusern zählen | يُعد من أكبر المتاجر |\n| Waren auf fünf Etagen anbieten | يعرض سلعًا على خمسة طوابق |\n| das Angebot erweitern | يوسّع العرض |\n| aus einem großen Angebot auswählen | يختار من عرض كبير |\n| eine Abteilung haben | عنده قسم |\n| Die Baukosten betragen 4,5 Millionen. | تكاليف البناء تبلغ 4.5 مليون. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| berühmt | مشهور | ein berühmtes Kaufhaus |\n| bekannt | معروف | die bekanntesten Häuser |\n| alt | قديم | die alten Räume |\n| groß | كبير | ein größeres Angebot |\n| komplett | كامل | komplett umgebaut |\n| beliebt | محبوب | besonders beliebt |\n| vielfältig | متنوع | ein vielfältiges Angebot |\n| lang | طويل | eine lange Geschichte |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- das bekannte Haus (محايد، Nominativ ← -e)\n- die alte Abteilung (مؤنث، Nominativ ← -e)\n- in dem großen Gebäude (محايد، Dativ ← -en)\n- den neuen Eingang (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein berühmtes Kaufhaus (محايد، Nominativ ← -es)\n- eine lange Geschichte (مؤنث، Nominativ ← -e)\n- ein großer Saal (مذكر، Nominativ ← -er)\n- aus einem großen Angebot (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات زي viele, einige):** الصفة بتاخد نهاية قوية.\n- viele alte Häuser (جمع، Akkusativ ← -e)\n- mit bekannten Namen (جمع، Dativ ← -en)\n- einige große Abteilungen (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والتفضيل *am …-sten*.\n- bekannt ← bekannter ← am bekanntesten\n- Das neue Angebot ist größer als das alte. (العرض الجديد أكبر من القديم)\n- Es gehört zu den bekanntesten Häusern der Stadt. (يعتبر من أشهر بيوت المدينة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Relativsätze\nجملة الوصف بتبدأ بضمير وصل بياخد جنس وعدد الاسم اللي بيرجع عليه، وحالته الإعرابية بتتحدد من وظيفته في الجملة الوصفية.\n- Das Kaufhaus, das seit hundert Jahren besteht, ist berühmt. (Nominativ)\n- Der Kaufmann, den man heute noch kennt, kam aus Hamburg. (Akkusativ)\n- Die Abteilung, in der es Käse gibt, ist beliebt. (Dativ مع حرف جر)\n- Die Kunden, denen das Haus gehört, sind zufrieden. (Dativ)\n**Hinweis:** في الجملة الوصفية الفعل المصرّف بيروح لآخر الجملة.\n\n##### B. Passiv im Präteritum\n*werden* في الماضي (*wurde / wurden*) + Partizip II. بنستخدمه في النصوص التاريخية والتقارير.\n- Gegründet wurde es 1898. — تأسّس عام 1898.\n- Das Gebäude wurde komplett umgebaut. — أُعيد بناء المبنى بالكامل.\n- Waren wurden auf fünf Etagen angeboten. — عُرضت سلع على خمسة طوابق.\n- Hier wurde eine lange Geschichte geschrieben. — كُتب هنا تاريخ طويل.\n**Hinweis:** لو بدأنا الجملة بالتصريف الثاني، *wurde* بتيجي بعدها مباشرة: *Gegründet wurde es …*\n\n##### C. Ortsangaben: liegen, stehen, sich befinden\nلتحديد مكان حاجة بنستخدم أفعال مختلفة: *liegen* للمدن والأماكن المفتوحة، *stehen* للمباني والأشياء المنتصبة، و*sich befinden* للغة الرسمية.\n- Das Kaufhaus steht mitten in Leipzig. — المتجر يقف في وسط لايبزيغ.\n- Die Abteilung befindet sich im ersten Stock. — القسم يقع في الطابق الأول.\n- Der Eingang liegt an der Hauptstraße. — المدخل يقع على الشارع الرئيسي.\n- Im Zentrum liegen viele Geschäfte. — في المركز توجد محلات كثيرة.\n**Hinweis:** *sich befinden* رسمية أكتر، و*liegen/stehen* هي اللي بتستخدم في الكلام العادي.\n\n##### D. Jahreszahlen\nبنقول السنوات كأرقام كاملة من غير كلمة *Jahr*، وبنستخدم *im Jahr* أو الرقم لوحده.\n- 1898 = achtzehnhundertachtundneunzig\n- 2003 = zweitausenddrei\n- Im Jahr 2003 wurde das Gebäude umgebaut. — في عام 2003 أُعيد بناء المبنى.\n- Seit 1990 gehört das Haus einer neuen Familie. — منذ 1990 يعود البيت لعائلة جديدة.\n**Hinweis:** من 2000 وطالع بنقول الرقم كامل: *zweitausenddrei*، مش *zwanzighundertdrei*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Das Kaufhaus liegt im Zentrum. | المتجر يقع في المركز. |\n| Es blickt auf eine lange Geschichte zurück. | يتطلّع إلى تاريخ طويل. |\n| Es gehört zu den größten Häusern Europas. | يُعد من أكبر البيوت في أوروبا. |\n| Auf fünf Etagen werden Waren angeboten. | تُعرض سلع على خمسة طوابق. |\n| Es hat eine ausgezeichnete Musikabteilung. | لديه قسم موسيقى ممتاز. |\n| Man kann aus einem großen Angebot auswählen. | يمكن الاختيار من عرض كبير. |\n| Das Haus hat verschiedene Eigentümer gehabt. | كان للبيت ملاك مختلفون. |\n| Die Baukosten betrugen 4,5 Millionen. | بلغت تكاليف البناء 4.5 مليون. |\n| Das Gebäude wurde 2003 umgebaut. | أُعيد بناء المبنى في 2003. |\n| Es ist ein wahres Paradies für Gourmets. | إنه جنة حقيقية لعشاق الطعام. |\n| Das Angebot wurde erweitert. | تم توسيع العرض. |\n| Der Eingang befindet sich an der Hauptstraße. | المدخل يقع على الشارع الرئيسي. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein berühmtes Kaufhaus in Leipzig wird mit seiner Geschichte und seinem Angebot vorgestellt.\nB. Ein Kaufmann aus Hamburg sucht in Leipzig eine neue Wohnung.\nC. Ein Gebäude in Leipzig wird abgerissen, weil es zu alt ist.\nD. Die Kunden beschweren sich über die hohen Preise im Kaufhaus.\n\n##### Aufgabe 2: Detailfragen\n- Wo steht das Kaufhaus, und wie alt ist es ungefähr?\n- Wann und von wem wurde es gegründet?\n- Wie viele Etagen hat es, und was wird dort angeboten?\n- Welche Abteilung ist bei den Besuchern besonders beliebt?\n- Was passierte im Jahr 2003?\n- Was spürt man, wenn man heute durch die alten Räume geht?\n\n##### Context Clues\n- **gegründet** – من السياق: فعل مرتبط بسنة 1898 وبالتاجر اللي فتح المحل.\n- **umgebaut** – من السياق: حاجة حصلت للمبنى سنة 2003 وغيّرت شكله.\n- **Vielfalt** – من السياق: سبب إن البضاعة دي مش بتتلاقى في المحلات الصغيرة.\n- **Räume** – من السياق: الأماكن اللي بيمشي فيها الزائر جوه المبنى القديم."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Gibt es in deiner Stadt ein altes Kaufhaus oder einen berühmten Laden?\n- Kaufst du lieber in großen Häusern oder in kleinen Geschäften?\n- Was gehört für dich zu einem guten Kaufhaus?\n- Welche Abteilung magst du am liebsten?\n- Warum sind alte Gebäude für viele Menschen wichtig?\n- Wie hat sich das Einkaufen in deiner Stadt verändert?\n- Würdest du gern in einem historischen Gebäude arbeiten?\n\n##### Sprechaufgabe\n**Deutsch:** Stell in 1–2 Minuten ein berühmtes Gebäude aus deiner Stadt vor. Sag, wo es liegt, wann es gebaut oder gegründet wurde, was man dort machen kann und warum es den Menschen wichtig ist. Benutze mindestens drei Relativsätze und zwei Sätze im Passiv.\n\n**بالعربية:** قدّم في دقيقة إلى دقيقتين مبنى مشهور في مدينتك. قول هو فين، واتبنى أو اتأسس إمتى، وتقدر تعمل فيه إيه، وليه مهم للناس. استخدم 3 جمل وصف على الأقل وجملتين في المبني للمجهول.\n\n##### Hilfreiche Sätze\n- In meiner Stadt gibt es ..., das ...\n- Es wurde im Jahr ... gegründet.\n- Es gehört zu den bekanntesten ... der Stadt.\n- Auf ... Etagen werden ... angeboten.\n- Besonders beliebt ist die Abteilung, in der ...\n- Wer heute dort hingeht, spürt, dass ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Etage“?",
+          "options": [
+            "الطابق",
+            "القسم",
+            "المبنى",
+            "السلعة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الطابق"
+        },
+        {
+          "questionDe": "Was bedeutet „anbieten“?",
+          "options": [
+            "يعرض",
+            "يختار",
+            "يؤسس",
+            "يشتري"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يعرض"
+        },
+        {
+          "questionDe": "Was bedeutet „der Eigentümer“?",
+          "options": [
+            "الزائر",
+            "المالك",
+            "التاجر",
+            "القسم"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المالك"
+        },
+        {
+          "questionDe": "„Das Kaufhaus, ___ seit hundert Jahren besteht, ist berühmt.“",
+          "options": [
+            "der",
+            "die",
+            "das",
+            "den"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "das"
+        },
+        {
+          "questionDe": "„Die Abteilung, in ___ es Käse gibt, ist beliebt.“",
+          "options": [
+            "der",
+            "dem",
+            "die",
+            "das"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "„Das Gebäude ___ 2003 komplett umgebaut.“",
+          "options": [
+            "hat",
+            "wurde",
+            "ist",
+            "wird"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wurde"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Gegründet wurde es 1898 von einem Kaufmann.",
+            "Gegründet es wurde 1898 von einem Kaufmann.",
+            "Es gegründet wurde 1898 von einem Kaufmann.",
+            "Wurde gegründet es 1898 von einem Kaufmann."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Gegründet wurde es 1898 von einem Kaufmann."
+        },
+        {
+          "questionDe": "„Auf fünf Etagen werden Waren ___.”",
+          "options": [
+            "anbieten",
+            "angeboten",
+            "angebotet",
+            "anbietet"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "angeboten"
+        },
+        {
+          "questionDe": "„Das Haus gehört ___ den bekanntesten Häusern der Stadt.“",
+          "options": [
+            "zu",
+            "in",
+            "auf",
+            "bei"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Wer heute durch die alten Räume geht, spürt die Geschichte.",
+            "Wer heute geht durch die alten Räume, spürt die Geschichte.",
+            "Wer heute durch die alten Räume, spürt geht die Geschichte.",
+            "Wer heute durch die alten Räume geht, die Geschichte spürt."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Wer heute durch die alten Räume geht, spürt die Geschichte."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-14",
+    "subDe": "Berühmte Kaufhäuser",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-01",
+  "titleDe": "Wichtige Wendungen im Alltag",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "guten-tag-guten-abend-gute-nacht",
+      "titleDe": "Guten Tag, guten Abend, gute Nacht",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Wenn Anna morgens ins Büro kommt, sagt sie zuerst „Guten Morgen“ und hängt ihre nasse Jacke an die Tür. Ihre Kollegen duzt sie, aber die Chefin begrüßt sie jeden Tag höflich mit „Guten Tag, Frau Weber“. In der Mittagspause wünscht die ganze Gruppe einander „Guten Appetit“, bevor alle mit dem Essen anfangen. Am Abend verabschiedet sie sich mit einem kurzen „Tschüss“ und ruft noch „Bis morgen!“ in den Flur. Ihr neuer Kollege aus Wien sagt statt „Guten Tag“ oft „Grüß Gott“, und daran hat Anna sich schnell gewöhnt. Vor dem Schlafengehen schreibt sie ihrer Mutter noch eine kurze Nachricht: „Gute Nacht, schlaf gut!“",
+          "ar": "عندما تصل آنا إلى المكتب في الصباح، تقول أولًا «صباح الخير» وتعلّق سترتها المبللة على الباب. تنادي زملاءها بصيغة غير رسمية، لكنها تحيّي المديرة كل يوم بأدب بعبارة «نهارك سعيد يا سيدة فيبر». في استراحة الغداء تتمنى المجموعة كلها لبعضها «بالهناء والشفاء» قبل أن يبدأ الجميع في الأكل. في المساء تودّع بتحية قصيرة «إلى اللقاء» وتنادي كذلك «إلى الغد!» في الممر. زميلها الجديد من فيينا يقول بدلًا من «نهارك سعيد» غالبًا «تحياتي لله»، وقد تعوّدت آنا على ذلك بسرعة. وقبل النوم تكتب لأمها رسالة قصيرة: «ليلة سعيدة، نم جيدًا!»"
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Wenn Anna morgens ins Büro kommt, sagt sie zuerst „Guten Morgen“ und hängt ihre nasse Jacke an die Tür.",
+          "translationAr": "عندما تصل آنا إلى المكتب في الصباح، تقول أولًا «صباح الخير» وتعلّق سترتها المبللة على الباب.",
+          "keyItems": [
+            "أول ما توصل آنا المكتب الصبح، بتقول «صباح الخير» وبتعلّق جاكيتها المبلولة على الباب.",
+            "wenn هنا معناها «لما / كل مرة»، والجملة اللي بعدها الفعل بيروح في الآخر (kommt).",
+            "الجملة الرئيسية بعد wenn بتبدأ بالفعل مباشرة: sagt sie, مش sie sagt.",
+            "an die Tür حركة (Wohin؟) عشان كده die في النصب، مش der Tür."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn Tom morgens in die Werkstatt kommt, sagt er zuerst „Guten Morgen“ und hängt seine feuchte Jacke an den Haken.",
+              "ar": "لما توم يوصل الورشة الصبح، بيقول «صباح الخير» الأول وبيعلّق جاكيته المبلولة على العلاقة.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn Lea morgens in die Schule kommt, sagt sie zuerst „Hallo“ und legt ihre schwere Tasche auf den Tisch.",
+              "ar": "لما ليا توصل المدرسة الصبح، بتقول «أهلًا» الأول وبتحدّد شنطتها التقيلة على الترابيزة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Ihre Kollegen duzt sie, aber die Chefin begrüßt sie jeden Tag höflich mit „Guten Tag, Frau Weber“.",
+          "translationAr": "تنادي زملاءها بصيغة غير رسمية، لكنها تحيّي المديرة كل يوم بأدب بعبارة «نهارك سعيد يا سيدة فيبر».",
+          "keyItems": [
+            "الزمايل بتكلمهم بـ«إنت»، لكن المديرة بتسلّم عليها كل يوم بأدب وبصيغة رسمية: «نهارك سعيد يا سيدة فيبر».",
+            "duzen يعني «يقول له إنت»، وihre Kollegen في النصب (Akkusativ) لأنه مفعول.",
+            "aber بتربط جملتين متعاكستين، وبعدها الفاعل بيجي قبل الفعل.",
+            "Frau Weber بتتقال مع اللقب بس، ودي علامة الرسمية في الشغل."
+          ],
+          "newExamples": [
+            {
+              "de": "Seine Nachbarn duzt er, aber den Hausmeister begrüßt er jeden Morgen höflich mit „Guten Tag, Herr Klein“.",
+              "ar": "جيرانه بيكلمهم بـ«إنت»، لكن بواب العمارة بيسلّم عليه كل صباح بأدب: «نهارك سعيد يا مستر كلاين».",
+              "focus": ""
+            },
+            {
+              "de": "Ihre Freunde duzt sie, aber die Lehrerin begrüßt sie jeden Tag höflich mit „Guten Morgen, Frau Lang“.",
+              "ar": "صحابها بتكلمهم بـ«إنت»، لكن المدرسة بتسلّم عليها كل يوم بأدب: «صباح الخير يا مس لانج».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "In der Mittagspause wünscht die ganze Gruppe einander „Guten Appetit“, bevor alle mit dem Essen anfangen.",
+          "translationAr": "في استراحة الغداء تتمنى المجموعة كلها لبعضها «بالهناء والشفاء»، قبل أن يبدأ الجميع في الأكل.",
+          "keyItems": [
+            "في بريك الضهر المجموعة كلها بتقول لبعض «بالهنا والشفا»، وبعد كده بيبدأوا ياكلوا.",
+            "bevor معناها «قبل ما»، والفعل المصرّف بيروح في آخر الجملة (anfangen هنا منفصل: anfangen ← fangen ... an).",
+            "einander معناها «لبعض»، وبتوفر تكرار «واحد للتاني».",
+            "mit dem Essen بعد mit دايمًا Dativ، عشان كده dem."
+          ],
+          "newExamples": [
+            {
+              "de": "In der Kaffeepause wünscht das ganze Team einander „Guten Appetit“, bevor alle mit dem Kuchen anfangen.",
+              "ar": "في بريك القهوة الفريق كله بيقول لبعض «بالهنا والشفا»، قبل ما يبدأوا في التورتة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend wünscht die Familie einander „Gute Nacht“, bevor alle mit dem Lesen anfangen.",
+              "ar": "بالليل العيلة بتقول لبعض «ليلة سعيدة»، قبل ما يبدأوا يقرأوا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Am Abend verabschiedet sie sich mit einem kurzen „Tschüss“ und ruft noch „Bis morgen!“ in den Flur.",
+          "translationAr": "في المساء تودّع بتحية قصيرة «إلى اللقاء» وتنادي كذلك «إلى الغد!» في الممر.",
+          "keyItems": [
+            "بالليل بتودّعهم بـ«سلام» قصيرة، وبتنده كمان «لبكرة!» وهي ماشية في الطرقة.",
+            "sich verabschieden فعل انعكاسي: sie verabschiedet sich، والضمير بيرجع على الفاعل.",
+            "Am Abend بمعنى «في المساء»، وabends بمعنى «مساءً» بشكل متكرر.",
+            "in den Flur حركة (Wohin؟) عشان كده den، مش dem Flur."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Nachmittag verabschiedet er sich mit einem kurzen „Tschüss“ und ruft noch „Bis Montag!“ in den Hof.",
+              "ar": "بعد الضهر بيودّع بـ«سلام» قصيرة وبينده كمان «لحد يوم الاتنين!» وهو نازل في الفناء.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag verabschiedet sie sich mit einem freundlichen „Schönes Wochenende“ und ruft noch „Bis nächste Woche!“ in den Gang.",
+              "ar": "يوم الجمعة بتودّع بـ«ويك إند سعيد» وبتنده كمان «لحد الأسبوع الجاي!» في الممر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Ihr neuer Kollege aus Wien sagt statt „Guten Tag“ oft „Grüß Gott“, und daran hat Anna sich schnell gewöhnt.",
+          "translationAr": "زميلها الجديد من فيينا يقول بدلًا من «نهارك سعيد» غالبًا «تحياتي لله»، وقد تعوّدت آنا على ذلك بسرعة.",
+          "keyItems": [
+            "الزميل الجديد بتاعها اللي من فيينا بيقول «Grüß Gott» بدل «Guten Tag»، وآنا اتعودت على ده بسرعة.",
+            "statt + الاسم في الحالة المضاف إليها (Genitiv) أو مع Dativ في الكلام، ومعناها «بدلًا من».",
+            "daran بيرجع على الحاجة اللي اتكلمنا عنها، والفعل sich gewöhnen an بياخد an.",
+            "hat ... gewöhnt = Perfekt، وge- بتدخل في وسط الفعل المنفصل."
+          ],
+          "newExamples": [
+            {
+              "de": "Ihr neuer Nachbar aus Graz sagt statt „Hallo“ oft „Servus“, und daran hat sie sich schnell gewöhnt.",
+              "ar": "جارها الجديد من غراتس بيقول «Servus» بدل «أهلًا»، وهي اتعودت على ده بسرعة.",
+              "focus": ""
+            },
+            {
+              "de": "Sein neuer Kollege aus Zürich sagt statt „Tschüss“ oft „Adieu“, und daran hat er sich schnell gewöhnt.",
+              "ar": "زميله الجديد من زيورخ بيقول «Adieu» بدل «سلام»، وهو اتعود على ده بسرعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Vor dem Schlafengehen schreibt sie ihrer Mutter noch eine kurze Nachricht: „Gute Nacht, schlaf gut!“",
+          "translationAr": "وقبل النوم تكتب لأمها رسالة قصيرة: «ليلة سعيدة، نم جيدًا!»",
+          "keyItems": [
+            "قبل ما تنام، بتبعت لأمها رسالة قصيرة: «ليلة سعيدة، نامي كويس!».",
+            "vor dem Schlafengehen بعد vor دايمًا Dativ، وSchlafengehen اسم مكوّن من الفعل.",
+            "ihrer Mutter Dativ، لأنها اللي بتوصلها الرسالة (المفعول غير المباشر).",
+            "noch هنا معناها «كمان / لسه»، وبتدي إحساس إنها حاجة زيادة قبل النوم."
+          ],
+          "newExamples": [
+            {
+              "de": "Vor dem Schlafengehen schreibt er seinem Vater noch eine kurze Nachricht: „Gute Nacht, bis morgen!“",
+              "ar": "قبل ما ينام، بيبعت لأبوه رسالة قصيرة: «ليلة سعيدة، لبكرة!».",
+              "focus": ""
+            },
+            {
+              "de": "Vor dem Schlafengehen schickt sie ihrer Schwester noch ein kleines Foto: „Gute Nacht, schlaf gut!“",
+              "ar": "قبل ما تنام، بتبعت لأختها صورة صغيرة: «ليلة سعيدة، نامي كويس!».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### duzen — يقول له «أنت»\n- **Erklärung:** zu jemandem „du“ sagen\n- **Beispiel:** Ihre Kollegen duzen sie.\n\n##### siezen — يقول له «حضرة»\n- **Erklärung:** zu jemandem „Sie“ sagen\n- **Beispiel:** Die Chefin siezt sie jeden Tag.\n\n##### begrüßen — يحيّي / يستقبل\n- **Synonyme:** grüßen, willkommen heißen\n- **Beispiel:** Die Chefin begrüßt sie jeden Tag höflich.\n\n##### sich verabschieden — يودّع\n- **Synonyme:** Abschied nehmen, weggehen\n- **Beispiel:** Am Abend verabschiedet sie sich mit einem kurzen „Tschüss“.\n\n##### höflich — مؤدب\n- **Synonyme:** freundlich, zuvorkommend\n- **Beispiel:** Die Chefin begrüßt sie jeden Tag höflich mit „Guten Tag“.\n\n##### einander — بعضهم بعضًا\n- **Synonyme:** gegenseitig, wechselseitig\n- **Beispiel:** In der Mittagspause wünscht die Gruppe einander „Guten Appetit“.\n\n##### der Appetit — الشهية\n- **Erklärung:** der Wunsch zu essen\n- **Beispiel:** Vor dem Essen wünscht man einander „Guten Appetit“.\n\n##### die Mittagspause — استراحة الغداء\n- **Erklärung:** die Pause am Mittag\n- **Beispiel:** In der Mittagspause wünscht die Gruppe einander „Guten Appetit“.\n\n##### der Flur — الردهة\n- **Synonyme:** der Gang, der Korridor\n- **Beispiel:** Sie ruft noch „Bis morgen!“ in den Flur.\n\n##### nass — مبلل\n- **Synonyme:** feucht, durchgeweicht\n- **Beispiel:** Sie hängt ihre nasse Jacke an die Tür.\n\n##### sich gewöhnen an — يعتاد على\n- **Synonyme:** sich anfreunden mit, vertraut werden mit\n- **Beispiel:** Daran hat Anna sich schnell gewöhnt.\n\n##### statt — بدلًا من\n- **Synonyme:** anstelle von, anstatt\n- **Beispiel:** Ihr Kollege sagt statt „Guten Tag“ oft „Grüß Gott“.\n\n##### die Nachricht — الرسالة\n- **Synonyme:** die Mitteilung, die SMS\n- **Beispiel:** Sie schreibt ihrer Mutter noch eine kurze Nachricht.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Guten Morgen! | صباح الخير! |\n| Guten Tag! | نهارك سعيد! (تحية رسمية) |\n| Guten Abend! | مساء الخير! |\n| Gute Nacht! | ليلة سعيدة! (قبل النوم) |\n| Auf Wiedersehen! | إلى اللقاء! (رسمي) |\n| Guten Appetit! | بالهناء والشفاء! |\n| jemanden begrüßen | يحيّي شخصًا |\n| sich verabschieden | يودّع |\n| jemanden duzen | يخاطب شخصًا بـ«إنت» |\n| Gute Nacht sagen | يقول ليلة سعيدة |\n| Bis morgen! | إلى الغد! |\n| Schlaf gut! | نم جيدًا! |\n| sich an etwas gewöhnen | يتعوّد على شيء |\n| eine Nachricht schreiben | يكتب رسالة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| nass | مبلول | ihre nasse Jacke |\n| höflich | مؤدب | sie begrüßt sie höflich |\n| ganz | كل | die ganze Gruppe |\n| kurz | قصير | ein kurzes „Tschüss“ |\n| neu | جديد | ihr neuer Kollege |\n| gut | جيد | schlaf gut |\n| freundlich | ودود | eine freundliche Kollegin |\n| letzt | الأخير | letzten Montag |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die ganze Gruppe (مؤنث، Nominativ ← -e)\n- der neue Kollege (مذكر، Nominativ ← -e)\n- die nasse Jacke (مؤنث، Akkusativ ← -e)\n- mit dem kurzen „Tschüss“ (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة مش بتحمل العلامة كاملة.\n- ein neuer Kollege (مذكر، Nominativ ← -er)\n- eine kurze Nachricht (مؤنث، Akkusativ ← -e)\n- einen höflichen Gruß (مذكر، Akkusativ ← -en)\n- mit einem kurzen Wort (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات مثل viele, einige):** الصفة بتاخد نهاية قوية.\n- viele nette Kollegen (جمع، Nominativ ← -e)\n- einige neue Wörter (جمع، Akkusativ ← -e)\n- freundliche Menschen (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والأولوية في المقارنة بـ*als*.\n- höflich ← höflicher ← am höflichsten\n- Sie grüßt höflicher als ihr Kollege. (بتحيّي بأدب أكتر من زميلها)\n- Der Montag ist bei uns der stressigste Tag. (الاتنين عندنا أصعب يوم)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Begrüßungen nach Tageszeit\nالتحية في الألماني بتتغير حسب وقت اليوم، ومش أي تحية تنفع في أي وقت.\n- **Guten Morgen!** من الصبح لحد حوالي الساعة 11.\n- **Guten Tag!** من الضهر لحد حوالي الساعة 6 بالليل، وهي التحية الرسمية الأساسية.\n- **Guten Abend!** من بعد الساعة 6 بالليل.\n- **Gute Nacht!** مش تحية لقاء، دي بتتقال بس قبل النوم أو وقت الوداع بالليل.\n- Ich sage morgens „Guten Morgen“ und abends „Guten Abend“. — بقول الصبح «صباح الخير» وبالليل «مساء الخير».\n**Hinweis:** *Guten Tag* مش بتتقال بالليل، و*Gute Nacht* مش بتتقال لما تدخل مكان.\n\n##### B. Formell und informell\nفي الألماني في فرق واضح بين الرسمي والودّي، والغلط فيه بيبان قلة أدب.\n- **du** مع الأصحاب والعيلة والزمايل القريبين: *Wie heißt du?*\n- **Sie** مع المدير والناس اللي مش تعرفهم: *Wie heißen Sie?*\n- التحية الرسمية بتحتاج اللقب: *Guten Tag, Frau Weber.* / *Guten Morgen, Herr Klein.*\n- الأفعال: *duzen* (يقول إنت) و*Siezen* (يقول أنت الرسمية).\n- Ich duze meine Kollegen, aber ich sieze meine Chefin. — بكلّم زمايلي بـ«إنت»، لكن بكلّم مديرتي بصيغة رسمية.\n**Hinweis:** في الشغل في ألمانيا كتير بيبدأوا بـ*Sie*، وبعدين بيقولوا *Wir können uns duzen* لما العلاقة تقرب.\n\n##### C. Wortstellung mit Zeitangaben\nالزمن ممكن يجي أول الجملة، لكن بعد كده الفعل لازم ييجي فورًا، والفاعل بعده.\n- Am Abend verabschiedet sie sich. — بالليل بتودّع. (مش: Am Abend sie verabschiedet sich)\n- Wenn Anna ins Büro kommt, sagt sie zuerst „Guten Morgen“. — لما تدخل المكتب، بتقول الأول «صباح الخير».\n- In der Mittagspause wünscht die Gruppe einander „Guten Appetit“. — في استراحة الغداء المجموعة بتتمنى لبعض «بالهنا والشفا».\n- Jeden Tag begrüßt sie die Chefin höflich. — كل يوم بتحيّي المديرة بأدب.\n**Hinweis:** لو الجملة بدأت بـ*und* أو *aber*، الفاعل بيرجع مكانه الطبيعي: *..., aber die Chefin begrüßt sie höflich.*\n\n##### D. Trennbare Verben und Präpositionen\nأفعال زي *anfangen* و*aufstehen* البادئة بتفصل وتروح آخر الجملة، وحروف الجر بتحدد الحالة.\n- ..., bevor alle mit dem Essen anfangen. — قبل ما يبدأوا الأكل. (*an* رجعت آخر الجملة)\n- Ich stehe um sechs Uhr auf. — بصحى الساعة ستة.\n- Sie hängt die Jacke an die Tür. — بتعلّق الجاكيت على الباب. (Wohin؟ ← Akkusativ)\n- Die Jacke hängt an der Tür. — الجاكيت معلّقة على الباب. (Wo؟ ← Dativ)\n- Vor dem Schlafengehen schreibt sie eine Nachricht. — قبل النوم بتكتب رسالة. (*vor* + Dativ)\n**Hinweis:** في الجملة الثانوية الفعل المنفصل بيرجع يتصل: *..., weil sie um sechs Uhr aufsteht.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Guten Morgen! | صباح الخير! |\n| Guten Tag! | نهارك سعيد! |\n| Guten Abend! | مساء الخير! |\n| Gute Nacht! | ليلة سعيدة! |\n| Hallo! | أهلًا! |\n| Auf Wiedersehen! | إلى اللقاء! |\n| Tschüss! | سلام! (ودّي) |\n| Bitte. | لو سمحت / العفو. |\n| Danke. | شكرًا. |\n| Guten Appetit! | بالهناء والشفاء! |\n| Grüß Gott! | تحياتي لله! (في جنوب ألمانيا والنمسا) |\n| Grüezi! | أهلًا! (في سويسرا) |\n| Servus! | أهلًا / سلام! (في النمسا وبافاريا) |\n| Bis morgen! | إلى الغد! |\n| Bis später! | إلى بعدين! |\n| Schönes Wochenende! | ويك إند سعيد! |\n| Wie geht es Ihnen? | إزيك؟ (رسمي) |\n| Wie geht's dir? | إزيك؟ (ودّي) |\n| Schlaf gut! | نم جيدًا! |\n| Herzlich willkommen! | أهلًا وسهلًا! |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Anna sucht eine neue Arbeit in Wien und lernt dort andere Grüße kennen.\nB. Anna benutzt im Alltag verschiedene Begrüßungen und verabschiedet sich höflich.\nC. Anna erklärt ihrer Mutter die deutsche Sprache am Telefon.\nD. Anna arbeitet den ganzen Tag allein und spricht mit niemandem.\n\n##### Aufgabe 2: Detailfragen\n- Was macht Anna, wenn sie morgens ins Büro kommt?\n- Wie begrüßt sie ihre Chefin, und wie spricht sie mit ihren Kollegen?\n- Was wünscht die Gruppe in der Mittagspause?\n- Wie verabschiedet Anna sich am Abend?\n- Woher kommt der neue Kollege, und was sagt er statt „Guten Tag“?\n- Wem schreibt Anna vor dem Schlafengehen eine Nachricht?\n\n##### Context Clues\n- **duzt** – من السياق: عكسها الرسمي *siezt*، وبتتقال عن الزمايل اللي العلاقة معاهم قريبة.\n- **höflich** – من السياق: وصف للطريقة اللي بتحيّي بيها المديرة، يعني بأدب مش بسرعة.\n- **einander** – من السياق: الكلمة بتربط أفراد المجموعة ببعض، يعني كل واحد للتاني.\n- **gewöhnt** – من السياق: حاجة جديدة بقت عادية مع الوقت، من غير ما حد يشرحها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie begrüßt du deine Nachbarn, und wie begrüßt du deine Chefin?\n- Sagst du zu allen Kollegen „du“, oder gibt es bei euch auch „Sie“?\n- Was sagst du, wenn du morgens ins Büro oder in die Schule kommst?\n- Wie verabschiedest du dich am Abend von deiner Familie?\n- Welche Wörter benutzt du, wenn du jemandem „Guten Appetit“ wünschst?\n- Welche Begrüßung in Deutschland war für dich am Anfang fremd?\n- Was sagst du, bevor du schlafen gehst?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten deinen Tag mit Begrüßungen. Wen triffst du morgens, wen am Abend? Wie begrüßt du die Personen? Wann sagst du „du“ und wann „Sie“? Benutze mindestens vier verschiedene Wendungen und zwei Sätze mit *wenn* oder *bevor*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن يومك بالتحيات. تقابل مين الصبح ومين بالليل؟ بتسلّم على كل واحد إزاي؟ إمتى بتقول «إنت» وإمتى بتقول الصيغة الرسمية؟ استخدم أربع تحيات مختلفة على الأقل وجملتين بـ*wenn* أو *bevor*.\n\n##### Hilfreiche Sätze\n- Guten Morgen, wie geht es Ihnen?\n- Ich duze meine Kollegen, aber ich sieze meine Chefin.\n- Wenn ich ins Büro komme, sage ich zuerst „Guten Tag“.\n- In der Mittagspause sagen wir einander „Guten Appetit“.\n- Am Abend verabschiede ich mich mit „Tschüss“.\n- Diese Begrüßung war für mich am Anfang fremd.\n- Vor dem Schlafengehen sage ich meiner Familie „Gute Nacht“."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Nachricht“?",
+          "options": [
+            "الرسالة",
+            "الباب",
+            "الشهية",
+            "الممر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الرسالة"
+        },
+        {
+          "questionDe": "Was bedeutet „höflich“?",
+          "options": [
+            "مبلول",
+            "جديد",
+            "بأدب",
+            "تعبان"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "بأدب"
+        },
+        {
+          "questionDe": "Was bedeutet „sich verabschieden“?",
+          "options": [
+            "يبدأ",
+            "يودّع",
+            "ينادي",
+            "يتمنى"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يودّع"
+        },
+        {
+          "questionDe": "„Sie hängt ihre ___ Jacke an die Tür.“",
+          "options": [
+            "nasses",
+            "nasser",
+            "nasse",
+            "nassen"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "nasse"
+        },
+        {
+          "questionDe": "„Ihr ___ Kollege kommt aus Wien.“",
+          "options": [
+            "neue",
+            "neuer",
+            "neues",
+            "neuen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "neuer"
+        },
+        {
+          "questionDe": "Welche Zeitform steht in „Sie hat sich schnell daran gewöhnt“?",
+          "options": [
+            "Präsens",
+            "Präteritum",
+            "Perfekt",
+            "Futur"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Perfekt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Abend sie verabschiedet sich mit einem kurzen „Tschüss“.",
+            "Am Abend verabschiedet sie sich mit einem kurzen „Tschüss“.",
+            "Am Abend verabschiedet sich mit einem kurzen „Tschüss“ sie.",
+            "Am Abend sie sich verabschiedet mit einem kurzen „Tschüss“."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Am Abend verabschiedet sie sich mit einem kurzen „Tschüss“."
+        },
+        {
+          "questionDe": "„___ dem Schlafengehen schreibt sie ihrer Mutter eine Nachricht.“",
+          "options": [
+            "Nach",
+            "Seit",
+            "Vor",
+            "In"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Vor"
+        },
+        {
+          "questionDe": "„..., bevor alle mit dem Essen ___.“",
+          "options": [
+            "anfangen",
+            "fangen an",
+            "anfängt",
+            "fangen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "anfangen"
+        },
+        {
+          "questionDe": "Welche Begrüßung passt am Abend, wenn man nach Hause kommt?",
+          "options": [
+            "Gute Nacht!",
+            "Guten Appetit!",
+            "Guten Abend!",
+            "Schlaf gut!"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Guten Abend!"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-01",
+    "subDe": "Wichtige Wendungen im Alltag",
+    "subAr": ""
+  }
+}

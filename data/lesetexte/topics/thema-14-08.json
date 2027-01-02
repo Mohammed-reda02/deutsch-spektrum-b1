@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-08",
+  "titleDe": "Kleidung und Mode (Auswahl)",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-mantel-der-zu-allem-passt",
+      "titleDe": "Der Mantel, der zu allem passt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Samstag steht Selma vor ihrem Schrank und seufzt, denn sie hat wieder einmal nichts zum Anziehen. Sie probiert den schwarzen Mantel an, aber der ist für den Sommer viel zu warm. Das gelbe Kleid gefällt ihr sehr, doch die Schuhe dazu sind unbequem und zu klein. Ihre Schwester rät ihr: „Nimm die blaue Bluse und die weiße Hose, das sieht immer gut aus.“ Im Geschäft findet Selma dann noch einen leichten Schal in ihrer Lieblingsfarbe. Am Abend sagt sie: „Mode ist nicht alles, aber wenn die Kleidung passt, fühlt man sich besser.“",
+          "ar": "يوم السبت تقف سلمى أمام خزانتها وتتنهد، لأنها مرة أخرى لا تجد شيئًا تلبسه. تقيس المعطف الأسود، لكنه دافئ جدًا للصيف. الفستان الأصفر يعجبها كثيرًا، لكن الحذاء المناسب له غير مريح وصغير جدًا. تنصحها أختها: «خذي البلوزة الزرقاء والبنطال الأبيض، هذا يبدو جميلًا دائمًا». في المحل تجد سلمى بعد ذلك وشاحًا خفيفًا بلونها المفضل. في المساء تقول: «الموضة ليست كل شيء، لكن عندما تناسب الملابس الإنسان، يشعر بتحسن»."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Samstag steht Selma vor ihrem Schrank und seufzt, denn sie hat wieder einmal nichts zum Anziehen.",
+          "translationAr": "يوم السبت تقف سلمى أمام خزانتها وتتنهد، لأنها مرة أخرى لا تجد شيئًا تلبسه.",
+          "keyItems": [
+            "يوم السبت سلمى واقفة قدام الدولاب وبتتنهد، لأنها تاني مش لاقية حاجة تلبسها.",
+            "vor ihrem Schrank بعد vor + Dativ (مكان ثابت)، وder Schrank مذكر فبياخد ihrem.",
+            "nichts zum Anziehen = «حاجة تلبسها»، وصيغة zum + مصدر اسمي شائعة جدًا.",
+            "denn جملة عادية، والفعل hat في المكان التاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Montag steht Karim vor seinem Schrank und lacht, denn er hat wieder einmal nichts zum Anziehen.",
+              "ar": "يوم الاتنين كريم واقف قدام دولابه وبيضحك، لأنه تاني مش لاقي حاجة يلبسها.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag steht Lea vor ihrem Regal und seufzt, denn sie hat wieder einmal kein passendes Paar Schuhe.",
+              "ar": "يوم الجمعة ليا واقفة قدام رفها وبتتنهد، لأنها تاني مش لاقية جزمة مناسبة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie probiert den schwarzen Mantel an, aber der ist für den Sommer viel zu warm.",
+          "translationAr": "تقيس المعطف الأسود، لكنه دافئ جدًا للصيف.",
+          "keyItems": [
+            "بتقيس المعطف الأسود، لكنه دافي أكتر من اللازم للصيف.",
+            "anprobieren منفصل: probiert ... an، والمفعول بينهم: den schwarzen Mantel.",
+            "den schwarzen Mantel في النصب، والصفة بعد أداة التعريف خدت -en.",
+            "viel zu warm = «دافي أكتر بكتير من اللازم»، وzu لوحدها معناها «زيادة عن اللازم»."
+          ],
+          "newExamples": [
+            {
+              "de": "Er probiert den grauen Pullover an, aber der ist für den Herbst viel zu dünn.",
+              "ar": "بيقيس البلوفر الرمادي، لكنه خفيف أكتر من اللازم للخريف.",
+              "focus": ""
+            },
+            {
+              "de": "Sie probiert die rote Jacke an, aber die ist für den Frühling viel zu schwer.",
+              "ar": "بتقيس الجاكيت الحمرا، لكنها تقيلة أكتر من اللازم للربيع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Das gelbe Kleid gefällt ihr sehr, doch die Schuhe dazu sind unbequem und zu klein.",
+          "translationAr": "الفستان الأصفر يعجبها كثيرًا، لكن الحذاء المناسب له غير مريح وصغير جدًا.",
+          "keyItems": [
+            "الفستان الأصفر عاجبها جدًا، لكن الجزمة اللي معاه مش مريحة وصغيرة.",
+            "gefallen + Dativ: Das Kleid gefällt ihr. — الفستان عاجبها.",
+            "das gelbe Kleid بعد أداة التعريف، والصفة خدت -e (محايد، Nominativ).",
+            "dazu معناها «معاه / مناسب له»، وبتستخدم كتير مع الهدوم."
+          ],
+          "newExamples": [
+            {
+              "de": "Das grüne Hemd gefällt ihm sehr, doch die Hose dazu ist zu lang und zu weit.",
+              "ar": "القميص الأخضر عاجبه جدًا، لكن البنطلون اللي معاه طويل وواسع.",
+              "focus": ""
+            },
+            {
+              "de": "Die braune Tasche gefällt ihr sehr, doch der Mantel dazu ist zu teuer.",
+              "ar": "الشنطة البني عاجباها جدًا، لكن المعطف اللي معاها غالي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ihre Schwester rät ihr: „Nimm die blaue Bluse und die weiße Hose, das sieht immer gut aus.“",
+          "translationAr": "تنصحها أختها: «خذي البلوزة الزرقاء والبنطال الأبيض، هذا يبدو جميلًا دائمًا».",
+          "keyItems": [
+            "أختها نصّحتها: «خدي البلوزة الزرقا والبنطلون الأبيض، ده بيبان حلو دايمًا».",
+            "raten + Dativ: rät ihr، والمفعول المباشر هو الكلام.",
+            "Nimm = Imperativ من nehmen، وفعل الأمر بيتقال من غير فاعل.",
+            "sieht ... aus = aussehen منفصل، معناه «يبان / يظهر»."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Bruder rät ihm: „Nimm die graue Jacke und die schwarze Hose, das sieht immer gut aus.“",
+              "ar": "أخوه نصحه: «خد الجاكيت الرمادي والبنطلون الأسود، ده بيبان حلو دايمًا».",
+              "focus": ""
+            },
+            {
+              "de": "Ihre Mutter rät ihr: „Nimm den bequemen Rock und die leichten Schuhe, das passt zusammen.“",
+              "ar": "أمها نصّحتها: «خدي الجيبة المريحة والجزم الخفيفة، دول مناسبين لبعض».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Im Geschäft findet Selma dann noch einen leichten Schal in ihrer Lieblingsfarbe.",
+          "translationAr": "في المحل تجد سلمى بعد ذلك وشاحًا خفيفًا بلونها المفضل.",
+          "keyItems": [
+            "في المحل لقيت سلمى كمان وشاح خفيف بلونها المفضل.",
+            "einen leichten Schal في النصب، والصفة بعد أداة النكرة خدت -en.",
+            "in ihrer Lieblingsfarbe بعد in + Dativ، ومعناها «بلونها المفضل».",
+            "dann noch معناها «كمان بعد كده»، وبتدي إحساس الإضافة."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Geschäft findet Tom dann noch eine warme Mütze in seiner Lieblingsfarbe.",
+              "ar": "في المحل لقى توم كمان طاقية دافية بلونه المفضل.",
+              "focus": ""
+            },
+            {
+              "de": "Im Laden findet Nina dann noch eine elegante Bluse in ihrer Lieblingsfarbe.",
+              "ar": "في المحل لقيت نينا كمان بلوزة أنيقة بلونها المفضل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend sagt sie: „Mode ist nicht alles, aber wenn die Kleidung passt, fühlt man sich besser.“",
+          "translationAr": "في المساء تقول: «الموضة ليست كل شيء، لكن عندما تناسب الملابس الإنسان، يشعر بتحسن».",
+          "keyItems": [
+            "بالليل بتقول: «الموضة مش كل حاجة، لكن لما الهدوم تكون على المقاس، الواحد بيحس إنه أحسن».",
+            "wenn هنا معناها «لما» في حالة عامة، والفعل passt في آخر الجملة الثانوية.",
+            "fühlt man sich = sich fühlen مع man، والضمير بيفضل sich.",
+            "besser مقارنة من gut، وبتقارن بإحساس قبل الهدوم."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend sagt er: „Mode ist nicht alles, aber wenn die Schuhe passen, läuft man besser.“",
+              "ar": "بالليل بيقول: «الموضة مش كل حاجة، لكن لما الجزمة تكون على المقاس، الواحد بيمشي أحسن».",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend sagt sie: „Marken sind nicht alles, aber wenn die Farbe passt, wirkt man sicherer.“",
+              "ar": "بالليل بتقول: «الماركات مش كل حاجة، لكن لما اللون يناسب، الواحد بيبان واثق أكتر».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Schrank — الخزانة\n- **Erklärung:** ein hohes Möbelstück für Kleidung\n- **Beispiel:** Am Samstag steht Selma vor ihrem Schrank.\n\n##### seufzen — يتنهد\n- **Erklärung:** hörbar ausatmen, weil man unzufrieden ist\n- **Beispiel:** Sie steht vor dem Schrank und seufzt.\n\n##### anprobieren — يقيس (ملابس)\n- **Synonyme:** probieren, anziehen\n- **Beispiel:** Sie probiert den schwarzen Mantel an.\n\n##### der Mantel — المعطف\n- **Erklärung:** ein warmes Kleidungsstück für draußen\n- **Beispiel:** Der schwarze Mantel ist für den Sommer viel zu warm.\n\n##### der Schal — الوشاح\n- **Erklärung:** ein langes Tuch für den Hals\n- **Beispiel:** Im Geschäft findet sie einen leichten Schal in ihrer Lieblingsfarbe.\n\n##### passen — يناسب المقاس\n- **Synonyme:** sitzen, richtig sein\n- **Beispiel:** Der Mantel passt zu allem.\n\n##### gefallen — يعجب\n- **Synonyme:** zusagen, ansprechen\n- **Beispiel:** Das gelbe Kleid gefällt ihr sehr.\n\n##### aussehen — يبدو\n- **Synonyme:** wirken, erscheinen\n- **Beispiel:** „Das sieht immer gut aus.“\n\n##### kombinieren — ينسّق (ملابس)\n- **Synonyme:** zusammenstellen, mischen\n- **Beispiel:** Man kann die blaue Bluse gut mit der weißen Hose kombinieren.\n\n##### schick — أنيق\n- **Synonyme:** elegant, modisch\n- **Beispiel:** Mit dem Schal sieht sie richtig schick aus.\n\n##### unbequem — غير مريح\n- **Erklärung:** nicht angenehm zu tragen\n- **Beispiel:** Die Schuhe dazu sind unbequem und zu klein.\n\n##### die Umkleidekabine — غرفة القياس\n- **Erklärung:** ein kleiner Raum im Geschäft, wo man Kleidung anprobiert\n- **Beispiel:** Im Geschäft probiert sie den Mantel in der Umkleidekabine an.\n\n##### die Lieblingsfarbe — اللون المفضل\n- **Erklärung:** die Farbe, die man am meisten mag\n- **Beispiel:** Sie findet einen Schal in ihrer Lieblingsfarbe.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Kleidung tragen | يلبس هدوم |\n| etwas anprobieren | يقيس حاجة |\n| zu etwas passen | يناسب حاجة |\n| jemandem gefallen | يعجب حد |\n| gut aussehen | يبان حلو |\n| Farben kombinieren | ينسّق ألوان |\n| die Lieblingsfarbe | اللون المفضل |\n| in der Umkleidekabine | في غرفة القياس |\n| eine Größe größer nehmen | ياخد مقاس أكبر |\n| zu eng sein | يكون ضيق |\n| zu weit sein | يكون واسع |\n| zu teuer sein | يكون غالي |\n| an der Kasse bezahlen | يدفع عند الكاشير |\n| etwas umtauschen | يستبدل حاجة |\n| einen Anzug anziehen | يلبس بدلة |\n| eine Mütze aufsetzen | يلبس طاقية |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| schwarz | أسود | der schwarze Mantel |\n| gelb | أصفر | das gelbe Kleid |\n| blau | أزرق | die blaue Bluse |\n| weiß | أبيض | die weiße Hose |\n| leicht | خفيف | ein leichter Schal |\n| bequem | مريح | bequeme Schuhe |\n| unbequem | مش مريح | unbequeme Schuhe |\n| warm | دافي | viel zu warm |\n| schick | شيك | ein schicker Anzug |\n| elegant | أنيق | eine elegante Bluse |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، و*-en* في الحالات التانية.\n- der schwarze Mantel (مذكر، Nominativ ← -e)\n- das gelbe Kleid (محايد، Nominativ ← -e)\n- die blaue Bluse (مؤنث، Akkusativ ← -e)\n- den schwarzen Mantel (مذكر، Akkusativ ← -en)\n- in der neuen Jacke (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein schicker Anzug (مذكر، Nominativ ← -er)\n- eine elegante Bluse (مؤنث، Nominativ ← -e)\n- einen leichten Schal (مذكر، Akkusativ ← -en)\n- in einem kleinen Laden (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige):** الصفة بتاخد نهاية قوية.\n- gelbe Pullover (جمع، Akkusativ ← -e)\n- viele schicke Schuhe (جمع، Nominativ ← -e)\n- in warmen Jacken (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والمقارنة بـ*als*، والتفضيل بـ*am ... -sten*.\n- bequem ← bequemer ← am bequemsten\n- Diese Schuhe sind bequemer als die braunen. (الجزم دي أريح من البني)\n- Der Mantel ist das eleganteste Stück in meinem Schrank. (المعطف أنيق قطعة في دولابي)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Farben als Adjektive\nأسماء الألوان في الألماني بتشتغل كصفات، وبتاخد نهاية حسب الأداة والحالة.\n- der rote Rock — الجيبة الحمرا (*der Rock* مذكر، والنهاية *-e*)\n- die rote Bluse — البلوزة الحمرا\n- das rote Kleid — الفستان الأحمر\n- einen roten Schal — وشاح أحمر (Akkusativ مذكر)\n- mit einer roten Mütze — بطاقية حمرا (Dativ مؤنث)\n**Hinweis:** *rosa* و*lila* غالبًا مش بيتغيروا: *die rosa Bluse*, *der lila Pullover*.\n\n##### B. Verben rund um Kleidung\nالأفعال دي بتيجي مع حالات مختلفة، والفرق بينهم مهم.\n- **tragen** + Akkusativ: *Ich trage einen Mantel.* — بلبس معطف.\n- **anprobieren** + Akkusativ: *Ich probiere den Mantel an.* — بقيس المعطف.\n- **passen** + Dativ: *Der Mantel passt mir.* — المعطف على مقاسي.\n- **gefallen** + Dativ: *Der Mantel gefällt mir.* — المعطف عاجبني.\n- **stehen** + Dativ: *Die Farbe steht dir.* — اللون بيليق عليك.\n- **aussehen**: *Das sieht gut aus.* — ده بيبان حلو.\n**Hinweis:** *passen* عن المقاس، و*gefallen* عن الذوق، و*stehen* عن اللياقة.\n\n##### C. Akkusativ und Dativ bei Kleidung\nالهدوم بتيجي في النصب لو مفعول، وفي الداتيف بعد حروف الجر أو مع *passen/gefallen*.\n- Ich kaufe **den** Mantel. (Akkusativ)\n- Ich kaufe **einen** Mantel. (Akkusativ، نكرة)\n- Ich gehe **mit dem** Mantel zur Arbeit. (Dativ)\n- Die Bluse gefällt **der** Kundin. (Dativ، أنثى)\n- Ich zeige **dem** Verkäufer das Kleid. (Dativ + Akkusativ)\n**Hinweis:** في الجملة اللي فيها مفعولين، الشخص بييجي في الداتيف والحاجة في النصب.\n\n##### D. zu + Adjektiv: zu warm, zu klein\n*zu* قبل الصفة معناها «أكتر من اللازم»، و*genug* معناها «كفاية».\n- Der Mantel ist **zu warm**. — المعطف دافي أكتر من اللازم.\n- Die Schuhe sind **zu klein**. — الجزمة صغيرة أكتر من اللازم.\n- Das Hemd ist **nicht warm genug**. — القميص مش دافي كفاية.\n- Das Kleid ist **zu teuer für mich**. — الفستان غالي عليّا.\n**Hinweis:** *viel zu* بتقوّي المعنى: *viel zu warm* = دافي جدًا أكتر من اللازم."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich trage gern T-Shirts und Jeans. | بحب ألبس تيشيرتات وجينز. |\n| Meine Lieblingsfarbe ist Blau. | لوني المفضل الأزرق. |\n| Ich finde diesen schwarzen Anzug sehr schick. | شايف البدلة السودا دي شيك جدًا. |\n| Deine grünen Schuhe sehen toll aus! | جزمتك الخضرا شكلها جامد! |\n| Sie mag gelbe Pullover. | بتحب البلوفرات الصفرا. |\n| Er kombiniert verschiedene Farben. | بينسّق ألوان مختلفة. |\n| Wie findest du das Kleid? | شايف الفستان إزاي؟ |\n| Das passt mir nicht. | ده مش على مقاسي. |\n| Haben Sie das in einer anderen Größe? | عندك ده بمقاس تاني؟ |\n| Wo ist die Umkleidekabine? | فين غرفة القياس؟ |\n| Das ist zu eng. | ده ضيق. |\n| Das ist zu weit. | ده واسع. |\n| Ich nehme das. | هاخد ده. |\n| Ich möchte das umtauschen. | عايز أستبدل ده. |\n| Der Rock passt gut zur Bluse. | الجيبة مناسبة للبلوزة. |\n| Diese Farbe steht dir. | اللون ده بيليق عليك. |\n| Ich brauche eine Mütze für den Winter. | محتاج طاقية للشتا. |\n| Der Mantel ist mir zu teuer. | المعطف غالي عليّا. |\n| Ich ziehe mich schnell um. | بلبس بسرعة. |\n| Mode ist Geschmackssache. | الموضة مسألة ذوق. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Selma kauft einen neuen Schrank für ihre Wohnung.\nB. Selma sucht passende Kleidung und merkt, dass Passform wichtiger ist als Mode.\nC. Selma arbeitet als Verkäuferin in einem Geschäft für Mäntel.\nD. Selma reist mit ihrer Schwester in den Sommerurlaub.\n\n##### Aufgabe 2: Detailfragen\n- Vor welchem Möbelstück steht Selma am Samstag, und warum seufzt sie?\n- Warum passt der schwarze Mantel nicht?\n- Was gefällt ihr an dem gelben Kleid nicht?\n- Was rät ihre Schwester ihr?\n- Was findet Selma im Geschäft noch?\n- Was sagt Selma am Abend über Mode?\n\n##### Context Clues\n- **seufzt** – من السياق: صوت بيتقال لما الواحد يكون مش مبسوط ومحتار.\n- **nichts zum Anziehen** – من السياق: تعبير مش معناه الحرفي، معناه «مفيش حاجة عاجباني ألبسها».\n- **unbequem** – من السياق: عكس *bequem*، وبتوصف الجزمة اللي بتوجع.\n- **Lieblingsfarbe** – من السياق: اللون اللي الشخص بيحبه أكتر من غيره."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was trägst du am liebsten im Alltag?\n- Welche ist deine Lieblingsfarbe, und welche Farben kombinierst du oft?\n- Kaufst du Kleidung lieber im Geschäft oder online?\n- Wie wichtig ist dir Mode, und wie wichtig ist dir Bequemlichkeit?\n- Was ziehst du an, wenn du zu einer Feier gehst?\n- Hast du Kleidung, die du nie trägst? Warum?\n- Wie findest du die Kleidung in Deutschland?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten deine Kleidung für einen normalen Tag und für ein Fest. Welche Farben trägst du? Was passt zusammen? Benutze mindestens vier Kleidungsstücke mit Adjektivendung (*der schwarze Mantel*, *eine blaue Bluse*) und zwei Sätze mit *passen* oder *gefallen*.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين هدومك في يوم عادي وفي مناسبة. بتلبس أنهي ألوان؟ وإيه اللي بيناسب بعضه؟ استخدم أربع قطع هدوم على الأقل مع نهاية الصفة (*der schwarze Mantel*, *eine blaue Bluse*) وجملتين بـ*passen* أو *gefallen*.\n\n##### Hilfreiche Sätze\n- Ich trage gern Jeans und ein T-Shirt.\n- Meine Lieblingsfarbe ist ...\n- Diese Farbe steht mir, glaube ich.\n- Der Mantel passt mir nicht, er ist zu klein.\n- Ich finde die blaue Bluse sehr schick.\n- Im Geschäft kann ich die Kleidung anprobieren.\n- Bequem ist für mich wichtiger als modisch."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Mantel“?",
+          "options": [
+            "المعطف",
+            "الجيبة",
+            "الوشاح",
+            "القميص"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المعطف"
+        },
+        {
+          "questionDe": "Was bedeutet „anprobieren“?",
+          "options": [
+            "يشتري",
+            "يقيس",
+            "يستبدل",
+            "ينسّق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يقيس"
+        },
+        {
+          "questionDe": "Was bedeutet „bequem“?",
+          "options": [
+            "ضيق",
+            "مريح",
+            "غالي",
+            "أنيق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "مريح"
+        },
+        {
+          "questionDe": "„Sie probiert den ___ Mantel an.“",
+          "options": [
+            "schwarze",
+            "schwarzer",
+            "schwarzen",
+            "schwarzes"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "schwarzen"
+        },
+        {
+          "questionDe": "„Das gelbe Kleid gefällt ___ sehr.“",
+          "options": [
+            "sie",
+            "ihr",
+            "ihre",
+            "ihren"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ihr"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Der Mantel passt mir nicht.",
+            "Der Mantel passt mich nicht.",
+            "Der Mantel passt ich nicht.",
+            "Der Mantel passt mein nicht."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Der Mantel passt mir nicht."
+        },
+        {
+          "questionDe": "„Nimm die ___ Bluse und die weiße Hose.“",
+          "options": [
+            "blaue",
+            "blauer",
+            "blaues",
+            "blauen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "blaue"
+        },
+        {
+          "questionDe": "„Die Schuhe sind zu ___.“",
+          "options": [
+            "klein",
+            "kleiner",
+            "kleinen",
+            "kleine"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "klein"
+        },
+        {
+          "questionDe": "Was bedeutet „Das sieht gut aus“?",
+          "options": [
+            "ده مقاسي",
+            "ده بيبان حلو",
+            "ده غالي",
+            "ده ضيق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ده بيبان حلو"
+        },
+        {
+          "questionDe": "Welches Verb passt: „Ich ___ heute einen Pullover.“",
+          "options": [
+            "trage",
+            "passe",
+            "gefalle",
+            "sehe aus"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "trage"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-08",
+    "subDe": "Kleidung und Mode (Auswahl)",
+    "subAr": ""
+  }
+}

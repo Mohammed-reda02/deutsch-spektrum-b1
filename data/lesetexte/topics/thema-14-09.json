@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-09",
+  "titleDe": "Eine Grafik beschreiben",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "eine-grafik-viele-geschichten",
+      "titleDe": "Eine Grafik, viele Geschichten",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Montagmorgen stand Frau Berger vor ihrem Team in Leipzig und hielt ein Blatt mit einer bunten Grafik in der Hand. Auf Platz eins liegt Kleidung: 66 Prozent der Befragten kaufen ihre Kleidung online. Danach kommen Möbel mit 51 Prozent, und Bücher belegen Platz drei, weil viele Leute lieber zu Hause lesen als im Laden zu stöbern. Auf dem letzten Platz liegen Lebensmittel, denn beim Essen möchten die meisten Kundinnen und Kunden die Ware vorher sehen und anfassen. Frau Berger fand das Ergebnis weniger überraschend als ihre Kollegen, weil sie seit Jahren mit diesen Zahlen arbeitet. Am Ende sagte sie, dass die Grafik nicht nur Zahlen zeigt, sondern auch, wie sich das Leben der Menschen verändert.",
+          "ar": "في صباح يوم الاثنين وقفت السيدة بيرغر أمام فريقها في لايبزيغ وهي تحمل ورقة عليها رسم بياني ملوّن. في المركز الأول تأتي الملابس: 66 بالمئة من المشاركين يشترون ملابسهم عبر الإنترنت. بعد ذلك يأتي الأثاث بنسبة 51 بالمئة، وتحتل الكتب المركز الثالث، لأن كثيرًا من الناس يفضّلون القراءة في البيت على التجوّل في المتجر. وفي المركز الأخير تأتي المواد الغذائية، لأن معظم الزبائن يريدون عند شراء الطعام أن يروا السلعة ويلمسوها أولًا. وجدت السيدة بيرغر النتيجة أقل مفاجأة من زملائها، لأنها تعمل بهذه الأرقام منذ سنوات. وفي النهاية قالت إن الرسم البياني لا يعرض أرقامًا فقط، بل يعرض أيضًا كيف تتغيّر حياة الناس."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Montagmorgen stand Frau Berger vor ihrem Team in Leipzig und hielt ein Blatt mit einer bunten Grafik in der Hand.",
+          "translationAr": "في صباح يوم الاثنين وقفت السيدة بيرغر أمام فريقها في لايبزيغ وهي تحمل ورقة عليها رسم بياني ملوّن.",
+          "keyItems": [
+            "صباح الاثنين السيدة بيرغر وقفت قدام فريقها في لايبزيغ، وماسكة في إيدها ورقة فيها رسم بياني ملوّن.",
+            "الجملة بدأت بالزمن Am Montagmorgen، فالفعل stand جه قبل الفاعل.",
+            "vor ihrem Team داتيف، لأن vor مع المكان الثابت بتاخد داتيف.",
+            "hielt ... in der Hand الفعل والضمير بيعملوا صورة واحدة: «كان ماسك في إيده»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Dienstagmorgen stand Herr Weber vor seiner Abteilung und hielt ein Blatt mit den neuen Regeln in der Hand.",
+              "ar": "صباح الثلاثاء السيد فيبر وقف قدام قسمه وماسك ورقة فيها القواعد الجديدة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitagabend stand die Lehrerin vor der Klasse und hielt ein Buch mit vielen Bildern in der Hand.",
+              "ar": "مساء الجمعة المدرسة وقفت قدام الفصل وماسكة كتاب فيه صور كتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Auf Platz eins liegt Kleidung: 66 Prozent der Befragten kaufen ihre Kleidung online.",
+          "translationAr": "في المركز الأول تأتي الملابس: 66 بالمئة من المشاركين يشترون ملابسهم عبر الإنترنت.",
+          "keyItems": [
+            "المركز الأول للملابس: 66% من الناس اللي اتسألوا بيشتروا هدومهم من على النت.",
+            "Auf Platz eins liegt … ترتيب ثابت: المكان الأول، والفعل بعده.",
+            "66 Prozent der Befragten: بعد Prozent بييجي اسم جمع مجرور بـ der.",
+            "النقطتين (:) بتقول للقارئ: التفصيل جاي دلوقتي."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf Platz eins liegt das Radfahren: 48 Prozent der Befragten fahren in ihrer Freizeit Fahrrad.",
+              "ar": "المركز الأول للعجلة: 48% من اللي اتسألوا بيركبوا عجلة في وقت فراغهم.",
+              "focus": ""
+            },
+            {
+              "de": "Auf Platz zwei liegt das Fernsehen: 39 Prozent der Befragten sehen abends fern.",
+              "ar": "المركز التاني للتليفزيون: 39% من اللي اتسألوا بيتفرجوا على التليفزيون بالليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Danach kommen Möbel mit 51 Prozent, und Bücher belegen Platz drei, weil viele Leute lieber zu Hause lesen als im Laden zu stöbern.",
+          "translationAr": "بعد ذلك يأتي الأثاث بنسبة 51 بالمئة، وتحتل الكتب المركز الثالث، لأن كثيرًا من الناس يفضّلون القراءة في البيت على التجوّل في المتجر.",
+          "keyItems": [
+            "وبعد كده الأثاث بنسبة 51%، والكتب بتاخد المركز التالت، لأن ناس كتير تفضّل تقرا في البيت بدل ما تتفرج على المتجر.",
+            "danach بترتّب الكلام: «بعد كده»، وبتحل محل رقم جديد.",
+            "lieber … als … مقارنة بين حاجتين، والفعل بعد als بييجي في الآخر مع zu.",
+            "belegen Platz drei تعبير ثابت معناه «يحتل المركز الثالث»."
+          ],
+          "newExamples": [
+            {
+              "de": "Danach kommen Schuhe mit 34 Prozent, und Taschen belegen Platz vier, weil viele Leute lieber im Internet vergleichen als in die Stadt zu fahren.",
+              "ar": "بعد كده الجزم بنسبة 34%، والشنط بتاخد المركز الرابع، لأن ناس كتير تفضّل تقارن على النت بدل ما تنزل المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Danach kommen Spiele mit 22 Prozent, und Bücher belegen Platz fünf, weil viele Kinder lieber zu Hause spielen als draußen zu laufen.",
+              "ar": "بعد كده الألعاب بنسبة 22%، والكتب بتاخد المركز الخامس، لأن أطفال كتير بيفضّلوا يلعبوا في البيت بدل ما يجروا بره.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Auf dem letzten Platz liegen Lebensmittel, denn beim Essen möchten die meisten Kundinnen und Kunden die Ware vorher sehen und anfassen.",
+          "translationAr": "وفي المركز الأخير تأتي المواد الغذائية، لأن معظم الزبائن يريدون عند شراء الطعام أن يروا السلعة ويلمسوها أولًا.",
+          "keyItems": [
+            "المركز الأخير للمأكولات، لأن معظم الزباين في الأكل عايزين يشوفوا الحاجة ويلمسوها الأول.",
+            "denn سبب، لكن الفعل بعدها بيفضل في مكانه التاني عادي، مش زي weil.",
+            "beim = bei + dem، ومعناها هنا «وقت / عند».",
+            "vorher ظرف معناه «قبل كده»، وبيقول إن الشوف واللمس بيحصلوا قبل الشراء."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf dem letzten Platz liegen Getränke, denn beim Einkaufen möchten die meisten Leute die Flaschen vorher sehen und prüfen.",
+              "ar": "المركز الأخير للمشروبات، لأن معظم الناس في التسوق عايزين يشوفوا الأزايز ويتأكدوا منها الأول.",
+              "focus": ""
+            },
+            {
+              "de": "Auf dem letzten Platz liegen Möbel, denn beim Möbelkauf möchten die meisten Familien die Stücke vorher anfassen und ausprobieren.",
+              "ar": "المركز الأخير للأثاث، لأن معظم العائلات في شرا الأثاث عايزين يلمسوا القطع ويجربوها الأول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Frau Berger fand das Ergebnis weniger überraschend als ihre Kollegen, weil sie seit Jahren mit diesen Zahlen arbeitet.",
+          "translationAr": "وجدت السيدة بيرغر النتيجة أقل مفاجأة من زملائها، لأنها تعمل بهذه الأرقام منذ سنوات.",
+          "keyItems": [
+            "السيدة بيرغر شافت النتيجة أقل مفاجأة من زمايلها، لأنها شغالة بالأرقام دي من سنين.",
+            "weniger … als مقارنة بالنقص: «أقل من».",
+            "seit Jahren داتيف، وبتستخدم مع المضارع لأن الحكاية لسه مكمّلة.",
+            "fand ماضي finden، وهنا معناها «شاف / اعتبر»، مش «لقى»."
+          ],
+          "newExamples": [
+            {
+              "de": "Herr Krause fand die Nachricht weniger schlimm als seine Nachbarn, weil er seit Monaten mit solchen Problemen lebt.",
+              "ar": "السيد كراوزه شاف الخبر أقل سوءًا من جيرانه، لأنه عايش مع مشاكل زي دي من شهور.",
+              "focus": ""
+            },
+            {
+              "de": "Die Studentin fand die Prüfung weniger schwer als ihre Freunde, weil sie seit Wochen jeden Tag übt.",
+              "ar": "الطالبة شافت الامتحان أقل صعوبة من صحابها، لأنها بتتمرن كل يوم من أسابيع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende sagte sie, dass die Grafik nicht nur Zahlen zeigt, sondern auch, wie sich das Leben der Menschen verändert.",
+          "translationAr": "وفي النهاية قالت إن الرسم البياني لا يعرض أرقامًا فقط، بل يعرض أيضًا كيف تتغيّر حياة الناس.",
+          "keyItems": [
+            "وفي الآخر قالت إن الرسم البياني مش بس بيعرض أرقام، لكن كمان بيوضّح إزاي حياة الناس بتتغيّر.",
+            "nicht nur … sondern auch تعبير ثابت معناه «مش بس … لكن كمان».",
+            "جملة dass الفعل فيها في الآخر: zeigt.",
+            "wie sich das Leben verändert جملة جوه الجملة، والفعل verändert في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende sagte er, dass der Text nicht nur Probleme zeigt, sondern auch, wie die Leute damit umgehen.",
+              "ar": "وفي الآخر قال إن النص مش بس بيعرض مشاكل، لكن كمان إزاي الناس بتتعامل معاها.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende sagte die Chefin, dass die Umfrage nicht nur Zahlen bringt, sondern auch, wie sich der Alltag im Büro verändert.",
+              "ar": "وفي الآخر قالت المديرة إن الاستطلاع مش بس بيجيب أرقام، لكن كمان إزاي الشغل اليومي في المكتب بيتغيّر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Grafik — الرسم البياني\n- **Synonyme:** das Diagramm, die Abbildung\n- **Beispiel:** Frau Berger hielt ein Blatt mit einer bunten Grafik in der Hand.\n\n##### der Befragte — الشخص المستطلَع رأيه\n- **Erklärung:** eine Person, die in einer Umfrage antwortet\n- **Beispiel:** 66 Prozent der Befragten kaufen ihre Kleidung online.\n\n##### die Umfrage — الاستطلاع\n- **Synonyme:** die Erhebung, die Befragung\n- **Beispiel:** Die Grafik zeigt das Ergebnis einer Umfrage.\n\n##### befragen — يستطلع / يسأل\n- **Synonyme:** ausfragen, interviewen\n- **Beispiel:** Für die Umfrage wurden viele Kunden befragt.\n\n##### der Prozent — النسبة المئوية\n- **Erklärung:** ein Teil von hundert\n- **Beispiel:** 66 Prozent der Befragten kaufen Kleidung online.\n\n##### belegen — يحتل (مكانًا)\n- **Synonyme:** einnehmen, erreichen\n- **Beispiel:** Bücher belegen Platz drei.\n\n##### der Platz — المرتبة\n- **Synonyme:** der Rang, die Stelle\n- **Beispiel:** Auf Platz eins liegt Kleidung.\n\n##### stöbern — يتصفح / يبحث\n- **Synonyme:** suchen, blättern\n- **Beispiel:** Viele lesen lieber zu Hause, als im Laden zu stöbern.\n\n##### die Ware — البضاعة\n- **Synonyme:** das Produkt, der Artikel\n- **Beispiel:** Beim Essen möchten die Kunden die Ware vorher sehen.\n\n##### überraschend — مفاجئ\n- **Synonyme:** erstaunlich, unerwartet\n- **Beispiel:** Frau Berger fand das Ergebnis weniger überraschend als ihre Kollegen.\n\n##### die Zahl — الرقم\n- **Synonyme:** die Anzahl, der Wert\n- **Beispiel:** Die Grafik zeigt Zahlen aus einer Umfrage.\n\n##### verändern — يغيّر\n- **Synonyme:** ändern, umgestalten\n- **Beispiel:** Die Grafik zeigt, wie sich das Leben der Menschen verändert.\n\n##### bunt — ملوّن\n- **Synonyme:** farbig, vielfältig\n- **Beispiel:** Sie hielt ein Blatt mit einer bunten Grafik in der Hand.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| eine Grafik beschreiben | يوصف رسمًا بيانيًا |\n| auf Platz eins liegen | يأتي في المركز الأول |\n| Platz drei belegen | يحتل المركز الثالث |\n| auf dem letzten Platz liegen | يأتي في المركز الأخير |\n| mit 51 Prozent | بنسبة 51 بالمئة |\n| eine Umfrage machen | يعمل استطلاعًا |\n| 66 Prozent der Befragten | 66 بالمئة من المشاركين |\n| im Laden stöbern | يتجوّل في المتجر |\n| die Ware anfassen | يلمس السلعة |\n| ein Ergebnis präsentieren | يعرض نتيجة |\n| das Ergebnis überraschend finden | يجد النتيجة مفاجئة |\n| Zahlen zeigen | يعرض أرقامًا |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| bunt | ملوّن | eine bunte Grafik |\n| letzt | الأخير | auf dem letzten Platz |\n| überraschend | مفاجئ | das Ergebnis ist überraschend |\n| beliebt | محبوب | online ist sehr beliebt |\n| meist | معظم | die meisten Kunden |\n| viel | كثير | viele Leute |\n| wenig | قليل | weniger überraschend |\n| neu | جديد | neue Zahlen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die bunte Grafik (مؤنث، Nominativ ← -e)\n- der letzte Platz (مذكر، Nominativ ← -e)\n- auf dem letzten Platz (مذكر، Dativ ← -en)\n- das überraschende Ergebnis (محايد، Nominativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة مش شايلة العلامة كاملة.\n- ein buntes Blatt (محايد، Nominativ ← -es)\n- eine bunte Grafik (مؤنث، Nominativ ← -e)\n- ein überraschendes Ergebnis (محايد، Nominativ ← -es)\n- mit einer bunten Grafik (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات زي viele, die meisten):** الصفة بتاخد نهاية قوية.\n- viele neue Zahlen (جمع، Akkusativ ← -e)\n- die meisten jungen Kunden (جمع، Nominativ ← -en)\n- aus kleinen Läden (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، وبعدها *als* للمقارنة، وللتأكيد بنستخدم *viel* مش *mehr*.\n- überraschend ← weniger überraschend ← am wenigsten überraschend\n- Das Ergebnis ist weniger überraschend als die Zahlen vom letzten Jahr. (النتيجة أقل مفاجأة من أرقام السنة اللي فاتت)\n- Kleidung ist bei jungen Leuten viel beliebter als bei älteren. (الملابس محبوبة عند الشباب أكتر بكتير من الكبار)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Komparativ und Superlativ\nالمقارنة بين حاجتين بتستخدم *-er + als*، والتفضيل بيستخدم *am …-sten*. لما تكون المقارنة بالنقص بنستخدم *weniger … als*، ولما تكون بالتساوي بنستخدم *genauso … wie*.\n- Kleidung ist beliebter als Möbel. — الملابس أكتر شعبية من الأثاث.\n- Am beliebtesten ist Kleidung. — الأكثر شعبية هي الملابس.\n- Das Ergebnis ist weniger überraschend als die Zahlen von 2020. — النتيجة أقل مفاجأة من أرقام 2020.\n- Bücher sind genauso beliebt wie Möbel. — الكتب شعبية زي الأثاث بالظبط.\n**Hinweis:** *gut ← besser ← am besten*، و*hoch ← höher ← am höchsten*، و*teuer ← teurer ← am teuersten*.\n\n##### B. Wortstellung: Zeit oder Ort auf Position 1\nلما الجملة تبدأ بزمن أو مكان، الفعل المصرّف بيفضل في المكان التاني، والفاعل بييجي بعده. الترتيب بيتغيّر، لكن القاعدة ثابتة.\n- Am Montagmorgen stand Frau Berger vor ihrem Team. — صباح الاثنين وقفت السيدة بيرغر قدام فريقها.\n- Auf Platz eins liegt Kleidung. — المركز الأول للملابس.\n- Danach kommen Möbel mit 51 Prozent. — بعد كده يأتي الأثاث بنسبة 51 بالمئة.\n- In Leipzig arbeitet das Team seit Jahren mit diesen Zahlen. — في لايبزيغ الفريق شغال بالأرقام دي من سنين.\n**Hinweis:** لو بدأت الجملة بزمن، المكان بييجي بعد الفعل، والعكس صحيح.\n\n##### C. Prozentangaben und „der Befragten“\nبعد الأرقام والنسب بنستخدم اسمًا في الجمع. مع *Prozent* بييجي الاسم مجرورًا بأداة التعريف *der*، لأن الكلام عن مجموعة معروفة.\n- 66 Prozent der Befragten kaufen online. — 66 بالمئة من المشاركين يشترون أونلاين.\n- 51 Prozent der Kunden bestellen Möbel im Internet. — 51 بالمئة من الزبائن يطلبون الأثاث من النت.\n- Die Hälfte der Befragten liest lieber zu Hause. — نص المشاركين يفضّلون القراءة في البيت.\n**Hinweis:** *der Befragte* اسم بيشتغل زي الصفة، فبياخد النهاية *-en* في الجمع والداتيف.\n\n##### D. Präpositionen mit Dativ: mit, bei, seit, vor\nحروف الجر *mit, bei, seit, vor* بتاخد الداتيف دائمًا، و*b**ei* و*vor* ليهم اختصارات مهمة.\n- mit 51 Prozent — بنسبة 51 بالمئة\n- mit einer bunten Grafik — برسم بياني ملوّن\n- beim Essen — عند الأكل (bei + dem)\n- seit Jahren — من سنين\n- vor ihrem Team — قدام فريقها\n**Hinweis:** *beim* = bei + dem، و*zur* = zu + der، و*vom* = von + dem."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich habe eine Grafik dabei. | معي رسم بياني. |\n| Auf Platz 1 liegt Kleidung. | المركز الأول للملابس. |\n| 66 Prozent kaufen ihre Kleidung online. | 66 بالمئة يشترون ملابسهم أونلاين. |\n| Danach kommen Möbel mit 51 Prozent. | بعد ذلك يأتي الأثاث بنسبة 51 بالمئة. |\n| Bücher belegen Platz 3. | الكتب تحتل المركز الثالث. |\n| Auf dem letzten Platz liegen Lebensmittel. | المركز الأخير للمواد الغذائية. |\n| Ich finde das Ergebnis überraschend. | أجد النتيجة مفاجئة. |\n| Ich finde das Ergebnis nicht überraschend. | لا أجد النتيجة مفاجئة. |\n| Die Grafik zeigt … | الرسم البياني يعرض … |\n| Die Zahlen sind seit Jahren gleich. | الأرقام ثابتة منذ سنوات. |\n| Am beliebtesten ist … | الأكثر شعبية هو … |\n| Im Vergleich zum letzten Jahr … | بالمقارنة بالسنة الماضية … |\n| Das ist ein klarer Trend. | هذا اتجاه واضح. |\n| Was bedeutet diese Zahl? | ماذا يعني هذا الرقم؟ |\n| Können Sie die Grafik erklären? | هل يمكنك شرح الرسم البياني؟ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Berger sucht einen neuen Job in einem Leipziger Büro.\nB. Ein Team bespricht eine Grafik über das Online-Einkaufen und was die Zahlen bedeuten.\nC. Ein Laden in Leipzig verkauft nur Kleidung und Möbel.\nD. Frau Berger erklärt, wie man eine Grafik zeichnet.\n\n##### Aufgabe 2: Detailfragen\n- Wer steht am Montagmorgen vor dem Team, und was hält sie in der Hand?\n- Welche Ware liegt auf Platz eins, und wie viel Prozent kaufen sie online?\n- Wie viel Prozent haben Möbel, und welchen Platz belegen Bücher?\n- Warum liegen Lebensmittel auf dem letzten Platz?\n- Warum fand Frau Berger das Ergebnis weniger überraschend als ihre Kollegen?\n- Was sagt sie am Ende über die Grafik?\n\n##### Context Clues\n- **die Grafik** – من السياق: ورقة فيها أرقام ونسب بتشرح نتيجة استطلاع.\n- **belegen** – من السياق: فعل مرتبط بالمراكز، معناه «ياخد مكان».\n- **stöbern** – من السياق: حاجة بتتعمل في المتجر، عكس القراءة في البيت.\n- **überraschend** – من السياق: وصف للنتيجة، وبيتقارن بين شخص شغال بالأرقام من سنين وشخص جديد."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Kaufst du Kleidung lieber online oder im Laden? Warum?\n- Was bestellst du am häufigsten im Internet?\n- Welche Sachen würdest du nie online kaufen?\n- Wie oft siehst du dir Grafiken oder Statistiken an?\n- Was überrascht dich an den Zahlen im Text?\n- Wie hat sich dein Einkaufen in den letzten Jahren verändert?\n- Glaubst du, dass die Menschen in Zukunft mehr online kaufen?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten eine Grafik aus deinem Alltag, zum Beispiel über deine Ausgaben, deine Arbeitswoche oder deine Freizeit. Sag zuerst, was auf Platz eins liegt, dann was danach kommt, und was auf dem letzten Platz liegt. Erkläre am Ende, ob du das Ergebnis überraschend findest. Benutze den Komparativ mit *als* und mindestens zwei Sätze mit *weil*.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين رسمًا بيانيًا من حياتك اليومية، مثل مصاريفك أو أسبوع شغلك أو وقت فراغك. قول الأول إيه اللي في المركز الأول، وبعدين إيه اللي بعده، وإيه اللي في المركز الأخير. وفي الآخر اشرح إذا كانت النتيجة مفاجئة ليك. استخدم المقارنة بـ *als* وجملتين على الأقل بـ *weil*.\n\n##### Hilfreiche Sätze\n- Auf Platz eins liegt ...\n- Danach kommt ... mit ... Prozent.\n- Auf dem letzten Platz liegen ...\n- Ich finde das Ergebnis überraschend, weil ...\n- Ich finde das Ergebnis nicht überraschend, weil ...\n- Im Vergleich zum letzten Jahr ...\n- Die Grafik zeigt, dass ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Grafik“?",
+          "options": [
+            "الورقة الفارغة",
+            "الرسم البياني",
+            "المتجر",
+            "الاستطلاع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الرسم البياني"
+        },
+        {
+          "questionDe": "Was bedeutet „belegen“ im Satz „Bücher belegen Platz drei“?",
+          "options": [
+            "يشتري",
+            "يحتل",
+            "يلمس",
+            "يعرض"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يحتل"
+        },
+        {
+          "questionDe": "Was bedeutet „die Ware“?",
+          "options": [
+            "السلعة",
+            "النتيجة",
+            "الفريق",
+            "الرقم"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "السلعة"
+        },
+        {
+          "questionDe": "„Auf ___ Platz liegen Lebensmittel.“",
+          "options": [
+            "letzte",
+            "letztem",
+            "letzten",
+            "letzter"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "letzten"
+        },
+        {
+          "questionDe": "„Das Ergebnis ist ___ überraschend als die Zahlen von 2020.“",
+          "options": [
+            "weniger",
+            "wenig",
+            "am wenigsten",
+            "wenigstens"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "weniger"
+        },
+        {
+          "questionDe": "„Am Montagmorgen ___ Frau Berger vor ihrem Team.“",
+          "options": [
+            "Frau Berger stand",
+            "stand Frau Berger",
+            "stand vor Frau Berger",
+            "vor ihrem Team stand"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "stand Frau Berger"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "66 Prozent der Befragten kaufen ihre Kleidung online.",
+            "66 Prozent von Befragten kaufen ihre Kleidung online.",
+            "66 Prozent der Befragte kaufen ihre Kleidung online.",
+            "66 Prozent die Befragten kaufen ihre Kleidung online."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "66 Prozent der Befragten kaufen ihre Kleidung online."
+        },
+        {
+          "questionDe": "„___ Jahren arbeitet sie mit diesen Zahlen.“",
+          "options": [
+            "Vor",
+            "Seit",
+            "In",
+            "Für"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seit"
+        },
+        {
+          "questionDe": "„Am Ende sagte sie, ___ die Grafik nicht nur Zahlen zeigt.“",
+          "options": [
+            "weil",
+            "ob",
+            "dass",
+            "wenn"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "dass"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich finde das Ergebnis nicht überraschend.",
+            "Ich finde nicht das Ergebnis überraschend.",
+            "Ich das Ergebnis finde nicht überraschend.",
+            "Ich finde überraschend nicht das Ergebnis."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich finde das Ergebnis nicht überraschend."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-09",
+    "subDe": "Eine Grafik beschreiben",
+    "subAr": ""
+  }
+}

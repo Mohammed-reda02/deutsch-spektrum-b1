@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-03",
+  "titleDe": "Zeitpunkt und Zeitdauer",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zwanzig-minuten-fur-einen-guten-tag",
+      "titleDe": "Zwanzig Minuten für einen guten Tag",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Um Viertel vor sieben klingelt Susannes Wecker, und sie braucht genau zwanzig Minuten bis zur ersten Tasse Kaffee. Ihre Besprechung beginnt pünktlich um halb neun und ist meistens um zehn Uhr zu Ende. Von elf bis zwölf arbeitet sie ohne Pause, danach gönnt sie sich eine halbe Stunde Mittagspause. Am Dienstag dauert der Weg zum Kunden fast eine Stunde, deshalb fährt sie schon um sieben los. Seit drei Jahren nimmt sie sich jeden Freitagabend eine Stunde Zeit für ihren Sportkurs. Nach dem Kurs ist sie oft müde, aber sie sagt, dass eine einzige Stunde pro Woche besser ist als keine.",
+          "ar": "في الساعة السادسة وخمس وأربعين دقيقة يرن منبّه سوزان، وهي تحتاج عشرين دقيقة بالضبط حتى أول فنجان قهوة. يبدأ اجتماعها في الساعة الثامنة والنصف بدقة، وينتهي غالبًا في الساعة العاشرة. من الحادية عشرة إلى الثانية عشرة تعمل دون توقف، ثم تمنح نفسها نصف ساعة لاستراحة الغداء. يوم الثلاثاء يستغرق الطريق إلى العميل ساعة تقريبًا، ولذلك تنطلق في السابعة. منذ ثلاث سنوات تخصّص لنفسها كل مساء جمعة ساعة واحدة لدورة الرياضة. بعد الدورة تكون متعبة غالبًا، لكنها تقول إن ساعة واحدة في الأسبوع أفضل من لا شيء."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Um Viertel vor sieben klingelt Susannes Wecker, und sie braucht genau zwanzig Minuten bis zur ersten Tasse Kaffee.",
+          "translationAr": "في الساعة السادسة وخمس وأربعين دقيقة يرن منبّه سوزان، وهي تحتاج عشرين دقيقة بالضبط حتى أول فنجان قهوة.",
+          "keyItems": [
+            "الساعة 6:45 المنبّه بيرن، وسوزان محتاجة 20 دقيقة بالظبط لحد أول كوباية قهوة.",
+            "Viertel vor sieben = 6:45، وvor معناها «إلا» في الساعة.",
+            "Susannes Wecker = الإضافة بالأسماء، والاسم الأول بياخد -s بدل von.",
+            "bis zur = bis zu + der، ومعناها «لحد»، وبعدها Dativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Um Viertel nach sechs klingelt Marias Wecker, und sie braucht genau zehn Minuten bis zur ersten Tasse Tee.",
+              "ar": "الساعة 6:15 منبّه ماريا بيرن، وهي محتاجة 10 دقايق بالظبط لحد أول كوباية شاي.",
+              "focus": ""
+            },
+            {
+              "de": "Um zehn vor sieben klingelt Toms Wecker, und er braucht genau fünf Minuten bis zur ersten Tasse Kaffee.",
+              "ar": "الساعة 6:50 منبّه توم بيرن، وهو محتاج 5 دقايق بالظبط لحد أول كوباية قهوة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Ihre Besprechung beginnt pünktlich um halb neun und ist meistens um zehn Uhr zu Ende.",
+          "translationAr": "يبدأ اجتماعها في الساعة الثامنة والنصف بدقة، وينتهي غالبًا في الساعة العاشرة.",
+          "keyItems": [
+            "الاجتماع بتاعها بيبدأ 8:30 بالظبط، وبيخلص غالبًا الساعة 10.",
+            "halb neun = 8:30، مش 9:30، ودي أكتر غلطة بيعملها المتعلم.",
+            "um مع الساعة دايمًا، وam مع الأيام، وim مع الشهور.",
+            "zu Ende sein تعبير ثابت معناه «خلص»، ومش بنقول ist enden."
+          ],
+          "newExamples": [
+            {
+              "de": "Ihre Prüfung beginnt pünktlich um halb zehn und ist meistens um zwölf Uhr zu Ende.",
+              "ar": "الامتحان بتاعها بيبدأ 9:30 بالظبط، وبيخلص غالبًا الساعة 12.",
+              "focus": ""
+            },
+            {
+              "de": "Sein Kurs beginnt pünktlich um halb sechs und ist meistens um acht Uhr zu Ende.",
+              "ar": "الكورس بتاعه بيبدأ 5:30 بالظبط، وبيخلص غالبًا الساعة 8.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Von elf bis zwölf arbeitet sie ohne Pause, danach gönnt sie sich eine halbe Stunde Mittagspause.",
+          "translationAr": "من الحادية عشرة إلى الثانية عشرة تعمل دون توقف، ثم تمنح نفسها نصف ساعة لاستراحة الغداء.",
+          "keyItems": [
+            "من 11 لـ12 بتشتغل من غير بريك، وبعد كده بتاخد نص ساعة استراحة غدا.",
+            "von ... bis ... بتحدد بداية ونهاية المدة، وممكن تكون من غير أداة تعريف.",
+            "ohne Pause بدون أداة، لأن ohne مش بتاخد أداة تعريف في العادة.",
+            "sich gönnen فعل انعكاسي معناه «يدّي لنفسه حاجة حلوة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Von neun bis elf arbeitet er ohne Pause, danach gönnt er sich eine halbe Stunde Pause im Garten.",
+              "ar": "من 9 لـ11 بيشتغل من غير بريك، وبعد كده بياخد نص ساعة راحة في الجنينة.",
+              "focus": ""
+            },
+            {
+              "de": "Von zwei bis vier lernt sie ohne Unterbrechung, danach gönnt sie sich eine kurze Pause mit Tee.",
+              "ar": "من 2 لـ4 بتذاكر من غير مقاطعة، وبعد كده بتاخد بريك قصير مع شاي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Am Dienstag dauert der Weg zum Kunden fast eine Stunde, deshalb fährt sie schon um sieben los.",
+          "translationAr": "يوم الثلاثاء يستغرق الطريق إلى العميل ساعة تقريبًا، ولذلك تنطلق في السابعة.",
+          "keyItems": [
+            "يوم التلات الطريق للعميل بياخد ساعة تقريبًا، عشان كده بتطلع من البيت الساعة 7.",
+            "dauern بياخد مدة، وfast معناها «تقريبًا» وبتيجي قبل الكمية.",
+            "deshalb = «عشان كده»، وبعدها الفعل فورًا (fährt sie).",
+            "losfahren فعل منفصل: fährt ... los، وschon هنا معناها «من بدري»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Montag dauert der Weg zur Schule fast vierzig Minuten, deshalb fährt er schon um sieben los.",
+              "ar": "يوم الاتنين الطريق للمدرسة بياخد 40 دقيقة تقريبًا، عشان كده بيطلع من بدري الساعة 7.",
+              "focus": ""
+            },
+            {
+              "de": "Am Mittwoch dauert der Weg zum Flughafen fast zwei Stunden, deshalb fährt sie schon um fünf los.",
+              "ar": "يوم الأربع الطريق للمطار بياخد ساعتين تقريبًا، عشان كده بتطلع الساعة 5.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Seit drei Jahren nimmt sie sich jeden Freitagabend eine Stunde Zeit für ihren Sportkurs.",
+          "translationAr": "منذ ثلاث سنوات تخصّص لنفسها كل مساء جمعة ساعة واحدة لدورة الرياضة.",
+          "keyItems": [
+            "من 3 سنين وهي بتخصص لنفسها كل جمعة بالليل ساعة لكورس الرياضة.",
+            "seit + Dativ، وبتستخدم مع حاجة بدأت في الماضي ولسه مستمرة.",
+            "sich Zeit nehmen تعبير ثابت معناه «يخصص وقت»، والضمير بيرجع على الفاعل.",
+            "jeden Freitagabend في النصب، لأنها زمن متكرر."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit zwei Jahren nimmt er sich jeden Mittwochabend eine Stunde Zeit für seinen Gitarrenkurs.",
+              "ar": "من سنتين وهو بيخصص كل أربع بالليل ساعة لكورس الجيتار.",
+              "focus": ""
+            },
+            {
+              "de": "Seit einem Jahr nimmt sie sich jeden Sonntagmorgen zwei Stunden Zeit für ihren Laufkurs.",
+              "ar": "من سنة وهي بتخصص كل حد الصبح ساعتين لكورس الجري.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Nach dem Kurs ist sie oft müde, aber sie sagt, dass eine einzige Stunde pro Woche besser ist als keine.",
+          "translationAr": "بعد الدورة تكون متعبة غالبًا، لكنها تقول إن ساعة واحدة في الأسبوع أفضل من لا شيء.",
+          "keyItems": [
+            "بعد الكورس بتكون تعبانة كتير، لكنها بتقول إن ساعة واحدة في الأسبوع أحسن من ولا حاجة.",
+            "nach dem Kurs بعد nach دايمًا Dativ، وvor عكسها برضه Dativ.",
+            "pro Woche معناها «في الأسبوع»، وبتستخدم مع الأرقام والمعدلات.",
+            "besser als مقارنة، وals هي اللي بتربط الطرفين، مش wie."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach der Arbeit ist er oft müde, aber er sagt, dass eine halbe Stunde Sport pro Tag besser ist als keine.",
+              "ar": "بعد الشغل بيكون تعبان كتير، لكنه بيقول إن نص ساعة رياضة في اليوم أحسن من ولا حاجة.",
+              "focus": ""
+            },
+            {
+              "de": "Nach dem Unterricht ist sie oft erschöpft, aber sie sagt, dass zehn Minuten Lesen pro Tag besser ist als nichts.",
+              "ar": "بعد الدرس بتكون مهدودة كتير، لكنها بتقول إن 10 دقايق قراية في اليوم أحسن من ولا حاجة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Zeitpunkt — الوقت / اللحظة\n- **Synonyme:** der Moment, der Termin\n- **Beispiel:** Sie achtet genau auf den Zeitpunkt der Besprechung.\n\n##### klingeln — يرن\n- **Synonyme:** läuten, schellen\n- **Beispiel:** Um Viertel vor sieben klingelt Susannes Wecker.\n\n##### der Wecker — المنبه\n- **Erklärung:** eine kleine Uhr, die morgens weckt\n- **Beispiel:** Um Viertel vor sieben klingelt der Wecker.\n\n##### die Besprechung — الاجتماع\n- **Synonyme:** das Meeting, die Zusammenkunft\n- **Beispiel:** Ihre Besprechung beginnt pünktlich um halb neun.\n\n##### pünktlich — في الموعد\n- **Synonyme:** rechtzeitig, genau zur Zeit\n- **Beispiel:** Die Besprechung beginnt pünktlich um halb neun.\n\n##### zu Ende sein — ينتهي\n- **Synonyme:** vorbei sein, enden\n- **Beispiel:** Die Besprechung ist meistens um zehn Uhr zu Ende.\n\n##### sich Zeit nehmen — يخصص وقتًا\n- **Erklärung:** bewusst Zeit für etwas einplanen\n- **Beispiel:** Sie nimmt sich jeden Freitagabend eine Stunde Zeit für ihren Sportkurs.\n\n##### sich gönnen — يمنح نفسه\n- **Synonyme:** sich erlauben, sich leisten\n- **Beispiel:** Danach gönnt sie sich eine halbe Stunde Mittagspause.\n\n##### dauern — يستغرق\n- **Synonyme:** anhalten, sich hinziehen\n- **Beispiel:** Der Weg zum Kunden dauert fast eine Stunde.\n\n##### losfahren — ينطلق\n- **Synonyme:** abfahren, starten\n- **Beispiel:** Deshalb fährt sie schon um sieben los.\n\n##### seit — منذ\n- **Synonyme:** ab, von ... an\n- **Beispiel:** Seit drei Jahren nimmt sie sich jeden Freitagabend Zeit für Sport.\n\n##### pro Woche — في الأسبوع\n- **Synonyme:** wöchentlich, jede Woche\n- **Beispiel:** Eine einzige Stunde pro Woche ist besser als keine.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Wie spät ist es? | الساعة كام؟ |\n| Es ist Viertel vor zehn. | الساعة 9:45. |\n| Es ist Viertel nach zwölf. | الساعة 12:15. |\n| Wann beginnt der Unterricht? | الدرس بيبدأ إمتى؟ |\n| Um 18.30 Uhr. | الساعة 6:30. |\n| Wie lange dauert das Konzert? | الحفلة بتاخد وقت قد إيه؟ |\n| drei Stunden | ثلاث ساعات |\n| Wann ist die Besprechung zu Ende? | الاجتماع بيخلص إمتى؟ |\n| von 11 bis 12 Uhr | من 11 لـ12 |\n| Zeit haben | عنده وقت |\n| keine Zeit haben | معندوش وقت |\n| sich Zeit nehmen | يخصص وقت |\n| pünktlich sein | يكون في الميعاد |\n| zu spät kommen | يتأخر |\n| einen Termin machen | يعمل موعد |\n| eine Stunde pro Woche | ساعة في الأسبوع |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| erst | الأول | die erste Tasse Kaffee |\n| halb | نص | eine halbe Stunde |\n| pünktlich | في الميعاد | pünktlich um halb neun |\n| müde | تعبان | sie ist oft müde |\n| einzige | الوحيد | eine einzige Stunde |\n| frei | فاضي | am Freitag ist sie frei |\n| kurz | قصير | eine kurze Pause |\n| voll | كامل | eine volle Stunde |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، و*-en* في الحالات التانية.\n- die erste Tasse (مؤنث، Nominativ ← -e)\n- der letzte Termin (مذكر، Nominativ ← -e)\n- die halbe Stunde (مؤنث، Akkusativ ← -e)\n- nach dem kurzen Kurs (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein pünktlicher Anfang (مذكر، Nominativ ← -er)\n- eine halbe Stunde (مؤنث، Akkusativ ← -e)\n- einen freien Termin (مذكر، Akkusativ ← -en)\n- in einer vollen Stunde (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige):** الصفة بتاخد نهاية قوية.\n- viele freie Termine (جمع، Nominativ ← -e)\n- einige kurze Pausen (جمع، Akkusativ ← -e)\n- pünktliche Kollegen (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والمقارنة بـ*als*، والتفضيل بـ*am ... -sten*.\n- früh ← früher ← am frühesten\n- Ich stehe früher auf als mein Bruder. (بصحى بدري أكتر من أخويا)\n- Der Montag ist der längste Tag bei uns. (الاتنين أطول يوم عندنا)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Die Uhrzeit\nفي الألماني في طريقتين للساعة: الرسمية (قطار، مطار، مواعيد) والودّية (الكلام اليومي).\n- **رسمي:** *Es ist 7.45 Uhr.* / *Der Zug fährt um 18.30 Uhr ab.*\n- **ودّي:** *Es ist Viertel vor acht.* / *Es ist Viertel nach sieben.* / *Es ist zehn vor acht.*\n- **مهم:** *halb acht* = 7:30 مش 8:30. الكلمة *halb* بتشاور على الساعة اللي جاية.\n- Wie spät ist es? – Es ist halb neun. (الساعة كام؟ – 8:30)\n**Hinweis:** *ein Uhr* وليس *eins Uhr*، و*um ein Uhr* في المواعيد.\n\n##### B. Temporale Präpositionen\nكل أداة زمن ليها شغلة، والخلط بينهم بيغيّر المعنى.\n- **um** + الساعة: *um sieben Uhr* — الساعة 7.\n- **am** + اليوم/التاريخ: *am Montag*, *am 3. Mai* — يوم الاتنين، في 3 مايو.\n- **im** + الشهر/الفصل: *im Januar*, *im Sommer* — في يناير، في الصيف.\n- **von ... bis** + مدة: *von elf bis zwölf* — من 11 لـ12.\n- **ab** = من (بداية مفتوحة): *ab Montag* — من يوم الاتنين.\n- **seit** = من (بدأ في الماضي ولسه): *seit drei Jahren* — من 3 سنين.\n- **vor** = قبل: *vor dem Kurs* — قبل الكورس.\n- **nach** = بعد: *nach dem Kurs* — بعد الكورس.\n- **in** = بعد مدة من دلوقتي: *in einer Stunde* — بعد ساعة.\n**Hinweis:** *am* + *dem* = *am*، و*in* + *dem* = *im*، و*zu* + *der* = *zur*.\n\n##### C. Wann? Wie lange? Wie oft?\nالسؤال بيحدد شكل الإجابة، ودي حاجة بتتسأل كتير في الامتحان.\n- **Wann?** (إمتى) ← نقطة زمن: *Um acht Uhr.* / *Am Montag.*\n- **Wie lange?** (قد إيه) ← مدة: *Zwei Stunden.* / *Von acht bis zehn.*\n- **Wie oft?** (كام مرة) ← تكرار: *Jeden Tag.* / *Zweimal pro Woche.*\n- **Ab wann?** (من إمتى) ← بداية: *Ab Montag.*\n- **Bis wann?** (لحد إمتى) ← نهاية: *Bis Freitag.*\n**Hinweis:** *jeden Tag* (كل يوم) في النصب، لكن *am Tag* (في اليوم) في الداتيف.\n\n##### D. Wortstellung: Zeit vor Ort\nترتيب الجملة الألماني بيمشي غالبًا: **Te** (زمن) – **Ka** (سبب) – **Mo** (طريقة) – **Lo** (مكان).\n- Ich fahre **am Montag** **wegen der Besprechung** **mit dem Bus** **nach Köln**. — بسافر الاتنين بسبب الاجتماع بالباص لكولونيا.\n- Sie arbeitet **von elf bis zwölf** **ohne Pause** **im Büro**. — بتشتغل من 11 لـ12 من غير بريك في المكتب.\n- لو الزمن جه أول الجملة، الفعل بييجي بعده فورًا: *Am Dienstag fährt sie schon um sieben los.*\n**Hinweis:** الترتيب ده مش قانون مقدس، لكنه الأكثر طبيعية، وبيختصر جمل كتير صح."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wie spät ist es? | الساعة كام؟ |\n| Es ist 15.00 Uhr. | الساعة 3 العصر. |\n| Es ist Viertel vor zehn. | الساعة 9:45. |\n| Es ist Viertel nach zwölf. | الساعة 12:15. |\n| Wann beginnt der Unterricht? | الدرس بيبدأ إمتى؟ |\n| Um 18.30 Uhr. | الساعة 6:30. |\n| Wie lange dauert das Konzert? | الحفلة بتاخد وقت قد إيه؟ |\n| Drei Stunden. | ثلاث ساعات. |\n| Wann ist die Besprechung zu Ende? | الاجتماع بيخلص إمتى؟ |\n| Sie ist um 16.30 Uhr zu Ende. | بيخلص الساعة 4:30. |\n| Was machst du am Montag um 11.00 Uhr? | بتعمل إيه الاتنين الساعة 11؟ |\n| Am Montag präsentiere ich von 11 bis 12 mein Projekt. | الاتنين بعرض مشروعي من 11 لـ12. |\n| Wann hast du am Freitag Zeit? | عندك وقت إمتى يوم الجمعة؟ |\n| Am Freitag kann ich leider nicht. | يوم الجمعة للأسف مش هقدر. |\n| Vielleicht können wir am Mittwoch ins Museum gehen. | ممكن نروح المتحف يوم الأربع. |\n| Ich habe keine Zeit. | معنديش وقت. |\n| Ich bin pünktlich. | أنا بجي في الميعاد. |\n| Ich komme zu spät. | أنا بتأخر. |\n| Der Termin ist um ... | الموعد الساعة ... |\n| Ich brauche eine Stunde. | محتاج ساعة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Susanne sucht einen neuen Job mit besseren Arbeitszeiten.\nB. Susanne plant ihren Tag mit genauen Zeiten und schützt ihre Zeit für den Sport.\nC. Susanne erklärt ihrer Kollegin, wie man Kaffee kocht.\nD. Susanne fährt jeden Tag zwei Stunden zu ihrem Sportkurs.\n\n##### Aufgabe 2: Detailfragen\n- Wann klingelt Susannes Wecker?\n- Wann beginnt ihre Besprechung, und wann ist sie zu Ende?\n- Was macht sie von elf bis zwölf Uhr?\n- Warum fährt sie am Dienstag schon um sieben los?\n- Wie lange macht sie Sport, und wie oft?\n- Wie fühlt sie sich nach dem Kurs, und was sagt sie darüber?\n\n##### Context Clues\n- **Viertel vor sieben** – من السياق: وقت قبل السابعة بربع ساعة، يعني 6:45.\n- **pünktlich** – من السياق: عكس *zu spät*، ومعناها في الميعاد بالظبط.\n- **gönnt** – من السياق: الفعل مرتبط بحاجة مريحة بعد شغل، يعني يدّي لنفسه راحة.\n- **müde** – من السياق: الإحساس الطبيعي بعد الرياضة في آخر اليوم."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wann klingelt dein Wecker, und wie viele Minuten brauchst du bis zum Frühstück?\n- Wie lange dauert dein Weg zur Arbeit oder zur Schule?\n- Wann beginnt dein Tag, und wann ist er zu Ende?\n- Wie oft machst du Sport, und wie lange dauert eine Einheit?\n- Wann hast du in dieser Woche Zeit für Freunde?\n- Was machst du, wenn du zu spät kommst?\n- Welche Zeit am Tag ist für dich die beste?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten deinen Tagesablauf mit genauen Uhrzeiten. Wann stehst du auf? Wann beginnt die Arbeit? Wie lange machst du Pause? Wann hast du Feierabend? Benutze mindestens vier temporale Präpositionen (*um, am, von ... bis, seit, nach*) und einen Satz mit *deshalb*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن يومك بساعات محددة. بتصحى إمتى؟ الشغل بيبدأ إمتى؟ بتاخد بريك قد إيه؟ بتخلص إمتى؟ استخدم أربع أدوات زمن على الأقل (*um, am, von ... bis, seit, nach*) وجملة واحدة بـ*deshalb*.\n\n##### Hilfreiche Sätze\n- Mein Wecker klingelt um ...\n- Ich brauche zwanzig Minuten bis ...\n- Die Arbeit beginnt um ... und ist um ... zu Ende.\n- Von ... bis ... arbeite ich ohne Pause.\n- Seit ... Jahren mache ich jeden ... Sport.\n- Deshalb fahre ich schon um ... los.\n- Nach der Arbeit nehme ich mir Zeit für ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Besprechung“?",
+          "options": [
+            "الاجتماع",
+            "الطريق",
+            "الدورة",
+            "المنبه"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الاجتماع"
+        },
+        {
+          "questionDe": "Was bedeutet „dauern“?",
+          "options": [
+            "يرن",
+            "يستغرق وقتًا",
+            "يبدأ",
+            "يحتاج"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يستغرق وقتًا"
+        },
+        {
+          "questionDe": "Was bedeutet „pünktlich“?",
+          "options": [
+            "متأخر",
+            "في الميعاد بالظبط",
+            "تعبان",
+            "فاضي"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "في الميعاد بالظبط"
+        },
+        {
+          "questionDe": "„Sie braucht genau zwanzig Minuten bis zur ___ Tasse Kaffee.“",
+          "options": [
+            "erst",
+            "ersten",
+            "erste",
+            "erstes"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ersten"
+        },
+        {
+          "questionDe": "„Danach gönnt sie sich eine ___ Stunde Pause.“",
+          "options": [
+            "halbe",
+            "halber",
+            "halbes",
+            "halben"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "halbe"
+        },
+        {
+          "questionDe": "„Es ist halb neun.“ Wie spät ist es?",
+          "options": [
+            "9:30",
+            "8:30",
+            "8:00",
+            "9:00"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "8:30"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Dienstag sie fährt schon um sieben los.",
+            "Am Dienstag fährt sie schon um sieben los.",
+            "Am Dienstag fährt schon sie um sieben los.",
+            "Am Dienstag sie losfährt schon um sieben."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Am Dienstag fährt sie schon um sieben los."
+        },
+        {
+          "questionDe": "„___ drei Jahren macht sie jeden Freitag Sport.“",
+          "options": [
+            "Vor",
+            "Seit",
+            "In",
+            "Nach"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seit"
+        },
+        {
+          "questionDe": "„Der Kurs ist um zehn Uhr ___.“",
+          "options": [
+            "zu Ende",
+            "am Ende",
+            "im Ende",
+            "Ende"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu Ende"
+        },
+        {
+          "questionDe": "Welche Frage passt zur Antwort „Von acht bis zwölf“?",
+          "options": [
+            "Wann beginnt der Kurs?",
+            "Wie lange dauert der Kurs?",
+            "Wie oft ist der Kurs?",
+            "Wo ist der Kurs?"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Wie lange dauert der Kurs?"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-03",
+    "subDe": "Zeitpunkt und Zeitdauer",
+    "subAr": ""
+  }
+}

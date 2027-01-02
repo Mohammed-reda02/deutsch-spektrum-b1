@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-13-04",
+  "titleDe": "Grüne Städte",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "mehr-grun-fur-die-innenstadt",
+      "titleDe": "Mehr Grün für die Innenstadt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In der Kleinstadt Bad Nauheim hat die Stadtverwaltung letzten Sommer beschlossen, mehr Bäume in der Innenstadt zu pflanzen. Zuerst wurden die alten Parkplätze vor dem Rathaus entfernt, damit dort ein kleiner Platz mit Bänken und Bäumen entstehen konnte. Die neuen Grünflächen dienen nicht nur der Erholung, sondern sie sorgen auch für saubere Luft und wirken an heißen Tagen abkühlend. Außerdem nehmen die Bäume Schadstoffe auf und reduzieren den Straßenlärm, was besonders die Anwohner freut. Obwohl einige Geschäftsleute am Anfang gegen das Projekt waren, sind heute fast alle mit dem Ergebnis zufrieden. Die Stadt wirbt jetzt mit dem Titel „Grünste Kleinstadt Hessens“ und will im nächsten Jahr weitere Bäume pflanzen lassen.",
+          "ar": "في بلدة باد ناوهايم الصغيرة قررت إدارة المدينة الصيف الماضي زراعة مزيد من الأشجار في وسط المدينة. في البداية أُزيلت مواقف السيارات القديمة أمام دار البلدية، حتى ينشأ هناك مكان صغير بمقاعد وأشجار. والمساحات الخضراء الجديدة لا تخدم الاسترخاء فقط، بل توفر أيضًا هواءً نظيفًا وتعمل على التبريد في الأيام الحارة. وبالإضافة إلى ذلك تمتص الأشجار المواد الضارة وتقلل ضجيج الشارع، وهو ما يفرح السكان بشكل خاص. ورغم أن بعض أصحاب المحلات كانوا في البداية ضد المشروع، فإن الجميع تقريبًا راضون اليوم عن النتيجة. والمدينة تسوّق نفسها الآن بلقب «أكثر بلدة خضراء في هيسن» وتريد أن تزرع أشجارًا أخرى في العام القادم."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In der Kleinstadt Bad Nauheim hat die Stadtverwaltung letzten Sommer beschlossen, mehr Bäume in der Innenstadt zu pflanzen.",
+          "translationAr": "في بلدة باد ناوهايم الصغيرة قررت إدارة المدينة الصيف الماضي زراعة مزيد من الأشجار في وسط المدينة.",
+          "keyItems": [
+            "في بلدة باد ناوهايم الصغيرة إدارة المدينة قررت الصيف اللي فات تزرع شجر أكتر في وسط البلد.",
+            "In der Kleinstadt في الأول، فالفعل hat جاي بعده على طول.",
+            "beschlossen ... zu pflanzen: zu + الفعل في الآخر، لأن القرار على فعل تاني.",
+            "letzten Sommer في النصب من غير حرف جر، ودي طريقة الزمن في الماضي."
+          ],
+          "newExamples": [
+            {
+              "de": "In der Kleinstadt Tanta hat die Stadtverwaltung letzten Frühling beschlossen, mehr Bäume am Nil zu pflanzen.",
+              "ar": "في بلدة طنطا الصغيرة إدارة المدينة قررت الربيع اللي فات تزرع شجر أكتر على النيل.",
+              "focus": ""
+            },
+            {
+              "de": "In der Gemeinde am Stadtrand hat der Bürgermeister letzten Herbst beschlossen, einen neuen Park zu bauen.",
+              "ar": "في البلدية اللي على طرف المدينة العمدة قرر الخريف اللي فات يبني جنينة جديدة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Zuerst wurden die alten Parkplätze vor dem Rathaus entfernt, damit dort ein kleiner Platz mit Bänken und Bäumen entstehen konnte.",
+          "translationAr": "في البداية أُزيلت مواقف السيارات القديمة أمام دار البلدية، حتى ينشأ هناك مكان صغير بمقاعد وأشجار.",
+          "keyItems": [
+            "في الأول شالوا المواقف القديمة اللي قدام دار البلدية، عشان يبقى هناك مكان صغير فيه دكك وشجر.",
+            "wurden ... entfernt: مبني للمجهول في الماضي، يعني «اتشالت» من غير ما نقول مين شالها.",
+            "damit بتدي الهدف، والفعل konnte راح لآخر الجملة.",
+            "vor dem Rathaus داتيف، لأن المكان ثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Zuerst wurden die alten Bänke vor der Schule entfernt, damit dort ein kleiner Garten mit Blumen entstehen konnte.",
+              "ar": "في الأول شالوا الدكك القديمة اللي قدام المدرسة، عشان تبقى هناك جنينة صغيرة فيها ورد.",
+              "focus": ""
+            },
+            {
+              "de": "Zuerst wurden die alten Container hinter dem Markt entfernt, damit dort ein Platz mit Bäumen und Brunnen entstehen konnte.",
+              "ar": "في الأول شالوا الحاويات القديمة اللي ورا السوق، عشان يبقى هناك مكان فيه شجر ونافورة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die neuen Grünflächen dienen nicht nur der Erholung, sondern sie sorgen auch für saubere Luft und wirken an heißen Tagen abkühlend.",
+          "translationAr": "والمساحات الخضراء الجديدة لا تخدم الاسترخاء فقط، بل توفر أيضًا هواءً نظيفًا وتعمل على التبريد في الأيام الحارة.",
+          "keyItems": [
+            "المساحات الخضرا الجديدة مش بس للراحة، هي كمان بتخلي الهوا نضيف وبتبرّد الجو في الأيام الحر.",
+            "nicht nur ..., sondern auch ... تركيب ثابت معناه «مش بس ... كمان».",
+            "dienen + Dativ: الفعل بياخد داتيف، يعني «يخدم / يُستخدم لـ».",
+            "an heißen Tagen داتيف جمع، ومعناها «في الأيام الحر»."
+          ],
+          "newExamples": [
+            {
+              "de": "Die neuen Gärten dienen nicht nur der Erholung, sondern sie sorgen auch für Schatten und wirken an warmen Tagen abkühlend.",
+              "ar": "الجناين الجديدة مش بس للراحة، هي كمان بتوفر ضل وبتبرّد الجو في الأيام الدافية.",
+              "focus": ""
+            },
+            {
+              "de": "Der neue Park dient nicht nur dem Sport, sondern er sorgt auch für saubere Luft und wirkt an Sommerabenden ruhig.",
+              "ar": "الجنينة الجديدة مش بس للرياضة، هي كمان بتوفر هوا نضيف وبتخلي المسا هادي في الصيف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Außerdem nehmen die Bäume Schadstoffe auf und reduzieren den Straßenlärm, was besonders die Anwohner freut.",
+          "translationAr": "وبالإضافة إلى ذلك تمتص الأشجار المواد الضارة وتقلل ضجيج الشارع، وهو ما يفرح السكان بشكل خاص.",
+          "keyItems": [
+            "وكمان الشجر بيمتص المواد الضارة وبيقلل دوشة الشارع، والحاجة دي بتبسّط السكان بالذات.",
+            "aufnehmen فعل منفصل: nehmen في المكان التاني وauf في الآخر.",
+            "was هنا بيرجع على الجملة كلها، مش على اسم واحد.",
+            "die Anwohner جمع، والفعل freut مفرد لأن الفاعل هو was."
+          ],
+          "newExamples": [
+            {
+              "de": "Außerdem nehmen die Pflanzen Staub auf und reduzieren den Lärm der Straße, was besonders die Familien freut.",
+              "ar": "وكمان الزرع بيمتص التراب وبيقلل دوشة الشارع، والحاجة دي بتبسّط العيال بالذات.",
+              "focus": ""
+            },
+            {
+              "de": "Außerdem nehmen die Bäume Wasser auf und reduzieren die Hitze im Hof, was besonders die alten Leute freut.",
+              "ar": "وكمان الشجر بيمتص المية وبيقلل الحر في الحوش، والحاجة دي بتبسّط الكبار بالذات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Obwohl einige Geschäftsleute am Anfang gegen das Projekt waren, sind heute fast alle mit dem Ergebnis zufrieden.",
+          "translationAr": "ورغم أن بعض أصحاب المحلات كانوا في البداية ضد المشروع، فإن الجميع تقريبًا راضون اليوم عن النتيجة.",
+          "keyItems": [
+            "مع إن كام صاحب محل كانوا في الأول ضد المشروع، النهارده تقريبًا كلهم راضيين عن النتيجة.",
+            "Obwohl تعني «رغم إن»، والفعل waren راح لآخر الجملة.",
+            "gegen + Akkusativ معناها «ضد»، وgegen das Projekt نصب.",
+            "mit dem Ergebnis zufrieden sein: zufrieden mit + داتيف، تعبير ثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Obwohl einige Nachbarn am Anfang gegen den neuen Park waren, sind heute fast alle mit dem Ergebnis zufrieden.",
+              "ar": "مع إن كام جار كانوا في الأول ضد الجنينة الجديدة، النهارده تقريبًا كلهم راضيين عن النتيجة.",
+              "focus": ""
+            },
+            {
+              "de": "Obwohl einige Eltern am Anfang gegen die neue Regel waren, sind heute fast alle mit dem Ergebnis zufrieden.",
+              "ar": "مع إن كام أب وأم كانوا في الأول ضد القاعدة الجديدة، النهارده تقريبًا كلهم راضيين عن النتيجة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Die Stadt wirbt jetzt mit dem Titel „Grünste Kleinstadt Hessens“ und will im nächsten Jahr weitere Bäume pflanzen lassen.",
+          "translationAr": "والمدينة تسوّق نفسها الآن بلقب «أكثر بلدة خضراء في هيسن» وتريد أن تزرع أشجارًا أخرى في العام القادم.",
+          "keyItems": [
+            "المدينة بقت بتفتخر بلقب «أخضر بلدة في هيسن»، وعايزة السنة الجاية تزرع شجر أكتر.",
+            "werben mit + داتيف معناها «يسوّق نفسه بحاجة / يفتخر بحاجة».",
+            "im nächsten Jahr داتيف، ومعناها «السنة الجاية».",
+            "pflanzen lassen: lassen معناها «يخلّي حد يعمل حاجة»، والفعل الأصلي بييجي قبله."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Stadt wirbt jetzt mit dem Titel „Grünste Stadt des Jahres“ und will im nächsten Frühling weitere Bäume pflanzen lassen.",
+              "ar": "المدينة بقت بتفتخر بلقب «أخضر مدينة في السنة»، وعايزة الربيع الجاي تزرع شجر أكتر.",
+              "focus": ""
+            },
+            {
+              "de": "Die Gemeinde wirbt jetzt mit dem Titel „Lebenswerteste Kleinstadt“ und will im nächsten Jahr neue Gärten bauen lassen.",
+              "ar": "البلدية بقت بتفتخر بلقب «أحلى بلدة للعيش»، وعايزة السنة الجاية تبني جناين جديدة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Stadtverwaltung — إدارة المدينة\n- **Erklärung:** die Behörde, die eine Stadt leitet\n- **Beispiel:** Die Stadtverwaltung hat beschlossen, mehr Bäume zu pflanzen.\n\n##### pflanzen — يزرع\n- **Synonyme:** setzen, anpflanzen\n- **Beispiel:** In der Innenstadt sollen mehr Bäume gepflanzt werden.\n\n##### der Parkplatz — مكان انتظار السيارات\n- **Erklärung:** eine Fläche, wo Autos stehen dürfen\n- **Beispiel:** Die alten Parkplätze vor dem Rathaus wurden entfernt.\n\n##### entfernen — يزيل\n- **Synonyme:** beseitigen, wegnehmen\n- **Beispiel:** Zuerst wurden die alten Parkplätze vor dem Rathaus entfernt.\n\n##### die Grünfläche — المساحة الخضراء\n- **Erklärung:** eine Fläche mit Gras und Bäumen in der Stadt\n- **Beispiel:** Die neuen Grünflächen dienen der Erholung.\n\n##### die Erholung — الراحة / الاسترخاء\n- **Synonyme:** die Ruhe, die Entspannung\n- **Beispiel:** Die Grünflächen dienen nicht nur der Erholung.\n\n##### sorgen für — يوفر / يكفل\n- **Erklärung:** dafür verantwortlich sein, dass etwas da ist\n- **Beispiel:** Die Bäume sorgen für saubere Luft.\n\n##### aufnehmen — يمتص / يستقبل\n- **Synonyme:** absorbieren, einnehmen\n- **Beispiel:** Die Bäume nehmen Schadstoffe auf.\n\n##### der Schadstoff — المادة الضارة\n- **Erklärung:** ein Stoff, der die Luft oder das Wasser verschmutzt\n- **Beispiel:** Die Bäume nehmen Schadstoffe aus der Luft auf.\n\n##### reduzieren — يقلل\n- **Synonyme:** verringern, senken\n- **Beispiel:** Die Bäume reduzieren den Straßenlärm.\n\n##### der Straßenlärm — ضوضاء الشارع\n- **Erklärung:** der laute Verkehr in einer Straße\n- **Beispiel:** Die Bäume reduzieren den Straßenlärm.\n\n##### der Anwohner — الساكن / القاطن\n- **Synonyme:** der Nachbar, der Bewohner\n- **Beispiel:** Das freut besonders die Anwohner.\n\n##### das Projekt — المشروع\n- **Synonyme:** das Vorhaben, die Aktion\n- **Beispiel:** Einige Geschäftsleute waren am Anfang gegen das Projekt.\n\n##### werben mit — يعلن عن / يروّج بـ\n- **Erklärung:** öffentlich auf etwas aufmerksam machen\n- **Beispiel:** Die Stadt wirbt jetzt mit dem Titel „Grünste Kleinstadt Hessens“.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| mit dem Titel „Grünste Stadt“ werben | يسوّق نفسه بلقب «أخضر مدينة» |\n| einen genauen Überblick bekommen | يحصل على نظرة عامة دقيقة |\n| Fotos auswerten und vergleichen | يقيّم الصور ويقارنها |\n| öffentliche Grünflächen anlegen | ينشئ مساحات خضراء عامة |\n| viele Bäume und Pflanzen | أشجار ونباتات كثيرة |\n| zur Erholung dienen | يخدم الاسترخاء |\n| Schadstoffe aufnehmen | يمتص المواد الضارة |\n| für saubere Luft sorgen | يوفر هواءً نظيفًا |\n| abkühlend wirken | يعمل على التبريد |\n| den Straßenlärm reduzieren | يقلل ضجيج الشارع |\n| Bäume pflanzen | يزرع أشجارًا |\n| mit dem Ergebnis zufrieden sein | يكون راضيًا عن النتيجة |\n| gegen ein Projekt sein | يكون ضد مشروع |\n| im nächsten Jahr | في العام القادم |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| grün | أخضر | grüne Städte |\n| klein | صغير | eine kleine Stadt |\n| alt | قديم | alte Parkplätze |\n| neu | جديد | neue Grünflächen |\n| sauber | نظيف | saubere Luft |\n| heiß | حار | an heißen Tagen |\n| abkühlend | مبرّد | abkühlend wirken |\n| zufrieden | راضٍ | mit dem Ergebnis zufrieden |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die neue Grünfläche (مؤنث، Nominativ ← -e)\n- der kleine Platz (مذكر، Nominativ ← -e)\n- das grüne Rathaus (محايد، Nominativ ← -e)\n- vor dem alten Rathaus (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي كانت هتاخدها أداة التعريف.\n- ein kleiner Platz (مذكر، Nominativ ← -er)\n- ein neues Projekt (محايد، Nominativ ← -es)\n- eine saubere Stadt (مؤنث، Nominativ ← -e)\n- mit einem guten Ergebnis (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو مع كلمات زي viele, einige, weitere):** الصفة بتاخد النهاية القوية.\n- grüne Städte (جمع، Nominativ ← -e)\n- viele neue Bäume (جمع، Akkusativ ← -e)\n- mit einigen alten Bänken (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er والتفضيل *am ... -sten*، والصفات اللي فيها a, o, u بتاخد Umlaut.\n- grün ← grüner ← am grünsten\n- heiß ← heißer ← am heißesten\n- Die neue Straße ist grüner als die alte. (الشارع الجديد أخضر من القديم)\n- Bad Nauheim wirbt als „grünste Kleinstadt Hessens“. (باد ناوهايم بتفتخر إنها أخضر بلدة في هيسن)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Konnektoren: obwohl, trotzdem, deshalb, denn\n*obwohl* تعني «رغم إن» والفعل بيروح للآخر. *trotzdem* تعني «مع ذلك» والفعل بييجي بعدها على طول. *deshalb* تعني «عشان كده» والفعل بييجي بعدها على طول. *denn* تعني «لأن» والترتيب بعدها عادي.\n- Obwohl es teuer war, hat die Stadt das Projekt gemacht. — رغم إنه كان غالي، المدينة عملت المشروع.\n- Es war teuer, trotzdem hat die Stadt das Projekt gemacht. — كان غالي، مع ذلك المدينة عملت المشروع.\n- Die Luft war schlecht, deshalb pflanzte man neue Bäume. — الهوا كان وحش، عشان كده زرعوا شجر جديد.\n- Die Stadt pflanzt Bäume, denn die Luft ist zu warm. — المدينة بتزرع شجر، لأن الهوا حر أوي.\n**Hinweis:** *trotzdem* و*deshalb* بياخدوا الترتيب: كلمة الربط + فعل + فاعل.\n\n##### B. Infinitivsätze mit zu, um ... zu, damit\n*lassen* و*beschließen* و*versuchen* معاهم بنستخدم *zu + Infinitiv*. ولما نقول الهدف بنستخدم *um ... zu* (لو الفاعل واحد) أو *damit* (لو الفاعلين مختلفين).\n- Die Stadt beschloss, mehr Bäume zu pflanzen. — المدينة قررت تزرع شجر أكتر.\n- Sie pflanzten Bäume, um die Luft zu verbessern. — زرعوا شجر عشان يحسنوا الهوا.\n- Sie entfernten die Parkplätze, damit ein Platz entstehen konnte. — شالوا المواقف عشان يبقى فيه مكان.\n- Die Stadt will weitere Bäume pflanzen lassen. — المدينة عايزة تخلّي حد يزرع شجر أكتر.\n**Hinweis:** مع الأفعال المنفصلة *zu* بيدخل جوّه الفعل: *einzukaufen, aufzustehen*. و*um ... zu* بتيجي في الأول أو في الآخر، والفعل المصرّف في الجملة الرئيسية.\n\n##### C. Vergleich: so ... wie und als\n*so ... wie* للمساواة، و*als* للفرق مع المقارنة (-er).\n- Die neue Straße ist so grün wie der Park. — الشارع الجديد أخضر زي الجنينة.\n- Die Luft ist heute besser als früher. — الهوا النهارده أحسن من زمان.\n- Im Sommer ist es in der Stadt wärmer als auf dem Land. — في الصيف البلد أحر من الريف.\n- Je mehr Bäume, desto kühler wird es. — كل ما الشجر يزيد، الجو يبرد.\n**Hinweis:** بعد *als* بنستخدم نفس الحالة اللي قبلها: *besser als früher*، مش *wie früher*.\n\n##### D. Passiv mit Modalverben\nمع *müssen, können, sollen, dürfen* المبني للمجهول بيبقى: *Modalverb + Partizip II + werden*.\n- Mehr Bäume müssen gepflanzt werden. — لازم يتزرع شجر أكتر.\n- Die Parkplätze können entfernt werden. — المواقف ممكن تتشال.\n- Der Lärm soll reduziert werden. — الضجيج المفروض يتقلل.\n- Die Grünflächen dürfen nicht bebaut werden. — مش مسموح يتبني على المساحات الخضرا.\n**Hinweis:** في الماضي: *Die Bäume mussten gepflanzt werden.* و*werden* بيروح لآخر الجملة دايمًا."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Die Stadt wirbt mit dem Titel „Grünste Stadt“. | المدينة تسوّق نفسها بلقب «أخضر مدينة». |\n| So bekommt man einen genauen Überblick. | بهذه الطريقة يحصل المرء على نظرة عامة دقيقة. |\n| Man kann Fotos auswerten und vergleichen. | يمكن تقييم الصور ومقارنتها. |\n| Es gibt viele öffentliche Grünflächen. | هناك مساحات خضراء عامة كثيرة. |\n| Die Parks und Gärten sind für alle offen. | الحدائق والجناين مفتوحة للجميع. |\n| In der Stadt gibt es viele Bäume und Pflanzen. | في المدينة أشجار ونباتات كثيرة. |\n| Die Grünflächen dienen der Erholung. | المساحات الخضراء تخدم الاسترخاء. |\n| Die Bäume nehmen Schadstoffe auf. | الأشجار تمتص المواد الضارة. |\n| Sie sorgen für saubere Luft. | توفر هواءً نظيفًا. |\n| An heißen Tagen wirken sie abkühlend. | في الأيام الحارة تعمل على التبريد. |\n| Die Pflanzen reduzieren den Straßenlärm. | النباتات تقلل ضجيج الشارع. |\n| Das Projekt ist gut für die Anwohner. | المشروع مفيد للسكان. |\n| Am Anfang waren viele dagegen. | في البداية كان كثيرون ضد الأمر. |\n| Heute sind fast alle zufrieden. | اليوم الجميع تقريبًا راضون. |\n| Mehr Bäume müssen gepflanzt werden. | يجب زراعة مزيد من الأشجار. |\n| Die Stadt will noch grüner werden. | المدينة تريد أن تصبح أكثر خضرة. |\n| Grün macht das Leben in der Stadt besser. | الخضرة تجعل الحياة في المدينة أفضل. |\n| Ich wohne gern in einer grünen Stadt. | أحب أن أسكن في مدينة خضراء. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Kleinstadt pflanzt mehr Bäume und macht ihre Innenstadt grüner.\nB. Eine Kleinstadt baut neue Parkplätze vor dem Rathaus.\nC. Geschäftsleute protestieren gegen ein neues Museum.\nD. Eine Firma verkauft Bäume an private Gärten.\n\n##### Aufgabe 2: Detailfragen\n- Was hat die Stadtverwaltung letzten Sommer beschlossen?\n- Was wurde zuerst entfernt, und warum?\n- Wozu dienen die neuen Grünflächen außer der Erholung?\n- Was nehmen die Bäume auf, und was reduzieren sie?\n- Wie waren die Geschäftsleute am Anfang, und wie sind sie heute?\n- Mit welchem Titel wirbt die Stadt, und was will sie im nächsten Jahr tun?\n\n##### Context Clues\n- **Grünflächen** – من السياق: مساحات في المدينة مليانة شجر وزرع، والناس بتقعد فيها.\n- **Schadstoffe** – من السياق: حاجات ضارة في الهوا، والشجر بيمتصها.\n- **abkühlend** – من السياق: تأثير الشجر في الأيام الحر، عكس التسخين.\n- **Anwohner** – من السياق: الناس اللي ساكنين جنب المكان، والضجيج بيأثر فيهم."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Ist deine Stadt grün, oder gibt es zu wenig Bäume?\n- Wo gehst du in deiner Stadt hin, wenn du dich erholen willst?\n- Was machen Bäume und Parks für das Leben in der Stadt besser?\n- Gibt es in deiner Stadt zu viel Verkehr und zu viel Lärm?\n- Was sollte die Stadtverwaltung deiner Meinung nach ändern?\n- Würdest du für ein grüneres Viertel auf Parkplätze verzichten?\n- Wie stellst du dir die ideale Stadt in zwanzig Jahren vor?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten eine Straße oder ein Viertel in deiner Stadt und sag, was dort besser werden könnte. Wie sieht es heute aus? Was fehlt? Welche Idee würdest du der Stadtverwaltung vorschlagen, und warum? Sprich in ganzen Sätzen, benutze *obwohl*, *deshalb* und mindestens einen Satz mit *um ... zu*.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين شارع أو حي في مدينتك وقول إيه اللي ممكن يبقى أحسن فيه. شكله إيه النهارده؟ ناقص إيه؟ وإيه الفكرة اللي هتقترحها على إدارة المدينة، وليه؟ اتكلم بجمل كاملة، واستخدم *obwohl* و*deshalb* وجملة واحدة على الأقل بـ *um ... zu*.\n\n##### Hilfreiche Sätze\n- In meiner Stadt gibt es zu wenig Grünflächen.\n- Die Bäume sorgen für saubere Luft.\n- An heißen Tagen wirken die Parks abkühlend.\n- Ich würde vorschlagen, dass ...\n- Mehr Bäume müssen gepflanzt werden.\n- Obwohl es teuer ist, lohnt sich das Projekt.\n- Deshalb sollten wir ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Grünfläche“?",
+          "options": [
+            "موقف السيارات",
+            "المساحة الخضراء",
+            "دار البلدية",
+            "النتيجة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المساحة الخضراء"
+        },
+        {
+          "questionDe": "Was bedeutet „reduzieren“?",
+          "options": [
+            "يقلل",
+            "يزرع",
+            "يمتص",
+            "يزيل"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يقلل"
+        },
+        {
+          "questionDe": "Was bedeutet „der Anwohner“?",
+          "options": [
+            "العمدة",
+            "الساكن / الجار",
+            "الزائر",
+            "التاجر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الساكن / الجار"
+        },
+        {
+          "questionDe": "„Zuerst ___ die alten Parkplätze entfernt.“",
+          "options": [
+            "wurden",
+            "wurde",
+            "werden",
+            "worden"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wurden"
+        },
+        {
+          "questionDe": "„Die Bäume nehmen Schadstoffe ___ .“",
+          "options": [
+            "an",
+            "auf",
+            "aus",
+            "ein"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "auf"
+        },
+        {
+          "questionDe": "„Die Grünflächen dienen ___ Erholung.“",
+          "options": [
+            "die",
+            "der",
+            "den",
+            "das"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "„___ einige Geschäftsleute dagegen waren, sind heute fast alle zufrieden.“",
+          "options": [
+            "Weil",
+            "Obwohl",
+            "Deshalb",
+            "Damit"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Obwohl"
+        },
+        {
+          "questionDe": "„Sie entfernten die Parkplätze, ___ ein Platz entstehen konnte.“",
+          "options": [
+            "damit",
+            "obwohl",
+            "trotzdem",
+            "als"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "damit"
+        },
+        {
+          "questionDe": "„Mehr Bäume müssen ___ werden.“",
+          "options": [
+            "pflanzen",
+            "gepflanzt",
+            "pflanzte",
+            "pflanzend"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "gepflanzt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Stadt will im nächsten Jahr weitere Bäume pflanzen lassen.",
+            "Die Stadt will im nächsten Jahr weitere Bäume lassen pflanzen zu.",
+            "Die Stadt will im nächsten Jahr weitere Bäume zu pflanzen lassen.",
+            "Die Stadt will im nächsten Jahr weitere Bäume gepflanzt lassen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Stadt will im nächsten Jahr weitere Bäume pflanzen lassen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "13",
+    "mainDe": "Natur, Umwelt und Wetter",
+    "mainAr": "الطبيعة والبيئة والطقس",
+    "subId": "13-04",
+    "subDe": "Grüne Städte",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-13-02",
+  "titleDe": "Landschaft und Natur",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-wochenende-im-harz",
+      "titleDe": "Ein Wochenende im Harz",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Letztes Wochenende fuhren Lena und ihr Bruder mit dem Zug in den Harz, weil sie endlich einmal im Gebirge wandern wollten. Am ersten Morgen suchten sie auf der Wiese hinter der Hütte Pilze und fanden fast einen ganzen Korb voll. Am Nachmittag stiegen sie auf einen kleinen Berg, von dem man das ganze Tal und einen See sehen konnte. Weil das Wetter plötzlich kälter wurde, kehrten sie früher zurück und machten in der Hütte ein Picknick mit Brot und Käse. Am Abend saßen sie lange am Feuer, hörten die Vögel im Wald und sprachen über ihre nächste Wanderung. Obwohl am Sonntag dichter Nebel über dem Berg lag, fuhren beide zufrieden nach Hause und beschlossen, im Herbst wiederzukommen.",
+          "ar": "في نهاية الأسبوع الماضي سافر لينا وأخوها بالقطار إلى منطقة الهارتس، لأنهما أرادا أخيرًا أن يتجولا في الجبال. في الصباح الأول بحثا في المرج خلف الكوخ عن الفطر ووجدا تقريبًا سلة كاملة. بعد الظهر صعدا جبلًا صغيرًا كان يمكن منه رؤية الوادي كله وبحيرة. ولأن الطقس أصبح أبرد فجأة، عادا مبكرًا وعملا في الكوخ نزهة طعام مع خبز وجبن. وفي المساء جلسا طويلًا عند النار، وسمعا الطيور في الغابة، وتحدثا عن رحلتهما القادمة. ورغم أن ضبابًا كثيفًا كان يغطي الجبل يوم الأحد، عاد الاثنان إلى البيت راضيين وقررا أن يعودا في الخريف."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Letztes Wochenende fuhren Lena und ihr Bruder mit dem Zug in den Harz, weil sie endlich einmal im Gebirge wandern wollten.",
+          "translationAr": "في نهاية الأسبوع الماضي سافر لينا وأخوها بالقطار إلى منطقة الهارتس، لأنهما أرادا أخيرًا أن يتجولا في الجبال.",
+          "keyItems": [
+            "نهاية الأسبوع اللي فات لينا وأخوها راحوا الهارتس بالقطار، عشان عايزين يتمشوا في الجبل أخيرًا.",
+            "Letztes Wochenende في الأول، فالفعل fuhren جاي على طول بعده.",
+            "in den Harz نصب، لأن فيه حركة واتجاه (Wohin؟).",
+            "wandern wollten: الفعل التاني في الآخر، لأن weil بتبعت الفعل لآخره."
+          ],
+          "newExamples": [
+            {
+              "de": "Letztes Wochenende fuhren Ali und sein Freund mit dem Bus an den See, weil sie endlich einmal im Freien schwimmen wollten.",
+              "ar": "نهاية الأسبوع اللي فات علي وصاحبه راحوا البحيرة بالأتوبيس، عشان عايزين يعوموا في الهوا الطلق أخيرًا.",
+              "focus": ""
+            },
+            {
+              "de": "Letzten Sommer fuhr Sara mit ihrer Schwester in die Berge, weil sie dort auf einem Wanderweg laufen wollte.",
+              "ar": "الصيف اللي فات سارة راحت الجبال مع أختها، عشان كانت عايزة تمشي على ممر مشي هناك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am ersten Morgen suchten sie auf der Wiese hinter der Hütte Pilze und fanden fast einen ganzen Korb voll.",
+          "translationAr": "في الصباح الأول بحثا في المرج خلف الكوخ عن الفطر ووجدا تقريبًا سلة كاملة.",
+          "keyItems": [
+            "أول يوم الصبح دوروا على فطر في الحشيش اللي ورا الكوخ، ولقوا سلة كاملة تقريبًا.",
+            "suchen معناها «يدور على»، ومش بتاخد حرف جر، الحاجة بتيجي بعدها مفعول مباشر.",
+            "auf der Wiese داتيف، لأننا بنقول المكان الثابت (Wo؟).",
+            "fanden ماضي قوي من finden، من غير -te."
+          ],
+          "newExamples": [
+            {
+              "de": "Am ersten Tag suchten die Kinder auf der Wiese vor dem Haus Blumen und fanden fast einen ganzen Eimer voll.",
+              "ar": "أول يوم العيال دوروا على ورد في الحشيش اللي قدام البيت ولقوا دلو كامل تقريبًا.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntag suchten wir im Wald hinter dem Dorf Beeren und fanden schnell zwei kleine Körbe voll.",
+              "ar": "يوم الحد دورنا على توت في الغابة اللي ورا القرية ولقينا بسرعة سلتين صغيرين مليانين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Am Nachmittag stiegen sie auf einen kleinen Berg, von dem man das ganze Tal und einen See sehen konnte.",
+          "translationAr": "بعد الظهر صعدا جبلًا صغيرًا كان يمكن منه رؤية الوادي كله وبحيرة.",
+          "keyItems": [
+            "بعد الظهر طلعوا جبل صغير، ومن فوقه كان الواحد يشوف الوادي كله وبحيرة.",
+            "auf einen Berg steigen نصب، لأن فيه حركة واتجاه.",
+            "von dem: حرف جر + ضمير بيشاور على الجبل، والجملة اللي بعده جملة وصف.",
+            "sehen konnte: الفعل المساعد في الآخر، زي أي جملة ثانوية."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Morgen stiegen die Wanderer auf einen hohen Berg, von dem man die ganze Stadt und zwei Flüsse sehen konnte.",
+              "ar": "الصبح المشّائين طلعوا جبل عالي، ومن فوقه كان الواحد يشوف المدينة كلها ونهرين.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend ging sie auf einen kleinen Hügel, von dem man das ganze Dorf und die Kirche sehen konnte.",
+              "ar": "بالليل طلعت تل صغير، ومن فوقه كان الواحد يشوف القرية كلها والكنيسة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Weil das Wetter plötzlich kälter wurde, kehrten sie früher zurück und machten in der Hütte ein Picknick mit Brot und Käse.",
+          "translationAr": "ولأن الطقس أصبح أبرد فجأة، عادا مبكرًا وعملا في الكوخ نزهة طعام مع خبز وجبن.",
+          "keyItems": [
+            "عشان الجو بقى أبرد فجأة، رجعوا بدري وعملوا أكلهم في الكوخ: عيش وجبنة.",
+            "Weil في الأول، فالجملة الرئيسية بتبدأ بالفعل kehrten.",
+            "kälter wurde: صفة مقارنة + werden، يعني «بقى أبرد».",
+            "ein Picknick machen تعبير ثابت، مش ein Picknick tun."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil der Wind stärker wurde, kehrten die Kinder früher zurück und machten im Zelt ein Picknick mit Tee und Kuchen.",
+              "ar": "عشان الهوا بقى أقوى، العيال رجعوا بدري وعملوا أكلهم في الخيمة: شاي وكيك.",
+              "focus": ""
+            },
+            {
+              "de": "Weil es dunkel wurde, gingen die Freunde früher zurück und machten in der Küche ein Picknick mit Salat und Brot.",
+              "ar": "عشان الدنيا عتمت، الأصحاب رجعوا بدري وعملوا أكلهم في المطبخ: سلطة وعيش.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Abend saßen sie lange am Feuer, hörten die Vögel im Wald und sprachen über ihre nächste Wanderung.",
+          "translationAr": "وفي المساء جلسا طويلًا عند النار، وسمعا الطيور في الغابة، وتحدثا عن رحلتهما القادمة.",
+          "keyItems": [
+            "بالليل قعدوا كتير عند النار، سمعوا العصافير في الغابة، واتكلموا عن الرحاية الجاية.",
+            "am Feuer = an + dem، داتيف، لأن دي مكان ثابت.",
+            "sprachen über: الفعل sprechen مع über بمعنى «اتكلم عن».",
+            "ihre nächste Wanderung: الصفة nächste بتيجي بعد الضمير ihre بنهاية -e."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend saßen wir lange am See, hörten die Frösche im Schilf und sprachen über unsere nächste Reise.",
+              "ar": "بالليل قعدنا كتير عند البحيرة، سمعنا الضفادع في البوص، واتكلمنا عن سفرتنا الجاية.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend saßen die Eltern lange am Fenster, hörten den Regen auf dem Dach und sprachen über ihren nächsten Ausflug.",
+              "ar": "بالليل قعد الأهل كتير عند الشباك، سمعوا المطر على السطح، واتكلموا عن رحلتهم الجاية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Obwohl am Sonntag dichter Nebel über dem Berg lag, fuhren beide zufrieden nach Hause und beschlossen, im Herbst wiederzukommen.",
+          "translationAr": "ورغم أن ضبابًا كثيفًا كان يغطي الجبل يوم الأحد، عاد الاثنان إلى البيت راضيين وقررا أن يعودا في الخريف.",
+          "keyItems": [
+            "مع إن يوم الحد كان في شبورة تقيلة على الجبل، رجعوا البيت وهما مبسوطين وقرروا يرجعوا تاني في الخريف.",
+            "Obwohl تعني «رغم إن»، والفعل lag راح لآخر الجملة.",
+            "über dem Berg داتيف، لأن الضباب ثابت فوق الجبل.",
+            "wiederzukommen: zu بيدخل جوّه الفعل المنفصل، والفعل في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Obwohl am Montag starker Regen über der Stadt lag, fuhren die Kinder zufrieden nach Hause und beschlossen, im Sommer wiederzukommen.",
+              "ar": "مع إن يوم الاثنين كان في مطر جامد على المدينة، العيال رجعوا البيت مبسوطين وقرروا يرجعوا تاني في الصيف.",
+              "focus": ""
+            },
+            {
+              "de": "Obwohl am Abend kalter Wind über dem Tal lag, blieben die Wanderer zufrieden im Zelt und beschlossen, im Frühling wiederzukommen.",
+              "ar": "مع إن بالليل كان في هوا ساقع على الوادي، المشّائين فضلوا مبسوطين في الخيمة وقرروا يرجعوا تاني في الربيع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Gebirge — سلسلة الجبال\n- **Synonyme:** die Berge, das Bergland\n- **Beispiel:** Sie fuhren in den Harz, weil sie im Gebirge wandern wollten.\n\n##### wandern — يتنزه سيرًا\n- **Synonyme:** eine Wanderung machen, spazieren\n- **Beispiel:** Letztes Wochenende wollten sie endlich einmal im Gebirge wandern.\n\n##### die Wiese — المرج\n- **Erklärung:** eine Fläche mit Gras und Blumen\n- **Beispiel:** Auf der Wiese hinter der Hütte suchten sie Pilze.\n\n##### der Pilz — الفطر\n- **Erklärung:** eine kleine Pflanze ohne Blätter, die im Wald wächst\n- **Beispiel:** Sie fanden fast einen ganzen Korb voll Pilze.\n\n##### das Tal — الوادي\n- **Erklärung:** das tiefe Land zwischen zwei Bergen\n- **Beispiel:** Vom Berg konnte man das ganze Tal und einen See sehen.\n\n##### die Hütte — الكوخ\n- **Synonyme:** das Häuschen, die Berghütte\n- **Beispiel:** In der Hütte machten sie ein Picknick mit Brot und Käse.\n\n##### das Picknick — النزهة / الأكل في الهواء الطلق\n- **Erklärung:** ein Essen, das man draußen mitnimmt\n- **Beispiel:** Sie machten ein Picknick mit Brot und Käse.\n\n##### der Nebel — الضباب\n- **Synonyme:** der Dunst\n- **Beispiel:** Am Sonntag lag dichter Nebel über dem Berg.\n\n##### dicht — كثيف\n- **Synonyme:** stark, undurchsichtig\n- **Beispiel:** Über dem Berg lag dichter Nebel.\n\n##### zurückkehren — يعود\n- **Synonyme:** zurückkommen, heimkehren\n- **Beispiel:** Weil das Wetter kälter wurde, kehrten sie früher zurück.\n\n##### beschließen — يقرر\n- **Synonyme:** entscheiden, sich entschließen\n- **Beispiel:** Beide beschlossen, im Herbst wiederzukommen.\n\n##### zufrieden — راضٍ\n- **Synonyme:** glücklich, froh\n- **Beispiel:** Beide fuhren zufrieden nach Hause.\n\n##### plötzlich — فجأة\n- **Synonyme:** unerwartet, auf einmal\n- **Beispiel:** Das Wetter wurde plötzlich kälter.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| im Gebirge wandern | يتجول في الجبال |\n| auf einen Berg steigen | يصعد جبلًا |\n| im Wald Pilze suchen | يبحث عن الفطر في الغابة |\n| auf der Wiese Blumen pflücken | يقطف الورد في المرج |\n| auf der Wiese Picknick machen | يعمل نزهة في المرج |\n| im Park spazieren gehen | يتمشى في الحديقة |\n| auf einem See rudern | يجدف في بحيرة |\n| im Meer schwimmen | يسبح في البحر |\n| am Strand liegen | يستلقي على الشاطئ |\n| auf Wanderwegen wandern | يمشي على ممرات المشي |\n| am Feuer sitzen | يجلس عند النار |\n| zufrieden nach Hause fahren | يعود إلى البيت راضيًا |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | ein kleiner Berg |\n| ganz | كامل | das ganze Tal |\n| kalt | بارد | kälter |\n| dicht | كثيف | dichter Nebel |\n| zufrieden | راضٍ | zufrieden nach Hause |\n| nächste | القادم | die nächste Wanderung |\n| hoch | عالٍ | ein hoher Berg |\n| ruhig | هادئ | ein ruhiger See |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der kleine Berg (مذكر، Nominativ ← -e)\n- die nächste Wanderung (مؤنث، Nominativ ← -e)\n- das ganze Tal (محايد، Akkusativ ← -e)\n- über dem hohen Berg (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي كانت هتاخدها أداة التعريف.\n- ein kleiner Berg (مذكر، Nominativ ← -er)\n- ein ganzes Tal (محايد، Akkusativ ← -es)\n- eine ruhige Wiese (مؤنث، Nominativ ← -e)\n- auf einen hohen Berg (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة (الجمع أو مع كلمات زي viele, zwei, einige):** الصفة بتاخد النهاية القوية.\n- viele hohe Berge (جمع، Nominativ ← -e)\n- zwei kleine Seen (جمع، Akkusativ ← -e)\n- mit einigen alten Freunden (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل *am ... -sten*، والصفات اللي فيها a, o, u بتاخد Umlaut.\n- kalt ← kälter ← am kältesten\n- hoch ← höher ← am höchsten\n- Das Wetter wurde kälter als am Vortag. (الجو بقى أبرد من اليوم اللي قبله)\n- Der Nebel war am dichtesten. (الضباب كان أكثف حاجة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Präteritum der starken Verben\nفي الحكاية المكتوبة بنستخدم الماضي البسيط Präteritum. الأفعال القوية بتغيّر الجذر ومش بتاخد -te: *fahren → fuhr, finden → fand, steigen → stieg, sitzen → saß, sprechen → sprach, liegen → lag*.\n- Sie fuhren mit dem Zug in den Harz. — سافروا بالقطار للهارتس.\n- Sie fanden einen ganzen Korb voll. — لقوا سلة كاملة.\n- Sie stiegen auf einen Berg. — طلعوا جبل.\n- Am Abend saßen sie am Feuer. — بالليل قعدوا عند النار.\n**Hinweis:** في الكلام اليومي الألمان بيفضلوا Perfekt: *Wir sind gewandert.* لكن في النص المكتوب Präteritum هو الأصل.\n\n##### B. Präpositionen mit Dativ bei Ortsangaben\nلما نقول المكان الثابت (Wo?) بنستخدم الداتيف: *im Gebirge, im Wald, auf der Wiese, am Feuer, hinter der Hütte, über dem Berg, an den See (Wohin), in den Harz (Wohin)*.\n- im Gebirge wandern — يتجول في الجبال\n- auf der Wiese Pilze suchen — يبحث عن الفطر في المرج\n- hinter der Hütte — خلف الكوخ\n- in der Hütte ein Picknick machen — يعمل نزهة في الكوخ\n- am Feuer sitzen — يجلس عند النار\n**Hinweis:** *hinter, über, unter, vor, neben, zwischen* كلهم زيهم زي *in, an, auf*: داتيف للمكان الثابت، ونصب للحركة.\n\n##### C. Nebensätze mit weil und obwohl\n*weil* بتدي السبب، و*obwohl* بتدي التناقض («رغم إن»). في الاتنين الفعل المصرّف بيروح لآخر الجملة.\n- Sie kehrten früher zurück, weil das Wetter kälter wurde. — رجعوا بدري لأن الجو بقى أبرد.\n- Obwohl es kalt war, gingen sie wandern. — رغم إن الجو كان ساقع، راحوا يتمشوا.\n- Weil sie müde waren, schliefen sie früh. — لأنهم كانوا تعبانين، ناموا بدري.\n- Obwohl der Nebel dicht war, fuhren sie nach Hause. — رغم إن الشبورة كانت تقيلة، رجعوا البيت.\n**Hinweis:** لو *obwohl* في الأول، الجملة الرئيسية بتبدأ بالفعل: *Obwohl es kalt war, gingen sie wandern.*\n\n##### D. Konnektoren: deshalb, trotzdem, außerdem\n*deshalb* معناها «عشان كده» (نتيجة)، *trotzdem* معناها «مع ذلك» (تناقض)، *außerdem* معناها «وكمان». التلاتة بيعملوا نفس الشغل: الفعل بييجي بعدهم على طول.\n- Es wurde kalt, deshalb kehrten sie zurück. — الجو برد، عشان كده رجعوا.\n- Es war kalt, trotzdem wanderten sie weiter. — كان ساقع، مع ذلك كمّلوا المشي.\n- Sie machten ein Picknick, außerdem fotografierten sie den See. — عملوا نزهة، وكمان صوّروا البحيرة.\n**Hinweis:** *deshalb* و*trotzdem* بياخدوا الترتيب: كلمة الربط + فعل + فاعل. و*denn* عكسهم: بعدها الترتيب عادي زي الجملة الرئيسية."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wir wandern gern im Gebirge. | نحب التجول في الجبال. |\n| Ich suche im Wald Pilze. | أبحث عن الفطر في الغابة. |\n| Auf der Wiese machen wir ein Picknick. | في المرج نعمل نزهة طعام. |\n| Wir gehen im Park spazieren. | نتمشى في الحديقة العامة. |\n| Er steigt auf einen Berg. | هو يصعد جبلًا. |\n| Am Wochenende fahren wir an den See. | في نهاية الأسبوع نذهب إلى البحيرة. |\n| Im Meer kann man schwimmen und tauchen. | في البحر يمكن السباحة والغوص. |\n| Am Strand liegen wir in der Sonne. | على الشاطئ نستلقي في الشمس. |\n| Auf dem See kann man rudern. | في البحيرة يمكن التجديف. |\n| Die Landschaft ist wunderschön. | المنظر الطبيعي جميل جدًا. |\n| Das Wetter war kalt und neblig. | كان الطقس باردًا ومليئًا بالضباب. |\n| Wir sind auf einem Wanderweg gelaufen. | مشينا على ممر للمشي. |\n| Am Abend saßen wir am Feuer. | في المساء جلسنا عند النار. |\n| Es hat uns sehr gut gefallen. | أعجبنا الأمر كثيرًا. |\n| Wir kommen im Herbst wieder. | سنعود في الخريف. |\n| Die Natur ist hier noch unberührt. | الطبيعة هنا ما زالت بكرًا. |\n| Man hört nur die Vögel im Wald. | لا تسمع إلا الطيور في الغابة. |\n| Ich brauche Ruhe in der Natur. | أحتاج الهدوء في الطبيعة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Zwei Geschwister wandern ein Wochenende im Harz und fahren zufrieden zurück.\nB. Zwei Geschwister verirren sich im Nebel und rufen die Bergwacht.\nC. Eine Familie baut im Harz eine neue Hütte am See.\nD. Ein Lehrer erklärt seinen Schülern die Tiere des Waldes.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wohin fuhren Lena und ihr Bruder?\n- Wie kamen sie dorthin, und was wollten sie machen?\n- Was suchten sie am ersten Morgen, und was fanden sie?\n- Was konnten sie vom Berg aus sehen?\n- Warum kehrten sie früher zurück, und was machten sie dann?\n- Wie war das Wetter am Sonntag, und was beschlossen sie am Ende?\n\n##### Context Clues\n- **Hütte** – من السياق: بيت صغير في الجبل، ناموا فيه وعملوا أكلهم جوّه.\n- **Nebel** – من السياق: حاجة بتغطي الجبل وتمنع الرؤية، ومرتبطة بالجو البارد.\n- **dichter** – من السياق: صفة تصف الضباب، ومعناها إنه تقيل ومش شفاف.\n- **wiederzukommen** – من السياق: قرار في آخر النص، معناه إنهم راجعين تاني بعدين."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Warst du schon einmal in den Bergen oder am Meer?\n- Was machst du lieber: wandern, schwimmen oder am Strand liegen?\n- Wie ist die Landschaft in deiner Region?\n- Welche Jahreszeit gefällt dir in der Natur am besten, und warum?\n- Warst du in Deutschland schon einmal im Wald oder an einem See?\n- Was nimmst du für einen Tagesausflug mit?\n- Warum brauchen viele Menschen Zeit in der Natur?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Ausflug in die Natur. Wohin bist du gefahren? Wie war das Wetter? Was hast du dort gemacht, und mit wem warst du unterwegs? Was hat dir am besten gefallen? Sprich in ganzen Sätzen, benutze das Präteritum und mindestens zwei Nebensätze mit *weil* oder *obwohl*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن رحلة في الطبيعة. رحت فين؟ الجو كان عامل إيه؟ عملت إيه هناك، وكنت مع مين؟ وإيه أكتر حاجة عجبتك؟ اتكلم بجمل كاملة، واستخدم الماضي البسيط (Präteritum) وجملتين على الأقل بـ *weil* أو *obwohl*.\n\n##### Hilfreiche Sätze\n- Letztes Wochenende bin ich in die Berge gefahren.\n- Das Wetter war kalt und neblig.\n- Wir sind auf einem Wanderweg gelaufen.\n- Am Abend saßen wir am Feuer.\n- Die Landschaft war wunderschön.\n- Am besten hat mir der See gefallen.\n- Ich möchte im Herbst wieder hinfahren.\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Gebirge“?",
+          "options": [
+            "البحيرة",
+            "الجبال",
+            "الشاطئ",
+            "الغابة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الجبال"
+        },
+        {
+          "questionDe": "Was bedeutet „die Wiese“?",
+          "options": [
+            "المرج",
+            "النار",
+            "الكوخ",
+            "الضباب"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المرج"
+        },
+        {
+          "questionDe": "Was bedeutet „wandern“?",
+          "options": [
+            "يصطاد",
+            "يتجول / يمشي في مسارات",
+            "يغوص",
+            "يجدف"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يتجول / يمشي في مسارات"
+        },
+        {
+          "questionDe": "„Letztes Wochenende ___ sie mit dem Zug in den Harz.“",
+          "options": [
+            "fahren",
+            "fuhren",
+            "fährt",
+            "gefahren"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "fuhren"
+        },
+        {
+          "questionDe": "„Sie stiegen ___ einen kleinen Berg.“",
+          "options": [
+            "auf",
+            "auf dem",
+            "an",
+            "über dem"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "auf"
+        },
+        {
+          "questionDe": "„Am Abend saßen sie lange ___ Feuer.“",
+          "options": [
+            "ans",
+            "am",
+            "in den",
+            "auf das"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "am"
+        },
+        {
+          "questionDe": "„___ das Wetter kälter wurde, kehrten sie früher zurück.“",
+          "options": [
+            "Obwohl",
+            "Weil",
+            "Trotzdem",
+            "Dass"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Weil"
+        },
+        {
+          "questionDe": "„Es war kalt, ___ wanderten sie weiter.“",
+          "options": [
+            "weil",
+            "deshalb",
+            "trotzdem",
+            "dass"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "trotzdem"
+        },
+        {
+          "questionDe": "„Sie beschlossen, im Herbst wieder___kommen.“",
+          "options": [
+            "zu",
+            "ge",
+            "be",
+            "an"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Obwohl der Nebel dicht war, fuhren sie zufrieden nach Hause.",
+            "Obwohl der Nebel dicht war, sie fuhren zufrieden nach Hause.",
+            "Obwohl der Nebel war dicht, fuhren sie zufrieden nach Hause.",
+            "Obwohl war der Nebel dicht, sie fuhren zufrieden nach Hause."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Obwohl der Nebel dicht war, fuhren sie zufrieden nach Hause."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "13",
+    "mainDe": "Natur, Umwelt und Wetter",
+    "mainAr": "الطبيعة والبيئة والطقس",
+    "subId": "13-02",
+    "subDe": "Landschaft und Natur",
+    "subAr": ""
+  }
+}

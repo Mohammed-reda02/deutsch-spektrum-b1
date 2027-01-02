@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-06",
+  "titleDe": "Tagesablauf, alltägliche Aktivitäten – Über die Vergangenheit berichten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "gestern-war-alles-anders",
+      "titleDe": "Gestern war alles anders",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Gestern ist Jonas erst um neun aufgestanden, weil sein Wecker nicht geklingelt hat. Er hat Kaffee gekocht, zwei E-Mails geschrieben und danach seine Mutter angerufen. Am Nachmittag ist er mit dem Rad in die Stadt gefahren und hat im Supermarkt eingekauft. Um vier Uhr hat er eine Stunde für die Prüfung gelernt, obwohl er sehr müde war. Abends hat er einen Krimi gelesen und dabei eine Currywurst gegessen. Danach ist er noch ausgegangen und erst um Mitternacht ins Bett gegangen.",
+          "ar": "أمس استيقظ يوناس في التاسعة فقط، لأن منبّهه لم يرنّ. أعدّ القهوة، وكتب رسالتين إلكترونيتين، ثم اتصل بأمه. بعد الظهر ذهب بالدراجة إلى المدينة واشترى من السوبر ماركت. في الساعة الرابعة درس ساعة واحدة من أجل الامتحان، رغم أنه كان متعبًا جدًا. في المساء قرأ رواية بوليسية وأكل في الوقت نفسه سجقًا بالكاري. بعد ذلك خرج مرة أخرى، ولم يذهب إلى النوم إلا في منتصف الليل."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Gestern ist Jonas erst um neun aufgestanden, weil sein Wecker nicht geklingelt hat.",
+          "translationAr": "أمس استيقظ يوناس في التاسعة فقط، لأن منبّهه لم يرنّ.",
+          "keyItems": [
+            "إمبارح يونس صحى الساعة 9 بس، لأن المنبّه بتاعه ما رنّش.",
+            "ist ... aufgestanden = Perfekt مع sein، لأن الفعل حركة من وضع لوضع.",
+            "erst هنا معناها «بس / لحد»، مش «الأول».",
+            "في جملة weil الفعل المساعد hat راح الآخر، والـge- دخلت وسط الفعل المنفصل."
+          ],
+          "newExamples": [
+            {
+              "de": "Gestern ist Sara erst um zehn aufgestanden, weil ihr Wecker nicht geklingelt hat.",
+              "ar": "إمبارح سارة صحيت الساعة 10 بس، لأن المنبّه بتاعها ما رنّش.",
+              "focus": ""
+            },
+            {
+              "de": "Gestern ist Tom erst um elf aufgestanden, weil sein Handy keinen Ton hatte.",
+              "ar": "إمبارح توم صحى الساعة 11 بس، لأن موبايله ما كانش فيه صوت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Er hat Kaffee gekocht, zwei E-Mails geschrieben und danach seine Mutter angerufen.",
+          "translationAr": "أعدّ القهوة، وكتب رسالتين إلكترونيتين، ثم اتصل بأمه.",
+          "keyItems": [
+            "عمل قهوة، وكتب إيميلين، وبعد كده اتصل بأمه.",
+            "hat ... gekocht وhat ... geschrieben: hat اتقالت مرة واحدة وبتنطبق على الأفعال كلها.",
+            "angerufen: الفعل المنفصل anrufen بياخد ge- بين البادئة والجذر.",
+            "danach معناها «بعد كده»، وبتنظم ترتيب الأحداث."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie hat Tee gekocht, drei Nachrichten geschrieben und danach ihre Schwester angerufen.",
+              "ar": "عملت شاي، وكتبت ثلاث رسايل، وبعد كده اتصلت بأختها.",
+              "focus": ""
+            },
+            {
+              "de": "Er hat Suppe gekocht, zwei Berichte geschrieben und danach seinen Chef angerufen.",
+              "ar": "عمل شوربة، وكتب تقريرين، وبعد كده اتصل بمديره.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Am Nachmittag ist er mit dem Rad in die Stadt gefahren und hat im Supermarkt eingekauft.",
+          "translationAr": "بعد الظهر ذهب بالدراجة إلى المدينة واشترى من السوبر ماركت.",
+          "keyItems": [
+            "بعد الضهر ركب العجلة وراح المدينة، واشترى من السوبر ماركت.",
+            "ist ... gefahren مع sein، لأن fahren حركة من مكان لمكان.",
+            "in die Stadt حركة (Wohin؟) عشان كده النصب.",
+            "eingekauft فعل منفصل، والـge- دخلت بين ein والجذر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Vormittag ist sie mit dem Bus zum Markt gefahren und hat dort eingekauft.",
+              "ar": "قبل الضهر ركبت الباص وراحت السوق واشترت من هناك.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend ist er mit dem Auto zum See gefahren und hat dort fotografiert.",
+              "ar": "بالليل ركب العربية وراح البحيرة وصوّر هناك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Um vier Uhr hat er eine Stunde für die Prüfung gelernt, obwohl er sehr müde war.",
+          "translationAr": "في الساعة الرابعة درس ساعة واحدة من أجل الامتحان، رغم أنه كان متعبًا جدًا.",
+          "keyItems": [
+            "الساعة 4 ذاكر ساعة للامتحان، مع إنه كان تعبان جدًا.",
+            "obwohl معناها «رغم إن»، والفعل بيروح آخر الجملة.",
+            "war = Präteritum من sein، ودي الحالة اللي بنستخدم فيها الماضي البسيط في الكلام.",
+            "für die Prüfung lernen تعبير ثابت معناه «يذاكر للامتحان»."
+          ],
+          "newExamples": [
+            {
+              "de": "Um sechs Uhr hat sie zwei Stunden für die Prüfung gelernt, obwohl sie sehr müde war.",
+              "ar": "الساعة 6 ذاكرت ساعتين للامتحان، مع إنها كانت تعبانة جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Um acht Uhr hat er eine Stunde für den Kurs gelernt, obwohl er Kopfschmerzen hatte.",
+              "ar": "الساعة 8 ذاكر ساعة للكورس، مع إنه كان عنده صداع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Abends hat er einen Krimi gelesen und dabei eine Currywurst gegessen.",
+          "translationAr": "في المساء قرأ رواية بوليسية وأكل في الوقت نفسه سجقًا بالكاري.",
+          "keyItems": [
+            "بالليل قرأ رواية بوليسية، وأكل في نفس الوقت سجق بالكاري.",
+            "dabei معناها «في نفس الوقت / وهو بيعمل كده»، وبتربط نشاطين مع بعض.",
+            "gelesen وgegessen أفعال قوية، والـge- في أول الكلمة.",
+            "einen Krimi في النصب، لأنه مفعول."
+          ],
+          "newExamples": [
+            {
+              "de": "Abends hat sie einen Roman gelesen und dabei einen Tee getrunken.",
+              "ar": "بالليل قرأت رواية، وشربت في نفس الوقت شاي.",
+              "focus": ""
+            },
+            {
+              "de": "Mittags hat er eine Zeitung gelesen und dabei einen Salat gegessen.",
+              "ar": "وقت الضهر قرأ جريدة، وأكل في نفس الوقت سلطة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Danach ist er noch ausgegangen und erst um Mitternacht ins Bett gegangen.",
+          "translationAr": "بعد ذلك خرج مرة أخرى، ولم يذهب إلى النوم إلا في منتصف الليل.",
+          "keyItems": [
+            "بعد كده خرج تاني، وما راحش ينام غير الساعة 12 بالليل.",
+            "ausgehen حركة، عشان كده Perfekt بـsein: ist ... ausgegangen.",
+            "ins Bett gehen كمان حركة: ist ... gegangen.",
+            "erst um Mitternacht معناها «لحد نص الليل»، وnoch معناها «كمان»."
+          ],
+          "newExamples": [
+            {
+              "de": "Danach ist sie noch ausgegangen und erst um zwei ins Bett gegangen.",
+              "ar": "بعد كده خرجت تاني، وما راحت تنام غير الساعة 2.",
+              "focus": ""
+            },
+            {
+              "de": "Danach ist er noch zu einem Freund gegangen und erst um elf nach Hause gekommen.",
+              "ar": "بعد كده راح لصاحبه، وما رجعش البيت غير الساعة 11.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Vergangenheit — الماضي\n- **Synonyme:** die frühere Zeit, das Gewesene\n- **Beispiel:** Der Text berichtet über die Vergangenheit, nämlich über den gestrigen Tag.\n\n##### der Krimi — رواية بوليسية\n- **Erklärung:** ein spannendes Buch oder Film über ein Verbrechen\n- **Beispiel:** Abends hat er einen Krimi gelesen.\n\n##### dabei — أثناء ذلك\n- **Synonyme:** gleichzeitig, währenddessen\n- **Beispiel:** Er hat einen Krimi gelesen und dabei eine Currywurst gegessen.\n\n##### die Currywurst — سجق بالكاري\n- **Erklärung:** eine deutsche Wurst mit Ketchup und Currypulver\n- **Beispiel:** Dabei hat er eine Currywurst gegessen.\n\n##### ausgehen — يخرج (للترفيه)\n- **Synonyme:** weggehen, fortgehen\n- **Beispiel:** Danach ist er noch ausgegangen.\n\n##### die Mitternacht — منتصف الليل\n- **Erklärung:** zwölf Uhr in der Nacht\n- **Beispiel:** Erst um Mitternacht ist er ins Bett gegangen.\n\n##### obwohl — رغم أن\n- **Synonyme:** obgleich, obzwar\n- **Beispiel:** Er hat eine Stunde für die Prüfung gelernt, obwohl er sehr müde war.\n\n##### das Rad — الدراجة\n- **Synonyme:** das Fahrrad, der Drahtesel\n- **Beispiel:** Am Nachmittag ist er mit dem Rad in die Stadt gefahren.\n\n##### der Bericht — التقرير\n- **Synonyme:** die Meldung, die Darstellung\n- **Beispiel:** Er hat einen kurzen Bericht über seinen Tag geschrieben.\n\n##### stattfinden — يُقام / يحدث\n- **Synonyme:** passieren, ablaufen\n- **Beispiel:** Die Besprechung hat gestern leider nicht stattgefunden.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| um sieben Uhr aufstehen | يصحى الساعة 7 |\n| Kaffee kochen | يعدّ قهوة |\n| eine E-Mail schreiben | يكتب إيميل |\n| die Mutter anrufen | يتصل بالأم |\n| in die Stadt fahren | يروح المدينة |\n| im Supermarkt einkaufen | يشتري من السوبر ماركت |\n| für die Prüfung lernen | يذاكر للامتحان |\n| einen Krimi lesen | يقرأ رواية بوليسية |\n| eine Currywurst essen | ياكل سجق بالكاري |\n| ausgehen | يخرج |\n| ins Bett gehen | يروح ينام |\n| fernsehen | يتفرج على التلفاز |\n| Musik hören | يسمع موسيقى |\n| einen Film sehen | يشاهد فيلم |\n| ein Bild malen | يرسم صورة |\n| auf Englisch telefonieren | يتكلم في التليفون بالإنجليزي |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| müde | تعبان | er war sehr müde |\n| letzt | اللي فات | letzte Woche |\n| spät | متأخر | spät ins Bett gehen |\n| ganz | كل | den ganzen Tag |\n| voll | كامل | ein voller Tag |\n| frei | فاضي | einen freien Tag haben |\n| kurz | قصير | eine kurze Pause |\n| ruhig | هادي | ein ruhiger Abend |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، و*-en* في الحالات التانية.\n- der letzte Freitag (مذكر، Nominativ ← -e)\n- die ganze Woche (مؤنث، Akkusativ ← -e)\n- den ganzen Tag (مذكر، Akkusativ ← -en)\n- am ruhigen Abend (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein ruhiger Abend (مذكر، Nominativ ← -er)\n- eine kurze Pause (مؤنث، Akkusativ ← -e)\n- einen freien Tag (مذكر، Akkusativ ← -en)\n- nach einem langen Tag (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige):** الصفة بتاخد نهاية قوية.\n- viele müde Kollegen (جمع، Nominativ ← -e)\n- an freien Tagen (جمع، Dativ ← -en)\n- lange Abende (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والمقارنة بـ*als*، والتفضيل بـ*am ... -sten*.\n- spät ← später ← am spätesten\n- Gestern bin ich später aufgestanden als sonst. (إمبارح صحيت متأخر عن العادي)\n- Der Montag war der längste Tag der Woche. (الاتنين كان أطول يوم في الأسبوع)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Perfekt mit haben oder sein\nالـPerfekt هو الزمن اللي بنحكي بيه عن الماضي في الكلام اليومي، وبنختار *haben* أو *sein* حسب نوع الفعل.\n- **sein** مع أفعال الحركة والتحول: *gehen, fahren, aufstehen, einschlafen, werden, bleiben*\n- **haben** مع باقي الأفعال: *kochen, schreiben, lesen, essen, lernen, arbeiten*\n- Ich **bin** um sieben aufgestanden. — صحيت الساعة 7.\n- Ich **habe** Kaffee gekocht. — عملت قهوة.\n- Er **ist** ins Bett gegangen. — راح ينام.\n- Sie **hat** einen Krimi gelesen. — قرأت رواية بوليسية.\n**Hinweis:** *bleiben* و*sein* كمان بياخدوا *sein*: *Ich bin zu Hause geblieben.*\n\n##### B. Partizip II bilden\nالجزء التاني من الفعل ليه ثلاث طرق أساسية.\n- **منتظم:** ge + الجذر + t ← *kochen → gekocht*, *lernen → gelernt*, *einkaufen → eingekauft*\n- **قوي:** ge + جذر متغير + en ← *lesen → gelesen*, *essen → gegessen*, *schreiben → geschrieben*, *fahren → gefahren*\n- **منفصل:** البادئة + ge + الجذر ← *anrufen → angerufen*, *aufstehen → aufgestanden*, *ausgehen → ausgegangen*\n- **بدون ge-:** الأفعال اللي بتبدأ بـ*be-, ver-, er-, ent-* ← *besuchen → besucht*, *präsentieren → präsentiert*, *verlieren → verloren*\n**Hinweis:** الأفعال على *-ieren* مش بتاخد *ge-*: *telefoniert*, *studiert*, *funktioniert*.\n\n##### C. Präteritum von sein, haben und Modalverben\nفي الكلام اليومي بنستخدم Perfekt، لكن *sein* و*haben* والمودال بيبقوا في Präteritum غالبًا.\n- ich **war** – du warst – er **war** – wir **waren** – ihr wart – sie **waren**\n- ich **hatte** – du hattest – er **hatte** – wir **hatten** – ihr hattet – sie **hatten**\n- ich **musste**, **konnte**, **wollte**, **durfte**, **sollte**\n- Er **war** sehr müde, deshalb **hat** er nicht gelernt. — كان تعبان جدًا، عشان كده ما ذاكرش.\n- Ich **hatte** keine Zeit, aber ich **musste** arbeiten. — ما كانش عندي وقت، لكن كان لازم أشتغل.\n**Hinweis:** *Ich habe müde gewesen* غلط. الصح: *Ich war müde.*\n\n##### D. Zeitangaben für die Vergangenheit\nعشان تحكي عن الماضي، لازم تعرف الظروف والأدوات اللي بتحدد الوقت.\n- **gestern / vorgestern** — إمبارح / أول إمبارح.\n- **letzte Woche / letzten Monat / letztes Jahr** — الأسبوع / الشهر / السنة اللي فاتوا.\n- **vor drei Tagen** — من ثلاث أيام.\n- **damals** — ساعتها / زمان.\n- **früher** — زمان (في الماضي البعيد).\n- *Vor drei Tagen habe ich meine Tante besucht.* — من 3 أيام زرت خالتي.\n**Hinweis:** *vor* + Dativ للوقت اللي فات، و*in* + Dativ للمستقبل: *in drei Tagen* (بعد 3 أيام)."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Martina ist um 7 Uhr aufgestanden. | مارتينا صحيت الساعة 7. |\n| Um 7.30 hat sie gefrühstückt. | الساعة 7:30 فطرت. |\n| Danach hat sie Gymnastik gemacht. | بعد كده عملت رياضة. |\n| Um 8 ist sie ins Büro gefahren. | الساعة 8 راحت المكتب. |\n| Dort hat sie gearbeitet. | اشتغلت هناك. |\n| Sie hat Daten analysiert. | حللت بيانات. |\n| Sie hat E-Mails und Berichte geschrieben. | كتبت إيميلات وتقارير. |\n| Sie hat Kollegen angerufen. | اتصلت بالزمايل. |\n| Sie hatte eine Besprechung. | كان عندها اجتماع. |\n| Die Besprechung hat eine Stunde gedauert. | الاجتماع خد ساعة. |\n| Danach hat sie eingekauft. | بعد كده اشترت. |\n| Er hat Vorlesungen besucht. | حضر محاضرات. |\n| Abends hat er für die Prüfung gelernt. | بالليل ذاكر للامتحان. |\n| Danach ist er ausgegangen. | بعد كده خرج. |\n| Ich habe Musik gehört. | سمعت موسيقى. |\n| Ich habe einen Film gesehen. | شاهدت فيلم. |\n| Gestern war alles anders. | إمبارح كان كل حاجة مختلفة. |\n| Ich bin früh ins Bett gegangen. | رحت أنام بدري. |\n| Vor drei Tagen war ich krank. | من 3 أيام كنت عيان. |\n| Letzte Woche hatte ich viel Arbeit. | الأسبوع اللي فات كان عندي شغل كتير. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Jonas sucht einen neuen Wecker für seinen Alltag.\nB. Jonas berichtet, was er gestern anders gemacht hat als sonst.\nC. Jonas erklärt, wie man eine Currywurst kocht.\nD. Jonas fährt jeden Tag mit dem Rad zur Arbeit.\n\n##### Aufgabe 2: Detailfragen\n- Wann ist Jonas gestern aufgestanden, und warum?\n- Was hat er am Vormittag gemacht?\n- Wohin ist er am Nachmittag gefahren, und wie?\n- Wie lange hat er für die Prüfung gelernt?\n- Was hat er abends gemacht?\n- Wann ist er ins Bett gegangen?\n\n##### Context Clues\n- **erst um neun** – من السياق: وقت متأخر مع *erst*، يعني النوم كان أطول من العادة.\n- **obwohl** – من السياق: الكلمة بتربط حاجة متعبة بحاجة تانية حصلت رغمها.\n- **dabei** – من السياق: بتربط نشاطين حصلوا في نفس الوقت.\n- **Mitternacht** – من السياق: آخر الوقت في اليوم، وبعدها بيبدأ يوم جديد."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wann bist du gestern aufgestanden?\n- Was hast du gestern gegessen und getrunken?\n- Wohin bist du gestern gefahren oder gegangen?\n- Wie lange hast du gestern gelernt oder gearbeitet?\n- Was hast du am Abend gemacht?\n- Wann bist du ins Bett gegangen?\n- Was war gestern anders als sonst?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, was du gestern gemacht hast. Benutze das Perfekt mit *haben* und mit *sein*, mindestens drei trennbare Verben im Perfekt (*aufgestanden, eingekauft, angerufen*) und zwei Zeitangaben wie *zuerst* und *danach*. Erzähl auch, was du nicht gemacht hast.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن اللي عملته إمبارح. استخدم الـPerfekt مع *haben* و*sein*، وثلاثة أفعال منفصلة في الـPerfekt على الأقل (*aufgestanden, eingekauft, angerufen*)، وظرفين زي *zuerst* و*danach*. واحكِ كمان حاجة ما عملتهاش.\n\n##### Hilfreiche Sätze\n- Gestern bin ich um ... aufgestanden.\n- Zuerst habe ich ... , danach habe ich ...\n- Am Nachmittag bin ich in die Stadt gefahren.\n- Ich habe zwei Stunden für ... gelernt.\n- Abends habe ich einen Film gesehen.\n- Danach bin ich noch ausgegangen.\n- Ich bin erst um ... ins Bett gegangen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Prüfung“?",
+          "options": [
+            "الامتحان",
+            "الرواية",
+            "العجلة",
+            "التقرير"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الامتحان"
+        },
+        {
+          "questionDe": "Was bedeutet „obwohl“?",
+          "options": [
+            "لأن",
+            "رغم أن",
+            "بعد أن",
+            "قبل أن"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "رغم أن"
+        },
+        {
+          "questionDe": "Was bedeutet „ausgehen“?",
+          "options": [
+            "يشتري",
+            "يخرج",
+            "ينام",
+            "يقرأ"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يخرج"
+        },
+        {
+          "questionDe": "„Gestern ___ er erst um neun aufgestanden.“",
+          "options": [
+            "hat",
+            "ist",
+            "war",
+            "hatte"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ist"
+        },
+        {
+          "questionDe": "„Er hat einen Krimi ___.“",
+          "options": [
+            "lesen",
+            "gelesen",
+            "gelesesen",
+            "gelest"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "gelesen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er hat Kaffee gekocht und seine Mutter angerufen.",
+            "Er hat Kaffee gekochen und seine Mutter geruft.",
+            "Er ist Kaffee gekocht und hat seine Mutter angerufen.",
+            "Er hat Kaffee gekocht und seine Mutter gerufen an."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Er hat Kaffee gekocht und seine Mutter angerufen."
+        },
+        {
+          "questionDe": "„___ drei Tagen war ich krank.“",
+          "options": [
+            "In",
+            "Vor",
+            "Seit",
+            "Nach"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Vor"
+        },
+        {
+          "questionDe": "Welche Form ist richtig: „Ich ___ sehr müde.“",
+          "options": [
+            "habe gewesen",
+            "war",
+            "bin gewesen",
+            "hatte gewesen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "war"
+        },
+        {
+          "questionDe": "„Die Besprechung hat eine Stunde ___.“",
+          "options": [
+            "gedauert",
+            "gedauern",
+            "gedauertet",
+            "dauern"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "gedauert"
+        },
+        {
+          "questionDe": "Welches Verb bildet das Perfekt mit „sein“?",
+          "options": [
+            "kochen",
+            "lesen",
+            "fahren",
+            "schreiben"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "fahren"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-06",
+    "subDe": "Tagesablauf, alltägliche Aktivitäten – Über die Vergangenheit berichten",
+    "subAr": ""
+  }
+}

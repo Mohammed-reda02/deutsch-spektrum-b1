@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-13",
+  "titleDe": "Tagesablauf",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "von-halb-sechs-bis-sieben",
+      "titleDe": "Von halb sechs bis sieben",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Frau Kaya steht jeden Morgen um halb sechs auf, weil ihre Schicht im Krankenhaus in Essen um sieben Uhr beginnt. Zuerst duscht sie sich, zieht sich an und frühstückt in der Küche mit ihrer Tochter, die noch zur Schule geht. Um Viertel nach sechs fährt sie mit dem Bus zur Klinik und bereitet sich dort auf die Übergabe vor. Nach der Übergabe unterhält sie sich mit den Ärzten über die neuen Patientinnen und Patienten und bereitet die Medikamente vor. Am Nachmittag entspannt sie sich eine halbe Stunde im Pausenraum, bevor sie wieder auf die Station geht. Abends sagt sie oft, dass sie sich nach der Arbeit nur noch hinsetzen und ausruhen möchte.",
+          "ar": "تستيقظ السيدة كايا كل صباح في الخامسة والنصف، لأن نوبتها في المستشفى في إيسن تبدأ في السابعة. أولًا تستحم وتلبس ملابسها وتتناول الفطور في المطبخ مع ابنتها التي ما زالت تذهب إلى المدرسة. وفي السادسة والربع تذهب بالحافلة إلى المستشفى وتستعد هناك لتسليم العمل. وبعد التسليم تتحدث مع الأطباء عن المريضات والمرضى الجدد وتحضّر الأدوية. وبعد الظهر تسترخي نصف ساعة في غرفة الاستراحة قبل أن تعود إلى القسم. وفي المساء تقول كثيرًا إنها بعد العمل لا تريد إلا أن تجلس وترتاح."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Frau Kaya steht jeden Morgen um halb sechs auf, weil ihre Schicht im Krankenhaus in Essen um sieben Uhr beginnt.",
+          "translationAr": "تستيقظ السيدة كايا كل صباح في الخامسة والنصف، لأن نوبتها في المستشفى في إيسن تبدأ في السابعة.",
+          "keyItems": [
+            "السيدة كايا بتصحى كل صباح الساعة 5:30، لأن شيفتها في مستشفى إيسن بتبدأ الساعة 7.",
+            "aufstehen فعل منفصل: steht في المكان التاني وauf في آخر الجملة الرئيسية.",
+            "jeden Morgen نصب، لأنها إجابة سؤال «إمتى» المتكررة.",
+            "halb sechs بالألماني معناها 5:30، مش 6:30."
+          ],
+          "newExamples": [
+            {
+              "de": "Herr Omar steht jeden Werktag um fünf Uhr auf, weil seine Arbeit in der Bäckerei um sechs Uhr beginnt.",
+              "ar": "السيد عمر بيصحى كل يوم شغل الساعة 5، لأن شغله في الفرن بيبدأ الساعة 6.",
+              "focus": ""
+            },
+            {
+              "de": "Die Studentin steht jeden Tag um sieben Uhr auf, weil ihr Kurs an der Uni um acht Uhr beginnt.",
+              "ar": "الطالبة بتصحى كل يوم الساعة 7، لأن كورسها في الجامعة بيبدأ الساعة 8.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Zuerst duscht sie sich, zieht sich an und frühstückt in der Küche mit ihrer Tochter, die noch zur Schule geht.",
+          "translationAr": "أولًا تستحم وتلبس ملابسها وتتناول الفطور في المطبخ مع ابنتها التي ما زالت تذهب إلى المدرسة.",
+          "keyItems": [
+            "في الأول بتستحم وتلبس هدومها وتفطر في المطبخ مع بنتها اللي لسه بتروح المدرسة.",
+            "sich duschen وsich anziehen أفعال انعكاسية، والضمير sich بيرجع على الفاعل.",
+            "zieht sich an فعل منفصل وكمان انعكاسي: الضمير في النص والبادئة في الآخر.",
+            "die noch zur Schule geht جملة وصف للبنت، والفعل في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Zuerst wäscht er sich, zieht sich an und frühstückt in der Küche mit seinem Sohn, der noch nicht arbeiten geht.",
+              "ar": "في الأول بيغسل وشه ويلبس هدومه ويفطر في المطبخ مع ابنه اللي لسه مابيشتغلش.",
+              "focus": ""
+            },
+            {
+              "de": "Zuerst duscht sie sich, zieht sich an und frühstückt auf dem Balkon mit ihrer Schwester, die noch studiert.",
+              "ar": "في الأول بتستحم وتلبس هدومها وتفطر على الشرفة مع أختها اللي لسه بتدرس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Um Viertel nach sechs fährt sie mit dem Bus zur Klinik und bereitet sich dort auf die Übergabe vor.",
+          "translationAr": "وفي السادسة والربع تذهب بالحافلة إلى المستشفى وتستعد هناك لتسليم العمل.",
+          "keyItems": [
+            "الساعة 6:15 بتروح بالأتوبيس للمستشفى، وبتستعد هناك لتسليم الشيفت.",
+            "Um Viertel nach sechs وقت محدد، وum هي اللي بتجي مع الساعة.",
+            "sich vorbereiten auf فعل انعكاسي، وauf بتاخد نصب مع الفعل ده.",
+            "bereitet … vor فعل منفصل، فالبادئة vor راحت للآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Um Viertel vor sieben fährt er mit dem Fahrrad zur Schule und bereitet sich dort auf den Unterricht vor.",
+              "ar": "الساعة 6:45 بيروح بالعجلة للمدرسة وبيستعد هناك للحصة.",
+              "focus": ""
+            },
+            {
+              "de": "Um zwanzig nach acht fährt sie mit dem Zug zum Büro und bereitet sich dort auf die Besprechung vor.",
+              "ar": "الساعة 8:20 بتروح بالقطر للمكتب وبتستعد هناك للاجتماع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Nach der Übergabe unterhält sie sich mit den Ärzten über die neuen Patientinnen und Patienten und bereitet die Medikamente vor.",
+          "translationAr": "وبعد التسليم تتحدث مع الأطباء عن المريضات والمرضى الجدد وتحضّر الأدوية.",
+          "keyItems": [
+            "بعد التسليم بتتكلم مع الدكاترة عن المرضى الجدد، وبتجهّز الأدوية.",
+            "sich unterhalten mit … über … فعل انعكاسي بحرفين: mit للشخص وüber للموضوع.",
+            "Nach der Übergabe داتيف، لأن nach بتاخد داتيف دايمًا.",
+            "Patientinnen und Patienten الشكل الكامل بيذكر المؤنث والمذكر، ومش تكرار."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach dem Essen unterhält er sich mit den Kollegen über die neuen Regeln und bereitet die Unterlagen für morgen vor.",
+              "ar": "بعد الأكل بيتكلم مع الزمايل عن القواعد الجديدة وبيجهّز أوراق بكرة.",
+              "focus": ""
+            },
+            {
+              "de": "Nach der Pause unterhält sie sich mit der Chefin über die neuen Aufgaben und bereitet die Liste für das Team vor.",
+              "ar": "بعد البريك بتتكلم مع المديرة عن المهام الجديدة وبتجهّز اللستة للفريق.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Nachmittag entspannt sie sich eine halbe Stunde im Pausenraum, bevor sie wieder auf die Station geht.",
+          "translationAr": "وبعد الظهر تسترخي نصف ساعة في غرفة الاستراحة قبل أن تعود إلى القسم.",
+          "keyItems": [
+            "بعد الضهر بتستريح نص ساعة في غرفة البريك، قبل ما ترجع تاني للقسم.",
+            "sich entspannen انعكاسي، والضمير في المكان اللي بعده على طول.",
+            "bevor جملة زمنية، والفعل geht بيروح لآخرها.",
+            "eine halbe Stunde نصب، لأنها مدة مش وقت محدد."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Vormittag entspannt er sich eine Viertelstunde im Büro, bevor er wieder ans Telefon geht.",
+              "ar": "قبل الضهر بيرتاح ربع ساعة في المكتب، قبل ما يرجع للتليفون تاني.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend entspannt sie sich eine Stunde im Wohnzimmer, bevor sie wieder an den Computer geht.",
+              "ar": "بالليل بتستريح ساعة في الصالة، قبل ما ترجع للكمبيوتر تاني.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Abends sagt sie oft, dass sie sich nach der Arbeit nur noch hinsetzen und ausruhen möchte.",
+          "translationAr": "وفي المساء تقول كثيرًا إنها بعد العمل لا تريد إلا أن تجلس وترتاح.",
+          "keyItems": [
+            "بالليل بتقول كتير إنها بعد الشغل مابقاش عايزة غير تقعد وتستريح.",
+            "dass فتحت جملة ثانوية، والفعل المساعد möchte في آخرها.",
+            "sich hinsetzen فعل منفصل، وفي الجملة الثانوية بيفضل متصل.",
+            "nur noch معناها «مبقى إلا»، وبتقول إنها خلصت طاقتها."
+          ],
+          "newExamples": [
+            {
+              "de": "Abends sagt er oft, dass er sich nach dem Training nur noch hinsetzen und schlafen möchte.",
+              "ar": "بالليل بيقول كتير إنه بعد التمرين مابقاش عايز غير يقعد وينام.",
+              "focus": ""
+            },
+            {
+              "de": "Abends sagt sie oft, dass sie sich nach dem Unterricht nur noch hinsetzen und Musik hören möchte.",
+              "ar": "بالليل بتقول كتير إنها بعد الحصة مابقاش عايزة غير تقعد وتسمع موسيقى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### aufstehen — يستيقظ\n- **Synonyme:** sich erheben, aus dem Bett kommen\n- **Beispiel:** Frau Kaya steht jeden Morgen um halb sechs auf.\n\n##### die Schicht — النوبة\n- **Erklärung:** die Arbeitszeit in einem Betrieb, die früh, spät oder nachts ist\n- **Beispiel:** Ihre Schicht im Krankenhaus beginnt um sieben Uhr.\n\n##### die Klinik — المستشفى\n- **Synonyme:** das Krankenhaus, die Heilanstalt\n- **Beispiel:** Um Viertel nach sechs fährt sie mit dem Bus zur Klinik.\n\n##### sich duschen — يستحم\n- **Synonyme:** duschen gehen, sich waschen\n- **Beispiel:** Zuerst duscht sie sich.\n\n##### sich anziehen — يرتدي ملابسه\n- **Synonyme:** Kleidung anlegen, sich kleiden\n- **Beispiel:** Sie zieht sich an und frühstückt in der Küche.\n\n##### frühstücken — يفطر\n- **Synonyme:** das Frühstück essen, früh essen\n- **Beispiel:** Sie frühstückt in der Küche mit ihrer Tochter.\n\n##### die Übergabe — تسليم المناوبة\n- **Erklärung:** der Moment, in dem eine Schicht der nächsten alles Wichtige erzählt\n- **Beispiel:** Nach der Übergabe unterhält sie sich mit den Ärzten.\n\n##### sich vorbereiten auf — يستعد لـ\n- **Synonyme:** sich rüsten für, sich einstellen auf\n- **Beispiel:** Sie bereitet sich auf die Übergabe vor.\n\n##### sich unterhalten mit — يتحدث مع\n- **Synonyme:** sich austauschen mit, reden mit\n- **Beispiel:** Sie unterhält sich mit den Ärzten über die neuen Patienten.\n\n##### das Medikament — الدواء\n- **Synonyme:** die Arznei, das Arzneimittel\n- **Beispiel:** Sie bereitet die Medikamente vor.\n\n##### sich entspannen — يسترخي\n- **Synonyme:** sich erholen, abschalten\n- **Beispiel:** Am Nachmittag entspannt sie sich eine halbe Stunde.\n\n##### die Station — القسم في المستشفى\n- **Erklärung:** der Bereich im Krankenhaus, wo die Patienten liegen\n- **Beispiel:** Danach geht sie wieder auf die Station.\n\n##### sich ausruhen — يرتاح\n- **Synonyme:** sich erholen, Pause machen\n- **Beispiel:** Sie möchte sich nach der Arbeit nur noch hinsetzen und ausruhen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| um 7.30 Uhr aufstehen | يستيقظ الساعة 7:30 |\n| sich waschen und sich duschen | يغسل نفسه ويستحم |\n| sich anziehen | يلبس ملابسه |\n| frühstücken | يتناول الفطور |\n| zur Arbeit fahren | يذهب إلى العمل |\n| sich mit Freunden unterhalten | يتحدث مع الأصدقاء |\n| sich auf eine Besprechung vorbereiten | يستعد لاجتماع |\n| sich mit einem Thema beschäftigen | ينشغل بموضوع |\n| einen Vortrag halten | يقدّم محاضرة |\n| sich nach der Arbeit entspannen | يسترخي بعد العمل |\n| Es passiert immer das Gleiche. | يحدث الشيء نفسه دائمًا. |\n| pünktlich anfangen | يبدأ في الموعد |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| halb | نصف | um halb sechs |\n| müde | متعب | sie ist abends müde |\n| pünktlich | في الموعد | sie kommt pünktlich |\n| täglich | يومي | die tägliche Arbeit |\n| ruhig | هادئ | ein ruhiger Nachmittag |\n| neu | جديد | neue Patienten |\n| letzt | الأخير | am letzten Tag |\n| frei | حر / في إجازة | der freie Tag |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der neue Patient (مذكر، Nominativ ← -e)\n- die tägliche Arbeit (مؤنث، Nominativ ← -e)\n- in der ruhigen Pause (مؤنث، Dativ ← -en)\n- den langen Tag (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein langer Tag (مذكر، Nominativ ← -er)\n- eine ruhige Stunde (مؤنث، Nominativ ← -e)\n- ein neues Medikament (محايد، Nominativ ← -es)\n- nach einem langen Tag (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات زي viele, einige):** الصفة بتاخد نهاية قوية.\n- viele müde Kollegen (جمع، Nominativ ← -e)\n- an freien Tagen (جمع، Dativ ← -en)\n- einige neue Patienten (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والتفضيل *am …-sten*.\n- früh ← früher ← am frühesten\n- Sie steht früher auf als ihre Kollegin. (بتصحى بدري أكتر من زميلتها)\n- Am frühesten beginnt die Schicht am Montag. (أبدر شيفت بيبدأ يوم الاثنين)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Reflexive Verben\nالأفعال الانعكاسية بتحتاج ضميرًا يرجع على الفاعل. معظمها بياخد الضمير في النصب (Akkusativ)، وبعضها في الجر (Dativ).\n- Ich dusche mich. — أستحم.\n- Du ziehst dich an. — تلبس ملابسك.\n- Sie bereitet sich vor. — تستعد.\n- Wir unterhalten uns. — نتحدث.\n**Hinweis:** مع *sich* في الداتيف: *Ich wasche mir die Hände* (أغسل يديّ)، لأن فيه مفعولًا آخر في النصب.\n\n##### B. Trennbare Verben\nالأفعال المنفصلة بتبدأ ببادئة (*auf-, an-, vor-, ein-, hin-, aus-*). في الجملة الرئيسية البادئة بتروح للآخر، وفي الجملة الثانوية الفعل بيفضل متصل.\n- Sie steht um halb sechs auf. — تستيقظ في الخامسة والنصف.\n- Sie bereitet sich auf die Übergabe vor. — تستعد لتسليم العمل.\n- …, weil sie um halb sechs aufsteht. — …, لأنها تستيقظ في الخامسة والنصف.\n**Hinweis:** في التام بترجع البادئة وتيجي *ge-* في النص: *Sie ist um halb sechs aufgestanden.*\n\n##### C. Zeitangaben: um, am, nach, vor, gegen, ab\nكل حرف جر زمني ليه استخدام مختلف: *um* للساعة، *am* لليوم، *nach* لما يخلص حاجة، *vor* لما يسبق حاجة، *gegen* للوقت التقريبي، و*ab* للبداية المستمرة.\n- um sieben Uhr — الساعة السابعة\n- am Montag — يوم الاثنين\n- nach der Übergabe — بعد التسليم\n- vor dem Frühstück — قبل الفطور\n- gegen drei Uhr — نحو الساعة الثالثة\n- ab nächster Woche — من الأسبوع القادم\n**Hinweis:** *am* مع الأيام والتواريخ، و*um* مع الساعة بس.\n\n##### D. Uhrzeiten und Tagesablauf\nالألمان بيقولوا الوقت بطريقتين: الرسمية (*sieben Uhr dreißig*) والعادية (*halb acht*). لازم تفرّق بينهم لأن *halb acht* معناها 7:30.\n- halb sechs — 5:30\n- Viertel nach sechs — 6:15\n- Viertel vor sieben — 6:45\n- zehn nach acht — 8:10\n- Es passiert immer das Gleiche. — يحدث الشيء نفسه دائمًا.\n**Hinweis:** *halb* بالألماني بتنزل تحت الساعة، يعني *halb acht* مش 8:30."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich stehe um 7.30 Uhr auf. | أستيقظ الساعة 7:30. |\n| Ich wasche mich und dusche mich. | أغسل نفسي وأستحم. |\n| Ich ziehe mich an und frühstücke. | ألبس ملابسي وأتناول الفطور. |\n| Ich fahre mit dem Bus zur Arbeit. | أذهب بالحافلة إلى العمل. |\n| Ich bereite mich auf die Besprechung vor. | أستعد للاجتماع. |\n| Ich unterhalte mich mit meinen Kollegen. | أتحدث مع زملائي. |\n| Ich beschäftige mich mit einem neuen Thema. | أنشغل بموضوع جديد. |\n| Ich halte heute einen Vortrag. | أقدّم محاضرة اليوم. |\n| Nach der Arbeit entspanne ich mich. | أسترخي بعد العمل. |\n| Es passiert immer das Gleiche. | يحدث الشيء نفسه دائمًا. |\n| Ich bin heute sehr müde. | أنا متعب جدًا اليوم. |\n| Meine Schicht beginnt um sieben. | نوبتي تبدأ في السابعة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Kaya beschreibt einen typischen Arbeitstag im Krankenhaus in Essen.\nB. Frau Kaya sucht eine neue Wohnung in Essen.\nC. Frau Kaya erklärt, wie man Medikamente herstellt.\nD. Frau Kaya macht Urlaub mit ihrer Tochter.\n\n##### Aufgabe 2: Detailfragen\n- Wann steht Frau Kaya auf, und wann beginnt ihre Schicht?\n- Was macht sie zuerst am Morgen?\n- Mit wem frühstückt sie?\n- Wie fährt sie zur Klinik, und worauf bereitet sie sich dort vor?\n- Was macht sie nach der Übergabe?\n- Was macht sie am Nachmittag, bevor sie wieder auf die Station geht?\n\n##### Context Clues\n- **die Schicht** – من السياق: وقت العمل في المستشفى، وبيبدأ في ساعة محددة.\n- **die Übergabe** – من السياق: لحظة بيسلّم فيها شغله لزميله في المستشفى.\n- **sich entspannen** – من السياق: حاجة بتتعمل في غرفة البريك بعد مجهود.\n- **hinsetzen** – من السياق: حركة بسيطة بعد يوم طويل، عكس الوقوف والشغل."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wann stehst du normalerweise auf, und wann gehst du schlafen?\n- Was machst du am Morgen zuerst?\n- Wie fährst du zur Arbeit oder zur Universität?\n- Wie viele Stunden arbeitest du am Tag?\n- Was machst du, wenn du nach der Arbeit sehr müde bist?\n- Wie entspannst du dich am Wochenende?\n- Was möchtest du an deinem Tagesablauf ändern?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten deinen eigenen Tagesablauf von morgens bis abends. Sag, wann du aufstehst, was du zuerst machst, wie du zur Arbeit kommst und wann du dich entspannst. Benutze mindestens vier reflexive Verben, zwei trennbare Verben und die Zeitangaben *um*, *nach* und *vor*.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين يومك من الصبح لليل. قول إمتى بتصحى، وبتعمل إيه في الأول، وبتروح الشغل إزاي، وإمتى بتستريح. استخدم 4 أفعال انعكاسية على الأقل، وفعلين منفصلين، وظروف الوقت *um* و*nach* و*vor*.\n\n##### Hilfreiche Sätze\n- Ich stehe um ... auf.\n- Zuerst ... ich mich.\n- Danach fahre ich mit ... zur Arbeit.\n- Am Nachmittag entspanne ich mich.\n- Vor dem Essen ... ich ...\n- Nach der Arbeit ...\n- Abends möchte ich mich nur noch ausruhen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Schicht“?",
+          "options": [
+            "النوبة",
+            "الفطور",
+            "الدواء",
+            "المستشفى"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "النوبة"
+        },
+        {
+          "questionDe": "Was bedeutet „sich ausruhen“?",
+          "options": [
+            "يرتاح",
+            "يستحم",
+            "يستعد",
+            "يستيقظ"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يرتاح"
+        },
+        {
+          "questionDe": "Was bedeutet „pünktlich“?",
+          "options": [
+            "متأخر",
+            "في الموعد",
+            "متعب",
+            "بسرعة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "في الموعد"
+        },
+        {
+          "questionDe": "„Frau Kaya steht um halb sechs ___.”",
+          "options": [
+            "auf",
+            "an",
+            "aus",
+            "vor"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "auf"
+        },
+        {
+          "questionDe": "„Sie zieht ___ an.“",
+          "options": [
+            "ihn",
+            "sich",
+            "ihr",
+            "uns"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sich"
+        },
+        {
+          "questionDe": "„___ Viertel nach sechs fährt sie zur Klinik.“",
+          "options": [
+            "In",
+            "Auf",
+            "Um",
+            "An"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Um"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie bereitet sich auf die Übergabe vor.",
+            "Sie bereitet auf die Übergabe sich vor.",
+            "Sie sich bereitet auf die Übergabe vor.",
+            "Sie bereitet sich vor auf die Übergabe."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie bereitet sich auf die Übergabe vor."
+        },
+        {
+          "questionDe": "„…, weil ihre Schicht um sieben Uhr ___.”",
+          "options": [
+            "beginnt",
+            "beginne",
+            "anfängt sie",
+            "beginnt sie"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "beginnt"
+        },
+        {
+          "questionDe": "„Nach ___ Übergabe unterhält sie sich mit den Ärzten.“",
+          "options": [
+            "die",
+            "der",
+            "dem",
+            "den"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Nachmittag entspannt sie sich eine halbe Stunde.",
+            "Am Nachmittag entspannt sich sie eine halbe Stunde.",
+            "Am Nachmittag sie entspannt sich eine halbe Stunde.",
+            "Am Nachmittag entspannt eine halbe Stunde sie sich."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Am Nachmittag entspannt sie sich eine halbe Stunde."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-13",
+    "subDe": "Tagesablauf",
+    "subAr": ""
+  }
+}

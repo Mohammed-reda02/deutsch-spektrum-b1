@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-14-16",
+  "titleDe": "Alltag",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-ganz-normale-wahnsinn",
+      "titleDe": "Der ganz normale Wahnsinn",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Frau Schneider steht an Werktagen um sieben Uhr auf, obwohl sie abends oft erst nach elf ins Bett kommt. Sie fährt mit dem Bus ins Büro, und wenn sie im Stau steht, hört sie dabei Podcasts. Mittags wartet sie manchmal zwanzig Minuten auf den Fahrstuhl, weil das Gebäude nur zwei hat. Nach der Arbeit kauft sie Lebensmittel ein, räumt die Wohnung auf und wäscht die Wäsche. Abends schaut sie regelmäßig auf ihr Smartphone, obwohl sie genau weiß, dass das nicht gut ist. Am Wochenende trifft sie sich mit Freunden und sagt dann, dass der Alltag zwar anstrengend ist, dass sie ihn aber nicht tauschen möchte.",
+          "ar": "تستيقظ السيدة شنايدر في أيام العمل في السابعة، رغم أنها كثيرًا ما تذهب إلى النوم بعد الحادية عشرة مساءً. وهي تذهب بالحافلة إلى المكتب، وحين تقف في الزحام تستمع أثناء ذلك إلى بودكاست. وفي الظهر تنتظر أحيانًا عشرين دقيقة أمام المصعد، لأن المبنى فيه مصعدان فقط. وبعد العمل تشتري المواد الغذائية وترتّب الشقة وتغسل الغسيل. وفي المساء تنظر بانتظام إلى هاتفها، رغم أنها تعرف تمامًا أن ذلك ليس جيدًا. وفي نهاية الأسبوع تلتقي بأصدقائها وتقول حينها إن الحياة اليومية متعبة فعلًا، لكنها لا تريد أن تستبدلها."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Frau Schneider steht an Werktagen um sieben Uhr auf, obwohl sie abends oft erst nach elf ins Bett kommt.",
+          "translationAr": "تستيقظ السيدة شنايدر في أيام العمل في السابعة، رغم أنها كثيرًا ما تذهب إلى النوم بعد الحادية عشرة مساءً.",
+          "keyItems": [
+            "السيدة شنايدر بتصحى الساعة 7 أيام الشغل، بالرغم من إنها بالليل بتنام بعد 11 كتير.",
+            "aufstehen فعل منفصل: steht في النص وauf في آخر الجملة الرئيسية.",
+            "obwohl بتيجي بمعنى «بالرغم من إن»، والفعل بعدها في الآخر.",
+            "erst nach elf معناها «بعد 11 بالليل»، وerst بتقول إن ده وقت متأخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Herr Bauer steht an Werktagen um sechs Uhr auf, obwohl er abends oft erst nach zwölf ins Bett kommt.",
+              "ar": "السيد باور بيصحى الساعة 6 أيام الشغل، بالرغم من إنه بالليل بينام بعد 12 كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Die Studentin steht an Werktagen um fünf Uhr auf, obwohl sie abends oft erst nach eins ins Bett kommt.",
+              "ar": "الطالبة بتصحى الساعة 5 أيام الشغل، بالرغم من إنها بالليل بتنام بعد 1 كتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie fährt mit dem Bus ins Büro, und wenn sie im Stau steht, hört sie dabei Podcasts.",
+          "translationAr": "وهي تذهب بالحافلة إلى المكتب، وحين تقف في الزحام تستمع أثناء ذلك إلى بودكاست.",
+          "keyItems": [
+            "بتروح بالأتوبيس للمكتب، ولما تقف في الزحمة بتسمع بودكاست في نفس الوقت.",
+            "wenn هنا شرط بيتكرر، والفعل steht في آخر الجملة الثانوية.",
+            "im Stau stehen تعبير ثابت معناه «يقف في الزحام».",
+            "dabei بتربط الاستماع بالوقت اللي هي واقفة فيه."
+          ],
+          "newExamples": [
+            {
+              "de": "Er fährt mit dem Zug zur Arbeit, und wenn er im Stau steht, liest er dabei Nachrichten.",
+              "ar": "بيروح بالقطر للشغل، ولما يقف في الزحمة بيقرا أخبار في نفس الوقت.",
+              "focus": ""
+            },
+            {
+              "de": "Sie fährt mit dem Fahrrad zur Uni, und wenn es regnet, nimmt sie dabei den Bus.",
+              "ar": "بتروح بالعجلة للجامعة، ولما تمطر بتاخد الأتوبيس في نفس الوقت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Mittags wartet sie manchmal zwanzig Minuten auf den Fahrstuhl, weil das Gebäude nur zwei hat.",
+          "translationAr": "وفي الظهر تنتظر أحيانًا عشرين دقيقة أمام المصعد، لأن المبنى فيه مصعدان فقط.",
+          "keyItems": [
+            "وقت الضهر بتستنى الأسانسير عشرين دقيقة أحيانًا، لأن العمارة فيها أسانسيرين بس.",
+            "warten auf بتاخد نصب، ومعناها «يستنى حاجة أو حد».",
+            "manchmal ظرف تكرار، ومكانه بعد الفعل المصرّف.",
+            "nur zwei بترجع على Fahrstuhl من غير تكرار الاسم."
+          ],
+          "newExamples": [
+            {
+              "de": "Morgens wartet er manchmal fünfzehn Minuten auf den Bus, weil die Linie nur einmal pro Stunde fährt.",
+              "ar": "الصبح بيستنى الأتوبيس ربع ساعة أحيانًا، لأن الخط بييجي مرة في الساعة بس.",
+              "focus": ""
+            },
+            {
+              "de": "Abends wartet sie manchmal zehn Minuten auf den Aufzug, weil das Haus nur einen hat.",
+              "ar": "بالليل بتستنى الأسانسير عشر دقايق أحيانًا، لأن العمارة فيها واحد بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Nach der Arbeit kauft sie Lebensmittel ein, räumt die Wohnung auf und wäscht die Wäsche.",
+          "translationAr": "وبعد العمل تشتري المواد الغذائية وترتّب الشقة وتغسل الغسيل.",
+          "keyItems": [
+            "بعد الشغل بتشتري أكل، وترتب الشقة، وتغسل الغسيل.",
+            "einkaufen فعل منفصل: kauft … ein، والبادئة في الآخر.",
+            "aufräumen كمان منفصل: räumt … auf.",
+            "die Wäsche waschen تعبير ثابت، وWäsche هنا معناها الغسيل مش الملابس بشكل عام."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach der Arbeit kauft er Brot ein, räumt die Küche auf und wäscht die Wäsche.",
+              "ar": "بعد الشغل بيشتري عيش، ويرتب المطبخ، ويغسل الغسيل.",
+              "focus": ""
+            },
+            {
+              "de": "Nach dem Unterricht kauft sie Obst ein, räumt das Zimmer auf und wäscht die Wäsche.",
+              "ar": "بعد الحصة بتشتري فاكهة، وترتب الأوضة، وتغسل الغسيل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Abends schaut sie regelmäßig auf ihr Smartphone, obwohl sie genau weiß, dass das nicht gut ist.",
+          "translationAr": "وفي المساء تنظر بانتظام إلى هاتفها، رغم أنها تعرف تمامًا أن ذلك ليس جيدًا.",
+          "keyItems": [
+            "بالليل بتبص على الموبايل بانتظام، بالرغم من إنها عارفة كويس إن ده مش حلو.",
+            "schauen auf بتاخد نصب، ومعناها «يبص على».",
+            "regelmäßig ظرف معناه «بانتظام»، وبيوصف التكرار المنتظم مش العشوائي.",
+            "جوه جملة obwohl فيه جملة dass تانية، والفعل في آخر الاتنين."
+          ],
+          "newExamples": [
+            {
+              "de": "Abends schaut er regelmäßig auf sein Handy, obwohl er genau weiß, dass das nicht gesund ist.",
+              "ar": "بالليل بيبص على موبايله بانتظام، بالرغم من إنه عارف كويس إن ده مش صحي.",
+              "focus": ""
+            },
+            {
+              "de": "Morgens schaut sie regelmäßig auf die Uhr, obwohl sie weiß, dass sie noch Zeit hat.",
+              "ar": "الصبح بتبص على الساعة بانتظام، بالرغم من إنها عارفة إن لسه عندها وقت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Wochenende trifft sie sich mit Freunden und sagt dann, dass der Alltag zwar anstrengend ist, dass sie ihn aber nicht tauschen möchte.",
+          "translationAr": "وفي نهاية الأسبوع تلتقي بأصدقائها وتقول حينها إن الحياة اليومية متعبة فعلًا، لكنها لا تريد أن تستبدلها.",
+          "keyItems": [
+            "في الويك إند بتقابل صحابها، وبتقول ساعتها إن الحياة اليومية متعبة فعلًا، لكنها مش عايزة تغيّرها.",
+            "sich treffen mit فعل انعكاسي، وmit بتقول مع مين.",
+            "zwar … aber بتركّب الجملة: تعترف بحاجة وتضيف «لكن».",
+            "ihn بيرجع على Alltag، والضمير هنا في النصب لأن tauschen بتاخد مفعولًا."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Wochenende trifft er sich mit Kollegen und sagt dann, dass die Arbeit zwar schwer ist, dass er sie aber nicht wechseln möchte.",
+              "ar": "في الويك إند بيقابل زمايله، وبيقول ساعتها إن الشغل صعب فعلًا، لكنه مش عايز يغيّره.",
+              "focus": ""
+            },
+            {
+              "de": "Am Wochenende trifft sie sich mit ihrer Familie und sagt dann, dass die Wohnung zwar klein ist, dass sie sie aber nicht verlassen möchte.",
+              "ar": "في الويك إند بتقابل عيلتها، وبتقول ساعتها إن الشقة صغيرة فعلًا، لكنها مش عايزة تسيبها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Alltag — الحياة اليومية\n- **Synonyme:** das tägliche Leben, die Routine\n- **Beispiel:** Der ganz normale Wahnsinn im Alltag.\n\n##### der Werktag — يوم العمل\n- **Synonyme:** der Arbeitstag, der Wochentag\n- **Beispiel:** An Werktagen steht sie um sieben Uhr auf.\n\n##### ins Bett gehen — يذهب إلى السرير\n- **Synonyme:** schlafen gehen, zu Bett gehen\n- **Beispiel:** Sie kommt abends oft erst nach elf ins Bett.\n\n##### der Fahrstuhl — المصعد\n- **Synonyme:** der Aufzug, der Lift\n- **Beispiel:** Mittags wartet sie zwanzig Minuten auf den Fahrstuhl.\n\n##### warten auf — ينتظر\n- **Synonyme:** sich gedulden, ausharren\n- **Beispiel:** Sie wartet manchmal zwanzig Minuten auf den Fahrstuhl.\n\n##### die Lebensmittel — المواد الغذائية\n- **Synonyme:** das Essen, die Nahrungsmittel\n- **Beispiel:** Nach der Arbeit kauft sie Lebensmittel ein.\n\n##### aufräumen — يرتّب\n- **Synonyme:** Ordnung machen, sauber machen\n- **Beispiel:** Sie räumt die Wohnung auf.\n\n##### die Wäsche — الغسيل\n- **Erklärung:** Kleidung, die gewaschen werden muss oder gerade gewaschen ist\n- **Beispiel:** Sie wäscht die Wäsche.\n\n##### regelmäßig — بانتظام\n- **Synonyme:** oft, immer wieder\n- **Beispiel:** Abends schaut sie regelmäßig auf ihr Smartphone.\n\n##### anstrengend — متعب\n- **Synonyme:** kräftezehrend, mühsam\n- **Beispiel:** Der Alltag ist zwar anstrengend, aber sie tauscht ihn nicht.\n\n##### sich treffen mit — يتقابل مع\n- **Synonyme:** zusammenkommen mit, sich verabreden mit\n- **Beispiel:** Am Wochenende trifft sie sich mit Freunden.\n\n##### tauschen — يبدّل\n- **Synonyme:** wechseln, austauschen\n- **Beispiel:** Sie möchte ihren Alltag nicht tauschen.\n\n##### obwohl — رغم أن\n- **Synonyme:** obgleich, wenngleich\n- **Beispiel:** Sie steht um sieben auf, obwohl sie spät ins Bett kommt.\n\n##### der Podcast — البودكاست\n- **Erklärung:** eine Audiosendung im Internet, die man jederzeit hören kann\n- **Beispiel:** Im Stau hört sie dabei Podcasts.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| um 7.00 Uhr aufstehen | يستيقظ الساعة 7:00 |\n| mit dem Bus ins Büro fahren | يذهب بالحافلة إلى المكتب |\n| im Stau stehen | يقف في الزحام |\n| auf den Fahrstuhl warten | ينتظر المصعد |\n| auf den Bus warten | ينتظر الحافلة |\n| abends fernsehen | يشاهد التلفاز مساءً |\n| regelmäßig auf das Smartphone schauen | ينظر بانتظام إلى الهاتف |\n| sich mit Freunden treffen | يلتقي بالأصدقاء |\n| Lebensmittel einkaufen | يشتري مواد غذائية |\n| die Wohnung aufräumen | يرتّب الشقة |\n| die Wohnung sauber machen | ينظّف الشقة |\n| Wäsche waschen | يغسل الغسيل |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| anstrengend | متعب | ein anstrengender Tag |\n| normal | عادي | ein normaler Alltag |\n| regelmäßig | منتظم | regelmäßig schauen |\n| voll | مليء | ein voller Bus |\n| frei | حر / في إجازة | ein freier Tag |\n| spät | متأخر | spät ins Bett gehen |\n| pünktlich | في الموعد | pünktlich ankommen |\n| müde | متعب | abends müde sein |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der normale Alltag (مذكر، Nominativ ← -e)\n- die anstrengende Woche (مؤنث، Nominativ ← -e)\n- nach dem langen Tag (مذكر، Dativ ← -en)\n- den freien Tag (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein anstrengender Tag (مذكر، Nominativ ← -er)\n- eine ruhige Stunde (مؤنث، Nominativ ← -e)\n- ein volles Büro (محايد، Nominativ ← -es)\n- in einem kleinen Zimmer (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات زي viele, einige):** الصفة بتاخد نهاية قوية.\n- viele anstrengende Tage (جمع، Akkusativ ← -e)\n- an freien Tagen (جمع، Dativ ← -en)\n- einige ruhige Abende (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والتفضيل *am …-sten*.\n- anstrengend ← anstrengender ← am anstrengendsten\n- Der Montag ist anstrengender als der Freitag. (الاثنين متعب أكتر من الجمعة)\n- Am anstrengendsten ist die Woche vor dem Urlaub. (أكتر حاجة متعبة هي الأسبوع اللي قبل الأجازة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Trennbare Verben im Alltag\nأفعال الحياة اليومية كثير منها منفصل: *aufstehen, einkaufen, aufräumen, anrufen, fernsehen, mitkommen*. في الجملة الرئيسية البادئة بتروح للآخر.\n- Sie steht um sieben Uhr auf. — تستيقظ في السابعة.\n- Sie kauft Lebensmittel ein. — تشتري مواد غذائية.\n- Sie räumt die Wohnung auf. — ترتّب الشقة.\n- Sie sieht abends fern. — تشاهد التلفاز مساءً.\n**Hinweis:** مع الفعل المساعد في الآخر، البادئة بترجع مكانها: *Sie hat die Wohnung aufgeräumt.*\n\n##### B. Nebensätze mit obwohl, wenn, weil\n*obwohl* بتقول «رغم إن»، و*wenn* بتقول «لما / إذا»، و*weil* بتقول «لأن». في التلاتة الفعل المصرّف بيروح لآخر الجملة.\n- Sie steht früh auf, obwohl sie spät ins Bett geht. — تستيقظ مبكرًا رغم أنها تنام متأخرًا.\n- Wenn sie im Stau steht, hört sie Podcasts. — حين تقف في الزحام تستمع إلى بودكاست.\n- Sie kauft abends ein, weil sie tagsüber keine Zeit hat. — تشتري مساءً لأنها لا تجد وقتًا في النهار.\n**Hinweis:** لو الجملة الثانوية بدأت الكلام، الجملة الرئيسية بتبدأ بالفعل: *Obwohl sie spät ins Bett geht, steht sie früh auf.*\n\n##### C. Häufigkeitsadverbien und ihre Position\nظروف التكرار بتحدد إزاي الحاجة بتتكرر، ومكانها بعد الفعل المصرّف وقبل المفعول به عادة.\n- Sie schaut regelmäßig auf ihr Smartphone. — تنظر بانتظام إلى هاتفها.\n- Sie wartet manchmal zwanzig Minuten. — تنتظر أحيانًا عشرين دقيقة.\n- Meistens kauft sie am Abend ein. — في الغالب تشتري مساءً.\n- Sie trifft sich selten mit Kollegen. — نادرًا ما تلتقي بالزملاء.\n**Hinweis:** الترتيب من الأكثر للأقل: *immer – meistens – oft – manchmal – selten – nie*.\n\n##### D. zwar … aber und die Wortstellung\n*zwar … aber* بتعترف بحاجة في الأول وتضيف استثناءً. *aber* بتحتل المكان الأول، والفعل بييجي بعدها مباشرة.\n- Der Alltag ist zwar anstrengend, aber sie mag ihn. — الحياة اليومية متعبة فعلًا، لكنها تحبها.\n- Sie sagt, dass der Alltag zwar anstrengend ist, dass sie ihn aber nicht tauschen möchte. — تقول إن الحياة اليومية متعبة فعلًا، لكنها لا تريد استبدالها.\n- Zwar ist der Job schwer, aber er macht Spaß. — صحيح أن العمل صعب، لكنه ممتع.\n**Hinweis:** في الجملة الثانوية *aber* بتيجي بعد الفعل مباشرة، مش في الأول."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich stehe um sieben Uhr auf. | أستيقظ في السابعة. |\n| Ich fahre mit dem Bus ins Büro. | أذهب بالحافلة إلى المكتب. |\n| Ich stehe oft im Stau. | أقف كثيرًا في الزحام. |\n| Ich warte auf den Fahrstuhl. | أنتظر المصعد. |\n| Nach der Arbeit kaufe ich ein. | بعد العمل أشتري. |\n| Ich räume die Wohnung auf. | أرتّب الشقة. |\n| Ich wasche die Wäsche. | أغسل الغسيل. |\n| Abends sehe ich fern. | مساءً أشاهد التلفاز. |\n| Ich schaue regelmäßig auf das Smartphone. | أنظر بانتظام إلى الهاتف. |\n| Am Wochenende treffe ich mich mit Freunden. | في نهاية الأسبوع ألتقي بالأصدقاء. |\n| Der Alltag ist anstrengend, aber ich mag ihn. | الحياة اليومية متعبة، لكني أحبها. |\n| Ich habe heute keine Zeit. | ليس عندي وقت اليوم. |\n| Endlich Feierabend! | أخيرًا انتهى يوم العمل! |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Schneider beschreibt ihren anstrengenden Alltag und sagt, dass sie ihn trotzdem mag.\nB. Frau Schneider sucht einen neuen Job in Stuttgart.\nC. Frau Schneider erklärt, wie man eine Wohnung renoviert.\nD. Frau Schneider fährt jedes Wochenende in den Urlaub.\n\n##### Aufgabe 2: Detailfragen\n- Wann steht Frau Schneider an Werktagen auf?\n- Warum kommt sie abends oft erst nach elf ins Bett?\n- Was macht sie, wenn sie mit dem Bus im Stau steht?\n- Warum wartet sie mittags manchmal zwanzig Minuten?\n- Was macht sie nach der Arbeit?\n- Was sagt sie am Wochenende über ihren Alltag?\n\n##### Context Clues\n- **Werktage** – من السياق: الأيام اللي فيها شغل، عكس الويك إند.\n- **im Stau stehen** – من السياق: حاجة بتحصل في الطريق بالعربية أو الأتوبيس، وبتاخد وقت.\n- **aufräumen** – من السياق: فعل بيتعمل على الشقة بعد ما تبقى مش مرتبة.\n- **anstrengend** – من السياق: وصف للحياة اليومية، لكنها مع ذلك مش عايزة تغيّرها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie sieht ein normaler Tag bei dir aus?\n- Wann stehst du auf, und wann hast du Feierabend?\n- Was machst du, wenn du im Stau stehst oder warten musst?\n- Wie oft schaust du auf dein Smartphone?\n- Was machst du am Wochenende anders als an Werktagen?\n- Welche Hausarbeit machst du am liebsten, und welche gar nicht?\n- Was würdest du gern an deinem Alltag ändern?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten einen typischen Werktag und ein typisches Wochenende. Sag, was du morgens, mittags und abends machst, und was am Wochenende anders ist. Benutze mindestens vier trennbare Verben, zwei Sätze mit *obwohl* oder *wenn* und einen Satz mit *zwar … aber*.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين يوم شغل عادي ويوم ويك إند عادي. قول بتعمل إيه الصبح والضهر وبالليل، وإيه المختلف في الويك إند. استخدم 4 أفعال منفصلة على الأقل، وجملتين بـ *obwohl* أو *wenn*، وجملة واحدة بـ *zwar … aber*.\n\n##### Hilfreiche Sätze\n- An Werktagen stehe ich um ... auf.\n- Wenn ich im Stau stehe, ...\n- Nach der Arbeit kaufe ich ein und räume auf.\n- Abends schaue ich regelmäßig ...\n- Am Wochenende treffe ich mich mit ...\n- Der Alltag ist zwar ..., aber ...\n- Ich möchte meinen Alltag nicht tauschen, weil ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Alltag“?",
+          "options": [
+            "الحياة اليومية",
+            "نهاية الأسبوع",
+            "الزحام",
+            "المصعد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الحياة اليومية"
+        },
+        {
+          "questionDe": "Was bedeutet „anstrengend“?",
+          "options": [
+            "متعب",
+            "سهل",
+            "مريح",
+            "سريع"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "متعب"
+        },
+        {
+          "questionDe": "Was bedeutet „aufräumen“?",
+          "options": [
+            "يغسل",
+            "يرتّب",
+            "يشتري",
+            "ينتظر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يرتّب"
+        },
+        {
+          "questionDe": "„Sie kauft nach der Arbeit Lebensmittel ___.”",
+          "options": [
+            "auf",
+            "an",
+            "ein",
+            "aus"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ein"
+        },
+        {
+          "questionDe": "„Ich warte ___ den Bus.“",
+          "options": [
+            "für",
+            "auf",
+            "an",
+            "über"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "auf"
+        },
+        {
+          "questionDe": "„Sie steht früh auf, ___ sie spät ins Bett geht.“",
+          "options": [
+            "weil",
+            "dass",
+            "obwohl",
+            "wenn"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "obwohl"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Wenn sie im Stau steht, hört sie Podcasts.",
+            "Wenn sie steht im Stau, hört sie Podcasts.",
+            "Wenn im Stau sie steht, hört sie Podcasts.",
+            "Wenn sie im Stau, hört sie steht Podcasts."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Wenn sie im Stau steht, hört sie Podcasts."
+        },
+        {
+          "questionDe": "„Der Alltag ist ___ anstrengend, aber sie mag ihn.“",
+          "options": [
+            "zwar",
+            "trotzdem",
+            "weil",
+            "obwohl"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zwar"
+        },
+        {
+          "questionDe": "„Am Wochenende ___ sie sich mit Freunden.“",
+          "options": [
+            "trifft",
+            "trefft",
+            "trifft sich",
+            "treffen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "trifft"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie räumt die Wohnung auf.",
+            "Sie räumt auf die Wohnung.",
+            "Sie auf räumt die Wohnung.",
+            "Sie räumt die Wohnung auf sie."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie räumt die Wohnung auf."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "14",
+    "mainDe": "Alltag, Zeit und Lebensgestaltung",
+    "mainAr": "الحياة اليومية والوقت وتنظيم الحياة",
+    "subId": "14-16",
+    "subDe": "Alltag",
+    "subAr": ""
+  }
+}

@@ -445,7 +445,8 @@
     ["text","خط النص العادي (pt)",11,[7,20]],
     ["sub","خط العناوين الفرعية (pt)",13,[8,26]],
     ["main","خط العنوان الرئيسي (pt)",18,[10,36]],
-    ["pages","ادمج في عدد صفحات (0 = بدون)",0,[0,20]]];
+    ["pages","ادمج في عدد صفحات (0 = بدون)",0,[0,20]],
+    ["whole","البلوكات","no",{no:"تتقسم",yes:"متتقسمش"}]];
   function printSettings(raw){
     return Object.fromEntries(PRINT_FIELDS.map(([name,,fallback,allowed])=>{const v=raw?.[name];
       if(Array.isArray(allowed))return [name,Number(v)?Math.min(allowed[1],Math.max(allowed[0],Number(v))):fallback];
@@ -477,6 +478,15 @@
     }
     return best||sized(3,6);
   }
+  // Whole blocks leave gaps; a slightly smaller font (1.5pt at most) often closes a page.
+  function closeGaps(frame,html,o){
+    let best=o,fewest=drawPreview(frame,html,o,true);
+    for(const step of [.5,1,1.5]){
+      const smaller={...o,text:o.text-step,sub:o.sub-step,main:o.main-step},pages=drawPreview(frame,html,smaller,true);
+      if(pages<fewest){best=smaller;fewest=pages;}
+    }
+    return best;
+  }
   function askPrint(source){
     let saved;try{saved=JSON.parse(localStorage.getItem(PRINT_KEY));}catch{}
     const now=printSettings(saved),dialog=document.createElement("dialog"),box="w-20 p-1 rounded-lg border bg-white dark:bg-slate-900";
@@ -489,8 +499,8 @@
     const chosen=()=>printSettings(Object.fromEntries(new FormData(form)));
     let html="",loaded=false,timer;
     let used=null;
-    const draw=()=>{if(!html||!loaded||!dialog.isConnected)return;const wanted=chosen();used=wanted.pages?fitToPages(frame,html,wanted):wanted;const pages=drawPreview(frame,html,used);
-      if(pages)info.textContent="معاينة تقريبية • عدد الصفحات: "+pages+(wanted.pages?" • أعمدة: "+used.columns+" • خط: "+used.text+(pages>wanted.pages?" • المحتوى أكبر من العدد المطلوب":""):"");};
+    const draw=()=>{if(!html||!loaded||!dialog.isConnected)return;const wanted=chosen();used=wanted.pages?fitToPages(frame,html,wanted):wanted.whole==="yes"?closeGaps(frame,html,wanted):wanted;const pages=drawPreview(frame,html,used);
+      if(pages)info.textContent="معاينة تقريبية • عدد الصفحات: "+pages+(used!==wanted?" • أعمدة: "+used.columns+" • خط: "+used.text+(wanted.pages&&pages>wanted.pages?" • المحتوى أكبر من العدد المطلوب":""):"");};
     form.addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(draw,400);});
     frame.addEventListener("load",()=>{loaded=true;draw();frame.contentDocument?.fonts?.ready.then(draw);});
     frame.srcdoc='<!doctype html><html '+[...document.documentElement.attributes].map(a=>a.name+'="'+esc(a.name==="class"?a.value.replace(/\bdark\b/g,""):a.value)+'"').join(" ")+'><meta charset="utf-8">'+[...document.querySelectorAll('link[rel="stylesheet"],style')].map(e=>e.outerHTML).join("")+'<style id="lesePreviewCss"></style><body></body>';
@@ -501,12 +511,14 @@
       const options=chosen(),ok=dialog.returnValue==="print";
       clearTimeout(timer);dialog.remove();if(!ok||!html)return;
       try{localStorage.setItem(PRINT_KEY,JSON.stringify(options));}catch{}
-      printHtml(html,options.pages&&used?used:options);
+      printHtml(html,used||options);
     });
     document.body.appendChild(dialog);dialog.showModal();
   }
   // Blocks may break across columns and pages so the text flows without gaps.
-  function printCss(o){return '@page{size:A4 '+o.orientation+';margin:9mm}body.lesetexte-printing>*:not(.lese-print){display:none!important}.lese-print{display:none;box-sizing:border-box;width:100%;font-family:Inter,Arial,sans-serif;color:#111;background:#fff;font-size:'+o.text+'pt}.lese-print *{font-size:inherit!important;line-height:1.45!important;break-inside:auto!important;page-break-inside:auto!important}.lese-print h1,.lese-print .lese-print-block>h2{font-size:'+o.main+'pt!important}.lese-print h2,.lese-print h3,.lese-print h4{font-size:'+o.sub+'pt!important;break-after:avoid;page-break-after:avoid}.lese-print .ar-text{font-size:.9em!important}.lese-print .lese-print-block{margin:0 0 .6em}.lese-print article,.lese-print .lese-block{padding:.6em!important;margin:0 0 .6em!important}.lese-print p,.lese-print h1,.lese-print h2,.lese-print h3,.lese-print h4,.lese-print ul,.lese-print div{margin-top:.15em!important;margin-bottom:.15em!important}.lese-print ul{padding:.2em 1.4em!important}.lese-print li{margin:0!important}.lese-print h3,.lese-print h4{padding-bottom:0!important}.lese-print .lese-note{padding:.3em .6em!important}.lese-print p{orphans:2;widows:2}.lese-print .reveal-on-scroll{transform:none!important;opacity:1!important;will-change:auto!important;transition:none!important;animation:none!important}.lese-print table{width:100%;border-collapse:collapse}.lese-print thead{display:table-header-group}.lese-print tr{break-inside:avoid!important;page-break-inside:avoid!important}.lese-print td,.lese-print th{padding:3px}.lese-print [data-lese-trans]{display:block!important}@media print{body.lesetexte-printing>.lese-print{display:block;column-count:'+o.columns+';column-gap:7mm}.lese-print,.lese-print *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;box-shadow:none!important}html,body.lesetexte-printing{background:#fff!important}}';}
+  // The browser still splits a block that is taller than a whole column, so its lines and rows are kept whole too.
+  const KEEP_WHOLE='.lese-print article,.lese-print .lese-block,.lese-print ul,.lese-print li,.lese-print p,.lese-print .lese-note{break-inside:avoid!important;page-break-inside:avoid!important}';
+  function printCss(o){return (o.whole==="yes"?KEEP_WHOLE:"")+'@page{size:A4 '+o.orientation+';margin:9mm}body.lesetexte-printing>*:not(.lese-print){display:none!important}.lese-print{display:none;box-sizing:border-box;width:100%;font-family:Inter,Arial,sans-serif;color:#111;background:#fff;font-size:'+o.text+'pt}.lese-print *{font-size:inherit!important;line-height:1.45!important;break-inside:auto!important;page-break-inside:auto!important}.lese-print h1,.lese-print .lese-print-block>h2{font-size:'+o.main+'pt!important}.lese-print h2,.lese-print h3,.lese-print h4{font-size:'+o.sub+'pt!important;break-after:avoid;page-break-after:avoid}.lese-print .ar-text{font-size:.9em!important}.lese-print .lese-print-block{margin:0 0 .6em}.lese-print article,.lese-print .lese-block{padding:.6em!important;margin:0 0 .6em!important}.lese-print p,.lese-print h1,.lese-print h2,.lese-print h3,.lese-print h4,.lese-print ul,.lese-print div{margin-top:.15em!important;margin-bottom:.15em!important}.lese-print ul{padding:.2em 1.4em!important}.lese-print li{margin:0!important}.lese-print h3,.lese-print h4{padding-bottom:0!important}.lese-print .lese-note{padding:.3em .6em!important}.lese-print p{orphans:2;widows:2}.lese-print .reveal-on-scroll{transform:none!important;opacity:1!important;will-change:auto!important;transition:none!important;animation:none!important}.lese-print table{width:100%;border-collapse:collapse}.lese-print thead{display:table-header-group}.lese-print tr{break-inside:avoid!important;page-break-inside:avoid!important}.lese-print td,.lese-print th{padding:3px}.lese-print [data-lese-trans]{display:block!important}@media print{body.lesetexte-printing>.lese-print{display:block;column-count:'+o.columns+';column-gap:7mm}.lese-print,.lese-print *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important;box-shadow:none!important}html,body.lesetexte-printing{background:#fff!important}}';}
   function printHtml(html,options){
     const root=document.createElement("main");root.className="lese-print";root.innerHTML=html;root.querySelectorAll("button").forEach(b=>b.remove());
     const style=document.createElement("style");

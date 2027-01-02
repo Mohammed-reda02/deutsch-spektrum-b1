@@ -273,7 +273,7 @@
   // Markdown exactly as written in the lesson file. Everything is escaped before any tag is added.
   // ponytail: headings, lists, tables, bold and italic only (no links, images or nesting).
   // A line reads right-to-left when it is mostly Arabic, even if it starts with a German word.
-  function dirOf(t){const s=String(t||"");return (s.match(/[\u0600-\u06FF]/g)||[]).length>(s.match(/[A-Za-zÀ-ɏ]/g)||[]).length?"rtl":"ltr";}
+  function dirOf(t){const s=String(t||"");if(/^\*\*[A-Za-zÀ-ɏ][^*]*\*\* +[—–]/.test(s))return "ltr";return (s.match(/[\u0600-\u06FF]/g)||[]).length>(s.match(/[A-Za-zÀ-ɏ]/g)||[]).length?"rtl":"ltr";}
   function renderMarkdown(md){
     let shade=0; // Book Maker look: every bold or italic phrase gets the next highlighter colour
     const inline=t=>esc(t).replace(/\*\*(.+?)\*\*|\*([^*]+)\*/g,(_,b,i)=>'<'+(b?"b":"em")+' class="lese-hl hl-'+(shade++%6)+'" dir="auto">'+(b||i)+'</'+(b?"b":"em")+'>');

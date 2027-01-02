@@ -12,4 +12,5 @@ assert.match(html, /<ul[^>]*><li dir="ltr">eins<\/li><\/ul>/);
 assert.match(html, /<h4[^>]*>Titel<\/h4>/);
 assert.equal(html.match(/<tr/g).length, 1);
 assert.match(render("*als* تفتح حكاية حاجة حصلت"), /^<p dir="rtl">/);
+assert.match(render("**üben** — يتدرّب على"), /^<p dir="ltr">/);
 console.log("ok");

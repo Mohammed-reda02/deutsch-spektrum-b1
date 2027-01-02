@@ -195,6 +195,7 @@
     return '<div class="flex flex-wrap items-center justify-between gap-3"><h1 class="text-2xl font-extrabold de-text">'+esc(title)+'</h1>'+indexActionButton(buttonLabel,action)+'</div>';
   }
   async function renderGeneralIndex(){
+    at("all");
     shell('<p class="p-8 text-center">جاري تحميل الفهرس...</p>');
     try{
       const [catalog,index]=await Promise.all([getCatalog(),getIndex()]);
@@ -237,6 +238,7 @@
     host.innerHTML=chapters||'<p class="p-4 text-center text-sm text-slate-500">لا توجد نتائج مطابقة.</p>';
   }
   async function renderBookIndex(){
+    at("");
     shell('<p class="p-8 text-center">جاري تحميل فهرس B1...</p>');
     try{
       const [book,catalog,index]=await Promise.all([getB1Index(),getCatalog(),getIndex()]);
@@ -246,13 +248,19 @@
     }catch(e){shell(indexHeading("B1 Inhaltsverzeichnis","الفهرس العام","openGeneralIndex")+'<p class="p-5 rounded-xl bg-red-50 text-red-700">'+esc(e.message)+'</p>');}
   }
   function filterBookIndex(query){renderBookIndexResults(query);}
-  // The open lesson survives an automatic update reload.
-  const RESUME="spektrum-lese-resume";
-  function rememberOpen(){if(!document.querySelector('[onclick="LESETEXTE.saveText()"]'))return;try{sessionStorage.setItem(RESUME,JSON.stringify([topicData.topicId,currentText.id,window.scrollY]));}catch{}}
+  // Each Lesetext page has its own address (#/lesetexte/topic/text), used by reload and Back.
+  const at=lesson=>{window.SPEKTRUM_LESSON=lesson;window.spektrumRecordView?.();};
+  const SCROLL="spektrum-lese-scroll",scroller=()=>$("mainContentArea")||document.scrollingElement;
+  window.addEventListener("pagehide",()=>{try{sessionStorage.setItem(SCROLL,JSON.stringify([window.SPEKTRUM_LESSON||"",scroller().scrollTop]));}catch{}});
   async function render(){
-    let saved=null;try{saved=JSON.parse(sessionStorage.getItem(RESUME));sessionStorage.removeItem(RESUME);}catch{}
-    if(saved)try{await openText(saved[0],saved[1]);if(document.querySelector('[onclick="LESETEXTE.saveText()"]'))return window.scrollTo(0,saved[2]);}catch{}
-    return renderBookIndex();
+    const lesson=window.SPEKTRUM_LESSON||"",[topic,text,quiz]=lesson.split("/");
+    try{
+      if(topic==="all")await renderGeneralIndex();
+      else if(text){await openText(topic,text,!quiz);if(quiz&&currentText)startQuiz();}
+      else if(topic)await openTopic(topic);
+      else await renderBookIndex();
+    }catch{await renderBookIndex();}
+    try{const saved=JSON.parse(sessionStorage.getItem(SCROLL));if(saved&&saved[0]===lesson){sessionStorage.removeItem(SCROLL);scroller().scrollTop=saved[1];}}catch{}
   }
   async function openAvailableTopic(id){
     const meta=(await getIndex()).topics.find(t=>t.id===id);
@@ -266,7 +274,7 @@
   async function refreshIndex(){indexData=null;topicData=null;catalogData=null;return renderGeneralIndex();}
   async function openTopic(id){
     const meta=(await getIndex()).topics.find(t=>t.id===id);if(!meta)return;
-    const d=await getTopic(meta),s=state();
+    const d=await getTopic(meta),s=state();at(id);
     const cards=d.texts.map(t=>{const done=s.completed.includes(id+":"+t.id);return '<button onclick="LESETEXTE.openText(\''+esc(id)+'\',\''+esc(t.id)+'\')" class="text-right p-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800"><b class="de-text">'+esc(t.titleDe||t.id)+'</b><span class="float-left">'+(done?"✓":"›")+'</span><p class="ar-text text-sm text-slate-500 mt-1">'+esc(t.titleAr||"")+'</p></button>';}).join("");
     shell(heading(d.titleDe||meta.titleDe,'LESETEXTE.render()')+'<button onclick="LESETEXTE.printTopic(\''+esc(id)+'\')" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-xs">طباعة كل نصوص الموضوع</button><div class="grid sm:grid-cols-2 gap-3">'+cards+'</div>');
   }
@@ -331,8 +339,8 @@
     const de=b.de||b.textDe||b.sentenceDe||"",ar=b.ar||b.textAr||b.translation||"";
     return '<article class="'+card+(type==="paragraph"?" lese-main-text":"")+'">'+headingText(b.title)+'<div class="flex gap-2 items-start"><div class="min-w-0 flex-1"><p class="de-text text-lg sm:text-xl font-semibold leading-relaxed" dir="ltr" lang="de">'+esc(de)+'</p>'+transText(ar,id)+(b.comment?'<div class="mt-3 p-3 rounded-xl bg-amber-50 dark:bg-amber-950/30 text-sm">'+esc(b.comment)+'</div>':"")+'</div>'+(ar?transButton(id):"")+'</div><button onclick="LESETEXTE.saveSentence(\''+esc(id)+'\')" class="mt-3 text-xs text-slate-500"><i class="fa-regular fa-bookmark"></i> حفظ الجملة</button></article>';
   }
-  async function openText(topicId,textId){const meta=(await getIndex()).topics.find(t=>t.id===topicId);const d=await getTopic(meta);currentText=d.texts.find(t=>t.id===textId);if(!currentText)return;renderText();}
-  function renderText(){const s=state(),key=topicData.topicId+":"+currentText.id,done=s.completed.includes(key),blocks=(currentText.blocks||[]).map(renderBlock).join("");shell(heading(currentText.titleDe||currentText.id,'LESETEXTE.openTopic(\''+esc(topicData.topicId)+'\')')+'<div class="flex flex-wrap gap-2"><button onclick="LESETEXTE.saveText()" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-xs">حفظ النص</button><button onclick="LESETEXTE.print()" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-xs">طباعة</button><button onclick="LESETEXTE.startQuiz()" class="px-3 py-2 rounded-lg bg-brand-700 text-white text-xs">ابدأ الاختبار</button></div>'+(currentText.introAr?'<p class="ar-text p-4 rounded-xl bg-slate-50 dark:bg-slate-900">'+esc(currentText.introAr)+'</p>':"")+'<div class="space-y-3">'+blocks+'</div><div class="p-4 rounded-xl border flex items-center justify-between"><b>إكمال النص</b><button onclick="LESETEXTE.complete()" class="px-4 py-2 rounded-lg '+(done?"bg-emerald-700 text-white":"bg-slate-100 dark:bg-slate-700")+'">'+(done?"مكتمل ✓":"تحديد كمكتمل")+'</button></div>');}
+  async function openText(topicId,textId,draw=true){const meta=(await getIndex()).topics.find(t=>t.id===topicId);const d=await getTopic(meta);currentText=d.texts.find(t=>t.id===textId);if(!currentText){await renderBookIndex();return;}if(draw)renderText();}
+  function renderText(){at(topicData.topicId+"/"+currentText.id);const s=state(),key=topicData.topicId+":"+currentText.id,done=s.completed.includes(key),blocks=(currentText.blocks||[]).map(renderBlock).join("");shell(heading(currentText.titleDe||currentText.id,'LESETEXTE.openTopic(\''+esc(topicData.topicId)+'\')')+'<div class="flex flex-wrap gap-2"><button onclick="LESETEXTE.saveText()" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-xs">حفظ النص</button><button onclick="LESETEXTE.print()" class="px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-700 text-xs">طباعة</button><button onclick="LESETEXTE.startQuiz()" class="px-3 py-2 rounded-lg bg-brand-700 text-white text-xs">ابدأ الاختبار</button></div>'+(currentText.introAr?'<p class="ar-text p-4 rounded-xl bg-slate-50 dark:bg-slate-900">'+esc(currentText.introAr)+'</p>':"")+'<div class="space-y-3">'+blocks+'</div><div class="p-4 rounded-xl border flex items-center justify-between"><b>إكمال النص</b><button onclick="LESETEXTE.complete()" class="px-4 py-2 rounded-lg '+(done?"bg-emerald-700 text-white":"bg-slate-100 dark:bg-slate-700")+'">'+(done?"مكتمل ✓":"تحديد كمكتمل")+'</button></div>');}
   function toggleOne(id){document.querySelectorAll('[data-lese-trans="'+CSS.escape(id)+'"]').forEach(el=>el.classList.toggle("hidden"));}
   function updateGlobalTranslationButton(){const btn=$("lesetexteSidebarTranslations");if(!btn)return;const label=showAll?"Übersetzung ausblenden":"Übersetzung anzeigen";btn.title=label;btn.setAttribute("aria-label",label);const text=btn.querySelector(".lesetexte-translation-label");if(text)text.textContent=label;}function setSidebarControl(active){const btn=$("lesetexteSidebarTranslations");if(!btn)return;btn.classList.toggle("hidden",!active);updateGlobalTranslationButton();}function toggleAll(){showAll=!showAll;document.querySelectorAll("[data-lese-trans]").forEach(el=>el.classList.toggle("hidden",!showAll));updateGlobalTranslationButton();if(currentText)renderText();}
   function complete(){const s=state(),k=topicData.topicId+":"+currentText.id,i=s.completed.indexOf(k);if(i<0)s.completed.push(k);else s.completed.splice(i,1);s.completedUpdatedAt=Date.now();saveState(s);renderText();}
@@ -341,6 +349,7 @@
   function startQuiz(){
     const questions=currentText?.quiz||[];
     if(questions.length!==10){window.showToast?.("الاختبار يجب أن يحتوي على 10 أسئلة بالضبط.");return;}
+    at(topicData.topicId+"/"+currentText.id+"/quiz");
     quizSession={questions,index:0,answers:Array(questions.length).fill(null),submitted:false,correct:0};
     renderQuizPage();
   }
@@ -706,6 +715,6 @@
       box.textContent="تم حفظ الملفات على GitHub بنجاح.";
     }catch(e){box.textContent="فشل الحفظ: "+e.message;}
   }
-  window.LESETEXTE={rememberOpen,render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,refreshIndex,filterBookIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,chooseAnswer,submitQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
+  window.LESETEXTE={render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,refreshIndex,filterBookIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,chooseAnswer,submitQuiz,answer,next,print:printCurrent,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
   function onReady(){installAdmin();setTimeout(()=>{const btn=$("modeLesetexteBtn");if(btn?.classList.contains("bg-white")){setSidebarControl(true);render();}},0);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",onReady);else onReady();
 })();

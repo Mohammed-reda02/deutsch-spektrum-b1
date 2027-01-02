@@ -44,6 +44,7 @@
             : exam;
           return { view: "quiz", chapter: null, chapterIndex: true, quizChapter };
         }
+        if (section === "lesetexte") return { view: "lesetexte", chapter: null, chapterIndex: true, quizChapter: null, lesson: parts.slice(1).join("/") };
         const views = {
           dictionary: "dictionary", appendix: "appendix", dialogues: "dialogues",
           shortcuts: "shortcuts", progress: "progress", lesetexte: "lesetexte"
@@ -71,6 +72,7 @@
             : exam.toLowerCase();
           return "#/exams/" + encodeURIComponent(segment);
         }
+        if (view === "lesetexte" && state.lesson) return "#/lesetexte/" + String(state.lesson).split("/").map(encodeURIComponent).join("/");
         const routes = {
           home: "home", dictionary: "dictionary", appendix: "appendix",
           dialogues: "dialogues", shortcuts: "shortcuts", progress: "progress", lesetexte: "lesetexte"
@@ -96,6 +98,12 @@
 
       function restoreNavigationState() {
         let saved = getSpektrumHashRoute();
+        if (saved) {
+          try {
+            const last = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
+            if (last && last.view === saved.view && (saved.view !== "book" || last.chapter === saved.chapter)) saved.scrollTop = last.scrollTop;
+          } catch (e) {}
+        }
         if (!saved) {
           try {
             saved = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
@@ -151,6 +159,7 @@
           return;
         }
 
+        window.SPEKTRUM_PENDING_LESSON = saved.lesson || "";
         switchViewMode(
           saved.view,
           saved.view === "book" && !isChapterIndexView,
@@ -160,7 +169,8 @@
         // If a previously saved route cannot render (for example after an
         // offline update), recover to Home instead of leaving a blank viewport.
         const restoredViewport = document.getElementById("contentViewport");
-        if (!restoredViewport || !restoredViewport.innerHTML.trim()) {
+        // These two can render later, so an empty viewport is expected for them.
+        if (!["lesetexte", "dictionary"].includes(saved.view) && (!restoredViewport || !restoredViewport.innerHTML.trim())) {
           currentViewMode = "home";
           switchViewMode("home", false, true);
         }
@@ -1736,6 +1746,9 @@
       function switchViewMode(mode, preserveBookLesson = false, skipScrollToTop = false) {
         if (currentViewMode === "quiz" && mode !== "quiz") examSaveActive();
         currentViewMode = mode;
+        // Opening Lesetexte from the menu shows its index; restoring a page passes which one.
+        window.SPEKTRUM_LESSON = (mode === "lesetexte" && window.SPEKTRUM_PENDING_LESSON) || "";
+        window.SPEKTRUM_PENDING_LESSON = "";
         if (window.LESETEXTE?.setSidebarControl) window.LESETEXTE.setSidebarControl(mode === "lesetexte");
         window.dispatchEvent(new Event("spektrum:safe-update-check"));
         updateModeButtonsUI();
@@ -1747,6 +1760,10 @@
           renderBookView();
         } else if (mode === "dictionary") {
           if (typeof window.openDictionaryPage === "function") window.openDictionaryPage();
+          // After a reload the page script may not have run yet.
+          else document.addEventListener("DOMContentLoaded", () => {
+            if (currentViewMode === "dictionary") window.openDictionaryPage?.();
+          }, { once: true });
         } else if (mode === "appendix") {
           renderAppendixView();
         } else if (mode === "dialogues") {
@@ -5419,18 +5436,22 @@ function normalizeMixedDirectionSubtree(root) {
             mode: currentViewMode || "home",
             chapter: currentChapterId || null,
             chapterIndex: !!isChapterIndexView,
-            quizChapter: typeof selectedQuizChapter === "undefined" ? null : selectedQuizChapter
+            quizChapter: typeof selectedQuizChapter === "undefined" ? null : selectedQuizChapter,
+            lesson: currentViewMode === "lesetexte" ? window.SPEKTRUM_LESSON || "" : ""
           };
         }
 
         function sameState(a, b) {
           return !!a && !!b && a.mode === b.mode &&
             a.chapter === b.chapter && a.chapterIndex === b.chapterIndex &&
-            a.quizChapter === b.quizChapter;
+            a.quizChapter === b.quizChapter && (a.lesson || "") === (b.lesson || "");
         }
 
         function writeState(state, replace) {
-          const payload = { [HISTORY_KEY]: true, view: state };
+          // depth and prev live in the entry itself, so they survive a reload
+          const current = history.state || {};
+          const payload = { [HISTORY_KEY]: true, view: state, depth: appDepth,
+            prev: replace ? current.prev || "" : location.hash };
           const routeUrl = location.pathname + location.search + getSpektrumRouteHash(state);
           if (replace) history.replaceState(payload, "", routeUrl);
           else history.pushState(payload, "", routeUrl);
@@ -5450,9 +5471,12 @@ function normalizeMixedDirectionSubtree(root) {
             return;
           }
           if (sameState(history.state && history.state.view, next)) return;
-          writeState(next, false);
+          // An in-page "back" button walks back instead of stacking a copy.
+          if (history.state && history.state.prev === getSpektrumRouteHash(next)) { history.back(); return; }
           appDepth += 1;
+          writeState(next, false);
         }
+        window.spektrumRecordView = recordCurrentView;
 
         const originalSwitchViewMode = window.switchViewMode;
         const originalSelectChapter = window.selectChapter;
@@ -5489,6 +5513,7 @@ function normalizeMixedDirectionSubtree(root) {
             } else if (view.mode === "quiz" && view.quizChapter && typeof originalSelectQuizChapter === "function") {
               originalSelectQuizChapter(view.quizChapter);
             } else if (typeof originalSwitchViewMode === "function") {
+              window.SPEKTRUM_PENDING_LESSON = view.lesson || "";
               originalSwitchViewMode(view.mode || "home");
             }
           } finally {
@@ -5499,7 +5524,7 @@ function normalizeMixedDirectionSubtree(root) {
         window.addEventListener("popstate", function (event) {
           const state = event.state;
           if (!state || state[HISTORY_KEY] !== true) return;
-          if (appDepth > 0) appDepth -= 1;
+          appDepth = state.depth || 0;
           restoreView(state.view);
         });
 
@@ -5507,6 +5532,12 @@ function normalizeMixedDirectionSubtree(root) {
         // section, make it the first Back destination.
         window.setTimeout(function () {
           if (rootReady) return;
+          // After a reload the browser still holds the earlier entries.
+          if (history.state && history.state[HISTORY_KEY] === true) {
+            appDepth = history.state.depth || 0;
+            rootReady = true;
+            return;
+          }
           const route = getSpektrumHashRoute();
           let savedNavigation = null;
           if (!route) {
@@ -5514,13 +5545,14 @@ function normalizeMixedDirectionSubtree(root) {
               savedNavigation = JSON.parse(localStorage.getItem(NAV_STATE_KEY) || "null");
             } catch (e) {}
           }
-          const savedModes = ["home", "book", "dictionary", "appendix", "dialogues", "quiz", "shortcuts", "progress"];
+          const savedModes = ["home", "book", "dictionary", "appendix", "dialogues", "quiz", "shortcuts", "progress", "lesetexte"];
           const current = route
             ? {
                 mode: route.view,
                 chapter: route.chapter || "k1",
                 chapterIndex: !!route.chapterIndex,
-                quizChapter: route.quizChapter || selectedQuizChapter || "k1"
+                quizChapter: route.quizChapter || selectedQuizChapter || "k1",
+                lesson: route.lesson || ""
               }
             : savedNavigation && savedModes.includes(savedNavigation.view)
               ? {
@@ -5531,11 +5563,12 @@ function normalizeMixedDirectionSubtree(root) {
                 }
               : snapshot();
           const home = { mode: "home", chapter: current.chapter, chapterIndex: true, quizChapter: current.quizChapter };
-          writeState(route ? current : home, true);
+          // Build the way back: page -> its index -> home.
+          const chain = [home];
+          if (current.mode === "lesetexte" && current.lesson) chain.push({ ...current, lesson: "" });
+          if (current.mode === "book" && !current.chapterIndex) chain.push({ ...current, chapterIndex: true });
+          if (current.mode !== "home") chain.push(current);
+          chain.forEach((state, index) => { appDepth = index; writeState(state, index === 0); });
           rootReady = true;
-          if (!route && current.mode !== "home") {
-            writeState(current, false);
-            appDepth = 1;
-          }
         }, 0);
       })();

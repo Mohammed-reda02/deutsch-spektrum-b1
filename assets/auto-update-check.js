@@ -18,7 +18,6 @@
       if (!loadedSha) loadedSha = sha;
       const typing = document.activeElement && document.activeElement.matches("input, textarea, select, [contenteditable='true']");
       if (sha === loadedSha || !canReload() || typing || document.querySelector(".lese-quiz-question")) return;
-      window.LESETEXTE?.rememberOpen?.();
       location.reload();
     } catch (e) {
       // Offline or unavailable: retry later.

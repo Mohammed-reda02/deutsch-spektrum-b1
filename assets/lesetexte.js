@@ -102,7 +102,8 @@
       .dark #contentViewport .lesetexte-root .lese-block .ar-text{color:#ded6d1}
       #contentViewport .lesetexte-root .lese-quiz-question{background:var(--sp-reading-white,#fff);border:1px solid #e6ddd2;border-radius:1rem;padding:1rem}
       #contentViewport .lesetexte-root .lese-quiz-option{display:flex;width:100%;align-items:flex-start;gap:.7rem;text-align:right;padding:.8rem;border:1px solid #d8dce3;border-radius:.8rem;background:#fff;color:#222;transition:border-color .15s,background .15s}
-      #contentViewport .lesetexte-root .lese-quiz-option.is-selected{border-color:#0f766e;background:#e7f5f2;box-shadow:inset 0 0 0 1px #0f766e}
+      #contentViewport .lesetexte-root .lese-quiz-option.is-selected{border-color:#0f766e;background:#d3efe9;box-shadow:inset 0 0 0 2px #0f766e;font-weight:800}
+      #contentViewport .lesetexte-root .lese-quiz-option.is-selected>span:first-child{background:#0f766e;border-color:#0f766e;color:#fff}
       #contentViewport .lesetexte-root .lese-quiz-option:focus-visible{outline:3px solid #93c5fd;outline-offset:2px}
       #contentViewport .lesetexte-root .lese-quiz-result-correct{background:#edf8f0;border:1px solid #b7dfc4;border-right:4px solid #16803d}
       #contentViewport .lesetexte-root .lese-quiz-result-wrong{background:#fff1f1;border:1px solid #f1c1c1;border-right:4px solid #dc2626}
@@ -352,13 +353,13 @@
     const cards=questions.map((q,qi)=>{
       const options=(q.options||[]).map((option,oi)=>{
         const selected=quizSession.answers[qi]===oi;
-        return '<button type="button" class="lese-quiz-option '+(selected?'is-selected':'')+'" data-quiz-option="'+oi+'" aria-pressed="'+selected+'" onclick="LESETEXTE.chooseAnswer('+qi+','+oi+')"><span class="w-6 h-6 rounded-full border flex items-center justify-center text-xs font-extrabold shrink-0">'+String.fromCharCode(65+oi)+'</span><span class="min-w-0"><span class="de-text block" dir="ltr">'+esc(optionLabel(option))+'</span>'+(optionArabic(option)?'<span class="ar-text block text-sm mt-1">'+esc(optionArabic(option))+'</span>':'')+'</span></button>';
+        return '<button type="button" class="lese-quiz-option '+(selected?'is-selected':'')+'" data-lese-option="'+oi+'" aria-pressed="'+selected+'" onclick="LESETEXTE.chooseAnswer('+qi+','+oi+')"><span class="w-6 h-6 rounded-full border flex items-center justify-center text-xs font-extrabold shrink-0">'+String.fromCharCode(65+oi)+'</span><span class="min-w-0"><span class="de-text block" dir="ltr">'+esc(optionLabel(option))+'</span>'+(optionArabic(option)?'<span class="ar-text block text-sm mt-1">'+esc(optionArabic(option))+'</span>':'')+'</span></button>';
       }).join("");
       const feedback=quizSession.submitted?renderQuestionFeedback(q,qi):"";
       return '<article class="lese-quiz-question space-y-3" id="lese-quiz-question-'+qi+'" data-quiz-question="'+qi+'"><div class="flex items-start justify-between gap-3"><span class="lese-block-tag">السؤال '+(qi+1)+' من '+questions.length+'</span></div><h2 class="font-extrabold text-base sm:text-lg de-text" dir="ltr">'+esc(q.questionDe||q.question||"")+'</h2>'+(q.questionAr?'<p class="ar-text text-sm">'+esc(q.questionAr)+'</p>':'')+'<div class="grid gap-2">'+options+'</div>'+feedback+'</article>';
     }).join("");
     const answered=quizSession.answers.filter(x=>x!==null).length;
-    const top=heading("اختبار: "+(currentText.titleDe||""),'LESETEXTE.renderText()');
+    const top=heading("اختبار: "+(currentText.titleDe||""),'LESETEXTE.renderText()').replace('<h1 ','<h1 dir="rtl" ');
     const progress='<div class="rounded-xl border p-3 flex flex-wrap items-center justify-between gap-2"><span class="text-sm font-bold">إجاباتك</span><span id="lese-quiz-progress" class="text-xs text-slate-500">'+answered+' / '+questions.length+' أسئلة مجابة</span></div>';
     const action=quizSession.submitted
       ? '<button type="button" onclick="LESETEXTE.startQuiz()" class="px-4 py-3 rounded-xl bg-brand-700 text-white font-bold">إعادة الاختبار</button>'
@@ -372,8 +373,8 @@
     if(!q||!Array.isArray(q.options)||!q.options[optionIndex])return;
     quizSession.answers[questionIndex]=optionIndex;
     const card=$("lese-quiz-question-"+questionIndex);
-    if(card)card.querySelectorAll("[data-quiz-option]").forEach(button=>{
-      const selected=Number(button.dataset.quizOption)===optionIndex;
+    if(card)card.querySelectorAll("[data-lese-option]").forEach(button=>{
+      const selected=Number(button.dataset.leseOption)===optionIndex;
       button.classList.toggle("is-selected",selected);
       button.setAttribute("aria-pressed",String(selected));
     });

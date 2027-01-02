@@ -1,9 +1,14 @@
-// Every B1 chapter alias must point at a topic that exists in the general catalog.
+// Every B1 chapter topic must open a catalog topic that has a text.
 import assert from "node:assert";
 import { readFileSync } from "node:fs";
-const src = readFileSync("assets/lesetexte.js", "utf8");
-const aliases = new Function("return " + src.match(/BOOK_ITEM_ALIASES=(\{[\s\S]*?\});/)[1])();
-const catalog = JSON.parse(readFileSync("data/lesetexte/themenkatalog.json", "utf8"));
-const titles = new Set(catalog.mainTopics.flatMap((main) => main.subtopics.map((sub) => sub.titleDe)));
-for (const target of Object.values(aliases)) assert.ok(titles.has(target), "missing topic: " + target);
+const read = (name) => JSON.parse(readFileSync("data/lesetexte/" + name, "utf8"));
+const subs = read("themenkatalog.json").mainTopics.flatMap((main) => main.subtopics);
+const withText = new Set(read("index.json").topics.filter((t) => t.texts?.length || t.textCount).map((t) => t.titleDe));
+for (const chapter of read("b1-inhaltsverzeichnis.json").chapters) {
+  for (const item of chapter.sections.flatMap((section) => section.items)) {
+    const number = chapter.links?.[item];
+    const sub = subs.find((s) => (number ? s.number === number : s.titleDe === item));
+    assert.ok(sub && sub.titleDe === item && withText.has(item), "no text for: " + item);
+  }
+}
 console.log("ok");

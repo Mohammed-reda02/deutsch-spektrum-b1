@@ -145,52 +145,11 @@
   function heading(title,back="",extra=""){return '<div class="flex items-center justify-between gap-3 flex-wrap"><div class="flex items-center gap-2 min-w-0"><h1 class="text-2xl font-extrabold de-text min-w-0">'+esc(title)+'</h1>'+extra+'</div>'+(back?'<button onclick="'+back+'" class="px-3 py-2 rounded-xl border text-sm">رجوع</button>':"")+'</div>';}
 
   const normTitle=value=>String(value||"").toLocaleLowerCase().replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g," ").trim();
-  const BOOK_ITEM_ALIASES={
-    "sich kennenlernen":"Fragen und Antworten zur Person",
-    "sich und andere vorstellen":"Fragen und Antworten zur Person",
-    "alltagsaktivitaeten":"Tagesablauf, alltägliche Aktivitäten",
-    "freizeit und freizeitverhalten":"Freizeitaktivitäten",
-    "ueber freizeitaktivitaeten sprechen":"Freizeitaktivitäten",
-    "biografisches":"Eine Biografie",
-    "eine kurzbiografie verstehen":"Eine Biografie",
-    "berufe und berufliche taetigkeiten":"Berufe und Tätigkeiten",
-    "berufe und berufliche tatigkeiten":"Berufe und Tätigkeiten",
-    "ueber berufe sprechen":"Berufe und Tätigkeiten",
-    "nahrungsmittel und lieblingsgerichte":"Nahrungsmittel, Lieblingsgerichte, Kochen",
-    "kochen und rezepte":"Nahrungsmittel, Lieblingsgerichte, Kochen",
-    "ein kochrezept lesen und ueber das kochen sprechen":"Nahrungsmittel, Lieblingsgerichte, Kochen",
-    "ueber lieblingsspeisen und ernaehrungsgewohnheiten berichten":"Über Essgewohnheiten berichten",
-    "ueber das lernen sprechen":"Lernen",
-    "ueber verschiedene formen des lernens sprechen":"Wie wir lernen",
-    "staedte":"Informationen über eine Stadt",
-    "ueber staedte sprechen und eine stadt praesentieren":"Informationen über eine Stadt",
-    "staedte und umwelt":"Grüne Städte",
-    "gesundheitliche probleme":"Der Körper und gesundheitliche Probleme",
-    "medizinische hausmittel":"Hausmittel",
-    "der deutsche durchschnittsbuerger":"Wie wir leben",
-    "gewohnheiten im alltag":"Tagesablauf, alltägliche Aktivitäten",
-    "reisen frueher und heute":"Reisen",
-    "umwelt und verkehrsmittel":"Umwelt und Verkehr",
-    "berufe im bereich audiovisuelle medien":"Audiovisuelle Medien",
-    "einfuehrung des frauenwahlrechts":"Frauenwahlrecht",
-    "sehenswuerdigkeiten in berlin":"Informationen über Berliner Sehenswürdigkeiten",
-    "forschung und forschungsfoerderung":"Geld für die Forschung",
-    "erfinderinnen":"Erfinder und Erfindungen",
-    "wichtige faktoren im berufsleben":"Wichtig im Job",
-    "lernformen":"Wie wir lernen",
-    "gesund und fit":"Fit und gesund",
-    "mittagsruhe":"Power-Nap",
-    "koerperteile":"Der Körper",
-    "nationalitaeten":"Länder und Sprachen (Auswahl)",
-    "eigentum":"Besitz/Eigentum",
-    "lotto und geld":"Im Lotto gewinnen",
-    "eigenschaften von politikern":"Politik und Politiker",
-    "bewerbungsschreiben":"Bewerbung um ein Praktikum"
-  };
-  function findBookTopic(item,catalog){
-    const wanted=BOOK_ITEM_ALIASES[normTitle(item)]||item,key=normTitle(wanted);
+  // number ("11.14") picks between catalog topics that share a title.
+  function findBookTopic(item,catalog,number){
+    const key=normTitle(item);
     for(const main of catalog.mainTopics||[]){
-      const sub=(main.subtopics||[]).find(x=>normTitle(x.titleDe)===key);
+      const sub=(main.subtopics||[]).find(x=>number?x.number===number:normTitle(x.titleDe)===key);
       if(sub)return {main,sub};
     }
     return null;
@@ -233,7 +192,7 @@
       const chapterMatch=!q||normTitle(chapter.title).includes(q);
       const topics=chapter.sections.filter(section=>section.title==="Themen und Wortschatz").flatMap(section=>section.items);
       const items=topics.filter(item=>chapterMatch||normTitle(item).includes(q)).map(item=>{
-        const match=findBookTopic(item,catalogData),meta=match?topicMetaForSubtopic(match.main,match.sub,indexData):null,active=isTopicAvailable(meta);
+        const match=findBookTopic(item,catalogData,chapter.links?.[item]),meta=match?topicMetaForSubtopic(match.main,match.sub,indexData):null,active=isTopicAvailable(meta);
         return active
           ? '<button type="button" onclick="LESETEXTE.openAvailableTopic(&#39;'+esc(meta.id)+'&#39;)" class="w-full text-left rounded-lg px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 hover:border-amber-400" dir="ltr">'+esc(item)+'<span class="float-right text-xs text-emerald-600 dark:text-emerald-400">●</span></button>'
           : '<div aria-disabled="true" class="w-full rounded-lg px-3 py-2 bg-slate-100/70 dark:bg-slate-900/60 border border-slate-200/70 dark:border-slate-800 text-slate-400 dark:text-slate-600 cursor-not-allowed" dir="ltr">'+esc(item)+'</div>';

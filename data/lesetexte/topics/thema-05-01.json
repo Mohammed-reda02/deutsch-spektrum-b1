@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-01",
+  "titleDe": "Im Café",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zwei-kaffee-und-ein-stuck-kuchen",
+      "titleDe": "Zwei Kaffee und ein Stück Kuchen",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Samstagnachmittag ging Nour in ein kleines Café in der Leipziger Innenstadt, weil sie sich mit ihrer Kollegin Jana verabredet hatte. Als die Kellnerin an den Tisch kam, bestellte Nour einen Kaffee mit Milch und ein Stück Käsekuchen, denn sie hatte großen Hunger. Jana wollte lieber einen Tee und fragte die Kellnerin, wie viel ein Stück Schokoladenkuchen kostet. Der Kuchen war so lecker, dass die beiden Frauen noch eine zweite Tasse Kaffee bestellten. Am Ende legten sie das Geld zusammen auf den Tisch, weil man in diesem Café nur bar bezahlen kann. Nour sagte, dass sie jetzt jeden Samstag hierherkommen möchte, obwohl der Kaffee ein bisschen teurer als in ihrem Viertel ist.",
+          "ar": "يوم السبت بعد الضهر راحت نور إلى مقهى صغير في وسط مدينة لايبزيغ، لأنها كانت متفقّة مع زميلتها يانا إنهم يتقابلوا. ولمّا جات الجرسونة على الترابيزة، طلبت نور قهوة باللبن وقطعة تشيز كيك، لأنها كانت جعانة جدًا. يانا فضّلت شاي، وسألت الجرسونة كام سعر قطعة كيك الشوكولاتة. الكيك كان لذيذ لدرجة إن الاتنين طلبوا كوباية قهوة تانية. وفي الآخر حطّوا الفلوس مع بعض على الترابيزة، لأن المقهى ده الدفع فيه كاش بس. نور قالت إنها عايزة تيجي هنا كل سبت من دلوقتي، رغم إن القهوة هنا أغلى شوية من حيّهم."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Samstagnachmittag ging Nour in ein kleines Café in der Leipziger Innenstadt, weil sie sich mit ihrer Kollegin Jana verabredet hatte.",
+          "translationAr": "يوم السبت بعد الضهر راحت نور إلى مقهى صغير في وسط مدينة لايبزيغ، لأنها كانت متفقّة مع زميلتها يانا إنهم يتقابلوا.",
+          "keyItems": [
+            "يوم السبت بعد الضهر نور راحت مقهى صغير في وسط لايبزيغ، لأنها كانت اتفقت مع زميلتها يانا إنهم يقعدوا مع بعض.",
+            "Am Samstagnachmittag جاية في الأول، فالفعل ging بييجي بعدها على طول.",
+            "in ein kleines Café حركة (فين رايحة؟) فبناخد Akkusativ: ein kleines.",
+            "weil بتبعت الفعل verabredet hatte لآخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Sonntagmorgen ging Tarek in ein kleines Café am Marktplatz, weil er sich mit seinem Bruder verabredet hatte.",
+              "ar": "يوم الحد الصبح راح طارق مقهى صغير عند ساحة السوق، لأنه كان اتفق مع أخوه.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitagabend ging Salma in ein kleines Restaurant in der Altstadt, weil sie sich mit ihrer Freundin verabredet hatte.",
+              "ar": "يوم الجمعة بالليل راحت سلمى مطعم صغير في البلد القديمة، لأنها كانت اتفقت مع صاحبتها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Als die Kellnerin an den Tisch kam, bestellte Nour einen Kaffee mit Milch und ein Stück Käsekuchen, denn sie hatte großen Hunger.",
+          "translationAr": "ولمّا جات الجرسونة على الترابيزة، طلبت نور قهوة باللبن وقطعة تشيز كيك، لأنها كانت جعانة جدًا.",
+          "keyItems": [
+            "أول ما جات الجرسونة عند الترابيزة، نور طلبت قهوة باللبن وقطعة تشيز كيك، لأنها كانت جعانة خالص.",
+            "Als هنا معناها «لمّا» لحاجة حصلت مرة واحدة في الماضي، والفعل kam في الآخر.",
+            "bestellte فعل عادي في الماضي، وeinen Kaffee مفعول بيه خد Akkusativ.",
+            "denn معناها «لأن»، لكن بعدها الكلام عادي زي الجملة الرئيسية، مش زي weil."
+          ],
+          "newExamples": [
+            {
+              "de": "Als der Kellner an den Tisch kam, bestellte Karim einen Tee und ein Stück Apfelkuchen, denn er hatte großen Durst.",
+              "ar": "لمّا جه الجرسون عند الترابيزة، طلب كريم شاي وقطعة أبل باي، لأنه كان عطشان جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Als die Kellnerin an den Tisch kam, bestellte Hana einen Saft und ein Brötchen mit Käse, denn sie hatte wenig Zeit.",
+              "ar": "لمّا جات الجرسونة عند الترابيزة، طلبت هنا عصير وساندويتش جبنة، لأن وقتها كان قليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Jana wollte lieber einen Tee und fragte die Kellnerin, wie viel ein Stück Schokoladenkuchen kostet.",
+          "translationAr": "يانا فضّلت شاي، وسألت الجرسونة كام سعر قطعة كيك الشوكولاتة.",
+          "keyItems": [
+            "يانا كانت عايزة شاي أكتر، وسألت الجرسونة بكام قطعة كيك الشوكولاتة.",
+            "lieber معناها «أفضّل / أحب أكتر»، وبعدها المفعول في Akkusativ: einen Tee.",
+            "fragte die Kellnerin, wie viel … سؤال غير مباشر، فالفعل kostet بيروح لآخر الجملة.",
+            "wollte ماضي wollen، والكلام اللي بعديها مفهوم من السياق."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara wollte lieber einen Kaffee und fragte den Kellner, wie viel ein Stück Torte kostet.",
+              "ar": "سارة فضّلت قهوة، وسألت الجرسون بكام قطعة التورتة.",
+              "focus": ""
+            },
+            {
+              "de": "Youssef wollte lieber ein Wasser und fragte die Verkäuferin, wie viel ein Kilo Tomaten kostet.",
+              "ar": "يوسف فضّل مياه، وسأل البياعة بكام كيلو الطماطم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Der Kuchen war so lecker, dass die beiden Frauen noch eine zweite Tasse Kaffee bestellten.",
+          "translationAr": "الكيك كان لذيذ لدرجة إن الاتنين طلبوا كوباية قهوة تانية.",
+          "keyItems": [
+            "الكيك كان طعمه حلو أوي، فالاتنين طلبوا كمان كوباية قهوة تانية.",
+            "so … dass معناها «لدرجة إن»، والـdass بتبعتها الفعل لآخر الجملة.",
+            "noch هنا معناها «كمان / زيادة»، مش «لسه».",
+            "eine zweite Tasse: الصفة zweite جاية بعد أداة النكرة وخدت -e."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Tee war so gut, dass der Mann noch eine zweite Tasse Tee bestellte.",
+              "ar": "الشاي كان حلو لدرجة إن الراجل طلب كمان كوباية شاي تانية.",
+              "focus": ""
+            },
+            {
+              "de": "Die Suppe war so warm, dass die Familie noch eine zweite Portion Suppe aß.",
+              "ar": "الشوربة كانت سخنة لدرجة إن العيلة أكلت كمان طبق شوربة تاني.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Ende legten sie das Geld zusammen auf den Tisch, weil man in diesem Café nur bar bezahlen kann.",
+          "translationAr": "وفي الآخر حطّوا الفلوس مع بعض على الترابيزة، لأن المقهى ده الدفع فيه كاش بس.",
+          "keyItems": [
+            "في الآخر جمعوا الفلوس وحطوها على الترابيزة، لأن المقهى ده ما ينفعش فيه غير الكاش.",
+            "das Geld zusammenlegen يعني «يجمعوا الفلوس مع بعض» عشان يدفعوا.",
+            "auf den Tisch حركة (بيحطوا فين؟) فبناخد Akkusativ، مش auf dem Tisch.",
+            "nur bar معناها «كاش بس»، عكس الدفع بالكارت."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende legten die Freunde das Geld zusammen auf den Tisch, weil man im Imbiss nur bar bezahlen kann.",
+              "ar": "في الآخر جمعوا الفلوس وحطوها على الترابيزة، لأن الأكل في الكشري ده كاش بس.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende legte die Familie das Geld zusammen auf den Tisch, weil man im Dorfgasthof nur bar bezahlen kann.",
+              "ar": "في الآخر جمعت العيلة الفلوس على الترابيزة، لأن المطعم الريفي ده كاش بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Nour sagte, dass sie jetzt jeden Samstag hierherkommen möchte, obwohl der Kaffee ein bisschen teurer als in ihrem Viertel ist.",
+          "translationAr": "نور قالت إنها عايزة تيجي هنا كل سبت من دلوقتي، رغم إن القهوة هنا أغلى شوية من حيّهم.",
+          "keyItems": [
+            "نور قالت إنها عايزة تبقى تيجي هنا كل سبت، مع إن القهوة هنا أغلى شوية من القهوة في حيّهم.",
+            "dass بتبعتها الفعل möchte لآخر الجملة، وobwohl كمان بتبعتها ist لآخرها.",
+            "teurer als هي المقارنة: «أغلى من». als بتيجي بعد الصفة اللي في مقارنة.",
+            "ein bisschen معناها «شوية»، وبتخفّف الكلام."
+          ],
+          "newExamples": [
+            {
+              "de": "Mariam sagte, dass sie jetzt jeden Freitag hierherkommen möchte, obwohl der Tee ein bisschen teurer als in ihrem Viertel ist.",
+              "ar": "مريم قالت إنها عايزة تيجي هنا كل جمعة، رغم إن الشاي أغلى شوية من حيّهم.",
+              "focus": ""
+            },
+            {
+              "de": "Omar sagte, dass er jetzt jeden Morgen hierherkommen möchte, obwohl das Brot ein bisschen teurer als beim Bäcker um die Ecke ist.",
+              "ar": "عمر قال إنه عايز ييجي هنا كل صبح، رغم إن العيش أغلى شوية من الفرن اللي على الناصية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### sich verabreden — يتفق على ميعاد\n- **Synonyme:** sich treffen wollen, eine Verabredung machen\n- **Beispiel:** Sie hatte sich mit ihrer Kollegin Jana verabredet.\n\n##### die Innenstadt — وسط البلد\n- **Synonyme:** die Stadtmitte, das Zentrum\n- **Beispiel:** Sie ging in ein kleines Café in der Leipziger Innenstadt.\n\n##### die Kellnerin — الجرسونة\n- **Erklärung:** die Frau, die im Café oder im Restaurant die Bestellungen bringt\n- **Beispiel:** Die Kellnerin kam an den Tisch.\n\n##### bestellen — يطلب\n- **Synonyme:** ordern, sich wünschen\n- **Beispiel:** Nour bestellte einen Kaffee mit Milch.\n\n##### das Stück — القطعة\n- **Erklärung:** ein Teil von etwas Ganzem, hier ein Stück Kuchen\n- **Beispiel:** Sie bestellte ein Stück Käsekuchen.\n\n##### die Tasse — الفنجان\n- **Erklärung:** ein kleines Gefäß für Kaffee oder Tee\n- **Beispiel:** Die beiden Frauen bestellten noch eine zweite Tasse Kaffee.\n\n##### lecker — لذيذ\n- **Synonyme:** köstlich, schmackhaft\n- **Beispiel:** Der Kuchen war so lecker, dass sie noch eine Tasse Kaffee bestellten.\n\n##### bar bezahlen — يدفع كاش\n- **Erklärung:** mit Geld bezahlen und nicht mit Karte\n- **Beispiel:** In diesem Café kann man nur bar bezahlen.\n\n##### zusammenlegen — يجمعوا الفلوس\n- **Erklärung:** jeder gibt Geld, und zusammen bezahlt man\n- **Beispiel:** Am Ende legten sie das Geld zusammen auf den Tisch.\n\n##### das Viertel — الحي\n- **Synonyme:** das Stadtviertel, die Gegend\n- **Beispiel:** Der Kaffee ist teurer als in ihrem Viertel.\n\n##### teuer — غالي\n- **Synonyme:** kostspielig, nicht billig\n- **Beispiel:** Der Kaffee ist ein bisschen teurer als in ihrem Viertel.\n\n##### der Hunger — الجوع\n- **Synonyme:** der Appetit\n- **Beispiel:** Sie hatte großen Hunger.\n\n##### hierherkommen — يجيء إلى هنا\n- **Erklärung:** an diesen Ort kommen\n- **Beispiel:** Sie möchte jetzt jeden Samstag hierherkommen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Kaffee bestellen | يطلب قهوة |\n| ein Stück Kuchen essen | ياكل قطعة كيك |\n| Hunger haben | يكون جعان |\n| Durst haben | يكون عطشان |\n| Was kostet das? | بكام ده؟ |\n| Wie viel kostet ein Stück Kuchen? | بكام قطعة الكيك؟ |\n| die Rechnung bezahlen | يدفع الفاتورة |\n| bar bezahlen | يدفع كاش |\n| mit Karte bezahlen | يدفع بالكارت |\n| zusammen oder getrennt? | مع بعض ولا كل واحد لوحده؟ |\n| das Geld zusammenlegen | يجمعوا الفلوس مع بعض |\n| Platz nehmen | يقعد |\n| sich mit jemandem verabreden | يتفق مع حد على ميعاد |\n| Guten Appetit! | بالهنا والشفا |\n| Die Rechnung, bitte. | الفاتورة، لو سمحت |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | ein kleines Café / die kleine Straße |\n| groß | كبير | großer Hunger |\n| lecker | لذيذ | der Kuchen war lecker |\n| süß | حلو | ein süßer Kuchen |\n| teuer | غالي | teurer als in ihrem Viertel |\n| günstig | رخيص | ein günstiges Café |\n| gemütlich | مريح ودافي | ein gemütliches Café |\n| zweit | التاني | eine zweite Tasse Kaffee |\n| warm | سخن | warmer Kuchen |\n| voll | مليان | das Café war voll |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- das kleine Café (محايد، Nominativ ← -e)\n- der leckere Kuchen (مذكر، Nominativ ← -e)\n- die zweite Tasse (مؤنث، Nominativ ← -e)\n- in der kleinen Straße (مؤنث، Dativ ← -en)\n- den teuren Kuchen (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، يعني الأداة النكرة «مش شايلة» العلامة كاملة.\n- ein kleines Café (محايد، Nominativ ← -es)\n- ein leckerer Kuchen (مذكر، Nominativ ← -er)\n- eine zweite Tasse (مؤنث، Nominativ ← -e)\n- einen großen Hunger (مذكر، Akkusativ ← -en)\n- in einem kleinen Café (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو كلمات زي viele, einige):** الصفة بتاخد نهاية قوية.\n- leckere Kuchen (جمع، Nominativ ← -e)\n- süße Getränke (جمع، Akkusativ ← -e)\n- viele junge Leute (جمع، Nominativ ← -e)\n- mit kalter Milch (مؤنث، Dativ بدون أداة ← -er)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، وبنستخدم *als* للمقارنة و*viel* للتأكيد.\n- teuer ← teurer ← am teuersten\n- Der Kaffee ist teurer als in ihrem Viertel. (القهوة أغلى من حيّهم)\n- Der Käsekuchen ist noch leckerer als der Schokoladenkuchen. (التشيز كيك ألذ من كيك الشوكولاتة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Modalverben: möchte, wollen, können, müssen\nالفعل الناقص (Modalverb) بياخد الموضع التاني، والفعل الأصلي بيروح لآخر الجملة في صيغة المصدر (Infinitiv). *möchte* هي أسلوب مؤدب جدًا للطلب، و* wollen* أقوى وأقل أدب.\n- Ich möchte bitte einen Kaffee. — عايزة قهوة لو سمحت.\n- Ich möchte bitte einen Kaffee bestellen. — عايزة أطلب قهوة لو سمحت.\n- Wir wollen zusammen bezahlen. — إحنا عايزين ندفع مع بعض.\n- Man kann hier nur bar bezahlen. — هنا الدفع كاش بس.\n- Du musst den Kuchen probieren. — لازم تجرّب الكيك.\n**Hinweis:** التصريف: ich möchte / du möchtest / er möchte / wir möchten / ihr möchtet / sie möchten. *möchte* شكلها زي الماضي، لكنها بتستخدم للحاضر المؤدب.\n\n##### B. Akkusativ nach bestellen, möchten, nehmen\nالأفعال *bestellen, möchten, nehmen, brauchen, essen, trinken, bezahlen* بتاخد مفعول بيه في Akkusativ. المذكر بيتغيّر: *der → den, ein → einen*. المؤنث والمحايد والجمع ما بيتغيّروش.\n- Ich bestelle einen Kaffee. — أطلب قهوة. (der Kaffee ← einen)\n- Ich nehme die Suppe. — آخد الشوربة. (die Suppe ما بتتغيّرش)\n- Ich möchte ein Stück Kuchen. — عايزة قطعة كيك. (das Stück ما بيتغيّرش)\n- Ich brauche zwei Tassen Tee. — محتاجة كوبايتين شاي. (الجمع ما بيتغيّرش)\n**Hinweis:** *Ich möchte einen Kaffee* مش *Ich möchte ein Kaffee*، لأن *der Kaffee* مذكر.\n\n##### C. Nebensätze mit weil, dass, obwohl, als\nفي الجملة الثانوية الفعل المصرّف بيروح لآخر الجملة. *weil* = لأن، *dass* = إنّ، *obwohl* = رغم إن، *als* = لمّا (مرة واحدة في الماضي).\n- Sie ging ins Café, weil sie sich mit Jana verabredet hatte. — راحت المقهى لأنها كانت اتفقت مع يانا.\n- Nour sagte, dass sie jeden Samstag hierherkommen möchte. — نور قالت إنها عايزة تيجي كل سبت.\n- Sie kam jeden Samstag, obwohl der Kaffee teurer ist. — كانت بتيجي كل سبت رغم إن القهوة أغلى.\n- Als die Kellnerin kam, bestellte sie einen Kaffee. — لمّا جات الجرسونة، طلبت قهوة.\n**Hinweis:** *als* للحاجة اللي حصلت مرة واحدة في الماضي، و*wenn* للحاجة اللي بتتكرر أو في المستقبل.\n\n##### D. denn oder weil?\nالاتنين معناهم «لأن»، لكن الترتيب مختلف: *weil* بتبعتها الفعل لآخر الجملة، و*denn* بعدها الكلام عادي زي الجملة الرئيسية (فعل في الموضع التاني).\n- Sie hatte großen Hunger, denn sie hatte nichts gegessen. — كانت جعانة، لأنها ما كانتش أكلت حاجة.\n- Sie hatte großen Hunger, weil sie nichts gegessen hatte. — نفس المعنى بالظبط.\n- Ich nehme einen Tee, denn ich trinke keinen Kaffee. — هاخد شاي، لأني مش بشرب قهوة.\n**Hinweis:** *denn* ما بتغيّرش ترتيب الكلام، وده اللي بيفرّقها عن *weil*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Was möchten Sie trinken? | تحب تشرب إيه؟ |\n| Was möchtest du trinken? | تحب تشرب إيه؟ (غير رسمي) |\n| Ich möchte bitte einen Kaffee. | عايزة قهوة لو سمحت. |\n| Ich hätte gern einen Tee. | نفسي في شاي. (مؤدب جدًا) |\n| Ich brauche jetzt einen Kaffee. | محتاجة قهوة دلوقتي. |\n| Ich trinke einen Tee. | هشرب شاي. |\n| Ich nehme ein Wasser. | هاخد مياه. |\n| Wie viel kostet ein Stück Käsekuchen? | بكام قطعة التشيز كيك؟ |\n| Möchtest du wirklich keinen Kuchen? – Doch, ich nehme ein Stück. | بجد مش عايز كيك؟ – لأ، هاخد قطعة. |\n| Wir möchten gern zahlen. | عايزين نحاسب لو سمحت. |\n| Wir möchten bitte bezahlen. | عايزين ندفع لو سمحت. |\n| Die Rechnung, bitte. | الفاتورة، لو سمحت. |\n| Zusammen oder getrennt? | مع بعض ولا كل واحد لوحده؟ |\n| Zusammen, bitte. | مع بعض لو سمحت. |\n| Getrennt, bitte. | كل واحد لوحده لو سمحت. |\n| Das macht zusammen 8,60 Euro. | المجموع مع بعض 8,60 يورو. |\n| Stimmt so. | الباقي لك. |\n| Kann ich mit Karte bezahlen? | أقدر أدفع بالكارت؟ |\n| Guten Appetit! – Danke, gleichfalls. | بالهنا والشفا. – شكرًا، وأنت كمان. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Nour sucht eine neue Arbeit in einem Café in Leipzig.\nB. Nour und Jana treffen sich im Café, bestellen etwas und bezahlen am Ende zusammen.\nC. Nour und Jana kochen zu Hause einen Kuchen für ihre Kollegen.\nD. Nour möchte ein Café kaufen, weil der Kaffee dort billig ist.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo treffen sich Nour und Jana?\n- Was bestellt Nour für sich?\n- Warum bestellt Nour so viel?\n- Was möchte Jana trinken, und was fragt sie die Kellnerin?\n- Warum legen die beiden Frauen das Geld zusammen auf den Tisch?\n- Was möchte Nour ab jetzt jeden Samstag machen, und warum ist das ein bisschen teuer?\n\n##### Context Clues\n- **die Kellnerin** – من السياق: الشخص اللي بييجي عند الترابيزة وياخد الطلب في المقهى.\n- **bestellte** – من السياق: الفعل اللي بيحصل بعد ما الجرسونة تيجي، وبعده اسم الأكل أو الشرب.\n- **bar** – من السياق: عكس الدفع بالكارت، وبيتعمل بالفلوس اللي في الإيد.\n- **teurer** – من السياق: مقارنة بين سعر القهوة هنا وسعرها في الحي، فمعناها إن السعر أعلى."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Gehst du gern ins Café, und was bestellst du dort meistens?\n- Was trinkst du lieber: Kaffee oder Tee?\n- Wie viel kostet ein Kaffee in deiner Stadt?\n- Gehst du lieber mit Freunden ins Café oder allein?\n- Was isst du am liebsten zu einem Kaffee?\n- Bezahlst du lieber bar oder mit Karte?\n- Gibt es in deiner Nähe ein gemütliches Café, das du empfehlen kannst?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deinem letzten Besuch in einem Café. Wann war das? Mit wem warst du dort? Was hast du bestellt, und wie viel hat es gekostet? Wie hat es geschmeckt? Sprich in ganzen Sätzen, benutze mindestens drei Sätze mit *möchte* oder *wollen* und zwei Nebensätze mit *weil* und *dass*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن آخر مرة رحت فيها مقهى. كان إمتى؟ وكنت مع مين؟ وطلبت إيه، وكان بكام؟ وطعمه كان إيه؟ اتكلم بجمل كاملة، واستخدم على الأقل تلات جمل فيها *möchte* أو *wollen*، وجملتين ثانويتين بـ *weil* و*dass*.\n\n##### Hilfreiche Sätze\n- Ich war letzte Woche mit ... in einem Café.\n- Ich möchte bitte einen Kaffee mit Milch.\n- Ich habe einen Käsekuchen bestellt.\n- Das hat zusammen ... Euro gekostet.\n- Der Kuchen war sehr lecker, weil ...\n- Ich bezahle lieber bar / mit Karte.\n- Ich gehe gern dorthin, weil das Café sehr gemütlich ist.\n- Nächstes Mal möchte ich ...\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Kellnerin“?",
+          "options": [
+            "الترابيزة",
+            "الجرسونة",
+            "الفاتورة",
+            "القهوة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الجرسونة"
+        },
+        {
+          "questionDe": "Was bedeutet „bestellen“?",
+          "options": [
+            "يطلب",
+            "يدفع",
+            "يجلس",
+            "يطبخ"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يطلب"
+        },
+        {
+          "questionDe": "Was bedeutet „lecker“?",
+          "options": [
+            "غالي",
+            "بارد",
+            "لذيذ",
+            "جعان"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "لذيذ"
+        },
+        {
+          "questionDe": "„Nour bestellte ___ Kaffee mit Milch.“",
+          "options": [
+            "ein",
+            "einen",
+            "einem",
+            "eines"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "einen"
+        },
+        {
+          "questionDe": "„Das ist ein ___ Café in der Innenstadt.“",
+          "options": [
+            "klein",
+            "kleine",
+            "kleines",
+            "kleinen"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "kleines"
+        },
+        {
+          "questionDe": "„Der Kuchen war sehr ___.“",
+          "options": [
+            "lecker",
+            "leckere",
+            "leckerer",
+            "leckeres"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "lecker"
+        },
+        {
+          "questionDe": "„Am Samstagnachmittag ging Nour in ein kleines Café.“ In welcher Zeitform steht dieser Satz?",
+          "options": [
+            "Präsens",
+            "Perfekt",
+            "Präteritum",
+            "Futur"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Präteritum"
+        },
+        {
+          "questionDe": "„Jana fragte die Kellnerin, wie viel ein Stück Schokoladenkuchen ___.“",
+          "options": [
+            "kostet",
+            "kostet es",
+            "kosten",
+            "kostete es"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "kostet"
+        },
+        {
+          "questionDe": "„___ man in diesem Café nur bar bezahlen kann, legten sie das Geld zusammen auf den Tisch.“",
+          "options": [
+            "Weil",
+            "Denn",
+            "Dass",
+            "Ob"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Weil"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Nour möchte hier jeden Samstag kommen her.",
+            "Nour möchte jeden Samstag hierherkommen.",
+            "Nour jeden Samstag möchte hierherkommen.",
+            "Nour möchte jeden Samstag hierher zu kommen."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Nour möchte jeden Samstag hierherkommen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-01",
+    "subDe": "Im Café",
+    "subAr": ""
+  }
+}

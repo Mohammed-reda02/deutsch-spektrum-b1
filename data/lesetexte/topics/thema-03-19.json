@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-19",
+  "titleDe": "Bewerbung um ein Praktikum",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "die-bewerbung",
+      "titleDe": "Die Bewerbung",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Nadia hat sich im April um einen Praktikumsplatz bei einer Zeitung in Hamburg beworben. Sie studiert Germanistik und möchte sich später auf Wissenschaftsjournalismus spezialisieren. In ihrem Anschreiben schreibt sie, dass sie es kaum erwarten kann, praktische Erfahrungen zu sammeln. Sie hat bereits zwei Jahre in der Studentenzeitung gearbeitet und verfügt über gute Kenntnisse in Layout und Recherche. Es freut sie besonders, dass sie bis Ende August als Praktikantin zur Verfügung stehen kann. Jetzt wartet sie jeden Morgen auf eine E-Mail und hofft, bald zu einem persönlichen Gespräch eingeladen zu werden.",
+          "ar": "نادية قدّمت في أبريل على مكان تدريب في جورنال في هامبورغ. هي بتدرس أدب ألماني وعايزة تتخصص بعدين في صحافة العلوم. وفي خطاب التقديم بتاعها كتبت إنها مش قادرة تستنى تجمع خبرة عملية. هي اشتغلت سنتين في جورنال الطلبة، وعندها معرفة كويسة بالتنسيق والبحث. وهي مبسوطة جدًا إنها تقدر تكون متاحة كمتدربة لحد آخر أغسطس. ودلوقتي بتستنى كل صباح إيميل، وبترجو إنها تتطلب لمقابلة شخصية قريب."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Nadia hat sich im April um einen Praktikumsplatz bei einer Zeitung in Hamburg beworben.",
+          "translationAr": "نادية قدّمت في أبريل على مكان تدريب في جورنال في هامبورغ.",
+          "keyItems": [
+            "نادية بعتت طلب تدريب في جورنال في هامبورغ في شهر أبريل.",
+            "sich bewerben um فعل انعكاسي بياخد um + أكوزاتيف.",
+            "دي جملة Perfekt: hat ... beworben، والـ Partizip في الآخر.",
+            "bei einer Zeitung معناه «في جورنال» كمكان شغل، وbei بتاخد داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Omar hat sich im Mai um einen Praktikumsplatz bei einer Firma in Köln beworben.",
+              "ar": "عمر قدّم في مايو على مكان تدريب في شركة في كولونيا.",
+              "focus": ""
+            },
+            {
+              "de": "Sara hat sich im Januar um einen Studienplatz an einer Uni in Berlin beworben.",
+              "ar": "سارة قدّمت في يناير على مكان دراسة في جامعة في برلين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie studiert Germanistik und möchte sich später auf Wissenschaftsjournalismus spezialisieren.",
+          "translationAr": "هي بتدرس أدب ألماني وعايزة تتخصص بعدين في صحافة العلوم.",
+          "keyItems": [
+            "هي بتدرس الأدب الألماني، ونفسها بعدين تبقى متخصصة في الكتابة عن العلوم.",
+            "sich spezialisieren auf فعل انعكاسي بياخد auf + أكوزاتيف.",
+            "später معناها «بعدين / في المستقبل».",
+            "Germanistik اسم دراسة الأدب واللغة الألمانية، ومفيش له ترجمة حرفية."
+          ],
+          "newExamples": [
+            {
+              "de": "Er studiert Biologie und möchte sich später auf Meeresbiologie spezialisieren.",
+              "ar": "هو بيدرس بيولوجيا وعايز يتخصص بعدين في أحياء البحر.",
+              "focus": ""
+            },
+            {
+              "de": "Sie studiert Jura und möchte sich später auf Arbeitsrecht spezialisieren.",
+              "ar": "هي بتدرس قانون وعايزة تتخصص بعدين في قانون العمل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "In ihrem Anschreiben schreibt sie, dass sie es kaum erwarten kann, praktische Erfahrungen zu sammeln.",
+          "translationAr": "وفي خطاب التقديم بتاعها كتبت إنها مش قادرة تستنى تجمع خبرة عملية.",
+          "keyItems": [
+            "في خطاب التقديم قالت إنها مستعجلة جدًا تبدأ تجمع خبرة عملية.",
+            "es kaum erwarten können تعبير ثابت معناه «مش قادر يستنى».",
+            "praktische Erfahrungen zu sammeln جملة مصدرية بـ zu، والفعل في الآخر.",
+            "In ihrem Anschreiben في الأول، فالفعل schreibt في المكان التاني."
+          ],
+          "newExamples": [
+            {
+              "de": "In seinem Anschreiben schreibt er, dass er es kaum erwarten kann, im Team zu arbeiten.",
+              "ar": "في خطاب تقديمه كتب إنه مش قادر يستنى يشتغل في الفريق.",
+              "focus": ""
+            },
+            {
+              "de": "In ihrem Brief schreibt sie, dass sie es kaum erwarten kann, die Kollegen kennenzulernen.",
+              "ar": "في خطابها كتبت إنها مش قادرة تستنى تتعرف على الزمايل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Sie hat bereits zwei Jahre in der Studentenzeitung gearbeitet und verfügt über gute Kenntnisse in Layout und Recherche.",
+          "translationAr": "هي اشتغلت سنتين في جورنال الطلبة، وعندها معرفة كويسة بالتنسيق والبحث.",
+          "keyItems": [
+            "عندها سنتين خبرة في جورنال الطلبة، وبتعرف في التنسيق والبحث كويس.",
+            "verfügen über فعل بياخد über + أكوزاتيف، ومعناه «عنده / متاح له».",
+            "bereits = schon، بس أكتر رسمية وبتناسب خطاب التقديم.",
+            "kenntnisse in بتاخد داتيف، والاسم بعدها بيقول المجال."
+          ],
+          "newExamples": [
+            {
+              "de": "Er hat bereits drei Jahre in einer Firma gearbeitet und verfügt über gute Kenntnisse in Buchhaltung.",
+              "ar": "هو اشتغل تلات سنين في شركة، وعنده معرفة كويسة بالمحاسبة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie hat bereits ein Praktikum gemacht und verfügt über Erfahrungen in der Kundenbetreuung.",
+              "ar": "هي عملت تدريب قبل كده، وعندها خبرة في خدمة العملاء.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Es freut sie besonders, dass sie bis Ende August als Praktikantin zur Verfügung stehen kann.",
+          "translationAr": "وهي مبسوطة جدًا إنها تقدر تكون متاحة كمتدربة لحد آخر أغسطس.",
+          "keyItems": [
+            "هي مبسوطة خالص إنها تقدر تشتغل متدربة لحد آخر أغسطس.",
+            "Es freut sie: الحاجة اللي بتفرّح هي es، والشخص بيبقى أكوزاتيف (sie).",
+            "zur Verfügung stehen تعبير ثابت معناه «يكون متاح».",
+            "bis Ende August معناه «لحد آخر أغسطس»، وbis بتاخد أكوزاتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Es freut ihn besonders, dass er bis Ende Juni als Praktikant zur Verfügung stehen kann.",
+              "ar": "هو مبسوط جدًا إنه يقدر يكون متاح كمتدرب لحد آخر يونيو.",
+              "focus": ""
+            },
+            {
+              "de": "Es freut uns sehr, dass wir ab September zur Verfügung stehen können.",
+              "ar": "إحنا مبسوطين جدًا إننا نقدر نكون متاحين من سبتمبر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Jetzt wartet sie jeden Morgen auf eine E-Mail und hofft, bald zu einem persönlichen Gespräch eingeladen zu werden.",
+          "translationAr": "ودلوقتي بتستنى كل صباح إيميل، وبترجو إنها تتطلب لمقابلة شخصية قريب.",
+          "keyItems": [
+            "كل صباح بتفتح الإيميل تستنى رد، وأملها إنهم يعزموها على مقابلة شخصية قريب.",
+            "warten auf فعل بياخد auf + أكوزاتيف.",
+            "eingeladen zu werden = مصدر في المبني للمجهول: «إنها تتطلب / تتعزم».",
+            "zu einem Gespräch einladen تعبير ثابت معناه «يعزم حد على مقابلة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Jetzt wartet er jeden Tag auf eine Antwort und hofft, bald zu einem Vorstellungsgespräch eingeladen zu werden.",
+              "ar": "دلوقتي بيستنى كل يوم رد، وبيرجو إنه يتطلب لمقابلة شغل قريب.",
+              "focus": ""
+            },
+            {
+              "de": "Sie wartet auf einen Anruf und hofft, im Sommer genommen zu werden.",
+              "ar": "هي بتستنى مكالمة وبترجو إنها تتقبل في الصيف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### sich bewerben um — يتقدم لـ\n- **Erklärung:** um eine Stelle bitten, mit Brief und Lebenslauf\n- **Beispiel:** Nadia hat sich im April um einen Praktikumsplatz beworben.\n\n##### der Praktikumsplatz — مكان التدريب\n- **Erklärung:** die Stelle für ein Praktikum\n- **Beispiel:** Sie bewirbt sich um einen Praktikumsplatz bei einer Zeitung.\n\n##### sich spezialisieren auf — يتخصص في\n- **Synonyme:** sich konzentrieren auf, Fachfrau werden für\n- **Beispiel:** Sie möchte sich auf Wissenschaftsjournalismus spezialisieren.\n\n##### das Anschreiben — خطاب التقديم\n- **Erklärung:** der Brief, den man mit der Bewerbung schickt\n- **Beispiel:** In ihrem Anschreiben schreibt sie, dass sie Erfahrungen sammeln will.\n\n##### kaum erwarten — يستنى بفارغ الصبر\n- **Erklärung:** sehr ungeduldig warten\n- **Beispiel:** Sie kann es kaum erwarten, praktische Erfahrungen zu sammeln.\n\n##### verfügen über — عنده / متاح له\n- **Synonyme:** besitzen, haben\n- **Beispiel:** Sie verfügt über gute Kenntnisse in Layout und Recherche.\n\n##### die Kenntnisse — المعرفة\n- **Synonyme:** Wissen, Erfahrung\n- **Beispiel:** Sie hat gute Kenntnisse in Layout und Recherche.\n\n##### die Recherche — البحث عن المعلومات\n- **Erklärung:** das Suchen von Informationen für einen Text\n- **Beispiel:** Sie verfügt über gute Kenntnisse in Layout und Recherche.\n\n##### der Praktikant — المتدرب\n- **Erklärung:** eine Person, die ein Praktikum macht\n- **Beispiel:** Sie kann bis Ende August als Praktikantin zur Verfügung stehen.\n\n##### einladen — يدعو\n- **Synonyme:** bitten, auffordern\n- **Beispiel:** Sie hofft, bald zu einem persönlichen Gespräch eingeladen zu werden.\n\n##### hoffen — يأمل\n- **Synonyme:** erwarten, wünschen\n- **Beispiel:** Jetzt wartet sie jeden Morgen auf eine E-Mail und hofft auf eine Antwort.\n\n##### bereits — بالفعل\n- **Synonyme:** schon, vorher\n- **Beispiel:** Sie hat bereits zwei Jahre in der Studentenzeitung gearbeitet.\n\n##### die Bewerbung — طلب التقديم\n- **Erklärung:** alle Papiere, mit denen man sich um eine Stelle bewirbt\n- **Beispiel:** Ihre Bewerbung schickt Nadia im April ab.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| etwas mit großem Interesse verfolgen | يتابع حاجة باهتمام كبير |\n| sich um ein Praktikum bewerben | يقدم على تدريب |\n| sich um einen Praktikumsplatz bewerben | يقدم على مكان تدريب |\n| an der Universität Leipzig studieren | يدرس في جامعة لايبزيغ |\n| ein Studium abschließen | يخلص الدراسة |\n| sich auf ein Gebiet spezialisieren | يتخصص في مجال |\n| sich mit einem Thema intensiv beschäftigen | يشتغل على موضوع بعمق |\n| praktische Erfahrungen sammeln | يجمع خبرة عملية |\n| über Kenntnisse verfügen | يكون عنده معرفة |\n| gern im Team arbeiten | يحب الشغل في فريق |\n| bis Ende Mai zur Verfügung stehen | يكون متاح لحد آخر مايو |\n| sich über eine Einladung freuen | يفرح بدعوة |\n| sich auf eine Antwort freuen | يفرح بالرد |\n| die Unterlagen schicken | يبعت الأوراق |\n| eine Zusage bekommen | ياخد قبول |\n| eine Absage bekommen | ياخد رفض |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| praktisch | عملي | praktische Erfahrungen |\n| gut | كويس | gute Kenntnisse |\n| persönlich | شخصي | ein persönliches Gespräch |\n| intensiv | مكثف | sich intensiv beschäftigen |\n| groß | كبير | großes Interesse |\n| wissenschaftlich | علمي | wissenschaftliche Texte |\n| baldmöglichst | في أقرب وقت | baldmöglichst antworten |\n| motiviert | متحمّس | eine motivierte Bewerberin |\n| zuverlässig | موثوق | eine zuverlässige Kollegin |\n| erfahren | خبير | eine erfahrene Redakteurin |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمحايد، والمؤنث في الرفع والنصب، و*-en* في الباقي.\n- der praktische Teil (مذكر، Nominativ ← -e)\n- das persönliche Gespräch (محايد، Nominativ ← -e)\n- die gute Nachricht (مؤنث، Nominativ ← -e)\n- mit der neuen Bewerbung (مؤنث، Dativ ← -en)\n- den ersten Termin (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش شايلتها.\n- ein persönliches Gespräch (محايد، Nominativ ← -es)\n- eine gute Bewerbung (مؤنث، Nominativ ← -e)\n- ein erfahrener Redakteur (مذكر، Nominativ ← -er)\n- einen neuen Praktikumsplatz (مذكر، Akkusativ ← -en)\n- mit einem kurzen Anschreiben (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع والكلمات زي viele, einige):** نهاية قوية.\n- gute Kenntnisse (جمع، Akkusativ ← -e)\n- viele praktische Erfahrungen (جمع، Nominativ ← -e)\n- mit großen Interessen (جمع، Dativ ← -n)\n\n**4. المقارنة (Komparativ):** بتستعمل في مقارنة المتدربين أو الفرص.\n- gut ← besser ← am besten\n- Ich habe mehr Erfahrung als andere Bewerber. (عندي خبرة أكتر من متقدمين تانيين)\n- Der früheste Termin wäre am Montag. (أبدري ميعاد يبقى الاتنين)\n- Am wichtigsten ist die praktische Erfahrung. (الأهم هي الخبرة العملية)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Infinitiv mit zu\nبعد أفعال زي *hoffen, versuchen, vorhaben, planen, erwarten, vergessen* بنستخدم *zu* + المصدر في آخر الجملة.\n- Ich hoffe, bald eine Antwort zu bekommen. — بترجو إن الرد ييجي قريب.\n- Sie versucht, jeden Tag zu schreiben. — بتحاول تكتب كل يوم.\n- Er hat vor, sich im Juni zu bewerben. — ناوي يقدم في يونيو.\n**Hinweis:** الأفعال المنفصلة بترجع متصلة: *anzurufen, einzuschicken, kennenzulernen*.\n\n##### B. Verben mit Präpositionen\nكتير من أفعال التقديم بياخدوا حرف جر ثابت، ولازم تتحفظ مع الفعل نفسه.\n- sich bewerben um + Akk. — يقدم على\n- sich spezialisieren auf + Akk. — يتخصص في\n- sich beschäftigen mit + Dat. — يشتغل على\n- verfügen über + Akk. — عنده\n- warten auf + Akk. — يستنى\n- sich freuen über + Akk. — يفرح بـ\n**Hinweis:** *sich interessieren für* + أكوزاتيف. الحرف بيفضل زي ما هو، لكن الضمير بياخد شكل *dafür, worauf, darüber*.\n\n##### C. Infinitiv mit zu im Passiv\nلو الحاجة اللي بنستناها حتحصل لينا (مش إحنا اللي نعملها)، بنستخدم *Partizip II + zu werden*.\n- Sie hofft, zu einem Gespräch eingeladen zu werden. — بترجو إنها تتطلب لمقابلة.\n- Er hofft, im Sommer genommen zu werden. — بيرجو إنه يتقبل في الصيف.\n- Wir hoffen, bald informiert zu werden. — بنرجو إننا نتعرف قريب.\n**Hinweis:** في الـ Passiv بنستخدم *zu werden*، وفي الـ Aktiv بنستخدم *zu* + المصدر العادي.\n\n##### D. Formelle Bewerbung: Struktur und Redemittel\nخطاب التقديم فيه أجزاء ثابتة: التحية، سبب التقديم، المؤهلات، الخبرة، الخاتمة، التحية الأخيرة.\n- Betreff: Bewerbung um einen Praktikumsplatz — الموضوع: التقديم على مكان تدريب\n- Sehr geehrte Frau Müller, — عزيزتي السيدة مولر،\n- hiermit bewerbe ich mich um ... — بهذا أقدم على ...\n- Ich verfüge über ... — عندي ...\n- Ich stehe Ihnen ab ... zur Verfügung. — أنا متاح لحضرتك من ...\n- Ich freue mich auf Ihre Antwort. — مستني ردك.\n- Mit freundlichen Grüßen — مع تحياتي\n**Hinweis:** *Ich freue mich auf* + أكوزاتيف = مستني حاجة جاية. *Ich freue mich über* + أكوزاتيف = مبسوط بحاجة حصلت."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich bewerbe mich um einen Praktikumsplatz. | بقدم على مكان تدريب. |\n| Ich interessiere mich sehr für ... | مهتم جدًا بـ ... |\n| Ich habe ... mit großem Interesse verfolgt. | تابعت ... باهتمام كبير. |\n| Ich studiere ... an der Universität ... | بدرس ... في جامعة ... |\n| Ich habe mein Studium im Sommer abgeschlossen. | خلّصت دراستي في الصيف. |\n| Ich möchte mich auf ... spezialisieren. | عايز أتخصص في ... |\n| Ich beschäftige mich intensiv mit ... | بشتغل بعمق على ... |\n| Ich habe praktische Erfahrungen gesammelt. | جمعت خبرة عملية. |\n| Ich verfüge über gute Kenntnisse in ... | عندي معرفة كويسة بـ ... |\n| Ich arbeite gern im Team. | بحب الشغل في فريق. |\n| Ich stehe Ihnen ab Mai zur Verfügung. | متاح لحضرتك من مايو. |\n| Ich kann bis Ende August als Praktikant zur Verfügung stehen. | أقدر أكون متاح كمتدرب لحد آخر أغسطس. |\n| Ich würde mich über eine Einladung freuen. | هكون سعيد بدعوة. |\n| Ich freue mich auf ein persönliches Gespräch. | مستني مقابلة شخصية. |\n| Über eine Rückmeldung würde ich mich freuen. | هكون سعيد برد. |\n| Ich hoffe, bald von Ihnen zu hören. | بترجو أسمع منك قريب. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Nadia arbeitet schon seit zwei Jahren bei einer Zeitung in Hamburg.\nB. Nadia bewirbt sich um ein Praktikum und wartet jetzt auf eine Antwort.\nC. Nadia sucht eine Wohnung in Hamburg für ihr Studium.\nD. Nadia hat eine Stelle als Redakteurin bekommen.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo hat sich Nadia beworben?\n- Was studiert sie, und worauf möchte sie sich spezialisieren?\n- Was schreibt sie in ihrem Anschreiben über praktische Erfahrungen?\n- Wo hat sie schon gearbeitet, und welche Kenntnisse hat sie?\n- Wie lange kann sie als Praktikantin zur Verfügung stehen?\n- Worauf wartet sie jetzt jeden Morgen?\n\n##### Context Clues\n- **Anschreiben** – من السياق: الجزء المكتوب اللي بيتبعت مع السيرة الذاتية.\n- **Recherche** – من السياق: البحث عن المعلومات قبل كتابة الموضوع.\n- **zur Verfügung stehen** – من السياق: يعني إن الشخص فاضي ومستعد يبدأ.\n- **eingeladen zu werden** – من السياق: الخطوة اللي بتيجي بعد التقديم."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Hast du dich schon einmal um ein Praktikum beworben?\n- Was möchtest du studieren, oder was studierst du?\n- Auf welches Gebiet möchtest du dich spezialisieren?\n- Welche Kenntnisse und Fähigkeiten hast du?\n- Arbeitest du lieber im Team oder allein?\n- Wie viele Monate könntest du für ein Praktikum zur Verfügung stehen?\n- Wie bereitest du dich auf ein Vorstellungsgespräch vor?\n\n##### Sprechaufgabe\n**Deutsch:** Stell dich in 1–2 Minuten als Bewerberin oder Bewerber für ein Praktikum vor. Sag, was du studierst, welche Erfahrungen du hast und ab wann du zur Verfügung stehst. Benutze mindestens vier Verben mit Präpositionen und zwei Sätze mit *zu* + Infinitiv.\n\n**بالعربية:** قدّم نفسك في دقيقة إلى دقيقتين كمتقدم على تدريب. قول بتدرس إيه، وإيه خبرتك، ومن إمتى تكون متاح. استخدم على الأقل أربع أفعال بحرف جر وجملتين بـ *zu* + مصدر.\n\n##### Hilfreiche Sätze\n- Ich studiere ... an der Universität ...\n- Ich interessiere mich sehr für ...\n- Ich habe praktische Erfahrungen in ... gesammelt.\n- Ich verfüge über gute Kenntnisse in ...\n- Ich arbeite gern im Team, weil ...\n- Ich stehe Ihnen ab ... zur Verfügung.\n- Ich würde mich über eine Einladung zu einem Gespräch freuen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Anschreiben“?",
+          "options": [
+            "السيرة الذاتية",
+            "خطاب التقديم",
+            "الشهادة",
+            "المقابلة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "خطاب التقديم"
+        },
+        {
+          "questionDe": "Was bedeutet „verfügen über“?",
+          "options": [
+            "يبحث عن",
+            "عنده / متاح له",
+            "يحتاج إلى",
+            "ينتظر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "عنده / متاح له"
+        },
+        {
+          "questionDe": "Was bedeutet „die Kenntnisse“?",
+          "options": [
+            "الخبرة",
+            "المعرفة",
+            "الفرصة",
+            "الوظيفة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المعرفة"
+        },
+        {
+          "questionDe": "„Ich bewerbe mich ___ einen Praktikumsplatz.“",
+          "options": [
+            "für",
+            "um",
+            "auf",
+            "über"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "„Sie möchte sich auf Wissenschaftsjournalismus ___“",
+          "options": [
+            "spezialisieren",
+            "spezialisiert",
+            "spezialisiere",
+            "zu spezialisieren"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "spezialisieren"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie hofft, bald zu einem Gespräch eingeladen zu werden.",
+            "Sie hofft, bald zu einem Gespräch einladen zu werden.",
+            "Sie hofft, bald zu einem Gespräch zu eingeladen werden.",
+            "Sie hofft, bald eingeladen zu werden zu einem Gespräch."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie hofft, bald zu einem Gespräch eingeladen zu werden."
+        },
+        {
+          "questionDe": "„Ich habe bereits zwei Jahre in der Zeitung ___“",
+          "options": [
+            "gearbeitet",
+            "arbeiten",
+            "arbeitete",
+            "gearbeiten"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "gearbeitet"
+        },
+        {
+          "questionDe": "„Ich freue mich ___ ein persönliches Gespräch.“",
+          "options": [
+            "über",
+            "auf",
+            "für",
+            "von"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "auf"
+        },
+        {
+          "questionDe": "„Sie verfügt ___ gute Kenntnisse in Layout.“",
+          "options": [
+            "auf",
+            "für",
+            "über",
+            "von"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "über"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich stehe Ihnen ab Mai zur Verfügung.",
+            "Ich stehe Ihnen ab Mai zu Verfügung.",
+            "Ich stehe Ihnen ab Mai für Verfügung.",
+            "Ich stehe Ihnen ab Mai in Verfügung."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich stehe Ihnen ab Mai zur Verfügung."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-19",
+    "subDe": "Bewerbung um ein Praktikum",
+    "subAr": ""
+  }
+}

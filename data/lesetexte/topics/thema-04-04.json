@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-04-04",
+  "titleDe": "Schule und Studium",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zuruck-in-die-schule",
+      "titleDe": "Zurück in die Schule",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Wenn Frau Weber an ihre Schulzeit denkt, erinnert sie sich zuerst an ihren Mathematiklehrer Herrn Sommer. Sie ging gern in die Schule, weil er die Aufgaben so erklärte, dass auch schwache Schüler sie verstanden. In der Grundschule hatte sie keine Probleme, aber auf dem Gymnasium musste sie jeden Tag mehrere Stunden Hausaufgaben machen. Vor jedem Test konnte sie sich nur schwer auf das Lernen konzentrieren, weil sie zu nervös war. Mit dem Abitur schloss sie die Schule ab und schrieb danach eine Bewerbung für einen Studienplatz in Erfurt. Heute arbeitet sie selbst als Lehrerin und sagt ihren Schülern, dass eine schlechte Note nicht das Ende ist.",
+          "ar": "لما الست فيبر بتفتكر أيام مدرستها، أول حاجة بتيجي في بالها مدرّس الرياضيات بتاعها الأستاذ زومر. كانت بتحب تروح المدرسة، لأنه كان بيشرح المسائل بطريقة تخلي حتى الطلبة الضعاف يفهموها. في الابتدائي ما كانش عندها مشاكل، لكن في الجيمنازيوم كان لازم تعمل واجبات كل يوم لساعات. وقبل كل اختبار كان صعب عليها تركّز في المذاكرة، لأنها كانت بتتوتر جدًا. بالأبيتور خلصت المدرسة، وبعدها كتبت طلب تقديم على مكان دراسي في إرفورت. والنهارده هي نفسها شغالة مدرّسة، وبتقول لتلامذتها إن الدرجة الوحشة مش النهاية."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Wenn Frau Weber an ihre Schulzeit denkt, erinnert sie sich zuerst an ihren Mathematiklehrer Herrn Sommer.",
+          "translationAr": "لما الست فيبر بتفتكر أيام مدرستها، أول حاجة بتيجي في بالها مدرّس الرياضيات بتاعها الأستاذ زومر.",
+          "keyItems": [
+            "فيبر بترجع بالذاكرة لأيام المدرسة، وأول شخص بييجي في بالها هو مدرّس الرياضيات.",
+            "wenn هنا «لما» في الحاضر المتكرر، والفعل denkt بيروح الآخر.",
+            "sich erinnern an + نصب: «يفتكر / يتذكر»، والفعل محتاج sich.",
+            "Herrn Sommer في حالة النصب بعد an، وده اللي بيخلي Herrn بالنون."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn Ali an seine Schulzeit denkt, erinnert er sich zuerst an seinen Deutschlehrer Herrn Krause.",
+              "ar": "لما علي بيفتكر أيام مدرسته، أول حاجة بتيجي في باله مدرّس الألماني الأستاذ كراوزه.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn Sara an ihre Kindheit denkt, erinnert sie sich zuerst an ihre Nachbarin Frau Wolf.",
+              "ar": "لما سارة بتفتكر طفولتها، أول حاجة بتيجي في بالها جارتها الست فولف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie ging gern in die Schule, weil er die Aufgaben so erklärte, dass auch schwache Schüler sie verstanden.",
+          "translationAr": "كانت بتحب تروح المدرسة، لأنه كان بيشرح المسائل بطريقة تخلي حتى الطلبة الضعاف يفهموها.",
+          "keyItems": [
+            "حبها للمدرسة كان سببه المدرّس: شرحه كان بسيط لدرجة إن حتى الضعاف فهموا.",
+            "gern في مكانها بعد الفعل بتحوّل الجملة من خبر لمحبة.",
+            "so ..., dass ... تركيب نتيجة: «بطريقة إن...»، والفعل في الجملة التانية في الآخر.",
+            "auch schwache Schüler معناها «حتى الطلبة الضعاف»، وauch قبل الاسم بتقوّي المعنى."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie ging gern zur Schule, weil die Lehrerin die Texte so erklärte, dass auch neue Schüler sie verstanden.",
+              "ar": "كانت بتحب تروح المدرسة، لأن المدرّسة كانت بتشرح النصوص بطريقة تخلي حتى الطلبة الجدد يفهموها.",
+              "focus": ""
+            },
+            {
+              "de": "Er ging gern in den Kurs, weil der Lehrer die Grammatik so erklärte, dass auch Anfänger sie verstanden.",
+              "ar": "كان بيحب يروح الكورس، لأن المدرّس كان بيشرح القواعد بطريقة تخلي حتى المبتدئين يفهموها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "In der Grundschule hatte sie keine Probleme, aber auf dem Gymnasium musste sie jeden Tag mehrere Stunden Hausaufgaben machen.",
+          "translationAr": "في الابتدائي ما كانش عندها مشاكل، لكن في الجيمنازيوم كان لازم تعمل واجبات كل يوم لساعات.",
+          "keyItems": [
+            "الفرق بين المرحلتين كبير: الابتدائي كان هادي، والجيمنازيوم كان شغل كل يوم.",
+            "aber بتوصل جملتين كاملتين، والفعل بعدها في المكان التاني عادي.",
+            "auf dem Gymnasium داتيف، لأن المدرسة هنا مكان ثابت.",
+            "mehrere Stunden معناها «كذا ساعة»، وmehrere بتاخد جمع زي الصفة."
+          ],
+          "newExamples": [
+            {
+              "de": "In der Grundschule hatte er keine Probleme, aber auf der Realschule musste er jeden Tag mehrere Texte lesen.",
+              "ar": "في الابتدائي ما كانش عنده مشاكل، لكن في المدرسة المتوسطة كان لازم يقرأ نصوص كتير كل يوم.",
+              "focus": ""
+            },
+            {
+              "de": "In der Kinderkrippe war sie ruhig, aber im Kindergarten musste sie jeden Morgen sehr früh aufstehen.",
+              "ar": "في الحضانة كانت هادية، لكن في الروضة كان لازم تصحى بدري جدًا كل صباح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Vor jedem Test konnte sie sich nur schwer auf das Lernen konzentrieren, weil sie zu nervös war.",
+          "translationAr": "وقبل كل اختبار كان صعب عليها تركّز في المذاكرة، لأنها كانت بتتوتر جدًا.",
+          "keyItems": [
+            "التوتر كان بيمنعها من التركيز، وده كان بيحصل كل مرة قبل اختبار.",
+            "sich konzentrieren auf + نصب: «يركز على»، والفعل انعكاسي.",
+            "nur schwer معناها «بصعوبة»، وهي طريقة مؤدبة لقول «مش قادرة».",
+            "zu nervös: zu قبل الصفة معناها «أكتر من اللازم»."
+          ],
+          "newExamples": [
+            {
+              "de": "Vor jeder Prüfung konnte er sich nur schwer auf das Lesen konzentrieren, weil er zu müde war.",
+              "ar": "قبل كل امتحان كان صعب عليه يركّز في القراءة، لأنه كان تعبان جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Vor jedem Vortrag konnte sie sich nur schwer auf ihre Notizen konzentrieren, weil sie zu aufgeregt war.",
+              "ar": "قبل كل عرض كان صعب عليها تركز في ملاحظاتها، لأنها كانت متوترة جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Mit dem Abitur schloss sie die Schule ab und schrieb danach eine Bewerbung für einen Studienplatz in Erfurt.",
+          "translationAr": "بالأبيتور خلصت المدرسة، وبعدها كتبت طلب تقديم على مكان دراسي في إرفورت.",
+          "keyItems": [
+            "خطوتين ورا بعض: خلصت المدرسة بشهادة الأبيتور، وبعدها قدّمت على الجامعة.",
+            "abschließen فعل منفصل: schloss ... ab، والبادئة في الآخر.",
+            "mit dem Abitur معناها «بشهادة الأبيتور»، وmit داتيف.",
+            "sich bewerben um / für: هنا Bewerbung für + نصب، يعني طلب على حاجة معيّنة."
+          ],
+          "newExamples": [
+            {
+              "de": "Mit dem Abschluss schloss er die Ausbildung ab und schrieb danach eine Bewerbung für eine Stelle in Kassel.",
+              "ar": "بالشهادة خلص التدريب، وبعدها كتب طلب تقديم على وظيفة في كاسل.",
+              "focus": ""
+            },
+            {
+              "de": "Mit dem Zeugnis schloss sie den Kurs ab und schrieb danach eine Bewerbung für einen Praktikumsplatz in Bonn.",
+              "ar": "بالشهادة خلصت الكورس، وبعدها كتبت طلب تقديم على مكان تدريب في بون.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Heute arbeitet sie selbst als Lehrerin und sagt ihren Schülern, dass eine schlechte Note nicht das Ende ist.",
+          "translationAr": "والنهارده هي نفسها شغالة مدرّسة، وبتقول لتلامذتها إن الدرجة الوحشة مش النهاية.",
+          "keyItems": [
+            "الدايرة اتقفلت: اللي كانت طالبة بقت مدرّسة، وبتنقل للتلامذة الدرس اللي اتعلمته.",
+            "selbst معناها «هي نفسها»، وبتقوّي المفارقة مع الماضي.",
+            "als Lehrerin معناها «كمدرّسة»، وals هنا مش «لما».",
+            "dass بتفتح كلام غير مباشر، والفعل ist في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute arbeitet er selbst als Dozent und sagt seinen Studenten, dass ein Fehler nicht das Ende ist.",
+              "ar": "النهارده هو نفسه شغال محاضرًا، وبيقول لطلبته إن الغلطة مش النهاية.",
+              "focus": ""
+            },
+            {
+              "de": "Heute arbeitet sie selbst als Beraterin und sagt ihren Kunden, dass ein Neuanfang immer möglich ist.",
+              "ar": "النهارده هي نفسها شغالة مستشارة، وبتقول لعملائها إن البداية الجديدة دايمًا ممكنة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### sich erinnern an — يتذكر\n- **Synonyme:** zurückdenken an, sich entsinnen\n- **Beispiel:** Sie erinnert sich zuerst an ihren Mathematiklehrer.\n\n##### die Schulzeit — فترة المدرسة\n- **Erklärung:** die Jahre, in denen man zur Schule geht\n- **Beispiel:** Wenn Frau Weber an ihre Schulzeit denkt, erinnert sie sich an Herrn Sommer.\n\n##### die Grundschule — المدرسة الابتدائية\n- **Erklärung:** die erste Schule für Kinder von etwa sechs bis zehn Jahren\n- **Beispiel:** In der Grundschule hatte sie keine Probleme.\n\n##### das Gymnasium — الجيمنازيوم\n- **Erklärung:** die Schule, die man mit dem Abitur beendet\n- **Beispiel:** Auf dem Gymnasium musste sie jeden Tag mehrere Stunden Hausaufgaben machen.\n\n##### die Hausaufgabe — الواجب\n- **Erklärung:** die Aufgabe, die die Schüler zu Hause machen müssen\n- **Beispiel:** Sie machte jeden Tag mehrere Stunden Hausaufgaben.\n\n##### schwach — ضعيف\n- **Erklärung:** nicht gut in der Schule, ohne gute Noten\n- **Beispiel:** Er erklärte die Aufgaben so, dass auch schwache Schüler sie verstanden.\n\n##### sich konzentrieren auf — يركّز على\n- **Synonyme:** aufpassen, sich sammeln\n- **Beispiel:** Vor jedem Test konnte sie sich nur schwer auf das Lernen konzentrieren.\n\n##### nervös — متوتر\n- **Synonyme:** aufgeregt, unruhig\n- **Beispiel:** Sie war zu nervös und konnte sich nicht konzentrieren.\n\n##### das Abitur — شهادة الثانوية\n- **Erklärung:** die Prüfung am Ende des Gymnasiums\n- **Beispiel:** Mit dem Abitur schloss sie die Schule ab.\n\n##### abschließen — يُنهي\n- **Synonyme:** beenden, fertig machen\n- **Beispiel:** Mit dem Abitur schloss sie die Schule ab.\n\n##### die Bewerbung — طلب التقديم\n- **Erklärung:** ein Brief, mit dem man um eine Stelle oder einen Studienplatz bittet\n- **Beispiel:** Danach schrieb sie eine Bewerbung für einen Studienplatz in Erfurt.\n\n##### der Studienplatz — مقعد الدراسة\n- **Erklärung:** der Platz an einer Universität für ein bestimmtes Fach\n- **Beispiel:** Sie schrieb eine Bewerbung für einen Studienplatz in Erfurt.\n\n##### das Ende — النهاية\n- **Synonyme:** der Schluss, das Aus\n- **Beispiel:** Eine schlechte Note ist nicht das Ende.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| sich an die Schulzeit erinnern | يتذكر أيام المدرسة |\n| gern in die Schule gehen | يحب الذهاب إلى المدرسة |\n| einen Lieblingslehrer haben | عنده مدرّس مفضل |\n| Hausaufgaben machen | يعمل الواجبات |\n| einen Test schreiben | يكتب اختبارًا |\n| eine gute Note bekommen | يحصل على درجة جيدة |\n| sich auf das Lernen konzentrieren | يركّز في المذاكرة |\n| den Kindergarten besuchen | يذهب إلى الروضة |\n| das Gymnasium besuchen | يذهب إلى الجيمنازيوم |\n| für eine Prüfung lernen | يذاكر لامتحان |\n| die Prüfung bestehen | ينجح في الامتحان |\n| die Schule mit dem Abitur abschließen | ينهي المدرسة بالأبيتور |\n| das Abitur machen | يحصل على الأبيتور |\n| Schulgebühren verlangen | يطلب مصاريف مدرسة |\n| die allgemeine Hochschulreife besitzen | يحمل الأهلية العامة للجامعة |\n| sich für ein Studienfach einschreiben | يسجل في تخصص دراسي |\n| eine Bewerbung schreiben | يكتب طلب تقديم |\n| einen Lebenslauf schreiben | يكتب سيرة ذاتية |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| schwach | ضعيف | schwache Schüler |\n| stark | قوي | ein starker Schüler |\n| nervös | متوتر | sie war nervös |\n| ruhig | هادئ | ein ruhiger Tag |\n| streng | صارم | ein strenger Lehrer |\n| geduldig | صبور | eine geduldige Lehrerin |\n| fleißig | مجتهد | eine fleißige Studentin |\n| gut | جيد | eine gute Note |\n| schlecht | سيئ | eine schlechte Note |\n| mehrere | عدة | mehrere Stunden |\n| lieb | محبوب | mein liebstes Fach |\n| selbst | نفسه | sie selbst |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die schwache Schülerin (مؤنث، Nominativ ← -e)\n- der strenge Lehrer (مذكر، Nominativ ← -e)\n- auf dem großen Gymnasium (محايد، Dativ ← -en)\n- den letzten Test (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة مش شايلاها.\n- ein strenger Lehrer (مذكر، Nominativ ← -er)\n- ein ruhiges Kind (محايد، Nominativ ← -es)\n- eine gute Note (مؤنث، Nominativ ← -e)\n- mit einer geduldigen Lehrerin (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو mehrere, viele):** الصفة بتاخد النهاية القوية.\n- schwache Schüler (جمع، Akkusativ ← -e)\n- mehrere Stunden (جمع، Akkusativ ← -e)\n- viele fleißige Studenten (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والمقارنة بـ *als*.\n- streng ← strenger ← am strengsten\n- Mein Lehrer war strenger als der von meinem Bruder. (مدرّسي كان أصرم من مدرّس أخويا)\n- Die Prüfung war leichter als im letzten Jahr. (الامتحان كان أسهل من السنة اللي فاتت)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. wenn und als\n*als* بتحكي عن حدث واحد في الماضي، و*wenn* بتحكي عن حاجة متكررة أو في الحاضر أو المستقبل. الاتنين بيفتحوا جملة ثانوية والفعل بيروح الآخر.\n- Wenn sie an die Schulzeit denkt, erinnert sie sich an Herrn Sommer. — لما بتفتكر أيام المدرسة، بتتذكر الأستاذ زومر.\n- Als sie das Abitur machte, war sie achtzehn. — لما عملت الأبيتور كان عندها تمنتاشر سنة.\n- Immer wenn ein Test war, war sie nervös. — كل مرة كان في اختبار، كانت بتتوتر.\n**Hinweis:** *wann* للسؤال، و*wenn* للشرط أو التكرار، و*als* للمرة الواحدة في الماضي.\n\n##### B. Konsekutive Sätze mit so ... dass\nالتركيب *so* + صفة/حال + *dass* بيقول النتيجة: «بطريقة إن...». الفعل في جملة *dass* بيروح الآخر.\n- Er erklärte die Aufgaben so, dass alle sie verstanden. — شرح المسائل بطريقة إن الكل فهمها.\n- Sie war so nervös, dass sie nichts essen konnte. — كانت متوترة لدرجة إنها ما قدرتش تاكل.\n- Der Kurs war so interessant, dass ich jeden Tag kam. — الكورس كان ممتع لدرجة إني جيت كل يوم.\n**Hinweis:** في الكلام بنسمع *so ... dass* كتير مع *so* + حال: *so schnell, dass ...*\n\n##### C. Verben mit Präpositionen\nأفعال كتير بتحتاج حرف جر ثابت وحالة ثابتة: *sich erinnern an* + نصب، *sich konzentrieren auf* + نصب، *sich bewerben um* + نصب، *teilnehmen an* + داتيف.\n- Ich erinnere mich an meinen Lehrer. — أتذكر مدرّسي.\n- Sie konzentriert sich auf die Prüfung. — بتركز في الامتحان.\n- Er bewirbt sich um einen Studienplatz. — بيتقدم على مكان دراسي.\n- Wir nehmen an einem Kurs teil. — بنشارك في كورس.\n**Hinweis:** في السؤال بنستخدم *woran? / womit? / worauf?*، وفي الجملة الوصفية بنقول *an den ich mich erinnere*.\n\n##### D. Präteritum der unregelmäßigen Verben\nأفعال قوية بتغيّر جذرها في الماضي وبتحتاج حفظ: *gehen – ging, schreiben – schrieb, schließen – schloss, denken – dachte, verstehen – verstand*.\n- Sie ging gern in die Schule. — كانت بتحب تروح المدرسة.\n- Sie schrieb eine Bewerbung. — كتبت طلب تقديم.\n- Sie schloss die Schule mit dem Abitur ab. — أنهت المدرسة بالأبيتور.\n- Auch schwache Schüler verstanden die Aufgaben. — حتى الطلبة الضعاف فهموا المسائل.\n**Hinweis:** *schließen* منفصل مع البادئة: *abschließen → schloss ... ab*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich erinnere mich gern an meine Schulzeit. | أتذكر أيام مدرستي بحب. |\n| Ich ging gern in die Schule. | كنت أحب الذهاب إلى المدرسة. |\n| Mein Lieblingsfach war ... | مادتي المفضلة كانت ... |\n| Ich hatte eine Lieblingslehrerin. | كان عندي مدرّسة مفضلة. |\n| Wir mussten jeden Tag Hausaufgaben machen. | كان لازم نعمل واجبات كل يوم. |\n| Wir haben oft Tests geschrieben. | كنا بنكتب اختبارات كثيرًا. |\n| Ich habe immer gute Noten bekommen. | كنت دائمًا أحصل على درجات جيدة. |\n| Ich konnte mich schlecht konzentrieren. | ما كنتش أقدر أركز. |\n| Ich habe den Kindergarten besucht. | ذهبت إلى الروضة. |\n| Ich habe die Grundschule besucht. | ذهبت إلى المدرسة الابتدائية. |\n| Ich habe das Gymnasium besucht. | ذهبت إلى الجيمنازيوم. |\n| Ich habe die Schule mit dem Abitur abgeschlossen. | أنهيت المدرسة بالأبيتور. |\n| Ich habe mich für ein Studienfach eingeschrieben. | سجلت في تخصص دراسي. |\n| Ich habe mich um einen Praktikumsplatz beworben. | تقدمت على مكان تدريب. |\n| Ich habe eine Bewerbung und einen Lebenslauf geschrieben. | كتبت طلب تقديم وسيرة ذاتية. |\n| Die Schule verlangt keine Gebühren. | المدرسة لا تطلب مصاريف. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Weber beschwert sich über die Hausaufgaben ihrer Schüler.\nB. Frau Weber erinnert sich an ihre eigene Schulzeit und ist heute selbst Lehrerin.\nC. Frau Weber sucht einen Studienplatz in Erfurt.\nD. Frau Weber wechselt von der Grundschule auf das Gymnasium.\n\n##### Aufgabe 2: Detailfragen\n- An wen erinnert sich Frau Weber zuerst?\n- Warum ging sie gern in die Schule?\n- Wie war die Zeit auf dem Gymnasium im Unterschied zur Grundschule?\n- Warum konnte sie sich vor Tests schlecht konzentrieren?\n- Was machte sie nach dem Abitur?\n- Was sagt sie heute ihren Schülern?\n\n##### Context Clues\n- **Schulzeit** – من السياق: الفترة اللي الواحد كان فيها في المدرسة، وبيرتبط بيها ذكريات.\n- **schwach** – من السياق: صفة للطلبة اللي محتاجين شرح أبسط، وعكسها قوي.\n- **Hausaufgaben** – من السياق: شغل بيت بيتعمل بعد المدرسة، وبياخد ساعات.\n- **Bewerbung** – من السياق: ورقة بتتكتب بعد الشهادة عشان مكان دراسة أو شغل."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Erinnerst du dich gern an deine Schulzeit?\n- Welches Fach war dein Lieblingsfach, und warum?\n- Hattest du einen Lieblingslehrer oder eine Lieblingslehrerin?\n- Wie viele Hausaufgaben musstest du jeden Tag machen?\n- Warst du vor Tests nervös?\n- Mit welchem Abschluss hast du die Schule beendet?\n- Hast du dich schon einmal für ein Studium oder einen Kurs beworben?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deiner Schulzeit. Welche Schule hast du besucht? Welches Fach mochtest du? Wie waren die Lehrer? Was war schwer? Und was würdest du heute anders machen? Benutze mindestens zwei Nebensätze mit *weil* und einen Satz mit *so ... dass*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن أيام مدرستك. دخلت أنهي مدرسة؟ كنت بتحب أنهي مادة؟ المدرسين كانوا إزاي؟ إيه اللي كان صعب؟ وإيه اللي كنت هتعمله غير كده دلوقتي؟ استخدم جملتين ثانويتين بـ *weil* على الأقل وجملة بـ *so ... dass*.\n\n##### Hilfreiche Sätze\n- Ich habe die Grundschule in ... besucht.\n- Mein Lieblingsfach war ...\n- Der Lehrer hat die Aufgaben so erklärt, dass ...\n- Ich musste jeden Tag Hausaufgaben machen.\n- Vor Tests war ich immer nervös.\n- Ich habe die Schule mit ... abgeschlossen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Grundschule“?",
+          "options": [
+            "الجيمنازيوم",
+            "المدرسة الابتدائية",
+            "الروضة",
+            "الشهادة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المدرسة الابتدائية"
+        },
+        {
+          "questionDe": "Was bedeutet „sich erinnern an“?",
+          "options": [
+            "يتذكر",
+            "ينسى",
+            "يشرح",
+            "يقدم"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يتذكر"
+        },
+        {
+          "questionDe": "Was bedeutet „die Hausaufgabe“?",
+          "options": [
+            "الاختبار",
+            "الدرجة",
+            "الواجب",
+            "الترم"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "الواجب"
+        },
+        {
+          "questionDe": "„Er ist ein ___ Schüler.“",
+          "options": [
+            "schwaches",
+            "schwache",
+            "schwacher",
+            "schwachen"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "schwacher"
+        },
+        {
+          "questionDe": "„Sie konnte sich schlecht auf ___ Prüfung konzentrieren.“",
+          "options": [
+            "die",
+            "der",
+            "den",
+            "dem"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "die"
+        },
+        {
+          "questionDe": "„___ sie das Abitur machte, war sie achtzehn.“",
+          "options": [
+            "Wenn",
+            "Wann",
+            "Als",
+            "Dass"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Als"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie ging gern in die Schule, weil der Lehrer gut erklärte.",
+            "Sie ging gern in die Schule, weil erklärte der Lehrer gut.",
+            "Sie ging gern in die Schule, weil der Lehrer gut erklären.",
+            "Sie ging gern in die Schule, weil gut der Lehrer erklärte."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie ging gern in die Schule, weil der Lehrer gut erklärte."
+        },
+        {
+          "questionDe": "„Er erklärte die Aufgabe so, ___ alle sie verstanden.“",
+          "options": [
+            "weil",
+            "dass",
+            "als",
+            "ob"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "dass"
+        },
+        {
+          "questionDe": "„Sie schloss die Schule mit dem Abitur ___.“",
+          "options": [
+            "an",
+            "auf",
+            "ab",
+            "aus"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ab"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich habe mich für einen Studienplatz beworben.",
+            "Ich habe mich einen Studienplatz beworben.",
+            "Ich habe mich auf einen Studienplatz beworben für.",
+            "Ich habe beworben mich für einen Studienplatz."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich habe mich für einen Studienplatz beworben."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "04",
+    "mainDe": "Bildung und Lernen",
+    "mainAr": "التعليم والتعلّم",
+    "subId": "04-04",
+    "subDe": "Schule und Studium",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-04-03",
+  "titleDe": "Tätigkeiten an der Universität",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "eine-woche-vor-der-prufung",
+      "titleDe": "Eine Woche vor der Prüfung",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In der Woche vor der Prüfung war der Lesesaal der Bibliothek bis Mitternacht voll. Jonas besuchte am Morgen eine Vorlesung über Statistik und am Nachmittag ein Seminar, in dem die Studenten ihre Experimente vorstellten. Für seine Semesterarbeit musste er die Ergebnisse von drei Untersuchungen vergleichen und auf zwanzig Seiten präsentieren. Weil er im Labor einen Fehler gemacht hatte, musste er das ganze Experiment am Dienstag noch einmal durchführen. Seine Mitstudentin half ihm mit den Tabellen, und dafür erklärte er ihr die schwierigen Formeln. Nach der Prüfung bekam er eine gute Note, und jetzt denkt er über einen Master in Wirtschaft nach.",
+          "ar": "في الأسبوع اللي قبل الامتحان كانت قاعة القراءة في المكتبة مليانة لحد نص الليل. يوناس حضر الصبح محاضرة عن الإحصاء، وبعد الظهر حضر سيمينار كان الطلبة فيه بيعرضوا تجاربهم. عشان شغله الفصلي كان لازم يقارن نتايج تلات دراسات ويعرضهم في عشرين صفحة. ولأنه عمل غلطة في المعمل، كان لازم يعيد التجربة كلها يوم التلات. زميلته في الدراسة ساعدته في الجداول، وفي المقابل هو شرح لها المعادلات الصعبة. وبعد الامتحان جاب درجة كويسة، ودلوقتي بيفكر في ماجستير في الاقتصاد."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In der Woche vor der Prüfung war der Lesesaal der Bibliothek bis Mitternacht voll.",
+          "translationAr": "في الأسبوع اللي قبل الامتحان كانت قاعة القراءة في المكتبة مليانة لحد نص الليل.",
+          "keyItems": [
+            "قبل الامتحان بأسبوع المكتبة كانت زحمة لدرجة إن الناس قاعدة لحد نص الليل.",
+            "vor der Prüfung معناها «قبل الامتحان»، وvor هنا زمان مش مكان.",
+            "der Lesesaal der Bibliothek: الاسم التاني في الجينيتيف بيقول القاعة بتاعة إيه.",
+            "bis Mitternacht معناها «لحد نص الليل»، وmitternacht كلمة واحدة بمعنى منتصف الليل."
+          ],
+          "newExamples": [
+            {
+              "de": "In der Woche vor der Prüfung war der Kursraum der Schule bis acht Uhr voll.",
+              "ar": "في الأسبوع اللي قبل الامتحان كانت قاعة الكورس في المدرسة مليانة لحد تمانية.",
+              "focus": ""
+            },
+            {
+              "de": "In der Woche vor dem Fest war der Markt der Stadt bis zum Abend voll.",
+              "ar": "في الأسبوع اللي قبل العيد كان سوق المدينة مليان لحد المسا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Jonas besuchte am Morgen eine Vorlesung über Statistik und am Nachmittag ein Seminar, in dem die Studenten ihre Experimente vorstellten.",
+          "translationAr": "يوناس حضر الصبح محاضرة عن الإحصاء، وبعد الظهر حضر سيمينار كان الطلبة فيه بيعرضوا تجاربهم.",
+          "keyItems": [
+            "يومه كان متقسم: محاضرة نظرية الصبح، وسيمينار عملي بعد الظهر بيعرضوا فيه شغلهم.",
+            "besuchte فعل واحد بيكفي للاتنين، والتاني مفهوم من السياق.",
+            "in dem جملة وصفية للمحايد (das Seminar)، والفعل vorstellten في الآخر.",
+            "am Morgen / am Nachmittag زمن بـ am، وده ثابت مع أجزاء اليوم."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara besuchte am Vormittag eine Vorlesung über Chemie und am Abend einen Kurs, in dem die Teilnehmer ihre Projekte vorstellten.",
+              "ar": "سارة حضرت قبل الظهر محاضرة عن الكيمياء وبالليل كورس كان المشاركين فيه بيعرضوا مشاريعهم.",
+              "focus": ""
+            },
+            {
+              "de": "Omar besuchte am Montag ein Seminar über Politik und am Freitag eine Übung, in der die Gruppe ihre Ergebnisse diskutierte.",
+              "ar": "عمر حضر الاتنين سيمينار عن السياسة والجمعة تمرين كانت المجموعة فيه بتناقش نتايجها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Für seine Semesterarbeit musste er die Ergebnisse von drei Untersuchungen vergleichen und auf zwanzig Seiten präsentieren.",
+          "translationAr": "عشان شغله الفصلي كان لازم يقارن نتايج تلات دراسات ويعرضهم في عشرين صفحة.",
+          "keyItems": [
+            "المطلوب كان كبير: يقارن تلات دراسات ويكتبهم في عشرين صفحة، مش صفحتين.",
+            "für + نصب هنا معناها «عشان / لأجل» مش «مقابل».",
+            "musste + مصدر في الآخر: musste ... vergleichen، وund بتكمل بنفس النمط.",
+            "auf zwanzig Seiten معناها «في عشرين صفحة»؛ الحجم بيتقال بـ auf."
+          ],
+          "newExamples": [
+            {
+              "de": "Für seine Hausarbeit musste er die Zahlen von zwei Firmen vergleichen und auf zehn Seiten präsentieren.",
+              "ar": "عشان شغله البيتي كان لازم يقارن أرقام شركتين ويعرضهم في عشر صفحات.",
+              "focus": ""
+            },
+            {
+              "de": "Für ihren Vortrag musste sie die Meinungen von vier Experten vergleichen und in fünfzehn Minuten präsentieren.",
+              "ar": "عشان عرضها كان لازم تقارن آراء أربع خبراء وتعرضهم في خمستاشر دقيقة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Weil er im Labor einen Fehler gemacht hatte, musste er das ganze Experiment am Dienstag noch einmal durchführen.",
+          "translationAr": "ولأنه عمل غلطة في المعمل، كان لازم يعيد التجربة كلها يوم التلات.",
+          "keyItems": [
+            "الغلطة كلّفته وقت: التجربة كلها اتعملت من الأول تاني يوم.",
+            "weil في الأول، وبعدها الجملة الرئيسية بتبدأ بالفعل musste.",
+            "gemacht hatte ماضي أقدم: الغلطة حصلت قبل الإعادة.",
+            "noch einmal معناها «تاني مرة»، وdurchführen فعل منفصل بادئته durch."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil sie im Test einen Fehler gemacht hatte, musste sie die ganze Übung am Freitag noch einmal schreiben.",
+              "ar": "ولأنها عملت غلطة في الاختبار، كان لازم تكتب التمرين كله تاني يوم الجمعة.",
+              "focus": ""
+            },
+            {
+              "de": "Weil er die Datei falsch gespeichert hatte, musste er den ganzen Bericht am Abend noch einmal schreiben.",
+              "ar": "ولأنه حفظ الملف غلط، كان لازم يكتب التقرير كله تاني بالليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Seine Mitstudentin half ihm mit den Tabellen, und dafür erklärte er ihr die schwierigen Formeln.",
+          "translationAr": "زميلته في الدراسة ساعدته في الجداول، وفي المقابل هو شرح لها المعادلات الصعبة.",
+          "keyItems": [
+            "الموضوع كان تبادل: هي ساعدته في الجداول، وهو شرح لها المعادلات. الاتنين استفادوا.",
+            "helfen بتاخد الداتيف: half ihm — نساعد حد.",
+            "dafür معناها «وفي المقابل / عشان كده»، وبتربط الخدمة بالخدمة.",
+            "erklärte er ihr: الفعل قبل الفاعل لأن الجملة بدأت بـ dafür، وihr داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Mitstudent half ihm mit dem Computer, und dafür erklärte er ihm die neuen Regeln.",
+              "ar": "زميله في الدراسة ساعده في الكمبيوتر، وفي المقابل هو شرح له القواعد الجديدة.",
+              "focus": ""
+            },
+            {
+              "de": "Ihre Nachbarin half ihr mit dem Formular, und dafür kaufte sie ihr am Abend ein Essen.",
+              "ar": "جارتها ساعدتها في الاستمارة، وفي المقابل هي جابت لها أكل بالليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Nach der Prüfung bekam er eine gute Note, und jetzt denkt er über einen Master in Wirtschaft nach.",
+          "translationAr": "وبعد الامتحان جاب درجة كويسة، ودلوقتي بيفكر في ماجستير في الاقتصاد.",
+          "keyItems": [
+            "النتيجة كانت كويسة، والنجاح فتح خطوة جديدة: التفكير في الماجستير.",
+            "nach der Prüfung داتيف، وdie Prüfung مؤنث فبتاخد der.",
+            "bekam ماضي bekommen، والدرجات بنـ«ناخدها» بـ bekommen مش nehmen.",
+            "nachdenken über + نصب فعل منفصل: denkt ... nach، ومعناها «يفكر في»."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach dem Kurs bekam sie ein gutes Zeugnis, und jetzt denkt sie über eine Weiterbildung in Buchhaltung nach.",
+              "ar": "بعد الكورس جابت شهادة كويسة، ودلوقتي بتفكر في تعليم إضافي في المحاسبة.",
+              "focus": ""
+            },
+            {
+              "de": "Nach dem Praktikum bekam er eine gute Bewertung, und jetzt denkt er über ein Studium in Berlin nach.",
+              "ar": "بعد التدريب جاب تقييم كويس، ودلوقتي بيفكر في دراسة في برلين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Lesesaal — قاعة القراءة\n- **Erklärung:** ein ruhiger Raum in der Bibliothek, in dem man lernt\n- **Beispiel:** Der Lesesaal der Bibliothek war bis Mitternacht voll.\n\n##### die Vorlesung — المحاضرة\n- **Synonyme:** der Lehrvortrag, der Vortrag\n- **Beispiel:** Jonas besuchte am Morgen eine Vorlesung über Statistik.\n\n##### das Seminar — السيمينار\n- **Erklärung:** ein Kurs, in dem die Studenten mitreden und ihre Arbeit zeigen\n- **Beispiel:** Am Nachmittag hatte er ein Seminar, in dem die Studenten ihre Experimente vorstellten.\n\n##### die Semesterarbeit — العمل الفصلي\n- **Erklärung:** eine schriftliche Arbeit, die man während des Semesters schreibt\n- **Beispiel:** Für seine Semesterarbeit musste er drei Untersuchungen vergleichen.\n\n##### die Untersuchung — الدراسة / الفحص\n- **Synonyme:** die Studie, die Analyse\n- **Beispiel:** Er verglich die Ergebnisse von drei Untersuchungen.\n\n##### das Ergebnis — النتيجة\n- **Synonyme:** das Resultat, der Ausgang\n- **Beispiel:** Die Ergebnisse der drei Untersuchungen waren nicht gleich.\n\n##### durchführen — يُجري / ينفذ\n- **Synonyme:** ausführen, machen\n- **Beispiel:** Er musste das ganze Experiment noch einmal durchführen.\n\n##### das Labor — المعمل\n- **Erklärung:** ein Raum, in dem man wissenschaftliche Experimente macht\n- **Beispiel:** Weil er im Labor einen Fehler gemacht hatte, musste er das Experiment wiederholen.\n\n##### der Fehler — الغلطة\n- **Synonyme:** der Irrtum, das Versehen\n- **Beispiel:** Im Labor hatte er einen Fehler gemacht.\n\n##### die Formel — المعادلة\n- **Erklärung:** eine kurze mathematische Regel mit Zeichen und Zahlen\n- **Beispiel:** Er erklärte ihr die schwierigen Formeln.\n\n##### die Note — الدرجة\n- **Synonyme:** die Zensur, die Bewertung\n- **Beispiel:** Nach der Prüfung bekam er eine gute Note.\n\n##### präsentieren — يعرض\n- **Synonyme:** vorstellen, zeigen\n- **Beispiel:** Er musste die Ergebnisse auf zwanzig Seiten präsentieren.\n\n##### der Master — الماجستير\n- **Erklärung:** ein Studium nach dem Bachelor\n- **Beispiel:** Jetzt denkt er über einen Master in Wirtschaft nach.\n\n##### die Wirtschaft — الاقتصاد\n- **Erklärung:** alles, was mit Firmen, Geld und Handel zu tun hat\n- **Beispiel:** Er möchte einen Master in Wirtschaft machen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| in der Bibliothek lernen | يذاكر في المكتبة |\n| Experimente durchführen | يجري تجارب |\n| Untersuchungsergebnisse präsentieren | يعرض نتائج الدراسات |\n| Vorlesungen und Seminare besuchen | يحضر محاضرات وسيمينارات |\n| mit der Semesterarbeit beginnen | يبدأ العمل الفصلي |\n| eine Prüfung haben | عنده امتحان |\n| gute Noten bekommen | يحصل على درجات جيدة |\n| schlechte Noten bekommen | يحصل على درجات سيئة |\n| einen Master machen | يعمل ماجستير |\n| sich auf die Prüfung vorbereiten | يستعد للامتحان |\n| eine Prüfung ablegen | يؤدي امتحانًا |\n| eine Prüfung bestehen | ينجح في الامتحان |\n| einen Vortrag halten | يقدّم عرضًا |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| voll | مليان | der Lesesaal war voll |\n| schwierig | صعب | schwierige Formeln |\n| einfach | سهل | eine einfache Aufgabe |\n| wissenschaftlich | علمي | eine wissenschaftliche Arbeit |\n| praktisch | عملي | ein praktisches Seminar |\n| theoretisch | نظري | eine theoretische Vorlesung |\n| genau | دقيق | genaue Ergebnisse |\n| mündlich | شفهي | eine mündliche Prüfung |\n| schriftlich | كتابي | eine schriftliche Prüfung |\n| letzt | الأخير | die letzte Woche |\n| nächst | القادم | die nächste Prüfung |\n| gut | جيد | eine gute Note |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die schriftliche Prüfung (مؤنث، Nominativ ← -e)\n- der letzte Vortrag (مذكر، Nominativ ← -e)\n- in der letzten Woche (مؤنث، Dativ ← -en)\n- den schwierigen Text (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة مش شايلاها.\n- ein mündlicher Test (مذكر، Nominativ ← -er)\n- ein praktisches Seminar (محايد، Nominativ ← -es)\n- eine gute Note (مؤنث، Nominativ ← -e)\n- mit einer genauen Tabelle (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, wenige):** الصفة بتاخد النهاية القوية.\n- gute Noten (جمع، Akkusativ ← -e)\n- schwierige Formeln (جمع، Akkusativ ← -e)\n- wenige Fehler (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والمقارنة بـ *als*.\n- schwierig ← schwieriger ← am schwierigsten\n- Die zweite Prüfung war schwieriger als die erste. (الامتحان التاني كان أصعب من الأول)\n- Diese Aufgabe ist einfacher, als ich gedacht habe. (المهمة دي أسهل مما كنت فاكر)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Modalverben im Präteritum\nأفعال *müssen, können, wollen, sollen, dürfen, mögen* في الماضي البسيط بتبقى *musste, konnte, wollte, sollte, durfte, mochte*. الفعل التاني بييجي مصدر في آخر الجملة.\n- Er musste die Arbeit abgeben. — كان لازم يسلّم الشغل.\n- Sie konnte die Aufgabe nicht lösen. — ما قدرتش تحل المهمة.\n- Wir wollten das Seminar besuchen. — كنا عايزين نحضر السيمينار.\n- Ich durfte das Labor nicht allein betreten. — ما كانش مسموح لي أدخل المعمل لوحدي.\n**Hinweis:** الماضي البسيط هنا طبيعي جدًا في النصوص، حتى لو الكلام فيه Perfekt كمان.\n\n##### B. Perfekt mit haben und sein\nالماضي المركب بيتكوّن من *haben* أو *sein* + اسم المفعول في الآخر. الأفعال اللي بتتحرك أو بتغيّر حالة بتاخد *sein*.\n- Er hat die Ergebnisse verglichen. — قارن النتايج.\n- Sie hat die Tabelle korrigiert. — صحّحت الجدول.\n- Er ist um sieben ins Labor gegangen. — راح المعمل الساعة سبعة.\n- Die Studenten sind nach Hause gefahren. — الطلبة رجعوا البيت.\n**Hinweis:** الأفعال المنفصلة بتاخد *ge-* في النص: *durchgeführt, eingeschrieben, stattgefunden*.\n\n##### C. Relativsätze mit Präpositionen\nلما الجملة الوصفية تحتاج حرف جر، حرف الجر بييجي قبل الأداة، والأداة بتاخد حالته.\n- ein Seminar, in dem die Studenten ihre Experimente vorstellen — سيمينار بيعرض فيه الطلبة تجاربهم\n- eine Prüfung, auf die er sich vorbereitet — امتحان بيستعد له\n- die Tabelle, mit der er arbeitet — الجدول اللي بيشتغل بيه\n- ein Thema, über das alle diskutieren — موضوع الكل بيناقش فيه\n**Hinweis:** *in dem* هنا داتيف لأنها مكان ثابت (Wo?). لو كانت حركة تبقى *in den*.\n\n##### D. Konjunktionen: weil, deshalb, obwohl\n- *weil* + فعل في الآخر: *Weil er einen Fehler gemacht hatte, musste er ...*\n- *deshalb* + فعل في المكان التاني: *Er machte einen Fehler, deshalb musste er ...*\n- *obwohl* + فعل في الآخر: *Obwohl er viel lernte, war er nervös.* (رغم إنه ذاكر كتير، كان متوتر)\n- Ich lerne jeden Tag, weil die Prüfung bald ist. — بذاكر كل يوم لأن الامتحان قريب.\n**Hinweis:** *weil* و*deshalb* بيعملوا نفس المعنى بترتيب مختلف، ومينفعش تجمعهم في جملة واحدة."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| in der Bibliothek lernen | يذاكر في المكتبة |\n| Experimente durchführen | يجري تجارب |\n| Untersuchungsergebnisse präsentieren | يعرض نتائج الدراسات |\n| Vorlesungen und Seminare besuchen | يحضر محاضرات وسيمينارات |\n| mit der Semesterarbeit beginnen | يبدأ العمل الفصلي |\n| eine Prüfung haben | عنده امتحان |\n| gute Noten bekommen | يحصل على درجات جيدة |\n| schlechte Noten bekommen | يحصل على درجات سيئة |\n| einen Master in International Business machen | يعمل ماجستير في إدارة الأعمال الدولية |\n| Ich muss noch zwei Kapitel lesen. | لازم أقرأ فصلين كمان. |\n| Ich habe morgen eine mündliche Prüfung. | عندي بكرة امتحان شفهي. |\n| Das Seminar war sehr interessant. | السيمينار كان ممتعًا جدًا. |\n| Ich habe die Prüfung bestanden. | نجحت في الامتحان. |\n| Ich bereite mich auf die Prüfung vor. | أنا أستعد للامتحان. |\n| Die Arbeit muss bis Freitag fertig sein. | الشغل لازم يخلص قبل الجمعة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Jonas sucht einen Nebenjob in der Bibliothek.\nB. Jonas arbeitet in der Woche vor der Prüfung an seinen Aufgaben und besteht die Prüfung.\nC. Jonas wechselt von Statistik zu Wirtschaft.\nD. Jonas hilft seinem Professor bei einer Untersuchung.\n\n##### Aufgabe 2: Detailfragen\n- Wie war der Lesesaal in der Woche vor der Prüfung?\n- Welche Veranstaltungen besuchte Jonas am Morgen und am Nachmittag?\n- Was musste er für seine Semesterarbeit tun?\n- Warum musste er das Experiment noch einmal durchführen?\n- Wer hat ihm mit den Tabellen geholfen, und was bekam diese Person dafür?\n- Was macht Jonas jetzt nach der Prüfung?\n\n##### Context Clues\n- **Lesesaal** – من السياق: مكان في المكتبة بيتقعد فيه الناس يقرأوا، وكان مليان قبل الامتحان.\n- **durchführen** – من السياق: الفعل اللي بيتعمل على التجربة في المعمل، وبيتعاد لو فيه غلطة.\n- **Mitstudentin** – من السياق: بنت بتدرس معاه نفس الدراسة، و*mit* في أول الكلمة بتقول «مع».\n- **Note** – من السياق: نتيجة بتتاخد بعد الامتحان، وبتوصف بالكويسة أو الوحشة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie viele Vorlesungen hast du pro Woche?\n- Wo lernst du am liebsten: in der Bibliothek oder zu Hause?\n- Hast du schon einmal ein Experiment durchgeführt?\n- Wie bereitest du dich auf eine Prüfung vor?\n- Arbeitest du lieber allein oder mit einem Mitstudenten?\n- Was war deine letzte gute Note, und in welchem Fach?\n- Möchtest du später einen Master machen? In welchem Bereich?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deiner letzten Prüfungsphase. Was musstest du tun? Wo hast du gelernt? Wer hat dir geholfen? Wie war das Ergebnis? Benutze mindestens drei Sätze mit Modalverben im Präteritum und zwei Nebensätze mit *weil*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن آخر فترة امتحانات عندك. كان لازم تعمل إيه؟ ذاكرت فين؟ مين ساعدك؟ وكانت النتيجة إيه؟ استخدم تلات جمل على الأقل بأفعال مساعدة في الماضي (musste, konnte) وجملتين ثانويتين بـ *weil*.\n\n##### Hilfreiche Sätze\n- In der Woche vor der Prüfung war ich jeden Tag in der Bibliothek.\n- Ich musste drei Kapitel lesen und eine Arbeit schreiben.\n- Mein Mitstudent hat mir mit ... geholfen.\n- Ich habe die Prüfung beim ersten Versuch bestanden.\n- Das Seminar war sehr praktisch.\n- Nach der Prüfung denke ich über ... nach."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Vorlesung“?",
+          "options": [
+            "المعمل",
+            "المحاضرة",
+            "الدرجة",
+            "الصفحة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المحاضرة"
+        },
+        {
+          "questionDe": "Was bedeutet „durchführen“?",
+          "options": [
+            "يقارن",
+            "يساعد",
+            "يُجري / ينفذ",
+            "يعرض"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يُجري / ينفذ"
+        },
+        {
+          "questionDe": "Was bedeutet „der Fehler“?",
+          "options": [
+            "الغلطة",
+            "المعادلة",
+            "الجدول",
+            "النتيجة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الغلطة"
+        },
+        {
+          "questionDe": "„Sie machte einen ___ Fehler im Labor.“",
+          "options": [
+            "kleine",
+            "kleinen",
+            "kleiner",
+            "kleines"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "kleinen"
+        },
+        {
+          "questionDe": "„Er verglich die Ergebnisse ___ drei Untersuchungen.“",
+          "options": [
+            "von",
+            "an",
+            "auf",
+            "bei"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "von"
+        },
+        {
+          "questionDe": "„Weil er einen Fehler gemacht ___, musste er das Experiment wiederholen.“",
+          "options": [
+            "hat",
+            "hatte",
+            "haben",
+            "hätte"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "hatte"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er musste die Arbeit am Freitag abgeben.",
+            "Er musste abgeben die Arbeit am Freitag.",
+            "Er die Arbeit musste am Freitag abgeben.",
+            "Er musste am Freitag die Arbeit abgeben müssen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Er musste die Arbeit am Freitag abgeben."
+        },
+        {
+          "questionDe": "„Das ist ein Seminar, ___ die Studenten ihre Ergebnisse präsentieren.“",
+          "options": [
+            "in der",
+            "in dem",
+            "in den",
+            "in das"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "in dem"
+        },
+        {
+          "questionDe": "„Ich habe die Prüfung ___.“",
+          "options": [
+            "bestanden",
+            "besteht",
+            "bestehen",
+            "bestand"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "bestanden"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Seine Mitstudentin half ihn mit den Tabellen.",
+            "Seine Mitstudentin half ihm mit den Tabellen.",
+            "Seine Mitstudentin half er mit den Tabellen.",
+            "Seine Mitstudentin half zu ihm mit den Tabellen."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seine Mitstudentin half ihm mit den Tabellen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "04",
+    "mainDe": "Bildung und Lernen",
+    "mainAr": "التعليم والتعلّم",
+    "subId": "04-03",
+    "subDe": "Tätigkeiten an der Universität",
+    "subAr": ""
+  }
+}

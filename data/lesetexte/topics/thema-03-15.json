@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-15",
+  "titleDe": "Telefonieren und Termine vereinbaren",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-anruf-bei-der-direktion",
+      "titleDe": "Ein Anruf bei der Direktion",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Herr Weber am Montagmorgen bei der Firma anrief, wusste er noch nicht, ob der Direktor Zeit für ihn hatte. Die Sekretärin nahm den Hörer ab und fragte, worum es bei dem Gespräch gehe. Herr Weber erklärte, dass er einen Termin mit dem Direktor vereinbaren möchte, weil es um einen neuen Vertrag geht. Sie antwortete, der Direktor sei bis Mittwoch auf einer Konferenz und könne erst am Donnerstag zurückrufen. Könnten Sie mir bitte sagen, wann es ihm am Donnerstag passen würde? Am Freitag um elf Uhr hätte er Zeit, und wenn dieser Termin nicht ginge, würde sie sich gern noch einmal melden.",
+          "ar": "لما اتصل الأستاذ فيبر بالشركة صباح الاثنين، ما كانش يعرف لسه إذا كان المدير عنده وقت له ولا لأ. السكرتيرة ردّت على التليفون وسألته موضوع المكالمة إيه. الأستاذ فيبر شرح إنه عايز يحدد ميعاد مع المدير، لأن الموضوع عقد جديد. هي ردّت إن المدير في مؤتمر لحد الأربع، وإنه يقدر يعيد الاتصال يوم الخميس بس. ممكن حضرتك تقولي إمتى يناسبه يوم الخميس؟ يوم الجمعة الساعة حداشر هيكون عنده وقت، ولو الميعاد ده مش مناسب، فهي تتحب ترجع تتصل تاني."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Herr Weber am Montagmorgen bei der Firma anrief, wusste er noch nicht, ob der Direktor Zeit für ihn hatte.",
+          "translationAr": "لما اتصل الأستاذ فيبر بالشركة صباح الاثنين، ما كانش يعرف لسه إذا كان المدير عنده وقت له ولا لأ.",
+          "keyItems": [
+            "الصبح يوم الاثنين فيبر كلّم الشركة، وفي اللحظة دي ما كانش عارف إذا المدير فاضي له ولا لأ.",
+            "Als للحكاية اللي حصلت مرة واحدة في الماضي، والفعل anrief في آخر الجملة.",
+            "anrief من anrufen، والفعل منفصل في المضارع لكن متصل في الماضي البسيط.",
+            "ob ... hatte سؤال غير مباشر، والفعل في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Als sie am Freitag bei der Praxis anrief, wusste sie noch nicht, ob der Arzt Termine frei hatte.",
+              "ar": "لما اتصلت بالعيادة يوم الجمعة، ما كانتش عارفة لسه إذا كان الدكتور عنده مواعيد فاضية.",
+              "focus": ""
+            },
+            {
+              "de": "Als er am Abend im Hotel anrief, wusste er noch nicht, ob ein Zimmer frei war.",
+              "ar": "لما اتصل بالفندق بالليل، ما كانش عارف لسه إذا كان فيه أوضة فاضية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Die Sekretärin nahm den Hörer ab und fragte, worum es bei dem Gespräch gehe.",
+          "translationAr": "السكرتيرة ردّت على التليفون وسألته موضوع المكالمة إيه.",
+          "keyItems": [
+            "السكرتيرة شالت السماعة وسألت: المكالمة عن إيه؟",
+            "den Hörer abnehmen تعبير ثابت معناه «يرد على التليفون»، والفعل منفصل.",
+            "worum = wo + um، سؤال عن الموضوع، وبتفتح سؤال غير مباشر.",
+            "gehe شكل من Konjunktiv I، وبيستخدموه في الكلام المنقول بدل geht."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Kollege nahm den Hörer ab und fragte, worum es in der E-Mail gehe.",
+              "ar": "الزميل شال السماعة وسأل الإيميل عن إيه.",
+              "focus": ""
+            },
+            {
+              "de": "Die Assistentin nahm den Hörer ab und fragte, mit wem sie spreche.",
+              "ar": "المساعدة شالت السماعة وسألت بتتكلم مع مين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Herr Weber erklärte, dass er einen Termin mit dem Direktor vereinbaren möchte, weil es um einen neuen Vertrag geht.",
+          "translationAr": "الأستاذ فيبر شرح إنه عايز يحدد ميعاد مع المدير، لأن الموضوع عقد جديد.",
+          "keyItems": [
+            "فيبر قال إنه عايز ياخد ميعاد مع المدير، والسبب إن فيه عقد جديد لازم يتكلموا فيه.",
+            "dass جملة ثانوية، والفعل möchte في آخرها.",
+            "جوه الجملة الثانوية فيه جملة تانية بـ weil، والفعل geht بيروح لآخر الجملة الأخيرة.",
+            "es geht um تعبير ثابت معناه «الموضوع عن / بيتكلم عن»."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie erklärte, dass sie einen Termin mit dem Chef vereinbaren möchte, weil es um ein neues Projekt geht.",
+              "ar": "هي شرحت إنها عايزة تحدد ميعاد مع المدير، لأن الموضوع مشروع جديد.",
+              "focus": ""
+            },
+            {
+              "de": "Er sagte, dass er einen Termin mit der Ärztin machen möchte, weil es um die Ergebnisse geht.",
+              "ar": "هو قال إنه عايز ياخد ميعاد مع الدكتورة، لأن الموضوع النتايج.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Sie antwortete, der Direktor sei bis Mittwoch auf einer Konferenz und könne erst am Donnerstag zurückrufen.",
+          "translationAr": "هي ردّت إن المدير في مؤتمر لحد الأربع، وإنه يقدر يعيد الاتصال يوم الخميس بس.",
+          "keyItems": [
+            "قالت إن المدير مسافر مؤتمر لحد يوم الأربع، ومش هيعرف يتصل قبل الخميس.",
+            "sei و könne شكل Konjunktiv I من sein وkönnen، وده أسلوب الكلام المنقول الرسمي.",
+            "هنا مفيش dass، وده مسموح في اللغة الرسمية: Sie antwortete, der Direktor sei ....",
+            "erst معناها «مش قبل / بعد كده بس»."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie antwortete, der Chef sei bis Freitag im Urlaub und könne erst am Montag kommen.",
+              "ar": "هي ردّت إن المدير في أجازة لحد الجمعة، ومش هيعرف ييجي قبل الاثنين.",
+              "focus": ""
+            },
+            {
+              "de": "Er sagte, die Kollegin sei krank und könne erst nächste Woche arbeiten.",
+              "ar": "هو قال إن الزميلة تعبانة ومش هتقدر تشتغل قبل الأسبوع الجاي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Könnten Sie mir bitte sagen, wann es ihm am Donnerstag passen würde?",
+          "translationAr": "ممكن حضرتك تقولي إمتى يناسبه يوم الخميس؟",
+          "keyItems": [
+            "طلب مؤدب: ممكن تقولي إمتى يوم الخميس يبقى مناسب له؟",
+            "Könnten وwürde شكل Konjunktiv II، وبيخلّوا الطلب مؤدب ومش أمر.",
+            "wann سؤال غير مباشر جوه الجملة، والفعل würde في الآخر.",
+            "es passt jemandem تعبير معناه «يناسب حد»، وihm داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Könnten Sie mir bitte sagen, wann es Ihnen am Montag passen würde?",
+              "ar": "ممكن حضرتك تقولي إمتى يوم الاتنين يناسبك؟",
+              "focus": ""
+            },
+            {
+              "de": "Würden Sie mir bitte sagen, wann der Zug ankommt?",
+              "ar": "ممكن حضرتك تقولي القطر بيوصل إمتى؟",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Freitag um elf Uhr hätte er Zeit, und wenn dieser Termin nicht ginge, würde sie sich gern noch einmal melden.",
+          "translationAr": "يوم الجمعة الساعة حداشر هيكون عنده وقت، ولو الميعاد ده مش مناسب، فهي تتحب ترجع تتصل تاني.",
+          "keyItems": [
+            "الجمعة الساعة 11 عنده وقت، ولو الميعاد مش ماشي، هي تتحب تتصل تاني وتظبطه.",
+            "hätte, ginge, würde كلهم Konjunktiv II، وبيعطوا الكلام طابع مؤدب ومحتمل.",
+            "wenn ... ginge جملة شرط بصيغة Konjunktiv II، والفعل في الآخر.",
+            "sich melden فعل انعكاسي معناه «يتواصل / يتصل»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Montag um neun Uhr hätte sie Zeit, und wenn dieser Termin nicht ginge, würde sie gern am Dienstag anrufen.",
+              "ar": "يوم الاتنين الساعة تسعة هيكون عندها وقت، ولو الميعاد ده مش مناسب، فهي تتحب تتصل الثلاث.",
+              "focus": ""
+            },
+            {
+              "de": "Am Mittwoch um zwei hätte er Zeit, und wenn es nicht ginge, würde er einen neuen Termin vorschlagen.",
+              "ar": "يوم الأربع الساعة اتنين هيكون عنده وقت، ولو مش مناسب هيقترح ميعاد جديد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### anrufen — يتصل تليفونيًا\n- **Synonyme:** telefonieren mit, wählen\n- **Beispiel:** Herr Weber rief am Montagmorgen bei der Firma an.\n\n##### die Sekretärin — السكرتيرة\n- **Erklärung:** die Frau im Büro, die Telefonate und Termine macht\n- **Beispiel:** Die Sekretärin nahm den Hörer ab.\n\n##### den Hörer abnehmen — يرفع السماعة\n- **Erklärung:** das Telefon nehmen und antworten\n- **Beispiel:** Die Sekretärin nahm den Hörer ab und fragte nach dem Grund.\n\n##### erklären — يشرح\n- **Synonyme:** erläutern, deutlich machen\n- **Beispiel:** Herr Weber erklärte, dass er einen Termin möchte.\n\n##### der Vertrag — العقد\n- **Synonyme:** Vereinbarung, Abkommen\n- **Beispiel:** Es geht um einen neuen Vertrag.\n\n##### die Konferenz — المؤتمر\n- **Synonyme:** Tagung, Besprechung\n- **Beispiel:** Der Direktor ist bis Mittwoch auf einer Konferenz.\n\n##### zurückrufen — يعيد الاتصال\n- **Erklärung:** später noch einmal anrufen\n- **Beispiel:** Er kann erst am Donnerstag zurückrufen.\n\n##### passen — يناسب\n- **Synonyme:** gelegen kommen, recht sein\n- **Beispiel:** Wann würde es ihm am Donnerstag passen?\n\n##### sich melden — يتصل تاني / يبلّغ\n- **Synonyme:** sich in Verbindung setzen, Bescheid geben\n- **Beispiel:** Wenn der Termin nicht geht, würde sie sich gern noch einmal melden.\n\n##### der Termin — الميعاد\n- **Synonyme:** Verabredung, Zeitpunkt\n- **Beispiel:** Er möchte einen Termin mit dem Direktor vereinbaren.\n\n##### vereinbaren — يتفق على\n- **Synonyme:** absprechen, festlegen\n- **Beispiel:** Er möchte einen Termin mit dem Direktor vereinbaren.\n\n##### bitten — يطلب من\n- **Synonyme:** fragen, ersuchen\n- **Beispiel:** Würden Sie ihn bitten, mich zurückzurufen?\n\n##### antworten — يرد\n- **Synonyme:** erwidern, entgegnen\n- **Beispiel:** Sie antwortete, der Direktor sei bis Mittwoch auf einer Konferenz.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Was kann ich für Sie tun? | أقدر أساعدك في إيه؟ |\n| Kann ich Ihnen helfen? | ممكن أساعدك؟ |\n| Könnte ich bitte Frau Müller sprechen? | ممكن أتكلم مع السيدة مولر؟ |\n| Worum geht es? | الموضوع عن إيه؟ |\n| Worum handelt es sich? | الموضوع بخصوص إيه؟ (رسمي) |\n| Wie war Ihr Name? | اسم حضرتك إيه؟ |\n| Kann ich etwas ausrichten? | ممكن أبلّغ رسالة؟ |\n| Möchten Sie eine Nachricht hinterlassen? | تحب تسيب رسالة؟ |\n| jemanden bitten, mich zurückzurufen | تطلب من حد يعيد الاتصال بيا |\n| Ich gebe ihm Bescheid. | هبلّغه. |\n| einen Termin vereinbaren | يحدد ميعاد |\n| Wann hätten Sie Zeit? | إمتى يبقى عندك وقت؟ |\n| Wann würde es Ihnen passen? | إمتى يناسبك؟ |\n| einen Termin bestätigen | يأكد ميعاد |\n| einen Termin absagen | يلغي ميعاد |\n| einen Termin verschieben | يأجل ميعاد |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| höflich | مؤدب | eine höfliche Frage |\n| freundlich | ودود | eine freundliche Sekretärin |\n| dringend | مستعجل | ein dringendes Gespräch |\n| wichtig | مهم | ein wichtiger Termin |\n| frei | فاضي | einen freien Termin haben |\n| telefonisch | بالتليفون | eine telefonische Auskunft |\n| kurz | قصير | ein kurzes Gespräch |\n| persönlich | شخصي | ein persönliches Treffen |\n| schriftlich | مكتوب | eine schriftliche Bestätigung |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمحايد، والمؤنث في الرفع والنصب، و*-en* في الباقي.\n- der nächste Termin (مذكر، Nominativ ← -e)\n- das wichtige Gespräch (محايد، Nominativ ← -e)\n- die freundliche Sekretärin (مؤنث، Nominativ ← -e)\n- mit dem neuen Direktor (مذكر، Dativ ← -en)\n- den freien Termin (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش شايلتها.\n- ein wichtiger Termin (مذكر، Nominativ ← -er)\n- ein kurzes Gespräch (محايد، Nominativ ← -es)\n- eine höfliche Bitte (مؤنث، Nominativ ← -e)\n- einen freien Termin (مذكر، Akkusativ ← -en)\n- mit einem freundlichen Kollegen (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع والكلمات زي viele, einige):** نهاية قوية.\n- dringende Fragen (جمع، Akkusativ ← -e)\n- viele wichtige Termine (جمع، Nominativ ← -e)\n- mit freundlichen Grüßen (جمع، Dativ ← -n)\n\n**4. المقارنة (Komparativ):** بنستخدمها في المقارنة بين مواعيد أو حلول.\n- früher ← später ← besser\n- Der Donnerstag passt mir besser als der Freitag. (الخميس يناسبني أكتر من الجمعة)\n- Am besten wäre Montag um zehn Uhr. (الأحسن يبقى الاتنين الساعة عشرة)\n- Der früheste Termin ist um acht Uhr. (أبدري ميعاد الساعة تمانية)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Indirekte Fragen mit Fragewort\nالسؤال المباشر بيتحول لسؤال غير مباشر، والفعل بيروح لآخر الجملة، والسؤال بيبدأ بأداة الاستفهام.\n- Worum geht es? → Die Sekretärin fragt, worum es geht. — السكرتيرة بتسأل الموضوع عن إيه.\n- Wann kommt er zurück? → Könnten Sie sagen, wann er zurückkommt? — ممكن تقولي هو بيرجع إمتى؟\n- Wie war Ihr Name? → Ich möchte wissen, wie Ihr Name war. — عايز أعرف اسم حضرتك كان إيه.\n**Hinweis:** *worum, womit, worüber* = wo + حرف جر، وبتستعمل مع الأفعال اللي ليها حرف جر.\n\n##### B. Indirekte Rede mit Konjunktiv I\nفي الكلام المنقول الرسمي بنستخدم Konjunktiv I: *sei* (من sein)، *habe*، *könne*، *müsse*، *gehe*.\n- Sie antwortete, der Direktor sei auf einer Konferenz. — ردّت إن المدير في مؤتمر.\n- Er sagte, er könne erst am Donnerstag zurückrufen. — قال إنه يقدر يعيد الاتصال الخميس بس.\n- Sie erklärte, es gehe um einen neuen Vertrag. — شرحت إن الموضوع عقد جديد.\n**Hinweis:** لو شكل Konjunktiv I زي المضارع العادي، بنستخدم Konjunktiv II عشان الفرق يبان: *sie sagten, sie hätten keine Zeit*.\n\n##### C. Konjunktiv II für Höflichkeit\nعشان الطلب يبقى مؤدب، بنستخدم *könnte, würde, hätte, wäre* بدل المضارع العادي.\n- Könnten Sie mir bitte helfen? — ممكن حضرتك تساعدني؟\n- Ich hätte eine Frage. — عندي سؤال (بأسلوب مؤدب).\n- Würden Sie bitte einen Termin machen? — ممكن تحدد ميعاد؟\n- Wann würde es Ihnen passen? — إمتى يناسبك؟\n**Hinweis:** *bitte* بتحلي الطلب أكتر، و*bittel* غلط.\n\n##### D. Bitten und Rückmeldung am Telefon\nجمل جاهزة للمكالمات الرسمية، والتركيب فيها بيعتمد على *dass* أو على المصدر مع *zu*.\n- Würden Sie ihn bitten, mich zurückzurufen? — ممكن تطلب منه يعيد الاتصال بيا؟\n- Ich würde mich freuen, wenn Sie mir Bescheid geben. — هكون سعيد لو بلغتني.\n- Ich versuche, Sie später zu erreichen. — هحاول أوصلك بعدين.\n**Hinweis:** *jemanden bitten, etwas zu tun* = يطلب من حد يعمل حاجة، والفاعل التاني بييجي في نص الجملة."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Guten Tag, hier ist ... | نهارك سعيد، أنا ... |\n| Was kann ich für Sie tun? | أقدر أساعدك في إيه؟ |\n| Kann ich Ihnen helfen? | ممكن أساعدك؟ |\n| Könnte ich bitte Herrn Müller sprechen? | ممكن أتكلم مع الأستاذ مولر؟ |\n| Ich würde gerne Frau Berger sprechen. | كنت عايز أتكلم مع السيدة بيرغر. |\n| Worum geht es? | الموضوع عن إيه؟ |\n| Worum handelt es sich? | الموضوع بخصوص إيه؟ |\n| Wie war Ihr Name? | اسم حضرتك إيه؟ |\n| Einen Moment bitte, ich verbinde Sie. | لحظة لو سمحت، بحوّلك. |\n| Kann ich ihm etwas ausrichten? | ممكن أبلّغه رسالة؟ |\n| Möchten Sie eine Nachricht hinterlassen? | تحب تسيب رسالة؟ |\n| Würden Sie ihn bitten, mich zurückzurufen? | ممكن تطلب منه يعيد الاتصال بيا؟ |\n| Ich gebe ihm Bescheid. | هبلّغه. |\n| Könnten Sie mir sagen, wann er zurückkommt? | ممكن تقولي بيرجع إمتى؟ |\n| Ich möchte gern einen Termin vereinbaren. | عايز أحدد ميعاد. |\n| Wann hätten Sie Zeit? | إمتى يبقى عندك وقت؟ |\n| Am Montag um elf Uhr passt es mir gut. | يوم الاتنين الساعة حداشر يناسبني كويس. |\n| Der Termin tut mir leid, ich muss absagen. | آسف على الميعاد، لازم ألغي. |\n| Vielen Dank für Ihre Hilfe. | شكرًا جزيلًا على مساعدتك. |\n| Auf Wiederhören! | مع السلامة (في التليفون). |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Herr Weber kauft eine neue Firma in Kassel.\nB. Herr Weber ruft an, um einen Termin mit dem Direktor zu bekommen.\nC. Die Sekretärin sucht einen neuen Direktor für die Konferenz.\nD. Herr Weber beschwert sich über einen falschen Vertrag.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo ruft Herr Weber an?\n- Was fragt die Sekretärin am Anfang?\n- Warum möchte Herr Weber einen Termin?\n- Wo ist der Direktor bis Mittwoch?\n- Wann kann der Direktor zurückrufen?\n- Welchen Termin bekommt Herr Weber am Ende angeboten?\n\n##### Context Clues\n- **Hörer** – من السياق: الشيء اللي بنشيله عشان نرد على التليفون.\n- **vereinbaren** – من السياق: فعل بيتقال مع *Termin*، معناه الاتفاق على ميعاد.\n- **Konferenz** – من السياق: سبب إن المدير مش موجود في الشركة.\n- **ausrichten** – من السياق: تسيب رسالة لحد يوصّلها لشخص تاني."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Machst du lieber Termine am Telefon oder per E-Mail?\n- Wie reagierst du, wenn jemand nicht erreichbar ist?\n- Warst du schon einmal auf einer Konferenz oder einem großen Treffen?\n- Wie sagt man in deiner Sprache höflich „Kann ich mit Herrn ... sprechen?“\n- Bist du pünktlich bei Terminen?\n- Hast du diese Woche einen wichtigen Termin?\n- Was machst du, wenn du einen Termin absagen musst?\n\n##### Sprechaufgabe\n**Deutsch:** Spiel mit einem Partner ein Telefongespräch. Du möchtest einen Termin mit dem Chef oder der Chefin vereinbaren. Frage höflich, wann es passt, und reagiere auf die Antwort. Benutze mindestens drei Sätze im Konjunktiv II und zwei Sätze aus den Redemitteln.\n\n**بالعربية:** اعمل مع زميل مكالمة تليفون. إنت عايز تحدد ميعاد مع المدير أو المديرة. اسأل بأسلوب مؤدب إمتى يناسبه، ورد على الجواب. استخدم على الأقل تلات جمل بـ Konjunktiv II وجملتين من الـ Redemittel.\n\n##### Hilfreiche Sätze\n- Guten Tag, hier ist ...\n- Könnte ich bitte ... sprechen?\n- Ich möchte gern einen Termin vereinbaren.\n- Wann würde es Ihnen passen?\n- Am ... um ... Uhr passt es mir gut.\n- Könnten Sie ihm bitte etwas ausrichten?\n- Vielen Dank, auf Wiederhören."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „zurückrufen“?",
+          "options": [
+            "يرد على التليفون",
+            "يعيد الاتصال",
+            "يلغي الميعاد",
+            "يبلّغ رسالة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يعيد الاتصال"
+        },
+        {
+          "questionDe": "Was bedeutet „ausrichten“?",
+          "options": [
+            "يحدد ميعاد",
+            "يبلّغ رسالة",
+            "ينتظر",
+            "يغلق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يبلّغ رسالة"
+        },
+        {
+          "questionDe": "Was bedeutet „absagen“?",
+          "options": [
+            "يأكد",
+            "يأجل",
+            "يلغي",
+            "يقترح"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يلغي"
+        },
+        {
+          "questionDe": "„Könnten Sie mir bitte ___, wann er zurückkommt?“",
+          "options": [
+            "sagen",
+            "sagt",
+            "sage",
+            "gesagt"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "sagen"
+        },
+        {
+          "questionDe": "„Wann ___ es Ihnen am Donnerstag passen?“",
+          "options": [
+            "wird",
+            "würde",
+            "werden",
+            "worden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "würde"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Sekretärin fragte, worum es gehe.",
+            "Die Sekretärin fragte, worum geht es.",
+            "Die Sekretärin fragte, ob worum es gehe.",
+            "Die Sekretärin fragte, dass worum es gehe."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Sekretärin fragte, worum es gehe."
+        },
+        {
+          "questionDe": "„Ich möchte gern einen Termin ___“",
+          "options": [
+            "vereinbaren",
+            "vereinbart",
+            "vereinbare",
+            "zu vereinbaren"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "vereinbaren"
+        },
+        {
+          "questionDe": "„Sie antwortete, der Direktor ___ bis Mittwoch auf einer Konferenz.“",
+          "options": [
+            "ist",
+            "sei",
+            "wäre",
+            "sein"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sei"
+        },
+        {
+          "questionDe": "„Würden Sie ihn bitten, mich ___“",
+          "options": [
+            "zurückrufen",
+            "zurückzurufen",
+            "zurückgerufen",
+            "ruft zurück"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zurückzurufen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Montag um elf Uhr passt es mir gut.",
+            "Am Montag um elf Uhr es passt mir gut.",
+            "Am Montag um elf Uhr passt mir gut es.",
+            "Am Montag um elf Uhr ich passe es gut."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Am Montag um elf Uhr passt es mir gut."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-15",
+    "subDe": "Telefonieren und Termine vereinbaren",
+    "subAr": ""
+  }
+}

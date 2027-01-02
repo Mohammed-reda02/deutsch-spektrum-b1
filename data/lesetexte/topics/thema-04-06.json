@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-04-06",
+  "titleDe": "Wie wir lernen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "jeder-lernt-anders",
+      "titleDe": "Jeder lernt anders",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In einem Kurs für Deutsch als Fremdsprache fragte die Lehrerin ihre Studenten, wie sie am besten lernen. Ein Student sagte, dass er das Lernmaterial hören muss und beim Lernen absolute Stille braucht. Eine andere Studentin erklärte, dass sie neue Wörter nur behält, wenn sie sie aufschreibt und farbig hervorhebt. Die Lehrerin zeigte daraufhin, wie man neue Informationen visualisiert und Wörter mit Bildern verbindet. Wer die Struktur einer Fremdsprache verstehen will, sollte Regeln und Beispiele zusammen lernen. Am Ende des Kurses wusste jeder, welcher Lerntyp er ist, und die Lehrerin hatte für jeden einen anderen Tipp.",
+          "ar": "في كورس ألماني كلغة أجنبية، سألت المدرّسة طلبتها إزاي بيعرفوا يتعلموا أحسن. طالب قال إنه لازم يسمع المادة التعليمية، وإنه محتاج سكوت تام وهو بيتعلم. وطالبة تانية شرحت إنها ما بتحفظش الكلمات الجديدة إلا لما تكتبها وتلوّنها بألوان. المدرّسة بعد كده ورّتهم إزاي الواحد يخلي المعلومات الجديدة مرئية ويربط الكلمات بصور. واللي عايز يفهم تركيب اللغة الأجنبية لازم يتعلم القواعد والأمثلة مع بعض. وفي آخر الكورس كل واحد عرف هو نوع أنهي متعلم، والمدرّسة كان عندها لكل واحد نصيحة مختلفة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In einem Kurs für Deutsch als Fremdsprache fragte die Lehrerin ihre Studenten, wie sie am besten lernen.",
+          "translationAr": "في كورس ألماني كلغة أجنبية، سألت المدرّسة طلبتها إزاي بيعرفوا يتعلموا أحسن.",
+          "keyItems": [
+            "المدرّسة بدأت بسؤال عملي: إيه أحسن طريقة للتعلم بالنسبة لكل واحد؟",
+            "wie sie am besten lernen سؤال غير مباشر، والفعل lernen في الآخر.",
+            "am besten صيغة تفضيل مطلقة: «الأحسن»، مش مقارنة بين اتنين.",
+            "Deutsch als Fremdsprache تعبير ثابت: الألماني كلغة أجنبية."
+          ],
+          "newExamples": [
+            {
+              "de": "In einem Kurs für Englisch als Fremdsprache fragte die Lehrerin ihre Studenten, wie sie am besten Vokabeln lernen.",
+              "ar": "في كورس إنجليزي كلغة أجنبية، سألت المدرّسة طلبتها إزاي يتعلموا المفردات أحسن.",
+              "focus": ""
+            },
+            {
+              "de": "In einem Kurs für Mathematik fragte der Lehrer seine Schüler, wie sie am besten Aufgaben lösen.",
+              "ar": "في كورس رياضيات، سأل المدرّس تلامذته إزاي يحلوا المسائل أحسن.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Ein Student sagte, dass er das Lernmaterial hören muss und beim Lernen absolute Stille braucht.",
+          "translationAr": "طالب قال إنه لازم يسمع المادة التعليمية، وإنه محتاج سكوت تام وهو بيتعلم.",
+          "keyItems": [
+            "نوعه سمعي: لازم يسمع الأول، وما ينفعش يذاكر في مكان فيه دوشة.",
+            "dass بتفتح الكلام المنقول، والفعل المساعد muss في الآخر.",
+            "beim Lernen = bei + dem Lernen، معناها «وقت التعلم».",
+            "absolute Stille: الصفة absolut بتقوّي الاسم، يعني سكوت كامل مش هادي وبس."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Student sagte, dass er ruhige Musik hören muss und beim Lesen absolute Stille braucht.",
+              "ar": "طالب قال إنه لازم يسمع موسيقى هادية وإنه محتاج سكوت تام وهو بيقرأ.",
+              "focus": ""
+            },
+            {
+              "de": "Eine Studentin sagte, dass sie kurze Pausen machen muss und beim Schreiben keinen Lärm braucht.",
+              "ar": "طالبة قالت إنها لازم تاخد فترات راحة قصيرة وإنها ما بتحتاجش دوشة وهي بتكتب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Eine andere Studentin erklärte, dass sie neue Wörter nur behält, wenn sie sie aufschreibt und farbig hervorhebt.",
+          "translationAr": "وطالبة تانية شرحت إنها ما بتحفظش الكلمات الجديدة إلا لما تكتبها وتلوّنها بألوان.",
+          "keyItems": [
+            "نوعها بصري وكتابي: الكلمة ما تثبتش في دماغها غير لما تكتبها بإيديها وتلوّنها.",
+            "nur ..., wenn ... معناها «ما... إلا لو...»، وهي شرط.",
+            "behält فعل قوي من behalten: «يحفظ / يبقي» حاجة في دماغه.",
+            "hervorheben فعل منفصل: hebt ... hervor، وهنا hervorhebt في جملة wenn فبقيت متصلة."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein anderer Student erklärte, dass er neue Wörter nur behält, wenn er sie laut liest und auf Karten schreibt.",
+              "ar": "طالب تاني شرح إنه ما بيحفظش الكلمات الجديدة إلا لما يقراها بصوت عالي ويكتبها على كروت.",
+              "focus": ""
+            },
+            {
+              "de": "Eine Kollegin erklärte, dass sie Zahlen nur behält, wenn sie sie aufschreibt und in Tabellen ordnet.",
+              "ar": "زميلة شرحت إنها ما بتحفظش الأرقام إلا لما تكتبها وترتبها في جداول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Lehrerin zeigte daraufhin, wie man neue Informationen visualisiert und Wörter mit Bildern verbindet.",
+          "translationAr": "المدرّسة بعد كده ورّتهم إزاي الواحد يخلي المعلومات الجديدة مرئية ويربط الكلمات بصور.",
+          "keyItems": [
+            "بعد ما سمعت الطرق المختلفة، عرضت طريقة عملية: تحويل المعلومة لصورة وربط الكلمة بصورة.",
+            "daraufhin معناها «بعد كده / على إثر ذلك»، وبتربط الرد بالكلام اللي قبله.",
+            "man فاعل عام، والفعل visualisiert في الآخر بعد wie.",
+            "verbinden mit + داتيف: «يربط بـ»، وmit دايمًا داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Lehrer zeigte daraufhin, wie man schwierige Texte zusammenfasst und mit Bildern arbeitet.",
+              "ar": "المدرّس بعد كده ورّاهم إزاي يلخصوا النصوص الصعبة ويشتغلوا بصور.",
+              "focus": ""
+            },
+            {
+              "de": "Die Trainerin zeigte daraufhin, wie man Zahlen visualisiert und Ergebnisse mit Tabellen verbindet.",
+              "ar": "المدربة بعد كده ورّتهم إزاي يخلوا الأرقام مرئية ويربطوا النتايج بجداول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Wer die Struktur einer Fremdsprache verstehen will, sollte Regeln und Beispiele zusammen lernen.",
+          "translationAr": "واللي عايز يفهم تركيب اللغة الأجنبية لازم يتعلم القواعد والأمثلة مع بعض.",
+          "keyItems": [
+            "الفهم مش حفظ: القاعدة لوحدها ما تنفعش، ولازم معاها مثال يجسّدها.",
+            "wer ... , sollte ... تركيب نصيحة عامة: «اللي يعمل كذا، لازم يعمل كذا».",
+            "verstehen will: الفعل المساعد will في آخر الجملة الثانوية.",
+            "zusammen في الآخر معناها «مع بعض»، مش «معًا في نفس الوقت» فقط."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer eine neue Sprache schnell lernen will, sollte jeden Tag ein paar Minuten üben.",
+              "ar": "اللي عايز يتعلم لغة جديدة بسرعة لازم يتمرن كل يوم كام دقيقة.",
+              "focus": ""
+            },
+            {
+              "de": "Wer im Beruf erfolgreich sein will, sollte regelmäßig neue Aufgaben übernehmen.",
+              "ar": "اللي عايز ينجح في شغله لازم ياخد مهام جديدة بانتظام.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende des Kurses wusste jeder, welcher Lerntyp er ist, und die Lehrerin hatte für jeden einen anderen Tipp.",
+          "translationAr": "وفي آخر الكورس كل واحد عرف هو نوع أنهي متعلم، والمدرّسة كان عندها لكل واحد نصيحة مختلفة.",
+          "keyItems": [
+            "نتيجة الكورس إن كل طالب خرج وهو عارف نفسه أحسن، ومعاه نصيحة مخصوصة ليه.",
+            "welcher Lerntyp er ist سؤال غير مباشر، والفعل ist في الآخر.",
+            "jeder مفرد في الشكل لكن معناه جمع: «كل واحد».",
+            "für jeden einen anderen Tipp: für + نصب، وeinen نصب مذكر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende des Seminars wusste jeder, welche Methode für ihn passt, und der Trainer gab jedem einen anderen Tipp.",
+              "ar": "في آخر السيمينار كل واحد عرف أنهي طريقة تناسبه، والمدرّب إدى لكل واحد نصيحة مختلفة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende des Jahres wusste jede Teilnehmerin, welches Ziel sie hat, und die Beraterin hatte für jede einen anderen Plan.",
+              "ar": "في آخر السنة كل مشاركة عرفت هدفها إيه، والمستشارة كان عندها لكل واحدة خطة مختلفة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Lernmaterial — المادة التعليمية\n- **Synonyme:** der Lernstoff, das Material\n- **Beispiel:** Er braucht das Lernmaterial zum Hören.\n\n##### die Stille — السكون\n- **Synonyme:** die Ruhe, die Lautlosigkeit\n- **Beispiel:** Beim Lernen braucht er absolute Stille.\n\n##### absolut — مطلق / تام\n- **Synonyme:** völlig, total\n- **Beispiel:** Er braucht beim Lernen absolute Stille.\n\n##### behalten — يثبّت في ذاكرته\n- **Synonyme:** sich merken, im Kopf behalten\n- **Beispiel:** Sie behält neue Wörter nur, wenn sie sie aufschreibt.\n\n##### aufschreiben — يكتب / يدوّن\n- **Synonyme:** notieren, schreiben\n- **Beispiel:** Sie schreibt neue Wörter in ein Heft auf.\n\n##### hervorheben — يبرز / يلوّن\n- **Synonyme:** markieren, betonen\n- **Beispiel:** Sie hebt die neuen Wörter farbig hervor.\n\n##### farbig — ملوّن\n- **Synonyme:** bunt, in Farbe\n- **Beispiel:** Sie hebt neue Wörter farbig hervor.\n\n##### visualisieren — يحوّل إلى صورة\n- **Erklärung:** etwas mit Bildern oder Zeichnungen zeigen\n- **Beispiel:** Die Lehrerin zeigte, wie man neue Informationen visualisiert.\n\n##### verbinden — يربط\n- **Synonyme:** verknüpfen, zusammenbringen\n- **Beispiel:** Man kann neue Wörter mit Bildern verbinden.\n\n##### die Struktur — البنية / التركيب\n- **Synonyme:** der Aufbau, die Ordnung\n- **Beispiel:** Wer die Struktur einer Fremdsprache verstehen will, sollte Regeln und Beispiele zusammen lernen.\n\n##### die Fremdsprache — اللغة الأجنبية\n- **Erklärung:** eine Sprache, die nicht die eigene Muttersprache ist\n- **Beispiel:** In einem Kurs für Deutsch als Fremdsprache fragte die Lehrerin ihre Studenten.\n\n##### der Lerntyp — نوع المتعلّم\n- **Erklärung:** die Art, wie jemand am besten lernt\n- **Beispiel:** Am Ende des Kurses wusste jeder, welcher Lerntyp er ist.\n\n##### der Tipp — النصيحة\n- **Synonyme:** der Rat, der Hinweis\n- **Beispiel:** Die Lehrerin hatte für jeden einen anderen Tipp.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| das Lernmaterial hören | يسمع المادة التعليمية |\n| absolute Stille brauchen | يحتاج سكوتًا تامًا |\n| etwas schreiben müssen | يجب أن يكتب شيئًا |\n| beim Einprägen helfen | يساعد على الحفظ |\n| in der Fremdsprache kommunizieren | يتواصل باللغة الأجنبية |\n| neue Informationen veranschaulichen | يوضح معلومات جديدة بصريًا |\n| neue Wörter mit Bildern verbinden | يربط كلمات جديدة بصور |\n| Bilder in den Lernprozess einbeziehen | يُدخل الصور في عملية التعلم |\n| etwas farbig hervorheben | يبرز شيئًا بلون |\n| die Struktur einer Sprache verstehen | يفهم تركيب لغة |\n| Interesse zeigen | يبدي اهتمامًا |\n| sich für etwas interessieren | يهتم بشيء |\n| mehr über etwas erfahren | يعرف أكثر عن شيء |\n| etwas schon immer machen wollen | يريد فعل شيء من زمان |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| absolut | تام / مطلق | absolute Stille |\n| farbig | ملوّن | farbig hervorheben |\n| visuell | بصري | visuelles Lernen |\n| akustisch | سمعي | ein akustischer Lerntyp |\n| praktisch | عملي | eine praktische Methode |\n| theoretisch | نظري | eine theoretische Erklärung |\n| ruhig | هادئ | ein ruhiger Raum |\n| laut | عالٍ | lautes Lesen |\n| interessant | ممتع | ein interessantes Thema |\n| wichtig | مهم | eine wichtige Regel |\n| einfach | بسيط | ein einfaches Beispiel |\n| unterschiedlich | مختلف | unterschiedliche Lerntypen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- der visuelle Lerntyp (مذكر، Nominativ ← -e)\n- die ruhige Stille (مؤنث، Nominativ ← -e)\n- in dem kleinen Raum (مذكر، Dativ ← -en)\n- den lauten Text (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة مش شايلاها.\n- ein praktischer Tipp (مذكر، Nominativ ← -er)\n- ein einfaches Beispiel (محايد، Nominativ ← -es)\n- eine gute Methode (مؤنث، Nominativ ← -e)\n- mit einer neuen Methode (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, unterschiedliche):** الصفة بتاخد النهاية القوية.\n- unterschiedliche Lerntypen (جمع، Nominativ ← -e)\n- viele neue Wörter (جمع، Akkusativ ← -e)\n- gute Beispiele (جمع، Akkusativ ← -e)\n\n**4. المقارنة والتفضيل (Komparativ und Superlativ):** *am besten, am liebsten, am schnellsten* بتيجي مع الفعل، ومن غير أداة.\n- gut ← besser ← am besten\n- Sie lernt am besten mit Bildern. (بتتعلم أحسن حاجة بالصور)\n- Laute Musik hilft ihm besser als Stille. (الموسيقى العالية بتساعده أكتر من السكوت)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Konditionale Nebensätze mit wenn\n*Wenn* بتحكي عن شرط، والفعل المصرّف بيروح آخر الجملة الثانوية. لو الجملة الثانوية الأول، الجملة الرئيسية بتبدأ بالفعل.\n- Wenn ich Wörter aufschreibe, behalte ich sie besser. — لما بكتب الكلمات، بحفظها أحسن.\n- Wenn man Bilder benutzt, versteht man den Text schneller. — لما الواحد يستخدم صور، بيفهم النص أسرع.\n- Ich lerne besser, wenn es still ist. — بتعلم أحسن لما يكون في سكوت.\n**Hinweis:** *wenn* للسؤال الشرطي، و*ob* للسؤال بـ «هل»، ومينفعش يتبدلوا.\n\n##### B. Verben mit Präpositionalobjekt\nبعض الأفعال بتحتاج حرف جر ثابت: *sich interessieren für, verbinden mit, sich erinnern an, achten auf, sich beschäftigen mit*.\n- Ich interessiere mich für Kunst. — أنا مهتم بالفن.\n- Sie verbindet Wörter mit Bildern. — بتربط الكلمات بصور.\n- Er achtet auf die Aussprache. — بيركّز على النطق.\n- Wir beschäftigen uns mit dem Thema Lernen. — بنشتغل على موضوع التعلم.\n**Hinweis:** في السؤال: *Wofür interessierst du dich?* وفي الجملة الوصفية: *das Thema, für das ich mich interessiere*.\n\n##### C. Das Verb lassen und die Konstruktion sich lassen\n*etwas lässt sich machen* معناها «ينفع يتعمل». مفيدة جدًا في الشرح والتوصية.\n- Das lässt sich leicht erklären. — ده ينفع يتشرح بسهولة.\n- Wörter lassen sich gut mit Bildern lernen. — الكلمات ينفع تتعلم كويس بالصور.\n- Ich lasse mir die Aufgabe noch einmal erklären. — بخلّي حد يشرحلي المهمة تاني.\n**Hinweis:** *lassen* فعل قوي: *lässt, ließ, hat gelassen*.\n\n##### D. sollte für Empfehlungen\n*Sollte* (من *sollen*) في الماضي الناقص بتستخدم للنصيحة المؤدبة، وهي أقرب لـ«لازم/يفضل» من الأمر المباشر.\n- Man sollte die Wörter mehrmals wiederholen. — يفضل إعادة الكلمات عدة مرات.\n- Du solltest mehr mit Bildern arbeiten. — يفضل تشتغل بالصور أكتر.\n- Es wäre ratsam, jeden Tag zu üben. — من المستحسن التمرن كل يوم.\n**Hinweis:** في الكلام المؤدب: *Du könntest ...* أو *Es wäre besser, ... zu ...*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich höre das Lernmaterial lieber als ich es lese. | أفضّل سماع المادة التعليمية على قراءتها. |\n| Ich brauche beim Lernen absolute Stille. | أحتاج سكوتًا تامًا أثناء التعلم. |\n| Ich muss alles aufschreiben. | لازم أكتب كل شيء. |\n| Farbige Markierungen helfen mir beim Einprägen. | العلامات الملونة تساعدني على الحفظ. |\n| Ich möchte in der Fremdsprache kommunizieren. | أريد أن أتواصل باللغة الأجنبية. |\n| Ich kann mir neue Wörter mit Bildern besser merken. | أتذكر الكلمات الجديدة أفضل بالصور. |\n| Ich hebe wichtige Sätze farbig hervor. | أبرز الجمل المهمة بلون. |\n| Ich möchte die Struktur der Sprache verstehen. | أريد أن أفهم تركيب اللغة. |\n| Mich interessiert der Kurs Zeichnen. | الكورس بتاع الرسم يهمني. |\n| Ich finde den Kurs interessant. | أجد الكورس ممتعًا. |\n| Ich möchte mehr über Kunst erfahren. | أريد أن أعرف أكثر عن الفن. |\n| Ich wollte schon immer tanzen lernen. | كنت دائمًا أريد تعلم الرقص. |\n| Ich lerne am besten am Morgen. | أتعلم أفضل في الصباح. |\n| Ich bin ein visueller Lerntyp. | أنا متعلم بصري. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Deutschkurs macht eine Prüfung am Ende des Semesters.\nB. Die Lehrerin erklärt den Studenten, dass jeder Mensch anders lernt und andere Methoden braucht.\nC. Ein Student beschwert sich über zu viel Lärm im Kursraum.\nD. Die Lehrerin sucht neue Lehrbücher für den Kurs.\n\n##### Aufgabe 2: Detailfragen\n- Was fragte die Lehrerin ihre Studenten?\n- Was braucht der erste Student beim Lernen?\n- Wie behält die Studentin neue Wörter?\n- Was zeigte die Lehrerin daraufhin?\n- Was sollte man zusammen lernen, wenn man die Struktur einer Sprache verstehen will?\n- Was wusste jeder am Ende des Kurses?\n\n##### Context Clues\n- **Lernmaterial** – من السياق: الحاجة اللي الطالب بيذاكر منها، وبتسمع أو تتقرأ.\n- **hervorhebt** – من السياق: حاجة بتتعمل بالقلم الملوّن على الورق.\n- **visualisiert** – من السياق: تحويل المعلومة لحاجة تتشاف، زي صورة أو رسم.\n- **Lerntyp** – من السياق: تصنيف للشخص حسب الطريقة اللي بيتعلم بيها أحسن."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie lernst du neue Wörter am liebsten?\n- Brauchst du beim Lernen Stille oder Musik?\n- Schreibst du wichtige Sätze auf oder markierst du sie?\n- Lernst du besser mit Bildern oder mit Texten?\n- Welche Sprache möchtest du noch lernen?\n- Was interessiert dich außer Sprachen?\n- Welchen Tipp würdest du einem Anfänger geben?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten, wie du lernst. Welcher Lerntyp bist du? Was hilft dir, was stört dich? Welche Methode möchtest du ausprobieren? Benutze mindestens zwei Nebensätze mit *wenn* und zwei Verben mit Präposition (*sich interessieren für, verbinden mit*).\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين إزاي بتتعلم. انت نوع أنهي متعلم؟ إيه اللي بيساعدك وإيه اللي بيضايقك؟ وأنهي طريقة عايز تجربها؟ استخدم جملتين ثانويتين بـ *wenn* على الأقل وفعلين بحرف جر (sich interessieren für، verbinden mit).\n\n##### Hilfreiche Sätze\n- Ich bin ein visueller Lerntyp.\n- Ich brauche beim Lernen absolute Stille.\n- Ich schreibe neue Wörter auf und markiere sie farbig.\n- Am besten lerne ich, wenn ...\n- Mich interessiert ...\n- Ich möchte mehr über ... erfahren."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Lernmaterial“?",
+          "options": [
+            "المادة التعليمية",
+            "الاستراحة",
+            "النصيحة",
+            "الصورة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المادة التعليمية"
+        },
+        {
+          "questionDe": "Was bedeutet „hervorheben“?",
+          "options": [
+            "يربط",
+            "يبرز / يلوّن",
+            "ينسى",
+            "يحتاج"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يبرز / يلوّن"
+        },
+        {
+          "questionDe": "Was bedeutet „die Stille“?",
+          "options": [
+            "الضوضاء",
+            "السكون",
+            "التركيب",
+            "المثال"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "السكون"
+        },
+        {
+          "questionDe": "„Ich brauche ___ Stille.“",
+          "options": [
+            "absolutes",
+            "absolute",
+            "absoluten",
+            "absoluter"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "absolute"
+        },
+        {
+          "questionDe": "„Sie verbindet Wörter ___ Bildern.“",
+          "options": [
+            "mit",
+            "für",
+            "auf",
+            "über"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "mit"
+        },
+        {
+          "questionDe": "„Ich lerne am besten, ___ es still ist.“",
+          "options": [
+            "als",
+            "dass",
+            "wenn",
+            "ob"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "wenn"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ein Student sagte, dass er das Material hören muss.",
+            "Ein Student sagte, dass er muss das Material hören.",
+            "Ein Student sagte, dass er das Material hören müssen.",
+            "Ein Student sagte, dass hören er das Material muss."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ein Student sagte, dass er das Material hören muss."
+        },
+        {
+          "questionDe": "„Wer die Struktur verstehen will, ___ Regeln lernen.“",
+          "options": [
+            "sollte",
+            "solltest",
+            "sollten",
+            "sollt"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "sollte"
+        },
+        {
+          "questionDe": "„Das ___ sich leicht erklären.“",
+          "options": [
+            "lasst",
+            "lässt",
+            "lassen",
+            "ließ"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "lässt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich interessiere für Kunst mich.",
+            "Ich interessiere mich für Kunst.",
+            "Ich mich interessiere für Kunst.",
+            "Ich interessiere mich Kunst für."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Ich interessiere mich für Kunst."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "04",
+    "mainDe": "Bildung und Lernen",
+    "mainAr": "التعليم والتعلّم",
+    "subId": "04-06",
+    "subDe": "Wie wir lernen",
+    "subAr": ""
+  }
+}

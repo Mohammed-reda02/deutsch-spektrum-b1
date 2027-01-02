@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-04-01",
+  "titleDe": "Über die eigene Ausbildung berichten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-praktikum-in-jena",
+      "titleDe": "Ein Praktikum in Jena",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Lea mit achtzehn Jahren die Schule beendet hatte, wusste sie noch nicht genau, was sie studieren wollte. Deshalb ging sie zu einer Studienberatung, und dort empfahl man ihr ein Studium in Medienwissenschaften. Ihre Ausbildung in Jena war sehr praktisch, weil sie schon im dritten Semester ein Praktikum bei einer kleinen Zeitung machte. Im Studienjahr waren sie nur dreißig Studenten, deshalb konnten die Professoren mit jedem Einzelnen diskutieren. Oft war sie bis zum Abend in der Bibliothek und las viele Bücher über Kommunikation und Politik. Heute sagt Lea, dass sie im Studium vor allem gelernt hat, selbstständig zu arbeiten.",
+          "ar": "لما خلصت ليا المدرسة وهي عندها تمنتاشر سنة، ما كانتش عارفة بالظبط عايزة تدرس إيه. عشان كده راحت لمستشارة دراسية، وهناك نصحوها تدرس علوم الإعلام. كانت دراستها في يينا عملية جدًا، لأنها عملت تدريب عملي في جريدة صغيرة وهي لسه في الترم التالت. في السنة الدراسية كانوا تلاتين طالب بس، عشان كده كان الأساتذة يقدروا يناقشوا كل واحد لوحده. كثير من الأوقات كانت تفضل في المكتبة لحد المسا وتقرأ كتب كتير عن الإعلام والسياسة. دلوقتي ليا بتقول إنها في الدراسة اتعلمت قبل كل حاجة إنها تشتغل باستقلالية."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Lea mit achtzehn Jahren die Schule beendet hatte, wusste sie noch nicht genau, was sie studieren wollte.",
+          "translationAr": "لما خلصت ليا المدرسة وهي عندها تمنتاشر سنة، ما كانتش عارفة بالظبط عايزة تدرس إيه.",
+          "keyItems": [
+            "ليا خلصت الثانوية وعندها 18 سنة، وكانت لسه مش عارفة تدرس إيه بالظبط. الحكاية بتبدأ من لحظة الحيرة.",
+            "als تفتح حكاية حصلت مرة واحدة في الماضي، والفعل المصرّف بيروح آخر الجملة.",
+            "beendet hatte ماضي أقدم من الماضي: الحكاية اتبنت على حاجة خلصت الأول.",
+            "was sie studieren wollte سؤال غير مباشر، والفعل wollte في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Omar mit zwanzig Jahren die Ausbildung beendet hatte, wusste er noch nicht genau, wo er arbeiten wollte.",
+              "ar": "لما خلص عمر التدريب المهني وهو عنده عشرين سنة، ما كانش عارف بالظبط هيشتغل فين.",
+              "focus": ""
+            },
+            {
+              "de": "Als Sara mit neunzehn Jahren das Abitur gemacht hatte, wusste sie noch nicht genau, welches Fach sie wählen sollte.",
+              "ar": "لما عملت سارة الأبيتور وعندها تسعتاشر سنة، ما كانتش عارفة بالظبط تختار أنهي تخصص.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Deshalb ging sie zu einer Studienberatung, und dort empfahl man ihr ein Studium in Medienwissenschaften.",
+          "translationAr": "عشان كده راحت لمستشارة دراسية، وهناك نصحوها تدرس علوم الإعلام.",
+          "keyItems": [
+            "الحيرة اللي في الجملة اللي فاتت خلوها تروح تسأل حد متخصص، والنصيحة كانت علوم الإعلام.",
+            "deshalb في الأول بتقلب ترتيب الجملة: الفعل ging بييجي فورًا بعدها.",
+            "empfahl ماضي empfehlen، وman معناها «الناس / حد»، مش شخص معيّن.",
+            "ihr ضمير داتيف: نصحوا لها، مش نصحوها في حد تاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Deshalb ging er zu einer Beratung, und dort empfahl man ihm eine Ausbildung als Koch.",
+              "ar": "عشان كده راح لاستشارة، وهناك نصحوه بتدريب مهني كطباخ.",
+              "focus": ""
+            },
+            {
+              "de": "Deshalb ging sie zum Sekretariat, und dort gab man ihr Informationen über den Kurs.",
+              "ar": "عشان كده راحت للسكرتارية، وهناك إدّوها معلومات عن الكورس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Ihre Ausbildung in Jena war sehr praktisch, weil sie schon im dritten Semester ein Praktikum bei einer kleinen Zeitung machte.",
+          "translationAr": "كانت دراستها في يينا عملية جدًا، لأنها عملت تدريب عملي في جريدة صغيرة وهي لسه في الترم التالت.",
+          "keyItems": [
+            "الدراسة هناك ما كانتش كلام نظري وبس: من الترم التالت كانت بتشتغل بإيديها في جريدة.",
+            "weil بتجيب السبب، والفعل المصرّف machte بيروح لآخر الجملة.",
+            "ein Praktikum machen bei تعبير ثابت: يتدرب في شركة أو مؤسسة.",
+            "schon im dritten Semester كلمة schon بتقول «بدري، مش في الآخر»."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Studium in Leipzig war sehr praktisch, weil er schon im zweiten Semester ein Praktikum bei einer Firma machte.",
+              "ar": "كانت دراسته في لايبزيغ عملية جدًا، لأنه عمل تدريب في شركة وهو لسه في الترم التاني.",
+              "focus": ""
+            },
+            {
+              "de": "Ihre Ausbildung in Erfurt war sehr interessant, weil sie schon im ersten Jahr ein Praktikum bei einem Radio machte.",
+              "ar": "كان تدريبها في إرفورت ممتع جدًا، لأنها عملت تدريب في راديو وهي لسه في السنة الأولى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Im Studienjahr waren sie nur dreißig Studenten, deshalb konnten die Professoren mit jedem Einzelnen diskutieren.",
+          "translationAr": "في السنة الدراسية كانوا تلاتين طالب بس، عشان كده كان الأساتذة يقدروا يناقشوا كل واحد لوحده.",
+          "keyItems": [
+            "العدد كان صغير، وده اللي خلّى الأساتذة يقدروا يقعدوا مع كل طالب لوحده ويناقشوه.",
+            "nur dreißig: كلمة nur قبل الرقم بتصغّر العدد وبتحضّر للنتيجة اللي جاية.",
+            "deshalb تاني مرة بتقلب الترتيب: konnten قبل الفاعل.",
+            "mit jedem Einzelnen داتيف بعد mit، وEinzelnen مكتوبة كاسم يعني «كل واحد بمفرده»."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Seminar waren sie nur zwölf Studenten, deshalb konnten die Dozenten mit jedem Einzelnen sprechen.",
+              "ar": "في السيمينار كانوا اتناشر طالب بس، عشان كده كان الدكاترة يقدروا يتكلموا مع كل واحد لوحده.",
+              "focus": ""
+            },
+            {
+              "de": "Im Kurs waren sie nur acht Teilnehmer, deshalb konnte die Lehrerin jedem Einzelnen helfen.",
+              "ar": "في الكورس كانوا تمنية مشاركين بس، عشان كده كانت المدرسة تقدر تساعد كل واحد لوحده.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Oft war sie bis zum Abend in der Bibliothek und las viele Bücher über Kommunikation und Politik.",
+          "translationAr": "كثير من الأوقات كانت تفضل في المكتبة لحد المسا وتقرأ كتب كتير عن الإعلام والسياسة.",
+          "keyItems": [
+            "كانت بتقعد في المكتبة لوقت متأخر وتقرأ كتير، مش كتاب واحد وخلاص.",
+            "bis zum Abend يعني «لحد المسا»، وbis zu بتاخد الداتيف: zu + dem = zum.",
+            "las ماضي lesen، فعل قوي بيغيّر الجذر تمامًا.",
+            "Bücher über + موضوع: «كتب عن»، وüber هنا بتاخد النصب."
+          ],
+          "newExamples": [
+            {
+              "de": "Oft war er bis zum Abend im Labor und machte viele Experimente über Wasser und Energie.",
+              "ar": "كثير من الأوقات كان يفضل في المعمل لحد المسا ويعمل تجارب كتير عن المياه والطاقة.",
+              "focus": ""
+            },
+            {
+              "de": "Oft war sie bis zur Nacht in ihrem Zimmer und schrieb viele Texte über Musik und Kultur.",
+              "ar": "كثير من الأوقات كانت تفضل في أوضتها لحد الليل وتكتب نصوص كتير عن الموسيقى والثقافة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Heute sagt Lea, dass sie im Studium vor allem gelernt hat, selbstständig zu arbeiten.",
+          "translationAr": "دلوقتي ليا بتقول إنها في الدراسة اتعلمت قبل كل حاجة إنها تشتغل باستقلالية.",
+          "keyItems": [
+            "اللي فضل معاها من الدراسة مش معلومة معيّنة، لكن طريقة إنها تشتغل لوحدها من غير ما حد يمشي وراها.",
+            "dass بتفتح كلام غير مباشر، والفعل المصرّف hat في الآخر.",
+            "vor allem معناها «قبل كل حاجة / أهم حاجة»، مش «قبل الكل».",
+            "selbstständig zu arbeiten: zu + مصدر في الآخر بعد gelernt hat."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute sagt er, dass er in der Ausbildung vor allem gelernt hat, genau zu arbeiten.",
+              "ar": "دلوقتي بيقول إنه في التدريب اتعلم قبل كل حاجة إنه يشتغل بدقة.",
+              "focus": ""
+            },
+            {
+              "de": "Heute sagt sie, dass sie im Praktikum vor allem gelernt hat, Probleme allein zu lösen.",
+              "ar": "دلوقتي بتقول إنها في التدريب العملي اتعلمت قبل كل حاجة إنها تحل المشاكل لوحدها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### beenden — ينهي\n- **Synonyme:** abschließen, aufhören\n- **Beispiel:** Als Lea mit achtzehn Jahren die Schule beendet hatte, wusste sie noch nichts.\n\n##### die Studienberatung — مكتب الإرشاد الدراسي\n- **Erklärung:** eine Stelle an der Uni, die bei der Wahl des Studiums hilft\n- **Beispiel:** Deshalb ging sie zu einer Studienberatung.\n\n##### empfehlen — ينصح بـ\n- **Synonyme:** raten, vorschlagen\n- **Beispiel:** Dort empfahl man ihr ein Studium in Medienwissenschaften.\n\n##### das Studium — الدراسة الجامعية\n- **Synonyme:** Hochschulausbildung, Studieren\n- **Beispiel:** Sie begann ein Studium in Medienwissenschaften.\n\n##### das Semester — الترم\n- **Erklärung:** ein halbes Studienjahr an der Universität\n- **Beispiel:** Schon im dritten Semester machte sie ein Praktikum.\n\n##### praktisch — عملي\n- **Synonyme:** anwendbar, handlungsorientiert\n- **Beispiel:** Ihre Ausbildung in Jena war sehr praktisch.\n\n##### der Professor — الأستاذ الجامعي\n- **Erklärung:** ein Lehrer an der Universität mit hohem Rang\n- **Beispiel:** Die Professoren konnten mit jedem Einzelnen diskutieren.\n\n##### die Bibliothek — المكتبة\n- **Synonyme:** Bücherei\n- **Beispiel:** Oft war sie bis zum Abend in der Bibliothek.\n\n##### selbstständig — بشكل مستقل\n- **Synonyme:** eigenständig, allein\n- **Beispiel:** Im Studium hat sie vor allem gelernt, selbstständig zu arbeiten.\n\n##### die Kommunikation — التواصل\n- **Synonyme:** Austausch, Verständigung\n- **Beispiel:** Sie las viele Bücher über Kommunikation und Politik.\n\n##### das Studienjahr — السنة الدراسية\n- **Erklärung:** das Jahr, in dem man an der Uni studiert\n- **Beispiel:** Im Studienjahr waren sie nur dreißig Studenten.\n\n##### diskutieren — يناقش\n- **Synonyme:** besprechen, debattieren\n- **Beispiel:** Die Professoren konnten mit jedem Studenten diskutieren.\n\n##### die Ausbildung — التدريب المهني / التعليم\n- **Erklärung:** die Zeit, in der man einen Beruf oder ein Fach lernt\n- **Beispiel:** Ihre Ausbildung in Jena war sehr praktisch.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Studium beginnen | يبدأ الدراسة الجامعية |\n| ein Studium abschließen | ينهي الدراسة الجامعية |\n| ein Praktikum machen | يعمل تدريبًا عمليًا |\n| in der Bibliothek Bücher ausleihen | يستعير كتبًا من المكتبة |\n| Vorlesungen und Seminare besuchen | يحضر محاضرات وسيمينارات |\n| gute Noten bekommen | يحصل على درجات جيدة |\n| Studiengebühren bezahlen | يدفع مصاريف الدراسة |\n| über die eigene Ausbildung berichten | يحكي عن تعليمه |\n| im Studienjahr sein | يكون في السنة الدراسية |\n| mit Dozenten diskutieren | يناقش مع المحاضرين |\n| viele Bücher lesen | يقرأ كتبًا كثيرة |\n| ein Studium aufnehmen | يبدأ الدراسة |\n| sich für einen Studiengang einschreiben | يسجّل في برنامج دراسي |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| praktisch | عملي | eine praktische Ausbildung |\n| theoretisch | نظري | ein theoretisches Studium |\n| schwierig | صعب | ein schwieriges Semester |\n| interessant | ممتع / مثير للاهتمام | ein interessantes Seminar |\n| gut | جيد | gute Noten |\n| schlecht | سيئ | eine schlechte Note |\n| selbstständig | مستقل | selbstständig arbeiten |\n| staatlich | حكومي | eine staatliche Universität |\n| privat | خاص | eine private Hochschule |\n| international | دولي | internationale Abschlüsse |\n| viele | كثير | viele Bücher |\n| wenig | قليل | wenige Vorlesungen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die praktische Ausbildung (مؤنث، Nominativ ← -e)\n- das interessante Seminar (محايد، Nominativ ← -e)\n- im dritten Semester (محايد، Dativ ← -en)\n- den schwierigen Test (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة مش شايلة العلامة كاملة.\n- ein praktisches Studium (محايد، Nominativ ← -es)\n- eine kleine Zeitung (مؤنث، Nominativ ← -e)\n- einen guten Abschluss (مذكر، Akkusativ ← -en)\n- bei einer kleinen Zeitung (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو كلمات زي viele, wenige):** الصفة بتاخد النهاية القوية.\n- viele Bücher (جمع، Akkusativ ← -e)\n- wenige Vorlesungen (جمع، Nominativ ← -e)\n- gute Noten (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والتأكيد بيكون بـ *viel* مش *mehr*.\n- praktisch ← praktischer ← am praktischsten\n- Ihr Studium war viel praktischer als meins. (دراستها كانت عملية أكتر من دراستي بكتير)\n- Die Prüfung war schwerer als im letzten Semester. (الامتحان كان أصعب من الترم اللي فات)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Präteritum\nفي النصوص المكتوبة (الحكاية والتقرير) بنستخدم الماضي البسيط Präteritum. الأفعال المنتظمة بتاخد جذر الفعل + te، والأفعال القوية بتغيّر جذرها.\n- Sie studierte Medienwissenschaften in Jena. — درست علوم الإعلام في يينا.\n- Sie machte ein Praktikum bei einer Zeitung. — عملت تدريبًا في جريدة.\n- Sie las viele Bücher über Politik. — قرأت كتبًا كثيرة عن السياسة.\n- Sie ging zu einer Studienberatung. — ذهبت إلى استشارة دراسية.\n**Hinweis:** في الكلام اليومي الألمان بيفضلوا Perfekt: *Ich habe in Jena studiert.* لكن في النص المكتوب Präteritum هو الأصل.\n\n##### B. Nebensätze mit als und weil\nفي الجملة الثانوية الفعل المصرّف بيروح لآخر الجملة. *als* بتحكي عن حاجة حصلت مرة واحدة في الماضي، و*weil* بتجيب السبب.\n- Als sie die Schule beendet hatte, wusste sie noch nichts. — لما خلصت المدرسة ما كانتش عارفة حاجة.\n- Die Ausbildung war praktisch, weil sie ein Praktikum machte. — كان التدريب عمليًا لأنها عملت تدريبًا عمليًا.\n- Ich studiere Medienwissenschaften, weil mich Kommunikation interessiert. — أدرس علوم الإعلام لأن الإعلام يهمني.\n- Als er in Jena ankam, suchte er zuerst ein Zimmer. — لما وصل يينا، أول حاجة دوّر على أوضة.\n**Hinweis:** لو الجملة الثانوية جت الأول، الجملة الرئيسية بتبدأ بالفعل: *Weil sie ein Praktikum machte, war die Ausbildung praktisch.*\n\n##### C. Indirekte Fragen mit was, wo, wie, welches\nالسؤال غير المباشر بيبدأ بأداة سؤال، والفعل المصرّف بيروح الآخر. مفيد جدًا في حكاية التعليم والقرارات.\n- Sie wusste nicht, was sie studieren wollte. — ما كانتش عارفة تدرس إيه.\n- Ich weiß nicht, welches Fach zu mir passt. — ما أعرفش أنهي تخصص يناسبني.\n- Er fragte, wo man sich einschreiben kann. — سأل فين الواحد يقدر يسجل.\n- Sie erklärt, wie das Studium aufgebaut ist. — بتشرح إزاي الدراسة متقسمة.\n**Hinweis:** في السؤال غير المباشر بنستخدم صيغة الخبر، مش صيغة السؤال: *was sie wollte*، مش *was wollte sie*.\n\n##### D. Präpositionen mit Dativ und zu + Infinitiv\nحروف الجر *mit, nach, aus, von, bei, zu, seit* بتاخد الداتيف دايمًا. وبعد أفعال زي *lernen, anfangen, versuchen* بييجي *zu* + مصدر في الآخر.\n- bei einer kleinen Zeitung — في جريدة صغيرة\n- mit jedem Einzelnen — مع كل واحد بمفرده\n- nach dem Studium — بعد الدراسة\n- seit drei Semestern — من تلات ترمات\n- Sie lernte, selbstständig zu arbeiten. — اتعلمت تشتغل باستقلالية.\n- Er versucht, gute Noten zu bekommen. — بيحاول يجيب درجات كويسة.\n**Hinweis:** *zu + dem = zum*، و*bei + dem = beim*، و*zu + der = zur*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich habe in Jena Medienwissenschaften studiert. | درست علوم الإعلام في يينا. |\n| Ich bin Koch und habe meine Ausbildung in Berlin gemacht. | أنا طباخ وعملت تدريبي في برلين. |\n| Mein Studium war sehr praktisch. | كانت دراستي عملية جدًا. |\n| Meine Ausbildung war sehr theoretisch. | كان تدريبي نظريًا جدًا. |\n| Wir waren dreißig Studenten im Studienjahr. | كنا تلاتين طالبًا في السنة الدراسية. |\n| Wir waren fünfzehn Lehrlinge im Lehrjahr. | كنا خمساشر متدربًا في سنة التدريب. |\n| Der Anfang war nicht so schwer. | البداية ما كانتش صعبة قوي. |\n| Ich habe viele Bücher gelesen. | قرأت كتبًا كثيرة. |\n| Wir hatten nur wenige Vorlesungen. | كان عندنا محاضرات قليلة فقط. |\n| Ich habe ein Praktikum bei einer Zeitung gemacht. | عملت تدريبًا في جريدة. |\n| Ich war oft in der Bibliothek. | كنت كثيرًا في المكتبة. |\n| Wir haben oft mit den Professoren diskutiert. | كنا نناقش كثيرًا مع الأساتذة. |\n| Ich habe viel gelernt. | تعلمت كثيرًا. |\n| Ich hatte gute Noten. | كانت درجاتي جيدة. |\n| Ich habe keine Studiengebühren bezahlt. | لم أدفع مصاريف دراسة. |\n| Ich habe 2000 Euro Studiengebühren bezahlt. | دفعت 2000 يورو مصاريف دراسة. |\n| Ich habe mein Studium in sechs Semestern abgeschlossen. | أنهيت دراستي في ستة ترمات. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Lea sucht nach ihrem Abschluss eine Wohnung in Jena.\nB. Lea hat nach der Schule einen Studienplatz gefunden und berichtet über ihre Ausbildung.\nC. Lea arbeitet seit zehn Jahren als Professorin an einer Universität.\nD. Lea möchte ihr Studium abbrechen und eine Ausbildung als Köchin machen.\n\n##### Aufgabe 2: Detailfragen\n- Wie alt war Lea, als sie die Schule beendete?\n- Warum ging sie zu einer Studienberatung?\n- Was hat man ihr dort empfohlen?\n- Warum war ihre Ausbildung sehr praktisch?\n- Wie viele Studenten waren im Studienjahr, und was war die Folge davon?\n- Was hat sie heute nach eigener Aussage im Studium gelernt?\n\n##### Context Clues\n- **Studienberatung** – من السياق: مكان بيروحه حد حايس ومش عارف يختار، وبيرجع منه بنصيحة.\n- **praktisch** – من السياق: عكس theoretisch، والجملة بتشرحها بالتدريب في جريدة.\n- **empfahl** – من السياق: فعل بيقول إن حد ادّى رأيًا أو نصيحة.\n- **Studienjahr** – من السياق: السنة اللي فيها عدد الطلبة، ومرتبطة بالتقسيم الدراسي."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was hast du studiert, oder was möchtest du studieren?\n- Wo hast du deine Ausbildung gemacht?\n- War dein Studium eher praktisch oder eher theoretisch?\n- Wie viele Studenten waren in deinem Studienjahr?\n- Hast du ein Praktikum gemacht? Wo?\n- Welche Note war für dich am wichtigsten, und warum?\n- Was hast du in deiner Ausbildung wirklich gelernt?\n\n##### Sprechaufgabe\n**Deutsch:** Berichte in 1–2 Minuten über deine eigene Ausbildung. Was hast du studiert oder gelernt? Wie war der Anfang? Was war praktisch, was war theoretisch? Hast du ein Praktikum gemacht? Sprich in ganzen Sätzen, benutze das Präteritum und mindestens zwei Nebensätze mit *weil* und *dass*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن تعليمك أنت. درست أو اتعلمت إيه؟ كيف كانت البداية؟ إيه اللي كان عملي وإيه اللي كان نظري؟ عملت تدريب عملي؟ تحدث بجمل كاملة، واستخدم الماضي البسيط (Präteritum) وجملتين ثانويتين على الأقل مع *weil* و*dass*.\n\n##### Hilfreiche Sätze\n- Ich habe in ... ... studiert.\n- Ich habe meine Ausbildung in ... gemacht.\n- Mein Studium war sehr praktisch, weil ...\n- Der Anfang war nicht so schwer.\n- Ich habe ein Praktikum bei ... gemacht.\n- Ich habe viel gelernt, vor allem ...\n- Ich hatte gute Noten in ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Ausbildung“?",
+          "options": [
+            "المكتبة",
+            "التدريب المهني / التعليم",
+            "الامتحان",
+            "الجريدة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "التدريب المهني / التعليم"
+        },
+        {
+          "questionDe": "Was bedeutet „empfehlen“?",
+          "options": [
+            "يناقش",
+            "ينصح بـ",
+            "يقرأ",
+            "يبدأ"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ينصح بـ"
+        },
+        {
+          "questionDe": "Was bedeutet „die Bibliothek“?",
+          "options": [
+            "المكتبة",
+            "الشركة",
+            "الشهادة",
+            "المحاضرة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المكتبة"
+        },
+        {
+          "questionDe": "„Das war ein ___ Praktikum bei einer Zeitung.“",
+          "options": [
+            "kleines",
+            "kleine",
+            "kleinen",
+            "kleiner"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "kleines"
+        },
+        {
+          "questionDe": "„Sie machte ein Praktikum bei ___ Zeitung.“",
+          "options": [
+            "eine kleine",
+            "einer kleinen",
+            "einer kleine",
+            "einen kleinen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "einer kleinen"
+        },
+        {
+          "questionDe": "„Als Lea die Schule beendet ___, wusste sie nichts.“",
+          "options": [
+            "hat",
+            "hatte",
+            "haben",
+            "hätte"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "hatte"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Deshalb sie ging zu einer Studienberatung.",
+            "Deshalb ging sie zu einer Studienberatung.",
+            "Deshalb ging zu einer Studienberatung sie.",
+            "Deshalb sie zu einer Studienberatung ging."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Deshalb ging sie zu einer Studienberatung."
+        },
+        {
+          "questionDe": "„Sie wusste nicht, ___ sie studieren wollte.“",
+          "options": [
+            "was",
+            "dass",
+            "weil",
+            "obwohl"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "was"
+        },
+        {
+          "questionDe": "„Ihre Ausbildung war praktisch, ___ sie ein Praktikum machte.“",
+          "options": [
+            "dass",
+            "weil",
+            "wenn",
+            "als"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "weil"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Im Studienjahr waren sie nur dreißig Studenten.",
+            "Im Studienjahr sie waren nur dreißig Studenten.",
+            "Im Studienjahr waren nur dreißig sie Studenten.",
+            "Im Studienjahr nur dreißig Studenten waren sie."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Im Studienjahr waren sie nur dreißig Studenten."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "04",
+    "mainDe": "Bildung und Lernen",
+    "mainAr": "التعليم والتعلّم",
+    "subId": "04-01",
+    "subDe": "Über die eigene Ausbildung berichten",
+    "subAr": ""
+  }
+}

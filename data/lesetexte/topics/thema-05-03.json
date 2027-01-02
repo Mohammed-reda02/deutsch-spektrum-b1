@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-03",
+  "titleDe": "Über Essgewohnheiten berichten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "am-liebsten-brot-mit-kase",
+      "titleDe": "Am liebsten Brot mit Käse",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Layla lebt seit drei Jahren in Köln und hat sich an viele Gewohnheiten gewöhnt, aber das deutsche Frühstück findet sie immer noch ein bisschen seltsam. In ihrer Familie in Alexandria aß man morgens warme Bohnen mit Brot, während die Deutschen meistens nur ein Brötchen mit Käse oder Marmelade essen. Mittags isst sie in der Kantine, wo es am häufigsten Kartoffeln mit Fleisch und Soße gibt. Am liebsten trinkt sie dort einen Tee, weil sie Kaffee am Nachmittag nicht mehr so gut verträgt. Abends kocht sie oft für ihre Nachbarin, die genauso gern scharf isst wie sie. Sie sagt, dass sie inzwischen beides mag, aber dass das Abendessen in Deutschland viel früher und kleiner als in Ägypten ist.",
+          "ar": "ليلى عايشة في كولونيا من تلات سنين واتعوّدت على عادات كتير، لكن فطار الألمان لسه شايفاه غريب شوية. في عيلتها في إسكندرية كانوا بياكلوا الصبح فول سخن بالعيش، في حين إن الألمان بياكلوا غالبًا عيش صغير بالجبنة أو المربى بس. وبالضهر بتاكل في الكانتين، اللي أكتر حاجة بتتقدم فيه بطاطس باللحمة والصوص. وأكتر حاجة بتحب تشربها هناك الشاي، لأن القهوة بعد الضهر ما بقتش تنفع معاها. وبالليل بتطبخ كتير لجارتها، اللي بتحب الحار زيها بالظبط. بتقول إنها بقت بتحب الاتنين دلوقتي، لكن العشا في ألمانيا بييجي أسرع بكتير وأصغر من مصر."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Layla lebt seit drei Jahren in Köln und hat sich an viele Gewohnheiten gewöhnt, aber das deutsche Frühstück findet sie immer noch ein bisschen seltsam.",
+          "translationAr": "ليلى عايشة في كولونيا من تلات سنين واتعوّدت على عادات كتير، لكن فطار الألمان لسه شايفاه غريب شوية.",
+          "keyItems": [
+            "ليلى ساكنة في كولونيا من 3 سنين واتعوّدت على حاجات كتير، لكن فطار الألمان لسه شايفاه غريب شوية.",
+            "sich gewöhnen an معناها «يتعوّد على»، وبعدها الاسم في Akkusativ.",
+            "seit drei Jahren بتيجي مع الحاضر lebt، لأن الحكاية لسه مكمّلة.",
+            "immer noch معناها «لسه لحد دلوقتي»، وبتدي إحساس إن الوقت عدّي."
+          ],
+          "newExamples": [
+            {
+              "de": "Karim lebt seit zwei Jahren in Berlin und hat sich an viele Regeln gewöhnt, aber das Wetter findet er immer noch schwierig.",
+              "ar": "كريم عايش في برلين من سنتين واتعوّد على قواعد كتير، لكن الجو لسه شايفه صعب.",
+              "focus": ""
+            },
+            {
+              "de": "Hana arbeitet seit einem Jahr in München und hat sich an die Arbeitszeiten gewöhnt, aber das Essen in der Kantine findet sie immer noch seltsam.",
+              "ar": "هنا شغالة في ميونخ من سنة واتعوّدت على مواعيد الشغل، لكن الأكل في الكانتين لسه شايفاه غريب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "In ihrer Familie in Alexandria aß man morgens warme Bohnen mit Brot, während die Deutschen meistens nur ein Brötchen mit Käse oder Marmelade essen.",
+          "translationAr": "في عيلتها في إسكندرية كانوا بياكلوا الصبح فول سخن بالعيش، في حين إن الألمان بياكلوا غالبًا عيش صغير بالجبنة أو المربى بس.",
+          "keyItems": [
+            "في عيلتها كان الفطار فول سخن بالعيش، لكن الألمان غالبًا فطارهم عيش صغير بالجبنة أو المربى وبس.",
+            "man معناها «الواحد / الناس» لما مش بنحدد مين بالظبط.",
+            "während معناها «في حين إن»، والفعل essen راح لآخر الجملة.",
+            "meistens معناها «غالبًا»، وبتحدد تكرار الحاجة."
+          ],
+          "newExamples": [
+            {
+              "de": "In seiner Familie in Kairo trank man morgens schwarzen Tee mit Milch, während die Österreicher meistens nur einen kleinen Kaffee trinken.",
+              "ar": "في عيلته في القاهرة كانوا بيشربوا الصبح شاي أسود باللبن، في حين إن النمساويين غالبًا بيشربوا قهوة صغيرة بس.",
+              "focus": ""
+            },
+            {
+              "de": "In ihrem Dorf aß man abends Reis mit Gemüse, während die Deutschen meistens nur Brot mit Wurst essen.",
+              "ar": "في قريتهم كانوا بياكلوا بالليل رز بخضار، في حين إن الألمان غالبًا بياكلوا عيش بالسجق بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Mittags isst sie in der Kantine, wo es am häufigsten Kartoffeln mit Fleisch und Soße gibt.",
+          "translationAr": "وبالضهر بتاكل في الكانتين، اللي أكتر حاجة بتتقدم فيه بطاطس باللحمة والصوص.",
+          "keyItems": [
+            "بالضهر بتاكل في كانتين الشغل، وأكتر أكلة موجودة هناك بطاطس باللحمة والصوص.",
+            "wo هنا بترجع على المكان in der Kantine، والفعل gibt راح لآخر الجملة.",
+            "am häufigsten هي أعلى درجة في التكرار: «أكتر حاجة بتتكرر».",
+            "es gibt معناها «فيه / موجود»، والاسم بعدها في Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Mittags isst er in der Mensa, wo es am häufigsten Nudeln mit Tomatensoße gibt.",
+              "ar": "بالضهر بياكل في الكانتين بتاع الجامعة، اللي أكتر حاجة فيه مكرونة بصوص الطماطم.",
+              "focus": ""
+            },
+            {
+              "de": "Abends isst sie im kleinen Restaurant, wo es am häufigsten Suppe mit Brot gibt.",
+              "ar": "بالليل بتاكل في المطعم الصغير، اللي أكتر حاجة فيه شوربة بالعيش.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Am liebsten trinkt sie dort einen Tee, weil sie Kaffee am Nachmittag nicht mehr so gut verträgt.",
+          "translationAr": "وأكتر حاجة بتحب تشربها هناك الشاي، لأن القهوة بعد الضهر ما بقتش تنفع معاها.",
+          "keyItems": [
+            "أكتر حاجة بتحبها هناك الشاي، لأن القهوة بعد الضهر بقت تعملها مشاكل في معدتها.",
+            "am liebsten هي أعلى درجة في «بحب»: gern ← lieber ← am liebsten.",
+            "nicht mehr معناها «ما بقاش»، وبتقول إن الحالة اتغيّرت.",
+            "vertragen هنا معناها «جسمه يستحمل»، مش «يتحمّل حد»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am liebsten trinkt er dort einen Saft, weil er Milch am Abend nicht mehr so gut verträgt.",
+              "ar": "أكتر حاجة بيحب يشربها هناك العصير، لأن اللبن بالليل ما بقاش ينفع معاه.",
+              "focus": ""
+            },
+            {
+              "de": "Am liebsten isst sie dort einen Salat, weil sie Fleisch am Abend nicht mehr so gut verträgt.",
+              "ar": "أكتر حاجة بتحب تاكلها هناك السلطة، لأن اللحمة بالليل ما بقتش تنفع معاها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Abends kocht sie oft für ihre Nachbarin, die genauso gern scharf isst wie sie.",
+          "translationAr": "وبالليل بتطبخ كتير لجارتها، اللي بتحب الحار زيها بالظبط.",
+          "keyItems": [
+            "بالليل بتطبخ كتير لجارتها، وجارتها بتحب الأكل الحار بالظبط زيها.",
+            "die genauso gern … wie sie جملة وصف بترجع على ihre Nachbarin.",
+            "genauso … wie معناها «بالظبط زي»، وبتقارن حاجتين متساويين.",
+            "gern بتحدد إن الحاجة بتحصل بحب، مش مجرد إنها بتحصل."
+          ],
+          "newExamples": [
+            {
+              "de": "Mittags kocht er oft für seinen Kollegen, der genauso gern süß isst wie er.",
+              "ar": "بالضهر بيطبخ كتير لزميله، اللي بيحب الحلو بالظبط زي زيه.",
+              "focus": ""
+            },
+            {
+              "de": "Sonntags kocht sie oft für ihre Schwester, die genauso gern Fisch isst wie sie.",
+              "ar": "يوم الحد بتطبخ كتير لأختها، اللي بتحب السمك بالظبط زيها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Sie sagt, dass sie inzwischen beides mag, aber dass das Abendessen in Deutschland viel früher und kleiner als in Ägypten ist.",
+          "translationAr": "بتقول إنها بقت بتحب الاتنين دلوقتي، لكن العشا في ألمانيا بييجي أسرع بكتير وأصغر من مصر.",
+          "keyItems": [
+            "بتقول إنها بقت بتحب الاتنين دلوقتي، لكن العشا في ألمانيا بييجي بدري بكتير وخفيف أكتر من مصر.",
+            "dass اتكررت بعد aber، والفعل في الاتنين راح لآخر الجملة.",
+            "inzwischen معناها «دلوقتي / في الفترة دي»، وبتوضح إن الحاجة اتغيّرت.",
+            "viel früher und kleiner als مقارنة، وals بتيجي بعد الصفة."
+          ],
+          "newExamples": [
+            {
+              "de": "Er sagt, dass er inzwischen beides mag, aber dass das Mittagessen in Deutschland viel kälter und kleiner als in Syrien ist.",
+              "ar": "بيقول إنه بقى بيحب الاتنين دلوقتي، لكن الغدا في ألمانيا أبرد بكتير وأخف من سوريا.",
+              "focus": ""
+            },
+            {
+              "de": "Sie sagt, dass sie inzwischen beides trinkt, aber dass der Kaffee in Deutschland viel stärker als in Tunesien ist.",
+              "ar": "بتقول إنها بقت بتشرب الاتنين دلوقتي، لكن القهوة في ألمانيا أقوى بكتير من تونس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### sich gewöhnen an — يتعوّد على\n- **Synonyme:** vertraut werden mit, sich anpassen an\n- **Beispiel:** Sie hat sich an viele Gewohnheiten gewöhnt.\n\n##### die Gewohnheit — العادة\n- **Synonyme:** die Routine, die Gepflogenheit\n- **Beispiel:** Sie hat sich an viele deutsche Gewohnheiten gewöhnt.\n\n##### das Frühstück — الفطار\n- **Erklärung:** die erste Mahlzeit am Morgen\n- **Beispiel:** Die Deutschen essen beim Frühstück meistens nur ein Brötchen mit Käse.\n\n##### seltsam — غريب\n- **Synonyme:** komisch, merkwürdig\n- **Beispiel:** Das deutsche Frühstück findet sie immer noch ein bisschen seltsam.\n\n##### die Kantine — الكانتين\n- **Erklärung:** der Raum in der Firma oder in der Uni, in dem man mittags isst\n- **Beispiel:** Mittags isst sie in der Kantine.\n\n##### die Soße — الصوص\n- **Synonyme:** die Tunke, die Brühe\n- **Beispiel:** In der Kantine gibt es am häufigsten Kartoffeln mit Fleisch und Soße.\n\n##### vertragen — يتحمّل (أكل أو شرب)\n- **Erklärung:** etwas gut im Magen haben und nicht krank davon werden\n- **Beispiel:** Kaffee am Nachmittag verträgt sie nicht mehr so gut.\n\n##### scharf — حار\n- **Synonyme:** pikant, feurig\n- **Beispiel:** Ihre Nachbarin isst genauso gern scharf wie sie.\n\n##### meistens — غالبًا\n- **Synonyme:** oft, überwiegend\n- **Beispiel:** Die Deutschen essen meistens nur ein Brötchen mit Käse oder Marmelade.\n\n##### während — بينما\n- **Erklärung:** ein Wort, das zwei Dinge zur gleichen Zeit gegenüberstellt\n- **Beispiel:** In ihrer Familie aß man warme Bohnen mit Brot, während die Deutschen nur ein Brötchen essen.\n\n##### am liebsten — أكتر حاجة بيحبها\n- **Erklärung:** das, was man von allem am meisten mag\n- **Beispiel:** Am liebsten trinkt sie dort einen Tee.\n\n##### inzwischen — في الوقت الحالي\n- **Synonyme:** mittlerweile, jetzt\n- **Beispiel:** Inzwischen mag sie beides.\n\n##### das Abendessen — العشا\n- **Erklärung:** die letzte Mahlzeit am Tag\n- **Beispiel:** Das Abendessen in Deutschland ist viel früher und kleiner als in Ägypten.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| frühstücken | يفطر |\n| zu Mittag essen | يتغدى |\n| zu Abend essen | يتعشى |\n| sich an etwas gewöhnen | يتعوّد على حاجة |\n| zum Frühstück essen | ياكل على الفطار |\n| am liebsten essen | أحب حاجة ياكلها |\n| gern essen / gern trinken | يحب ياكل / يشرب |\n| in der Kantine essen | ياكل في الكانتين |\n| scharf essen | ياكل حار |\n| satt sein | يكون شبعان |\n| Es gibt ... | فيه / موجود |\n| genauso ... wie | بالظبط زي |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| warm | سخن | warme Bohnen |\n| süß | حلو | süße Marmelade |\n| salzig | مالح | salzige Soße |\n| scharf | حار | scharf essen |\n| satt | شبعان | nach dem Essen satt sein |\n| früh | بدري | das Abendessen ist früh |\n| spät | متأخر | spät essen |\n| klein | صغير | ein kleines Abendessen |\n| traditionell | تقليدي | ein traditionelles Gericht |\n| gesund | صحي | gesundes Essen |\n| deutsch | ألماني | das deutsche Frühstück |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- das deutsche Frühstück (محايد، Nominativ ← -e)\n- die warmen Bohnen (جمع، Nominativ ← -en)\n- in der kleinen Kantine (مؤنث، Dativ ← -en)\n- das frühe Abendessen (محايد، Nominativ ← -e)\n- den salzigen Käse (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein warmes Frühstück (محايد، Nominativ ← -es)\n- ein kleines Brötchen (محايد، Akkusativ ← -es)\n- eine süße Marmelade (مؤنث، Akkusativ ← -e)\n- einen scharfen Salat (مذكر، Akkusativ ← -en)\n- in einem traditionellen Restaurant (محايد، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية، وده شائع جدًا مع الأكل والشرب.\n- warme Bohnen (جمع، Akkusativ ← -e)\n- frisches Brot (محايد، Akkusativ ← -es)\n- mit kalter Milch (مؤنث، Dativ ← -er)\n- süßer Tee (مذكر، Nominativ ← -er)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، وأعلى درجة بتيجي *am …-sten*. وكلمات زي *gern* و*viel* ليها شكل خاص.\n- gern ← lieber ← am liebsten\n- viel ← mehr ← am meisten\n- häufig ← häufiger ← am häufigsten\n- früh ← früher ← am frühesten\n- Das Abendessen in Deutschland ist früher und kleiner als in Ägypten. (العشا في ألمانيا بدري وأخف من مصر)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. gern, lieber, am liebsten\nعشان تقول إنك بتحب حاجة، استخدم *gern*. عشان تفضّل حاجة على حاجة استخدم *lieber*. عشان تقول أحب حاجة خالص استخدم *am liebsten*.\n- Ich esse gern Brot mit Käse. — بحب آكل عيش بالجبنة.\n- Ich trinke lieber Tee als Kaffee. — بفضّل الشاي على القهوة.\n- Am liebsten esse ich warme Bohnen. — أكتر حاجة بحبها الفول السخن.\n- Die Deutschen essen meistens nur ein Brötchen. — الألمان غالبًا بياكلوا عيش صغير بس.\n**Hinweis:** *lieber* بتيجي مع *als*: *lieber Tee als Kaffee* = الشاي أكتر من القهوة.\n\n##### B. Komparativ und Superlativ\nالمقارنة بين حاجتين: الصفة + *-er* + *als*. أعلى درجة: *am* + الصفة + *-sten*. الصفات القصيرة بتاخد Umlaut كتير.\n- viel ← mehr ← am meisten\n- gern ← lieber ← am liebsten\n- häufig ← häufiger ← am häufigsten\n- groß ← größer ← am größten\n- Das Abendessen ist kleiner als in Ägypten. — العشا أصغر من مصر.\n- Dort gibt es am häufigsten Kartoffeln. — هناك أكتر حاجة موجودة البطاطس.\n**Hinweis:** بنقول *viel mehr* مش *mehr mehr*، و*am meisten* مش *meistens*. الاتنين شكلهم قريب لكن المعنى مختلف: *meistens* = غالبًا، *am meisten* = الأكتر.\n\n##### C. man und unpersönliche Sätze\n*man* معناها «الواحد / الناس بشكل عام»، والفعل بعدها دايمًا في صيغة هو/هي.\n- In Deutschland isst man abends oft Brot. — في ألمانيا الناس بياكلوا عيش بالليل كتير.\n- Morgens trinkt man hier Kaffee. — الصبح الناس هنا بيشربوا قهوة.\n- In der Kantine kann man günstig essen. — في الكانتين الواحد يقدر ياكل بسعر رخيص.\n**Hinweis:** *man* مش «راجل»، دي كلمة عامة، والفعل بعدها زي *er*: *man isst*, *man trinkt*.\n\n##### D. während, wo, aber\n*während* جملة ثانوية والفعل في الآخر، ومعناها «في حين إن». *wo* بترجع على مكان، والفعل في الآخر. *aber* عادية والكلام بعدها زي الجملة الرئيسية.\n- Während die Deutschen Brot essen, essen wir Bohnen. — في حين إن الألمان بياكلوا عيش، إحنا بناكل فول.\n- Sie isst in der Kantine, wo es Kartoffeln gibt. — بتاكل في الكانتين اللي فيه بطاطس.\n- Sie mag beides, aber das Abendessen ist hier früher. — بتحب الاتنين، لكن العشا هنا بدري.\n**Hinweis:** بعد *während* و*wo* الفعل بيروح لآخر الجملة، زي *weil* و*dass* بالظبط."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Viele Deutsche essen mittags in der Kantine. | ألمان كتير بياكلوا الغدا في الكانتين. |\n| Am liebsten essen sie Currywurst. | أكتر حاجة بيحبوها الكاري فورست. |\n| In Österreich isst man gern Wiener Schnitzel. | في النمسا الناس بتحب تاكل شنيتسل فييني. |\n| Mittags essen die Schweizer gern einfache, schnelle Gerichte. | بالضهر السويسريين بيحبوا أكل بسيط وسريع. |\n| Abends isst man in Deutschland traditionell Brot mit Käse. | بالليل في ألمانيا الأكل التقليدي عيش بالجبنة. |\n| Zum Frühstück trinkt man in der Schweiz Milchkaffee. | على الفطار في سويسرا بيشربوا قهوة باللبن. |\n| Die Österreicher mögen Kaffee und Tee. | النمساويين بيحبوا القهوة والشاي. |\n| Die Deutschen trinken im Durchschnitt 110 Liter Bier. | الألمان بيشربوا في المتوسط 110 لتر بيرة. |\n| In Deutschland kann man verschiedene Sorten Mineralwasser kaufen. | في ألمانيا الواحد يقدر يشتري أنواع مختلفة من المياه المعدنية. |\n| Die Schweiz ist für Schokolade bekannt. | سويسرا مشهورة بالشوكولاتة. |\n| Was mögen Sie? | تحب إيه؟ |\n| Was trinken und essen Sie gern? | بتحب تشرب وتاكل إيه؟ |\n| Ich mag Kaffee. | بحب القهوة. |\n| Ich trinke gern Saft. | بحب أشرب عصير. |\n| Ich esse am liebsten Schokolade. | أكتر حاجة بحب آكلها الشوكولاتة. |\n| Bei uns isst man ... | عندنا الناس بياكلوا ... |\n| Ich habe mich daran gewöhnt. | اتعوّدت على كده. |\n| Das ist hier anders als bei uns. | ده هنا مختلف عن عندنا. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Layla sucht ein Restaurant in Köln, das ägyptisches Frühstück anbietet.\nB. Layla vergleicht die Essgewohnheiten in Ägypten und in Deutschland und hat sich an vieles gewöhnt.\nC. Layla möchte in Deutschland eine Kantine für ihre Nachbarin eröffnen.\nD. Layla kocht jeden Abend für ihre ganze Familie in Alexandria.\n\n##### Aufgabe 2: Detailfragen\n- Seit wann lebt Layla in Köln, und was findet sie immer noch seltsam?\n- Was aß man in ihrer Familie in Alexandria morgens?\n- Was essen die Deutschen meistens zum Frühstück?\n- Was gibt es in der Kantine am häufigsten?\n- Was trinkt Layla am liebsten, und warum trinkt sie keinen Kaffee mehr am Nachmittag?\n- Wie ist das Abendessen in Deutschland im Vergleich zu Ägypten?\n\n##### Context Clues\n- **gewöhnt** – من السياق: الفعل اللي بيوصف إن الإنسان بقى متعوّد على حاجة جديدة مع الوقت.\n- **während** – من السياق: الكلمة اللي بتقارن بين عادة في مصر وعادة في ألمانيا.\n- **Kantine** – من السياق: المكان اللي بتاكل فيه بالضهر مع زمايلها في الشغل.\n- **verträgt** – من السياق: الكلمة اللي بتفسّر ليه بقت تشرب شاي بدل القهوة بعد الضهر."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was isst du morgens, und was trinkst du dazu?\n- Was ist dein Lieblingsessen, und wer kocht es?\n- Isst du lieber zu Hause oder im Restaurant?\n- Was isst du gern, was isst du lieber, und was isst du am liebsten?\n- Wie viele Mahlzeiten isst du am Tag?\n- Was ist in deinem Land anders als in Deutschland?\n- Hast du dich schon an das Essen in einem anderen Land gewöhnt?\n\n##### Sprechaufgabe\n**Deutsch:** Berichte in 1–2 Minuten über deine Essgewohnheiten und vergleiche sie mit den Gewohnheiten in Deutschland. Was isst du zum Frühstück, zu Mittag und zu Abend? Was magst du gern, lieber und am liebsten? Benutze *gern, lieber, am liebsten*, mindestens einen Komparativ mit *als* und einen Satz mit *man*.\n\n**بالعربية:** اتكلم في دقيقة إلى دقيقتين عن عادات أكلك وقارنها بعادات الألمان. بتاكل إيه على الفطار والغدا والعشا؟ وبتحب إيه، وتفضل إيه، وأكتر حاجة بتحبها إيه؟ استخدم *gern, lieber, am liebsten*، وعلى الأقل مقارنة واحدة بـ*als*، وجملة واحدة بـ*man*.\n\n##### Hilfreiche Sätze\n- Zum Frühstück esse ich meistens ...\n- Am liebsten esse ich ...\n- Ich esse lieber ... als ...\n- Bei uns isst man abends ...\n- In Deutschland isst man oft ...\n- Ich habe mich daran gewöhnt.\n- Das ist anders als bei uns.\n- Für mich ist das Frühstück die wichtigste Mahlzeit.\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Frühstück“?",
+          "options": [
+            "الغدا",
+            "العشا",
+            "الفطار",
+            "الأكل"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "الفطار"
+        },
+        {
+          "questionDe": "Was bedeutet „sich gewöhnen an“?",
+          "options": [
+            "يتعوّد على",
+            "يطبخ",
+            "يجرّب",
+            "يفضل"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يتعوّد على"
+        },
+        {
+          "questionDe": "Was bedeutet „satt“?",
+          "options": [
+            "جعان",
+            "شبعان",
+            "عطشان",
+            "حار"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "شبعان"
+        },
+        {
+          "questionDe": "„Ich esse ___ Brot als Kartoffeln.“",
+          "options": [
+            "gern",
+            "lieber",
+            "am liebsten",
+            "meistens"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "lieber"
+        },
+        {
+          "questionDe": "„___ esse ich warme Bohnen.“",
+          "options": [
+            "Gern",
+            "Lieber",
+            "Am liebsten",
+            "Oft"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Am liebsten"
+        },
+        {
+          "questionDe": "„Das Abendessen in Deutschland ist ___ als in Ägypten.“",
+          "options": [
+            "früh",
+            "früher",
+            "am frühsten",
+            "frühestens"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "früher"
+        },
+        {
+          "questionDe": "„In Deutschland ___ man abends oft Brot.“",
+          "options": [
+            "isst",
+            "essen",
+            "esse",
+            "esst"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "isst"
+        },
+        {
+          "questionDe": "„Sie isst in der Kantine, ___ es Kartoffeln gibt.“",
+          "options": [
+            "wo",
+            "was",
+            "wer",
+            "wann"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wo"
+        },
+        {
+          "questionDe": "„___ die Deutschen Brot essen, essen wir Bohnen.“",
+          "options": [
+            "Während",
+            "Weil",
+            "Dass",
+            "Obwohl"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Während"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie sagt, dass sie mag beides.",
+            "Sie sagt, dass sie beides mag.",
+            "Sie sagt, dass mag sie beides.",
+            "Sie sagt, beides dass sie mag."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Sie sagt, dass sie beides mag."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-03",
+    "subDe": "Über Essgewohnheiten berichten",
+    "subAr": ""
+  }
+}

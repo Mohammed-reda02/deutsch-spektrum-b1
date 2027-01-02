@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-18",
+  "titleDe": "Diskussion/Meinungsäußerung",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "diskussion-uber-das-homeoffice",
+      "titleDe": "Diskussion über das Homeoffice",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In der Sitzung am Dienstag wurde lange über das Homeoffice diskutiert. Der Abteilungsleiter ist der Meinung, dass die Mitarbeiter mindestens drei Tage pro Woche im Büro arbeiten sollten. Eine Kollegin stimmte ihm nur teilweise zu und sagte, dass ihr die ruhige Arbeit zu Hause besser gefällt. Ein anderer Kollege widersprach ihr und erklärte, dass ihm der persönliche Austausch im Team sehr fehlt. Diese Meinung spielt meiner Ansicht nach eine große Rolle, denn neue Mitarbeiter brauchen die Hilfe der Kollegen. Am Ende einigten sich alle auf einen Kompromiss, dem fast jeder im Raum zustimmen konnte.",
+          "ar": "في اجتماع الثلاثاء اتكلموا كتير عن الشغل من البيت. رئيس القسم رأيه إن الموظفين لازم يشتغلوا في المكتب تلات أيام في الأسبوع على الأقل. وزميلة وافقته جزئيًا بس، وقالت إن الشغل الهادي في البيت بيعجبها أكتر. وزميل تاني اعترض عليها وشرح إن التواصل الشخصي في الفريق ناقصه جدًا. والرأي ده في نظري بيلعب دور كبير، لأن الموظفين الجداد محتاجين مساعدة الزمايل. وفي الآخر الكل اتفقوا على حل وسط، وافق عليه تقريبًا كل اللي في القاعة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In der Sitzung am Dienstag wurde lange über das Homeoffice diskutiert.",
+          "translationAr": "في اجتماع الثلاثاء اتكلموا كتير عن الشغل من البيت.",
+          "keyItems": [
+            "في اجتماع يوم الثلاثاء، الكلام عن الشغل من البيت خد وقت طويل.",
+            "wurde ... diskutiert مبني للمجهول، ومحدش قال مين اللي ناقش.",
+            "über das Homeoffice الفعل diskutieren بياخد über + أكوزاتيف.",
+            "lange هنا ظرف معناه «وقت طويل»، مش صفة."
+          ],
+          "newExamples": [
+            {
+              "de": "In der Sitzung am Montag wurde lange über die neue Arbeitszeit diskutiert.",
+              "ar": "في اجتماع الاتنين اتكلموا كتير عن مواعيد الشغل الجديدة.",
+              "focus": ""
+            },
+            {
+              "de": "In der Konferenz wurde lange über die Kosten diskutiert.",
+              "ar": "في المؤتمر اتكلموا كتير عن التكاليف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Der Abteilungsleiter ist der Meinung, dass die Mitarbeiter mindestens drei Tage pro Woche im Büro arbeiten sollten.",
+          "translationAr": "رئيس القسم رأيه إن الموظفين لازم يشتغلوا في المكتب تلات أيام في الأسبوع على الأقل.",
+          "keyItems": [
+            "رئيس القسم شايف إن الموظف لازم يبقى في المكتب 3 أيام في الأسبوع على الأقل.",
+            "der Meinung sein, dass ... تعبير ثابت لقول الرأي، وبعده جملة dass.",
+            "sollten هنا بمعنى «لازم / المفروض»، مش «كان لازم».",
+            "pro Woche معناها «في الأسبوع»، وpro بتاخد أكوزاتيف بدون أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Chefin ist der Meinung, dass die Mitarbeiter mehr Verantwortung übernehmen sollten.",
+              "ar": "المديرة رأيها إن الموظفين لازم ياخدوا مسؤولية أكتر.",
+              "focus": ""
+            },
+            {
+              "de": "Der Lehrer ist der Meinung, dass die Schüler jeden Tag Vokabeln lernen sollten.",
+              "ar": "المدرس رأيه إن الطلبة لازم يتعلموا كلمات كل يوم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Eine Kollegin stimmte ihm nur teilweise zu und sagte, dass ihr die ruhige Arbeit zu Hause besser gefällt.",
+          "translationAr": "وزميلة وافقته جزئيًا بس، وقالت إن الشغل الهادي في البيت بيعجبها أكتر.",
+          "keyItems": [
+            "زميلة وافقته بس مش على طول، وقالت إنها بتحب الشغل الهادي في البيت أكتر.",
+            "jemandem zustimmen فعل بياخد داتيف: stimmte ihm zu.",
+            "gefällt من gefallen، والفاعل هو الحاجة اللي بتعجب، والشخص بيبقى داتيف: ihr ... gefällt.",
+            "nur teilweise معناها «جزئيًا بس»، وبتخفف الموافقة."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Kollege stimmte ihr teilweise zu und sagte, dass ihm die flexiblen Zeiten besser gefallen.",
+              "ar": "زميل وافقها جزئيًا وقال إن المواعيد المرنة بتعجبه أكتر.",
+              "focus": ""
+            },
+            {
+              "de": "Eine Mitarbeiterin stimmte dem Plan zu und sagte, dass ihr die neue Regelung gefällt.",
+              "ar": "موظفة وافقت على الخطة وقالت إن النظام الجديد بيعجبها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ein anderer Kollege widersprach ihr und erklärte, dass ihm der persönliche Austausch im Team sehr fehlt.",
+          "translationAr": "وزميل تاني اعترض عليها وشرح إن التواصل الشخصي في الفريق ناقصه جدًا.",
+          "keyItems": [
+            "زميل تاني ما وافقش عليها، وقال إنه حاسس إن الكلام والتواصل المباشر مع الفريق ناقصه جدًا.",
+            "jemandem widersprechen فعل بياخد داتيف: widersprach ihr.",
+            "fehlen بيشتغل زي gefallen: الشخص داتيف، والحاجة الناقصة هي الفاعل.",
+            "im Team = in + dem، داتيف للمكان."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Kollege widersprach ihm und erklärte, dass ihm die ruhige Atmosphäre im Büro fehlt.",
+              "ar": "زميل اعترض عليه وشرح إنه ناقصه الجو الهادي في المكتب.",
+              "focus": ""
+            },
+            {
+              "de": "Sie widersprach dem Chef und sagte, dass ihr die alten Regeln besser gefallen.",
+              "ar": "هي اعترضت على المدير وقالت إن القواعد القديمة بتعجبها أكتر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Diese Meinung spielt meiner Ansicht nach eine große Rolle, denn neue Mitarbeiter brauchen die Hilfe der Kollegen.",
+          "translationAr": "والرأي ده في نظري بيلعب دور كبير، لأن الموظفين الجداد محتاجين مساعدة الزمايل.",
+          "keyItems": [
+            "أنا شايف إن الرأي ده مهم جدًا، لأن اللي لسه جاي جديد محتاج مساعدة الزمايل.",
+            "meiner Ansicht nach تعبير لقول الرأي، وبييجي بين الكلام من غير ما يغيّر ترتيب الجملة.",
+            "eine Rolle spielen تعبير ثابت معناه «يلعب دور».",
+            "denn بتيجي بعد الفاصلة والترتيب بعدها عادي: فاعل + فعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Diese Frage spielt meiner Meinung nach eine große Rolle, denn die Kunden sind sehr wichtig.",
+              "ar": "السؤال ده في رأيي بيلعب دور كبير، لأن العملاء مهمين جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Das Gehalt spielt seiner Ansicht nach keine große Rolle, denn die Arbeit macht ihm Spaß.",
+              "ar": "المرتب في رأيه مش بيلعب دور كبير، لأن الشغل بيعجبه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende einigten sich alle auf einen Kompromiss, dem fast jeder im Raum zustimmen konnte.",
+          "translationAr": "وفي الآخر الكل اتفقوا على حل وسط، وافق عليه تقريبًا كل اللي في القاعة.",
+          "keyItems": [
+            "في النهاية الكل وصّلوا لحل وسط، وكل اللي في القاعة تقريبًا وافقوا عليه.",
+            "sich einigen auf فعل انعكاسي بياخد auf + أكوزاتيف.",
+            "dem جملة وصفية في الداتيف، لأن zustimmen بياخد داتيف.",
+            "im Raum = in + dem، داتيف للمكان."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende einigten sich alle auf einen neuen Plan, dem die meisten Kollegen zustimmen konnten.",
+              "ar": "في الآخر الكل اتفقوا على خطة جديدة، وافق عليها معظم الزمايل.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende einigten sich die Eltern auf eine Regel, der beide zustimmen konnten.",
+              "ar": "في الآخر الأهل اتفقوا على قاعدة، وافق عليها الاتنين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Sitzung — الجلسة / الاجتماع\n- **Synonyme:** Besprechung, Meeting\n- **Beispiel:** In der Sitzung am Dienstag wurde lange diskutiert.\n\n##### diskutieren — يناقش\n- **Synonyme:** besprechen, debattieren\n- **Beispiel:** Über das Homeoffice wurde lange diskutiert.\n\n##### der Abteilungsleiter — رئيس القسم\n- **Erklärung:** der Chef einer Abteilung\n- **Beispiel:** Der Abteilungsleiter möchte, dass alle drei Tage im Büro sind.\n\n##### zustimmen — يوافق\n- **Synonyme:** beipflichten, einverstanden sein\n- **Beispiel:** Eine Kollegin stimmte ihm nur teilweise zu.\n\n##### teilweise — جزئيًا\n- **Synonyme:** zum Teil, halb\n- **Beispiel:** Sie stimmte ihm nur teilweise zu.\n\n##### widersprechen — يعترض\n- **Synonyme:** entgegnen, protestieren\n- **Beispiel:** Ein anderer Kollege widersprach ihr und erklärte seine Meinung.\n\n##### der Austausch — التبادل\n- **Synonyme:** Kommunikation, Gespräch\n- **Beispiel:** Ihm fehlt der persönliche Austausch im Team.\n\n##### fehlen — ينقص / يفتقد\n- **Synonyme:** mangeln, nicht da sein\n- **Beispiel:** Ihm fehlt der persönliche Austausch mit den Kollegen.\n\n##### die Ansicht — الرأي\n- **Synonyme:** Meinung, Auffassung\n- **Beispiel:** Meiner Ansicht nach brauchen neue Mitarbeiter die Hilfe der Kollegen.\n\n##### eine Rolle spielen — يلعب دورًا\n- **Erklärung:** wichtig sein für etwas\n- **Beispiel:** Diese Meinung spielt eine große Rolle.\n\n##### sich einigen auf — يتفق على\n- **Synonyme:** sich verständigen, einen Kompromiss finden\n- **Beispiel:** Am Ende einigten sich alle auf einen Kompromiss.\n\n##### der Kompromiss — الحل الوسط\n- **Erklärung:** eine Lösung, mit der beide Seiten leben können\n- **Beispiel:** Fast jeder im Raum konnte dem Kompromiss zustimmen.\n\n##### der Mitarbeiter — الموظف\n- **Synonyme:** Angestellter, Kollege\n- **Beispiel:** Die Mitarbeiter sollten mindestens drei Tage im Büro arbeiten.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| der Meinung sein, dass ... | يكون رأيه إن ... |\n| der Ansicht sein, dass ... | يكون شايف إن ... |\n| meiner Meinung nach | في رأيي |\n| ich halte ... für ... | أنا شايف إن ... |\n| eine große Rolle spielen | يلعب دور كبير |\n| jemandem zustimmen | يوافق حد |\n| jemandem widersprechen | يعترض على حد |\n| einen Kompromiss finden | يلاقي حل وسط |\n| sich auf etwas einigen | يتفقوا على حاجة |\n| Vorteile und Nachteile nennen | يذكر الميزات والعيوب |\n| ein Argument nennen | يذكر حجة |\n| Kritik äußern | يوجه نقد |\n| einen Vorschlag machen | يقدم اقتراح |\n| sachlich bleiben | يفضل موضوعي |\n| die Mehrheit haben | يكون عنده الأغلبية |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| ruhig | هادي | die ruhige Arbeit zu Hause |\n| persönlich | شخصي | der persönliche Austausch |\n| teilweise | جزئي | nur teilweise zustimmen |\n| wichtig | مهم | eine wichtige Frage |\n| flexibel | مرن | flexible Arbeitszeiten |\n| sachlich | موضوعي | sachlich diskutieren |\n| einig | متفقين | sich einig sein |\n| verschieden | مختلف | verschiedene Meinungen |\n| deutlich | واضح | deutlich sagen |\n| gemeinsam | مشترك | eine gemeinsame Lösung |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمحايد، والمؤنث في الرفع والنصب، و*-en* في الباقي.\n- der persönliche Austausch (مذكر، Nominativ ← -e)\n- das ruhige Büro (محايد، Nominativ ← -e)\n- die wichtige Frage (مؤنث، Nominativ ← -e)\n- in der letzten Sitzung (مؤنث، Dativ ← -en)\n- den besten Vorschlag (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش شايلتها.\n- ein guter Vorschlag (مذكر، Nominativ ← -er)\n- ein ruhiges Zimmer (محايد، Nominativ ← -es)\n- eine klare Meinung (مؤنث، Nominativ ← -e)\n- einen neuen Plan (مذكر، Akkusativ ← -en)\n- mit einem sachlichen Argument (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع والكلمات زي viele, einige, manche):** نهاية قوية.\n- verschiedene Meinungen (جمع، Nominativ ← -e)\n- viele gute Argumente (جمع، Akkusativ ← -e)\n- mit flexiblen Zeiten (جمع، Dativ ← -n)\n\n**4. المقارنة (Komparativ):** أساس المناقشة، لأننا بنقارن بين حلين.\n- besser, schneller, ruhiger, wichtiger\n- Die Arbeit zu Hause ist ruhiger als im Büro. (الشغل في البيت أهدى من المكتب)\n- Am wichtigsten ist die Meinung des Teams. (الأهم هو رأي الفريق)\n- Ein Kompromiss ist besser als ein Streit. (الحل الوسط أحسن من الخلاف)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Verben mit Dativ\nأفعال زي *zustimmen, widersprechen, gefallen, fehlen, helfen, danken, gehören* بتاخد داتيف، مش أكوزاتيف.\n- Ich stimme dir zu. — بوافقك.\n- Er widerspricht ihr. — هو بيعترض عليها.\n- Das Buch gefällt mir. — الكتاب بيعجبني.\n- Die Zeit fehlt uns. — الوقت ناقصنا.\n**Hinweis:** في *gefallen* و*fehlen* الشخص داتيف، والحاجة هي الفاعل: *Das gefällt mir*، مش *Ich gefalle das*.\n\n##### B. Die eigene Meinung äußern\nجمل جاهزة لقول الرأي، وكل واحدة ليها تركيب مختلف شوية.\n- Ich bin der Meinung, dass ... — أنا رأيي إن ...\n- Meiner Meinung nach ... — في رأيي ...\n- Ich halte das für sinnvoll. — أنا شايف ده منطقي.\n- Ich stimme dir in diesem Punkt zu. — بوافقك في النقطة دي.\n- Das spielt meiner Ansicht nach keine große Rolle. — ده في نظري مش بيلعب دور كبير.\n**Hinweis:** بعد *meiner Meinung nach* الترتيب عادي، لكن بعد *ich bin der Meinung* لازم *dass* أو جملة كاملة.\n\n##### C. Konnektoren: denn, deshalb, aber, trotzdem\nكل واحد ليه ترتيب مختلف، والفرق بيفرق في الامتحان.\n- Ich bin dafür, denn die Arbeit ist zu Hause ruhiger. (denn: ترتيب عادي)\n- Die Arbeit ist zu Hause ruhiger. Deshalb bin ich dafür. (deshalb: الفعل بعدها)\n- Ich verstehe das Argument, aber ich sehe es anders. (aber: ترتيب عادي)\n- Es gibt Nachteile. Trotzdem ist das Modell gut. (trotzdem: الفعل بعدها)\n**Hinweis:** *denn* و*aber* مش بيغيّروا ترتيب الجملة، لكن *deshalb* و*trotzdem* بيجيبوا الفعل في المكان التاني.\n\n##### D. Relativsatz im Dativ\nلو الفعل في الجملة الوصفية بياخد داتيف، ضمير الوصل بيبقى داتيف كمان.\n- Das ist ein Kompromiss, dem alle zustimmen können. — ده حل وسط الكل يقدر يوافق عليه.\n- Die Kollegin, der ich geholfen habe, arbeitet im Homeoffice. — الزميلة اللي ساعدتها بتشتغل من البيت.\n- Der Plan, dem wir widersprochen haben, war zu streng. — الخطة اللي اعترضنا عليها كانت صارمة زيادة.\n**Hinweis:** جمع الداتيف بينتهي بـ *-en*: *den Kollegen, denen wir danken*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich bin der Meinung, dass ... | أنا رأيي إن ... |\n| Meiner Meinung nach ... | في رأيي ... |\n| Ich bin der Ansicht, dass ... | أنا شايف إن ... |\n| Das halte ich persönlich für ... | أنا شخصيًا شايف إن ده ... |\n| Das spielt meiner Meinung nach eine große Rolle. | ده في رأيي بيلعب دور كبير. |\n| In diesem Punkt stimme ich dir zu. | في النقطة دي بوافقك. |\n| In diesem Punkt stimme ich Ihnen nicht zu. | في النقطة دي مش بوافق حضرتك. |\n| Da muss ich dir widersprechen. | هنا لازم أعترض عليك. |\n| Das sehe ich anders. | أنا شايفها بشكل تاني. |\n| Ein wichtiges Argument ist, dass ... | حجة مهمة هي إن ... |\n| Ein Vorteil ist, dass ... | ميزة إن ... |\n| Ein Nachteil ist, dass ... | عيب إن ... |\n| Ich verstehe dein Argument, aber ... | فاهم حجتك، لكن ... |\n| Können wir einen Kompromiss finden? | ممكن نلاقي حل وسط؟ |\n| Sind wir uns einig? | إحنا متفقين؟ |\n| Ich schlage vor, dass ... | أقترح إن ... |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Firma schließt ihr Büro und alle arbeiten nur noch zu Hause.\nB. Ein Team diskutiert über das Homeoffice und findet am Ende einen Kompromiss.\nC. Der Abteilungsleiter entlässt zwei Kolleginnen.\nD. Die Mitarbeiter beschweren sich über das Gehalt.\n\n##### Aufgabe 2: Detailfragen\n- Worüber wurde in der Sitzung am Dienstag diskutiert?\n- Was fordert der Abteilungsleiter?\n- Warum stimmt eine Kollegin nur teilweise zu?\n- Was fehlt dem anderen Kollegen?\n- Warum spielt die Meinung über den persönlichen Austausch eine große Rolle?\n- Wie endet die Diskussion?\n\n##### Context Clues\n- **Homeoffice** – من السياق: الشغل اللي بيتعمل من البيت مش من المكتب.\n- **teilweise** – من السياق: موافقة مش كاملة، جزء بس.\n- **Kompromiss** – من السياق: حل في النص، الكل بيقبل جزء منه.\n- **widersprechen** – من السياق: عكس *zustimmen*."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Arbeitest du lieber im Büro oder zu Hause? Warum?\n- Was sind die Vorteile und Nachteile vom Homeoffice?\n- Wie viele Tage pro Woche möchtest du im Büro arbeiten?\n- Wie reagierst du, wenn jemand anderer Meinung ist als du?\n- Kann man im Homeoffice besser oder schlechter lernen?\n- Was fehlt dir, wenn du allein arbeitest?\n- Wie findet man in deiner Familie oder in deinem Team einen Kompromiss?\n\n##### Sprechaufgabe\n**Deutsch:** Diskutiere in 1–2 Minuten über das Thema Homeoffice. Sag deine Meinung, nenne einen Vorteil und einen Nachteil und reagiere auf ein Gegenargument. Benutze mindestens drei Redemittel für die Meinungsäußerung und zwei Verben mit Dativ.\n\n**بالعربية:** ناقش في دقيقة إلى دقيقتين موضوع الشغل من البيت. قول رأيك، واذكر ميزة وعيب، ورد على حجة مخالفة. استخدم على الأقل تلات تعبيرات لقول الرأي وفعلين بياخدوا داتيف.\n\n##### Hilfreiche Sätze\n- Meiner Meinung nach ist das Homeoffice ...\n- Ich bin der Meinung, dass ...\n- Ein wichtiger Vorteil ist, dass ...\n- Ein Nachteil ist, dass ...\n- Da muss ich dir widersprechen, denn ...\n- Ich verstehe dein Argument, aber ...\n- Ich stimme dir in diesem Punkt zu.\n- Können wir einen Kompromiss finden?"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Vorteil“?",
+          "options": [
+            "العيب",
+            "الميزة",
+            "الحل",
+            "الرأي"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الميزة"
+        },
+        {
+          "questionDe": "Was bedeutet „zustimmen“?",
+          "options": [
+            "يوافق",
+            "يعترض",
+            "يقنع",
+            "يناقش"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يوافق"
+        },
+        {
+          "questionDe": "Was bedeutet „die Sitzung“?",
+          "options": [
+            "الجلسة / الاجتماع",
+            "المناقشة",
+            "الحل الوسط",
+            "الأغلبية"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الجلسة / الاجتماع"
+        },
+        {
+          "questionDe": "„Ich stimme ___ zu.“",
+          "options": [
+            "du",
+            "dir",
+            "dich",
+            "dein"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "dir"
+        },
+        {
+          "questionDe": "„Das Buch gefällt ___ sehr gut.“",
+          "options": [
+            "ich",
+            "mich",
+            "mir",
+            "mein"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "mir"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Meiner Meinung nach spielt die Erfahrung eine große Rolle.",
+            "Meiner Meinung nach die Erfahrung spielt eine große Rolle.",
+            "Meiner Meinung nach spielt eine große Rolle die Erfahrung nicht.",
+            "Nach meiner Meinung spielt die Erfahrung eine große Rolle."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Meiner Meinung nach spielt die Erfahrung eine große Rolle."
+        },
+        {
+          "questionDe": "„Die Arbeit zu Hause ist ruhiger. ___ bin ich dafür.“",
+          "options": [
+            "Weil",
+            "Denn",
+            "Obwohl",
+            "Deshalb"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Deshalb"
+        },
+        {
+          "questionDe": "„Das ist ein Kompromiss, ___ alle zustimmen können.“",
+          "options": [
+            "den",
+            "der",
+            "dem",
+            "das"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "dem"
+        },
+        {
+          "questionDe": "„Er widerspricht ___ und sagt seine Meinung.“",
+          "options": [
+            "sie",
+            "ihr",
+            "ihre",
+            "ihren"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ihr"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich bin der Meinung, dass wir mehr im Büro arbeiten sollten.",
+            "Ich bin der Meinung, dass wir sollten mehr im Büro arbeiten.",
+            "Ich bin die Meinung, dass wir mehr im Büro arbeiten sollten.",
+            "Ich bin der Meinung, wir mehr im Büro arbeiten sollten."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich bin der Meinung, dass wir mehr im Büro arbeiten sollten."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-18",
+    "subDe": "Diskussion/Meinungsäußerung",
+    "subAr": ""
+  }
+}

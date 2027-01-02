@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-16",
+  "titleDe": "Berufliche Tätigkeiten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "was-machen-sie-eigentlich-genau",
+      "titleDe": "Was machen Sie eigentlich genau?",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Auf dem Berufsinformationstag in Kassel wurden den Schülern fünf Berufe vorgestellt. Eine Ärztin erzählte, dass in ihrer Klinik jeden Tag über hundert Patienten untersucht werden müssen. Ein Anwalt erklärte, dass seine Mandanten vor Gericht vertreten werden müssen, auch wenn die Sache schwierig ist. Eine Informatikerin sagte, dass die IT-Sicherheit der Firma regelmäßig überprüft und verbessert werden soll. Am Ende durften die Schüler selbst Fragen stellen, und viele wollten wissen, wie viel in diesem Beruf verdient wird. Wer sich für einen technischen Beruf interessiert, kann in den nächsten Wochen ein Praktikum machen, in dem die eigenen Fähigkeiten getestet werden.",
+          "ar": "في يوم التعريف بالمهن في كاسل، اتعرض على الطلبة خمس مهن. دكتورة حكت إن في العيادة بتاعتها لازم يتفحص كل يوم أكتر من مية مريض. ومحامي شرح إن موكليه لازم يتدافع عنهم قدام المحكمة، حتى لو الموضوع صعب. ومهندسة معلومات قالت إن أمن المعلومات في الشركة لازم يتفحص ويتحسّن بانتظام. وفي الآخر الطلبة سُمح لهم إنهم يسألوا بنفسهم، وكتير منهم كانوا عايزين يعرفوا المرتب في المهنة دي قد إيه. وأي حد عنده اهتمام بمهنة تقنية، يقدر يعمل تدريب في الأسابيع الجاية، وهناك بتتجرّب قدراته هو."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Auf dem Berufsinformationstag in Kassel wurden den Schülern fünf Berufe vorgestellt.",
+          "translationAr": "في يوم التعريف بالمهن في كاسل، اتعرض على الطلبة خمس مهن.",
+          "keyItems": [
+            "في يوم خاص بتعريف المهن، خمس مهن اتعرضت على الطلبة.",
+            "wurden ... vorgestellt مبني للمجهول في الماضي، والفعل منفصل والبادئة راحت مع الـ Partizip.",
+            "den Schülern داتيف، لأن حد عرض على حد تاني: jemandem etwas vorstellen.",
+            "Auf dem Berufsinformationstag في الأول، فالفعل wurden في المكان التاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf der Messe in Leipzig wurden den Besuchern zehn neue Produkte vorgestellt.",
+              "ar": "في معرض لايبزيغ اتعرض على الزوار عشرة منتجات جديدة.",
+              "focus": ""
+            },
+            {
+              "de": "In der Schule wurden den Eltern die neuen Regeln erklärt.",
+              "ar": "في المدرسة اتحكيت للأهالي القواعد الجديدة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Eine Ärztin erzählte, dass in ihrer Klinik jeden Tag über hundert Patienten untersucht werden müssen.",
+          "translationAr": "دكتورة حكت إن في العيادة بتاعتها لازم يتفحص كل يوم أكتر من مية مريض.",
+          "keyItems": [
+            "الدكتورة قالت إن في المستشفى بتاعها لازم يفحصوا أكتر من 100 مريض كل يوم.",
+            "untersucht werden müssen: Passiv + Modalverb، والترتيب: Partizip + werden + müssen في آخر الجملة.",
+            "dass جملة ثانوية، وكل الأفعال في آخرها.",
+            "über hundert معناها «أكتر من مية»، وüber قبل الرقم."
+          ],
+          "newExamples": [
+            {
+              "de": "Eine Krankenschwester erzählte, dass in ihrem Krankenhaus jede Nacht über fünfzig Patienten versorgt werden müssen.",
+              "ar": "ممرضة حكت إن في المستشفى بتاعها لازم يتراعى أكتر من 50 مريض كل ليلة.",
+              "focus": ""
+            },
+            {
+              "de": "Ein Lehrer sagte, dass in seiner Schule jeden Tag über dreihundert Schüler unterrichtet werden müssen.",
+              "ar": "مدرس قال إن في مدرسته لازم يتدرّس أكتر من 300 طالب كل يوم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Ein Anwalt erklärte, dass seine Mandanten vor Gericht vertreten werden müssen, auch wenn die Sache schwierig ist.",
+          "translationAr": "ومحامي شرح إن موكليه لازم يتدافع عنهم قدام المحكمة، حتى لو الموضوع صعب.",
+          "keyItems": [
+            "المحامي شرح إنه لازم يدافع عن موكليه في المحكمة، حتى لو القضية صعبة.",
+            "vertreten werden müssen: Passiv + Modalverb، والفعل vertreten قوي ومش بياخد ge-.",
+            "vor Gericht تعبير ثابت معناه «قدام المحكمة»، ومفيهوش أداة تعريف.",
+            "auch wenn معناها «حتى لو»، وبعدها الفعل في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Anwalt erklärte, dass seine Klienten vor Gericht verteidigt werden müssen, auch wenn die Beweise fehlen.",
+              "ar": "محامي شرح إن عملاءه لازم يتدافع عنهم قدام المحكمة، حتى لو الأدلة ناقصة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie sagte, dass die Entscheidung noch einmal geprüft werden muss, auch wenn alle zustimmen.",
+              "ar": "قالت إن القرار لازم يتراجع تاني، حتى لو الكل موافق.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Eine Informatikerin sagte, dass die IT-Sicherheit der Firma regelmäßig überprüft und verbessert werden soll.",
+          "translationAr": "ومهندسة معلومات قالت إن أمن المعلومات في الشركة لازم يتفحص ويتحسّن بانتظام.",
+          "keyItems": [
+            "مهندسة الكمبيوتر قالت إن أمن بيانات الشركة لازم يتراجع ويتطور كل فترة.",
+            "überprüft und verbessert werden soll: اتنين Partizip + werden + soll، وده ترتيب ثابت.",
+            "regelmäßig معناها «بانتظام / كل فترة».",
+            "der Firma جنتيف، والاسم اللي بعده بيوضّح مين صاحب الحاجة."
+          ],
+          "newExamples": [
+            {
+              "de": "Eine Technikerin sagte, dass die Maschinen der Fabrik regelmäßig kontrolliert und repariert werden sollen.",
+              "ar": "فنية قالت إن ماكينات المصنع لازم تتراجع وتتصلح بانتظام.",
+              "focus": ""
+            },
+            {
+              "de": "Der Chef sagte, dass die Berichte jeden Monat geprüft und verbessert werden sollen.",
+              "ar": "المدير قال إن التقارير لازم تتراجع وتتحسن كل شهر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Ende durften die Schüler selbst Fragen stellen, und viele wollten wissen, wie viel in diesem Beruf verdient wird.",
+          "translationAr": "وفي الآخر الطلبة سُمح لهم إنهم يسألوا بنفسهم، وكتير منهم كانوا عايزين يعرفوا المرتب في المهنة دي قد إيه.",
+          "keyItems": [
+            "في الآخر الطلبة كان مسموح لهم يسألوا، وكتير منهم كان عايز يعرف المرتب في المهنة دي كام.",
+            "durften ماضي dürfen، ومعناها «كان مسموح لهم».",
+            "wie viel ... verdient wird سؤال غير مباشر فيه Passiv، والفعل wird في الآخر.",
+            "Fragen stellen تعبير ثابت، مش Fragen machen."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende durften die Gäste selbst Fragen stellen, und viele wollten wissen, wie viel im Hotel gearbeitet wird.",
+              "ar": "في الآخر الضيوف كان مسموح لهم يسألوا، وكتير منهم عايزين يعرفوا الشغل في الفندق شكله إيه.",
+              "focus": ""
+            },
+            {
+              "de": "Nach dem Vortrag durften die Studenten Fragen stellen, und viele wollten wissen, wie die Prüfung korrigiert wird.",
+              "ar": "بعد المحاضرة الطلبة سُمح لهم يسألوا، وكتير منهم عايزين يعرفوا الامتحان بيتصحح إزاي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Wer sich für einen technischen Beruf interessiert, kann in den nächsten Wochen ein Praktikum machen, in dem die eigenen Fähigkeiten getestet werden.",
+          "translationAr": "وأي حد عنده اهتمام بمهنة تقنية، يقدر يعمل تدريب في الأسابيع الجاية، وهناك بتتجرّب قدراته هو.",
+          "keyItems": [
+            "اللي مهتم بمهنة تقنية يقدر يعمل تدريب قريب، وفي التدريب ده بيتم اختبار مهاراته.",
+            "Wer بمعنى «اللي / من» وبتفتح جملة وصفية عامة، والفعل في آخرها.",
+            "in dem جملة وصفية بترجع على Praktikum، وفيها Passiv.",
+            "die eigenen Fähigkeiten معناها «قدراتك إنت»، وeigen بتأكد النسبة للشخص نفسه."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer sich für einen kaufmännischen Beruf interessiert, kann im Sommer ein Praktikum machen, in dem die eigenen Kenntnisse getestet werden.",
+              "ar": "اللي مهتم بمهنة تجارية يقدر يعمل تدريب في الصيف، وهناك بتتجرّب معلوماته.",
+              "focus": ""
+            },
+            {
+              "de": "Wer gut mit Menschen arbeiten kann, kann in einer Klinik arbeiten, in der jeden Tag viele Patienten betreut werden.",
+              "ar": "اللي بيعرف يتعامل مع الناس يقدر يشتغل في مستشفى، وهناك بيتراعى مرضى كتير كل يوم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Klinik — المستشفى / العيادة\n- **Synonyme:** Krankenhaus\n- **Beispiel:** In ihrer Klinik werden jeden Tag über hundert Patienten untersucht.\n\n##### der Anwalt — المحامي\n- **Erklärung:** ein Jurist, der Menschen vor Gericht vertritt\n- **Beispiel:** Ein Anwalt erklärte den Schülern seine Arbeit.\n\n##### der Mandant — الموكل\n- **Erklärung:** eine Person, die einen Anwalt bezahlt und vertreten wird\n- **Beispiel:** Seine Mandanten werden vor Gericht vertreten.\n\n##### vertreten — يمثّل / يدافع عن\n- **Synonyme:** verteidigen, repräsentieren\n- **Beispiel:** Die Mandanten müssen vor Gericht vertreten werden.\n\n##### das Gericht — المحكمة\n- **Erklärung:** der Ort, an dem über Recht und Streit entschieden wird\n- **Beispiel:** Der Anwalt vertritt seine Mandanten vor Gericht.\n\n##### die IT-Sicherheit — أمن المعلومات\n- **Erklärung:** der Schutz von Daten und Computern in einer Firma\n- **Beispiel:** Die IT-Sicherheit der Firma wird regelmäßig überprüft.\n\n##### überprüfen — يفحص / يراجع\n- **Synonyme:** kontrollieren, prüfen\n- **Beispiel:** Die Systeme sollen überprüft und verbessert werden.\n\n##### regelmäßig — بانتظام\n- **Synonyme:** ständig, immer wieder\n- **Beispiel:** Die IT-Sicherheit wird regelmäßig kontrolliert.\n\n##### verdienen — يكسب\n- **Synonyme:** einnehmen, bekommen\n- **Beispiel:** Viele wollten wissen, wie viel in diesem Beruf verdient wird.\n\n##### das Praktikum — التدريب العملي\n- **Erklärung:** eine kurze Zeit, in der man in einem Beruf arbeitet, um ihn zu lernen\n- **Beispiel:** Wer sich für Technik interessiert, kann ein Praktikum machen.\n\n##### die Fähigkeit — القدرة / المهارة\n- **Synonyme:** Können, Talent\n- **Beispiel:** Im Praktikum werden die eigenen Fähigkeiten getestet.\n\n##### sich interessieren für — يهتم بـ\n- **Erklärung:** etwas gern wissen und lernen wollen\n- **Beispiel:** Wer sich für einen technischen Beruf interessiert, kann ein Praktikum machen.\n\n##### vorstellen — يقدّم / يعرض\n- **Synonyme:** präsentieren, zeigen\n- **Beispiel:** Den Schülern wurden fünf Berufe vorgestellt.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| kranke Menschen untersuchen | يفحص المرضى |\n| Patienten behandeln und pflegen | يعالج المرضى ويرعاهم |\n| jemanden vor Gericht vertreten | يدافع عن حد في المحكمة |\n| Verbrechen aufklären | يكشف الجرائم |\n| Maschinen konstruieren | يصمم ماكينات |\n| Softwareprogramme schreiben | يكتب برامج |\n| Schüler unterrichten | يدرّس طلبة |\n| Kunden beraten und Produkte verkaufen | ينصح العملاء ويبيع منتجات |\n| sich mit Daten beschäftigen | يشتغل على البيانات |\n| die IT-Sicherheit überprüfen | يفحص أمن المعلومات |\n| Tabellen ausfüllen | يملأ الجداول |\n| Protokolle schreiben | يكتب المحاضر |\n| Mitarbeiter führen | يقود الموظفين |\n| Besprechungen leiten | يدير الاجتماعات |\n| Entscheidungen treffen | يتخذ قرارات |\n| Dienstreisen machen | يعمل رحلات عمل |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| technisch | تقني | ein technischer Beruf |\n| kaufmännisch | تجاري | ein kaufmännischer Beruf |\n| schwierig | صعب | eine schwierige Sache |\n| regelmäßig | بانتظام | regelmäßig überprüft |\n| eigen | خاص / بتاعه | die eigenen Fähigkeiten |\n| wichtig | مهم | eine wichtige Entscheidung |\n| krank | مريض | kranke Menschen |\n| verantwortlich | مسؤول | verantwortlich für ... |\n| genau | بالظبط | genau erklären |\n| praktisch | عملي | praktische Aufgaben |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمحايد، والمؤنث في الرفع والنصب، و*-en* في الباقي.\n- der technische Beruf (مذكر، Nominativ ← -e)\n- das wichtige Gespräch (محايد، Nominativ ← -e)\n- die schwierige Sache (مؤنث، Nominativ ← -e)\n- in der neuen Klinik (مؤنث، Dativ ← -en)\n- den kranken Patienten (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش شايلتها.\n- ein technischer Beruf (مذكر، Nominativ ← -er)\n- ein wichtiges Protokoll (محايد، Nominativ ← -es)\n- eine schwierige Entscheidung (مؤنث، Nominativ ← -e)\n- einen neuen Patienten (مذكر، Akkusativ ← -en)\n- mit einem erfahrenen Anwalt (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع والكلمات زي viele, einige, alle):** نهاية قوية.\n- kranke Menschen (جمع، Akkusativ ← -e)\n- viele technische Berufe (جمع، Nominativ ← -e)\n- mit eigenen Fähigkeiten (جمع، Dativ ← -n)\n\n**4. المقارنة (Komparativ):** مفيدة لما نقارن بين المهن.\n- anstrengend ← anstrengender ← am anstrengendsten\n- Dieser Beruf ist anstrengender als mein alter Job. (المهنة دي أتعب من شغلي القديم)\n- Am wichtigsten ist die Erfahrung. (الأهم هي الخبرة)\n- Die Arbeit mit Menschen ist interessanter als die Arbeit mit Daten. (الشغل مع الناس أمتع من الشغل مع البيانات)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv mit Modalverben im Präsens\nالتركيب: *Modalverb + Partizip II + werden*، والـ Partizip و*werden* بيروحوا لآخر الجملة.\n- Die Patienten müssen jeden Tag untersucht werden. — المرضى لازم يتفحصوا كل يوم.\n- Die IT-Sicherheit soll regelmäßig überprüft werden. — أمن المعلومات لازم يتراجع بانتظام.\n- Die Tabellen können am Abend ausgefüllt werden. — الجداول ينفع تتملى بالليل.\n**Hinweis:** الترتيب في آخر الجملة دايمًا: Partizip الأول، وبعده *werden*، وبعده الـ Modalverb.\n\n##### B. Passiv mit Modalverben im Präteritum\nفي الماضي الـ Modalverb بيتحول لصيغة الماضي (*musste, sollte, konnte, durfte*), و*werden* بيفضل مصدر.\n- Die Patienten mussten jeden Tag untersucht werden. — المرضى كان لازم يتفحصوا كل يوم.\n- Die Berichte sollten bis Freitag geschrieben werden. — التقارير كان لازم تتكتب قبل الجمعة.\n**Hinweis:** *werden* مش بتتصرّف هنا، لأن الـ Modalverb هو اللي شايل التصريف.\n\n##### C. Passiv im Nebensatz\nفي الجملة الثانوية كل الأفعال بتتجمع في الآخر، والترتيب: Partizip + werden + Modalverb.\n- Ich weiß, dass die Berichte geprüft werden müssen. — عارف إن التقارير لازم تتراجع.\n- Sie sagt, dass die Firma vergrößert werden soll. — بتقول إن الشركة لازم تتكبر.\n**Hinweis:** مفيش *dass* برضه ينفع، بس ساعتها الفعل بيرجع للمكان التاني: *Sie sagt, die Firma soll vergrößert werden.*\n\n##### D. Aktiv oder Passiv\nلو اللي عمل الحاجة مهم، بنستخدم Aktiv. لو النتيجة أو الشغل نفسه هو المهم، بنستخدم Passiv.\n- Der Anwalt vertritt seine Mandanten. (Aktiv: المحامي هو المهم)\n- Die Mandanten werden vom Anwalt vertreten. (Passiv: الموكّل والتمثيل هو المهم)\n- In der Klinik werden jeden Tag hundert Patienten untersucht. (Passiv: مين بيفحص مش مهم هنا)\n**Hinweis:** في التقارير والوصف الوظيفي Passiv أكتر، وفي الحكايات الشخصية Aktiv أكتر."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Was machen Sie eigentlich genau? | بتعمل إيه بالظبط في شغلك؟ |\n| Ich untersuche und behandle kranke Menschen. | بفحص وبعالج الناس المرضى. |\n| Ich pflege und versorge ältere Menschen. | براعي وأخدم كبار السن. |\n| Ich vertrete meine Mandanten vor Gericht. | بدافع عن موكليّ قدام المحكمة. |\n| Ich schreibe neue Softwareprogramme. | بكتب برامج جديدة. |\n| Ich unterrichte Schüler in Mathematik. | بدرّس طلبة رياضة. |\n| Ich berate Kunden und verkaufe Produkte. | بنصح العملاء وببيع منتجات. |\n| Ich beschäftige mich mit Daten. | بشتغل على البيانات. |\n| Ich überprüfe die IT-Sicherheit. | بفحص أمن المعلومات. |\n| Ich fülle Tabellen aus und schreibe Protokolle. | بملأ جداول وبكتب محاضر. |\n| Ich führe und bilde Mitarbeiter weiter. | بقود الموظفين وبطورهم. |\n| Ich leite Besprechungen. | بدير الاجتماعات. |\n| Ich treffe wichtige Entscheidungen. | بتخذ قرارات مهمة. |\n| Ich mache oft Dienstreisen. | بسافر شغل كتير. |\n| Diese Aufgaben müssen jeden Tag erledigt werden. | المهام دي لازم تتعمل كل يوم. |\n| Bei uns wird viel Wert auf Qualität gelegt. | عندنا الجودة مهمة جدًا. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Schüler machen Urlaub in Kassel und besuchen eine Firma.\nB. Vier Berufstätige erklären Schülern, welche Aufgaben ihre Berufe haben.\nC. Eine Firma sucht neue Mitarbeiter für die IT-Abteilung.\nD. Ein Anwalt verliert einen Fall vor Gericht.\n\n##### Aufgabe 2: Detailfragen\n- Wo fand der Berufsinformationstag statt, und wie viele Berufe wurden vorgestellt?\n- Wie viele Patienten müssen in der Klinik jeden Tag untersucht werden?\n- Was muss ein Anwalt für seine Mandanten tun?\n- Was soll mit der IT-Sicherheit der Firma regelmäßig passieren?\n- Was wollten viele Schüler am Ende wissen?\n- Wer kann in den nächsten Wochen ein Praktikum machen?\n\n##### Context Clues\n- **Mandant** – من السياق: الشخص اللي المحامي بيدافع عنه.\n- **vor Gericht** – من السياق: المكان اللي بتتحل فيه القضايا.\n- **IT-Sicherheit** – من السياق: حماية بيانات الشركة وبرامجها.\n- **Praktikum** – من السياق: فترة شغل قصيرة للتعلم والتجربة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was machst du in deinem Beruf genau?\n- Welche Aufgaben machen dir am meisten Spaß?\n- Arbeitest du lieber mit Menschen, mit Daten oder mit Maschinen?\n- Welche Entscheidungen musst du in deinem Alltag treffen?\n- Machst du manchmal Dienstreisen? Wohin?\n- Welche Fähigkeiten braucht man in deinem Beruf?\n- Würdest du gern einen Tag lang einen anderen Beruf ausprobieren? Welchen?\n\n##### Sprechaufgabe\n**Deutsch:** Erklär in 1–2 Minuten, was in deinem Beruf oder in einem Beruf, den du kennst, jeden Tag gemacht werden muss. Benutze das Passiv mit Modalverben mindestens viermal, zum Beispiel „Die Berichte müssen bis Freitag geschrieben werden“.\n\n**بالعربية:** اشرح في دقيقة إلى دقيقتين إيه اللي لازم يتعمل كل يوم في شغلك أو في شغل تعرفه. استخدم Passiv مع Modalverben أربع مرات على الأقل، زي: «التقارير لازم تتكتب قبل الجمعة».\n\n##### Hilfreiche Sätze\n- In meinem Beruf müssen viele Aufgaben erledigt werden.\n- Jeden Tag werden ... untersucht / geprüft / geschrieben.\n- Diese Arbeit kann nur im Team gemacht werden.\n- Ich bin dafür verantwortlich, dass ...\n- Am wichtigsten ist, dass ... werden muss.\n- Bei uns wird viel Wert auf ... gelegt.\n- Ich möchte später gern ... machen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „untersuchen“ (einen Patienten untersuchen)?",
+          "options": [
+            "يعالج",
+            "يفحص",
+            "يرعى",
+            "يدرّس"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يفحص"
+        },
+        {
+          "questionDe": "Was bedeutet „der Mandant“?",
+          "options": [
+            "المحامي",
+            "الموكل",
+            "القاضي",
+            "المريض"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الموكل"
+        },
+        {
+          "questionDe": "Was bedeutet „die Dienstreise“?",
+          "options": [
+            "رحلة عمل",
+            "أجازة",
+            "رحلة سياحية",
+            "موعد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "رحلة عمل"
+        },
+        {
+          "questionDe": "„Die Patienten müssen jeden Tag untersucht ___“",
+          "options": [
+            "werden",
+            "wird",
+            "worden",
+            "werde"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "„Die Berichte ___ letzte Woche bis Freitag geschrieben werden.“",
+          "options": [
+            "musste",
+            "mussten",
+            "müssen",
+            "gemusst"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "mussten"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich weiß, dass die Berichte geprüft werden müssen.",
+            "Ich weiß, dass die Berichte müssen geprüft werden.",
+            "Ich weiß, dass werden die Berichte geprüft müssen.",
+            "Ich weiß, dass die Berichte geprüft müssen werden."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich weiß, dass die Berichte geprüft werden müssen."
+        },
+        {
+          "questionDe": "„Auf dem Berufsinformationstag ___ den Schülern fünf Berufe vorgestellt.“",
+          "options": [
+            "wurde",
+            "wurden",
+            "werden",
+            "worden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wurden"
+        },
+        {
+          "questionDe": "„Wer sich für einen technischen Beruf ___, kann ein Praktikum machen.“",
+          "options": [
+            "interessiert",
+            "interessieren",
+            "interessierte",
+            "interessant"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "interessiert"
+        },
+        {
+          "questionDe": "„Viele wollten wissen, wie viel in diesem Beruf ___“",
+          "options": [
+            "verdient wird",
+            "verdient werden",
+            "wird verdient",
+            "verdienen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "verdient wird"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich beschäftige mich mit Daten und schreibe Protokolle.",
+            "Ich beschäftige mit Daten und schreibe Protokolle.",
+            "Ich mich beschäftige mit Daten und schreibe Protokolle.",
+            "Ich beschäftige mich Daten und schreibe Protokolle."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich beschäftige mich mit Daten und schreibe Protokolle."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-16",
+    "subDe": "Berufliche Tätigkeiten",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-04-02",
+  "titleDe": "Universitäten und Hochschulen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-tag-der-offenen-tur",
+      "titleDe": "Ein Tag der offenen Tür",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Samstag öffnete die Universität in Leipzig ihre Türen für alle, die ein Studium beginnen wollen. Ein Mitarbeiter erklärte, dass es in Deutschland staatliche und private Hochschulen gibt und dass die staatlichen meistens keine hohen Gebühren verlangen. Insgesamt bietet die Universität über hundert Studiengänge an, darunter auch internationale Abschlüsse. Wer noch nicht weiß, welches Fach zu ihm passt, kann sich im Sekretariat oder in der Studienberatung informieren. Auf dem Programm standen auch Führungen durch die Bibliothek, die Mensa und das Studentenwohnheim. Am Ende des Tages hatten die meisten Besucher schon eine Idee, wo sie sich einschreiben möchten.",
+          "ar": "يوم السبت فتحت جامعة لايبزيغ أبوابها لكل اللي عايزين يبدأوا دراسة جامعية. واحد من الموظفين شرح إن في ألمانيا جامعات حكومية وخاصة، وإن الحكومية منها في الغالب ما بتطلبش مصاريف عالية. الجامعة بتقدم في المجموع أكتر من مية برنامج دراسي، ومن بينها شهادات دولية. اللي لسه مش عارف أنهي تخصص يناسبه يقدر يستفسر في السكرتارية أو في الاستشارة الدراسية. وكان في البرنامج كمان جولات في المكتبة والمطعم الجامعي وسكن الطلبة. وفي آخر اليوم كان أغلب الزوار عندهم فكرة عن المكان اللي عايزين يسجلوا فيه."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Samstag öffnete die Universität in Leipzig ihre Türen für alle, die ein Studium beginnen wollen.",
+          "translationAr": "يوم السبت فتحت جامعة لايبزيغ أبوابها لكل اللي عايزين يبدأوا دراسة جامعية.",
+          "keyItems": [
+            "الجامعة فتحت أبوابها للزوار يوم السبت، والهدف إن أي حد بيفكر يبدأ دراسة جامعية يدخل ويشوف.",
+            "öffnen هنا مش حرفي وبس: «تفتح أبوابها» يعني يوم مفتوح للزوار.",
+            "für alle, die ... جملة وصفية بتبيّن مين دول «الكل».",
+            "beginnen wollen فعل مساعد في الآخر، لأن الجملة الوصفية فعلها بيروح الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Freitag öffnete die Hochschule in Erfurt ihre Türen für alle, die eine Ausbildung suchen.",
+              "ar": "يوم الجمعة فتحت مدرسة إرفورت العليا أبوابها لكل اللي بيدوّروا على تدريب مهني.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntag öffnete das Sprachenzentrum seine Türen für alle, die Deutsch lernen wollen.",
+              "ar": "يوم الأحد فتح مركز اللغات أبوابه لكل اللي عايزين يتعلموا ألماني.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Ein Mitarbeiter erklärte, dass es in Deutschland staatliche und private Hochschulen gibt und dass die staatlichen meistens keine hohen Gebühren verlangen.",
+          "translationAr": "واحد من الموظفين شرح إن في ألمانيا جامعات حكومية وخاصة، وإن الحكومية منها في الغالب ما بتطلبش مصاريف عالية.",
+          "keyItems": [
+            "الموظف قسّم الجامعات لنوعين، وقال إن النوع الحكومي غالبًا رخيص أو مجاني.",
+            "dass اتكررت مرتين، وكل مرة الفعل المصرّف بيروح الآخر.",
+            "es gibt + نصب: «في / يوجد»، والاسم بعدها في حالة النصب.",
+            "verlangen أقوى من bitten: معناها «يطلب/يفرض» فلوس أو شروط."
+          ],
+          "newExamples": [
+            {
+              "de": "Eine Beraterin erklärte, dass es viele Kurse gibt und dass die meisten abends stattfinden.",
+              "ar": "مستشارة شرحت إن في كورسات كتير وإن أغلبها بيحصل بالليل.",
+              "focus": ""
+            },
+            {
+              "de": "Ein Lehrer erklärte, dass es zwei Wege gibt und dass der zweite weniger Zeit kostet.",
+              "ar": "مدرس شرح إن في طريقين وإن التاني بياخد وقت أقل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Insgesamt bietet die Universität über hundert Studiengänge an, darunter auch internationale Abschlüsse.",
+          "translationAr": "الجامعة بتقدم في المجموع أكتر من مية برنامج دراسي، ومن بينها شهادات دولية.",
+          "keyItems": [
+            "العدد كبير: أكتر من مية تخصص، وفي منهم شهادات معترف بيها برّه ألمانيا.",
+            "anbieten فعل منفصل: bietet ... an، والبادئة an في آخر الجملة.",
+            "darunter معناها «من بينها»، وبتربط التفصيلة بالعدد الكبير اللي قبلها.",
+            "über hundert معناها «أكتر من مية»، مش «على مية»."
+          ],
+          "newExamples": [
+            {
+              "de": "Insgesamt bietet die Volkshochschule über fünfzig Kurse an, darunter auch Kurse am Wochenende.",
+              "ar": "المدرسة الشعبية بتقدم في المجموع أكتر من خمسين كورس، ومن بينها كورسات في الويكند.",
+              "focus": ""
+            },
+            {
+              "de": "Insgesamt bietet die Firma über zwanzig Stellen an, darunter auch Plätze für Praktikanten.",
+              "ar": "الشركة بتقدم في المجموع أكتر من عشرين وظيفة، ومن بينها أماكن للمتدربين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Wer noch nicht weiß, welches Fach zu ihm passt, kann sich im Sekretariat oder in der Studienberatung informieren.",
+          "translationAr": "اللي لسه مش عارف أنهي تخصص يناسبه يقدر يستفسر في السكرتارية أو في الاستشارة الدراسية.",
+          "keyItems": [
+            "لو انت حايس في اختيار التخصص، فيه مكانين تروح تسأل فيهم وتاخد معلومات.",
+            "wer في الأول معناها «اللي / من» وبتفتح جملة ثانوية، والفعل passt في الآخر.",
+            "zu ihm passt يعني «يناسبه»، وzu هنا مش مكان.",
+            "sich informieren فعل انعكاسي: sich بترجع على نفس الشخص."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer noch nicht weiß, welcher Kurs zu ihm passt, kann sich im Büro informieren.",
+              "ar": "اللي لسه مش عارف أنهي كورس يناسبه يقدر يستفسر في المكتب.",
+              "focus": ""
+            },
+            {
+              "de": "Wer noch nicht weiß, welche Ausbildung zu ihr passt, kann sich bei der Beratung informieren.",
+              "ar": "اللي لسه مش عارفة أنهي تدريب يناسبها تقدر تستفسر عند الاستشارة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Auf dem Programm standen auch Führungen durch die Bibliothek, die Mensa und das Studentenwohnheim.",
+          "translationAr": "وكان في البرنامج كمان جولات في المكتبة والمطعم الجامعي وسكن الطلبة.",
+          "keyItems": [
+            "اليوم ما كانش كلام وبس، كان فيه لفّ بالمكان نفسه: المكتبة والمطعم والسكن.",
+            "auf dem Programm stehen تعبير ثابت: «يكون في البرنامج».",
+            "Führung durch + نصب: الجولة بتعدّي جوه المكان.",
+            "standen في المكان التاني، والفاعل الطويل جاي بعده، وده عادي في الألمانية."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf dem Programm standen auch Führungen durch das Labor und die Werkstatt.",
+              "ar": "وكان في البرنامج كمان جولات في المعمل والورشة.",
+              "focus": ""
+            },
+            {
+              "de": "Auf dem Programm standen auch Gespräche mit Studenten und ein kleines Konzert.",
+              "ar": "وكان في البرنامج كمان حوارات مع طلبة وحفلة صغيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende des Tages hatten die meisten Besucher schon eine Idee, wo sie sich einschreiben möchten.",
+          "translationAr": "وفي آخر اليوم كان أغلب الزوار عندهم فكرة عن المكان اللي عايزين يسجلوا فيه.",
+          "keyItems": [
+            "اليوم عمل شغله: الناس جت مش عارفة، ومشيت وعندها قرار أو على الأقل اتجاه.",
+            "am Ende des Tages جينيتيف: des Tages بيوضّح نهاية إيه.",
+            "die meisten معناها «أغلب»، وبتتعامل معاملة الجمع.",
+            "wo sie sich einschreiben möchten جملة ثانوية، والفعل möchten في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende des Kurses hatten die meisten Teilnehmer schon eine Idee, wo sie weiterlernen möchten.",
+              "ar": "في آخر الكورس كان أغلب المشاركين عندهم فكرة عن المكان اللي عايزين يكملوا فيه.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende des Gesprächs hatten die meisten Eltern schon eine Idee, welche Schule zu ihrem Kind passt.",
+              "ar": "في آخر الحوار كان أغلب الأهل عندهم فكرة عن المدرسة اللي تناسب ولادهم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Hochschule — الجامعة / التعليم العالي\n- **Erklärung:** eine Universität oder Fachhochschule, an der man nach der Schule studiert\n- **Beispiel:** In Deutschland gibt es staatliche und private Hochschulen.\n\n##### staatlich — حكومي\n- **Synonyme:** öffentlich, national\n- **Beispiel:** Die staatlichen Hochschulen verlangen meistens keine hohen Gebühren.\n\n##### privat — خاص\n- **Synonyme:** nicht staatlich, in eigener Hand\n- **Beispiel:** Es gibt in Deutschland auch private Hochschulen.\n\n##### die Gebühren — المصاريف الدراسية\n- **Synonyme:** Kosten, Beiträge\n- **Beispiel:** Die staatlichen Hochschulen verlangen keine hohen Gebühren.\n\n##### der Studiengang — التخصص الدراسي\n- **Erklärung:** ein Fach, das man an der Uni studieren kann\n- **Beispiel:** Die Universität bietet über hundert Studiengänge an.\n\n##### anbieten — يقدّم\n- **Synonyme:** bereitstellen, zur Verfügung stellen\n- **Beispiel:** Die Universität bietet über hundert Studiengänge an.\n\n##### der Abschluss — الشهادة / التخرج\n- **Synonyme:** Examen, Zertifikat\n- **Beispiel:** Darunter sind auch internationale Abschlüsse.\n\n##### das Sekretariat — مكتب الاستعلامات\n- **Erklärung:** das Büro an der Uni, wo man Informationen und Papiere bekommt\n- **Beispiel:** Man kann sich im Sekretariat informieren.\n\n##### die Führung — الجولة الإرشادية\n- **Erklärung:** eine Runde durch ein Gebäude, bei der jemand alles erklärt\n- **Beispiel:** Auf dem Programm standen Führungen durch die Bibliothek.\n\n##### die Mensa — مطعم الجامعة\n- **Erklärung:** das Restaurant an der Uni, in dem die Studenten essen\n- **Beispiel:** Die Führung ging auch durch die Mensa.\n\n##### das Studentenwohnheim — سكن الطلبة\n- **Erklärung:** ein Haus, in dem Studenten wohnen\n- **Beispiel:** Die Besucher sahen auch das Studentenwohnheim.\n\n##### sich einschreiben — يسجّل في الجامعة\n- **Synonyme:** sich anmelden, immatrikulieren\n- **Beispiel:** Am Ende wussten die meisten, wo sie sich einschreiben möchten.\n\n##### insgesamt — إجمالًا\n- **Synonyme:** alles in allem, zusammen\n- **Beispiel:** Insgesamt bietet die Universität über hundert Studiengänge an.\n\n##### der Besucher — الزائر\n- **Erklärung:** eine Person, die zu einem Ort kommt, um ihn zu sehen\n- **Beispiel:** Am Ende des Tages hatten die meisten Besucher schon eine Idee.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Studium beginnen | يبدأ الدراسة |\n| ein Studium abschließen | ينهي الدراسة |\n| ein neues Studienfach suchen | يبحث عن تخصص جديد |\n| in der Bibliothek Bücher ausleihen | يستعير كتبًا من المكتبة |\n| in der Mensa essen | يأكل في المطعم الجامعي |\n| in der Verwaltung etwas bezahlen | يدفع شيئًا في الإدارة |\n| im Studentenwohnheim wohnen | يسكن في سكن الطلبة |\n| im Sekretariat Informationen bekommen | يحصل على معلومات من السكرتارية |\n| im Sprachenzentrum Deutsch lernen | يتعلم الألمانية في مركز اللغات |\n| eine Führung durch die Bibliothek | جولة في المكتبة |\n| sich für einen Studiengang einschreiben | يسجل في برنامج دراسي |\n| Gebühren verlangen | يطلب رسومًا |\n| einen Tag der offenen Tür besuchen | يحضر يومًا مفتوحًا |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| staatlich | حكومي | eine staatliche Universität |\n| privat | خاص | eine private Hochschule |\n| international | دولي | internationale Abschlüsse |\n| traditionell | تقليدي / عريق | eine traditionelle Universität |\n| hoch | عالٍ | hohe Gebühren |\n| niedrig | منخفض | niedrige Gebühren |\n| vielfältig | متنوع | ein vielfältiges Angebot |\n| modern | حديث | ein moderner Campus |\n| praktisch | عملي | praktische Studiengänge |\n| theoretisch | نظري | ein theoretisches Fach |\n| offen | مفتوح | ein offener Tag |\n| meist | أغلب | die meisten Besucher |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die staatliche Universität (مؤنث، Nominativ ← -e)\n- das internationale Programm (محايد، Nominativ ← -e)\n- an der privaten Hochschule (مؤنث، Dativ ← -en)\n- den neuen Studiengang (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة النكرة مش قادرة تحملها.\n- ein staatlicher Studiengang (مذكر، Nominativ ← -er)\n- ein internationales Angebot (محايد، Nominativ ← -es)\n- eine private Hochschule (مؤنث، Nominativ ← -e)\n- in einer kleinen Mensa (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, meisten):** الصفة بتاخد النهاية القوية.\n- hohe Gebühren (جمع، Akkusativ ← -e)\n- die meisten Besucher (جمع، Nominativ ← -e)\n- viele internationale Abschlüsse (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والمقارنة بين جامعتين بتتعمل بـ *als*.\n- hoch ← höher ← am höchsten\n- Die Gebühren sind hier niedriger als an der privaten Hochschule. (المصاريف هنا أقل من الجامعة الخاصة)\n- Diese Universität ist größer als die in meiner Stadt. (الجامعة دي أكبر من اللي في مدينتي)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Relativsätze mit der, die, das\nالجملة الوصفية بتوصف اسم قبلها، والفعل المصرّف بيروح لآخرها. أداة الوصف بتاخد جنس وعدد الاسم اللي بتوصفه، وحالتها بتيجي من وظيفتها جوه الجملة الوصفية.\n- alle, die ein Studium beginnen wollen — كل اللي عايزين يبدأوا دراسة\n- eine Hochschule, die eine lange Tradition hat — جامعة عندها تقليد طويل\n- ein Fach, das zu mir passt — تخصص يناسبني\n- die Studenten, mit denen ich diskutiere — الطلبة اللي بناقش معاهم\n**Hinweis:** الأداة بتاخد الحالة من وظيفتها هي، مش من الاسم اللي قبلها: *mit denen* داتيف بسبب *mit*.\n\n##### B. es gibt + Akkusativ\n*es gibt* معناها «في / يوجد»، والاسم بعدها في حالة النصب دايمًا، وبتيجي في صيغة المفرد حتى لو اللي بعدها جمع.\n- Es gibt staatliche und private Hochschulen. — في جامعات حكومية وخاصة.\n- Es gibt über hundert Studiengänge. — في أكتر من مية برنامج دراسي.\n- Es gibt keine hohen Gebühren. — ما فيش مصاريف عالية.\n**Hinweis:** الماضي منها *es gab*: *Es gab keine Plätze mehr.* (ما بقاش في أماكن).\n\n##### C. Trennbare Verben\nأفعال زي *anbieten, stattfinden, einschreiben, anfangen* بادئتها بتنفصل في الجملة الرئيسية: الجزء المصرّف في المكان التاني والبادئة في الآخر.\n- Die Universität bietet hundert Studiengänge an. — الجامعة بتقدم مية برنامج.\n- Der Tag der offenen Tür findet im Juni statt. — اليوم المفتوح بيحصل في يونيو.\n- Ich schreibe mich morgen ein. — هسجل نفسي بكرة.\n**Hinweis:** في الجملة الثانوية الفعل بيرجع متصل: *..., weil der Tag im Juni stattfindet.* وفي الماضي المركب بييجي *ge-* في النص: *hat stattgefunden*.\n\n##### D. Präpositionen: in, an, durch, bei\n- *in* + داتيف مع المكان الثابت: *in der Mensa, im Sekretariat*\n- *an* + داتيف مع الجامعة كمؤسسة: *an der Universität studieren, an einer Hochschule*\n- *durch* + نصب مع الاختراق أو المرور جوه حاجة: *durch die Bibliothek*\n- *bei* + داتيف مع الأشخاص والمؤسسات: *bei einer Beratung, beim Sekretariat*\n- Ich studiere an der Universität in Leipzig. — أدرس في جامعة لايبزيغ.\n- Wir gehen durch die Mensa. — بنعدي من المطعم الجامعي.\n**Hinweis:** *im* = in + dem، و*am* = an + dem، و*beim* = bei + dem."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Es gibt staatliche und private Universitäten. | في جامعات حكومية وخاصة. |\n| Einige Universitäten haben eine lange Tradition. | بعض الجامعات لها تقليد طويل. |\n| Insgesamt gibt es 18 000 Studiengänge. | في المجموع في 18000 برنامج دراسي. |\n| Die Universitäten bieten internationale Abschlüsse an. | الجامعات بتقدم شهادات دولية. |\n| ein Studium beginnen | يبدأ الدراسة |\n| ein Studium abschließen | ينهي الدراسة |\n| ein neues Studienfach suchen | يبحث عن تخصص جديد |\n| in der Bibliothek Bücher ausleihen | يستعير كتبًا من المكتبة |\n| in der Mensa essen | يأكل في المطعم الجامعي |\n| in der Verwaltung etwas bezahlen | يدفع شيئًا في الإدارة |\n| im Studentenwohnheim wohnen | يسكن في سكن الطلبة |\n| im Sekretariat Informationen bekommen | يحصل على معلومات من السكرتارية |\n| im Sprachenzentrum Deutsch lernen | يتعلم الألمانية في مركز اللغات |\n| Ich möchte mich für diesen Studiengang einschreiben. | أريد أن أسجل في هذا البرنامج الدراسي. |\n| Wie hoch sind die Gebühren? | كم المصاريف؟ |\n| Wo ist die Studienberatung? | أين الاستشارة الدراسية؟ |\n| Ich interessiere mich für ein Studium in ... | أنا مهتم بدراسة في ... |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Student erzählt von seinem Nebenjob in der Mensa.\nB. Die Universität Leipzig stellt sich an einem Tag der offenen Tür den künftigen Studenten vor.\nC. Die Universität Leipzig erhöht ihre Gebühren für internationale Studenten.\nD. Ein Mitarbeiter beschwert sich über zu viele Besucher auf dem Campus.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo fand der Tag der offenen Tür statt?\n- Welche zwei Arten von Hochschulen gibt es in Deutschland?\n- Wie viele Studiengänge bietet die Universität an?\n- Wo bekommt man Informationen, wenn man das passende Fach noch nicht kennt?\n- Durch welche Orte führten die Führungen?\n- Was hatten die meisten Besucher am Ende des Tages?\n\n##### Context Clues\n- **Gebühren** – من السياق: فلوس بتتدفع للجامعة، والجملة بتقول الحكومية ما بتطلبهاش عالية.\n- **Studiengang** – من السياق: حاجة الجامعة بتقدم منها مية، وفيها شهادات دولية.\n- **Führung** – من السياق: نشاط في البرنامج بيمشي فيه الناس جوه المكتبة والمطعم.\n- **sich einschreiben** – من السياق: الخطوة اللي بعد ما تعرف المكان اللي عايز تدرس فيه."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Studierst du an einer Universität oder an einer Hochschule?\n- Gibt es in deinem Land staatliche und private Universitäten?\n- Wie hoch sind die Gebühren in deinem Land?\n- Was kann man an deiner Universität alles machen?\n- Wo isst du mittags, in der Mensa oder zu Hause?\n- Wo bekommst du Informationen über Studiengänge?\n- Was würdest du einem neuen Studenten an deiner Universität empfehlen?\n\n##### Sprechaufgabe\n**Deutsch:** Stell in 1–2 Minuten eine Universität oder eine Hochschule vor, die du kennst. Wo ist sie? Was kann man dort studieren? Wie hoch sind die Gebühren? Welche Orte gibt es auf dem Campus? Benutze mindestens zwei Relativsätze und zwei Sätze mit *es gibt*.\n\n**بالعربية:** قدّم في دقيقة إلى دقيقتين جامعة أو مدرسة عليا تعرفها. هي فين؟ تقدر تدرس فيها إيه؟ المصاريف كام؟ وفيها إيه من أماكن في الحرم الجامعي؟ استخدم جملتين وصفيّتين (Relativsätze) على الأقل وجملتين بـ *es gibt*.\n\n##### Hilfreiche Sätze\n- Es gibt in meiner Stadt eine große Universität.\n- Man kann dort ... studieren.\n- Die Gebühren sind nicht so hoch.\n- Auf dem Campus gibt es eine Bibliothek, eine Mensa und ...\n- Ich habe mich für ... eingeschrieben.\n- Die Universität bietet viele Studiengänge an, darunter auch ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Hochschule“?",
+          "options": [
+            "المطعم الجامعي",
+            "الجامعة / التعليم العالي",
+            "المصاريف",
+            "الجولة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الجامعة / التعليم العالي"
+        },
+        {
+          "questionDe": "Was bedeutet „staatlich“?",
+          "options": [
+            "خاص",
+            "دولي",
+            "حكومي",
+            "تقليدي"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "حكومي"
+        },
+        {
+          "questionDe": "Was bedeutet „ausleihen“?",
+          "options": [
+            "يستعير",
+            "يدفع",
+            "يقدم",
+            "يسجل"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يستعير"
+        },
+        {
+          "questionDe": "„Das ist eine ___ Hochschule.“",
+          "options": [
+            "privates",
+            "private",
+            "privater",
+            "privaten"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "private"
+        },
+        {
+          "questionDe": "„In ___ Bibliothek kann man ruhig lernen.“",
+          "options": [
+            "eine große",
+            "einer großen",
+            "einer große",
+            "einen großen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "einer großen"
+        },
+        {
+          "questionDe": "„Die Universität bietet viele Studiengänge ___.“",
+          "options": [
+            "an",
+            "auf",
+            "aus",
+            "ein"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "an"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Es gibt staatliche und private Hochschulen.",
+            "Es gibt staatlichen und privaten Hochschulen.",
+            "Es gibt staatlicher und privater Hochschulen.",
+            "Es gibt staatliche und private Hochschule."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Es gibt staatliche und private Hochschulen."
+        },
+        {
+          "questionDe": "„Wer nicht weiß, welches Fach zu ihm ___, kann fragen.“",
+          "options": [
+            "passen",
+            "passt",
+            "gepasst",
+            "passte"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "passt"
+        },
+        {
+          "questionDe": "„___ Studenten studieren an dieser Universität?“",
+          "options": [
+            "Wie viel",
+            "Wie viele",
+            "Wie lange",
+            "Wie oft"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Wie viele"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Im Sekretariat man bekommt Informationen.",
+            "Im Sekretariat bekommt man Informationen.",
+            "Im Sekretariat bekommt Informationen man.",
+            "Im Sekretariat man Informationen bekommt."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Im Sekretariat bekommt man Informationen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "04",
+    "mainDe": "Bildung und Lernen",
+    "mainAr": "التعليم والتعلّم",
+    "subId": "04-02",
+    "subDe": "Universitäten und Hochschulen",
+    "subAr": ""
+  }
+}

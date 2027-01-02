@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-08",
+  "titleDe": "Spezialitäten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "sussigkeiten-aus-salzburg",
+      "titleDe": "Süßigkeiten aus Salzburg",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Oma Erna aus Salzburg zurückkam, brachte sie eine kleine Schachtel Mozartkugeln für ihre Enkelin mit. Diese runden Pralinen sind in Österreich seit über hundert Jahren sehr beliebt und werden aus Pistazien, Marzipan und Schokolade gemacht. Erfunden wurden sie 1890 von dem Konditor Paul Fürst, der damals in Salzburg eine kleine Konditorei hatte. Den Namen haben die Kugeln von dem Komponisten Wolfgang Amadeus Mozart, der in dieser Stadt geboren wurde. Heute werden die Mozartkugeln in großen Fabriken hergestellt, aber die originalen Kugeln aus Salzburg kann man nur in Salzburg kaufen. Erna sagt, dass sie jedes Jahr eine Schachtel mitbringt, weil die Enkelin sie inzwischen genauso gern isst wie die Oma.",
+          "ar": "لما رجعت تيتا إرنا من سالزبورغ، جابت معاها علبة صغيرة موتسارت كوغل لحفيدتها. البرالين المدوّرة دي محبوبة جدًا في النمسا من أكتر من مية سنة، وبتتعمل من الفستق والمرزباني والشوكولاتة. واخترعها سنة 1890 حلواني اسمه باول فورست، اللي كان عنده حلويات صغيرة في سالزبورغ وقتها. والكور دي اسمه من الموسيقار فولفغانغ أماديوس موتسارت، اللي اتولد في المدينة دي. والنهارده الموتسارت كوغل بتتعمل في مصانع كبيرة، لكن الكور الأصلية بتاعة سالزبورغ الواحد يقدر يشتريها في سالزبورغ بس. وإرنا بتقول إنها بتجيب علبة كل سنة، لأن حفيدتها بقت بتاكلها بحب زيها بالظبط."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Oma Erna aus Salzburg zurückkam, brachte sie eine kleine Schachtel Mozartkugeln für ihre Enkelin mit.",
+          "translationAr": "لما رجعت تيتا إرنا من سالزبورغ، جابت معاها علبة صغيرة موتسارت كوغل لحفيدتها.",
+          "keyItems": [
+            "لما رجعت تيتا إرنا من سالزبورغ، جابت لحفيدتها علبة صغيرة موتسارت كوغل.",
+            "Als … zurückkam جملة زمنية، والفعل المنفصل zurückkam رجع متصل لأن الجملة ثانوية.",
+            "brachte … mit فعل منفصل، والبادئة mit في الآخر.",
+            "eine kleine Schachtel Mozartkugeln: الصفة خدت -e، والاسم اللي بعد الكمية جمع."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Onkel Samir aus Wien zurückkam, brachte er eine kleine Schachtel Pralinen für seine Nichte mit.",
+              "ar": "لما رجع عم سمير من فيينا، جاب لبنته علبة صغيرة برالين.",
+              "focus": ""
+            },
+            {
+              "de": "Als Tante Huda aus München zurückkam, brachte sie eine große Tüte Brezeln für ihre Neffen mit.",
+              "ar": "لما رجعت خالتو هدى من ميونخ، جابت لأولاد أخوها كيس كبير بريتسل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Diese runden Pralinen sind in Österreich seit über hundert Jahren sehr beliebt und werden aus Pistazien, Marzipan und Schokolade gemacht.",
+          "translationAr": "البرالين المدوّرة دي محبوبة جدًا في النمسا من أكتر من مية سنة، وبتتعمل من الفستق والمرزباني والشوكولاتة.",
+          "keyItems": [
+            "البرالين المدوّرة دي الناس بتحبها جدًا في النمسا من أكتر من مية سنة، وبتتعمل من الفستق والمرزباني والشوكولاتة.",
+            "seit über hundert Jahren بعد seit بناخد Dativ، وüber هنا معناها «أكتر من».",
+            "werden … gemacht مبني للمجهول، لأن المهم المكوّنات مش اللي بيعمل.",
+            "aus Pistazien … بعد aus بناخد Dativ، وaus بتقول المكوّنات."
+          ],
+          "newExamples": [
+            {
+              "de": "Diese kleinen Kuchen sind in Deutschland seit vielen Jahren sehr beliebt und werden aus Mehl, Butter und Zucker gemacht.",
+              "ar": "الكيك الصغير ده محبوب جدًا في ألمانيا من سنين كتير، وبيتعمل من الدقيق والزبدة والسكر.",
+              "focus": ""
+            },
+            {
+              "de": "Diese süßen Brötchen sind in Frankreich seit über fünfzig Jahren sehr beliebt und werden aus Butter und Marmelade gemacht.",
+              "ar": "العيش الحلو ده محبوب جدًا في فرنسا من أكتر من خمسين سنة، وبيتعمل من الزبدة والمربى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Erfunden wurden sie 1890 von dem Konditor Paul Fürst, der damals in Salzburg eine kleine Konditorei hatte.",
+          "translationAr": "واخترعها سنة 1890 حلواني اسمه باول فورست، اللي كان عنده حلويات صغيرة في سالزبورغ وقتها.",
+          "keyItems": [
+            "اللي اخترعها سنة 1890 هو الحلواني باول فورست، اللي كان عنده محل حلويات صغير في سالزبورغ وقتها.",
+            "Erfunden wurden sie … مبني للمجهول في الماضي، وبدأت بالتصريف التاني للتأكيد.",
+            "von dem Konditor بعد von بناخد Dativ، وvon بتقول مين اللي عمل الحاجة.",
+            "der damals … hatte جملة وصف للحلواني، والفعل في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Erfunden wurde die Torte 1925 von dem Konditor Hans Berger, der damals in Wien eine kleine Konditorei hatte.",
+              "ar": "اخترعها سنة 1925 الحلواني هانز بيرغر، اللي كان عنده حلويات صغيرة في فيينا وقتها.",
+              "focus": ""
+            },
+            {
+              "de": "Erfunden wurde das Brot 1890 von dem Bäcker Karl Weber, der damals in Dresden eine kleine Bäckerei hatte.",
+              "ar": "اخترعوا العيش ده سنة 1890 الخباز كارل فيبر، اللي كان عنده فرن صغير في دريسدن وقتها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Den Namen haben die Kugeln von dem Komponisten Wolfgang Amadeus Mozart, der in dieser Stadt geboren wurde.",
+          "translationAr": "والكور دي اسمه من الموسيقار فولفغانغ أماديوس موتسارت، اللي اتولد في المدينة دي.",
+          "keyItems": [
+            "الكور دي واخدة اسمها من الموسيقار موتسارت، اللي اتولد في المدينة دي.",
+            "Den Namen haben die Kugeln … المفعول بيه في الأول للتأكيد، والفعل بعده.",
+            "der … geboren wurde جملة وصف، والمبني للمجهول geboren wurde في الآخر.",
+            "von dem Komponisten بعد von بناخد Dativ، والصفة بتوضح مين هو."
+          ],
+          "newExamples": [
+            {
+              "de": "Den Namen hat die Torte von dem Maler Carl Müller, der in dieser Stadt geboren wurde.",
+              "ar": "التورتة واخدة اسمها من الرسام كارل مولر، اللي اتولد في المدينة دي.",
+              "focus": ""
+            },
+            {
+              "de": "Den Namen hat das Café von der Sängerin Anna Berg, die in diesem Dorf geboren wurde.",
+              "ar": "المقهى واخد اسمه من المغنية آنا بيرغ، اللي اتولدت في القرية دي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Heute werden die Mozartkugeln in großen Fabriken hergestellt, aber die originalen Kugeln aus Salzburg kann man nur in Salzburg kaufen.",
+          "translationAr": "والنهارده الموتسارت كوغل بتتعمل في مصانع كبيرة، لكن الكور الأصلية بتاعة سالزبورغ الواحد يقدر يشتريها في سالزبورغ بس.",
+          "keyItems": [
+            "النهارده الموتسارت كوغل بتتعمل في مصانع كبيرة، لكن الكور الأصلية من سالزبورغ ما تتجابش غير من سالزبورغ.",
+            "werden … hergestellt مبني للمجهول، وhergestellt في الآخر.",
+            "die originalen Kugeln الصفة خدت -en بعد أداة التعريف في الجمع Akkusativ.",
+            "kann man … kaufen الفعل الناقص في الموضع التاني والمصدر في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute werden die Brezeln in großen Fabriken hergestellt, aber die originalen Brezeln aus München kann man nur in München kaufen.",
+              "ar": "النهارده البريتسل بتتعمل في مصانع كبيرة، لكن البريتسل الأصلية من ميونخ ما تتجابش غير من ميونخ.",
+              "focus": ""
+            },
+            {
+              "de": "Heute wird der Käse in großen Fabriken hergestellt, aber den originalen Käse aus der Schweiz kann man nur dort kaufen.",
+              "ar": "النهارده الجبنة بتتعمل في مصانع كبيرة، لكن الجبنة الأصلية من سويسرا ما تتجابش غير من هناك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Erna sagt, dass sie jedes Jahr eine Schachtel mitbringt, weil die Enkelin sie inzwischen genauso gern isst wie die Oma.",
+          "translationAr": "وإرنا بتقول إنها بتجيب علبة كل سنة، لأن حفيدتها بقت بتاكلها بحب زيها بالظبط.",
+          "keyItems": [
+            "إرنا بتقول إنها بتجيب علبة كل سنة، لأن حفيدتها بقت بتحب تاكلها بالظبط زي تيتتها.",
+            "dass sie … mitbringt: الفعل المنفصل رجع متصل في الجملة الثانوية.",
+            "weil die Enkelin … isst: الفعل في الآخر، وgenauso gern wie مقارنة تساوي.",
+            "inzwischen معناها «دلوقتي / مع الوقت»، وبتوضح إن الحكاية اتغيّرت."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara sagt, dass sie jedes Jahr eine Tüte mitbringt, weil ihr Bruder sie inzwischen genauso gern isst wie sie.",
+              "ar": "سارة بتقول إنها بتجيب كيس كل سنة، لأن أخوها بقى بياكلها بحب زيها بالظبط.",
+              "focus": ""
+            },
+            {
+              "de": "Der Vater sagt, dass er jedes Jahr eine Flasche mitbringt, weil die Mutter sie inzwischen genauso gern trinkt wie er.",
+              "ar": "الأب بيقول إنه بيجيب إزازة كل سنة، لأن الأم بقت بتشربها بحب زي زيه بالظبط.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Spezialität — الأكلة المميزة\n- **Synonyme:** Spezialgericht, Besonderheit\n- **Beispiel:** Mozartkugeln sind eine Spezialität aus Salzburg.\n\n##### die Süßigkeit — الحلويات\n- **Erklärung:** etwas Süßes, das man gern isst, wie Schokolade oder Bonbons\n- **Beispiel:** Die Kinder essen gern Süßigkeiten.\n\n##### die Schachtel — العلبة\n- **Synonyme:** Dose, Verpackung\n- **Beispiel:** Sie brachte eine kleine Schachtel Mozartkugeln mit.\n\n##### mitbringen — يجيب معاه\n- **Erklärung:** etwas zu jemandem bringen, wenn man zu Besuch kommt\n- **Beispiel:** Erna bringt jedes Jahr eine Schachtel mit.\n\n##### beliebt — محبوب\n- **Synonyme:** geschätzt, gefragt\n- **Beispiel:** Die Pralinen sind seit hundert Jahren sehr beliebt.\n\n##### erfinden — يخترع\n- **Erklärung:** etwas Neues zum ersten Mal herstellen, das es vorher nicht gab\n- **Beispiel:** Die Mozartkugeln wurden 1890 erfunden.\n\n##### der Konditor — الحلواني\n- **Erklärung:** ein Handwerker, der Kuchen und Pralinen macht\n- **Beispiel:** Paul Fürst war Konditor in Salzburg.\n\n##### herstellen — يصنع / ينتج\n- **Synonyme:** produzieren, fertigen\n- **Beispiel:** Heute werden die Kugeln in großen Fabriken hergestellt.\n\n##### die Fabrik — المصنع\n- **Synonyme:** Werk, Betrieb\n- **Beispiel:** In der Fabrik werden jeden Tag Tausende Kugeln hergestellt.\n\n##### inzwischen — مع الوقت\n- **Synonyme:** mittlerweile, unterdessen\n- **Beispiel:** Die Enkelin isst sie inzwischen genauso gern wie die Oma.\n\n##### geboren werden — يتولد\n- **Erklärung:** als Kind auf die Welt kommen\n- **Beispiel:** Mozart wurde in dieser Stadt geboren.\n\n##### der Komponist — الموسيقار\n- **Erklärung:** ein Musiker, der Musik schreibt\n- **Beispiel:** Der Name kommt von dem Komponisten Mozart.\n\n##### der Geschmack — الطعم\n- **Erklärung:** das, was man mit der Zunge spürt, zum Beispiel süß oder salzig\n- **Beispiel:** Die Kugeln haben einen besonderen Geschmack.\n\n##### zurückkommen — يرجع\n- **Synonyme:** zurückkehren, heimkommen\n- **Beispiel:** Als Oma Erna aus Salzburg zurückkam, brachte sie eine Schachtel mit.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| eine Spezialität sein | يكون أكلة مميزة |\n| sehr beliebt sein | يكون محبوب جدًا |\n| bekannt sein für | يكون معروف بـ |\n| aus ... gemacht werden | بيتعمل من ... |\n| von jemandem erfunden werden | حد يخترعه |\n| in Fabriken hergestellt werden | بيتصنع في مصانع |\n| in Salzburg geboren werden | يتولد في سالزبورغ |\n| den Namen von jemandem haben | واخد الاسم من حد |\n| jedes Jahr mitbringen | يجيب كل سنة |\n| nur in ... kaufen können | ما يتجابش غير من ... |\n| seit über hundert Jahren | من أكتر من مية سنة |\n| eine Schachtel Pralinen | علبة برالين |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| rund | مدوّر | runde Pralinen |\n| süß | حلو | süße Spezialitäten |\n| klein | صغير | eine kleine Schachtel |\n| groß | كبير | große Fabriken |\n| beliebt | محبوب | sehr beliebt |\n| bekannt | معروف | in Europa bekannt |\n| berühmt | مشهور | ein berühmter Komponist |\n| original | أصلي | die originalen Kugeln |\n| österreichisch | نمساوي | eine österreichische Spezialität |\n| alt | قديم | eine alte Konditorei |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die runden Pralinen (جمع، Nominativ ← -en)\n- der kleine Konditor (مذكر، Nominativ ← -e)\n- das süße Marzipan (محايد، Nominativ ← -e)\n- in der alten Konditorei (مؤنث، Dativ ← -en)\n- den berühmten Komponisten (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein kleiner Konditor (مذكر، Nominativ ← -er)\n- ein süßes Marzipan (محايد، Akkusativ ← -es)\n- eine kleine Schachtel (مؤنث، Akkusativ ← -e)\n- einen berühmten Komponisten (مذكر، Akkusativ ← -en)\n- in einer kleinen Fabrik (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية.\n- runde Pralinen (جمع، Akkusativ ← -e)\n- süße Schokolade (مؤنث، Akkusativ ← -e)\n- mit frischem Marzipan (محايد، Dativ ← -em)\n- berühmter Komponist (مذكر، Nominativ ← -er)\n\n**4. المقارنة (Komparativ):** الصفة + *-er* + *als*، و*am …-sten* لأعلى درجة.\n- süß ← süßer ← am süßesten\n- beliebt ← beliebter ← am beliebtesten\n- bekannt ← bekannter ← am bekanntesten\n- Die Mozartkugeln sind in Österreich bekannter als in Deutschland. (الموتسارت كوغل معروفة في النمسا أكتر من ألمانيا)\n- Diese Pralinen sind am süßesten. (البرالين دي أحلى واحد)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens und Präteritum\nالمبني للمجهول بيتكوّن من *werden* + التصريف التاني. في الحاضر *werden/werden*, وفي الماضي *wurde/wurden*. المهم الحكاية مش اللي عملها.\n- Die Kugeln werden aus Schokolade gemacht. — الكور بتتعمل من الشوكولاتة. (حاضر)\n- Die Kugeln wurden 1890 erfunden. — الكور اتخترعت سنة 1890. (ماضي)\n- Der Käse wird in Fabriken hergestellt. — الجبنة بتتصنع في مصانع.\n- Der Kaffee wurde zu heiß serviert. — القهوة اتقدمت سخنة زيادة.\n**Hinweis:** لو عايز تقول مين اللي عمل الحاجة، استخدم *von* + Dativ: *Die Kugeln wurden von Paul Fürst erfunden.*\n\n##### B. Passiv mit von und aus\n*von* + Dativ بيقول الشخص اللي عمل الحاجة. *aus* + Dativ بيقول المكوّنات.\n- Erfunden wurden sie von dem Konditor Paul Fürst. — اخترعها الحلواني باول فورست.\n- Sie werden aus Pistazien und Marzipan gemacht. — بتتعمل من الفستق والمرزباني.\n- Das Brot wird von dem Bäcker jeden Morgen gebacken. — العيش بيخبزه الخباز كل صبح.\n**Hinweis:** *von* للشخص، و*aus* للمكوّنات، و*mit* للأداة. التلاتة Dativ.\n\n##### C. seit, inzwischen, jedes Jahr\n*seit* + Dativ بتقول من إمتى، و*inzwischen* معناها «مع الوقت / دلوقتي»، و* jedes Jahr* بتقول التكرار.\n- Sie sind seit über hundert Jahren beliebt. — محبوبة من أكتر من مية سنة.\n- Inzwischen isst die Enkelin sie genauso gern wie die Oma. — دلوقتي الحفيدة بتاكلها بحب زي تيتتها.\n- Sie bringt jedes Jahr eine Schachtel mit. — بتجيب علبة كل سنة.\n**Hinweis:** *seit* بتيجي مع الحاضر، و*inzwischen* بتوضح إن فيه تغيير حصل مع الوقت.\n\n##### D. Zusammengesetzte Nomen\nالألماني بيجمع كلمات عشان يعمل كلمة جديدة، والجنس بييجي من الكلمة الأخيرة.\n- die Mozartkugel = Mozart + Kugel (مؤنث لأن *die Kugel*)\n- die Konditorei = Konditor + Ei (محل الحلويات)\n- die Schokoladenseite = Schokolade + Seite\n- das Marzipanbrot = Marzipan + Brot (محايد لأن *das Brot*)\n- der Schokoladenkuchen = Schokolade + Kuchen (مذكر لأن *der Kuchen*)\n**Hinweis:** الكلمة الأخيرة هي اللي بتحدد الجنس والجمع: *die Kugel → die Kugeln*, *das Brot → die Brote*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Mozartkugeln sind in Österreich sehr beliebt. | الموتسارت كوغل محبوبة جدًا في النمسا. |\n| Mozartkugeln gibt es seit 1890. | الموتسارت كوغل موجودة من سنة 1890. |\n| Der Erfinder war Paul Fürst. | المخترع كان باول فورست. |\n| Die Spezialität hat den Namen von Wolfgang Amadeus Mozart. | الأكلة المميزة واخدة الاسم من موتسارت. |\n| Die Firma Fürst produziert die Mozartkugeln. | شركة فورست بتنتج الموتسارت كوغل. |\n| Man kann originale Mozartkugeln nur in Salzburg kaufen. | الموتسارت كوغل الأصلية ما تتجابش غير من سالزبورغ. |\n| Das ist eine Spezialität aus meinem Land. | دي أكلة مميزة من بلدي. |\n| Bei uns isst man das zu besonderen Anlässen. | عندنا بناكل ده في المناسبات. |\n| Das wird aus ... gemacht. | ده بيتعمل من ... |\n| Das schmeckt sehr süß. | طعمه حلو جدًا. |\n| Ich bringe dir eine Schachtel mit. | هجيبلك علبة معايا. |\n| Wo kann man das kaufen? | الواحد يجيب ده منين؟ |\n| Das gibt es nur dort. | ده موجود هناك بس. |\n| Seit wann gibt es das? | موجود من إمتى؟ |\n| Wer hat das erfunden? | مين اخترعه؟ |\n| Das ist in meiner Region sehr bekannt. | ده معروف جدًا في منطقتي. |\n| Ich empfehle dir, das zu probieren. | أنصحك تجربه. |\n| Es schmeckt besser, als es aussieht. | طعمه أحسن من شكله. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Familie kauft in Salzburg ein neues Haus.\nB. Der Text erzählt die Geschichte einer bekannten Süßigkeit aus Salzburg und wie sie in einer Familie weitergegeben wird.\nC. Der Text erklärt, wie man Marzipan in einer Fabrik herstellt.\nD. Der Text beschreibt einen Besuch von Mozart in Deutschland.\n\n##### Aufgabe 2: Detailfragen\n- Was bringt Oma Erna aus Salzburg für ihre Enkelin mit?\n- Woraus werden die Mozartkugeln gemacht, und wo sind sie sehr beliebt?\n- Wer hat sie erfunden, wann, und was hatte er in Salzburg?\n- Woher haben die Kugeln ihren Namen?\n- Wo werden die Kugeln heute hergestellt, und wo kann man die originalen Kugeln kaufen?\n- Warum bringt Erna jedes Jahr eine Schachtel mit?\n\n##### Context Clues\n- **erfunden** – من السياق: الفعل اللي بيوصف إن الحلوى ما كانتش موجودة قبل 1890.\n- **beliebt** – من السياق: الكلمة اللي بتقول إن الناس في النمسا بيحبوها من زمان.\n- **hergestellt** – من السياق: الفعل اللي بيحصل في المصانع الكبيرة النهارده.\n- **original** – من السياق: صفة بتميّز الكور اللي بتتجاب من سالزبورغ بس عن التانية."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Spezialität aus deinem Land magst du am liebsten?\n- Was wird in deiner Region besonders oft gegessen?\n- Isst du gern Süßigkeiten, und welche?\n- Wer bringt dir manchmal etwas Leckeres mit?\n- Was bringst du mit, wenn du von einer Reise zurückkommst?\n- Weißt du, wer eine bekannte Spezialität erfunden hat?\n- Was sollte ein Tourist in deiner Stadt unbedingt probieren?\n\n##### Sprechaufgabe\n**Deutsch:** Stell in 1–2 Minuten eine Spezialität aus deinem Land vor. Wie heißt sie? Woraus wird sie gemacht? Seit wann gibt es sie, und wo kann man sie kaufen? Warum ist sie so beliebt? Benutze mindestens drei Passivsätze mit *werden* und einen Satz mit *seit* + Dativ.\n\n**بالعربية:** قدّم في دقيقة إلى دقيقتين أكلة مميزة من بلدك. اسمها إيه؟ وبتتعمل من إيه؟ وموجودة من إمتى، وتتجاب منين؟ وليه الناس بتحبها؟ استخدم على الأقل تلات جمل مبنية للمجهول بـ*werden*، وجملة واحدة بـ*seit* + Dativ.\n\n##### Hilfreiche Sätze\n- Meine Lieblingsspezialität heißt ... .\n- Sie wird aus ... gemacht.\n- Es gibt sie seit ... .\n- Man kann sie nur in ... kaufen.\n- Sie ist bei uns sehr beliebt, weil ... .\n- Meine Oma bringt sie mir jedes Jahr mit.\n- Ich empfehle dir, sie zu probieren.\n- Sie schmeckt süß und ein bisschen salzig."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Schachtel“?",
+          "options": [
+            "العلبة",
+            "الكورة",
+            "المصنع",
+            "المدينة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "العلبة"
+        },
+        {
+          "questionDe": "Was bedeutet „erfinden“?",
+          "options": [
+            "يخترع",
+            "يبيع",
+            "يجيب",
+            "يخبز"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يخترع"
+        },
+        {
+          "questionDe": "Was bedeutet „beliebt“?",
+          "options": [
+            "غالي",
+            "محبوب",
+            "قديم",
+            "مدوّر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "محبوب"
+        },
+        {
+          "questionDe": "„Die Mozartkugeln ___ aus Schokolade und Marzipan gemacht.“",
+          "options": [
+            "wird",
+            "werden",
+            "ist",
+            "sind gemacht"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "„Die Kugeln ___ 1890 von Paul Fürst erfunden.“",
+          "options": [
+            "wurden",
+            "wurde",
+            "werden",
+            "wird"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wurden"
+        },
+        {
+          "questionDe": "„Diese ___ Pralinen sind sehr süß.“",
+          "options": [
+            "runde",
+            "runder",
+            "rundes",
+            "runden"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "runden"
+        },
+        {
+          "questionDe": "„Mozartkugeln sind ___ über hundert Jahren beliebt.“",
+          "options": [
+            "vor",
+            "für",
+            "seit",
+            "in"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "seit"
+        },
+        {
+          "questionDe": "„Das ist eine ___ Schachtel Pralinen.“",
+          "options": [
+            "klein",
+            "kleine",
+            "kleiner",
+            "kleinen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "kleine"
+        },
+        {
+          "questionDe": "„Die Spezialität hat den Namen ___ Mozart.“",
+          "options": [
+            "von",
+            "aus",
+            "mit",
+            "bei"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "von"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Kugeln werden in Fabriken hergestellt.",
+            "Die Kugeln werden hergestellt in Fabriken.",
+            "Die Kugeln hergestellt werden in Fabriken.",
+            "Die Kugeln werden in Fabriken herstellen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Kugeln werden in Fabriken hergestellt."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-08",
+    "subDe": "Spezialitäten",
+    "subAr": ""
+  }
+}

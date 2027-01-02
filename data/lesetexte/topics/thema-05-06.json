@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-06",
+  "titleDe": "Im Restaurant",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-tisch-am-fenster",
+      "titleDe": "Der Tisch am Fenster",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Für den Geburtstag seiner Mutter reservierte Tarek zwei Wochen vorher einen Tisch für zwei Personen in einem kleinen italienischen Restaurant in Nürnberg. Am Abend fragte der Kellner, ob sie lieber am Fenster oder in der Nähe der Küche sitzen wollten, und Tarek antwortete, dass ein Platz am Fenster schöner wäre. Als Vorspeise hätte er gern einen Salat gehabt, aber seine Mutter bestellte lieber eine Tomatensuppe. Zum Hauptgericht nahmen sie ein Schnitzel mit Kartoffeln und einen Fisch mit Gemüse, dazu tranken sie ein Glas Weißwein. Der Kellner fragte später, wie das Essen geschmeckt habe, und beide sagten, dass alles ausgezeichnet war. Am Ende bat Tarek um die Rechnung und bezahlte mit Karte, obwohl er lieber bar bezahlt hätte.",
+          "ar": "لعيد ميلاد أمه حجز طارق قبلها بأسبوعين ترابيزة لشخصين في مطعم إيطالي صغير في نورمبرغ. وبالليل سأل الجرسون إذا كانوا يحبوا يقعدوا عند الشباك ولا قريب من المطبخ، وطارق رد إن مكان عند الشباك هيبقى أحلى. وكبداية كان نفسه في سلطة، لكن أمه طلبت شوربة طماطم. وللطبق الرئيسي خدوا شنيتسل بالبطاطس وسمكة بالخضار، وشربوا معاهم كوباية نبيت أبيض. وبعدين سأل الجرسون الأكل طعمه كان إيه، والاتنين قالوا إن كل حاجة كانت ممتازة. وفي الآخر طلب طارق الفاتورة ودفع بالكارت، مع إنه كان نفسه يدفع كاش."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Für den Geburtstag seiner Mutter reservierte Tarek zwei Wochen vorher einen Tisch für zwei Personen in einem kleinen italienischen Restaurant in Nürnberg.",
+          "translationAr": "لعيد ميلاد أمه حجز طارق قبلها بأسبوعين ترابيزة لشخصين في مطعم إيطالي صغير في نورمبرغ.",
+          "keyItems": [
+            "طارق حجز قبل عيد ميلاد أمه بأسبوعين ترابيزة لشخصين في مطعم إيطالي صغير في نورمبرغ.",
+            "Für den Geburtstag بعد für بناخد Akkusativ، والفعل جه بعد المجرور على طول.",
+            "zwei Wochen vorher معناها «قبلها بأسبوعين»، وvorher بتيجي بعد المدة.",
+            "in einem kleinen italienischen Restaurant بعد in بناخد Dativ، والصفة خدت -en مرتين."
+          ],
+          "newExamples": [
+            {
+              "de": "Für den Geburtstag seines Vaters reservierte Karim drei Tage vorher einen Tisch für vier Personen in einem kleinen deutschen Restaurant in Leipzig.",
+              "ar": "لعيد ميلاد أبوه حجز كريم قبلها بتلات أيام ترابيزة لأربعة أشخاص في مطعم ألماني صغير في لايبزيغ.",
+              "focus": ""
+            },
+            {
+              "de": "Für den Geburtstag ihrer Schwester reservierte Mariam eine Woche vorher einen Tisch für sechs Personen in einem großen libanesischen Restaurant in Berlin.",
+              "ar": "لعيد ميلاد أختها حجزت مريم قبلها بأسبوع ترابيزة لستة أشخاص في مطعم لبناني كبير في برلين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am Abend fragte der Kellner, ob sie lieber am Fenster oder in der Nähe der Küche sitzen wollten, und Tarek antwortete, dass ein Platz am Fenster schöner wäre.",
+          "translationAr": "وبالليل سأل الجرسون إذا كانوا يحبوا يقعدوا عند الشباك ولا قريب من المطبخ، وطارق رد إن مكان عند الشباك هيبقى أحلى.",
+          "keyItems": [
+            "بالليل الجرسون سألهم عايزين يقعدوا عند الشباك ولا جنب المطبخ، وطارق قال إن القعدة عند الشباك أحلى.",
+            "ob بتعمل سؤال غير مباشر، والفعل sitzen wollten راح لآخر الجملة.",
+            "am Fenster معناها «عند الشباك»، وam = an + dem في Dativ.",
+            "wäre شكل مؤدب من sein، ومعناها «هيبقى / كان هيبقى»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend fragte der Kellner, ob sie lieber draußen oder im Saal sitzen wollten, und Sara antwortete, dass ein Platz draußen schöner wäre.",
+              "ar": "بالليل سأل الجرسون إذا كانوا يحبوا يقعدوا بره ولا في الصالة، وسارة ردت إن القعدة بره أحلى.",
+              "focus": ""
+            },
+            {
+              "de": "Am Mittag fragte die Verkäuferin, ob er lieber am Fenster oder an der Tür sitzen wollte, und Omar antwortete, dass ein Platz an der Tür besser wäre.",
+              "ar": "بالضهر سألت البياعة إذا كان يحب يقعد عند الشباك ولا عند الباب، وعمر رد إن القعدة عند الباب أحسن.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Als Vorspeise hätte er gern einen Salat gehabt, aber seine Mutter bestellte lieber eine Tomatensuppe.",
+          "translationAr": "وكبداية كان نفسه في سلطة، لكن أمه طلبت شوربة طماطم.",
+          "keyItems": [
+            "كأول طبق كان نفسه في سلطة، لكن أمه طلبت شوربة طماطم أحسن.",
+            "hätte gern … gehabt شكل مؤدب جدًا للطلب، وبيستخدم Konjunktiv II.",
+            "Als Vorspeise في الأول، فالفعل hätte جه بعده.",
+            "lieber معناها «أفضل»، وaber بتوضح إن الطلبين مختلفين."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Vorspeise hätte sie gern eine Suppe gehabt, aber ihr Mann bestellte lieber einen Salat.",
+              "ar": "كبداية كان نفسها في شوربة، لكن جوزها طلب سلطة أفضل.",
+              "focus": ""
+            },
+            {
+              "de": "Als Vorspeise hätte er gern einen Fisch gehabt, aber seine Tochter bestellte lieber eine Nudelsuppe.",
+              "ar": "كبداية كان نفسه في سمك، لكن بنته طلبت شوربة مكرونة أفضل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Zum Hauptgericht nahmen sie ein Schnitzel mit Kartoffeln und einen Fisch mit Gemüse, dazu tranken sie ein Glas Weißwein.",
+          "translationAr": "وللطبق الرئيسي خدوا شنيتسل بالبطاطس وسمكة بالخضار، وشربوا معاهم كوباية نبيت أبيض.",
+          "keyItems": [
+            "للطبق الرئيسي طلبوا شنيتسل بالبطاطس وسمكة بالخضار، وشربوا معاهم كوباية نبيت أبيض.",
+            "Zum Hauptgericht = zu + dem، وبعد zu بناخد Dativ.",
+            "einen Fisch مذكر في Akkusativ، وein Schnitzel محايد ما بيتغيّرش.",
+            "dazu معناها «مع كده / بالإضافة لكده»، وبتيجي في أول الجملة التانية."
+          ],
+          "newExamples": [
+            {
+              "de": "Zum Hauptgericht nahmen sie ein Steak mit Kartoffeln und einen Salat mit Käse, dazu tranken sie ein Glas Wasser.",
+              "ar": "للطبق الرئيسي خدوا ستيك بالبطاطس وسلطة بالجبنة، وشربوا معاهم كوباية مياه.",
+              "focus": ""
+            },
+            {
+              "de": "Zum Hauptgericht nahm er eine Suppe mit Brot und einen Teller Nudeln, dazu trank er ein Glas Saft.",
+              "ar": "للطبق الرئيسي خد شوربة بالعيش وطبق مكرونة، وشرب معاهم كوباية عصير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Der Kellner fragte später, wie das Essen geschmeckt habe, und beide sagten, dass alles ausgezeichnet war.",
+          "translationAr": "وبعدين سأل الجرسون الأكل طعمه كان إيه، والاتنين قالوا إن كل حاجة كانت ممتازة.",
+          "keyItems": [
+            "بعد شوية الجرسون سألهم الأكل كان طعمه إيه، والاتنين قالوا إن كل حاجة كانت ممتازة.",
+            "wie das Essen geschmeckt habe سؤال غير مباشر، والفعل راح لآخر الجملة.",
+            "geschmeckt هو التصريف التاني من schmecken في الماضي المركب.",
+            "beide معناها «الاتنين»، وبتيجي قبل الفعل في الموضع الأول."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Kellnerin fragte später, wie der Kuchen geschmeckt habe, und beide sagten, dass alles sehr gut war.",
+              "ar": "بعد شوية سألت الجرسونة الكيك طعمه كان إيه، والاتنين قالوا إن كل حاجة كانت حلوة جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Der Verkäufer fragte später, wie das Brot geschmeckt habe, und alle sagten, dass es frisch und lecker war.",
+              "ar": "بعد شوية سأل البياع العيش طعمه كان إيه، وكلهم قالوا إنه كان طازة ولذيذ.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende bat Tarek um die Rechnung und bezahlte mit Karte, obwohl er lieber bar bezahlt hätte.",
+          "translationAr": "وفي الآخر طلب طارق الفاتورة ودفع بالكارت، مع إنه كان نفسه يدفع كاش.",
+          "keyItems": [
+            "في الآخر طلب الفاتورة ودفع بالكارت، مع إنه كان نفسه يدفع كاش.",
+            "bitten um معناها «يطلب حاجة»، والاسم بعدها في Akkusativ.",
+            "mit Karte بعد mit بناخد Dativ، وهنا Karte من غير أداة.",
+            "hätte bezahlt شكل مؤدب للماضي، وبيعبر عن رغبة ما حصلتش."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende bat Sara um die Rechnung und bezahlte bar, obwohl sie lieber mit Karte bezahlt hätte.",
+              "ar": "في الآخر طلبت سارة الفاتورة ودفعت كاش، مع إنها كانت نفسها تدفع بالكارت.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende bat der Gast um ein Glas Wasser und bezahlte mit Karte, obwohl er lieber bar bezahlt hätte.",
+              "ar": "في الآخر طلب الزبون كوباية مياه ودفع بالكارت، مع إنه كان نفسه يدفع كاش.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### reservieren — يحجز\n- **Synonyme:** buchen, freihalten\n- **Beispiel:** Tarek reservierte zwei Wochen vorher einen Tisch für zwei Personen.\n\n##### die Vorspeise — أول طبق\n- **Erklärung:** das kleine Gericht vor dem Hauptgericht\n- **Beispiel:** Als Vorspeise hätte er gern einen Salat gehabt.\n\n##### das Hauptgericht — الطبق الرئيسي\n- **Erklärung:** das große Gericht in der Mitte des Essens\n- **Beispiel:** Zum Hauptgericht nahmen sie ein Schnitzel mit Kartoffeln.\n\n##### die Speisekarte — قائمة الأكل\n- **Erklärung:** die Liste mit allen Gerichten und Preisen im Restaurant\n- **Beispiel:** Der Kellner brachte ihnen die Speisekarte.\n\n##### die Rechnung — الفاتورة\n- **Synonyme:** die Abrechnung, die Zeche\n- **Beispiel:** Am Ende bat Tarek um die Rechnung.\n\n##### schmecken — يكون طعمه حلو\n- **Erklärung:** einen bestimmten Geschmack haben\n- **Beispiel:** Der Kellner fragte, wie das Essen geschmeckt habe.\n\n##### ausgezeichnet — ممتاز\n- **Synonyme:** hervorragend, sehr gut\n- **Beispiel:** Beide sagten, dass alles ausgezeichnet war.\n\n##### die Nähe — القرب\n- **Erklärung:** der kurze Abstand zu etwas\n- **Beispiel:** Sie wollten nicht in der Nähe der Küche sitzen.\n\n##### der Platz — المكان\n- **Synonyme:** die Stelle, der Sitzplatz\n- **Beispiel:** Ein Platz am Fenster wäre schöner.\n\n##### die Küche — المطبخ\n- **Erklärung:** der Raum im Restaurant, in dem gekocht wird\n- **Beispiel:** Sie wollten nicht in der Nähe der Küche sitzen.\n\n##### die Person — الشخص\n- **Erklärung:** ein Mensch, hier für die Zahl der Gäste\n- **Beispiel:** Er reservierte einen Tisch für zwei Personen.\n\n##### mit Karte bezahlen — يدفع بالكارت\n- **Erklärung:** mit EC-Karte oder Kreditkarte bezahlen\n- **Beispiel:** Am Ende bezahlte Tarek mit Karte.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Tisch reservieren | يحجز ترابيزة |\n| einen Tisch für zwei Personen | ترابيزة لشخصين |\n| am Fenster sitzen | يقعد عند الشباك |\n| Platz nehmen | يقعد |\n| etwas bestellen | يطلب حاجة |\n| die Speisekarte bringen | يجيب قائمة الأكل |\n| als Vorspeise | كطبق أول |\n| zum Hauptgericht | كطبق رئيسي |\n| Wie schmeckt das? | طعمه إيه؟ |\n| Guten Appetit! | بالهنا والشفا |\n| um die Rechnung bitten | يطلب الفاتورة |\n| mit Karte bezahlen | يدفع بالكارت |\n| bar bezahlen | يدفع كاش |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | ein kleines Restaurant |\n| italienisch | إيطالي | ein italienisches Restaurant |\n| schön | حلو | ein schöner Platz |\n| frei | فاضي | der Tisch ist frei |\n| besetzt | محجوز | der Tisch ist besetzt |\n| freundlich | ودود | ein freundlicher Kellner |\n| ausgezeichnet | ممتاز | das Essen war ausgezeichnet |\n| köstlich | لذيذ جدًا | eine köstliche Suppe |\n| gemütlich | مريح | ein gemütliches Restaurant |\n| groß | كبير | ein großer Tisch |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- das kleine Restaurant (محايد، Nominativ ← -e)\n- der freundliche Kellner (مذكر، Nominativ ← -e)\n- die köstliche Suppe (مؤنث، Nominativ ← -e)\n- am kleinen Tisch (مذكر، Dativ ← -en)\n- den freien Platz (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein kleines Restaurant (محايد، Akkusativ ← -es)\n- ein freundlicher Kellner (مذكر، Nominativ ← -er)\n- eine köstliche Suppe (مؤنث، Akkusativ ← -e)\n- einen freien Tisch (مذكر، Akkusativ ← -en)\n- in einem kleinen italienischen Restaurant (محايد، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية.\n- freundliche Kellner (جمع، Nominativ ← -e)\n- köstliche Suppe (مؤنث، Nominativ ← -e)\n- mit warmem Wasser (محايد، Dativ ← -em)\n- frische Kartoffeln (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة + *-er* + *als* للمقارنة، و*am …-sten* لأعلى درجة.\n- schön ← schöner ← am schönsten\n- gut ← besser ← am besten\n- Ein Platz am Fenster wäre schöner. (القعدة عند الشباك هتبقى أحلى)\n- Dieses Restaurant ist das beste in der Stadt. (المطعم ده أحسن واحد في المدينة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Höfliche Wünsche: hätte gern, wäre, könnte\nعشان تطلب بأدب في المطعم، بنستخدم Konjunktiv II. أشهر الصيغ: *hätte gern* (نفسي في)، *wäre* (هيبقى)، *könnte* (أقدر).\n- Ich hätte gern ein Schnitzel. — نفسي في شنيتسل.\n- Ich hätte gern die Rechnung. — عايز الفاتورة لو سمحت.\n- Ein Tisch am Fenster wäre schöner. — ترابيزة عند الشباك هتبقى أحلى.\n- Könnten Sie mir bitte die Speisekarte bringen? — تقدر تجيبلي قائمة الأكل لو سمحت؟\n- Ich möchte lieber draußen sitzen. — أفضّل أقعد بره.\n**Hinweis:** *Ich hätte gern* أرقى من *Ich will*، و*Ich möchte* في النص بينهم.\n\n##### B. Wechselpräpositionen: Wo? und Wohin?\n*in, an, auf, über, unter, vor, hinter, neben, zwischen* بتاخد Dativ لو المكان ثابت (Wo?) وAkkusativ لو فيه حركة (Wohin?).\n- Er sitzt am Fenster. — قاعد عند الشباك. (Wo? ← Dativ)\n- Er geht ans Fenster. — بيروح عند الشباك. (Wohin? ← Akkusativ)\n- Sie sitzen in der Nähe der Küche. — قاعدين قريب من المطبخ. (Wo? ← Dativ)\n- Sie gehen in den Garten. — رايحين الجنينة. (Wohin? ← Akkusativ)\n**Hinweis:** *am* = an + dem، *ans* = an + das، *im* = in + dem، *ins* = in + das.\n\n##### C. Indirekte Fragen mit ob\nلو السؤال من غير أداة استفهام، بنستخدم *ob* (هل / إذا كان)، والفعل بيروح لآخر الجملة.\n- Der Kellner fragte, ob sie am Fenster sitzen wollten. — الجرسون سأل إذا كانوا عايزين يقعدوا عند الشباك.\n- Ich weiß nicht, ob der Tisch noch frei ist. — مش عارف الترابيزة لسه فاضية ولا لأ.\n- Können Sie mir sagen, ob Sie heute geöffnet haben? — تقدر تقولي إنتوا فاتحين النهارده؟\n**Hinweis:** بعد *ob* الفعل في الآخر، زي *dass* بالظبط. والفاصلة قبلها واجبة.\n\n##### D. Verben mit Dativ\nبعض الأفعال في المطعم بتاخد مفعولين: شخص في Dativ + حاجة في Akkusativ. زي *bringen, empfehlen, geben, zeigen, bestellen (jemandem etwas)*.\n- Der Kellner bringt uns die Speisekarte. — الجرسون بيجيب لنا قائمة الأكل.\n- Er empfiehlt mir den Fisch. — بينصحني بالسمك.\n- Ich gebe ihr mein Glas. — بديها الكوباية بتاعي.\n- Können Sie mir etwas empfehlen? — تقدر تنصحني بحاجة؟\n**Hinweis:** الشخص بييجي في Dativ (*mir, dir, ihm, ihr, uns, euch, ihnen*) والحاجة في Akkusativ."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich möchte gern einen Tisch für vier Personen reservieren. | عايز أحجز ترابيزة لأربعة أشخاص. |\n| Haben Sie reserviert? | إنتوا حاجزين؟ |\n| Ich habe einen Tisch für zwei Personen reserviert, auf den Namen Lange. | حاجز ترابيزة لشخصين باسم لانجه. |\n| Ich möchte lieber am Fenster sitzen. | أفضّل أقعد عند الشباك. |\n| Die Speisekarte, bitte. | قائمة الأكل لو سمحت. |\n| Was möchten Sie essen? | تحب تاكل إيه؟ |\n| Haben Sie schon gewählt? | اخترتوا خلاص؟ |\n| Ich hätte gern ein Wiener Schnitzel. | نفسي في شنيتسل فييني. |\n| Ich nehme als Vorspeise den Salat. | هاخد السلطة كطبق أول. |\n| Ich esse als Hauptgericht Steak mit Kartoffeln. | هاخد ستيك بالبطاطس كطبق رئيسي. |\n| Ich trinke ein Glas Weißwein. | هشرب كوباية نبيت أبيض. |\n| Wie schmeckt das Schnitzel? – Es schmeckt sehr gut. | الشنيتسل طعمه إيه؟ – طعمه حلو جدًا. |\n| Hat es Ihnen geschmeckt? | الأكل عجبكم؟ |\n| Das Essen war hervorragend. | الأكل كان ممتاز. |\n| Kann ich bitte noch etwas Salz haben? | ممكن شوية ملح كمان؟ |\n| Guten Appetit! – Danke, gleichfalls. | بالهنا والشفا. – شكرًا، وأنت كمان. |\n| Prost! / Zum Wohl! | في صحتك! |\n| Wir möchten dann zahlen. | عايزين نحاسب بقى. |\n| Zahlen Sie zusammen oder getrennt? | مع بعض ولا كل واحد لوحده؟ |\n| Die Rechnung bitte. | الفاتورة لو سمحت. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Tarek sucht einen neuen Job als Kellner in Nürnberg.\nB. Tarek lädt seine Mutter zum Geburtstag ins Restaurant ein und beschreibt den Abend.\nC. Tarek kocht für den Geburtstag seiner Mutter zu Hause.\nD. Tarek möchte ein italienisches Restaurant in Nürnberg kaufen.\n\n##### Aufgabe 2: Detailfragen\n- Für wen und wann reserviert Tarek einen Tisch, und für wie viele Personen?\n- Was fragt der Kellner am Abend, und was antwortet Tarek?\n- Was möchte Tarek als Vorspeise, und was bestellt seine Mutter?\n- Was essen sie als Hauptgericht, und was trinken sie dazu?\n- Was fragt der Kellner später, und wie antworten die beiden?\n- Wie bezahlt Tarek am Ende, und wie hätte er lieber bezahlt?\n\n##### Context Clues\n- **reservierte** – من السياق: الفعل اللي عمله طارق قبل العيد بأسبوعين عشان يضمن ترابيزة.\n- **Vorspeise** – من السياق: أول حاجة بتتجاب قبل الطبق الرئيسي في المطعم.\n- **ausgezeichnet** – من السياق: كلمة مدح قوية قالها الاتنين عن الأكل.\n- **Rechnung** – من السياق: الورقة اللي بتطلبها في الآخر عشان تدفع."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Gehst du gern ins Restaurant, und wie oft gehst du hin?\n- Welches Restaurant in deiner Stadt kannst du empfehlen?\n- Was bestellst du meistens als Vorspeise?\n- Sitzt du lieber am Fenster, draußen oder in der Nähe der Küche?\n- Was machst du, wenn das Essen nicht gut ist?\n- Bezahlst du lieber bar oder mit Karte?\n- Wie feierst du normalerweise deinen Geburtstag?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Abend im Restaurant. Wo warst du, mit wem, und was war der Anlass? Was hast du bestellt, wie hat es geschmeckt, und wie hast du bezahlt? Benutze mindestens zwei höfliche Formen mit *hätte gern* oder *könnte*, einen Satz mit einer Wechselpräposition im Dativ und einen im Akkusativ.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن ليلة في مطعم. كنت فين، ومع مين، والمناسبة كانت إيه؟ طلبت إيه، وطعمه كان إيه، ودفعت إزاي؟ استخدم على الأقل اتنين من الصيغ المؤدبة زي *hätte gern* أو *könnte*، وجملة واحدة بحرف جر مكاني في Dativ وجملة في Akkusativ.\n\n##### Hilfreiche Sätze\n- Ich möchte gern einen Tisch für ... reservieren.\n- Ich hätte gern ... als Vorspeise.\n- Als Hauptgericht nehme ich ... .\n- Könnten Sie mir bitte ... bringen?\n- Das Essen war ausgezeichnet.\n- Ich möchte lieber am Fenster sitzen.\n- Wir möchten dann zahlen, bitte.\n- Zahlen Sie zusammen oder getrennt?\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Vorspeise“?",
+          "options": [
+            "الطبق الرئيسي",
+            "أول طبق",
+            "الحلو",
+            "الفاتورة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "أول طبق"
+        },
+        {
+          "questionDe": "Was bedeutet „reservieren“?",
+          "options": [
+            "يحجز",
+            "يطلب",
+            "يدفع",
+            "ينصح"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يحجز"
+        },
+        {
+          "questionDe": "Was bedeutet „ausgezeichnet“?",
+          "options": [
+            "غالي",
+            "ممتاز",
+            "مليان",
+            "محجوز"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ممتاز"
+        },
+        {
+          "questionDe": "„Ich hätte gern ___ Salat.“",
+          "options": [
+            "ein",
+            "einen",
+            "einem",
+            "eines"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "einen"
+        },
+        {
+          "questionDe": "„Er sitzt ___ Fenster.“",
+          "options": [
+            "ans",
+            "am",
+            "in",
+            "auf"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "am"
+        },
+        {
+          "questionDe": "„Er geht ___ Fenster.“",
+          "options": [
+            "am",
+            "ans",
+            "im",
+            "ins"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ans"
+        },
+        {
+          "questionDe": "„Der Kellner fragte, ___ sie am Fenster sitzen wollten.“",
+          "options": [
+            "dass",
+            "ob",
+            "weil",
+            "wie"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ob"
+        },
+        {
+          "questionDe": "„Der Kellner bringt ___ die Speisekarte.“",
+          "options": [
+            "wir",
+            "uns",
+            "unser",
+            "wir sind"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "uns"
+        },
+        {
+          "questionDe": "„Das Essen ___ sehr gut.“",
+          "options": [
+            "schmeckt",
+            "schmecken",
+            "schmeckst",
+            "schmecke"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "schmeckt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich möchte gern einen Tisch für zwei Personen reservieren.",
+            "Ich möchte gern reservieren einen Tisch für zwei Personen.",
+            "Ich möchte einen Tisch gern für zwei Personen reservieren möchten.",
+            "Ich gern möchte einen Tisch für zwei Personen reservieren."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich möchte gern einen Tisch für zwei Personen reservieren."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-06",
+    "subDe": "Im Restaurant",
+    "subAr": ""
+  }
+}

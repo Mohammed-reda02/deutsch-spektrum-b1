@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-07",
+  "titleDe": "Über ein Restaurant berichten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "das-kleine-lokal-am-fluss",
+      "titleDe": "Das kleine Lokal am Fluss",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Hana hat für die Zeitung ihres Sprachkurses einen kurzen Bericht über ein kleines Lokal in Heidelberg geschrieben, das direkt am Fluss liegt. Das Restaurant heißt „Zur alten Brücke“ und ist seit 1987 dienstags bis sonntags von 12 bis 23 Uhr geöffnet. Auf der Speisekarte stehen vor allem Gerichte mit Fisch, die aus der Region kommen. Der Kellner, der schon seit zwanzig Jahren dort arbeitet, hat die beiden Frauen freundlich begrüßt und ihnen den Lachs empfohlen. Das Essen, das sie probiert haben, war frisch und nicht zu teuer, obwohl die Preise in diesem Viertel eigentlich höher sind. Hana schreibt am Ende ihres Berichts, dass das Lokal ein Geheimtipp ist, den man unbedingt weiterempfehlen kann.",
+          "ar": "كتبت هنا لمجلة كورس اللغة بتاعها تقرير قصير عن مطعم صغير في هايدلبرغ، وهو على النهر على طول. المطعم اسمه «عند الكوبري القديم»، وفاتح من سنة 1987 من التلات للحد من 12 لـ23. وعلى قائمة الأكل فيه أكلات سمك بالأساس، وهي جاية من المنطقة. والجرسون، اللي شغال هناك من عشرين سنة، استقبل الستين بترحيب ونصحهم بالسلمون. والأكل اللي جرّبوه كان طازة ومش غالي أوي، مع إن الأسعار في الحي ده في الحقيقة أعلى. وفي آخر التقرير كتبت هنا إن المطعم ده حاجة ما تتفرطش، والواحد لازم ينصح بيه غيره."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Hana hat für die Zeitung ihres Sprachkurses einen kurzen Bericht über ein kleines Lokal in Heidelberg geschrieben, das direkt am Fluss liegt.",
+          "translationAr": "كتبت هنا لمجلة كورس اللغة بتاعها تقرير قصير عن مطعم صغير في هايدلبرغ، وهو على النهر على طول.",
+          "keyItems": [
+            "هنا كتبت تقرير قصير لمجلة كورس اللغة عن مطعم صغير في هايدلبرغ، والمطعم ده على النهر على طول.",
+            "das direkt am Fluss liegt جملة وصف بترجع على Lokal، والفعل liegt راح لآخرها.",
+            "hat … geschrieben ماضي مركب، وgeschrieben راح لآخر الجملة.",
+            "einen kurzen Bericht مذكر في Akkusativ، والصفة خدت -en."
+          ],
+          "newExamples": [
+            {
+              "de": "Karim hat für die Zeitung seiner Universität einen kurzen Bericht über ein kleines Café in Freiburg geschrieben, das direkt am Marktplatz liegt.",
+              "ar": "كتب كريم لمجلة جامعته تقرير قصير عن مقهى صغير في فرايبورغ، وهو على ساحة السوق على طول.",
+              "focus": ""
+            },
+            {
+              "de": "Mariam hat für die Zeitung ihres Kurses einen langen Bericht über ein kleines Hotel in Dresden geschrieben, das direkt an der Elbe liegt.",
+              "ar": "كتبت مريم لمجلة كورسها تقرير طويل عن فندق صغير في دريسدن، وهو على نهر الإلبه على طول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Das Restaurant heißt „Zur alten Brücke“ und ist seit 1987 dienstags bis sonntags von 12 bis 23 Uhr geöffnet.",
+          "translationAr": "المطعم اسمه «عند الكوبري القديم»، وفاتح من سنة 1987 من التلات للحد من 12 لـ23.",
+          "keyItems": [
+            "المطعم اسمه «عند الكوبري القديم»، وفاتح من سنة 1987، من التلات للحد، من 12 الضهر لـ11 بالليل.",
+            "seit 1987 بعد seit بناخد Dativ، والسنة هنا من غير أداة.",
+            "dienstags bis sonntags معناها «من التلات للحد» كل أسبوع.",
+            "geöffnet صفة جاية في الآخر مع ist، وبتوصف حالة المطعم."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Café heißt „Zum kleinen Garten“ und ist seit 2005 montags bis freitags von 8 bis 18 Uhr geöffnet.",
+              "ar": "المقهى اسمه «عند الجنينة الصغيرة»، وفاتح من سنة 2005 من الاتنين للجمعة من 8 لـ6.",
+              "focus": ""
+            },
+            {
+              "de": "Die Bäckerei heißt „Zur frischen Ecke“ und ist seit 1998 täglich von 6 bis 14 Uhr geöffnet.",
+              "ar": "الفرن اسمه «عند الناصية الطازة»، وفاتح من سنة 1998 كل يوم من 6 لـ2.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Auf der Speisekarte stehen vor allem Gerichte mit Fisch, die aus der Region kommen.",
+          "translationAr": "وعلى قائمة الأكل فيه أكلات سمك بالأساس، وهي جاية من المنطقة.",
+          "keyItems": [
+            "على قائمة الأكل أكتر حاجة أكلات سمك، والسمك ده جاي من المنطقة نفسها.",
+            "Auf der Speisekarte stehen … المكان في الأول، والفعل بعده، والفاعل في الآخر.",
+            "vor allem معناها «بالأساس / أهم حاجة»، وبتيجي قبل الاسم.",
+            "die aus der Region kommen جملة وصف للجمع Gerichte، والفعل في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf der Speisekarte stehen vor allem Gerichte mit Gemüse, die aus dem eigenen Garten kommen.",
+              "ar": "على قائمة الأكل أكتر حاجة أكلات خضار، وهي جاية من جنينتهم.",
+              "focus": ""
+            },
+            {
+              "de": "Auf der Speisekarte stehen vor allem Suppen und Salate, die jeden Morgen frisch gemacht werden.",
+              "ar": "على قائمة الأكل أكتر حاجة شوربات وسلطات، وبتتعمل طازة كل صبح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Der Kellner, der schon seit zwanzig Jahren dort arbeitet, hat die beiden Frauen freundlich begrüßt und ihnen den Lachs empfohlen.",
+          "translationAr": "والجرسون، اللي شغال هناك من عشرين سنة، استقبل الستين بترحيب ونصحهم بالسلمون.",
+          "keyItems": [
+            "الجرسون اللي شغال هناك من عشرين سنة استقبل الستين بترحيب، ونصحهم ياخدوا السلمون.",
+            "der schon seit zwanzig Jahren dort arbeitet جملة وصف جوه الجملة، والفعل arbeitet في الآخر.",
+            "ihnen den Lachs empfohlen: ihnen Dativ (لهم) وden Lachs Akkusativ (السلمون).",
+            "begrüßt وempfohlen الاتنين في الآخر، لأن الفعل المساعد hat واخد الموضع التاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Kellnerin, die schon seit zehn Jahren dort arbeitet, hat die Gäste freundlich begrüßt und ihnen den Fisch empfohlen.",
+              "ar": "الجرسونة اللي شغالة هناك من عشر سنين استقبلت الزباين بترحيب ونصحتهم بالسمك.",
+              "focus": ""
+            },
+            {
+              "de": "Der Koch, der seit fünf Jahren im Lokal arbeitet, hat uns die Suppe empfohlen und ein Glas Wasser gebracht.",
+              "ar": "الطباخ اللي شغال في المطعم من خمس سنين نصحنا بالشوربة وجاب لنا كوباية مياه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Das Essen, das sie probiert haben, war frisch und nicht zu teuer, obwohl die Preise in diesem Viertel eigentlich höher sind.",
+          "translationAr": "والأكل اللي جرّبوه كان طازة ومش غالي أوي، مع إن الأسعار في الحي ده في الحقيقة أعلى.",
+          "keyItems": [
+            "الأكل اللي جرّبوه كان طازة وسعره معقول، مع إن الأسعار في الحي ده فعلاً أعلى من كده.",
+            "das sie probiert haben جملة وصف لـdas Essen، والفعل haben في الآخر.",
+            "nicht zu teuer معناها «مش غالي أوي»، وzu قبل الصفة بتخفّف المدح أو الذم.",
+            "eigentlich معناها «في الحقيقة»، وبتدي إحساس المفاجأة."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Brot, das sie gebacken haben, war frisch und nicht zu süß, obwohl der Zucker in diesem Rezept eigentlich mehr ist.",
+              "ar": "العيش اللي عملوه كان طازة ومش حلو أوي، مع إن السكر في الوصفة دي فعلاً أكتر.",
+              "focus": ""
+            },
+            {
+              "de": "Der Kaffee, den er bestellt hat, war warm und nicht zu stark, obwohl die Kaffeemaschine in diesem Café eigentlich stärker ist.",
+              "ar": "القهوة اللي طلبها كانت سخنة ومش تقيلة أوي، مع إن ماكينة القهوة في المقهى ده فعلاً أقوى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Hana schreibt am Ende ihres Berichts, dass das Lokal ein Geheimtipp ist, den man unbedingt weiterempfehlen kann.",
+          "translationAr": "وفي آخر التقرير كتبت هنا إن المطعم ده حاجة ما تتفرطش، والواحد لازم ينصح بيه غيره.",
+          "keyItems": [
+            "في آخر التقرير كتبت هنا إن المطعم ده كنز مش معروف، والواحد لازم ينصح بيه الناس.",
+            "dass das Lokal ein Geheimtipp ist جملة ثانوية، والفعل ist في الآخر.",
+            "den man unbedingt weiterempfehlen kann جملة وصف لـGeheimtipp، وفيها man والفعل الناقص في الآخر.",
+            "weiterempfehlen فعل منفصل، والبادئة weiter في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara schreibt am Ende ihres Berichts, dass das Café ein Geheimtipp ist, den man unbedingt weiterempfehlen kann.",
+              "ar": "سارة كتبت في آخر تقريرها إن المقهى ده كنز مش معروف، والواحد لازم ينصح بيه الناس.",
+              "focus": ""
+            },
+            {
+              "de": "Der Kellner sagt am Ende des Gesprächs, dass die Suppe ein Geheimtipp ist, die man unbedingt probieren muss.",
+              "ar": "الجرسون قال في آخر الكلام إن الشوربة حاجة ما تتفرطش، والواحد لازم يجرّبها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Bericht — التقرير\n- **Synonyme:** die Reportage, der Artikel\n- **Beispiel:** Hana hat einen kurzen Bericht über ein kleines Lokal geschrieben.\n\n##### die Zeitung — الجريدة\n- **Erklärung:** gedruckte Nachrichten auf Papier, die jeden Tag erscheinen\n- **Beispiel:** Sie schrieb den Bericht für die Zeitung ihres Sprachkurses.\n\n##### das Lokal — المطعم / المكان\n- **Synonyme:** das Restaurant, die Gaststätte\n- **Beispiel:** Das kleine Lokal liegt direkt am Fluss.\n\n##### geöffnet — فاتح\n- **Synonyme:** offen, auf\n- **Beispiel:** Das Restaurant ist dienstags bis sonntags von 12 bis 23 Uhr geöffnet.\n\n##### das Gericht — الطبق\n- **Synonyme:** die Speise, das Essen\n- **Beispiel:** Auf der Speisekarte stehen vor allem Gerichte mit Fisch.\n\n##### die Region — المنطقة\n- **Synonyme:** die Gegend, die Umgebung\n- **Beispiel:** Die Gerichte kommen aus der Region.\n\n##### begrüßen — يرحّب\n- **Synonyme:** willkommen heißen, grüßen\n- **Beispiel:** Der Kellner hat die beiden Frauen freundlich begrüßt.\n\n##### empfehlen — ينصح بـ\n- **Synonyme:** raten, ans Herz legen\n- **Beispiel:** Er hat ihnen den Lachs empfohlen.\n\n##### der Geheimtipp — مكان مميز محدش يعرفه\n- **Erklärung:** ein guter Ort, den nur wenige Leute kennen\n- **Beispiel:** Das Lokal ist ein Geheimtipp.\n\n##### weiterempfehlen — ينصح بيه لغيره\n- **Erklärung:** anderen sagen, dass etwas gut ist\n- **Beispiel:** Man kann das Lokal unbedingt weiterempfehlen.\n\n##### die Brücke — الكوبري\n- **Erklärung:** ein Bau über einen Fluss oder eine Straße\n- **Beispiel:** Das Restaurant heißt „Zur alten Brücke“.\n\n##### eigentlich — في الأصل / فعليًا\n- **Synonyme:** ursprünglich, normalerweise\n- **Beispiel:** Die Preise sind in diesem Viertel eigentlich höher.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Bericht schreiben | يكتب تقرير |\n| direkt am Fluss liegen | يقع على النهر على طول |\n| geöffnet sein | يكون فاتح |\n| von 12 bis 23 Uhr | من 12 لـ23 |\n| auf der Speisekarte stehen | مكتوب على قائمة الأكل |\n| Gerichte mit Fisch | أكلات سمك |\n| aus der Region kommen | جاي من المنطقة |\n| jemanden begrüßen | يرحّب بحد |\n| jemandem etwas empfehlen | ينصح حد بحاجة |\n| etwas weiterempfehlen | ينصح بحاجة لغيره |\n| ein Geheimtipp sein | يكون كنز مش معروف |\n| nicht zu teuer | مش غالي أوي |\n| vor allem | بالأساس |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | ein kleines Lokal |\n| direkt | على طول | direkt am Fluss |\n| alt | قديم | zur alten Brücke |\n| geöffnet | فاتح | das Lokal ist geöffnet |\n| freundlich | ودود | freundlich begrüßt |\n| frisch | طازة | das Essen war frisch |\n| teuer | غالي | nicht zu teuer |\n| hoch | عالي | die Preise sind höher |\n| gemütlich | مريح | eine gemütliche Atmosphäre |\n| ruhig | هادي | ein ruhiges Viertel |\n| beliebt | محبوب | ein beliebtes Lokal |\n| empfehlenswert | يستحق النصيحة | sehr empfehlenswert |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- das kleine Lokal (محايد، Nominativ ← -e)\n- der freundliche Kellner (مذكر، Nominativ ← -e)\n- die frische Suppe (مؤنث، Nominativ ← -e)\n- zur alten Brücke (مؤنث، Dativ ← -en)\n- in diesem ruhigen Viertel (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein kleines Lokal (محايد، Akkusativ ← -es)\n- einen kurzen Bericht (مذكر، Akkusativ ← -en)\n- eine gemütliche Atmosphäre (مؤنث، Akkusativ ← -e)\n- einen frischen Lachs (مذكر، Akkusativ ← -en)\n- in einem kleinen Lokal (محايد، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية.\n- frische Gerichte (جمع، Nominativ ← -e)\n- mit warmem Brot (محايد، Dativ ← -em)\n- guter Fisch (مذكر، Nominativ ← -er)\n- aus der Region (بدون صفة)\n\n**4. المقارنة (Komparativ):** الصفة + *-er* + *als*، و*am …-sten* لأعلى درجة. الصفات القصيرة بتاخد Umlaut.\n- hoch ← höher ← am höchsten\n- teuer ← teurer ← am teuersten\n- gut ← besser ← am besten\n- Die Preise in diesem Viertel sind eigentlich höher. (الأسعار في الحي ده فعلاً أعلى)\n- Das ist das beste Lokal am Fluss. (ده أحسن مطعم على النهر)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Relativsätze mit der, die, das\nجملة الوصف بتوضح الاسم اللي قبلها. أداة الوصف بتاخد جنس الاسم وعدده، وحالتها بتيجي من شغلها في الجملة الوصفية.\n- Das Lokal, das am Fluss liegt, ist klein. — المطعم اللي على النهر صغير. (das ← Lokal، فاعل)\n- Der Kellner, der dort arbeitet, ist freundlich. — الجرسون اللي شغال هناك ودود. (der ← Kellner، فاعل)\n- Das Essen, das wir probiert haben, war frisch. — الأكل اللي جرّبناه كان طازة. (das ← Essen، مفعول بيه)\n- Der Lachs, den er empfohlen hat, war lecker. — السلمون اللي نصح بيه كان لذيذ. (den ← Lachs، مفعول بيه مذكر)\n**Hinweis:** في Akkusativ المذكر *der → den*، وده أهم تغيير في جملة الوصف. الفعل بيروح لآخر الجملة الوصفية.\n\n##### B. seit, von ... bis, dienstags\n*seit* بتيجي مع Dativ وبتقول من إمتى الحاجة مستمرة. *von … bis* بتحدد البداية والنهاية. وأيام الأسبوع مع *-s* بتعني «كل يوم …».\n- seit 1987 — من سنة 1987\n- seit zwanzig Jahren — من عشرين سنة\n- von 12 bis 23 Uhr — من 12 لـ23\n- dienstags bis sonntags — من التلات للحد\n- täglich / jeden Tag — كل يوم\n**Hinweis:** *seit* بتيجي مع الحاضر في الألماني، حتى لو الحكاية بدأت في الماضي: *Ich arbeite seit 2019 hier.*\n\n##### C. Passiv Präsens\nلو المهم الحكاية نفسها مش اللي عملها، بنستخدم *werden* + التصريف التاني. شائع جدًا في وصف المطاعم.\n- Die Gerichte werden jeden Morgen frisch gemacht. — الأكلات بتتعمل طازة كل صبح.\n- Der Fisch wird aus der Region geliefert. — السمك بيتوّرد من المنطقة.\n- Hier wird noch mit der Hand gekocht. — هنا لسه بيطبخوا بالإيد.\n**Hinweis:** *werden* بتتصرف حسب الفاعل: *wird* للمفرد و*werden* للجمع.\n\n##### D. Beschreiben: stehen, es gibt, vor allem\nفي وصف المطعم بنستخدم *stehen* مع قائمة الأكل، و*es gibt* للحاجات الموجودة، و*vor allem* للأهم.\n- Auf der Speisekarte stehen viele Fischgerichte. — على قائمة الأكل أكلات سمك كتير.\n- Es gibt auch Gerichte ohne Fleisch. — فيه كمان أكلات من غير لحمة.\n- Vor allem die Suppe ist sehr gut. — الشوربة بالأساس حلوة جدًا.\n- Am Wochenende gibt es immer einen Nachtisch. — في الويك إند دايمًا فيه حلو.\n**Hinweis:** *stehen* هنا بمعنى «مكتوب»، والفاعل بييجي بعد الفعل في الترتيب المقلوب."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Das Restaurant heißt ... | المطعم اسمه ... |\n| Es ist dienstags bis sonntags von 12 bis 23 Uhr geöffnet. | فاتح من التلات للحد من 12 لـ23. |\n| Man kann dort leckere Schnitzel essen. | الواحد يقدر ياكل هناك شنيتسل لذيذ. |\n| Auf der Speisekarte stehen Gerichte mit Schnitzel. | على قائمة الأكل أكلات بالشنيتسل. |\n| Das Lokal liegt direkt am Fluss. | المطعم على النهر على طول. |\n| Ich kann das Restaurant sehr empfehlen. | أنصح بالمطعم ده جدًا. |\n| Das Essen war ausgezeichnet. | الأكل كان ممتاز. |\n| Die Preise sind nicht zu hoch. | الأسعار مش عالية أوي. |\n| Der Kellner war sehr freundlich. | الجرسون كان ودود جدًا. |\n| Die Atmosphäre ist ruhig und gemütlich. | الجو هادي ومريح. |\n| Das ist ein echter Geheimtipp. | ده كنز مش معروف بجد. |\n| Man sollte unbedingt reservieren. | الواحد لازم يحجز. |\n| Für zwei Personen braucht man einen Tisch am Fenster. | لشخصين محتاجين ترابيزة عند الشباك. |\n| Ich schreibe einen kurzen Bericht über das Lokal. | بكتب تقرير قصير عن المطعم. |\n| Am Wochenende ist es oft voll. | في الويك إند بيكون مليان كتير. |\n| Das Lokal ist seit 1987 geöffnet. | المطعم فاتح من سنة 1987. |\n| Ich war zum ersten Mal dort. | كنت هناك لأول مرة. |\n| Ich komme gern wieder. | أحب أجي تاني. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Hana sucht einen Job als Kellnerin in einem Lokal in Heidelberg.\nB. Hana schreibt einen Bericht über ein kleines Lokal am Fluss und empfiehlt es weiter.\nC. Hana kocht zum ersten Mal in einem Restaurant für ihre Klasse.\nD. Hana vergleicht die Preise von zehn Restaurants in Heidelberg.\n\n##### Aufgabe 2: Detailfragen\n- Für wen und über was schreibt Hana einen Bericht?\n- Wie heißt das Lokal, und wo liegt es?\n- Seit wann ist das Lokal geöffnet, und an welchen Tagen?\n- Was steht vor allem auf der Speisekarte, und woher kommen die Gerichte?\n- Wer arbeitet seit zwanzig Jahren dort, und was hat er empfohlen?\n- Wie war das Essen, und was schreibt Hana am Ende ihres Berichts?\n\n##### Context Clues\n- **Geheimtipp** – من السياق: وصف في آخر التقرير لمطعم قليل الناس تعرفه، بس يستحق.\n- **geöffnet** – من السياق: الحالة اللي بتحددها مواعيد الأيام والساعات من 12 لـ23.\n- **begrüßt** – من السياق: أول حاجة عملها الجرسون لما الستين دخلوا.\n- **eigentlich** – من السياق: الكلمة اللي بتقول إن الواقع مختلف عن المتوقع."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welches Restaurant in deiner Stadt kannst du empfehlen, und warum?\n- Wie oft gehst du in ein Lokal, und mit wem?\n- Was ist dir wichtiger: das Essen, die Preise oder die Atmosphäre?\n- Warum gehst du nicht in ein bestimmtes Restaurant?\n- Wie sieht dein Lieblingsrestaurant aus, und was gibt es dort?\n- Schreibst du manchmal Bewertungen im Internet?\n- Wie feierst du gern besondere Tage: zu Hause oder im Restaurant?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten ein Restaurant, das du kennst. Wie heißt es, wo liegt es, und wann ist es geöffnet? Was gibt es dort, und was kostet es ungefähr? Benutze mindestens drei Relativsätze mit *der, die, das* und einen Satz mit *seit* oder *von … bis*.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين مطعم تعرفه. اسمه إيه، وفين، وفاتح إمتى؟ وفيه إيه، وبكام تقريبًا؟ استخدم على الأقل تلات جمل وصف (Relativsatz) بـ*der, die, das*، وجملة واحدة بـ*seit* أو *von … bis*.\n\n##### Hilfreiche Sätze\n- Das Restaurant, das ich empfehle, heißt ... .\n- Es liegt direkt ... und ist seit ... geöffnet.\n- Auf der Speisekarte stehen vor allem ... .\n- Der Kellner, der dort arbeitet, ist sehr freundlich.\n- Das Essen, das ich probiert habe, war ausgezeichnet.\n- Die Preise sind nicht zu hoch.\n- Ich kann es wirklich weiterempfehlen.\n- Am Wochenende sollte man reservieren.\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Speisekarte“?",
+          "options": [
+            "الفاتورة",
+            "قائمة الأكل",
+            "التقرير",
+            "المطعم"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "قائمة الأكل"
+        },
+        {
+          "questionDe": "Was bedeutet „empfehlen“?",
+          "options": [
+            "ينصح بـ",
+            "يطلب",
+            "يرحّب",
+            "يجرّب"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ينصح بـ"
+        },
+        {
+          "questionDe": "Was bedeutet „geöffnet“?",
+          "options": [
+            "مقفول",
+            "فاتح",
+            "مليان",
+            "غالي"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "فاتح"
+        },
+        {
+          "questionDe": "„Das Lokal, ___ am Fluss liegt, ist sehr klein.“",
+          "options": [
+            "der",
+            "die",
+            "das",
+            "den"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "das"
+        },
+        {
+          "questionDe": "„Der Kellner, ___ dort arbeitet, ist freundlich.“",
+          "options": [
+            "der",
+            "die",
+            "das",
+            "dem"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "„Der Lachs, ___ er empfohlen hat, war lecker.“",
+          "options": [
+            "der",
+            "den",
+            "dem",
+            "das"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "den"
+        },
+        {
+          "questionDe": "„Das Restaurant ist ___ 1987 geöffnet.“",
+          "options": [
+            "vor",
+            "für",
+            "seit",
+            "in"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "seit"
+        },
+        {
+          "questionDe": "„Die Gerichte ___ jeden Morgen frisch gemacht.“",
+          "options": [
+            "wird",
+            "werden",
+            "ist",
+            "sind"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "„Auf der Speisekarte ___ vor allem Fischgerichte.“",
+          "options": [
+            "steht",
+            "stehen",
+            "stehen es",
+            "ist"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "stehen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich kann das Restaurant sehr empfehlen.",
+            "Ich kann sehr empfehlen das Restaurant.",
+            "Ich das Restaurant kann sehr empfehlen.",
+            "Ich kann empfehlen sehr das Restaurant."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich kann das Restaurant sehr empfehlen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-07",
+    "subDe": "Über ein Restaurant berichten",
+    "subAr": ""
+  }
+}

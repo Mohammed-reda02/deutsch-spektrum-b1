@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-17",
+  "titleDe": "Berufliche Korrespondenz",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "eine-e-mail-an-die-neue-chefin",
+      "titleDe": "Eine E-Mail an die neue Chefin",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Sehr geehrte Frau Berger, da Sie seit dem ersten März unsere Abteilung leiten, möchte ich mich kurz bei Ihnen vorstellen. Obwohl wir uns schon zweimal auf dem Flur gesehen haben, hatten wir leider noch keine Zeit für ein persönliches Gespräch. Deshalb schreibe ich Ihnen heute und möchte Ihnen unseren aktuellen Stand beim Projekt Sonne erklären. Weil zwei Kolleginnen krank geworden sind, hat sich unsere Arbeit in den letzten Wochen leider verzögert. Trotzdem konnten wir alle wichtigen Termine einhalten, weil das Team sehr flexibel reagiert hat. Ich würde mich über eine kurze Antwort freuen und schlage ein Treffen am Donnerstag um zehn Uhr vor.",
+          "ar": "عزيزتي السيدة بيرغر، بما إن حضرتك بتديري قسمنا من أول مارس، حبيت أعرّفك بنفسي باختصار. ورغم إننا شفنا بعض مرتين في الممر، للأسف ما كانش عندنا وقت لمقابلة شخصية. عشان كده بكتبلك النهارده، وحبيت أشرحلك وضعنا الحالي في مشروع «الشمس». ولأن زميلتين تعبوا، شغلنا اتأخر شوية في الأسابيع اللي فاتت. ورغم كده عرفنا نحافظ على كل المواعيد المهمة، لأن الفريق تعامل بمرونة كبيرة. هكون سعيد برد قصير منك، وبقترح مقابلة يوم الخميس الساعة عشرة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Sehr geehrte Frau Berger, da Sie seit dem ersten März unsere Abteilung leiten, möchte ich mich kurz bei Ihnen vorstellen.",
+          "translationAr": "عزيزتي السيدة بيرغر، بما إن حضرتك بتديري قسمنا من أول مارس، حبيت أعرّفك بنفسي باختصار.",
+          "keyItems": [
+            "في أول الإيميل بنحيّي السيدة بيرغر، وبنقول إنها بقت مديرة القسم من مارس، وعشان كده عايز أعرّفها بنفسي.",
+            "Sehr geehrte Frau Berger هي التحية الرسمية في الإيميل، ومفيش بعدها علامة تعجب.",
+            "da جملة سبب، والفعل leiten في آخرها، وda أكتر رسمية من weil.",
+            "bei Ihnen داتيف مؤدب (حضرتك)، ومش bei dir."
+          ],
+          "newExamples": [
+            {
+              "de": "Sehr geehrter Herr Klein, da Sie seit Januar unser Team leiten, möchte ich mich kurz bei Ihnen vorstellen.",
+              "ar": "عزيزي الأستاذ كلاين، بما إن حضرتك بتدير فريقنا من يناير، حبيت أعرّفك بنفسي باختصار.",
+              "focus": ""
+            },
+            {
+              "de": "Sehr geehrte Frau Wolf, da Sie die neue Projektleiterin sind, möchte ich Ihnen kurz unsere Arbeit erklären.",
+              "ar": "عزيزتي السيدة فولف، بما إن حضرتك مديرة المشروع الجديدة، حبيت أشرحلك شغلنا باختصار.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Obwohl wir uns schon zweimal auf dem Flur gesehen haben, hatten wir leider noch keine Zeit für ein persönliches Gespräch.",
+          "translationAr": "ورغم إننا شفنا بعض مرتين في الممر، للأسف ما كانش عندنا وقت لمقابلة شخصية.",
+          "keyItems": [
+            "شفنا بعض مرتين في الممر، لكن لسه ما قدرناش نقعد ونتكلم بشكل شخصي.",
+            "Obwohl جملة تنازل (رغم إن)، والفعل gesehen haben في آخرها.",
+            "sich sehen فعل انعكاسي، وuns بيرجع على الاتنين.",
+            "leider بتحط الجملة في إطار مؤدب، مش مباشر."
+          ],
+          "newExamples": [
+            {
+              "de": "Obwohl wir schon oft telefoniert haben, hatten wir leider noch kein persönliches Treffen.",
+              "ar": "رغم إننا اتكلمنا في التليفون كتير، للأسف ما كانش عندنا مقابلة شخصية.",
+              "focus": ""
+            },
+            {
+              "de": "Obwohl sie viel gearbeitet hat, hat sie leider noch keine Antwort bekommen.",
+              "ar": "رغم إنها اشتغلت كتير، للأسف لسه ما وصلهاش رد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Deshalb schreibe ich Ihnen heute und möchte Ihnen unseren aktuellen Stand beim Projekt Sonne erklären.",
+          "translationAr": "عشان كده بكتبلك النهارده، وحبيت أشرحلك وضعنا الحالي في مشروع «الشمس».",
+          "keyItems": [
+            "بسبب كده بكتبلك النهارده، وعايز أشرحلك إحنا فين في المشروع.",
+            "Deshalb بتيجي في أول الجملة، وبعدها الفعل schreibe في المكان التاني والفاعل ich بعده.",
+            "Ihnen داتيف رسمي، ومعناها «لك حضرتك».",
+            "Stand معناها «الوضع الحالي / آخر تطور»، ومش معناها «مكان» هنا."
+          ],
+          "newExamples": [
+            {
+              "de": "Deshalb schreibe ich Ihnen heute und möchte Ihnen den aktuellen Stand beim Projekt Nord erklären.",
+              "ar": "عشان كده بكتبلك النهارده، وعايز أشرحلك وضع مشروع «الشمال» الحالي.",
+              "focus": ""
+            },
+            {
+              "de": "Deshalb informiere ich Sie heute und möchte Ihnen unsere neuen Pläne vorstellen.",
+              "ar": "عشان كده بخبرك النهارده، وعايز أقدملك خططنا الجديدة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Weil zwei Kolleginnen krank geworden sind, hat sich unsere Arbeit in den letzten Wochen leider verzögert.",
+          "translationAr": "ولأن زميلتين تعبوا، شغلنا اتأخر شوية في الأسابيع اللي فاتت.",
+          "keyItems": [
+            "اتنين من الزميلات مرضوا، وبسبب كده شغلنا اتأخر في الأسابيع الأخيرة.",
+            "Weil جملة سبب، والفعل geworden sind في آخرها.",
+            "sich verzögern فعل انعكاسي معناه «يتأخر»، والـ Partizip verzögert مش بياخد ge-.",
+            "in den letzten Wochen داتيف جمع، ومعناها «في الأسابيع الأخيرة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil zwei Kollegen krank geworden sind, hat sich das Projekt leider verzögert.",
+              "ar": "لأن زميلين مرضوا، المشروع اتأخر للأسف.",
+              "focus": ""
+            },
+            {
+              "de": "Weil der Computer kaputtgegangen ist, hat sich die Lieferung um drei Tage verzögert.",
+              "ar": "لأن الكمبيوتر باظ، التسليم اتأخر تلات أيام.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Trotzdem konnten wir alle wichtigen Termine einhalten, weil das Team sehr flexibel reagiert hat.",
+          "translationAr": "ورغم كده عرفنا نحافظ على كل المواعيد المهمة، لأن الفريق تعامل بمرونة كبيرة.",
+          "keyItems": [
+            "رغم التأخير، عرفنا نسلم في المواعيد المهمة، لأن الفريق اتصرف بمرونة.",
+            "Trotzdem في أول الجملة، فالفعل konnten في المكان التاني.",
+            "einhalten فعل منفصل في المضارع، وهنا جاي مع konnten في آخر الجملة.",
+            "reagieren auf فعل بياخد auf + أكوزاتيف، وهنا مستخدم بشكل عام."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotzdem konnten wir alle Kunden zufriedenstellen, weil das Team sehr schnell reagiert hat.",
+              "ar": "ورغم كده عرفنا نرضي كل العملاء، لأن الفريق رد بسرعة.",
+              "focus": ""
+            },
+            {
+              "de": "Trotzdem haben wir die Aufgabe geschafft, weil alle geholfen haben.",
+              "ar": "ورغم كده خلصنا المهمة، لأن الكل ساعد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Ich würde mich über eine kurze Antwort freuen und schlage ein Treffen am Donnerstag um zehn Uhr vor.",
+          "translationAr": "هكون سعيد برد قصير منك، وبقترح مقابلة يوم الخميس الساعة عشرة.",
+          "keyItems": [
+            "ياريت ترد عليا برد قصير، وبقترح نتقابل الخميس الساعة 10.",
+            "sich freuen über فعل انعكاسي بياخد über + أكوزاتيف.",
+            "würde ... freuen أسلوب مؤدب، مش طلب مباشر.",
+            "vorschlagen فعل منفصل: schlage ... vor، والبادئة vor في آخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Ich würde mich über eine schnelle Antwort freuen und schlage ein Treffen am Montag um neun Uhr vor.",
+              "ar": "هكون سعيد برد سريع، وبقترح مقابلة الاتنين الساعة تسعة.",
+              "focus": ""
+            },
+            {
+              "de": "Ich würde mich über Ihr Feedback freuen und schlage einen Termin nächste Woche vor.",
+              "ar": "هكون سعيد بتعليقك، وبقترح ميعاد الأسبوع الجاي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Abteilung — القسم\n- **Synonyme:** Bereich, Ressort\n- **Beispiel:** Sie leiten seit dem ersten März unsere Abteilung.\n\n##### leiten — يدير / يقود\n- **Synonyme:** führen, verantworten\n- **Beispiel:** Da Sie unsere Abteilung leiten, möchte ich mich vorstellen.\n\n##### der Flur — الكوريدور\n- **Erklärung:** der lange Gang in einem Gebäude\n- **Beispiel:** Wir haben uns schon zweimal auf dem Flur gesehen.\n\n##### persönlich — شخصي\n- **Synonyme:** direkt, von Angesicht zu Angesicht\n- **Beispiel:** Wir hatten leider noch keine Zeit für ein persönliches Gespräch.\n\n##### aktuell — الحالي\n- **Synonyme:** gegenwärtig, derzeitig\n- **Beispiel:** Ich möchte Ihnen unseren aktuellen Stand erklären.\n\n##### der Stand — الوضع الحالي\n- **Synonyme:** Situation, Lage\n- **Beispiel:** Ich erkläre Ihnen den aktuellen Stand beim Projekt Sonne.\n\n##### sich verzögern — يتأخر\n- **Synonyme:** später werden, sich verspäten\n- **Beispiel:** Unsere Arbeit hat sich in den letzten Wochen leider verzögert.\n\n##### einhalten — يلتزم بـ\n- **Erklärung:** einen Termin genau so machen, wie er geplant war\n- **Beispiel:** Trotzdem konnten wir alle wichtigen Termine einhalten.\n\n##### flexibel — مرن\n- **Synonyme:** anpassungsfähig, beweglich\n- **Beispiel:** Das Team hat sehr flexibel reagiert.\n\n##### reagieren — يتفاعل / يتصرف\n- **Synonyme:** antworten, handeln\n- **Beispiel:** Das Team hat auf die Krankheit flexibel reagiert.\n\n##### vorschlagen — يقترح\n- **Synonyme:** anbieten, empfehlen\n- **Beispiel:** Ich schlage ein Treffen am Donnerstag um zehn Uhr vor.\n\n##### sich freuen über — يفرح بـ\n- **Erklärung:** froh über etwas sein\n- **Beispiel:** Ich würde mich über eine kurze Antwort freuen.\n\n##### trotzdem — بالرغم من ذلك\n- **Synonyme:** dennoch, nichtsdestotrotz\n- **Beispiel:** Trotzdem konnten wir alle wichtigen Termine einhalten.\n\n##### obwohl — رغم أن\n- **Synonyme:** obgleich\n- **Beispiel:** Obwohl wir uns zweimal gesehen haben, hatten wir keine Zeit.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Sehr geehrte Frau Müller, | عزيزتي السيدة مولر، |\n| Sehr geehrter Herr Müller, | عزيزي الأستاذ مولر، |\n| Sehr geehrte Damen und Herren, | السيدات والسادة المحترمين، |\n| Mit freundlichen Grüßen | مع تحياتي (رسمي) |\n| Freundliche Grüße | تحياتي (رسمي أقل) |\n| Schöne Grüße aus Hamburg | تحياتي من هامبورغ (شبه رسمي) |\n| einen guten Eindruck machen | يدي انطباع كويس |\n| sich mit Kollegen austauschen | يتبادل الكلام مع الزملاء |\n| jemanden mit dem Vornamen ansprechen | يخاطب حد باسمه الأول |\n| die Gesprächspartner gut kennen | يعرف اللي بيتكلم معاهم كويس |\n| sich bei jemandem vorstellen | يعرّف بنفسه لحد |\n| einen Termin einhalten | يلتزم بميعاد |\n| um eine Antwort bitten | يطلب رد |\n| sich für die Hilfe bedanken | يشكر على المساعدة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| geehrt | محترم / عزيز | sehr geehrte Frau Berger |\n| aktuell | حالي | der aktuelle Stand |\n| persönlich | شخصي | ein persönliches Gespräch |\n| wichtig | مهم | die wichtigen Termine |\n| flexibel | مرن | ein flexibles Team |\n| krank | مريض | zwei kranke Kolleginnen |\n| kurz | قصير | eine kurze Antwort |\n| freundlich | ودود | freundliche Grüße |\n| formell | رسمي | eine formelle Anrede |\n| pünktlich | في الميعاد | pünktlich antworten |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمحايد، والمؤنث في الرفع والنصب، و*-en* في الباقي.\n- der aktuelle Stand (مذكر، Nominativ ← -e)\n- das persönliche Gespräch (محايد، Nominativ ← -e)\n- die kurze Antwort (مؤنث، Nominativ ← -e)\n- in der letzten Woche (مؤنث، Dativ ← -en)\n- den wichtigen Termin (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش شايلتها.\n- ein persönliches Gespräch (محايد، Nominativ ← -es)\n- eine kurze Antwort (مؤنث، Nominativ ← -e)\n- ein guter Eindruck (مذكر، Nominativ ← -er)\n- einen neuen Termin (مذكر، Akkusativ ← -en)\n- mit einem freundlichen Gruß (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع والكلمات زي viele, einige):** نهاية قوية.\n- freundliche Grüße (جمع، Akkusativ ← -e)\n- viele wichtige Termine (جمع، Nominativ ← -e)\n- mit besten Grüßen (جمع، Dativ ← -n)\n\n**4. المقارنة (Komparativ):** بتستعمل كتير في المراسلات لما نقارن بين حلين.\n- früh ← früher ← am frühesten\n- Ein Treffen am Vormittag wäre besser als am Nachmittag. (مقابلة الصبح تبقى أحسن من بعد الضهر)\n- Am besten wäre ein kurzes Telefonat. (الأحسن مكالمة قصيرة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Kausalsätze mit weil und da\n*weil* بتعطي السبب وبتيجي عادة بعد الجملة الرئيسية. *da* بتعطي السبب برضه لكن أكتر رسمية، وكتير بتيجي في أول الجملة.\n- Ich schreibe Ihnen, weil ich eine Frage habe. — بكتبلك لأن عندي سؤال.\n- Da Sie unsere Abteilung leiten, möchte ich mich vorstellen. — بما إن حضرتك بتديري قسمنا، حبيت أعرّف بنفسي.\n- Weil zwei Kolleginnen krank sind, hat sich die Arbeit verzögert. — لأن زميلتين مرضوا، الشغل اتأخر.\n**Hinweis:** *denn* برضه سبب، لكن بعدها الترتيب عادي: *Ich schreibe Ihnen, denn ich habe eine Frage.*\n\n##### B. Konzessive Sätze mit obwohl und trotzdem\n*obwohl* جملة ثانوية (رغم إن) والفعل في الآخر. *trotzdem* كلمة في أول الجملة الرئيسية (ورغم كده) والفعل بعدها في المكان التاني.\n- Obwohl wir wenig Zeit hatten, haben wir alles geschafft. — رغم إن وقتنا كان قليل، خلصنا كل حاجة.\n- Wir hatten wenig Zeit. Trotzdem haben wir alles geschafft. — وقتنا كان قليل. ورغم كده خلصنا كل حاجة.\n- Obwohl die Sache schwierig ist, bleiben wir ruhig. — رغم إن الموضوع صعب، بنفضل هاديين.\n**Hinweis:** *trotz* حرف جر + جنتيف: *trotz der Schwierigkeiten* (رغم الصعوبات).\n\n##### C. deshalb, deswegen, daher\nالكلمات دي بتعطي النتيجة، والفرق بينها وبين *weil* إن الترتيب بيتقلب: السبب الأول، وبعدين النتيجة.\n- Zwei Kolleginnen sind krank. Deshalb hat sich die Arbeit verzögert. — زميلتين مرضوا. عشان كده الشغل اتأخر.\n- Ich habe eine Frage. Deswegen schreibe ich Ihnen. — عندي سؤال. عشان كده بكتبلك.\n- Das Team war flexibel. Daher konnten wir die Termine einhalten. — الفريق كان مرن. عشان كده عرفنا نلتزم بالمواعيد.\n**Hinweis:** *deshalb/deswegen/daher* بتيجي في المكان الأول والفعل بعدها، أو بعد الفعل: *Wir konnten daher die Termine einhalten.*\n\n##### D. Formelle Anrede und Gruß\nفي الإيميل الرسمي بنكتب *Sehr geehrte Frau ... / Sehr geehrter Herr ...*، وبنخاطب الشخص بـ *Sie* (بحرف كبير دايمًا)، وبنقفل بـ *Mit freundlichen Grüßen*.\n- Sehr geehrte Damen und Herren, ... — السيدات والسادة المحترمين، ...\n- Könnten Sie mir bitte eine kurze Rückmeldung geben? — ممكن تبعتلي رد قصير؟\n- Ich danke Ihnen im Voraus. — بشكرك مقدمًا.\n- Mit freundlichen Grüßen — مع تحياتي\n**Hinweis:** *Sie* في الرسالة الرسمية بحرف كبير دايمًا، و*du* بتستعمل بس مع الناس القريبين."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Sehr geehrte Frau Müller, | عزيزتي السيدة مولر، |\n| Sehr geehrter Herr Müller, | عزيزي الأستاذ مولر، |\n| Sehr geehrte Damen und Herren, | السيدات والسادة المحترمين، |\n| ich schreibe Ihnen wegen ... | بكتبلك بخصوص ... |\n| ich möchte mich kurz vorstellen | حبيت أعرّفك بنفسي باختصار |\n| ich möchte Ihnen ... erklären | حبيت أشرحلك ... |\n| der aktuelle Stand ist ... | الوضع الحالي هو ... |\n| leider hat sich ... verzögert | للأسف ... اتأخر |\n| trotzdem konnten wir ... | ورغم كده عرفنا ... |\n| ich würde mich über eine Antwort freuen | هكون سعيد برد |\n| könnten Sie mir bitte ... | ممكن حضرتك ... |\n| vielen Dank im Voraus | شكرًا مقدمًا |\n| für Rückfragen stehe ich gern zur Verfügung | تحت أمرك لو فيه أسئلة |\n| Mit freundlichen Grüßen | مع تحياتي |\n| Freundliche Grüße | تحياتي |\n| Schöne Grüße aus Hamburg | تحياتي من هامبورغ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Berger sucht eine neue Abteilung und schreibt an die Kollegen.\nB. Ein Mitarbeiter schreibt seiner neuen Chefin, um sich vorzustellen und ein Treffen vorzuschlagen.\nC. Zwei Kolleginnen beschweren sich über das Projekt Sonne.\nD. Die Firma feiert den ersten März mit einem großen Fest.\n\n##### Aufgabe 2: Detailfragen\n- An wen schreibt der Mitarbeiter, und seit wann leitet sie die Abteilung?\n- Wie oft haben sie sich schon auf dem Flur gesehen?\n- Warum schreibt er die E-Mail heute?\n- Warum hat sich die Arbeit in den letzten Wochen verzögert?\n- Warum konnten sie trotzdem alle wichtigen Termine einhalten?\n- Was schlägt er am Ende vor?\n\n##### Context Clues\n- **Anrede** – من السياق: أول سطر في الإيميل الرسمي قبل الكلام.\n- **Stand** – من السياق: وصف لما وصل له المشروع لحد دلوقتي.\n- **verzögert** – من السياق: عكس إن الشغل يمشي في وقته.\n- **Mit freundlichen Grüßen** – من السياق: آخر سطر قبل الاسم."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Schreibst du lieber E-Mails oder telefonierst du lieber?\n- Wie beginnst du eine E-Mail an einen Chef oder eine Chefin?\n- Hast du schon einmal eine formelle E-Mail auf Deutsch geschrieben?\n- Wie reagierst du, wenn sich ein Termin verspätet?\n- Ist dir eine formelle oder eine lockere Sprache im Beruf lieber?\n- Wie beendest du eine E-Mail in deiner Sprache?\n- Warum ist ein guter erster Eindruck im Beruf wichtig?\n\n##### Sprechaufgabe\n**Deutsch:** Schreib und lies eine kurze formelle E-Mail an deine neue Chefin vor. Stell dich vor, erkläre den Stand deines Projekts und schlage ein Treffen vor. Benutze eine passende Anrede, mindestens zwei Nebensätze mit *da* oder *obwohl* und einen passenden Gruß.\n\n**بالعربية:** اكتب واقرأ إيميل رسمي قصير لمديرتك الجديدة. عرّف بنفسك، واشرح وضع مشروعك، واقترح مقابلة. استخدم تحية مناسبة، وجملتين على الأقل بـ *da* أو *obwohl*، وتحية ختامية مناسبة.\n\n##### Hilfreiche Sätze\n- Sehr geehrte Frau ..., vielen Dank für Ihre Nachricht.\n- ich schreibe Ihnen wegen ...\n- der aktuelle Stand ist, dass ...\n- leider hat sich ... verzögert, weil ...\n- trotzdem konnten wir ...\n- ich würde mich über eine kurze Antwort freuen.\n- Mit freundlichen Grüßen"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Abteilung“?",
+          "options": [
+            "القسم",
+            "الممر",
+            "المقابلة",
+            "التحية"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "القسم"
+        },
+        {
+          "questionDe": "Was bedeutet „sich verzögern“?",
+          "options": [
+            "يتأخر",
+            "ينتهي",
+            "يبدأ",
+            "يتقدم"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يتأخر"
+        },
+        {
+          "questionDe": "Was bedeutet „einhalten“ (einen Termin einhalten)?",
+          "options": [
+            "يلغي الميعاد",
+            "يلتزم بالميعاد",
+            "يأجل الميعاد",
+            "ينسى الميعاد"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يلتزم بالميعاد"
+        },
+        {
+          "questionDe": "„___ Sie seit März unsere Abteilung leiten, möchte ich mich vorstellen.“",
+          "options": [
+            "Obwohl",
+            "Da",
+            "Trotzdem",
+            "Damit"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Da"
+        },
+        {
+          "questionDe": "„___ wir uns schon zweimal gesehen haben, hatten wir keine Zeit.“",
+          "options": [
+            "Weil",
+            "Deshalb",
+            "Obwohl",
+            "Da"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Obwohl"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Deshalb schreibe ich Ihnen heute.",
+            "Deshalb ich schreibe Ihnen heute.",
+            "Deshalb schreibe Ihnen ich heute.",
+            "Deshalb ich Ihnen schreibe heute."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Deshalb schreibe ich Ihnen heute."
+        },
+        {
+          "questionDe": "„Weil zwei Kolleginnen krank ___ sind, hat sich die Arbeit verzögert.“",
+          "options": [
+            "geworden",
+            "werde",
+            "wird",
+            "geworden hat"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "geworden"
+        },
+        {
+          "questionDe": "„Ich würde mich ___ eine kurze Antwort freuen.“",
+          "options": [
+            "auf",
+            "über",
+            "für",
+            "von"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "über"
+        },
+        {
+          "questionDe": "„Ich schlage ein Treffen am Donnerstag ___.“",
+          "options": [
+            "vor",
+            "an",
+            "auf",
+            "zu"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "vor"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Trotzdem konnten wir alle wichtigen Termine einhalten.",
+            "Trotzdem wir konnten alle wichtigen Termine einhalten.",
+            "Trotzdem konnten alle wichtigen Termine wir einhalten.",
+            "Trotzdem wir alle wichtigen Termine einhalten konnten."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Trotzdem konnten wir alle wichtigen Termine einhalten."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-17",
+    "subDe": "Berufliche Korrespondenz",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-02",
+  "titleDe": "Einige Getränke und Speisen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ohne-milch-und-ohne-zucker",
+      "titleDe": "Ohne Milch und ohne Zucker",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Im kleinen Kiosk am Hamburger Hafen verkauft Youssef seit zwei Monaten Getränke, Brötchen und belegte Brote. Am ersten Morgen kam eine Frau an den Stand und sagte, dass sie keinen Kaffee möchte, sondern nur ein Glas warmes Wasser. Youssef hatte aber keine kalten Getränke im Kühlschrank, weil die Lieferung am Montag nicht gekommen war. Er bot ihr deshalb einen Tee ohne Milch und ohne Zucker an, und die Frau war damit sehr zufrieden. Später fragte ein Junge nach einer Limonade, doch Youssef hatte nur Cola und Saft, und der Junge nahm am Ende eine Cola. Am Abend schrieb Youssef eine Liste für die nächste Bestellung und merkte dabei, dass die Leute hier viel mehr Kaffee als Wasser trinken.",
+          "ar": "في الكشك الصغير عند ميناء هامبورغ بيبيع يوسف من شهرين مشروبات وعيش صغير وساندويتشات. أول يوم الصبح جات ست عند الكشك وقالت إنها مش عايزة قهوة، بس كوباية مياه سخنة. لكن يوسف ما كانش عنده مشروبات باردة في التلاجة، لأن الطلبية يوم الاتنين ما جاتش. فعرض عليها شاي بدون لبن وبدون سكر، والست كانت راضية جدًا بكده. وبعدين سأل ولد على ليمونادة، لكن يوسف كان عنده كولا وعصير بس، وفي الآخر الولاد خد كولا. وبالليل كتب يوسف لستة للطلبية الجاية ولاحظ إن الناس هنا بيشربوا قهوة أكتر بكتير من المياه."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Im kleinen Kiosk am Hamburger Hafen verkauft Youssef seit zwei Monaten Getränke, Brötchen und belegte Brote.",
+          "translationAr": "في الكشك الصغير عند ميناء هامبورغ بيبيع يوسف من شهرين مشروبات وعيش صغير وساندويتشات.",
+          "keyItems": [
+            "يوسف بيشتغل في كشك صغير عند ميناء هامبورغ، وبيبيع مشروبات وعيش وساندويتشات، وشغال هناك من شهرين.",
+            "Im kleinen Kiosk بدأت بالجار والمجرور، فالفعل verkauft جه بعده والفاعل بعده.",
+            "seit zwei Monaten معناها «من شهرين لحد دلوقتي»، وبتيجي مع الزمن الحاضر.",
+            "belegte Brote جمع، والصفة belegte خدت -e في الجمع بدون أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Im kleinen Laden am Bahnhof verkauft Mariam seit drei Wochen Obst, Gemüse und frisches Brot.",
+              "ar": "في الدكان الصغير عند المحطة بتبيع مريم من تلات أسابيع فاكهة وخضار وعيش طازة.",
+              "focus": ""
+            },
+            {
+              "de": "Im kleinen Café an der Ecke verkauft Tarek seit einem Jahr Kuchen, Tee und kalte Getränke.",
+              "ar": "في المقهى الصغير على الناصية بيبيع طارق من سنة كيك وشاي ومشروبات باردة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am ersten Morgen kam eine Frau an den Stand und sagte, dass sie keinen Kaffee möchte, sondern nur ein Glas warmes Wasser.",
+          "translationAr": "أول يوم الصبح جات ست عند الكشك وقالت إنها مش عايزة قهوة، بس كوباية مياه سخنة.",
+          "keyItems": [
+            "أول يوم الصبح جات ست وقالت إنها مش عايزة قهوة خالص، عايزة بس كوباية مياه سخنة.",
+            "keinen Kaffee نفي بـkein في Akkusativ، لأن der Kaffee مذكر.",
+            "sondern معناها «لكن / بالعكس»، وبتيجي بعد نفي عشان تصحّح الكلام.",
+            "ein Glas warmes Wasser: الصفة warm خدت -es لأن das Wasser محايد."
+          ],
+          "newExamples": [
+            {
+              "de": "Am ersten Abend kam ein Mann an den Stand und sagte, dass er kein Bier möchte, sondern nur ein Glas kalte Milch.",
+              "ar": "أول يوم بالليل جه راجل عند الكشك وقال إنه مش عايز بيرة، بس كوباية لبن بارد.",
+              "focus": ""
+            },
+            {
+              "de": "Am ersten Tag kam eine Studentin an den Stand und sagte, dass sie keine Cola möchte, sondern nur eine Flasche Wasser.",
+              "ar": "أول يوم جات طالبة عند الكشك وقالت إنها مش عايزة كولا، بس إزازة مياه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Youssef hatte aber keine kalten Getränke im Kühlschrank, weil die Lieferung am Montag nicht gekommen war.",
+          "translationAr": "لكن يوسف ما كانش عنده مشروبات باردة في التلاجة، لأن الطلبية يوم الاتنين ما جاتش.",
+          "keyItems": [
+            "بس يوسف ما كانش عنده مشروبات باردة في التلاجة، لأن الطلبية اللي كان مستنيها يوم الاتنين ما وصلتش.",
+            "keine kalten Getränke: نفي الجمع بـkeine، والصفة بعدها خدت -en.",
+            "aber هنا واقفة في مكانها بعد الفعل، وده عادي في الألماني.",
+            "nicht gekommen war ماضي تاني أقدم من hatte، يعني الطلبية ما جاتش قبل كده."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara hatte aber keine frischen Brötchen in der Küche, weil der Bäcker am Sonntag nicht geöffnet war.",
+              "ar": "بس سارة ما كانش عندها عيش طازة في المطبخ، لأن الفرن يوم الحد كان مقفول.",
+              "focus": ""
+            },
+            {
+              "de": "Der Kiosk hatte aber keine kalten Flaschen im Regal, weil der Lastwagen am Freitag nicht gekommen war.",
+              "ar": "الكشك ما كانش عنده إزازات باردة على الرف، لأن العربة يوم الجمعة ما جاتش.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Er bot ihr deshalb einen Tee ohne Milch und ohne Zucker an, und die Frau war damit sehr zufrieden.",
+          "translationAr": "فعرض عليها شاي بدون لبن وبدون سكر، والست كانت راضية جدًا بكده.",
+          "keyItems": [
+            "عشان كده عرض عليها شاي من غير لبن ومن غير سكر، والست قبلت وكانت مبسوطة جدًا.",
+            "anbieten فعل منفصل: bot … an، والبادئة an راحت لآخر الجملة.",
+            "ohne معناها «بدون»، والاسم بعدها في Akkusativ.",
+            "damit zufrieden يعني «راضي بكده»، وdamit بيرجع على الحاجة اللي عرضها."
+          ],
+          "newExamples": [
+            {
+              "de": "Er bot ihr deshalb ein Brötchen ohne Butter und ohne Käse an, und die Kundin war damit sehr zufrieden.",
+              "ar": "فعرض عليها عيش صغير بدون زبدة وبدون جبنة، والزبوونة كانت راضية جدًا بكده.",
+              "focus": ""
+            },
+            {
+              "de": "Sie bot ihm deshalb einen Saft ohne Eis und ohne Zucker an, und der Junge war damit sehr zufrieden.",
+              "ar": "فعرضت عليه عصير بدون تلج وبدون سكر، والولد كان راضي جدًا بكده.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Später fragte ein Junge nach einer Limonade, doch Youssef hatte nur Cola und Saft, und der Junge nahm am Ende eine Cola.",
+          "translationAr": "وبعدين سأل ولد على ليمونادة، لكن يوسف كان عنده كولا وعصير بس، وفي الآخر الولاد خد كولا.",
+          "keyItems": [
+            "بعد شوية جه ولد يطلب ليمونادة، لكن يوسف كان عنده كولا وعصير بس، فالولد خد كولا في الآخر.",
+            "nach etwas fragen يعني «يسأل على حاجة / يطلبها»، والاسم بعدها في Dativ.",
+            "doch هنا حرف ربط بمعنى «لكن»، وبيربط جملتين متضادتين.",
+            "nur معناها «بس / فقط»، وبتيجي قبل الاسم اللي بتقصره."
+          ],
+          "newExamples": [
+            {
+              "de": "Später fragte eine Frau nach einem Kaffee, doch der Kiosk hatte nur Tee und Wasser, und die Frau nahm am Ende einen Tee.",
+              "ar": "بعد شوية سألت ست على قهوة، لكن الكشك كان عنده شاي ومياه بس، فالست خدت شاي في الآخر.",
+              "focus": ""
+            },
+            {
+              "de": "Später fragte ein Kind nach einem Kuchen, doch die Bäckerei hatte nur Brötchen und Brot, und das Kind nahm am Ende ein Brötchen.",
+              "ar": "بعد شوية سأل طفل على كيك، لكن الفرن كان عنده عيش صغير وعيش كبير بس، فالطفل خد عيش صغير في الآخر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend schrieb Youssef eine Liste für die nächste Bestellung und merkte dabei, dass die Leute hier viel mehr Kaffee als Wasser trinken.",
+          "translationAr": "وبالليل كتب يوسف لستة للطلبية الجاية ولاحظ إن الناس هنا بيشربوا قهوة أكتر بكتير من المياه.",
+          "keyItems": [
+            "بالليل كتب لستة بالحاجات اللي هيعملها أوردر المرة الجاية، وخلال ده لاحظ إن الناس هنا بيشربوا قهوة أكتر بكتير من المياه.",
+            "merken, dass … يعني «يلاحظ إن»، والفعل trinken راح لآخر الجملة.",
+            "viel mehr … als هي مقارنة كمية: «أكتر بكتير من».",
+            "dabei معناها «وهو بيعمل كده / في نفس الوقت»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend schrieb Mariam eine Liste für den nächsten Einkauf und merkte dabei, dass die Kinder hier viel mehr Saft als Milch trinken.",
+              "ar": "بالليل كتبت مريم لستة للمشتريات الجاية ولاحظت إن العيال هنا بيشربوا عصير أكتر بكتير من اللبن.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend schrieb der Kellner eine Liste für die nächste Woche und merkte dabei, dass die Gäste hier viel mehr Tee als Kaffee bestellen.",
+              "ar": "بالليل كتب الجرسون لستة للأسبوع الجاي ولاحظ إن الزباين هنا بيطلبوا شاي أكتر بكتير من القهوة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Getränk — المشروب\n- **Erklärung:** etwas, das man trinken kann, zum Beispiel Wasser, Saft oder Tee\n- **Beispiel:** Youssef verkauft Getränke, Brötchen und belegte Brote.\n\n##### der Kiosk — الكشك\n- **Erklärung:** ein kleiner Laden, oft am Bahnhof oder am Hafen\n- **Beispiel:** Im kleinen Kiosk am Hamburger Hafen verkauft Youssef Getränke.\n\n##### der Hafen — الميناء\n- **Erklärung:** der Ort am Wasser, wo die Schiffe anlegen\n- **Beispiel:** Der Kiosk steht am Hamburger Hafen.\n\n##### belegt — عليه حاجة (للعيش)\n- **Erklärung:** mit Käse, Wurst oder Gemüse darauf, beim Brot\n- **Beispiel:** Er verkauft Brötchen und belegte Brote.\n\n##### der Kühlschrank — التلاجة\n- **Erklärung:** ein Gerät, in dem Getränke und Essen kalt bleiben\n- **Beispiel:** Er hatte keine kalten Getränke im Kühlschrank.\n\n##### der Stand — البسطة\n- **Erklärung:** ein kleiner Tisch oder Kiosk, an dem man etwas verkauft\n- **Beispiel:** Am ersten Morgen kam eine Frau an den Stand.\n\n##### die Lieferung — التوصيل / الطلبية\n- **Synonyme:** die Anlieferung, die Sendung\n- **Beispiel:** Die Lieferung war am Montag nicht gekommen.\n\n##### die Bestellung — الطلبية\n- **Erklärung:** das, was man beim Lieferanten bestellt\n- **Beispiel:** Am Abend schrieb Youssef eine Liste für die nächste Bestellung.\n\n##### anbieten — يعرض / يقدّم\n- **Synonyme:** vorschlagen, geben\n- **Beispiel:** Er bot ihr einen Tee ohne Milch und ohne Zucker an.\n\n##### zufrieden — راضي\n- **Synonyme:** froh, glücklich\n- **Beispiel:** Die Frau war mit dem Tee sehr zufrieden.\n\n##### verkaufen — يبيع\n- **Erklärung:** etwas gegen Geld weggeben\n- **Beispiel:** Er verkauft seit zwei Monaten Getränke und Brötchen.\n\n##### merken — يلاحظ\n- **Synonyme:** bemerken, feststellen\n- **Beispiel:** Er merkte, dass die Leute hier viel mehr Kaffee als Wasser trinken.\n\n##### sondern — بل (بعد النفي)\n- **Erklärung:** ein Wort, das nach einer Verneinung das Richtige nennt\n- **Beispiel:** Sie möchte keinen Kaffee, sondern nur ein Glas warmes Wasser.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Getränke verkaufen | يبيع مشروبات |\n| ein Glas Wasser | كوباية مياه |\n| eine Flasche Saft | إزازة عصير |\n| ohne Milch und ohne Zucker | بدون لبن وبدون سكر |\n| nach etwas fragen | يسأل على حاجة |\n| etwas anbieten | يعرض حاجة |\n| zufrieden sein mit | يكون راضي بـ |\n| eine Bestellung machen | يعمل أوردر |\n| eine Liste schreiben | يكتب لستة |\n| etwas bemerken | يلاحظ حاجة |\n| mehr als / weniger als | أكتر من / أقل من |\n| etwas ist nicht gekommen | حاجة ما جاتش |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | der kleine Kiosk |\n| kalt | بارد | keine kalten Getränke |\n| warm | سخن | ein Glas warmes Wasser |\n| frisch | طازة | frische Brötchen |\n| süß | حلو | süße Limonade |\n| leer | فاضي | der Kühlschrank war leer |\n| voll | مليان | der Stand war voll |\n| zufrieden | راضي | sie war zufrieden |\n| nächste | الجاي | die nächste Bestellung |\n| belegt | محشو | belegte Brote |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der kleine Kiosk (مذكر، Nominativ ← -e)\n- die kalte Limonade (مؤنث، Nominativ ← -e)\n- das warme Wasser (محايد، Nominativ ← -e)\n- am Hamburger Hafen (مذكر، Dativ ← -er بعد اسم المكان)\n- die nächste Bestellung (مؤنث، Akkusativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein kleines Glas (محايد، Nominativ ← -es)\n- ein warmes Wasser (محايد، Akkusativ ← -es)\n- eine kalte Cola (مؤنث، Akkusativ ← -e)\n- einen frischen Saft (مذكر، Akkusativ ← -en)\n- in einem kleinen Kiosk (مذكر، Dativ ← -en)\n\n**3. بعد kein (النفي):** *kein* بتاخد نفس نهايات *ein*، والصفة بعدها بتاخد نفس النهاية اللي كانت هتاخدها لو الأداة كانت *ein*.\n- keinen Kaffee (مذكر، Akkusativ ← بدون صفة)\n- keine kalten Getränke (جمع، Akkusativ ← -en)\n- keine frische Milch (مؤنث، Akkusativ ← -e)\n- kein warmes Wasser (محايد، Akkusativ ← -es)\n\n**4. المقارنة (Komparativ):** *mehr … als* و*weniger … als* للمقارنة في الكمية، و*als* هي اللي بتيجي بعد المقارنة.\n- viel mehr Kaffee als Wasser (قهوة أكتر بكتير من المياه)\n- weniger Zucker als früher (سكر أقل من الأول)\n- kälter als gestern (أبرد من امبارح)\n- am meisten (الأكتر)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Negation mit kein und nicht\n*kein* بتنفي الاسم اللي جاي بأداة نكرة أو من غير أداة، وبتاخد نفس نهايات *ein*. *nicht* بتنفي الفعل أو الصفة أو الاسم المعرّف.\n- Ich möchte keinen Kaffee. — مش عايزة قهوة.\n- Es gibt keine kalten Getränke. — مفيش مشروبات باردة.\n- Die Lieferung ist nicht gekommen. — الطلبية ما جاتش.\n- Das Wasser ist nicht warm. — المياه مش سخنة.\n- Ich kenne den Kellner nicht. — ما أعرفش الجرسون.\n**Hinweis:** *kein* قبل الاسم، و*nicht* قبل الصفة أو في آخر الجملة. ما ينفعش تقول *Ich möchte nicht Kaffee*.\n\n##### B. aber, sondern, doch\nالتلاتة معناهم قريب من «لكن»، لكن كل واحد ليه شغله. *aber* عادية. *sondern* بتيجي بعد نفي وتصحّح الكلام. *doch* بتربط جملتين متضادتين وبتدي نغمة أقوى.\n- Ich möchte keinen Tee, sondern einen Kaffee. — مش عايزة شاي، عايزة قهوة. (تصحيح)\n- Der Kiosk ist klein, aber sehr bekannt. — الكشك صغير، لكن معروف جدًا.\n- Er fragte nach einer Limonade, doch es gab nur Cola. — سأل على ليمونادة، لكن كان فيه كولا بس.\n**Hinweis:** *sondern* ما تيجيش إلا بعد نفي (kein, nicht, nie). لو مفيش نفي، استخدم *aber*.\n\n##### C. doch als Antwort\nلو السؤال بالنفي، والرد إيجابي، بنرد بـ*doch* مش بـ*ja*. و*doch* كمان بتيجي بمعنى «لكن» في وسط الجملة.\n- Möchtest du keinen Kuchen? – Doch, ich nehme ein Stück. — مش عايز كيك؟ – لأ، عايز قطعة. (بالعكس)\n- Hast du keinen Hunger? – Doch, ich habe großen Hunger. — مش جعان؟ – لأ، أنا جعان جدًا.\n- Der Tee ist nicht warm, doch die Frau trinkt ihn. — الشاي مش سخن، لكن الست بتشربه.\n**Hinweis:** *Doch* هنا مش «لأ» بالمعنى العادي، معناها «لأ بالعكس، أنا موافق».\n\n##### D. trennbare Verben: anbieten, einkaufen\nالأفعال المنفصلة بترمي البادئة لآخر الجملة في الحاضر والماضي البسيط.\n- Er bietet ihr einen Tee an. — بيعرض عليها شاي.\n- Er bot ihr einen Tee an. — عرض عليها شاي.\n- Ich kaufe morgen im Supermarkt ein. — هشتري بكرة من السوبر ماركت.\n- Sie kaufte am Samstag im Markt ein. — اشترت يوم السبت من السوق.\n**Hinweis:** في الجملة الثانوية الفعل بيرجع متصل: *..., weil er ihr einen Tee anbot.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Was möchten Sie trinken? | تحب تشرب إيه؟ |\n| Ich möchte bitte einen Orangensaft. | عايزة عصير برتقان لو سمحت. |\n| Ich trinke einen Tee. | هشرب شاي. |\n| Ich nehme ein Wasser. | هاخد مياه. |\n| Ich brauche jetzt einen Kaffee. | محتاجة قهوة دلوقتي. |\n| Haben Sie kalte Getränke? | عندك مشروبات باردة؟ |\n| Ich möchte keinen Zucker. | مش عايزة سكر. |\n| Ohne Milch, bitte. | بدون لبن لو سمحت. |\n| Mit oder ohne Zucker? | بسكر ولا بدون؟ |\n| Möchtest du wirklich keinen Kuchen? – Doch, ich nehme ein Stück. | بجد مش عايز كيك؟ – لأ، هاخد قطعة. |\n| Was haben Sie an Getränken? | عندك إيه من المشروبات؟ |\n| Eine Cola, bitte. | كولا لو سمحت. |\n| Ein Glas Wasser, bitte. | كوباية مياه لو سمحت. |\n| Eine Flasche Saft, bitte. | إزازة عصير لو سمحت. |\n| Leider haben wir das nicht mehr. | للأسف ما بقاش عندنا ده. |\n| Die Lieferung kommt am Montag. | الطلبية بتيجي يوم الاتنين. |\n| Das ist heute leider leer. | ده للأسف فاضي النهارده. |\n| Wie viel kostet das? | بكام ده؟ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Youssef macht Urlaub am Hamburger Hafen und sucht ein Café.\nB. Youssef arbeitet in einem Kiosk, hat wenig Auswahl und lernt, was die Leute dort trinken.\nC. Youssef möchte ein Restaurant am Hafen eröffnen und sucht Personal.\nD. Youssef kauft jeden Montag Getränke für seine Familie.\n\n##### Aufgabe 2: Detailfragen\n- Wo arbeitet Youssef, und seit wann verkauft er dort Getränke?\n- Was möchte die Frau am ersten Morgen trinken, und was möchte sie nicht?\n- Warum gibt es keine kalten Getränke im Kühlschrank?\n- Was bietet Youssef der Frau an, und wie reagiert sie?\n- Wonach fragt der Junge, und was nimmt er am Ende?\n- Was merkt Youssef am Abend über die Leute am Hafen?\n\n##### Context Clues\n- **die Lieferung** – من السياق: الحاجة اللي المفروض تيجي يوم الاتنين وتعبي التلاجة.\n- **anbieten** – من السياق: الفعل اللي بيعمله يوسف لما يلاقي حاجة بديلة للست.\n- **sondern** – من السياق: الكلمة اللي بتصحّح كلام الست بعد ما نفت القهوة.\n- **doch** – من السياق: الكلمة اللي بتربط بين طلب الولد والحاجة اللي موجودة فعلاً."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was trinkst du morgens, und was trinkst du abends?\n- Trinkst du Kaffee mit Milch und Zucker oder ohne?\n- Welche Getränke gibt es in deinem Kühlschrank?\n- Isst du lieber Brötchen mit Käse oder mit Wurst?\n- Was machst du, wenn im Laden etwas nicht da ist?\n- Trinken die Leute in deinem Land mehr Tee oder mehr Kaffee?\n- Was bestellst du, wenn du nur wenig Zeit hast?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Tag, an dem in einem Geschäft etwas nicht da war. Wo warst du? Was wolltest du kaufen oder trinken? Was gab es nicht, und was hast du stattdessen genommen? Sprich in ganzen Sätzen, benutze mindestens drei Verneinungen mit *kein* oder *nicht* und einmal *sondern*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن يوم حاجة كنت عايزها وما كانتش موجودة في محل. كنت فين؟ وكنت عايز تشتري أو تشرب إيه؟ وإيه اللي ما كانش موجود، وخدت إيه بداله؟ اتكلم بجمل كاملة، واستخدم على الأقل تلات نفي بـ*kein* أو *nicht*، ومرة واحدة *sondern*.\n\n##### Hilfreiche Sätze\n- Ich wollte ..., aber es gab kein ...\n- Leider hatten sie keinen ... mehr.\n- Ich habe stattdessen ... genommen.\n- Ich trinke meinen Kaffee ohne Zucker.\n- Ich möchte bitte ein Glas Wasser.\n- Die Lieferung kommt erst am ...\n- Ich war damit sehr zufrieden.\n- Nächstes Mal nehme ich ...\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Getränk“?",
+          "options": [
+            "الأكل",
+            "المشروب",
+            "الكشك",
+            "الطلبية"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المشروب"
+        },
+        {
+          "questionDe": "Was bedeutet „zufrieden“?",
+          "options": [
+            "جعان",
+            "غالي",
+            "راضي",
+            "فاضي"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "راضي"
+        },
+        {
+          "questionDe": "Was bedeutet „die Lieferung“?",
+          "options": [
+            "الطلبية / التوصيل",
+            "التلاجة",
+            "الإزازة",
+            "السكر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الطلبية / التوصيل"
+        },
+        {
+          "questionDe": "„Ich möchte ___ Kaffee, danke.“",
+          "options": [
+            "kein",
+            "keinen",
+            "keine",
+            "nicht"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "keinen"
+        },
+        {
+          "questionDe": "„Es gibt ___ kalten Getränke im Kühlschrank.“",
+          "options": [
+            "kein",
+            "keinen",
+            "keine",
+            "nicht"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "keine"
+        },
+        {
+          "questionDe": "„Sie möchte keinen Tee, ___ einen Kaffee.“",
+          "options": [
+            "aber",
+            "sondern",
+            "doch",
+            "oder"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sondern"
+        },
+        {
+          "questionDe": "„Möchtest du keinen Kuchen? – ___, ich nehme ein Stück.“",
+          "options": [
+            "Ja",
+            "Nein",
+            "Doch",
+            "Nicht"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Doch"
+        },
+        {
+          "questionDe": "„Er ___ ihr einen Tee ___.“ Welcher Satz ist richtig?",
+          "options": [
+            "Er bietet ihr einen Tee an.",
+            "Er anbietet ihr einen Tee.",
+            "Er bietet an ihr einen Tee.",
+            "Er bietet ihr an einen Tee."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Er bietet ihr einen Tee an."
+        },
+        {
+          "questionDe": "„Die Leute trinken hier viel mehr Kaffee ___ Wasser.“",
+          "options": [
+            "wie",
+            "als",
+            "denn",
+            "dann"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "als"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Lieferung ist nicht gekommen am Montag.",
+            "Die Lieferung ist am Montag nicht gekommen.",
+            "Die Lieferung nicht ist am Montag gekommen.",
+            "Die Lieferung ist am Montag gekommen nicht."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Die Lieferung ist am Montag nicht gekommen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-02",
+    "subDe": "Einige Getränke und Speisen",
+    "subAr": ""
+  }
+}

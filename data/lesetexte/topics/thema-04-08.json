@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-04-08",
+  "titleDe": "Volkshochschulen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "die-volkshochschule-im-dorf",
+      "titleDe": "Die Volkshochschule im Dorf",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In dem kleinen Ort bei Kassel gibt es seit fünfzig Jahren eine Volkshochschule, die Kurse und Vorträge für alle Bürger anbietet. Ihr Programm ist vielfältig: Man kann dort Sprachen lernen, einen Schulabschluss nachholen oder etwas über gesunde Ernährung erfahren. Einmal im Monat kommt ein Wissenschaftler und präsentiert neue Erkenntnisse in einfacher Sprache, damit auch ältere Menschen alles verstehen. Die Einrichtung wird finanziell vom Land unterstützt, trotzdem steht jedes Jahr zu wenig Geld zur Verfügung. Der Geldmangel wirkt sich auf die Ausstattung der Klassenräume aus, und die Leiterin kritisiert das Fehlen technischer Geräte. Trotzdem erzielt die Schule gute Resultate, und viele Teilnehmer sagen, dass das Angebot ein gutes Preis-Leistungs-Verhältnis bietet.",
+          "ar": "في البلدة الصغيرة اللي جنب كاسل فيه مدرسة شعبية من خمسين سنة، وبتقدم كورسات ومحاضرات لكل السكان. برنامجها متنوع: الواحد يقدر يتعلم لغات، أو ياخد شهادة مدرسية كان سابها، أو يعرف حاجات عن الأكل الصحي. ومرة كل شهر بييجي عالم ويعرض معلومات جديدة بلغة بسيطة، عشان كبار السن كمان يفهموا كل حاجة. المؤسسة بتتلقى دعم مالي من الولاية، ورغم كده كل سنة الفلوس المتاحة قليلة. ونقص الفلوس بيأثر على تجهيز الفصول، والمديرة بتنتقد إن الأجهزة التقنية مش موجودة. ورغم كل ده المدرسة بتحقق نتايج كويسة، ومشاركين كتير بيقولوا إن البرنامج قيمته مقابل سعره كويسة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In dem kleinen Ort bei Kassel gibt es seit fünfzig Jahren eine Volkshochschule, die Kurse und Vorträge für alle Bürger anbietet.",
+          "translationAr": "في البلدة الصغيرة اللي جنب كاسل فيه مدرسة شعبية من خمسين سنة، وبتقدم كورسات ومحاضرات لكل السكان.",
+          "keyItems": [
+            "مكان صغير، لكن فيه مؤسسة تعليمية شغالة من نص قرن وبتخدم كل الناس.",
+            "es gibt + نصب: eine Volkshochschule في النصب.",
+            "die ... anbietet جملة وصفية للمؤنث، والفعل anbietet في الآخر.",
+            "seit fünfzig Jahren داتيف جمع مع seit، ومعناها «من خمسين سنة» ولسه مستمر."
+          ],
+          "newExamples": [
+            {
+              "de": "In dem kleinen Dorf bei Erfurt gibt es seit zwanzig Jahren eine Bücherei, die Bücher und Filme für alle Familien anbietet.",
+              "ar": "في القرية الصغيرة اللي جنب إرفورت فيه مكتبة من عشرين سنة، وبتقدم كتب وأفلام لكل العيل.",
+              "focus": ""
+            },
+            {
+              "de": "In der kleinen Stadt bei Bonn gibt es seit zehn Jahren ein Zentrum, das Kurse für Kinder und Erwachsene anbietet.",
+              "ar": "في المدينة الصغيرة اللي جنب بون فيه مركز من عشر سنين، وبيقدم كورسات للأطفال والكبار.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Ihr Programm ist vielfältig: Man kann dort Sprachen lernen, einen Schulabschluss nachholen oder etwas über gesunde Ernährung erfahren.",
+          "translationAr": "برنامجها متنوع: الواحد يقدر يتعلم لغات، أو ياخد شهادة مدرسية كان سابها، أو يعرف حاجات عن الأكل الصحي.",
+          "keyItems": [
+            "العرض مش نوع واحد: لغات، وشهادات، وصحة، وكله في مكان واحد.",
+            "nachholen معناها «يعمل حاجة كان سابها في وقتها»، وده الفعل الأساسي للشهادات.",
+            "oder في الآخر بعد الفاصلة، والفعل المساعد kann بيتكرر معنويًا.",
+            "etwas über + موضوع: «حاجة عن»، وüber بتاخد النصب."
+          ],
+          "newExamples": [
+            {
+              "de": "Man kann dort Sport machen, einen Computerkurs besuchen oder etwas über Musik erfahren.",
+              "ar": "الواحد يقدر يعمل رياضة، أو يحضر كورس كمبيوتر، أو يعرف حاجات عن الموسيقى.",
+              "focus": ""
+            },
+            {
+              "de": "Man kann dort einen Führerschein machen, eine Prüfung wiederholen oder etwas über Steuern lernen.",
+              "ar": "الواحد يقدر يطلع رخصة، أو يعيد امتحان، أو يتعلم حاجات عن الضرايب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Einmal im Monat kommt ein Wissenschaftler und präsentiert neue Erkenntnisse in einfacher Sprache, damit auch ältere Menschen alles verstehen.",
+          "translationAr": "ومرة كل شهر بييجي عالم ويعرض معلومات جديدة بلغة بسيطة، عشان كبار السن كمان يفهموا كل حاجة.",
+          "keyItems": [
+            "الهدف من اللغة البسيطة إن العلم يوصل لكل الناس، مش للمتخصصين بس.",
+            "damit بتجيب الهدف، والفعل المصرّف verstehen في الآخر.",
+            "in einfacher Sprache داتيف: «بلغة بسيطة»، وin هنا معناها «بـ».",
+            "Erkenntnisse جمع Erkenntnis: «معرفة / نتائج علمية»."
+          ],
+          "newExamples": [
+            {
+              "de": "Einmal in der Woche kommt eine Ärztin und erklärt neue Regeln in einfacher Sprache, damit auch Jugendliche alles verstehen.",
+              "ar": "مرة كل أسبوع بتيجي دكتورة وتشرح قواعد جديدة بلغة بسيطة، عشان الشباب كمان يفهموا كل حاجة.",
+              "focus": ""
+            },
+            {
+              "de": "Einmal im Monat kommt ein Lehrer und zeigt neue Übungen in einfacher Form, damit auch Anfänger mitmachen können.",
+              "ar": "مرة كل شهر بييجي مدرّس ويعرض تمارين جديدة بشكل بسيط، عشان المبتدئين كمان يقدروا يشاركوا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Einrichtung wird finanziell vom Land unterstützt, trotzdem steht jedes Jahr zu wenig Geld zur Verfügung.",
+          "translationAr": "المؤسسة بتتلقى دعم مالي من الولاية، ورغم كده كل سنة الفلوس المتاحة قليلة.",
+          "keyItems": [
+            "في دعم رسمي، لكنه مش كفاية، والمشكلة بتتكرر كل سنة.",
+            "wird ... unterstützt مبني للمجهول: «بتتلقى دعم»، والفاعل vom Land.",
+            "trotzdem معناها «رغم كده»، وبعدها الفعل في المكان التاني (steht).",
+            "zur Verfügung stehen تعبير ثابت: «يكون متاحًا»، والفلوس هي اللي «بتقف متاحة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Kurs wird finanziell von der Stadt unterstützt, trotzdem steht jedes Semester zu wenig Zeit zur Verfügung.",
+              "ar": "الكورس بيتلقى دعم مالي من المدينة، ورغم كده كل ترم الوقت المتاح قليل.",
+              "focus": ""
+            },
+            {
+              "de": "Das Projekt wird vom Verein unterstützt, trotzdem stehen jedes Jahr zu wenige Räume zur Verfügung.",
+              "ar": "المشروع بيتلقى دعم من الجمعية، ورغم كده كل سنة الأوض المتاحة قليلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Der Geldmangel wirkt sich auf die Ausstattung der Klassenräume aus, und die Leiterin kritisiert das Fehlen technischer Geräte.",
+          "translationAr": "ونقص الفلوس بيأثر على تجهيز الفصول، والمديرة بتنتقد إن الأجهزة التقنية مش موجودة.",
+          "keyItems": [
+            "المشكلة مش في الفلوس لوحدها: أثرها بيبان على المكان وعلى الأدوات اللي الطلبة بيستخدموها.",
+            "sich auswirken auf + نصب: «يأثر على»، والفعل انعكاسي ومنفصل.",
+            "das Fehlen technischer Geräte: Fehlen اسم، واللي بعده في الجينيتيف.",
+            "kritisieren معناها «ينتقد» بحدة، مش «يشكو» بس."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Zeitmangel wirkt sich auf die Qualität der Projekte aus, und der Chef kritisiert das Fehlen klarer Pläne.",
+              "ar": "نقص الوقت بيأثر على جودة المشاريع، والمدير بينتقد إن الخطط الواضحة مش موجودة.",
+              "focus": ""
+            },
+            {
+              "de": "Der Personalmangel wirkt sich auf den Service aus, und die Kunden kritisieren das Fehlen freundlicher Mitarbeiter.",
+              "ar": "نقص العمالة بيأثر على الخدمة، والعملاء بينتقدوا إن الموظفين الودودين مش موجودين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Trotzdem erzielt die Schule gute Resultate, und viele Teilnehmer sagen, dass das Angebot ein gutes Preis-Leistungs-Verhältnis bietet.",
+          "translationAr": "ورغم كل ده المدرسة بتحقق نتايج كويسة، ومشاركين كتير بيقولوا إن البرنامج قيمته مقابل سعره كويسة.",
+          "keyItems": [
+            "النهاية إيجابية: رغم نقص الفلوس، الناس راضية والنتايج كويسة.",
+            "erzielen فعل رسمي مع Resultate, Erfolg: «يحقق».",
+            "Preis-Leistungs-Verhältnis كلمة مركبة: العلاقة بين السعر والأداء.",
+            "dass das Angebot ... bietet جملة ثانوية، والفعل bietet في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotzdem erzielt der Kurs gute Resultate, und viele Eltern sagen, dass die Schule ein gutes Angebot bietet.",
+              "ar": "ورغم كده الكورس بيحقق نتايج كويسة، وأهل كتير بيقولوا إن المدرسة بتقدم عرض كويس.",
+              "focus": ""
+            },
+            {
+              "de": "Trotzdem erzielt die Firma gute Resultate, und viele Kunden sagen, dass der Service ein gutes Preis-Leistungs-Verhältnis bietet.",
+              "ar": "ورغم كده الشركة بتحقق نتايج كويسة، وعملاء كتير بيقولوا إن الخدمة قيمتها مقابل سعرها كويسة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Volkshochschule — المدرسة الشعبية للكبار\n- **Erklärung:** eine Schule, an der Erwachsene in ihrer Freizeit Kurse besuchen\n- **Beispiel:** In dem kleinen Ort bei Kassel gibt es seit fünfzig Jahren eine Volkshochschule.\n\n##### anbieten — يقدّم في برنامجه\n- **Synonyme:** bereitstellen, im Programm haben\n- **Beispiel:** Die Schule bietet Kurse und Vorträge für alle Bürger an.\n\n##### vielfältig — متنوّع\n- **Synonyme:** abwechslungsreich, bunt gemischt\n- **Beispiel:** Das Programm der Volkshochschule ist vielfältig.\n\n##### der Schulabschluss — الشهادة الدراسية\n- **Erklärung:** das Zeugnis am Ende einer Schule\n- **Beispiel:** Man kann dort einen Schulabschluss nachholen.\n\n##### nachholen — يعوّض / يستدرك\n- **Synonyme:** nachmachen, aufholen\n- **Beispiel:** Viele Erwachsene holen an der Volkshochschule einen Schulabschluss nach.\n\n##### die Ernährung — التغذية\n- **Synonyme:** das Essen und Trinken, die Kost\n- **Beispiel:** Man kann dort etwas über gesunde Ernährung erfahren.\n\n##### die Erkenntnis — النتيجة العلمية\n- **Synonyme:** die Einsicht, das Ergebnis\n- **Beispiel:** Ein Wissenschaftler präsentiert neue Erkenntnisse in einfacher Sprache.\n\n##### die Einrichtung — المؤسسة\n- **Synonyme:** die Institution, der Betrieb\n- **Beispiel:** Die Einrichtung wird finanziell vom Land unterstützt.\n\n##### unterstützen — يدعم\n- **Synonyme:** helfen, fördern\n- **Beispiel:** Die Volkshochschule wird finanziell vom Land unterstützt.\n\n##### der Geldmangel — نقص المال\n- **Erklärung:** die Situation, in der zu wenig Geld da ist\n- **Beispiel:** Der Geldmangel wirkt sich auf die Ausstattung der Klassenräume aus.\n\n##### die Ausstattung — التجهيزات\n- **Synonyme:** die Ausrüstung, die Geräte\n- **Beispiel:** Der Geldmangel wirkt sich auf die Ausstattung der Klassenräume aus.\n\n##### kritisieren — ينتقد\n- **Synonyme:** bemängeln, tadeln\n- **Beispiel:** Die Leiterin kritisiert das Fehlen technischer Geräte.\n\n##### erzielen — يحقّق\n- **Synonyme:** erreichen, bekommen\n- **Beispiel:** Trotzdem erzielt die Schule gute Resultate.\n\n##### das Preis-Leistungs-Verhältnis — العلاقة بين السعر والجودة\n- **Erklärung:** wie viel Qualität man für sein Geld bekommt\n- **Beispiel:** Das Angebot bietet ein gutes Preis-Leistungs-Verhältnis.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Kurse oder Vorträge anbieten | يقدم كورسات أو محاضرات |\n| wissenschaftliche Erkenntnisse präsentieren | يعرض نتائج علمية |\n| in einfacher Sprache präsentieren | يعرض بلغة بسيطة |\n| ein vielfältiges Kursangebot haben | عنده عرض كورسات متنوع |\n| ein Bildungsangebot für die Bevölkerung unterbreiten | يقدم عرضًا تعليميًا للسكان |\n| einen Schulabschluss nachholen | يستدرك شهادة مدرسية |\n| das Angebot nutzen | يستفيد من العرض |\n| finanziell unterstützt werden | يتلقى دعمًا ماليًا |\n| auf Wirtschaftlichkeit achten | يراعي الجدوى الاقتصادية |\n| Es steht zu wenig Geld zur Verfügung. | المال المتاح قليل جدًا. |\n| das Fehlen technischer Geräte kritisieren | ينتقد نقص الأجهزة التقنية |\n| sich auf die Ausstattung auswirken | يؤثر على التجهيزات |\n| gute Resultate erzielen | يحقق نتائج جيدة |\n| ein gutes Preis-Leistungs-Verhältnis bieten | يقدم قيمة جيدة مقابل السعر |\n| einen Auftrag erfüllen | ينفذ مهمة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| vielfältig | متنوع | ein vielfältiges Programm |\n| wissenschaftlich | علمي | wissenschaftliche Erkenntnisse |\n| einfach | بسيط | einfache Sprache |\n| finanziell | مالي | finanzielle Unterstützung |\n| technisch | تقني | technische Geräte |\n| gut | جيد | gute Resultate |\n| günstig | رخيص / مناسب | ein günstiger Kurs |\n| alt | قديم / كبير السن | ältere Menschen |\n| jung | شاب | junge Teilnehmer |\n| staatlich | حكومي | eine staatliche Einrichtung |\n| wirtschaftlich | اقتصادي | wirtschaftliche Probleme |\n| offen | مفتوح | ein offenes Angebot |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die kleine Volkshochschule (مؤنث، Nominativ ← -e)\n- der neue Klassenraum (مذكر، Nominativ ← -e)\n- in dem kleinen Ort (مذكر، Dativ ← -en)\n- den technischen Geräten (جمع، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة مش شايلاها.\n- ein vielfältiges Programm (محايد، Nominativ ← -es)\n- ein guter Vortrag (مذكر، Nominativ ← -er)\n- eine einfache Sprache (مؤنث، Nominativ ← -e)\n- mit einer finanziellen Unterstützung (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, ältere):** الصفة بتاخد النهاية القوية.\n- ältere Menschen (جمع، Nominativ ← -e)\n- gute Resultate (جمع، Akkusativ ← -e)\n- technische Geräte (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والمقارنة بـ *als*.\n- alt ← älter ← am ältesten\n- Das neue Programm ist vielfältiger als das alte. (البرنامج الجديد أكثر تنوعًا من القديم)\n- Der Kurs ist günstiger als an einer privaten Schule. (الكورس أرخص من مدرسة خاصة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Finalsätze mit damit und um ... zu\n*damit* + فعل في الآخر لما الفاعل مختلف، و*um ... zu* + مصدر لما الفاعل واحد.\n- Ein Wissenschaftler kommt, damit die Bürger alles verstehen. — بييجي عالم عشان السكان يفهموا كل حاجة.\n- Die Schule bietet Kurse an, damit man einen Abschluss nachholen kann. — المدرسة بتقدم كورسات عشان الواحد يقدر يستدرك شهادة.\n- Sie geht zur Volkshochschule, um Deutsch zu lernen. — بتروح المدرسة الشعبية عشان تتعلم ألماني.\n- Er lernt jeden Tag, um die Prüfung zu bestehen. — بيذاكر كل يوم عشان ينجح في الامتحان.\n**Hinweis:** لو الفاعلين مختلفين مينفعش *um ... zu*، لازم *damit*.\n\n##### B. Passiv mit Modalverben\n*werden* + اسم المفعول + الفعل المساعد في الآخر: «لازم / ينفع / ممكن يتعمل».\n- Die Kurse müssen finanziell unterstützt werden. — الكورسات لازم تتلقى دعم مالي.\n- Das Angebot kann besser beworben werden. — العرض ينفع يتعمل له دعاية أحسن.\n- Die Räume sollen modernisiert werden. — الأوض المفروض تتجدد.\n**Hinweis:** التركيب: Modalverb في المكان التاني + ... + Partizip + werden في الآخر.\n\n##### C. Verben mit Präposition: sich auswirken auf, achten auf\n- *sich auswirken auf* + نصب: «يأثر على»\n- *achten auf* + نصب: «يراعي / ينتبه لـ»\n- *sich interessieren für* + نصب\n- *teilnehmen an* + داتيف\n- Der Geldmangel wirkt sich auf die Ausstattung aus. — نقص الفلوس بيأثر على التجهيزات.\n- Die Schule achtet auf ein gutes Preis-Leistungs-Verhältnis. — المدرسة بتراعي قيمة كويسة مقابل السعر.\n**Hinweis:** في الجملة الوصفية: *die Ausstattung, auf die sich der Mangel auswirkt*.\n\n##### D. Genitiv und Nominalstil\nالأسلوب الرسمي بيستخدم الجينيتيف والأسماء بدل الأفعال: *das Fehlen technischer Geräte, die Ausstattung der Klassenräume*.\n- das Fehlen technischer Geräte — عدم وجود أجهزة تقنية\n- die Ausstattung der Klassenräume — تجهيزات الفصول\n- wegen des Geldmangels — بسبب نقص المال\n- trotz der Unterstützung — رغم الدعم\n**Hinweis:** الجينيتيف في المذكر والمحايد بياخد *-s* أو *-es*: *des Geldes, des Landes*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Die Volkshochschule bietet Kurse und Vorträge an. | المدرسة الشعبية تقدم كورسات ومحاضرات. |\n| Sie präsentiert wissenschaftliche Erkenntnisse in einfacher Sprache. | تعرض نتائج علمية بلغة بسيطة. |\n| Sie hat ein vielfältiges Kursangebot. | لديها عرض كورسات متنوع. |\n| Man kann dort einen Schulabschluss nachholen. | يمكن للمرء أن يستدرك شهادة مدرسية هناك. |\n| Viele Menschen nutzen das Angebot. | ناس كثيرة تستفيد من العرض. |\n| Die Einrichtung wird finanziell unterstützt. | المؤسسة تتلقى دعمًا ماليًا. |\n| Es steht zu wenig Geld zur Verfügung. | المال المتاح قليل جدًا. |\n| Der Geldmangel wirkt sich auf die Ausstattung aus. | نقص المال يؤثر على التجهيزات. |\n| Man kritisiert das Fehlen technischer Geräte. | الناس تنتقد نقص الأجهزة التقنية. |\n| Die Schule erzielt gute Resultate. | المدرسة تحقق نتائج جيدة. |\n| Das Angebot bietet ein gutes Preis-Leistungs-Verhältnis. | العرض يقدم قيمة جيدة مقابل السعر. |\n| Ich besuche einen Kurs an der Volkshochschule. | أحضر كورسًا في المدرسة الشعبية. |\n| Der Kurs kostet nur fünfzig Euro pro Semester. | الكورس يكلف خمسين يورو فقط في الترم. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Wissenschaftler sucht eine neue Arbeitsstelle in Kassel.\nB. Eine kleine Volkshochschule bietet trotz Geldmangel ein vielfältiges Programm für alle Bürger.\nC. Die Volkshochschule schließt, weil es zu wenige Teilnehmer gibt.\nD. Eine Schule baut neue Klassenräume mit moderner Technik.\n\n##### Aufgabe 2: Detailfragen\n- Wie lange gibt es die Volkshochschule schon, und wo liegt der Ort?\n- Was kann man dort alles lernen oder machen?\n- Wer kommt einmal im Monat, und warum spricht er in einfacher Sprache?\n- Woher kommt die finanzielle Unterstützung?\n- Welches Problem hat die Einrichtung jedes Jahr, und worauf wirkt es sich aus?\n- Was sagen viele Teilnehmer über das Angebot?\n\n##### Context Clues\n- **Volkshochschule** – من السياق: مؤسسة تعليمية للكبار، بتقدم كورسات ومحاضرات للناس العاديين.\n- **nachholen** – من السياق: إن الواحد ياخد شهادة كان فاته وقتها الأول.\n- **Ausstattung** – من السياق: كل اللي في الفصل من أدوات وأجهزة، وبتتأثر بالفلوس.\n- **Preis-Leistungs-Verhältnis** – من السياق: المقارنة بين اللي بتدفعه واللي بتاخده، والناس بتمدحها هنا."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Gibt es in deiner Stadt so etwas wie eine Volkshochschule?\n- Welchen Kurs würdest du dort machen?\n- Was möchtest du noch lernen, obwohl du schon erwachsen bist?\n- Wer sollte solche Angebote bezahlen: der Staat oder die Teilnehmer?\n- Wie wichtig ist ein Schulabschluss für einen Erwachsenen?\n- Hast du schon einmal etwas nachgeholt, das du früher verpasst hast?\n- Was würdest du an dem Angebot in deiner Stadt verbessern?\n\n##### Sprechaufgabe\n**Deutsch:** Stell in 1–2 Minuten eine Bildungseinrichtung in deiner Stadt vor. Was bietet sie an? Wer nutzt sie? Gibt es Probleme mit dem Geld? Und was würdest du ändern? Benutze mindestens zwei Sätze mit *damit* oder *um ... zu* und zwei Sätze im Passiv.\n\n**بالعربية:** قدّم في دقيقة إلى دقيقتين مؤسسة تعليمية في مدينتك. بتقدم إيه؟ مين بيستخدمها؟ في مشاكل فلوس؟ وانت هتغير إيه؟ استخدم جملتين على الأقل بـ *damit* أو *um ... zu* وجملتين في المبني للمجهول (Passiv).\n\n##### Hilfreiche Sätze\n- In meiner Stadt gibt es eine Volkshochschule.\n- Sie bietet Kurse und Vorträge an.\n- Man kann dort einen Schulabschluss nachholen.\n- Die Einrichtung wird finanziell unterstützt.\n- Der Geldmangel wirkt sich auf ... aus.\n- Ich würde dort gern einen Kurs machen, um ... zu ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Volkshochschule“?",
+          "options": [
+            "المدرسة الشعبية للكبار",
+            "المدرسة الابتدائية",
+            "الجامعة الحكومية",
+            "الروضة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المدرسة الشعبية للكبار"
+        },
+        {
+          "questionDe": "Was bedeutet „unterstützen“?",
+          "options": [
+            "ينتقد",
+            "يدعم",
+            "يحقق",
+            "يقدم"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يدعم"
+        },
+        {
+          "questionDe": "Was bedeutet „der Geldmangel“?",
+          "options": [
+            "نقص المال",
+            "العرض",
+            "النتيجة",
+            "التجهيزات"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "نقص المال"
+        },
+        {
+          "questionDe": "„Das ist ein ___ Programm.“",
+          "options": [
+            "vielfältige",
+            "vielfältiges",
+            "vielfältiger",
+            "vielfältigen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "vielfältiges"
+        },
+        {
+          "questionDe": "„Der Geldmangel wirkt sich ___ die Ausstattung aus.“",
+          "options": [
+            "für",
+            "auf",
+            "an",
+            "von"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "auf"
+        },
+        {
+          "questionDe": "„Sie kommt, ___ die Bürger alles verstehen.“",
+          "options": [
+            "um",
+            "damit",
+            "dass",
+            "weil zu"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "damit"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Einrichtung wird vom Land unterstützt.",
+            "Die Einrichtung wird vom Land unterstützen.",
+            "Die Einrichtung wird vom Land unterstützt werden.",
+            "Die Einrichtung ist vom Land unterstützt wird."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Einrichtung wird vom Land unterstützt."
+        },
+        {
+          "questionDe": "„Die Kurse müssen besser beworben ___.“",
+          "options": [
+            "sein",
+            "werden",
+            "wird",
+            "geworden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "„___ fünfzig Jahren gibt es diese Schule.“",
+          "options": [
+            "Vor",
+            "Seit",
+            "Nach",
+            "Bis"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seit"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Trotzdem erzielt die Schule gute Resultate.",
+            "Trotzdem die Schule erzielt gute Resultate.",
+            "Trotzdem erzielt gute Resultate die Schule.",
+            "Trotzdem die Schule gute Resultate erzielt hat nie."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Trotzdem erzielt die Schule gute Resultate."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "04",
+    "mainDe": "Bildung und Lernen",
+    "mainAr": "التعليم والتعلّم",
+    "subId": "04-08",
+    "subDe": "Volkshochschulen",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-05",
+  "titleDe": "In der Küche",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-messer-eine-gabel-und-ein-rezept",
+      "titleDe": "Ein Messer, eine Gabel und ein Rezept",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Freitagabend kochte Nour zum ersten Mal mit ihrem Nachbarn Herrn Weber in seiner kleinen Küche. „Nimm das scharfe Messer und schneide die Zwiebeln klein“, sagte Herr Weber und gab ihr ein Brett. Mit der Gabel und dem Löffel rührte sie danach die Soße im Topf, weil er keinen Schneebesen mehr hatte. Er zeigte ihr, wie man die Pfanne richtig heiß macht, und sie probierte es sofort selbst aus. Weil sie keinen Schöpflöffel besaßen, aßen sie die Suppe am Ende mit einer Tasse und einem tiefen Teller. Nour schrieb das Rezept auf einen Zettel und sagte, dass sie es nächste Woche allein probieren möchte.",
+          "ar": "يوم الجمعة بالليل طبخت نور لأول مرة مع جارها السيد فيبر في مطبخه الصغير. «خد السكينة السنّانة وقطّع البصل صغير»، قال السيد فيبر ومدّها لوح تقطيع. وبعدين حرّكت الصوص في الحلة بالشوكة والمعلقة، لأن ما كانش عنده مضرب بيض. ورّاها إزاي الطاسة تتسخّن صح، وهي جرّبتها على طول بنفسها. ولأن ما كانش عندهم مغرفة، أكلوا الشوربة في الآخر بفنجان وطبق غويط. وكتبت نور الوصفة على ورقة وقالت إنها عايزة تجرّبها لوحدها الأسبوع الجاي."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Freitagabend kochte Nour zum ersten Mal mit ihrem Nachbarn Herrn Weber in seiner kleinen Küche.",
+          "translationAr": "يوم الجمعة بالليل طبخت نور لأول مرة مع جارها السيد فيبر في مطبخه الصغير.",
+          "keyItems": [
+            "يوم الجمعة بالليل نور طبخت لأول مرة مع جارها السيد فيبر في مطبخه الصغير.",
+            "zum ersten Mal معناها «لأول مرة»، وبتيجي في وسط الجملة بعد الفعل.",
+            "mit ihrem Nachbarn بعد mit بناخد Dativ، والصفة خدت -en.",
+            "Herrn Weber في حالة Dativ بياخد -n في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Samstagabend kochte Tarek zum ersten Mal mit seinem Kollegen Herrn Bauer in seiner kleinen Küche.",
+              "ar": "يوم السبت بالليل طبخ طارق لأول مرة مع زميله السيد باور في مطبخه الصغير.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntagmorgen frühstückte Mariam zum ersten Mal mit ihrer Nachbarin Frau Krüger in ihrem großen Garten.",
+              "ar": "يوم الحد الصبح فطرت مريم لأول مرة مع جارتها السيدة كروغر في جنينتها الكبيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "„Nimm das scharfe Messer und schneide die Zwiebeln klein“, sagte Herr Weber und gab ihr ein Brett.",
+          "translationAr": "«خد السكينة السنّانة وقطّع البصل صغير»، قال السيد فيبر ومدّها لوح تقطيع.",
+          "keyItems": [
+            "السيد فيبر قال لها: خدي السكينة السنّانة وقطّعي البصل صغير، ومدّها لوح تقطيع.",
+            "Nimm وschneide فعل أمر (Imperativ) للشخص du، وبييجوا من غير du.",
+            "das scharfe Messer الصفة خدت -e بعد أداة التعريف في Akkusativ محايد.",
+            "gab ihr ein Brett: ihr ضمير Dativ يعني «لها»، وein Brett مفعول بيه."
+          ],
+          "newExamples": [
+            {
+              "de": "„Nimm das große Messer und schneide die Gurken klein“, sagte die Mutter und gab ihm ein Brett.",
+              "ar": "«خد السكينة الكبيرة وقطّع الخيار صغير»، قالت الأم ومدّتله لوح تقطيع.",
+              "focus": ""
+            },
+            {
+              "de": "„Nimm die frische Butter und schneide das Brot auf“, sagte der Vater und gab ihr ein Messer.",
+              "ar": "«خد الزبدة الطازة وقطّع العيش»، قال الأب ومدّها سكينة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Mit der Gabel und dem Löffel rührte sie danach die Soße im Topf, weil er keinen Schneebesen mehr hatte.",
+          "translationAr": "وبعدين حرّكت الصوص في الحلة بالشوكة والمعلقة، لأن ما كانش عنده مضرب بيض.",
+          "keyItems": [
+            "بعد كده حرّكت الصوص اللي في الحلة بالشوكة والمعلقة، لأن ماكانش عنده مضرب بيض خلاص.",
+            "Mit der Gabel und dem Löffel أدوات، وبعد mit بناخد Dativ دايمًا.",
+            "rührte … danach الفعل في الموضع التاني، والزمن danach جاي بعده.",
+            "keinen Schneebesen mehr نفي بـkein، وmehr معناها «ما بقاش»."
+          ],
+          "newExamples": [
+            {
+              "de": "Mit dem Löffel und der Tasse rührte er danach die Suppe im Topf, weil er keinen Schöpflöffel mehr hatte.",
+              "ar": "بعد كده حرّك الشوربة في الحلة بالمعلقة والفنجان، لأن ماكانش عنده مغرفة خلاص.",
+              "focus": ""
+            },
+            {
+              "de": "Mit dem Messer und dem Brett schnitt sie danach das Gemüse auf dem Tisch, weil sie keine Maschine mehr hatte.",
+              "ar": "بعد كده قطّعت الخضار على الترابيزة بالسكينة ولوح التقطيع، لأن ماكانش عندها ماكينة خلاص.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Er zeigte ihr, wie man die Pfanne richtig heiß macht, und sie probierte es sofort selbst aus.",
+          "translationAr": "ورّاها إزاي الطاسة تتسخّن صح، وهي جرّبتها على طول بنفسها.",
+          "keyItems": [
+            "ورّاها إزاي تسخّن الطاسة صح، وهي جرّبت الحكاية بنفسها على طول.",
+            "wie man … macht جملة فيها man، والفعل راح لآخر الجملة.",
+            "zeigen + Dativ + Akkusativ: zeigte ihr (لها) es (الحكاية).",
+            "ausprobieren فعل منفصل: probierte … aus، والبادئة aus في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Er zeigte ihr, wie man den Reis richtig kocht, und sie probierte es sofort selbst aus.",
+              "ar": "ورّاها إزاي الرز يتطبخ صح، وهي جرّبته بنفسها على طول.",
+              "focus": ""
+            },
+            {
+              "de": "Sie zeigte ihm, wie man das Brot richtig schneidet, und er probierte es sofort selbst aus.",
+              "ar": "ورّته إزاي العيش يتقطّع صح، وهو جرّبه بنفسه على طول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Weil sie keinen Schöpflöffel besaßen, aßen sie die Suppe am Ende mit einer Tasse und einem tiefen Teller.",
+          "translationAr": "ولأن ما كانش عندهم مغرفة، أكلوا الشوربة في الآخر بفنجان وطبق غويط.",
+          "keyItems": [
+            "عشان ماكانش عندهم مغرفة، أكلوا الشوربة في الآخر بفنجان وطبق غويط.",
+            "Weil في أول الجملة، فالجملة الرئيسية بعدها بتبدأ بالفعل aßen.",
+            "besaßen ماضي besitzen، ومعناها «كانوا مالكين / عندهم».",
+            "mit einer Tasse und einem tiefen Teller بعد mit بناخد Dativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil sie keine Teller besaßen, aßen sie den Salat am Ende mit einer Schüssel und einem Löffel.",
+              "ar": "عشان ماكانش عندهم أطباق، أكلوا السلطة في الآخر بسلطانية ومعلقة.",
+              "focus": ""
+            },
+            {
+              "de": "Weil er kein Messer besaß, schnitt er das Brot am Ende mit einer Gabel und einem Löffel.",
+              "ar": "عشان ماكانش عنده سكينة، قطّع العيش في الآخر بشوكة ومعلقة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Nour schrieb das Rezept auf einen Zettel und sagte, dass sie es nächste Woche allein probieren möchte.",
+          "translationAr": "وكتبت نور الوصفة على ورقة وقالت إنها عايزة تجرّبها لوحدها الأسبوع الجاي.",
+          "keyItems": [
+            "نور كتبت الوصفة على ورقة وقالت إنها عايزة تجرّب الوصفة لوحدها الأسبوع الجاي.",
+            "auf einen Zettel حركة (بتكتب فين؟) فبناخد Akkusativ: einen.",
+            "dass sie es … probieren möchte: es بيرجع على das Rezept، والفعل راح لآخر الجملة.",
+            "nächste Woche معناها «الأسبوع الجاي»، وبتيجي في Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Karim schrieb das Rezept auf einen Zettel und sagte, dass er es nächste Woche allein kochen möchte.",
+              "ar": "كتب كريم الوصفة على ورقة وقال إنه عايز يطبخها لوحده الأسبوع الجاي.",
+              "focus": ""
+            },
+            {
+              "de": "Hana schrieb die Liste auf einen Zettel und sagte, dass sie sie nächste Woche allein einkaufen möchte.",
+              "ar": "كتبت هنا اللستة على ورقة وقالت إنها عايزة تشتري لوحدها الأسبوع الجاي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Rezept — الوصفة\n- **Erklärung:** die Anleitung, wie man ein Gericht kocht\n- **Beispiel:** Nour schrieb das Rezept auf einen Zettel.\n\n##### schneiden — يقطّع\n- **Synonyme:** kleinschneiden, zerteilen\n- **Beispiel:** Sie schneidet die Zwiebeln klein.\n\n##### das Brett — لوح التقطيع\n- **Erklärung:** ein flaches Stück Holz, auf dem man das Gemüse schneidet\n- **Beispiel:** Herr Weber gab ihr ein Brett.\n\n##### rühren — يحرّك\n- **Synonyme:** umrühren, mixen\n- **Beispiel:** Mit der Gabel rührte sie die Soße im Topf.\n\n##### der Topf — الحلة\n- **Erklärung:** ein tiefes Gefäß, in dem man kocht\n- **Beispiel:** Sie rührte die Soße im Topf.\n\n##### die Pfanne — الطاسة\n- **Erklärung:** ein flaches Gefäß mit Griff, in dem man brät\n- **Beispiel:** Er zeigte ihr, wie man die Pfanne richtig heiß macht.\n\n##### besitzen — يملك\n- **Synonyme:** haben, sein Eigen nennen\n- **Beispiel:** Weil sie keinen Schöpflöffel besaßen, aßen sie die Suppe mit einer Tasse.\n\n##### probieren — يجرّب\n- **Synonyme:** ausprobieren, testen\n- **Beispiel:** Sie probierte es sofort selbst aus.\n\n##### die Zwiebel — البصلة\n- **Erklärung:** ein Gemüse mit Schichten, von dem man beim Schneiden weint\n- **Beispiel:** Sie schneidet die Zwiebeln klein.\n\n##### scharf — حاد\n- **Synonyme:** gut geschliffen, schneidend\n- **Beispiel:** Nimm das scharfe Messer!\n\n##### der Löffel — المعلقة\n- **Erklärung:** ein Besteckteil, mit dem man Suppe isst\n- **Beispiel:** Mit der Gabel und dem Löffel rührte sie die Soße.\n\n##### die Gabel — الشوكة\n- **Erklärung:** ein Besteckteil mit vier Zinken\n- **Beispiel:** Mit der Gabel rührte sie die Soße im Topf.\n\n##### der Schneebesen — المضرب\n- **Erklärung:** ein Werkzeug mit Draht, mit dem man Soße oder Sahne schlägt\n- **Beispiel:** Er hatte keinen Schneebesen mehr.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| die Zwiebeln klein schneiden | يقطّع البصل صغير |\n| das Messer nehmen | ياخد السكينة |\n| die Soße rühren | يحرّك الصوص |\n| die Pfanne heiß machen | يسخّن الطاسة |\n| etwas ausprobieren | يجرّب حاجة بنفسه |\n| jemandem etwas zeigen | يوري حد حاجة |\n| ein Rezept schreiben | يكتب وصفة |\n| etwas auf einen Zettel schreiben | يكتب حاجة على ورقة |\n| zum ersten Mal kochen | يطبخ لأول مرة |\n| mit dem Messer schneiden | يقطّع بالسكينة |\n| mit der Gabel essen | ياكل بالشوكة |\n| etwas allein probieren | يجرّب حاجة لوحده |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| scharf | سنّان / حار | das scharfe Messer |\n| heiß | سخن جدًا | die heiße Pfanne |\n| kalt | بارد | kalte Soße |\n| tief | غويط | ein tiefer Teller |\n| klein | صغير | die Zwiebeln klein schneiden |\n| groß | كبير | ein großes Brett |\n| sauber | نضيف | ein sauberes Messer |\n| schmutzig | وسخ | schmutzige Teller |\n| richtig | صح | richtig heiß machen |\n| erst | الأول | zum ersten Mal |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- das scharfe Messer (محايد، Akkusativ ← -e)\n- der heiße Topf (مذكر، Nominativ ← -e)\n- die kalte Soße (مؤنث، Nominativ ← -e)\n- in der kleinen Küche (مؤنث، Dativ ← -en)\n- den tiefen Teller (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein scharfes Messer (محايد، Akkusativ ← -es)\n- ein großes Brett (محايد، Akkusativ ← -es)\n- eine heiße Pfanne (مؤنث، Akkusativ ← -e)\n- einen kleinen Topf (مذكر، Akkusativ ← -en)\n- mit einem tiefen Teller (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية.\n- scharfe Messer (جمع، Nominativ ← -e)\n- heiße Suppe (مؤنث، Nominativ ← -e)\n- mit kalter Milch (مؤنث، Dativ ← -er)\n- sauberes Wasser (محايد، Nominativ ← -es)\n\n**4. المقارنة (Komparativ):** الصفة + *-er* + *als* للمقارنة، و*am …-sten* لأعلى درجة.\n- scharf ← schärfer ← am schärfsten\n- heiß ← heißer ← am heißesten\n- Das Messer ist schärfer als das andere. (السكينة دي أسنّ من التانية)\n- Diese Pfanne wird am schnellsten heiß. (الطاسة دي بتسخن أسرع واحدة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Imperativ\nفعل الأمر بييجي من غير *du* أو *ihr*، والفعل في الأول. مع *du* بنشيل *-st*، ومع *ihr* بنشيل *-t* من الفعل العادي.\n- Nimm das Messer! — خد السكينة! (nehmen ← nimm)\n- Schneide die Zwiebeln klein! — قطّع البصل صغير!\n- Koch die Suppe! — اطبخ الشوربة!\n- Kocht die Nudeln! — اطبخوا المكرونة! (لجمع)\n- Nehmen Sie bitte Platz! — اتفضل اقعد! (رسمي، الفعل قبل Sie)\n**Hinweis:** الأفعال القوية بتغيّر الحرف في الأمر مع *du*: *nehmen → nimm*, *essen → iss*, *geben → gib*.\n\n##### B. Präpositionen mit Dativ\n*mit, nach, aus, von, bei, zu, seit* بتاخد Dativ دايمًا. *mit* هي أهم واحدة في المطبخ، لأنها بتقول الأداة اللي بنعمل بيها.\n- mit dem Messer — بالسكينة\n- mit der Gabel — بالشوكة\n- mit dem Löffel — بالمعلقة\n- mit einer Tasse — بفنجان\n- mit einem tiefen Teller — بطبق غويط\n**Hinweis:** *mit* + *dem* = *mit dem*، وممكن تختصر لـ*mitm* في الكلام السريع، لكن في الكتابة بنكتبها كاملة.\n\n##### C. Nebensatz am Anfang: weil, obwohl\nلو الجملة الثانوية جات في الأول، بتبقى الجملة الرئيسية بعدها بادئة بالفعل مباشرة، والفاعل بعده.\n- Weil sie keinen Schöpflöffel besaßen, aßen sie die Suppe mit einer Tasse. — عشان ماكانش عندهم مغرفة، أكلوا الشوربة بفنجان.\n- Obwohl die Küche klein ist, kochen sie jeden Abend zusammen. — مع إن المطبخ صغير، بيطبخوا كل ليلة مع بعض.\n- Ich koche heute nicht, weil ich keine Zeit habe. — مش هطبخ النهارده لأن معايا وقت. (الثانوية في الآخر)\n**Hinweis:** في الأول في الجملة الرئيسية بنحط فاصلة بعد الجملة الثانوية، والفعل بييجي فورًا.\n\n##### D. wie man ... / indirekte Frage mit wie\n«إزاي» في العربي بتترجم بـ*wie*، وبنستخدمها لما نتكلم عن طريقة عمل حاجة. ولو فيها *man*، الفعل بيروح لآخر الجملة.\n- Er zeigte ihr, wie man die Pfanne heiß macht. — ورّاها إزاي الطاسة تتسخّن.\n- Weißt du, wie man Reis kocht? — تعرف إزاي الرز يتطبخ؟\n- Ich weiß nicht, wie man das Messer richtig hält. — مش عارف إزاي السكينة تتشال صح.\n**Hinweis:** بعد *wie* الفعل في الآخر، مش في الموضع التاني زي السؤال العادي."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich brauche ein Messer. | محتاج سكينة. |\n| Tut mir leid, ich habe kein Messer. | آسف، ما عنديش سكينة. |\n| Gib mir bitte die Gabel. | اديلي الشوكة لو سمحت. |\n| Nimm das scharfe Messer. | خد السكينة السنّانة. |\n| Schneide die Zwiebeln klein. | قطّع البصل صغير. |\n| Kannst du mir das zeigen? | تقدر توريني؟ |\n| Wie macht man das? | بتتعمل إزاي؟ |\n| Ich probiere das gleich aus. | هجرّبها على طول. |\n| Der Topf ist noch heiß. | الحلة لسه سخنة. |\n| Die Pfanne ist zu kalt. | الطاسة باردة زيادة. |\n| Ich habe keinen Schneebesen. | ما عنديش مضرب بيض. |\n| Wir haben keine Teller mehr. | ما بقاش عندنا أطباق. |\n| Zum Schluss noch etwas Salz. | في الآخر شوية ملح. |\n| Schreib das Rezept auf! | اكتب الوصفة! |\n| Ich möchte das Rezept haben. | عايز الوصفة. |\n| Das riecht sehr gut. | ريحته حلوة جدًا. |\n| Vorsicht, das Messer ist scharf! | بالك، السكينة سنّانة! |\n| Das schmeckt besser als gestern. | طعمه أحسن من امبارح. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Nour kauft neue Küchengeräte für ihren Nachbarn.\nB. Nour kocht zum ersten Mal mit ihrem Nachbarn und lernt in seiner Küche dazu.\nC. Nour sucht einen Kochkurs in ihrer Stadt.\nD. Nour möchte ein Restaurant mit Herrn Weber eröffnen.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo kocht Nour zum ersten Mal mit Herrn Weber?\n- Was soll Nour mit den Zwiebeln machen, und welches Messer soll sie nehmen?\n- Womit rührt sie die Soße, und warum nicht mit einem Schneebesen?\n- Was zeigt ihr Herr Weber, und was macht sie sofort danach?\n- Warum essen die beiden die Suppe mit einer Tasse und einem Teller?\n- Was schreibt Nour auf einen Zettel, und was möchte sie nächste Woche machen?\n\n##### Context Clues\n- **Brett** – من السياق: الحاجة اللي بيمدها لها في نفس الوقت اللي بيقولها فيه تقطّع البصل.\n- **rührte** – من السياق: الفعل اللي بيتعمل بالشوكة والمعلقة جوه الحلة.\n- **besaßen** – من السياق: الكلمة اللي بتفسّر ليه أكلوا الشوربة بفنجان مش بمغرفة.\n- **Rezept** – من السياق: الحاجة اللي كتبتها نور على ورقة عشان تعملها تاني لوحدها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Kochst du gern, und was kochst du am häufigsten?\n- Wer kocht in deiner Familie?\n- Welche Geräte brauchst du in der Küche am meisten?\n- Was machst du, wenn du ein Gerät nicht hast?\n- Hast du ein Rezept, das du immer wieder kochst?\n- Wer hat dir das Kochen beigebracht?\n- Kochst du lieber allein oder mit anderen zusammen?\n\n##### Sprechaufgabe\n**Deutsch:** Erklär in 1–2 Minuten ein einfaches Rezept. Welche Zutaten brauchst du? Welche Geräte brauchst du? Was machst du zuerst, was danach, und was zum Schluss? Benutze mindestens vier Imperativsätze und drei Ausdrücke mit *mit* + Dativ, zum Beispiel *mit dem Messer*.\n\n**بالعربية:** اشرح في دقيقة إلى دقيقتين وصفة سهلة. محتاج إيه مكوّنات؟ ومحتاج إيه أدوات؟ بتعمل إيه الأول، وبعدين إيه، وفي الآخر إيه؟ استخدم على الأقل أربع جمل أمر (Imperativ)، وتلات تعبيرات بـ*mit* + Dativ زي *mit dem Messer*.\n\n##### Hilfreiche Sätze\n- Zuerst schneide ich ... klein.\n- Dann rühre ich ... mit dem Löffel.\n- Nimm bitte ... und ... .\n- Ich brauche einen Topf und eine Pfanne.\n- Zum Schluss gebe ich noch etwas Salz dazu.\n- Ich habe kein ... , deshalb nehme ich ... .\n- Das Rezept habe ich von meiner Mutter.\n- Nächste Woche probiere ich es allein aus.\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Löffel“?",
+          "options": [
+            "الشوكة",
+            "المعلقة",
+            "السكينة",
+            "الطبق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المعلقة"
+        },
+        {
+          "questionDe": "Was bedeutet „schneiden“?",
+          "options": [
+            "يحرّك",
+            "يقطّع",
+            "يغسل",
+            "يسخّن"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يقطّع"
+        },
+        {
+          "questionDe": "Was bedeutet „besitzen“?",
+          "options": [
+            "يملك / عنده",
+            "ينسى",
+            "يجرّب",
+            "يوري"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يملك / عنده"
+        },
+        {
+          "questionDe": "„___ das scharfe Messer!“",
+          "options": [
+            "Nehmen",
+            "Nimm",
+            "Nimmst",
+            "Nehmt du"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Nimm"
+        },
+        {
+          "questionDe": "„___ die Zwiebeln klein!“",
+          "options": [
+            "Schneide",
+            "Schneiden",
+            "Schneidest",
+            "Schneidet du"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Schneide"
+        },
+        {
+          "questionDe": "„Sie rührte die Soße mit ___ Löffel.“",
+          "options": [
+            "der",
+            "den",
+            "dem",
+            "des"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "dem"
+        },
+        {
+          "questionDe": "„Er aß die Suppe mit einer ___ Tasse.“",
+          "options": [
+            "tiefe",
+            "tiefen",
+            "tiefer",
+            "tiefes"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "tiefe"
+        },
+        {
+          "questionDe": "„Ich habe ___ Schneebesen.“",
+          "options": [
+            "kein",
+            "keinen",
+            "keine",
+            "nicht"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "keinen"
+        },
+        {
+          "questionDe": "„___ sie keinen Schöpflöffel besaßen, aßen sie die Suppe mit einer Tasse.“",
+          "options": [
+            "Weil",
+            "Dass",
+            "Denn",
+            "Ob"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Weil"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er zeigte ihr, wie man die Pfanne heiß macht.",
+            "Er zeigte ihr, wie man macht die Pfanne heiß.",
+            "Er zeigte ihr, wie macht man die Pfanne heiß.",
+            "Er zeigte ihr, wie die Pfanne man heiß macht."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Er zeigte ihr, wie man die Pfanne heiß macht."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-05",
+    "subDe": "In der Küche",
+    "subAr": ""
+  }
+}

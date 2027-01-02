@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-04-05",
+  "titleDe": "Lernen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-kurs-am-abend",
+      "titleDe": "Ein Kurs am Abend",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit Januar nimmt Frau Yildiz jeden Dienstagabend an einer Weiterbildung im Bereich Buchhaltung teil. Sie hat sich für den Kurs eingeschrieben, weil ihr Chef im Büro neue Computerprogramme eingeführt hat. Am Anfang fand sie den Unterricht zu theoretisch, doch nach der dritten Woche machte ihr das Lernen richtig Spaß. Ihre Lehrerin empfiehlt, die neuen Wörter mehrmals zu wiederholen und das Gelernte sofort im Beruf anzuwenden. Vor der Prüfung lernte sie mit einer Kollegin zusammen, und die beiden erklärten sich gegenseitig die schwierigen Regeln. Sie hat die Prüfung beim ersten Versuch bestanden, und seitdem bekommt sie im Büro schwierigere Aufgaben.",
+          "ar": "من يناير الست يلدز بتحضر كل يوم تلات بالليل تعليمًا إضافيًا في مجال المحاسبة. سجلت في الكورس، لأن مديرها في المكتب أدخل برامج كمبيوتر جديدة. في الأول كانت شايفة الدرس نظري زيادة، لكن بعد الأسبوع التالت بقى التعلم بيمتعها بجد. مدرّستها بتنصح إنها تعيد الكلمات الجديدة كذا مرة وتطبّق اللي اتعلمته على طول في الشغل. وقبل الامتحان ذاكرت مع زميلة ليها، والاتنين شرحوا لبعض القواعد الصعبة. ونجحت في الامتحان من أول محاولة، ومن ساعتها بقت تاخد شغل أصعب في المكتب."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit Januar nimmt Frau Yildiz jeden Dienstagabend an einer Weiterbildung im Bereich Buchhaltung teil.",
+          "translationAr": "من يناير الست يلدز بتحضر كل يوم تلات بالليل تعليمًا إضافيًا في مجال المحاسبة.",
+          "keyItems": [
+            "الحكاية بدأت في يناير ولسه مستمرة: كل تلات بالليل عندها كورس محاسبة.",
+            "seit + داتيف مع الزمن المستمر، والفعل بييجي في الحاضر مش الماضي.",
+            "teilnehmen an + داتيف فعل منفصل: nimmt ... teil.",
+            "jeden Dienstagabend نصب، لأن الزمن المتكرر بيتقال من غير حرف جر."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit September nimmt Herr Ali jeden Montagabend an einem Deutschkurs im Bereich Technik teil.",
+              "ar": "من سبتمبر الأستاذ علي بيحضر كل يوم اتنين بالليل كورس ألماني في مجال التقنية.",
+              "focus": ""
+            },
+            {
+              "de": "Seit März nimmt Sara jeden Samstag an einem Kurs im Bereich Fotografie teil.",
+              "ar": "من مارس سارة بتحضر كل سبت كورس في مجال التصوير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie hat sich für den Kurs eingeschrieben, weil ihr Chef im Büro neue Computerprogramme eingeführt hat.",
+          "translationAr": "سجلت في الكورس، لأن مديرها في المكتب أدخل برامج كمبيوتر جديدة.",
+          "keyItems": [
+            "السبب جه من الشغل: المدير غيّر البرامج، فهي محتاجة تتعلم من جديد.",
+            "sich einschreiben für + نصب: «يسجل في»، والفعل انعكاسي ومنفصل.",
+            "weil بتفتح السبب، والفعل hat في الآخر.",
+            "einführen معناها «يبدأ يستخدم / يدخل» حاجة جديدة في الشغل."
+          ],
+          "newExamples": [
+            {
+              "de": "Er hat sich für den Kurs eingeschrieben, weil seine Firma neue Maschinen eingeführt hat.",
+              "ar": "سجل في الكورس، لأن شركته أدخلت ماكينات جديدة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie hat sich für die Prüfung eingeschrieben, weil die Universität neue Regeln eingeführt hat.",
+              "ar": "سجلت في الامتحان، لأن الجامعة أدخلت قواعد جديدة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Am Anfang fand sie den Unterricht zu theoretisch, doch nach der dritten Woche machte ihr das Lernen richtig Spaß.",
+          "translationAr": "في الأول كانت شايفة الدرس نظري زيادة، لكن بعد الأسبوع التالت بقى التعلم بيمتعها بجد.",
+          "keyItems": [
+            "رأيها اتغيّر: البداية كانت تقيلة ونظرية، وبعد كام أسبوع بقى الموضوع ممتع.",
+            "finden + نصب + صفة: «يشوف حاجة إنها كذا»، وden Unterricht في النصب.",
+            "zu theoretisch: zu قبل الصفة معناها «أكتر من اللازم».",
+            "Spaß machen بتاخد الداتيف: machte ihr ... Spaß — العملية بتعمل لها متعة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Anfang fand er den Kurs zu leicht, doch nach der zweiten Woche machte ihm das Üben richtig Spaß.",
+              "ar": "في الأول كان شايف الكورس سهل زيادة، لكن بعد الأسبوع التاني بقى التمرين بيمتعه بجد.",
+              "focus": ""
+            },
+            {
+              "de": "Am Anfang fand sie das Seminar zu lang, doch nach dem ersten Projekt machte ihr die Arbeit richtig Spaß.",
+              "ar": "في الأول كانت شايفة السيمينار طويل زيادة، لكن بعد أول مشروع بقى الشغل بيمتعها بجد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ihre Lehrerin empfiehlt, die neuen Wörter mehrmals zu wiederholen und das Gelernte sofort im Beruf anzuwenden.",
+          "translationAr": "مدرّستها بتنصح إنها تعيد الكلمات الجديدة كذا مرة وتطبّق اللي اتعلمته على طول في الشغل.",
+          "keyItems": [
+            "النصيحة فيها خطوتين: تكرار الكلمات، وتطبيق اللي اتعلمته فورًا في الشغل.",
+            "empfehlen + zu + مصدر: «ينصح بـ إن...»، والفعل في الآخر.",
+            "das Gelernte اسم من اسم المفعول: «اللي اتعلمه»، وبيكتب بحرف كبير.",
+            "anwenden فعل منفصل: anzuwenden بترجع an في الأول مع zu."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Lehrer empfiehlt, die Regeln jeden Tag zu üben und das Gelernte im Alltag anzuwenden.",
+              "ar": "المدرّس بينصح إن الواحد يتمرن على القواعد كل يوم ويطبق اللي اتعلمه في الحياة اليومية.",
+              "focus": ""
+            },
+            {
+              "de": "Die Beraterin empfiehlt, die neuen Wörter aufzuschreiben und sie abends zu wiederholen.",
+              "ar": "المستشارة بتنصح إن الواحد يكتب الكلمات الجديدة ويعيدها بالليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Vor der Prüfung lernte sie mit einer Kollegin zusammen, und die beiden erklärten sich gegenseitig die schwierigen Regeln.",
+          "translationAr": "وقبل الامتحان ذاكرت مع زميلة ليها، والاتنين شرحوا لبعض القواعد الصعبة.",
+          "keyItems": [
+            "المذاكرة كانت جماعية: كل واحدة شرحت للتانية، فالاتنين استفادوا.",
+            "zusammen lernen mit: zusammen في آخر الجملة بتبيّن إنهم مع بعض.",
+            "sich gegenseitig معناها «لبعض»؛ sich هنا مش لنفس الشخص.",
+            "die beiden معناها «الاتنين»، وبتتعامل معاملة الجمع."
+          ],
+          "newExamples": [
+            {
+              "de": "Vor der Prüfung lernte er mit einem Freund zusammen, und die beiden erklärten sich gegenseitig die schwierigen Texte.",
+              "ar": "قبل الامتحان ذاكر مع صاحبه، والاتنين شرحوا لبعض النصوص الصعبة.",
+              "focus": ""
+            },
+            {
+              "de": "Vor dem Test übten sie mit zwei Kollegen zusammen, und die vier halfen sich gegenseitig bei den Aufgaben.",
+              "ar": "قبل الاختبار اتمرنوا مع زميلين، والأربعة ساعدوا بعض في المهام.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Sie hat die Prüfung beim ersten Versuch bestanden, und seitdem bekommt sie im Büro schwierigere Aufgaben.",
+          "translationAr": "ونجحت في الامتحان من أول محاولة، ومن ساعتها بقت تاخد شغل أصعب في المكتب.",
+          "keyItems": [
+            "النجاح من أول مرة كان له نتيجة مباشرة: شغل أكبر ومسؤولية أكتر.",
+            "beim ersten Versuch: bei + dem، ومعناها «من أول محاولة».",
+            "bestehen فعل قوي: bestanden، ومعناها «ينجح في» مش «يوجد».",
+            "seitdem معناها «من ساعتها»، وبعدها الفعل في المكان التاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Er hat die Prüfung beim zweiten Versuch bestanden, und seitdem bekommt er im Betrieb mehr Verantwortung.",
+              "ar": "نجح في الامتحان من تاني محاولة، ومن ساعتها بقى ياخد مسؤولية أكتر في الشغل.",
+              "focus": ""
+            },
+            {
+              "de": "Sie hat den Kurs beim ersten Versuch bestanden, und seitdem arbeitet sie in einem größeren Projekt.",
+              "ar": "نجحت في الكورس من أول محاولة، ومن ساعتها بقت تشتغل في مشروع أكبر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Weiterbildung — التعليم الإضافي\n- **Synonyme:** die Fortbildung, der Kurs\n- **Beispiel:** Sie nimmt an einer Weiterbildung im Bereich Buchhaltung teil.\n\n##### der Bereich — المجال\n- **Synonyme:** das Gebiet, das Fachgebiet\n- **Beispiel:** Sie macht eine Weiterbildung im Bereich Buchhaltung.\n\n##### die Buchhaltung — المحاسبة\n- **Erklärung:** der Teil der Firma, der Rechnungen und Geld verwaltet\n- **Beispiel:** Sie lernt Buchhaltung in einem Kurs am Abend.\n\n##### sich einschreiben — يسجّل نفسه\n- **Synonyme:** sich anmelden\n- **Beispiel:** Sie hat sich für den Kurs eingeschrieben.\n\n##### einführen — يُدخل / يطبّق\n- **Synonyme:** einleiten, in Betrieb nehmen\n- **Beispiel:** Ihr Chef hat im Büro neue Computerprogramme eingeführt.\n\n##### der Unterricht — الحصة / التعليم\n- **Synonyme:** der Kurs, die Schulstunde\n- **Beispiel:** Am Anfang fand sie den Unterricht zu theoretisch.\n\n##### theoretisch — نظري\n- **Erklärung:** nur mit Regeln und ohne Praxis\n- **Beispiel:** Am Anfang fand sie den Unterricht zu theoretisch.\n\n##### Spaß machen — يبسط / يكون ممتع\n- **Erklärung:** jemandem Freude geben\n- **Beispiel:** Nach der dritten Woche machte ihr das Lernen richtig Spaß.\n\n##### empfehlen — ينصح بـ\n- **Synonyme:** raten, nahelegen\n- **Beispiel:** Die Lehrerin empfiehlt, die neuen Wörter mehrmals zu wiederholen.\n\n##### wiederholen — يعيد / يكرر\n- **Synonyme:** erneut machen, nachsprechen\n- **Beispiel:** Sie wiederholte die neuen Wörter mehrmals.\n\n##### anwenden — يطبّق\n- **Synonyme:** benutzen, einsetzen\n- **Beispiel:** Sie soll das Gelernte sofort im Beruf anwenden.\n\n##### der Versuch — المحاولة\n- **Synonyme:** die Probe, der Test\n- **Beispiel:** Sie hat die Prüfung beim ersten Versuch bestanden.\n\n##### bestehen — ينجح في\n- **Synonyme:** schaffen, erfolgreich abschließen\n- **Beispiel:** Sie hat die Prüfung beim ersten Versuch bestanden.\n\n##### seitdem — من ساعتها\n- **Synonyme:** seit dieser Zeit, von da an\n- **Beispiel:** Seitdem bekommt sie im Büro schwierigere Aufgaben.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| an einem Kurs teilnehmen | يشارك في كورس |\n| einen Kurs besuchen | يحضر كورسًا |\n| einen Kurs machen | يعمل كورسًا |\n| sich für einen Kurs einschreiben | يسجل في كورس |\n| sich für eine Prüfung einschreiben | يسجل في امتحان |\n| die Vorlesung interessant finden | يجد المحاضرة ممتعة |\n| das Seminar langweilig finden | يجد السيمينار مملًا |\n| eine Prüfung ablegen | يؤدي امتحانًا |\n| eine Prüfung bestehen | ينجح في الامتحان |\n| gute Noten bekommen | يحصل على درجات جيدة |\n| etwas macht Spaß | شيء ممتع |\n| gern zur Uni gehen | يحب الذهاب إلى الجامعة |\n| das Gelernte direkt anwenden | يطبق ما تعلمه مباشرة |\n| etwas für den Beruf brauchen | يحتاج شيئًا للمهنة |\n| jemandem in einem Fach helfen | يساعد شخصًا في مادة |\n| Empfehlungen geben | يعطي نصائح |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| theoretisch | نظري | ein theoretischer Unterricht |\n| praktisch | عملي | eine praktische Übung |\n| interessant | ممتع | ein interessanter Kurs |\n| langweilig | ممل | ein langweiliger Vortrag |\n| schwierig | صعب | schwierige Regeln |\n| einfach | سهل | eine einfache Aufgabe |\n| ratsam | مستحسن | Es ist ratsam, täglich zu üben. |\n| effektiv | فعّال | eine effektive Methode |\n| sinnvoll | مفيد / منطقي | ein sinnvoller Plan |\n| regelmäßig | منتظم | regelmäßig wiederholen |\n| sofort | فورًا | sofort anwenden |\n| richtig | حقيقي / صحيح | richtig Spaß machen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- der interessante Kurs (مذكر، Nominativ ← -e)\n- die praktische Übung (مؤنث، Nominativ ← -e)\n- in der dritten Woche (مؤنث، Dativ ← -en)\n- den schwierigen Text (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة مش شايلاها.\n- ein effektiver Plan (مذكر، Nominativ ← -er)\n- ein sinnvolles Ziel (محايد، Nominativ ← -es)\n- eine gute Note (مؤنث، Nominativ ← -e)\n- mit einer neuen Methode (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, wenige):** الصفة بتاخد النهاية القوية.\n- gute Noten (جمع، Akkusativ ← -e)\n- schwierige Regeln (جمع، Akkusativ ← -e)\n- viele neue Wörter (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والمقارنة بـ *als*.\n- effektiv ← effektiver ← am effektivsten\n- Diese Methode ist effektiver als das Auswendiglernen. (الطريقة دي أنجح من الحفظ الأعمى)\n- Der Kurs ist schwieriger, als ich dachte. (الكورس أصعب مما كنت فاكر)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. seit + Dativ mit Präsens\n*seit* معناها «من» مع زمن مستمر، وبتاخد الداتيف، والفعل بييجي في الحاضر حتى لو الحكاية بدأت في الماضي.\n- Seit Januar nimmt sie an dem Kurs teil. — من يناير وهي بتحضر الكورس.\n- Seit drei Wochen lerne ich Deutsch. — من تلات أسابيع وأنا بتعلم ألماني.\n- Seit einem Jahr arbeitet er in der Buchhaltung. — من سنة وهو شغال في المحاسبة.\n**Hinweis:** مينفعش *seit* مع Perfekt: *Seit Januar habe ich ...* غلط في أغلب الحالات، الصح الحاضر.\n\n##### B. zu + Infinitiv nach empfehlen, vorschlagen, versuchen\nبعد أفعال زي *empfehlen, vorschlagen, versuchen, anfangen, vergessen* بييجي *zu* + مصدر في الآخر.\n- Sie empfiehlt, die Wörter zu wiederholen. — بتنصح بإعادة الكلمات.\n- Ich versuche, jeden Tag zehn Wörter zu lernen. — بحاول أتعلم عشر كلمات كل يوم.\n- Er schlägt vor, zusammen zu lernen. — بيقترح إننا نذاكر مع بعض.\n**Hinweis:** مع الأفعال المنفصلة *zu* بتروح بين البادئة والفعل: *anzuwenden, aufzuschreiben, einzukaufen*.\n\n##### C. Reflexive und reziproke Verben\n*sich* ممكن تكون للشخص نفسه أو للاتنين مع بعض. كلمة *gegenseitig* بتوضّح إن المعنى متبادل.\n- Sie schreibt sich die Wörter auf. — بتكتب لنفسها الكلمات.\n- Sie helfen sich gegenseitig. — بيساعدوا بعض.\n- Wir erklären uns die Regeln. — بنشرح لبعض القواعد.\n**Hinweis:** *sich* في *wir erklären uns* معناها «لبعض»، مش «لنفسنا»؛ السياق هو اللي بيحدد.\n\n##### D. Konnektoren: doch, deshalb, außerdem, trotzdem\n- *doch* = لكن (أخف من *aber*، وبتيجي في المكان التاني): *Am Anfang war es schwer, doch dann wurde es besser.*\n- *deshalb* = عشان كده: *Sie brauchte den Kurs, deshalb schrieb sie sich ein.*\n- *außerdem* = وكمان: *Der Kurs ist gut, außerdem ist er nicht teuer.*\n- *trotzdem* = رغم كده: *Der Kurs war schwer, trotzdem hat sie bestanden.*\n**Hinweis:** *deshalb* و*außerdem* و*trotzdem* بيعملوا قلب للترتيب: الفعل بعدهم على طول."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| an einem Kurs teilnehmen | يشارك في كورس |\n| an einer Weiterbildung teilnehmen | يشارك في تعليم إضافي |\n| einen Kurs besuchen | يحضر كورسًا |\n| sich für einen Kurs einschreiben | يسجل في كورس |\n| sich für eine Prüfung einschreiben | يسجل في امتحان |\n| Ich finde die Vorlesung interessant. | أجد المحاضرة ممتعة. |\n| Ich finde das Seminar zu theoretisch. | أجد السيمينار نظريًا أكثر من اللازم. |\n| eine Prüfung machen | يعمل امتحانًا |\n| eine Prüfung ablegen | يؤدي امتحانًا |\n| eine Prüfung bestehen | ينجح في الامتحان |\n| gute Noten bekommen | يحصل على درجات جيدة |\n| Das Lernen macht mir Spaß. | التعلم ممتع لي. |\n| Ich gehe gern zur Uni. | أحب الذهاب إلى الجامعة. |\n| Ich kann das Gelernte direkt anwenden. | أستطيع تطبيق ما تعلمته مباشرة. |\n| Das brauche ich für meinen Beruf. | أحتاج هذا لمهنتي. |\n| Kannst du mir in Mathematik helfen? | تقدر تساعدني في الرياضيات؟ |\n| Man sollte die Wörter mehrmals wiederholen. | يجب على المرء إعادة الكلمات عدة مرات. |\n| Der Text empfiehlt, vor dem Einschlafen zu lernen. | النص ينصح بالتعلم قبل النوم. |\n| Es ist ratsam, aktive Übungen zu machen. | من المستحسن عمل تمارين نشطة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Yildiz sucht einen neuen Job in einer anderen Firma.\nB. Frau Yildiz macht eine Weiterbildung, lernt mit einer Kollegin und besteht die Prüfung.\nC. Frau Yildiz gibt selbst Kurse in Buchhaltung.\nD. Frau Yildiz findet ihren Chef zu streng und wechselt die Abteilung.\n\n##### Aufgabe 2: Detailfragen\n- Seit wann und wie oft nimmt Frau Yildiz an der Weiterbildung teil?\n- Warum hat sie sich für den Kurs eingeschrieben?\n- Wie fand sie den Unterricht am Anfang, und was änderte sich nach der dritten Woche?\n- Was empfiehlt ihre Lehrerin?\n- Mit wem hat sie vor der Prüfung gelernt, und wie haben sie sich geholfen?\n- Was hat sich nach der Prüfung im Büro verändert?\n\n##### Context Clues\n- **Weiterbildung** – من السياق: تعليم بعد الشغل، بيعمله الواحد عشان يحتاج حاجة جديدة في مهنته.\n- **eingeschrieben** – من السياق: خطوة بيعملها الشخص عشان يبقى عضو في كورس أو امتحان.\n- **das Gelernte** – من السياق: كل اللي اتعلمه في الكورس، وبعدها بيتطبق في الشغل.\n- **bestanden** – من السياق: نتيجة إيجابية بعد الامتحان، وعكسها إنك تسقط."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Hast du schon einmal einen Kurs am Abend gemacht?\n- Warum lernst du Deutsch?\n- Welche Methode hilft dir beim Lernen am meisten?\n- Findest du Sprachunterricht interessant oder langweilig?\n- Lernst du lieber allein oder mit anderen zusammen?\n- Was machst du, wenn du vor einer Prüfung nervös bist?\n- Welche Weiterbildung möchtest du in den nächsten Jahren machen?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Kurs, den du gemacht hast oder machen möchtest. Warum hast du dich dafür entschieden? Wie war der Unterricht? Was hat dir geholfen? Und was würdest du anderen empfehlen? Benutze mindestens zwei Sätze mit *zu + Infinitiv* und zwei Konnektoren wie *deshalb* oder *trotzdem*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن كورس عملته أو عايز تعمله. اخترته ليه؟ الدرس كان إزاي؟ إيه اللي ساعدك؟ وبتنصح غيرك بإيه؟ استخدم جملتين على الأقل بـ *zu + Infinitiv* واثنين من الروابط زي *deshalb* أو *trotzdem*.\n\n##### Hilfreiche Sätze\n- Ich nehme seit ... an einem Kurs teil.\n- Ich habe mich für den Kurs eingeschrieben, weil ...\n- Der Unterricht war am Anfang zu theoretisch.\n- Das Lernen macht mir Spaß, weil ...\n- Man sollte die Wörter mehrmals wiederholen.\n- Ich habe die Prüfung beim ersten Versuch bestanden."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Weiterbildung“?",
+          "options": [
+            "الامتحان",
+            "التعليم الإضافي",
+            "الدرجة",
+            "المحاولة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "التعليم الإضافي"
+        },
+        {
+          "questionDe": "Was bedeutet „wiederholen“?",
+          "options": [
+            "يعيد / يكرر",
+            "يطبق",
+            "يشرح",
+            "ينجح"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يعيد / يكرر"
+        },
+        {
+          "questionDe": "Was bedeutet „die Regel“?",
+          "options": [
+            "المهمة",
+            "القاعدة",
+            "المحاولة",
+            "الزميلة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "القاعدة"
+        },
+        {
+          "questionDe": "„Sie nimmt an ___ Kurs teil.“",
+          "options": [
+            "ein",
+            "einen",
+            "einem",
+            "einer"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "einem"
+        },
+        {
+          "questionDe": "„Das war eine ___ Übung.“",
+          "options": [
+            "effektive",
+            "effektiv",
+            "effektives",
+            "effektiver"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "effektive"
+        },
+        {
+          "questionDe": "„___ Januar lernt sie Buchhaltung.“",
+          "options": [
+            "Vor",
+            "Seit",
+            "Nach",
+            "Bis"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seit"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie hat sich für den Kurs eingeschrieben.",
+            "Sie hat sich für den Kurs einschreiben.",
+            "Sie hat für den Kurs sich eingeschrieben.",
+            "Sie sich hat für den Kurs eingeschrieben."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie hat sich für den Kurs eingeschrieben."
+        },
+        {
+          "questionDe": "„Die Lehrerin empfiehlt, die Wörter zu ___.“",
+          "options": [
+            "wiederholt",
+            "wiederholen",
+            "wiederholte",
+            "wiederholung"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wiederholen"
+        },
+        {
+          "questionDe": "„Der Kurs war schwer, ___ hat sie bestanden.“",
+          "options": [
+            "weil",
+            "trotzdem",
+            "dass",
+            "ob"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "trotzdem"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Seit Januar sie nimmt an einem Kurs teil.",
+            "Seit Januar nimmt sie an einem Kurs teil.",
+            "Seit Januar nimmt an einem Kurs sie teil.",
+            "Seit Januar sie an einem Kurs teilnimmt."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seit Januar nimmt sie an einem Kurs teil."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "04",
+    "mainDe": "Bildung und Lernen",
+    "mainAr": "التعليم والتعلّم",
+    "subId": "04-05",
+    "subDe": "Lernen",
+    "subAr": ""
+  }
+}

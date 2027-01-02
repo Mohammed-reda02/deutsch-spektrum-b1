@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-04",
+  "titleDe": "Lebensmittel (Auswahl)",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "samstag-auf-dem-markt",
+      "titleDe": "Samstag auf dem Markt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Jeden Samstag geht Samir auf den Wochenmarkt in Freiburg, weil dort das Gemüse frischer als im Supermarkt ist. Auf seinem Zettel stehen diesmal nur vier Sachen: ein Kilo Tomaten, zwei Gurken, ein Bund Petersilie und ein paar Zwiebeln. Bei der ersten Verkäuferin kauft er Tomaten und Gurken, doch die Petersilie ist an diesem Morgen schon ausverkauft. An einem anderen Stand gibt es Bananen, Birnen und Ananas, und er nimmt noch eine Tüte Äpfel mit. Zum Schluss kauft er ein halbes Kilo Lachs und eine Packung Reis, obwohl sein Korb schon sehr voll ist. Zu Hause merkt er, dass er die Milch vergessen hat, aber für das Abendessen hat er genug.",
+          "ar": "كل سبت بيروح سمير على سوق الأسبوع في فرايبورغ، لأن الخضار هناك أطرى من السوبر ماركت. على ورقته المرة دي مكتوب أربع حاجات بس: كيلو طماطم، وخيارتين، وباكو بقدونس، وكام بصلة. عند أول بياعة بيشتري الطماطم والخيار، لكن البقدونس الصبح ده كان خلص. وعند كشك تاني فيه موز وكمثرى وأناناس، فخد كمان كيس تفاح. وفي الآخر اشترى نص كيلو سلمون وعلبة رز، مع إن السبت بتاعه بقى مليان خالص. ولما وصل البيت لاحظ إنه نسي اللبن، لكن للعشا عنده اللي يكفيه."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Jeden Samstag geht Samir auf den Wochenmarkt in Freiburg, weil dort das Gemüse frischer als im Supermarkt ist.",
+          "translationAr": "كل سبت بيروح سمير على سوق الأسبوع في فرايبورغ، لأن الخضار هناك أطرى من السوبر ماركت.",
+          "keyItems": [
+            "كل سبت سمير بيروح سوق الأسبوع في فرايبورغ، لأن الخضار هناك أطرى وأحسن من السوبر ماركت.",
+            "Jeden Samstag في الأول، فالفعل geht جه بعده والفاعل بعده.",
+            "auf den Wochenmarkt حركة (رايح فين؟) فبناخد Akkusativ: den.",
+            "frischer als مقارنة، وals بتيجي بعد الصفة."
+          ],
+          "newExamples": [
+            {
+              "de": "Jeden Freitag geht Hana auf den Wochenmarkt in Köln, weil dort das Obst billiger als im Laden ist.",
+              "ar": "كل جمعة بتروح هنا سوق الأسبوع في كولونيا، لأن الفاكهة هناك أرخص من الدكان.",
+              "focus": ""
+            },
+            {
+              "de": "Jeden Dienstag geht Tarek auf den Markt in Dresden, weil dort der Fisch frischer als im Supermarkt ist.",
+              "ar": "كل تلات بيروح طارق السوق في دريسدن، لأن السمك هناك أطرى من السوبر ماركت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Auf seinem Zettel stehen diesmal nur vier Sachen: ein Kilo Tomaten, zwei Gurken, ein Bund Petersilie und ein paar Zwiebeln.",
+          "translationAr": "على ورقته المرة دي مكتوب أربع حاجات بس: كيلو طماطم، وخيارتين، وباكو بقدونس، وكام بصلة.",
+          "keyItems": [
+            "على اللستة بتاعته المرة دي أربع حاجات بس: كيلو طماطم وخيارتين وباكو بقدونس وشوية بصل.",
+            "Auf seinem Zettel stehen … الترتيب مقلوب: المكان في الأول، والفعل بعده، والفاعل في الآخر.",
+            "ein Kilo Tomaten: كلمة الكيلو مفرد، واللي بعدها جمع.",
+            "ein paar Zwiebeln معناها «كام بصلة»، والاسم بعدها جمع."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf ihrem Zettel stehen diesmal nur drei Sachen: ein Kilo Kartoffeln, zwei Zitronen und ein Bund Petersilie.",
+              "ar": "على ورقتها المرة دي تلات حاجات بس: كيلو بطاطس، وليمونتين، وباكو بقدونس.",
+              "focus": ""
+            },
+            {
+              "de": "Auf seinem Zettel stehen diesmal nur zwei Sachen: ein halbes Kilo Lachs und eine Packung Reis.",
+              "ar": "على ورقته المرة دي حاجتين بس: نص كيلو سلمون وعلبة رز.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Bei der ersten Verkäuferin kauft er Tomaten und Gurken, doch die Petersilie ist an diesem Morgen schon ausverkauft.",
+          "translationAr": "عند أول بياعة بيشتري الطماطم والخيار، لكن البقدونس الصبح ده كان خلص.",
+          "keyItems": [
+            "عند أول بياعة اشترى الطماطم والخيار، لكن البقدونس كان خلص بدري الصبح.",
+            "Bei der ersten Verkäuferin بعد bei بناخد Dativ، والصفة خدت -en.",
+            "ausverkauft معناها «خلص / اتباع كله»، وبتيجي مع sein.",
+            "doch بتربط الجملتين وبتوضح إن فيه مشكلة صغيرة."
+          ],
+          "newExamples": [
+            {
+              "de": "Bei der zweiten Verkäuferin kauft sie Äpfel und Birnen, doch die Bananen sind an diesem Tag schon ausverkauft.",
+              "ar": "عند تاني بياعة اشترت تفاح وكمثرى، لكن الموز كان خلص اليوم ده.",
+              "focus": ""
+            },
+            {
+              "de": "Bei dem alten Verkäufer kauft er Käse und Butter, doch das Brot ist am Mittag schon ausverkauft.",
+              "ar": "عند البياع الكبير اشترى جبنة وزبدة، لكن العيش كان خلص بالضهر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "An einem anderen Stand gibt es Bananen, Birnen und Ananas, und er nimmt noch eine Tüte Äpfel mit.",
+          "translationAr": "وعند كشك تاني فيه موز وكمثرى وأناناس، فخد كمان كيس تفاح.",
+          "keyItems": [
+            "عند كشك تاني كان فيه موز وكمثرى وأناناس، فخد معاه كمان كيس تفاح.",
+            "es gibt معناها «فيه»، والاسم بعدها في Akkusativ.",
+            "mitnehmen فعل منفصل: nimmt … mit، والبادئة mit في الآخر.",
+            "eine Tüte Äpfel: كلمة Tüte بتحدد الكمية، واللي بعدها جمع."
+          ],
+          "newExamples": [
+            {
+              "de": "An einem anderen Stand gibt es Orangen, Zitronen und Trauben, und sie nimmt noch eine Tüte Tomaten mit.",
+              "ar": "عند كشك تاني فيه برتقان وليمون وعنب، فخدت معاها كمان كيس طماطم.",
+              "focus": ""
+            },
+            {
+              "de": "An einem anderen Stand gibt es Milch, Käse und Butter, und er nimmt noch eine Flasche Saft mit.",
+              "ar": "عند كشك تاني فيه لبن وجبنة وزبدة، فخد معاه كمان إزازة عصير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Zum Schluss kauft er ein halbes Kilo Lachs und eine Packung Reis, obwohl sein Korb schon sehr voll ist.",
+          "translationAr": "وفي الآخر اشترى نص كيلو سلمون وعلبة رز، مع إن السبت بتاعه بقى مليان خالص.",
+          "keyItems": [
+            "في الآخر اشترى نص كيلو سلمون وعلبة رز، مع إن الشنطة بتاعته بقت مليانة جدًا.",
+            "ein halbes Kilo: halb صفة خدت -es لأن das Kilo محايد.",
+            "eine Packung Reis: كلمة الكمية Packung والاسم اللي بعدها من غير أداة.",
+            "obwohl معناها «مع إن»، والفعل ist راح لآخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Zum Schluss kauft sie ein halbes Kilo Käse und eine Packung Nudeln, obwohl ihr Korb schon sehr voll ist.",
+              "ar": "في الآخر اشترت نص كيلو جبنة وعلبة مكرونة، مع إن شنطتها بقت مليانة جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Zum Schluss kauft er ein Kilo Tomaten und ein Bund Petersilie, obwohl sein Kühlschrank schon sehr voll ist.",
+              "ar": "في الآخر اشترى كيلو طماطم وباكو بقدونس، مع إن تلاجته بقت مليانة جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Zu Hause merkt er, dass er die Milch vergessen hat, aber für das Abendessen hat er genug.",
+          "translationAr": "ولما وصل البيت لاحظ إنه نسي اللبن، لكن للعشا عنده اللي يكفيه.",
+          "keyItems": [
+            "في البيت لاحظ إنه نسي يشتري اللبن، لكن للعشا عنده حاجات كفاية.",
+            "merken, dass … والفعل hat راح لآخر الجملة.",
+            "vergessen hat ماضي مركب، والحاجة المنسية die Milch في Akkusativ.",
+            "genug معناها «كافي»، وبتيجي لوحدها من غير اسم بعدها."
+          ],
+          "newExamples": [
+            {
+              "de": "Zu Hause merkt sie, dass sie das Brot vergessen hat, aber für das Frühstück hat sie genug.",
+              "ar": "في البيت لاحظت إنها نسيت العيش، لكن للفطار عندها حاجات كفاية.",
+              "focus": ""
+            },
+            {
+              "de": "Zu Hause merkt er, dass er den Käse vergessen hat, aber für das Abendessen hat er genug.",
+              "ar": "في البيت لاحظ إنه نسي الجبنة، لكن للعشا عنده حاجات كفاية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Wochenmarkt — سوق الأسبوع\n- **Erklärung:** ein Markt, der einmal pro Woche an einem Platz stattfindet\n- **Beispiel:** Jeden Samstag geht Samir auf den Wochenmarkt.\n\n##### das Gemüse — الخضار\n- **Erklärung:** Pflanzen, die man kocht oder roh isst, zum Beispiel Tomaten und Gurken\n- **Beispiel:** Auf dem Markt ist das Gemüse frischer als im Supermarkt.\n\n##### ausverkauft — خلص / اتباع كله\n- **Erklärung:** nicht mehr zu kaufen, weil alles verkauft ist\n- **Beispiel:** Die Petersilie ist an diesem Morgen schon ausverkauft.\n\n##### die Verkäuferin — البياعة\n- **Erklärung:** die Frau, die im Laden oder am Stand etwas verkauft\n- **Beispiel:** Bei der ersten Verkäuferin kauft er Tomaten und Gurken.\n\n##### das Bund — الحزمة\n- **Erklärung:** mehrere Stängel, die zusammengebunden sind\n- **Beispiel:** Auf seinem Zettel steht ein Bund Petersilie.\n\n##### der Stand — البسطة\n- **Erklärung:** ein Tisch oder ein kleiner Kiosk auf dem Markt, wo man etwas verkauft\n- **Beispiel:** An einem anderen Stand gibt es Bananen, Birnen und Ananas.\n\n##### die Tüte — الكيس\n- **Synonyme:** der Beutel, der Sack\n- **Beispiel:** Er nimmt noch eine Tüte Äpfel mit.\n\n##### der Korb — السلة\n- **Erklärung:** ein Behälter mit Griff, in den man die Einkäufe legt\n- **Beispiel:** Sein Korb ist schon sehr voll.\n\n##### die Packung — العلبة / الباكيت\n- **Synonyme:** das Paket, die Verpackung\n- **Beispiel:** Zum Schluss kauft er ein halbes Kilo Lachs und eine Packung Reis.\n\n##### der Zettel — الورقة / القائمة\n- **Synonyme:** die Notiz, der Notizzettel\n- **Beispiel:** Auf seinem Zettel stehen diesmal nur vier Sachen.\n\n##### frisch — طازة\n- **Synonyme:** neu, nicht alt\n- **Beispiel:** Das Gemüse ist auf dem Markt frischer als im Supermarkt.\n\n##### vergessen — ينسى\n- **Erklärung:** nicht mehr daran denken, etwas zu kaufen oder zu machen\n- **Beispiel:** Zu Hause merkt er, dass er die Milch vergessen hat.\n\n##### das Kilo — الكيلو\n- **Erklärung:** 1000 Gramm\n- **Beispiel:** Er kauft ein Kilo Tomaten.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| auf den Markt gehen | يروح السوق |\n| ein Kilo Tomaten kaufen | يشتري كيلو طماطم |\n| ein halbes Kilo Lachs | نص كيلو سلمون |\n| ein Bund Petersilie | باكو بقدونس |\n| eine Packung Reis | علبة رز |\n| eine Tüte Äpfel | كيس تفاح |\n| ein paar Zwiebeln | كام بصلة |\n| etwas mitnehmen | ياخد حاجة معاه |\n| ausverkauft sein | يكون خلص |\n| etwas vergessen | ينسى حاجة |\n| genug haben | عنده كفاية |\n| auf dem Zettel stehen | مكتوب على الورقة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| frisch | طازة | frisches Gemüse |\n| reif | مستوي | reife Tomaten |\n| billig | رخيص | billiges Obst |\n| teuer | غالي | teurer Lachs |\n| voll | مليان | der Korb ist voll |\n| halb | نص | ein halbes Kilo |\n| süß | حلو | süße Birnen |\n| grün | أخضر | grüne Gurken |\n| rot | أحمر | rote Tomaten |\n| ander | تاني | an einem anderen Stand |\n| erst | الأول | bei der ersten Verkäuferin |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der frische Lachs (مذكر، Nominativ ← -e)\n- die reifen Tomaten (جمع، Nominativ ← -en)\n- das frische Gemüse (محايد، Nominativ ← -e)\n- bei der ersten Verkäuferin (مؤنث، Dativ ← -en)\n- den billigen Käse (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein frischer Korb (مذكر، Nominativ ← -er)\n- ein halbes Kilo (محايد، Akkusativ ← -es)\n- eine reife Ananas (مؤنث، Akkusativ ← -e)\n- einen grünen Salat (مذكر، Akkusativ ← -en)\n- an einem anderen Stand (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية، وده شائع جدًا مع الأكل.\n- frische Tomaten (جمع، Akkusativ ← -e)\n- süße Birnen (جمع، Akkusativ ← -e)\n- mit kalter Milch (مؤنث، Dativ ← -er)\n- reifer Käse (مذكر، Nominativ ← -er)\n\n**4. المقارنة (Komparativ):** الصفة + *-er* + *als* للمقارنة، و*am …-sten* لأعلى درجة.\n- frisch ← frischer ← am frischesten\n- billig ← billiger ← am billigsten\n- Das Gemüse auf dem Markt ist frischer als im Supermarkt. (الخضار في السوق أطرى من السوبر ماركت)\n- Die Tomaten hier sind am billigsten. (الطماطم هنا أرخص حاجة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Pluralformen\nالأسماء في الألماني بتجمع بطرق مختلفة، ومفيش قاعدة واحدة. لازم تتعلم الجمع مع الكلمة.\n- die Tomate → die Tomaten\n- die Gurke → die Gurken\n- die Zwiebel → die Zwiebeln\n- der Apfel → die Äpfel (مع Umlaut)\n- die Birne → die Birnen\n- das Brötchen → die Brötchen (زي المفرد)\n- der Fisch → die Fische\n- das Kilo → die Kilos\n**Hinweis:** في الجمع بنقول *die* دايمًا، حتى لو المفرد *der* أو *das*.\n\n##### B. Mengenangaben\nكلمات الكمية بتحدد قد إيه، والاسم بعدها بييجي جمع أو من غير أداة.\n- ein Kilo Tomaten — كيلو طماطم\n- ein halbes Kilo Lachs — نص كيلو سلمون\n- ein Bund Petersilie — باكو بقدونس\n- eine Packung Reis — علبة رز\n- eine Tüte Äpfel — كيس تفاح\n- eine Flasche Wasser — إزازة مياه\n- ein Glas Saft — كوباية عصير\n- ein paar Zwiebeln — كام بصلة\n**Hinweis:** *ein paar* معناها «كام»، مش «زوج». و*ein Paar Schuhe* معناها «جوز جزمة».\n\n##### C. Akkusativ nach kaufen, nehmen, brauchen\nالأفعال *kaufen, nehmen, brauchen, mitnehmen, vergessen* بتاخد مفعول بيه في Akkusativ. المذكر بس اللي بيتغيّر: *der → den, ein → einen*.\n- Ich kaufe den Lachs. — بشتري السلمون.\n- Ich kaufe einen Lachs. — بشتري سلمون (واحد).\n- Ich nehme die Milch. — هاخد اللبن. (مؤنث ما بيتغيّرش)\n- Ich brauche das Brot. — محتاج العيش. (محايد ما بيتغيّرش)\n- Ich vergesse die Tomaten. — بنسى الطماطم. (جمع ما بيتغيّرش)\n**Hinweis:** *Ich kaufe einen Apfel* (مذكر) لكن *Ich kaufe ein Brötchen* (محايد).\n\n##### D. es gibt und obwohl\n*es gibt* معناها «فيه / موجود»، والاسم بعدها في Akkusativ. *obwohl* معناها «مع إن»، والفعل بيروح لآخر الجملة.\n- Auf dem Markt gibt es frisches Gemüse. — في السوق خضار طازة.\n- Es gibt keinen Lachs mehr. — مفيش سلمون خلاص.\n- Er kauft noch Reis, obwohl sein Korb voll ist. — اشترى كمان رز مع إن شنطته مليانة.\n- Obwohl es regnet, geht sie auf den Markt. — مع إن الدنيا بتمطر، بتروح السوق.\n**Hinweis:** *es gibt* دايمًا في صيغة المفرد، حتى لو اللي بعدها جمع: *Es gibt viele Äpfel.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich gehe jeden Samstag auf den Markt. | بروح السوق كل سبت. |\n| Was kostet ein Kilo Tomaten? | بكام كيلو الطماطم؟ |\n| Ein Kilo, bitte. | كيلو لو سمحت. |\n| Ein halbes Kilo, bitte. | نص كيلو لو سمحت. |\n| Haben Sie frische Gurken? | عندك خيار طازة؟ |\n| Ich brauche noch ein Bund Petersilie. | محتاج كمان باكو بقدونس. |\n| Ich nehme ein paar Zwiebeln mit. | هاخد كام بصلة معايا. |\n| Ist das schon ausverkauft? | ده خلص خلاص؟ |\n| Leider ist das heute ausverkauft. | للأسف ده خلص النهارده. |\n| Das Gemüse hier ist sehr frisch. | الخضار هنا طازة جدًا. |\n| Das ist billiger als im Supermarkt. | ده أرخص من السوبر ماركت. |\n| Ich habe die Milch vergessen. | نسيت اللبن. |\n| Ich habe genug für das Abendessen. | عندي كفاية للعشا. |\n| Auf meinem Zettel steht ... | على ورقتى مكتوب ... |\n| Was steht auf deinem Zettel? | مكتوب إيه على ورقتك؟ |\n| Ich nehme eine Tüte Äpfel. | هاخد كيس تفاح. |\n| Wie viel kostet das zusammen? | بكام ده كله مع بعض؟ |\n| Ich zahle bar. | هدفع كاش. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Samir sucht einen neuen Job auf dem Wochenmarkt in Freiburg.\nB. Samir kauft samstags auf dem Markt ein und merkt zu Hause, dass etwas fehlt.\nC. Samir möchte einen Supermarkt in Freiburg eröffnen.\nD. Samir kocht jeden Samstag für alle Verkäufer auf dem Markt.\n\n##### Aufgabe 2: Detailfragen\n- Warum geht Samir samstags auf den Wochenmarkt und nicht in den Supermarkt?\n- Was steht auf seinem Zettel?\n- Was kann er bei der ersten Verkäuferin nicht kaufen, und warum?\n- Was gibt es an einem anderen Stand, und was nimmt er dort mit?\n- Was kauft er zum Schluss, und wie ist sein Korb?\n- Was merkt er zu Hause, und reicht es trotzdem für das Abendessen?\n\n##### Context Clues\n- **Wochenmarkt** – من السياق: السوق اللي بييجي يوم واحد في الأسبوع وفيه كشك جانب كشك.\n- **ausverkauft** – من السياق: حالة البقدونس الصبح، يعني ما بقاش موجود للبيع.\n- **Bund** – من السياق: كلمة كمية صغيرة بتتقال على البقدونس والخضار الورقي.\n- **genug** – من السياق: الكلمة اللي بتقول إن اللي عنده كافي للعشا، حتى بعد نسيان اللبن."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wo kaufst du dein Obst und Gemüse: auf dem Markt oder im Supermarkt?\n- Was kaufst du jede Woche immer wieder?\n- Wie viel kostet ein Kilo Tomaten in deiner Stadt?\n- Gehst du mit einem Zettel einkaufen oder ohne?\n- Was vergisst du beim Einkaufen am häufigsten?\n- Kochst du lieber mit frischem Gemüse oder mit Konserven?\n- Was ist dein Lieblingsgemüse, und wie isst du es?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, wie du einkaufst. Wo kaufst du ein, wann gehst du hin, und was kaufst du meistens? Was machst du, wenn etwas ausverkauft ist? Benutze mindestens fünf Lebensmittel im Akkusativ, zwei Mengenangaben wie *ein Kilo* oder *eine Packung* und einen Satz mit *obwohl*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين إزاي بتشتري. بتشتري فين، وبتروح إمتى، وبتشتري إيه غالبًا؟ وبتعمل إيه لو حاجة خلصت؟ استخدم على الأقل خمس أكلات في حالة Akkusativ، واتنين من كلمات الكمية زي *ein Kilo* أو *eine Packung*، وجملة واحدة بـ*obwohl*.\n\n##### Hilfreiche Sätze\n- Ich kaufe meistens auf dem Markt ein.\n- Ich brauche ein Kilo ..., eine Packung ... und ein Bund ...\n- Ist das noch da oder schon ausverkauft?\n- Das ist billiger als im Supermarkt.\n- Ich nehme noch ein paar ... mit.\n- Ich habe ... vergessen.\n- Für das Abendessen habe ich genug.\n- Nächstes Mal schreibe ich einen Zettel.\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „ausverkauft“?",
+          "options": [
+            "طازة",
+            "خلص / اتباع",
+            "غالي",
+            "مليان"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "خلص / اتباع"
+        },
+        {
+          "questionDe": "Was bedeutet „das Gemüse“?",
+          "options": [
+            "الفاكهة",
+            "الخضار",
+            "اللحمة",
+            "العيش"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الخضار"
+        },
+        {
+          "questionDe": "Was bedeutet „vergessen“?",
+          "options": [
+            "ينسى",
+            "يشتري",
+            "ياخد",
+            "يحتاج"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ينسى"
+        },
+        {
+          "questionDe": "„Ich kaufe ___ Kilo Tomaten.“",
+          "options": [
+            "ein",
+            "einen",
+            "einem",
+            "eines"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ein"
+        },
+        {
+          "questionDe": "„Ich nehme einen ___ Apfel mit.“",
+          "options": [
+            "reif",
+            "reife",
+            "reifen",
+            "reifes"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "reifen"
+        },
+        {
+          "questionDe": "„Das ist ein ___ Kilo.“",
+          "options": [
+            "halb",
+            "halbe",
+            "halbes",
+            "halben"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "halbes"
+        },
+        {
+          "questionDe": "„___ seinem Zettel stehen vier Sachen.“",
+          "options": [
+            "Auf",
+            "In",
+            "Bei",
+            "Von"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Auf"
+        },
+        {
+          "questionDe": "„Er kauft noch Reis, ___ sein Korb schon voll ist.“",
+          "options": [
+            "weil",
+            "obwohl",
+            "dass",
+            "denn"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "obwohl"
+        },
+        {
+          "questionDe": "„Auf dem Markt ___ es frisches Gemüse.“",
+          "options": [
+            "gibt",
+            "geben",
+            "gebt",
+            "gebe"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "gibt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Jeden Samstag er geht auf den Markt.",
+            "Jeden Samstag geht er auf den Markt.",
+            "Jeden Samstag geht auf den Markt er.",
+            "Jeden Samstag er auf den Markt geht."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Jeden Samstag geht er auf den Markt."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-04",
+    "subDe": "Lebensmittel (Auswahl)",
+    "subAr": ""
+  }
+}

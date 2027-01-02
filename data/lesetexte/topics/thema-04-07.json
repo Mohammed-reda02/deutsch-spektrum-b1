@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-04-07",
+  "titleDe": "Lernprozess",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "warum-wir-so-schnell-vergessen",
+      "titleDe": "Warum wir so schnell vergessen",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Viele Menschen haben ein gutes Gedächtnis für Zahlen, vergessen aber nach einer Woche fast alles, was sie in einem Vortrag gehört haben. Was wir nur einmal hören, gelangt meistens ins Kurzzeitgedächtnis und gerät schnell in Vergessenheit. Neue Informationen überschreiben alte Daten, wenn das Gehirn keine Zeit hat, sie zu verarbeiten. Deshalb raten Fachleute, Gelerntes in regelmäßigen Abständen zu wiederholen und dabei möglichst viele Verbindungen im Gehirn zu aktivieren. Wer vor dem Einschlafen lernt, hat oft einen besseren Lernerfolg, weil das Gehirn die Ereignisse im Schlaf verarbeitet. Für eine langfristige Speicherung ist es außerdem wichtig, das Gehirn vor einer Datenflut zu schützen.",
+          "ar": "ناس كتير عندها ذاكرة كويسة للأرقام، لكن بعد أسبوع بينسوا تقريبًا كل اللي سمعوه في محاضرة. واللي بنسمعه مرة واحدة بس بيدخل في الغالب الذاكرة قصيرة المدى وبينسى بسرعة. والمعلومات الجديدة بتمسح البيانات القديمة لما المخ ما يلاقيش وقت يعالجها. عشان كده الخبراء بينصحوا بإعادة اللي اتعلمناه على فترات منتظمة، وإننا ننشّط أكبر عدد ممكن من الروابط في المخ. واللي بيتعلم قبل النوم غالبًا بيحقق نتيجة أحسن، لأن المخ بيعالج الأحداث أثناء النوم. وكمان مهم جدًا للحفظ على المدى الطويل إننا نحمي المخ من سيل البيانات."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Viele Menschen haben ein gutes Gedächtnis für Zahlen, vergessen aber nach einer Woche fast alles, was sie in einem Vortrag gehört haben.",
+          "translationAr": "ناس كتير عندها ذاكرة كويسة للأرقام، لكن بعد أسبوع بينسوا تقريبًا كل اللي سمعوه في محاضرة.",
+          "keyItems": [
+            "في مفارقة: الذاكرة قوية في الأرقام، وضعيفة جدًا في الكلام اللي اتسمع مرة واحدة.",
+            "Gedächtnis für + نصب: «ذاكرة لـ»، والحرف ثابت مع الكلمة دي.",
+            "aber في المكان التالت بعد الفعل، وده ترتيب عادي مش خطأ.",
+            "was sie gehört haben جملة وصفية لـ alles، والفعل المساعد في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Viele Menschen haben ein gutes Gedächtnis für Gesichter, vergessen aber nach einem Monat fast alles, was sie in einem Buch gelesen haben.",
+              "ar": "ناس كتير عندها ذاكرة كويسة للوشوش، لكن بعد شهر بينسوا تقريبًا كل اللي قرأوه في كتاب.",
+              "focus": ""
+            },
+            {
+              "de": "Viele Schüler haben ein gutes Gedächtnis für Lieder, vergessen aber nach zwei Tagen fast alles, was sie in der Schule gehört haben.",
+              "ar": "طلبة كتير عندهم ذاكرة كويسة للأغاني، لكن بعد يومين بينسوا تقريبًا كل اللي سمعوه في المدرسة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Was wir nur einmal hören, gelangt meistens ins Kurzzeitgedächtnis und gerät schnell in Vergessenheit.",
+          "translationAr": "واللي بنسمعه مرة واحدة بس بيدخل في الغالب الذاكرة قصيرة المدى وبينسى بسرعة.",
+          "keyItems": [
+            "المرة الواحدة ما تكفيش: المعلومة بتقعد شوية وبعدها بتختفي.",
+            "Was wir nur einmal hören جملة في مكان الفاعل، والفعل gelangt بعدها على طول.",
+            "ins Kurzzeitgedächtnis = in + das، وده اتجاه (Wohin?) فبياخد النصب.",
+            "in Vergessenheit geraten تعبير ثابت: «يقع في النسيان»، وgeraten هنا مش «يقع» حرفيًا."
+          ],
+          "newExamples": [
+            {
+              "de": "Was wir nur einmal lesen, gelangt meistens ins Kurzzeitgedächtnis und gerät schnell in Vergessenheit.",
+              "ar": "واللي بنقراه مرة واحدة بس بيدخل في الغالب الذاكرة قصيرة المدى وبينسى بسرعة.",
+              "focus": ""
+            },
+            {
+              "de": "Was man nur einmal sieht, bleibt meistens nicht lange im Kopf und gerät schnell in Vergessenheit.",
+              "ar": "واللي بنشوفه مرة واحدة بس في الغالب ما بيفضلش كتير في الدماغ وبينسى بسرعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Neue Informationen überschreiben alte Daten, wenn das Gehirn keine Zeit hat, sie zu verarbeiten.",
+          "translationAr": "والمعلومات الجديدة بتمسح البيانات القديمة لما المخ ما يلاقيش وقت يعالجها.",
+          "keyItems": [
+            "المخ مش هارد ديسك كبير: لو دخل جديد قبل ما القديم يترتب، القديم بيضيع.",
+            "überschreiben معناها «يكتب فوق / يمسح بالكتابة»، وهي صورة من الكمبيوتر.",
+            "wenn شرط، والفعل hat في الآخر.",
+            "Zeit haben, etwas zu tun تركيب ثابت: «عنده وقت إنه يعمل حاجة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Neue Wörter überschreiben alte Vokabeln, wenn man keine Zeit hat, sie zu wiederholen.",
+              "ar": "الكلمات الجديدة بتمسح المفردات القديمة لما ما يكونش عندك وقت تعيدها.",
+              "focus": ""
+            },
+            {
+              "de": "Neue Aufgaben überschreiben alte Pläne, wenn die Firma keine Zeit hat, sie zu prüfen.",
+              "ar": "المهام الجديدة بتمسح الخطط القديمة لما الشركة ما يكونش عندها وقت تراجعها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Deshalb raten Fachleute, Gelerntes in regelmäßigen Abständen zu wiederholen und dabei möglichst viele Verbindungen im Gehirn zu aktivieren.",
+          "translationAr": "عشان كده الخبراء بينصحوا بإعادة اللي اتعلمناه على فترات منتظمة، وإننا ننشّط أكبر عدد ممكن من الروابط في المخ.",
+          "keyItems": [
+            "الحل مش مذاكرة أطول، لكن تكرار موزّع على فترات، ومع كل تكرار الروابط بتقوى.",
+            "raten + zu + مصدر: «ينصح بـ إن...»، والفعل في الآخر.",
+            "in regelmäßigen Abständen داتيف جمع: «على فترات منتظمة».",
+            "dabei معناها «وأثناء ذلك»، وبتربط التكرار بتنشيط الروابط."
+          ],
+          "newExamples": [
+            {
+              "de": "Deshalb raten Trainer, neue Bewegungen langsam zu üben und dabei möglichst viele Pausen zu machen.",
+              "ar": "عشان كده المدربين بينصحوا بتمرين الحركات الجديدة ببطء وعمل أكبر عدد ممكن من الاستراحات.",
+              "focus": ""
+            },
+            {
+              "de": "Deshalb raten Ärzte, jeden Tag spazieren zu gehen und dabei möglichst viele Treppen zu steigen.",
+              "ar": "عشان كده الدكاترة بينصحوا بالمشي كل يوم وطلوع أكبر عدد ممكن من السلالم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Wer vor dem Einschlafen lernt, hat oft einen besseren Lernerfolg, weil das Gehirn die Ereignisse im Schlaf verarbeitet.",
+          "translationAr": "واللي بيتعلم قبل النوم غالبًا بيحقق نتيجة أحسن، لأن المخ بيعالج الأحداث أثناء النوم.",
+          "keyItems": [
+            "النوم مش وقت ضايع: المخ بيكمل الشغل بعد ما نقفل الكتاب.",
+            "vor dem Einschlafen: الفعل einschlafen اتحول لاسم، وvor + داتيف.",
+            "wer ..., hat ... تركيب: «اللي يعمل كذا، بيحصل له كذا».",
+            "im Schlaf = in + dem Schlaf، معناها «أثناء النوم»."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer vor dem Schlafen liest, hat oft eine bessere Erinnerung, weil das Gehirn die Texte in der Nacht verarbeitet.",
+              "ar": "اللي بيقرأ قبل النوم غالبًا بيفتكر أحسن، لأن المخ بيعالج النصوص بالليل.",
+              "focus": ""
+            },
+            {
+              "de": "Wer nach dem Sport lernt, hat oft einen besseren Lernerfolg, weil der Körper dann entspannt ist.",
+              "ar": "اللي بيتعلم بعد الرياضة غالبًا بيحقق نتيجة أحسن، لأن الجسم بيكون مسترخي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Für eine langfristige Speicherung ist es außerdem wichtig, das Gehirn vor einer Datenflut zu schützen.",
+          "translationAr": "وكمان مهم جدًا للحفظ على المدى الطويل إننا نحمي المخ من سيل البيانات.",
+          "keyItems": [
+            "مش كل معلومة تستاهل تدخل: الحماية من الزحمة جزء من التعلم، مش رفاهية.",
+            "es ist wichtig, ... zu ... تركيب: «من المهم إن...»، وes فاعل شكلي.",
+            "schützen vor + داتيف: «يحمي من»، وvor هنا مش مكان.",
+            "außerdem معناها «وكمان»، وبعدها الفعل في المكان التاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Für eine gute Konzentration ist es außerdem wichtig, das Handy vor dem Lernen auszuschalten.",
+              "ar": "عشان تركيز كويس، كمان من المهم تقفل الموبايل قبل المذاكرة.",
+              "focus": ""
+            },
+            {
+              "de": "Für eine gesunde Ernährung ist es außerdem wichtig, den Körper vor zu viel Zucker zu schützen.",
+              "ar": "عشان تغذية صحية، كمان من المهم تحمي جسمك من سكر زيادة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Gedächtnis — الذاكرة\n- **Synonyme:** das Erinnerungsvermögen\n- **Beispiel:** Viele Menschen haben ein gutes Gedächtnis für Zahlen.\n\n##### das Kurzzeitgedächtnis — الذاكرة قصيرة المدى\n- **Erklärung:** der Teil des Gedächtnisses, der Informationen nur kurz behält\n- **Beispiel:** Was wir nur einmal hören, gelangt meistens ins Kurzzeitgedächtnis.\n\n##### in Vergessenheit geraten — يقع في النسيان\n- **Erklärung:** langsam vergessen werden\n- **Beispiel:** Was wir nur einmal hören, gerät schnell in Vergessenheit.\n\n##### das Gehirn — المخ\n- **Erklärung:** das Organ im Kopf, mit dem wir denken und lernen\n- **Beispiel:** Das Gehirn verarbeitet die Ereignisse im Schlaf.\n\n##### überschreiben — يكتب فوق القديم\n- **Erklärung:** neue Daten über alte Daten schreiben, sodass die alten weg sind\n- **Beispiel:** Neue Informationen überschreiben alte Daten.\n\n##### verarbeiten — يعالج\n- **Synonyme:** bearbeiten, aufnehmen\n- **Beispiel:** Das Gehirn hat keine Zeit, die Informationen zu verarbeiten.\n\n##### der Fachmann — الخبير\n- **Synonyme:** der Experte, der Spezialist\n- **Beispiel:** Fachleute raten, Gelerntes regelmäßig zu wiederholen.\n\n##### der Abstand — الفاصل الزمني\n- **Synonyme:** die Pause, der Zwischenraum\n- **Beispiel:** Man soll in regelmäßigen Abständen wiederholen.\n\n##### aktivieren — ينشّط\n- **Synonyme:** anregen, in Gang bringen\n- **Beispiel:** Dabei aktiviert man viele Verbindungen im Gehirn.\n\n##### der Lernerfolg — نتيجة التعلّم\n- **Erklärung:** das, was man beim Lernen erreicht\n- **Beispiel:** Wer vor dem Einschlafen lernt, hat oft einen besseren Lernerfolg.\n\n##### langfristig — طويل المدى\n- **Synonyme:** auf Dauer, über lange Zeit\n- **Beispiel:** Für eine langfristige Speicherung ist Wiederholung wichtig.\n\n##### die Speicherung — التخزين\n- **Synonyme:** das Speichern, die Aufbewahrung\n- **Beispiel:** Für eine langfristige Speicherung muss das Gehirn die Daten verarbeiten.\n\n##### die Datenflut — سيل البيانات\n- **Erklärung:** sehr viele Informationen auf einmal\n- **Beispiel:** Man soll das Gehirn vor einer Datenflut schützen.\n\n##### das Ereignis — الحدث\n- **Synonyme:** das Geschehnis, der Vorfall\n- **Beispiel:** Das Gehirn verarbeitet die Ereignisse im Schlaf.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein gutes Gedächtnis haben | عنده ذاكرة جيدة |\n| ein schlechtes Gedächtnis haben | عنده ذاكرة ضعيفة |\n| sich Zahlen gut merken können | يقدر يتذكر الأرقام جيدًا |\n| sich an Formeln erinnern | يتذكر المعادلات |\n| in Vergessenheit geraten | يُنسى |\n| Informationen mit Interesse aufnehmen | يستقبل المعلومات باهتمام |\n| etwas als wichtig bewerten | يقيّم شيئًا كأنه مهم |\n| ins Kurzzeitgedächtnis gelangen | يدخل الذاكرة قصيرة المدى |\n| aus dem Gedächtnis gelöscht werden | يُمحى من الذاكرة |\n| alte Daten mit neuen überschreiben | يكتب بيانات جديدة فوق القديمة |\n| das Gehirn vor einer Datenflut schützen | يحمي المخ من سيل البيانات |\n| den bestmöglichen Lernerfolg erzielen | يحقق أفضل نتيجة تعلم ممكنة |\n| der Schlüssel zum erfolgreichen Lernen sein | يكون مفتاح التعلم الناجح |\n| Gelerntes in Abständen wiederholen | يعيد ما تعلمه على فواصل |\n| Verbindungen im Gehirn aktivieren | ينشّط الروابط في المخ |\n| für eine langfristige Speicherung sorgen | يضمن تخزينًا طويل المدى |\n| vor dem Einschlafen lernen | يتعلم قبل النوم |\n| Ereignisse im Schlaf verarbeiten | يعالج الأحداث أثناء النوم |\n| lautes Lesen bevorzugen | يفضل القراءة بصوت عالٍ |\n| aktive Lernformen benutzen | يستخدم أشكال تعلم نشطة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| langfristig | طويل المدى | langfristige Speicherung |\n| kurzfristig | قصير المدى | kurzfristiges Lernen |\n| regelmäßig | منتظم | regelmäßige Abstände |\n| effektiv | فعّال | eine effektive Methode |\n| aktiv | نشط | aktive Lernformen |\n| passiv | سلبي | passives Zuhören |\n| chemisch | كيميائي | chemische Formeln |\n| möglichst | أكبر قدر ممكن | möglichst viele Verbindungen |\n| bestmöglich | أفضل ما يمكن | der bestmögliche Erfolg |\n| erfolgreich | ناجح | erfolgreiches Lernen |\n| wichtig | مهم | eine wichtige Regel |\n| alt | قديم | alte Daten |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die langfristige Speicherung (مؤنث، Nominativ ← -e)\n- der aktive Lerntyp (مذكر، Nominativ ← -e)\n- im regelmäßigen Abstand (مذكر، Dativ ← -en)\n- den bestmöglichen Erfolg (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة مش شايلاها.\n- ein gutes Gedächtnis (محايد، Nominativ ← -es)\n- ein aktiver Lernprozess (مذكر، Nominativ ← -er)\n- eine effektive Wiederholung (مؤنث، Nominativ ← -e)\n- mit einer neuen Methode (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو möglichst viele):** الصفة بتاخد النهاية القوية.\n- möglichst viele Verbindungen (جمع، Akkusativ ← -e)\n- regelmäßige Abstände (جمع، Akkusativ ← -e)\n- alte Daten (جمع، Akkusativ ← -e)\n\n**4. المقارنة والتفضيل (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل بـ *am ...-sten*.\n- gut ← besser ← am besten\n- effektiv ← effektiver ← am effektivsten\n- Wer verteilt lernt, hat einen besseren Lernerfolg als jemand, der alles an einem Tag lernt. (اللي بيذاكر موزّع بيحقق نتيجة أحسن من اللي بيذاكر كله في يوم)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv mit werden\nالمبني للمجهول بيتكوّن من *werden* + اسم المفعول في الآخر. بنستخدمه لما الفاعل مش مهم أو مش معروف.\n- Informationen werden im Kurzzeitgedächtnis gespeichert. — المعلومات بتتخزن في الذاكرة قصيرة المدى.\n- Alte Daten werden vom Gehirn überschrieben. — البيانات القديمة بيتمسحها المخ.\n- Die Formeln wurden schnell vergessen. — المعادلات اتنست بسرعة.\n- Gelerntes muss regelmäßig wiederholt werden. — اللي اتعلم لازم يتعاد بانتظام.\n**Hinweis:** الفاعل الحقيقي لو جه، بييجي بـ *von* + داتيف. والـ Passiv في الماضي: *wurde ... gemacht*.\n\n##### B. Nominalisierung\nأفعال وصفات بتتحول لاسم، وده شائع جدًا في النصوص العلمية: *lernen → das Lernen, das Gelernte, beim Lernen, ins Kurzzeitgedächtnis*.\n- Beim Lernen braucht das Gehirn Zeit. — وقت التعلم المخ محتاج وقت.\n- Das Gelernte gerät schnell in Vergessenheit. — اللي اتعلم بينسى بسرعة.\n- Nach dem Einschlafen verarbeitet das Gehirn die Ereignisse. — بعد النوم المخ بيعالج الأحداث.\n- Vor dem Essen wasche ich mir die Hände. — قبل الأكل بغسل إيديا.\n**Hinweis:** الأسماء من الأفعال بتتكتب بحرف كبير، و*zu + Infinitiv* بتتحول لـ *zum Lesen, beim Lesen*.\n\n##### C. Präpositionen mit Genitiv\n*wegen, während, trotz, statt* بتاخد الجينيتيف، وبتستخدم كتير في النصوص الرسمية.\n- wegen des Lernens — بسبب التعلم\n- während des Schlafs — أثناء النوم\n- trotz der Müdigkeit — رغم التعب\n- statt einer Pause — بدل الاستراحة\n**Hinweis:** في الكلام اليومي بيستخدموا الداتيف مع *wegen*: *wegen dem Wetter*، لكن الصح في الكتابة الجينيتيف.\n\n##### D. je ... desto\n*je* + مقارنة في الأول، *desto* + مقارنة في التاني: «كل ما... كل ما...».\n- Je öfter du wiederholst, desto besser behältst du die Wörter. — كل ما تعيد أكتر، كل ما تحفظ الكلمات أحسن.\n- Je ruhiger der Raum ist, desto leichter ist das Lernen. — كل ما المكان يكون أهدى، كل ما التعلم يكون أسهل.\n- Je mehr Verbindungen das Gehirn hat, desto schneller findet es die Information. — كل ما الروابط في المخ تكتر، كل ما يلاقي المعلومة أسرع.\n**Hinweis:** الترتيب ثابت: *je* + صفة في المقارنة + الفعل في الآخر، وبعدها *desto* + مقارنة + فعل."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich habe ein gutes Gedächtnis für Zahlen. | عندي ذاكرة جيدة للأرقام. |\n| Ich kann mir Namen schlecht merken. | بصعب عليّ أتذكر الأسماء. |\n| Ich erinnere mich noch an die Formeln. | ما زلت أتذكر المعادلات. |\n| Diese Information ist schnell in Vergessenheit geraten. | المعلومة دي اتنسيت بسرعة. |\n| Ich nehme Informationen mit Interesse auf. | أستقبل المعلومات باهتمام. |\n| Das ist für mich sehr wichtig. | ده مهم جدًا بالنسبة لي. |\n| Ich wiederhole das Gelernte in Abständen. | أعيد ما تعلمته على فترات. |\n| Wiederholung ist der Schlüssel zum Erfolg. | التكرار مفتاح النجاح. |\n| Ich lerne am besten vor dem Einschlafen. | أتعلم أفضل حاجة قبل النوم. |\n| Ich bevorzuge lautes Lesen. | أفضّل القراءة بصوت عالٍ. |\n| Aktive Übungen sind besonders effektiv. | التمارين النشطة فعّالة بشكل خاص. |\n| Ich schütze mein Gehirn vor zu vielen Informationen. | أحمي مخي من معلومات كثيرة جدًا. |\n| Nach Expertenmeinung ist es sinnvoll, regelmäßig zu wiederholen. | حسب رأي الخبراء، من المنطقي الإعادة بانتظام. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Wie man in der Schule bessere Noten in Mathematik bekommt.\nB. Wie das Gedächtnis arbeitet und wie man Gelerntes länger behält.\nC. Warum Schlaf für die Gesundheit wichtiger ist als Lernen.\nD. Warum Computer ein besseres Gedächtnis haben als Menschen.\n\n##### Aufgabe 2: Detailfragen\n- Worin sind viele Menschen laut Text gut, und was vergessen sie trotzdem?\n- Wohin gelangt eine Information, die man nur einmal hört?\n- Wann überschreiben neue Informationen die alten Daten?\n- Was raten Fachleute gegen das schnelle Vergessen?\n- Warum hat man einen besseren Lernerfolg, wenn man vor dem Einschlafen lernt?\n- Was ist außerdem für eine langfristige Speicherung wichtig?\n\n##### Context Clues\n- **Kurzzeitgedächtnis** – من السياق: مخزن مؤقت للمعلومات الجديدة، عكس الذاكرة طويلة المدى.\n- **Vergessenheit** – من السياق: الحالة اللي المعلومة بتوصلها لما تختفي من الذاكرة.\n- **überschreiben** – من السياق: صورة من الكمبيوتر، معناها الجديد بياخد مكان القديم.\n- **Datenflut** – من السياق: كمية معلومات كبيرة جدًا، والمخ محتاج حماية منها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Hast du ein gutes Gedächtnis für Zahlen oder für Namen?\n- Was vergisst du am schnellsten?\n- Wie oft wiederholst du, was du gelernt hast?\n- Lernst du lieber am Morgen oder am Abend?\n- Liest du beim Lernen laut oder still?\n- Was machst du, wenn du zu viele Informationen auf einmal hast?\n- Hast du das Gefühl, dass Schlaf beim Lernen hilft?\n\n##### Sprechaufgabe\n**Deutsch:** Erklär in 1–2 Minuten, wie dein Gedächtnis funktioniert. Was merkst du dir leicht, was vergisst du sofort? Wie oft wiederholst du? Was würdest du ändern? Benutze mindestens zwei Sätze im Passiv und einen Satz mit *je ... desto*.\n\n**بالعربية:** اشرح في دقيقة إلى دقيقتين ذاكرتك بتشتغل إزاي. إيه اللي بتتذكره بسهولة وإيه اللي بتنساه على طول؟ بتعيد كام مرة؟ وإيه اللي عايز تغيّره؟ استخدم جملتين على الأقل في المبني للمجهول (Passiv) وجملة بـ *je ... desto*.\n\n##### Hilfreiche Sätze\n- Ich habe ein gutes Gedächtnis für ...\n- Ich vergesse schnell, was ich nur einmal höre.\n- Ich wiederhole das Gelernte jeden Abend.\n- Wiederholung ist der Schlüssel zum erfolgreichen Lernen.\n- Gelerntes muss in Abständen wiederholt werden.\n- Je öfter ich übe, desto sicherer werde ich."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Gedächtnis“?",
+          "options": [
+            "المخ",
+            "الذاكرة",
+            "النوم",
+            "الحدث"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الذاكرة"
+        },
+        {
+          "questionDe": "Was bedeutet „löschen“?",
+          "options": [
+            "يمسح",
+            "يصل",
+            "ينشّط",
+            "يفضّل"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يمسح"
+        },
+        {
+          "questionDe": "Was bedeutet „der Abstand“?",
+          "options": [
+            "الرابط",
+            "الفاصل",
+            "المفتاح",
+            "النتيجة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الفاصل"
+        },
+        {
+          "questionDe": "„Das ist ein ___ Gedächtnis.“",
+          "options": [
+            "gutes",
+            "gute",
+            "guter",
+            "guten"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "gutes"
+        },
+        {
+          "questionDe": "„Alte Daten werden vom Gehirn ___.“",
+          "options": [
+            "überschreiben",
+            "überschrieben",
+            "überschreibt",
+            "überschreibend"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "überschrieben"
+        },
+        {
+          "questionDe": "„___ man regelmäßig wiederholt, behält man mehr.“",
+          "options": [
+            "Als",
+            "Dass",
+            "Wenn",
+            "Ob"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Wenn"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Es ist wichtig, das Gehirn zu schützen.",
+            "Es ist wichtig, das Gehirn schützen.",
+            "Es wichtig ist, das Gehirn zu schützen.",
+            "Es ist wichtig zu das Gehirn schützen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Es ist wichtig, das Gehirn zu schützen."
+        },
+        {
+          "questionDe": "„___ öfter du wiederholst, desto besser behältst du die Wörter.“",
+          "options": [
+            "Je",
+            "Desto",
+            "Wenn",
+            "So"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Je"
+        },
+        {
+          "questionDe": "„Sie kann sich Zahlen gut ___.“",
+          "options": [
+            "merken",
+            "merkt",
+            "gemerkt",
+            "merkte"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "merken"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Für eine langfristige Speicherung ist Wiederholung wichtig.",
+            "Für eine langfristige Speicherung Wiederholung ist wichtig.",
+            "Für eine langfristigen Speicherung ist Wiederholung wichtig.",
+            "Für langfristige Speicherung ist wichtig Wiederholung."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Für eine langfristige Speicherung ist Wiederholung wichtig."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "04",
+    "mainDe": "Bildung und Lernen",
+    "mainAr": "التعليم والتعلّم",
+    "subId": "04-07",
+    "subDe": "Lernprozess",
+    "subAr": ""
+  }
+}

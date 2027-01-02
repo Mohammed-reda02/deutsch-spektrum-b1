@@ -444,16 +444,36 @@
       if(Array.isArray(allowed))return [name,Number(v)?Math.min(allowed[1],Math.max(allowed[0],Number(v))):fallback];
       return [name,Object.hasOwn(allowed,v)?String(v):fallback];}));
   }
-  function askPrint(print){
+  // Lays the print CSS out on sheets: a fixed-height column box spills extra columns sideways, one box width per page.
+  function drawPreview(frame,html,o){
+    const doc=frame.contentDocument,wide=o.orientation==="landscape",w=(wide?297:210)-18,h=(wide?210:297)-18;
+    if(!doc?.getElementById("lesePreviewCss"))return;
+    doc.getElementById("lesePreviewCss").textContent=printCss(o).replace(/@page\{[^}]*\}/,"").replace("body.lesetexte-printing>.lese-print{",".lese-print{").replace("@media print","@media all")
+      +'html,body{margin:0;height:auto!important;overflow:auto!important;background:#94a3b8!important}.sheet{width:'+(w+18)+'mm;height:'+(h+18)+'mm;padding:9mm;box-sizing:border-box;background:#fff;margin:0 auto 5mm;direction:ltr}.clip{width:'+w+'mm;height:'+h+'mm;overflow:hidden}.clip>.lese-print{display:block!important;width:'+w+'mm;height:'+h+'mm;column-fill:auto}';
+    doc.body.style.zoom=1;doc.body.innerHTML='<div class="sheet"><div class="clip"><main class="lese-print">'+html+'</main></div></div>';
+    const sheet=doc.body.firstChild,page=sheet.querySelector("main"),width=page.offsetWidth,gap=width*7/w,count=Math.max(1,Math.ceil((page.scrollWidth+gap-1)/(width+gap)));
+    for(let n=1;n<count;n++){const copy=sheet.cloneNode(true);copy.querySelector("main").style.transform="translateX(-"+n*(width+gap)+"px)";doc.body.appendChild(copy);}
+    doc.body.style.zoom=Math.min(1,frame.clientWidth*.94/sheet.offsetWidth);
+    return count;
+  }
+  function askPrint(source){
     let saved;try{saved=JSON.parse(localStorage.getItem(PRINT_KEY));}catch{}
     const now=printSettings(saved),dialog=document.createElement("dialog"),box="w-28 p-2 rounded-lg border bg-white dark:bg-slate-900";
-    dialog.className="rounded-2xl p-5 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100";dialog.dir="rtl";dialog.setAttribute("aria-label","إعدادات الطباعة");
-    dialog.innerHTML='<form method="dialog" class="space-y-3"><h2 class="font-extrabold">إعدادات الطباعة</h2>'+PRINT_FIELDS.map(([name,label,,allowed])=>'<label class="flex items-center justify-between gap-4"><span>'+label+'</span>'+(Array.isArray(allowed)?'<input type="number" name="'+name+'" min="'+allowed[0]+'" max="'+allowed[1]+'" value="'+now[name]+'" class="'+box+'">':'<select name="'+name+'" class="'+box+'">'+Object.entries(allowed).map(([v,text])=>'<option value="'+v+'"'+(v===now[name]?" selected":"")+'>'+text+'</option>').join("")+'</select>')+'</label>').join("")+'<div class="flex gap-2 justify-end pt-2"><button value="cancel" formnovalidate class="px-4 py-2 rounded-lg border">إلغاء</button><button value="print" class="px-4 py-2 rounded-lg bg-brand-700 text-white font-bold">طباعة</button></div></form>';
+    dialog.className="w-full max-w-lg rounded-2xl p-4 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100";dialog.dir="rtl";dialog.setAttribute("aria-label","إعدادات الطباعة");
+    dialog.innerHTML='<form method="dialog" class="space-y-3"><h2 class="font-extrabold">إعدادات الطباعة</h2>'+PRINT_FIELDS.map(([name,label,,allowed])=>'<label class="flex items-center justify-between gap-4"><span>'+label+'</span>'+(Array.isArray(allowed)?'<input type="number" name="'+name+'" min="'+allowed[0]+'" max="'+allowed[1]+'" value="'+now[name]+'" class="'+box+'">':'<select name="'+name+'" class="'+box+'">'+Object.entries(allowed).map(([v,text])=>'<option value="'+v+'"'+(v===now[name]?" selected":"")+'>'+text+'</option>').join("")+'</select>')+'</label>').join("")+'<p class="text-xs text-slate-500" aria-live="polite">جاري تجهيز المعاينة…</p><iframe title="معاينة الطباعة" class="w-full rounded-lg border" style="height:42vh"></iframe><div class="flex gap-2 justify-end"><button value="cancel" formnovalidate class="px-4 py-2 rounded-lg border">إلغاء</button><button value="print" class="px-4 py-2 rounded-lg bg-brand-700 text-white font-bold">طباعة</button></div></form>';
+    const form=dialog.querySelector("form"),frame=dialog.querySelector("iframe"),info=dialog.querySelector("p");
+    const chosen=()=>printSettings(Object.fromEntries(new FormData(form)));
+    let html="",loaded=false,timer;
+    const draw=()=>{if(!html||!loaded||!dialog.isConnected)return;const pages=drawPreview(frame,html,chosen());if(pages)info.textContent="معاينة تقريبية • عدد الصفحات: "+pages;};
+    form.addEventListener("input",()=>{clearTimeout(timer);timer=setTimeout(draw,250);});
+    frame.addEventListener("load",()=>{loaded=true;draw();frame.contentDocument?.fonts?.ready.then(draw);});
+    frame.srcdoc='<!doctype html><meta charset="utf-8">'+[...document.querySelectorAll('link[rel="stylesheet"],style')].map(e=>e.outerHTML).join("")+'<style id="lesePreviewCss"></style><body></body>';
+    Promise.resolve(source()).then(raw=>{const box=document.createElement("div");box.innerHTML=raw;box.querySelectorAll("button,.no-print").forEach(e=>e.remove());html=box.innerHTML;draw();}).catch(()=>{info.textContent="تعذر تجهيز المعاينة.";});
     dialog.addEventListener("close",()=>{
-      const chosen=printSettings(Object.fromEntries(new FormData(dialog.querySelector("form")))),ok=dialog.returnValue==="print";
-      dialog.remove();if(!ok)return;
-      try{localStorage.setItem(PRINT_KEY,JSON.stringify(chosen));}catch{}
-      print(chosen);
+      const options=chosen(),ok=dialog.returnValue==="print";
+      clearTimeout(timer);dialog.remove();if(!ok||!html)return;
+      try{localStorage.setItem(PRINT_KEY,JSON.stringify(options));}catch{}
+      printHtml(html,options);
     });
     document.body.appendChild(dialog);dialog.showModal();
   }
@@ -467,10 +487,10 @@
     const cleanup=()=>{document.body.classList.remove("lesetexte-printing");root.remove();style.remove();window.removeEventListener("afterprint",cleanup);clearTimeout(cleanupTimer);};
     window.addEventListener("afterprint",cleanup);const cleanupTimer=setTimeout(cleanup,60000);window.print();
   }
-  function printCurrent(options){if(!currentText)return;const root=$("contentViewport").cloneNode(true);root.querySelectorAll("button").forEach(b=>b.remove());root.querySelectorAll("[data-lese-trans]").forEach(e=>e.classList.remove("hidden"));printHtml(root.innerHTML,options);}
+  function currentHtml(){const root=$("contentViewport").cloneNode(true);root.querySelectorAll("button").forEach(b=>b.remove());root.querySelectorAll("[data-lese-trans]").forEach(e=>e.classList.remove("hidden"));return root.innerHTML;}
   // Called by the sidebar "Als PDF speichern" button; false lets the site print the index pages.
-  function printView(){const [topic,text]=(window.SPEKTRUM_LESSON||"").split("/");if(text){askPrint(printCurrent);return true;}if(topic&&topic!=="all"){askPrint(options=>printTopic(topic,options));return true;}return false;}
-  async function printTopic(id,options){const meta=(await getIndex()).topics.find(t=>t.id===id);if(!meta)return;const d=await getTopic(meta);const html=d.texts.map(t=>'<section class="lese-print-block"><h2 class="de-text text-xl font-extrabold mb-3">'+esc(t.titleDe||t.id)+'</h2>'+((t.blocks||[]).map((b,i,allBlocks)=>renderBlock(b,i,allBlocks)).join(""))+'</section>').join("");printHtml(html,options);}
+  function printView(){const [topic,text]=(window.SPEKTRUM_LESSON||"").split("/");if(text&&currentText){askPrint(currentHtml);return true;}if(topic&&topic!=="all"){askPrint(()=>topicHtml(topic));return true;}return false;}
+  async function topicHtml(id){const meta=(await getIndex()).topics.find(t=>t.id===id);if(!meta)throw new Error("topic");const d=await getTopic(meta);return d.texts.map(t=>'<section class="lese-print-block"><h2 class="de-text text-xl font-extrabold mb-3">'+esc(t.titleDe||t.id)+'</h2>'+((t.blocks||[]).map((b,i,allBlocks)=>renderBlock(b,i,allBlocks)).join(""))+'</section>').join("");}
   async function renderProgressSummary(){
     const host=$("lesetexte-progress-card"),resultsHost=$("lesetexte-results-card");
     if(!host||!resultsHost)return;
@@ -758,6 +778,6 @@
       box.textContent="تم حفظ الملفات على GitHub بنجاح.";
     }catch(e){box.textContent="فشل الحفظ: "+e.message;}
   }
-  window.LESETEXTE={render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,refreshIndex,filterBookIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,chooseAnswer,submitQuiz,answer,next,printView,printTopic,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
+  window.LESETEXTE={render,openTopic,openText,openAvailableTopic,openBookIndex,openGeneralIndex,refreshIndex,filterBookIndex,renderText,toggleOne,toggleAll,setSidebarControl,complete,saveText,saveSentence,startQuiz,chooseAnswer,submitQuiz,answer,next,printView,renderProgressSummary,adminAddBlock,adminRemoveBlock,adminAddWord,adminRemoveWord};window.renderLesetexteView=render;
   function onReady(){installAdmin();setTimeout(()=>{const btn=$("modeLesetexteBtn");if(btn?.classList.contains("bg-white")){setSidebarControl(true);render();}},0);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",onReady);else onReady();
 })();

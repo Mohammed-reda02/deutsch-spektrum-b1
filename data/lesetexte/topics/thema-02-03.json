@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-02-03",
+  "titleDe": "Gute Wünsche",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "karten-am-letzten-abend-des-jahres",
+      "titleDe": "Karten am letzten Abend des Jahres",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am letzten Abend des Jahres sitzt Sara in ihrer warmen Küche und schreibt Karten an ihre Freunde in Deutschland. Auf die erste Karte schreibt sie nur zwei Sätze: „Viel Glück im neuen Jahr“ und „Gesundes Neues Jahr“. Ihrer Kollegin Frau Weber, die seit einer Woche krank ist, wünscht sie schnell eine gute Besserung. Ihrem Bruder, der gerade seine Prüfung bestanden hat, schreibt sie drei Wörter: „Gut gemacht, Youssef!“ Für ihre Nachbarin, die nächste Woche Geburtstag hat, sucht sie noch einen schönen Satz mit „Herzlichen Glückwunsch“. Am Ende legt sie alle Karten auf den Tisch und ist sicher, dass sich jeder Empfänger über die Wünsche freuen wird.",
+          "ar": "في آخر ليلة في السنة بتقعد سارة في مطبخها الدافي وبتكتب كروت لأصحابها في ألمانيا. على أول كارت كتبت جملتين بس: «حظ سعيد في السنة الجديدة» و«سنة جديدة بصحة». وزميلتها مدام فيبر، اللي بقالها أسبوع مريضة، كتبتلها بسرعة «شفاء عاجل». وأخوها اللي لسه نجح في امتحانه، كتبتله تلات كلمات: «عملت حاجة حلوة يا يوسف!» أما جارتها اللي عيد ميلادها الأسبوع الجاي، فبتدوّرلها على جملة حلوة فيها «ألف مبروك». وفي الآخر حطّت كل الكروت على الترابيزة وبقت متأكدة إن كل اللي هيوصله الكارت هيفرح بالكلام الجميل ده."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am letzten Abend des Jahres sitzt Sara in ihrer warmen Küche und schreibt Karten an ihre Freunde in Deutschland.",
+          "translationAr": "في آخر ليلة في السنة بتقعد سارة في مطبخها الدافي وبتكتب كروت لأصحابها في ألمانيا.",
+          "keyItems": [
+            "آخر ليلة في السنة، سارة قاعدة في المطبخ وبتكتب كروت لأصحابها اللي في ألمانيا.",
+            "am letzten Abend: am + صفة بترتيب أخير في حالة الداتيف ← -en.",
+            "الجملة بدأت بظرف زمان، فالفعل sitzt جاي قبل الاسم Sara.",
+            "in ihrer warmen Küche داتيف مؤنث، والصفة بتاخد -en بعد ضمير الملكية."
+          ],
+          "newExamples": [
+            {
+              "de": "Am letzten Tag des Monats sitzt Karim in seinem kleinen Büro und schreibt E-Mails an seine Kunden in Berlin.",
+              "ar": "في آخر يوم في الشهر بيقعد كريم في مكتبه الصغير وبيكتب إيميلات لعملائه في برلين.",
+              "focus": ""
+            },
+            {
+              "de": "Am ersten Abend der Woche sitzt Lena in ihrer neuen Wohnung und schreibt Notizen an ihre Studenten in Hamburg.",
+              "ar": "في أول ليلة في الأسبوع بتقعد لينا في شقتها الجديدة وبتكتب ملاحظات لطلبتها في هامبورغ.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Auf die erste Karte schreibt sie nur zwei Sätze: „Viel Glück im neuen Jahr“ und „Gesundes Neues Jahr“.",
+          "translationAr": "على أول كارت كتبت جملتين بس: «حظ سعيد في السنة الجديدة» و«سنة جديدة بصحة».",
+          "keyItems": [
+            "أول كارت كان قصير جدًا: جملتين تمنيات بس، واحدة عن الحظ والتانية عن الصحة.",
+            "auf die erste Karte أكوزاتيف، لأن الكتابة بتروح على الكارت (Wohin?).",
+            "nur zwei Sätze: nur بتصغّر الكمية وبتوضح إن الكارت قصير.",
+            "im neuen Jahr داتيف محايد، والصفة بعد أداة التعريف بتاخد -en."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf die zweite Karte schreibt er nur zwei Sätze: „Alles Gute für dich“ und „Bis bald“.",
+              "ar": "على تاني كارت كتب جملتين بس: «كل الخير ليك» و«نشوفك قريب».",
+              "focus": ""
+            },
+            {
+              "de": "Auf das kleine Blatt schreibt sie nur einen Satz: „Danke für alles“ und ihren Namen.",
+              "ar": "على الورقة الصغيرة كتبت جملة واحدة بس: «شكرًا على كل حاجة» واسمها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Ihrer Kollegin Frau Weber, die seit einer Woche krank ist, wünscht sie schnell eine gute Besserung.",
+          "translationAr": "وزميلتها مدام فيبر، اللي بقالها أسبوع مريضة، كتبتلها بسرعة «شفاء عاجل».",
+          "keyItems": [
+            "الزميلة مريضة من أسبوع، وسارة بعتتلها تمني بالشفاء على السريع.",
+            "Ihrer Kollegin داتيف، لأن wünschen بياخد الشخص في الداتيف.",
+            "die ... krank ist جملة وصف (Relativsatz)، والفعل في آخرها.",
+            "eine gute Besserung تعبير ثابت، ومعناه «شفاء عاجل»، وبيتقال للمريض."
+          ],
+          "newExamples": [
+            {
+              "de": "Seinem Nachbarn Herrn Bauer, der seit zwei Tagen krank ist, wünscht er schnell eine gute Besserung.",
+              "ar": "لجاره السيد باور، اللي بقاله يومين مريض، بعتله بسرعة تمني بالشفاء.",
+              "focus": ""
+            },
+            {
+              "de": "Ihrer Tante, die seit einer Woche im Krankenhaus liegt, wünscht sie schnell alles Gute.",
+              "ar": "لعمتها اللي بقالها أسبوع في المستشفى، بعتتلها بسرعة تمني بكل الخير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ihrem Bruder, der gerade seine Prüfung bestanden hat, schreibt sie drei Wörter: „Gut gemacht, Youssef!“",
+          "translationAr": "وأخوها اللي لسه نجح في امتحانه، كتبتله تلات كلمات: «عملت حاجة حلوة يا يوسف!»",
+          "keyItems": [
+            "أخوها خلّص امتحانه ونجح، فكتبتله تلات كلمات بس، بس معناها كبير.",
+            "Ihrem Bruder داتيف مذكر، لأن schreiben هنا بياخد الشخص في الداتيف.",
+            "der ... bestanden hat جملة وصف في الماضي المركب، والفعل المساعد في الآخر.",
+            "Gut gemacht! تعبير ثابت للمدح، ومعناه «برافو / عملتها حلو»."
+          ],
+          "newExamples": [
+            {
+              "de": "Seinem Freund, der gerade seinen Führerschein bestanden hat, schreibt er zwei Wörter: „Super gemacht, Ali!“",
+              "ar": "لصاحبه اللي لسه نجح في رخصة السواقة، كتبله كلمتين: «عملتها جامد يا علي!»",
+              "focus": ""
+            },
+            {
+              "de": "Ihrer Schwester, die gerade ihre Ausbildung beendet hat, schreibt sie vier Wörter: „Ich bin stolz auf dich!“",
+              "ar": "لأختها اللي لسه خلّصت تدريبها، كتبتلها أربع كلمات: «أنا فخورة بيك!»",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Für ihre Nachbarin, die nächste Woche Geburtstag hat, sucht sie noch einen schönen Satz mit „Herzlichen Glückwunsch“.",
+          "translationAr": "أما جارتها اللي عيد ميلادها الأسبوع الجاي، فبتدوّرلها على جملة حلوة فيها «ألف مبروك».",
+          "keyItems": [
+            "الجارة عندها عيد ميلاد قريب، وسارة لسه بتفكر في جملة مناسبة تبدأ بيها التهنئة.",
+            "für ihre Nachbarin أكوزاتيف، لأن für بتاخد الأكوزاتيف دايمًا.",
+            "die nächste Woche Geburtstag hat جملة وصف، وفيها nächste Woche من غير حرف جر.",
+            "einen schönen Satz أكوزاتيف مذكر، والصفة بعد ein بتاخد -en."
+          ],
+          "newExamples": [
+            {
+              "de": "Für seinen Kollegen, der morgen Geburtstag hat, sucht er noch ein passendes Geschenk mit einer kleinen Karte.",
+              "ar": "لزميله اللي عيد ميلاده بكرة، بيدوّرله على هدية مناسبة مع كارت صغير.",
+              "focus": ""
+            },
+            {
+              "de": "Für ihre Freundin, die im Mai heiratet, sucht sie noch einen kurzen Satz mit „Alles Gute“.",
+              "ar": "لصاحبتها اللي هتتجوز في مايو، بتدوّرلها على جملة قصيرة فيها «كل الخير».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende legt sie alle Karten auf den Tisch und ist sicher, dass sich jeder Empfänger über die Wünsche freuen wird.",
+          "translationAr": "وفي الآخر حطّت كل الكروت على الترابيزة وبقت متأكدة إن كل اللي هيوصله الكارت هيفرح بالكلام الجميل ده.",
+          "keyItems": [
+            "خلّصت الكتابة، حطّت الكروت قدامها، وعارفة إن الناس هتفرح بالتمنيات دي.",
+            "auf den Tisch أكوزاتيف، لأن فيه حركة (Wohin?).",
+            "sicher, dass ... جملة ثانوية بعد صفة، والفعل في آخرها.",
+            "freuen wird = Futur: الفعل المساعد wird في الآخر والمصدر قبله."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende legt er alle Briefe auf den Schrank und ist sicher, dass sich jeder Leser über die Nachricht freuen wird.",
+              "ar": "وفي الآخر حطّ كل الخطابات على الدولاب وبقى متأكد إن كل قارئ هيفرح بالخبر.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende stellt sie alle Gläser auf den Tisch und ist sicher, dass sich jeder Gast über die Getränke freuen wird.",
+              "ar": "وفي الآخر حطّت كل الكبايات على الترابيزة وبقت متأكدة إن كل ضيف هيفرح بالمشروبات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Besserung — التحسّن\n- **Erklärung:** wenn es jemandem nach einer Krankheit wieder besser geht\n- **Beispiel:** Ihrer kranken Kollegin wünscht sie eine gute Besserung.\n\n##### wünschen — يتمنى\n- **Erklärung:** jemandem etwas Gutes sagen, das er bekommen soll\n- **Beispiel:** Sie wünscht ihrer Kollegin Frau Weber eine gute Besserung.\n\n##### bestehen — ينجح في\n- **Synonyme:** schaffen, erfolgreich abschließen\n- **Beispiel:** Ihr Bruder hat gerade seine Prüfung bestanden.\n\n##### gratulieren — يهنّي\n- **Erklärung:** jemandem zu einem Erfolg oder zum Geburtstag etwas Gutes sagen\n- **Beispiel:** Sie gratuliert ihrem Bruder zur bestandenen Prüfung.\n\n##### herzlichen Glückwunsch — ألف مبروك\n- **Synonyme:** alles Gute!\n- **Beispiel:** Sie sucht einen schönen Satz mit „Herzlichen Glückwunsch“.\n\n##### der Empfänger — اللي هيوصله الكارت\n- **Erklärung:** die Person, die einen Brief oder eine Karte bekommt\n- **Beispiel:** Jeder Empfänger freut sich über die Wünsche.\n\n##### die Prüfung — الامتحان\n- **Synonyme:** die Klausur, der Test\n- **Beispiel:** Ihr Bruder hat gerade seine Prüfung bestanden.\n\n##### krank — مريض\n- **Synonyme:** nicht gesund, erkältet\n- **Beispiel:** Ihre Kollegin ist seit einer Woche krank.\n\n##### gesund — معافى\n- **Synonyme:** fit, wohl\n- **Beispiel:** Auf die Karte schreibt sie „Gesundes Neues Jahr“.\n\n##### das Glück — الحظ\n- **Erklärung:** wenn etwas Gutes passiert, ohne dass man es selbst gemacht hat\n- **Beispiel:** Auf die erste Karte schreibt sie „Viel Glück im neuen Jahr“.\n\n##### stolz — فخور\n- **Erklärung:** das gute Gefühl, wenn man etwas geschafft hat\n- **Beispiel:** Der Vater ist stolz auf seinen Sohn.\n\n##### legen — يحط\n- **Erklärung:** etwas so hinlegen, dass es flach auf einer Fläche liegt\n- **Beispiel:** Am Ende legt sie alle Karten auf den Tisch.\n\n##### sicher — متأكد\n- **Synonyme:** überzeugt, ohne Zweifel\n- **Beispiel:** Sie ist sicher, dass sich jeder Empfänger freuen wird.\n\n##### der Wunsch — الأمنية\n- **Synonyme:** die Hoffnung, das Verlangen\n- **Beispiel:** Jeder Empfänger freut sich über die Wünsche.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Glück wünschen | يتمنى الحظ |\n| viel Glück im neuen Jahr | حظ سعيد في السنة الجديدة |\n| Gesundes Neues Jahr | سنة جديدة بصحة |\n| gute Besserung wünschen | يتمنى الشفاء |\n| jemandem Glückwunsch sagen | يقول لحد ألف مبروك |\n| jemandem gratulieren | يهنّي حد |\n| eine Prüfung bestehen | ينجح في امتحان |\n| Geburtstag haben | عنده عيد ميلاد |\n| eine Karte schreiben | يكتب كارت |\n| eine Karte suchen | يدوّر على كارت |\n| auf den Tisch legen | يحط على الترابيزة |\n| sich über etwas freuen | يفرح بحاجة |\n| Gut gemacht! | عملتها حلو! |\n| Alles Gute! | كل الخير! |\n| Viel Erfolg! | بالتوفيق! |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| letzt | الأخير | am letzten Abend |\n| warm | دافي | eine warme Küche |\n| neu | جديد | im neuen Jahr |\n| gesund | صحيح | Gesundes Neues Jahr |\n| krank | مريض | sie ist krank |\n| gut | حلو / كويس | eine gute Besserung |\n| schön | حلو | ein schöner Satz |\n| sicher | متأكد | sie ist sicher |\n| stolz | فخور | stolz auf dich |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، و*-en* في باقي الحالات.\n- der letzte Abend (مذكر، Nominativ ← -e)\n- die warme Küche (مؤنث، Nominativ ← -e)\n- das neue Jahr (محايد، Nominativ ← -e)\n- am letzten Abend (مذكر، Dativ ← -en)\n- im neuen Jahr (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein schöner Satz (مذكر، Nominativ ← -er)\n- eine gute Besserung (مؤنث، Nominativ ← -e)\n- einen schönen Satz (مذكر، Akkusativ ← -en)\n- ein neues Jahr (محايد، Nominativ ← -es)\n\n**3. بعد ضمير الملكية (mein / ihr / sein):** نفس قاعدة *ein* بالظبط.\n- in ihrer warmen Küche (مؤنث، Dativ ← -en)\n- ihre beste Freundin (مؤنث، Akkusativ ← -e)\n- seinem kranken Nachbarn (مذكر، Dativ ← -en)\n- seine neuen Karten (جمع، Akkusativ ← -e)\n\n**4. من غير أداة وبعد *viel / alles*:** نهاية قوية.\n- Gesundes Neues Jahr (محايد، من غير أداة ← -es)\n- Viel Glück (من غير نهاية، لأن *Glück* اسم مش صفة)\n- Alles Gute (محايد، من غير أداة ← -e بعد *alles*)\n- Gute Besserung (مؤنث، من غير أداة ← -e)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Relativsätze\nالجملة الوصفية بتوصف اسم قبلها، والضمير الوصفي بياخد جنس الاسم وعدده، وحالته في الجملة الوصفية هي اللي بتحدد شكله.\n- Ihrer Kollegin, die seit einer Woche krank ist, ... — لزميلتها اللي بقالها أسبوع مريضة (Nominativ، لأنها الفاعل في الوصف).\n- Ihrem Bruder, der gerade seine Prüfung bestanden hat, ... — لأخوها اللي لسه نجح (Nominativ).\n- Für ihre Nachbarin, die nächste Woche Geburtstag hat, ... — لجارتها اللي عيد ميلادها الأسبوع الجاي.\n- Der Mann, dem sie schreibt, ist ihr Lehrer. — الراجل اللي بتكتبله هو مدرّسها (Dativ).\n**Hinweis:** الاسم قبل الوصف ممكن يكون في الداتيف أو الأكوزاتيف، لكن الضمير الوصفي بياخد حالته هو من الجملة الوصفية نفسها.\n\n##### B. Wünsche ausdrücken\nللتهنئة والتمني فيه تعبيرات ثابتة، وأشهر فعل هو *wünschen*: الشخص في الداتيف، والحاجة في الأكوزاتيف.\n- Ich wünsche dir viel Glück. — أتمنالك حظ سعيد.\n- Ich wünsche Ihnen eine gute Besserung. — أتمنى ليك الشفاء.\n- Herzlichen Glückwunsch zum Geburtstag! — ألف مبروك عيد ميلادك!\n- Alles Gute für euch! — كل الخير ليكم!\n- Viel Erfolg bei der Prüfung! — بالتوفيق في الامتحان!\n**Hinweis:** *Herzlichen Glückwunsch* و*Gute Besserung* تعبيرات ثابتة، مابنغيّرش شكلها.\n\n##### C. Personalpronomen im Dativ\nالضمائر في الداتيف: *mir, dir, ihm, ihr, uns, euch, ihnen*. أفعال زي *wünschen, gratulieren, danken, helfen, schreiben* بتاخد الشخص في الداتيف.\n- Sie wünscht ihm viel Glück. — بتتمناله حظ سعيد.\n- Ich gratuliere dir herzlich. — أهنيك من قلبي.\n- Sie schreibt ihnen eine Karte. — بتكتبلهم كارت.\n- Kannst du mir helfen? — تقدر تساعدني؟\n**Hinweis:** *ihm* للمذكر، *ihr* للمؤنث، *ihnen* للجمع. الفرق بينهم حرف واحد بس.\n\n##### D. Ordinalzahlen und Zeitangaben\nالتواريخ والأيام بتيجي مع *am* + رقم ترتيبي + *-en*: *am ersten, am letzten, am zwölften*. وكلمات زي *nächste Woche, letzten Monat, dieses Jahr* بتيجي من غير حرف جر.\n- am letzten Abend des Jahres — في آخر ليلة في السنة\n- am ersten Januar — في أول يناير\n- nächste Woche — الأسبوع الجاي\n- seit einer Woche — من أسبوع\n- gerade — لسه حالًا\n**Hinweis:** *am letzten* داتيف، و*am letzte* غلط؛ النهاية *-en* ثابتة في الحالة دي."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Herzlichen Glückwunsch zum Geburtstag! | ألف مبروك عيد ميلادك! |\n| Ich gratuliere dir herzlich! | أهنيك من قلبي! |\n| Alles Gute für euch! | كل الخير ليكم! |\n| Viel Glück im neuen Jahr! | حظ سعيد في السنة الجديدة! |\n| Gesundes Neues Jahr! | سنة جديدة بصحة! |\n| Gute Besserung! | شفاء عاجل! |\n| Gut gemacht! | عملتها حلو! |\n| Viel Erfolg bei der Prüfung! | بالتوفيق في الامتحان! |\n| Ich wünsche dir alles Gute. | أتمنالك كل الخير. |\n| Ich wünsche Ihnen eine gute Besserung. | أتمنى ليك الشفاء. |\n| Ich bin stolz auf dich. | أنا فخور بيك. |\n| Herzlichen Glückwunsch zur Hochzeit! | ألف مبروك الجواز! |\n| Danke, das ist sehr nett von dir. | شكرًا، ده لطف منك. |\n| Ich freue mich sehr darüber. | أنا مبسوط جدًا بده. |\n| Das wünsche ich dir auch. | وأنا أتمنالك نفس الحاجة. |\n| Alles Liebe für dich! | كل الحب ليك! |\n| Frohes Neues Jahr! | سنة جديدة سعيدة! |\n| Vielen Dank für die guten Wünsche. | شكرًا جزيلًا على التمنيات الحلوة. |\n| Ich drücke dir die Daumen. | بدعيلك / بضغطلك على إيدي (بالتوفيق). |\n| Bleib gesund! | خليك بصحة! |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Sara kauft Geschenke für ihre Familie und fährt am letzten Abend des Jahres nach Hause.\nB. Sara schreibt an Silvester Karten mit guten Wünschen an verschiedene Menschen.\nC. Sara ist krank und kann in diesem Jahr keine Karten schreiben.\nD. Sara sucht einen neuen Job und schreibt Bewerbungen an Firmen.\n\n##### Aufgabe 2: Detailfragen\n- Wo sitzt Sara am letzten Abend des Jahres, und was macht sie?\n- Welche zwei Sätze stehen auf der ersten Karte?\n- Warum wünscht Sara ihrer Kollegin eine gute Besserung?\n- Was schreibt sie ihrem Bruder, und warum?\n- Was sucht Sara für ihre Nachbarin, und was feiert die Nachbarin?\n- Was macht Sara am Ende mit den Karten?\n\n##### Context Clues\n- **Besserung** – من السياق: مرتبطة بالمرض والشفاء، وبتيجي بعد كلمة *krank*.\n- **bestanden** – من السياق: الفعل مرتبط بالامتحان ومعناه النجاح فيه.\n- **Empfänger** – من السياق: الشخص اللي هيوصله الكارت، من الفعل *empfangen* = يستقبل.\n- **sicher** – من السياق: بتوصف قناعتها في آخر النص إن الناس هتفرح."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wem wünschst du in deinem Land zum neuen Jahr etwas, und was sagst du?\n- Wie gratulierst du jemandem zum Geburtstag?\n- Was sagst du, wenn ein Freund krank ist?\n- Hast du in diesem Jahr eine Prüfung bestanden? Wie hast du dich gefühlt?\n- Schreibst du noch Karten, oder schreibst du lieber Nachrichten auf dem Handy?\n- Was war der schönste Wunsch, den du bekommen hast?\n- Welche Wünsche sind in deiner Kultur besonders wichtig?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von drei Menschen, denen du in dieser Woche etwas Gutes wünschen möchtest: jemand, der Geburtstag hat, jemand, der krank ist, und jemand, der eine Prüfung bestanden hat. Sag für jede Person einen passenden Wunsch und warum. Benutze mindestens zwei Relativsätze und drei Dativpronomen.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن تلات أشخاص نفسك تتمنالهم حاجة حلوة الأسبوع ده: واحد عيد ميلاده، وواحد مريض، وواحد نجح في امتحان. قول لكل واحد تمني مناسب وليه. استخدم على الأقل جملتين وصفيّتين (Relativsätze) وتلات ضمائر داتيف.\n\n##### Hilfreiche Sätze\n- Ich wünsche dir alles Gute zum Geburtstag.\n- Herzlichen Glückwunsch! Ich freue mich für dich.\n- Gute Besserung! Werd schnell wieder gesund.\n- Ich gratuliere dir zur bestandenen Prüfung.\n- Ich bin stolz auf dich.\n- Das hast du wirklich gut gemacht.\n- Ich drücke dir die Daumen für ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Prüfung“?",
+          "options": [
+            "الهدية",
+            "الامتحان",
+            "الجملة",
+            "الترابيزة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الامتحان"
+        },
+        {
+          "questionDe": "Was bedeutet „bestehen“?",
+          "options": [
+            "ينجح في",
+            "يكتب",
+            "يحط",
+            "يدوّر على"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ينجح في"
+        },
+        {
+          "questionDe": "Was bedeutet „Gute Besserung“؟",
+          "options": [
+            "ألف مبروك",
+            "شفاء عاجل",
+            "كل الخير",
+            "بالتوفيق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "شفاء عاجل"
+        },
+        {
+          "questionDe": "„Sie wünscht ___ Kollegin eine gute Besserung.“",
+          "options": [
+            "ihre",
+            "ihr",
+            "ihrer",
+            "ihren"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ihrer"
+        },
+        {
+          "questionDe": "„Für ihre Nachbarin sucht sie einen ___ Satz.“",
+          "options": [
+            "schöner",
+            "schöne",
+            "schönen",
+            "schönes"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "schönen"
+        },
+        {
+          "questionDe": "„Ihrer Kollegin, ___ seit einer Woche krank ist, wünscht sie eine gute Besserung.“",
+          "options": [
+            "der",
+            "den",
+            "die",
+            "dem"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "die"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am letzten Abend des Jahres sitzt Sara in ihrer warmen Küche.",
+            "Am letzten Abend des Jahres Sara sitzt in ihrer warmen Küche.",
+            "Am letzten Abend des Jahres sitzt in ihrer warmen Küche Sara.",
+            "Am letzten Abend des Jahres sie sitzt in ihrer warmen Küche."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Am letzten Abend des Jahres sitzt Sara in ihrer warmen Küche."
+        },
+        {
+          "questionDe": "„Sie ist sicher, ___ sich jeder Empfänger freuen wird.“",
+          "options": [
+            "weil",
+            "dass",
+            "wenn",
+            "ob"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "dass"
+        },
+        {
+          "questionDe": "„Ihrem Bruder, ___ gerade seine Prüfung bestanden hat, schreibt sie drei Wörter.“",
+          "options": [
+            "der",
+            "die",
+            "dem",
+            "den"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich gratuliere dir herzlich zum Geburtstag.",
+            "Ich gratuliere dich herzlich zum Geburtstag.",
+            "Ich gratuliere dein herzlich zum Geburtstag.",
+            "Ich gratuliere dir herzlich für Geburtstag."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich gratuliere dir herzlich zum Geburtstag."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "02",
+    "mainDe": "Familie und Beziehungen",
+    "mainAr": "الأسرة والعلاقات",
+    "subId": "02-03",
+    "subDe": "Gute Wünsche",
+    "subAr": ""
+  }
+}

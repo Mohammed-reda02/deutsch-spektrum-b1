@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-03",
+  "titleDe": "Telefonieren",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "drei-anrufe-an-einem-vormittag",
+      "titleDe": "Drei Anrufe an einem Vormittag",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Dienstagvormittag klingelt in der Personalabteilung das Telefon, und Herr Sahin nimmt den Hörer ab. Eine Kundin möchte bitte mit Frau Lustig sprechen, weil es um einen neuen Termin geht. Herr Sahin sagt, dass Frau Lustig gerade in einer Besprechung sitzt und erst um elf Uhr zurückkommt. Er notiert die Telefonnummer und fragt, ob es dringend ist. Zehn Minuten später ruft ein Kunde aus Köln an; er will wissen, ob die Dokumente schon angekommen sind. Am Ende des Vormittags sagt Herr Sahin, dass man am Telefon freundlich bleiben muss, auch wenn man viel zu tun hat.",
+          "ar": "صباح يوم الثلاثاء يرن الهاتف في قسم الموظفين، ويرفع السيد شاهين السماعة. عميلة تريد أن تتكلم مع السيدة لوستيج، لأن الموضوع يتعلق بموعد جديد. يقول السيد شاهين إن السيدة لوستيج تجلس الآن في اجتماع ولن تعود قبل الساعة الحادية عشرة. يكتب رقم الهاتف ويسأل إن كان الأمر مستعجلًا. بعد عشر دقائق يتصل عميل من كولونيا؛ يريد أن يعرف إن كانت المستندات قد وصلت بالفعل. وفي نهاية الصباح يقول السيد شاهين إن الإنسان يجب أن يبقى ودودًا على الهاتف، حتى لو كان لديه عمل كثير."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Dienstagvormittag klingelt in der Personalabteilung das Telefon, und Herr Sahin nimmt den Hörer ab.",
+          "translationAr": "صباح يوم الثلاثاء يرن الهاتف في قسم الموظفين، ويرفع السيد شاهين السماعة.",
+          "keyItems": [
+            "صباح التلات التليفون بيرن في قسم الموظفين، والسيد شاهين بيرفع السماعة.",
+            "klingelt فعل والفاعل بتاعه das Telefon، والفاعل جه بعد المكان.",
+            "nimmt ... ab فعل منفصل (abnehmen)، والبادة ab بتروح الآخر.",
+            "den Hörer في Akkusativ لأنه مفعول مباشر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Montagmorgen klingelt in der Zentrale das Telefon, und Frau Bauer nimmt den Hörer ab.",
+              "ar": "صباح الاتنين التليفون بيرن في السنترال، والست باور بترفع السماعة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend klingelt in der Küche das Handy, und Omar nimmt den Anruf an.",
+              "ar": "بالليل الموبايل بيرن في المطبخ، وعمر بيرد على المكالمة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Eine Kundin möchte bitte mit Frau Lustig sprechen, weil es um einen neuen Termin geht.",
+          "translationAr": "عميلة تريد أن تتكلم مع السيدة لوستيج، لأن الموضوع يتعلق بموعد جديد.",
+          "keyItems": [
+            "عميلة عايزة تتكلم مع السيدة لوستيج، لأن الموضوع عن ميعاد جديد.",
+            "möchte فعل مساعد معناه «عايز»، والفعل الأصلي sprechen بيروح الآخر.",
+            "weil بتزق الفعل لآخر الجملة: geht في الآخر.",
+            "es geht um + Akkusativ معناها «الموضوع عن»."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Kunde möchte bitte mit Herrn Grün sprechen, weil es um eine Rechnung geht.",
+              "ar": "عميل عايز يتكلم مع السيد جرون، لأن الموضوع عن فاتورة.",
+              "focus": ""
+            },
+            {
+              "de": "Eine Kollegin möchte bitte mit der Chefin sprechen, weil es um ein Projekt geht.",
+              "ar": "زميلة عايزة تتكلم مع المديرة، لأن الموضوع عن مشروع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Herr Sahin sagt, dass Frau Lustig gerade in einer Besprechung sitzt und erst um elf Uhr zurückkommt.",
+          "translationAr": "يقول السيد شاهين إن السيدة لوستيج تجلس الآن في اجتماع ولن تعود قبل الساعة الحادية عشرة.",
+          "keyItems": [
+            "السيد شاهين بيقول إن السيدة لوستيج دلوقتي في اجتماع ومش راجعة قبل 11.",
+            "dass بتزق الفعل للآخر: sitzt وzurückkommt.",
+            "gerade معناها «دلوقتي بالظبط».",
+            "erst um elf Uhr: erst بتقول «مش قبل»، وum بتيجي مع الساعة."
+          ],
+          "newExamples": [
+            {
+              "de": "Er sagt, dass Herr Weber gerade im Lager arbeitet und erst um vier Uhr zurückkommt.",
+              "ar": "هو بيقول إن السيد فيبر دلوقتي شغال في المخزن ومش راجع قبل 4.",
+              "focus": ""
+            },
+            {
+              "de": "Sie sagt, dass die Ärztin gerade bei einem Patienten ist und erst um zehn Uhr zurückkommt.",
+              "ar": "هي بتقول إن الدكتورة دلوقتي عند مريض ومش راجعة قبل 10.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Er notiert die Telefonnummer und fragt, ob es dringend ist.",
+          "translationAr": "يكتب رقم الهاتف ويسأل إن كان الأمر مستعجلًا.",
+          "keyItems": [
+            "بيكتب رقم التليفون وبيسأل إذا كان الموضوع مستعجل.",
+            "ob معناها «إذا / هل» في السؤال غير المباشر، والفعل بيروح الآخر.",
+            "السؤال المباشر Ist es dringend? بيتحول لـob es dringend ist.",
+            "notiert فعل عادي في المكان التاني لأنه معطوف على اللي قبله."
+          ],
+          "newExamples": [
+            {
+              "de": "Er notiert den Namen und fragt, ob die Kollegin morgen Zeit hat.",
+              "ar": "بيكتب الاسم ويسأل إذا كانت الزميلة فاضية بكرة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie notiert die Adresse und fragt, ob der Kunde heute noch kommt.",
+              "ar": "بتكتب العنوان وتسأل إذا كان العميل لسه جاي النهارده.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Zehn Minuten später ruft ein Kunde aus Köln an; er will wissen, ob die Dokumente schon angekommen sind.",
+          "translationAr": "بعد عشر دقائق يتصل عميل من كولونيا؛ يريد أن يعرف إن كانت المستندات قد وصلت بالفعل.",
+          "keyItems": [
+            "بعد 10 دقايق عميل من كولونيا بيتصل؛ عايز يعرف إذا كان الورق وصل ولا لسه.",
+            "ruft ... an فعل منفصل (anrufen)، والبادة an في الآخر.",
+            "will wissen = عايز يعرف، والفعل التاني بيروح الآخر.",
+            "angekommen اسم مفعول مع sind، لأن ankommen فعل حركة."
+          ],
+          "newExamples": [
+            {
+              "de": "Zwanzig Minuten später ruft eine Kundin aus Berlin an; sie will wissen, ob das Paket schon angekommen ist.",
+              "ar": "بعد 20 دقيقة عميلة من برلين بتتصل؛ عايزة تعرف إذا كان الباكدج وصل.",
+              "focus": ""
+            },
+            {
+              "de": "Eine Stunde später ruft der Techniker an; er will wissen, ob der Drucker noch kaputt ist.",
+              "ar": "بعد ساعة الفني بيتصل؛ عايز يعرف إذا كانت الطابعة لسه بايظة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende des Vormittags sagt Herr Sahin, dass man am Telefon freundlich bleiben muss, auch wenn man viel zu tun hat.",
+          "translationAr": "وفي نهاية الصباح يقول السيد شاهين إن الإنسان يجب أن يبقى ودودًا على الهاتف، حتى لو كان لديه عمل كثير.",
+          "keyItems": [
+            "في آخر الصباح السيد شاهين بيقول إن الواحد لازم يفضل ودود في التليفون، حتى لو عنده شغل كتير.",
+            "man muss = لازم، والفعل bleiben بيروح الآخر.",
+            "auch wenn = حتى لو، والفعل بعدها بيروح الآخر.",
+            "viel zu tun haben تعبير معناه «عنده شغل كتير»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende des Tages sagt die Chefin, dass man im Büro ruhig bleiben muss, auch wenn man Stress hat.",
+              "ar": "في آخر اليوم المديرة بتقول إن الواحد لازم يفضل هادي في المكتب، حتى لو عنده ضغط.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende der Schicht sagt der Arzt, dass man mit Patienten geduldig bleiben muss, auch wenn man müde ist.",
+              "ar": "في آخر الشيفت الدكتور بيقول إن الواحد لازم يفضل صبور مع المرضى، حتى لو تعبان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### klingeln — يرن\n- **Synonyme:** läuten\n- **Beispiel:** Am Dienstagvormittag klingelt in der Personalabteilung das Telefon.\n\n##### abnehmen — يرد على التليفون / يرفع السماعة\n- **Erklärung:** den Hörer in die Hand nehmen, wenn das Telefon klingelt\n- **Beispiel:** Herr Sahin nimmt den Hörer ab.\n\n##### der Hörer — السماعة\n- **Erklärung:** der Teil des Telefons, den man ans Ohr hält\n- **Beispiel:** Herr Sahin nimmt den Hörer ab.\n\n##### die Personalabteilung — قسم الموظفين\n- **Erklärung:** die Abteilung, die sich um die Mitarbeiter kümmert\n- **Beispiel:** In der Personalabteilung klingelt das Telefon.\n\n##### die Besprechung — الاجتماع\n- **Synonyme:** Meeting, Sitzung\n- **Beispiel:** Frau Lustig sitzt gerade in einer Besprechung.\n\n##### notieren — يسجّل / يكتب\n- **Synonyme:** aufschreiben, mitschreiben\n- **Beispiel:** Er notiert die Telefonnummer.\n\n##### dringend — مستعجل\n- **Synonyme:** eilig, wichtig\n- **Beispiel:** Er fragt, ob es dringend ist.\n\n##### freundlich — ودود\n- **Synonyme:** nett, höflich\n- **Beispiel:** Am Telefon muss man freundlich bleiben.\n\n##### der Vormittag — الصبح (قبل الظهر)\n- **Erklärung:** die Zeit von morgens bis zum Mittag\n- **Beispiel:** Drei Anrufe an einem Vormittag.\n\n##### zurückkommen — يرجع\n- **Synonyme:** wiederkommen, zurückkehren\n- **Beispiel:** Frau Lustig kommt erst um elf Uhr zurück.\n\n##### der Termin — الميعاد\n- **Synonyme:** Verabredung, Treffen\n- **Beispiel:** Es geht um einen neuen Termin.\n\n##### der Anruf — الاتصال\n- **Synonyme:** Telefonat, Gespräch\n- **Beispiel:** Drei Anrufe an einem Vormittag.\n\n##### ankommen — يوصل\n- **Synonyme:** eintreffen\n- **Beispiel:** Er will wissen, ob die Dokumente schon angekommen sind.\n\n##### zu tun haben — يكون مشغول\n- **Erklärung:** viel Arbeit haben\n- **Beispiel:** Man muss freundlich bleiben, auch wenn man viel zu tun hat.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Guten Tag. Hier ist Otto Gruber. | نهارك سعيد. أنا أوتو جروبر. |\n| Ich möchte bitte mit Frau Lustig sprechen. | عايز أتكلم مع السيدة لوستيج من فضلك. |\n| Ist es dringend? | الموضوع مستعجل؟ |\n| Können Sie mich bitte mit Frau Müller verbinden? | تحوّلني للسيدة مولر من فضلك؟ |\n| Bitte rufen Sie mich morgen an. | من فضلك عاود الاتصال بي بكرة. |\n| Kann ich ihr etwas ausrichten? | أبلّغها حاجة؟ |\n| Bitte richten Sie ihr aus, dass ... | من فضلك بلّغها إن ... |\n| Sie erreicht mich unter der Nummer ... | هي تلاقيني على الرقم ... |\n| Worum geht es? | الموضوع عن إيه؟ |\n| Wo liegt das Problem? | المشكلة فين؟ |\n| Was kann ich für Sie tun? | أقدر أساعدك في إيه؟ |\n| Auf Wiederhören. | إلى اللقاء في التليفون (مع السلامة). |\n| Welche Telefonnummer hat Frau Esser? | رقم السيدة إيسر إيه؟ |\n| Ich verbinde Sie. | بحوّلك. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| dringend | مستعجل | ein dringender Anruf |\n| freundlich | ودود | eine freundliche Stimme |\n| geduldig | صبور | geduldig bleiben |\n| höflich | مؤدب | eine höfliche Frage |\n| ruhig | هادي | ruhig sprechen |\n| neu | جديد | ein neuer Termin |\n| kurz | قصير | ein kurzes Gespräch |\n| wichtig | مهم | eine wichtige Nachricht |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، والنهاية *-en* في كل الحالات الأخرى.\n- der neue Termin (مذكر، Nominativ ← -e)\n- die dringende Nachricht (مؤنث، Nominativ ← -e)\n- das kurze Gespräch (محايد، Nominativ ← -e)\n- den freundlichen Kollegen (مذكر، Akkusativ ← -en)\n- mit der höflichen Frage (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش قادرة تشيلها.\n- ein dringender Anruf (مذكر، Nominativ ← -er)\n- ein kurzes Gespräch (محايد، Nominativ ← -es)\n- eine freundliche Stimme (مؤنث، Nominativ ← -e)\n- einen neuen Termin (مذكر، Akkusativ ← -en)\n\n**3. بعد kein وضمائر الملكية:** نفس نهايات *ein*.\n- kein dringender Anruf (مذكر، Nominativ ← -er)\n- meine neue Nummer (مؤنث، Akkusativ ← -e)\n- seinen freundlichen Kollegen (مذكر، Akkusativ ← -en)\n\n**4. المقارنة (Komparativ und Superlativ):** بنستخدمها لما نقارن خدمة أو رد.\n- freundlich ← freundlicher ← am freundlichsten\n- Die Kollegin am Telefon ist freundlicher als ihr Chef. (الزميلة في التليفون أود من مديرها)\n- Das war das kürzeste Gespräch des Tages. (ده كان أقصر كلام في اليوم)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Modalverben und die Satzklammer\nالأفعال المساعدة *können, müssen, wollen, möchten, sollen, dürfen* بتيجي في المكان التاني، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.\n- Ich kann Ihnen helfen. — أقدر أساعدك.\n- Sie müssen einen Moment warten. — لازم تستنى لحظة.\n- Er will die Dokumente prüfen. — هو عايز يراجع المستندات.\n- Darf ich Sie kurz stören? — ممكن أزعجك لحظة؟\n**Hinweis:** *möchte* تصريفها: ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten.\n\n##### B. Höfliche Bitten am Telefon\nعشان نبقى مؤدبين في التليفون بنستخدم Konjunktiv II: *könnten, würden, hätte*.\n- Könnten Sie mich bitte verbinden? — ممكن تحوّلني من فضلك؟\n- Würden Sie mir bitte die Nummer geben? — ممكن تديني الرقم من فضلك؟\n- Hätten Sie morgen kurz Zeit? — ممكن يكون عندك وقت بكرة؟\n- Ich hätte gern einen Termin. — عايز ميعاد من فضلك.\n**Hinweis:** *Können Sie...?* مقبولة برضه، لكن *Könnten Sie...?* أرقى وأهدى في نبرتها.\n\n##### C. Indirekte Fragen mit ob und W-Wörtern\nلو بننقل سؤال حد تاني، بنستخدم جملة ثانوية والفعل بيروح الآخر. سؤال الـJa/Nein بيبدأ بـ*ob*، وسؤال الـW بيفضل بكلمة السؤال.\n- Ist es dringend? ← Er fragt, ob es dringend ist.\n- Hat Frau Lustig Zeit? ← Ich möchte wissen, ob Frau Lustig Zeit hat.\n- Wann kommt der Techniker? ← Können Sie mir sagen, wann der Techniker kommt?\n- Wo liegt das Problem? ← Ich frage, wo das Problem liegt.\n**Hinweis:** في السؤال غير المباشر مفيش علامة استفهام لو الجملة الرئيسية خبر: *Ich weiß nicht, ob er kommt.*\n\n##### D. Trennbare Verben am Telefon\nأفعال زي *anrufen, zurückrufen, abnehmen, ausrichten, weiterleiten* بادئتها بتنفصل وتروح آخر الجملة.\n- Ich rufe Sie morgen zurück. — هعاود الاتصال بك بكرة.\n- Er nimmt den Hörer ab. — هو بيرفع السماعة.\n- Ich richte es ihr aus. — هبلّغها.\n- Bitte leiten Sie die E-Mail weiter. — من فضلك حوّل الإيميل.\n**Hinweis:** في الماضي المركب الـ*ge-* بيروح بين البادة والفعل: *Ich habe zurückgerufen.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Guten Tag. Hier ist Otto Gruber. | نهارك سعيد. أنا أوتو جروبر. |\n| Ich möchte bitte mit Frau Lustig sprechen. | عايز أتكلم مع السيدة لوستيج من فضلك. |\n| Kann ich bitte Frau Müller sprechen? | ممكن أتكلم مع السيدة مولر؟ |\n| Können Sie mich bitte mit Frau Müller verbinden? | ممكن تحوّلني للسيدة مولر؟ |\n| Einen Moment, ich verbinde Sie. | لحظة، بحوّلك. |\n| Ist es dringend? | الموضوع مستعجل؟ |\n| Worum geht es? | الموضوع عن إيه؟ |\n| Es geht um eine Reparatur. | الموضوع عن تصليح. |\n| Wo liegt das Problem? | المشكلة فين؟ |\n| Was kann ich für Sie tun? | أقدر أساعدك في إيه؟ |\n| Frau Stein ist nicht im Büro. | السيدة شتاين مش في المكتب. |\n| Kann ich ihr etwas ausrichten? | أبلّغها حاجة؟ |\n| Bitte richten Sie ihr aus, dass ... | من فضلك بلّغها إن ... |\n| Sie soll mich bitte zurückrufen. | تقولي لها تعاود الاتصال بي. |\n| Bitte rufen Sie mich morgen an. | من فضلك عاود الاتصال بي بكرة. |\n| Sie erreicht mich unter der Nummer 12 34 56. | تلاقيني على الرقم 12 34 56. |\n| Welche Telefonnummer hat Frau Esser? | رقم السيدة إيسر إيه؟ |\n| Sie können gerne am Montag wieder anrufen. | ممكن تتصل تاني يوم الاتنين براحتك. |\n| Ich möchte eine Projektidee vorstellen. | عايز أعرض فكرة مشروع. |\n| Hat Frau Lustig morgen Zeit? | السيدة لوستيج عندها وقت بكرة؟ |\n| Vielen Dank für Ihre Hilfe. | شكرًا جزيلًا على مساعدتك. |\n| Auf Wiederhören. | مع السلامة (في التليفون). |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Herr Sahin repariert den Drucker in der Personalabteilung.\nB. Herr Sahin nimmt mehrere Anrufe an und versucht, allen Anrufern zu helfen.\nC. Frau Lustig sucht eine neue Telefonnummer für die Firma.\nD. Ein Kunde aus Köln beschwert sich über die Personalabteilung.\n\n##### Aufgabe 2: Detailfragen\n- Wann klingelt das Telefon in der Personalabteilung?\n- Mit wem möchte die Kundin sprechen, und worum geht es?\n- Warum kann Frau Lustig nicht ans Telefon kommen?\n- Was notiert Herr Sahin, und was fragt er danach?\n- Wer ruft zehn Minuten später an, und was will er wissen?\n- Was sagt Herr Sahin am Ende des Vormittags über das Telefonieren?\n\n##### Context Clues\n- **Hörer** – من السياق: الحاجة اللي بنمسكها في إيدنا عشان نتكلم في التليفون.\n- **dringend** – من السياق: وصف لموضوع مش ممكن يستنى.\n- **ausrichten** – من السياق: فعل معناه توصل رسالة لشخص مش موجود.\n- **zurückkommt** – من السياق: عكس *weggehen*، يعني ترجع تاني للمكتب."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Telefonierst du gern, oder schreibst du lieber Nachrichten?\n- Wie meldest du dich am Telefon, wenn du in der Firma anrufst?\n- Was sagst du, wenn die Person, die du brauchst, nicht da ist?\n- Hast du schon einmal eine wichtige Nachricht ausgerichtet?\n- Wie bleibst du freundlich, wenn ein Anrufer ungeduldig ist?\n- Welche Telefonate magst du überhaupt nicht?\n- Wie viele Anrufe hast du an einem normalen Tag?\n\n##### Sprechaufgabe\n**Deutsch:** Spiel mit einem Partner ein Telefongespräch im Büro. Du rufst an, möchtest mit einer Kollegin sprechen und erfährst, dass sie in einer Besprechung ist. Frag höflich nach einem Rückruf und richte eine kurze Nachricht aus. Benutze mindestens drei Modalverben und zwei indirekte Fragen mit *ob*.\n\n**بالعربية:** اعمل مع حد مكالمة تليفون في المكتب. أنت بتتصل وعايز تتكلم مع زميلة، وتعرف إنها في اجتماع. اسأل بأدب عن معاودة الاتصال وبلّغ رسالة قصيرة. استخدم تلات أفعال مساعدة على الأقل، وسؤالين غير مباشرين بـ*ob*.\n\n##### Hilfreiche Sätze\n- Guten Tag, hier ist ...\n- Ich möchte bitte mit ... sprechen.\n- Könnten Sie mich bitte verbinden?\n- Es geht um ...\n- Ich richte es ihr gern aus.\n- Sie erreicht mich unter der Nummer ...\n- Vielen Dank für Ihre Hilfe. Auf Wiederhören."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Anruf“?",
+          "options": [
+            "الاتصال / المكالمة",
+            "الرسالة المكتوبة",
+            "السماعة",
+            "الاجتماع"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الاتصال / المكالمة"
+        },
+        {
+          "questionDe": "Was bedeutet „ausrichten“?",
+          "options": [
+            "يحوّل مكالمة",
+            "يبلّغ رسالة",
+            "يكتب رقمًا",
+            "يستنى"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يبلّغ رسالة"
+        },
+        {
+          "questionDe": "Was bedeutet „dringend“?",
+          "options": [
+            "هادي",
+            "مؤدب",
+            "مستعجل",
+            "قصير"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "مستعجل"
+        },
+        {
+          "questionDe": "„Ich möchte bitte mit Frau Lustig ___.“",
+          "options": [
+            "sprechen",
+            "spricht",
+            "gesprochen",
+            "zu sprechen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "sprechen"
+        },
+        {
+          "questionDe": "„Könnten Sie mich bitte ___ Frau Müller verbinden?“",
+          "options": [
+            "zu",
+            "mit",
+            "für",
+            "bei"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "mit"
+        },
+        {
+          "questionDe": "„Er fragt, ___ es dringend ist.“",
+          "options": [
+            "dass",
+            "weil",
+            "ob",
+            "wenn"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ob"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich rufe Sie morgen zurück.",
+            "Ich zurückrufe Sie morgen.",
+            "Ich rufe zurück Sie morgen.",
+            "Ich zurück Sie rufe morgen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich rufe Sie morgen zurück."
+        },
+        {
+          "questionDe": "„Sie ___ einen Moment warten.“ (Pflicht)",
+          "options": [
+            "möchte",
+            "müssen",
+            "möchtet",
+            "will"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "müssen"
+        },
+        {
+          "questionDe": "„Bitte richten Sie ihr ___, dass die Dokumente noch nicht da sind.“",
+          "options": [
+            "aus",
+            "an",
+            "auf",
+            "ab"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "aus"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Können Sie mir sagen, wann kommt der Techniker?",
+            "Können Sie mir sagen, wann der Techniker kommt?",
+            "Können Sie mir sagen, wann kommt er der Techniker?",
+            "Können Sie mir sagen, wann der Techniker kommen?"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Können Sie mir sagen, wann der Techniker kommt?"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-03",
+    "subDe": "Telefonieren",
+    "subAr": ""
+  }
+}

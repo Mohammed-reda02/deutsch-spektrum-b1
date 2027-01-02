@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-05",
+  "titleDe": "Tätigkeiten im Büro/im Beruf (Auswahl)",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-erste-tag-der-praktikantin",
+      "titleDe": "Der erste Tag der Praktikantin",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am ersten Tag hat die Praktikantin Nina eine lange Liste auf dem Tisch, und sie weiß nicht, wo sie anfangen soll. Ihre Chefin bittet sie, zuerst die E-Mails zu beantworten und danach die Dokumente ins Deutsche zu übersetzen. Nina hat vergessen, den Kopierer einzuschalten, deshalb muss sie alle Seiten noch einmal drucken. Am Nachmittag soll sie bei einer Besprechung Protokoll schreiben und danach die Gäste vom Bahnhof abholen. Sie hat keine Zeit, in der Kantine zu essen, aber sie schafft es, alle Aufgaben bis fünf Uhr zu erledigen. Am Abend sagt sie, dass sie viel gelernt hat und dass sie es kaum erwarten kann, morgen weiterzuarbeiten.",
+          "ar": "في اليوم الأول عند المتدربة نينا قائمة طويلة على الطاولة، وهي لا تعرف من أين تبدأ. مديرتها تطلب منها أن تجيب أولًا على الإيميلات ثم أن تترجم المستندات إلى الألمانية. نسيت نينا أن تشغّل ماكينة التصوير، لذلك يجب أن تطبع كل الصفحات مرة أخرى. بعد الظهر يُفترض أن تكتب محضرًا في اجتماع ثم تستقبل الضيوف من محطة القطار. ليس لديها وقت لتأكل في الكانتين، لكنها تنجح في إنجاز كل المهام قبل الخامسة. وفي المساء تقول إنها تعلمت كثيرًا وإنها لا تستطيع الانتظار لتعمل غدًا أيضًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am ersten Tag hat die Praktikantin Nina eine lange Liste auf dem Tisch, und sie weiß nicht, wo sie anfangen soll.",
+          "translationAr": "في اليوم الأول عند المتدربة نينا قائمة طويلة على الطاولة، وهي لا تعرف من أين تبدأ.",
+          "keyItems": [
+            "أول يوم البنت المتدربة نينا عندها لستة طويلة على الطرابيزة، ومش عارفة تبدأ منين.",
+            "Praktikantin Nina: الوظيفة الأول وبعدها الاسم للتوضيح.",
+            "wo sie anfangen soll: سؤال غير مباشر، والفعل المساعد في الآخر.",
+            "auf dem Tisch جاية قبل المفعول عشان نأكد على المكان."
+          ],
+          "newExamples": [
+            {
+              "de": "Am ersten Tag hat der neue Kollege eine lange Liste auf dem Tisch, und er weiß nicht, wo er anfangen soll.",
+              "ar": "أول يوم الزميل الجديد عنده لستة طويلة على الطرابيزة، ومش عارف يبدأ منين.",
+              "focus": ""
+            },
+            {
+              "de": "Am Montag hat die Assistentin viele Dokumente auf dem Tisch, und sie weiß nicht, womit sie anfangen soll.",
+              "ar": "يوم الاتنين المساعدة عندها مستندات كتير على الطرابيزة، ومش عارفة تبدأ بإيه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Ihre Chefin bittet sie, zuerst die E-Mails zu beantworten und danach die Dokumente ins Deutsche zu übersetzen.",
+          "translationAr": "مديرتها تطلب منها أن تجيب أولًا على الإيميلات ثم أن تترجم المستندات إلى الألمانية.",
+          "keyItems": [
+            "مديرتها بتطلب منها ترد الأول على الإيميلات وبعدها تترجم المستندات للألماني.",
+            "bittet sie, ... zu ...: فعل الطلب بياخد مفعول وبعده zu + مصدر.",
+            "zuerst ... danach بيرتّبوا الشغل بالترتيب.",
+            "ins Deutsche = in + das، واسم اللغة بيتكتب بحرف كبير."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Chef bittet ihn, zuerst die Rechnungen zu prüfen und danach die Berichte zu schreiben.",
+              "ar": "مديره بيطلب منه يراجع الفواتير الأول وبعدها يكتب التقارير.",
+              "focus": ""
+            },
+            {
+              "de": "Die Lehrerin bittet die Schüler, zuerst den Text zu lesen und danach die Fragen zu beantworten.",
+              "ar": "المدرسة بتطلب من الطلبة يقرأوا النص الأول وبعدها يجاوبوا على الأسئلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Nina hat vergessen, den Kopierer einzuschalten, deshalb muss sie alle Seiten noch einmal drucken.",
+          "translationAr": "نسيت نينا أن تشغّل ماكينة التصوير، لذلك يجب أن تطبع كل الصفحات مرة أخرى.",
+          "keyItems": [
+            "نينا نسيت تشغّل ماكينة التصوير، عشان كده لازم تطبع كل الصفحات تاني.",
+            "vergessen, ... zu ...: الفعل vergessen بياخد zu + مصدر.",
+            "einzuschalten: مع الفعل المنفصل الـzu بتدخل بين البادة والفعل.",
+            "noch einmal معناها «تاني / مرة كمان»."
+          ],
+          "newExamples": [
+            {
+              "de": "Omar hat vergessen, den Computer auszuschalten, deshalb muss er die Arbeit noch einmal machen.",
+              "ar": "عمر نسي يقفل الكمبيوتر، عشان كده لازم يعمل الشغل تاني.",
+              "focus": ""
+            },
+            {
+              "de": "Sara hat vergessen, den Termin abzusagen, deshalb muss sie den Kunden noch einmal anrufen.",
+              "ar": "سارة نسيت تلغي الميعاد، عشان كده لازم تتصل بالعميل تاني.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Am Nachmittag soll sie bei einer Besprechung Protokoll schreiben und danach die Gäste vom Bahnhof abholen.",
+          "translationAr": "بعد الظهر يُفترض أن تكتب محضرًا في اجتماع ثم تستقبل الضيوف من محطة القطار.",
+          "keyItems": [
+            "بعد الضهر المفروض تكتب محضر اجتماع وبعدها تستقبل الضيوف من المحطة.",
+            "soll معناها «المفروض / مطلوب منها»، والفعل schreiben بيروح الآخر.",
+            "bei einer Besprechung: bei بتاخد Dativ ومعناها «في / أثناء».",
+            "vom Bahnhof = von + dem، ومعناها «من المحطة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Vormittag soll er bei einer Sitzung Protokoll schreiben und danach die Kunden vom Flughafen abholen.",
+              "ar": "قبل الضهر المفروض يكتب محضر جلسة وبعدها يستقبل العملاء من المطار.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend soll sie bei einem Gespräch Notizen machen und danach die Gäste vom Hotel abholen.",
+              "ar": "بالليل المفروض تاخد ملاحظات في مقابلة وبعدها تستقبل الضيوف من الفندق.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Sie hat keine Zeit, in der Kantine zu essen, aber sie schafft es, alle Aufgaben bis fünf Uhr zu erledigen.",
+          "translationAr": "ليس لديها وقت لتأكل في الكانتين، لكنها تنجح في إنجاز كل المهام قبل الخامسة.",
+          "keyItems": [
+            "معندهاش وقت تاكل في الكانتين، بس بتقدر تخلص كل المهام قبل 5.",
+            "keine Zeit haben, ... zu ...: تعبير ثابت معناه «معندوش وقت يعمل حاجة».",
+            "sie schafft es, ... zu ...: es بترجع على المهمة، وبعدها zu + مصدر.",
+            "bis fünf Uhr: bis بتحدد النهاية، والساعة هنا من غير um."
+          ],
+          "newExamples": [
+            {
+              "de": "Er hat keine Zeit, in Ruhe zu frühstücken, aber er schafft es, alle E-Mails bis neun Uhr zu lesen.",
+              "ar": "معندوش وقت يفطر بهدوء، بس بيقدر يقرأ كل الإيميلات قبل 9.",
+              "focus": ""
+            },
+            {
+              "de": "Sie hat keine Zeit, mit den Kollegen Kaffee zu trinken, aber sie schafft es, den Bericht bis Mittag zu schreiben.",
+              "ar": "معندهاش وقت تشرب قهوة مع الزمايل، بس بتقدر تكتب التقرير قبل الضهر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend sagt sie, dass sie viel gelernt hat und dass sie es kaum erwarten kann, morgen weiterzuarbeiten.",
+          "translationAr": "وفي المساء تقول إنها تعلمت كثيرًا وإنها لا تستطيع الانتظار لتعمل غدًا أيضًا.",
+          "keyItems": [
+            "بالليل بتقول إنها اتعلمت كتير وإنها مش قادرة تستنى بكرة تكمل شغل.",
+            "kaum erwarten können = مش قادر يستنى من الشوق.",
+            "جملتين بـdass معطوفين، والفعل في الآخر في الاتنين.",
+            "weiterzuarbeiten: البادة weiter + zu + الفعل في كلمة واحدة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend sagt er, dass er viel gesehen hat und dass er es kaum erwarten kann, morgen weiterzulernen.",
+              "ar": "بالليل بيقول إنه شاف كتير وإنه مش قادر يستنى بكرة يكمل تعلّم.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende sagt sie, dass der Tag anstrengend war und dass sie es kaum erwarten kann, nach Hause zu gehen.",
+              "ar": "في الآخر بتقول إن اليوم كان متعب وإنها مش قادرة تستنى ترجع البيت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Praktikantin — المتدربة\n- **Erklärung:** eine Frau, die für kurze Zeit in einer Firma arbeitet, um den Beruf zu lernen\n- **Beispiel:** Am ersten Tag hat die Praktikantin Nina eine lange Liste auf dem Tisch.\n\n##### anfangen — يبدأ\n- **Synonyme:** beginnen, starten\n- **Beispiel:** Sie weiß nicht, wo sie anfangen soll.\n\n##### bitten — يطلب من\n- **Synonyme:** fragen, auffordern\n- **Beispiel:** Ihre Chefin bittet sie, zuerst die E-Mails zu beantworten.\n\n##### vergessen — ينسى\n- **Erklärung:** etwas nicht mehr im Kopf haben\n- **Beispiel:** Nina hat vergessen, den Kopierer einzuschalten.\n\n##### einschalten — يشغّل\n- **Synonyme:** anmachen, starten\n- **Beispiel:** Sie muss den Kopierer zuerst einschalten.\n\n##### der Kopierer — ماكينة التصوير\n- **Erklärung:** ein Gerät, das Seiten kopiert\n- **Beispiel:** Nina hat vergessen, den Kopierer einzuschalten.\n\n##### drucken — يطبع\n- **Synonyme:** ausdrucken\n- **Beispiel:** Deshalb muss sie alle Seiten noch einmal drucken.\n\n##### das Protokoll — المحضر\n- **Erklärung:** ein kurzer Text über alles, was in einer Besprechung gesagt wurde\n- **Beispiel:** Am Nachmittag soll sie bei einer Besprechung Protokoll schreiben.\n\n##### abholen — يستقبل / يجيب حد\n- **Erklärung:** irgendwohin gehen und jemanden mitbringen\n- **Beispiel:** Danach soll sie die Gäste vom Bahnhof abholen.\n\n##### erledigen — يخلّص / ينجز\n- **Synonyme:** fertig machen, abschließen\n- **Beispiel:** Sie erledigt alle Aufgaben bis fünf Uhr.\n\n##### schaffen — يقدر يعمل\n- **Erklärung:** etwas rechtzeitig fertig bekommen\n- **Beispiel:** Sie schafft es, alle Aufgaben bis fünf Uhr zu erledigen.\n\n##### die Aufgabe — المهمة\n- **Synonyme:** Arbeit, Auftrag\n- **Beispiel:** Sie schafft es, alle Aufgaben bis fünf Uhr zu erledigen.\n\n##### weiterarbeiten — يكمّل شغل\n- **Erklärung:** nach einer Pause wieder arbeiten\n- **Beispiel:** Sie kann es kaum erwarten, morgen weiterzuarbeiten.\n\n##### kaum erwarten können — مش قادر يستنى\n- **Erklärung:** sehr ungeduldig auf etwas warten\n- **Beispiel:** Sie kann es kaum erwarten, morgen weiterzuarbeiten.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Dokumente ins Deutsche übersetzen | يترجم مستندات للألماني |\n| Dokumente scannen und ausdrucken | يعمل سكان ويطبع مستندات |\n| E-Mails beantworten und weiterleiten | يرد على إيميلات ويحوّلها |\n| ein Telefongespräch führen | يعمل مكالمة تليفونية |\n| mit Mitarbeitern sprechen | يتكلم مع الموظفين |\n| die Technik kontrollieren | يتحقق من الأجهزة |\n| Gäste abholen | يستقبل الضيوف |\n| bei einer Besprechung Protokoll schreiben | يكتب محضر اجتماع |\n| Experimente durchführen | ينفّذ تجارب |\n| ein Referat halten | يقدّم عرضًا |\n| einen Vortrag halten | يقدّم محاضرة |\n| eine Aufgabe erledigen | ينجز مهمة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| lang | طويل | eine lange Liste |\n| erst | الأول | am ersten Tag |\n| letzt | الأخير | die letzte Aufgabe |\n| anstrengend | متعب | ein anstrengender Tag |\n| wichtig | مهم | eine wichtige Besprechung |\n| pünktlich | في الميعاد | pünktlich kommen |\n| fertig | خلص | bis fünf Uhr fertig sein |\n| freundlich | ودود | freundliche Gäste |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der erste Tag (مذكر، Nominativ ← -e)\n- die lange Liste (مؤنث، Nominativ ← -e)\n- das letzte Dokument (محايد، Nominativ ← -e)\n- den ersten Tag (مذكر، Akkusativ ← -en)\n- in der kleinen Kantine (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الكاملة.\n- ein langer Tag (مذكر، Nominativ ← -er)\n- ein wichtiges Protokoll (محايد، Nominativ ← -es)\n- eine lange Liste (مؤنث، Nominativ ← -e)\n- einen neuen Bericht (مذكر، Akkusativ ← -en)\n\n**3. بعد kein وضمائر الملكية:** نفس نهايات *ein*.\n- keine freie Minute (مؤنث، Akkusativ ← -e)\n- meine erste Besprechung (مؤنث، Akkusativ ← -e)\n- seinen letzten Termin (مذكر، Akkusativ ← -en)\n\n**4. بدون أداة في الجمع:** النهاية القوية، والجمع في Nominativ وAkkusativ بياخد -e.\n- viele wichtige Aufgaben (جمع، Akkusativ ← -e)\n- alle neuen Kollegen (جمع، Akkusativ ← -en بعد alle)\n- zwei lange Besprechungen (جمع، Akkusativ ← -e)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Infinitiv mit zu\nأفعال زي *versuchen, vergessen, anfangen, hoffen, bitten, vorhaben, planen* بتيجي مع *zu* + المصدر في آخر الجملة.\n- Nina versucht, alle Aufgaben zu erledigen. — نينا بتحاول تخلص كل المهام.\n- Sie hat vergessen, den Kopierer einzuschalten. — نسيت تشغّل ماكينة التصوير.\n- Die Chefin bittet sie, das Protokoll zu schreiben. — المديرة بتطلب منها تكتب المحضر.\n- Ich hoffe, dich morgen zu sehen. — أتمنى أشوفك بكرة.\n**Hinweis:** لو الفعل فيه بادة منفصلة، *zu* بتدخل بينهم: *einzuschalten, abzuholen, weiterzuleiten*.\n\n##### B. um ... zu und damit\nعشان نقول «هدف» بنستخدم *um ... zu* + مصدر لو الفاعل واحد. ولو الفاعل مختلف بنستخدم *damit* + جملة ثانوية.\n- Sie steht früh auf, um pünktlich zu sein. — بتصحى بدري عشان تكون في الميعاد.\n- Ich rufe an, um einen Termin zu vereinbaren. — بتصل عشان أحدد ميعاد.\n- Sie schreibt alles auf, damit sie nichts vergisst. — بتكتب كل حاجة عشان ما تنساش.\n- Er erklärt es langsam, damit alle ihn verstehen. — بيشرحه ببطء عشان الكل يفهمه.\n**Hinweis:** *um* بتيجي في أول الجملة الثانوية، و*zu* + المصدر في الآخر.\n\n##### C. brauchen ... zu und es schaffen, ... zu\n*brauchen ... zu* بتستخدم مع النفي أو *nur*: مش محتاج تعمل حاجة. و*es schaffen, ... zu ...* معناها «يقدر يخلص».\n- Du brauchst nicht zu warten. — مش محتاج تستنى.\n- Sie brauchen nur anzurufen. — محتاجين بس تتصلوا.\n- Ich schaffe es, den Bericht heute zu schreiben. — أقدر أكتب التقرير النهارده.\n- Wir schaffen es nicht, alles bis Freitag zu erledigen. — مش هنقدر نخلص كل حاجة قبل الجمعة.\n**Hinweis:** *schaffen* هنا فعل عادي مش فعل مساعد، والـ*es* بترجع على المهمة اللي بعدها.\n\n##### D. Zeitangaben: zuerst, danach, bis\n*zuerst* بتبدأ الترتيب، *danach* بتكمل، و*bis* بتحدد آخر وقت. وكلهم بيروحوا أول الجملة عشان الترتيب يبان.\n- Zuerst beantworte ich die E-Mails. — الأول برد على الإيميلات.\n- Danach übersetze ich die Dokumente. — بعدها بترجم المستندات.\n- Bis fünf Uhr muss alles fertig sein. — لازم كل حاجة تخلص قبل 5.\n- Am Nachmittag schreibe ich Protokoll. — بعد الضهر بكتب المحضر.\n**Hinweis:** *nach dem Mittagessen* و*danach* بمعنى واحد تقريبًا، لكن *danach* مش بتحتاج اسم بعدها."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Dokumente ins Deutsche übersetzen | أترجم مستندات إلى الألمانية |\n| Dokumente scannen und ausdrucken | أعمل سكان وأطبع المستندات |\n| E-Mails beantworten und weiterleiten | أرد على الإيميلات وأحوّلها |\n| ein Telefongespräch führen | أعمل مكالمة تليفونية |\n| mit Mitarbeitern sprechen | أتكلم مع الموظفين |\n| die Technik kontrollieren | أتحقق من الأجهزة |\n| Gäste abholen | أستقبل الضيوف |\n| bei einer Besprechung Protokoll schreiben | أكتب محضر في اجتماع |\n| Experimente durchführen | أنفّذ تجارب |\n| ein Referat halten | أقدّم عرضًا |\n| einen Vortrag halten | أقدّم محاضرة |\n| Ich soll heute ... | المفروض النهارده ... |\n| Ich muss zuerst ..., danach ... | لازم الأول ...، وبعدها ... |\n| Ich habe keine Zeit, ... zu ... | معنديش وقت أعمل ... |\n| Ich schaffe es bis ... | هخلص قبل ... |\n| Können Sie mir bitte helfen? | ممكن تساعدني من فضلك؟ |\n| Was soll ich zuerst machen? | أعمل إيه الأول؟ |\n| Das ist heute sehr dringend. | ده مستعجل جدًا النهارده. |\n| Ich habe alles erledigt. | خلصت كل حاجة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Nina sucht einen neuen Job, weil ihr erster Tag zu schwer war.\nB. Nina hat an ihrem ersten Praktikumstag viele Aufgaben und lernt, sie zu organisieren.\nC. Nina repariert den Kopierer in der Kantine.\nD. Nina fährt mit den Gästen zum Bahnhof und kommt erst am Abend zurück.\n\n##### Aufgabe 2: Detailfragen\n- Was findet Nina an ihrem ersten Tag auf dem Tisch?\n- Was bittet die Chefin sie zuerst zu tun?\n- Warum muss Nina alle Seiten noch einmal drucken?\n- Was soll sie am Nachmittag schreiben, und wen soll sie abholen?\n- Warum isst sie nicht in der Kantine?\n- Was sagt Nina am Abend über ihren Tag?\n\n##### Context Clues\n- **Protokoll** – من السياق: نص مكتوب بيتعمل في الاجتماع عشان نسجّل اللي اتقال.\n- **erledigen** – من السياق: فعل معناه تخلّص المهمة بالكامل.\n- **schafft es** – من السياق: معناها «بتقدر»، وبتيجي مع *zu* والمصدر.\n- **abholen** – من السياق: تروح مكان وتستقبل حد وترجع معاه."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie organisierst du deine Aufgaben, wenn du viel zu tun hast?\n- Machst du zuerst das Schwierige oder das Einfache?\n- Hast du schon einmal etwas Wichtiges vergessen? Was ist dann passiert?\n- Welche Aufgaben machst du in deinem Beruf jeden Tag?\n- Arbeitest du lieber mit Papier oder am Computer?\n- Wie viele Stunden kannst du konzentriert arbeiten?\n- Was machst du, wenn du eine Aufgabe nicht schaffst?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Tag, an dem du sehr viel zu tun hattest. Sag, was du zuerst gemacht hast, was danach kam und wie du alles geschafft hast. Benutze mindestens drei Infinitivsätze mit *zu* und zwei Sätze mit *um ... zu*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن يوم كان عندك فيه شغل كتير. قول عملت إيه الأول، وإيه اللي جه بعده، وإزاي خلّصت كله. استخدم تلات جمل على الأقل فيها *zu* + مصدر، وجملتين بـ*um ... zu*.\n\n##### Hilfreiche Sätze\n- Zuerst habe ich ..., danach habe ich ...\n- Ich versuche, alles rechtzeitig zu erledigen.\n- Ich habe vergessen, ... zu ...\n- Ich brauche nicht lange zu warten.\n- Ich schaffe es bis ...\n- Am wichtigsten war für mich ...\n- Um alles zu schaffen, stehe ich früher auf."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „erledigen“?",
+          "options": [
+            "يبدأ",
+            "ينجز",
+            "ينسى",
+            "يستقبل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ينجز"
+        },
+        {
+          "questionDe": "Was bedeutet „der Kopierer“?",
+          "options": [
+            "ماكينة التصوير",
+            "الكمبيوتر",
+            "المحضر",
+            "الصفحة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ماكينة التصوير"
+        },
+        {
+          "questionDe": "Was bedeutet „weiterleiten“?",
+          "options": [
+            "يحوّل / يمرّر",
+            "يطبع",
+            "يستقبل",
+            "يشرح"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يحوّل / يمرّر"
+        },
+        {
+          "questionDe": "„Nina hat vergessen, den Kopierer ___.“",
+          "options": [
+            "einschalten",
+            "einzuschalten",
+            "eingeschaltet",
+            "einschaltet"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "einzuschalten"
+        },
+        {
+          "questionDe": "„Sie steht früh auf, ___ pünktlich zu sein.“",
+          "options": [
+            "damit",
+            "um",
+            "dass",
+            "weil"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "„Die Chefin bittet sie, das Protokoll ___ schreiben.“",
+          "options": [
+            "zu",
+            "um",
+            "dass",
+            "für"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich schaffe es, alle Aufgaben zu erledigen.",
+            "Ich schaffe es, alle Aufgaben erledigen.",
+            "Ich schaffe es, zu alle Aufgaben erledigen.",
+            "Ich es schaffe, alle Aufgaben zu erledigen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich schaffe es, alle Aufgaben zu erledigen."
+        },
+        {
+          "questionDe": "„___ beantworte ich die E-Mails, danach übersetze ich die Dokumente.“",
+          "options": [
+            "Danach",
+            "Zuerst",
+            "Bis",
+            "Während"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Zuerst"
+        },
+        {
+          "questionDe": "„Sie hat keine Zeit, in der Kantine ___.“",
+          "options": [
+            "essen",
+            "zu essen",
+            "isst",
+            "gegessen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zu essen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Nachmittag sie soll die Gäste abholen.",
+            "Am Nachmittag soll sie die Gäste abholen.",
+            "Am Nachmittag soll abholen sie die Gäste.",
+            "Am Nachmittag sie die Gäste abholen soll."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Am Nachmittag soll sie die Gäste abholen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-05",
+    "subDe": "Tätigkeiten im Büro/im Beruf (Auswahl)",
+    "subAr": ""
+  }
+}

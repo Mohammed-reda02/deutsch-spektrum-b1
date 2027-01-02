@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-14",
+  "titleDe": "Berufe mit Zukunft",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-beruf-der-zukunft",
+      "titleDe": "Der Beruf der Zukunft",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In den nächsten Jahren werden viele Berufe verschwinden, aber gleichzeitig werden ganz neue entstehen. Berufe im Bereich erneuerbare Energien werden auf dem Arbeitsmarkt die besten Chancen haben. Tim, der gerade Abitur gemacht hat, überlegt, ob er Elektrotechnik studieren soll. Sein Onkel sagt, dass ein sicherer Arbeitsplatz für ihn wichtiger ist als ein hohes Gehalt. Je früher man sich mit neuen Technologien beschäftigt, desto leichter findet man später eine Stelle. Wenn Tim sich für diesen Weg entscheidet, wird er wahrscheinlich schon im ersten Semester praktische Erfahrungen sammeln.",
+          "ar": "في السنين الجاية مهن كتير هتختفي، وفي نفس الوقت مهن جديدة خالص هتظهر. والمهن اللي في مجال الطاقة المتجددة هي اللي هتبقى عندها أحسن فرص في سوق العمل. تيم، اللي لسه مخلص الثانوية، بيفكر إذا كان يدرس هندسة كهرباء ولا لأ. عمه بيقول إن وظيفة مضمونة أهم عنده من مرتب عالي. وكل ما الواحد اشتغل بتقنيات جديدة بدري، كل ما لقى وظيفة بسهولة أكتر بعد كده. ولو تيم اختار الطريق ده، فغالبًا هيجمع خبرة عملية من أول ترم."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In den nächsten Jahren werden viele Berufe verschwinden, aber gleichzeitig werden ganz neue entstehen.",
+          "translationAr": "في السنين الجاية مهن كتير هتختفي، وفي نفس الوقت مهن جديدة خالص هتظهر.",
+          "keyItems": [
+            "الأيام الجاية مهن كتير هتقفل، وفي نفس الوقت مهن جديدة هتطلع.",
+            "werden ... verschwinden = Futur I: werden + المصدر في آخر الجملة.",
+            "In den nächsten Jahren بتاخد داتيف بعد in مع الزمن.",
+            "entstehen فعل قوي، والـ Partizip بتاعه entstanden."
+          ],
+          "newExamples": [
+            {
+              "de": "In den nächsten Jahren werden viele kleine Geschäfte schließen, aber neue Onlineshops werden entstehen.",
+              "ar": "في السنين الجاية محلات صغيرة كتير هتقفل، لكن متاجر أونلاين جديدة هتظهر.",
+              "focus": ""
+            },
+            {
+              "de": "In den nächsten Jahren werden die Preise steigen, aber die Technik wird besser werden.",
+              "ar": "في السنين الجاية الأسعار هتغلى، لكن التكنولوجيا هتبقى أحسن.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Berufe im Bereich erneuerbare Energien werden auf dem Arbeitsmarkt die besten Chancen haben.",
+          "translationAr": "والمهن اللي في مجال الطاقة المتجددة هي اللي هتبقى عندها أحسن فرص في سوق العمل.",
+          "keyItems": [
+            "الشغل في مجال الطاقة المتجددة هو اللي هيكون له أكبر فرص في سوق العمل.",
+            "werden ... haben = Futur I، والفعل haben بيروح لآخر الجملة.",
+            "auf dem Arbeitsmarkt داتيف، لأن auf مع المكان الثابت بتاخد داتيف.",
+            "die besten Chancen تفضيل (Superlativ) مع أداة تعريف."
+          ],
+          "newExamples": [
+            {
+              "de": "Berufe im Bereich Gesundheit werden auf dem Arbeitsmarkt gute Chancen haben.",
+              "ar": "مهن مجال الصحة هتكون لها فرص كويسة في سوق العمل.",
+              "focus": ""
+            },
+            {
+              "de": "Technische Berufe werden in den nächsten Jahren die besten Chancen bieten.",
+              "ar": "المهن التقنية هتقدم أحسن الفرص في السنين الجاية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Tim, der gerade Abitur gemacht hat, überlegt, ob er Elektrotechnik studieren soll.",
+          "translationAr": "تيم، اللي لسه مخلص الثانوية، بيفكر إذا كان يدرس هندسة كهرباء ولا لأ.",
+          "keyItems": [
+            "تيم لسه مخلص الثانوية، وهو دلوقتي بيفكر يدرس هندسة كهرباء ولا يختار حاجة تانية.",
+            "الجملة الوصفية der gerade Abitur gemacht hat جاية بين قوسين بعد الاسم.",
+            "ob بتيجي في السؤال غير المباشر اللي مفيهوش أداة سؤال، والفعل في الآخر.",
+            "soll هنا مش «لازم»، هي بتستعمل في التفكير: «يعمل إيه؟»."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara, die gerade die Schule beendet hat, überlegt, ob sie Medizin studieren soll.",
+              "ar": "سارة، اللي لسه مخلصة المدرسة، بتفكر إذا كانت تدرس طب ولا لأ.",
+              "focus": ""
+            },
+            {
+              "de": "Karim, der seit zwei Jahren arbeitet, überlegt, ob er eine Ausbildung machen soll.",
+              "ar": "كريم، اللي بيشتغل من سنتين، بيفكر إذا كان يعمل تدريب مهني ولا لأ.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Sein Onkel sagt, dass ein sicherer Arbeitsplatz für ihn wichtiger ist als ein hohes Gehalt.",
+          "translationAr": "عمه بيقول إن وظيفة مضمونة أهم عنده من مرتب عالي.",
+          "keyItems": [
+            "عم تيم بيقول إن الشغل المضمون أهم من المرتب الكبير بالنسبة له.",
+            "dass جملة ثانوية، والفعل ist في آخرها.",
+            "wichtiger als = مقارنة: أهم من.",
+            "für ihn معناها «بالنسبة له»، وihn أكوزاتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Meine Mutter sagt, dass ein ruhiges Leben für sie wichtiger ist als viel Geld.",
+              "ar": "أمي بتقول إن الحياة الهادية أهم عندها من الفلوس الكتير.",
+              "focus": ""
+            },
+            {
+              "de": "Der Lehrer sagt, dass gute Noten für die Schüler wichtiger sind als ein schneller Abschluss.",
+              "ar": "المدرس بيقول إن الدرجات الكويسة أهم للطلبة من إنهم يخلصوا بسرعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Je früher man sich mit neuen Technologien beschäftigt, desto leichter findet man später eine Stelle.",
+          "translationAr": "وكل ما الواحد اشتغل بتقنيات جديدة بدري، كل ما لقى وظيفة بسهولة أكتر بعد كده.",
+          "keyItems": [
+            "اللي بيتعلم التقنيات الجديدة بدري، بيلاقي شغل بسهولة أكتر بعد كده.",
+            "je ... desto تركيب مقارنة: je + مقارنة في الأول، وdesto + مقارنة في التاني.",
+            "بعد je الفعل بيروح لآخر الجزء الأول، وبعد desto بييجي الفعل في المكان التاني.",
+            "sich beschäftigen mit فعل انعكاسي بياخد mit + داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Je mehr man übt, desto sicherer spricht man die Sprache.",
+              "ar": "كل ما الواحد يتدرب أكتر، كل ما يتكلم اللغة بثقة أكتر.",
+              "focus": ""
+            },
+            {
+              "de": "Je länger man wartet, desto schwieriger wird die Bewerbung.",
+              "ar": "كل ما الواحد يستنى أكتر، كل ما التقديم يبقى أصعب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Wenn Tim sich für diesen Weg entscheidet, wird er wahrscheinlich schon im ersten Semester praktische Erfahrungen sammeln.",
+          "translationAr": "ولو تيم اختار الطريق ده، فغالبًا هيجمع خبرة عملية من أول ترم.",
+          "keyItems": [
+            "لو تيم قرر يمشي في الطريق ده، فغالبًا هيبدأ يجمع خبرة عملية من الترم الأول.",
+            "Wenn جملة شرط، والفعل entscheidet في آخرها.",
+            "بعد الجملة الشرطية، الفعل الرئيسي wird بييجي في المكان التاني والفاعل بعده.",
+            "sich entscheiden für فعل انعكاسي بياخد für + أكوزاتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn sie sich für den Kurs entscheidet, wird sie jeden Abend lernen müssen.",
+              "ar": "لو هي قررت تدخل الكورس، هتحتاج تدرس كل ليلة.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn er die Stelle bekommt, wird er wahrscheinlich nach Hamburg ziehen.",
+              "ar": "لو خد الوظيفة، فغالبًا هينقل هامبورغ.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### verschwinden — يختفي\n- **Synonyme:** wegfallen, verloren gehen\n- **Beispiel:** In den nächsten Jahren werden viele Berufe verschwinden.\n\n##### entstehen — ينشأ / يظهر\n- **Synonyme:** aufkommen, sich bilden\n- **Beispiel:** Gleichzeitig werden ganz neue Berufe entstehen.\n\n##### erneuerbar — متجدد\n- **Erklärung:** so, dass die Energie nicht zu Ende geht, zum Beispiel Sonne und Wind\n- **Beispiel:** Berufe im Bereich erneuerbare Energien haben gute Chancen.\n\n##### der Arbeitsmarkt — سوق العمل\n- **Erklärung:** alle Stellen, die es in einem Land gibt\n- **Beispiel:** Auf dem Arbeitsmarkt haben diese Berufe die besten Chancen.\n\n##### die Chance — الفرصة\n- **Synonyme:** Gelegenheit, Möglichkeit\n- **Beispiel:** Diese Berufe haben die besten Chancen.\n\n##### das Abitur — الثانوية العامة\n- **Erklärung:** der höchste Schulabschluss in Deutschland\n- **Beispiel:** Tim hat gerade Abitur gemacht.\n\n##### überlegen — يفكر / يقلّب الرأي\n- **Synonyme:** nachdenken, sich fragen\n- **Beispiel:** Tim überlegt, ob er Elektrotechnik studieren soll.\n\n##### der Arbeitsplatz — مكان العمل\n- **Synonyme:** Stelle, Job\n- **Beispiel:** Ein sicherer Arbeitsplatz ist ihm wichtiger als ein hohes Gehalt.\n\n##### das Gehalt — المرتب\n- **Synonyme:** Lohn, Einkommen\n- **Beispiel:** Sein Onkel sagt, ein hohes Gehalt sei nicht alles.\n\n##### sich beschäftigen mit — يشتغل بـ / يهتم بـ\n- **Synonyme:** sich befassen mit\n- **Beispiel:** Je früher man sich mit neuen Technologien beschäftigt, desto leichter findet man eine Stelle.\n\n##### die Technologie — التكنولوجيا\n- **Erklärung:** neue Verfahren und Geräte in Technik und Wissenschaft\n- **Beispiel:** Er beschäftigt sich schon früh mit neuen Technologien.\n\n##### die Stelle — الوظيفة\n- **Synonyme:** Arbeitsplatz, Job\n- **Beispiel:** So findet man später leichter eine Stelle.\n\n##### die Erfahrung — الخبرة\n- **Synonyme:** Praxis, Erlebnis\n- **Beispiel:** Er wird schon im ersten Semester praktische Erfahrungen sammeln.\n\n##### sich entscheiden für — يختار\n- **Synonyme:** sich entschließen, wählen\n- **Beispiel:** Wenn Tim sich für diesen Weg entscheidet, sammelt er Erfahrungen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| gute Zukunftschancen bieten | يقدم فرص مستقبل كويسة |\n| einen sicheren Arbeitsplatz haben | يكون عنده شغل مضمون |\n| die besten Chancen auf dem Arbeitsmarkt haben | يكون عنده أحسن فرص في سوق العمل |\n| immer Arbeit finden | يلاقي شغل دايمًا |\n| Interessen und Fähigkeiten haben | يكون عنده اهتمامات ومهارات |\n| bei der Berufswahl eine Rolle spielen | يلعب دور في اختيار المهنة |\n| über Berufsperspektiven nachdenken | يفكر في المستقبل المهني |\n| das Arbeitsleben verändern | يغيّر حياة الشغل |\n| gebraucht werden | يكون مطلوب |\n| an Ansehen verlieren | يخسر من مكانته |\n| an Vertrauen gewinnen | يكسب ثقة |\n| feste Arbeitszeiten haben | يكون عنده مواعيد شغل ثابتة |\n| flexible Arbeitszeiten haben | يكون عنده مواعيد شغل مرنة |\n| Überstunden machen | يعمل ساعات إضافية |\n| ein gutes Gehalt bekommen | ياخد مرتب كويس |\n| viel Geld verdienen | يكسب فلوس كتير |\n| einen befristeten Vertrag haben | يكون عنده عقد محدد المدة |\n| nette Kollegen und Vorgesetzte haben | يكون عنده زمايل ومديرين طيبين |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| nächste | الجاي | in den nächsten Jahren |\n| neu | جديد | neue Technologien |\n| erneuerbar | متجدد | erneuerbare Energien |\n| sicher | مضمون | ein sicherer Arbeitsplatz |\n| hoch | عالي | ein hohes Gehalt |\n| praktisch | عملي | praktische Erfahrungen |\n| flexibel | مرن | flexible Arbeitszeiten |\n| befristet | محدد المدة | ein befristeter Vertrag |\n| unbefristet | غير محدد المدة | ein unbefristeter Vertrag |\n| wichtig | مهم | eine wichtige Entscheidung |\n| abwechslungsreich | متنوع | eine abwechslungsreiche Tätigkeit |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمحايد، والمؤنث في الرفع والنصب، و*-en* في الباقي.\n- der sichere Arbeitsplatz (مذكر، Nominativ ← -e)\n- das hohe Gehalt (محايد، Nominativ ← -e)\n- die beste Chance (مؤنث، Nominativ ← -e)\n- mit dem neuen Vertrag (مذكر، Dativ ← -en)\n- in den nächsten Jahren (جمع، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش شايلتها.\n- ein sicherer Arbeitsplatz (مذكر، Nominativ ← -er)\n- ein hohes Gehalt (محايد، Nominativ ← -es)\n- eine gute Chance (مؤنث، Nominativ ← -e)\n- einen befristeten Vertrag (مذكر، Akkusativ ← -en)\n- nach einem langen Studium (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع والكلمات زي viele, manche):** نهاية قوية.\n- gute Zukunftschancen (جمع، Akkusativ ← -e)\n- viele neue Berufe (جمع، Nominativ ← -e)\n- mit flexiblen Arbeitszeiten (جمع، Dativ ← -en)\n\n**4. المقارنة والتفضيل (Komparativ und Superlativ):**\n- wichtig ← wichtiger ← am wichtigsten\n- hoch ← höher ← am höchsten\n- gut ← besser ← am besten\n- Ein sicherer Arbeitsplatz ist wichtiger als ein hohes Gehalt. (الشغل المضمون أهم من المرتب العالي)\n- Diese Berufe haben die besten Chancen. (المهن دي عندها أحسن الفرص)\n- Je früher, desto besser. (كل ما بدري، كل ما أحسن)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Futur I: werden + Infinitiv\nبنستخدم *werden* + المصدر في آخر الجملة للكلام عن المستقبل، أو عن توقع، أو وعد.\n- Viele Berufe werden verschwinden. — مهن كتير هتختفي.\n- Technische Berufe werden die besten Chancen haben. — المهن التقنية هتكون عندها أحسن الفرص.\n- Ich werde mich nächste Woche bewerben. — هقدم الأسبوع الجاي.\n**Hinweis:** في الكلام اليومي الألمان كتير بيستخدموا المضارع + كلمة زمن: *Nächste Woche bewerbe ich mich.*\n\n##### B. Komparativ mit als und Superlativ\nالمقارنة بين حاجتين: صفة + *-er* + *als*. التفضيل: *am ...-sten* أو *der/die/das ...-ste*.\n- Ein sicherer Job ist wichtiger als ein hohes Gehalt. — الشغل المضمون أهم من المرتب العالي.\n- Er verdient mehr als sein Bruder. — بيكسب أكتر من أخوه.\n- Das ist der beste Beruf für mich. — دي أحسن مهنة ليّا.\n- Am wichtigsten ist die Erfahrung. — الأهم هي الخبرة.\n**Hinweis:** *gut → besser → am besten*، و*hoch → höher → am höchsten*، و*gern → lieber → am liebsten*.\n\n##### C. je ... desto\nتركيب للمقارنة المتوازية: كل ما ... كل ما. بعد *je* الفعل في الآخر، وبعد *desto* الصفة المقارنة وبعدها الفعل.\n- Je früher man anfängt, desto besser ist es. — كل ما الواحد يبدأ بدري، كل ما يبقى أحسن.\n- Je mehr Erfahrung man hat, desto leichter findet man eine Stelle. — كل ما الخبرة تكتر، كل ما تلاقي شغل أسهل.\n**Hinweis:** *desto* و*umso* نفس المعنى، والاتنين بيلزمهم صفة مقارنة بعدهم.\n\n##### D. Indirekte Frage mit ob\nلما السؤال مفيهوش أداة سؤال (هل ...؟)، بنحوّله لسؤال غير مباشر بـ *ob*، والفعل بيروح لآخر الجملة.\n- Tim überlegt, ob er Elektrotechnik studieren soll. — تيم بيفكر إذا كان يدرس هندسة كهرباء.\n- Ich weiß nicht, ob die Stelle noch frei ist. — مش عارف إذا كانت الوظيفة لسه فاضية.\n- Sie fragt, ob er Zeit hat. — بتسأل إذا كان عنده وقت.\n**Hinweis:** *ob* مش *wenn*. *wenn* للشرط أو التكرار، و*ob* للسؤال غير المباشر."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Welche Berufe haben gute Zukunftschancen? | إيه المهن اللي عندها فرص مستقبل كويسة؟ |\n| Dieser Beruf bietet einen sicheren Arbeitsplatz. | المهنة دي بتوفر شغل مضمون. |\n| In diesem Bereich habe ich die besten Chancen. | في المجال ده عندي أحسن الفرص. |\n| Ich möchte später im Bereich ... arbeiten. | عايز أشتغل بعدين في مجال ... |\n| Meine Interessen und Fähigkeiten sind ... | اهتماماتي ومهاراتي هي ... |\n| Das hat bei meiner Berufswahl eine Rolle gespielt. | ده لعب دور في اختيار مهنتي. |\n| Ich denke über meine Berufsperspektiven nach. | بفكر في مستقبلي المهني. |\n| Diese Arbeit wird auch in Zukunft gebraucht. | الشغل ده هيكون مطلوب في المستقبل كمان. |\n| Ich habe feste Arbeitszeiten. | عندي مواعيد شغل ثابتة. |\n| Ich habe flexible Arbeitszeiten. | عندي مواعيد شغل مرنة. |\n| Ich bekomme ein gutes Gehalt. | باخد مرتب كويس. |\n| Ich mache manchmal Überstunden. | أحيانًا بعمل ساعات إضافية. |\n| Ich habe einen unbefristeten Vertrag. | عندي عقد غير محدد المدة. |\n| Die Kollegen und Vorgesetzten sind nett. | الزمايل والمديرين طيبين. |\n| Je früher man anfängt, desto besser. | كل ما الواحد يبدأ بدري، كل ما يبقى أحسن. |\n| Ich bin der Meinung, dass ... | أنا رأيي إن ... |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Tim möchte sofort mit dem Studium aufhören und ins Ausland gehen.\nB. Es geht um Berufe mit guten Zukunftschancen und um Tims Entscheidung für ein Studium.\nC. Der Text erklärt, warum alle Berufe in Zukunft verschwinden.\nD. Tims Onkel sucht einen neuen Job in der Energiebranche.\n\n##### Aufgabe 2: Detailfragen\n- Was wird in den nächsten Jahren mit vielen Berufen passieren?\n- Welche Berufe werden die besten Chancen auf dem Arbeitsmarkt haben?\n- Was hat Tim gerade gemacht, und was überlegt er?\n- Was ist für Tims Onkel wichtiger als ein hohes Gehalt?\n- Was passiert, wenn man sich früh mit neuen Technologien beschäftigt?\n- Was wird Tim wahrscheinlich im ersten Semester sammeln?\n\n##### Context Clues\n- **verschwinden** – من السياق: عكس *entstehen*، يعني حاجة موجودة وهتختفي.\n- **Arbeitsmarkt** – من السياق: المكان الرمزي اللي بيتجمع فيه الشغل والموظفين.\n- **Abitur** – من السياق: شهادة مدرسية بياخدها الطالب قبل الجامعة.\n- **Stelle** – من السياق: كلمة تانية بمعنى الوظيفة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Berufe haben in deinem Land gute Zukunftschancen?\n- Was ist dir bei einem Job wichtiger: Sicherheit, Gehalt oder Spaß?\n- Möchtest du einen festen oder einen flexiblen Arbeitsplatz?\n- Welche Fähigkeiten brauchst du für deinen Wunschberuf?\n- Wer hat dir bei deiner Berufswahl geholfen?\n- Denkst du manchmal über eine neue Ausbildung nach? Warum?\n- Arbeitest du lieber mit Menschen oder mit Computern?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten über deinen Wunschberuf und seine Zukunft. Warum hast du dieses Ziel? Welche Chancen hat der Beruf in deinem Land? Was wirst du in den nächsten Jahren tun? Benutze das Futur I mindestens zweimal und einen Satz mit *je ... desto*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن المهنة اللي نفسك فيها ومستقبلها. ليه اخترتها؟ وإيه فرصها في بلدك؟ وهتعمل إيه في السنين الجاية؟ استخدم Futur I مرتين على الأقل وجملة بـ *je ... desto*.\n\n##### Hilfreiche Sätze\n- Mein Wunschberuf ist ...\n- Dieser Beruf bietet einen sicheren Arbeitsplatz, weil ...\n- In den nächsten Jahren werde ich ...\n- Ich habe Interesse an ...\n- Meiner Meinung nach spielt ... eine große Rolle.\n- Je mehr ich lerne, desto besser sind meine Chancen.\n- Am wichtigsten ist für mich ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „verschwinden“?",
+          "options": [
+            "يظهر",
+            "يختفي",
+            "يختار",
+            "يجمع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يختفي"
+        },
+        {
+          "questionDe": "Was bedeutet „das Gehalt“?",
+          "options": [
+            "المرتب",
+            "العقد",
+            "الخبرة",
+            "الفرصة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المرتب"
+        },
+        {
+          "questionDe": "Was bedeutet „die Stelle“?",
+          "options": [
+            "المجال",
+            "الوظيفة",
+            "الشركة",
+            "الشهادة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الوظيفة"
+        },
+        {
+          "questionDe": "„In den nächsten Jahren ___ viele Berufe verschwinden.“",
+          "options": [
+            "wird",
+            "werden",
+            "werde",
+            "worden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "„Ein sicherer Arbeitsplatz ist ___ als ein hohes Gehalt.“",
+          "options": [
+            "wichtig",
+            "am wichtigsten",
+            "wichtiger",
+            "wichtige"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "wichtiger"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Tim überlegt, ob er Elektrotechnik studieren soll.",
+            "Tim überlegt, wenn er Elektrotechnik studieren soll.",
+            "Tim überlegt, ob soll er Elektrotechnik studieren.",
+            "Tim überlegt, dass er Elektrotechnik studieren ob."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Tim überlegt, ob er Elektrotechnik studieren soll."
+        },
+        {
+          "questionDe": "„___ früher man anfängt, desto besser ist es.“",
+          "options": [
+            "Wenn",
+            "Je",
+            "Desto",
+            "Als"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Je"
+        },
+        {
+          "questionDe": "„Berufe im Bereich erneuerbare Energien haben die ___ Chancen.“",
+          "options": [
+            "beste",
+            "besten",
+            "bester",
+            "bestes"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "besten"
+        },
+        {
+          "questionDe": "„Wenn Tim sich für diesen Weg entscheidet, ___ er praktische Erfahrungen sammeln.“",
+          "options": [
+            "werden",
+            "wird",
+            "werde",
+            "wurde"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wird"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich weiß nicht, ob die Stelle noch frei ist.",
+            "Ich weiß nicht, wenn die Stelle noch frei ist.",
+            "Ich weiß nicht, ob ist die Stelle noch frei.",
+            "Ich weiß nicht, dass ob die Stelle frei ist."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich weiß nicht, ob die Stelle noch frei ist."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-14",
+    "subDe": "Berufe mit Zukunft",
+    "subAr": ""
+  }
+}

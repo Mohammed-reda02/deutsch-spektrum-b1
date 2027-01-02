@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-09",
+  "titleDe": "Tätigkeiten im Büro",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-montag-mit-uberstunden",
+      "titleDe": "Ein Montag mit Überstunden",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Montagmorgen hat Frau Klein zuerst die E-Mails geöffnet und die dringende Anfrage eines Kunden sofort beantwortet. Danach hat sie eine Excel-Tabelle erstellt und die Kosten für das neue Projekt kalkuliert. Um elf Uhr hat sie an einer Besprechung teilgenommen und dabei das Protokoll geschrieben. Am Nachmittag hat sie eine Dienstreise nach München gebucht und die Tickets an die Kollegen weitergeleitet. Sie hat den Praktikanten empfangen, ihm den Kopierer erklärt und ihm gezeigt, wie man Berichte druckt. Am Abend ist sie erst um sieben Uhr nach Hause gegangen, weil sie zwei Überstunden gemacht hat.",
+          "ar": "صباح يوم الاثنين فتحت السيدة كلاين الإيميلات أولًا وردّت فورًا على طلب مستعجل من عميل. بعد ذلك أنشأت جدول إكسل وحسبت تكاليف المشروع الجديد. في الحادية عشرة حضرت اجتماعًا وكتبت المحضر في الوقت نفسه. بعد الظهر حجزت رحلة عمل إلى ميونخ وأرسلت التذاكر إلى الزملاء. استقبلت المتدرب وشرحت له ماكينة التصوير وأوضحت له كيف تُطبع التقارير. وفي المساء لم تعد إلى البيت إلا في السابعة، لأنها عملت ساعتين إضافيتين."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Montagmorgen hat Frau Klein zuerst die E-Mails geöffnet und die dringende Anfrage eines Kunden sofort beantwortet.",
+          "translationAr": "صباح يوم الاثنين فتحت السيدة كلاين الإيميلات أولًا وردّت فورًا على طلب مستعجل من عميل.",
+          "keyItems": [
+            "صباح الاتنين الست كلاين فتحت الإيميلات الأول وردت على طلب عميل مستعجل على طول.",
+            "hat ... geöffnet: الماضي المركب = haben + Partizip II في الآخر.",
+            "eines Kunden: Genitiv، لأننا بنقول «طلب عميل».",
+            "zuerst ... sofort: ترتيب بيوضح الأولوية والسرعة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Montagmorgen hat Herr Bauer zuerst die Rechnungen geprüft und die dringende Anfrage einer Kundin sofort beantwortet.",
+              "ar": "صباح الاتنين السيد باور راجع الفواتير الأول ورد على طلب عميلة مستعجل على طول.",
+              "focus": ""
+            },
+            {
+              "de": "Am Dienstagmorgen hat Sara zuerst die Berichte gelesen und die Nachricht ihres Chefs sofort beantwortet.",
+              "ar": "صباح التلات سارة قرأت التقارير الأول وردت على رسالة مديرها على طول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Danach hat sie eine Excel-Tabelle erstellt und die Kosten für das neue Projekt kalkuliert.",
+          "translationAr": "بعد ذلك أنشأت جدول إكسل وحسبت تكاليف المشروع الجديد.",
+          "keyItems": [
+            "بعدها عملت جدول إكسل وحسبت تكاليف المشروع الجديد.",
+            "erstellt وkalkuliert من أفعال بـ-ieren، فمن غير ge-.",
+            "für das neue Projekt: für + Akkusativ.",
+            "Danach بتبدأ الجملة، والفعل المساعد بييجي بعدها على طول."
+          ],
+          "newExamples": [
+            {
+              "de": "Danach hat er eine Word-Datei erstellt und die Kosten für die neue Maschine kalkuliert.",
+              "ar": "بعدها هو عمل ملف وورد وحسب تكاليف الماكينة الجديدة.",
+              "focus": ""
+            },
+            {
+              "de": "Danach hat sie eine Liste erstellt und die Preise für die neuen Produkte kalkuliert.",
+              "ar": "بعدها هي عملت لستة وحسبت أسعار المنتجات الجديدة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Um elf Uhr hat sie an einer Besprechung teilgenommen und dabei das Protokoll geschrieben.",
+          "translationAr": "في الحادية عشرة حضرت اجتماعًا وكتبت المحضر في الوقت نفسه.",
+          "keyItems": [
+            "الساعة 11 حضرت اجتماع وكتبت المحضر في نفس الوقت.",
+            "teilgenommen: الفعل المنفصل teilnehmen في الماضي المركب بييجي كلمة واحدة.",
+            "an einer Besprechung: an + Dativ مع الفعل teilnehmen.",
+            "dabei معناها «في نفس الوقت / أثناء ده»."
+          ],
+          "newExamples": [
+            {
+              "de": "Um zehn Uhr hat er an einer Sitzung teilgenommen und dabei Notizen gemacht.",
+              "ar": "الساعة 10 هو حضر جلسة واخد ملاحظات في نفس الوقت.",
+              "focus": ""
+            },
+            {
+              "de": "Um neun Uhr hat sie an einem Kurs teilgenommen und dabei viele Fragen gestellt.",
+              "ar": "الساعة 9 هي حضرت كورس وسألت أسئلة كتير في نفس الوقت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Am Nachmittag hat sie eine Dienstreise nach München gebucht und die Tickets an die Kollegen weitergeleitet.",
+          "translationAr": "بعد الظهر حجزت رحلة عمل إلى ميونخ وأرسلت التذاكر إلى الزملاء.",
+          "keyItems": [
+            "بعد الضهر حجزت رحلة شغل لميونخ وبعتت التذاكر للزمايل.",
+            "eine Dienstreise buchen تعبير معناه «يحجز رحلة شغل».",
+            "weitergeleitet: الفعل المنفصل في الماضي المركب، والـge- دخل بين البادة والفعل.",
+            "an die Kollegen: an + Akkusativ مع فعل الإرسال."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Vormittag hat er eine Dienstreise nach Berlin gebucht und die Tickets an die Kolleginnen weitergeleitet.",
+              "ar": "قبل الضهر هو حجز رحلة شغل لبرلين وبعت التذاكر للزميلات.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend hat sie ein Hotel in Wien gebucht und die Bestätigung an die Chefin weitergeleitet.",
+              "ar": "بالليل هي حجزت فندق في فيينا وبعتت التأكيد للمديرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Sie hat den Praktikanten empfangen, ihm den Kopierer erklärt und ihm gezeigt, wie man Berichte druckt.",
+          "translationAr": "استقبلت المتدرب وشرحت له ماكينة التصوير وأوضحت له كيف تُطبع التقارير.",
+          "keyItems": [
+            "استقبلت المتدرب وشرحت له ماكينة التصوير وورته إزاي يطبع التقارير.",
+            "empfangen فعل قوي، والـPartizip II بتاعه empfangen من غير ge-.",
+            "ihm den Kopierer erklärt: الشخص في Dativ والحاجة في Akkusativ.",
+            "wie man Berichte druckt: سؤال غير مباشر، والفعل في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie hat den neuen Kollegen empfangen, ihm das Programm erklärt und ihm gezeigt, wie man Rechnungen schreibt.",
+              "ar": "هي استقبلت الزميل الجديد وشرحت له البرنامج وورته إزاي يكتب الفواتير.",
+              "focus": ""
+            },
+            {
+              "de": "Er hat die Gäste empfangen, ihnen das Büro erklärt und ihnen gezeigt, wie man den Drucker benutzt.",
+              "ar": "هو استقبل الضيوف وشرحلهم المكتب ووراهم إزاي يستخدموا الطابعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend ist sie erst um sieben Uhr nach Hause gegangen, weil sie zwei Überstunden gemacht hat.",
+          "translationAr": "وفي المساء لم تعد إلى البيت إلا في السابعة، لأنها عملت ساعتين إضافيتين.",
+          "keyItems": [
+            "بالليل هي رجعت البيت الساعة 7 بس، لأنها عملت ساعتين إضافي.",
+            "ist ... gegangen: أفعال الحركة بتاخد sein في الماضي المركب.",
+            "nach Hause معناها «للبيت»، ومفيش أداة قبل Hause.",
+            "erst um sieben Uhr: erst بتقول «مش قبل»، وفيها إحساس إن ده متأخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend ist er erst um acht Uhr nach Hause gegangen, weil er drei Überstunden gemacht hat.",
+              "ar": "بالليل هو رجع البيت الساعة 8 بس، لأنه عمل تلات ساعات إضافي.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag ist sie erst um sechs Uhr nach Hause gegangen, weil sie die Berichte fertig gemacht hat.",
+              "ar": "يوم الجمعة هي رجعت البيت الساعة 6 بس، لأنها خلّصت التقارير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Überstunden — الساعات الإضافية\n- **Erklärung:** Stunden, die man länger arbeitet als vereinbart\n- **Beispiel:** Sie hat zwei Überstunden gemacht.\n\n##### die Anfrage — الطلب / الاستفسار\n- **Synonyme:** Frage, Nachfrage\n- **Beispiel:** Sie hat die dringende Anfrage eines Kunden beantwortet.\n\n##### dringend — مستعجل\n- **Synonyme:** eilig, wichtig\n- **Beispiel:** Die Anfrage des Kunden war dringend.\n\n##### beantworten — يرد على\n- **Synonyme:** erwidern, antworten auf\n- **Beispiel:** Sie hat die E-Mail sofort beantwortet.\n\n##### erstellen — يُعِدّ / يعمل\n- **Synonyme:** anfertigen, machen\n- **Beispiel:** Danach hat sie eine Excel-Tabelle erstellt.\n\n##### kalkulieren — يحسب التكلفة\n- **Synonyme:** berechnen, schätzen\n- **Beispiel:** Sie hat die Kosten für das neue Projekt kalkuliert.\n\n##### die Besprechung — الاجتماع\n- **Synonyme:** Sitzung, Meeting\n- **Beispiel:** Um elf Uhr hat sie an einer Besprechung teilgenommen.\n\n##### das Protokoll — المحضر\n- **Erklärung:** der schriftliche Text darüber, was in einer Sitzung gesagt wurde\n- **Beispiel:** Sie hat in der Besprechung das Protokoll geschrieben.\n\n##### die Dienstreise — رحلة عمل\n- **Erklärung:** eine Reise, die man für die Firma macht\n- **Beispiel:** Sie hat eine Dienstreise nach München gebucht.\n\n##### buchen — يحجز\n- **Synonyme:** reservieren\n- **Beispiel:** Sie hat die Tickets für die Dienstreise gebucht.\n\n##### weiterleiten — يحوّل / يبعت لحد تاني\n- **Synonyme:** senden, schicken\n- **Beispiel:** Sie hat die Tickets an die Kollegen weitergeleitet.\n\n##### empfangen — يستقبل\n- **Synonyme:** begrüßen, aufnehmen\n- **Beispiel:** Sie hat den Praktikanten am Empfang empfangen.\n\n##### drucken — يطبع\n- **Synonyme:** ausdrucken\n- **Beispiel:** Er hat gezeigt, wie man Berichte druckt.\n\n##### der Praktikant — المتدرب\n- **Erklärung:** eine Person, die für kurze Zeit in einer Firma lernt\n- **Beispiel:** Sie hat dem Praktikanten den Kopierer erklärt.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| E-Mails öffnen und lesen | يفتح إيميلات ويقرأها |\n| E-Mails beantworten und weiterleiten | يرد على إيميلات ويحوّلها |\n| eine dringende Anfrage beantworten | يرد على طلب مستعجل |\n| etwas kopieren | ينسخ حاجة |\n| am Kopierer stehen | يقف على ماكينة التصوير |\n| Excel-Tabellen erstellen | يعمل جداول إكسل |\n| etwas kalkulieren | يحسب حاجة |\n| Termine vereinbaren und verschieben | يحدد مواعيد ويأجلها |\n| Dienstreisen organisieren und buchen | يظبط رحلات عمل ويحجزها |\n| an einer Besprechung teilnehmen | يشارك في اجتماع |\n| Protokolle und Berichte schreiben | يكتب محاضر وتقارير |\n| Kunden empfangen und beraten | يستقبل عملاء وينصحهم |\n| Geburtstage mit Kollegen feiern | يحتفل بأعياد الميلاد مع الزمايل |\n| in der Kantine essen | ياكل في الكانتين |\n| Überstunden machen | يعمل ساعات إضافي |\n| Gästen einen Kaffee anbieten | يعرض قهوة على الضيوف |\n| der Praktikantin das Haus zeigen | يوري البيت للمتدربة |\n| dem Informatiker die Fehlerliste schicken | يبعت لستة الأخطاء للمبرمج |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| dringend | مستعجل | eine dringende Anfrage |\n| neu | جديد | das neue Projekt |\n| unproduktiv | غير منتج | ein unproduktives Meeting |\n| online | أونلاين | online einkaufen |\n| privat | شخصي | über Privates reden |\n| fertig | خلص | fertig sein |\n| letzt | الأخير | die letzte Aufgabe |\n| pünktlich | في الميعاد | pünktlich kommen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die dringende Anfrage (مؤنث، Nominativ ← -e)\n- das neue Projekt (محايد، Akkusativ ← -e)\n- den neuen Praktikanten (مذكر، Akkusativ ← -en)\n- in dem unproduktiven Meeting (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الكاملة.\n- eine dringende Anfrage (مؤنث، Akkusativ ← -e)\n- ein neues Ticket (محايد، Akkusativ ← -es)\n- einen neuen Bericht (مذكر، Akkusativ ← -en)\n- ein unproduktives Meeting (محايد، Nominativ ← -es)\n\n**3. بعد kein وضمائر الملكية:** نفس نهايات *ein*.\n- keine freie Minute (مؤنث، Akkusativ ← -e)\n- meine letzte Aufgabe (مؤنث، Akkusativ ← -e)\n- seinen neuen Schreibtisch (مذكر، Akkusativ ← -en)\n\n**4. المقارنة:** بنستخدمها لما نتكلم عن أيام الشغل.\n- lang ← länger ← am längsten\n- Dieser Montag war länger als der letzte. (الاتنين ده كان أطول من اللي فات)\n- Das war der anstrengendste Tag der Woche. (ده كان أكثر يوم متعب في الأسبوع)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Perfekt mit haben und sein\nالماضي المركب في الكلام اليومي بتيجي مع *haben* أو *sein* + Partizip II في آخر الجملة. *sein* بتيجي مع أفعال الحركة والتغيير (gehen, fahren, kommen, aufstehen) ومع *bleiben*.\n- Ich habe die E-Mails geöffnet. — أنا فتحت الإيميلات.\n- Sie hat das Protokoll geschrieben. — هي كتبت المحضر.\n- Er ist um sieben Uhr nach Hause gegangen. — هو رجع البيت الساعة 7.\n- Wir sind spät angekommen. — إحنا وصلنا متأخر.\n**Hinweis:** معظم الأفعال بتاخد *haben*، و*sein* للحالات الخاصة بس.\n\n##### B. Partizip II: trennbar und untrennbar\nالأفعال العادية: *ge-* + الجذر + *-t*. والأفعال القوية: *ge-* + جذر متغير + *-en*. والأفعال اللي بتبدأ بـ*be-, ver-, er-, ge-, emp-* أو بـ*-ieren* من غير *ge-*. والأفعال المنفصلة بتحط *ge-* بين البادة والفعل.\n- machen → gemacht, öffnen → geöffnet\n- schreiben → geschrieben, gehen → gegangen\n- besuchen → besucht, erklären → erklärt, empfangen → empfangen\n- kalkulieren → kalkuliert, buchen → gebucht\n- teilnehmen → teilgenommen, weiterleiten → weitergeleitet\n**Hinweis:** *anbieten → angeboten*, *ausdrucken → ausgedruckt*، والـ*ge-* دايمًا في النص.\n\n##### C. Die Satzklammer im Perfekt\nفي الجملة الرئيسية الفعل المساعد بييجي في المكان التاني، والـPartizip II بيروح آخر الجملة. وكل المعلومات بتيجي بينهم.\n- Sie hat gestern drei E-Mails beantwortet. — هي ردت امبارح على تلات إيميلات.\n- Wir haben am Montag eine Dienstreise gebucht. — إحنا حجزنا رحلة شغل يوم الاتنين.\n- Ich habe mit den Kollegen über das Projekt gesprochen. — أنا اتكلمت مع الزمايل عن المشروع.\n**Hinweis:** في الجملة الثانوية الفعل المساعد بيروح الآخر كمان: *..., weil sie zwei Überstunden gemacht hat.*\n\n##### D. Zeitliche Reihenfolge: zuerst, dann, danach\nعشان نحكي يوم شغل بالترتيب، بنستخدم: *zuerst* (الأول)، *dann / danach* (بعدها)، *anschließend* (بعد كده)، *zum Schluss* (في الآخر). وكلهم لو جوا أول الجملة، الفعل بييجي بعدهم على طول.\n- Zuerst habe ich die E-Mails gelesen. — الأول قرأت الإيميلات.\n- Danach habe ich die Tabelle erstellt. — بعدها عملت الجدول.\n- Anschließend habe ich an der Besprechung teilgenommen. — بعد كده حضرت الاجتماع.\n- Zum Schluss habe ich alles ausgedruckt. — في الآخر طبعت كل حاجة.\n**Hinweis:** *dann* و*danach* بمعنى قريب، لكن *danach* أوضح في الترتيب."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| E-Mails öffnen und beantworten | أفتح الإيميلات وأرد عليها |\n| eine dringende Anfrage beantworten | أرد على طلب مستعجل |\n| etwas kopieren | أنسخ حاجة |\n| Excel-Tabellen erstellen | أعمل جداول إكسل |\n| Termine vereinbaren und verschieben | أحدد مواعيد وأأجلها |\n| Dienstreisen organisieren und buchen | أظبط رحلات عمل وأحجزها |\n| an einer Besprechung teilnehmen | أشارك في اجتماع |\n| Protokolle und Berichte schreiben | أكتب محاضر وتقارير |\n| Kunden empfangen und beraten | أستقبل العملاء وأنصحهم |\n| Geburtstage mit Kollegen feiern | أحتفل بأعياد الميلاد مع الزمايل |\n| in der Kantine essen | آكل في الكانتين |\n| Überstunden machen | أعمل ساعات إضافي |\n| Gästen einen Kaffee anbieten | أعرض قهوة على الضيوف |\n| dem Informatiker die Fehlerliste schicken | أبعت لستة الأخطاء للمبرمج |\n| der neuen Mitarbeiterin den Kopierer erklären | أشرح ماكينة التصوير للموظفة الجديدة |\n| Pause machen | آخد استراحة |\n| Ich habe zuerst ... , danach ... | أنا الأول ...، وبعدها ... |\n| Ich habe heute viel zu tun. | عندي شغل كتير النهارده. |\n| Ich muss Überstunden machen. | لازم أعمل ساعات إضافي. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Klein hat einen langen Montag mit vielen Büroaufgaben und bleibt am Ende länger.\nB. Frau Klein sucht einen neuen Job, weil sie zu viele Überstunden macht.\nC. Frau Klein fliegt nach München und bleibt dort eine Woche.\nD. Der Praktikant erklärt Frau Klein den Kopierer.\n\n##### Aufgabe 2: Detailfragen\n- Was hat Frau Klein am Montagmorgen zuerst gemacht?\n- Was hat sie danach erstellt und kalkuliert?\n- Wann hat sie an der Besprechung teilgenommen, und was hat sie dort geschrieben?\n- Wohin hat sie eine Dienstreise gebucht, und was hat sie weitergeleitet?\n- Was hat sie dem Praktikanten erklärt?\n- Warum ist sie erst um sieben Uhr nach Hause gegangen?\n\n##### Context Clues\n- **Anfrage** – من السياق: رسالة من عميل فيها سؤال أو طلب.\n- **Überstunden** – من السياق: ساعات شغل زيادة عن الوقت الرسمي.\n- **weitergeleitet** – من السياق: يعني بعت حاجة وصلت له لشخص تاني.\n- **kalkuliert** – من السياق: فعل بيتعمل مع التكاليف والأرقام."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie sieht ein normaler Arbeitstag bei dir aus?\n- Was machst du morgens zuerst im Büro oder in der Schule?\n- Hast du diese Woche Überstunden gemacht?\n- Wie viele E-Mails beantwortest du an einem Tag?\n- Hast du schon einmal eine Dienstreise gebucht?\n- Wie feierst du Geburtstage mit deinen Kollegen?\n- Was machst du in der Mittagspause?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, was du gestern bei der Arbeit oder in der Schule gemacht hast. Benutze das Perfekt und ordne deine Aufgaben mit *zuerst, danach, anschließend, zum Schluss*. Nimm mindestens zwei trennbare Verben und einen Satz mit *weil*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عملت إيه امبارح في الشغل أو المدرسة. استخدم الماضي المركب (Perfekt)، ورتّب مهامك بكلمات *zuerst, danach, anschließend, zum Schluss*. استخدم فعلين منفصلين على الأقل، وجملة بـ*weil*.\n\n##### Hilfreiche Sätze\n- Zuerst habe ich ...\n- Danach habe ich ...\n- Anschließend habe ich ...\n- Zum Schluss habe ich ...\n- Ich habe zwei Überstunden gemacht.\n- Ich habe mit den Kollegen gesprochen.\n- Ich bin erst um ... nach Hause gegangen, weil ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Anfrage“?",
+          "options": [
+            "الطلب / الاستفسار",
+            "الفاتورة",
+            "التذكرة",
+            "الاستراحة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الطلب / الاستفسار"
+        },
+        {
+          "questionDe": "Was bedeutet „buchen“?",
+          "options": [
+            "يحجز",
+            "يمسح",
+            "يشرح",
+            "يستقبل"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يحجز"
+        },
+        {
+          "questionDe": "Was bedeutet „die Überstunden“?",
+          "options": [
+            "الاستراحات",
+            "الساعات الإضافية",
+            "المواعيد",
+            "التقارير"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الساعات الإضافية"
+        },
+        {
+          "questionDe": "„Sie ___ die E-Mails geöffnet.“",
+          "options": [
+            "ist",
+            "hat",
+            "sind",
+            "wird"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "hat"
+        },
+        {
+          "questionDe": "„Er ___ um sieben Uhr nach Hause gegangen.“",
+          "options": [
+            "hat",
+            "ist",
+            "sind",
+            "hat gehabt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ist"
+        },
+        {
+          "questionDe": "Was ist das Partizip II von „teilnehmen“?",
+          "options": [
+            "geteiltgenommen",
+            "teilgenommen",
+            "genommen teil",
+            "teilgenommt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "teilgenommen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich habe gestern drei E-Mails beantwortet.",
+            "Ich habe gestern drei E-Mails beantworten.",
+            "Ich gestern habe drei E-Mails beantwortet.",
+            "Ich habe beantwortet gestern drei E-Mails."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich habe gestern drei E-Mails beantwortet."
+        },
+        {
+          "questionDe": "„Sie hat ___ den Kopierer erklärt.“",
+          "options": [
+            "ihn",
+            "ihm",
+            "er",
+            "sein"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ihm"
+        },
+        {
+          "questionDe": "„___ habe ich die E-Mails gelesen, danach die Tabelle erstellt.“",
+          "options": [
+            "Danach",
+            "Zuerst",
+            "Zum Schluss",
+            "Anschließend"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Zuerst"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Weil sie zwei Überstunden gemacht hat, ist sie spät gegangen.",
+            "Weil sie zwei Überstunden hat gemacht, ist sie spät gegangen.",
+            "Weil sie zwei Überstunden gemacht, ist sie spät gegangen.",
+            "Weil hat sie zwei Überstunden gemacht, ist sie spät gegangen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Weil sie zwei Überstunden gemacht hat, ist sie spät gegangen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-09",
+    "subDe": "Tätigkeiten im Büro",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-13",
+  "titleDe": "Alltag/Im Büro/An der Uni",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zwischen-buro-und-horsaal",
+      "titleDe": "Zwischen Büro und Hörsaal",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seitdem Lena als Redakteurin bei einem Verlag in Leipzig arbeitet, steht sie jeden Morgen um halb sechs auf. Bevor sie ins Büro fährt, checkt sie ihre E-Mails und beantwortet die wichtigsten Nachrichten. Während ihre Kollegen über das neue Projekt sprechen, sammelt sie in Ruhe Ideen für die nächste Ausgabe. Am Nachmittag besucht sie eine Vorlesung an der Universität, nachdem sie die Besprechung mit dem Chef beendet hat. Nachdem sie im Sommer eine Prüfung bestanden hatte, bekam sie endlich bessere Noten und mehr Zeit für ihre Familie. Während der Semesterferien arbeitet sie Vollzeit, damit sie sich im Winter ganz auf das Studium konzentrieren kann.",
+          "ar": "من ساعة ما بقت لينا بتشتغل محررة في دار نشر في لايبزيغ، بقت بتصحى كل صباح الساعة خمسة ونص. وقبل ما تروح المكتب، بتراجع إيميلاتها وبترد على أهم الرسائل. وفي الوقت اللي زمايلها بيتكلموا فيه عن المشروع الجديد، هي بتجمع بهدوء أفكار للعدد الجاي. بعد الضهر بتحضر محاضرة في الجامعة، بعد ما تكون خلّصت الاجتماع مع المدير. وبعد ما نجحت في امتحان الصيف، أخيرًا جابت درجات أحسن ولقت وقت أكتر لعيلتها. وفي أجازة الترم بتشتغل دوام كامل، عشان تقدر في الشتا تركّز على الدراسة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seitdem Lena als Redakteurin bei einem Verlag in Leipzig arbeitet, steht sie jeden Morgen um halb sechs auf.",
+          "translationAr": "من ساعة ما بقت لينا بتشتغل محررة في دار نشر في لايبزيغ، بقت بتصحى كل صباح الساعة خمسة ونص.",
+          "keyItems": [
+            "من الوقت اللي بدأت فيه لينا شغل المحررة في دار نشر، بقت تصحى بدري كل يوم.",
+            "Seitdem جملة ثانوية، فالفعل arbeitet في آخرها.",
+            "الفعل aufstehen منفصل، فالبادئة auf راحت لآخر الجملة الرئيسية.",
+            "als Redakteurin بتقول الوظيفة، وals هنا مش بمعنى «لما»."
+          ],
+          "newExamples": [
+            {
+              "de": "Seitdem er als Fahrer bei einer Firma in Bonn arbeitet, steht er jeden Morgen um fünf auf.",
+              "ar": "من ساعة ما بقى بيشتغل سواق في شركة في بون، بقى يصحى كل صباح الساعة خمسة.",
+              "focus": ""
+            },
+            {
+              "de": "Seitdem sie an der Uni studiert, kocht sie jeden Abend selbst.",
+              "ar": "من ساعة ما بقت بتدرس في الجامعة، بقت تطبخ كل مساء بنفسها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Bevor sie ins Büro fährt, checkt sie ihre E-Mails und beantwortet die wichtigsten Nachrichten.",
+          "translationAr": "وقبل ما تروح المكتب، بتراجع إيميلاتها وبترد على أهم الرسائل.",
+          "keyItems": [
+            "قبل ما تطلع على المكتب، بتشوف إيميلاتها وترد على أهم الرسايل الأول.",
+            "Bevor جملة زمنية، والفعل fährt في آخرها.",
+            "ins Büro = in + das، ومعناها الاتجاه، عشان كده Akkusativ.",
+            "الفعل التاني beantwortet مش محتاج فاعل تاني، لأن الفاعل واحد."
+          ],
+          "newExamples": [
+            {
+              "de": "Bevor er zur Arbeit geht, trinkt er einen Kaffee und liest die Zeitung.",
+              "ar": "قبل ما يروح الشغل، بيشرب قهوة ويقرأ الجورنال.",
+              "focus": ""
+            },
+            {
+              "de": "Bevor sie die Prüfung schreibt, wiederholt sie alle Wörter und liest den Text noch einmal.",
+              "ar": "قبل ما تدخل الامتحان، بتراجع كل الكلمات وتقرأ النص تاني.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Während ihre Kollegen über das neue Projekt sprechen, sammelt sie in Ruhe Ideen für die nächste Ausgabe.",
+          "translationAr": "وفي الوقت اللي زمايلها بيتكلموا فيه عن المشروع الجديد، هي بتجمع بهدوء أفكار للعدد الجاي.",
+          "keyItems": [
+            "وقت ما الزمايل بيتكلموا عن المشروع، هي بتجمع أفكار للعدد اللي جاي في هدوء.",
+            "Während جملة زمنية بمعنى «في نفس الوقت اللي»، والفعل في الآخر.",
+            "über etwas sprechen فعل بياخد حرف جر über + أكوزاتيف.",
+            "in Ruhe تعبير ثابت معناه «بهدوء / من غير استعجال»."
+          ],
+          "newExamples": [
+            {
+              "de": "Während die Kinder im Garten spielen, schreibt die Mutter ihre E-Mails.",
+              "ar": "وقت ما الأطفال بيلعبوا في الجنينة، الأم بتكتب إيميلاتها.",
+              "focus": ""
+            },
+            {
+              "de": "Während der Chef telefoniert, sortiert sie die Dokumente für die Sitzung.",
+              "ar": "وقت ما المدير بيتكلم في التليفون، هي بترتب مستندات الاجتماع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Am Nachmittag besucht sie eine Vorlesung an der Universität, nachdem sie die Besprechung mit dem Chef beendet hat.",
+          "translationAr": "بعد الضهر بتحضر محاضرة في الجامعة، بعد ما تكون خلّصت الاجتماع مع المدير.",
+          "keyItems": [
+            "بعد ما تخلص الاجتماع مع المدير، بتروح الجامعة تحضر محاضرة.",
+            "nachdem بتحتاج زمنين مختلفين: الحدث الأول في Perfekt أو Plusquamperfekt، والتاني في المضارع أو الماضي.",
+            "beendet hat في آخر الجملة الثانوية، والفعل المساعد hat هو الأخير.",
+            "eine Vorlesung besuchen تعبير ثابت، مش besichtigen."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend kocht er, nachdem er die Kinder von der Schule geholt hat.",
+              "ar": "بالليل بيطبخ، بعد ما يجيب الأطفال من المدرسة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag trifft sie ihre Freundin, nachdem sie die letzten E-Mails geschrieben hat.",
+              "ar": "يوم الجمعة بتقابل صاحبتها، بعد ما تكون كتبت آخر الإيميلات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Nachdem sie im Sommer eine Prüfung bestanden hatte, bekam sie endlich bessere Noten und mehr Zeit für ihre Familie.",
+          "translationAr": "وبعد ما نجحت في امتحان الصيف، أخيرًا جابت درجات أحسن ولقت وقت أكتر لعيلتها.",
+          "keyItems": [
+            "هي نجحت في الامتحان في الصيف، وبعد كده بقى عندها درجات أحسن ووقت أكتر للعيلة.",
+            "bestanden hatte Plusquamperfekt، لأنها الحاجة اللي حصلت الأول.",
+            "bekam ماضي bekommen، والفعل ده مش معناه «يبقى» زي ما بعض الناس بتفتكر.",
+            "endlich معناها «أخيرًا»، وبتدّي إحساس إن الواحد كان مستني."
+          ],
+          "newExamples": [
+            {
+              "de": "Nachdem er die Ausbildung beendet hatte, bekam er endlich einen festen Vertrag.",
+              "ar": "بعد ما خلّص التدريب، أخيرًا خد عقد ثابت.",
+              "focus": ""
+            },
+            {
+              "de": "Nachdem sie umgezogen war, hatte sie endlich ein eigenes Zimmer.",
+              "ar": "بعد ما انتقلت، أخيرًا بقى عندها أوضة لوحدها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Während der Semesterferien arbeitet sie Vollzeit, damit sie sich im Winter ganz auf das Studium konzentrieren kann.",
+          "translationAr": "وفي أجازة الترم بتشتغل دوام كامل، عشان تقدر في الشتا تركّز على الدراسة.",
+          "keyItems": [
+            "في أجازة الترم بتشتغل دوام كامل، والهدف إنها في الشتا تبقى فاضية تركّز على الدراسة.",
+            "Während der Semesterferien هنا حرف جر + داتيف (جمع)، مش جملة.",
+            "damit بتيجي لما الفاعلين مختلفين، أو لما نعوز جملة كاملة بالهدف.",
+            "sich konzentrieren auf فعل انعكاسي بياخد auf + أكوزاتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Während der Ferien arbeitet er in einem Café, damit er seine Miete bezahlen kann.",
+              "ar": "في الأجازة بيشتغل في مقهى، عشان يقدر يدفع إيجاره.",
+              "focus": ""
+            },
+            {
+              "de": "Während des Semesters lernt sie jeden Abend, damit sie die Prüfungen ohne Stress schafft.",
+              "ar": "في الترم بتدرس كل ليلة، عشان تعدي الامتحانات من غير ضغط.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Redakteurin — المحررة\n- **Erklärung:** eine Frau, die Texte für eine Zeitung oder einen Verlag schreibt und bearbeitet\n- **Beispiel:** Lena arbeitet als Redakteurin bei einem Verlag.\n\n##### der Verlag — دار النشر\n- **Erklärung:** eine Firma, die Bücher oder Zeitungen macht\n- **Beispiel:** Sie arbeitet bei einem Verlag in Leipzig.\n\n##### die Ausgabe — العدد / الإصدار\n- **Erklärung:** eine Nummer einer Zeitung oder Zeitschrift\n- **Beispiel:** Sie sammelt Ideen für die nächste Ausgabe.\n\n##### die Vorlesung — المحاضرة\n- **Synonyme:** Lehrveranstaltung, Kolleg\n- **Beispiel:** Am Nachmittag besucht sie eine Vorlesung an der Universität.\n\n##### der Hörsaal — قاعة المحاضرات\n- **Erklärung:** der große Raum an der Uni, in dem die Vorlesung stattfindet\n- **Beispiel:** Sie geht vom Büro direkt in den Hörsaal.\n\n##### bestehen — ينجح في\n- **Synonyme:** schaffen, erfolgreich abschließen\n- **Beispiel:** Im Sommer hat sie eine Prüfung bestanden.\n\n##### die Note — الدرجة\n- **Synonyme:** Zensur, Bewertung\n- **Beispiel:** Danach bekam sie endlich bessere Noten.\n\n##### die Semesterferien — أجازة الترم\n- **Erklärung:** die freie Zeit zwischen zwei Semestern\n- **Beispiel:** Während der Semesterferien arbeitet sie Vollzeit.\n\n##### Vollzeit — دوام كامل\n- **Erklärung:** die ganze Arbeitswoche, nicht nur ein Teil davon\n- **Beispiel:** In den Semesterferien arbeitet sie Vollzeit.\n\n##### sich konzentrieren auf — يركّز على\n- **Synonyme:** sich widmen, achten auf\n- **Beispiel:** Im Winter kann sie sich ganz auf das Studium konzentrieren.\n\n##### sammeln — يجمع\n- **Synonyme:** zusammentragen, anhäufen\n- **Beispiel:** In Ruhe sammelt sie Ideen für die nächste Ausgabe.\n\n##### beenden — ينهي\n- **Synonyme:** abschließen, aufhören\n- **Beispiel:** Nachdem sie die Besprechung beendet hat, geht sie zur Uni.\n\n##### aufstehen — يصحى من النوم\n- **Synonyme:** sich erheben, aus dem Bett kommen\n- **Beispiel:** Sie steht jeden Morgen um halb sechs auf.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| als Redakteur bei einem Verlag arbeiten | يشتغل محرر في دار نشر |\n| E-Mails checken und beantworten | يراجع الإيميلات ويرد عليها |\n| Dokumente lesen | يقرأ المستندات |\n| eine Besprechung haben | يكون عنده اجتماع |\n| über ein Projekt sprechen | يتكلم عن مشروع |\n| Probleme lösen | يحل مشاكل |\n| Ideen sammeln | يجمع أفكار |\n| an einer Konferenz teilnehmen | يشارك في مؤتمر |\n| Ergebnisse präsentieren | يقدّم النتائج |\n| Vorlesungen und Seminare besuchen | يحضر محاضرات وسيمنارات |\n| eine Prüfung haben | يكون عنده امتحان |\n| gute Noten bekommen | يجيب درجات كويسة |\n| sich auf etwas konzentrieren | يركّز على حاجة |\n| Vollzeit arbeiten | يشتغل دوام كامل |\n| Zeit für die Familie haben | يكون عنده وقت للعيلة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| wichtig | مهم | die wichtigsten Nachrichten |\n| neu | جديد | das neue Projekt |\n| nächste | الجاي | die nächste Ausgabe |\n| ruhig | هادي | in Ruhe arbeiten |\n| ganz | كامل / بالكامل | ganz konzentriert |\n| pünktlich | في الميعاد | pünktlich im Büro sein |\n| müde | تعبان | nach der Vorlesung müde sein |\n| bessere | أحسن | bessere Noten |\n| eigen | خاص / لوحده | ein eigenes Zimmer |\n| fest | ثابت | ein fester Vertrag |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمحايد والمؤنث في الرفع والنصب، و*-en* في الباقي.\n- die nächste Ausgabe (مؤنث، Nominativ ← -e)\n- das neue Projekt (محايد، Nominativ ← -e)\n- der wichtigste Termin (مذكر، Nominativ ← -e)\n- mit dem neuen Chef (مذكر، Dativ ← -en)\n- die besten Noten (جمع، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة مش شايلتها.\n- ein neues Projekt (محايد، Nominativ ← -es)\n- eine wichtige Nachricht (مؤنث، Nominativ ← -e)\n- ein voller Tag (مذكر، Nominativ ← -er)\n- einen festen Vertrag (مذكر، Akkusativ ← -en)\n- nach einem langen Tag (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع والكلمات زي viele, einige, alle):** نهاية قوية.\n- gute Noten (جمع، Akkusativ ← -e)\n- viele neue Ideen (جمع، Nominativ ← -e)\n- aus alten Zeiten (جمع، Dativ ← -n)\n\n**4. المقارنة (Komparativ):** *besser, mehr, länger, früher*، وبنستخدم *als* للمقارنة.\n- bessere Noten (درجات أحسن)\n- mehr Zeit für die Familie (وقت أكتر للعيلة)\n- Sie steht früher auf als ihre Kollegen. (بتصحى بدري أكتر من زمايلها)\n- Am wichtigsten ist für sie das Studium. (أهم حاجة عندها هي الدراسة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. seitdem\n*seitdem* بتفتح جملة ثانوية، والفعل بيروح لآخرها. بتربط حاجة بدأت في الماضي ولسه مستمرة.\n- Seitdem sie in Leipzig arbeitet, steht sie früh auf. — من ساعة ما بقت بتشتغل في لايبزيغ، بقت تصحى بدري.\n- Seitdem er den Kurs besucht, spricht er besser Deutsch. — من ساعة ما بقى يحضر الكورس، بقى يتكلم ألماني أحسن.\n**Hinweis:** *seit* بتاخد داتيف وبتيجي مع اسم (seit einem Jahr)، لكن *seitdem* بتيجي مع جملة كاملة.\n\n##### B. bevor und nachdem\n*bevor* = قبل ما، *nachdem* = بعد ما. الاتنين جمل ثانوية والفعل في الآخر. مع *nachdem* لازم نغيّر الزمن: الحدث الأول بياخد زمن أقدم من التاني.\n- Bevor sie ins Büro fährt, checkt sie ihre E-Mails. — قبل ما تروح المكتب، بتراجع إيميلاتها.\n- Nachdem sie die Besprechung beendet hat, besucht sie eine Vorlesung. — بعد ما خلّصت الاجتماع، بتحضر محاضرة.\n- Nachdem sie die Prüfung bestanden hatte, bekam sie bessere Noten. — بعد ما نجحت في الامتحان، جابت درجات أحسن.\n**Hinweis:** لو الجملة الثانوية جت الأول، بنحط فاصلة والفعل الرئيسي بييجي بعدها مباشرة.\n\n##### C. während\n*Während* بتيجي بشكلين: جملة ثانوية بالفعل في الآخر، أو حرف جر + داتيف مع اسم.\n- Während die Kollegen sprechen, sammelt sie Ideen. — وقت ما الزمايل بيتكلموا، هي بتجمع أفكار.\n- Während der Semesterferien arbeitet sie Vollzeit. — في أجازة الترم بتشتغل دوام كامل.\n- Während des Unterrichts darf man nicht telefonieren. — وقت الدرس ممنوع التليفون.\n**Hinweis:** *während* كحرف جر بتاخد داتيف دايمًا: *während der Ferien, während des Semesters*.\n\n##### D. damit und um ... zu\n*um ... zu* بتيجي لما الفاعل واحد في الجملتين. *damit* بتيجي لما الفاعل مختلف أو لما نعوز جملة كاملة.\n- Sie arbeitet Vollzeit, um ihre Miete zu bezahlen. — بتشتغل دوام كامل عشان تدفع إيجارها.\n- Sie arbeitet Vollzeit, damit sie sich auf das Studium konzentrieren kann. — بتشتغل دوام كامل عشان تقدر تركز على الدراسة.\n- Ich spreche langsam, damit du mich verstehst. — بتكلم على مهلي عشان تفهمني.\n**Hinweis:** في *um ... zu* الفعل بييجي في آخر الجملة بصيغة *zu + Infinitiv*، والفاعل لازم يكون واحد."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich arbeite als Redakteur bei einem Verlag. | بشتغل محرر في دار نشر. |\n| Ich checke jeden Morgen meine E-Mails. | براجع إيميلاتي كل صباح. |\n| Ich beantworte die wichtigsten Nachrichten. | برد على أهم الرسائل. |\n| Wir haben heute eine Besprechung. | عندنا اجتماع النهارده. |\n| Wir sprechen über das neue Projekt. | بنتكلم عن المشروع الجديد. |\n| Wir müssen ein Problem lösen. | لازم نحل مشكلة. |\n| Wir sammeln zuerst Ideen. | بنجمع أفكار الأول. |\n| Ich nehme an einer Konferenz teil. | بمشارك في مؤتمر. |\n| Wir präsentieren die Ergebnisse am Freitag. | بنقدم النتائج يوم الجمعة. |\n| Ich besuche eine Vorlesung an der Uni. | بحضر محاضرة في الجامعة. |\n| Ich habe nächste Woche eine Prüfung. | عندي امتحان الأسبوع الجاي. |\n| Ich habe gute Noten bekommen. | جبت درجات كويسة. |\n| Ich arbeite Vollzeit und studiere nebenbei. | بشتغل دوام كامل وبدرس جنب الشغل. |\n| Ich muss mich mehr auf die Prüfung konzentrieren. | لازم أركز أكتر على الامتحان. |\n| Vor der Arbeit trinke ich einen Kaffee. | قبل الشغل بشرب قهوة. |\n| Nach der Arbeit gehe ich direkt zur Uni. | بعد الشغل بروح الجامعة على طول. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Lena sucht einen neuen Job in Leipzig und hat keine Zeit mehr.\nB. Lena verbindet Arbeit und Studium und muss ihren Tag gut organisieren.\nC. Lena macht Urlaub und besucht nur noch Vorlesungen.\nD. Lena arbeitet nur in den Semesterferien und studiert sonst nicht.\n\n##### Aufgabe 2: Detailfragen\n- Wo arbeitet Lena, und was ist sie von Beruf?\n- Wann steht sie jeden Morgen auf?\n- Was macht sie, bevor sie ins Büro fährt?\n- Was machen ihre Kollegen, während sie Ideen sammelt?\n- Was macht sie am Nachmittag nach der Besprechung mit dem Chef?\n- Warum arbeitet sie in den Semesterferien Vollzeit?\n\n##### Context Clues\n- **Redakteurin** – من السياق: وظيفة مرتبطة دار النشر والكتابة.\n- **Ausgabe** – من السياق: العدد الجاي من مجلة أو جورنال.\n- **Hörsaal** – من السياق: مكان في الجامعة بيتحضره الطلبة.\n- **Vollzeit** – من السياق: عكس الجزء من اليوم، يعني اليوم كله."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie sieht dein normaler Arbeitstag aus?\n- Stehst du früh auf, oder bist du ein Abendmensch?\n- Was machst du, bevor du zur Arbeit oder zur Uni gehst?\n- Hast du in dieser Woche eine Prüfung oder eine Besprechung?\n- Arbeitest du lieber Vollzeit oder Teilzeit?\n- Wie schaffst du es, Arbeit und Privatleben zu verbinden?\n- Was machst du, um dich besser zu konzentrieren?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem typischen Tag, an dem du Arbeit und Lernen verbindest. Was machst du zuerst, was danach? Wann hast du keine Zeit? Benutze mindestens zwei Nebensätze mit *bevor* und *nachdem* und einen Satz mit *damit*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن يوم عادي بتحاول فيه تجمع بين الشغل والدراسة. بتعمل إيه الأول وبعدين إيه؟ وإمتى مبيبقاش عندك وقت؟ استخدم على الأقل جملتين بـ *bevor* و*nachdem* وجملة بـ *damit*.\n\n##### Hilfreiche Sätze\n- Ich stehe jeden Morgen um ... auf.\n- Bevor ich zur Arbeit gehe, ...\n- Nachdem ich ... beendet habe, ...\n- Während der Arbeit kann ich nicht ...\n- Ich arbeite Vollzeit, damit ...\n- Am wichtigsten ist für mich ...\n- Ich muss mich mehr auf ... konzentrieren."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Besprechung“?",
+          "options": [
+            "المحاضرة",
+            "الاجتماع",
+            "الامتحان",
+            "الرسالة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الاجتماع"
+        },
+        {
+          "questionDe": "Was bedeutet „bestehen“ (eine Prüfung bestehen)?",
+          "options": [
+            "ينجح",
+            "يسقط",
+            "يبدأ",
+            "ينسى"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ينجح"
+        },
+        {
+          "questionDe": "Was bedeutet „Vollzeit“?",
+          "options": [
+            "دوام جزئي",
+            "أجازة",
+            "دوام كامل",
+            "شغل بالليل"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "دوام كامل"
+        },
+        {
+          "questionDe": "„___ sie ins Büro fährt, checkt sie ihre E-Mails.“",
+          "options": [
+            "Nachdem",
+            "Bevor",
+            "Während",
+            "Seitdem"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Bevor"
+        },
+        {
+          "questionDe": "„Während der Semesterferien ___ sie Vollzeit.“",
+          "options": [
+            "arbeitet",
+            "arbeiten",
+            "arbeite",
+            "gearbeitet"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "arbeitet"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Nachdem sie die Besprechung beendet hat, besucht sie eine Vorlesung.",
+            "Nachdem sie die Besprechung beendet, besucht sie eine Vorlesung hat.",
+            "Nachdem hat sie die Besprechung beendet, besucht sie eine Vorlesung.",
+            "Nachdem sie hat beendet die Besprechung, besucht sie eine Vorlesung."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Nachdem sie die Besprechung beendet hat, besucht sie eine Vorlesung."
+        },
+        {
+          "questionDe": "„Sie arbeitet Vollzeit, ___ sie sich auf das Studium konzentrieren kann.“",
+          "options": [
+            "weil",
+            "damit",
+            "obwohl",
+            "dass"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "damit"
+        },
+        {
+          "questionDe": "„Seitdem sie in Leipzig ___, steht sie früh auf.“",
+          "options": [
+            "arbeitet",
+            "arbeiten",
+            "gearbeitet",
+            "arbeitete sie"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "arbeitet"
+        },
+        {
+          "questionDe": "„Ich habe nächste Woche ___ Prüfung.“",
+          "options": [
+            "ein",
+            "einen",
+            "eine",
+            "einem"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "eine"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich muss mich mehr auf die Prüfung konzentrieren.",
+            "Ich muss mich mehr konzentrieren auf die Prüfung.",
+            "Ich muss konzentrieren mich mehr auf die Prüfung.",
+            "Ich muss mich mehr auf die Prüfung konzentriere."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich muss mich mehr auf die Prüfung konzentrieren."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-13",
+    "subDe": "Alltag/Im Büro/An der Uni",
+    "subAr": ""
+  }
+}

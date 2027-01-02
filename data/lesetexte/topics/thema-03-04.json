@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-04",
+  "titleDe": "Einkaufen im Geschäft",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-anzug-fur-den-ersten-arbeitstag",
+      "titleDe": "Der Anzug für den ersten Arbeitstag",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Samstag geht Yusuf in ein kleines Geschäft in der Innenstadt, weil er am Montag seine neue Stelle beginnt. Er sucht einen dunklen Anzug und ein weißes Hemd, aber er hat keine Ahnung, welche Größe er braucht. Die Verkäuferin bringt ihm einen schwarzen Anzug in Größe 50 und einen blauen in Größe 52. Der schwarze Anzug ist zu eng, und der blaue ist ein bisschen zu groß, deshalb probiert er noch einen dritten an. Der dritte passt perfekt, und die Verkäuferin bietet ihm noch einen bunten Schal an. Am Ende bezahlt er neunzig Euro und sagt, dass er sich in dem Anzug am Montag sicherer fühlen wird.",
+          "ar": "يوم السبت يذهب يوسف إلى محل صغير في وسط المدينة، لأنه يبدأ عمله الجديد يوم الاثنين. يبحث عن بدلة غامقة وقميص أبيض، لكنه لا يعرف أي مقاس يحتاج. البياعة تحضر له بدلة سوداء مقاس 50 وأخرى زرقاء مقاس 52. البدلة السوداء ضيقة جدًا، والزرقاء كبيرة قليلًا، لذلك يقيس واحدة ثالثة. الثالثة مناسبة تمامًا، وتعرض عليه البياعة أيضًا وشاحًا ملوّنًا. وفي النهاية يدفع تسعين يورو ويقول إنه سيشعر بثقة أكبر في هذه البدلة يوم الاثنين."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Samstag geht Yusuf in ein kleines Geschäft in der Innenstadt, weil er am Montag seine neue Stelle beginnt.",
+          "translationAr": "يوم السبت يذهب يوسف إلى محل صغير في وسط المدينة، لأنه يبدأ عمله الجديد يوم الاثنين.",
+          "keyItems": [
+            "يوم السبت يوسف بيروح محل صغير في وسط البلد، لأنه يوم الاتنين بيبدأ شغله الجديد.",
+            "in ein kleines Geschäft حركة (Wohin?) فبتاخد Akkusativ، والصفة بتاخد -es.",
+            "weil بتزق الفعل لآخر الجملة: beginnt.",
+            "am Montag = an + dem + Tag، وبتحدد اليوم."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Freitag geht Sara in ein kleines Büro in der Altstadt, weil sie am Montag ihre neue Ausbildung beginnt.",
+              "ar": "يوم الجمعة سارة بتروح مكتب صغير في البلد القديمة، لأنها يوم الاتنين بتبدأ تدريبها الجديد.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntag geht Karim in einen großen Supermarkt in der Nähe, weil er am Montag eine lange Reise beginnt.",
+              "ar": "يوم الحد كريم بيروح سوبر ماركت كبير قريب، لأنه يوم الاتنين بيبدأ رحلة طويلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Er sucht einen dunklen Anzug und ein weißes Hemd, aber er hat keine Ahnung, welche Größe er braucht.",
+          "translationAr": "يبحث عن بدلة غامقة وقميص أبيض، لكنه لا يعرف أي مقاس يحتاج.",
+          "keyItems": [
+            "بيدوّر على بدلة غامقة وقميص أبيض، بس معندوش فكرة محتاج أنهي مقاس.",
+            "einen dunklen Anzug: Akkusativ مذكر بعد einen، والصفة بتاخد -en.",
+            "ein weißes Hemd: Akkusativ محايد بعد ein، والصفة بتاخد -es.",
+            "welche Größe er braucht: سؤال غير مباشر، والفعل في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie sucht eine warme Jacke und einen grauen Rock, aber sie hat keine Ahnung, welche Größe sie braucht.",
+              "ar": "هي بتدوّر على جاكيت دافي وجيبة رمادي، بس معندهاش فكرة محتاجة أنهي مقاس.",
+              "focus": ""
+            },
+            {
+              "de": "Er sucht ein blaues Hemd und eine schwarze Hose, aber er weiß nicht, welche Farbe ihm passt.",
+              "ar": "هو بيدوّر على قميص أزرق وبنطلون أسود، بس مش عارف أنهي لون يليق عليه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Verkäuferin bringt ihm einen schwarzen Anzug in Größe 50 und einen blauen in Größe 52.",
+          "translationAr": "البياعة تحضر له بدلة سوداء مقاس 50 وأخرى زرقاء مقاس 52.",
+          "keyItems": [
+            "البياعة بتيجي له ببدلة سودا مقاس 50 وواحدة زرقا مقاس 52.",
+            "bringt ihm: ihm في Dativ، لأن الفعل بياخد مفعولين.",
+            "einen schwarzen Anzug صفة في Akkusativ مذكر بعد einen.",
+            "in Größe 50: in هنا معناها «مقاس»."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Verkäufer bringt ihr einen grauen Mantel in Größe 38 und einen braunen in Größe 40.",
+              "ar": "البياع بيجيبلها بالطو رمادي مقاس 38 وواحد بني مقاس 40.",
+              "focus": ""
+            },
+            {
+              "de": "Die Verkäuferin bringt ihm ein weißes Hemd in Größe M und ein blaues in Größe L.",
+              "ar": "البياعة بتيجي له قميص أبيض مقاس M وقميص أزرق مقاس L.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Der schwarze Anzug ist zu eng, und der blaue ist ein bisschen zu groß, deshalb probiert er noch einen dritten an.",
+          "translationAr": "البدلة السوداء ضيقة جدًا، والزرقاء كبيرة قليلًا، لذلك يقيس واحدة ثالثة.",
+          "keyItems": [
+            "البدلة السودا ضيقة أوي، والزرقا كبيرة شوية، عشان كده بيجرب واحدة تالتة.",
+            "zu eng وzu groß: zu قبل الصفة معناها «أوي / زيادة عن اللزوم».",
+            "der blaue: صفة بقت اسم، وبرضه بتاخد نهاية.",
+            "probiert ... an فعل منفصل (anprobieren)، والبادة في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Der graue Mantel ist zu kurz, und der braune ist ein bisschen zu lang, deshalb probiert sie noch einen dritten an.",
+              "ar": "البالطو الرمادي قصير أوي، والبني طويل شوية، عشان كده بتجرب واحد تالت.",
+              "focus": ""
+            },
+            {
+              "de": "Das weiße Hemd ist zu klein, und das blaue ist ein bisschen zu groß, deshalb probiert er noch ein drittes an.",
+              "ar": "القميص الأبيض صغير أوي، والأزرق كبير شوية، عشان كده بيجرب واحد تالت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Der dritte passt perfekt, und die Verkäuferin bietet ihm noch einen bunten Schal an.",
+          "translationAr": "الثالثة مناسبة تمامًا، وتعرض عليه البياعة أيضًا وشاحًا ملوّنًا.",
+          "keyItems": [
+            "التالت مظبوط عليه، والبياعة بتعرض عليه كمان سكارف ملوّن.",
+            "passt معناها «على مقاسه / يليق».",
+            "bietet ... an فعل منفصل (anbieten)، والبادة في الآخر.",
+            "einen bunten Schal صفة في Akkusativ مذكر بعد einen."
+          ],
+          "newExamples": [
+            {
+              "de": "Der zweite passt perfekt, und der Verkäufer bietet ihr noch eine günstige Tasche an.",
+              "ar": "التاني مظبوط عليها، والبياع بيعرض عليها كمان شنطة رخيصة.",
+              "focus": ""
+            },
+            {
+              "de": "Das dritte passt perfekt, und die Verkäuferin bietet ihm noch ein blaues Halstuch an.",
+              "ar": "التالت مظبوط عليه، والبياعة بتعرض عليه كمان إيشارب أزرق.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende bezahlt er neunzig Euro und sagt, dass er sich in dem Anzug am Montag sicherer fühlen wird.",
+          "translationAr": "وفي النهاية يدفع تسعين يورو ويقول إنه سيشعر بثقة أكبر في هذه البدلة يوم الاثنين.",
+          "keyItems": [
+            "في الآخر بيدفع تسعين يورو وبيقول إنه هيرتاح أكتر في البدلة دي يوم الاتنين.",
+            "in dem Anzug = im Anzug، وحالة ثابتة فبتاخد Dativ.",
+            "sich fühlen فعل مع ضمير بيرجع للفاعل.",
+            "sich sicherer fühlen wird: الفعل المساعد wird في الآخر مع dass، والمصدر قبله."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende bezahlt sie sechzig Euro und sagt, dass sie sich in dem Mantel im Winter wärmer fühlen wird.",
+              "ar": "في الآخر بتدفع ستين يورو وبتقول إنها هتحس بالدفا أكتر في البالطو ده في الشتا.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende bezahlt er vierzig Euro und sagt, dass er sich in dem Hemd bei der Arbeit wohler fühlen wird.",
+              "ar": "في الآخر بيدفع أربعين يورو وبيقول إنه هيرتاح أكتر في القميص ده في الشغل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Geschäft — المحل\n- **Synonyme:** Laden, Shop\n- **Beispiel:** Am Samstag geht Yusuf in ein kleines Geschäft.\n\n##### die Innenstadt — وسط البلد\n- **Erklärung:** der Teil einer Stadt mit den meisten Geschäften\n- **Beispiel:** Das kleine Geschäft liegt in der Innenstadt.\n\n##### der Anzug — البدلة\n- **Erklärung:** Jacke und Hose aus dem gleichen Stoff\n- **Beispiel:** Er sucht einen dunklen Anzug und ein weißes Hemd.\n\n##### die Größe — المقاس\n- **Erklärung:** wie groß oder klein ein Kleidungsstück ist\n- **Beispiel:** Er hat keine Ahnung, welche Größe er braucht.\n\n##### keine Ahnung haben — ماعندوش فكرة\n- **Erklärung:** etwas nicht wissen\n- **Beispiel:** Er hat keine Ahnung, welche Größe er braucht.\n\n##### die Verkäuferin — البياعة\n- **Erklärung:** eine Frau, die im Geschäft den Kunden hilft\n- **Beispiel:** Die Verkäuferin bringt ihm einen schwarzen Anzug in Größe 50.\n\n##### anprobieren — يقيس\n- **Erklärung:** ein Kleidungsstück anziehen, um zu sehen, ob es passt\n- **Beispiel:** Deshalb probiert er noch einen dritten an.\n\n##### eng — ضيق\n- **Synonyme:** zu klein, knapp\n- **Beispiel:** Der schwarze Anzug ist zu eng.\n\n##### passen — يليق / على المقاس\n- **Erklärung:** die richtige Größe haben\n- **Beispiel:** Der dritte passt perfekt.\n\n##### anbieten — يعرض عليه\n- **Synonyme:** vorschlagen, empfehlen\n- **Beispiel:** Die Verkäuferin bietet ihm noch einen bunten Schal an.\n\n##### bunt — ملوّن\n- **Synonyme:** farbig, vielfarbig\n- **Beispiel:** Sie bietet ihm noch einen bunten Schal an.\n\n##### der Schal — السكارف / الوشاح\n- **Erklärung:** ein langes Tuch, das man um den Hals trägt\n- **Beispiel:** Der bunte Schal passt zu dem dunklen Anzug.\n\n##### bezahlen — يدفع\n- **Synonyme:** zahlen\n- **Beispiel:** Am Ende bezahlt er neunzig Euro.\n\n##### sich fühlen — يحس\n- **Erklärung:** sagen, wie es einem geht\n- **Beispiel:** Er wird sich in dem Anzug sicherer fühlen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Ich suche einen schwarzen Anzug. | بدوّر على بدلة سودا. |\n| Ich hätte gern diesen bunten Schal. | عايز السكارف الملوّن ده. |\n| Ich habe Größe 40. | مقاسي 40. |\n| Kann ich dieses Hemd einmal anprobieren? | ممكن أقيس القميص ده؟ |\n| Die Bluse ist zu groß. | البلوزة كبيرة أوي. |\n| Haben Sie die Bluse auch in einer anderen Größe? | عندك البلوزة بمقاس تاني؟ |\n| eine Nummer größer / kleiner | مقاس أكبر / أصغر |\n| Kann ich das Kleid umtauschen? | ممكن أستبدل الفستان؟ |\n| Was kostet die Hose? | البنطلون بكام؟ |\n| Gut, ich nehme die Hose. | تمام، هاخد البنطلون. |\n| Das passt mir sehr gut. | ده مظبوط عليّا جدًا. |\n| Ich schaue mich nur um. | أنا بتفرج بس. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| dunkel | غامق | ein dunkler Anzug |\n| schwarz | أسود | ein schwarzer Anzug |\n| weiß | أبيض | ein weißes Hemd |\n| blau | أزرق | der blaue Anzug |\n| bunt | ملوّن | ein bunter Schal |\n| eng | ضيق | zu eng |\n| groß | كبير | zu groß |\n| perfekt | مظبوط | passt perfekt |\n| günstig | رخيص | eine günstige Tasche |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف في Akkusativ:** المذكر بياخد *-en*، والمحايد *-e*، والمؤنث *-e*، والجمع *-en*.\n- den schwarzen Anzug (مذكر ← -en)\n- das weiße Hemd (محايد ← -e)\n- die bunte Bluse (مؤنث ← -e)\n- die neuen Schuhe (جمع ← -en)\n\n**2. بعد أداة النكرة في Akkusativ:** المذكر بياخد *-en* (لأن *einen* مش شايلة العلامة)، والمحايد *-es*، والمؤنث *-e*.\n- einen dunklen Anzug (مذكر ← -en)\n- ein weißes Hemd (محايد ← -es)\n- eine warme Jacke (مؤنث ← -e)\n\n**3. الصفة بعد *zu* و*ein bisschen* و*sehr*:** الكلمة اللي قبل الصفة مش بتغيّر نهايتها، لأنها مش أداة.\n- Der Anzug ist zu eng. (من غير نهاية، لأنه خبر)\n- ein bisschen zu groß (من غير نهاية)\n- sehr günstig (من غير نهاية)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والمقارنة بتيجي مع *als*، والتأكيد بـ*viel* أو *ein bisschen*.\n- eng ← enger ← am engsten\n- Der schwarze Anzug ist enger als der blaue. (البدلة السودا أضيق من الزرقا)\n- Der graue Mantel ist ein bisschen teurer als der braune. (البالطو الرمادي أغلى شوية من البني)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Akkusativ: was kaufe ich?\nالمفعول المباشر بياخد Akkusativ. المذكر بيتغير: der ← den، ein ← einen، mein ← meinen. والمؤنث والمحايد والجمع مش بيتغيروا في الشكل، لكن الصفة بتاخد نهايتها.\n- Ich suche den schwarzen Anzug. — بدوّر على البدلة السودا.\n- Ich nehme einen dunklen Mantel. — هاخد بالطو غامق.\n- Ich kaufe eine warme Jacke. — هشتري جاكيت دافي.\n- Ich nehme ein weißes Hemd. — هاخد قميص أبيض.\n**Hinweis:** الفعل *kosten* بياخد الفاعل مش المفعول: *Der Anzug kostet neunzig Euro.*\n\n##### B. Verben mit zwei Objekten\nأفعال زي *bringen, geben, zeigen, anbieten, schenken* بتاخد شخص في Dativ وحاجة في Akkusativ. الترتيب الغالب: الشخص الأول وبعده الحاجة.\n- Die Verkäuferin bringt ihm einen Anzug. — البياعة بتيجي له ببدلة.\n- Ich gebe dir das Hemd. — هديك القميص.\n- Er zeigt ihr den Mantel. — بيوريها البالطو.\n- Sie bietet ihm einen Schal an. — بتعرض عليه سكارف.\n**Hinweis:** لو الحاجة ضمير، بتيجي الأول: *Ich gebe es dir.*\n\n##### C. zu + Adjektiv und Vergleiche\n*zu* قبل الصفة معناها «أكتر من اللازم»، و*ein bisschen* بتخفف، و*als* بتدخل في المقارنة.\n- Die Hose ist zu lang. — البنطلون طويل أوي.\n- Das Hemd ist ein bisschen zu klein. — القميص صغير شوية.\n- Diese Jacke ist billiger als die andere. — الجاكيت ده أرخص من التاني.\n- Der graue Mantel gefällt mir besser. — البالطو الرمادي عاجبني أكتر.\n**Hinweis:** بعد *als* بنستخدم نفس حالة الجزء الأول: *mit dem Mantel als mit der Jacke* مش مقبولة، الأسهل نقارن فاعلين.\n\n##### D. Adjektive als Nomen\nلو الصفة بقت اسم، بنكتبها بحرف كبير وبنحط قبلها أداة، والصفة برضه بتاخد نهايتها.\n- der schwarze (الأسود) ← Ich nehme den schwarzen.\n- der blaue (الأزرق) ← Der blaue ist zu groß.\n- die dritte (التالتة) ← Ich probiere die dritte an.\n- etwas Neues (حاجة جديدة) ← Ich möchte etwas Neues.\n**Hinweis:** *der dritte, der vierte* بتيجي من الأرقام الترتيبية، وبرضه بتاخد نهايات الصفة."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich suche einen schwarzen Anzug. | بدوّر على بدلة سودا. |\n| Ich brauche ein weißes Hemd. | محتاج قميص أبيض. |\n| Ich hätte gern diesen bunten Schal. | عايز السكارف الملوّن ده. |\n| Ich habe Größe 40. | مقاسي 40. |\n| Kann ich dieses Hemd einmal anprobieren? | ممكن أقيس القميص ده مرة؟ |\n| Wo ist die Umkleidekabine? | غرفة القياس فين؟ |\n| Die Bluse ist zu groß. | البلوزة كبيرة أوي. |\n| Die Hose ist zu klein. | البنطلون صغير أوي. |\n| Haben Sie die Bluse auch in einer anderen Größe? | عندك البلوزة بمقاس تاني؟ |\n| Haben Sie das auch eine Nummer größer? | عندك ده مقاس أكبر؟ |\n| Kann ich das Kleid umtauschen? | ممكن أستبدل الفستان؟ |\n| Was kostet die Hose? | البنطلون بكام؟ |\n| Das ist mir zu teuer. | ده غالي عليّا. |\n| Das passt mir sehr gut. | ده مظبوط عليّا جدًا. |\n| Gut, ich nehme die Hose. | تمام، هاخد البنطلون. |\n| Ich nehme es. | هاخده. |\n| Zahlen Sie bar oder mit Karte? | بتدفع كاش ولا بالكارت؟ |\n| Ich zahle mit Karte. | هدفع بالكارت. |\n| Kann ich bitte eine Tüte haben? | ممكن كيس من فضلك؟ |\n| Vielen Dank, ich schaue mich nur um. | شكرًا، أنا بتفرج بس. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Yusuf sucht ein Geschenk für seine Mutter in der Innenstadt.\nB. Yusuf kauft Kleidung für seinen ersten Arbeitstag und findet am Ende den richtigen Anzug.\nC. Yusuf arbeitet als Verkäufer in einem kleinen Geschäft.\nD. Yusuf tauscht einen alten Anzug um, weil er zu klein ist.\n\n##### Aufgabe 2: Detailfragen\n- Wann beginnt Yusuf seine neue Stelle?\n- Was sucht er, und was weiß er noch nicht?\n- Welche Größen bringt ihm die Verkäuferin?\n- Warum probiert er noch einen dritten Anzug an?\n- Was bietet ihm die Verkäuferin zusätzlich an?\n- Wie viel bezahlt er, und was sagt er am Ende?\n\n##### Context Clues\n- **anprobieren** – من السياق: فعل بيتعمل في المحل قبل ما نشتري هدوم.\n- **passt** – من السياق: كلمة بتقول إن الحاجة على المقاس بالظبط.\n- **eng** – من السياق: عكس *weit*، وبتوصف بدلة مش مريحة.\n- **umtauschen** – من السياق: تروح المحل ترجع الحاجة وتاخد غيرها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wo kaufst du deine Kleidung normalerweise?\n- Was ziehst du zu einem Vorstellungsgespräch an?\n- Probierst du Kleidung immer an, bevor du sie kaufst?\n- Hast du schon einmal etwas umgetauscht?\n- Kaufst du lieber im Geschäft oder online?\n- Welche Farbe trägst du am liebsten?\n- Wie viel gibst du für Kleidung im Monat aus?\n\n##### Sprechaufgabe\n**Deutsch:** Stell dir vor, du kaufst ein Outfit für deinen ersten Arbeitstag. Beschreib in 1–2 Minuten, was du suchst, welche Größe du brauchst und was du im Geschäft sagst. Benutze mindestens vier Adjektive im Akkusativ und zwei Sätze mit *zu* + Adjektiv.\n\n**بالعربية:** تخيّل إنك بتشتري لبس لأول يوم شغل. اوصف في دقيقة إلى دقيقتين بتدوّر على إيه، ومحتاج أنهي مقاس، وبتقول إيه في المحل. استخدم أربع صفات على الأقل في Akkusativ، وجملتين بـ*zu* + صفة.\n\n##### Hilfreiche Sätze\n- Ich suche ...\n- Ich habe Größe ...\n- Kann ich das bitte anprobieren?\n- Das ist zu groß / zu klein / zu eng.\n- Haben Sie das auch eine Nummer größer?\n- Das passt mir sehr gut, ich nehme es.\n- Was kostet das? Ich zahle mit Karte."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Anzug“?",
+          "options": [
+            "القميص",
+            "البدلة",
+            "البنطلون",
+            "المقاس"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "البدلة"
+        },
+        {
+          "questionDe": "Was bedeutet „anprobieren“?",
+          "options": [
+            "يستبدل",
+            "يدفع",
+            "يقيس",
+            "يشتري"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يقيس"
+        },
+        {
+          "questionDe": "Was bedeutet „günstig“?",
+          "options": [
+            "غالي",
+            "رخيص",
+            "ضيق",
+            "ملوّن"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "رخيص"
+        },
+        {
+          "questionDe": "„Er sucht ___ dunklen Anzug.“",
+          "options": [
+            "ein",
+            "einen",
+            "einem",
+            "eines"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "einen"
+        },
+        {
+          "questionDe": "„Sie möchte ___ weißes Hemd kaufen.“",
+          "options": [
+            "ein",
+            "einen",
+            "einer",
+            "einem"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ein"
+        },
+        {
+          "questionDe": "„Der schwarze Anzug ist zu ___ , deshalb probiert er einen anderen an.“",
+          "options": [
+            "eng",
+            "enge",
+            "enger",
+            "engste"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "eng"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Verkäuferin bringt ihm einen Anzug.",
+            "Die Verkäuferin bringt ihn einen Anzug.",
+            "Die Verkäuferin bringt er einen Anzug.",
+            "Die Verkäuferin bringt einem Anzug ihm."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Verkäuferin bringt ihm einen Anzug."
+        },
+        {
+          "questionDe": "„Haben Sie die Bluse auch ___ einer anderen Größe?“",
+          "options": [
+            "auf",
+            "mit",
+            "in",
+            "für"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "in"
+        },
+        {
+          "questionDe": "„Diese Jacke ist billiger ___ die andere.“",
+          "options": [
+            "wie",
+            "als",
+            "von",
+            "zu"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "als"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich möchte dieses Hemd einmal anprobieren.",
+            "Ich möchte einmal anprobieren dieses Hemd.",
+            "Ich anprobieren möchte dieses Hemd einmal.",
+            "Ich möchte dieses Hemd einmal probieren an."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich möchte dieses Hemd einmal anprobieren."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-04",
+    "subDe": "Einkaufen im Geschäft",
+    "subAr": ""
+  }
+}

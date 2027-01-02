@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-11",
+  "titleDe": "Tätigkeiten in verschiedenen Berufen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-tag-mit-vielen-aufgaben",
+      "titleDe": "Ein Tag mit vielen Aufgaben",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Frau Yildiz arbeitet in einer mittelständischen Firma in Dortmund, die Werkzeuge für Handwerker herstellt. Am Morgen koordiniert sie die Termine der Kollegen, die gerade auf Montage in Bayern sind. Danach prüft sie die Waren, die am Vortag aus Polen gekommen sind, und erstellt eine neue Liste für den Einkauf. Ihr Kollege, den sie seit zwölf Jahren kennt, repariert in der Werkstatt die Autos der Kunden. Eine Auszubildende, der sie jeden Freitag hilft, lernt gerade, wie man Bestellungen aufgibt. Am Abend besucht Frau Yildiz einen Kurs, in dem sie ihre Sprachkenntnisse verbessert, weil sie später im Management arbeiten möchte.",
+          "ar": "السيدة يلدز تعمل في شركة متوسطة الحجم في دورتموند، بتصنع أدوات للصنايعية. في الصباح بتنسّق مواعيد الزملاء اللي حاليًا في مهمة تركيب في بافاريا. بعد كده بتفحص البضاعة اللي وصلت من بولندا اليوم اللي فات، وبتعمل قائمة جديدة للمشتريات. زميلها، اللي تعرفه من 12 سنة، بيصلّح في الورشة عربيات العملاء. ومتدربة، هي بتساعدها كل جمعة، بتتعلم دلوقتي إزاي بيتعمل طلب شراء. وفي المساء بتحضر السيدة يلدز كورس بتحسّن فيه لغتها، لأنها عايزة تشتغل بعدين في الإدارة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Frau Yildiz arbeitet in einer mittelständischen Firma in Dortmund, die Werkzeuge für Handwerker herstellt.",
+          "translationAr": "السيدة يلدز تعمل في شركة متوسطة الحجم في دورتموند، بتصنع أدوات للصنايعية.",
+          "keyItems": [
+            "يلدز شغالة في شركة حجمها متوسط في دورتموند، والشركة دي بتصنع أدوات للناس اللي بيشتغلوا بإيديهم.",
+            "الجملة الوصفية بتيجي بعد الاسم Firma وبتوصفه.",
+            "الفعل herstellt في آخر الجملة الوصفية، وdie بيرجع على Firma.",
+            "mittelständisch صفة بتوصف حجم الشركة، مش نوع شغلها."
+          ],
+          "newExamples": [
+            {
+              "de": "Herr Ali arbeitet in einer kleinen Firma in Kassel, die Möbel für Schulen herstellt.",
+              "ar": "الأستاذ علي شغال في شركة صغيرة في كاسل، بتصنع أثاث للمدارس.",
+              "focus": ""
+            },
+            {
+              "de": "Frau Sommer arbeitet in einem großen Betrieb in Bremen, der Boote für Touristen baut.",
+              "ar": "السيدة زومر شغالة في مصنع كبير في بريمن، بيبني مراكب للسياح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am Morgen koordiniert sie die Termine der Kollegen, die gerade auf Montage in Bayern sind.",
+          "translationAr": "في الصباح بتنسّق مواعيد الزملاء اللي حاليًا في مهمة تركيب في بافاريا.",
+          "keyItems": [
+            "أول الصبح بتنظّم مواعيد الزمايل اللي مسافرين شغل في بافاريا.",
+            "Am Morgen في الأول، فالفعل koordiniert جاي في المكان التاني والفاعل sie بعده.",
+            "auf Montage sein تعبير ثابت معناه «يكون في مهمة بره المصنع».",
+            "die هنا جمع، والجملة الوصفية بتبدأ بضمير جمع."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Nachmittag koordiniert er die Termine der Fahrer, die gerade auf Montage in Hessen sind.",
+              "ar": "بعد الضهر بينسّق مواعيد السواقين اللي حاليًا في مهمة في هيسن.",
+              "focus": ""
+            },
+            {
+              "de": "Am Vormittag organisiert sie die Termine der Techniker, die gerade auf Montage in Sachsen sind.",
+              "ar": "قبل الضهر بتنظّم مواعيد الفنيين اللي حاليًا في مهمة في زاكسن.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Danach prüft sie die Waren, die am Vortag aus Polen gekommen sind, und erstellt eine neue Liste für den Einkauf.",
+          "translationAr": "بعد كده بتفحص البضاعة اللي وصلت من بولندا اليوم اللي فات، وبتعمل قائمة جديدة للمشتريات.",
+          "keyItems": [
+            "بعد كده بتفحص البضاعة اللي جت من بولندا إمبارح، وبتعمل قائمة جديدة للمشتريات.",
+            "جملتين ورا بعض بنفس الفاعل: prüft ... und erstellt ...، والتانية مش محتاجة فاعل جديد.",
+            "am Vortag يعني «اليوم اللي فات» بالنسبة ليوم معين.",
+            "die Waren جمع، فالجملة الوصفية بتيجي بعدها وdie فاعلها."
+          ],
+          "newExamples": [
+            {
+              "de": "Danach prüft er die Pakete, die am Vortag aus Italien gekommen sind, und erstellt eine neue Liste für die Lieferung.",
+              "ar": "بعد كده بيفحص الشنط اللي وصلت من إيطاليا إمبارح، ويعمل قائمة جديدة للتسليم.",
+              "focus": ""
+            },
+            {
+              "de": "Danach kontrolliert sie die Rechnungen, die am Vortag aus Österreich gekommen sind, und schreibt eine kurze E-Mail an den Chef.",
+              "ar": "بعد كده بتراجع الفواتير اللي جت من النمسا إمبارح، وتكتب إيميل قصير للمدير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ihr Kollege, den sie seit zwölf Jahren kennt, repariert in der Werkstatt die Autos der Kunden.",
+          "translationAr": "زميلها، اللي تعرفه من 12 سنة، بيصلّح في الورشة عربيات العملاء.",
+          "keyItems": [
+            "زميلها اللي تعرفه من 12 سنة هو اللي بيصلّح عربيات العملاء في الورشة.",
+            "الجملة الوصفية جاية في نص الجملة، بين الفاعل والفعل، ومحطوطة بين قوسين.",
+            "den لأن Kollege مفعول بيه في الجملة الوصفية (Akkusativ).",
+            "Ihr Kollege يعني «زميلها»، والضمير ihr بيرجع على يلدز."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Nachbar, den er seit fünf Jahren kennt, repariert in der Garage die Fahrräder der Kinder.",
+              "ar": "جاره اللي يعرفه من 5 سنين بيصلّح في الجراج عجل الأطفال.",
+              "focus": ""
+            },
+            {
+              "de": "Ihre Kollegin, die sie seit drei Jahren kennt, betreut im Büro die neuen Auszubildenden.",
+              "ar": "زميلتها اللي تعرفها من 3 سنين بتراعي في المكتب المتدربين الجدد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Eine Auszubildende, der sie jeden Freitag hilft, lernt gerade, wie man Bestellungen aufgibt.",
+          "translationAr": "ومتدربة، هي بتساعدها كل جمعة، بتتعلم دلوقتي إزاي بيتعمل طلب شراء.",
+          "keyItems": [
+            "فيه متدربة يلدز بتساعدها كل جمعة، ودي بتتعلم دلوقتي إزاي تعمل طلب شراء.",
+            "der هنا Dativ، لأن الفعل helfen بياخد داتيف: jemandem helfen.",
+            "gerade معناها «دلوقتي / في اللحظة دي».",
+            "wie man ... سؤال غير مباشر، والفعل aufgibt في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Praktikant, dem sie jeden Montag hilft, lernt gerade, wie man Rechnungen schreibt.",
+              "ar": "متدرب هي بتساعده كل اتنين بيتعلم دلوقتي إزاي تتكتب الفواتير.",
+              "focus": ""
+            },
+            {
+              "de": "Eine neue Kollegin, der er jeden Mittwoch hilft, lernt gerade, wie man Kunden berät.",
+              "ar": "زميلة جديدة هو بيساعدها كل أربع بتتعلم دلوقتي إزاي يتعامل مع العملاء.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend besucht Frau Yildiz einen Kurs, in dem sie ihre Sprachkenntnisse verbessert, weil sie später im Management arbeiten möchte.",
+          "translationAr": "وفي المساء بتحضر السيدة يلدز كورس بتحسّن فيه لغتها، لأنها عايزة تشتغل بعدين في الإدارة.",
+          "keyItems": [
+            "بالليل بتروح كورس بتحسّن فيه لغتها، لأنها نفسها تشتغل في الإدارة بعد كده.",
+            "in dem جملة وصفية بحرف جر، والاسم اللي بترجع له هو Kurs.",
+            "weil جملة سبب، والفعل arbeiten möchte في آخر الجملة.",
+            "möchte هنا معناها «نفسها / عايزة»، مش طلب مؤدب."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Wochenende besucht Herr Kaya einen Kurs, in dem er seine Computerkenntnisse verbessert, weil er später im Verkauf arbeiten möchte.",
+              "ar": "في الويك إند بيحضر الأستاذ كايا كورس بيحسّن فيه مهاراته في الكمبيوتر، لأنه عايز يشتغل بعدين في البيع.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend besucht Sara einen Kurs, in dem sie ihr Deutsch verbessert, weil sie später in Deutschland studieren möchte.",
+              "ar": "بالليل بتحضر سارة كورس بتحسّن فيه ألمانيها، لأنها عايزة تدرس بعدين في ألمانيا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### mittelständisch — متوسط الحجم (شركة)\n- **Erklärung:** so groß, dass eine Firma weder klein noch ein großer Konzern ist\n- **Beispiel:** Sie arbeitet in einer mittelständischen Firma in Dortmund.\n\n##### herstellen — يصنع\n- **Synonyme:** produzieren, fertigen\n- **Beispiel:** Die Firma stellt Werkzeuge für Handwerker her.\n\n##### das Werkzeug — العدة / الأداة\n- **Erklärung:** ein Gegenstand, mit dem man arbeitet, zum Beispiel ein Hammer\n- **Beispiel:** Die Werkzeuge werden in Dortmund hergestellt.\n\n##### koordinieren — ينسّق\n- **Synonyme:** organisieren, abstimmen\n- **Beispiel:** Am Morgen koordiniert sie die Termine der Kollegen.\n\n##### die Montage — التركيب في موقع العمل\n- **Erklärung:** Arbeit an einem anderen Ort, wo etwas aufgebaut wird\n- **Beispiel:** Die Kollegen sind gerade auf Montage in Bayern.\n\n##### prüfen — يفحص / يراجع\n- **Synonyme:** kontrollieren, überprüfen\n- **Beispiel:** Danach prüft sie die Waren aus Polen.\n\n##### die Ware — البضاعة\n- **Synonyme:** Güter, Produkte\n- **Beispiel:** Die Waren sind am Vortag aus Polen gekommen.\n\n##### der Vortag — اليوم اللي فات\n- **Erklärung:** der Tag vor heute\n- **Beispiel:** Die Waren sind am Vortag gekommen.\n\n##### der Einkauf — المشتريات\n- **Erklärung:** die Abteilung, die Waren für die Firma kauft\n- **Beispiel:** Sie erstellt eine neue Liste für den Einkauf.\n\n##### die Auszubildende — المتدربة\n- **Erklärung:** eine junge Person, die in einer Firma einen Beruf lernt\n- **Beispiel:** Eine Auszubildende lernt, wie man Bestellungen aufgibt.\n\n##### die Bestellung — الطلبية\n- **Synonyme:** Auftrag, Order\n- **Beispiel:** Die Auszubildende lernt, wie man Bestellungen aufgibt.\n\n##### reparieren — يصلّح\n- **Synonyme:** in Ordnung bringen, wiederherstellen\n- **Beispiel:** Ihr Kollege repariert in der Werkstatt die Autos der Kunden.\n\n##### verbessern — يحسّن\n- **Synonyme:** optimieren, steigern\n- **Beispiel:** Sie besucht einen Kurs, in dem sie ihre Sprachkenntnisse verbessert.\n\n##### die Sprachkenntnisse — معرفة اللغات\n- **Erklärung:** wie gut jemand eine Sprache spricht\n- **Beispiel:** Sie verbessert ihre Sprachkenntnisse jeden Abend.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| in einer Firma arbeiten | يشتغل في شركة |\n| Termine koordinieren | ينسّق المواعيد |\n| auf Montage sein | يكون في مهمة تركيب بره |\n| Waren prüfen | يفحص البضاعة |\n| eine Liste erstellen | يعمل قائمة |\n| Bestellungen aufgeben | يعمل طلبات شراء |\n| Autos reparieren | يصلّح عربيات |\n| ein Alleskönner sein | يكون بيعمل كل حاجة |\n| ein Ansprechpartner sein | يكون الشخص المسؤول |\n| Aufgaben im Management übernehmen | يتولى مهام في الإدارة |\n| Maschinen und Anlagen überwachen | يراقب الماكينات والمعدّات |\n| sich regelmäßig weiterbilden | يطوّر نفسه بانتظام |\n| gute Sprachkenntnisse haben | يكون عنده لغة كويسة |\n| gute Karrierechancen haben | يكون عنده فرص شغل كويسة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| mittelständisch | متوسط الحجم | eine mittelständische Firma |\n| klein | صغير | eine kleine Firma |\n| groß | كبير | ein großer Betrieb |\n| neu | جديد | eine neue Liste |\n| zwölf | اثنا عشر | seit zwölf Jahren |\n| technisch | تقني | ein technischer Beruf |\n| praktisch | عملي | praktische Erfahrungen |\n| regelmäßig | بانتظام | sich regelmäßig weiterbilden |\n| flexibel | مرن | ein flexibler Kollege |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع والمنصوب للمؤنث، والمحايد المرفوع، والنهاية *-en* في كل الحالات الأخرى.\n- die mittelständische Firma (مؤنث، Nominativ ← -e)\n- der neue Kollege (مذكر، Nominativ ← -e)\n- die neue Liste (مؤنث، Akkusativ ← -e)\n- in der kleinen Werkstatt (مؤنث، Dativ ← -en)\n- den wichtigen Termin (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة مش شايلة العلامة كاملة.\n- eine mittelständische Firma (مؤنث، Nominativ ← -e)\n- ein neuer Kollege (مذكر، Nominativ ← -er)\n- ein kleines Werkzeug (محايد، Nominativ ← -es)\n- einen neuen Termin (مذكر، Akkusativ ← -en)\n- in einer kleinen Werkstatt (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو كلمات زي viele, einige, ein paar):** الصفة بتاخد نهاية قوية.\n- gute Sprachkenntnisse (جمع، Akkusativ ← -e)\n- viele technische Berufe (جمع، Nominativ ← -e)\n- mit neuen Maschinen (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والتأكيد بيبقى بـ *viel* مش *mehr*.\n- wichtig ← wichtiger ← am wichtigsten\n- Diese Aufgabe ist wichtiger als die alte. (المهمة دي أهم من القديمة)\n- Frau Yildiz ist die erfahrenste Kollegin im Team. (السيدة يلدز هي أكتر زميلة عندها خبرة في الفريق)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Relativsätze\nالجملة الوصفية بتوصف اسم قبلها، والفعل المصرّف بيروح لآخرها. ضمير الوصل بياخد نفس جنس وعدد الاسم، وحالته بتحددها وظيفته جوه الجملة الوصفية.\n- Die Firma, die Werkzeuge herstellt, liegt in Dortmund. — الشركة اللي بتصنع أدوات موجودة في دورتموند.\n- Der Kollege, der in der Werkstatt arbeitet, ist neu. — الزميل اللي بيشتغل في الورشة جديد.\n- Die Waren, die wir gestern bekommen haben, sind schon geprüft. — البضاعة اللي استلمناها إمبارح اتفحصت خلاص.\n**Hinweis:** الفعل في آخر الجملة الوصفية، وقبل الفعل المساعد بييجي الـ Partizip.\n\n##### B. Relativpronomen im Dativ und mit Präposition\nلو الفعل في الجملة الوصفية بياخد داتيف (helfen, danken, gefallen) أو لو الاسم محتاج حرف جر، ضمير الوصل بياخد نفس الشكل.\n- Die Auszubildende, der sie hilft, ist sehr fleißig. — المتدربة اللي هي بتساعدها مجتهدة جدًا.\n- Der Kurs, in dem sie Deutsch lernt, beginnt um sechs. — الكورس اللي بتتعلم فيه ألماني موجود الساعة ستة.\n- Der Kollege, mit dem ich arbeite, kommt aus Polen. — الزميل اللي بشتغل معاه جاي من بولندا.\n**Hinweis:** مع حرف الجر بيبقى الترتيب: حرف الجر + ضمير الوصل في الأول، وبعدين باقي الجملة.\n\n##### C. Wortstellung\nلو الجملة بدأت بحاجة مش الفاعل (زمان، مكان، سبب)، الفعل بيفضل في المكان التاني والفاعل بييجي بعده.\n- Am Morgen koordiniert sie die Termine. — في الصباح بتنسّق المواعيد.\n- Danach prüft sie die Waren. — بعد كده بتفحص البضاعة.\n- Am Abend besucht Frau Yildiz einen Kurs. — بالليل بتحضر السيدة يلدز كورس.\n**Hinweis:** الغلط الشايع إن الفاعل ييجي الأول دايمًا: *Am Morgen sie koordiniert* غلط.\n\n##### D. Indirekte Frage mit wie\nبعد أفعال زي lernen, wissen, erklären, fragen بنقدر نحكي سؤال بشكل غير مباشر. الفعل المصرّف بيروح لآخر الجملة.\n- Sie lernt, wie man Bestellungen aufgibt. — بتتعلم إزاي بيتعمل طلب شراء.\n- Ich weiß nicht, wie man diese Maschine überwacht. — مش عارف إزاي بتتراقب الماكينة دي.\n- Er erklärt mir, wie die Liste funktioniert. — بيشرح لي إزاي القائمة بتشتغل.\n**Hinweis:** *wie* مش *als* هنا، والفاعل العام *man* شايع جدًا في شرح الطرق."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Was sind Sie von Beruf? | ما مهنتك؟ |\n| Was machen Sie beruflich? | بتشتغل إيه؟ |\n| Ich arbeite als ... | بشتغل كـ ... |\n| Ich bin für die Termine zuständig. | أنا المسؤول عن المواعيد. |\n| Ich koordiniere die Termine der Kollegen. | بنسّق مواعيد الزملاء. |\n| Ich prüfe die Waren und erstelle eine Liste. | بفحص البضاعة وبعمل قائمة. |\n| Ich gebe die Bestellungen auf. | بعمل طلبات الشراء. |\n| Ich repariere Autos in der Werkstatt. | بصلّح عربيات في الورشة. |\n| Ich bin ein Alleskönner. | بعمل كل حاجة. |\n| Ich bin der richtige Ansprechpartner. | أنا الشخص المناسب اللي تتكلم معاه. |\n| Ich übernehme Aufgaben im Management. | بتولى مهام في الإدارة. |\n| Ich überwache Maschinen und Anlagen. | براقب الماكينات والمعدّات. |\n| Ich entwickle neue Produkte. | بطور منتجات جديدة. |\n| Ich beschäftige mich mit Gesetzen und Normen. | بتعامل مع القوانين والمواصفات. |\n| Ich bilde mich regelmäßig weiter. | بطوّر نفسي بانتظام. |\n| Ich habe gute Karrierechancen. | عندي فرص شغل كويسة. |\n| Ich betreue ältere Menschen. | براعي كبار السن. |\n| Ich helfe Senioren beim Anziehen. | بساعد كبار السن في اللبس. |\n| Ich behandle kranke Menschen. | بعلاج الناس المرضى. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Yildiz sucht eine neue Wohnung in Dortmund.\nB. Frau Yildiz macht viele verschiedene Aufgaben in ihrer Firma und bildet sich weiter.\nC. Frau Yildiz arbeitet nur am Telefon und hat keine anderen Aufgaben.\nD. Frau Yildiz will ihre Firma verlassen und nach Polen gehen.\n\n##### Aufgabe 2: Detailfragen\n- In welcher Stadt arbeitet Frau Yildiz, und was stellt die Firma her?\n- Wo sind die Kollegen am Morgen?\n- Woher sind die Waren gekommen, die sie prüft?\n- Was macht ihr Kollege in der Werkstatt?\n- Wann hilft sie der Auszubildenden?\n- Warum besucht sie am Abend einen Kurs?\n\n##### Context Clues\n- **mittelständisch** – من السياق: صفة بتحكي عن حجم الشركة، عكس الشركة الكبيرة جدًا.\n- **koordiniert** – من السياق: فعل عن تنظيم المواعيد بين ناس كتير.\n- **auf Montage** – من السياق: الزملاء مش في الشركة، هم بره في مكان تاني للشغل.\n- **Sprachkenntnisse** – من السياق: الحاجة اللي بتتحسّن في الكورس المسائي."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was machst du von Beruf, oder was möchtest du werden?\n- Welche Aufgaben hast du an einem normalen Arbeitstag?\n- Arbeitest du lieber allein oder im Team?\n- Welche Fähigkeiten braucht man in deinem Beruf?\n- Bildest du dich regelmäßig weiter? Wie?\n- Was ist in deinem Beruf am schwierigsten?\n- Würdest du gern im Management arbeiten? Warum?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten deinen Beruf oder den Beruf, den du lernen möchtest. Welche Aufgaben hast du am Morgen, welche am Nachmittag? Welche Aufgabe ist die wichtigste? Benutze mindestens drei Relativsätze und zwei Wörter aus dem Wortschatz.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن مهنتك أو المهنة اللي عايز تتعلمها. إيه المهام اللي بتعملها الصبح وإيه اللي بعد الضهر؟ وإيه أهم مهمة؟ استخدم على الأقل تلات جمل وصفية (Relativsätze) وكلمتين من المفردات.\n\n##### Hilfreiche Sätze\n- Ich arbeite als ... bei einer Firma, die ...\n- Am Morgen koordiniere ich zuerst ...\n- Danach prüfe ich ..., weil ...\n- Diese Aufgabe ist wichtiger als ...\n- Ich bin der richtige Ansprechpartner für ...\n- Ich möchte mich in diesem Bereich weiterbilden.\n- In meinem Beruf braucht man vor allem ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Ware“?",
+          "options": [
+            "الورشة",
+            "البضاعة",
+            "الميعاد",
+            "القائمة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "البضاعة"
+        },
+        {
+          "questionDe": "Was bedeutet „koordinieren“?",
+          "options": [
+            "يصلّح",
+            "يفحص",
+            "ينسّق",
+            "يحسّن"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ينسّق"
+        },
+        {
+          "questionDe": "Was bedeutet „der Vortag“?",
+          "options": [
+            "اليوم اللي فات",
+            "الأسبوع الجاي",
+            "الصباح",
+            "الميعاد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "اليوم اللي فات"
+        },
+        {
+          "questionDe": "„Frau Yildiz arbeitet in einer ___ Firma.“",
+          "options": [
+            "mittelständisches",
+            "mittelständische",
+            "mittelständischer",
+            "mittelständischen"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "mittelständischen"
+        },
+        {
+          "questionDe": "„Sie erstellt eine ___ Liste für den Einkauf.“",
+          "options": [
+            "neuer",
+            "neues",
+            "neuen",
+            "neue"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "neue"
+        },
+        {
+          "questionDe": "„Die Firma, ___ Werkzeuge herstellt, liegt in Dortmund.“ Welches Wort passt?",
+          "options": [
+            "den",
+            "die",
+            "der",
+            "das"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "die"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Morgen sie koordiniert die Termine.",
+            "Am Morgen koordiniert sie die Termine.",
+            "Am Morgen koordiniert die Termine sie.",
+            "Am Morgen sie die Termine koordiniert."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Am Morgen koordiniert sie die Termine."
+        },
+        {
+          "questionDe": "„Eine Auszubildende, ___ sie jeden Freitag hilft, lernt gerade viel.“",
+          "options": [
+            "die",
+            "den",
+            "der",
+            "dem"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "„Sie lernt gerade, ___ man Bestellungen aufgibt.“",
+          "options": [
+            "dass",
+            "weil",
+            "wie",
+            "ob"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "wie"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ihr Kollege, den sie seit zwölf Jahren kennt, repariert die Autos.",
+            "Ihr Kollege, der sie seit zwölf Jahren kennt, repariert den Autos.",
+            "Ihr Kollege, dem sie seit zwölf Jahren kennt, repariert die Autos.",
+            "Ihr Kollege, den sie seit zwölf Jahren kennt, reparieren die Autos."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ihr Kollege, den sie seit zwölf Jahren kennt, repariert die Autos."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-11",
+    "subDe": "Tätigkeiten in verschiedenen Berufen",
+    "subAr": ""
+  }
+}

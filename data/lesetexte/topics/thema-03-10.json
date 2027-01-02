@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-10",
+  "titleDe": "Tipps fürs Büro",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "die-ersten-wochen-im-neuen-buro",
+      "titleDe": "Die ersten Wochen im neuen Büro",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Frau Yilmaz ihre neue Stelle in Köln beginnt, gibt ihr eine erfahrene Kollegin ein paar Tipps für die ersten Wochen. Sie soll jeden Morgen pünktlich kommen, alle Kollegen freundlich grüßen und beim ersten Gespräch die Hand geben. In der Firma ist es wichtig, Hierarchien zu beachten und schnell mit dem geschäftlichen Teil des Gesprächs zu beginnen. Beim Smalltalk sollte sie nicht über private Probleme, Krankheit, Politik oder Religion reden. Sie sollte zuerst zuhören und erst danach ihre eigene Meinung sagen, denn so wirkt sie ruhiger und professioneller. Am Ende sagt die Kollegin, dass man im Büro viel lernen kann, wenn man offen bleibt und sich für die anderen interessiert.",
+          "ar": "عندما تبدأ السيدة يلماز عملها الجديد في كولونيا، تعطيها زميلة خبيرة بضع نصائح للأسابيع الأولى. يجب أن تأتي كل صباح في الموعد، وأن تسلّم على كل الزملاء بلطف، وأن تصافح بالأيدي في أول حديث. في الشركة من المهم احترام التسلسل الإداري والبدء بسرعة في الجزء الرسمي من الحديث. في الكلام العادي لا ينبغي أن تتحدث عن مشاكل شخصية أو مرض أو سياسة أو دين. والأفضل أن تسمع أولًا ثم تقول رأيها، لأنها بهذا تبدو أهدأ وأكثر احترافية. وفي النهاية تقول الزميلة إن الإنسان يستطيع أن يتعلم كثيرًا في المكتب إذا بقي منفتحًا واهتم بالآخرين."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Frau Yilmaz ihre neue Stelle in Köln beginnt, gibt ihr eine erfahrene Kollegin ein paar Tipps für die ersten Wochen.",
+          "translationAr": "عندما تبدأ السيدة يلماز عملها الجديد في كولونيا، تعطيها زميلة خبيرة بضع نصائح للأسابيع الأولى.",
+          "keyItems": [
+            "لما الست يلماز بدأت شغلها الجديد في كولونيا، زميلة خبيرة إدتها كام نصيحة للأسابيع الأولى.",
+            "Als للحدث اللي حصل مرة واحدة في الماضي، والفعل بيروح الآخر.",
+            "gibt ihr: ihr في Dativ، لأن الفعل بياخد مفعولين.",
+            "eine erfahrene Kollegin: الفاعل جاي بعد الفعل، لأن الجملة بدأت بـAls."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Herr Sahin seine neue Stelle in Berlin beginnt, gibt ihm ein erfahrener Kollege ein paar Tipps für die ersten Tage.",
+              "ar": "لما السيد شاهين بدأ شغله الجديد في برلين، زميل خبير إداه كام نصيحة لأول أيام.",
+              "focus": ""
+            },
+            {
+              "de": "Als Sara ihr Praktikum in München beginnt, gibt ihr eine freundliche Kollegin ein paar Tipps für die ersten Wochen.",
+              "ar": "لما سارة بدأت تدريبها في ميونخ، زميلة ودودة إدتها كام نصيحة للأسابيع الأولى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie soll jeden Morgen pünktlich kommen, alle Kollegen freundlich grüßen und beim ersten Gespräch die Hand geben.",
+          "translationAr": "يجب أن تأتي كل صباح في الموعد، وأن تسلّم على كل الزملاء بلطف، وأن تصافح بالأيدي في أول حديث.",
+          "keyItems": [
+            "المفروض تيجي كل صباح في الميعاد، وتسلّم على كل الزمايل بلطف، وتدّي إيدها في أول كلام.",
+            "soll هنا بتعطي نصيحة قوية، والفعل بيروح الآخر.",
+            "grüßen معناها «يسلّم على»، وdie Hand geben معناها «يدّي إيده».",
+            "beim ersten Gespräch = bei + dem، وGespräch في Dativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Er soll jeden Morgen pünktlich kommen, alle Kolleginnen freundlich grüßen und beim ersten Treffen die Hand geben.",
+              "ar": "المفروض ييجي كل صباح في الميعاد، ويسلّم على كل الزميلات بلطف، ويدّي إيده في أول مقابلة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie soll jeden Tag pünktlich anfangen, alle Gäste freundlich begrüßen und beim Abschied die Hand geben.",
+              "ar": "المفروض تبدأ كل يوم في الميعاد، وترحّب بكل الضيوف بلطف، وتدّي إيدها وقت السلام.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "In der Firma ist es wichtig, Hierarchien zu beachten und schnell mit dem geschäftlichen Teil des Gesprächs zu beginnen.",
+          "translationAr": "في الشركة من المهم احترام التسلسل الإداري والبدء بسرعة في الجزء الرسمي من الحديث.",
+          "keyItems": [
+            "في الشركة المهم إنك تحترم التسلسل الإداري وتبدأ بسرعة في الجزء الرسمي من الكلام.",
+            "es ist wichtig, ... zu ...: تقييم + zu + مصدر.",
+            "Hierarchien beachten تعبير معناه «يحترم الترتيب الإداري».",
+            "des Gesprächs في Genitiv بعد Teil."
+          ],
+          "newExamples": [
+            {
+              "de": "In der Klinik ist es wichtig, die Regeln zu beachten und schnell mit dem medizinischen Teil des Gesprächs zu beginnen.",
+              "ar": "في المستشفى المهم إنك تحترم القواعد وتبدأ بسرعة في الجزء الطبي من الكلام.",
+              "focus": ""
+            },
+            {
+              "de": "Im Unterricht ist es wichtig, die Fragen zu beachten und schnell mit dem praktischen Teil der Stunde zu beginnen.",
+              "ar": "في الحصة المهم إنك تراعي الأسئلة وتبدأ بسرعة في الجزء العملي من الحصة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Beim Smalltalk sollte sie nicht über private Probleme, Krankheit, Politik oder Religion reden.",
+          "translationAr": "في الكلام العادي لا ينبغي أن تتحدث عن مشاكل شخصية أو مرض أو سياسة أو دين.",
+          "keyItems": [
+            "في الكلام العادي المفروض ماتتكلمش عن مشاكل شخصية أو مرض أو سياسة أو دين.",
+            "sollte نصيحة أهدى من soll، وهي صيغة Konjunktiv II.",
+            "über + Akkusativ مع الفعل reden.",
+            "oder بتربط القائمة، والنفي nicht واقع على الفعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Beim Smalltalk sollte er nicht über Geld, Krankheit, Politik oder Religion reden.",
+              "ar": "في الكلام العادي المفروض مايتكلمش عن الفلوس أو المرض أو السياسة أو الدين.",
+              "focus": ""
+            },
+            {
+              "de": "Beim ersten Gespräch sollte sie nicht über Probleme zu Hause oder über ihre Chefs reden.",
+              "ar": "في أول كلام المفروض ماتتكلمش عن مشاكل البيت ولا عن مديريها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Sie sollte zuerst zuhören und erst danach ihre eigene Meinung sagen, denn so wirkt sie ruhiger und professioneller.",
+          "translationAr": "والأفضل أن تسمع أولًا ثم تقول رأيها، لأنها بهذا تبدو أهدأ وأكثر احترافية.",
+          "keyItems": [
+            "المفروض تسمع الأول وبعدين تقول رأيها، لأن كده بتبان أهدى وأكثر احترافية.",
+            "erst danach معناها «بعد كده بس»، وفيها إصرار على الترتيب.",
+            "denn بتربط السبب زي weil، لكن الفعل بعدها في المكان التاني.",
+            "wirkt معناها «بيبان / بيدّي انطباع»، مش «يشتغل»."
+          ],
+          "newExamples": [
+            {
+              "de": "Er sollte zuerst zuhören und erst danach seine eigene Meinung sagen, denn so wirkt er ruhiger und professioneller.",
+              "ar": "المفروض يسمع الأول وبعدين يقول رأيه، لأن كده بيبان أهدى وأكثر احترافية.",
+              "focus": ""
+            },
+            {
+              "de": "Sie sollte zuerst fragen und erst danach eine Entscheidung treffen, denn so wirkt sie sicherer und freundlicher.",
+              "ar": "المفروض تسأل الأول وبعدين تاخد قرار، لأن كده بتبان أوثق وأود.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende sagt die Kollegin, dass man im Büro viel lernen kann, wenn man offen bleibt und sich für die anderen interessiert.",
+          "translationAr": "وفي النهاية تقول الزميلة إن الإنسان يستطيع أن يتعلم كثيرًا في المكتب إذا بقي منفتحًا واهتم بالآخرين.",
+          "keyItems": [
+            "في الآخر الزميلة بتقول إن الواحد يقدر يتعلم كتير في المكتب لو فضل منفتح واهتم بالناس التانيين.",
+            "man ... kann: ضمير عام + فعل مساعد، والفعل الأصلي في الآخر.",
+            "wenn man ... bleibt: شرط، والفعل بيروح الآخر.",
+            "sich für etwas interessieren: فعل مع ضمير وfür + Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende sagt der Chef, dass man im Beruf viel lernen kann, wenn man offen bleibt und sich für die Kunden interessiert.",
+              "ar": "في الآخر المدير بيقول إن الواحد يقدر يتعلم كتير في الشغل لو فضل منفتح واهتم بالعملاء.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende sagt die Lehrerin, dass man im Kurs viel lernen kann, wenn man Fragen stellt und sich für das Thema interessiert.",
+              "ar": "في الآخر المدرسة بتقول إن الواحد يقدر يتعلم كتير في الكورس لو سأل واهتم بالموضوع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Tipp — النصيحة\n- **Synonyme:** Ratschlag, Hinweis\n- **Beispiel:** Eine erfahrene Kollegin gibt ihr ein paar Tipps.\n\n##### erfahren — ذو خبرة\n- **Synonyme:** routiniert, geübt\n- **Beispiel:** Eine erfahrene Kollegin hilft ihr in den ersten Wochen.\n\n##### pünktlich — في الموعد\n- **Synonyme:** rechtzeitig, termingerecht\n- **Beispiel:** Sie soll jeden Morgen pünktlich kommen.\n\n##### grüßen — يسلّم على\n- **Synonyme:** begrüßen\n- **Beispiel:** Sie soll alle Kollegen freundlich grüßen.\n\n##### die Hierarchie — التسلسل الإداري\n- **Erklärung:** die Ordnung in einer Firma, wer über wem steht\n- **Beispiel:** In der Firma ist es wichtig, Hierarchien zu beachten.\n\n##### beachten — يراعي / يلتزم بـ\n- **Synonyme:** berücksichtigen, achten auf\n- **Beispiel:** Man soll die Hierarchien in der Firma beachten.\n\n##### geschäftlich — خاص بالشغل\n- **Synonyme:** beruflich\n- **Beispiel:** Sie soll schnell mit dem geschäftlichen Teil beginnen.\n\n##### der Smalltalk — الكلام الجانبي\n- **Erklärung:** ein kurzes, freundliches Gespräch über nichts Wichtiges\n- **Beispiel:** Beim Smalltalk sollte sie nicht über Politik reden.\n\n##### zuhören — ينصت\n- **Synonyme:** hinhören, aufmerksam hören\n- **Beispiel:** Sie sollte zuerst zuhören und erst danach reden.\n\n##### die Meinung — الرأي\n- **Synonyme:** Ansicht, Auffassung\n- **Beispiel:** Erst danach sollte sie ihre eigene Meinung sagen.\n\n##### wirken — يبدو\n- **Synonyme:** erscheinen\n- **Beispiel:** So wirkt sie ruhiger und professioneller.\n\n##### professionell — محترف\n- **Synonyme:** fachlich, sachlich\n- **Beispiel:** Mit dieser Art wirkt sie professioneller.\n\n##### offen — منفتح\n- **Synonyme:** aufgeschlossen, freundlich\n- **Beispiel:** Man kann im Büro viel lernen, wenn man offen bleibt.\n\n##### sich interessieren für — يهتم بـ\n- **Erklärung:** etwas gern wissen wollen\n- **Beispiel:** Sie interessiert sich für die anderen Kollegen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| jemanden grüßen | يسلّم على حد |\n| jemandem die Hand geben | يدّي حد إيده |\n| du oder Sie sagen | يقول «إنت» ولا «حضرتك» |\n| Hierarchien beachten | يحترم التسلسل الإداري |\n| zu Terminen pünktlich kommen | ييجي المواعيد في وقتها |\n| beim Smalltalk nicht über private Probleme reden | مايتكلمش في مشاكل شخصية في الدردشة |\n| nicht über Krankheit, Politik und Religion reden | مايتكلمش عن المرض والسياسة والدين |\n| schnell mit dem geschäftlichen Teil beginnen | يبدأ بسرعة في الجزء الرسمي |\n| erst zuhören, dann reden | يسمع الأول وبعدها يتكلم |\n| sich für die Kollegen interessieren | يهتم بالزمايل |\n| offen bleiben | يفضل منفتح |\n| die eigene Meinung sagen | يقول رأيه |\n| eine Frage stellen | يسأل سؤال |\n| um Hilfe bitten | يطلب مساعدة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| pünktlich | في الميعاد | pünktlich kommen |\n| freundlich | ودود | freundlich grüßen |\n| privat | شخصي | private Probleme |\n| geschäftlich | رسمي | der geschäftliche Teil |\n| ruhig | هادي | ruhig wirken |\n| professionell | احترافي | professionell wirken |\n| offen | منفتح | offen bleiben |\n| wichtig | مهم | eine wichtige Regel |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die erste Woche (مؤنث، Nominativ ← -e)\n- der geschäftliche Teil (مذكر، Nominativ ← -e)\n- die private Meinung (مؤنث، Akkusativ ← -e)\n- in der neuen Firma (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الكاملة.\n- ein guter Tipp (مذكر، Nominativ ← -er)\n- ein offenes Gespräch (محايد، Nominativ ← -es)\n- eine ruhige Stimme (مؤنث، Nominativ ← -e)\n- einen neuen Kollegen (مذكر، Akkusativ ← -en)\n\n**3. بعد kein وضمائر الملكية:** نفس نهايات *ein*.\n- keine private Frage (مؤنث، Akkusativ ← -e)\n- seine eigene Meinung (مؤنث، Akkusativ ← -e)\n- ihren ersten Termin (مذكر، Akkusativ ← -en)\n\n**4. المقارنة:** بنستخدمها لما نتكلم عن الانطباع أو الأسلوب.\n- ruhig ← ruhiger ← am ruhigsten\n- Sie wirkt ruhiger als ihr Kollege. (هي بتبان أهدى من زميلها)\n- Das war der professionellste Auftritt des Teams. (ده كان أكثر ظهور احترافي للفريق)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Imperativ\nالأمر في الألماني ليه تلات صور: مع *du*، ومع *ihr*، ومع *Sie*. ومع *Sie* بنقلب الفعل والفاعل، ومع *du* بنشيل *-st*.\n- Komm pünktlich! — تعالى في الميعاد. (du)\n- Grüß die Kollegen! — سلّم على الزمايل. (du)\n- Kommt pünktlich! — تعالوا في الميعاد. (ihr)\n- Kommen Sie bitte pünktlich! — من فضلكم تعالوا في الميعاد. (Sie)\n- Hören Sie zuerst zu! — اسمع الأول. (Sie)\n**Hinweis:** الأفعال القوية بتغيّر حرفها مع *du*: *nehmen → Nimm!*, *geben → Gib!*, *essen → Iss!*\n\n##### B. Ratschläge mit sollte\nعشان ننصح بأدب، بنستخدم *sollte* (من sollen في Konjunktiv II). التصريف: ich sollte, du solltest, er/sie/es sollte, wir sollten, ihr solltet, sie/Sie sollten.\n- Du solltest pünktlich kommen. — المفروض تيجي في الميعاد.\n- Sie sollte zuerst zuhören. — المفروض تسمع الأول.\n- Ihr solltet nicht über Politik reden. — المفروض ماتتكلموش في السياسة.\n- Man sollte die Kollegen immer grüßen. — الواحد المفروض يسلّم على الزمايل دايمًا.\n**Hinweis:** *soll* أقوى وأقرب للأمر، و*sollte* أنعم وأقرب للنصيحة.\n\n##### C. man + Verb\n*man* ضمير عام معناه «الواحد / الناس»، والفعل معاه بيبقى في صيغة *er/sie/es*.\n- Man sollte im Büro leise sprechen. — الواحد المفروض يتكلم بهدوء في المكتب.\n- In Deutschland grüßt man die Kollegen jeden Morgen. — في ألمانيا الواحد بيسلّم على الزمايل كل صباح.\n- Hier darf man nicht rauchen. — هنا ممنوع التدخين.\n- Wie sagt man das auf Deutsch? — الواحد بيقول ده بالألماني إزاي؟\n**Hinweis:** *man* مش بتيجي في الجمع، والفعل معاها دايمًا مفرد.\n\n##### D. Verben mit Präpositionen\nبعض الأفعال بتيجي مع حرف جر ثابت وحالة ثابتة: *reden über* + Akkusativ, *sich interessieren für* + Akkusativ, *achten auf* + Akkusativ, *beginnen mit* + Dativ.\n- Wir reden über das Projekt. — إحنا بنتكلم عن المشروع.\n- Sie interessiert sich für Sprachen. — هي مهتمة باللغات.\n- Achte auf die Regeln! — خد بالك من القواعد.\n- Er beginnt mit dem Bericht. — هو بيبدأ بالتقرير.\n**Hinweis:** لو الحاجة ضمير، بنستخدم *da-* + حرف الجر: *darüber, dafür, damit*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| jemanden grüßen | يسلّم على حد |\n| jemandem die Hand geben | يدّي حد إيده |\n| du oder Sie sagen | يقول «إنت» ولا «حضرتك» |\n| Hierarchien beachten | يحترم التسلسل الإداري |\n| zu Terminen pünktlich kommen | ييجي المواعيد في وقتها |\n| Beim Smalltalk sollte man nicht über private Probleme reden. | في الدردشة الواحد مايتكلمش في مشاكل شخصية. |\n| Man sollte nicht über Krankheit, Politik und Religion reden. | الواحد مايتكلمش عن المرض والسياسة والدين. |\n| schnell mit dem geschäftlichen Teil beginnen | يبدأ بسرعة في الجزء الرسمي |\n| erst zuhören, dann reden | يسمع الأول وبعدها يتكلم |\n| Ich würde dir empfehlen, ... | أنا أنصحك إن ... |\n| Du solltest lieber ... | الأفضل إنك ... |\n| Es wäre besser, wenn ... | كان هيبقى أحسن لو ... |\n| Darf ich Ihnen einen Tipp geben? | ممكن أديك نصيحة؟ |\n| Vielen Dank für den Tipp. | شكرًا على النصيحة. |\n| Das ist ein guter Rat. | دي نصيحة كويسة. |\n| Man sollte immer erst zuhören. | الواحد المفروض يسمع الأول دايمًا. |\n| Ich habe noch eine Frage. | عندي سؤال كمان. |\n| Könnten Sie mir das noch einmal erklären? | ممكن تشرحلي ده تاني؟ |\n| Danke, das war sehr hilfreich. | شكرًا، ده كان مفيد جدًا. |\n| Ich frage lieber einen Kollegen. | أفضل أسأل زميل. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Yilmaz sucht eine neue Stelle in einer anderen Stadt.\nB. Eine erfahrene Kollegin gibt Frau Yilmaz Tipps für das Verhalten in den ersten Wochen im Büro.\nC. Frau Yilmaz erklärt der Kollegin, wie man Hierarchien in Deutschland ändert.\nD. Die Firma verbietet Smalltalk im Büro.\n\n##### Aufgabe 2: Detailfragen\n- Wann bekommt Frau Yilmaz die Tipps, und von wem?\n- Wie soll sie sich am Morgen verhalten?\n- Was ist in der Firma wichtig, wenn man ein Gespräch beginnt?\n- Über welche Themen sollte sie beim Smalltalk nicht reden?\n- Warum sollte sie zuerst zuhören?\n- Was kann man im Büro lernen, wenn man offen bleibt?\n\n##### Context Clues\n- **Hierarchie** – من السياق: ترتيب الناس في الشركة، مين رئيس مين.\n- **Smalltalk** – من السياق: كلام خفيف مش عن الشغل.\n- **wirkt** – من السياق: مش «بيشتغل»، لكن «بيبان» أو «بيدّي انطباع».\n- **beachten** – من السياق: يعني تاخد بالك وتحترم حاجة موجودة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was war dein erster Tag in einem neuen Job oder in einer neuen Klasse?\n- Wie begrüßt du Kollegen in deiner Kultur?\n- Sagst du zu Kollegen „du“ oder „Sie“?\n- Über welche Themen sprichst du nicht bei der Arbeit?\n- Was machst du, wenn ein Kollege dich um Rat bittet?\n- Welchen Tipp würdest du einem Menschen geben, der neu in deiner Firma anfängt?\n- Wie wichtig ist Pünktlichkeit in deinem Beruf?\n\n##### Sprechaufgabe\n**Deutsch:** Gib einem Freund oder einer Freundin in 1–2 Minuten fünf Tipps für die ersten Wochen in einem neuen Büro. Benutze den Imperativ, *sollte* und *man*, und erkläre zu jedem Tipp kurz, warum er wichtig ist.\n\n**بالعربية:** ادّي لصاحبك في دقيقة إلى دقيقتين خمس نصائح لأول أسابيع في مكتب جديد. استخدم صيغة الأمر، و*sollte*، و*man*، واشرح لكل نصيحة باختصار ليه هي مهمة.\n\n##### Hilfreiche Sätze\n- Du solltest unbedingt ...\n- Komm immer pünktlich, weil ...\n- Man sollte nicht über ... reden.\n- Erst zuhören, dann reden.\n- Es ist wichtig, die Kollegen zu grüßen.\n- Ich würde dir empfehlen, ...\n- Das hat mir am Anfang sehr geholfen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Tipp“?",
+          "options": [
+            "النصيحة",
+            "الرسالة",
+            "السؤال",
+            "الحد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "النصيحة"
+        },
+        {
+          "questionDe": "Was bedeutet „grüßen“?",
+          "options": [
+            "يشرح",
+            "يسلّم على",
+            "ينصح",
+            "يبدأ"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يسلّم على"
+        },
+        {
+          "questionDe": "Was bedeutet „zuhören“?",
+          "options": [
+            "يسمع",
+            "يتكلم",
+            "يسأل",
+            "يرد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يسمع"
+        },
+        {
+          "questionDe": "„Meine Chefin ___ jeden Morgen pünktlich kommen.“ (Konjugation: sie, Singular)",
+          "options": [
+            "sollst",
+            "sollen",
+            "soll",
+            "solltet"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "sollst"
+        },
+        {
+          "questionDe": "„Du ___ zuerst zuhören.“ (Ratschlag an eine Person, die du duzt)",
+          "options": [
+            "soll",
+            "solltest",
+            "sollte",
+            "solltet"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "solltest"
+        },
+        {
+          "questionDe": "„In Deutschland ___ man die Kollegen jeden Morgen.“",
+          "options": [
+            "grüßt",
+            "grüßen",
+            "grüße",
+            "gegrüßt"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "grüßt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie sollte nicht über private Probleme reden.",
+            "Sie sollte nicht reden über private Probleme.",
+            "Sie nicht sollte über private Probleme reden.",
+            "Sie sollte über private Probleme nicht reden nicht."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie sollte nicht über private Probleme reden."
+        },
+        {
+          "questionDe": "„Er interessiert sich ___ Sprachen.“",
+          "options": [
+            "an",
+            "auf",
+            "für",
+            "über"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "für"
+        },
+        {
+          "questionDe": "„___ Sie bitte pünktlich!“ (formeller Imperativ)",
+          "options": [
+            "Komm",
+            "Kommt",
+            "Kommen",
+            "Kommen Sie"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Kommen Sie"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Erst zuhören, dann reden.",
+            "Erst zuhören, dann zu reden.",
+            "Erst hören zu, dann reden.",
+            "Erst zuhört, dann redet."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Erst zuhören, dann reden."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-10",
+    "subDe": "Tipps fürs Büro",
+    "subAr": ""
+  }
+}

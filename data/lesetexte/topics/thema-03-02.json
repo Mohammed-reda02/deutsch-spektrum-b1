@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-02",
+  "titleDe": "Gegenstände (Auswahl)",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "alles-hat-seinen-platz",
+      "titleDe": "Alles hat seinen Platz",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Montag kommt Frau Özdemir zum ersten Mal in ihr neues Büro und sucht ihren Platz. Auf dem Tisch steht ein Drucker, daneben liegen ein Kalender und ein Stift. Der Stuhl ist kaputt, deshalb holt sie aus dem Schrank einen neuen. Ihre Kollegin bringt eine Tasse Kaffee und legt ein Lehrbuch auf den Tisch. In der Tasche hat sie kein Handy, aber eine Brille und ein Bild von ihrer Familie. Am Abend sagt sie, dass ein Büro erst dann ein Arbeitsplatz wird, wenn jeder Gegenstand seinen Platz hat.",
+          "ar": "يوم الاثنين تدخل السيدة أوزدمير مكتبها الجديد لأول مرة وتبحث عن مكانها. على الطاولة تقف طابعة، وبجانبها كالندر وقلم. الكرسي مكسور، لذلك تُخرج من الخزانة كرسيًا جديدًا. زميلتها تحضر كوب قهوة وتضع كتابًا دراسيًا على الطاولة. في الحقيبة ليس معها هاتف، لكن معها نظارة وصورة لعائلتها. وفي المساء تقول إن المكتب لا يصبح مكان عمل إلا عندما يكون لكل شيء مكانه."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Montag kommt Frau Özdemir zum ersten Mal in ihr neues Büro und sucht ihren Platz.",
+          "translationAr": "يوم الاثنين تدخل السيدة أوزدمير مكتبها الجديد لأول مرة وتبحث عن مكانها.",
+          "keyItems": [
+            "يوم الاتنين السيدة أوزدمير بتيجي أول مرة مكتبها الجديد وبتدوّر على مكانها.",
+            "zum ersten Mal = zu + dem، ومعناها «أول مرة».",
+            "ihr neues Büro: بعد in حركة (Wohin?) فبتاخد Akkusativ، والصفة بتاخد -es.",
+            "kommt جه في المكان التاني لأن الجملة بدأت بالزمن."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Dienstag kommt Herr Klein zum ersten Mal in sein neues Büro und sucht seinen Platz.",
+              "ar": "يوم التلات السيد كلاين بييجي أول مرة مكتبه الجديد ويدوّر على مكانه.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag kommt Sara zum ersten Mal in ihre neue Wohnung und sucht ihren Schlüssel.",
+              "ar": "يوم الجمعة سارة بتيجي أول مرة شقتها الجديدة وتدوّر على مفتاحها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Auf dem Tisch steht ein Drucker, daneben liegen ein Kalender und ein Stift.",
+          "translationAr": "على الطاولة تقف طابعة، وبجانبها كالندر وقلم.",
+          "keyItems": [
+            "على الطرابيزة واقفة طابعة، وجنبها ممدود كالندر وقلم.",
+            "steht بنستخدمها مع حاجة واقفة، وliegen مع حاجة ممدودة على سطح.",
+            "auf dem Tisch مكان ثابت، فبتاخد Dativ.",
+            "ein Drucker / ein Kalender / ein Stift التلاتة مذكر، يعني بيسألوا der."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf dem Regal steht ein Computer, daneben liegen ein Heft und ein Stift.",
+              "ar": "على الرف واقف كمبيوتر، وجنبه كشكول وقلم.",
+              "focus": ""
+            },
+            {
+              "de": "Auf dem Boden steht eine Tasche, daneben liegen eine Zeitung und eine Brille.",
+              "ar": "على الأرض واقفة شنطة، وجنبها جورنال ونضارة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Der Stuhl ist kaputt, deshalb holt sie aus dem Schrank einen neuen.",
+          "translationAr": "الكرسي مكسور، لذلك تُخرج من الخزانة كرسيًا جديدًا.",
+          "keyItems": [
+            "الكرسي مكسور، عشان كده هي بتجيب واحد جديد من الدولاب.",
+            "deshalb بتقلب ترتيب الجملة اللي بعدها: الفعل بييجي على طول بعدها.",
+            "aus dem Schrank: aus بتاخد Dativ دايمًا.",
+            "einen neuen: صفة لوحدها في Akkusativ مذكر، والاسم مش متكرر لأننا فاهمينه."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Lampe ist kaputt, deshalb holt er aus dem Keller eine neue.",
+              "ar": "اللمبة بايظة، عشان كده هو بيجيب واحدة جديدة من القبو.",
+              "focus": ""
+            },
+            {
+              "de": "Der Drucker ist alt, deshalb holt sie aus dem Lager einen neuen.",
+              "ar": "الطابعة قديمة، عشان كده هي بتجيب واحدة جديدة من المخزن.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ihre Kollegin bringt eine Tasse Kaffee und legt ein Lehrbuch auf den Tisch.",
+          "translationAr": "زميلتها تحضر كوب قهوة وتضع كتابًا دراسيًا على الطاولة.",
+          "keyItems": [
+            "زميلتها بتيجي بكوباية قهوة وبتحدّف كتاب على الطرابيزة.",
+            "ihre Kollegin: ihre بترجع على Frau Özdemir.",
+            "legt ... auf den Tisch حركة، فبتاخد Akkusativ مش Dativ.",
+            "eine Tasse Kaffee: الكمية الأول وبعدها المادة، والمادة مش بتاخد أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Kollege bringt eine Flasche Wasser und legt ein Formular auf den Tisch.",
+              "ar": "زميله بيجيب إزازة ميه وبيحدّف استمارة على الطرابيزة.",
+              "focus": ""
+            },
+            {
+              "de": "Ihre Assistentin bringt eine Tasse Tee und legt eine Zeitung auf den Stuhl.",
+              "ar": "مساعدتها بتيجي بكوباية شاي وبتحط جورنال على الكرسي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "In der Tasche hat sie kein Handy, aber eine Brille und ein Bild von ihrer Familie.",
+          "translationAr": "في الحقيبة ليس معها هاتف، لكن معها نظارة وصورة لعائلتها.",
+          "keyItems": [
+            "في الشنطة معندهاش موبايل، بس نضارة وصورة عيلتها.",
+            "kein بتنفي الاسم وبتاخد نفس نهايات ein.",
+            "الجملة بدأت بـIn der Tasche، فالفعل hat جه بعدها على طول.",
+            "von ihrer Familie: von بتاخد Dativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Rucksack hat er kein Portemonnaie, aber einen Kalender und ein Buch von seinem Lehrer.",
+              "ar": "في الشنطة معندوش محفظة، بس كالندر وكتاب من مدرّسه.",
+              "focus": ""
+            },
+            {
+              "de": "In der Schublade hat sie keinen Stift, aber eine Schere und ein Foto von ihrem Bruder.",
+              "ar": "في الدرج معندهاش قلم، بس مقص وصورة من أخوها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend sagt sie, dass ein Büro erst dann ein Arbeitsplatz wird, wenn jeder Gegenstand seinen Platz hat.",
+          "translationAr": "وفي المساء تقول إن المكتب لا يصبح مكان عمل إلا عندما يكون لكل شيء مكانه.",
+          "keyItems": [
+            "بالليل بتقول إن المكتب مايبقاش مكان شغل غير لما كل حاجة يبقى ليها مكانها.",
+            "erst dann ... wenn تركيب معناه «مش قبل ما…».",
+            "جملتين ثانوية ورا بعض: واحدة بـdass وواحدة بـwenn، والفعل في الآخر في الاتنين.",
+            "seinen Platz: ضمير ملكية في Akkusativ مذكر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend sagt er, dass eine Wohnung erst dann ein Zuhause wird, wenn jeder Mensch seinen Platz hat.",
+              "ar": "بالليل بيقول إن الشقة ما تبقاش بيت غير لما كل واحد يبقى له مكانه.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende sagt die Chefin, dass ein Team erst dann gut arbeitet, wenn jeder Kollege seine Aufgabe kennt.",
+              "ar": "في الآخر المديرة بتقول إن الفريق ما يشتغلش كويس غير لما كل زميل يعرف مهمته.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Gegenstand — الشيء / الغرض\n- **Synonyme:** Ding, Sache\n- **Beispiel:** Jeder Gegenstand hat seinen Platz.\n\n##### der Arbeitsplatz — مكان العمل\n- **Erklärung:** der Platz, an dem jemand arbeitet\n- **Beispiel:** Ein Büro wird erst dann ein Arbeitsplatz.\n\n##### der Schrank — الدولاب / الخزانة\n- **Erklärung:** ein Möbelstück mit Türen zum Aufbewahren\n- **Beispiel:** Sie holt aus dem Schrank einen neuen Stuhl.\n\n##### kaputt — بايظ / مكسور\n- **Synonyme:** defekt, nicht mehr ganz\n- **Beispiel:** Der Stuhl ist kaputt.\n\n##### holen — يجيب\n- **Synonyme:** besorgen, herbeiholen\n- **Beispiel:** Deshalb holt sie aus dem Schrank einen neuen.\n\n##### legen — يحط (حاجة ممدودة)\n- **Erklärung:** etwas flach irgendwohin tun\n- **Beispiel:** Die Kollegin legt ein Lehrbuch auf den Tisch.\n\n##### liegen — ممدود / موجود\n- **Erklärung:** flach an einem Ort sein\n- **Beispiel:** Daneben liegen ein Kalender und ein Stift.\n\n##### stehen — واقف / موجود\n- **Erklärung:** an einem Ort sein, aufrecht\n- **Beispiel:** Auf dem Tisch steht ein Drucker.\n\n##### daneben — جنبه\n- **Erklärung:** direkt an der Seite von etwas\n- **Beispiel:** Daneben liegen ein Kalender und ein Stift.\n\n##### der Stift — القلم\n- **Synonyme:** Kugelschreiber, Schreiber\n- **Beispiel:** Neben dem Drucker liegt ein Stift.\n\n##### das Lehrbuch — الكتاب الدراسي\n- **Erklärung:** ein Buch zum Lernen in einem Kurs\n- **Beispiel:** Die Kollegin legt ein Lehrbuch auf den Tisch.\n\n##### die Brille — النضارة\n- **Erklärung:** zwei Gläser, die man vor den Augen trägt\n- **Beispiel:** In der Tasche hat sie eine Brille.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Platz suchen | يدوّر على مكان |\n| am Tisch sitzen | يقعد على الطاولة |\n| eine Tasse Kaffee bringen | يجيب كوباية قهوة |\n| die Brille tragen | يلبس النضارة |\n| auf die Uhr schauen | يبص على الساعة |\n| die Zeitung lesen | يقرأ الجورنال |\n| Kaffee mit der Kaffeemaschine machen | يعمل قهوة بماكينة القهوة |\n| das Handy mitnehmen | ياخد الموبايل معاه |\n| ein Bild aufhängen | يعلّق صورة |\n| das Medikament nehmen | ياخد الدوا |\n| am Telefon sprechen | يتكلم في التليفون |\n| einen Regenschirm mitnehmen | ياخد شمسية معاه |\n| den Drucker reparieren | يصلّح الطابعة |\n| ein Lehrbuch aufschlagen | يفتح كتاب |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| neu | جديد | ein neues Büro |\n| kaputt | مكسور | der Stuhl ist kaputt |\n| alt | قديم | der Drucker ist alt |\n| erst | الأول | zum ersten Mal |\n| jeder | كل | jeder Gegenstand |\n| praktisch | عملي | ein praktischer Tisch |\n| klein | صغير | eine kleine Tasse |\n| voll | مليان | eine volle Tasche |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der neue Drucker (مذكر، Nominativ ← -e)\n- das neue Büro (محايد، Nominativ ← -e)\n- die neue Tasse (مؤنث، Nominativ ← -e)\n- den neuen Stuhl (مذكر، Akkusativ ← -en)\n- in dem kleinen Schrank (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش قادرة تشيلها.\n- ein neuer Drucker (مذكر، Nominativ ← -er)\n- ein neues Büro (محايد، Nominativ ← -es)\n- eine neue Tasche (مؤنث، Nominativ ← -e)\n- einen neuen Stuhl (مذكر، Akkusativ ← -en)\n\n**3. بعد ضمير الملكية (mein, dein, sein, ihr, unser) وبعد kein:** نفس نهايات *ein* بالظبط.\n- mein neuer Kalender (مذكر، Nominativ ← -er)\n- ihr neues Büro (محايد، Akkusativ ← -es)\n- keine kleine Tasche (مؤنث، Akkusativ ← -e)\n- seinen alten Computer (مذكر، Akkusativ ← -en)\n\n**4. بدون أداة (الجمع):** الصفة بتاخد النهاية القوية، والجمع في Nominativ وAkkusativ بياخد -e.\n- neue Stühle (جمع، Nominativ ← -e)\n- kleine Tassen (جمع، Akkusativ ← -e)\n- viele wichtige Gegenstände (جمع، Akkusativ ← -e)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Genus und bestimmter Artikel\nكل اسم في الألماني ليه جنس: مذكر (der)، مؤنث (die)، محايد (das). الجنس مش دايمًا منطقي، وبنتعلمه مع الكلمة نفسها. فيه علامات بتساعد: النهايات *-er, -ling, -ismus* غالبًا مذكر، والنهايات *-ung, -heit, -keit, -schaft, -e* غالبًا مؤنث، والنهايات *-chen, -lein, -ment* غالبًا محايد.\n- der Drucker, der Kalender, der Stift — مذكر\n- die Tasche, die Zeitung, die Uhr — مؤنث\n- das Handy, das Bild, das Telefon — محايد\n**Hinweis:** الأسماء اللي جاية من فعل (das Essen, das Telefon) غالبًا محايد، واللي جاية من صفة (das Neue) محايد برضه.\n\n##### B. Unbestimmter Artikel und Negativartikel\n*ein* للمفرد المذكر والمحايد، *eine* للمؤنث. وللنفي بنستخدم *kein* بنفس النهايات: kein / keine / keinen.\n- Das ist ein Drucker. — دي طابعة.\n- Das ist eine Tasche. — دي شنطة.\n- Das ist kein Handy. — ده مش موبايل.\n- Ich habe keinen Stift. — معنديش قلم. (Akkusativ مذكر ← keinen)\n**Hinweis:** *nicht* بتنفي الفعل أو الصفة، و*kein* بتنفي الاسم: *Das ist nicht mein Stuhl.* لكن *Ich habe keinen Stuhl.*\n\n##### C. Possessivartikel\nضمائر الملكية: mein, dein, sein (بتاعه هو), ihr (بتاعها هي)، unser, euer, ihr (بتاعهم). وكلها بتاخد نهايات زي *ein*.\n- mein Kalender, meine Tasche, mein Handy\n- sein Büro, ihre Kollegin\n- unseren neuen Tisch\n**Hinweis:** *ihr* ليها معنيين: «بتاعها» و«بتاعهم». الفرق بيبان من السياق ومن تصريف الفعل.\n\n##### D. Wo? oder Wohin?: Dativ oder Akkusativ\nلو بنقول فين الحاجة موجودة (Wo?) بنستخدم Dativ: auf dem Tisch, in der Tasche, im Schrank. ولو بنقول رايحة فين (Wohin?) بنستخدم Akkusativ: auf den Tisch, in die Tasche, in den Schrank.\n- Der Drucker steht auf dem Tisch. — الطابعة على الطاولة. (Wo? ← Dativ)\n- Sie legt das Buch auf den Tisch. — هي بتحط الكتاب على الطاولة. (Wohin? ← Akkusativ)\n- Die Brille ist in der Tasche. — النضارة في الشنطة. (Wo? ← Dativ)\n- Er legt die Brille in die Tasche. — هو بيحط النضارة في الشنطة. (Wohin? ← Akkusativ)\n**Hinweis:** *im* = in + dem، و*am* = an + dem، و*ins* = in + das، و*ans* = an + das."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| der Drucker, ein Drucker, mein Drucker | الطابعة (مذكر) |\n| der Stuhl, ein Stuhl, mein Stuhl | الكرسي (مذكر) |\n| der Tisch, ein Tisch, mein Tisch | الطاولة (مذكر) |\n| der Kalender, ein Kalender, mein Kalender | الكالندر (مذكر) |\n| der Stift, ein Stift, mein Stift | القلم (مذكر) |\n| der Regenschirm, ein Regenschirm | الشمسية (مذكر) |\n| die Tasche, eine Tasche, meine Tasche | الشنطة (مؤنث) |\n| die Tasse, eine Tasse, meine Tasse | الكوباية (مؤنث) |\n| die Brille, eine Brille, meine Brille | النضارة (مؤنث) |\n| die Uhr, eine Uhr, meine Uhr | الساعة (مؤنث) |\n| die Zeitung, eine Zeitung, meine Zeitung | الجورنال (مؤنث) |\n| die Kaffeemaschine, eine Kaffeemaschine | ماكينة القهوة (مؤنث) |\n| das Auto, ein Auto, mein Auto | العربية (محايد) |\n| das Handy, ein Handy, mein Handy | الموبايل (محايد) |\n| das Lehrbuch, ein Lehrbuch | الكتاب الدراسي (محايد) |\n| das Bild, ein Bild, mein Bild | الصورة (محايد) |\n| das Medikament, ein Medikament | الدوا (محايد) |\n| das Telefon, ein Telefon | التليفون (محايد) |\n| Wo ist mein Stift? | فين قلمي؟ |\n| Das ist nicht mein Platz. | ده مش مكاني. |\n| Haben Sie einen Stift für mich? | عندك قلم ليّ؟ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Özdemir kauft neue Möbel für ihre Wohnung.\nB. Frau Özdemir richtet ihren neuen Arbeitsplatz ein und lernt dabei ihre Kollegin kennen.\nC. Frau Özdemir repariert den Drucker in ihrem Büro selbst.\nD. Frau Özdemir sucht einen neuen Job, weil der Stuhl kaputt ist.\n\n##### Aufgabe 2: Detailfragen\n- Wann kommt Frau Özdemir zum ersten Mal in ihr neues Büro?\n- Was steht auf dem Tisch, und was liegt daneben?\n- Warum holt sie einen neuen Stuhl aus dem Schrank?\n- Was bringt ihre Kollegin mit?\n- Was hat sie in der Tasche, und was hat sie nicht?\n- Was sagt Frau Özdemir am Abend über ein Büro?\n\n##### Context Clues\n- **kaputt** – من السياق: وصف لكرسي مش ممكن نقعد عليه، فمعناها مكسور.\n- **holt** – من السياق: فعل بيتعمل مع حاجة بنجيبها من مكان تاني.\n- **daneben** – من السياق: كلمة مكان معناها «جنب الحاجة اللي اتكلمنا عنها».\n- **Gegenstand** – من السياق: كلمة عامة لأي حاجة ملموسة في المكتب."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Gegenstände liegen jetzt auf deinem Tisch?\n- Was hast du immer in deiner Tasche?\n- Welchen Gegenstand im Büro brauchst du jeden Tag?\n- Hast du einen Lieblingsstift oder ein Lieblingsbuch?\n- Was machst du, wenn dein Handy oder dein Computer kaputt ist?\n- Wie ordnest du deine Sachen zu Hause?\n- Welchen Gegenstand möchtest du kaufen, und warum?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten deinen Arbeitsplatz oder deinen Schreibtisch. Sag, welche Gegenstände dort sind, wo sie stehen oder liegen und welchen Gegenstand du am wichtigsten findest. Benutze mindestens fünf Nomen mit Artikel und drei Präpositionen mit Dativ.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين مكان شغلك أو مكتبك. قول إيه الحاجات اللي فيه، وواقفة أو ممدودة فين، وأنهي حاجة أهم واحدة عندك. استخدم خمس أسماء على الأقل مع أداة التعريف، وتلات حروف جر بتاخد Dativ.\n\n##### Hilfreiche Sätze\n- Auf meinem Tisch steht / liegt ...\n- In meiner Tasche habe ich immer ...\n- Ich brauche jeden Tag ...\n- Der / Die / Das ... ist mir am wichtigsten.\n- Ohne meinen Kalender kann ich nicht arbeiten.\n- Wenn etwas kaputt ist, ...\n- Am liebsten arbeite ich mit ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Stuhl“?",
+          "options": [
+            "الطاولة",
+            "الكرسي",
+            "النضارة",
+            "الرف"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الكرسي"
+        },
+        {
+          "questionDe": "Was bedeutet „die Zeitung“?",
+          "options": [
+            "الجورنال",
+            "الساعة",
+            "الشنطة",
+            "الطابعة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الجورنال"
+        },
+        {
+          "questionDe": "Was bedeutet „das Handy“?",
+          "options": [
+            "التليفون الأرضي",
+            "الموبايل",
+            "الكمبيوتر",
+            "الكتاب"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الموبايل"
+        },
+        {
+          "questionDe": "„Auf dem Tisch steht ___ Drucker.“",
+          "options": [
+            "eine",
+            "ein",
+            "einen",
+            "einem"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ein"
+        },
+        {
+          "questionDe": "„Sie legt das Buch auf ___ Tisch.“",
+          "options": [
+            "dem",
+            "der",
+            "den",
+            "des"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "den"
+        },
+        {
+          "questionDe": "„Ich habe ___ Stift.“ (Negation)",
+          "options": [
+            "nicht",
+            "kein",
+            "keinen",
+            "keiner"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "keinen"
+        },
+        {
+          "questionDe": "Welches Nomen ist feminin?",
+          "options": [
+            "der Kalender",
+            "das Bild",
+            "die Brille",
+            "der Stift"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "die Brille"
+        },
+        {
+          "questionDe": "„Der Stuhl ist kaputt, ___ holt sie einen neuen.“",
+          "options": [
+            "weil",
+            "deshalb",
+            "dass",
+            "ob"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "deshalb"
+        },
+        {
+          "questionDe": "„___ Kollegin bringt eine Tasse Kaffee.“ (die Kollegin von Frau Özdemir)",
+          "options": [
+            "Sein",
+            "Ihre",
+            "Ihr",
+            "Ihres"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Ihre"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Brille ist in die Tasche.",
+            "Die Brille ist in der Tasche.",
+            "Die Brille ist in dem Tasche.",
+            "Die Brille ist auf der Tasche."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Die Brille ist in der Tasche."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-02",
+    "subDe": "Gegenstände (Auswahl)",
+    "subAr": ""
+  }
+}

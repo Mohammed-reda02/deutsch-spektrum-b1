@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-02-04",
+  "titleDe": "Hochzeit und Familie",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-antrag-am-fluss",
+      "titleDe": "Der Antrag am Fluss",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Jonas im Frühling mit seiner Freundin Mira am Fluss spazieren ging, machte er ihr plötzlich einen Heiratsantrag. Mira sagte Ja, und die beiden beschlossen, im Sommer auf dem Standesamt zu heiraten. Die Trauung war klein, denn die jungen Leute wollten keine große Feier und luden nur die engsten Verwandten ein. Nach dem Standesamt schnitt das Brautpaar im Garten der Eltern eine große Hochzeitstorte an. Mira und Jonas wohnen seit drei Jahren zusammen, aber viele ihrer Freunde heiraten erst später, weil das Heiratsalter in Deutschland steigt. Obwohl die Scheidungsquote hoch ist, glauben beide, dass ihre Ehe halten wird, weil sie aus Liebe geheiratet haben.",
+          "ar": "لما خرج يوناس في الربيع يتمشى مع صاحبته ميرا على النهر، فاجأها وطلب إيدها للجواز. ميرا قالتله أيوة، والاتنين قرروا يتجوزوا في الصيف في مكتب الأحوال المدنية. الفرح كان صغير، لأن الشباب ماكانوش عايزين حفلة كبيرة وعزموا الأقارب الأقرب بس. وبعد مكتب الأحوال، العروسين قطّعوا تورتة فرح كبيرة في جنينة أهلهم. ميرا ويوناس عايشين مع بعض من تلات سنين، لكن كتير من أصحابهم بيتجوزوا بعدين، لأن سن الجواز في ألمانيا بيزيد. ورغم إن نسبة الطلاق عالية، الاتنين مصدقين إن جوزتهم هتكمل، لأنهم اتجوزوا عن حب."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Jonas im Frühling mit seiner Freundin Mira am Fluss spazieren ging, machte er ihr plötzlich einen Heiratsantrag.",
+          "translationAr": "لما خرج يوناس في الربيع يتمشى مع صاحبته ميرا على النهر، فاجأها وطلب إيدها للجواز.",
+          "keyItems": [
+            "في يوم من أيام الربيع، وقت المشي على النهر، يوناس طلب إيد ميرا من غير مقدمات.",
+            "als للحكاية اللي حصلت مرة واحدة في الماضي، والفعل بيروح لآخر الجملة.",
+            "spazieren ging: الفعل spazieren مصدر جاي قبل الفعل المصرّف في الآخر.",
+            "machte er ihr einen Heiratsantrag: الشخص اللي بياخد الطلب في الداتيف (ihr)، والطلب نفسه في الأكوزاتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Karim im Winter mit seiner Freundin Sara am See spazieren ging, machte er ihr plötzlich einen Heiratsantrag.",
+              "ar": "لما خرج كريم في الشتا يتمشى مع صاحبته سارة على البحيرة، فاجأها وطلب إيدها.",
+              "focus": ""
+            },
+            {
+              "de": "Als Lena im Herbst mit ihrem Freund Tom im Park spazieren ging, machte sie ihm plötzlich einen Vorschlag.",
+              "ar": "لما خرجت لينا في الخريف تتمشى مع صاحبها توم في الجنينة، فاجأته باقتراح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Mira sagte Ja, und die beiden beschlossen, im Sommer auf dem Standesamt zu heiraten.",
+          "translationAr": "ميرا قالتله أيوة، والاتنين قرروا يتجوزوا في الصيف في مكتب الأحوال المدنية.",
+          "keyItems": [
+            "الموافقة حصلت، وبعدها قرار واضح: الفرح في الصيف، ورسمي في مكتب الأحوال.",
+            "Ja sagen تعبير معناه «يوافق»، مش مجرد كلمة.",
+            "beschlossen, ... zu heiraten: الفعل beschließen بياخد zu + مصدر في الآخر.",
+            "auf dem Standesamt داتيف، لأن الجواز بيحصل في المكان (Wo?)."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara sagte Ja, und die beiden beschlossen, im Herbst in einer kleinen Kirche zu heiraten.",
+              "ar": "سارة قالت أيوة، والاتنين قرروا يتجوزوا في الخريف في كنيسة صغيرة.",
+              "focus": ""
+            },
+            {
+              "de": "Tom sagte Ja, und die beiden beschlossen, im nächsten Jahr in Berlin zusammenzuziehen.",
+              "ar": "توم قال أيوة، والاتنين قرروا يسكنوا مع بعض في برلين السنة الجاية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Trauung war klein, denn die jungen Leute wollten keine große Feier und luden nur die engsten Verwandten ein.",
+          "translationAr": "الفرح كان صغير، لأن الشباب ماكانوش عايزين حفلة كبيرة وعزموا الأقارب الأقرب بس.",
+          "keyItems": [
+            "الفرح كان بسيط، والسبب إنهم ما حبّوش الحفلات الكبيرة، فعزموا القرايب القريبين بس.",
+            "denn بتحط السبب، وبعدها الترتيب العادي: فاعل + فعل.",
+            "luden ... ein: einladen فعل بادئته بتنفصل، وein في آخر الجملة.",
+            "die engsten Verwandten: صفة في أعلى درجة (Superlativ) مع الجمع، وبتاخد -en بعد أداة التعريف."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Feier war ruhig, denn die jungen Leute wollten keine laute Musik und luden nur die besten Freunde ein.",
+              "ar": "الحفلة كانت هادية، لأن الشباب ماكانوش عايزين موسيقى عالية وعزموا أعز الأصحاب بس.",
+              "focus": ""
+            },
+            {
+              "de": "Der Abschied war kurz, denn die Familie wollte keine langen Gespräche und lud nur die nächsten Nachbarn ein.",
+              "ar": "الوداع كان قصير، لأن العيلة ماكانتش عايزة كلام طويل وعزمت الجيران الأقرب بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Nach dem Standesamt schnitt das Brautpaar im Garten der Eltern eine große Hochzeitstorte an.",
+          "translationAr": "وبعد مكتب الأحوال، العروسين قطّعوا تورتة فرح كبيرة في جنينة أهلهم.",
+          "keyItems": [
+            "بعد الإجراءات الرسمية، العروسين عملوا حاجة حلوة في جنينة البيت: قطّعوا التورتة.",
+            "nach dem Standesamt داتيف، و nach بتاخد الداتيف دايمًا.",
+            "anschneiden فعل بادئته بتنفصل: schnitt في المكان التاني وan في الآخر.",
+            "im Garten der Eltern: im = in + dem، وder Eltern مضاف إليه في الجمع."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach der Trauung schnitt das Brautpaar im Hof des Restaurants eine kleine Torte an.",
+              "ar": "بعد الفرح، العروسين قطّعوا تورتة صغيرة في حوش المطعم.",
+              "focus": ""
+            },
+            {
+              "de": "Nach dem Essen schnitt die Familie im Wohnzimmer der Großmutter einen großen Kuchen an.",
+              "ar": "بعد الأكل، العيلة قطّعت كيكة كبيرة في صالة الجدة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Mira und Jonas wohnen seit drei Jahren zusammen, aber viele ihrer Freunde heiraten erst später, weil das Heiratsalter in Deutschland steigt.",
+          "translationAr": "ميرا ويوناس عايشين مع بعض من تلات سنين، لكن كتير من أصحابهم بيتجوزوا بعدين، لأن سن الجواز في ألمانيا بيزيد.",
+          "keyItems": [
+            "هما ساكنين مع بعض من تلات سنين، وأصحابهم بيتجوزوا متأخر، والسبب إن سن الجواز بقى بيكبر في ألمانيا.",
+            "zusammen wohnen بتيجي في الجملة كلمة zusammen في الآخر مع الفعل المصرّف.",
+            "erst später: erst بتقول «مش قبل كده»، وspäter بتقول «بعدين».",
+            "weil das Heiratsalter steigt: الفعل steigt في آخر الجملة الثانوية."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara und Ali wohnen seit zwei Jahren zusammen, aber viele ihrer Freunde heiraten erst später, weil die Mieten in der Stadt steigen.",
+              "ar": "سارة وعلي عايشين مع بعض من سنتين، لكن كتير من أصحابهم بيتجوزوا بعدين، لأن الإيجارات في المدينة بتزيد.",
+              "focus": ""
+            },
+            {
+              "de": "Lena und Tom leben seit einem Jahr zusammen, aber viele ihrer Kollegen heiraten erst später, weil die Ausbildung länger dauert.",
+              "ar": "لينا وتوم عايشين مع بعض من سنة، لكن كتير من زمايلهم بيتجوزوا بعدين، لأن التدريب بياخد وقت أطول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Obwohl die Scheidungsquote hoch ist, glauben beide, dass ihre Ehe halten wird, weil sie aus Liebe geheiratet haben.",
+          "translationAr": "ورغم إن نسبة الطلاق عالية، الاتنين مصدقين إن جوزتهم هتكمل، لأنهم اتجوزوا عن حب.",
+          "keyItems": [
+            "الأرقام مش مشجعة، لكنهم واثقين إن جوزتهم هتعيش، والسبب إن قرارهم كان عن حب.",
+            "obwohl بتفتح جملة تنازلية، والفعل في آخرها، وبعدها الجملة الرئيسية بتبدأ بالفعل.",
+            "glauben, dass ... جملة ثانوية، والفعل wird في الآخر مع المصدر halten.",
+            "aus Liebe تعبير ثابت معناه «عن حب»، وعكسه aus finanziellen Gründen."
+          ],
+          "newExamples": [
+            {
+              "de": "Obwohl die Wohnungen teuer sind, glauben beide, dass sie in der Stadt bleiben werden, weil ihre Arbeit dort ist.",
+              "ar": "ورغم إن الشقق غالية، الاتنين مصدقين إنهم هيفضلوا في المدينة، لأن شغلهم هناك.",
+              "focus": ""
+            },
+            {
+              "de": "Obwohl die Prüfung schwer ist, glaubt sie, dass sie bestehen wird, weil sie jeden Tag geübt hat.",
+              "ar": "ورغم إن الامتحان صعب، هي مصدقة إنها هتنجح، لأنها اتدربت كل يوم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Heiratsantrag — طلب الإيد للجواز\n- **Erklärung:** die Frage, ob jemand einen heiraten will\n- **Beispiel:** Jonas machte Mira am Fluss einen Heiratsantrag.\n\n##### heiraten — يتجوز\n- **Synonyme:** die Ehe schließen\n- **Beispiel:** Die beiden beschlossen, im Sommer zu heiraten.\n\n##### das Standesamt — مكتب الأحوال المدنية\n- **Erklärung:** das Amt, in dem eine Ehe offiziell geschlossen wird\n- **Beispiel:** Sie heiraten im Sommer auf dem Standesamt.\n\n##### die Trauung — مراسم الفرح\n- **Synonyme:** die Hochzeitszeremonie\n- **Beispiel:** Die Trauung war klein.\n\n##### der Verwandte — القريب\n- **Synonyme:** das Familienmitglied\n- **Beispiel:** Sie luden nur die engsten Verwandten ein.\n\n##### eng — قريب جدًا\n- **Erklärung:** hier: sehr nah in der Familie\n- **Beispiel:** Nur die engsten Verwandten waren bei der Trauung.\n\n##### das Brautpaar — العروسين\n- **Erklärung:** die Frau und der Mann am Tag ihrer Hochzeit\n- **Beispiel:** Das Brautpaar schnitt im Garten die Hochzeitstorte an.\n\n##### anschneiden — يقطّع التورتة\n- **Erklärung:** das erste Stück von einer Torte schneiden\n- **Beispiel:** Das Brautpaar schnitt eine große Hochzeitstorte an.\n\n##### beschließen — يقرر\n- **Synonyme:** entscheiden\n- **Beispiel:** Mira und Jonas beschlossen, auf dem Standesamt zu heiraten.\n\n##### plötzlich — فجأة\n- **Synonyme:** unerwartet, auf einmal\n- **Beispiel:** Plötzlich machte er ihr einen Heiratsantrag.\n\n##### spazieren gehen — يتمشى\n- **Synonyme:** einen Spaziergang machen\n- **Beispiel:** Er ging mit seiner Freundin am Fluss spazieren.\n\n##### das Heiratsalter — سن الجواز\n- **Erklärung:** wie alt Menschen sind, wenn sie heiraten\n- **Beispiel:** Das Heiratsalter in Deutschland steigt.\n\n##### die Scheidungsquote — نسبة الطلاق\n- **Erklärung:** der Anteil der Ehen, die geschieden werden\n- **Beispiel:** Die Scheidungsquote ist hoch.\n\n##### die Ehe — الجواز\n- **Erklärung:** die Verbindung von zwei Menschen, die verheiratet sind\n- **Beispiel:** Beide glauben, dass ihre Ehe halten wird.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Heiratsantrag machen | يطلب الإيد للجواز |\n| Ja sagen | يقول أيوة |\n| auf dem Standesamt heiraten | يتجوز في مكتب الأحوال |\n| jemanden zur Hochzeit einladen | يعزم حد على الفرح |\n| die Hochzeitstorte anschneiden | يقطّع تورتة الفرح |\n| zusammen feiern | يحتفلوا مع بعض |\n| zusammenleben | يعيشوا مع بعض |\n| aus Liebe heiraten | يتجوز عن حب |\n| aus finanziellen Gründen heiraten | يتجوز لأسباب مالية |\n| dem Brautpaar etwas schenken | يهدي العروسين حاجة |\n| dem Brautpaar gratulieren | يهنّي العروسين |\n| sich von jemandem scheiden lassen | يطلّق من حد |\n| das Heiratsalter steigt | سن الجواز بيزيد |\n| Die Ehen halten nicht. | الجوازات مبتكملش. |\n| ein alter Brauch sein | عادة قديمة |\n| verlobt sein | يكون خاطب |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| jung | صغير في السن | die jungen Leute |\n| eng | قريب جدًا | die engsten Verwandten |\n| groß | كبير | eine große Feier |\n| klein | صغير | eine kleine Trauung |\n| hoch | عالي | die Scheidungsquote ist hoch |\n| alt | قديم | ein alter Brauch |\n| finanziell | مالي | aus finanziellen Gründen |\n| glücklich | مبسوط | ein glückliches Paar |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، و*-en* في باقي الحالات.\n- die kleine Trauung (مؤنث، Nominativ ← -e)\n- der junge Mann (مذكر، Nominativ ← -e)\n- das große Fest (محايد، Nominativ ← -e)\n- im Garten der jungen Leute (جمع، Genitiv ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة الناقصة.\n- eine große Feier (مؤنث، Akkusativ ← -e)\n- ein alter Brauch (مذكر، Nominativ ← -er)\n- einen kleinen Antrag (مذكر، Akkusativ ← -en)\n- mit einem guten Freund (مذكر، Dativ ← -en)\n\n**3. بعد ضمير الملكية (mein / ihr / sein):** نفس قاعدة *ein*.\n- seine Freundin Mira (مؤنث، Akkusativ ← -e)\n- ihrer besten Freundin (مؤنث، Dativ ← -en)\n- ihren engsten Verwandten (جمع، Dativ ← -en)\n- ihre große Liebe (مؤنث، Akkusativ ← -e)\n\n**4. أعلى درجة (Superlativ):** بنستخدم *am* + *-sten* في مكان الظرف، أو الأداة التعريف + *-ste* قبل الاسم.\n- die engsten Verwandten (أقرب الأقارب)\n- am schönsten (أحلى حاجة)\n- Das war der schönste Tag in ihrem Leben. (كان أحلى يوم في حياتهم)\n- Sie feierten an ihrem größten Tag. (احتفلوا بأكبر يوم في حياتهم)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. als und wenn\n*als* للحاجة اللي حصلت مرة واحدة في الماضي، و*wenn* للتكرار أو للمستقبل أو للشرط. الاتنين بيروحوا بفعلهم لآخر الجملة.\n- Als Jonas mit Mira am Fluss spazieren ging, machte er ihr einen Antrag. — لما خرج يوناس مع ميرا على النهر، طلب إيدها (مرة واحدة).\n- Immer wenn sie am Fluss spazieren gingen, dachte er an diesen Tag. — كل مرة كانوا يتمشوا على النهر، كان يفتكر اليوم ده (تكرار).\n- Wenn wir im Sommer heiraten, laden wir alle Freunde ein. — لما نتجوز في الصيف، هعزم كل الأصحاب (مستقبل).\n**Hinweis:** الغلطة الشائعة هي استخدام *wenn* لحكاية ماضية مرة واحدة؛ الصح *als*.\n\n##### B. Infinitiv mit zu\nأفعال زي *beschließen, versuchen, vergessen, anfangen, hoffen* بتاخد *zu* + مصدر في آخر الجملة. وفي الأفعال المنفصلة، *zu* بتروح بين البادئة والفعل.\n- Sie beschlossen, im Sommer zu heiraten. — قرروا يتجوزوا في الصيف.\n- Er versucht, jeden Tag Deutsch zu lernen. — بيحاول يتعلم ألماني كل يوم.\n- Sie hoffen, bald eine Wohnung zu finden. — بيأملوا يلاقوا شقة قريب.\n- Er vergisst oft, die Karte einzuschicken. — كتير بينسى يبعت الكارت.\n**Hinweis:** مع الأفعال الناقصة مابنستخدمش *zu*: *Sie wollen heiraten* (مش *zu heiraten*).\n\n##### C. Konnektoren: denn, obwohl, aber\n*denn* بتحط السبب وبعدها ترتيب عادي، *obwohl* بتنازل وبعدها فعل في الآخر، *aber* بتربط جملتين متضادتين من غير تغيير الترتيب.\n- Die Trauung war klein, denn die Leute wollten keine große Feier. — الفرح كان صغير، لأنهم ماكانوش عايزين حفلة كبيرة.\n- Obwohl die Scheidungsquote hoch ist, glauben beide an ihre Ehe. — رغم إن نسبة الطلاق عالية، الاتنين مؤمنين بجوزتهم.\n- Die Feier war klein, aber sehr schön. — الحفلة كانت صغيرة، لكنها كانت حلوة جدًا.\n**Hinweis:** *denn* زي *weil* في المعنى، لكن *weil* بتبعتها جملة ثانوية والفعل في الآخر.\n\n##### D. Trennbare Verben\nأفعال زي *anschneiden, einladen, stattfinden, zusammenwohnen* بادئتها بتنفصل في الجملة الرئيسية: الجزء المصرّف في المكان التاني، والبادئة في آخر الجملة.\n- Das Brautpaar schnitt die Torte an. — العروسين قطّعوا التورتة.\n- Sie luden nur die engsten Verwandten ein. — عزموا الأقارب الأقرب بس.\n- Die Feier findet im Garten statt. — الحفلة في الجنينة.\n- Sie wohnen seit drei Jahren zusammen. — عايشين مع بعض من تلات سنين.\n**Hinweis:** في الجملة الثانوية الفعل بيرجع متصل: *..., weil sie nur die engsten Verwandten einluden.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Er hat ihr einen Heiratsantrag gemacht. | طلب إيدها للجواز. |\n| Sie hat Ja gesagt. | قالت أيوة. |\n| Wir heiraten im Sommer. | إحنا هنتجوز في الصيف. |\n| Die Trauung findet auf dem Standesamt statt. | مراسم الفرح في مكتب الأحوال. |\n| Wir möchten euch zur Hochzeit einladen. | نفسنا نعزمكم على الفرح. |\n| Herzlichen Glückwunsch zur Hochzeit! | ألف مبروك الجواز! |\n| Alles Gute für euch beide! | كل الخير ليكم الاتنين! |\n| Wir schenken dem Brautpaar etwas für die Wohnung. | إحنا هنهدي العروسين حاجة للشقة. |\n| Das ist ein alter Brauch in meiner Familie. | دي عادة قديمة في عيلتي. |\n| Sie heiraten aus Liebe. | اتجوزوا عن حب. |\n| Manche heiraten aus finanziellen Gründen. | في ناس بتتجوز لأسباب مالية. |\n| Das Heiratsalter steigt. | سن الجواز بيزيد. |\n| Die Scheidungsquote liegt bei 45 Prozent. | نسبة الطلاق 45 في المية. |\n| Sie haben sich scheiden lassen. | هم اتطلقوا. |\n| Sie ist verlobt, aber noch nicht verheiratet. | هي خاطبة، لكن لسه ما اتجوزتش. |\n| Mein Schwager und meine Schwägerin kommen auch. | جوز أختي ومرات أخويا هيجوا كمان. |\n| Meine Schwiegermutter wohnt bei uns. | حمايا ساكنة معانا. |\n| Wir feiern mit der ganzen Familie. | بنحتفل مع العيلة كلها. |\n| Die Ehe meiner Eltern hält seit 30 Jahren. | جوزة أهلي كملت 30 سنة. |\n| Wir leben seit zwei Jahren zusammen. | إحنا عايشين مع بعض من سنتين. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Jonas und Mira planen eine große Hochzeit mit vielen Gästen in einem Hotel.\nB. Jonas und Mira heiraten nach einem Antrag im Frühling klein und aus Liebe.\nC. Mira möchte nicht heiraten, weil die Scheidungsquote in Deutschland hoch ist.\nD. Jonas und Mira trennen sich nach drei Jahren und leben wieder allein.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo machte Jonas Mira einen Heiratsantrag?\n- Was beschlossen die beiden nach Miras Antwort?\n- Warum war die Trauung klein?\n- Was machte das Brautpaar nach dem Standesamt?\n- Wie lange wohnen Mira und Jonas schon zusammen?\n- Warum heiraten viele ihrer Freunde erst später, und was glauben die beiden über ihre Ehe?\n\n##### Context Clues\n- **Antrag** – من السياق: حاجة بتتعمل قبل الجواز، والرد عليها بيكون «أيوة».\n- **Brautpaar** – من السياق: كلمة بتجمع العروسين مع بعض في يوم الفرح.\n- **Scheidungsquote** – من السياق: رقم بيربط بين الجواز والطلاق، وبيتحسب بالنسبة المئوية.\n- **aus Liebe** – من السياق: عكس «لأسباب مالية»، وبتربط بين القرار والإحساس."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie heiratet man in deinem Land, und wie lange dauert die Feier?\n- Was ist ein typischer Brauch bei einer Hochzeit in deiner Familie?\n- Heiraten die Menschen in deinem Land früh oder spät?\n- Was ist dir bei einer Hochzeit wichtig: die Familie, die Feier oder die Trauung?\n- Was schenkt man dem Brautpaar in deiner Kultur?\n- Denkst du, dass eine Ehe ohne Liebe halten kann?\n- Wie stellst du dir deine eigene Hochzeit vor?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer Hochzeit, die du erlebt hast, oder von einer Hochzeit in deiner Kultur. Wer hat geheiratet? Wo war die Trauung? Was war anders als in Deutschland? Benutze mindestens zwei Nebensätze mit *als* oder *obwohl*, ein Verb mit *zu* und drei Wörter aus dem Wortschatz zum Thema Hochzeit.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن فرح شفته أو عن فرح في بلدك. مين اللي اتجوز؟ الفرح كان فين؟ إيه اللي كان مختلف عن ألمانيا؟ استخدم على الأقل جملتين بـ *als* أو *obwohl*، وفعل واحد مع *zu*، وتلات كلمات من مفردات الجواز.\n\n##### Hilfreiche Sätze\n- In meinem Land heiratet man oft in der Familie zu Hause.\n- Die Trauung findet auf dem Standesamt statt.\n- Das Brautpaar lädt viele Gäste ein.\n- Ein wichtiger Brauch ist ...\n- Obwohl die Feier klein war, war sie sehr schön.\n- Als meine Schwester geheiratet hat, war die ganze Familie da.\n- Ich glaube, dass eine Ehe Zeit und Geduld braucht."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Heiratsantrag“?",
+          "options": [
+            "تورتة الفرح",
+            "طلب الإيد للجواز",
+            "مكتب الأحوال",
+            "العروسين"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "طلب الإيد للجواز"
+        },
+        {
+          "questionDe": "Was bedeutet „das Standesamt“?",
+          "options": [
+            "الكنيسة",
+            "الجنينة",
+            "مكتب الأحوال المدنية",
+            "المطعم"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "مكتب الأحوال المدنية"
+        },
+        {
+          "questionDe": "Was bedeutet „sich scheiden lassen“؟",
+          "options": [
+            "يتجوز",
+            "يطلّق",
+            "يعزم",
+            "يحتفل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يطلّق"
+        },
+        {
+          "questionDe": "„Nach ___ Standesamt schnitt das Brautpaar die Torte an.“",
+          "options": [
+            "der",
+            "den",
+            "dem",
+            "des"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "dem"
+        },
+        {
+          "questionDe": "„Die Trauung war klein, denn die jungen Leute wollten keine ___ Feier.“",
+          "options": [
+            "großer",
+            "große",
+            "großen",
+            "großes"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "große"
+        },
+        {
+          "questionDe": "„___ Jonas im Frühling mit Mira spazieren ging, machte er ihr einen Antrag.“",
+          "options": [
+            "Wenn",
+            "Als",
+            "Obwohl",
+            "Denn"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Als"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie beschlossen, im Sommer zu heiraten.",
+            "Sie beschlossen, im Sommer heiraten.",
+            "Sie beschlossen, zu im Sommer heiraten.",
+            "Sie beschlossen, im Sommer zu geheiratet."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie beschlossen, im Sommer zu heiraten."
+        },
+        {
+          "questionDe": "„___ die Scheidungsquote hoch ist, glauben beide an ihre Ehe.“",
+          "options": [
+            "Weil",
+            "Denn",
+            "Obwohl",
+            "Dass"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Obwohl"
+        },
+        {
+          "questionDe": "„Sie luden nur die engsten Verwandten ___.“",
+          "options": [
+            "ein",
+            "an",
+            "auf",
+            "zu"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ein"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Das Brautpaar schnitt im Garten eine große Torte an.",
+            "Das Brautpaar an schnitt im Garten eine große Torte.",
+            "Das Brautpaar schnitt an im Garten eine große Torte.",
+            "Das Brautpaar schnitt im Garten an eine große Torte."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Das Brautpaar schnitt im Garten eine große Torte an."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "02",
+    "mainDe": "Familie und Beziehungen",
+    "mainAr": "الأسرة والعلاقات",
+    "subId": "02-04",
+    "subDe": "Hochzeit und Familie",
+    "subAr": ""
+  }
+}

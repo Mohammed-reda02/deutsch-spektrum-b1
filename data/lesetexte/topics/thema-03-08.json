@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-08",
+  "titleDe": "Tätigkeiten im Beruf",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "die-ubergabe-auf-der-station",
+      "titleDe": "Die Übergabe auf der Station",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Um sieben Uhr morgens wird auf der Station die Übergabe gemacht, und alle wichtigen Informationen werden von einer Schwester an das neue Team weitergegeben. Die Patienten werden jeden Morgen untersucht, und die Ergebnisse werden genau dokumentiert. Danach werden die Patientengespräche geführt, bei denen oft auch die Angehörigen beraten werden. Rezepte und Rechnungen werden von der Verwaltung kontrolliert, damit keine Fehler passieren. In der Mittagspause wird in der Kantine gegessen, und danach werden die neuen Termine für die nächste Woche vereinbart. Am Abend sagt die Stationsleiterin, dass hier jeden Tag viel gearbeitet wird, aber dass die Kollegen sich gegenseitig helfen.",
+          "ar": "في السابعة صباحًا يتم تسليم العمل في القسم، وكل المعلومات المهمة تُنقل من ممرضة إلى الفريق الجديد. يُفحص المرضى كل صباح، وتُسجَّل النتائج بدقة. بعد ذلك تُجرى الأحاديث مع المرضى، وفيها يُقدَّم كثيرًا من النصح للأقارب أيضًا. الروشتات والفواتير يراجعها قسم الإدارة حتى لا تحدث أخطاء. في استراحة الغداء يُؤكل في الكانتين، وبعدها يتم الاتفاق على المواعيد الجديدة للأسبوع القادم. وفي المساء تقول رئيسة القسم إن العمل هنا كثير كل يوم، لكن الزملاء يساعد بعضهم بعضًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Um sieben Uhr morgens wird auf der Station die Übergabe gemacht, und alle wichtigen Informationen werden von einer Schwester an das neue Team weitergegeben.",
+          "translationAr": "في السابعة صباحًا يتم تسليم العمل في القسم، وكل المعلومات المهمة تُنقل من ممرضة إلى الفريق الجديد.",
+          "keyItems": [
+            "الساعة 7 الصبح بيعملوا التسليم في القسم، وكل المعلومات المهمة بتتسلّم من ممرضة للفريق الجديد.",
+            "wird ... gemacht: المبني للمجهول في الحاضر = werden + Partizip II.",
+            "von einer Schwester: الفاعل الحقيقي بييجي بـvon + Dativ.",
+            "weitergegeben: الفعل المنفصل في المبني للمجهول بييجي كلمة واحدة."
+          ],
+          "newExamples": [
+            {
+              "de": "Um acht Uhr morgens wird im Büro die Besprechung gemacht, und alle neuen Informationen werden von der Chefin an das Team weitergegeben.",
+              "ar": "الساعة 8 الصبح بيعملوا الاجتماع في المكتب، وكل المعلومات الجديدة بتتسلّم من المديرة للفريق.",
+              "focus": ""
+            },
+            {
+              "de": "Um sechs Uhr abends wird in der Werkstatt die Kontrolle gemacht, und alle kaputten Teile werden von einem Techniker an die Kollegen weitergegeben.",
+              "ar": "الساعة 6 بالليل بيعملوا المراجعة في الورشة، وكل القطع البايظة بتتسلّم من فني للزمايل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Die Patienten werden jeden Morgen untersucht, und die Ergebnisse werden genau dokumentiert.",
+          "translationAr": "يُفحص المرضى كل صباح، وتُسجَّل النتائج بدقة.",
+          "keyItems": [
+            "المرضى بيتكشف عليهم كل صباح، والنتايج بتتسجّل بدقة.",
+            "werden ... untersucht: مبني للمجهول من غير فاعل، لأن الفاعل مش مهم.",
+            "jeden Morgen في Akkusativ، وبتقول التكرار.",
+            "dokumentiert من فعل بـ-ieren، فمن غير ge-."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Gäste werden jeden Abend bedient, und die Rechnungen werden genau kontrolliert.",
+              "ar": "الضيوف بيتخدموا كل مساء، والفواتير بتتراجع بدقة.",
+              "focus": ""
+            },
+            {
+              "de": "Die Autos werden jede Woche geprüft, und die Ergebnisse werden in einer Liste dokumentiert.",
+              "ar": "العربيات بتتراجع كل أسبوع، والنتايج بتتسجل في لستة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Danach werden die Patientengespräche geführt, bei denen oft auch die Angehörigen beraten werden.",
+          "translationAr": "بعد ذلك تُجرى الأحاديث مع المرضى، وفيها يُقدَّم كثيرًا من النصح للأقارب أيضًا.",
+          "keyItems": [
+            "بعدها بيعملوا كلام مع المرضى، وفي الكلام ده كتير بيتنصح الأهل كمان.",
+            "bei denen: ضمير وصل بيرجع على Gespräche، وbei + Dativ.",
+            "geführt وberaten الاتنين مبني للمجهول مع werden.",
+            "oft auch ترتيب الكلمات بيوضح إن دي حاجة إضافية."
+          ],
+          "newExamples": [
+            {
+              "de": "Danach werden die Beratungsgespräche geführt, bei denen oft auch die Eltern informiert werden.",
+              "ar": "بعدها بيعملوا جلسات استشارة، وفيها كتير بيتعلم الأهل كمان.",
+              "focus": ""
+            },
+            {
+              "de": "Danach werden die Verkaufsgespräche geführt, bei denen oft auch die Chefs gefragt werden.",
+              "ar": "بعدها بيعملوا كلام بيع، وفيه كتير بيتسأل المديرين كمان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Rezepte und Rechnungen werden von der Verwaltung kontrolliert, damit keine Fehler passieren.",
+          "translationAr": "الروشتات والفواتير يراجعها قسم الإدارة حتى لا تحدث أخطاء.",
+          "keyItems": [
+            "الروشتات والفواتير بيتراجعها قسم الإدارة، عشان مايحصلش أي غلط.",
+            "von der Verwaltung: الفاعل الحقيقي في Dativ بعد von.",
+            "damit بتعطي هدف، والفعل بيروح الآخر: passieren.",
+            "keine Fehler: جمع منفي بـkeine في Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Verträge und Rechnungen werden von der Buchhaltung kontrolliert, damit keine Probleme entstehen.",
+              "ar": "العقود والفواتير بتراجعها المحاسبة، عشان مايحصلش مشاكل.",
+              "focus": ""
+            },
+            {
+              "de": "Listen und Termine werden von der Assistentin kontrolliert, damit keine Fehler passieren.",
+              "ar": "اللستات والمواعيد بتراجعها المساعدة، عشان مايحصلش غلط.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "In der Mittagspause wird in der Kantine gegessen, und danach werden die neuen Termine für die nächste Woche vereinbart.",
+          "translationAr": "في استراحة الغداء يُؤكل في الكانتين، وبعدها يتم الاتفاق على المواعيد الجديدة للأسبوع القادم.",
+          "keyItems": [
+            "في استراحة الغدا بياكلوا في الكانتين، وبعدها بيتفقوا على المواعيد الجديدة للأسبوع الجاي.",
+            "wird ... gegessen: مبني للمجهول من غير فاعل خالص، لأن الفاعل مش مهم.",
+            "für die nächste Woche: für + Akkusativ.",
+            "vereinbart من فعل بـ-ieren، فمن غير ge-."
+          ],
+          "newExamples": [
+            {
+              "de": "In der Mittagspause wird im Büro Kaffee getrunken, und danach werden die neuen Aufgaben für den nächsten Tag verteilt.",
+              "ar": "في استراحة الغدا بيشربوا قهوة في المكتب، وبعدها بتتوزع المهام الجديدة لليوم اللي بعده.",
+              "focus": ""
+            },
+            {
+              "de": "In der Pause wird in der Schule gegessen, und danach werden die neuen Prüfungen für den nächsten Monat geplant.",
+              "ar": "في الاستراحة بياكلوا في المدرسة، وبعدها بيتخطط للامتحانات الجديدة للشهر الجاي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend sagt die Stationsleiterin, dass hier jeden Tag viel gearbeitet wird, aber dass die Kollegen sich gegenseitig helfen.",
+          "translationAr": "وفي المساء تقول رئيسة القسم إن العمل هنا كثير كل يوم، لكن الزملاء يساعد بعضهم بعضًا.",
+          "keyItems": [
+            "بالليل رئيسة القسم بتقول إن هنا بيتشغل كتير كل يوم، بس الزمايل بيساعدوا بعض.",
+            "viel gearbeitet wird: المبني للمجهول في الجملة الثانوية، وwerden بيروح الآخر.",
+            "sich gegenseitig helfen: gegenseitig معناها «بعض» مع الفعل.",
+            "جملتين بـdass معطوفين بـaber."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend sagt der Chef, dass hier jeden Tag viel gearbeitet wird, aber dass die Kollegen sich gegenseitig unterstützen.",
+              "ar": "بالليل المدير بيقول إن هنا بيتشغل كتير كل يوم، بس الزمايل بيدعموا بعض.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend sagt die Lehrerin, dass in der Schule viel gelernt wird, aber dass die Schüler sich gegenseitig helfen.",
+              "ar": "بالليل المدرسة بتقول إن في المدرسة بيتعلم كتير، بس الطلبة بيساعدوا بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Übergabe — التسليم (تسليم الشغل)\n- **Erklärung:** der Moment, in dem ein Team dem nächsten die Arbeit übergibt\n- **Beispiel:** Um sieben Uhr morgens wird die Übergabe gemacht.\n\n##### die Station — القسم في المستشفى\n- **Erklärung:** eine Abteilung im Krankenhaus, wo Patienten liegen\n- **Beispiel:** Auf der Station arbeiten viele Schwestern.\n\n##### weitergeben — يسلّم / ينقل\n- **Synonyme:** übergeben, weiterleiten\n- **Beispiel:** Die Informationen werden an das neue Team weitergegeben.\n\n##### untersuchen — يفحص\n- **Synonyme:** prüfen, kontrollieren\n- **Beispiel:** Die Patienten werden jeden Morgen untersucht.\n\n##### dokumentieren — يسجّل / يوثّق\n- **Synonyme:** notieren, festhalten\n- **Beispiel:** Die Ergebnisse werden genau dokumentiert.\n\n##### der Angehörige — القريب / من أهل المريض\n- **Erklärung:** ein Familienmitglied des Patienten\n- **Beispiel:** Oft werden auch die Angehörigen beraten.\n\n##### beraten — ينصح / يستشير\n- **Synonyme:** informieren, unterstützen\n- **Beispiel:** Die Angehörigen werden von den Ärzten beraten.\n\n##### die Verwaltung — الإدارة\n- **Erklärung:** die Abteilung, die Papiere und Rechnungen bearbeitet\n- **Beispiel:** Rezepte und Rechnungen werden von der Verwaltung kontrolliert.\n\n##### kontrollieren — يراجع\n- **Synonyme:** prüfen, überprüfen\n- **Beispiel:** Die Rechnungen werden von der Verwaltung kontrolliert.\n\n##### der Fehler — الغلط\n- **Synonyme:** Irrtum, Versehen\n- **Beispiel:** Alles wird kontrolliert, damit keine Fehler passieren.\n\n##### vereinbaren — يتفق على\n- **Synonyme:** absprechen, festlegen\n- **Beispiel:** Die neuen Termine werden für die nächste Woche vereinbart.\n\n##### gegenseitig — متبادل\n- **Synonyme:** wechselseitig\n- **Beispiel:** Die Kollegen helfen sich gegenseitig.\n\n##### die Kantine — الكانتين\n- **Erklärung:** der Raum in der Firma, wo man mittags isst\n- **Beispiel:** In der Mittagspause wird in der Kantine gegessen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Patienten untersuchen | يفحص المرضى |\n| Patientengespräche dokumentieren | يسجّل كلام المرضى |\n| Schüler unterrichten | يدرّس طلبة |\n| Gäste bedienen | يخدم الضيوف |\n| Artikel schreiben | يكتب مقالات |\n| Protokolle schreiben | يكتب محاضر |\n| Rechnungen kontrollieren | يراجع الفواتير |\n| Softwareprogramme entwickeln | يطوّر برامج |\n| technische Produkte konstruieren | يصمّم منتجات تقنية |\n| Autos verkaufen | يبيع عربيات |\n| Kunden beraten | ينصح العملاء |\n| mit Kollegen sprechen | يتكلم مع الزمايل |\n| Kollegen informieren | يبلّغ الزمايل |\n| E-Mails lesen und beantworten | يقرأ إيميلات ويرد عليها |\n| Telefongespräche führen | يعمل مكالمات |\n| Termine vereinbaren und absagen | يحدد مواعيد ويلغيها |\n| Dokumente ausdrucken | يطبع مستندات |\n| an einer Besprechung teilnehmen | يشارك في اجتماع |\n| ein Projekt präsentieren | يعرض مشروع |\n| den Kopierer reparieren | يصلّح ماكينة التصوير |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| wichtig | مهم | wichtige Informationen |\n| genau | دقيق | genau dokumentiert |\n| neu | جديد | das neue Team |\n| kaputt | بايظ | kaputte Teile |\n| technisch | تقني | technische Produkte |\n| medizinisch | طبي | medizinische Geräte |\n| anstrengend | متعب | ein anstrengender Tag |\n| ruhig | هادي | ein ruhiger Morgen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die wichtige Information (مؤنث، Nominativ ← -e)\n- das neue Team (محايد، Akkusativ ← -e)\n- die neuen Termine (جمع، Nominativ ← -en)\n- den kaputten Kopierer (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الكاملة.\n- ein wichtiger Termin (مذكر، Nominativ ← -er)\n- ein neues Rezept (محايد، Nominativ ← -es)\n- eine genaue Kontrolle (مؤنث، Nominativ ← -e)\n- einen neuen Patienten (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة في الجمع:** النهاية القوية، والجمع في Nominativ وAkkusativ بياخد -e.\n- wichtige Informationen (جمع ← -e)\n- alle neuen Patienten (جمع بعد *alle* ← -en)\n- viele kaputte Geräte (جمع ← -e)\n\n**4. المقارنة:** بنستخدمها لما نقارن أيام أو أقسام.\n- ruhig ← ruhiger ← am ruhigsten\n- Der Morgen war ruhiger als der Abend. (الصباح كان أهدى من الليل)\n- Das ist die anstrengendste Woche des Jahres. (ده أكثر أسبوع متعب في السنة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens\nالمبني للمجهول بنستخدمه لما الشغل أهم من اللي بيعمله. التركيب: *werden* في المكان التاني + Partizip II في الآخر.\n- Die Patienten werden untersucht. — المرضى بيتكشف عليهم.\n- Die Rechnungen werden kontrolliert. — الفواتير بتتراجع.\n- Hier wird viel gearbeitet. — هنا بيتشغل كتير.\n- Die Termine werden vereinbart. — المواعيد بتتحدد.\n**Hinweis:** *werden* بيتصرّف مع الفاعل: *Der Patient wird untersucht. Die Patienten werden untersucht.*\n\n##### B. Passiv mit Modalverben\nمع الأفعال المساعدة الترتيب بيبقى: الفعل المساعد + Partizip II + werden في الآخر.\n- Die Rechnung muss kontrolliert werden. — الفاتورة لازم تتراجع.\n- Die Patienten müssen jeden Tag untersucht werden. — المرضى لازم يتكشف عليهم كل يوم.\n- Das Formular kann morgen ausgefüllt werden. — الاستمارة ممكن تتملى بكرة.\n- Hier darf nicht geraucht werden. — ممنوع التدخين هنا.\n**Hinweis:** *werden* بيفضل في صيغة المصدر في الآخر، ومش بيتصرّف.\n\n##### C. Der Handelnde: von + Dativ\nلو حبينا نقول مين عمل الشغل، بنستخدم *von* + Dativ. ولو الفاعل مش مهم، مش بنقوله خالص.\n- Die Übergabe wird von einer Schwester gemacht. — التسليم بتعمله ممرضة.\n- Die Rechnungen werden von der Verwaltung kontrolliert. — الفواتير بتراجعها الإدارة.\n- Das Projekt wird von einem Team präsentiert. — المشروع بيعرضه فريق.\n**Hinweis:** مع الأدوات والأسباب بنستخدم *durch* + Akkusativ: *Der Fehler wurde durch einen Test gefunden.*\n\n##### D. Partizip II bilden\nالأفعال المنتظمة: *ge-* + الجذر + *-t* (gemacht, kontrolliert). والأفعال القوية: *ge-* + الجذر المتغير + *-en* (gegeben, geführt). والأفعال بـ*-ieren* من غير *ge-*.\n- machen → gemacht, kontrollieren → kontrolliert\n- geben → gegeben, führen → geführt, essen → gegessen\n- untersuchen → untersucht (البادة مش منفصلة، فمفيش *ge-*)\n- vereinbaren → vereinbart, dokumentieren → dokumentiert\n**Hinweis:** الأفعال المنفصلة بتحط *ge-* بين البادة والفعل: *weitergegeben, ausgefüllt*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Patienten untersuchen | أفحص المرضى |\n| Patientengespräche dokumentieren | أسجّل كلام المرضى |\n| Schüler unterrichten | أدرّس طلبة |\n| Gäste bedienen | أخدم الضيوف |\n| Artikel und Protokolle schreiben | أكتب مقالات ومحاضر |\n| Rechnungen kontrollieren | أراجع الفواتير |\n| Softwareprogramme entwickeln | أطوّر برامج |\n| technische Produkte konstruieren | أصمّم منتجات تقنية |\n| Autos verkaufen | أبيع عربيات |\n| Kunden beraten | أنصح العملاء |\n| mit Kollegen sprechen | أتكلم مع الزمايل |\n| Kollegen informieren | أبلّغ الزمايل |\n| E-Mails lesen und beantworten | أقرأ إيميلات وأرد عليها |\n| Telefongespräche führen | أعمل مكالمات |\n| Termine vereinbaren und absagen | أحدد مواعيد وألغيها |\n| Dokumente ausdrucken | أطبع مستندات |\n| an einer Besprechung teilnehmen | أشارك في اجتماع |\n| ein Projekt präsentieren | أعرض مشروع |\n| den Kopierer reparieren | أصلّح ماكينة التصوير |\n| Das wird bei uns so gemacht. | ده بيتعمل عندنا كده. |\n| Die Aufgabe wird heute erledigt. | المهمة بتخلص النهارده. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Stationsleiterin sucht neue Mitarbeiter für ihre Station.\nB. Der Text beschreibt die täglichen Tätigkeiten auf einer Station und wer welche Aufgabe macht.\nC. Ein Patient beschwert sich über die Ärzte und die Verwaltung.\nD. Ein Techniker repariert den Kopierer in der Kantine.\n\n##### Aufgabe 2: Detailfragen\n- Wann wird die Übergabe gemacht?\n- Wer gibt die wichtigen Informationen an das neue Team weiter?\n- Was wird jeden Morgen mit den Patienten gemacht?\n- Wer kontrolliert Rezepte und Rechnungen, und warum?\n- Was wird in der Mittagspause gemacht?\n- Was sagt die Stationsleiterin am Abend über die Arbeit und die Kollegen?\n\n##### Context Clues\n- **Übergabe** – من السياق: لحظة بيسلّم فيها فريق الشغل لفريق تاني.\n- **Angehörige** – من السياق: ناس من عيلة المريض، مش من الطاقم الطبي.\n- **dokumentiert** – من السياق: يعني اتكتب واتسجل رسميًا.\n- **gegenseitig** – من السياق: كلمة بتقول إن الفعل رايح جاي بين الطرفين."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Tätigkeiten machst du in deinem Beruf jeden Tag?\n- Welche Aufgabe in deinem Beruf macht dir am meisten Spaß?\n- Arbeitest du lieber allein oder im Team?\n- Was wird in deiner Firma oder Schule jeden Tag kontrolliert?\n- Wie werden bei euch Entscheidungen gemacht?\n- Wer hilft dir, wenn du eine Aufgabe nicht schaffst?\n- Welche Tätigkeit möchtest du in fünf Jahren machen?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten einen normalen Arbeitstag in deinem Beruf im Passiv. Sag, was jeden Tag gemacht, kontrolliert und dokumentiert wird und wer welche Aufgabe macht. Benutze mindestens fünf Passivsätze und einen Satz mit *von* + Dativ.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين يوم شغل عادي في مهنتك بالمبني للمجهول. قول إيه اللي بيتعمل وبيتراجع وبيتسجل كل يوم، ومين بيعمل كل مهمة. استخدم خمس جمل مبني للمجهول على الأقل، وجملة واحدة بـ*von* + Dativ.\n\n##### Hilfreiche Sätze\n- Bei uns wird jeden Tag ...\n- Die Patienten / Die Kunden werden zuerst ...\n- Das wird von ... kontrolliert.\n- Danach werden die Termine vereinbart.\n- Am Abend wird alles dokumentiert.\n- Die Kollegen helfen sich gegenseitig.\n- Diese Aufgabe muss bis ... erledigt werden."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „dokumentieren“?",
+          "options": [
+            "يفحص",
+            "يسجّل",
+            "ينصح",
+            "يوزّع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يسجّل"
+        },
+        {
+          "questionDe": "Was bedeutet „die Rechnung“?",
+          "options": [
+            "الروشتة",
+            "الفاتورة",
+            "المحضر",
+            "المهمة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الفاتورة"
+        },
+        {
+          "questionDe": "Was bedeutet „gegenseitig“?",
+          "options": [
+            "متبادل",
+            "مستعجل",
+            "دقيق",
+            "متأخر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "متبادل"
+        },
+        {
+          "questionDe": "„Die Patienten ___ jeden Morgen untersucht.“",
+          "options": [
+            "wird",
+            "werden",
+            "ist",
+            "sind"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "„Die Rechnung muss morgen ___ werden.“",
+          "options": [
+            "kontrolliert",
+            "kontrollieren",
+            "kontrolliertet",
+            "zu kontrollieren"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "kontrolliert"
+        },
+        {
+          "questionDe": "„Die Übergabe wird ___ einer Schwester gemacht.“",
+          "options": [
+            "durch",
+            "von",
+            "mit",
+            "bei"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "von"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Hier wird jeden Tag viel gearbeitet.",
+            "Hier wird jeden Tag viel arbeiten.",
+            "Hier jeden Tag viel gearbeitet wird.",
+            "Hier ist jeden Tag viel gearbeitet."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Hier wird jeden Tag viel gearbeitet."
+        },
+        {
+          "questionDe": "„Die Termine werden ___ nächste Woche vereinbart.“",
+          "options": [
+            "auf",
+            "für",
+            "in",
+            "von"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "für"
+        },
+        {
+          "questionDe": "Was ist das Partizip II von „vereinbaren“?",
+          "options": [
+            "gevereinbart",
+            "vereinbart",
+            "vereinbarte",
+            "vereinbaren"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "vereinbart"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Rezepte werden von der Verwaltung kontrolliert.",
+            "Die Rezepte werden von der Verwaltung kontrollieren.",
+            "Die Rezepte wird von der Verwaltung kontrolliert.",
+            "Die Rezepte sind von der Verwaltung kontrolliert werden."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Rezepte werden von der Verwaltung kontrolliert."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-08",
+    "subDe": "Tätigkeiten im Beruf",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-12",
+  "titleDe": "Firmen und Firmenpräsentation",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zwei-bruder-eine-idee",
+      "titleDe": "Zwei Brüder, eine Idee",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Die Firma wurde 1924 von zwei Brüdern in einer kleinen Werkstatt in Herzogenaurach gegründet. Zuerst wurden die Schuhe von Hand genäht und am Abend mit dem Fahrrad zu den Kunden gebracht. Heute werden in den Fabriken jeden Tag mehr als zehntausend Paare produziert und in über achtzig Länder transportiert. Die Kunden werden in den Geschäften von geschulten Mitarbeitern beraten, die auf Laufen spezialisiert sind. Vor zwei Jahren wurde eine neue Zweigstelle in Leipzig eröffnet, weil dort viele junge Sportler trainieren. Auf der Messe in München wird das Unternehmen am Freitag von der Geschäftsführerin selbst präsentiert.",
+          "ar": "الشركة اتأسست سنة 1924 على إيد أخين في ورشة صغيرة في هيرتسوجن آوراخ. في الأول كانت الجزمة بتتخيّط بالإيد، وبالليل كانت بتوصل للعملاء بالعجلة. النهارده في المصانع بيتنتج كل يوم أكتر من عشرة آلاف جوز وبينقل لأكتر من تمانين بلد. والعملاء بيتنصحوا في المحلات على إيد موظفين متدربين متخصصين في الجري. من سنتين اتفتح فرع جديد في لايبزيغ، لأن فيه رياضيين شباب كتير بيتدربوا هناك. وفي المعرض في ميونخ الشركة هتتقدّم يوم الجمعة بنفسها على إيد مديرة الشركة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Die Firma wurde 1924 von zwei Brüdern in einer kleinen Werkstatt in Herzogenaurach gegründet.",
+          "translationAr": "الشركة اتأسست سنة 1924 على إيد أخين في ورشة صغيرة في هيرتسوجن آوراخ.",
+          "keyItems": [
+            "الشركة بدأت سنة 1924، وأخين هما اللي أسسوها في ورشة صغيرة.",
+            "دي جملة مبني للمجهول (Passiv): wurde ... gegründet، يعني المهم الحَدَث مش اللي عمله.",
+            "von zwei Brüdern بيقول مين عمل الحاجة، وبياخد داتيف بعد von.",
+            "wurde هنا ماضي werden، مش بمعنى «بقى»."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Café wurde 1998 von einer Familie aus Italien eröffnet.",
+              "ar": "المقهى اتفتح سنة 1998 على إيد عيلة من إيطاليا.",
+              "focus": ""
+            },
+            {
+              "de": "Die Schule wurde vor hundert Jahren von einem Lehrer gegründet.",
+              "ar": "المدرسة اتأسست من مية سنة على إيد مدرّس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Zuerst wurden die Schuhe von Hand genäht und am Abend mit dem Fahrrad zu den Kunden gebracht.",
+          "translationAr": "في الأول كانت الجزمة بتتخيّط بالإيد، وبالليل كانت بتوصل للعملاء بالعجلة.",
+          "keyItems": [
+            "في البداية كانوا بيخيّطوا الجزمة بإيديهم، وبعدين يوصلوها للعملاء بالعجلة بالليل.",
+            "wurden ... genäht و gebracht: الفعل المساعد في المكان التاني والـ Partizip في الآخر.",
+            "von Hand تعبير ثابت معناه «بالإيد»، ومش المقصود بيها يد واحدة.",
+            "الفاعل هنا جمع (die Schuhe)، فالفعل بقى wurden مش wurde."
+          ],
+          "newExamples": [
+            {
+              "de": "Zuerst wurden die Taschen von Hand genäht und am Samstag auf dem Markt verkauft.",
+              "ar": "في الأول الشنط كانت بتتخيّط بالإيد، وبتتباع السبت في السوق.",
+              "focus": ""
+            },
+            {
+              "de": "Zuerst wurden die Brötchen jeden Morgen frisch gebacken und mit dem Fahrrad verteilt.",
+              "ar": "في الأول العيش كان بيتخبز طازة كل صباح، ويتوزع بالعجلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Heute werden in den Fabriken jeden Tag mehr als zehntausend Paare produziert und in über achtzig Länder transportiert.",
+          "translationAr": "النهارده في المصانع بيتنتج كل يوم أكتر من عشرة آلاف جوز وبينقل لأكتر من تمانين بلد.",
+          "keyItems": [
+            "دلوقتي المصانع بتطلع أكتر من 10 آلاف جوز في اليوم، وبيتبعتوا لأكتر من 80 بلد.",
+            "werden ... produziert: مبني للمجهول في المضارع، والـ Partizip في الآخر.",
+            "mehr als معناها «أكتر من»، وبتيجي قبل الرقم.",
+            "in über achtzig Länder: in مع الاتجاه بتاخد Akkusativ، عشان كده Länder مش Ländern."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute werden in den Werkstätten jeden Monat mehr als tausend Stühle produziert und in zwanzig Städte geliefert.",
+              "ar": "النهارده في الورش بيتنتج أكتر من ألف كرسي في الشهر، وبيتوزعوا على عشرين مدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Heute werden in der Fabrik jede Woche mehr als fünfhundert Handys repariert und in dreißig Länder geschickt.",
+              "ar": "النهارده في المصنع بيتصلح أكتر من 500 موبايل في الأسبوع، وبيتبعتوا لتلاتين بلد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Kunden werden in den Geschäften von geschulten Mitarbeitern beraten, die auf Laufen spezialisiert sind.",
+          "translationAr": "والعملاء بيتنصحوا في المحلات على إيد موظفين متدربين متخصصين في الجري.",
+          "keyItems": [
+            "في المحلات فيه موظفين متدربين ومتخصصين في الجري، وهم اللي بينصحوا العملاء.",
+            "werden ... beraten مبني للمجهول، وDie Kunden هو اللي وقع عليه الفعل فبقى فاعل الجملة.",
+            "geschulten صفة من الفعل schulen، معناها «اتدربوا».",
+            "die بعد الفاصلة جملة وصفية بترجع على Mitarbeitern، والفعل sind في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Gäste werden im Hotel von erfahrenen Mitarbeitern betreut, die auf Familien spezialisiert sind.",
+              "ar": "الضيوف بيتخدموا في الفندق على إيد موظفين عندهم خبرة متخصصين في العائلات.",
+              "focus": ""
+            },
+            {
+              "de": "Die Studenten werden an der Uni von jungen Lehrern beraten, die auf Prüfungen spezialisiert sind.",
+              "ar": "الطلبة بيتنصحوا في الجامعة على إيد مدرسين شباب متخصصين في الامتحانات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Vor zwei Jahren wurde eine neue Zweigstelle in Leipzig eröffnet, weil dort viele junge Sportler trainieren.",
+          "translationAr": "من سنتين اتفتح فرع جديد في لايبزيغ، لأن فيه رياضيين شباب كتير بيتدربوا هناك.",
+          "keyItems": [
+            "من سنتين فتحوا فرع جديد في لايبزيغ، والسبب إن فيه رياضيين شباب كتير بيتدربوا هناك.",
+            "wurde ... eröffnet مبني للمجهول في الماضي، ومحدش بيقول مين فتح.",
+            "Vor zwei Jahren بتاخد داتيف بعد vor لما تكون عن الماضي.",
+            "weil dort ترتيب ثابت: أداة الربط، وبعدين المكان، وبعدين الفاعل، والفعل في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Vor drei Jahren wurde eine neue Filiale in Dresden eröffnet, weil dort viele Studenten wohnen.",
+              "ar": "من تلات سنين اتفتح فرع جديد في دريسدن، لأن فيه طلبة كتير ساكنين هناك.",
+              "focus": ""
+            },
+            {
+              "de": "Vor einem Jahr wurde ein zweites Büro in Bonn eröffnet, weil dort viele neue Kunden angefragt haben.",
+              "ar": "من سنة اتفتح مكتب تاني في بون، لأن عملاء جداد كتير سألوا هناك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Auf der Messe in München wird das Unternehmen am Freitag von der Geschäftsführerin selbst präsentiert.",
+          "translationAr": "وفي المعرض في ميونخ الشركة هتتقدّم يوم الجمعة بنفسها على إيد مديرة الشركة.",
+          "keyItems": [
+            "في معرض ميونخ يوم الجمعة، مديرة الشركة بنفسها هي اللي هتعرّف الناس بالشركة.",
+            "wird ... präsentiert مبني للمجهول في المضارع، وبيوصف حاجة حتحصل قريب.",
+            "von der Geschäftsführerin بيقول مين هيعمل الحاجة، وselbst بتأكد «بنفسها».",
+            "Auf der Messe جاية في الأول، فالفعل wird في المكان التاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf der Messe in Köln wird das neue Produkt am Samstag vom Chef selbst vorgestellt.",
+              "ar": "في معرض كولونيا المنتج الجديد هيتقدم السبت على إيد المدير بنفسه.",
+              "focus": ""
+            },
+            {
+              "de": "Auf der Konferenz in Berlin wird die Studie am Montag von der Autorin selbst erklärt.",
+              "ar": "في مؤتمر برلين الدراسة هتتشرح الاثنين على إيد الكاتبة بنفسها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### gründen — يؤسس\n- **Synonyme:** ins Leben rufen, aufbauen\n- **Beispiel:** Die Firma wurde 1924 von zwei Brüdern gegründet.\n\n##### die Werkstatt — الورشة\n- **Erklärung:** ein Raum, in dem man mit Werkzeug arbeitet und Dinge herstellt\n- **Beispiel:** Die Firma begann in einer kleinen Werkstatt.\n\n##### nähen — يخيط\n- **Synonyme:** zusammennähen, mit Nadel und Faden arbeiten\n- **Beispiel:** Zuerst wurden die Schuhe von Hand genäht.\n\n##### produzieren — ينتج\n- **Synonyme:** herstellen, fertigen\n- **Beispiel:** In den Fabriken werden jeden Tag zehntausend Paare produziert.\n\n##### transportieren — ينقل\n- **Synonyme:** befördern, liefern\n- **Beispiel:** Die Schuhe werden in über achtzig Länder transportiert.\n\n##### beraten — ينصح / يستشير\n- **Synonyme:** informieren, betreuen\n- **Beispiel:** Die Kunden werden in den Geschäften beraten.\n\n##### geschult — مدرَّب\n- **Synonyme:** ausgebildet, erfahren\n- **Beispiel:** Die Kunden werden von geschulten Mitarbeitern beraten.\n\n##### spezialisiert — متخصص\n- **Erklärung:** mit besonderem Wissen auf einem Gebiet\n- **Beispiel:** Die Mitarbeiter sind auf Laufen spezialisiert.\n\n##### die Zweigstelle — الفرع\n- **Synonyme:** Filiale, Niederlassung\n- **Beispiel:** Vor zwei Jahren wurde eine neue Zweigstelle in Leipzig eröffnet.\n\n##### eröffnen — يفتح (فرع أو محل)\n- **Synonyme:** aufmachen, ins Leben rufen\n- **Beispiel:** In Leipzig wurde eine neue Zweigstelle eröffnet.\n\n##### die Messe — المعرض\n- **Erklärung:** eine große Ausstellung, auf der Firmen ihre Produkte zeigen\n- **Beispiel:** Auf der Messe in München wird das Unternehmen präsentiert.\n\n##### das Unternehmen — الشركة\n- **Synonyme:** Firma, Betrieb\n- **Beispiel:** Das Unternehmen hat heute Fabriken in vielen Ländern.\n\n##### präsentieren — يعرض / يقدّم\n- **Synonyme:** vorstellen, zeigen\n- **Beispiel:** Die Geschäftsführerin präsentiert das Unternehmen selbst.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| eine Firma gründen | يؤسس شركة |\n| eine kleine Firma sein | يكون شركة صغيرة |\n| ein großes Unternehmen sein | يكون شركة كبيرة |\n| Fabriken in ... haben | يكون عنده مصانع في ... |\n| etwas produzieren und verkaufen | ينتج ويبيع حاجة |\n| Kunden beraten | ينصح العملاء |\n| beste Qualität bieten | يقدّم أحسن جودة |\n| das Unternehmen vergrößern | يكبّر الشركة |\n| neue Kunden suchen | يدوّر على عملاء جدد |\n| neue Mitarbeiter suchen | يدوّر على موظفين جدد |\n| sich für etwas interessieren | يهتم بحاجة |\n| aus dem Interesse ein Geschäft machen | يحوّل الاهتمام لمشروع |\n| in ein Unternehmen einsteigen | يدخل شركة |\n| an der Weiterentwicklung arbeiten | يشتغل على التطوير |\n| zu Konkurrenten werden | يبقوا منافسين |\n| der Firma einen Namen geben | يدّي الشركة اسمها |\n| es entstehen Konflikte | تحصل خلافات |\n| ein Duell gewinnen | يكسب مبارزة |\n| zum endgültigen Bruch führen | يوصل لقطيعة نهائية |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | eine kleine Werkstatt |\n| groß | كبير | ein großes Unternehmen |\n| mittelständisch | متوسط الحجم | eine mittelständische Firma |\n| neu | جديد | eine neue Zweigstelle |\n| jung | صغير السن | viele junge Sportler |\n| geschult | متدرب | geschulte Mitarbeiter |\n| spezialisiert | متخصص | auf Laufen spezialisiert |\n| beste | أحسن | beste Qualität |\n| motiviert | متحمّس | motivierte Mitarbeiter |\n| qualifiziert | مؤهّل | gut qualifizierte Leute |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع (مذكر ومحايد) والمؤنث في الرفع والنصب، و*-en* في الباقي.\n- die kleine Werkstatt (مؤنث، Nominativ ← -e)\n- das große Unternehmen (محايد، Nominativ ← -e)\n- der neue Konkurrent (مذكر، Nominativ ← -e)\n- von der neuen Geschäftsführerin (مؤنث، Dativ ← -en)\n- den besten Preis (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة النكرة مش قادرة تحملها.\n- ein großes Unternehmen (محايد، Nominativ ← -es)\n- eine kleine Fabrik (مؤنث، Nominativ ← -e)\n- ein neuer Konkurrent (مذكر، Nominativ ← -er)\n- eine neue Zweigstelle (مؤنث، Akkusativ ← -e)\n- mit einem guten Angebot (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع والكلمات زي viele, einige):** نهاية قوية.\n- gute Qualität (مؤنث، بدون أداة ← -e)\n- viele junge Sportler (جمع، Nominativ ← -e)\n- mit motivierten Mitarbeitern (جمع، Dativ ← -en)\n- aus über achtzig Ländern (جمع، Dativ ← -n)\n\n**4. المقارنة والتفضيل (Komparativ und Superlativ):** بنضيف -er للمقارنة، و*am ...-sten* أو *der/die/das ...-ste* للتفضيل.\n- gut ← besser ← am besten\n- Die Qualität ist besser als früher. (الجودة أحسن من الأول)\n- Das ist die beste Idee des Jahres. (دي أحسن فكرة في السنة)\n- mehr als zehntausend Paare (أكتر من عشرة آلاف جوز)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens\nالتركيب: *werden* + Partizip II في آخر الجملة. بنستخدمه لما الحَدَث أو النتيجة تهمنا أكتر من اللي عملها.\n- In den Fabriken werden Schuhe produziert. — في المصانع بيتنتج جزمة.\n- Die Kunden werden gut beraten. — العملاء بيتنصحوا كويس.\n- Das Unternehmen wird auf der Messe präsentiert. — الشركة بتتقدم في المعرض.\n**Hinweis:** الفعل *werden* بيتصرّف حسب الفاعل: *ich werde, du wirst, er wird, wir werden*.\n\n##### B. Passiv Präteritum\nبنستخدم *wurde / wurden* + Partizip II. ده الشكل الشايع في النصوص المكتوبة عن تاريخ الشركات.\n- Die Firma wurde 1924 gegründet. — الشركة اتأسست سنة 1924.\n- Die Schuhe wurden von Hand genäht. — الجزمة كانت بتتخيّط بالإيد.\n- Eine Zweigstelle wurde in Leipzig eröffnet. — اتفتح فرع في لايبزيغ.\n**Hinweis:** في الكلام بنقول *ist gegründet worden* (Passiv Perfekt)، لكن في النص المكتوب *wurde* أوضح وأقصر.\n\n##### C. Der Handelnde mit von + Dativ\nلو عايزين نقول مين عمل الحاجة في جملة مبني للمجهول، بنستخدم *von* + داتيف للأشخاص، و*durch* + أكوزاتيف للأسباب والوسائل.\n- Die Firma wurde von zwei Brüdern gegründet. — الشركة اتأسست على إيد أخين.\n- Das Unternehmen wird von der Chefin präsentiert. — الشركة بتتقدم على إيد المديرة.\n- Der Fehler wurde durch ein Programm gefunden. — الغلط اتلقط عن طريق برنامج.\n**Hinweis:** في كتير من الجمل بنسيب الفاعل خالص، لأن مش مهم أو مش معروف.\n\n##### D. Passiv mit es und Wortstellung\nكتير بنبدأ الجملة بـ *Es wird ...* أو بمكان/زمان، والفاعل الحقيقي بييجي بعد الفعل.\n- Es wird viel produziert. — فيه إنتاج كتير.\n- Heute werden mehr Paare produziert als früher. — النهارده بيتنتج جوز أكتر من الأول.\n- In den Geschäften werden die Kunden beraten. — في المحلات بيتنصح العملاء.\n**Hinweis:** الفعل بيمشي مع الفاعل اللي بعده، مش مع *es*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wir sind eine mittelständische Firma. | إحنا شركة متوسطة الحجم. |\n| Wir sind ein großes Unternehmen. | إحنا شركة كبيرة. |\n| Die Firma wurde 1924 gegründet. | الشركة اتأسست سنة 1924. |\n| Wir haben Fabriken in drei Ländern. | عندنا مصانع في تلات بلاد. |\n| Wir produzieren und verkaufen Schuhe. | بننتج وبنبيع جزم. |\n| Wir bieten beste Qualität. | بنقدم أحسن جودة. |\n| Unsere Mitarbeiter sind motiviert und gut qualifiziert. | موظفينا متحمسين ومؤهلين كويس. |\n| Wir beraten unsere Kunden persönlich. | بننصح عملاءنا بنفسنا. |\n| Wir suchen neue Kunden und neue Mitarbeiter. | بندور على عملاء جداد وموظفين جداد. |\n| Das Unternehmen wird immer größer. | الشركة بتكبر على طول. |\n| Wir wollen das Unternehmen weiter vergrößern. | عايزين نكبّر الشركة أكتر. |\n| Das Produkt wird auf der Messe präsentiert. | المنتج بيتقدم في المعرض. |\n| Die Ware wird in achtzig Länder transportiert. | البضاعة بتتنقل لتمانين بلد. |\n| Das Ansehen der Firma ist wichtig. | سمعة الشركة مهمة. |\n| Wir arbeiten an der Weiterentwicklung unserer Produkte. | بنشتغل على تطوير منتجاتنا. |\n| Darf ich Ihnen unsere Firma kurz vorstellen? | ممكن أعرّفك بشركتنا باختصار؟ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Zwei Brüder machen Urlaub in Herzogenaurach.\nB. Die Geschichte und die heutige Arbeit einer Schuhfirma werden beschrieben.\nC. Eine Firma sucht einen neuen Geschäftsführer für München.\nD. Die Kunden beschweren sich über die Qualität der Schuhe.\n\n##### Aufgabe 2: Detailfragen\n- Wann und von wem wurde die Firma gegründet?\n- Wie wurden die Schuhe am Anfang hergestellt und transportiert?\n- Wie viele Paare werden heute jeden Tag produziert?\n- In wie viele Länder wird die Ware transportiert?\n- Warum wurde eine Zweigstelle in Leipzig eröffnet?\n- Wer präsentiert das Unternehmen auf der Messe in München?\n\n##### Context Clues\n- **gegründet** – من السياق: الفعل اللي بيوصف بداية الشركة، ومربوط بسنة قديمة.\n- **Zweigstelle** – من السياق: مكان جديد للشركة في مدينة تانية.\n- **geschult** – من السياق: صفة للموظفين اللي اتعلموا واتدربوا.\n- **Messe** – من السياق: مكان كبير بتتجمع فيه الشركات لتعرض منتجاتها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Möchtest du später eine eigene Firma gründen? Warum?\n- Arbeitest du lieber in einer kleinen Firma oder in einem großen Unternehmen?\n- Was ist dir bei einer Firma wichtig: Gehalt, Sicherheit oder Kollegen?\n- Welche Firmen aus deinem Land kennst du?\n- Was macht eine Firma für dich sympathisch?\n- Würdest du gern im Ausland für eine deutsche Firma arbeiten?\n- Wie wichtig ist Qualität für dich beim Einkaufen?\n\n##### Sprechaufgabe\n**Deutsch:** Präsentiere in 1–2 Minuten eine Firma, die du kennst, so wie auf einer Messe. Sag, wann sie gegründet wurde, was sie produziert, wo sie Fabriken hat und warum die Kunden sie gut finden. Benutze mindestens vier Sätze im Passiv.\n\n**بالعربية:** قدّم في دقيقة إلى دقيقتين شركة تعرفها، كأنك في معرض. قول اتأسست إمتى، وبتنتج إيه، وعندها مصانع فين، وليه العملاء بيحبوها. استخدم على الأقل أربع جمل في المبني للمجهول (Passiv).\n\n##### Hilfreiche Sätze\n- Die Firma wurde im Jahr ... gegründet.\n- Sie produziert ... und verkauft ...\n- Die Produkte werden in ... transportiert.\n- Unsere Mitarbeiter werden regelmäßig geschult.\n- Das Unternehmen ist in ... bekannt.\n- Die Kunden werden persönlich beraten.\n- In diesem Bereich sind wir besser als die Konkurrenz."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „gründen“?",
+          "options": [
+            "ينقل",
+            "يؤسس",
+            "يخيّط",
+            "يقدّم"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يؤسس"
+        },
+        {
+          "questionDe": "Was bedeutet „die Zweigstelle“?",
+          "options": [
+            "الفرع",
+            "المصنع",
+            "الورشة",
+            "المعرض"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الفرع"
+        },
+        {
+          "questionDe": "Was bedeutet „beraten“?",
+          "options": [
+            "يبيع",
+            "ينصح / يستشير",
+            "ينتج",
+            "يفتح"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ينصح / يستشير"
+        },
+        {
+          "questionDe": "„Die Firma wurde 1924 von zwei Brüdern ___“",
+          "options": [
+            "gegründet",
+            "gründen",
+            "gründete",
+            "gegründen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "gegründet"
+        },
+        {
+          "questionDe": "„Die Kunden werden von geschulten ___ beraten.“",
+          "options": [
+            "Mitarbeiter",
+            "Mitarbeitern",
+            "Mitarbeiters",
+            "Mitarbeiterin"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Mitarbeitern"
+        },
+        {
+          "questionDe": "In welcher Zeitform steht „Die Schuhe wurden von Hand genäht“?",
+          "options": [
+            "Präsens Passiv",
+            "Perfekt Aktiv",
+            "Präteritum Passiv",
+            "Futur Aktiv"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Präteritum Passiv"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "In den Fabriken werden Schuhe produziert.",
+            "In den Fabriken werden Schuhe produzieren.",
+            "In den Fabriken wird Schuhe produziert.",
+            "In den Fabriken Schuhe werden produziert."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "In den Fabriken werden Schuhe produziert."
+        },
+        {
+          "questionDe": "„Auf der Messe ___ das Unternehmen am Freitag präsentiert.“",
+          "options": [
+            "werden",
+            "wurde",
+            "wird",
+            "worden"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "wird"
+        },
+        {
+          "questionDe": "„Wir bieten ___ Qualität.“",
+          "options": [
+            "beste",
+            "bester",
+            "besten",
+            "bestes"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "beste"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Das Unternehmen wird von der Chefin selbst präsentiert.",
+            "Das Unternehmen wird von der Chefin selbst präsentieren.",
+            "Das Unternehmen präsentiert wird von der Chefin selbst.",
+            "Das Unternehmen wird präsentiert von selbst der Chefin."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Das Unternehmen wird von der Chefin selbst präsentiert."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-12",
+    "subDe": "Firmen und Firmenpräsentation",
+    "subAr": ""
+  }
+}

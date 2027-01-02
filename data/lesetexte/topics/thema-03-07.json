@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-07",
+  "titleDe": "Wichtig im Job",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "was-im-job-wirklich-zahlt",
+      "titleDe": "Was im Job wirklich zählt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Eine neue Umfrage in Deutschland zeigt, dass fast alle Mitarbeiter eine positive Arbeitsatmosphäre wichtig finden. 98 Prozent der Befragten sagen, dass sie morgens gern ins Büro kommen, wenn die Stimmung im Team gut ist. Auf Platz zwei liegt ein fairer Chef, und 93 von 100 Mitarbeitern finden ihn wichtiger als ein hohes Gehalt. Erst auf Platz drei kommt ein gutes Gehalt, und danach folgt mit 81 Prozent eine gute Work-Life-Balance. Am wenigsten wichtig ist den meisten ein großer Firmenwagen, obwohl ihn viele Chefs noch immer für ein Statussymbol halten. Die Autorin der Studie sagt, dass junge Menschen heute anders über Arbeit denken als ihre Eltern.",
+          "ar": "استطلاع جديد في ألمانيا يُظهر أن جميع الموظفين تقريبًا يرون أن الجو الإيجابي في العمل مهم. 98 بالمئة من الذين شملهم الاستطلاع يقولون إنهم يحبون القدوم إلى المكتب صباحًا عندما تكون الأجواء في الفريق جيدة. في المركز الثاني يأتي مدير عادل، و93 من كل 100 موظف يرونه أهم من راتب عالٍ. الراتب الجيد يأتي في المركز الثالث فقط، وبعده بنسبة 81 بالمئة يأتي التوازن الجيد بين العمل والحياة. أقل ما يهم الأغلبية هو سيارة الشركة الكبيرة، رغم أن كثيرًا من المديرين لا يزالون يرونها رمزًا للمكانة. وتقول كاتبة الدراسة إن الشباب اليوم يفكرون في العمل بطريقة مختلفة عن آبائهم."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Eine neue Umfrage in Deutschland zeigt, dass fast alle Mitarbeiter eine positive Arbeitsatmosphäre wichtig finden.",
+          "translationAr": "استطلاع جديد في ألمانيا يُظهر أن جميع الموظفين تقريبًا يرون أن الجو الإيجابي في العمل مهم.",
+          "keyItems": [
+            "استطلاع جديد في ألمانيا بيوضح إن تقريبًا كل الموظفين شايفين إن الجو الحلو في الشغل مهم.",
+            "dass بتزق الفعل للآخر: finden في الآخر.",
+            "finden ... wichtig: الصفة بتيجي في الآخر مع finden، ومعناها «يعتبر».",
+            "fast alle معناها «تقريبًا كل»، ومفيش أداة قبل alle."
+          ],
+          "newExamples": [
+            {
+              "de": "Eine neue Studie in Österreich zeigt, dass fast alle Studenten ein gutes Lernumfeld wichtig finden.",
+              "ar": "دراسة جديدة في النمسا بتوضح إن تقريبًا كل الطلبة شايفين إن بيئة التعلّم الحلوة مهمة.",
+              "focus": ""
+            },
+            {
+              "de": "Eine kleine Umfrage in der Firma zeigt, dass fast alle Kollegen eine klare Kommunikation wichtig finden.",
+              "ar": "استطلاع صغير في الشركة بيوضح إن تقريبًا كل الزمايل شايفين إن الكلام الواضح مهم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "98 Prozent der Befragten sagen, dass sie morgens gern ins Büro kommen, wenn die Stimmung im Team gut ist.",
+          "translationAr": "98 بالمئة من الذين شملهم الاستطلاع يقولون إنهم يحبون القدوم إلى المكتب صباحًا عندما تكون الأجواء في الفريق جيدة.",
+          "keyItems": [
+            "98% من اللي اتسألوا بيقولوا إنهم بيحبوا ييجوا المكتب الصبح لما الجو في الفريق يكون حلو.",
+            "Prozent der Befragten: بعد النسبة بنستخدم der + Genitiv جمع.",
+            "gern معناها «بحب»، ومكانها بعد الفعل.",
+            "wenn هنا شرط، والفعل بيروح الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "85 Prozent der Befragten sagen, dass sie abends gern länger bleiben, wenn die Arbeit interessant ist.",
+              "ar": "85% من اللي اتسألوا بيقولوا إنهم بيحبوا يفضلوا بالليل لما الشغل يكون ممتع.",
+              "focus": ""
+            },
+            {
+              "de": "70 Prozent der Kunden sagen, dass sie gern wiederkommen, wenn der Service freundlich ist.",
+              "ar": "70% من العملاء بيقولوا إنهم بيحبوا يرجعوا تاني لما الخدمة تكون ودودة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Auf Platz zwei liegt ein fairer Chef, und 93 von 100 Mitarbeitern finden ihn wichtiger als ein hohes Gehalt.",
+          "translationAr": "في المركز الثاني يأتي مدير عادل، و93 من كل 100 موظف يرونه أهم من راتب عالٍ.",
+          "keyItems": [
+            "في المركز التاني جه المدير العادل، و93 من كل 100 موظف شايفينه أهم من الراتب العالي.",
+            "Auf Platz zwei liegt ... تعبير ثابت في ترتيب النتايج.",
+            "wichtiger als: المقارنة بتيجي بـals بعد صيغة الكومباراتيف.",
+            "von 100: von + رقم بيقول النسبة من كام."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf Platz zwei liegt ein gutes Team, und 80 von 100 Kollegen finden es wichtiger als ein großes Büro.",
+              "ar": "في المركز التاني جه الفريق الحلو، و80 من كل 100 زميل شايفينه أهم من مكتب كبير.",
+              "focus": ""
+            },
+            {
+              "de": "Auf Platz eins liegt die Gesundheit, und viele Menschen finden sie wichtiger als ein hohes Einkommen.",
+              "ar": "في المركز الأول جت الصحة، وناس كتير شايفينها أهم من دخل عالي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Erst auf Platz drei kommt ein gutes Gehalt, und danach folgt mit 81 Prozent eine gute Work-Life-Balance.",
+          "translationAr": "الراتب الجيد يأتي في المركز الثالث فقط، وبعده بنسبة 81 بالمئة يأتي التوازن الجيد بين العمل والحياة.",
+          "keyItems": [
+            "الراتب الحلو جه في المركز التالت بس، وبعده بنسبة 81% جت فكرة التوازن بين الشغل والحياة.",
+            "Erst auf Platz drei: erst بتأكد إنه جاي متأخر.",
+            "mit 81 Prozent: mit + Dativ بتيجي مع النسبة.",
+            "folgt معناها «ييجي بعد»، والفاعل eine gute Work-Life-Balance جاي في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Erst auf Platz vier kommt ein großer Firmenwagen, und danach folgt mit 60 Prozent ein flexibler Arbeitsplatz.",
+              "ar": "في المركز الرابع بس جت عربية الشركة الكبيرة، وبعده بنسبة 60% جه مكان الشغل المرن.",
+              "focus": ""
+            },
+            {
+              "de": "Erst auf Platz fünf kommt das Geld, und danach folgt mit 55 Prozent die Möglichkeit, von Hause zu arbeiten.",
+              "ar": "في المركز الخامس بس جت الفلوس، وبعده بنسبة 55% جت فرصة الشغل من البيت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am wenigsten wichtig ist den meisten ein großer Firmenwagen, obwohl ihn viele Chefs noch immer für ein Statussymbol halten.",
+          "translationAr": "أقل ما يهم الأغلبية هو سيارة الشركة الكبيرة، رغم أن كثيرًا من المديرين لا يزالون يرونها رمزًا للمكانة.",
+          "keyItems": [
+            "أقل حاجة مهمة عند الأغلبية هي عربية الشركة الكبيرة، مع إن مديرين كتير لسه شايفينها رمز مكانة.",
+            "Am wenigsten wichtig: أعلى درجة في المقارنة مع am wenigsten.",
+            "den meisten: Dativ جمع، ومعناها «عند الأغلبية».",
+            "obwohl بتعطي تنازل، والفعل بيروح الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am wenigsten wichtig ist den meisten ein eigenes Büro, obwohl es viele Chefs noch immer für ein Statussymbol halten.",
+              "ar": "أقل حاجة مهمة عند الأغلبية هي مكتب خاص، مع إن مديرين كتير لسه شايفينه رمز مكانة.",
+              "focus": ""
+            },
+            {
+              "de": "Am wenigsten wichtig ist den Jüngeren ein fester Arbeitsplatz, obwohl ihn viele Eltern noch immer für Sicherheit halten.",
+              "ar": "أقل حاجة مهمة عند الشباب هي مكان شغل ثابت، مع إن أهل كتير لسه شايفينه أمان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Die Autorin der Studie sagt, dass junge Menschen heute anders über Arbeit denken als ihre Eltern.",
+          "translationAr": "وتقول كاتبة الدراسة إن الشباب اليوم يفكرون في العمل بطريقة مختلفة عن آبائهم.",
+          "keyItems": [
+            "كاتبة الدراسة بتقول إن الشباب النهارده بيفكروا في الشغل بطريقة مختلفة عن أهلهم.",
+            "über Arbeit denken: über + Akkusativ مع الفعل denken.",
+            "anders ... als: المقارنة بتيجي بـals، مش wie.",
+            "dass بتزق الفعل للآخر: denken."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Autor der Studie sagt, dass ältere Kollegen heute anders über Homeoffice denken als junge Mitarbeiter.",
+              "ar": "كاتب الدراسة بيقول إن الزمايل الكبار النهارده بيفكروا في الشغل من البيت بشكل مختلف عن الموظفين الشباب.",
+              "focus": ""
+            },
+            {
+              "de": "Die Lehrerin sagt, dass Schüler heute anders über Fehler denken als ihre Eltern.",
+              "ar": "المدرسة بتقول إن الطلبة النهارده بيفكروا في الأخطاء بشكل مختلف عن أهلهم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### zählen — يهم / ليه قيمة\n- **Synonyme:** wichtig sein, gelten\n- **Beispiel:** Was im Job wirklich zählt.\n\n##### die Umfrage — الاستطلاع\n- **Synonyme:** Befragung, Erhebung\n- **Beispiel:** Eine neue Umfrage in Deutschland zeigt das.\n\n##### der Mitarbeiter — الموظف\n- **Synonyme:** Angestellter, Beschäftigter\n- **Beispiel:** Fast alle Mitarbeiter finden eine positive Arbeitsatmosphäre wichtig.\n\n##### die Arbeitsatmosphäre — جو العمل\n- **Erklärung:** wie es sich im Team und im Büro anfühlt\n- **Beispiel:** Fast alle Mitarbeiter finden eine positive Arbeitsatmosphäre wichtig.\n\n##### die Stimmung — الجو / المزاج\n- **Synonyme:** Atmosphäre, Klima\n- **Beispiel:** Sie kommen gern ins Büro, wenn die Stimmung im Team gut ist.\n\n##### fair — عادل\n- **Synonyme:** gerecht, anständig\n- **Beispiel:** Auf Platz zwei liegt ein fairer Chef.\n\n##### das Gehalt — الراتب\n- **Synonyme:** Lohn, Einkommen\n- **Beispiel:** Ein fairer Chef ist wichtiger als ein hohes Gehalt.\n\n##### folgen — ييجي بعد\n- **Synonyme:** danach kommen, an nächster Stelle stehen\n- **Beispiel:** Danach folgt mit 81 Prozent eine gute Work-Life-Balance.\n\n##### die Work-Life-Balance — التوازن بين الشغل والحياة\n- **Erklärung:** genug Zeit für die Arbeit und für das eigene Leben\n- **Beispiel:** Eine gute Work-Life-Balance ist 81 Prozent wichtig.\n\n##### der Firmenwagen — عربية الشركة\n- **Erklärung:** ein Auto, das die Firma einem Mitarbeiter gibt\n- **Beispiel:** Ein großer Firmenwagen ist den meisten am wenigsten wichtig.\n\n##### das Statussymbol — رمز المكانة\n- **Erklärung:** etwas, das zeigt, dass jemand wichtig oder reich ist\n- **Beispiel:** Viele Chefs halten den Firmenwagen für ein Statussymbol.\n\n##### die Studie — الدراسة\n- **Synonyme:** Untersuchung, Analyse\n- **Beispiel:** Die Autorin der Studie sagt, dass junge Menschen anders über Arbeit denken.\n\n##### der Befragte — اللي اتسأل في الاستطلاع\n- **Erklärung:** eine Person, die in einer Umfrage antwortet\n- **Beispiel:** 98 Prozent der Befragten sagen, dass sie gern ins Büro kommen.\n\n##### die Autorin — الكاتبة\n- **Erklärung:** die Frau, die einen Text oder eine Studie geschrieben hat\n- **Beispiel:** Die Autorin der Studie sagt, dass junge Menschen heute anders über Arbeit denken.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| eine positive Arbeitsatmosphäre | جو عمل إيجابي |\n| einen fairen Chef wichtig finden | يشوف المدير العادل مهم |\n| ein gutes Gehalt | راتب جيد |\n| eine gute Work-Life-Balance | توازن جيد بين الشغل والحياة |\n| auf Platz drei liegen | ييجي في المركز التالت |\n| wichtig finden | يعتبره مهم |\n| für ein Statussymbol halten | يعتبره رمز مكانة |\n| anders über Arbeit denken | يفكر في الشغل بشكل مختلف |\n| eine Umfrage machen | يعمل استطلاع |\n| im Team arbeiten | يشتغل في فريق |\n| Verantwortung übernehmen | يتحمل مسؤولية |\n| Lob und Kritik bekommen | ياخد مديح ونقد |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| wichtig | مهم | eine wichtige Frage |\n| positiv | إيجابي | eine positive Atmosphäre |\n| fair | عادل | ein fairer Chef |\n| gut | جيد | ein gutes Gehalt |\n| hoch | عالي | ein hohes Gehalt |\n| groß | كبير | ein großer Firmenwagen |\n| jung | شاب | junge Menschen |\n| flexibel | مرن | ein flexibler Arbeitsplatz |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der faire Chef (مذكر، Nominativ ← -e)\n- die positive Atmosphäre (مؤنث، Nominativ ← -e)\n- das gute Gehalt (محايد، Nominativ ← -e)\n- ein hohes Gehalt (محايد، Nominativ بعد *ein* ← -es)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الكاملة.\n- ein fairer Chef (مذكر، Nominativ ← -er)\n- ein gutes Gehalt (محايد، Nominativ ← -es)\n- eine positive Atmosphäre (مؤنث، Nominativ ← -e)\n- einen fairen Chef (مذكر، Akkusativ ← -en)\n\n**3. الصفة في أعلى درجة (Superlativ):** بتيجي *am* + *-sten*، ولو الصفة بعد اسم بتيجي بـ*-ste*.\n- am wichtigsten, am wenigsten, am besten\n- Das wichtigste Ziel ist die Gesundheit. (أهم هدف هو الصحة)\n- Sie ist die beste Chefin in der Firma. (هي أحسن مديرة في الشركة)\n\n**4. المقارنة الشاذة:** فيه صفات مش بتاخد النهاية العادية.\n- gut ← besser ← am besten\n- viel ← mehr ← am meisten\n- gern ← lieber ← am liebsten\n- hoch ← höher ← am höchsten"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Komparativ und Superlativ\nالمقارنة بين حاجتين بتيجي بـ*-er* + *als*، وأعلى درجة بتيجي *am* + *-sten*.\n- wichtig ← wichtiger ← am wichtigsten\n- Die Atmosphäre ist wichtiger als das Gehalt. — الجو أهم من الراتب.\n- Der faire Chef ist am wichtigsten. — المدير العادل هو الأهم.\n- Diese Arbeit ist besser als meine alte Stelle. — الشغل ده أحسن من شغلي القديم.\n**Hinweis:** الصفات اللي بتخلص بـ*-d, -t, -s, -ß, -z* بتاخد *-esten*: *am wichtigsten, am kürzesten*.\n\n##### B. als oder wie?\n*als* بتيجي مع المقارنة (أكتر / أقل)، و*wie* بتيجي مع التساوي.\n- Er verdient mehr als ich. — بياخد أكتر مني.\n- Sie arbeitet genauso viel wie ihr Kollege. — بتشتغل قد زميلها بالظبط.\n- Das Gehalt ist höher als im letzten Jahr. — الراتب أعلى من السنة اللي فاتت.\n- Der neue Chef ist freundlicher, als ich dachte. — المدير الجديد أود مما كنت فاكر.\n**Hinweis:** *nicht so ... wie* معناها «مش قد»: *Das Gehalt ist nicht so gut wie die Atmosphäre.*\n\n##### C. Prozentangaben und Statistiken\nفي الأرقام والإحصاءات بنستخدم تراكيب ثابتة: *98 Prozent der Befragten*, *93 von 100*, *mit 81 Prozent*.\n- 98 Prozent der Mitarbeiter sind zufrieden. — 98% من الموظفين راضيين.\n- 93 von 100 Kollegen finden den Chef fair. — 93 من كل 100 زميل شايفين المدير عادل.\n- Auf Platz eins liegt die Atmosphäre. — المركز الأول للجو.\n- Danach folgt mit 81 Prozent die Work-Life-Balance. — بعده بنسبة 81% التوازن بين الشغل والحياة.\n**Hinweis:** *Prozent* بتفضل زي ما هي في الجمع: *zwei Prozent*, *81 Prozent*، ومفيش *Prozente* في الأرقام الرسمية.\n\n##### D. finden + Adjektiv und halten für\n*finden* + صفة معناها «شايف إن»، و*halten für* + Akkusativ معناها «يعتبر».\n- Ich finde die Arbeit interessant. — شايف الشغل ممتع.\n- Viele finden ein gutes Gehalt wichtig. — كتير شايفين الراتب الحلو مهم.\n- Viele Chefs halten den Firmenwagen für ein Statussymbol. — مديرين كتير بيعتبروا عربية الشركة رمز مكانة.\n- Ich halte ihn für einen fairen Chef. — أنا شايفه مدير عادل.\n**Hinweis:** بعد *halten für* الاسم بياخد Akkusativ: *für einen fairen Chef*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| In Deutschland finden 98 Prozent der Mitarbeiter eine positive Arbeitsatmosphäre wichtig. | في ألمانيا 98% من الموظفين يرون الجو الإيجابي مهمًا. |\n| 93 von 100 Mitarbeitern finden einen fairen Chef wichtig. | 93 من كل 100 موظف يرون المدير العادل مهمًا. |\n| Auf Platz 3 liegt ein gutes Gehalt. | في المركز الثالث راتب جيد. |\n| Danach kommt mit 81 Prozent eine gute Work-Life-Balance. | بعده بنسبة 81% التوازن الجيد بين العمل والحياة. |\n| Ich finde ... wichtig. | أنا شايف إن ... مهم. |\n| Für mich ist ... am wichtigsten. | بالنسبة لي ... هو الأهم. |\n| Ich halte ... für ... | أنا بعتبر ... إنه ... |\n| Das ist mir wichtiger als ... | ده أهم عندي من ... |\n| Meiner Meinung nach ... | في رأيي ... |\n| Ich bin der Meinung, dass ... | أنا شايف إن ... |\n| Das sehe ich anders. | أنا شايفها بشكل مختلف. |\n| Da stimme ich dir zu. | أنا موافقك في ده. |\n| Das stimmt, aber ... | ده صح، بس ... |\n| Das ist ein gutes Argument. | ده كلام منطقي. |\n| Auf der einen Seite ..., auf der anderen Seite ... | من ناحية ...، ومن ناحية تانية ... |\n| Ich stimme dir nicht zu. | أنا مش موافقك. |\n| Was ist dir am wichtigsten? | إيه الأهم عندك؟ |\n| Ich würde sagen, dass ... | أنا هقول إن ... |\n| Das ist mir persönlich nicht so wichtig. | ده مش مهم أوي بالنسبة لي شخصيًا. |\n| Ein gutes Team ist mir wichtiger als Geld. | الفريق الحلو أهم عندي من الفلوس. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Studie zeigt, welche Dinge den Mitarbeitern in Deutschland im Job am wichtigsten sind.\nB. Eine Firma sucht neue Mitarbeiter für die Personalabteilung.\nC. Ein Chef erklärt, warum ein Firmenwagen ein Statussymbol ist.\nD. Junge Menschen in Deutschland wollen nicht mehr arbeiten.\n\n##### Aufgabe 2: Detailfragen\n- Wie viele Prozent der Mitarbeiter finden eine positive Arbeitsatmosphäre wichtig?\n- Wann kommen die Befragten gern ins Büro?\n- Was liegt auf Platz zwei, und wie viele Mitarbeiter finden es wichtig?\n- Was liegt auf Platz drei, und was folgt danach?\n- Was ist den meisten am wenigsten wichtig?\n- Was sagt die Autorin der Studie über junge Menschen?\n\n##### Context Clues\n- **Umfrage** – من السياق: حاجة بتتعمل مع ناس كتير عشان نعرف رأيهم.\n- **Gehalt** – من السياق: الفلوس اللي بياخدها الموظف كل شهر.\n- **Statussymbol** – من السياق: حاجة غالية بنشتريها عشان تبان مكانتنا.\n- **Work-Life-Balance** – من السياق: التوازن بين وقت الشغل ووقت الحياة الشخصية."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was ist dir in deinem Beruf am wichtigsten?\n- Wie wichtig ist dir ein gutes Gehalt?\n- Was macht für dich eine gute Arbeitsatmosphäre aus?\n- Was ist dir wichtiger: ein fairer Chef oder ein hohes Gehalt?\n- Wie stellst du dir eine gute Work-Life-Balance vor?\n- Hast du schon einmal den Job gewechselt? Warum?\n- Was sollte ein guter Chef deiner Meinung nach tun?\n\n##### Sprechaufgabe\n**Deutsch:** Stell eine Rangliste mit den fünf Dingen auf, die dir im Job am wichtigsten sind, und erkläre sie in 1–2 Minuten. Vergleiche mindestens dreimal mit *als*, benutze einen Superlativ und begründe deine Wahl mit *weil*.\n\n**بالعربية:** اعمل ترتيب لأهم خمس حاجات في الشغل بالنسبة لك، واشرحه في دقيقة إلى دقيقتين. قارن تلات مرات على الأقل بـ*als*، واستخدم صيغة أعلى درجة، وبرّر اختيارك بـ*weil*.\n\n##### Hilfreiche Sätze\n- Für mich ist ... am wichtigsten.\n- An erster Stelle steht für mich ...\n- Das ist mir wichtiger als ...\n- Ich finde ... besonders wichtig, weil ...\n- Meiner Meinung nach sollte ein Chef ...\n- Ich könnte nicht arbeiten, wenn ...\n- Auf der anderen Seite ist ein gutes Gehalt auch wichtig."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Gehalt“?",
+          "options": [
+            "الراتب",
+            "المدير",
+            "الفريق",
+            "الاستطلاع"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الراتب"
+        },
+        {
+          "questionDe": "Was bedeutet „fair“?",
+          "options": [
+            "غالي",
+            "عادل",
+            "مرن",
+            "مهم"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "عادل"
+        },
+        {
+          "questionDe": "Was bedeutet „die Umfrage“?",
+          "options": [
+            "الدراسة الطويلة",
+            "الاستطلاع",
+            "الاجتماع",
+            "النسبة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الاستطلاع"
+        },
+        {
+          "questionDe": "„Die Atmosphäre ist ___ als das Gehalt.“",
+          "options": [
+            "wichtig",
+            "wichtiger",
+            "am wichtigsten",
+            "wichtige"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wichtiger"
+        },
+        {
+          "questionDe": "„Das ist die ___ Chefin in der Firma.“",
+          "options": [
+            "beste",
+            "besser",
+            "gut",
+            "am besten"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "beste"
+        },
+        {
+          "questionDe": "„Er verdient mehr ___ ich.“",
+          "options": [
+            "wie",
+            "als",
+            "von",
+            "zu"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "als"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich finde die Arbeit interessant.",
+            "Ich finde interessant die Arbeit.",
+            "Ich die Arbeit finde interessant.",
+            "Ich finde die Arbeit ist interessant gefunden."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich finde die Arbeit interessant."
+        },
+        {
+          "questionDe": "„___ Platz eins liegt die Atmosphäre.“",
+          "options": [
+            "In",
+            "Auf",
+            "An",
+            "Bei"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Auf"
+        },
+        {
+          "questionDe": "„Viele Chefs halten den Firmenwagen ___ ein Statussymbol.“",
+          "options": [
+            "als",
+            "wie",
+            "für",
+            "zu"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "für"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Das ist mir wichtiger als das Geld.",
+            "Das ist mir wichtiger wie das Geld.",
+            "Das ist mir mehr wichtig als das Geld.",
+            "Das ist mir am wichtigsten als das Geld."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Das ist mir wichtiger als das Geld."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-07",
+    "subDe": "Wichtig im Job",
+    "subAr": ""
+  }
+}

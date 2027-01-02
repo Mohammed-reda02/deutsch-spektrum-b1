@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-02-02",
+  "titleDe": "Einladung und Reaktion",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "die-karte-im-briefkasten",
+      "titleDe": "Die Karte im Briefkasten",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Montag findet Amir in seinem Briefkasten eine kleine Karte mit bunten Blumen. Seine Kollegin Lena wird am zwölften Januar ein Jahr älter und möchte das gerne mit Freunden feiern. Auf der Karte schreibt sie, dass die Party bei ihr zu Hause stattfindet und um acht Uhr abends beginnt. Amir freut sich sehr über die Einladung, aber an diesem Abend muss er bis neun Uhr arbeiten. Trotzdem ruft er Lena sofort an und sagt ihr, dass er später kommt und einen Kuchen mitbringt. Lena lacht am Telefon und antwortet, dass sie sich auf ihn freut und dass er nichts weiter mitbringen soll.",
+          "ar": "يوم الاتنين لقى أمير في صندوق البريد بتاعه كارت صغير عليه ورد ملوّن. زميلته لينا هتبقى أكبر بسنة يوم اتناشر يناير، وعايزة تحتفل بالمناسبة دي مع أصحابها. على الكارت كتبت إن الحفلة هتكون في بيتها وتبدأ الساعة تمانية بالليل. أمير فرح جدًا بالدعوة، لكن في الليلة دي لازم يشتغل لحد تسعة. ومع كده اتصل بلينا على طول وقالها إنه هيجي متأخر وهييب معاه كيكة. لينا ضحكت في التليفون وردّت إنها مستنياه ومبسوطة، وإنه مش محتاج هييب حاجة تانية."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Montag findet Amir in seinem Briefkasten eine kleine Karte mit bunten Blumen.",
+          "translationAr": "يوم الاتنين لقى أمير في صندوق البريد بتاعه كارت صغير عليه ورد ملوّن.",
+          "keyItems": [
+            "بداية الأسبوع، أمير لقى كارت صغير في صندوق البريد، والكارت عليه صور ورد ملوّن.",
+            "Am Montag = an + dem، ودي الطريقة العادية نقول بيها «يوم الاتنين».",
+            "in seinem Briefkasten داتيف مذكر، والضمير seinem بيرجع على أمير.",
+            "mit bunten Blumen: mit + داتيف جمع، وعلامة الصفة -en."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Dienstag findet Sara in ihrer Tasche einen kleinen Zettel mit langen Notizen.",
+              "ar": "يوم التلات لقيت سارة في شنطتها ورقة صغيرة عليها ملاحظات طويلة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag findet Omar in seiner Küche einen alten Brief mit schönen Briefmarken.",
+              "ar": "يوم الجمعة لقى عمر في مطبخه خطاب قديم عليه طوابع حلوة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Seine Kollegin Lena wird am zwölften Januar ein Jahr älter und möchte das gerne mit Freunden feiern.",
+          "translationAr": "زميلته لينا هتبقى أكبر بسنة يوم اتناشر يناير، وعايزة تحتفل بالمناسبة دي مع أصحابها.",
+          "keyItems": [
+            "لينا عندها عيد ميلاد في اتناشر يناير، ونفسها تعمل حفلة وتحتفل مع أصحابها.",
+            "wird ... älter مش بمعنى «هتبقى قديمة»، لكن «هتكمّل سنة» في العيد.",
+            "am zwölften Januar: التاريخ بالترتيب بياخد am + رقم ترتيبي + -en.",
+            "möchte ... feiern: الفعل التاني بيروح لآخر الجملة مع الأفعال الناقصة."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Nachbar Tom wird am dritten März dreißig Jahre alt und möchte das gerne im Garten feiern.",
+              "ar": "جاره توم هيكمّل تلاتين يوم تلاتة مارس، ونفسه يحتفل في الجنينة.",
+              "focus": ""
+            },
+            {
+              "de": "Ihre Kollegin Anna wird am einundzwanzigsten Juni ein Jahr älter und möchte das mit der ganzen Abteilung feiern.",
+              "ar": "زميلتها آنا هتبقى أكبر بسنة يوم 21 يونيو، وعايزة تحتفل مع القسم كله.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Auf der Karte schreibt sie, dass die Party bei ihr zu Hause stattfindet und um acht Uhr abends beginnt.",
+          "translationAr": "على الكارت كتبت إن الحفلة هتكون في بيتها وتبدأ الساعة تمانية بالليل.",
+          "keyItems": [
+            "في الكارت فيه تفاصيل: المكان بيتها، والوقت تمانية بالليل.",
+            "bei ihr zu Hause تعبير ثابت معناه «عندها في البيت»، ومش بنقول in ihr Haus.",
+            "dass فتحت جملة ثانوية، والفعل stattfindet راح لآخرها.",
+            "um acht Uhr للوقت، بينما am للتاريخ واليوم."
+          ],
+          "newExamples": [
+            {
+              "de": "In der E-Mail schreibt er, dass das Treffen bei ihm zu Hause stattfindet und um sieben Uhr abends beginnt.",
+              "ar": "في الإيميل كتب إن المقابلة عنده في البيت وهتبدأ الساعة سبعة بالليل.",
+              "focus": ""
+            },
+            {
+              "de": "Im Brief schreibt sie, dass der Kurs in der Schule stattfindet und um neun Uhr morgens beginnt.",
+              "ar": "في الخطاب كتبت إن الكورس في المدرسة هيبدأ الساعة تسعة الصبح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Amir freut sich sehr über die Einladung, aber an diesem Abend muss er bis neun Uhr arbeiten.",
+          "translationAr": "أمير فرح جدًا بالدعوة، لكن في الليلة دي لازم يشتغل لحد تسعة.",
+          "keyItems": [
+            "الدعوة عجبته جدًا، بس الشغل واقف في طريقه في نفس الليلة.",
+            "sich freuen über للحاجة اللي حصلت خلاص، وهنا الدعوة وصلت بالفعل.",
+            "aber بتحط الجملتين ضد بعض، ومابتعملش تغيير في ترتيب الكلام.",
+            "muss ... arbeiten: الفعل الناقص في المكان التاني والمصدر في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara freut sich sehr über das Geschenk, aber an diesem Wochenende muss sie bis Samstag arbeiten.",
+              "ar": "سارة فرحت جدًا بالهدية، بس في الويك إند ده لازم تشتغل لحد السبت.",
+              "focus": ""
+            },
+            {
+              "de": "Karim freut sich sehr über die Nachricht, aber an diesem Morgen muss er bis elf Uhr im Büro bleiben.",
+              "ar": "كريم فرح جدًا بالخبر، بس الصبح ده لازم يفضل في المكتب لحد حداشر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Trotzdem ruft er Lena sofort an und sagt ihr, dass er später kommt und einen Kuchen mitbringt.",
+          "translationAr": "ومع كده اتصل بلينا على طول وقالها إنه هيجي متأخر وهييب معاه كيكة.",
+          "keyItems": [
+            "المشكلة موجودة، لكنه قرر يحلّها: اتصال سريع، ووعد إنه هيجي متأخر ومعاه كيكة.",
+            "trotzdem معناها «ومع كده»، وبعدها الفعل بييجي على طول.",
+            "sagt ihr: الشخص اللي بنقول له بياخد داتيف، وهنا ihr = لها.",
+            "جملتين بـ dass معطوفتين بـ und، والفعل في كل واحدة في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotzdem schreibt er ihr sofort eine Nachricht und sagt ihr, dass er später kommt und einen Salat mitbringt.",
+              "ar": "ومع كده كتبلها رسالة على طول وقالها إنه هيجي متأخر وهييب معاه سلطة.",
+              "focus": ""
+            },
+            {
+              "de": "Trotzdem ruft sie ihren Chef sofort an und sagt ihm, dass sie morgen später kommt und den Bericht mitbringt.",
+              "ar": "ومع كده اتصلت بمديرها على طول وقالتله إنها هتيجي بكرة متأخرة وهتييب معاها التقرير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Lena lacht am Telefon und antwortet, dass sie sich auf ihn freut und dass er nichts weiter mitbringen soll.",
+          "translationAr": "لينا ضحكت في التليفون وردّت إنها مستنياه ومبسوطة، وإنه مش محتاج هييب حاجة تانية.",
+          "keyItems": [
+            "رد لينا كان لطيف: هي مبسوطة إنه جاي، ومش عايزة منه حاجة غير وجوده.",
+            "sich freuen auf للمستقبل: حاجة لسه جاية، وهنا مجيء أمير.",
+            "nichts weiter معناها «ولا حاجة تانية»، وweiter بتقفل الموضوع.",
+            "soll في الجملة الثانوية بتنقل كلام لينا: «مش لازم هييب»."
+          ],
+          "newExamples": [
+            {
+              "de": "Tom lacht am Telefon und antwortet, dass er sich auf sie freut und dass sie nichts weiter kochen soll.",
+              "ar": "توم ضحك في التليفون وردّ إنه مستنيها ومبسوط، وإنها مش محتاجة تطبخ حاجة تانية.",
+              "focus": ""
+            },
+            {
+              "de": "Mira lacht am Telefon und antwortet, dass sie sich auf die Feier freut und dass er keine Getränke mitbringen soll.",
+              "ar": "ميرا ضحكت في التليفون وردّت إنها مستنية الحفلة ومبسوطة، وإنه مش محتاج هييب مشروبات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Briefkasten — صندوق البريد\n- **Erklärung:** ein kleiner Kasten am Haus für Briefe und Karten\n- **Beispiel:** Amir findet in seinem Briefkasten eine kleine Karte.\n\n##### die Einladung — الدعوة\n- **Erklärung:** eine Karte oder Nachricht, mit der man jemanden zu einer Feier bittet\n- **Beispiel:** Amir freut sich sehr über die Einladung.\n\n##### einladen — يعزم\n- **Synonyme:** bitten zu kommen\n- **Beispiel:** Lena lädt ihre Freunde zur Party ein.\n\n##### stattfinden — يحصل / يتعمل\n- **Synonyme:** passieren, sein\n- **Beispiel:** Die Party findet bei ihr zu Hause statt.\n\n##### sich freuen über — يفرح بحاجة حصلت\n- **Erklärung:** glücklich über etwas sein, das schon da ist\n- **Beispiel:** Er freut sich sehr über die Einladung.\n\n##### sich freuen auf — يبقى مستني حاجة جاية\n- **Erklärung:** glücklich über etwas sein, das noch kommt\n- **Beispiel:** Lena freut sich auf ihn.\n\n##### mitbringen — يهيّب معاه\n- **Erklärung:** etwas zu einer Feier mitnehmen\n- **Beispiel:** Er sagt, dass er einen Kuchen mitbringt.\n\n##### trotzdem — ومع كده\n- **Synonyme:** dennoch, trotz allem\n- **Beispiel:** An diesem Abend muss er arbeiten, trotzdem ruft er Lena an.\n\n##### sofort — على طول\n- **Synonyme:** gleich, direkt\n- **Beispiel:** Trotzdem ruft er Lena sofort an.\n\n##### älter werden — يكمّل سنة\n- **Erklärung:** Geburtstag haben und ein neues Lebensjahr beginnen\n- **Beispiel:** Lena wird am zwölften Januar ein Jahr älter.\n\n##### die Feier — الاحتفال\n- **Synonyme:** die Party, das Fest\n- **Beispiel:** Die Feier beginnt um acht Uhr abends.\n\n##### beginnen — يبدأ\n- **Synonyme:** anfangen, starten\n- **Beispiel:** Die Party beginnt um acht Uhr abends.\n\n##### leider — للأسف\n- **Synonyme:** schade\n- **Beispiel:** Leider muss Amir an diesem Abend bis neun Uhr arbeiten.\n\n##### nichts weiter — ولا حاجة تانية\n- **Synonyme:** sonst nichts\n- **Beispiel:** Sie sagt, dass er nichts weiter mitbringen soll.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Geburtstag haben | عنده عيد ميلاد |\n| ein Jahr älter werden | يكمّل سنة |\n| eine Party feiern | يعمل حفلة |\n| jemanden einladen | يعزم حد |\n| eine Einladung bekommen | توصله دعوة |\n| sich über eine Einladung freuen | يفرح بالدعوة |\n| sich auf jemanden freuen | يبقى مستني حد |\n| etwas mitbringen | يهيّب حاجة معاه |\n| bei jemandem zu Hause | عند حد في البيت |\n| um acht Uhr beginnen | يبدأ الساعة تمانية |\n| am Telefon lachen | يضحك في التليفون |\n| einen besonderen Wunsch haben | عنده طلب خاص |\n| Leider kann ich nicht kommen. | للأسف مش هقدر أجي. |\n| Vielen Dank für die Einladung. | شكرًا جزيلًا على الدعوة. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | eine kleine Karte |\n| bunt | ملوّن | bunte Blumen |\n| alt | قديم / كبير في السن | ein Jahr älter |\n| besonder | خاص | ein besonderer Wunsch |\n| spät | متأخر | später kommen |\n| freundlich | ودود | eine freundliche Antwort |\n| letzt | الأخير | am letzten Tag |\n| sicher | متأكد | sicher sein |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، و*-en* في باقي الحالات.\n- die kleine Karte (مؤنث، Nominativ ← -e)\n- der besondere Wunsch (مذكر، Nominativ ← -e)\n- an dem letzten Tag (مذكر، Dativ ← -en)\n- die bunten Blumen (جمع، Nominativ ← -en بعد أداة التعريف)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش قادرة تحملها.\n- eine kleine Karte (مؤنث، Nominativ ← -e)\n- ein besonderer Wunsch (مذكر، Nominativ ← -er)\n- einen kleinen Kuchen (مذكر، Akkusativ ← -en)\n- mit bunten Blumen (جمع، Dativ ← -en، لأن *ein* مش بتستخدم مع الجمع)\n\n**3. بعد ضمير الملكية (mein / dein / ihr):** نفس قاعدة *ein*.\n- seine Kollegin (مؤنث، Nominativ ← -e)\n- in seinem Briefkasten (مذكر، Dativ ← -em)\n- seinen neuen Kollegen (مذكر، Akkusativ ← -en)\n- ihre besten Freunde (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ):** *alt ← älter*، و*bunt* من غير مقارنة. ونستخدم *als* للمقارنة.\n- Lena wird ein Jahr älter. (لينا هتكمّل سنة)\n- Er kommt später als die anderen. (هيجي متأخر عن الباقيين)\n- Diese Karte ist schöner als die andere. (الكارت ده أحلى من التاني)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Verben mit Präpositionen: sich freuen über / auf\n*sich freuen über* + Akkusativ للحاجة اللي موجودة أو حصلت خلاص، و*sich freuen auf* + Akkusativ للحاجة اللي لسه جاية. الفرق في الإحساس مهم جدًا.\n- Amir freut sich über die Einladung. — أمير فرح بالدعوة (وصلت خلاص).\n- Lena freut sich auf die Party. — لينا مستنية الحفلة (لسه جاية).\n- Ich freue mich auf dich. — أنا مستنيك.\n**Hinweis:** في الكلام اليومي المصري أقرب معنى لـ *auf* هو «مستني»، ولـ *über* هو «فرحت بـ».\n\n##### B. Nebensätze mit dass und indirekter Rede\nبعد أفعال زي *sagen, schreiben, antworten, glauben, denken* بنستخدم *dass*، والفعل بيروح لآخر الجملة. ولو الكلام منقول عن حد تاني، بنستخدم *soll* أو *will* حسب المعنى.\n- Sie schreibt, dass die Party bei ihr stattfindet. — كتبت إن الحفلة عندها.\n- Er sagt ihr, dass er später kommt. — قالها إنه هيجي متأخر.\n- Sie antwortet, dass er nichts mitbringen soll. — ردّت إنه مش لازم هييب حاجة.\n**Hinweis:** مع *dass* بنقدر نحذفها ونحط الفعل في المكان التاني: *Sie schreibt, die Party findet bei ihr statt.*\n\n##### C. Modalverben: muss, kann, soll, will, möchte\nالفعل الناقص بياخد المكان التاني، والفعل الأصلي بيروح لآخر الجملة في صيغة المصدر. *muss* = لازم، *kann* = يقدر، *soll* = المفروض، *will* = عايز بإصرار، *möchte* = نفسي (أدبًا).\n- Er muss bis neun Uhr arbeiten. — لازم يشتغل لحد تسعة.\n- Sie möchte mit Freunden feiern. — نفسها تحتفل مع أصحابها.\n- Du sollst nichts mitbringen. — المفروض ماتجيبش حاجة.\n- Kannst du am Samstag kommen? — تقدر تيجي السبت؟\n**Hinweis:** في الجملة الثانوية الفعل الناقص بيروح لآخر الجملة: *..., weil er bis neun Uhr arbeiten muss.*\n\n##### D. Zeitangaben: am, um, bis, seit\n*am* لليوم والتاريخ، *um* للساعة، *bis* لنهاية الوقت، *seit* لبداية حاجة مستمرة.\n- am zwölften Januar — في 12 يناير\n- am Montag — يوم الاتنين\n- um acht Uhr abends — الساعة 8 بالليل\n- bis neun Uhr — لحد 9\n- seit einer Woche — من أسبوع\n**Hinweis:** الساعة بنقولها *um*, مش *in*؛ والتاريخ بنقوله *am* + رقم ترتيبي + *-en*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich habe am zwölften Januar Geburtstag. | عيد ميلادي في 12 يناير. |\n| Am zwölften Januar werde ich wieder ein Jahr älter. | في 12 يناير هكمّل سنة تانية. |\n| Das möchte ich gerne feiern. | نفسي أحتفل بالمناسبة دي. |\n| Wir möchten dich gerne zu einer kleinen Feier einladen. | نفسنا نعزمك على احتفال صغير. |\n| Kommst du zu meiner Party? | هتيجي حفلتي؟ |\n| Ich freue mich auf dich. | أنا مستنيك. |\n| Ich freue mich auf euch. | أنا مستنيكم. |\n| Vielen Dank für die Einladung. | شكرًا جزيلًا على الدعوة. |\n| Ich komme gerne. | هاجي بكل سرور. |\n| Hast du einen besonderen Wunsch? | عندك طلب خاص؟ |\n| Soll ich etwas mitbringen? | أجيب حاجة معايا؟ |\n| Was soll ich mitbringen? | أجيب إيه معايا؟ |\n| Leider kann ich zu deiner Party nicht kommen. | للأسف مش هقدر أجي حفلتك. |\n| Es tut mir leid, aber ich muss an diesem Abend arbeiten. | أنا آسف، لكن لازم أشتغل في الليلة دي. |\n| Ich komme später, wenn es dir passt. | هاجي متأخر لو يناسبك. |\n| Darf ich noch jemanden mitbringen? | ممكن أجيب حد معايا؟ |\n| Wo findet die Feier statt? | الحفلة فين؟ |\n| Wann beginnt die Party? | الحفلة بتبدأ إمتى؟ |\n| Ich sage dir bis Freitag Bescheid. | هرد عليك لحد الجمعة. |\n| Danke, ich komme sehr gerne. | شكرًا، هاجي بكل سرور. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Amir sucht eine neue Wohnung, weil sein Briefkasten kaputt ist.\nB. Amir bekommt eine Geburtstagseinladung und findet trotz seines Arbeitsplans eine Lösung.\nC. Lena arbeitet jeden Abend bis neun Uhr und hat deshalb keine Zeit für Freunde.\nD. Amir möchte selbst eine Party organisieren und lädt seine Kollegen ein.\n\n##### Aufgabe 2: Detailfragen\n- Wo findet Amir die Karte, und wie sieht sie aus?\n- Wann hat Lena Geburtstag, und wie alt wird sie?\n- Wo und wann findet die Party statt?\n- Warum kann Amir nicht pünktlich kommen?\n- Was macht Amir, nachdem er die Karte gelesen hat?\n- Was sagt Lena am Telefon über das Mitbringen?\n\n##### Context Clues\n- **stattfindet** – من السياق: الفعل بيربط الحفلة بالمكان والوقت، يعني «بتتعمل».\n- **trotzdem** – من السياق: بييجي بعد مشكلة، وبيدل إن الحل موجود رغم المشكلة.\n- **nichts weiter** – من السياق: في آخر رد لينا، وبينفي أي طلب زيادة.\n- **älter** – من السياق: مرتبطة بالعيد والتاريخ، يعني سنة جديدة في العمر مش «قديم»."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wann hast du Geburtstag, und wie feierst du normalerweise?\n- Wie viele Einladungen bekommst du im Jahr?\n- Wie antwortest du, wenn du keine Zeit hast?\n- Bringst du etwas mit, wenn du zu einer Party gehst? Was?\n- Wie feierst du lieber: zu Hause mit Freunden oder in einem Restaurant?\n- Warum ist es manchmal schwierig, Arbeit und Feiern zu verbinden?\n- Was war die schönste Einladung, die du bekommen hast?\n\n##### Sprechaufgabe\n**Deutsch:** Stell dir vor, du möchtest deinen Geburtstag feiern, aber dein bester Freund oder deine beste Freundin kann nicht kommen. Schreib in 1–2 Minuten eine mündliche Einladung und dann eine Reaktion. Sag, wann und wo die Feier stattfindet, was die Person mitbringen soll und warum du dich freust. Benutze mindestens zwei Sätze mit *dass* und zwei Modalverben.\n\n**بالعربية:** تخيّل إنك عايز تحتفل بعيد ميلادك، وأعز صاحبك أو صاحبتك مش هيقدروا ييجوا. اعمل في دقيقة إلى دقيقتين دعوة بصوتك، وبعدها رد. قول الحفلة إمتى وفين، وهيجيبوا إيه معاهم، وليه إنت مبسوط. استخدم على الأقل جملتين بـ *dass* وفعلين ناقصين (Modalverben).\n\n##### Hilfreiche Sätze\n- Ich habe am ... Geburtstag und möchte gerne feiern.\n- Die Feier findet bei mir zu Hause statt.\n- Sie beginnt um ... Uhr.\n- Kommst du zu meiner Party? Ich freue mich auf dich.\n- Vielen Dank für die Einladung. Ich komme gerne.\n- Leider kann ich nicht kommen, weil ...\n- Soll ich etwas mitbringen?"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Einladung“?",
+          "options": [
+            "الحفلة",
+            "الدعوة",
+            "الكيكة",
+            "صندوق البريد"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الدعوة"
+        },
+        {
+          "questionDe": "Was bedeutet „mitbringen“?",
+          "options": [
+            "يتصل",
+            "يرد",
+            "يهيّب معاه",
+            "يضحك"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يهيّب معاه"
+        },
+        {
+          "questionDe": "Was bedeutet „leider“?",
+          "options": [
+            "للأسف",
+            "على طول",
+            "في الغالب",
+            "ومع كده"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "للأسف"
+        },
+        {
+          "questionDe": "„Am Montag findet Amir in ___ Briefkasten eine Karte.“",
+          "options": [
+            "sein",
+            "seinem",
+            "seinen",
+            "seiner"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "seinem"
+        },
+        {
+          "questionDe": "„Er freut sich über ___ Karte mit bunten Blumen.“",
+          "options": [
+            "eine kleine",
+            "ein kleiner",
+            "einen kleinen",
+            "einer kleinen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "eine kleine"
+        },
+        {
+          "questionDe": "„..., dass die Party bei ihr zu Hause stattfindet.“ Wo steht das konjugierte Verb?",
+          "options": [
+            "am Anfang des Nebensatzes",
+            "direkt nach „dass“",
+            "am Ende des Nebensatzes",
+            "vor „dass“"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "am Ende des Nebensatzes"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Trotzdem er ruft Lena sofort an.",
+            "Trotzdem ruft er Lena sofort an.",
+            "Trotzdem ruft an er Lena sofort.",
+            "Trotzdem Lena ruft er sofort an."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Trotzdem ruft er Lena sofort an."
+        },
+        {
+          "questionDe": "„Er muss bis neun Uhr ___.“",
+          "options": [
+            "arbeitet",
+            "arbeiten",
+            "gearbeitet",
+            "arbeiten wird"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "arbeiten"
+        },
+        {
+          "questionDe": "„Lena freut sich ___ die Party am Samstag.“",
+          "options": [
+            "über",
+            "auf",
+            "für",
+            "von"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "auf"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er sagt ihr, dass er später kommt und einen Kuchen mitbringt.",
+            "Er sagt ihr, dass er kommt später und bringt einen Kuchen mit.",
+            "Er sagt ihr, dass er später kommen und einen Kuchen mitbringen.",
+            "Er sagt ihr, er kommt später und dass bringt einen Kuchen mit."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Er sagt ihr, dass er später kommt und einen Kuchen mitbringt."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "02",
+    "mainDe": "Familie und Beziehungen",
+    "mainAr": "الأسرة والعلاقات",
+    "subId": "02-02",
+    "subDe": "Einladung und Reaktion",
+    "subAr": ""
+  }
+}

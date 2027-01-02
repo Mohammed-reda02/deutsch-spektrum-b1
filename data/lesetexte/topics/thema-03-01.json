@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-01",
+  "titleDe": "Berufe und Tätigkeiten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "was-machst-du-eigentlich-beruflich",
+      "titleDe": "Was machst du eigentlich beruflich?",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Leyla arbeitet seit drei Monaten in einem Büro in Hamburg, aber sie kennt noch nicht alle Kollegen. In der Mittagspause setzt sich Herr Weber zu ihr an den Tisch und fragt: „Und was machst du eigentlich beruflich?“ Sie erklärt, dass sie die Berichte der Firma ins Arabische übersetzt und jeden Morgen die E-Mails der Kunden beantwortet. Herr Weber ist Techniker; er repariert Drucker und kontrolliert die Computer in allen Büros. Die Kellnerin in der Kantine bedient jeden Tag über hundert Gäste, und der junge Mann am Fenster entwickelt neue Software. Am Ende der Pause denkt Leyla, dass jeder hier eine wichtige Aufgabe hat, auch wenn man sie von außen nicht sieht.",
+          "ar": "تعمل ليلى منذ ثلاثة أشهر في مكتب في هامبورغ، لكنها لا تعرف بعد كل الزملاء. في استراحة الغداء يجلس السيد فيبر بجانبها على الطاولة ويسأل: «وأنتِ، ماذا تعملين في الحقيقة؟» تشرح أنها تترجم تقارير الشركة إلى العربية وتجيب كل صباح على رسائل العملاء. السيد فيبر فنيّ؛ يصلح الطابعات ويتحقق من أجهزة الكمبيوتر في كل المكاتب. النادلة في الكانتين تخدم كل يوم أكثر من مئة ضيف، والشاب الجالس عند النافذة يطوّر برامج جديدة. وفي نهاية الاستراحة تفكر ليلى أن لكل واحد هنا مهمة مهمة، حتى لو لم يرها الإنسان من الخارج."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Leyla arbeitet seit drei Monaten in einem Büro in Hamburg, aber sie kennt noch nicht alle Kollegen.",
+          "translationAr": "تعمل ليلى منذ ثلاثة أشهر في مكتب في هامبورغ، لكنها لا تعرف بعد كل الزملاء.",
+          "keyItems": [
+            "ليلى شغالة في مكتب في هامبورغ من تلات شهور، بس لسه ما تعرفش كل الزمايل.",
+            "seit بتيجي مع الداتيف ومعناها «من مدة»، والحاجة لسه مستمرة لحد دلوقتي.",
+            "arbeitet جاي في المكان التاني لأن الجملة بدأت بالفاعل.",
+            "noch nicht معناها «لسه ما…»، مش نفي عادي."
+          ],
+          "newExamples": [
+            {
+              "de": "Karim arbeitet seit zwei Jahren in einer Bank in Köln, aber er kennt noch nicht alle Abteilungen.",
+              "ar": "كريم شغال في بنك في كولونيا من سنتين، بس لسه ما يعرفش كل الأقسام.",
+              "focus": ""
+            },
+            {
+              "de": "Sie lernt seit einem Monat Deutsch, aber sie versteht noch nicht alle Sätze.",
+              "ar": "هي بتتعلم ألماني من شهر، بس لسه ما تفهمش كل الجمل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "In der Mittagspause setzt sich Herr Weber zu ihr an den Tisch und fragt: „Und was machst du eigentlich beruflich?“",
+          "translationAr": "في استراحة الغداء يجلس السيد فيبر بجانبها على الطاولة ويسأل: «وأنتِ، ماذا تعملين في الحقيقة؟»",
+          "keyItems": [
+            "في استراحة الغدا السيد فيبر بيقعد جنبها على الطرابيزة ويسألها: «وانتِ بتعملي إيه بالظبط في شغلك؟»",
+            "setzt sich فعل مع ضمير بيرجع للفاعل، معناه «يقعد نفسه».",
+            "an den Tisch حركة (Wohin?) فبتاخد Akkusativ.",
+            "eigentlich كلمة صغيرة بتخلي السؤال ودّي، معناها «بالظبط / في الحقيقة»."
+          ],
+          "newExamples": [
+            {
+              "de": "In der Pause setzt sich Frau Bauer zu ihm an den Tisch und fragt: „Wie lange arbeitest du schon hier?“",
+              "ar": "في الاستراحة السيدة باور بتقعد جنبه على الطرابيزة وتسأله: «بتشتغل هنا من امتى؟»",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend setzt sich Omar zu seinem Nachbarn auf den Balkon und fragt: „Was machst du am Wochenende?“",
+              "ar": "بالليل عمر بيقعد جنب جاره على البلكونة ويسأله: «بتعمل إيه في الويكند؟»",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Sie erklärt, dass sie die Berichte der Firma ins Arabische übersetzt und jeden Morgen die E-Mails der Kunden beantwortet.",
+          "translationAr": "تشرح أنها تترجم تقارير الشركة إلى العربية وتجيب كل صباح على رسائل العملاء.",
+          "keyItems": [
+            "هي بتشرح إنها بتترجم تقارير الشركة للعربي وبترد على إيميلات العملاء كل صباح.",
+            "dass بتزق الفعل لآخر الجملة: übersetzt وbeantwortet في الآخر.",
+            "ins Arabische = in + das، ومكتوبة بحرف كبير لأنها بقت اسم للغة.",
+            "الفعلين الاتنين في الآخر لأنهم تابعين لنفس الـdass."
+          ],
+          "newExamples": [
+            {
+              "de": "Er erklärt, dass er die Rechnungen prüft und jeden Freitag die Berichte schreibt.",
+              "ar": "هو بيشرح إنه بيراجع الفواتير وبيكتب التقارير كل جمعة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie sagt, dass sie die Dokumente ins Deutsche übersetzt und die Termine organisiert.",
+              "ar": "هي بتقول إنها بتترجم المستندات للألماني وبتظبط المواعيد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Herr Weber ist Techniker; er repariert Drucker und kontrolliert die Computer in allen Büros.",
+          "translationAr": "السيد فيبر فنيّ؛ يصلح الطابعات ويتحقق من أجهزة الكمبيوتر في كل المكاتب.",
+          "keyItems": [
+            "السيد فيبر فني؛ بيصلّح الطابعات وبيتأكد من الكمبيوترات في كل المكاتب.",
+            "Techniker بعد ist بييجي من غير أداة، لأنها وظيفة.",
+            "الفاصلة المنقوطة بتفصل جملتين، كل واحدة كاملة لوحدها.",
+            "in allen Büros: جمع + Dativ، لأن in هنا مكان ثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Frau Yilmaz ist Ärztin; sie untersucht Patienten und kontrolliert die Ergebnisse im Labor.",
+              "ar": "السيدة يلماز دكتورة؛ بتكشف على المرضى وبتراجع النتايج في المعمل.",
+              "focus": ""
+            },
+            {
+              "de": "Sein Bruder ist Mechaniker; er repariert Autos und kontrolliert die Bremsen in der Werkstatt.",
+              "ar": "أخوه ميكانيكي؛ بيصلّح عربيات وبيتأكد من الفرامل في الورشة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Die Kellnerin in der Kantine bedient jeden Tag über hundert Gäste, und der junge Mann am Fenster entwickelt neue Software.",
+          "translationAr": "النادلة في الكانتين تخدم كل يوم أكثر من مئة ضيف، والشاب الجالس عند النافذة يطوّر برامج جديدة.",
+          "keyItems": [
+            "النادلة في الكانتين بتخدم كل يوم أكتر من مية ضيف، والشاب اللي عند الشباك بيطوّر برامج جديدة.",
+            "jeden Tag في Akkusativ، ومعناها «كل يوم» بشكل متكرر.",
+            "über hundert Gäste معناها «أكتر من مية»، والاسم بعدها جمع.",
+            "am Fenster = an + dem، مكان ثابت فبياخد Dativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Verkäuferin im Geschäft bedient jeden Tag viele Kunden, und der junge Mann an der Kasse zählt das Geld.",
+              "ar": "البياعة في المحل بتخدم كل يوم عملاء كتير، والشاب اللي على الكاش بيعد الفلوس.",
+              "focus": ""
+            },
+            {
+              "de": "Der Lehrer in der Schule unterrichtet jeden Morgen drei Klassen, und die Frau am Computer schreibt die Noten.",
+              "ar": "المدرس في المدرسة بيدرّس كل صباح تلات فصول، والست اللي على الكمبيوتر بتكتب الدرجات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende der Pause denkt Leyla, dass jeder hier eine wichtige Aufgabe hat, auch wenn man sie von außen nicht sieht.",
+          "translationAr": "وفي نهاية الاستراحة تفكر ليلى أن لكل واحد هنا مهمة مهمة، حتى لو لم يرها الإنسان من الخارج.",
+          "keyItems": [
+            "في آخر الاستراحة ليلى بتفكر إن كل واحد هنا عنده مهمة مهمة، حتى لو محدش شايفها من برّه.",
+            "Am Ende der Pause: am = an + dem، وder Pause جاية في Genitiv.",
+            "auch wenn معناها «حتى لو»، والفعل بعدها بيروح الآخر.",
+            "man ضمير عام معناه «الواحد / الناس»، مش شخص معيّن."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende des Tages denkt er, dass jede Arbeit einen Sinn hat, auch wenn man sie nicht sofort erkennt.",
+              "ar": "في آخر اليوم هو بيفكر إن لكل شغل معنى، حتى لو الواحد مش بيلاحظه على طول.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende des Gesprächs sagt sie, dass jeder Kollege wichtig ist, auch wenn man ihn selten sieht.",
+              "ar": "في آخر الكلام هي بتقول إن كل زميل مهم، حتى لو الواحد بيشوفه قليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### beruflich — مهنيًا / في الشغل\n- **Synonyme:** im Beruf, von Berufs wegen\n- **Beispiel:** Was machst du eigentlich beruflich?\n\n##### eigentlich — في الحقيقة / بالمناسبة\n- **Erklärung:** ein Wort, das eine Frage lockerer macht\n- **Beispiel:** Und was machst du eigentlich beruflich?\n\n##### die Tätigkeit — النشاط / الشغل\n- **Synonyme:** Arbeit, Aufgabe\n- **Beispiel:** Jeder hier hat eine wichtige Tätigkeit.\n\n##### die Mittagspause — استراحة الغداء\n- **Erklärung:** die Pause in der Mitte des Arbeitstages\n- **Beispiel:** In der Mittagspause setzt sich Herr Weber zu ihr an den Tisch.\n\n##### der Bericht — التقرير\n- **Synonyme:** Report, Meldung\n- **Beispiel:** Sie übersetzt die Berichte der Firma ins Arabische.\n\n##### übersetzen — يترجم\n- **Synonyme:** übertragen, dolmetschen\n- **Beispiel:** Sie übersetzt jeden Tag die Berichte der Firma.\n\n##### beantworten — يرد على\n- **Synonyme:** antworten auf, reagieren auf\n- **Beispiel:** Jeden Morgen beantwortet sie die E-Mails der Kunden.\n\n##### der Techniker — الفني\n- **Erklärung:** jemand, der Geräte prüft und repariert\n- **Beispiel:** Herr Weber ist Techniker.\n\n##### reparieren — يصلح\n- **Synonyme:** in Ordnung bringen, wiederherstellen\n- **Beispiel:** Er repariert Drucker und kontrolliert die Computer.\n\n##### kontrollieren — يتحقق من / يراقب\n- **Synonyme:** prüfen, überprüfen\n- **Beispiel:** Er kontrolliert die Computer in allen Büros.\n\n##### bedienen — يخدم (زبون)\n- **Erklärung:** einem Gast bringen, was er braucht\n- **Beispiel:** Die Kellnerin bedient jeden Tag über hundert Gäste.\n\n##### die Kantine — الكانتين / مطعم الشركة\n- **Erklärung:** das Restaurant in einer Firma\n- **Beispiel:** Die Kellnerin in der Kantine bedient jeden Tag über hundert Gäste.\n\n##### entwickeln — يطوّر\n- **Synonyme:** entwerfen, erarbeiten\n- **Beispiel:** Der junge Mann am Fenster entwickelt neue Software.\n\n##### von außen — من الخارج\n- **Erklärung:** von der anderen Seite gesehen, von draußen\n- **Beispiel:** Man sieht diese Aufgabe von außen nicht.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Was sind Sie von Beruf? | ما مهنتك؟ |\n| Was machen Sie beruflich? | ماذا تعمل؟ |\n| Ich arbeite als Manager. | أعمل كمدير. |\n| Ich unterrichte Kinder. | أدرّس أطفالًا. |\n| Ich präsentiere viele Projekte. | أقدّم مشاريع كثيرة. |\n| Ich bin beruflich oft in Polen. | أنا في بولندا كثيرًا بسبب العمل. |\n| Die Kellnerin bedient Gäste. | النادلة تخدم الضيوف. |\n| Der Arzt untersucht Patienten. | الطبيب يفحص المرضى. |\n| Der Informatiker entwickelt Computerspiele. | مبرمج الحاسوب يطوّر ألعابًا. |\n| Die Ingenieurin konstruiert Solarautos. | المهندسة تصمّم سيارات شمسية. |\n| Manager haben viele Besprechungen. | المديرون لديهم اجتماعات كثيرة. |\n| einen Bericht schreiben | يكتب تقريرًا |\n| eine E-Mail beantworten | يرد على إيميل |\n| eine Aufgabe haben | عنده مهمة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| groß | كبير | ein großes Büro |\n| jung | صغير في السن | der junge Mann |\n| neu | جديد | neue Software |\n| wichtig | مهم | eine wichtige Aufgabe |\n| beruflich | مهني | Was machst du beruflich? |\n| alle | كل | alle Kollegen |\n| arabisch | عربي | ins Arabische übersetzen |\n| technisch | تقني | die technische Abteilung |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- das große Büro (محايد، Nominativ ← -e)\n- der junge Mann (مذكر، Nominativ ← -e)\n- die wichtige Aufgabe (مؤنث، Nominativ ← -e)\n- in dem großen Büro (محايد، Dativ ← -en)\n- die neuen Kollegen (جمع، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة مش شايلة العلامة كاملة.\n- ein großes Büro (محايد، Nominativ ← -es)\n- ein junger Mann (مذكر، Nominativ ← -er)\n- eine wichtige Aufgabe (مؤنث، Nominativ ← -e)\n- einen neuen Bericht (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة (الجمع أو كلمات زي viele, alle, über hundert):** الصفة بتاخد النهاية القوية.\n- alle neuen Kollegen (جمع، Akkusativ ← -en بعد alle)\n- viele wichtige Aufgaben (جمع، Akkusativ ← -e)\n- über hundert junge Gäste (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، وبنستخدم *viel* للتأكيد مش *mehr*.\n- wichtig ← wichtiger ← am wichtigsten\n- Meine Arbeit ist wichtiger als mein Kaffee. (شغلي أهم من قهوتي)\n- Diese Aufgabe ist viel schwieriger als die erste. (المهمة دي أصعب بكتير من الأولى)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Präsens und Verbkonjugation\nفي الدرس ده كل الفعل في الحاضر (Präsens)، وبنستخدمه مع حاجة بتحصل كل يوم أو حاجة لسه مستمرة. الفعل المنتظم بياخد النهايات: -e, -st, -t, -en، والفعل القوي بيغيّر حرف العلة مع du وer/sie/es.\n- Ich arbeite in einem Büro. — أنا بشتغل في مكتب.\n- Du übersetzt die Berichte. — أنت بتترجم التقارير.\n- Er entwickelt neue Software. — هو بيطوّر برامج جديدة.\n- Sie bedient jeden Tag viele Gäste. — هي بتخدم كل يوم ضيوف كتير.\n**Hinweis:** مع *er/sie/es* الفعل بياخد -t بس، ومش بنضيف حاجة تانية: *er arbeitet*، مش *er arbeitetet*.\n\n##### B. W-Fragen und Ja/Nein-Fragen\nسؤال الـW بيبدأ بكلمة السؤال، وبعدها الفعل، وبعدها الفاعل. سؤال الـJa/Nein بيبدأ بالفعل نفسه.\n- Was machst du beruflich? — بتعمل إيه في شغلك؟\n- Wo arbeitet Leyla? — ليلى بتشتغل فين؟\n- Wer repariert die Drucker? — مين بيصلّح الطابعات؟\n- Arbeitest du auch in Hamburg? — أنت كمان بتشتغل في هامبورغ؟\n**Hinweis:** لو السؤال فيه حرف جر، الحرف بيروح الأول: *Mit wem sprichst du?* يعني: بتتكلم مع مين؟\n\n##### C. Angaben im Satz: Zeit vor Ort\nلما الجملة فيها أكتر من معلومة، الترتيب الغالب هو: الفعل، ثم الزمان (Zeit)، ثم المكان (Ort). ولو حبينا نأكد على حاجة، بنبدأ بيها الجملة والفعل بييجي بعدها على طول.\n- Leyla arbeitet seit drei Monaten in einem Büro in Hamburg. — ليلى بتشتغل من تلات شهور في مكتب في هامبورغ.\n- Sie beantwortet jeden Morgen die E-Mails der Kunden. — هي بترد كل صباح على إيميلات العملاء.\n- In der Mittagspause setzt sich Herr Weber zu ihr. — في استراحة الغدا السيد فيبر بيقعد جنبها.\n**Hinweis:** لو بدأنا بمكان أو زمان، الفعل لازم ييجي في المكان التاني: *In Hamburg arbeitet sie.* مش *In Hamburg sie arbeitet.*\n\n##### D. Reflexive Verben\nأفعال زي *sich setzen, sich fühlen, sich freuen* بتيجي مع ضمير بيرجع على الفاعل. الضمير بيتغير مع الشخص: mich, dich, sich, uns, euch, sich.\n- Ich setze mich an den Tisch. — أنا بقعد على الطاولة.\n- Er setzt sich zu ihr. — هو بيقعد جنبها.\n- Wir fühlen uns im Büro wohl. — إحنا مرتاحين في المكتب.\n- Freust du dich auf die Pause? — أنت مستني الاستراحة؟\n**Hinweis:** الفعل *setzen* بياخد Akkusativ لأنه حركة: *an den Tisch*. لكن *sitzen* مكان ثابت: *am Tisch*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Was sind Sie von Beruf? | ما مهنتك؟ (رسمي) |\n| Was machst du beruflich? | ماذا تعمل؟ (غير رسمي) |\n| Ich bin Lehrer. | أنا مدرّس. |\n| Ich bin Lehrerin. | أنا مدرّسة. |\n| Ich unterrichte Kinder. | أدرّس أطفالًا. |\n| Ich arbeite als Manager. | أعمل كمدير. |\n| Ich präsentiere viele Projekte. | أقدّم مشاريع كثيرة. |\n| Ich bin beruflich oft in Polen. | أنا في بولندا كثيرًا بسبب العمل. |\n| Die Kellnerin bedient Gäste. | النادلة تخدم الضيوف. |\n| Der Künstler malt Bilder. | الفنان يرسم لوحات. |\n| Der Arzt untersucht Patienten. | الطبيب يفحص المرضى. |\n| Die Assistentin schreibt viele E-Mails. | المساعدة تكتب إيميلات كثيرة. |\n| Der Informatiker entwickelt Computerspiele. | مبرمج الحاسوب يطوّر ألعابًا. |\n| Die Ingenieurin konstruiert Solarautos. | المهندسة تصمّم سيارات شمسية. |\n| Knut ist Student. | كنوت طالب. |\n| Sein Studium ist auf Deutsch. | دراسته بالألمانية. |\n| Er liest viele Bücher auf Englisch. | يقرأ كتبًا كثيرة بالإنجليزية. |\n| Manager haben viele Besprechungen. | المديرون لديهم اجتماعات كثيرة. |\n| Was ist deine Aufgabe hier? | ما مهمتك هنا؟ |\n| Ich übersetze Berichte ins Arabische. | أترجم تقارير إلى العربية. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Leyla sucht eine neue Wohnung in Hamburg und spricht mit dem Hausmeister.\nB. Leyla lernt in der Mittagspause verschiedene Berufe und Tätigkeiten ihrer Kollegen kennen.\nC. Herr Weber erklärt Leyla, wie man einen Drucker repariert.\nD. Leyla möchte die Firma verlassen, weil die Arbeit zu schwer ist.\n\n##### Aufgabe 2: Detailfragen\n- Wie lange arbeitet Leyla schon in dem Büro?\n- Wer setzt sich in der Mittagspause zu ihr an den Tisch?\n- Was übersetzt Leyla, und in welche Sprache?\n- Was macht Herr Weber in allen Büros?\n- Wie viele Gäste bedient die Kellnerin jeden Tag?\n- Was denkt Leyla am Ende der Pause über die Aufgaben der Kollegen?\n\n##### Context Clues\n- **übersetzt** – من السياق: فعل بيتعمل مع التقارير واللغات.\n- **bedient** – من السياق: فعل النادلة مع الضيوف في الكانتين.\n- **entwickelt** – من السياق: فعل الشاب اللي بيشتغل على برامج جديدة.\n- **von außen** – من السياق: عكس «من جوه»، يعني اللي باين للناس من برّه."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was bist du von Beruf, oder was möchtest du werden?\n- Was machst du an einem normalen Arbeitstag?\n- Welche drei Tätigkeiten machst du am häufigsten?\n- Arbeitest du lieber mit Menschen oder mit Computern?\n- Was war dein erster Job?\n- Welchen Beruf findest du interessant, und warum?\n- Was ist dir in deinem Beruf am wichtigsten?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten über deinen Beruf oder über einen Beruf, den du gern hättest. Sag, was du machst, mit wem du arbeitest und welche Aufgaben du jeden Tag hast. Benutze das Präsens, mindestens zwei W-Fragen und einen Nebensatz mit *dass*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن مهنتك أو عن المهنة اللي نفسك فيها. قول بتعمل إيه، وبتشتغل مع مين، وإيه المهام اللي بتعملها كل يوم. استخدم المضارع (Präsens)، وسؤالين على الأقل بكلمة سؤال، وجملة واحدة على الأقل بـ*dass*.\n\n##### Hilfreiche Sätze\n- Ich arbeite als ...\n- Ich bin ... von Beruf.\n- Meine Hauptaufgabe ist ...\n- Ich arbeite viel mit Menschen / mit Zahlen / mit Computern.\n- Jeden Morgen beantworte ich ...\n- Ich finde meinen Beruf wichtig, weil ...\n- Am liebsten mache ich ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Beruf“?",
+          "options": [
+            "المكتب",
+            "المهنة",
+            "التقرير",
+            "الضيف"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المهنة"
+        },
+        {
+          "questionDe": "Was bedeutet „bedienen“?",
+          "options": [
+            "يصلح",
+            "يترجم",
+            "يخدم",
+            "يطوّر"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يخدم"
+        },
+        {
+          "questionDe": "Was bedeutet „die Besprechung“?",
+          "options": [
+            "الاجتماع",
+            "الاستراحة",
+            "المهمة",
+            "الطابعة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الاجتماع"
+        },
+        {
+          "questionDe": "„Leyla arbeitet ___ drei Monaten in Hamburg.“",
+          "options": [
+            "vor",
+            "seit",
+            "für",
+            "über"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "seit"
+        },
+        {
+          "questionDe": "„Herr Weber repariert ___ und kontrolliert die Computer.“",
+          "options": [
+            "die Drucker",
+            "der Drucker",
+            "den Drucker",
+            "dem Drucker"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "den Drucker"
+        },
+        {
+          "questionDe": "„Sie erklärt, ___ sie die Berichte ins Arabische übersetzt.“",
+          "options": [
+            "weil",
+            "ob",
+            "dass",
+            "wenn"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "dass"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "In der Mittagspause Herr Weber setzt sich zu ihr.",
+            "In der Mittagspause setzt sich Herr Weber zu ihr.",
+            "In der Mittagspause setzt Herr Weber sich zu ihr nicht.",
+            "In der Mittagspause sich Herr Weber setzt zu ihr."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "In der Mittagspause setzt sich Herr Weber zu ihr."
+        },
+        {
+          "questionDe": "„Die Kellnerin bedient jeden Tag ___ hundert Gäste.“",
+          "options": [
+            "über",
+            "auf",
+            "unter",
+            "gegen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "über"
+        },
+        {
+          "questionDe": "„Ich arbeite ___ Manager.“",
+          "options": [
+            "wie",
+            "für",
+            "als",
+            "bei"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "als"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Was du machst beruflich?",
+            "Was machst du beruflich?",
+            "Was beruflich du machst?",
+            "Was machst beruflich du?"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Was machst du beruflich?"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-01",
+    "subDe": "Berufe und Tätigkeiten",
+    "subAr": ""
+  }
+}

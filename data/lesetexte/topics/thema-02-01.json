@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-02-01",
+  "titleDe": "Angaben zur Person/Familie",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "das-foto-an-der-wand",
+      "titleDe": "Das Foto an der Wand",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit zwei Jahren wohnt Nadia mit ihrem Mann und ihren zwei Kindern in einer kleinen Wohnung in Leipzig. Ihre Schwester lebt dagegen allein in Hamburg und ist noch ledig. Jeden Sonntag ruft Nadia ihre Eltern in Tunesien an und erzählt ihnen, was in der Schule der Kinder passiert ist. Ihr Mann arbeitet oft bis spät, deshalb kocht sie abends meistens allein mit ihrer Tochter. Auf dem Regal im Wohnzimmer steht ein altes Foto, auf dem die ganze Familie aus Tunis zu sehen ist. Wenn die Kinder fragen, wer die Menschen auf dem Bild sind, erklärt Nadia ihnen geduldig jeden Namen.",
+          "ar": "من سنتين ساكنة نادية مع جوزها وولادها الاتنين في شقة صغيرة في لايبزيغ. أما أختها فعايشة لوحدها في هامبورغ ولسه ما اتجوزتش. كل يوم حد بتتصل نادية بأهلها في تونس وتحكيلهم اللي حصل في مدرسة الولاد. جوزها كتير بيشتغل لحد وقت متأخر، عشان كده هي بتطبخ بالليل في الغالب لوحدها مع بنتها. على الرف في الصالة فيه صورة قديمة، باين فيها العيلة كلها من تونس. ولما الولاد يسألوا مين الناس اللي في الصورة، بتشرحلهم نادية كل اسم بصبر."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit zwei Jahren wohnt Nadia mit ihrem Mann und ihren zwei Kindern in einer kleinen Wohnung in Leipzig.",
+          "translationAr": "من سنتين ساكنة نادية مع جوزها وولادها الاتنين في شقة صغيرة في لايبزيغ.",
+          "keyItems": [
+            "نادية ساكنة في لايبزيغ من سنتين، مع جوزها وولادها الاتنين، والشقة صغيرة.",
+            "seit بتيجي مع الداتيف، ومعناها إن الحكاية بدأت من سنتين ولسه مستمرة.",
+            "الفعل wohnt جاي قبل الاسم Nadia، لأن الجملة بدأت بظرف زمان.",
+            "mit ihrem Mann داتيف مذكر، وmit ihren zwei Kindern داتيف جمع، وعلامته -en على الأداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit einem Jahr wohnt Karim mit seiner Frau und seinem Sohn in einer kleinen Wohnung in Berlin.",
+              "ar": "من سنة كريم ساكن مع مراته وابنه في شقة صغيرة في برلين.",
+              "focus": ""
+            },
+            {
+              "de": "Seit drei Monaten wohnt Lena mit ihrer Schwester und ihren zwei Katzen in einem alten Haus in Dresden.",
+              "ar": "من تلات شهور لينا ساكنة مع أختها وقطتينها في بيت قديم في دريسدن.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Ihre Schwester lebt dagegen allein in Hamburg und ist noch ledig.",
+          "translationAr": "أما أختها فعايشة لوحدها في هامبورغ ولسه ما اتجوزتش.",
+          "keyItems": [
+            "أختها عايشة لوحدها في هامبورغ، ولسه مش متجوزة، ودي حياة مختلفة خالص عن حياة نادية.",
+            "dagegen كلمة صغيرة بتحط الحالتين جنب بعض وتقول «لكن في المقابل».",
+            "allein ظرف، مابيتصرفش مع الاسم، ومكانه في الجملة مرن.",
+            "noch ledig: noch معناها «لسه لحد دلوقتي»، وledig هي الحالة المدنية الرسمية."
+          ],
+          "newExamples": [
+            {
+              "de": "Ihr Bruder lebt dagegen allein in Wien und ist noch ledig.",
+              "ar": "أما أخوها فعايش لوحده في فيينا ولسه ما اتجوزش.",
+              "focus": ""
+            },
+            {
+              "de": "Seine Cousine wohnt dagegen allein in Zürich und ist schon geschieden.",
+              "ar": "أما بنت عمه فساكنة لوحدها في زيوريخ وهي مطلّقة خلاص.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Jeden Sonntag ruft Nadia ihre Eltern in Tunesien an und erzählt ihnen, was in der Schule der Kinder passiert ist.",
+          "translationAr": "كل يوم حد بتتصل نادية بأهلها في تونس وتحكيلهم اللي حصل في مدرسة الولاد.",
+          "keyItems": [
+            "كل يوم حد بتعمل مكالمة مع أهلها في تونس، وبتحكيلهم أخبار الولاد والمدرسة.",
+            "anrufen فعل بادئته بتنفصل: ruft في المكان التاني وan في الآخر.",
+            "jeden Sonntag أكوزاتيف للزمن، ومعناها «كل يوم حد» بصيغة التكرار.",
+            "erzählt ihnen: الفعل ده بياخد داتيف للشخص، وبعده جملة ثانوية بـ was."
+          ],
+          "newExamples": [
+            {
+              "de": "Jeden Freitag ruft Omar seine Eltern in Kairo an und erzählt ihnen, was in der Firma passiert ist.",
+              "ar": "كل جمعة عمر بيتصل بأهله في القاهرة ويحكيلهم اللي حصل في الشركة.",
+              "focus": ""
+            },
+            {
+              "de": "Jeden Abend ruft Sara ihre Großmutter in Alexandria an und erzählt ihr, was die Kinder gemacht haben.",
+              "ar": "كل مساء سارة بتتصل بجدتها في إسكندرية وتحكيلها الولاد عملوا إيه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ihr Mann arbeitet oft bis spät, deshalb kocht sie abends meistens allein mit ihrer Tochter.",
+          "translationAr": "جوزها كتير بيشتغل لحد وقت متأخر، عشان كده هي بتطبخ بالليل في الغالب لوحدها مع بنتها.",
+          "keyItems": [
+            "الشغل بياخد وقت جوزها، والنتيجة إن الطبخ بيحصل بينها وبين بنتها في الغالب.",
+            "deshalb بتربط النتيجة بالسبب، وبعدها الفعل بييجي على طول: deshalb kocht sie.",
+            "bis spät معناها «لحد وقت متأخر»، وbis بتحدد النهاية.",
+            "meistens ظرف تكرار معناه «في الغالب / أكتر الأوقات»."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Bruder arbeitet oft bis spät, deshalb isst er abends meistens allein in der Küche.",
+              "ar": "أخوه كتير بيشتغل لحد وقت متأخر، عشان كده بياكل بالليل في الغالب لوحده في المطبخ.",
+              "focus": ""
+            },
+            {
+              "de": "Ihre Schwester studiert oft bis Mitternacht, deshalb schläft sie morgens meistens lange.",
+              "ar": "أختها كتير بتدرس لحد نص الليل، عشان كده بتنام الصبح في الغالب كتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Auf dem Regal im Wohnzimmer steht ein altes Foto, auf dem die ganze Familie aus Tunis zu sehen ist.",
+          "translationAr": "على الرف في الصالة فيه صورة قديمة، باين فيها العيلة كلها من تونس.",
+          "keyItems": [
+            "في الصالة على الرف في صورة قديمة، والصورة دي فيها العيلة كلها اللي من تونس.",
+            "الجملة بدأت بالمكان، فالفعل steht جاي قبل الفاعل ein altes Foto.",
+            "auf dem Regal داتيف، لأن الحاجة ثابتة في مكانها (Wo?).",
+            "zu sehen ist تعبير ثابت معناه «موجود / ظاهر في الصورة»، مش ترجمة حرفية لكلمة «يُرى»."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf dem Schrank im Schlafzimmer steht ein altes Radio, auf dem noch der Name seines Großvaters steht.",
+              "ar": "على الدولاب في أوضة النوم فيه راديو قديم، لسه مكتوب عليه اسم جده.",
+              "focus": ""
+            },
+            {
+              "de": "An der Wand in der Küche hängt ein kleines Bild, auf dem zwei Kinder im Schnee zu sehen sind.",
+              "ar": "على الحيطة في المطبخ معلّقة صورة صغيرة، باين فيها طفلين في التلج.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Wenn die Kinder fragen, wer die Menschen auf dem Bild sind, erklärt Nadia ihnen geduldig jeden Namen.",
+          "translationAr": "ولما الولاد يسألوا مين الناس اللي في الصورة، بتشرحلهم نادية كل اسم بصبر.",
+          "keyItems": [
+            "الولاد بيسألوا عن الناس اللي في الصورة، ونادية بتقعد تفهمهم اسم اسم من غير ما تتضايق.",
+            "wenn هنا للتكرار: كل مرة يحصل السؤال، يحصل الشرح، والفعل في الآخر.",
+            "wer die Menschen sind سؤال غير مباشر، والفعل بيروح لآخر الجملة.",
+            "erklärt ihnen: الشخص بياخد داتيف، والحاجة اللي بتتشرح بتاخد أكوزاتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn die Gäste fragen, wer die Leute auf dem Foto sind, erzählt er ihnen geduldig jede Geschichte.",
+              "ar": "لما الضيوف يسألوا مين الناس اللي في الصورة، بيحكيلهم بصبر كل حكاية.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn sein Sohn fragt, wo die Familie früher gewohnt hat, zeigt er ihm geduldig die alten Bilder.",
+              "ar": "لما ابنه يسأله العيلة كانت ساكنة فين زمان، بيوريه بصبر الصور القديمة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### ledig — أعزب\n- **Synonyme:** unverheiratet\n- **Beispiel:** Ihre Schwester lebt allein in Hamburg und ist noch ledig.\n\n##### verheiratet — متجوز\n- **Erklärung:** wenn man offiziell als Ehepaar mit jemandem zusammenlebt\n- **Beispiel:** Nadia ist seit zwei Jahren verheiratet.\n\n##### geschieden — مطلّق\n- **Erklärung:** wenn eine Ehe offiziell beendet ist\n- **Beispiel:** Ihr Bruder ist seit einem Jahr geschieden.\n\n##### geduldig — بصبر\n- **Synonyme:** ruhig, ohne Eile\n- **Beispiel:** Sie erklärt den Kindern geduldig jeden Namen.\n\n##### das Regal — الرف\n- **Erklärung:** ein Brett an der Wand, auf dem Fotos oder Bücher stehen\n- **Beispiel:** Auf dem Regal im Wohnzimmer steht ein altes Foto.\n\n##### zu sehen sein — يبان في الصورة\n- **Synonyme:** sichtbar sein, zu erkennen sein\n- **Beispiel:** Auf dem Foto ist die ganze Familie aus Tunis zu sehen.\n\n##### erzählen — يحكي\n- **Synonyme:** berichten, schildern\n- **Beispiel:** Jeden Sonntag erzählt sie ihren Eltern, was in der Schule passiert ist.\n\n##### passieren — يحصل\n- **Synonyme:** geschehen\n- **Beispiel:** In der Schule der Kinder ist etwas passiert.\n\n##### deshalb — عشان كده\n- **Synonyme:** darum, deswegen\n- **Beispiel:** Ihr Mann arbeitet oft bis spät, deshalb kocht sie abends allein.\n\n##### meistens — في الغالب\n- **Synonyme:** fast immer, in der Regel\n- **Beispiel:** Abends kocht sie meistens allein mit ihrer Tochter.\n\n##### das Wohnzimmer — الصالة\n- **Erklärung:** das Zimmer, in dem die Familie sitzt und Gäste empfängt\n- **Beispiel:** Im Wohnzimmer steht ein Regal mit einem alten Foto.\n\n##### erklären — يشرح\n- **Synonyme:** deutlich machen, beschreiben\n- **Beispiel:** Wenn die Kinder fragen, erklärt Nadia ihnen jeden Namen.\n\n##### zusammenwohnen — يسكن مع بعض\n- **Erklärung:** in derselben Wohnung leben\n- **Beispiel:** Nadia wohnt mit ihrem Mann und ihren zwei Kindern zusammen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Kinder haben | عنده ولاد |\n| verheiratet sein | يكون متجوز |\n| ledig sein | يكون أعزب |\n| geschieden sein | يكون مطلّق |\n| allein leben | يعيش لوحده |\n| mit jemandem zusammenwohnen | يسكن مع حد |\n| in einer Wohnung wohnen | يسكن في شقة |\n| die Eltern anrufen | يتصل بالأهل |\n| bis spät arbeiten | يشتغل لحد وقت متأخر |\n| abends kochen | يطبخ بالليل |\n| auf dem Foto zu sehen sein | يبان في الصورة |\n| nach dem Namen fragen | يسأل عن الاسم |\n| jemandem etwas erklären | يشرح لحد حاجة |\n| Das ist mein Mann. | ده جوزي. |\n| Das ist meine Schwester. | دي أختي. |\n| Ich wohne allein. | أنا ساكن لوحدي. |\n| Ich bin verheiratet. | أنا متجوز. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | eine kleine Wohnung |\n| ledig | أعزب | sie ist noch ledig |\n| verheiratet | متجوز | eine verheiratete Frau |\n| geschieden | مطلّق | geschiedene Eltern |\n| alt | قديم | ein altes Foto |\n| ganz | كامل | die ganze Familie |\n| geduldig | صبور / بصبر | geduldig erklären |\n| spät | متأخر | bis spät arbeiten |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die ganze Familie (مؤنث، Nominativ ← -e)\n- das alte Foto (محايد، Nominativ ← -e)\n- in der kleinen Wohnung (مؤنث، Dativ ← -en)\n- auf dem alten Regal (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن *ein* مش بتحمل العلامة كاملة.\n- ein altes Foto (محايد، Nominativ ← -es)\n- eine kleine Wohnung (مؤنث، Nominativ ← -e)\n- einen kleinen Job (مذكر، Akkusativ ← -en)\n- in einer kleinen Wohnung (مؤنث، Dativ ← -en)\n\n**3. بعد ضمير الملكية (mein / ihr / sein):** نفس قاعدة *ein* بالظبط، لأن ضمير الملكية بياخد نفس النهايات.\n- ihr Mann (مذكر، Nominativ، من غير نهاية لأن الأداة نفسها بتشيل العلامة)\n- ihre Schwester (مؤنث، Nominativ ← -e)\n- mit ihrem Mann (مذكر، Dativ ← -em)\n- mit ihren zwei Kindern (جمع، Dativ ← -en)\n- ihre zwei Kinder (جمع، Akkusativ ← -e)\n\n**4. من غير أداة أو بعد كلمة زي *viel / ein paar*:** الصفة بتاخد النهاية القوية، وعلامة الجمع غالبًا *-e*.\n- alte Fotos (جمع، Nominativ ← -e)\n- viele alte Fotos (جمع، Akkusativ ← -e)\n- geduldig erklärt (صفة في مكان الظرف، من غير نهاية خالص)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Possessivartikel\nضمير الملكية بيقول لمين الحاجة: *mein* (بتاعي)، *dein* (بتاعك)، *sein* (بتاعه)، *ihr* (بتاعها)، *unser* (بتاعنا)، *euer* (بتاعكم)، *ihr* (بتاعهم). وبياخد نفس نهايات *ein* في المفرد، و*e-* في الجمع.\n- Ihr Mann arbeitet in Leipzig. — جوزها بيشتغل في لايبزيغ.\n- Ihre Schwester lebt allein. — أختها عايشة لوحدها.\n- Sie ruft ihre Eltern an. — هي بتتصل بأهلها.\n- Nadia kocht mit ihrer Tochter. — نادية بتطبخ مع بنتها.\n**Hinweis:** *ihr* ليها معنيين: «بتاعها» و«بتاعهم»، والفعل والضمير في الجملة هما اللي بيوضحوا المعنى.\n\n##### B. Präpositionen mit Dativ\nحروف الجر *mit, nach, aus, von, bei, zu, seit* بتاخد الداتيف دايمًا. ولما تيجي مع أداة تعريف أو ضمير ملكية، النهاية بتبقى *-em* للمذكر والمحايد و*-er* للمؤنث و*-en* للجمع.\n- mit ihrem Mann — مع جوزها\n- mit ihren zwei Kindern — مع ولادها الاتنين\n- seit zwei Jahren — من سنتين\n- in einer kleinen Wohnung — في شقة صغيرة (Wo? ← Dativ)\n- auf dem Regal — على الرف (Wo? ← Dativ)\n- aus Tunis — من تونس\n**Hinweis:** *im* = in + dem، و*am* = an + dem، و*zum* = zu + dem، و*zur* = zu + der.\n\n##### C. Nebensätze mit weil, dass, wenn und indirekten Fragen\nفي الجملة الثانوية الفعل المصرّف بيروح لآخر الجملة. *weil* للسبب، *dass* معناها «إنّ»، *wenn* للتكرار أو الشرط، والسؤال غير المباشر بيستخدم *wer, was, wo, wann* وبرضه الفعل في الآخر.\n- Sie kocht allein, weil ihr Mann bis spät arbeitet. — هي بتطبخ لوحدها لأن جوزها بيشتغل لحد وقت متأخر.\n- Sie erzählt ihnen, was in der Schule passiert ist. — بتحكيلهم اللي حصل في المدرسة.\n- Wenn die Kinder fragen, erklärt sie jeden Namen. — لما الولاد يسألوا، بتشرح كل اسم.\n- Die Kinder fragen, wer die Menschen auf dem Bild sind. — الولاد بيسألوا مين الناس اللي في الصورة.\n**Hinweis:** لو الجملة الثانوية جت الأول، الجملة الرئيسية بتبدأ بالفعل: *Wenn die Kinder fragen, erklärt Nadia...*\n\n##### D. Verben mit Dativ\nأفعال زي *erzählen, erklären, helfen, gefallen, gehören, antworten, danken* بتاخد الشخص في الداتيف، والحاجة في الأكوزاتيف.\n- Sie erzählt ihnen eine Geschichte. — بتحكيلهم حكاية.\n- Sie erklärt ihnen jeden Namen. — بتشرحلهم كل اسم.\n- Das Foto gehört ihrer Familie. — الصورة بتاعة عيلتها.\n- Kannst du mir helfen? — تقدر تساعدني؟\n**Hinweis:** *erklären* و*erzählen* بياخدوا الشخص في الداتيف والحاجة في الأكوزاتيف، فترتيبهم في الجملة ممكن يبقى: *Sie erklärt ihnen jeden Namen.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich bin ledig. | أنا أعزب. |\n| Ich bin verheiratet. | أنا متجوز. |\n| Ich bin geschieden. | أنا مطلّق. |\n| Ich habe zwei Kinder. | عندي طفلين. |\n| Ich habe keine Kinder. | معنديش ولاد. |\n| Ich wohne allein. | أنا ساكن لوحدي. |\n| Ich lebe allein. | أنا عايش لوحدي. |\n| Ich wohne mit meiner Familie zusammen. | أنا ساكن مع عيلتي. |\n| Das ist mein Mann. | ده جوزي. |\n| Das ist meine Frau. | دي مراتي. |\n| Das ist mein Bruder. | ده أخويا. |\n| Das ist meine Schwester. | دي أختي. |\n| Das ist mein Sohn. | ده ابني. |\n| Das ist meine Tochter. | دي بنتي. |\n| Das ist mein Onkel. | ده عمي / خالي. |\n| Das ist meine Tante. | دي عمتي / خالتي. |\n| Wie viele Kinder haben Sie? | عندك كام طفل؟ |\n| Sind Sie verheiratet? | أنت متجوز؟ |\n| Wo lebt Ihre Familie? | عيلتك عايشة فين؟ |\n| Meine Familie lebt in Tunesien. | عيلتي عايشة في تونس. |\n| Ich habe Verwandte in Deutschland. | عندي أقارب في ألمانيا. |\n| Wir wohnen seit zwei Jahren hier. | إحنا ساكنين هنا من سنتين. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Nadia sucht eine größere Wohnung für ihre Familie in Leipzig.\nB. Nadia lebt mit ihrer Familie in Deutschland und hält den Kontakt zu ihren Eltern in Tunesien.\nC. Nadia arbeitet in einer Schule und unterrichtet Kinder aus Tunesien.\nD. Nadias Schwester besucht sie jedes Wochenende in Leipzig.\n\n##### Aufgabe 2: Detailfragen\n- Wie lange wohnt Nadia schon in Leipzig?\n- Mit wem wohnt sie zusammen?\n- Wo lebt ihre Schwester, und ist sie verheiratet?\n- Wen ruft Nadia jeden Sonntag an, und was erzählt sie?\n- Warum kocht sie abends meistens allein mit ihrer Tochter?\n- Was steht auf dem Regal im Wohnzimmer, und was macht Nadia, wenn die Kinder fragen?\n\n##### Context Clues\n- **ledig** – من السياق: وصف لحالة أختها اللي عايشة لوحدها، وعكس *verheiratet*.\n- **bis spät** – من السياق: بيوصف وقت الشغل الطويل، وبعده النتيجة إن الطبخ بيحصل لوحدها.\n- **deshalb** – من السياق: كلمة رابط بين سبب ونتيجة، والنتيجة هي الطبخ لوحدها.\n- **geduldig** – من السياق: طريقة شرحها للأطفال، يعني من غير عصبية ولا استعجال."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Bist du verheiratet, ledig oder geschieden?\n- Hast du Kinder oder Geschwister? Wie heißen sie?\n- Wohnst du allein oder mit anderen Menschen zusammen?\n- Wo lebt deine Familie, und wie oft sprichst du mit ihr?\n- Wer in deiner Familie ist dir am nächsten?\n- Wie oft besuchst du deine Eltern oder deine Verwandten?\n- Was bedeutet Familie für dich?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deiner Familie. Wie viele Personen sind in deiner Familie? Wo leben sie? Wohnst du allein oder mit jemandem zusammen? Wen rufst du oft an, und worüber sprecht ihr? Benutze mindestens drei Sätze mit *mit* + Dativ und zwei Nebensätze mit *weil* oder *dass*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن عيلتك. عيلتك كام واحد؟ عايشين فين؟ إنت ساكن لوحدك ولا مع حد؟ مين اللي بتتصل بيه كتير وبتتكلموا في إيه؟ استخدم على الأقل تلات جمل فيها *mit* + داتيف، وجملتين ثانويتين بـ *weil* أو *dass*.\n\n##### Hilfreiche Sätze\n- In meiner Familie sind wir ... Personen.\n- Meine Eltern leben in ...\n- Ich wohne allein / mit meiner Familie zusammen.\n- Ich bin ledig / verheiratet / geschieden.\n- Ich habe einen Bruder und eine Schwester.\n- Jeden Sonntag rufe ich meine Eltern an.\n- Ich erzähle ihnen, was in der Woche passiert ist.\n- Für mich bedeutet Familie ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „ledig“?",
+          "options": [
+            "متجوز",
+            "أعزب",
+            "مطلّق",
+            "عنده ولاد"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "أعزب"
+        },
+        {
+          "questionDe": "Was bedeutet „das Regal“?",
+          "options": [
+            "الرف",
+            "الشقة",
+            "الصورة",
+            "الاسم"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الرف"
+        },
+        {
+          "questionDe": "Was bedeutet „geduldig“?",
+          "options": [
+            "بسرعة",
+            "بصبر",
+            "بصوت عالي",
+            "بغضب"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "بصبر"
+        },
+        {
+          "questionDe": "„Seit zwei Jahren wohnt Nadia mit ___ Mann in Leipzig.“",
+          "options": [
+            "ihr",
+            "ihren",
+            "ihrem",
+            "ihre"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ihrem"
+        },
+        {
+          "questionDe": "„Auf dem Regal steht ein ___ Foto.“",
+          "options": [
+            "alter",
+            "altes",
+            "alte",
+            "alten"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "altes"
+        },
+        {
+          "questionDe": "„Jeden Sonntag ruft Nadia ihre Eltern an.“ In welcher Zeitform steht dieser Satz?",
+          "options": [
+            "Perfekt",
+            "Präteritum",
+            "Präsens",
+            "Futur"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Präsens"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Jeden Sonntag Nadia ruft ihre Eltern an.",
+            "Jeden Sonntag ruft Nadia ihre Eltern an.",
+            "Jeden Sonntag ruft an Nadia ihre Eltern.",
+            "Jeden Sonntag ihre Eltern ruft Nadia an."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Jeden Sonntag ruft Nadia ihre Eltern an."
+        },
+        {
+          "questionDe": "„Ihr Mann arbeitet oft bis spät, ___ kocht sie abends allein.“",
+          "options": [
+            "weil",
+            "dass",
+            "deshalb",
+            "ob"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "deshalb"
+        },
+        {
+          "questionDe": "„Wenn die Kinder fragen, ___ die Menschen auf dem Bild sind.“",
+          "options": [
+            "wer",
+            "was",
+            "wo",
+            "wie"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wer"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie wohnt mit ihrem Mann und ihren zwei Kindern zusammen.",
+            "Sie wohnt mit ihr Mann und ihre zwei Kindern zusammen.",
+            "Sie wohnt mit ihrem Mann und ihre zwei Kinder zusammen.",
+            "Sie wohnt mit seinem Mann und seinen zwei Kindern zusammen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie wohnt mit ihrem Mann und ihren zwei Kindern zusammen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "02",
+    "mainDe": "Familie und Beziehungen",
+    "mainAr": "الأسرة والعلاقات",
+    "subId": "02-01",
+    "subDe": "Angaben zur Person/Familie",
+    "subAr": ""
+  }
+}

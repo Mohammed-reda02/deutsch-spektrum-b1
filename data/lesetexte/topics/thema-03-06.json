@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-03-06",
+  "titleDe": "Termine",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-termin-am-elften-mai",
+      "titleDe": "Der Termin am elften Mai",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Herr Bauer möchte einen Termin mit dem Monteur vereinbaren, weil die Heizung in seiner Firma nicht mehr funktioniert. Am Telefon sagt die Frau von der Firma, dass der Monteur in dieser Woche keine Zeit mehr hat. Der Monteur kann erst am elften Mai kommen, aber an diesem Tag ist Herr Bauer auf einer Messe in Leipzig. Deshalb fragt er, ob es vielleicht auch am zwölften Mai geht, und die Frau antwortet, dass der Termin noch frei ist. Zwei Tage später muss Herr Bauer den Termin leider verschieben, weil er pünktlich um neun Uhr einen anderen Termin hat. Er ruft an und entschuldigt sich, und am Ende findet die Firma einen neuen Termin am sechzehnten Mai um halb drei.",
+          "ar": "يريد السيد باور أن يحدد موعدًا مع الفني، لأن التدفئة في شركته لم تعد تعمل. على الهاتف تقول الموظفة من الشركة إن الفني لم يبقَ لديه وقت هذا الأسبوع. الفني لا يستطيع أن يأتي قبل الحادي عشر من مايو، لكن في ذلك اليوم السيد باور في معرض في لايبزيغ. لذلك يسأل إن كان الثاني عشر من مايو ممكنًا أيضًا، فترد الموظفة أن الموعد لا يزال متاحًا. بعد يومين يجب على السيد باور أن يؤجل الموعد للأسف، لأنه لديه موعد آخر في التاسعة تمامًا. يتصل ويعتذر، وفي النهاية تجد الشركة موعدًا جديدًا في السادس عشر من مايو في الثانية والنصف."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Herr Bauer möchte einen Termin mit dem Monteur vereinbaren, weil die Heizung in seiner Firma nicht mehr funktioniert.",
+          "translationAr": "يريد السيد باور أن يحدد موعدًا مع الفني، لأن التدفئة في شركته لم تعد تعمل.",
+          "keyItems": [
+            "السيد باور عايز يحدد ميعاد مع الفني، لأن التدفئة في شركته مش شغالة خلاص.",
+            "einen Termin vereinbaren تعبير ثابت معناه «يحدد ميعاد».",
+            "möchte ... vereinbaren: الفعل المساعد في التاني والمصدر في الآخر.",
+            "nicht mehr معناها «مش خلاص / بطّلت»."
+          ],
+          "newExamples": [
+            {
+              "de": "Frau Klein möchte einen Termin mit dem Techniker vereinbaren, weil der Drucker in ihrem Büro nicht mehr funktioniert.",
+              "ar": "الست كلاين عايزة تحدد ميعاد مع الفني، لأن الطابعة في مكتبها مش شغالة خلاص.",
+              "focus": ""
+            },
+            {
+              "de": "Omar möchte einen Termin mit dem Arzt vereinbaren, weil sein Knie nicht mehr gut funktioniert.",
+              "ar": "عمر عايز يحدد ميعاد مع الدكتور، لأن ركبته مش كويسة خلاص.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am Telefon sagt die Frau von der Firma, dass der Monteur in dieser Woche keine Zeit mehr hat.",
+          "translationAr": "على الهاتف تقول الموظفة من الشركة إن الفني لم يبقَ لديه وقت هذا الأسبوع.",
+          "keyItems": [
+            "في التليفون الست من الشركة بتقول إن الفني مبقاش عنده وقت الأسبوع ده.",
+            "von der Firma: von بتاخد Dativ وبتوضح الشخص تبع مين.",
+            "in dieser Woche: in + Dativ لما نتكلم عن مدة.",
+            "keine Zeit mehr: mehr مع النفي معناها «مبقاش»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Telefon sagt der Mann von der Praxis, dass die Ärztin in dieser Woche keinen Termin mehr hat.",
+              "ar": "في التليفون الراجل من العيادة بيقول إن الدكتورة مبقاش عندها ميعاد الأسبوع ده.",
+              "focus": ""
+            },
+            {
+              "de": "Am Telefon sagt die Frau vom Hotel, dass das Zimmer in diesem Monat nicht mehr frei ist.",
+              "ar": "في التليفون الست من الفندق بتقول إن الأوضة مش فاضية خلاص الشهر ده.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Der Monteur kann erst am elften Mai kommen, aber an diesem Tag ist Herr Bauer auf einer Messe in Leipzig.",
+          "translationAr": "الفني لا يستطيع أن يأتي قبل الحادي عشر من مايو، لكن في ذلك اليوم السيد باور في معرض في لايبزيغ.",
+          "keyItems": [
+            "الفني مش هيقدر ييجي قبل 11 مايو، بس في اليوم ده السيد باور في معرض في لايبزج.",
+            "am elften Mai: التاريخ بياخد am + رقم ترتيبي + Dativ.",
+            "erst بتقول «مش قبل»، وفيها إحساس الانتظار.",
+            "an diesem Tag: an + Dativ لما نتكلم عن يوم معيّن."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Technikerin kann erst am dritten Juni kommen, aber an diesem Tag ist Frau Klein auf einer Schulung in Bonn.",
+              "ar": "الفنية مش هتقدر تيجي قبل 3 يونيو، بس في اليوم ده الست كلاين في تدريب في بون.",
+              "focus": ""
+            },
+            {
+              "de": "Der Arzt kann erst am zwanzigsten Juli kommen, aber an diesem Tag ist Herr Sahin im Urlaub in Antalya.",
+              "ar": "الدكتور مش هيقدر ييجي قبل 20 يوليو، بس في اليوم ده السيد شاهين في أجازة في أنطاليا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Deshalb fragt er, ob es vielleicht auch am zwölften Mai geht, und die Frau antwortet, dass der Termin noch frei ist.",
+          "translationAr": "لذلك يسأل إن كان الثاني عشر من مايو ممكنًا أيضًا، فترد الموظفة أن الموعد لا يزال متاحًا.",
+          "keyItems": [
+            "عشان كده بيسأل إذا كان ممكن يوم 12 مايو كمان، والست بترد إن الميعاد لسه فاضي.",
+            "Deshalb بتبدأ الجملة، والفعل fragt بييجي بعدها على طول.",
+            "ob es ... geht: سؤال غير مباشر، والفعل في الآخر.",
+            "noch frei: noch معناها «لسه»."
+          ],
+          "newExamples": [
+            {
+              "de": "Deshalb fragt sie, ob es vielleicht auch am vierten August geht, und der Mann antwortet, dass der Termin noch frei ist.",
+              "ar": "عشان كده بتسأل إذا كان ممكن 4 أغسطس كمان، والراجل بيرد إن الميعاد لسه فاضي.",
+              "focus": ""
+            },
+            {
+              "de": "Deshalb fragt er, ob es vielleicht auch am neunten Oktober geht, und die Frau antwortet, dass der Termin schon vergeben ist.",
+              "ar": "عشان كده بيسأل إذا كان ممكن 9 أكتوبر كمان، والست بترد إن الميعاد اتحجز خلاص.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Zwei Tage später muss Herr Bauer den Termin leider verschieben, weil er pünktlich um neun Uhr einen anderen Termin hat.",
+          "translationAr": "بعد يومين يجب على السيد باور أن يؤجل الموعد للأسف، لأنه لديه موعد آخر في التاسعة تمامًا.",
+          "keyItems": [
+            "بعد يومين السيد باور لازم يأجّل الميعاد للأسف، لأن عنده ميعاد تاني الساعة 9 بالظبط.",
+            "leider بتخفف الخبر الوحش، ومكانها بعد الفعل المساعد.",
+            "um neun Uhr: um بتيجي مع الساعة المحددة.",
+            "verschieben معناها «يأجّل»، ومصدرها بيروح الآخر مع muss."
+          ],
+          "newExamples": [
+            {
+              "de": "Drei Tage später muss Frau Klein den Termin leider absagen, weil sie pünktlich um acht Uhr einen anderen Termin hat.",
+              "ar": "بعد تلات أيام الست كلاين لازم تلغي الميعاد للأسف، لأن عندها ميعاد تاني الساعة 8 بالظبط.",
+              "focus": ""
+            },
+            {
+              "de": "Eine Woche später muss Omar den Termin leider verschieben, weil er pünktlich um sieben Uhr im Krankenhaus sein muss.",
+              "ar": "بعد أسبوع عمر لازم يأجّل الميعاد للأسف، لأنه لازم يكون في المستشفى الساعة 7 بالظبط.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Er ruft an und entschuldigt sich, und am Ende findet die Firma einen neuen Termin am sechzehnten Mai um halb drei.",
+          "translationAr": "يتصل ويعتذر، وفي النهاية تجد الشركة موعدًا جديدًا في السادس عشر من مايو في الثانية والنصف.",
+          "keyItems": [
+            "بيتصل ويعتذر، وفي الآخر الشركة بتلاقي ميعاد جديد يوم 16 مايو الساعة تلاتة إلا تلت.",
+            "entschuldigt sich: فعل مع ضمير معناه «يعتذر».",
+            "am sechzehnten Mai: رقم ترتيبي + Dativ بعد am.",
+            "um halb drei معناها 2:30، لأن halb بتنقص نص ساعة."
+          ],
+          "newExamples": [
+            {
+              "de": "Er ruft an und entschuldigt sich, und am Ende findet die Praxis einen neuen Termin am achten Juni um halb elf.",
+              "ar": "بيتصل ويعتذر، وفي الآخر العيادة بتلاقي ميعاد جديد يوم 8 يونيو الساعة 10:30.",
+              "focus": ""
+            },
+            {
+              "de": "Sie ruft an und entschuldigt sich, und am Ende findet die Firma einen neuen Termin am zweiundzwanzigsten September um Viertel nach vier.",
+              "ar": "بتتصل وتعتذر، وفي الآخر الشركة بتلاقي ميعاد جديد يوم 22 سبتمبر الساعة 4:15.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Termin — الميعاد\n- **Synonyme:** Verabredung, Treffen\n- **Beispiel:** Herr Bauer möchte einen Termin mit dem Monteur vereinbaren.\n\n##### vereinbaren — يحدد / يتفق على\n- **Synonyme:** abmachen, ausmachen\n- **Beispiel:** Er möchte einen Termin mit dem Monteur vereinbaren.\n\n##### der Monteur — الفني / العامل\n- **Erklärung:** jemand, der Geräte einbaut und repariert\n- **Beispiel:** Der Monteur kann erst am elften Mai kommen.\n\n##### die Heizung — التدفئة\n- **Erklärung:** die Anlage, die die Räume warm macht\n- **Beispiel:** Die Heizung in seiner Firma funktioniert nicht mehr.\n\n##### funktionieren — يشتغل\n- **Synonyme:** gehen, laufen\n- **Beispiel:** Die Heizung funktioniert nicht mehr.\n\n##### die Messe — المعرض\n- **Erklärung:** eine große Ausstellung, auf der Firmen ihre Produkte zeigen\n- **Beispiel:** An diesem Tag ist Herr Bauer auf einer Messe in Leipzig.\n\n##### frei — فاضي / متاح\n- **Synonyme:** verfügbar, offen\n- **Beispiel:** Die Frau antwortet, dass der Termin noch frei ist.\n\n##### verschieben — يأجّل\n- **Synonyme:** aufschieben, verlegen\n- **Beispiel:** Zwei Tage später muss Herr Bauer den Termin leider verschieben.\n\n##### pünktlich — في الميعاد\n- **Synonyme:** genau zur Zeit, rechtzeitig\n- **Beispiel:** Er hat pünktlich um neun Uhr einen anderen Termin.\n\n##### sich entschuldigen — يعتذر\n- **Erklärung:** sagen, dass einem etwas leidtut\n- **Beispiel:** Er ruft an und entschuldigt sich.\n\n##### erst — مش قبل / بس بعدين\n- **Erklärung:** nicht früher als\n- **Beispiel:** Der Monteur kann erst am elften Mai kommen.\n\n##### vielleicht — يمكن\n- **Synonyme:** möglicherweise, eventuell\n- **Beispiel:** Er fragt, ob es vielleicht auch am zwölften Mai geht.\n\n##### halb — ونص (في الساعة)\n- **Erklärung:** dreißig Minuten vor der vollen Stunde\n- **Beispiel:** Am Ende findet die Firma einen neuen Termin um halb drei.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Termin vereinbaren | يحدد ميعادًا |\n| Wann haben Sie Zeit? | إمتى عندك وقت؟ |\n| Wann kann der Monteur vorbeikommen? | الفني يقدر يعدّي إمتى؟ |\n| In dieser Woche geht es nicht mehr. | الأسبوع ده مبقاش ينفع. |\n| Der Monteur kann erst am elften Mai kommen. | الفني مش هيقدر ييجي قبل 11 مايو. |\n| Am elften Mai bin ich nicht da. | يوم 11 مايو أنا مش موجود. |\n| Geht es vielleicht auch am zwölften Mai? | ينفع كمان يوم 12 مايو؟ |\n| Ich erwarte den Monteur am fünften April. | أنا مستني الفني يوم 5 أبريل. |\n| den Termin verschieben | يأجّل الميعاد |\n| den Termin absagen | يلغي الميعاد |\n| Ich komme ca. 30 Minuten später. | هاجي متأخر حوالي 30 دقيقة. |\n| Vielen Dank für Ihr Verständnis. | شكرًا على تفهمك. |\n| Passt es Ihnen am Mittwoch? | يوم الأربع يناسب حضرتك؟ |\n| Das ist auch möglich. | ده ممكن كمان. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| frei | فاضي | der Termin ist frei |\n| vergeben | محجوز | der Termin ist vergeben |\n| pünktlich | في الميعاد | pünktlich um neun Uhr |\n| ander | تاني | einen anderen Termin |\n| erst | الأول | der erste Termin |\n| möglich | ممكن | Das ist möglich. |\n| dringend | مستعجل | ein dringender Termin |\n| kurz | قصير | ein kurzes Gespräch |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der nächste Termin (مذكر، Nominativ ← -e)\n- die freie Zeit (مؤنث، Nominativ ← -e)\n- den neuen Termin (مذكر، Akkusativ ← -en)\n- am elften Mai (رقم ترتيبي بعد *am* ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الكاملة.\n- ein neuer Termin (مذكر، Nominativ ← -er)\n- ein freier Tag (مذكر، Nominativ ← -er)\n- eine mögliche Zeit (مؤنث، Nominativ ← -e)\n- einen anderen Termin (مذكر، Akkusativ ← -en)\n\n**3. الأرقام الترتيبية كصفات:** بنكتبها صغيرة، وبتاخد نهايات الصفة زي أي صفة تانية.\n- der elfte Mai (Nominativ ← -e)\n- am elften Mai (Dativ ← -en)\n- der zwölfte Mai, am zwölften Mai\n- der sechzehnte Mai, am sechzehnten Mai\n\n**4. المقارنة:** بنستخدمها لما نقارن بين ميعادين.\n- früh ← früher ← am frühesten\n- Der Termin um neun Uhr ist besser als der Termin um sieben Uhr. (ميعاد 9 أحسن من ميعاد 7)\n- Am frühesten kann ich um acht Uhr kommen. (أبدر حاجة أقدر أجي الساعة 8)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Das Datum\nفي الألماني بنقول اليوم الأول: *der elfte Mai*، ولما نحدد «في» يوم معيّن بنقول *am elften Mai*. الرقم الترتيبي بياخد -te من 1 لـ19، و-ste من 20 وطالع.\n- der erste Mai → am ersten Mai\n- der dritte April → am dritten April\n- der zwanzigste Juli → am zwanzigsten Juli\n- Heute ist der fünfte März. — النهارده 5 مارس.\n**Hinweis:** في الكلام بنكتب التاريخ بالأرقام: *am 11. Mai*، وبنقراه *am elften Mai*.\n\n##### B. Die Uhrzeit\nالساعة بتيجي مع *um*: um neun Uhr. وبنستخدم *halb* (نص) و*Viertel nach* (وربع) و*Viertel vor* (إلا ربع). وخد بالك: *halb drei* معناها 2:30 مش 3:30.\n- um neun Uhr — الساعة 9\n- um halb drei — الساعة 2:30\n- um Viertel nach vier — الساعة 4:15\n- um Viertel vor fünf — الساعة 4:45\n- gegen acht Uhr — حوالي الساعة 8\n**Hinweis:** في الحياة الرسمية بنقول *neun Uhr fünfzehn* بدل *Viertel nach neun*، والاتنين صح.\n\n##### C. Zeitpräpositionen\n*am* مع الأيام والتواريخ، *um* مع الساعة، *in* مع الشهر والسنة والمدة، *ab* مع البداية، *bis* مع النهاية، *seit* مع حاجة بدأت ولسه مستمرة، و*vor* / *nach* مع الترتيب الزمني.\n- am Montag, am elften Mai\n- um neun Uhr, um halb drei\n- im Mai, im Jahr 2027, in dieser Woche\n- ab Montag — من يوم الاتنين\n- bis Freitag — لحد الجمعة\n- seit drei Tagen — من تلات أيام\n- vor dem Termin, nach dem Termin\n**Hinweis:** *am* = an + dem، و*im* = in + dem، ومفيش *in dem Mai*.\n\n##### D. Termine verschieben und absagen\n*verschieben* معناه تأجيل لوقت تاني، و*absagen* معناه إلغاء خالص. والاتنين بتيجوا مع *müssen* أو *leider* في الكلام المؤدب.\n- Leider müssen wir den Termin verschieben. — للأسف لازم نأجل الميعاد.\n- Ich muss den Termin leider absagen. — لازم ألغي الميعاد للأسف.\n- Können wir den Termin auf Donnerstag verschieben? — ممكن نأجل الميعاد للخميس؟\n- Ich möchte einen neuen Termin vereinbaren. — عايز أحدد ميعاد جديد.\n**Hinweis:** *leider* بتتحط بعد الفعل المساعد أو بعد الفعل المصرّف: *Ich muss leider absagen.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich möchte gerne einen Termin vereinbaren. | عايز أحدد ميعاد من فضلك. |\n| Wann haben Sie Zeit? | إمتى عندك وقت؟ |\n| Wann kann der Monteur vorbeikommen? | الفني يقدر يعدّي إمتى؟ |\n| In dieser Woche geht es nicht mehr. | الأسبوع ده مبقاش ينفع. |\n| Der Monteur kann erst am elften Mai kommen. | الفني مش هيقدر ييجي قبل 11 مايو. |\n| Am elften Mai bin ich nicht da. | يوم 11 مايو أنا مش موجود. |\n| Geht es vielleicht auch am zwölften Mai? | ينفع كمان يوم 12 مايو؟ |\n| Ich erwarte den Monteur am fünften April. | أنا مستني الفني يوم 5 أبريل. |\n| Haben Sie am Mittwoch um 15 Uhr Zeit? | عندك وقت الأربع الساعة 3؟ |\n| Passt es Ihnen am Mittwoch? | الأربع يناسب حضرتك؟ |\n| Geht es vielleicht etwas eher? | ينفع بدري شوية؟ |\n| Geht es vielleicht etwas später? | ينفع متأخر شوية؟ |\n| Tut mir leid, das ist leider nicht möglich. | آسف، ده مش ممكن للأسف. |\n| Leider müssen wir den Termin verschieben. | للأسف لازم نأجل الميعاد. |\n| Leider müssen wir den Termin absagen. | للأسف لازم نلغي الميعاد. |\n| Ich komme ca. 30 Minuten später. | هاجي متأخر حوالي 30 دقيقة. |\n| Können wir den Termin verschieben? | ممكن نأجل الميعاد؟ |\n| Vielen Dank für Ihr Verständnis. | شكرًا على تفهمك. |\n| Der Termin passt mir sehr gut. | الميعاد ده يناسبني جدًا. |\n| Ich schreibe den Termin in meinen Kalender. | هكتب الميعاد في الكالندر. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Herr Bauer kauft eine neue Heizung für seine Firma.\nB. Herr Bauer sucht mit der Firma einen passenden Termin für den Monteur und muss ihn am Ende verschieben.\nC. Herr Bauer fährt zu einer Messe nach Leipzig und bleibt dort eine Woche.\nD. Die Firma schickt keinen Monteur, weil Herr Bauer zu spät bezahlt hat.\n\n##### Aufgabe 2: Detailfragen\n- Warum möchte Herr Bauer einen Termin mit dem Monteur?\n- Was sagt die Frau von der Firma über diese Woche?\n- Wann kann der Monteur zum ersten Mal kommen?\n- Warum passt Herrn Bauer der elfte Mai nicht?\n- Warum muss er den Termin zwei Tage später verschieben?\n- Wann und um wie viel Uhr findet der neue Termin statt?\n\n##### Context Clues\n- **Monteur** – من السياق: الشخص اللي بييجي يصلّح حاجة في المكان.\n- **verschieben** – من السياق: عكس *absagen*، يعني الميعاد بيتحرك لوقت تاني.\n- **frei** – من السياق: وصف لميعاد لسه محدش أخده.\n- **halb drei** – من السياق: في الألماني معناها 2:30، مش 3:30."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie viele Termine hast du an einem normalen Tag?\n- Schreibst du deine Termine in einen Kalender oder ins Handy?\n- Warst du in letzter Zeit unpünktlich? Warum?\n- Musst du oft Termine verschieben?\n- Wie sagst du höflich ab, wenn du keine Zeit hast?\n- Was machst du, wenn zwei Termine gleichzeitig sind?\n- Welchen Termin diese Woche erwartest du am meisten?\n\n##### Sprechaufgabe\n**Deutsch:** Ruf eine Firma an und vereinbare einen Termin. Nenne ein Datum und eine Uhrzeit, hör dir einen Gegenvorschlag an und verschiebe den Termin einmal höflich. Benutze mindestens zwei Datumsangaben mit *am*, zwei Uhrzeiten mit *um* und die Verben *vereinbaren, verschieben, absagen*.\n\n**بالعربية:** اتصل بشركة وحدد ميعاد. قول تاريخ وساعة، واسمع اقتراح تاني، وأجّل الميعاد مرة بأدب. استخدم تاريخين على الأقل بـ*am*، وساعتين بـ*um*، وأفعال *vereinbaren* و*verschieben* و*absagen*.\n\n##### Hilfreiche Sätze\n- Ich möchte gerne einen Termin vereinbaren.\n- Hätten Sie am ... um ... Uhr Zeit?\n- Das passt mir leider nicht, weil ...\n- Geht es vielleicht auch am ...?\n- Leider muss ich den Termin verschieben.\n- Vielen Dank für Ihr Verständnis.\n- Ich notiere mir den Termin."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „verschieben“?",
+          "options": [
+            "يلغي",
+            "يأجّل",
+            "يحدد",
+            "يعتذر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يأجّل"
+        },
+        {
+          "questionDe": "Was bedeutet „die Heizung“?",
+          "options": [
+            "التدفئة",
+            "الطابعة",
+            "المعرض",
+            "الشركة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "التدفئة"
+        },
+        {
+          "questionDe": "Was bedeutet „pünktlich“?",
+          "options": [
+            "متأخر",
+            "بدري",
+            "في الميعاد",
+            "للأسف"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "في الميعاد"
+        },
+        {
+          "questionDe": "„Der Monteur kann erst ___ elften Mai kommen.“",
+          "options": [
+            "am",
+            "im",
+            "um",
+            "an"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "am"
+        },
+        {
+          "questionDe": "„Der Termin ist ___ neun Uhr.“",
+          "options": [
+            "am",
+            "im",
+            "um",
+            "ab"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "„Leider ___ wir den Termin verschieben.“",
+          "options": [
+            "müssen",
+            "muss",
+            "müsst",
+            "müssten wir nicht"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "müssen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich möchte einen Termin vereinbaren.",
+            "Ich möchte einen Termin vereinbare.",
+            "Ich möchte vereinbaren einen Termin.",
+            "Ich einen Termin möchte vereinbaren."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich möchte einen Termin vereinbaren."
+        },
+        {
+          "questionDe": "„___ fragt er, ob es auch am zwölften Mai geht.“",
+          "options": [
+            "Weil",
+            "Deshalb",
+            "Dass",
+            "Ob"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Deshalb"
+        },
+        {
+          "questionDe": "„Es geht um ___ Termin am Montag.“",
+          "options": [
+            "ein",
+            "einen",
+            "einem",
+            "eines"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "einen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich kann leider am Montag nicht kommen.",
+            "Ich kann am Montag leider nicht kommen nicht.",
+            "Ich leider kann am Montag nicht kommen.",
+            "Ich kann am Montag nicht leider kommen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich kann leider am Montag nicht kommen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "03",
+    "mainDe": "Beruf und Arbeitsleben",
+    "mainAr": "المهنة والحياة العملية",
+    "subId": "03-06",
+    "subDe": "Termine",
+    "subAr": ""
+  }
+}

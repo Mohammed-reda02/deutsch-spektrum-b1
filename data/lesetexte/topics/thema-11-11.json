@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-11",
+  "titleDe": "Filme und Filmauswahl",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "welchen-film-sehen-wir",
+      "titleDe": "Welchen Film sehen wir?",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Samstag wollen Jonas und Ayla ins Kino gehen, aber sie können sich seit einer Woche nicht einig werden. Ayla würde gerne den neuen Liebesfilm sehen, weil er in ihrer Lieblingsstadt gedreht wurde. Jonas mag Actionfilme, deshalb wäre seine erste Wahl der neue Thriller, in dem es um einen Banküberfall geht. Ayla findet, dass dieser Film zu laut ist, und schlägt stattdessen eine Komödie vor, die von einer Familie in einem kleinen Dorf handelt. Als die beiden am Abend die Bewertungen im Internet lesen, sehen sie, dass die Komödie die besten Kritiken hat. Am Ende sagt Jonas, dass er damit einverstanden ist, und beide freuen sich auf einen ruhigen Abend mit viel Popcorn.",
+          "ar": "يوم السبت يريد يوناس وأيلا الذهاب إلى السينما، لكنهما لم يتوصلا إلى اتفاق منذ أسبوع. تود أيلا أن تشاهد فيلم الحب الجديد، لأنه صُوّر في مدينتها المفضلة. يوناس يحب أفلام الأكشن، ولذلك سيكون اختياره الأول هو فيلم الإثارة الجديد الذي يتحدث عن سرقة بنك. أيلا ترى أن هذا الفيلم صاخب جدًا، وتقترح بدلًا منه كوميديا تتحدث عن عائلة في قرية صغيرة. وعندما يقرأ الاثنان التقييمات على الإنترنت في المساء، يريان أن الكوميديا حصلت على أفضل النقد. وفي النهاية يقول يوناس إنه موافق على ذلك، والاثنان ينتظران أمسية هادئة مع كثير من الفشار."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Samstag wollen Jonas und Ayla ins Kino gehen, aber sie können sich seit einer Woche nicht einig werden.",
+          "translationAr": "يوم السبت يريد يوناس وأيلا الذهاب إلى السينما، لكنهما لم يتوصلا إلى اتفاق منذ أسبوع.",
+          "keyItems": [
+            "يوم السبت عايزين يروحوا السينما، بس من أسبوع مش عارفين يتفقوا على فيلم.",
+            "wollen + مصدر في الآخر: wollen ... gehen.",
+            "sich einig werden تعبير ثابت معناه «يتفقوا»، وفيه sich بيرجع على الاتنين.",
+            "seit einer Woche + المضارع: من أسبوع ولسه المشكلة قائمة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Freitag wollen Sara und Karim ins Theater gehen, aber sie können sich seit zwei Tagen nicht einig werden.",
+              "ar": "يوم الجمعة سارة وكريم عايزين يروحوا المسرح، بس من يومين مش عارفين يتفقوا.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntag wollen die Kinder in den Zoo gehen, aber sie können sich seit einer Stunde nicht einig werden.",
+              "ar": "يوم الأحد الولاد عايزين يروحوا الجنينة، بس من ساعة مش عارفين يتفقوا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Ayla würde gerne den neuen Liebesfilm sehen, weil er in ihrer Lieblingsstadt gedreht wurde.",
+          "translationAr": "تود أيلا أن تشاهد فيلم الحب الجديد، لأنه صُوّر في مدينتها المفضلة.",
+          "keyItems": [
+            "أيلا نفسه تشوف فيلم الحب الجديد، لأنه اتصور في المدينة اللي بتحبها.",
+            "würde ... sehen صيغة Konjunktiv II: رغبة بأدب مش قرار نهائي.",
+            "wurde gedreht مبني للمجهول في الماضي: اتصوّر (عن فيلم).",
+            "weil + آخر الجملة: gedreht wurde."
+          ],
+          "newExamples": [
+            {
+              "de": "Omar würde gerne den neuen Dokumentarfilm sehen, weil er in seinem Heimatdorf gedreht wurde.",
+              "ar": "عمر نفسه يشوف الفيلم الوثائقي الجديد، لأنه اتصور في قريته.",
+              "focus": ""
+            },
+            {
+              "de": "Lea würde gerne die neue Serie sehen, weil sie in ihrer Lieblingsstadt gedreht wurde.",
+              "ar": "ليا نفسها تشوف المسلسل الجديد، لأنه اتصور في المدينة اللي بتحبها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Jonas mag Actionfilme, deshalb wäre seine erste Wahl der neue Thriller, in dem es um einen Banküberfall geht.",
+          "translationAr": "يوناس يحب أفلام الأكشن، ولذلك سيكون اختياره الأول هو فيلم الإثارة الجديد الذي يتحدث عن سرقة بنك.",
+          "keyItems": [
+            "يوناس بيحب أفلام الأكشن، عشان كده اختياره الأول فيلم الإثارة الجديد اللي عن سرقة بنك.",
+            "deshalb بتربط النتيجة بالسبب، وبعدها الفعل بييجي فورًا: deshalb wäre ....",
+            "wäre صيغة Konjunktiv II من sein: «هيكون» في سياق الرأي.",
+            "in dem es um ... geht جملة وصفية بـes geht um = «الفيلم بيتكلم عن»."
+          ],
+          "newExamples": [
+            {
+              "de": "Karim mag Krimis, deshalb wäre seine erste Wahl der neue Roman, in dem es um einen Diebstahl geht.",
+              "ar": "كريم بيحب روايات الجريمة، عشان كده اختياره الأول الرواية الجديدة اللي عن سرقة.",
+              "focus": ""
+            },
+            {
+              "de": "Mona mag Komödien, deshalb wäre ihre erste Wahl die neue Serie, in der es um eine große Familie geht.",
+              "ar": "منى بتحب الكوميديا، عشان كده اختيارها الأول المسلسل الجديد اللي عن عيلة كبيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ayla findet, dass dieser Film zu laut ist, und schlägt stattdessen eine Komödie vor, die von einer Familie in einem kleinen Dorf handelt.",
+          "translationAr": "أيلا ترى أن هذا الفيلم صاخب جدًا، وتقترح بدلًا منه كوميديا تتحدث عن عائلة في قرية صغيرة.",
+          "keyItems": [
+            "أيلا شايفة إن الفيلم ده عالي أوي، فبتقترح بداله كوميديا عن عيلة في قرية صغيرة.",
+            "vorschlagen فعل منفصل: schlägt ... vor.",
+            "die von ... handelt جملة وصفية، وhandeln von + Dativ = «يتحدث عن».",
+            "zu laut: zu قبل الصفة معناها «أكتر من اللازم»."
+          ],
+          "newExamples": [
+            {
+              "de": "Nils findet, dass dieser Film zu lang ist, und schlägt stattdessen einen Kurzfilm vor, der von zwei Nachbarn handelt.",
+              "ar": "نيلس شايف إن الفيلم ده طويل أوي، فبيقترح بداله فيلم قصير عن جارين.",
+              "focus": ""
+            },
+            {
+              "de": "Sie findet, dass die Musik zu traurig ist, und schlägt stattdessen eine Komödie vor, die von einer Reise handelt.",
+              "ar": "هي شايفة إن الموسيقى حزينة أوي، فبتقترح بدالها كوميديا عن رحلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Als die beiden am Abend die Bewertungen im Internet lesen, sehen sie, dass die Komödie die besten Kritiken hat.",
+          "translationAr": "وعندما يقرأ الاثنان التقييمات على الإنترنت في المساء، يريان أن الكوميديا حصلت على أفضل النقد.",
+          "keyItems": [
+            "لما قرأوا التقييمات على النت بالليل، لقوا إن الكوميديا واخدة أحسن نقد.",
+            "als بتربط حدث مرة واحدة في الماضي، والفعل بعدها بيروح لآخر الجملة.",
+            "die beiden معناها «الاتنين»، وبتحل محل تكرار الأسماء.",
+            "die besten Kritiken تفضيل: أحسن النقد."
+          ],
+          "newExamples": [
+            {
+              "de": "Als die beiden am Morgen die Nachrichten im Radio hören, sehen sie, dass der Zug Verspätung hat.",
+              "ar": "لما سمعوا الأخبار في الراديو الصبح، عرفوا إن القطر متأخر.",
+              "focus": ""
+            },
+            {
+              "de": "Als er am Abend die Bewertungen im Internet liest, sieht er, dass das Hotel sehr gut ist.",
+              "ar": "لما قرأ التقييمات على النت بالليل، لقى إن الفندق كويس جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende sagt Jonas, dass er damit einverstanden ist, und beide freuen sich auf einen ruhigen Abend mit viel Popcorn.",
+          "translationAr": "وفي النهاية يقول يوناس إنه موافق على ذلك، والاثنان ينتظران أمسية هادئة مع كثير من الفشار.",
+          "keyItems": [
+            "في الآخر يوناس قال إنه موافق، والاتنين بقوا مستنيين ليلة هادية مع فشار كتير.",
+            "mit etwas einverstanden sein = يكون موافق على حاجة، وdamit بترجع على الاقتراح.",
+            "sich freuen auf + Akkusativ = يستنى حاجة بفرحة.",
+            "mit viel Popcorn: mit + Dativ، و viel مش بتتغير."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende sagt Sara, dass sie damit einverstanden ist, und beide freuen sich auf einen langen Abend mit guter Musik.",
+              "ar": "في الآخر سارة قالت إنها موافقة، والاتنين بقوا مستنيين ليلة طويلة مع موسيقى حلوة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende sagt der Vater, dass er damit einverstanden ist, und alle freuen sich auf einen warmen Abend mit Tee und Kuchen.",
+              "ar": "في الآخر الأب قال إنه موافق، والكل بقى مستني ليلة دافية مع شاي وكيك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### sich einig werden — يتفق\n- **Synonyme:** sich verständigen, zu einer Einigung kommen\n- **Beispiel:** Sie können sich seit einer Woche nicht einig werden.\n\n##### drehen — يصوّر (فيلمًا)\n- **Erklärung:** einen Film mit einer Kamera aufnehmen\n- **Beispiel:** Der Liebesfilm wurde in ihrer Lieblingsstadt gedreht.\n\n##### der Banküberfall — سرقة بنك\n- **Erklärung:** ein Raub in einer Bank\n- **Beispiel:** Der Thriller handelt von einem Banküberfall.\n\n##### stattdessen — بدلًا من ذلك\n- **Synonyme:** anstelle dessen, alternativ\n- **Beispiel:** Sie schlägt stattdessen eine Komödie vor.\n\n##### vorschlagen — يقترح\n- **Synonyme:** anregen, empfehlen\n- **Beispiel:** Ayla schlägt eine Komödie vor.\n\n##### handeln von — يتناول موضوع\n- **Synonyme:** erzählen von, gehen um\n- **Beispiel:** Die Komödie handelt von einer Familie in einem kleinen Dorf.\n\n##### die Bewertung — التقييم\n- **Synonyme:** Beurteilung, Rezension\n- **Beispiel:** Am Abend lesen sie die Bewertungen im Internet.\n\n##### die Kritik — النقد\n- **Synonyme:** Rezension, Urteil\n- **Beispiel:** Die Komödie hat die besten Kritiken.\n\n##### einverstanden sein mit — يوافق على\n- **Synonyme:** zustimmen, akzeptieren\n- **Beispiel:** Am Ende ist Jonas damit einverstanden.\n\n##### sich freuen auf — ينتظر بفرح\n- **Erklärung:** voller Freude an etwas denken, das noch kommt\n- **Beispiel:** Beide freuen sich auf einen ruhigen Abend.\n\n##### die erste Wahl — الاختيار الأول\n- **Erklärung:** das, was man als Erstes wählen würde\n- **Beispiel:** Seine erste Wahl wäre der neue Thriller.\n\n##### der Liebesfilm — الفيلم الرومانسي\n- **Erklärung:** ein Film über Liebe und Gefühle\n- **Beispiel:** Ayla würde gerne den neuen Liebesfilm sehen.\n\n##### die Komödie — الكوميديا\n- **Erklärung:** ein lustiger Film, bei dem man lacht\n- **Beispiel:** Am Ende sehen sie eine Komödie im Kino.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ins Kino gehen | يذهب إلى السينما |\n| einen Film sehen | يشاهد فيلمًا |\n| Im Film geht es um ... | الفيلم يتحدث عن ... |\n| Der Film handelt von ... | الفيلم يتحدث عن ... |\n| Ich würde gerne ... sehen. | أود أن أشاهد ... |\n| Meine erste Wahl wäre der Film ... | اختياري الأول سيكون فيلم ... |\n| Ich mag Actionfilme. | أحب أفلام الأكشن. |\n| deshalb würde ich gerne in ... gehen | لذلك أود الذهاب إلى ... |\n| Was sagst du dazu? | ما رأيك في ذلك؟ |\n| Was ist deine Meinung? | ما رأيك؟ |\n| einen Film vorschlagen | يقترح فيلمًا |\n| die Bewertungen lesen | يقرأ التقييمات |\n| gute Kritiken haben | يحصل على نقد جيد |\n| damit einverstanden sein | يكون موافقًا على ذلك |\n| sich auf den Abend freuen | ينتظر الأمسية بفرحة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| neu | جديد | den neuen Liebesfilm |\n| laut | صاخب | dieser Film ist zu laut |\n| ruhig | هادئ | einen ruhigen Abend |\n| gut | جيد | die besten Kritiken |\n| lang | طويل | dieser Film ist zu lang |\n| letzt | الأخير | der letzte Film |\n| langweilig | ممل | ein langweiliger Film |\n| spannend | مشوّق | ein spannender Thriller |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات والجمع.\n- der neue Thriller (مذكر، Nominativ ← -e)\n- den neuen Liebesfilm (مذكر، Akkusativ ← -en)\n- die besten Kritiken (جمع، Akkusativ ← -en)\n- in dem kleinen Dorf (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein neuer Thriller (مذكر، Nominativ ← -er)\n- eine lustige Komödie (مؤنث، Nominativ ← -e)\n- ein ruhiger Abend (مذكر، Nominativ ← -er)\n- einen spannenden Film (مذكر، Akkusativ ← -en)\n- mit einem guten Film (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد النهاية القوية، خصوصًا مع الجمع.\n- gute Filme (جمع، Nominativ ← -e)\n- lustige Komödien (جمع، Akkusativ ← -e)\n- mit viel Popcorn und guter Musik (مؤنث، Dativ ← -er)\n\n**4. المقارنة (Komparativ):** بنستخدم *als* للمقارنة، و*zu* + صفة تعني «أكتر من اللازم».\n- gut ← besser ← am besten\n- lustig ← lustiger ← am lustigsten\n- Die Komödie ist besser als der Thriller. (الكوميديا أحسن من فيلم الإثارة)\n- Der Film ist zu laut für mich. (الفيلم عالي أوي بالنسبة لي)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Konjunktiv II mit „würde\"\nلو عايزين نقول رغبة أو رأي بأدب، بنستخدم *würde* + المصدر في آخر الجملة.\n- Ich würde gerne den neuen Film sehen. — أود أشوف الفيلم الجديد.\n- Wir würden lieber ins Kino gehen. — نفضل نروح السينما.\n- Er würde den Thriller nicht empfehlen. — هو مش هينصح بفيلم الإثارة.\n**Hinweis:** *würde* هي الطريقة الأسهل والأكثر استخدامًا، وبنستخدمها مع معظم الأفعال.\n\n##### B. Die Formen wäre, hätte, könnte\nأفعال مشهورة بتيجي في Konjunktiv II بشكل خاص بيها، مش بـ*würde*.\n- sein ← wäre: Meine erste Wahl wäre die Komödie. — اختياري الأول هيكون الكوميديا.\n- haben ← hätte: Ich hätte gern zwei Karten. — عايز اتنين تذكرة (بأدب).\n- können ← könnte: Wir könnten um acht Uhr gehen. — نقدر نروح الساعة تمانية.\n- müssen ← müsste: Du müsstest den Film sehen. — المفروض تشوف الفيلم.\n**Hinweis:** *wäre*, *hätte*, *könnte* بيتحفظوا كوحدات، ومش بنقول *würde sein*.\n\n##### C. Konjunktiv II für Wünsche und höfliche Bitten\n- Ich hätte gern eine Cola. — عايز كولا (بأدب).\n- Würden Sie mir bitte den Weg zeigen? — ممكن حضرتك تدلني على الطريق؟\n- Es wäre schön, wenn wir zusammen gehen würden. — هيكون حلو لو رحنا مع بعض.\n- Ich würde lieber am Samstag gehen. — أفضل أروح يوم السبت.\n**Hinweis:** في الكلام اليومي *würde* بتستخدم كتير، لكن *hätte* و*wäre* بيفضلوا زي ما هما.\n\n##### D. Konjunktiv II der Vergangenheit\nلو الحكاية عن حاجة كان نفسنا تحصل في الماضي ومحصلتش، بنقول *hätte* + Partizip II.\n- Ich hätte den Film gern gesehen. — كان نفسي أشوف الفيلم.\n- Wir hätten früher gehen sollen. — كان المفروض نروح بدري.\n- Sie wäre mitgekommen, aber sie hatte keine Zeit. — كانت هتيجي معانا، بس مكانش عندها وقت.\n**Hinweis:** الشكل ده بيعبّر عن «كان نفسي / كان المفروض»، يعني ندم أو أمنية فاتت."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Im Film geht es um das Leben eines Malers. | الفيلم يتحدث عن حياة رسام. |\n| Im Film geht es darum, wie man ein großer Künstler wird. | الفيلم يتحدث عن كيف يصبح الإنسان فنانًا كبيرًا. |\n| Der Film handelt von einer tiefen Freundschaft. | الفيلم يتحدث عن صداقة عميقة. |\n| Der Film handelt davon, wie ein Blinder Alltagsprobleme bewältigt. | الفيلم يتحدث عن كيف يتغلب كفيف على مشاكل الحياة اليومية. |\n| Ich würde gerne einen Liebesfilm sehen. | أود أن أشاهد فيلمًا رومانسيًا. |\n| Meine erste Wahl wäre der Film „Berlin Falling\". | اختياري الأول سيكون فيلم «برلين فالينغ». |\n| Ich mag Actionfilme. | أحب أفلام الأكشن. |\n| Deshalb würde ich gerne in den neuen Thriller gehen. | لذلك أود الذهاب إلى فيلم الإثارة الجديد. |\n| Was sagst du dazu? | ما رأيك في ذلك؟ |\n| Was ist deine Meinung? | ما رأيك؟ |\n| Ich schlage eine Komödie vor. | أقترح كوميديا. |\n| Der Film ist zu laut für mich. | الفيلم صاخب جدًا بالنسبة لي. |\n| Ich hätte gern zwei Karten. | عايز اتنين تذكرة. |\n| Wir könnten um acht Uhr gehen. | نقدر نروح الساعة تمانية. |\n| Damit bin ich einverstanden. | أنا موافق على ذلك. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Zwei Freunde können sich nicht entscheiden, welchen Film sie sehen, und finden am Ende eine Lösung.\nB. Zwei Freunde gehen jeden Samstag ins Kino und sehen immer Actionfilme.\nC. Ayla und Jonas arbeiten in einem Kino und verkaufen Karten.\nD. Ayla und Jonas streiten sich so stark, dass sie nicht mehr ins Kino gehen.\n\n##### Aufgabe 2: Detailfragen\n- Was wollen Jonas und Ayla am Samstag machen?\n- Welchen Film würde Ayla gerne sehen, und warum?\n- Warum wäre der Thriller Jonas' erste Wahl?\n- Warum will Ayla den Thriller nicht sehen, und was schlägt sie vor?\n- Was sehen die beiden, als sie die Bewertungen lesen?\n- Wie reagiert Jonas am Ende?\n\n##### Context Clues\n- **sich einig werden** – من السياق: الاتنين مختلفين على الفيلم، ومعناها إنهم يوصلوا لاتفاق.\n- **gedreht** – من السياق: كلمة بتتقال عن فيلم وبيتكلموا عن مكان، ومعناها «اتصوّر».\n- **handelt von** – من السياق: بعدها بيتقال موضوع الفيلم، يعني «الفيلم عن».\n- **Kritiken** – من السياق: حاجة بتتقرأ على النت وبتقول الفيلم حلو ولا وحش."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Gehst du gern ins Kino, oder siehst du Filme lieber zu Hause?\n- Welchen Film hast du zum letzten Mal gesehen, und wie fandest du ihn?\n- Magst du Actionfilme, Komödien oder Liebesfilme am liebsten?\n- Wie entscheidest du, welchen Film du siehst: durch Freunde, Bewertungen oder den Trailer?\n- Würdest du lieber allein oder mit Freunden ins Kino gehen?\n- Was ist dir wichtiger: die Schauspieler oder die Geschichte?\n- Welchen Film würdest du mir empfehlen, und warum?\n\n##### Sprechaufgabe\n**Deutsch:** Stell dir vor, du planst mit einem Freund einen Kinoabend. Erzähl in 1–2 Minuten: Welchen Film würdest du gerne sehen, und warum? Worum geht es in dem Film? Was wäre deine zweite Wahl? Und wie reagierst du, wenn dein Freund einen anderen Film will? Benutze mindestens vier Formen im Konjunktiv II (zum Beispiel *würde*, *wäre*, *hätte*, *könnte*).\n\n**بالعربية:** تخيّل إنك بتخطط لليلة سينما مع صاحبك. احكِ في دقيقة إلى دقيقتين: عايز تشوف فيلم إيه وليه؟ الفيلم عن إيه؟ واختيارك التاني إيه؟ وبتعمل إيه لو صاحبك عايز فيلم تاني؟ استخدم على الأقل أربع صيغ من Konjunktiv II (زي *würde* و*wäre* و*hätte* و*könnte*).\n\n##### Hilfreiche Sätze\n- Ich würde gerne ... sehen.\n- Meine erste Wahl wäre ...\n- Der Film handelt von ...\n- Im Film geht es um ...\n- Ich mag ... , deshalb würde ich lieber ...\n- Was sagst du dazu? / Was ist deine Meinung?\n- Damit bin ich einverstanden."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Komödie“?",
+          "options": [
+            "فيلم رعب",
+            "كوميديا",
+            "فيلم وثائقي",
+            "فيلم رومانسي"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "كوميديا"
+        },
+        {
+          "questionDe": "Was bedeutet „vorschlagen“?",
+          "options": [
+            "يقترح",
+            "يرفض",
+            "يوافق",
+            "يشاهد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يقترح"
+        },
+        {
+          "questionDe": "Was bedeutet „sich einig werden“?",
+          "options": [
+            "يتفق",
+            "يتشاجر",
+            "ينسى",
+            "يختار"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يتفق"
+        },
+        {
+          "questionDe": "„Ayla ___ gerne den neuen Liebesfilm sehen.“",
+          "options": [
+            "wird",
+            "würde",
+            "wurde",
+            "worden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "würde"
+        },
+        {
+          "questionDe": "„Meine erste Wahl ___ der neue Thriller.“",
+          "options": [
+            "würde",
+            "wäre",
+            "war",
+            "wird"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wäre"
+        },
+        {
+          "questionDe": "„Ich ___ gern zwei Karten.“ (höflich)",
+          "options": [
+            "habe",
+            "hätte",
+            "hatte",
+            "habend"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "hätte"
+        },
+        {
+          "questionDe": "„Jonas mag Actionfilme, ___ wäre seine erste Wahl der Thriller.“",
+          "options": [
+            "weil",
+            "deshalb",
+            "obwohl",
+            "dass"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "deshalb"
+        },
+        {
+          "questionDe": "„Der Film, ___ es um einen Banküberfall geht, ist neu.“",
+          "options": [
+            "der",
+            "den",
+            "dem",
+            "in dem"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "in dem"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Der Film handelt von einer Familie in einem kleinen Dorf.",
+            "Der Film handelt über eine Familie in einem kleinen Dorf.",
+            "Der Film handelt für eine Familie in einem kleinen Dorf.",
+            "Der Film handelt an eine Familie in einem kleinen Dorf."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Der Film handelt von einer Familie in einem kleinen Dorf."
+        },
+        {
+          "questionDe": "„Der Film ist ___ laut für mich.“",
+          "options": [
+            "sehr",
+            "viel",
+            "zu",
+            "mehr"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "zu"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-11",
+    "subDe": "Filme und Filmauswahl",
+    "subAr": ""
+  }
+}

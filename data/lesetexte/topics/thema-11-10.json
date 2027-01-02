@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-10",
+  "titleDe": "Lesen und Bücher",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-kleine-buchladen-in-leipzig",
+      "titleDe": "Der kleine Buchladen in Leipzig",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Frau Weber führt seit dreißig Jahren einen kleinen Buchladen in Leipzig, und sie ist selbst eine richtige Leseratte. In diesem Jahr sind die Verkaufszahlen zum ersten Mal deutlich gesunken, weil viele Kunden ihre Bücher einfach im Internet herunterladen. Die Konkurrenz ist groß, und sie hat schon darüber nachgedacht, den Laden im Frühling schließen zu müssen. Doch dann hat sie angefangen, sich mit ihren Kunden über Bücher auszutauschen und auf ihre Wünsche zu hören. Heute lädt sie jeden Donnerstag zu einem Abend ein, an dem alle in Ruhe in den neuen Büchern blättern und sich gegenseitig Empfehlungen geben können. Frau Weber sagt, dass sie sich nicht mehr vor der Zukunft fürchtet, weil ihr Laden sich langsam zu einem Treffpunkt für Leser entwickelt.",
+          "ar": "السيدة فيبر تدير منذ ثلاثين سنة مكتبة صغيرة في لايبزيغ، وهي نفسها من عشاق القراءة الحقيقيين. في هذه السنة انخفضت أرقام المبيعات بشكل واضح لأول مرة، لأن كثيرًا من الزبائن يحمّلون كتبهم ببساطة من الإنترنت. المنافسة كبيرة، وقد فكرت بالفعل في أنها قد تضطر إلى إغلاق المحل في الربيع. لكنها بعد ذلك بدأت تتبادل الحديث مع زبائنها عن الكتب وتستمع إلى رغباتهم. واليوم تدعو كل يوم خميس إلى أمسية يستطيع فيها الجميع أن يتصفحوا الكتب الجديدة بهدوء وأن يتبادلوا التوصيات. وتقول السيدة فيبر إنها لم تعد تخاف من المستقبل، لأن محلها يتحول ببطء إلى مكان لقاء لعشاق القراءة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Frau Weber führt seit dreißig Jahren einen kleinen Buchladen in Leipzig, und sie ist selbst eine richtige Leseratte.",
+          "translationAr": "السيدة فيبر تدير منذ ثلاثين سنة مكتبة صغيرة في لايبزيغ، وهي نفسها من عشاق القراءة الحقيقيين.",
+          "keyItems": [
+            "السيدة فيبر بتدير مكتبة صغيرة في لايبزيغ من تلاتين سنة، وهي نفسها بتحب القراية جدًا.",
+            "führen هنا معناها «يدير محل/شركة»، مش «يقود».",
+            "seit dreißig Jahren مع المضارع: بدأت من تلاتين سنة ولسه شغالة.",
+            "eine richtige Leseratte تعبير عامي لطيف: واحد مدمن قراية."
+          ],
+          "newExamples": [
+            {
+              "de": "Herr Saleh führt seit fünf Jahren einen kleinen Laden in Köln, und er ist selbst ein richtiger Bücherwurm.",
+              "ar": "السيد صالح بيدير من خمس سنين محل صغير في كولونيا، وهو نفسه مدمن كتب.",
+              "focus": ""
+            },
+            {
+              "de": "Frau Krüger führt seit zwölf Jahren ein kleines Café in Dresden, und sie ist selbst eine große Kaffeeliebhaberin.",
+              "ar": "السيدة كروغر بتدير من اتناشر سنة قهوة صغيرة في دريسدن، وهي نفسها بتحب القهوة جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "In diesem Jahr sind die Verkaufszahlen zum ersten Mal deutlich gesunken, weil viele Kunden ihre Bücher einfach im Internet herunterladen.",
+          "translationAr": "في هذه السنة انخفضت أرقام المبيعات بشكل واضح لأول مرة، لأن كثيرًا من الزبائن يحمّلون كتبهم ببساطة من الإنترنت.",
+          "keyItems": [
+            "السنة دي المبيعات نزلت بشكل واضح لأول مرة، لأن ناس كتير بتنزّل كتبها من النت على طول.",
+            "sinken فعل قوي: sinkt – sank – ist gesunken، وبيجي مع sein في الماضي المركب.",
+            "zum ersten Mal معناها «لأول مرة»، وبتحدد إن الحاجة جديدة.",
+            "weil بترمي الفعل المصرّف لآخر الجملة: herunterladen (فعل منفصل بيفضل متصل في الجملة الثانوية)."
+          ],
+          "newExamples": [
+            {
+              "de": "In diesem Monat sind die Besucherzahlen zum ersten Mal stark gesunken, weil viele Leute ihre Tickets online kaufen.",
+              "ar": "الشهر ده عدد الزوار نزل بقوة لأول مرة، لأن ناس كتير بتشتري تذاكرها أونلاين.",
+              "focus": ""
+            },
+            {
+              "de": "In diesem Winter sind die Temperaturen zum ersten Mal deutlich gesunken, weil kalte Luft aus dem Norden kommt.",
+              "ar": "الشتا ده درجات الحرارة نزلت بشكل واضح لأول مرة، لأن هوا بارد جاي من الشمال.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Konkurrenz ist groß, und sie hat schon darüber nachgedacht, den Laden im Frühling schließen zu müssen.",
+          "translationAr": "المنافسة كبيرة، وقد فكرت بالفعل في أنها قد تضطر إلى إغلاق المحل في الربيع.",
+          "keyItems": [
+            "المنافسة قوية، وهي فكرت خلاص في إنها ممكن تضطر تقفل المحل في الربيع.",
+            "nachdenken über + Akkusativ، ولو رجعنا على حاجة اتقالت قبل كده بنستخدم darüber.",
+            "schließen zu müssen جملة مصدرية بـzu، والفعل المساعد müssen في الآخر.",
+            "im Frühling معناها «في الربيع»، وبنستخدم im مع الفصول."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Druck ist groß, und er hat schon darüber nachgedacht, das Geschäft im Sommer schließen zu müssen.",
+              "ar": "الضغط كبير، وهو فكر خلاص في إنه ممكن يضطر يقفل المحل في الصيف.",
+              "focus": ""
+            },
+            {
+              "de": "Die Konkurrenz ist stark, und sie hat schon darüber nachgedacht, die Werkstatt im Herbst schließen zu müssen.",
+              "ar": "المنافسة قوية، وهي فكرت خلاص في إنها ممكن تضطر تقفل الورشة في الخريف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Doch dann hat sie angefangen, sich mit ihren Kunden über Bücher auszutauschen und auf ihre Wünsche zu hören.",
+          "translationAr": "لكنها بعد ذلك بدأت تتبادل الحديث مع زبائنها عن الكتب وتستمع إلى رغباتهم.",
+          "keyItems": [
+            "بس بعد كده بدأت تتكلم مع الزباين عن الكتب وتسمع اللي هما عايزينه.",
+            "sich austauschen mit + Dativ = يتبادل الحديث مع، وüber + Akkusativ = عن موضوع معين.",
+            "auf etwas hören + Akkusativ = يستمع لـ / يعمل بكلام حد.",
+            "hat angefangen ... zu hören: بعد anfangen بنستخدم zu + المصدر."
+          ],
+          "newExamples": [
+            {
+              "de": "Dann hat er angefangen, sich mit seinen Nachbarn über den Garten auszutauschen und auf ihre Ideen zu hören.",
+              "ar": "بعد كده بدأ يتكلم مع جيرانه عن الجنينة ويسمع أفكارهم.",
+              "focus": ""
+            },
+            {
+              "de": "Dann hat sie angefangen, sich mit ihren Kollegen über die Kurse auszutauschen und auf ihre Fragen zu hören.",
+              "ar": "بعد كده بدأت تتكلم مع زمايلها عن الكورسات وتسمع أسئلتهم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Heute lädt sie jeden Donnerstag zu einem Abend ein, an dem alle in Ruhe in den neuen Büchern blättern und sich gegenseitig Empfehlungen geben können.",
+          "translationAr": "واليوم تدعو كل يوم خميس إلى أمسية يستطيع فيها الجميع أن يتصفحوا الكتب الجديدة بهدوء وأن يتبادلوا التوصيات.",
+          "keyItems": [
+            "دلوقتي بتعمل دعوة كل خميس لأمسية، الكل يقدر فيها يتصفح الكتب الجديدة بهدوء ويوصي لبعض بكتب.",
+            "einladen zu + Dativ، وeinladen فعل منفصل: lädt ... ein.",
+            "an dem جملة وصفية بحرف جر، وبترجع على Abend.",
+            "in den Büchern blättern: blättern in + Dativ = يتصفح ويقلب الصفحات."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute lädt er jeden Freitag zu einem Treffen ein, an dem alle in Ruhe in den alten Zeitungen blättern und sich gegenseitig Fragen stellen können.",
+              "ar": "دلوقتي بيعمل دعوة كل جمعة للقاء، الكل يقدر يتصفح الجرايد القديمة بهدوء ويسأل بعض.",
+              "focus": ""
+            },
+            {
+              "de": "Heute lädt sie jeden Samstag zu einem Kurs ein, an dem alle in Ruhe in den neuen Materialien lesen und sich gegenseitig helfen können.",
+              "ar": "دلوقتي بتعمل دعوة كل سبت لكورس، الكل يقدر يقرأ المواد الجديدة بهدوء ويساعد بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Frau Weber sagt, dass sie sich nicht mehr vor der Zukunft fürchtet, weil ihr Laden sich langsam zu einem Treffpunkt für Leser entwickelt.",
+          "translationAr": "وتقول السيدة فيبر إنها لم تعد تخاف من المستقبل، لأن محلها يتحول ببطء إلى مكان لقاء لعشاق القراءة.",
+          "keyItems": [
+            "السيدة فيبر بتقول إنها مابقتش تخاف من المستقبل، لأن المحل بتاعها بقى بالتدريج مكان يجتمع فيه اللي بيحبوا القراية.",
+            "sich fürchten vor + Dativ = يخاف من.",
+            "sich entwickeln zu + Dativ = يتحول إلى.",
+            "nicht mehr معناها «مش بعد كده / مابقاش»، وبتيجي مع تغير الحالة."
+          ],
+          "newExamples": [
+            {
+              "de": "Ihr Mann sagt, dass er sich nicht mehr vor der Prüfung fürchtet, weil sein Kurs sich langsam zu einer festen Gruppe entwickelt.",
+              "ar": "جوزها بيقول إنه مابقاش يخاف من الامتحان، لأن الكورس بتاعه بقى بالتدريج مجموعة ثابتة.",
+              "focus": ""
+            },
+            {
+              "de": "Der Lehrer sagt, dass er sich nicht mehr vor dem Winter fürchtet, weil die Schule sich langsam zu einem warmen Treffpunkt entwickelt.",
+              "ar": "المدرس بيقول إنه مابقاش يخاف من الشتا، لأن المدرسة بقت بالتدريج مكان دافي يتجمعوا فيه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Buchladen — محل الكتب\n- **Synonyme:** Buchhandlung\n- **Beispiel:** Frau Weber führt seit dreißig Jahren einen kleinen Buchladen.\n\n##### führen — يدير\n- **Synonyme:** leiten, managen\n- **Beispiel:** Sie führt den Laden seit dreißig Jahren.\n\n##### die Leseratte — عاشق القراءة\n- **Erklärung:** jemand, der sehr viel und gern liest\n- **Beispiel:** Sie ist selbst eine richtige Leseratte.\n\n##### die Verkaufszahlen — أرقام المبيعات\n- **Erklärung:** die Zahlen, die zeigen, wie viel verkauft wurde\n- **Beispiel:** In diesem Jahr sind die Verkaufszahlen deutlich gesunken.\n\n##### die Konkurrenz — المنافسة\n- **Synonyme:** der Wettbewerb\n- **Beispiel:** Die Konkurrenz ist groß.\n\n##### herunterladen — يحمّل\n- **Erklärung:** eine Datei aus dem Internet auf das eigene Gerät holen\n- **Beispiel:** Viele Kunden laden ihre Bücher im Internet herunter.\n\n##### sich austauschen mit — يتبادل الحديث مع\n- **Synonyme:** sich unterhalten mit, sprechen mit\n- **Beispiel:** Sie tauscht sich mit ihren Kunden über Bücher aus.\n\n##### blättern in — يتصفح\n- **Erklärung:** die Seiten eines Buches schnell umdrehen\n- **Beispiel:** Alle können in Ruhe in den neuen Büchern blättern.\n\n##### die Empfehlung — التوصية\n- **Synonyme:** der Tipp, der Rat\n- **Beispiel:** Sie geben sich gegenseitig Empfehlungen.\n\n##### sich fürchten vor — يخاف من\n- **Synonyme:** Angst haben vor\n- **Beispiel:** Sie fürchtet sich nicht mehr vor der Zukunft.\n\n##### der Treffpunkt — مكان اللقاء\n- **Erklärung:** ein Ort, an dem sich Menschen regelmäßig treffen\n- **Beispiel:** Der Laden wird ein Treffpunkt für Leser.\n\n##### sich entwickeln zu — يتحول إلى\n- **Synonyme:** werden zu, sich wandeln zu\n- **Beispiel:** Ihr Laden entwickelt sich langsam zu einem Treffpunkt.\n\n##### nachdenken über — يفكر في\n- **Synonyme:** überlegen, grübeln über\n- **Beispiel:** Bücher regen zum Nachdenken an.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| viel / wenig lesen | يقرأ كثيرًا / قليلًا |\n| langsam / schnell lesen | يقرأ ببطء / بسرعة |\n| eine Leseratte sein | يكون عاشقًا للقراءة |\n| ein Buch in die Hand nehmen | يمسك كتابًا ليقرأه |\n| Die Verkaufszahlen sinken. | أرقام المبيعات تنخفض. |\n| den Buchladen schließen müssen | يضطر لإغلاق المكتبة |\n| Die Konkurrenz ist groß. | المنافسة كبيرة. |\n| sich beraten lassen | يستشير |\n| Buchempfehlungen lesen | يقرأ توصيات الكتب |\n| sich zu Treffpunkten entwickeln | تتحول إلى أماكن لقاء |\n| sich mit anderen austauschen | يتبادل الحديث مع الآخرين |\n| das Angebot erweitern | يوسّع العرض |\n| sich an den Wünschen der Kunden orientieren | يتوجه حسب رغبات الزبائن |\n| E-Books herunterladen | يحمّل الكتب الإلكترونية |\n| in einem Buch blättern | يتصفح كتابًا |\n| Bücher regen zum Nachdenken an | الكتب تدفع للتفكير |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | einen kleinen Buchladen |\n| deutlich | واضح | deutlich gesunken |\n| groß | كبير | Die Konkurrenz ist groß. |\n| neu | جديد | in den neuen Büchern |\n| gegenseitig | متبادل | sich gegenseitig Empfehlungen geben |\n| langsam | ببطء / تدريجي | entwickelt sich langsam |\n| richtig | حقيقي | eine richtige Leseratte |\n| alt | قديم | in den alten Zeitungen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، والنهاية *-en* في باقي الحالات والجمع.\n- der kleine Buchladen (مذكر، Nominativ ← -e)\n- die neuen Bücher (جمع، Dativ بعد *in* ← -en)\n- den kleinen Laden (مذكر، Akkusativ ← -en)\n- dem neuen Kunden (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي الأداة مش بتحملها.\n- ein kleiner Buchladen (مذكر، Nominativ ← -er)\n- eine richtige Leseratte (مؤنث، Nominativ ← -e)\n- ein neues Buch (محايد، Nominativ ← -es)\n- einen kleinen Laden (مذكر، Akkusativ ← -en)\n- mit einer guten Empfehlung (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد النهاية القوية، وده بيحصل كتير مع الجمع والكميات.\n- gute Bücher (جمع، Nominativ ← -e)\n- viele neue Kunden (جمع، Akkusativ ← -e)\n- mit alten Büchern (جمع، Dativ ← -en)\n- aus guter Erfahrung (مؤنث، Dativ ← -er)\n\n**4. المقارنة (Komparativ und Superlativ):** بنستخدم *als* للمقارنة و*am ...-sten* للتفضيل.\n- groß ← größer ← am größten\n- gut ← besser ← am besten\n- Die Konkurrenz im Internet ist größer als im Laden. (المنافسة على النت أكبر من المحل)\n- Am besten verkaufen sich die neuen Krimis. (أحسن مبيعات هي روايات الجريمة الجديدة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Verben mit Präpositionen (Akkusativ)\nبعض الأفعال بتحتاج حرف جر معاها، والحرف ده جزء من الفعل ولازم يتحفظ معاه.\n- denken an + Akk: Ich denke oft an meinen ersten Buchladen. — بفكر كتير في أول مكتبة ليا.\n- sich interessieren für + Akk: Sie interessiert sich für neue Romane. — هي مهتمة بالروايات الجديدة.\n- sich freuen auf + Akk: Wir freuen uns auf den Donnerstagabend. — مستنيين مساء الخميس بفرحة.\n- hören auf + Akk: Sie hört auf die Wünsche ihrer Kunden. — هي بتسمع لرغبات زبائنها.\n**Hinweis:** الحرف هنا مش حرف مكان، فمينفعش تغيّره. *auf die Wünsche hören* مش *zu den Wünschen*.\n\n##### B. Verben mit Präpositionen (Dativ)\n- sich austauschen mit + Dat: Sie tauscht sich mit den Kunden aus. — هي بتتبادل الحديث مع الزبائن.\n- sich fürchten vor + Dat: Er fürchtet sich vor der Zukunft. — هو خايف من المستقبل.\n- sich orientieren an + Dat: Wir orientieren uns an den Wünschen der Kunden. — بنتوجه حسب رغبات الزبائن.\n- sich entwickeln zu + Dat: Der Laden entwickelt sich zu einem Treffpunkt. — المحل بيتحول لمكان لقاء.\n- einladen zu + Dat: Sie lädt zu einem Abend ein. — هي بتدعو لأمسية.\n**Hinweis:** *vor* و*zu* و*mit* و*an* هنا بياخدوا Dativ، وده اللي بيخلي الفعل صعب لو اتحفظش كوحدة واحدة.\n\n##### C. Präpositionaladverbien\nلما بنشير لحاجة اتقالت قبل كده، بنحوّل حرف الجر لظرف: *da + حرف الجر*.\n- *über* ← *darüber*: Sie hat darüber nachgedacht. — هي فكرت في ده.\n- *auf* ← *darauf*: Ich freue mich darauf. — أنا مستني ده بفرحة.\n- *mit* ← *damit*: Er ist damit nicht zufrieden. — هو مش راضي بكده.\n- *für* ← *dafür*: Sie interessiert sich dafür. — هي مهتمة بده.\n**Hinweis:** لو الحرف بيبدأ بحرف متحرك، بنحط *r* في النص: *da + r + auf = darauf*، *da + r + über = darüber*.\n\n##### D. Fragen mit wo + Präposition\nالسؤال عن الحاجة اللي بعد حرف الجر بيبدأ بـ*wo + حرف الجر* (ولو الحرف بيبدأ بحرف متحرك بنحط *r*).\n- Worüber hat sie nachgedacht? — فكرت في إيه؟\n- Worauf hört sie? — بتسمع لإيه؟\n- Womit tauscht sie sich aus? — بتتبادل الحديث في إيه؟\n- Wovor fürchtet sie sich? — خايفة من إيه؟\n- Wofür interessieren sich die Kunden? — الزباين مهتمين بإيه؟\n**Hinweis:** *wo* دي مش «فين» هنا، هي مجرد أداة سؤال مع حرف الجر، والإجابة بتبقى *darüber / darauf / damit*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich lese viel / wenig. | أقرأ كثيرًا / قليلًا. |\n| Ich lese langsam / schnell. | أقرأ ببطء / بسرعة. |\n| Meine Schwester ist eine echte Leseratte. | أختي عاشقة حقيقية للقراءة. |\n| Er ist ein richtiger Bücherwurm. | هو مدمن كتب حقيقي. |\n| Nimm doch ein Buch in die Hand! | خد كتاب في إيدك! |\n| Die Verkaufszahlen sinken seit einem Jahr. | أرقام المبيعات تنخفض من سنة. |\n| Der Buchladen muss leider schließen. | المكتبة للأسف لازم تقفل. |\n| Die Konkurrenz ist groß. | المنافسة كبيرة. |\n| Ich lasse mich gern beraten. | بحب أستشير. |\n| Ich lese oft Buchempfehlungen. | بقرأ توصيات كتب كتير. |\n| Der Laden entwickelt sich zu einem Treffpunkt. | المحل بيتحول لمكان لقاء. |\n| Wir tauschen uns über Bücher aus. | بنتبادل الحديث عن الكتب. |\n| Der Verlag will das Angebot erweitern. | دار النشر عايزة توسّع العرض. |\n| Wir orientieren uns an den Wünschen der Kunden. | بنتوجه حسب رغبات الزبائن. |\n| Ich lade dich zu einem Leseabend ein. | بدعوك لأمسية قراءة. |\n| Dieses Buch regt zum Nachdenken an. | الكتاب ده يدفع للتفكير. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Weber eröffnet eine große Buchkette im Internet.\nB. Frau Weber verliert Kunden, findet aber mit neuen Ideen einen Weg für ihren Buchladen.\nC. Frau Weber schließt ihren Buchladen, weil niemand mehr Bücher liest.\nD. Frau Weber arbeitet nur noch donnerstags und verkauft keine Bücher mehr.\n\n##### Aufgabe 2: Detailfragen\n- Seit wann führt Frau Weber den Buchladen, und wo ist der Laden?\n- Warum sind die Verkaufszahlen in diesem Jahr gesunken?\n- Worüber hat Frau Weber schon nachgedacht?\n- Womit hat sie dann angefangen?\n- Was passiert jetzt jeden Donnerstag im Laden?\n- Warum fürchtet sie sich nicht mehr vor der Zukunft?\n\n##### Context Clues\n- **Leseratte** – من السياق: كلمة بتوصف السيدة فيبر نفسها، ومعناها إنها بتحب القراءة جدًا.\n- **gesunken** – من السياق: عكس *steigen*، وبتتكلم عن أرقام المبيعات اللي نزلت.\n- **Konkurrenz** – من السياق: السبب اللي بيخلي المحل يخسر، وهم المحلات والمواقع التانية.\n- **blättern** – من السياق: حاجة بتتعمل مع الكتب والجرايد، ومعناها تقليب الصفحات."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Liest du gern, und was liest du am liebsten?\n- Wann hast du zum letzten Mal ein Buch in die Hand genommen?\n- Liest du Papierbücher oder lieber E-Books?\n- Wer ist für dich eine Leseratte, und wer liest gar nicht?\n- Gibt es in deiner Stadt noch einen kleinen Buchladen?\n- Was regt dich beim Lesen zum Nachdenken an?\n- Würdest du gern in einem Buchladen arbeiten?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Buch, das dir gefallen hat, oder von einem Buchladen, den du kennst. Worum geht es in dem Buch? Warum hat es dir gefallen? Wo kaufst du deine Bücher, und warum? Benutze mindestens vier Verben mit Präposition (zum Beispiel *sich interessieren für*, *nachdenken über*, *sich freuen auf*) und ein Präpositionaladverb wie *darüber* oder *darauf*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن كتاب عجبك، أو عن مكتبة تعرفها. الكتاب عن إيه؟ عجبك ليه؟ وبتشتري كتبك منين وليه؟ استخدم على الأقل أربع أفعال بحرف جر (زي *sich interessieren für* و*nachdenken über* و*sich freuen auf*) وظرف جر مركب زي *darüber* أو *darauf*.\n\n##### Hilfreiche Sätze\n- Ich lese gern, weil ...\n- Am liebsten lese ich Romane / Krimis / Sachbücher.\n- Das Buch handelt von ...\n- Ich habe mich sehr für das Thema interessiert.\n- Ich habe lange darüber nachgedacht.\n- Ich kaufe meine Bücher in einem kleinen Laden, weil ...\n- Ich freue mich schon auf das nächste Buch."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Verkaufszahlen“?",
+          "options": [
+            "أرقام المبيعات",
+            "أعداد الزبائن",
+            "أسعار الكتب",
+            "أسماء المؤلفين"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "أرقام المبيعات"
+        },
+        {
+          "questionDe": "Was bedeutet „blättern“?",
+          "options": [
+            "يغلق",
+            "يتصفح / يقلب الصفحات",
+            "يحمّل",
+            "يبيع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يتصفح / يقلب الصفحات"
+        },
+        {
+          "questionDe": "Was bedeutet „sich austauschen“?",
+          "options": [
+            "يشتري",
+            "يتبادل الحديث",
+            "ينسى",
+            "يستشير"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يتبادل الحديث"
+        },
+        {
+          "questionDe": "„Frau Weber führt seit dreißig Jahren ___ Buchladen.“",
+          "options": [
+            "ein kleiner",
+            "einen kleinen",
+            "einem kleinen",
+            "eines kleinen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "einen kleinen"
+        },
+        {
+          "questionDe": "„Sie lädt jeden Donnerstag ___ einem Abend ein.“",
+          "options": [
+            "auf",
+            "für",
+            "zu",
+            "an"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "„Sie hat schon ___ nachgedacht, den Laden zu schließen.“",
+          "options": [
+            "darüber",
+            "darauf",
+            "daran",
+            "damit"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "darüber"
+        },
+        {
+          "questionDe": "„___ fürchtet sie sich?“ – „Vor der Zukunft.“",
+          "options": [
+            "Worauf",
+            "Wovor",
+            "Womit",
+            "Wofür"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Wovor"
+        },
+        {
+          "questionDe": "„Sie tauscht sich ___ ihren Kunden aus.“",
+          "options": [
+            "für",
+            "mit",
+            "auf",
+            "über"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "mit"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "In diesem Jahr sind die Verkaufszahlen deutlich gesunken.",
+            "In diesem Jahr haben die Verkaufszahlen deutlich gesunken.",
+            "In diesem Jahr sind die Verkaufszahlen deutlich gesinkt.",
+            "In diesem Jahr ist die Verkaufszahlen deutlich gesunken."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "In diesem Jahr sind die Verkaufszahlen deutlich gesunken."
+        },
+        {
+          "questionDe": "„Ihr Laden entwickelt sich langsam ___ einem Treffpunkt.“",
+          "options": [
+            "auf",
+            "zu",
+            "für",
+            "nach"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zu"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-10",
+    "subDe": "Lesen und Bücher",
+    "subAr": ""
+  }
+}

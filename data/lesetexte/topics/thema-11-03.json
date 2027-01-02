@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-03",
+  "titleDe": "Smalltalk",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-satz-uber-das-wetter",
+      "titleDe": "Ein Satz über das Wetter",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Auf dem Sommerfest der Firma stand Nour zuerst allein neben dem Buffet und wusste nicht, mit wem sie sprechen sollte. Eine ältere Frau stellte sich vor und begann mit einem einfachen Satz über das warme Wetter. Nour antwortete kurz, aber dann fragte sie zurück, ob die Frau schon lange in der Firma arbeite. Nach zehn Minuten sprachen die beiden über Reisen, Sport und die neue Ausstellung im Museum. Am Ende gab ihr die Frau ihre Nummer und sagte, dass sie sich gern wieder treffen würden. Nour merkte, dass ein kleiner Satz über das Wetter oft der Anfang von etwas Gutem ist.",
+          "ar": "في حفلة الصيف بتاعة الشركة، وقفت نور في الأول لوحدها جنب البوفيه وما كانتش عارفة تتكلم مع مين. ست كبيرة عرّفت بنفسها وبدأت بجملة بسيطة عن الجو الحار. نور ردت باختصار، بس بعدها سألتها هي كمان إذا كانت الست شغالة في الشركة من زمان. بعد عشر دقايق، الاتنين اتكلموا عن السفر والرياضة والمعرض الجديد في المتحف. في الآخر الست إدّتها رقمها وقالت إنها تحب يتقابلوا تاني. نور لاحظت إن جملة صغيرة عن الجو بتبقى كتير بداية لحاجة حلوة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Auf dem Sommerfest der Firma stand Nour zuerst allein neben dem Buffet und wusste nicht, mit wem sie sprechen sollte.",
+          "translationAr": "في حفلة الصيف بتاعة الشركة، وقفت نور في الأول لوحدها جنب البوفيه وما كانتش عارفة تتكلم مع مين.",
+          "keyItems": [
+            "نور في الحفلة وقفت لوحدها جنب الأكل، وما كانتش عارفة تبدأ كلام مع مين.",
+            "الجملة بدأت بالمكان Auf dem Sommerfest، فالفعل stand جه قبل الفاعل.",
+            "mit wem سؤال غير مباشر، والفعل sollte بيروح لآخر الجملة.",
+            "zuerst هنا معناها «في الأول»، وبتوضح إن الوضع اتغير بعدين."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf der Feier der Schule stand Karim zuerst allein neben der Tür und wusste nicht, mit wem er reden sollte.",
+              "ar": "في حفلة المدرسة وقف كريم في الأول لوحده جنب الباب وما كانش عارف يتكلم مع مين.",
+              "focus": ""
+            },
+            {
+              "de": "Im neuen Kurs saß Sara zuerst allein am Fenster und wusste nicht, wen sie fragen sollte.",
+              "ar": "في الكورس الجديد قعدت سارة في الأول لوحدها جنب الشباك وما كانتش عارفة تسأل مين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Eine ältere Frau stellte sich vor und begann mit einem einfachen Satz über das warme Wetter.",
+          "translationAr": "ست كبيرة عرّفت بنفسها وبدأت بجملة بسيطة عن الجو الحار.",
+          "keyItems": [
+            "ست كبيرة جت عرّفت بنفسها، وبدأت الكلام بجملة سهلة عن الجو.",
+            "sich vorstellen فعل انعكاسي معناه «يعرّف بنفسه»، والضمير هنا sich.",
+            "ältere صفة مقارنة، ومعناها «كبيرة شوية»، مش «أكبر».",
+            "mit einem einfachen Satz يعني «بجملة بسيطة»، وmit بتاخد الداتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein junger Mann stellte sich vor und begann mit einer kurzen Frage über den Kurs.",
+              "ar": "شاب عرّف بنفسه وبدأ بسؤال قصير عن الكورس.",
+              "focus": ""
+            },
+            {
+              "de": "Eine neue Kollegin stellte sich vor und begann mit einem freundlichen Satz über die Stadt.",
+              "ar": "زميلة جديدة عرّفت بنفسها وبدأت بجملة ودودة عن المدينة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Nour antwortete kurz, aber dann fragte sie zurück, ob die Frau schon lange in der Firma arbeite.",
+          "translationAr": "نور ردت باختصار، بس بعدها سألتها هي كمان إذا كانت الست شغالة في الشركة من زمان.",
+          "keyItems": [
+            "نور ردت بكلمتين، وبعدها سألت هي كمان: إنت شغالة هنا من زمان؟",
+            "ob معناها «إذا / سواء»، وبتيجي في السؤال غير المباشر اللي إجابته نعم أو لا.",
+            "arbeite هنا Konjunktiv I، لأننا بننقل سؤال في كلام غير مباشر.",
+            "zurückfragen فعل منفصل، و zurück بيروح بعد الفعل المصرّف."
+          ],
+          "newExamples": [
+            {
+              "de": "Omar antwortete ruhig, aber dann fragte er zurück, ob der Lehrer schon lange hier unterrichte.",
+              "ar": "عمر رد بهدوء، بس بعدها سأل هو كمان إذا كان المدرّس بيدرّس هنا من زمان.",
+              "focus": ""
+            },
+            {
+              "de": "Sie antwortete freundlich, aber dann fragte sie zurück, ob die Nachbarn schon lange im Haus wohnen.",
+              "ar": "ردت بلطف، بس بعدها سألت هي كمان إذا كان الجيران ساكنين في العمارة من زمان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Nach zehn Minuten sprachen die beiden über Reisen, Sport und die neue Ausstellung im Museum.",
+          "translationAr": "بعد عشر دقايق، الاتنين اتكلموا عن السفر والرياضة والمعرض الجديد في المتحف.",
+          "keyItems": [
+            "بعد عشر دقايق كانوا بيتكلموا عن السفر والرياضة ومعرض جديد في المتحف.",
+            "die beiden معناها «الاتنين»، وبتستخدم مع شخصين بس.",
+            "sprechen über + Akkusativ يعني «يتكلم عن موضوع».",
+            "sprachen ماضي sprechen الشاذ، والجذر اتغير لـ sprach-."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach fünf Minuten sprachen die beiden über Arbeit, Familie und die neue Schule im Viertel.",
+              "ar": "بعد خمس دقايق، الاتنين اتكلموا عن الشغل والعيلة والمدرسة الجديدة في الحي.",
+              "focus": ""
+            },
+            {
+              "de": "Nach einer Stunde sprachen die beiden über Filme, Musik und das Konzert am Wochenende.",
+              "ar": "بعد ساعة، الاتنين اتكلموا عن الأفلام والموسيقى والحفلة في آخر الأسبوع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Ende gab ihr die Frau ihre Nummer und sagte, dass sie sich gern wieder treffen würden.",
+          "translationAr": "في الآخر الست إدّتها رقمها وقالت إنها تحب يتقابلوا تاني.",
+          "keyItems": [
+            "في نهاية الكلام، الست إدّت نور رقمها وقالت إنها عايزة يتقابلوا تاني.",
+            "gab ihr ... ihre Nummer فيها مفعولين: ihr (لنور) وihre Nummer (الرقم).",
+            "würden هي Konjunktiv II لـ werden، وبتستخدم في الاقتراح المهذب.",
+            "sich treffen فعل انعكاسي معناه «يتقابلوا»، والضمير بيتغير مع الفاعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende gab ihm der Kollege seine Adresse und sagte, dass sie sich bald wiedersehen würden.",
+              "ar": "في الآخر الزميل إدّاه عنوانه وقال إنهم هيشوفوا بعض قريب.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende gab ihr die Nachbarin ihre Nummer und sagte, dass sie zusammen Kaffee trinken würden.",
+              "ar": "في الآخر الجارة إدّتها رقمها وقالت إنهم هيشربوا قهوة مع بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Nour merkte, dass ein kleiner Satz über das Wetter oft der Anfang von etwas Gutem ist.",
+          "translationAr": "نور لاحظت إن جملة صغيرة عن الجو بتبقى كتير بداية لحاجة حلوة.",
+          "keyItems": [
+            "نور فهمت إن جملة بسيطة عن الجو كفاية إنها تبدأ بيها كلام حلو مع حد.",
+            "der Anfang von etwas Gutem: بعد von الاسم بياخد الداتيف، فـ Gutem نهاية -em.",
+            "oft ظرف تكرار، ومكانه بعد الفعل وقبل المتمم.",
+            "dass بعّتت الفعل ist لآخر الجملة الثانوية."
+          ],
+          "newExamples": [
+            {
+              "de": "Er merkte, dass eine kurze Frage über den Weg oft der Anfang von einem Gespräch ist.",
+              "ar": "هو لاحظ إن سؤال قصير عن الطريق بتبقى كتير بداية لكلام.",
+              "focus": ""
+            },
+            {
+              "de": "Sie merkte, dass ein kleines Lächeln oft der Anfang von einer Freundschaft ist.",
+              "ar": "هي لاحظت إن ابتسامة صغيرة بتبقى كتير بداية لصداقة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Smalltalk — الكلام الخفيف\n- **Erklärung:** ein kurzes, freundliches Gespräch über nichts Wichtiges\n- **Beispiel:** Ein Satz über das Wetter ist ein guter Smalltalk.\n\n##### sich vorstellen — يعرّف بنفسه\n- **Synonyme:** seinen Namen nennen, sich präsentieren\n- **Beispiel:** Eine ältere Frau stellte sich vor.\n\n##### das Buffet — البوفيه\n- **Erklärung:** ein Tisch mit Essen, von dem sich alle nehmen\n- **Beispiel:** Nour stand allein neben dem Buffet.\n\n##### zurückfragen — يسأل بالمثل\n- **Erklärung:** eine Frage mit einer eigenen Frage beantworten\n- **Beispiel:** Nour antwortete kurz und fragte dann zurück.\n\n##### die Gelegenheit — الفرصة\n- **Synonyme:** Chance, Möglichkeit\n- **Beispiel:** Das Fest war eine gute Gelegenheit für ein Gespräch.\n\n##### das Gespräch — المحادثة\n- **Synonyme:** Unterhaltung, Dialog\n- **Beispiel:** Nach zehn Minuten war das Gespräch viel lockerer.\n\n##### sich unterhalten — يتحدث / يتسامر\n- **Synonyme:** sprechen, plaudern\n- **Beispiel:** Die beiden unterhielten sich über Reisen und Sport.\n\n##### die Ausstellung — المعرض\n- **Erklärung:** eine Sammlung von Bildern oder Objekten, die man anschauen kann\n- **Beispiel:** Sie sprachen über die neue Ausstellung im Museum.\n\n##### die Nummer — الرقم\n- **Erklärung:** die Telefonnummer einer Person\n- **Beispiel:** Am Ende gab ihr die Frau ihre Nummer.\n\n##### merken — يلاحظ\n- **Synonyme:** bemerken, feststellen\n- **Beispiel:** Nour merkte, dass ein kleiner Satz oft der Anfang ist.\n\n##### der Anfang — البداية\n- **Synonyme:** Beginn, Start\n- **Beispiel:** Ein Satz über das Wetter ist oft der Anfang von etwas Gutem.\n\n##### regelmäßig — بانتظام\n- **Synonyme:** oft, immer wieder\n- **Beispiel:** Ein regelmäßiger Smalltalk hilft im Büro.\n\n##### das Sommerfest — حفلة الصيف\n- **Erklärung:** ein Fest im Sommer, oft mit der Firma\n- **Beispiel:** Auf dem Sommerfest der Firma stand Nour zuerst allein.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| sich vorstellen | يعرّف بنفسه |\n| ein Gespräch beginnen | يبدأ كلام |\n| über das Wetter sprechen | يتكلم عن الجو |\n| eine Frage stellen | يسأل سؤال |\n| zurückfragen | يسأل بالمثل |\n| sich für etwas interessieren | يهتم بحاجة |\n| eine Ausstellung besichtigen | يزور معرض |\n| die Nummer geben | يدّي الرقم |\n| sich wieder treffen | يتقابلوا تاني |\n| in der Freizeit machen | يعمل في وقت الفراغ |\n| regelmäßig spielen | يلعب بانتظام |\n| Gelegenheit haben | تبقى عنده فرصة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| alt | قديم / كبير في السن | eine ältere Frau |\n| einfach | بسيط | ein einfacher Satz |\n| warm | حار | das warme Wetter |\n| kurz | قصير | eine kurze Antwort |\n| neu | جديد | die neue Ausstellung |\n| gut | كويس | etwas Gutes |\n| freundlich | ودود | eine freundliche Frage |\n| allein | لوحده | allein stehen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- das warme Wetter (محايد، Nominativ ← -e)\n- die neue Ausstellung (مؤنث، Akkusativ ← -e)\n- mit dem einfachen Satz (مذكر، Dativ ← -en)\n- der ältere Herr (مذكر، Nominativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein einfacher Satz (مذكر، Nominativ ← -er)\n- eine ältere Frau (مؤنث، Nominativ ← -e)\n- mit einem einfachen Satz (مذكر، Dativ ← -en)\n- eine kurze Frage (مؤنث، Akkusativ ← -e)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية، وبعد *etwas / nichts* بنستخدم *-es*.\n- etwas Gutes (محايد، Akkusativ ← -es)\n- viele freundliche Menschen (جمع، Akkusativ ← -e)\n- aus gutem Grund (مذكر، Dativ ← -em)\n\n**4. المقارنة (Komparativ):** *alt ← älter ← am ältesten*، و*ältere Frau* معناها «ست كبيرة شوية»، مش «أكبر ست».\n- warm ← wärmer ← am wärmsten\n- Das Wetter ist heute wärmer als gestern. (الجو النهاردة حار أكتر من إمبارح)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. W-Fragen und Ja/Nein-Fragen\nسؤال W بيبدأ بكلمة سؤال (*wer, was, wo, wann, wie, warum, mit wem*)، والفعل بييجي بعدها. السؤال اللي إجابته نعم أو لا بيبدأ بالفعل.\n- Mit wem sprechen Sie? — بتتكلم مع مين؟\n- Arbeiten Sie schon lange hier? — حضرتك شغال هنا من زمان؟\n**Hinweis:** في السؤال العادي الفعل بييجي الأول، وفي السؤال W الكلمة الأولى هي كلمة السؤال.\n\n##### B. Indirekte Fragen mit ob und W-Wörtern\nالسؤال غير المباشر بيبدأ بـ *ob* (لو الإجابة نعم/لا) أو بكلمة السؤال، والفعل المصرّف بيروح لآخر الجملة.\n- Ich weiß nicht, ob er heute kommt. — مش عارف هو جاي النهاردة ولا لا.\n- Sie fragte, mit wem ich spreche. — سألت بتتكلم مع مين.\n- Kannst du mir sagen, wo das Buffet ist? — ممكن تقولي البوفيه فين؟\n**Hinweis:** في السؤال غير المباشر مبنستخدمش علامة استفهام إلا لو الجملة كلها سؤال.\n\n##### C. Konjunktiv II für höfliche Fragen\nعشان نبقى مؤدبين بنستخدم *würden, könnte, hätte, wäre* بدل الحاضر المباشر.\n- Würden Sie sich gern wieder treffen? — تحب نتقابل تاني؟\n- Könnten Sie mir bitte helfen? — ممكن حضرتك تساعدني؟\n- Hätten Sie einen Moment Zeit? — عندك لحظة وقت؟\n**Hinweis:** *würde* + مصدر، لكن *können, haben, sein* ليهم صيغ خاصة: *könnte, hätte, wäre*.\n\n##### D. Verben mit Präpositionen\nبعض الأفعال بتيجي مع حرف جر ثابت: *sprechen über* (عن موضوع)، *sich interessieren für* (يهتم بـ)، *achten auf* (يركّز على)، *warten auf* (يستنى).\n- Wir sprechen über das Wetter. — بنتكلم عن الجو.\n- Ich interessiere mich für Fußball. — أنا مهتم بكورة القدم.\n- Er wartet auf eine Antwort. — مستني رد.\n**Hinweis:** الحرف بيروح لآخر الجملة في السؤال: *Worüber sprecht ihr?*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Hallo Claudia, wie geht's? | أهلاً كلوديا، إزيك؟ |\n| Hallo Herr Müller, wie geht es Ihnen? | تحياتي يا سيد مولر، إزاي حضرتك؟ |\n| Was machst du jetzt beruflich? | بتشتغل إيه دلوقتي؟ |\n| Arbeitest du noch bei Siemens? | لسه شغال في سيمنز؟ |\n| Was hast du in der letzten Zeit so gemacht? | عملت إيه في الفترة الأخيرة؟ |\n| Spielst du noch Tennis? | لسه بتلعب تنس؟ |\n| Was machst du in deiner Freizeit? | بتعمل إيه في وقت فراغك؟ |\n| Wir haben ja wieder wunderbares Wetter! | الجو رجع حلو تاني! |\n| Kennen Sie München schon? | تعرف ميونخ؟ |\n| Waren Sie schon mal in dem Restaurant? | كنت في المطعم ده قبل كده؟ |\n| Interessieren Sie sich für Fußball? | حضرتك مهتم بالكورة؟ |\n| Es gibt zurzeit eine tolle Ausstellung. | في معرض حلو دلوقتي. |\n| Das müssen Sie unbedingt sehen. | لازم تشوفه أكيد. |\n| Tanzen ist nichts für mich. | الرقص مش ليا. |\n| Das macht Spaß. Probier es einfach mal. | ده ممتع. جرّبه ببساطة. |\n| Hatten Sie schon Gelegenheit, ... zu besichtigen? | كان عندك فرصة تزور ... ؟ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Nour sucht eine neue Wohnung in der Nähe der Firma.\nB. Nour erlebt, wie ein einfacher Satz ein gutes Gespräch beginnen kann.\nC. Nour organisiert das Sommerfest der Firma ganz allein.\nD. Nour beschwert sich über das Essen am Buffet.\n\n##### Aufgabe 2: Detailfragen\n- Wo war Nour am Anfang des Festes?\n- Warum wusste sie nicht, mit wem sie sprechen sollte?\n- Womit begann die ältere Frau das Gespräch?\n- Was fragte Nour zurück?\n- Über welche Themen sprachen die beiden nach zehn Minuten?\n- Was gab die Frau Nour am Ende?\n\n##### Context Clues\n- **Buffet** – من السياق: المكان اللي فيه الأكل في الحفلة.\n- **stellte sich vor** – من السياق: أول حاجة بيعملها حد لما يقابل حد جديد.\n- **Ausstellung** – من السياق: حاجة بتتشاف في المتحف.\n- **Anfang** – من السياق: أول خطوة في حاجة جديدة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Ist es für dich leicht oder schwer, mit fremden Menschen zu sprechen?\n- Über welche Themen machst du gern Smalltalk?\n- Wie beginnst du ein Gespräch auf einer Feier?\n- Was sagst du, wenn du jemanden zum ersten Mal triffst?\n- Welche Fragen findest du unhöflich?\n- Hast du schon einmal über das Wetter ein gutes Gespräch angefangen?\n- Wie beendest du ein Gespräch höflich?\n\n##### Sprechaufgabe\n**Deutsch:** Stell dir vor, du stehst auf einer Feier neben einer Person, die du nicht kennst. Beginne ein Gespräch in 1–2 Minuten: stell dich vor, mach Smalltalk über das Wetter oder die Feier, stell zwei Fragen und beende das Gespräch höflich. Benutze mindestens eine indirekte Frage mit *ob* und eine höfliche Frage mit *würden* oder *könnten*.\n\n**بالعربية:** تخيل إنك واقف في حفلة جنب حد ما تعرفهوش. ابدأ كلام في دقيقة إلى دقيقتين: عرّف بنفسك، اتكلم في كلام خفيف عن الجو أو الحفلة، اسأل سؤالين، واختم الكلام بأدب. استخدم على الأقل سؤال غير مباشر بـ *ob* وسؤال مؤدب بـ *würden* أو *könnten*.\n\n##### Hilfreiche Sätze\n- Hallo, ich heiße ... und bin neu hier.\n- Wir haben ja wieder tolles Wetter!\n- Kennen Sie diese Firma schon lange?\n- Darf ich fragen, was Sie beruflich machen?\n- Ich interessiere mich sehr für ...\n- Es war schön, mit Ihnen zu sprechen.\n- Würden Sie sich gern wieder treffen?\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Ausstellung“?",
+          "options": [
+            "المعرض",
+            "الرحلة",
+            "الحفلة",
+            "الرقم"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المعرض"
+        },
+        {
+          "questionDe": "Was bedeutet „sich vorstellen“?",
+          "options": [
+            "يعرّف بنفسه",
+            "يسأل سؤال",
+            "يجيب على سؤال",
+            "يقول وداعًا"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يعرّف بنفسه"
+        },
+        {
+          "questionDe": "Was bedeutet „regelmäßig“?",
+          "options": [
+            "بانتظام",
+            "أبدًا",
+            "بصعوبة",
+            "بسرعة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "بانتظام"
+        },
+        {
+          "questionDe": "„Ich weiß nicht, ___ er heute kommt.“",
+          "options": [
+            "dass",
+            "weil",
+            "ob",
+            "wenn"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ob"
+        },
+        {
+          "questionDe": "„___ Sie sich gern wieder treffen?“ (höflich)",
+          "options": [
+            "Werden",
+            "Würden",
+            "Wurden",
+            "Wird"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Würden"
+        },
+        {
+          "questionDe": "„Wir sprechen ___ das Wetter.“",
+          "options": [
+            "für",
+            "auf",
+            "über",
+            "an"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "über"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie fragte, mit wem ich spreche.",
+            "Sie fragte, mit wem spreche ich.",
+            "Sie fragte, mit wem ich sprechen.",
+            "Sie fragte, ich spreche mit wem."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie fragte, mit wem ich spreche."
+        },
+        {
+          "questionDe": "„Nour wusste nicht, mit ___ sie sprechen sollte.“",
+          "options": [
+            "wer",
+            "wem",
+            "wen",
+            "wessen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wem"
+        },
+        {
+          "questionDe": "Welche Frage passt zu einem Smalltalk-Anfang?",
+          "options": [
+            "Wie viel verdienen Sie?",
+            "Wie geht es Ihnen?",
+            "Warum sind Sie so spät?",
+            "Haben Sie Angst?"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Wie geht es Ihnen?"
+        },
+        {
+          "questionDe": "„Ich interessiere mich ___ Fußball.“",
+          "options": [
+            "über",
+            "an",
+            "für",
+            "auf"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "für"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-03",
+    "subDe": "Smalltalk",
+    "subAr": ""
+  }
+}

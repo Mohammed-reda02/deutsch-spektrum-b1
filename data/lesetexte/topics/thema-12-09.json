@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-12-09",
+  "titleDe": "Geld für die Forschung",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "wer-bezahlt-die-ideen",
+      "titleDe": "Wer bezahlt die Ideen?",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In Deutschland geben Staat und Wirtschaft jedes Jahr Milliarden für Forschung und Entwicklung aus. Während die Ausgaben der großen Firmen in den letzten Jahren gestiegen sind, ist die Zahl der Patentanmeldungen kleiner Betriebe zurückgegangen. Ein Institut in Jena erhielt im letzten Jahr staatliche Förderung in Höhe von drei Millionen Euro. Mit diesem Geld sollen neue Materialien entwickelt und junge Forscher unterstützt werden. Kritiker sagen, dass zu viel privates Geld in wenige Bereiche fließt und dass die Grundlagenforschung dabei zu kurz kommt. In den nächsten Jahren wird sich zeigen, ob sich diese Entwicklung überhaupt ändern lässt.",
+          "ar": "في ألمانيا تنفق الدولة والاقتصاد كل سنة مليارات على البحث والتطوير. وبينما ارتفعت نفقات الشركات الكبيرة في السنوات الأخيرة، تراجع عدد طلبات براءات الاختراع من الشركات الصغيرة. حصل معهد في يينا في السنة الماضية على دعم حكومي بقيمة ثلاثة ملايين يورو. وبهذه الفلوس يُفترض تطوير مواد جديدة ودعم باحثين شباب. يقول النقاد إن فلوسًا خاصة كثيرة جدًا تذهب إلى مجالات قليلة، وإن البحث الأساسي يقصّر في هذا. وفي السنوات القادمة سيظهر ما إذا كان هذا التطور قابلًا للتغيير أصلًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In Deutschland geben Staat und Wirtschaft jedes Jahr Milliarden für Forschung und Entwicklung aus.",
+          "translationAr": "في ألمانيا تنفق الدولة والاقتصاد كل سنة مليارات على البحث والتطوير.",
+          "keyItems": [
+            "في ألمانيا الدولة والشركات بيصرفوا كل سنة مليارات على البحث والتطوير.",
+            "ausgeben für منفصل: geben في المكان التاني وaus في الآخر.",
+            "Staat und Wirtschaft فاعل مركب، فالفعل بيبقى جمع: geben.",
+            "Milliarden هنا رقم كبير بدون اسم، يعني «مليارات»."
+          ],
+          "newExamples": [
+            {
+              "de": "In Deutschland geben Staat und Wirtschaft jedes Jahr Millionen für Bildung aus.",
+              "ar": "في ألمانيا الدولة والشركات بيصرفوا كل سنة ملايين على التعليم.",
+              "focus": ""
+            },
+            {
+              "de": "In Ägypten geben Staat und Familien jedes Jahr viel Geld für Schulen aus.",
+              "ar": "في مصر الدولة والعيل بيصرفوا كل سنة فلوس كتير على المدارس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Während die Ausgaben der großen Firmen in den letzten Jahren gestiegen sind, ist die Zahl der Patentanmeldungen kleiner Betriebe zurückgegangen.",
+          "translationAr": "وبينما ارتفعت نفقات الشركات الكبيرة في السنوات الأخيرة، تراجع عدد طلبات براءات الاختراع من الشركات الصغيرة.",
+          "keyItems": [
+            "في نفس الوقت اللي مصاريف الشركات الكبيرة زادت فيه في السنين الأخيرة، عدد طلبات البراءات من الشركات الصغيرة قل.",
+            "während هنا بتربط حاجتين بيحصلوا في نفس الوقت، والفعل في آخر الجملة.",
+            "gestiegen وzurückgegangen particip بدل الماضي المركب: sind gestiegen / ist zurückgegangen.",
+            "der großen Firmen جينيتيف، لأن المصاريف تبع الشركات."
+          ],
+          "newExamples": [
+            {
+              "de": "Während die Preise der großen Läden gestiegen sind, ist die Zahl der kleinen Geschäfte zurückgegangen.",
+              "ar": "في نفس الوقت اللي أسعار المحلات الكبيرة زادت فيه، عدد المحلات الصغيرة قل.",
+              "focus": ""
+            },
+            {
+              "de": "Während die Ausgaben für Sport gestiegen sind, ist die Zahl der Mitglieder im Verein zurückgegangen.",
+              "ar": "في نفس الوقت اللي مصاريف الرياضة زادت فيه، عدد أعضاء النادي قل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Ein Institut in Jena erhielt im letzten Jahr staatliche Förderung in Höhe von drei Millionen Euro.",
+          "translationAr": "حصل معهد في يينا في السنة الماضية على دعم حكومي بقيمة ثلاثة ملايين يورو.",
+          "keyItems": [
+            "معهد في يينا خد السنة اللي فاتت دعم من الدولة قيمته 3 مليون يورو.",
+            "erhielt ماضي قوي من erhalten بمعنى «حصل على».",
+            "in Höhe von تعبير رسمي معناه «بقيمة».",
+            "staatliche Förderung صفة بدون أداة في النصب، فخدت -e."
+          ],
+          "newExamples": [
+            {
+              "de": "Eine Universität in Leipzig erhielt im letzten Jahr staatliche Förderung in Höhe von zwei Millionen Euro.",
+              "ar": "جامعة في لايبزيغ خدت السنة اللي فاتت دعم حكومي بقيمته 2 مليون يورو.",
+              "focus": ""
+            },
+            {
+              "de": "Ein Labor in Dresden erhielt im letzten Jahr private Förderung in Höhe von einer Million Euro.",
+              "ar": "معمل في دريسدن خد السنة اللي فاتت دعم خاص بقيمته مليون يورو.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Mit diesem Geld sollen neue Materialien entwickelt und junge Forscher unterstützt werden.",
+          "translationAr": "وبهذه الفلوس يُفترض تطوير مواد جديدة ودعم باحثين شباب.",
+          "keyItems": [
+            "بالفلوس دي المفروض يطوّروا مواد جديدة ويدعموا باحثين شباب.",
+            "sollen ... entwickelt werden مبني للمجهول مع فعل مساعد في الآخر.",
+            "unterstützt werden الفعل التاني بيشارك نفس sollen، فمش بنكرره.",
+            "junge Forscher جمع في النصب بدون أداة، فخدت -e."
+          ],
+          "newExamples": [
+            {
+              "de": "Mit diesem Geld sollen neue Geräte entwickelt und junge Techniker unterstützt werden.",
+              "ar": "بالفلوس دي المفروض يطوّروا أجهزة جديدة ويدعموا فنيين شباب.",
+              "focus": ""
+            },
+            {
+              "de": "Mit diesem Betrag sollen neue Studien finanziert und kleine Projekte unterstützt werden.",
+              "ar": "بالمبلغ ده المفروض يموّلوا دراسات جديدة ويدعموا مشاريع صغيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Kritiker sagen, dass zu viel privates Geld in wenige Bereiche fließt und dass die Grundlagenforschung dabei zu kurz kommt.",
+          "translationAr": "يقول النقاد إن فلوسًا خاصة كثيرة جدًا تذهب إلى مجالات قليلة، وإن البحث الأساسي يقصّر في هذا.",
+          "keyItems": [
+            "النقاد بيقولوا إن فلوس خاصة كتير أوي بتروح لمجالات قليلة، وإن البحث الأساسي بيتأخر بسبب كده.",
+            "dass اتكررت مرتين بعد und، وكل جملة الفعل فيها في الآخر.",
+            "fließen in + نصب صورة مجازية للفلوس: «بتتدفق / بتروح لـ».",
+            "zu kurz kommen تعبير ثابت معناه «يأخذ أقل من حقه»."
+          ],
+          "newExamples": [
+            {
+              "de": "Kritiker sagen, dass zu viel Geld in wenige Firmen fließt und dass die kleinen Betriebe dabei zu kurz kommen.",
+              "ar": "النقاد بيقولوا إن فلوس كتير أوي بتروح لشركات قليلة، وإن الشركات الصغيرة بتاخد أقل من حقها.",
+              "focus": ""
+            },
+            {
+              "de": "Eltern sagen, dass zu viel Zeit in wenige Fächer fließt und dass Sport dabei zu kurz kommt.",
+              "ar": "الأهل بيقولوا إن وقت كتير أوي بيروح لمواد قليلة، وإن الرياضة بتاخد أقل من حقها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "In den nächsten Jahren wird sich zeigen, ob sich diese Entwicklung überhaupt ändern lässt.",
+          "translationAr": "وفي السنوات القادمة سيظهر ما إذا كان هذا التطور قابلًا للتغيير أصلًا.",
+          "keyItems": [
+            "في السنين الجاية هنشوف هل التطور ده ممكن يتغير أصلًا ولا لأ.",
+            "wird sich zeigen مستقبل: الفعل المساعد werden + مصدر في الآخر.",
+            "ob جملة سؤال غير مباشر بعد zeigen.",
+            "sich ändern lässt = lassen + انعكاسي، معناها «يمكن تغييره»."
+          ],
+          "newExamples": [
+            {
+              "de": "In den nächsten Jahren wird sich zeigen, ob sich die Preise überhaupt ändern lassen.",
+              "ar": "في السنين الجاية هنشوف هل الأسعار ممكن تتغير أصلًا ولا لأ.",
+              "focus": ""
+            },
+            {
+              "de": "In den nächsten Monaten wird sich zeigen, ob sich das Projekt überhaupt finanzieren lässt.",
+              "ar": "في الشهور الجاية هيبان هل المشروع ممكن يتموّل أصلًا ولا لأ.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Forschung — البحث العلمي\n- **Synonyme:** die Wissenschaft, das Forschen\n- **Beispiel:** Staat und Wirtschaft geben jedes Jahr Milliarden für Forschung aus.\n\n##### die Ausgaben — النفقات\n- **Synonyme:** die Kosten, die Aufwendungen\n- **Beispiel:** Die Ausgaben der großen Firmen sind in den letzten Jahren gestiegen.\n\n##### steigen — يرتفع\n- **Synonyme:** zunehmen, wachsen\n- **Beispiel:** Die Ausgaben der großen Firmen sind gestiegen.\n\n##### zurückgehen — يتراجع\n- **Synonyme:** sinken, abnehmen\n- **Beispiel:** Die Zahl der Patentanmeldungen ist zurückgegangen.\n\n##### die Förderung — الدعم / التمويل\n- **Synonyme:** die Unterstützung, die Finanzierung\n- **Beispiel:** Ein Institut in Jena erhielt im letzten Jahr staatliche Förderung.\n\n##### staatlich — حكومي\n- **Synonyme:** öffentlich, vom Staat\n- **Beispiel:** Das Institut bekam staatliche Förderung in Höhe von drei Millionen Euro.\n\n##### in Höhe von — بقيمة\n- **Erklärung:** mit dem Betrag von\n- **Beispiel:** Die Förderung lag in Höhe von drei Millionen Euro.\n\n##### der Forscher — الباحث\n- **Synonyme:** der Wissenschaftler\n- **Beispiel:** Mit diesem Geld sollen junge Forscher unterstützt werden.\n\n##### das Material — المادة\n- **Synonyme:** der Stoff, der Werkstoff\n- **Beispiel:** Mit diesem Geld sollen neue Materialien entwickelt werden.\n\n##### der Kritiker — الناقد / المعترض\n- **Erklärung:** jemand, der öffentlich seine negative Meinung sagt\n- **Beispiel:** Kritiker sagen, dass zu viel privates Geld in wenige Bereiche fließt.\n\n##### privat — خاص\n- **Erklärung:** nicht vom Staat, sondern von Firmen oder Personen\n- **Beispiel:** Zu viel privates Geld fließt in wenige Bereiche.\n\n##### fließen — يتدفّق / يذهب إلى\n- **Synonyme:** gehen in, wandern in\n- **Beispiel:** Das Geld fließt in wenige Bereiche.\n\n##### zu kurz kommen — يُهمَل / لا يأخذ حقه\n- **Erklärung:** nicht genug Beachtung bekommen\n- **Beispiel:** Die Grundlagenforschung kommt dabei zu kurz.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Die Ausgaben für Forschung steigen. | نفقات البحث ترتفع. |\n| Die Ausgaben für Entwicklung sinken. | نفقات التطوير تنخفض. |\n| Geld für Forschung ausgeben | ينفق مالًا على البحث |\n| staatliche Förderung erhalten | يحصل على دعم حكومي |\n| die Bedeutung von Innovationen erkennen | يدرك أهمية الابتكارات |\n| anerkannte Publikationen vorweisen | يقدّم منشورات معترفًا بها |\n| Schwerpunkte setzen | يحدد محاور تركيز |\n| Privates Forschungsgeld geht in bestimmte Bereiche. | فلوس البحث الخاصة تذهب إلى مجالات معينة. |\n| Das Geld stammt aus der Privatwirtschaft. | الفلوس مصدرها القطاع الخاص. |\n| Das Geld stammt von der Regierung. | الفلوس مصدرها الحكومة. |\n| Die Anzahl der Patentanmeldungen geht zurück. | عدد طلبات البراءات يتراجع. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| staatlich | حكومي | staatliche Förderung |\n| privat | خاص | privates Geld |\n| anerkannt | معترف به | anerkannte Publikationen |\n| wichtig | مهم | eine wichtige Innovation |\n| hoch | عالي | hohe Ausgaben |\n| niedrig | منخفض | niedrige Kosten |\n| jung | شاب | junge Forscher |\n| grundlegend | أساسي | grundlegende Forschung |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die staatliche Förderung (مؤنث، Nominativ ← -e)\n- das neue Material (محايد، Nominativ ← -e)\n- den kleinen Betrieb (مذكر، Akkusativ ← -en)\n- in dem letzten Jahr (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein neues Institut (محايد، Nominativ ← -es)\n- eine hohe Förderung (مؤنث، Nominativ ← -e)\n- einen jungen Forscher (مذكر، Akkusativ ← -en)\n- mit einem kleinen Betrag (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية.\n- staatliche Förderung (مؤنث، Nominativ ← -e)\n- junge Forscher (جمع، Akkusativ ← -e)\n- aus privaten Mitteln (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ / Superlativ):**\n- hoch ← höher ← am höchsten\n- viel ← mehr ← am meisten\n- Die Ausgaben sind höher als im letzten Jahr. (المصاريف أعلى من السنة اللي فاتت)\n- Die Grundlagenforschung bekommt am wenigsten Geld. (البحث الأساسي بياخد أقل فلوس)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Veränderungen ausdrücken\n- **steigen um** + رقم = يزيد بمقدار: *Die Ausgaben sind um zehn Prozent gestiegen.*\n- **sinken auf** + رقم = ينزل لحد: *Die Zahl sank auf zwei Millionen.*\n- **zunehmen / abnehmen** = يزيد / يقل (بدون رقم).\n- **sich verdoppeln** = يتضاعف.\n**Hinweis:** *um* بتقول المقدار، *auf* بتقول المستوى اللي وصل له.\n\n##### B. „während“ – zwei Entwicklungen\n*Während* بتربط حاجتين بيحصلوا في نفس الوقت، وكثيرًا ما تكون بينهم مقارنة.\n- **Während** die Ausgaben stiegen, ging die Zahl der Anmeldungen zurück. — بينما المصاريف زادت، عدد الطلبات قل.\n- **Während** die Firma wächst, bleiben die Löhne gleich. — بينما الشركة بتكبر، الأجور ثابتة.\n- **Während** er arbeitet, hört sie Musik. — بينما هو بيشتغل، هي بتسمع موسيقى.\n**Hinweis:** *während* هنا حرف ربط، ومش زي *während* + جينيتيف (بمعنى «خلال»).\n\n##### C. Grund und Folge: „da“, „deshalb“\n- **Da** zu wenig Geld da ist, wird das Projekt verschoben. — بما إن الفلوس قليلة، المشروع اتأجل.\n- Die Forschung ist teuer. **Deshalb** braucht sie staatliche Förderung. — البحث غالي، عشان كده محتاج دعم حكومي.\n- **Deshalb** fließt viel Geld in wenige Bereiche. — عشان كده فلوس كتير بتروح لمجالات قليلة.\n**Hinweis:** بعد *da* الفعل في الآخر، وبعد *deshalb* الفعل في المكان التاني.\n\n##### D. Futur I: werden + Infinitiv\nللتوقعات والوعود في المستقبل.\n- In den nächsten Jahren **wird** sich zeigen, ob ... — في السنين الجاية هيبان هل ...\n- Die Ausgaben **werden** weiter **steigen**. — المصاريف هتفضل تزيد.\n- Das Institut **wird** das Projekt **finanzieren**. — المعهد هيموّل المشروع.\n**Hinweis:** *werden* بتتصرف حسب الفاعل: *ich werde, er wird, wir werden*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Die Ausgaben steigen. | المصاريف بتزيد. |\n| Die Ausgaben sinken. | المصاريف بتقل. |\n| Wir geben viel Geld für Forschung aus. | بنصرف فلوس كتير على البحث. |\n| Das Institut erhält staatliche Förderung. | المعهد بياخد دعم حكومي. |\n| Das Geld stammt von der Regierung. | الفلوس مصدرها الحكومة. |\n| Das Geld kommt aus der Privatwirtschaft. | الفلوس جاية من القطاع الخاص. |\n| Es ist wichtig, Innovationen zu fördern. | من المهم دعم الابتكارات. |\n| Die Anzahl der Patentanmeldungen geht zurück. | عدد طلبات البراءات بيتراجع. |\n| Man muss Schwerpunkte setzen. | لازم نحدد محاور تركيز. |\n| Die Grundlagenforschung kommt zu kurz. | البحث الأساسي بياخد أقل من حقه. |\n| Das Projekt wird finanziert. | المشروع بيتموّل. |\n| In den nächsten Jahren wird sich zeigen, ob ... | في السنين الجاية هيبان هل ... |\n| Ich finde, dass zu viel Geld ... | أنا شايف إن فلوس كتير أوي ... |\n| Es lohnt sich, in Forschung zu investieren. | بيستاهل إننا نستثمر في البحث. |\n| Das ist eine wichtige Entwicklung. | ده تطور مهم. |\n| Die Zahlen sind um zehn Prozent gestiegen. | الأرقام زادت بعشرة في المية. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Institut in Jena schließt wegen fehlenden Geldes.\nB. Der Text zeigt, woher Forschungsgeld kommt und wie sich die Ausgaben verändern.\nC. Der Text erklärt, wie man ein Patent anmeldet.\nD. Der Text berichtet über eine neue Universität in Deutschland.\n\n##### Aufgabe 2: Detailfragen\n- Wer gibt in Deutschland Geld für Forschung und Entwicklung aus?\n- Was ist mit den Ausgaben der großen Firmen passiert?\n- Wie viel Förderung erhielt das Institut in Jena, und von wem?\n- Wofür soll das Geld verwendet werden?\n- Was kritisieren die Kritiker?\n- Was wird sich in den nächsten Jahren zeigen?\n\n##### Context Clues\n- **Förderung** – من السياق: فلوس بتديها جهة لدعم مشروع أو شخص.\n- **Patentanmeldung** – من السياق: طلب رسمي لحماية اختراع.\n- **Grundlagenforschung** – من السياق: بحث مش بيربح فلوس على طول، بيدور على المعرفة نفسها.\n- **zu kurz kommen** – من السياق: مبيوصلوش حقه، بيفضل أقل من التانيين."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Findest du, dass der Staat genug Geld für Forschung ausgibt?\n- Welche Bereiche sollten mehr Förderung bekommen?\n- Glaubst du, dass private Firmen Forschung besser machen als der Staat?\n- Welche Erfindung der letzten Jahre findest du am wichtigsten?\n- Würdest du gern in der Forschung arbeiten?\n- Was sollte man mit dem Geld zuerst fördern: Medizin oder Technik?\n- Wie wichtig ist Bildung für die Zukunft eines Landes?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, wofür dein Land Geld ausgeben sollte. Nenne zwei oder drei Bereiche und begründe deine Wahl. Was passiert, wenn dort zu wenig Geld fließt? Was wird sich in den nächsten Jahren ändern? Benutze mindestens zwei Sätze mit *während* oder *da* und einen Satz im Futur I.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين البلد بتاعك المفروض يصرف فلوس على إيه. اذكر مجالين أو تلاتة وبرّر اختيارك. بيحصل إيه لو الفلوس قليلة؟ إيه اللي هيتغير في السنين الجاية؟ استخدم على الأقل جملتين بـ *während* أو *da* وجملة في المستقبل (Futur I).\n\n##### Hilfreiche Sätze\n- Ich finde, dass der Staat mehr Geld für ... ausgeben sollte.\n- Es ist wichtig, in ... zu investieren.\n- Während die Ausgaben für ... steigen, sinken sie für ...\n- Da es zu wenig Geld gibt, ...\n- In den nächsten Jahren wird ...\n- Die Zahlen zeigen, dass ...\n- Forschung ist wichtig, weil ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Ausgaben“?",
+          "options": [
+            "المصاريف",
+            "الإيرادات",
+            "الدعم",
+            "المعهد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المصاريف"
+        },
+        {
+          "questionDe": "Was bedeutet „staatlich“?",
+          "options": [
+            "خاص",
+            "حكومي",
+            "دولي",
+            "قديم"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "حكومي"
+        },
+        {
+          "questionDe": "Was bedeutet „zurückgehen“ (die Zahl geht zurück)?",
+          "options": [
+            "يزيد",
+            "يتراجع",
+            "يتضاعف",
+            "يثبت"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يتراجع"
+        },
+        {
+          "questionDe": "„Die Ausgaben sind ___ zehn Prozent gestiegen.“",
+          "options": [
+            "auf",
+            "um",
+            "in",
+            "von"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "„Die Zahl sank ___ zwei Millionen.“",
+          "options": [
+            "um",
+            "auf",
+            "für",
+            "aus"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "auf"
+        },
+        {
+          "questionDe": "„___ die Ausgaben stiegen, ging die Zahl der Anmeldungen zurück.“",
+          "options": [
+            "Während",
+            "Weil",
+            "Dass",
+            "Ob"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Während"
+        },
+        {
+          "questionDe": "„Das Geld stammt ___ der Regierung.“",
+          "options": [
+            "aus",
+            "von",
+            "bei",
+            "mit"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "von"
+        },
+        {
+          "questionDe": "Welcher Satz steht im Futur I?",
+          "options": [
+            "Das Institut erhält Förderung.",
+            "Das Institut erhielt Förderung.",
+            "Das Institut wird Förderung erhalten.",
+            "Das Institut hat Förderung erhalten."
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Das Institut wird Förderung erhalten."
+        },
+        {
+          "questionDe": "„Kritiker sagen, dass die Grundlagenforschung zu kurz ___.\"",
+          "options": [
+            "kommt",
+            "kommen",
+            "komme es",
+            "kam"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "kommt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Da zu wenig Geld da ist, wird das Projekt verschoben.",
+            "Da zu wenig Geld da ist, das Projekt wird verschoben.",
+            "Da ist zu wenig Geld da, wird das Projekt verschoben.",
+            "Da zu wenig Geld da, ist wird das Projekt verschoben."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Da zu wenig Geld da ist, wird das Projekt verschoben."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "12",
+    "mainDe": "Technik, Produkte und Konsum",
+    "mainAr": "التكنولوجيا والمنتجات والاستهلاك",
+    "subId": "12-09",
+    "subDe": "Geld für die Forschung",
+    "subAr": ""
+  }
+}

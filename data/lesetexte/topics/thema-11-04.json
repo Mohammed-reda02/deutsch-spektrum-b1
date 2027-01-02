@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-04",
+  "titleDe": "Aus den Nachrichten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-morgen-mit-den-nachrichten",
+      "titleDe": "Der Morgen mit den Nachrichten",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Montagmorgen hörte Frau Berg im Radio, dass die Piloten der Lufthansa streiken. Weil ihr Flug nach Berlin gestrichen wurde, musste sie ihren Termin im Ministerium absagen. Danach wurde in den Nachrichten berichtet, dass im Kanzleramt wichtige Gespräche stattfinden. Ein Thema dieser Gespräche ist die wirtschaftliche Zusammenarbeit mit China. Frau Berg rief im Büro an und erklärte, dass sie erst am Dienstag ankommen könne. Am Abend las sie die Nachrichten noch einmal online, weil sie wissen wollte, ob der Streik am Mittwoch beendet wird.",
+          "ar": "صباح الاثنين سمعت السيدة بيرغ في الراديو إن طيّاري لوفتهانزا في إضراب. ولأن رحلتها لبرلين اتلغت، كان لازم تلغي موعدها في الوزارة. بعد كده اتقال في الأخبار إن في مباحثات مهمة في مكتب المستشارية. من مواضيع المباحثات دي التعاون الاقتصادي مع الصين. السيدة بيرغ اتصلت بالمكتب وشرحت إنها مش هتوصل غير يوم التلات. وفي المساء قرأت الأخبار تاني على النت، لأنها كانت عايزة تعرف إذا كان الإضراب هيتوقف يوم الأربع."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Montagmorgen hörte Frau Berg im Radio, dass die Piloten der Lufthansa streiken.",
+          "translationAr": "صباح الاثنين سمعت السيدة بيرغ في الراديو إن طيّاري لوفتهانزا في إضراب.",
+          "keyItems": [
+            "أول حاجة سمعتها السيدة بيرغ في الراديو الصبح كانت خبر الإضراب.",
+            "الجملة بدأت بالزمان Am Montagmorgen، فالفعل جه قبل الفاعل Frau Berg.",
+            "hören, dass بنستخدمها لما نسمع خبر أو معلومة، والفعل بيروح لآخر الجملة.",
+            "die Piloten der Lufthansa: المضاف إليه في الداتيف، والجمع Piloten معرّف."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Dienstagabend hörte Herr Kraus im Fernsehen, dass die Züge am Wochenende nicht fahren.",
+              "ar": "مساء التلات سمع السيد كراوس في التلفزيون إن القطرات مش هتشتغل في آخر الأسبوع.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntagmorgen hörte Sara im Radio, dass die Schule am Montag geschlossen bleibt.",
+              "ar": "صباح الحد سمعت سارة في الراديو إن المدرسة هتفضل مقفولة يوم الاثنين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Weil ihr Flug nach Berlin gestrichen wurde, musste sie ihren Termin im Ministerium absagen.",
+          "translationAr": "ولأن رحلتها لبرلين اتلغت، كان لازم تلغي موعدها في الوزارة.",
+          "keyItems": [
+            "رحلتها اتلغت، فعملت إيه؟ ألغت الموعد اللي في الوزارة.",
+            "الجملة بدأت بـ weil، فالفعل wurde جه في آخر الجزء الأول.",
+            "gestrichen wurde مبني للمجهول في الماضي: الحدث أهم من اللي عمله.",
+            "musste ... absagen: الفعل المنفصل absagen راح آخره، وmusste في المكان التاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil sein Zug nach Hamburg ausgefallen war, musste er seinen Termin beim Arzt absagen.",
+              "ar": "ولأن قطره لهامبورغ اتلغى، كان لازم يلغي موعده عند الدكتور.",
+              "focus": ""
+            },
+            {
+              "de": "Weil ihr Bus nicht kam, musste sie ihre Reise nach München verschieben.",
+              "ar": "ولأن الأتوبيس مجاش، كان لازم تأجل رحلتها لميونخ.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Danach wurde in den Nachrichten berichtet, dass im Kanzleramt wichtige Gespräche stattfinden.",
+          "translationAr": "بعد كده اتقال في الأخبار إن في مباحثات مهمة في مكتب المستشارية.",
+          "keyItems": [
+            "بعد الخبر الأول، الأخبار قالت إن في مباحثات مهمة في مكتب المستشارية.",
+            "wurde ... berichtet مبني للمجهول: محدش قال مين اللي بلّغ، لأن ده الإعلام.",
+            "in den Nachrichten يعني «في الأخبار»، وin هنا بتاخد الداتيف.",
+            "stattfinden فعل منفصل، والجزء statt بيروح لآخر الجملة الثانوية."
+          ],
+          "newExamples": [
+            {
+              "de": "Danach wurde im Radio berichtet, dass in der Stadt neue Wohnungen gebaut werden.",
+              "ar": "بعد كده اتقال في الراديو إن في شقق جديدة بتتبني في المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Danach wurde im Fernsehen berichtet, dass die Preise im Winter steigen.",
+              "ar": "بعد كده اتقال في التلفزيون إن الأسعار هتزيد في الشتا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ein Thema dieser Gespräche ist die wirtschaftliche Zusammenarbeit mit China.",
+          "translationAr": "من مواضيع المباحثات دي التعاون الاقتصادي مع الصين.",
+          "keyItems": [
+            "واحد من مواضيع المباحثات هو التعاون في الاقتصاد مع الصين.",
+            "dieser Gespräche مضاف إليه في الجمع الداتيف، وein Thema مبتدأ.",
+            "wirtschaftliche Zusammenarbeit صفة + اسم مؤنث في المرفوع، فالنهاية -e.",
+            "mit China يعني «مع الصين»، ومفيش أداة تعريف مع أسماء البلاد غالبًا."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Thema dieser Sitzung ist die technische Entwicklung in der Region.",
+              "ar": "من مواضيع الجلسة دي التطور التقني في المنطقة.",
+              "focus": ""
+            },
+            {
+              "de": "Ein Thema dieser Diskussion ist die soziale Sicherheit für Familien.",
+              "ar": "من مواضيع المناقشة دي الضمان الاجتماعي للعيل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Frau Berg rief im Büro an und erklärte, dass sie erst am Dienstag ankommen könne.",
+          "translationAr": "السيدة بيرغ اتصلت بالمكتب وشرحت إنها مش هتوصل غير يوم التلات.",
+          "keyItems": [
+            "كلمت المكتب وقالت لهم إنها هتوصل يوم التلات، مش الاثنين.",
+            "rief ... an فعل منفصل في الماضي: anrufen، والبادئة راحت لآخر الجملة الأولى.",
+            "könne هي Konjunktiv I لـ können، لأننا بننقل كلامها.",
+            "erst am Dienstag معناها «مش قبل التلات»، وerst هنا بتغيّر معنى الجملة كلها."
+          ],
+          "newExamples": [
+            {
+              "de": "Herr Weber rief in der Firma an und erklärte, dass er erst am Freitag zurückkomme.",
+              "ar": "السيد فيبر اتصل بالشركة وشرح إنه مش هرجع غير يوم الجمعة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie rief zu Hause an und sagte, dass sie erst am Abend fertig werde.",
+              "ar": "اتصلت بالبيت وقالت إنها مش هتخلص غير بالليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend las sie die Nachrichten noch einmal online, weil sie wissen wollte, ob der Streik am Mittwoch beendet wird.",
+          "translationAr": "وفي المساء قرأت الأخبار تاني على النت، لأنها كانت عايزة تعرف إذا كان الإضراب هيتوقف يوم الأربع.",
+          "keyItems": [
+            "بالليل قرأت الأخبار تاني على النت، عشان تعرف الإضراب هيخلص الأربع ولا لا.",
+            "wissen wollte: الفعل التاني wissen في المصدر، وWollen في الماضي.",
+            "ob بتفتح سؤال غير مباشر إجابته نعم أو لا، والفعل wird في الآخر.",
+            "wird beendet مبني للمجهول في الحاضر: الإضراب هو اللي بيتوقف، مش حد معين."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend las er die Zeitung noch einmal, weil er wissen wollte, ob das Geschäft am Sonntag geöffnet wird.",
+              "ar": "بالليل قرأ الجرانة تاني، لأنه كان عايز يعرف إذا كان المحل هيفتح يوم الحد.",
+              "focus": ""
+            },
+            {
+              "de": "Am Morgen hörte sie die Nachrichten noch einmal, weil sie wissen wollte, ob die Schule heute ausfällt.",
+              "ar": "الصبح سمعت الأخبار تاني، لأنها كانت عايزة تعرف إذا كانت المدرسة هتقفل النهاردة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Streik — الإضراب\n- **Erklärung:** wenn Arbeiter aus Protest nicht arbeiten\n- **Beispiel:** Die Piloten der Lufthansa sind im Streik.\n\n##### streiken — يعمل إضرابًا\n- **Synonyme:** die Arbeit niederlegen, protestieren\n- **Beispiel:** Die Piloten streiken seit Montag.\n\n##### streichen — يلغي رحلة أو موعدًا\n- **Synonyme:** absagen, canceln\n- **Beispiel:** Ihr Flug nach Berlin wurde gestrichen.\n\n##### absagen — يلغي موعدًا\n- **Synonyme:** zurückziehen, streichen\n- **Beispiel:** Sie musste ihren Termin im Ministerium absagen.\n\n##### berichten — ينقل خبرًا\n- **Synonyme:** melden, informieren\n- **Beispiel:** In den Nachrichten wurde über die Gespräche berichtet.\n\n##### das Kanzleramt — مكتب المستشارية\n- **Erklärung:** der Arbeitsort des deutschen Regierungschefs\n- **Beispiel:** Im Kanzleramt finden wichtige Gespräche statt.\n\n##### stattfinden — يتم / يُقام\n- **Synonyme:** ablaufen, abgehalten werden\n- **Beispiel:** Im Kanzleramt finden wichtige Gespräche statt.\n\n##### das Ministerium — الوزارة\n- **Erklärung:** eine Behörde, die ein Politikfeld leitet\n- **Beispiel:** Sie hatte einen Termin im Ministerium.\n\n##### wirtschaftlich — اقتصادي\n- **Synonyme:** ökonomisch, die Wirtschaft betreffend\n- **Beispiel:** Ein Thema ist die wirtschaftliche Zusammenarbeit mit China.\n\n##### die Zusammenarbeit — التعاون\n- **Synonyme:** Kooperation, Mitarbeit\n- **Beispiel:** Es geht um die Zusammenarbeit mit China.\n\n##### beenden — ينهي\n- **Synonyme:** abschließen, aufhören\n- **Beispiel:** Sie wollte wissen, ob der Streik am Mittwoch beendet wird.\n\n##### aktuell — حالي / حديث\n- **Synonyme:** neu, gegenwärtig\n- **Beispiel:** Sie liest die aktuellen Nachrichten noch einmal online.\n\n##### der Pilot — الطيار\n- **Erklärung:** jemand, der ein Flugzeug steuert\n- **Beispiel:** Die Piloten der Lufthansa streiken.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| die Nachrichten hören | يسمع الأخبار |\n| im Radio hören | يسمع في الراديو |\n| einen Flug streichen | يلغي رحلة |\n| einen Termin absagen | يلغي موعد |\n| über etwas berichten | ينقل خبر عن حاجة |\n| Gespräche finden statt | مباحثات بتحصل |\n| ein Thema sein | يبقى موضوع |\n| im Büro anrufen | يتصل بالمكتب |\n| etwas erklären | يشرح حاجة |\n| online lesen | يقرأ على النت |\n| den Streik beenden | ينهي الإضراب |\n| die wirtschaftliche Zusammenarbeit | التعاون الاقتصادي |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| wichtig | مهم | wichtige Gespräche |\n| wirtschaftlich | اقتصادي | die wirtschaftliche Zusammenarbeit |\n| erst | مش قبل | erst am Dienstag |\n| online | على النت | online lesen |\n| aktuell | حديث | aktuelle Nachrichten |\n| politisch | سياسي | politische Magazine |\n| ruhig | هادي | ein ruhiger Morgen |\n| pünktlich | في الميعاد | ein pünktlicher Flug |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die wichtige Nachricht (مؤنث، Nominativ ← -e)\n- die wirtschaftliche Zusammenarbeit (مؤنث، Nominativ ← -e)\n- in dem neuen Ministerium (محايد، Dativ ← -en)\n- den letzten Flug (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein wichtiges Gespräch (محايد، Nominativ ← -es)\n- eine aktuelle Sendung (مؤنث، Nominativ ← -e)\n- einen neuen Termin (مذكر، Akkusativ ← -en)\n- in einer ruhigen Stadt (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية.\n- aktuelle Nachrichten (جمع، Akkusativ ← -e)\n- viele politische Themen (جمع، Nominativ ← -e)\n- aus wirtschaftlichen Gründen (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** *wichtig ← wichtiger ← am wichtigsten*، وبنقارن بـ *als*.\n- Der Streik ist heute wichtiger als gestern. (الإضراب النهاردة أهم من إمبارح)\n- Die Nachrichten am Abend sind ausführlicher als am Morgen. (أخبار المساء أطول من أخبار الصبح)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens\nالمبني للمجهول في الحاضر: *werden* + Partizip II. بنستخدمه لما الحدث أهم من الفاعل، وده أساسي في الأخبار.\n- Im Kanzleramt werden Gespräche geführt. — في مكتب المستشارية بتتم مباحثات.\n- Die Nachrichten werden jeden Abend gesendet. — الأخبار بتتبث كل مساء.\n**Hinweis:** الفاعل الحقيقي ممكن يتقال بـ *von*: *Das Buch wurde von ihr geschrieben.*\n\n##### B. Passiv im Präteritum und mit Modalverben\nفي الماضي: *wurde* + Partizip II. مع المودال: *musste/muss ... + Partizip II + werden*.\n- Ihr Flug wurde gestrichen. — رحلتها اتلغت.\n- Der Termin musste abgesagt werden. — الموعد كان لازم يتلغي.\n- Der Streik kann morgen beendet werden. — الإضراب ممكن يخلص بكرة.\n**Hinweis:** في الجملة الثانوية الفعل المصرّف بيروح الآخر: *..., weil der Termin abgesagt werden musste.*\n\n##### C. Konjunktiv I in den Nachrichten\nفي نقل الأخبار والأقوال بنستخدم Konjunktiv I: *sei, habe, könne, werde, müsse*. الشكل بيبان من *er/sie/es*.\n- Sie erklärte, dass sie erst am Dienstag ankommen könne. — شرحت إنها مش هتوصل غير التلات.\n- Die Regierung teilte mit, dass die Gespräche weitergehen würden. — الحكومة أعلنت إن المباحثات هتكمل.\n**Hinweis:** لو شكل Konjunktiv I زي الحاضر العادي، بنستخدم Konjunktiv II بدل منه عشان المعنى يبان.\n\n##### D. Zeitangaben mit am, im, um\n- *am* + اليوم أو التاريخ: *am Montag, am Montagmorgen, am 3. Mai*\n- *im* + الشهر أو السنة أو الفصل: *im Mai, im Winter, im Jahr 2027*\n- *um* + الساعة: *um acht Uhr*\n- Am Montagmorgen hörte sie die Nachrichten. — صباح الاثنين سمعت الأخبار.\n- Im Winter steigen die Preise oft. — في الشتا الأسعار بتزيد كتير.\n**Hinweis:** *morgens/abends* معناها «كل صباح / كل مساء»، لكن *am Morgen* معناها صباح يوم معين."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Heute streiken die Piloten der Lufthansa. | النهاردة طيّارو لوفتهانزا في إضراب. |\n| Der chinesische Ministerpräsident besucht Deutschland. | رئيس وزراء الصين بيزور ألمانيا. |\n| Es finden Gespräche im Bundeskanzleramt statt. | في مباحثات في مكتب المستشارية. |\n| Ein Thema ist die wirtschaftliche Zusammenarbeit. | من المواضيع التعاون الاقتصادي. |\n| Ich habe es in den Nachrichten gehört. | سمعتها في الأخبار. |\n| Im Radio wurde berichtet, dass ... | في الراديو اتقال إن ... |\n| Laut den Nachrichten ... | على حسب الأخبار ... |\n| Die Lage ist im Moment schwierig. | الوضع صعب دلوقتي. |\n| Das Interesse an der Sendung steigt. | الاهتمام بالبرنامج بيزيد. |\n| Der Streik wird morgen beendet. | الإضراب هيتوقف بكرة. |\n| Meine Reise musste ich leider verschieben. | للأسف كان لازم أجل رحلتي. |\n| Ich habe den Termin abgesagt. | ألغيت الموعد. |\n| Das ist heute das wichtigste Thema. | ده أهم موضوع النهاردة. |\n| Ich informiere mich jeden Morgen. | أنا بتابع الأخبار كل صباح. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Berg sucht einen neuen Job im Ministerium in Berlin.\nB. Ein Streik ändert den Tagesplan von Frau Berg, und sie verfolgt die Nachrichten.\nC. Frau Berg fliegt nach China für wirtschaftliche Gespräche.\nD. Frau Berg arbeitet als Pilotin bei der Lufthansa.\n\n##### Aufgabe 2: Detailfragen\n- Wo hörte Frau Berg die Nachrichten am Montagmorgen?\n- Warum musste sie ihren Termin im Ministerium absagen?\n- Was wurde über das Kanzleramt berichtet?\n- Welches Thema haben die Gespräche?\n- Wann will sie in Berlin ankommen?\n- Warum las sie die Nachrichten am Abend noch einmal?\n\n##### Context Clues\n- **gestrichen** – من السياق: مصير الرحلة اللي مش هتقلع.\n- **absagen** – من السياق: عكس «يعمل موعد»، يعني يلغيه.\n- **berichtet** – من السياق: فعل الأخبار، يعني نقل معلومة للناس.\n- **beendet** – من السياق: نهاية الإضراب، يعني وقف."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie informierst du dich über die Nachrichten: Radio, Fernsehen oder Internet?\n- Wann hörst du normalerweise die Nachrichten?\n- Interessierst du dich mehr für Politik oder für Wirtschaft?\n- Hast du schon einmal wegen eines Streiks einen Plan ändern müssen?\n- Welche Nachrichten haben dich in der letzten Zeit überrascht?\n- Glaubst du alles, was in den Nachrichten steht?\n- Wie oft liest du Nachrichten auf dem Handy?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten eine kurze Nachricht, die du in dieser Woche gehört hast. Was ist passiert? Wo hast du es gehört? Warum war es für dich wichtig? Benutze das Passiv mindestens zweimal (*wurde berichtet, wurde gestrichen, wird beendet*) und einen Satz mit *dass*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين خبر قصير سمعته الأسبوع ده. إيه اللي حصل؟ سمعته فين؟ وليه كان مهم بالنسبالك؟ استخدم المبني للمجهول مرتين على الأقل (*wurde berichtet, wurde gestrichen, wird beendet*) وجملة واحدة بـ *dass*.\n\n##### Hilfreiche Sätze\n- Ich habe heute im Radio gehört, dass ...\n- In den Nachrichten wurde berichtet, dass ...\n- Der Flug wurde leider gestrichen.\n- Deshalb musste ich meinen Termin absagen.\n- Das finde ich sehr wichtig.\n- Ich informiere mich jeden Morgen online.\n- Ich hoffe, dass der Streik bald beendet wird.\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Streik“?",
+          "options": [
+            "الإضراب",
+            "الرحلة",
+            "الخبر",
+            "الموعد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الإضراب"
+        },
+        {
+          "questionDe": "Was bedeutet „absagen“?",
+          "options": [
+            "يلغي",
+            "يبدأ",
+            "يصل",
+            "يشرح"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يلغي"
+        },
+        {
+          "questionDe": "Was bedeutet „stattfinden“?",
+          "options": [
+            "يلغي",
+            "يحدث / يتم",
+            "يقرأ",
+            "يزيد"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يحدث / يتم"
+        },
+        {
+          "questionDe": "„Ihr Flug ___ gestrichen.“",
+          "options": [
+            "wurde",
+            "wird",
+            "worden",
+            "werden"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wurde"
+        },
+        {
+          "questionDe": "„Der Termin musste abgesagt ___“",
+          "options": [
+            "worden",
+            "wird",
+            "werden",
+            "wurde"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "„Sie erklärte, dass sie erst am Dienstag ankommen ___“",
+          "options": [
+            "kann",
+            "könne",
+            "konnte",
+            "können"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "könne"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Weil ihr Flug gestrichen wurde, musste sie den Termin absagen.",
+            "Weil ihr Flug wurde gestrichen, musste sie den Termin absagen.",
+            "Weil gestrichen wurde ihr Flug, musste sie den Termin absagen.",
+            "Weil ihr Flug gestrichen wurde, sie musste den Termin absagen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Weil ihr Flug gestrichen wurde, musste sie den Termin absagen."
+        },
+        {
+          "questionDe": "„___ Winter steigen die Preise oft.“",
+          "options": [
+            "Am",
+            "Um",
+            "Im",
+            "An"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Im"
+        },
+        {
+          "questionDe": "„Ein Thema dieser Gespräche ___ die wirtschaftliche Zusammenarbeit.“",
+          "options": [
+            "ist",
+            "sind",
+            "sein",
+            "wird"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ist"
+        },
+        {
+          "questionDe": "Was passt zu „Aus den Nachrichten“?",
+          "options": [
+            "Ich habe die Nachrichten im Radio gehört.",
+            "Ich habe mir die Haare geschnitten.",
+            "Ich gehe jetzt schlafen.",
+            "Ich koche heute Nudeln."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich habe die Nachrichten im Radio gehört."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-04",
+    "subDe": "Aus den Nachrichten",
+    "subAr": ""
+  }
+}

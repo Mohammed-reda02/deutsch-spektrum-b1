@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-12-02",
+  "titleDe": "Technik und Geräte",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "die-waschmaschine-bleibt-stehen",
+      "titleDe": "Die Waschmaschine bleibt stehen",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Frau Weber letzten Montag die Waschmaschine anschalten wollte, blieb die Trommel einfach stehen. Sie drückte alle Tasten, drehte den Knopf und stellte ein neues Programm ein, aber nichts passierte. Zum Glück hatte sie den Kassenzettel noch, denn das Gerät war erst zwei Jahre alt und hatte noch Garantie. Im Geschäft schlug der Verkäufer vor, die Maschine reparieren zu lassen, statt sie umzutauschen. Frau Weber ließ den Techniker kommen, der ein kleines Teil austauschte und das Gerät wieder an Wasser und Strom anschloss. Seitdem liest sie zuerst die Bedienungsanleitung, bevor sie ein neues Gerät anschaltet.",
+          "ar": "عندما أرادت السيدة فيبر تشغيل الغسالة الاثنين الماضي، توقفت الأسطوانة ببساطة. ضغطت كل الأزرار، وأدارت المفتاح، وضبطت برنامجًا جديدًا، لكن لم يحدث شيء. لحسن الحظ كان معها إيصال الشراء، لأن الجهاز كان عمره سنتين فقط وما زالت له ضمان. في المتجر اقترح البائع أن تترك الماكينة تُصلَّح بدل أن يستبدلها. استدعت السيدة فيبر الفني، فبدّل قطعة صغيرة وأعاد توصيل الجهاز بالماء والكهرباء. ومنذ ذلك الوقت تقرأ دليل الاستخدام أولًا قبل أن تشغّل أي جهاز جديد."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Frau Weber letzten Montag die Waschmaschine anschalten wollte, blieb die Trommel einfach stehen.",
+          "translationAr": "عندما أرادت السيدة فيبر تشغيل الغسالة الاثنين الماضي، توقفت الأسطوانة ببساطة.",
+          "keyItems": [
+            "لما السيدة فيبر حاولت تشغّل الغسالة الاثنين اللي فات، الأسطوانة وقفت خلاص ومحصلش حاجة.",
+            "anschalten فعل منفصل، لكن في الجملة الثانوية بيرجع متصل: anschalten wollte.",
+            "als بتيجي لحكاية حصلت مرة واحدة في الماضي، مش لكل مرة.",
+            "blieb ... stehen فعل حركة + وصف، والمصدر بيروح الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Herr Ali gestern den Fernseher anschalten wollte, blieb der Bildschirm einfach schwarz.",
+              "ar": "لما السيد علي حاول يشغّل التلفزيون امبارح، الشاشة فضلت سودا خالص.",
+              "focus": ""
+            },
+            {
+              "de": "Als Sara am Sonntag die Kaffeemaschine anschalten wollte, blieb das Licht einfach aus.",
+              "ar": "لما سارة حاولت تشغّل ماكينة القهوة يوم الحد، النور فضل مطفي خالص.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie drückte alle Tasten, drehte den Knopf und stellte ein neues Programm ein, aber nichts passierte.",
+          "translationAr": "ضغطت كل الأزرار، وأدارت المفتاح، وضبطت برنامجًا جديدًا، لكن لم يحدث شيء.",
+          "keyItems": [
+            "داست على كل الزراير، ولفّت الزرار، وظبطت برنامج جديد، وبرضه مفيش حاجة حصلت.",
+            "einstellen منفصل، والبادئة ein رجعت لآخر الجملة.",
+            "ثلاث أفعال في الماضي، كلهم ورا بعض بترتيب الأحداث.",
+            "nichts passierte: nichts فاعل، والفعل بعده في الماضي البسيط."
+          ],
+          "newExamples": [
+            {
+              "de": "Er drückte alle Tasten, drehte den Regler und stellte ein anderes Programm ein, aber nichts geschah.",
+              "ar": "داس على كل الزراير، ولف المفتاح، وظبط برنامج تاني، لكن مفيش حاجة حصلت.",
+              "focus": ""
+            },
+            {
+              "de": "Sie öffnete die Tür, schloss das Fenster und stellte die Heizung an, aber nichts änderte sich.",
+              "ar": "فتحت الباب، وقفلت الشباك، وشغّلت التدفئة، لكن مفيش حاجة اتغيرت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Zum Glück hatte sie den Kassenzettel noch, denn das Gerät war erst zwei Jahre alt und hatte noch Garantie.",
+          "translationAr": "لحسن الحظ كان معها إيصال الشراء، لأن الجهاز كان عمره سنتين فقط وما زالت له ضمان.",
+          "keyItems": [
+            "لحسن الحظ كانت لسه معاها الفاتورة، لأن الجهاز عمره سنتين بس، ولسه عليه ضمان.",
+            "zum Glück تعبير ثابت معناه «لحسن الحظ»، وبيجي في أول الجملة.",
+            "denn زي weil بس الفعل بعدها في المكان التاني عادي.",
+            "erst zwei Jahre alt يعني «سنتين بس»، وerst بتحصر العمر."
+          ],
+          "newExamples": [
+            {
+              "de": "Zum Glück hatte er den Kassenzettel noch, denn das Handy war erst ein Jahr alt und hatte noch Garantie.",
+              "ar": "لحسن الحظ كانت لسه معاه الفاتورة، لأن الموبايل عمره سنة بس، ولسه عليه ضمان.",
+              "focus": ""
+            },
+            {
+              "de": "Zum Glück hatte sie die Auftragsnummer noch, denn die Reparatur war erst drei Monate her und hatte noch Garantie.",
+              "ar": "لحسن الحظ كانت لسه معاها رقم الطلب، لأن التصليح كان من 3 شهور بس، ولسه عليه ضمان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Im Geschäft schlug der Verkäufer vor, die Maschine reparieren zu lassen, statt sie umzutauschen.",
+          "translationAr": "في المتجر اقترح البائع أن تترك الماكينة تُصلَّح بدل أن يستبدلها.",
+          "keyItems": [
+            "في المحل البايع اقترح إنها تسيب الماكينة تتصلح بدل ما تستبدلها بواحدة تانية.",
+            "vorschlagen فعل منفصل، وvor رجعت لآخر الجملة الرئيسية.",
+            "reparieren zu lassen: lassen بتيجي في الآخر مع zu ومعناها «يخلي حد يعمل».",
+            "statt ... umzutauschen يعني «بدل ما ...»، والفعل بعدها مصدر بـ zu."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Laden schlug der Verkäufer vor, das Gerät reparieren zu lassen, statt es umzutauschen.",
+              "ar": "في المحل البايع اقترح إنه يسيب الجهاز يتصلح بدل ما يستبدله.",
+              "focus": ""
+            },
+            {
+              "de": "Im Büro schlug die Kollegin vor, den Drucker reparieren zu lassen, statt einen neuen zu kaufen.",
+              "ar": "في المكتب الزميلة اقترحت إنهم يسيبوا الطابعة تتصلح بدل ما يشتروا واحدة جديدة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Frau Weber ließ den Techniker kommen, der ein kleines Teil austauschte und das Gerät wieder an Wasser und Strom anschloss.",
+          "translationAr": "استدعت السيدة فيبر الفني، فبدّل قطعة صغيرة وأعاد توصيل الجهاز بالماء والكهرباء.",
+          "keyItems": [
+            "السيدة فيبر نادت على الفني، فبدّل قطعة صغيرة ووصّل الجهاز تاني بالمياه والكهربا.",
+            "jemanden kommen lassen يعني «يستدعي حد»، والفعل kommen بيفضل مصدر.",
+            "der ... austauschte: der هنا ضمير وصل بمعنى «اللي هو»، والفعل في الآخر.",
+            "anschließen منفصل، والبادئة an رجعت لآخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Herr Salem ließ den Elektriker kommen, der eine kleine Sicherung austauschte und die Lampe wieder anschloss.",
+              "ar": "السيد سالم نادى الكهربائي، فبدّل فيوز صغير ووصّل اللمبة تاني.",
+              "focus": ""
+            },
+            {
+              "de": "Die Familie ließ den Handwerker kommen, der das Rohr austauschte und die Maschine wieder an Wasser anschloss.",
+              "ar": "العيلة نادت الصنايعي، فبدّل الماسورة ووصّل الماكينة تاني بالمياه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Seitdem liest sie zuerst die Bedienungsanleitung, bevor sie ein neues Gerät anschaltet.",
+          "translationAr": "ومنذ ذلك الوقت تقرأ دليل الاستخدام أولًا قبل أن تشغّل أي جهاز جديد.",
+          "keyItems": [
+            "من ساعتها بقت تقرا دليل الاستخدام الأول، قبل ما تشغّل أي جهاز جديد.",
+            "seitdem معناها «من ساعتها»، وبعدها الفعل في المكان التاني.",
+            "bevor جملة ثانوية، والفعل anschaltet بيرجع متصل في الآخر.",
+            "zuerst ... bevor بترتيب الخطوتين: الأول كذا، وبعدين كذا."
+          ],
+          "newExamples": [
+            {
+              "de": "Seitdem liest er zuerst die Anleitung, bevor er ein neues Programm startet.",
+              "ar": "من ساعتها بقى يقرا التعليمات الأول، قبل ما يبدأ برنامج جديد.",
+              "focus": ""
+            },
+            {
+              "de": "Seitdem prüft sie zuerst den Preis, bevor sie ein Gerät kauft.",
+              "ar": "من ساعتها بقت تشوف السعر الأول، قبل ما تشتري أي جهاز.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Waschmaschine — الغسالة\n- **Erklärung:** ein Gerät, das Kleidung sauber wäscht\n- **Beispiel:** Frau Weber wollte die Waschmaschine anschalten.\n\n##### die Trommel — أسطوانة الغسالة\n- **Erklärung:** das runde Teil in der Waschmaschine, in das die Kleidung kommt\n- **Beispiel:** Die Trommel blieb einfach stehen.\n\n##### anschalten — يشغّل\n- **Synonyme:** einschalten, anmachen\n- **Beispiel:** Sie wollte die Waschmaschine anschalten.\n\n##### der Knopf — الزر / المفتاح\n- **Synonyme:** der Schalter, die Taste\n- **Beispiel:** Sie drehte den Knopf und stellte ein neues Programm ein.\n\n##### einstellen — يضبط\n- **Synonyme:** regulieren, festlegen\n- **Beispiel:** Sie stellte ein neues Programm ein.\n\n##### die Garantie — الضمان\n- **Erklärung:** das Recht, ein defektes Gerät kostenlos reparieren zu lassen\n- **Beispiel:** Das Gerät war erst zwei Jahre alt und hatte noch Garantie.\n\n##### der Kassenzettel — إيصال الشراء\n- **Synonyme:** die Quittung, der Beleg\n- **Beispiel:** Zum Glück hatte sie den Kassenzettel noch.\n\n##### reparieren lassen — يتركه يُصلَّح\n- **Erklärung:** jemand anderen bitten, ein kaputtes Gerät wieder in Ordnung zu bringen\n- **Beispiel:** Der Verkäufer schlug vor, die Maschine reparieren zu lassen.\n\n##### umtauschen — يستبدل\n- **Synonyme:** tauschen, zurückgeben\n- **Beispiel:** Sie wollte die Maschine umtauschen, nicht reparieren lassen.\n\n##### der Techniker — الفني\n- **Erklärung:** eine Person, die Geräte repariert und prüft\n- **Beispiel:** Frau Weber ließ den Techniker kommen.\n\n##### austauschen — يبدّل\n- **Synonyme:** ersetzen, wechseln\n- **Beispiel:** Der Techniker tauschte ein kleines Teil aus.\n\n##### anschließen — يوصّل\n- **Synonyme:** verbinden, ankoppeln\n- **Beispiel:** Er schloss das Gerät wieder an Wasser und Strom an.\n\n##### die Bedienungsanleitung — دليل الاستخدام\n- **Erklärung:** ein Heft, das erklärt, wie ein Gerät funktioniert\n- **Beispiel:** Seitdem liest sie zuerst die Bedienungsanleitung.\n\n##### das Teil — القطعة\n- **Synonyme:** das Element, das Bauteil\n- **Beispiel:** In der Maschine war ein kleines Teil kaputt.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein technisches Gerät nutzen | يستخدم جهازًا تقنيًا |\n| die Bedienungsanleitung lesen | يقرأ دليل الاستخدام |\n| ein Gerät anschalten | يشغّل جهازًا |\n| eine Maschine bedienen | يشغّل ماكينة |\n| ein Gerät mit dem Smartphone steuern | يتحكم في جهاز بالموبايل |\n| ein Gerät an Wasser und Strom anschließen | يوصّل جهازًا بالماء والكهرباء |\n| einen Knopf drehen | يلف مفتاحًا |\n| ein Programm einstellen | يضبط برنامجًا |\n| eine Taste drücken | يضغط زرًا |\n| ein Gerät reparieren lassen | يترك جهازًا يُصلَّح |\n| ein Gerät reklamieren | يقدّم شكوى على جهاز |\n| ein Gerät umtauschen | يستبدل جهازًا |\n| Garantie haben | عنده ضمان |\n| den Kassenzettel mithaben | يكون معه إيصال الشراء |\n| sein Geld zurückbekommen | يستعيد فلوسه |\n| mit etwas einverstanden sein | يكون موافقًا على شيء |\n| beim Kauf auf den Preis achten | يراعي السعر عند الشراء |\n| den Akku wechseln | يبدّل البطارية |\n| eine Auftragsnummer durchgeben | يعطي رقم الطلب |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| defekt | معطّل | ein defektes Gerät |\n| kaputt | بايظ | Die Maschine ist kaputt. |\n| neu | جديد | ein neues Programm |\n| alt | قديم | ein zwei Jahre altes Gerät |\n| praktisch | عملي | eine praktische Maschine |\n| laut | عالي الصوت | ein lautes Gerät |\n| leise | هادي | eine leise Waschmaschine |\n| günstig | رخيص / مناسب | ein günstiger Preis |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die neue Waschmaschine (مؤنث، Nominativ ← -e)\n- das kleine Teil (محايد، Nominativ ← -e)\n- den alten Kassenzettel (مذكر، Akkusativ ← -en)\n- mit dem defekten Gerät (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein neues Gerät (محايد، Nominativ ← -es)\n- eine leise Maschine (مؤنث، Nominativ ← -e)\n- einen kleinen Knopf (مذكر، Akkusativ ← -en)\n- in einer kleinen Werkstatt (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية، وبتظهر كتير مع الجمع.\n- defekte Geräte (جمع، Nominativ ← -e)\n- mit neuen Tasten (جمع، Dativ ← -en)\n- aus gutem Material (مذكر، Dativ ← -em)\n\n**4. المقارنة (Komparativ / Superlativ):**\n- laut ← lauter ← am lautesten\n- Die neue Maschine ist leiser als die alte. (الماكينة الجديدة أهدى من القديمة)\n- Dieses Gerät ist am praktischsten. (الجهاز ده هو الأكثر عملية)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Trennbare Verben\nأفعال زي *anschalten, einstellen, anschließen, vorschlagen, umtauschen* البادئة فيها بتنفصل في الجملة الرئيسية: الجزء المصرّف في المكان التاني، والبادئة في آخر الجملة.\n- Ich **schalte** die Maschine **an**. — بشغّل الماكينة.\n- Sie **stellt** ein neues Programm **ein**. — بتظبط برنامج جديد.\n- Er **schlägt** eine Reparatur **vor**. — بيقترح تصليح.\n**Hinweis:** في الجملة الثانوية الفعل بيرجع متصل: *..., bevor sie das Gerät anschaltet.*\n\n##### B. Untrennbare Verben\nأفعال زي *bedienen, verstehen, bekommen, reparieren, reklamieren* البادئة فيها مش بتنفصل أبدًا، والـ Partizip II منها بدون *ge-*.\n- Ich **bediene** das Gerät. — بشغّل الجهاز.\n- Sie **reklamiert** die Maschine. — بتقدّم شكوى على الماكينة.\n- Er hat das Gerät **repariert**. — هو صلّح الجهاز.\n**Hinweis:** قارن: *angeschaltet* (منفصل) مقابل *repariert* (غير منفصل).\n\n##### C. Das Verb „lassen“\n*lassen* معناها «يخلي حد يعمل حاجة»، والفعل التاني بيفضل في صيغة المصدر في آخر الجملة.\n- Ich **lasse** das Gerät **reparieren**. — بخلّي الجهاز يتصلح.\n- Sie **ließ** den Techniker **kommen**. — نادت على الفني (خلّته يجي).\n- Wir **lassen** die Maschine **umtauschen**. — بنخلّي الماكينة تتبدّل.\n**Hinweis:** *ließ* هي الماضي من *lassen*، وفي المصدر مع *zu* بنقول: *Ich habe vor, das Gerät reparieren zu lassen.*\n\n##### D. Infinitiv mit „zu“\nأفعال زي *vorschlagen, vorhaben, versuchen, vergessen* بتاخد في الآخر *zu* + المصدر.\n- Der Verkäufer schlägt vor, die Maschine **reparieren zu lassen**. — البايع بيقترح إن الماكينة تتصلح.\n- Ich versuche, die Anleitung **zu verstehen**. — بحاول أفهم التعليمات.\n- Sie hat vergessen, den Kassenzettel **mitzunehmen**. — نسيت تاخد إيصال الشراء.\n**Hinweis:** مع الأفعال المنفصلة *zu* بتدخل بين البادئة والفعل: *anzuschalten, einzustellen, mitzunehmen*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wie funktioniert dieses Gerät? | الجهاز ده بيشتغل إزاي؟ |\n| Ich kann das Gerät nicht anschalten. | مش قادر أشغّل الجهاز. |\n| Die Maschine ist kaputt. | الماكينة بايظة. |\n| Hast du die Bedienungsanleitung gelesen? | قريت دليل الاستخدام؟ |\n| Drücken Sie zuerst diese Taste. | اضغط الزر ده الأول. |\n| Ich möchte das Gerät reklamieren. | عايز أقدّم شكوى على الجهاز. |\n| Ich habe noch Garantie. | لسه عندي ضمان. |\n| Hier ist mein Kassenzettel. | ده إيصال الشراء بتاعي. |\n| Ich möchte das Gerät umtauschen. | عايز أستبدل الجهاز. |\n| Ich möchte mein Geld zurückbekommen. | عايز أستعيد فلوسي. |\n| Ich bin mit der Reparatur nicht einverstanden. | أنا مش موافق على التصليح. |\n| Ich lasse das Gerät reparieren. | بخلّي الجهاز يتصلح. |\n| Wann kann der Techniker kommen? | الفني يقدر يجي امتى؟ |\n| Ich gebe Ihnen die Auftragsnummer durch. | هديك رقم الطلب. |\n| Wie lang ist die Laufzeit des Akkus? | مدة تشغيل البطارية قد إيه؟ |\n| Beim Kauf sollte man auf den Preis achten. | وقت الشراء لازم الواحد يراعي السعر. |\n| Der Akku muss gewechselt werden. | البطارية لازم تتغير. |\n| Das Gerät wird an Wasser und Strom angeschlossen. | الجهاز بيتوصل بالماء والكهرباء. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Weber kauft eine neue Küche und bezahlt sie bar.\nB. Frau Weber hat ein Problem mit ihrer Waschmaschine und lässt es reparieren.\nC. Frau Weber verkauft ihre alten Geräte an einen Techniker.\nD. Frau Weber liest jeden Abend ein Buch über Technik.\n\n##### Aufgabe 2: Detailfragen\n- Was ist am Montag mit der Waschmaschine passiert?\n- Warum hatte Frau Weber noch Garantie?\n- Was hat der Verkäufer vorgeschlagen?\n- Wer kam zu Frau Weber nach Hause?\n- Was hat der Techniker gemacht?\n- Was macht Frau Weber seitdem, bevor sie ein Gerät anschaltet?\n\n##### Context Clues\n- **Trommel** – من السياق: الجزء اللي بيلف جوه الغسالة.\n- **Garantie** – من السياق: حق إن الشركة تصلّح أو تبدّل في مدة معينة.\n- **umtauschen** – من السياق: تاخد حاجة تانية بدل الحاجة اللي اشتريتها.\n- **Bedienungsanleitung** – من السياق: ورقة فيها خطوات تشغيل الجهاز."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Geräte in deiner Wohnung benutzt du jeden Tag?\n- Liest du die Bedienungsanleitung, bevor du ein Gerät benutzt?\n- Hast du schon einmal ein Gerät reklamiert? Was ist passiert?\n- Wer repariert bei dir zu Hause defekte Geräte?\n- Welches Gerät möchtest du gern kaufen, und warum?\n- Achtest du beim Kauf mehr auf den Preis oder auf das Design?\n- Welches Haushaltsgerät findest du am wichtigsten?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Gerät, das bei dir zu Hause kaputt gegangen ist. Was war das für ein Gerät? Was hast du zuerst versucht? Hast du es reparieren lassen oder umgetauscht? Wie ist die Geschichte ausgegangen? Benutze mindestens drei trennbare Verben und einmal *lassen*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن جهاز باظ في بيتك. كان إيه؟ جربت تعمل إيه الأول؟ سِبتُه يتصلح ولا استبدلته؟ الحكاية خلصت إزاي؟ استخدم على الأقل ثلاثة أفعال منفصلة (trennbare Verben) و*lassen* مرة.\n\n##### Hilfreiche Sätze\n- Bei mir zu Hause ist ... kaputt gegangen.\n- Zuerst habe ich versucht, es selbst zu reparieren.\n- Dann habe ich den Kassenzettel gesucht.\n- Ich habe das Gerät reparieren lassen.\n- Der Techniker ist am nächsten Tag gekommen.\n- Ich habe mein Geld zurückbekommen.\n- Seitdem lese ich immer zuerst die Anleitung."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „anschalten“?",
+          "options": [
+            "يطفي",
+            "يشغّل",
+            "يبدّل",
+            "يستبدل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يشغّل"
+        },
+        {
+          "questionDe": "Was bedeutet „die Garantie“?",
+          "options": [
+            "الضمان",
+            "الإيصال",
+            "الفني",
+            "القطعة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الضمان"
+        },
+        {
+          "questionDe": "Was bedeutet „umtauschen“?",
+          "options": [
+            "يصلّح",
+            "يستبدل",
+            "يضغط",
+            "يوصل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يستبدل"
+        },
+        {
+          "questionDe": "„Ich ___ das Gerät morgen reparieren.“",
+          "options": [
+            "lasse",
+            "lässt",
+            "lassen",
+            "lasst"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "lasse"
+        },
+        {
+          "questionDe": "„Sie stellt ein neues Programm ___.“",
+          "options": [
+            "an",
+            "auf",
+            "ein",
+            "zu"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ein"
+        },
+        {
+          "questionDe": "„Ich habe vergessen, den Kassenzettel ___.\"",
+          "options": [
+            "mitnehmen",
+            "mitzunehmen",
+            "mitgenommen",
+            "zu mitnehmen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "mitzunehmen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Bevor sie ein Gerät anschaltet, liest sie die Anleitung.",
+            "Bevor sie schaltet ein Gerät an, liest sie die Anleitung.",
+            "Bevor sie ein Gerät an anschaltet, liest sie die Anleitung.",
+            "Bevor liest sie die Anleitung, sie ein Gerät anschaltet."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Bevor sie ein Gerät anschaltet, liest sie die Anleitung."
+        },
+        {
+          "questionDe": "„Der Verkäufer schlägt vor, die Maschine reparieren ___ lassen.“",
+          "options": [
+            "zu",
+            "-",
+            "um",
+            "an"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "Welches Verb ist untrennbar?",
+          "options": [
+            "anschalten",
+            "einstellen",
+            "reklamieren",
+            "umtauschen"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "reklamieren"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich möchte mein Geld zurückbekommen.",
+            "Ich möchte zurückbekommen mein Geld.",
+            "Ich möchte mein Geld bekommen zurück.",
+            "Ich zurück möchte mein Geld bekommen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich möchte mein Geld zurückbekommen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "12",
+    "mainDe": "Technik, Produkte und Konsum",
+    "mainAr": "التكنولوجيا والمنتجات والاستهلاك",
+    "subId": "12-02",
+    "subDe": "Technik und Geräte",
+    "subAr": ""
+  }
+}

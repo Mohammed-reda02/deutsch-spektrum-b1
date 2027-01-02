@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-12-01",
+  "titleDe": "Erfindungen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-getrank-aus-leipzig",
+      "titleDe": "Ein Getränk aus Leipzig",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Wenn man morgens den Kühlschrank öffnet, denkt man selten darüber nach, wer all diese Geräte erfunden hat. In einer kleinen Werkstatt in Leipzig wurde vor drei Jahren ein Getränk entwickelt, das gegen Müdigkeit helfen soll. Zuerst wurden viele Experimente mit Kräutern durchgeführt und die Resultate genau dokumentiert. Heute wird das Getränk von einer kleinen Firma hergestellt und in Bioläden verkauft. Die Erfindung wird von Ärzten als nützlich bezeichnet, weil sie fast keine Nebenwirkungen hat. Bis heute wird an einer neuen Version gearbeitet, und die alte Vorschrift gilt weiterhin.",
+          "ar": "عندما يفتح الإنسان الثلاجة في الصباح، نادرًا ما يفكر في من اخترع كل هذه الأجهزة. في ورشة صغيرة في لايبزيغ طُوِّر مشروب قبل ثلاث سنوات، يُفترض أن يساعد ضد التعب. في البداية أُجريت تجارب كثيرة بالأعشاب، وسُجِّلت النتائج بدقة. اليوم يُنتَج المشروب من شركة صغيرة ويُباع في محلات الأغذية الطبيعية. الاختراع يوصفه الأطباء بأنه مفيد، لأنه لا يكاد يكون له آثار جانبية. وحتى اليوم يُعمل على نسخة جديدة، واللائحة القديمة ما زالت سارية."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Wenn man morgens den Kühlschrank öffnet, denkt man selten darüber nach, wer all diese Geräte erfunden hat.",
+          "translationAr": "عندما يفتح الإنسان الثلاجة في الصباح، نادرًا ما يفكر في من اخترع كل هذه الأجهزة.",
+          "keyItems": [
+            "لما تفتح التلاجة الصبح، عمرك ما بتسأل نفسك مين اخترع الأجهزة دي كلها.",
+            "wenn هنا معناها «لما / عندما» في حالة متكررة، والفعل في آخر الجملة الثانوية.",
+            "darüber nachdenken فعل ينفصل: denkt في المكان التاني وnach في الآخر.",
+            "wer ... erfunden hat جملة سؤال جوه الجملة، والفعل في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn man abends den Fernseher einschaltet, denkt man selten darüber nach, wer dieses Gerät erfunden hat.",
+              "ar": "لما تشغّل التلفزيون بالليل، نادرًا ما تفكر مين اخترع الجهاز ده.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn man täglich das Handy benutzt, denkt man selten darüber nach, wie es funktioniert.",
+              "ar": "لما تستخدم الموبايل كل يوم، نادرًا ما تفكر إزاي بيشتغل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "In einer kleinen Werkstatt in Leipzig wurde vor drei Jahren ein Getränk entwickelt, das gegen Müdigkeit helfen soll.",
+          "translationAr": "في ورشة صغيرة في لايبزيغ طُوِّر مشروب قبل ثلاث سنوات، يُفترض أن يساعد ضد التعب.",
+          "keyItems": [
+            "في ورشة صغيرة في لايبزيغ عملوا مشروب جديد من 3 سنين، والهدف إنه يساعد على التعب.",
+            "wurde ... entwickelt مبني للمجهول في الماضي: المهم الحدث مش الشخص.",
+            "vor drei Jahren معناها «من ثلاث سنين»، وvor دايمًا مع المدة اللي فاتت.",
+            "das ... soll جملة وصف بتقول الغرض، والفعل soll في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "In einer kleinen Küche in Tanta wurde vor zwei Jahren ein Kuchen erfunden, der gegen Müdigkeit helfen soll.",
+              "ar": "في مطبخ صغير في طنطا اتعمل كيك من سنتين، المفروض يساعد على التعب.",
+              "focus": ""
+            },
+            {
+              "de": "In einer alten Garage in Dresden wurde vor fünf Jahren ein Werkzeug entwickelt, das die Arbeit erleichtern soll.",
+              "ar": "في جراج قديم في دريسدن اتطوّرت عدة من 5 سنين، المفروض تسهّل الشغل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Zuerst wurden viele Experimente mit Kräutern durchgeführt und die Resultate genau dokumentiert.",
+          "translationAr": "في البداية أُجريت تجارب كثيرة بالأعشاب، وسُجِّلت النتائج بدقة.",
+          "keyItems": [
+            "في الأول عملوا تجارب كتير بالأعشاب، وكتبوا النتايج بالتفصيل.",
+            "wurden ... durchgeführt جمع في الماضي المجهول، لأن الفاعل Experimente جمع.",
+            "durchführen فعل منفصل، والبادئة durch بتبقى مع الفعل في المبني للمجهول.",
+            "genau dokumentiert: الفعل المساعد wurden بيخدم الجملتين، فمش بنكرره في التانية."
+          ],
+          "newExamples": [
+            {
+              "de": "Zuerst wurden viele Tests mit Wasser durchgeführt und die Ergebnisse genau dokumentiert.",
+              "ar": "في الأول عملوا اختبارات كتير بالمياه، وسجّلوا النتايج بالتفصيل.",
+              "focus": ""
+            },
+            {
+              "de": "Danach wurden mehrere Versuche mit Strom durchgeführt und die Zahlen sorgfältig dokumentiert.",
+              "ar": "بعدها عملوا تجارب كتير بالكهربا، وسجّلوا الأرقام بعناية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Heute wird das Getränk von einer kleinen Firma hergestellt und in Bioläden verkauft.",
+          "translationAr": "اليوم يُنتَج المشروب من شركة صغيرة ويُباع في محلات الأغذية الطبيعية.",
+          "keyItems": [
+            "النهارده شركة صغيرة هي اللي بتعمل المشروب، وبيتباع في محلات الأكل الطبيعي.",
+            "wird ... hergestellt مضارع مجهول، وherstellen فعل منفصل.",
+            "von einer kleinen Firma بيقول مين اللي بيعمل الحاجة، وبعد von بنستخدم الداتيف.",
+            "in Bioläden مكان بدون أداة، والاسم في الجمع اتغير شكله."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute wird das Brot von einer kleinen Bäckerei hergestellt und in Supermärkten verkauft.",
+              "ar": "النهارده خبز بيتعمل من مخبز صغير وبيتباع في السوبر ماركت.",
+              "focus": ""
+            },
+            {
+              "de": "Heute wird die Tasche von einer kleinen Werkstatt hergestellt und im Internet verkauft.",
+              "ar": "النهارده الشنطة بتتعمل في ورشة صغيرة وبتتباع على النت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Die Erfindung wird von Ärzten als nützlich bezeichnet, weil sie fast keine Nebenwirkungen hat.",
+          "translationAr": "الاختراع يوصفه الأطباء بأنه مفيد، لأنه لا يكاد يكون له آثار جانبية.",
+          "keyItems": [
+            "الأطباء بيقولوا إن الاختراع مفيد، لأنه تقريبًا ملهوش أعراض جانبية.",
+            "als nützlich bezeichnen يعني «يوصف بأنه مفيد»، والصفة بتيجي بعد als بدون تصريف.",
+            "weil بتقدّم السبب، والفعل hat في آخر الجملة.",
+            "fast keine يعني «تقريبًا ولا»، وfast بتخفف النفي."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Methode wird von Lehrern als sinnvoll bezeichnet, weil sie wenig Zeit kostet.",
+              "ar": "الطريقة بيوصفها المدرسين إنها مفيدة، لأنها بتاخد وقت قليل.",
+              "focus": ""
+            },
+            {
+              "de": "Das Gerät wird von Technikern als sicher bezeichnet, weil es fast keine Fehler macht.",
+              "ar": "الجهاز بيوصفه الفنيين إنه آمن، لأنه تقريبًا مبيعملش أخطاء.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Bis heute wird an einer neuen Version gearbeitet, und die alte Vorschrift gilt weiterhin.",
+          "translationAr": "وحتى اليوم يُعمل على نسخة جديدة، واللائحة القديمة ما زالت سارية.",
+          "keyItems": [
+            "لحد النهارده لسه بيشتغلوا على نسخة جديدة، والقاعدة القديمة لسه شغالة زي ما هي.",
+            "an etwas arbeiten يعني «يشتغل على حاجة»، وan هنا مش مكان.",
+            "wird ... gearbeitet مجهول بدون مفعول، لأن الفاعل مش مهم.",
+            "gilt فعل قوي معناه «ساري / مطبّق»، وweiterhin يعني «ما زال»."
+          ],
+          "newExamples": [
+            {
+              "de": "Bis heute wird an einem neuen Plan gearbeitet, und die alte Regel gilt weiterhin.",
+              "ar": "لحد النهارده لسه بيشتغلوا على خطة جديدة، والقاعدة القديمة لسه سارية.",
+              "focus": ""
+            },
+            {
+              "de": "Bis heute wird an einer besseren Lösung gearbeitet, und das alte Gesetz gilt weiterhin.",
+              "ar": "لحد النهارده لسه بيشتغلوا على حل أحسن، والقانون القديم لسه ساري.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### erfinden — يخترع\n- **Synonyme:** entwickeln, schaffen\n- **Beispiel:** Wer hat all diese Geräte erfunden?\n\n##### die Erfindung — الاختراع\n- **Erklärung:** etwas Neues, das vorher niemand hatte\n- **Beispiel:** Die Erfindung wird von Ärzten als nützlich bezeichnet.\n\n##### entwickeln — يطوّر\n- **Synonyme:** entwerfen, erarbeiten\n- **Beispiel:** In einer kleinen Werkstatt wurde ein Getränk entwickelt.\n\n##### die Werkstatt — الورشة\n- **Erklärung:** ein Raum, in dem man mit Werkzeug arbeitet und Dinge baut\n- **Beispiel:** Die Erfindung entstand in einer kleinen Werkstatt.\n\n##### das Experiment — التجربة\n- **Synonyme:** der Versuch, der Test\n- **Beispiel:** Zuerst wurden viele Experimente mit Kräutern durchgeführt.\n\n##### das Resultat — النتيجة\n- **Synonyme:** das Ergebnis\n- **Beispiel:** Die Resultate wurden genau dokumentiert.\n\n##### dokumentieren — يوثّق\n- **Synonyme:** festhalten, aufzeichnen\n- **Beispiel:** Alle Resultate wurden genau dokumentiert.\n\n##### herstellen — ينتج\n- **Synonyme:** produzieren, anfertigen\n- **Beispiel:** Das Getränk wird von einer kleinen Firma hergestellt.\n\n##### die Nebenwirkung — الأثر الجانبي\n- **Erklärung:** eine unerwünschte Wirkung eines Medikaments\n- **Beispiel:** Das Getränk hat fast keine Nebenwirkungen.\n\n##### nützlich — مفيد\n- **Synonyme:** hilfreich, brauchbar\n- **Beispiel:** Ärzte bezeichnen die Erfindung als nützlich.\n\n##### die Müdigkeit — التعب\n- **Synonyme:** die Erschöpfung, die Mattigkeit\n- **Beispiel:** Das Getränk soll gegen Müdigkeit helfen.\n\n##### weiterhin — ما زال\n- **Synonyme:** nach wie vor, immer noch\n- **Beispiel:** Bis heute wird weiterhin an einer neuen Version gearbeitet.\n\n##### der Bioladen — محل الأغذية العضوية\n- **Erklärung:** ein Geschäft, das Lebensmittel ohne Chemie verkauft\n- **Beispiel:** Das Getränk wird in Bioläden verkauft.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Spiel erfinden | يخترع لعبة |\n| von einer Firma stammen | يكون من إنتاج شركة |\n| ein Medikament entwickeln | يطوّر دواءً |\n| Nebenwirkungen haben | له آثار جانبية |\n| ein Getränk herstellen | ينتج مشروبًا |\n| Wirkungen untersuchen | يدرس التأثيرات |\n| Experimente weiterführen | يواصل التجارب |\n| Resultate präsentieren | يعرض النتائج |\n| Spiele verkaufen | يبيع ألعابًا |\n| Leben retten | ينقذ حياة |\n| den Zahlungsverkehr revolutionieren | يحدث ثورة في المدفوعات |\n| eine Erfindung nützlich finden | يجد الاختراع مفيدًا |\n| eine wichtige Rolle im Alltag spielen | يلعب دورًا مهمًا في الحياة اليومية |\n| Die Vorschrift gilt bis heute. | اللائحة سارية حتى اليوم. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | eine kleine Werkstatt / eine kleine Firma |\n| neu | جديد | eine neue Version |\n| alt | قديم | die alte Vorschrift |\n| nützlich | مفيد | eine nützliche Erfindung |\n| wichtig | مهم | eine wichtige Rolle |\n| selten | نادر | man denkt selten daran |\n| genau | دقيق | die Resultate genau dokumentieren |\n| fast | تقريبًا (للدرجة) | fast keine Nebenwirkungen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في كل الحالات الأخرى.\n- die neue Version (مؤنث، Nominativ ← -e)\n- das kleine Gerät (محايد، Nominativ ← -e)\n- in der kleinen Werkstatt (مؤنث، Dativ ← -en)\n- die alte Vorschrift (مؤنث، Akkusativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein neues Getränk (محايد، Nominativ ← -es)\n- eine kleine Firma (مؤنث، Nominativ ← -e)\n- einen wichtigen Test (مذكر، Akkusativ ← -en)\n- in einer kleinen Werkstatt (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد النهاية القوية، وده شائع مع الجمع.\n- viele nützliche Erfindungen (جمع، Akkusativ ← -e)\n- aus besonderen Kräutern (جمع، Dativ ← -en)\n- mit neuen Geräten (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ / Superlativ):** الصفة القصيرة بتاخد *-er* و*-sten*.\n- nützlich ← nützlicher ← am nützlichsten\n- Die neue Version ist nützlicher als die alte. (النسخة الجديدة أنفع من القديمة)\n- Diese Erfindung ist am wichtigsten. (الاختراع ده هو الأهم)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens (werden + Partizip II)\nفي المبني للمجهول المهم هو الحدث، مش اللي بيعمله. بناخد *werden* مصرّف + Partizip II في آخر الجملة.\n- Das Getränk **wird** von einer kleinen Firma **hergestellt**. — المشروب بيتعمل في شركة صغيرة.\n- Die Resultate **werden** jede Woche **dokumentiert**. — النتايج بتتسجل كل أسبوع.\n- An einer neuen Version **wird** noch **gearbeitet**. — لسه بيشتغلوا على نسخة جديدة.\n**Hinweis:** لو الفاعل جمع، *werden* بتبقى *werden*، ولو مفرد *wird*.\n\n##### B. Passiv Präteritum (wurde + Partizip II)\nلما نحكي عن حاجة حصلت في الماضي، بنستخدم *wurde / wurden*.\n- Das Getränk **wurde** vor drei Jahren **entwickelt**. — المشروب اتطوّر من 3 سنين.\n- Viele Experimente **wurden** mit Kräutern **durchgeführt**. — تجارب كتير اتعملت بالأعشاب.\n- Die Erfindung **wurde** schnell **bekannt**. — الاختراع بقى معروف بسرعة.\n**Hinweis:** *wurde* للمفرد، *wurden* للجمع.\n\n##### C. Das Agens mit „von“\nلو عايزين نقول مين اللي عمل الحاجة، بنستخدم *von* + الداتيف.\n- Das Getränk wird **von einer kleinen Firma** hergestellt. — المشروب بتعمله شركة صغيرة.\n- Die Erfindung wird **von Ärzten** als nützlich bezeichnet. — الأطباء بيوصفوا الاختراع إنه مفيد.\n- Das Brot wird **von meinem Nachbarn** gebacken. — الخبز بيخبزه جاري.\n**Hinweis:** *von* هنا بتجاوب على سؤال *von wem?*، ومش كل جملة مجهولة محتاجة *von*.\n\n##### D. Passiv im Nebensatz\nفي الجملة الثانوية الفعل المصرّف بيروح الآخر، والـ Partizip II بيقف قبله.\n- ..., weil das Getränk **von einer kleinen Firma hergestellt wird**. — ... لأن المشروب بيتعمل في شركة صغيرة.\n- ..., weil die Resultate **genau dokumentiert wurden**. — ... لأن النتايج اتسجلت بدقة.\n- Ich weiß, dass an einer neuen Version **gearbeitet wird**. — أنا عارف إنهم بيشتغلوا على نسخة جديدة.\n**Hinweis:** الترتيب في الآخر: Partizip II ثم *werden*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wer hat das erfunden? | مين اللي اخترع ده؟ |\n| Das wurde vor drei Jahren entwickelt. | ده اتطوّر من ثلاث سنين. |\n| Woher stammt dieses Produkt? | المنتج ده من إنتاج مين؟ |\n| Es stammt von einer kleinen Firma. | هو من إنتاج شركة صغيرة. |\n| Das Medikament hat keine Nebenwirkungen. | الدواء ملهوش آثار جانبية. |\n| Die Wirkung wurde genau untersucht. | التأثير اتفحص بدقة. |\n| Wir führen die Experimente weiter. | إحنا بنكمل التجارب. |\n| Die Resultate werden nächste Woche präsentiert. | النتايج هتتعرض الأسبوع الجاي. |\n| Diese Erfindung finde ich sehr nützlich. | الاختراع ده أنا شايفه مفيد جدًا. |\n| Technik spielt im Alltag eine wichtige Rolle. | التكنولوجيا بتلعب دور مهم في الحياة اليومية. |\n| Die Vorschrift gilt bis heute. | اللائحة سارية لحد اليوم. |\n| Das hat den Zahlungsverkehr revolutioniert. | ده عمل ثورة في المدفوعات. |\n| Diese Erfindung hat vielen Menschen das Leben gerettet. | الاختراع ده أنقذ حياة ناس كتير. |\n| Das ist eine typische Erfindung aus Deutschland. | ده اختراع ألماني معروف. |\n| An einer neuen Version wird noch gearbeitet. | لسه بيشتغلوا على نسخة جديدة. |\n| Die Idee wurde von einer Studentin entwickelt. | الفكرة طوّرتها طالبة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Leipziger Student kauft jeden Morgen ein neues Getränk im Bioladen.\nB. Ein neues Getränk wurde entwickelt, geprüft und wird heute verkauft.\nC. Ein Arzt erklärt, warum Kräuter im Alltag gefährlich sind.\nD. Eine Firma in Leipzig schließt ihre Werkstatt nach drei Jahren.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo wurde das Getränk entwickelt?\n- Wogegen soll das Getränk helfen?\n- Womit wurden die Experimente durchgeführt?\n- Wer stellt das Getränk heute her, und wo wird es verkauft?\n- Warum bezeichnen Ärzte die Erfindung als nützlich?\n- Woran wird bis heute gearbeitet?\n\n##### Context Clues\n- **entwickelt** – من السياق: فعل بيتكلم عن صناعة حاجة جديدة خطوة بخطوة.\n- **Nebenwirkungen** – من السياق: حاجة وحشة بتحصل مع الدوا، و*fast keine* معناها إنها قليلة.\n- **Vorschrift** – من السياق: كلام مكتوب لازم الناس تلتزم بيه.\n- **gilt** – من السياق: معناها إن الحاجة لسه شغالة وسارية، مش اتلغت."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Erfindung findest du am wichtigsten, und warum?\n- Welche Geräte in deiner Küche benutzt du jeden Tag?\n- Hast du schon einmal etwas selbst gebaut oder repariert?\n- Glaubst du, dass Erfindungen den Alltag leichter machen?\n- Welche Erfindung aus deinem Land ist dir bekannt?\n- Würdest du gern selbst etwas erfinden? Was wäre das?\n- Wie wichtig ist Technik für dich persönlich?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer Erfindung, die dein Leben verändert hat. Was ist das? Wann hast du sie zum ersten Mal benutzt? Wie war dein Leben vorher? Wer hat sie erfunden? Sprich in ganzen Sätzen, benutze das Passiv mindestens zweimal und einen Nebensatz mit *weil*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن اختراع غيّر حياتك. إيه هو؟ امتى استخدمته أول مرة؟ كانت حياتك إزاي قبله؟ مين اخترعه؟ اتكلم بجمل كاملة، واستخدم المبني للمجهول (Passiv) مرتين على الأقل، وجملة ثانوية بـ *weil*.\n\n##### Hilfreiche Sätze\n- Für mich ist ... die wichtigste Erfindung.\n- Diese Erfindung wurde im Jahr ... erfunden.\n- Ich benutze sie jeden Tag, weil ...\n- Vorher musste ich alles allein machen.\n- Sie hilft mir besonders bei ...\n- Ohne dieses Gerät wäre mein Alltag schwieriger.\n- Ich glaube, dass Erfindungen ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „erfinden“?",
+          "options": [
+            "يبيع",
+            "يخترع",
+            "يفحص",
+            "يوثّق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يخترع"
+        },
+        {
+          "questionDe": "Was bedeutet „die Nebenwirkung“?",
+          "options": [
+            "الأثر الجانبي",
+            "النتيجة",
+            "الورشة",
+            "النسخة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الأثر الجانبي"
+        },
+        {
+          "questionDe": "Was bedeutet „herstellen“?",
+          "options": [
+            "يطوّر",
+            "ينتج / يصنع",
+            "يسري",
+            "يعرض"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ينتج / يصنع"
+        },
+        {
+          "questionDe": "„Das Getränk ___ von einer kleinen Firma hergestellt.“",
+          "options": [
+            "wird",
+            "werden",
+            "wurde nicht",
+            "ist"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wird"
+        },
+        {
+          "questionDe": "„Viele Experimente ___ mit Kräutern durchgeführt.“",
+          "options": [
+            "wurde",
+            "wurden",
+            "wird",
+            "werden wurde"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wurden"
+        },
+        {
+          "questionDe": "„Die Erfindung wird ___ Ärzten als nützlich bezeichnet.“",
+          "options": [
+            "bei",
+            "mit",
+            "von",
+            "aus"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "von"
+        },
+        {
+          "questionDe": "Welcher Satz steht im Passiv?",
+          "options": [
+            "Die Firma stellt das Getränk her.",
+            "Das Getränk wird von einer Firma hergestellt.",
+            "Die Firma hat das Getränk hergestellt.",
+            "Die Firma wird das Getränk herstellen."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Das Getränk wird von einer Firma hergestellt."
+        },
+        {
+          "questionDe": "„Bis heute wird an einer neuen Version ___.“",
+          "options": [
+            "gearbeitet",
+            "arbeiten",
+            "arbeitet",
+            "gearbeitet wird"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "gearbeitet"
+        },
+        {
+          "questionDe": "„Er denkt selten ___ nach.“",
+          "options": [
+            "über",
+            "an",
+            "darüber",
+            "dafür"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "darüber"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Weil das Getränk keine Nebenwirkungen hat, bezeichnen Ärzte es als nützlich.",
+            "Weil das Getränk hat keine Nebenwirkungen, bezeichnen Ärzte es als nützlich.",
+            "Weil keine Nebenwirkungen das Getränk hat, Ärzte bezeichnen es als nützlich.",
+            "Weil das Getränk keine Nebenwirkungen, hat bezeichnen Ärzte es als nützlich."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Weil das Getränk keine Nebenwirkungen hat, bezeichnen Ärzte es als nützlich."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "12",
+    "mainDe": "Technik, Produkte und Konsum",
+    "mainAr": "التكنولوجيا والمنتجات والاستهلاك",
+    "subId": "12-01",
+    "subDe": "Erfindungen",
+    "subAr": ""
+  }
+}

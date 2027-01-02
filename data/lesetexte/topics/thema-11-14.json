@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-14",
+  "titleDe": "Vorschläge und Reaktionen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-vorschlag-nach-dem-anderen",
+      "titleDe": "Ein Vorschlag nach dem anderen",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Montag sitzen fünf Kollegen im Büro in Nürnberg und überlegen, was sie am Freitag zusammen machen könnten. Sara schlägt vor, dass sie zuerst in ein Museum gehen und danach etwas essen. Tobias hält davon nicht viel und meint, es wäre besser, wenn sie draußen etwas unternehmen würden. „Was hältst du davon, wenn wir eine Bootsfahrt auf dem Fluss machen?“, fragt Ayla und zeigt auf ihr Handy. Herr Bauer, der schon lange im Team arbeitet, fragt, ob jemand weiß, wie das Wetter am Freitag wird. Am Ende einigen sich alle auf einen Spaziergang am Fluss und ein Abendessen in einem kleinen Restaurant.",
+          "ar": "يوم الاثنين يجلس خمسة زملاء في المكتب في نورنبرغ ويفكرون فيما يمكن أن يفعلوه معًا يوم الجمعة. تقترح سارة أن يذهبوا أولًا إلى متحف ثم يأكلوا شيئًا. توبياس لا يحب الفكرة كثيرًا ويرى أنه سيكون أفضل لو فعلوا شيئًا في الخارج. تسأل أيلا: «ما رأيك لو قمنا برحلة بالقارب على النهر؟» وتشير إلى هاتفها. والسيد باور، الذي يعمل في الفريق منذ وقت طويل، يسأل إن كان أحد يعرف كيف سيكون الطقس يوم الجمعة. وفي النهاية يتفق الجميع على نزهة على النهر وعشاء في مطعم صغير."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Montag sitzen fünf Kollegen im Büro in Nürnberg und überlegen, was sie am Freitag zusammen machen könnten.",
+          "translationAr": "يوم الاثنين يجلس خمسة زملاء في المكتب في نورنبرغ ويفكرون فيما يمكن أن يفعلوه معًا يوم الجمعة.",
+          "keyItems": [
+            "يوم الاتنين خمسة زمايل قاعدين في المكتب في نورنبرغ وبيفكروا يعملوا إيه مع بعض يوم الجمعة.",
+            "überlegen = يفكر ويخطط، والفعل بعدها في جملة ثانوية.",
+            "was ... machen könnten جملة سؤال غير مباشر، وwas في الأول وkönnten في الآخر.",
+            "könnten صيغة Konjunktiv II: «ممكن يعملوا إيه»، فيها اقتراح مش قرار."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Dienstag sitzen drei Studenten in der Küche und überlegen, was sie am Wochenende zusammen kochen könnten.",
+              "ar": "يوم التلات تلات طلبة قاعدين في المطبخ وبيفكروا يطبخوا إيه مع بعض في الويك إند.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend sitzen die Nachbarn im Hof und überlegen, was sie im Sommer zusammen machen könnten.",
+              "ar": "بالليل الجيران قاعدين في الفناء وبيفكروا يعملوا إيه مع بعض في الصيف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sara schlägt vor, dass sie zuerst in ein Museum gehen und danach etwas essen.",
+          "translationAr": "تقترح سارة أن يذهبوا أولًا إلى متحف ثم يأكلوا شيئًا.",
+          "keyItems": [
+            "سارة اقترحت إنهم يروحوا الأول متحف وبعد كده ياكلوا حاجة.",
+            "vorschlagen فعل منفصل: schlägt ... vor، وبعده جملة dass.",
+            "zuerst ... danach بيرتبوا الخطوات: الأول وبعدين.",
+            "in ein Museum: in + Akkusativ لأن فيه حركة (Wohin?)."
+          ],
+          "newExamples": [
+            {
+              "de": "Karim schlägt vor, dass sie zuerst ins Kino gehen und danach ein Eis essen.",
+              "ar": "كريم اقترح إنهم يروحوا الأول السينما وبعد كده ياكلوا آيس كريم.",
+              "focus": ""
+            },
+            {
+              "de": "Mona schlägt vor, dass sie zuerst den Markt besuchen und danach im Café sitzen.",
+              "ar": "منى اقترحت إنهم يزوروا الأول السوق وبعد كده يقعدوا في القهوة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Tobias hält davon nicht viel und meint, es wäre besser, wenn sie draußen etwas unternehmen würden.",
+          "translationAr": "توبياس لا يحب الفكرة كثيرًا ويرى أنه سيكون أفضل لو فعلوا شيئًا في الخارج.",
+          "keyItems": [
+            "توبياس مش مقتنع بالفكرة أوي وشايف إن الأحسن لو عملوا حاجة بره.",
+            "von etwas viel halten = يقتنع بحاجة / يعجب بيه. النفي بـnicht viel.",
+            "davon بترجع على الاقتراح اللي اتقال قبلها.",
+            "es wäre besser, wenn ... اقتراح مؤدب: «هيكون أحسن لو»."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Vater hält davon nicht viel und meint, es wäre besser, wenn sie zu Hause bleiben würden.",
+              "ar": "الأب مش مقتنع بالفكرة وشايف إن الأحسن لو فضلوا في البيت.",
+              "focus": ""
+            },
+            {
+              "de": "Sie hält davon nicht viel und meint, es wäre besser, wenn sie mit dem Zug fahren würden.",
+              "ar": "هي مش مقتنعة بالفكرة وشايفة إن الأحسن لو راحوا بالقطر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "„Was hältst du davon, wenn wir eine Bootsfahrt auf dem Fluss machen?“, fragt Ayla und zeigt auf ihr Handy.",
+          "translationAr": "تسأل أيلا: «ما رأيك لو قمنا برحلة بالقارب على النهر؟» وتشير إلى هاتفها.",
+          "keyItems": [
+            "أيلا سألت: «إيه رأيك لو عملنا رحلة بالمركب في النهر؟» وبتورينا الموبايل بتاعها.",
+            "Was hältst du davon, wenn ...? أشهر طريقة لعرض اقتراح.",
+            "auf dem Fluss: auf + Dativ لأن الحالة ثابتة (فوق سطح النهر).",
+            "zeigen auf + Akkusativ = يشير إلى."
+          ],
+          "newExamples": [
+            {
+              "de": "„Was hältst du davon, wenn wir eine Busfahrt in die Berge machen?“, fragt Omar und zeigt auf die Karte.",
+              "ar": "«إيه رأيك لو عملنا رحلة باص للجبال؟» سأل عمر وهو بيشير للخريطة.",
+              "focus": ""
+            },
+            {
+              "de": "„Was hältst du davon, wenn wir heute Abend kochen?“, fragt Lea und zeigt auf den Kühlschrank.",
+              "ar": "«إيه رأيك لو طبخنا الليلة دي؟» سألت ليا وهي بتشير للتلاجة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Herr Bauer, der schon lange im Team arbeitet, fragt, ob jemand weiß, wie das Wetter am Freitag wird.",
+          "translationAr": "والسيد باور، الذي يعمل في الفريق منذ وقت طويل، يسأل إن كان أحد يعرف كيف سيكون الطقس يوم الجمعة.",
+          "keyItems": [
+            "السيد باور، اللي شغال في الفريق من زمان، سأل إذا كان حد عارف الجو هيكون إزاي يوم الجمعة.",
+            "fragt, ob ... = يسأل إذا، وob بتحول السؤال المباشر لسؤال غير مباشر.",
+            "der schon lange im Team arbeitet جملة وصفية جوه الجملة، والفعل في آخرها.",
+            "wie das Wetter wird جملة تانية جوه الجملة، والفعل في الآخر برضه."
+          ],
+          "newExamples": [
+            {
+              "de": "Frau Weber, die schon lange in der Firma arbeitet, fragt, ob jemand weiß, wie das Ergebnis am Montag wird.",
+              "ar": "السيدة فيبر، اللي شغالة في الشركة من زمان، سألت إذا كان حد عارف النتيجة هتكون إزاي يوم الاتنين.",
+              "focus": ""
+            },
+            {
+              "de": "Der Nachbar, der schon lange in der Straße wohnt, fragt, ob jemand weiß, wann der Bus kommt.",
+              "ar": "الجار، اللي ساكن في الشارع من زمان، سأل إذا كان حد عارف الباص بييجي إمتى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende einigen sich alle auf einen Spaziergang am Fluss und ein Abendessen in einem kleinen Restaurant.",
+          "translationAr": "وفي النهاية يتفق الجميع على نزهة على النهر وعشاء في مطعم صغير.",
+          "keyItems": [
+            "في الآخر الكل اتفقوا على نزهة على النهر وعشاء في مطعم صغير.",
+            "sich einigen auf + Akkusativ = يتفق على حاجة.",
+            "am Fluss = على النهر، وam اختصار an + dem.",
+            "in einem kleinen Restaurant: in + Dativ للمكان الثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende einigen sich alle auf einen Ausflug in die Berge und ein Mittagessen in einem kleinen Dorf.",
+              "ar": "في الآخر الكل اتفقوا على رحلة للجبال وغدا في قرية صغيرة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende einigen sich die Freunde auf ein Konzert am Samstag und ein Frühstück am Sonntag.",
+              "ar": "في الآخر الأصحاب اتفقوا على حفلة يوم السبت وفطار يوم الأحد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### vorschlagen — يقترح\n- **Synonyme:** anregen, empfehlen\n- **Beispiel:** Sara schlägt vor, zuerst ins Museum zu gehen.\n\n##### der Vorschlag — الاقتراح\n- **Synonyme:** die Idee, die Anregung\n- **Beispiel:** Ein Vorschlag nach dem anderen.\n\n##### überlegen — يفكر ويتدبر\n- **Synonyme:** nachdenken, sich Gedanken machen\n- **Beispiel:** Fünf Kollegen überlegen, was sie am Freitag machen könnten.\n\n##### unternehmen — يقوم بنشاط\n- **Erklärung:** etwas gemeinsam machen, meistens außerhalb der Wohnung\n- **Beispiel:** Sie könnten draußen etwas unternehmen.\n\n##### halten von — يقتنع بـ\n- **Erklärung:** eine Meinung über etwas haben\n- **Beispiel:** Tobias hält davon nicht viel.\n\n##### die Bootsfahrt — رحلة بالقارب\n- **Erklärung:** eine Fahrt mit einem kleinen Schiff auf dem Wasser\n- **Beispiel:** Was hältst du von einer Bootsfahrt auf dem Fluss?\n\n##### sich einigen auf — يتفق على\n- **Synonyme:** sich verständigen auf, sich verabreden auf\n- **Beispiel:** Am Ende einigen sich alle auf einen Spaziergang.\n\n##### der Spaziergang — النزهة\n- **Synonyme:** der Rundgang, der Ausflug zu Fuß\n- **Beispiel:** Sie machen einen Spaziergang am Fluss.\n\n##### das Abendessen — العشاء\n- **Erklärung:** die Mahlzeit am Abend\n- **Beispiel:** Danach gibt es ein Abendessen in einem kleinen Restaurant.\n\n##### gemeinsam — معًا\n- **Synonyme:** zusammen, miteinander\n- **Beispiel:** Was könnten sie am Freitag gemeinsam machen?\n\n##### besichtigen — يتفقد / يزور\n- **Synonyme:** anschauen, besuchen\n- **Beispiel:** Sie wollen ein Museum besichtigen.\n\n##### draußen — في الخارج\n- **Synonyme:** im Freien, außerhalb\n- **Beispiel:** Tobias meint, sie sollten draußen etwas unternehmen.\n\n##### die Reaktion — رد الفعل\n- **Synonyme:** die Antwort, die Rückmeldung\n- **Beispiel:** Tobias' Reaktion auf Saras Vorschlag war ablehnend.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Vorschlag machen | يقدم اقتراحًا |\n| Ich schlage vor, dass ... | أقترح أن ... |\n| Den Vorschlag finde ich gut. | الاقتراح ده عاجبني. |\n| Den Vorschlag finde ich nicht so gut. | الاقتراح ده مش عاجبني أوي. |\n| Wir könnten vielleicht auch ... | ممكن كمان نـ ... |\n| Das ist eine gute Idee. | دي فكرة حلوة. |\n| Das ist keine gute Idee. | دي مش فكرة حلوة. |\n| Was hältst du davon, wenn ...? | إيه رأيك لو ...؟ |\n| Das finde ich prima. | ده عاجبني جدًا. |\n| Das finde ich nicht so toll. | ده مش عاجبني أوي. |\n| Wäre es nicht besser, wenn ...? | مش هيكون أحسن لو ...؟ |\n| Das wäre wirklich besser. | ده هيكون أحسن فعلًا. |\n| etwas besichtigen | يتفقد مكانًا / يزوره |\n| sich auf etwas einigen | يتفق على شيء |\n| einen Ausflug machen | يعمل رحلة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| prima | ممتاز | Das finde ich prima. |\n| toll | رائع | Das finde ich nicht so toll. |\n| gut | جيد | eine gute Idee |\n| klein | صغير | in einem kleinen Restaurant |\n| lang | طويل | schon lange im Team |\n| besser | أفضل | es wäre besser |\n| gemeinsam | مشترك | gemeinsam etwas machen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات والجمع.\n- der gute Vorschlag (مذكر، Nominativ ← -e)\n- die kleine Idee (مؤنث، Nominativ ← -e)\n- den kleinen Ausflug (مذكر، Akkusativ ← -en)\n- in dem kleinen Restaurant (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein guter Vorschlag (مذكر، Nominativ ← -er)\n- eine tolle Idee (مؤنث، Nominativ ← -e)\n- ein kleines Restaurant (محايد، Nominativ ← -es)\n- einen langen Spaziergang (مذكر، Akkusativ ← -en)\n- mit einer guten Idee (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد النهاية القوية.\n- gute Ideen (جمع، Nominativ ← -e)\n- tolle Vorschläge (جمع، Akkusativ ← -e)\n- mit kleinen Schritten (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** *besser* و*am besten* من *gut*، و*lieber* و*am liebsten* من *gern*.\n- gut ← besser ← am besten\n- gern ← lieber ← am liebsten\n- Es wäre besser, wenn wir früher anfangen würden. (هيكون أحسن لو بدأنا بدري)\n- Am liebsten würde ich am Freitag ins Museum gehen. (أكتر حاجة بحبها إني أروح المتحف يوم الجمعة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Ich schlage vor, dass ...\nبعد أفعال الاقتراح (*vorschlagen, empfehlen, vorschlagen können*) بنستخدم جملة *dass*، والفعل في آخرها.\n- Ich schlage vor, dass wir ins Museum gehen. — أقترح إننا نروح المتحف.\n- Ich schlage vor, dass wir zuerst essen und danach spazieren gehen. — أقترح إننا ناكل الأول وبعدين نتمشى.\n- Sara schlägt vor, dass alle um sieben Uhr kommen. — سارة بتقترح إن الكل ييجي الساعة سبعة.\n**Hinweis:** ممكن كمان المصدر مع *zu*: *Ich schlage vor, ins Museum zu gehen.*\n\n##### B. Was hältst du davon, wenn ...?\nده الشكل الأشهر لعرض اقتراح بسؤال، وبعد *wenn* الفعل بيروح لآخر الجملة.\n- Was hältst du davon, wenn wir eine Bootsfahrt machen? — إيه رأيك لو عملنا رحلة بالمركب؟\n- Was hältst du davon, wenn wir am Freitag zusammen kochen? — إيه رأيك لو طبخنا مع بعض يوم الجمعة؟\n- Wäre es nicht besser, wenn wir früher anfangen würden? — مش هيكون أحسن لو بدأنا بدري؟\n**Hinweis:** الرد بيبقى: *Das finde ich prima.* / *Das finde ich nicht so toll.*\n\n##### C. Indirekte Fragen mit „ob\"\nلما ننقل سؤال قراره «آه أو لأ»، بنستخدم *ob* بدل السؤال المباشر.\n- Kommt er mit? ← Ich frage, ob er mitkommt. — بسأل إذا كان هييجي معانا.\n- Weiß jemand, wie das Wetter wird? ← Herr Bauer fragt, ob jemand weiß, wie das Wetter wird.\n- Haben wir genug Zeit? ← Sie fragt, ob wir genug Zeit haben.\n**Hinweis:** في السؤال غير المباشر مفيش علامة سؤال، والفعل المصرّف في آخر الجملة.\n\n##### D. Auf Vorschläge reagieren\nالرد بيبقى بتقييم واضح: موافق، موافق بشروط، أو رافض بلطف.\n- Das ist eine gute Idee. — دي فكرة حلوة.\n- Das ist keine gute Idee. — دي مش فكرة حلوة.\n- Das finde ich prima. — ده عاجبني جدًا.\n- Das finde ich nicht so toll. — ده مش عاجبني أوي.\n- Das wäre wirklich besser. — ده هيكون أحسن فعلًا.\n- Einverstanden, aber nur wenn es nicht regnet. — موافق، بس بشرط ما تمطرش.\n**Hinweis:** عشان ترفض بأدب، ابدأ بحاجة إيجابية: *Die Idee ist gut, aber ...*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich schlage vor, dass wir in ein Museum gehen. | أقترح أن نذهب إلى متحف. |\n| Den Vorschlag finde ich gut. | الاقتراح ده عاجبني. |\n| Den Vorschlag finde ich nicht so gut. | الاقتراح ده مش عاجبني أوي. |\n| Wir könnten vielleicht auch eine Busfahrt machen. | ممكن كمان نعمل رحلة بالباص. |\n| Das ist eine gute Idee. | دي فكرة حلوة. |\n| Das ist keine gute Idee. | دي مش فكرة حلوة. |\n| Was hältst du davon, wenn wir das Rathaus besichtigen? | إيه رأيك لو زرنا مبنى البلدية؟ |\n| Das finde ich prima. | ده عاجبني جدًا. |\n| Das finde ich nicht so toll. | ده مش عاجبني أوي. |\n| Wäre es nicht besser, wenn wir in ein Musical gehen würden? | مش هيكون أحسن لو رحنا مسرحية موسيقية؟ |\n| Das wäre wirklich besser. | ده هيكون أحسن فعلًا. |\n| Das wäre nicht besser. | ده مش هيكون أحسن. |\n| Ich bin einverstanden. | أنا موافق. |\n| Ich bin damit nicht einverstanden. | أنا مش موافق على كده. |\n| Was ist deine Meinung dazu? | إيه رأيك في ده؟ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Fünf Kollegen machen viele Vorschläge für den Freitag und einigen sich am Ende.\nB. Fünf Kollegen streiten so stark, dass sie den Freitag absagen.\nC. Ein Chef verbietet seinem Team, am Freitag etwas zusammen zu machen.\nD. Fünf Kollegen fahren am Freitag zusammen in den Urlaub.\n\n##### Aufgabe 2: Detailfragen\n- Was überlegen die Kollegen am Montag im Büro?\n- Was schlägt Sara vor?\n- Warum ist Tobias mit Saras Vorschlag nicht zufrieden, und was meint er?\n- Was schlägt Ayla vor, und was macht sie dabei?\n- Was fragt Herr Bauer?\n- Worauf einigen sich am Ende alle?\n\n##### Context Clues\n- **schlägt vor** – من السياق: بعدها بيتقال اقتراح، يعني «يقترح».\n- **hält davon nicht viel** – من السياق: بعدها قال إن الأحسن حاجة تانية، يعني مش مقتنع.\n- **unternehmen** – من السياق: مرتبطة بنشاط بره البيت، يعني يعملوا حاجة.\n- **einigen sich** – من السياق: آخر النص، لما كلهم وافقوا على حاجة واحدة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wer macht in deiner Familie oder in deinem Freundeskreis meistens die Vorschläge?\n- Wann hast du zum letzten Mal einen guten Vorschlag gemacht?\n- Wie reagierst du, wenn du eine Idee nicht gut findest?\n- Planst du gern im Voraus, oder entscheidest du spontan?\n- Was machst du am liebsten am Wochenende mit Freunden?\n- Findest du es besser, drinnen oder draußen etwas zu unternehmen?\n- Was sagst du, wenn du mit einem Plan gar nicht einverstanden bist?\n\n##### Sprechaufgabe\n**Deutsch:** Du planst mit einem Freund oder einer Freundin einen freien Tag. Mach mindestens drei Vorschläge und reagiere auf zwei Vorschläge deines Partners. Benutze dabei *Ich schlage vor, dass ...*, *Was hältst du davon, wenn ...?* und mindestens zwei Reaktionen wie *Das finde ich prima* oder *Das finde ich nicht so toll*. Sprich 1–2 Minuten.\n\n**بالعربية:** إنت بتخطط مع صاحبك ليوم فاضي. اعمل تلات اقتراحات على الأقل، وردّ على اقتراحين من صاحبك. استخدم *Ich schlage vor, dass ...* و*Was hältst du davon, wenn ...?* وعلى الأقل ردين زي *Das finde ich prima* أو *Das finde ich nicht so toll*. اتكلم دقيقة إلى دقيقتين.\n\n##### Hilfreiche Sätze\n- Ich schlage vor, dass wir zuerst ... und danach ...\n- Was hältst du davon, wenn wir ...?\n- Wir könnten vielleicht auch ...\n- Das ist eine gute Idee.\n- Das finde ich nicht so toll, weil ...\n- Wäre es nicht besser, wenn wir ...?\n- Einverstanden, dann machen wir das so."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Vorschlag“?",
+          "options": [
+            "الاقتراح",
+            "الرفض",
+            "السؤال",
+            "النتيجة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الاقتراح"
+        },
+        {
+          "questionDe": "Was bedeutet „überlegen“?",
+          "options": [
+            "يقترح",
+            "يفكر / يخطط",
+            "يرفض",
+            "يتفق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يفكر / يخطط"
+        },
+        {
+          "questionDe": "Was bedeutet „sich einigen“?",
+          "options": [
+            "يتفق",
+            "يتشاجر",
+            "ينسى",
+            "يبدأ"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يتفق"
+        },
+        {
+          "questionDe": "„Ich schlage vor, ___ wir ins Museum gehen.“",
+          "options": [
+            "ob",
+            "wenn",
+            "dass",
+            "weil"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "dass"
+        },
+        {
+          "questionDe": "„Was hältst du davon, ___ wir eine Bootsfahrt machen?“",
+          "options": [
+            "dass",
+            "wenn",
+            "ob",
+            "damit"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wenn"
+        },
+        {
+          "questionDe": "„Herr Bauer fragt, ___ jemand weiß, wie das Wetter wird.“",
+          "options": [
+            "dass",
+            "wenn",
+            "ob",
+            "weil"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ob"
+        },
+        {
+          "questionDe": "„Den Vorschlag finde ich ___ so gut.“",
+          "options": [
+            "nicht",
+            "kein",
+            "nichts",
+            "nie"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "nicht"
+        },
+        {
+          "questionDe": "„Es ___ besser, wenn wir früher anfangen würden.“",
+          "options": [
+            "ist",
+            "wäre",
+            "war",
+            "wird"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wäre"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Ende einigen sich alle auf einen Spaziergang am Fluss.",
+            "Am Ende einigen alle sich auf einen Spaziergang am Fluss.",
+            "Am Ende sich einigen alle auf einen Spaziergang am Fluss.",
+            "Am Ende einigen auf einen Spaziergang alle sich am Fluss."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Am Ende einigen sich alle auf einen Spaziergang am Fluss."
+        },
+        {
+          "questionDe": "„Tobias hält ___ nicht viel.“",
+          "options": [
+            "davon",
+            "darauf",
+            "dafür",
+            "damit"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "davon"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-14",
+    "subDe": "Vorschläge und Reaktionen",
+    "subAr": ""
+  }
+}

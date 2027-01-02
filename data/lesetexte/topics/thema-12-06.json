@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-12-06",
+  "titleDe": "Im Lotto gewinnen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-schein-in-der-jackentasche",
+      "titleDe": "Der Schein in der Jackentasche",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Herr Kaya spielt seit zwanzig Jahren jede Woche Lotto, aber viel gewonnen hat er dabei noch nie. Am Samstag kreuzte er die Zahlen an, die er seit Jahren benutzt, und verband den Kauf des Scheins mit der Hoffnung auf ein neues Leben. Wenn er den Jackpot gewinnen würde, würde er sofort seine Arbeit kündigen und ein Haus am Meer kaufen. Doch am Montag standen in der Zeitung ganz andere Zahlen, und sein Traum platzte innerhalb von zwei Minuten. Er gab seiner Frau den Schein und sagte, dass er trotzdem weiterspielen wolle, weil das Glücksgefühl schon beim Kauf beginnt. Wahrscheinlich wäre er auch mit dem Geld nicht wunschlos glücklich geworden, aber träumen dürfe man ja.",
+          "ar": "السيد كايا يلعب اللوتو كل أسبوع منذ عشرين سنة، لكنه لم يربح كثيرًا أبدًا. يوم السبت شطب الأرقام التي يستخدمها منذ سنوات، وربط شراء الورقة بالأمل في حياة جديدة. لو كان سيربح الجائزة الكبرى، لكان استقال من عمله فورًا واشترى بيتًا على البحر. لكن يوم الاثنين كانت في الجريدة أرقام مختلفة تمامًا، فانفجر حلمه في خلال دقيقتين. أعطى زوجته الورقة وقال إنه يريد أن يستمر في اللعب رغم ذلك، لأن إحساس السعادة يبدأ من لحظة الشراء. على الأرجح كان سيبقى غير سعيد تمامًا حتى مع الفلوس، لكن الواحد مسموح له يحلم."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Herr Kaya spielt seit zwanzig Jahren jede Woche Lotto, aber viel gewonnen hat er dabei noch nie.",
+          "translationAr": "السيد كايا يلعب اللوتو كل أسبوع منذ عشرين سنة، لكنه لم يربح كثيرًا أبدًا.",
+          "keyItems": [
+            "السيد كايا بيلعب لوتو كل أسبوع من 20 سنة، لكن عمره ما كسب كتير.",
+            "seit zwanzig Jahren مع المضارع، لأن الحكاية مستمرة.",
+            "viel gewonnen hat er: المفعول جاي في الأول للتأكيد، والفعل بعده.",
+            "noch nie معناها «ولا مرة لحد الآن»، وهي نفي قوي."
+          ],
+          "newExamples": [
+            {
+              "de": "Frau Salem spielt seit zehn Jahren jede Woche Lotto, aber viel gewonnen hat sie dabei noch nie.",
+              "ar": "السيدة سالم بتلعب لوتو كل أسبوع من 10 سنين، لكن عمرها ما كسبت كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Herr Weber arbeitet seit fünfzehn Jahren in derselben Firma, aber viel verdient hat er dabei noch nie.",
+              "ar": "السيد فيبر بيشتغل في نفس الشركة من 15 سنة، لكن عمره ما كسب كتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am Samstag kreuzte er die Zahlen an, die er seit Jahren benutzt, und verband den Kauf des Scheins mit der Hoffnung auf ein neues Leben.",
+          "translationAr": "يوم السبت شطب الأرقام التي يستخدمها منذ سنوات، وربط شراء الورقة بالأمل في حياة جديدة.",
+          "keyItems": [
+            "يوم السبت علّم على الأرقام اللي بيستخدمها من سنين، وربط شراء الورقة بأمل حياة جديدة.",
+            "ankreuzen منفصل، والبادئة an رجعت لآخر الجملة.",
+            "die er seit Jahren benutzt جملة وصف، والفعل في آخرها.",
+            "die Hoffnung auf + نصب، وauf هنا معناها «على» مجازيًا."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Freitag kreuzte sie die Zahlen an, die sie seit Jahren benutzt, und verband den Kauf mit der Hoffnung auf eine Reise.",
+              "ar": "يوم الجمعة علّمت على الأرقام اللي بتستخدمها من سنين، وربطت الشراء بأمل رحلة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntag kreuzte er die Felder an, die er immer wählt, und verband den Schein mit der Hoffnung auf mehr Freiheit.",
+              "ar": "يوم الحد علّم على الخانات اللي بيختارها دايمًا، وربط الورقة بأمل حرية أكتر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Wenn er den Jackpot gewinnen würde, würde er sofort seine Arbeit kündigen und ein Haus am Meer kaufen.",
+          "translationAr": "لو كان سيربح الجائزة الكبرى، لكان استقال من عمله فورًا واشترى بيتًا على البحر.",
+          "keyItems": [
+            "لو كسب الجايكبوت، كان هيسيب شغله على طول ويشتري بيت على البحر.",
+            "wenn ... würde شرط غير حقيقي، والفعل في الجملة الثانوية في الآخر.",
+            "würde ... kündigen فعل مساعد + مصدر، لأن kündigen مش بياخد شكل خاص.",
+            "am Meer مكان ثابت، فبنستخدم الداتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn sie den Jackpot gewinnen würde, würde sie sofort ihre Wohnung verkaufen und eine Weltreise machen.",
+              "ar": "لو كسبت الجايكبوت، كانت هتبيع شقتها على طول وتعمل رحلة حول العالم.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn er reich wäre, würde er sofort aufhören zu arbeiten und ein kleines Café eröffnen.",
+              "ar": "لو كان غني، كان هيسيب الشغل على طول ويفتح قهوة صغيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Doch am Montag standen in der Zeitung ganz andere Zahlen, und sein Traum platzte innerhalb von zwei Minuten.",
+          "translationAr": "لكن يوم الاثنين كانت في الجريدة أرقام مختلفة تمامًا، فانفجر حلمه في خلال دقيقتين.",
+          "keyItems": [
+            "لكن يوم الاتنين كان في الجرانة أرقام تانية خالص، وحلمه اتكسر في دقيقتين.",
+            "doch في أول الجملة معناها «لكن»، وأقوى شوية من aber.",
+            "platzte فعل قوي معناه «انفجر / اتكسر»، وبيستخدم مع الأحلام.",
+            "innerhalb von + داتيف معناها «في خلال»."
+          ],
+          "newExamples": [
+            {
+              "de": "Doch am Dienstag standen in der Zeitung ganz andere Ergebnisse, und ihre Hoffnung platzte innerhalb von einer Stunde.",
+              "ar": "لكن يوم التلات كان في الجرانة نتايج تانية خالص، وأملها اتكسر في خلال ساعة.",
+              "focus": ""
+            },
+            {
+              "de": "Doch am Abend kam eine ganz andere Nachricht, und sein Plan platzte innerhalb von wenigen Minuten.",
+              "ar": "لكن بالليل وصل خبر تاني خالص، وخطته اتكسرت في كام دقيقة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Er gab seiner Frau den Schein und sagte, dass er trotzdem weiterspielen wolle, weil das Glücksgefühl schon beim Kauf beginnt.",
+          "translationAr": "أعطى زوجته الورقة وقال إنه يريد أن يستمر في اللعب رغم ذلك، لأن إحساس السعادة يبدأ من لحظة الشراء.",
+          "keyItems": [
+            "إدا مراته الورقة وقال إنه عايز يكمّل لعب برضه، لأن إحساس الفرحة بيبدأ من وقت الشراء نفسه.",
+            "gab ماضي geben، وseiner Frau داتيف للشخص وden Schein نصب للشيء.",
+            "wolle صيغة Konjunktiv I، لأن الكلام منقول غير مباشر.",
+            "weiterspielen منفصل، والبادئة weiter بتيجي في الأول في المصدر."
+          ],
+          "newExamples": [
+            {
+              "de": "Er gab seinem Bruder den Schein und sagte, dass er trotzdem weiterspielen wolle, weil die Hoffnung schon beim Kauf beginnt.",
+              "ar": "إدا أخوه الورقة وقال إنه عايز يكمّل لعب برضه، لأن الأمل بيبدأ من وقت الشراء.",
+              "focus": ""
+            },
+            {
+              "de": "Sie gab ihrer Tochter die Karte und sagte, dass sie trotzdem weitermachen wolle, weil der Spaß schon am Anfang beginnt.",
+              "ar": "إدت بنتها الكارت وقالت إنها عايزة تكمّل برضه، لأن المتعة بتبدأ من الأول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Wahrscheinlich wäre er auch mit dem Geld nicht wunschlos glücklich geworden, aber träumen dürfe man ja.",
+          "translationAr": "على الأرجح كان سيبقى غير سعيد تمامًا حتى مع الفلوس، لكن الواحد مسموح له يحلم.",
+          "keyItems": [
+            "غالبًا كان هيفضل مش مبسوط 100% حتى لو معاه الفلوس، لكن الواحد مسموح له يحلم.",
+            "wäre ... geworden صيغة Konjunktiv II في الماضي: كان هيبقى.",
+            "wunschlos glücklich تعبير ثابت معناه «مبسوط ومش عايز حاجة».",
+            "dürfe man ja: dürfe صيغة Konjunktiv I، وja بتدّي معنى «طبعًا»."
+          ],
+          "newExamples": [
+            {
+              "de": "Wahrscheinlich wäre sie auch mit dem Geld nicht wunschlos glücklich geworden, aber hoffen dürfe man ja.",
+              "ar": "غالبًا كانت هتفضل مش مبسوطة 100% حتى مع الفلوس، لكن الواحد مسموح له يأمل.",
+              "focus": ""
+            },
+            {
+              "de": "Wahrscheinlich wäre er auch mit dem Haus nicht zufrieden geworden, aber wünschen dürfe man ja.",
+              "ar": "غالبًا كان هيفضل مش راضي حتى مع البيت، لكن الواحد مسموح له يتمنى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### ankreuzen — يعلّم على\n- **Synonyme:** markieren, anstreichen\n- **Beispiel:** Am Samstag kreuzte er die Zahlen an.\n\n##### die Hoffnung — الأمل\n- **Synonyme:** die Erwartung, der Optimismus\n- **Beispiel:** Er verband den Kauf mit der Hoffnung auf ein neues Leben.\n\n##### verbinden mit — يربط بـ\n- **Synonyme:** verknüpfen mit, koppeln an\n- **Beispiel:** Er verband den Kauf des Scheins mit der Hoffnung.\n\n##### der Jackpot — الجائزة الكبرى\n- **Erklärung:** der größte Gewinn in einer Lotterie\n- **Beispiel:** Wenn er den Jackpot gewinnen würde, würde er sofort kündigen.\n\n##### kündigen — يستقيل\n- **Synonyme:** aufhören, den Vertrag beenden\n- **Beispiel:** Er würde sofort seine Arbeit kündigen.\n\n##### der Traum — الحلم\n- **Synonyme:** der Wunsch, die Vision\n- **Beispiel:** Sein größter Traum ist ein Haus am Meer.\n\n##### platzen — يتبدد\n- **Synonyme:** zerplatzen, scheitern\n- **Beispiel:** Am Montag platzte sein Traum.\n\n##### innerhalb von — خلال\n- **Synonyme:** in, binnen\n- **Beispiel:** Sein Traum platzte innerhalb von zwei Minuten.\n\n##### das Glücksgefühl — إحساس السعادة\n- **Erklärung:** das starke Gefühl, glücklich zu sein\n- **Beispiel:** Das Glücksgefühl beginnt schon beim Kauf.\n\n##### wunschlos glücklich — سعيد بلا أمنيات\n- **Erklärung:** so glücklich, dass man sich nichts mehr wünscht\n- **Beispiel:** Er wäre auch mit dem Geld nicht wunschlos glücklich geworden.\n\n##### wahrscheinlich — على الأرجح\n- **Synonyme:** vermutlich, wohl\n- **Beispiel:** Wahrscheinlich wäre er nicht glücklich geworden.\n\n##### träumen von — يحلم بـ\n- **Synonyme:** sich etwas vorstellen, phantasieren von\n- **Beispiel:** Viele träumen von einem Leben ohne Arbeit.\n\n##### der Schein — ورقة اللوتو\n- **Erklärung:** hier: das Papier mit den angekreuzten Lottozahlen\n- **Beispiel:** Er gab seiner Frau den Schein.\n\n##### weiterspielen — يواصل اللعب\n- **Erklärung:** nicht aufhören zu spielen\n- **Beispiel:** Er sagte, dass er trotzdem weiterspielen wolle.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Lotto spielen | يلعب اللوتو |\n| Lottozahlen ankreuzen | يعلّم على أرقام اللوتو |\n| Lottozahlen ziehen | يسحب أرقام اللوتو |\n| die Lottozahlen bekannt geben | يعلن أرقام اللوتو |\n| den Kauf mit der Hoffnung verbinden | يربط الشراء بالأمل |\n| vom Lottogewinn träumen | يحلم بمكسب اللوتو |\n| von finanzieller Sicherheit träumen | يحلم بالأمان المالي |\n| Träume können platzen | الأحلام يمكن أن تتبدد |\n| etwas gewinnen | يكسب شيئًا |\n| jemandem Geld abgeben | يعطي شخصًا فلوسًا |\n| jemandem vom Gewinn erzählen | يحكي لشخص عن المكسب |\n| sein Leben verändern | يغيّر حياته |\n| Das Glücksgefühl hält nur kurze Zeit. | إحساس السعادة يدوم وقتًا قصيرًا فقط. |\n| wunschlos glücklich sein | يكون سعيدًا بلا أمنيات |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| glücklich | سعيد | wunschlos glücklich |\n| finanziell | مالي | finanzielle Sicherheit |\n| reich | غني | ein reiches Leben |\n| arm | فقير | eine arme Familie |\n| wahrscheinlich | محتمل | wahrscheinlich wäre er ... |\n| kurz | قصير | kurze Zeit |\n| neu | جديد | ein neues Leben |\n| ganz | تمامًا | ganz andere Zahlen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- das neue Leben (محايد، Nominativ ← -e)\n- die finanzielle Sicherheit (مؤنث، Nominativ ← -e)\n- den kleinen Gewinn (مذكر، Akkusativ ← -en)\n- mit dem ganzen Geld (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein neues Leben (محايد، Nominativ ← -es)\n- eine kurze Zeit (مؤنث، Nominativ ← -e)\n- einen großen Gewinn (مذكر، Akkusativ ← -en)\n- von einem kleinen Gewinn (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية.\n- ganz andere Zahlen (جمع، Akkusativ ← -e)\n- aus finanziellen Gründen (جمع، Dativ ← -en)\n- mit gutem Grund (مذكر، Dativ ← -em)\n\n**4. المقارنة (Komparativ / Superlativ):**\n- glücklich ← glücklicher ← am glücklichsten\n- viel ← mehr ← am meisten\n- Ohne Geld wäre er nicht glücklicher. (من غير الفلوس مكانش هيبقى أسعد)\n- Am glücklichsten ist er beim Spielen. (أكتر وقت مبسوط فيه وهو بيلعب)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Konjunktiv II: würde + Infinitiv\nبنستخدمه للكلام غير الحقيقي، والأمنيات، والنصيحة المهذبة.\n- Ich **würde** sofort **kündigen**. — كنت هسيب الشغل على طول.\n- Er **würde** ein Haus **kaufen**. — كان هيشتري بيت.\n- **Würdest** du das **machen**? — كنت هتعمل كده؟\n**Hinweis:** الأفعال المنتظمة بتاخد *würde + Infinitiv*، مش شكل خاص.\n\n##### B. Eigene Konjunktiv-II-Formen\nأفعال مهمة ليها شكل خاص بنستخدمه أكتر من *würde*: *sein, haben, werden, können, müssen, dürfen, wissen*.\n- **wäre** (sein) — Ich **wäre** gern reich. (كنت أتمنى أكون غني)\n- **hätte** (haben) — Er **hätte** gern ein Haus. (كان نفسه يكون عنده بيت)\n- **könnte** (können) — Ich **könnte** mehr reisen. (كنت أقدر أسافر أكتر)\n- **müsste** (müssen) — Du **müsstest** mehr sparen. (كان لازم توفر أكتر)\n**Hinweis:** مع *wäre / hätte / könnte* مش بنستخدم *würde* كمان.\n\n##### C. Irreale Bedingungssätze\nالشرط غير الحقيقي: *Wenn* + Konjunktiv II في الجملة الثانوية، و*würde* في الجملة الرئيسية.\n- **Wenn** er den Jackpot gewinnen **würde**, **würde** er sofort kündigen. — لو كسب الجايكبوت، كان ساب الشغل على طول.\n- **Wenn** ich reich **wäre**, **würde** ich ein Haus am Meer kaufen. — لو كنت غني، كنت اشتريت بيت على البحر.\n- **Wenn** er mehr Zeit **hätte**, **würde** er öfter spielen. — لو كان عنده وقت أكتر، كان لعب أكتر.\n**Hinweis:** ممكن الشرط ييجي في الآخر: *Er würde kündigen, wenn er gewinnen würde.*\n\n##### D. Konjunktiv II der Vergangenheit\nللحاجات اللي كانت ممكن تحصل في الماضي: *hätte / wäre* + Partizip II.\n- Er **wäre** mit dem Geld nicht glücklich **geworden**. — مكانش هيبقى مبسوط بالفلوس.\n- Sie **hätte** alles **verkauft**. — كانت هتبيع كل حاجة.\n- Ich **wäre** gern **geblieben**. — كنت أتمنى أكون فضلت.\n**Hinweis:** الأفعال اللي بتاخد *sein* في الماضي بتاخد *wäre*، والباقي *hätte*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich spiele jede Woche Lotto. | بلعب لوتو كل أسبوع. |\n| Ich habe die Zahlen angekreuzt. | علّمت على الأرقام. |\n| Ich träume von einem neuen Leben. | بحلم بحياة جديدة. |\n| Wenn ich gewinnen würde, würde ich ... | لو كسبت، كنت ... |\n| Ich würde sofort kündigen. | كنت هسيب الشغل على طول. |\n| Mein Traum ist geplatzt. | حلمي اتبدد. |\n| Ich habe leider nichts gewonnen. | للأسف مكسبتش حاجة. |\n| Ich erzähle niemandem vom Gewinn. | مش بحكي لحد عن المكسب. |\n| Das Geld würde mein Leben verändern. | الفلوس هتغير حياتي. |\n| Ich wäre gern finanziell sicher. | كنت أتمنى أكون آمن ماليًا. |\n| Ich bin wunschlos glücklich. | أنا سعيد ومش عايز حاجة. |\n| Das Glücksgefühl hält nur kurze Zeit. | إحساس السعادة بيدوم وقت قصير. |\n| Ich hätte gern mehr Zeit. | كنت نفسي يكون عندي وقت أكتر. |\n| Es wäre schön, wenn ... | كان هيبقى حلو لو ... |\n| Ich sollte lieber Geld sparen. | الأحسن أوفّر فلوس. |\n| Träumen darf man ja. | الواحد مسموح له يحلم. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Herr Kaya gewinnt den Jackpot und kauft ein Haus am Meer.\nB. Herr Kaya spielt Lotto, verliert und träumt trotzdem weiter.\nC. Herr Kaya arbeitet in einer Zeitungsredaktion in Berlin.\nD. Herr Kaya verkauft seiner Frau einen Lottoschein.\n\n##### Aufgabe 2: Detailfragen\n- Wie lange spielt Herr Kaya schon Lotto?\n- Was hat er am Samstag gemacht?\n- Was würde er tun, wenn er den Jackpot gewinnen würde?\n- Warum platzte sein Traum am Montag?\n- Was hat er seiner Frau gesagt?\n- Was meint der Text über das Glück und das Geld?\n\n##### Context Clues\n- **angekreuzt** – من السياق: علّم على الأرقام بالقلم في الورقة.\n- **Jackpot** – من السياق: أكبر مبلغ ممكن تكسبه في اللعبة.\n- **platzte** – من السياق: حلم بيخلص فجأة من غير ما يحصل.\n- **wunschlos glücklich** – من السياق: مبسوط لدرجة إنه مش عايز حاجة تانية."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Spielst du Lotto oder andere Glücksspiele?\n- Wovon würdest du träumen, wenn du viel Geld hättest?\n- Was würdest du mit einem großen Gewinn zuerst machen?\n- Glaubst du, dass Geld allein glücklich macht?\n- Hast du schon einmal etwas gewonnen?\n- Was ist für dich finanzielle Sicherheit?\n- Würdest du nach einem Gewinn weiterarbeiten?\n\n##### Sprechaufgabe\n**Deutsch:** Stell dir vor, du gewinnst eine Million Euro. Erzähl in 1–2 Minuten, was du machen würdest. Was würdest du sofort kaufen? Würdest du deine Arbeit kündigen? Wem würdest du helfen? Was wäre in zehn Jahren anders? Benutze mindestens vier Sätze im Konjunktiv II und einen irrealen Bedingungssatz mit *wenn*.\n\n**بالعربية:** تخيل إنك كسبت مليون يورو. احكِ في دقيقة إلى دقيقتين هتعمل إيه. هتشتري إيه على طول؟ هتسيب شغلك؟ هتساعد مين؟ إيه اللي هيتغير بعد 10 سنين؟ استخدم على الأقل أربع جمل بـ Konjunktiv II وجملة شرط غير حقيقية بـ *wenn*.\n\n##### Hilfreiche Sätze\n- Wenn ich eine Million gewinnen würde, würde ich ...\n- Ich würde sofort ...\n- Ich wäre gern ...\n- Ich hätte dann mehr Zeit für ...\n- Es wäre schön, wenn ...\n- Ich glaube nicht, dass Geld allein glücklich macht.\n- Träumen darf man ja."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Gewinn“?",
+          "options": [
+            "المكسب / الجائزة",
+            "الورقة",
+            "الحلم",
+            "الجريدة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المكسب / الجائزة"
+        },
+        {
+          "questionDe": "Was bedeutet „kündigen“?",
+          "options": [
+            "يستقيل",
+            "يكسب",
+            "يحكي",
+            "يربط"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يستقيل"
+        },
+        {
+          "questionDe": "Was bedeutet „platzen“ (ein Traum platzt)?",
+          "options": [
+            "يتحقق",
+            "يتبدد",
+            "يزيد",
+            "يستمر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يتبدد"
+        },
+        {
+          "questionDe": "„Wenn ich reich ___, würde ich ein Haus kaufen.“",
+          "options": [
+            "bin",
+            "wäre",
+            "war",
+            "werde"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wäre"
+        },
+        {
+          "questionDe": "„Wenn er den Jackpot gewinnen würde, ___ er sofort kündigen.“",
+          "options": [
+            "wird",
+            "wurde",
+            "würde",
+            "werde"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "würde"
+        },
+        {
+          "questionDe": "„Ich ___ gern mehr Zeit.“",
+          "options": [
+            "hätte",
+            "hatte",
+            "habe",
+            "haben"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "hätte"
+        },
+        {
+          "questionDe": "Welcher Satz ist ein irrealer Bedingungssatz?",
+          "options": [
+            "Wenn er Zeit hat, spielt er Lotto.",
+            "Wenn er Zeit hätte, würde er mehr spielen.",
+            "Als er Zeit hatte, spielte er Lotto.",
+            "Weil er Zeit hat, spielt er Lotto."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Wenn er Zeit hätte, würde er mehr spielen."
+        },
+        {
+          "questionDe": "„Er ___ mit dem Geld nicht glücklich geworden.“",
+          "options": [
+            "wäre",
+            "hätte",
+            "würde",
+            "war"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wäre"
+        },
+        {
+          "questionDe": "„Er verbindet den Kauf ___ der Hoffnung auf ein neues Leben.“",
+          "options": [
+            "mit",
+            "an",
+            "auf",
+            "von"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "mit"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich würde sofort meine Arbeit kündigen.",
+            "Ich würde sofort meine Arbeit kündige.",
+            "Ich würde kündigen sofort meine Arbeit.",
+            "Ich würde sofort kündigen meine Arbeit."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich würde sofort meine Arbeit kündigen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "12",
+    "mainDe": "Technik, Produkte und Konsum",
+    "mainAr": "التكنولوجيا والمنتجات والاستهلاك",
+    "subId": "12-06",
+    "subDe": "Im Lotto gewinnen",
+    "subAr": ""
+  }
+}

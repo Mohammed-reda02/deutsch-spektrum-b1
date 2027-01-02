@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-12-08",
+  "titleDe": "Kreativität",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "wo-gute-ideen-entstehen",
+      "titleDe": "Wo gute Ideen entstehen",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In vielen Büros hängen Schilder mit dem Wort Kreativität, aber die wenigsten Mitarbeiter fühlen sich dabei wirklich wohl. Eine Untersuchung in Hamburg zeigte, dass Menschen besonders dann gute Ideen haben, wenn sie sich nicht zu stark auf ein Problem konzentrieren. Es ist wichtig, zwischendurch loszulassen und den Kopf mit etwas ganz anderem zu beschäftigen. Viele Firmen versuchen, die Kreativität ihrer Mitarbeiter zu fördern, indem sie ruhige Räume und gemeinsame Pausen anbieten. Es lohnt sich, auch auf die Ideen der Jüngeren zu hören, selbst wenn diese am Anfang ungewöhnlich klingen. Am Ende entsteht Neues selten allein, sondern fast immer aus einem Gespräch zwischen Menschen, die einander zuhören.",
+          "ar": "في مكاتب كثيرة توجد لوحات تحمل كلمة الإبداع، لكن قليلًا جدًا من الموظفين يشعرون بالراحة فعلًا بسببها. أظهرت دراسة في هامبورغ أن الناس تكون لديهم أفكار جيدة بشكل خاص عندما لا يركّزون بقوة كبيرة على مشكلة واحدة. من المهم أن يترك الإنسان الأمور في المنتصف ويشغل رأسه بشيء آخر تمامًا. تحاول شركات كثيرة تشجيع إبداع موظفيها بأن تقدّم غرفًا هادئة وفترات راحة مشتركة. ومن المفيد أن يستمع الإنسان أيضًا إلى أفكار الأصغر سنًا، حتى لو بدت هذه الأفكار غير عادية في البداية. وفي النهاية نادرًا ما ينشأ الجديد وحده، بل يأتي دائمًا تقريبًا من حوار بين أشخاص يستمع بعضهم إلى بعض."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In vielen Büros hängen Schilder mit dem Wort Kreativität, aber die wenigsten Mitarbeiter fühlen sich dabei wirklich wohl.",
+          "translationAr": "في مكاتب كثيرة توجد لوحات تحمل كلمة الإبداع، لكن قليلًا جدًا من الموظفين يشعرون بالراحة فعلًا بسببها.",
+          "keyItems": [
+            "في مكاتب كتير فيه لوحات مكتوب عليها كلمة إبداع، لكن أقلية بسيطة من الموظفين حاسة براحة حقيقية بسببها.",
+            "die wenigsten معناها «أقل القليل / قليل جدًا»، عكس die meisten.",
+            "sich wohlfühlen فعل انعكاسي معناه «يحس بالراحة».",
+            "mit dem Wort داتيف، لأن mit دايمًا داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "In vielen Schulen hängen Plakate mit dem Wort Motivation, aber die wenigsten Schüler fühlen sich dabei wirklich wohl.",
+              "ar": "في مدارس كتير فيه بوسترات مكتوب عليها كلمة تحفيز، لكن قليل جدًا من الطلبة حاسين براحة حقيقية بسببها.",
+              "focus": ""
+            },
+            {
+              "de": "In vielen Küchen hängen Zettel mit dem Wort Gesundheit, aber die wenigsten Leute fühlen sich dabei wirklich wohl.",
+              "ar": "في مطابخ كتير فيه ورق مكتوب عليه كلمة صحة، لكن قليل جدًا من الناس حاسين براحة حقيقية بسببها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Eine Untersuchung in Hamburg zeigte, dass Menschen besonders dann gute Ideen haben, wenn sie sich nicht zu stark auf ein Problem konzentrieren.",
+          "translationAr": "أظهرت دراسة في هامبورغ أن الناس تكون لديهم أفكار جيدة بشكل خاص عندما لا يركّزون بقوة كبيرة على مشكلة واحدة.",
+          "keyItems": [
+            "دراسة في هامبورغ وضّحت إن الناس بيجيلهم أفكار حلوة أكتر لما ما يركّزوش أوي على مشكلة واحدة.",
+            "sich konzentrieren auf + نصب معناها «يركّز على»، والفعل انعكاسي.",
+            "besonders dann ..., wenn بنربط التأكيد بالشرط.",
+            "dass جملة ثانوية، والفعل haben في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Eine Untersuchung in Berlin zeigte, dass Kinder besonders dann gut lernen, wenn sie sich nicht zu stark auf eine Aufgabe konzentrieren.",
+              "ar": "دراسة في برلين وضّحت إن الأطفال بيتعلموا أحسن لما ما يركّزوش أوي على مهمة واحدة.",
+              "focus": ""
+            },
+            {
+              "de": "Eine Studie in München zeigte, dass Sportler besonders dann gute Leistungen bringen, wenn sie sich nicht zu stark unter Druck setzen.",
+              "ar": "دراسة في ميونخ وضّحت إن الرياضيين بيجيبوا نتايج حلوة أكتر لما ما يحطوش ضغط كبير على نفسهم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Es ist wichtig, zwischendurch loszulassen und den Kopf mit etwas ganz anderem zu beschäftigen.",
+          "translationAr": "من المهم أن يترك الإنسان الأمور في المنتصف ويشغل رأسه بشيء آخر تمامًا.",
+          "keyItems": [
+            "مهم إنك تسيب الشغل شوية وتشغل دماغك بحاجة تانية خالص.",
+            "es ist wichtig, ... zu ... تعبير ثابت: من المهم إن.",
+            "loszulassen: zu بتيجي جوه الفعل المنفصل بين البادئة والفعل.",
+            "sich beschäftigen mit + داتيف معناها «ينشغل بـ»."
+          ],
+          "newExamples": [
+            {
+              "de": "Es ist wichtig, zwischendurch Pausen zu machen und den Kopf mit etwas Schönem zu beschäftigen.",
+              "ar": "مهم إنك تعمل بريكات في النص وتشغل دماغك بحاجة حلوة.",
+              "focus": ""
+            },
+            {
+              "de": "Es ist hilfreich, abends loszulassen und sich mit einem Buch zu beschäftigen.",
+              "ar": "مفيد إنك بالليل تسيب كل حاجة وتنشغل بكتاب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Viele Firmen versuchen, die Kreativität ihrer Mitarbeiter zu fördern, indem sie ruhige Räume und gemeinsame Pausen anbieten.",
+          "translationAr": "تحاول شركات كثيرة تشجيع إبداع موظفيها بأن تقدّم غرفًا هادئة وفترات راحة مشتركة.",
+          "keyItems": [
+            "شركات كتير بتحاول تشجّع إبداع الموظفين، عن طريق إنها بتوفر أوض هادية وبريكات مشتركة.",
+            "indem بتوضح الطريقة: «عن طريق إن».",
+            "versuchen, ... zu fördern: zu + مصدر بعد versuchen.",
+            "ihrer Mitarbeiter جينيتيف جمع، لأن Kreativität بتيجي مع ملكية."
+          ],
+          "newExamples": [
+            {
+              "de": "Viele Schulen versuchen, die Motivation ihrer Schüler zu fördern, indem sie kleinere Gruppen anbieten.",
+              "ar": "مدارس كتير بتحاول تشجّع تحفيز الطلبة، عن طريق إنها بتعمل مجموعات أصغر.",
+              "focus": ""
+            },
+            {
+              "de": "Viele Betriebe versuchen, die Gesundheit ihrer Mitarbeiter zu fördern, indem sie Sportkurse anbieten.",
+              "ar": "شركات كتير بتحاول تحسّن صحة الموظفين، عن طريق إنها بتوفر كورسات رياضة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Es lohnt sich, auch auf die Ideen der Jüngeren zu hören, selbst wenn diese am Anfang ungewöhnlich klingen.",
+          "translationAr": "ومن المفيد أن يستمع الإنسان أيضًا إلى أفكار الأصغر سنًا، حتى لو بدت هذه الأفكار غير عادية في البداية.",
+          "keyItems": [
+            "بيستاهل إنك تسمع أفكار الأصغر سنًا كمان، حتى لو بتبان غريبة في الأول.",
+            "es lohnt sich, ... zu ... معناها «بيستاهل إنك تعمل كذا».",
+            "auf etwas hören + نصب معناها «يسمع لـ».",
+            "selbst wenn معناها «حتى لو»، أقوى من wenn لوحدها."
+          ],
+          "newExamples": [
+            {
+              "de": "Es lohnt sich, auch auf die Vorschläge der Neuen zu hören, selbst wenn diese am Anfang seltsam klingen.",
+              "ar": "بيستاهل إنك تسمع اقتراحات الجداد كمان، حتى لو بتبان غريبة في الأول.",
+              "focus": ""
+            },
+            {
+              "de": "Es lohnt sich, auch auf die Meinung der Jüngsten zu hören, selbst wenn diese ungewohnt ist.",
+              "ar": "بيستاهل إنك تسمع رأي الأصغر كمان، حتى لو كان غير معتاد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende entsteht Neues selten allein, sondern fast immer aus einem Gespräch zwischen Menschen, die einander zuhören.",
+          "translationAr": "وفي النهاية نادرًا ما ينشأ الجديد وحده، بل يأتي دائمًا تقريبًا من حوار بين أشخاص يستمع بعضهم إلى بعض.",
+          "keyItems": [
+            "في الآخر الجديد نادرًا ما بيطلع لوحده، لكنه تقريبًا دايمًا بيطلع من كلام بين ناس بيسمعوا لبعض.",
+            "Neues صفة بقت اسم: «الجديد»، وبتاخد -es بدون أداة.",
+            "selten ... sondern تصحيح: مش كده، لكن كده.",
+            "die einander zuhören جملة وصف، وeinander معناها «بعضهم»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende entsteht Neues selten allein, sondern fast immer aus einem Gespräch zwischen Kollegen, die einander vertrauen.",
+              "ar": "في الآخر الجديد نادرًا ما بيطلع لوحده، لكنه تقريبًا دايمًا بيطلع من كلام بين زمايل بيثقوا في بعض.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende entsteht Neues selten zufällig, sondern fast immer aus einem Gespräch zwischen Menschen, die einander helfen.",
+              "ar": "في الآخر الجديد نادرًا ما بيطلع بالصدفة، لكنه تقريبًا دايمًا بيطلع من كلام بين ناس بيساعدوا بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Kreativität — الإبداع\n- **Synonyme:** der Ideenreichtum, die Fantasie\n- **Beispiel:** Viele Firmen wollen die Kreativität ihrer Mitarbeiter fördern.\n\n##### das Schild — اللافتة\n- **Synonyme:** das Hinweisschild, das Plakat\n- **Beispiel:** In vielen Büros hängen Schilder mit dem Wort Kreativität.\n\n##### der Mitarbeiter — الموظف\n- **Synonyme:** der Angestellte, der Beschäftigte\n- **Beispiel:** Die wenigsten Mitarbeiter fühlen sich dabei wirklich wohl.\n\n##### die Untersuchung — الدراسة\n- **Synonyme:** die Studie, die Analyse\n- **Beispiel:** Eine Untersuchung in Hamburg zeigte, wann Menschen gute Ideen haben.\n\n##### sich konzentrieren auf — يركّز على\n- **Synonyme:** sich beschränken auf, sich widmen\n- **Beispiel:** Man soll sich nicht zu stark auf ein Problem konzentrieren.\n\n##### loslassen — يترك / يفلت\n- **Erklärung:** mit etwas aufhören und den Kopf frei machen\n- **Beispiel:** Es ist wichtig, zwischendurch loszulassen.\n\n##### sich beschäftigen mit — ينشغل بـ\n- **Synonyme:** sich befassen mit, sich kümmern um\n- **Beispiel:** Man beschäftigt den Kopf mit etwas ganz anderem.\n\n##### fördern — يدعم / يشجّع\n- **Synonyme:** unterstützen, stärken\n- **Beispiel:** Firmen wollen die Kreativität ihrer Mitarbeiter fördern.\n\n##### ungewöhnlich — غير عادي\n- **Synonyme:** außergewöhnlich, seltsam\n- **Beispiel:** Am Anfang klingen diese Ideen oft ungewöhnlich.\n\n##### entstehen — ينشأ / يتولّد\n- **Synonyme:** sich bilden, aufkommen\n- **Beispiel:** Am Ende entsteht Neues selten allein.\n\n##### sich lohnen — يستحق\n- **Erklärung:** es ist wert, Zeit oder Mühe dafür zu geben\n- **Beispiel:** Es lohnt sich, auf die Ideen der Jüngeren zu hören.\n\n##### zuhören — ينصت\n- **Synonyme:** hinhören, lauschen\n- **Beispiel:** Gute Ideen kommen aus einem Gespräch zwischen Menschen, die einander zuhören.\n\n##### anbieten — يقدّم / يوفر\n- **Synonyme:** bereitstellen, zur Verfügung stellen\n- **Beispiel:** Die Firmen bieten ruhige Räume und gemeinsame Pausen an.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| kreativ sein | يكون مبدعًا |\n| kreativ tätig werden | يعمل بشكل إبداعي |\n| über eine Fähigkeit verfügen | يمتلك قدرة |\n| Kreativität fördern | يدعم الإبداع |\n| Kreativität zum Leben erwecken | يبعث الحياة في الإبداع |\n| etwas Ungewöhnliches machen | يفعل شيئًا غير عادي |\n| die Geschmacksnerven überraschen | يفاجئ حلمات التذوق |\n| die Wahrnehmung anregen | ينشّط الإدراك |\n| sich zu stark auf ein Problem konzentrieren | يركّز أكثر من اللازم على مشكلة |\n| loslassen können | يقدر أن يترك |\n| zu einer Blockade führen | يؤدي إلى انسداد |\n| eine Teamleistung sein | يكون إنجازًا جماعيًا |\n| zu anderen Ergebnissen kommen | يصل إلى نتائج مختلفة |\n| aus einer positiven Gruppendynamik entstehen | ينشأ من ديناميكية جماعية إيجابية |\n| die eigenen Talente erkennen und trainieren | يتعرف على مواهبه ويتدرب عليها |\n| im eigenen Fachgebiet etwas Neues entwickeln | يطوّر شيئًا جديدًا في مجاله |\n| auf einem Gebiet zehn Jahre tätig sein | يعمل في مجال عشر سنوات |\n| sich während der Arbeit gestresst fühlen | يشعر بالتوتر أثناء العمل |\n| von Kollegen abgelenkt werden | يتشتت بسبب الزملاء |\n| Wohlbefinden und Geborgenheit ausstrahlen | يشع بالراحة والأمان |\n| sich an Umfrageergebnissen orientieren | يسترشد بنتائج الاستطلاع |\n| auf die Kreativität der Mitarbeiter setzen | يعتمد على إبداع الموظفين |\n| zu ungewöhnlichen Mitteln greifen | يلجأ إلى وسائل غير عادية |\n| von der Kreativität der Mitarbeiter profitieren | يستفيد من إبداع الموظفين |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| kreativ | مبدع | ein kreativer Mitarbeiter |\n| ungewöhnlich | غير عادي | eine ungewöhnliche Idee |\n| wichtig | مهم | eine wichtige Pause |\n| ruhig | هادي | ein ruhiger Raum |\n| gestresst | متوتر | gestresste Mitarbeiter |\n| positiv | إيجابي | eine positive Gruppendynamik |\n| neu | جديد | etwas Neues |\n| jung | صغير السن | die Ideen der Jüngeren |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der kreative Mitarbeiter (مذكر، Nominativ ← -e)\n- die ruhige Pause (مؤنث، Nominativ ← -e)\n- den neuen Vorschlag (مذكر، Akkusativ ← -en)\n- in dem kleinen Büro (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein kreativer Kopf (مذكر، Nominativ ← -er)\n- eine gute Idee (مؤنث، Nominativ ← -e)\n- einen ruhigen Raum (مذكر، Akkusativ ← -en)\n- mit einem neuen Plan (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية، و*Neues* بتيجي بـ *-es*.\n- etwas Neues (بعد etwas ← -es)\n- viele gute Ideen (جمع، Akkusativ ← -e)\n- aus positiver Gruppendynamik (مؤنث، Dativ ← -er)\n\n**4. المقارنة (Komparativ / Superlativ):**\n- kreativ ← kreativer ← am kreativsten\n- gut ← besser ← am besten\n- Diese Idee ist ungewöhnlicher als die erste. (الفكرة دي أغرب من الأولى)\n- Die besten Ideen kommen oft in Pausen. (أحسن الأفكار بتيجي غالبًا في البريك)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Infinitiv mit „zu“ nach „es ist …“\nتعبيرات زي *es ist wichtig / es ist hilfreich / es lohnt sich* بتاخد *zu* + مصدر في آخر الجملة.\n- **Es ist wichtig**, zwischendurch **loszulassen**. — من المهم إنك تسيب شوية.\n- **Es lohnt sich**, auf andere **zu hören**. — بيستاهل تسمع لغيرك.\n- **Es ist hilfreich**, Pausen **zu machen**. — مفيد تعمل بريكات.\n**Hinweis:** مع الأفعال المنفصلة *zu* بتدخل جوه: *loszulassen, anzubieten, aufzuhören*.\n\n##### B. „indem“ – die Methode\n*indem* بتربط الطريقة بالنتيجة، والفعل في آخر الجملة.\n- Firmen fördern Kreativität, **indem** sie ruhige Räume **anbieten**. — الشركات بتشجّع الإبداع بأنها توفر أوض هادية.\n- Man lernt besser, **indem** man jeden Tag **übt**. — الواحد بيتعلم أحسن لما يتدرب كل يوم.\n- Sie entstehen, **indem** Menschen miteinander **sprechen**. — بتنشأ لما الناس تتكلم مع بعض.\n**Hinweis:** *indem* تجاوب على سؤال *wie?*.\n\n##### C. Reflexive Verben\nأفعال انعكاسية بتيجي مع ضمير بيرجع على الفاعل.\n- Ich **fühle mich** wohl. — بحس بالراحة.\n- Er **konzentriert sich** auf die Aufgabe. — بيركّز على المهمة.\n- Sie **beschäftigt sich** mit einem Buch. — بتنشغل بكتاب.\n- Wir **treffen uns** um acht. — بنتقابل الساعة 8.\n**Hinweis:** الضمير بيتغير مع الفاعل: *mich, dich, sich, uns, euch, sich*.\n\n##### D. „auch wenn“ und „selten … sondern“\n- **Selbst wenn** die Idee ungewöhnlich klingt, lohnt es sich, zuzuhören. — حتى لو الفكرة غريبة، بيستاهل تسمع.\n- Neues entsteht **selten** allein, **sondern** fast immer im Gespräch. — الجديد نادرًا ما بيطلع لوحده، لكن غالبًا في الكلام.\n- **Auch wenn** es schwer ist, sollte man loslassen können. — حتى لو صعب، لازم تقدر تسيب.\n**Hinweis:** *auch wenn / selbst wenn* = حتى لو، وبعدها الفعل في الآخر."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich bin kreativ tätig. | بشتغل بشكل إبداعي. |\n| Ich habe eine Idee. | عندي فكرة. |\n| Diese Idee ist ungewöhnlich. | الفكرة دي غير عادية. |\n| Es ist wichtig, Pausen zu machen. | من المهم إنك تعمل بريكات. |\n| Es lohnt sich, zuzuhören. | بيستاهل إنك تسمع. |\n| Ich kann mich nicht konzentrieren. | مش قادر أركّز. |\n| Ich muss mal loslassen. | لازم أسيب كل حاجة شوية. |\n| Das führt zu einer Blockade. | ده بيوصل لانسداد. |\n| Das war eine Teamleistung. | ده كان إنجاز جماعي. |\n| Wir sind zu einem Ergebnis gekommen. | وصلنا لنتيجة. |\n| Ich fühle mich bei der Arbeit gestresst. | بحس بتوتر في الشغل. |\n| Ich werde oft abgelenkt. | بتشتت كتير. |\n| Die Firma setzt auf die Kreativität der Mitarbeiter. | الشركة بتعتمد على إبداع الموظفين. |\n| Wir profitieren von der Kreativität des Teams. | إحنا بنستفيد من إبداع الفريق. |\n| Er greift zu ungewöhnlichen Mitteln. | بيلجأ لوسائل غير عادية. |\n| Die Umfrage zeigt, dass ... | الاستطلاع بيوضح إن ... |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Hamburger Büro verkauft Schilder mit dem Wort Kreativität.\nB. Der Text erklärt, wie gute Ideen entstehen und wie Firmen Kreativität fördern.\nC. Der Text berichtet über eine neue Schule in Hamburg.\nD. Der Text sagt, dass Pausen im Büro verboten sind.\n\n##### Aufgabe 2: Detailfragen\n- Was hängt in vielen Büros, und wie fühlen sich die Mitarbeiter dabei?\n- Was zeigte die Untersuchung in Hamburg?\n- Was ist laut Text wichtig, wenn man zu stark auf ein Problem schaut?\n- Wie versuchen viele Firmen, die Kreativität zu fördern?\n- Warum sollte man auch auf die Ideen der Jüngeren hören?\n- Wie entsteht Neues am Ende meistens?\n\n##### Context Clues\n- **loslassen** – من السياق: تسيب المشكلة شوية بدل ما تمسك فيها.\n- **Blockade** – من السياق: حالة بتوقف التفكير، ومفيش أفكار جديدة.\n- **fördern** – من السياق: تساعد حد إنه يتحسن ويكبر.\n- **Gruppendynamik** – من السياق: تأثير الناس على بعض جوه الفريق."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wann hast du deine besten Ideen?\n- Brauchst du Ruhe oder Musik, wenn du kreativ bist?\n- Hast du das Gefühl, dass du bei der Arbeit genug Pausen hast?\n- Arbeitest du lieber allein oder im Team?\n- Was hilft dir, wenn du bei einer Aufgabe nicht weiterkommst?\n- Glaubst du, dass man Kreativität lernen kann?\n- Wer hat dir zuletzt eine gute Idee gegeben?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, wie du an eine schwierige Aufgabe herangehst. Was machst du zuerst? Wann kommst du ins Stocken? Was hilft dir, wieder weiterzukommen? Arbeitest du lieber mit anderen oder allein? Benutze mindestens zwei Sätze mit *es ist wichtig / es lohnt sich … zu* und einen Satz mit *indem*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين إزاي بتتعامل مع مهمة صعبة. بتعمل إيه الأول؟ امتى بتتوقف؟ إيه اللي بيساعدك تكمّل؟ بتحب تشتغل مع ناس ولا لوحدك؟ استخدم على الأقل جملتين بـ *es ist wichtig / es lohnt sich … zu* وجملة بـ *indem*.\n\n##### Hilfreiche Sätze\n- Meine besten Ideen kommen, wenn ich ...\n- Es ist wichtig, Pausen zu machen, weil ...\n- Es lohnt sich, mit anderen zu sprechen.\n- Wenn ich nicht weiterkomme, ...\n- Ich fühle mich gestresst, wenn ...\n- Im Team entstehen oft bessere Ideen.\n- Ich brauche Ruhe, um mich zu konzentrieren."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „fördern“?",
+          "options": [
+            "يدعم / يشجّع",
+            "يمنع",
+            "يفاجئ",
+            "يتشتت"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يدعم / يشجّع"
+        },
+        {
+          "questionDe": "Was bedeutet „die Ausdauer“ (im Kontext Kreativität)?",
+          "options": [
+            "المثابرة",
+            "الانسداد",
+            "اللوحة",
+            "الموهبة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المثابرة"
+        },
+        {
+          "questionDe": "Was bedeutet „loslassen“?",
+          "options": [
+            "يمسك",
+            "يترك / يفلت",
+            "ينشّط",
+            "يركّز"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يترك / يفلت"
+        },
+        {
+          "questionDe": "„Es ist wichtig, zwischendurch ___.“",
+          "options": [
+            "loszulassen",
+            "loslassen",
+            "zu loslassen",
+            "losgelassen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "loszulassen"
+        },
+        {
+          "questionDe": "„Firmen fördern Kreativität, ___ sie ruhige Räume anbieten.“",
+          "options": [
+            "dass",
+            "indem",
+            "weil",
+            "obwohl"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "indem"
+        },
+        {
+          "questionDe": "„Er konzentriert ___ auf die Aufgabe.“",
+          "options": [
+            "ihn",
+            "sich",
+            "ihm",
+            "sein"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sich"
+        },
+        {
+          "questionDe": "„Die wenigsten Mitarbeiter fühlen ___ dabei wohl.“",
+          "options": [
+            "sich",
+            "ihn",
+            "ihnen",
+            "ihr"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "sich"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Es lohnt sich, auf die Ideen der Jüngeren zu hören.",
+            "Es lohnt sich, auf die Ideen der Jüngeren hören.",
+            "Es lohnt sich zu auf die Ideen der Jüngeren hören.",
+            "Es lohnt sich, zu hören auf die Ideen der Jüngeren."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Es lohnt sich, auf die Ideen der Jüngeren zu hören."
+        },
+        {
+          "questionDe": "„Neues entsteht selten allein, ___ fast immer im Gespräch.“",
+          "options": [
+            "aber",
+            "sondern",
+            "oder",
+            "deshalb"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sondern"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Selbst wenn die Idee ungewöhnlich klingt, lohnt es sich zuzuhören.",
+            "Selbst wenn die Idee ungewöhnlich klingt, es lohnt sich zuzuhören.",
+            "Selbst wenn klingt die Idee ungewöhnlich, lohnt es sich zuzuhören.",
+            "Selbst wenn die Idee ungewöhnlich klingt, lohnt sich zuzuhören es."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Selbst wenn die Idee ungewöhnlich klingt, lohnt es sich zuzuhören."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "12",
+    "mainDe": "Technik, Produkte und Konsum",
+    "mainAr": "التكنولوجيا والمنتجات والاستهلاك",
+    "subId": "12-08",
+    "subDe": "Kreativität",
+    "subAr": ""
+  }
+}

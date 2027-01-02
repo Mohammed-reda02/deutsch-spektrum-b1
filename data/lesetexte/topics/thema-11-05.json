@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-05",
+  "titleDe": "Mediennutzung",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-tag-ohne-bildschirm",
+      "titleDe": "Ein Tag ohne Bildschirm",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Für ein Schulprojekt notierte Selin eine Woche lang, welche Medien sie jeden Tag benutzte. Am Montag checkte sie morgens die E-Mails, hörte im Bus Musik und las abends eine Fachzeitschrift. Am Dienstag spielte sie zwei Stunden Spiele auf dem Smartphone, statt mit ihrer Schwester zu sprechen. Am Mittwoch versuchte sie, einen ganzen Tag ohne Bildschirm zu bleiben, um zu sehen, wie das ist. Nach dem Experiment sagte sie, dass sie ihre Nachrichten jetzt bewusster auswählt. Ihr Lehrer fand das Ergebnis so interessant, dass er es in der Klasse vorstellte.",
+          "ar": "لمشروع مدرسي، سجّلت سيلين لمدة أسبوع كل وسائل الإعلام اللي كانت بتستخدمها كل يوم. يوم الاثنين صبح شيّكت الإيميلات، وفي الأتوبيس سمعت موسيقى، وبالليل قرأت مجلة متخصصة. يوم التلات لعبت ساعتين ألعاب على الموبايل، بدل ما تتكلم مع أختها. يوم الأربع حاولت تفضل يوم كامل من غير شاشة، عشان تشوف إحساسها إيه. بعد التجربة قالت إنها بقت تختار أخبارها بوعي أكتر. مدرّسها لقى النتيجة مثيرة للاهتمام لدرجة إنه عرضها على الفصل."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Für ein Schulprojekt notierte Selin eine Woche lang, welche Medien sie jeden Tag benutzte.",
+          "translationAr": "لمشروع مدرسي، سجّلت سيلين لمدة أسبوع كل وسائل الإعلام اللي كانت بتستخدمها كل يوم.",
+          "keyItems": [
+            "عشان مشروع في المدرسة، كتبت سيلين لمدة أسبوع إيه الوسائل اللي بتستعملها كل يوم.",
+            "eine Woche lang: lang بعد المدة معناها «لمدة».",
+            "welche Medien سؤال غير مباشر، والفعل benutzte راح لآخر الجملة.",
+            "notierte فعل منتظم في الماضي، وجذره notier-."
+          ],
+          "newExamples": [
+            {
+              "de": "Für ein Uni-Projekt notierte Karim einen Monat lang, welche Bücher er jede Woche las.",
+              "ar": "لمشروع في الجامعة، سجّل كريم لمدة شهر الكتب اللي كان بيقراها كل أسبوع.",
+              "focus": ""
+            },
+            {
+              "de": "Für ihren Kurs notierte Sara zwei Wochen lang, welche Wörter sie jeden Tag lernte.",
+              "ar": "لكورسها سجّلت سارة لمدة أسبوعين الكلمات اللي كانت بتتعلمها كل يوم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am Montag checkte sie morgens die E-Mails, hörte im Bus Musik und las abends eine Fachzeitschrift.",
+          "translationAr": "يوم الاثنين صبح شيّكت الإيميلات، وفي الأتوبيس سمعت موسيقى، وبالليل قرأت مجلة متخصصة.",
+          "keyItems": [
+            "يوم الاثنين، الصبح شافت الإيميلات، وفي الأتوبيس سمعت أغاني، وبالليل قرأت مجلة متخصصة.",
+            "checkte كلمة من الإنجليزي بتتصرّف زي الأفعال الألمانية العادية.",
+            "morgens, abends معناها «كل يوم الصبح / بالليل»، من غير أداة.",
+            "las هي ماضي lesen الشاذ، مش lest."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Dienstag checkte er mittags die Nachrichten, hörte im Zug Musik und las abends ein Buch.",
+              "ar": "يوم التلات شيّك الأخبار الضهر، وسمع موسيقى في القطر، وقرأ كتاب بالليل.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag checkte sie früh die Termine, hörte im Auto Radio und las abends eine Zeitung.",
+              "ar": "يوم الجمعة شيّكت المواعيد بدري، وسمعت راديو في العربية، وقرأت جرنان بالليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Am Dienstag spielte sie zwei Stunden Spiele auf dem Smartphone, statt mit ihrer Schwester zu sprechen.",
+          "translationAr": "يوم التلات لعبت ساعتين ألعاب على الموبايل، بدل ما تتكلم مع أختها.",
+          "keyItems": [
+            "يوم التلات ضيّعت ساعتين في اللعب على الموبايل، وده كان بدل الكلام مع أختها.",
+            "statt ... zu + Infinitiv معناها «بدل ما يعمل حاجة».",
+            "zwei Stunden Spiele: المدة بعدها الاسم في النصب، من غير حرف جر.",
+            "auf dem Smartphone يعني «على الموبايل»، وauf بتاخد الداتيف مع المكان الثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend sah er drei Stunden Videos auf dem Laptop, statt mit seinen Eltern zu sprechen.",
+              "ar": "بالليل اتفرج على فيديوهات تلات ساعات على اللابتوب، بدل ما يتكلم مع أهله.",
+              "focus": ""
+            },
+            {
+              "de": "Am Wochenende hörte sie vier Stunden Musik, statt für die Prüfung zu lernen.",
+              "ar": "في آخر الأسبوع سمعت موسيقى أربع ساعات، بدل ما تذاكر للامتحان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Am Mittwoch versuchte sie, einen ganzen Tag ohne Bildschirm zu bleiben, um zu sehen, wie das ist.",
+          "translationAr": "يوم الأربع حاولت تفضل يوم كامل من غير شاشة، عشان تشوف إحساسها إيه.",
+          "keyItems": [
+            "يوم الأربع جرّبت تعيش يوم كامل من غير موبايل ولا تلفزيون، عشان تعرف الدنيا هتبقى إزاي.",
+            "versuchen, ... zu + Infinitiv: الفعل التاني بييجي في الآخر بـ zu.",
+            "um ... zu + Infinitiv بتقول الهدف: «عشان / لكي».",
+            "ohne Bildschirm يعني «من غير شاشة»، وohne بتاخد النصب."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Sonntag versuchte er, einen halben Tag ohne Handy zu bleiben, um seine Ruhe zu haben.",
+              "ar": "يوم الحد حاول يفضل نص يوم من غير موبايل، عشان يبقى عنده هدوء.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag versuchte sie, eine Stunde ohne Musik zu arbeiten, um sich besser zu konzentrieren.",
+              "ar": "يوم الجمعة حاولت تشتغل ساعة من غير موسيقى، عشان تركز أحسن.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Nach dem Experiment sagte sie, dass sie ihre Nachrichten jetzt bewusster auswählt.",
+          "translationAr": "بعد التجربة قالت إنها بقت تختار أخبارها بوعي أكتر.",
+          "keyItems": [
+            "بعد التجربة، قالت إنها بقت تختار اللي بتقراه وتسمعه بانتباه أكتر.",
+            "nach dem Experiment: nach بتاخد الداتيف، والاسم هنا محايد dem.",
+            "bewusster صفة مقارنة، ومعناها «بوعي أكتر».",
+            "dass بعّتت الفعل auswählt لآخر الجملة، والفعل منفصل: aus + wählt."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach dem Kurs sagte er, dass er seine Zeit am Handy jetzt besser plant.",
+              "ar": "بعد الكورس قال إنه بقى ينظّم وقته على الموبايل أحسن.",
+              "focus": ""
+            },
+            {
+              "de": "Nach dem Gespräch sagte sie, dass sie die Sendungen jetzt kritischer sieht.",
+              "ar": "بعد الكلام قالت إنها بقت تشوف البرامج بنقد أكتر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Ihr Lehrer fand das Ergebnis so interessant, dass er es in der Klasse vorstellte.",
+          "translationAr": "مدرّسها لقى النتيجة مثيرة للاهتمام لدرجة إنه عرضها على الفصل.",
+          "keyItems": [
+            "المدرّس عجبه نتيجة التجربة جدًا، فعرضها على الفصل كله.",
+            "so ... dass تركيب معناه «لدرجة إن».",
+            "fand ماضي finden الشاذ، وهنا معناها «شاف / اعتبر».",
+            "stellte ... vor فعل منفصل: vorstellen، والبادئة vor في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Chef fand die Idee so gut, dass er sie dem ganzen Team zeigte.",
+              "ar": "مديره لقى الفكرة حلوة لدرجة إنه عرضها على الفريق كله.",
+              "focus": ""
+            },
+            {
+              "de": "Ihre Freundin fand das Buch so spannend, dass sie es zweimal las.",
+              "ar": "صاحبتها لقت الكتاب مشوق لدرجة إنها قرأته مرتين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Mediennutzung — استخدام الإعلام\n- **Erklärung:** wie und wie lange man Medien benutzt\n- **Beispiel:** Für ein Schulprojekt notierte sie ihre Mediennutzung.\n\n##### notieren — يسجّل\n- **Synonyme:** aufschreiben, festhalten\n- **Beispiel:** Sie notierte eine Woche lang, welche Medien sie benutzte.\n\n##### benutzen — يستخدم\n- **Synonyme:** verwenden, nutzen\n- **Beispiel:** Sie benutzte jeden Tag mehrere Medien.\n\n##### checken — يشيّك / يتأكد\n- **Synonyme:** prüfen, nachsehen\n- **Beispiel:** Am Montag checkte sie morgens die E-Mails.\n\n##### die Fachzeitschrift — المجلة المتخصصة\n- **Erklärung:** eine Zeitschrift für ein bestimmtes Fach\n- **Beispiel:** Am Montag las sie abends eine Fachzeitschrift.\n\n##### der Bildschirm — الشاشة\n- **Synonyme:** Display, Monitor\n- **Beispiel:** Am Mittwoch blieb sie einen ganzen Tag ohne Bildschirm.\n\n##### versuchen — يحاول\n- **Synonyme:** probieren, sich bemühen\n- **Beispiel:** Sie versuchte, einen Tag ohne Bildschirm zu bleiben.\n\n##### bewusst — بوعي\n- **Synonyme:** überlegt, absichtlich\n- **Beispiel:** Sie wählt ihre Nachrichten jetzt bewusster aus.\n\n##### auswählen — يختار\n- **Synonyme:** wählen, sich entscheiden für\n- **Beispiel:** Sie wählt ihre Nachrichten bewusster aus.\n\n##### das Ergebnis — النتيجة\n- **Synonyme:** Resultat, Ausgang\n- **Beispiel:** Ihr Lehrer fand das Ergebnis sehr interessant.\n\n##### das Experiment — التجربة\n- **Synonyme:** Versuch, Test\n- **Beispiel:** Nach dem Experiment war sie überrascht.\n\n##### vorstellen — يعرض / يقدّم\n- **Synonyme:** präsentieren, zeigen\n- **Beispiel:** Der Lehrer stellte das Ergebnis in der Klasse vor.\n\n##### statt — بدلًا من\n- **Erklärung:** anstelle von; das eine passiert, das andere nicht\n- **Beispiel:** Sie spielte zwei Stunden, statt mit ihrer Schwester zu sprechen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Medien benutzen | يستخدم وسائل الإعلام |\n| E-Mails checken | يشيّك الإيميلات |\n| Musik im Radio hören | يسمع موسيقى في الراديو |\n| eine Fachzeitschrift lesen | يقرأ مجلة متخصصة |\n| Spiele auf dem Smartphone spielen | يلعب على الموبايل |\n| eine SMS senden | يبعت رسالة قصيرة |\n| Informationen austauschen | يتبادل معلومات |\n| Filme im Internet herunterladen | ينزّل أفلام من النت |\n| sich über Politik informieren | يتابع السياسة |\n| Nachrichtensendungen sehen | يشوف برامج الأخبار |\n| einen Tag ohne Bildschirm bleiben | يفضل يوم من غير شاشة |\n| ein Ergebnis vorstellen | يعرض نتيجة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| ganz | كامل | einen ganzen Tag |\n| interessant | مثير للاهتمام | ein interessantes Ergebnis |\n| bewusst | بوعي | bewusster auswählen |\n| täglich | يومي | die tägliche Nutzung |\n| lang | طويل / لمدة | eine Woche lang |\n| digital | رقمي | digitale Medien |\n| beliebt | محبوب | eine beliebte Sendung |\n| kritisch | نقدي | kritisch sehen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der ganze Tag (مذكر، Nominativ ← -e)\n- den ganzen Tag (مذكر، Akkusativ ← -en)\n- die tägliche Nutzung (مؤنث، Nominativ ← -e)\n- in der neuen Klasse (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein interessantes Ergebnis (محايد، Nominativ ← -es)\n- eine beliebte Sendung (مؤنث، Nominativ ← -e)\n- einen ganzen Tag (مذكر، Akkusativ ← -en)\n- nach einem langen Tag (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية.\n- digitale Medien (جمع، Akkusativ ← -e)\n- viele interessante Ergebnisse (جمع، Akkusativ ← -e)\n- mit neuen Medien (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** *bewusst ← bewusster ← am bewusstesten*، و*interessant ← interessanter ← am interessantesten*.\n- Sie wählt ihre Nachrichten bewusster als früher. (بتختار أخبارها بوعي أكتر من الأول)\n- Das Ergebnis ist interessanter als erwartet. (النتيجة أهم من المتوقع)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Infinitiv mit zu\nبعد أفعال زي *versuchen, beginnen, vergessen, hoffen* بنستخدم *zu* + مصدر، والمصدر بيروح لآخر الجملة.\n- Sie versuchte, einen Tag ohne Bildschirm zu bleiben. — حاولت تفضل يوم من غير شاشة.\n- Ich hoffe, die Prüfung zu bestehen. — أتمنى أنجح في الامتحان.\n**Hinweis:** مع الأفعال المنفصلة بندخل *zu* بين البادئة والفعل: *anzurufen, aufzuhören*.\n\n##### B. um ... zu, statt ... zu, ohne ... zu\n- *um ... zu*: الهدف (عشان).\n- *statt ... zu*: بدل ما.\n- *ohne ... zu*: من غير ما.\n- Sie bleibt zu Hause, um zu lernen. — بتفضل في البيت عشان تذاكر.\n- Er spielt am Handy, statt zu lesen. — بيلعب على الموبايل بدل ما يقرا.\n- Sie ging weg, ohne sich zu verabschieden. — مشيت من غير ما تسلّم.\n**Hinweis:** لو الفاعل مختلف في الجملتين بنستخدم *damit* بدل *um ... zu*.\n\n##### C. so ... dass und Folgen\n*so* + صفة + *dass* بتوضح نتيجة قوية.\n- Das Ergebnis war so interessant, dass er es in der Klasse vorstellte. — النتيجة كانت مثيرة للاهتمام لدرجة إنه عرضها في الفصل.\n- Der Film war so lang, dass alle müde wurden. — الفيلم كان طويل لدرجة إن الكل تعب.\n**Hinweis:** الترتيب: *so* + الصفة في أول الجملة الثانوية، وبعدها *dass* والفعل في الآخر.\n\n##### D. Häufigkeitsadverbien\nظروف التكرار: *immer, oft, meistens, manchmal, selten, nie*. مكانها غالبًا بعد الفعل وقبل المتممات.\n- Sie checkt oft die E-Mails. — بتشيّك الإيميلات كتير.\n- Er hört selten Radio. — نادرًا ما يسمع راديو.\n- Ich spiele nie Spiele am Abend. — عمري ما بلعب ألعاب بالليل.\n**Hinweis:** *jeden Tag / jede Woche* بتتكتب كتعبير زمان، مش ظرف واحد."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich informiere mich über aktuelle Politik. | بتابع السياسة الحالية. |\n| Ich checke morgens meine E-Mails. | بشيّك إيميلاتي الصبح. |\n| Ich höre Musik im Radio. | بسمع موسيقى في الراديو. |\n| Ich tausche Informationen mit Freunden aus. | بتبادل معلومات مع أصحابي. |\n| Ich lese Fachzeitschriften. | بقرأ مجلات متخصصة. |\n| Ich spiele Spiele auf dem Smartphone. | بلعب ألعاب على الموبايل. |\n| Ich sehe Nachrichtensendungen im Fernsehen. | بشوف برامج الأخبار في التلفزيون. |\n| Ich lade Filme im Internet herunter. | بنزّل أفلام من النت. |\n| Ich bin jeden Tag zwei Stunden online. | أنا على النت ساعتين كل يوم. |\n| Diese App benutze ich jeden Tag. | التطبيق ده بستخدمه كل يوم. |\n| Ich versuche, weniger am Handy zu sein. | بحاول أقلل وقتي على الموبايل. |\n| Ich wähle meine Nachrichten bewusst aus. | بختار أخباري بوعي. |\n| Ich brauche mein Handy auch für die Arbeit. | محتاج الموبايل كمان للشغل. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Selin kauft ein neues Smartphone für die Schule.\nB. Selin beobachtet eine Woche lang ihre Mediennutzung und ändert danach ihr Verhalten.\nC. Selin macht ein Praktikum bei einer Zeitung.\nD. Selin schreibt einen Aufsatz über Musik im Radio.\n\n##### Aufgabe 2: Detailfragen\n- Für welches Projekt notierte Selin ihre Mediennutzung?\n- Wie lange dauerte die Beobachtung?\n- Was machte sie am Montagmorgen?\n- Was machte sie am Dienstag zwei Stunden lang?\n- Was versuchte sie am Mittwoch?\n- Was sagte sie nach dem Experiment?\n\n##### Context Clues\n- **notierte** – من السياق: فعل الكتابة والتسجيل في المشروع.\n- **Bildschirm** – من السياق: الحاجة اللي بتشوف فيها الموبايل والتلفزيون.\n- **Experiment** – من السياق: محاولة مقصودة عشان نعرف نتيجة.\n- **bewusster** – من السياق: اختيار بانتباه، عكس الاختيار العشوائي."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Medien benutzt du jeden Tag?\n- Wie viele Stunden bist du am Handy?\n- Liest du lieber Zeitungen oder Nachrichten im Internet?\n- Hörst du Musik im Radio oder über eine App?\n- Welche App benutzt du am meisten, und warum?\n- Hast du schon einmal versucht, weniger am Handy zu sein?\n- Was würdest du an einem Tag ohne Bildschirm machen?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten deine Mediennutzung an einem normalen Tag. Wann benutzt du welche Medien? Wie viel Zeit verbringst du damit? Was möchtest du ändern? Benutze mindestens zwei Sätze mit *um ... zu* und einen Satz mit *statt ... zu*.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين استخدامك للإعلام في يوم عادي. بتستخدم إيه وإمتى؟ بتقضي قد إيه؟ وعايز تغيّر إيه؟ استخدم على الأقل جملتين بـ *um ... zu* وجملة واحدة بـ *statt ... zu*.\n\n##### Hilfreiche Sätze\n- Morgens checke ich zuerst meine E-Mails.\n- Im Bus höre ich Musik oder einen Podcast.\n- Abends sehe ich meistens ein Video.\n- Ich versuche, weniger Zeit am Handy zu verbringen.\n- Ich informiere mich lieber online als im Fernsehen.\n- Ich lese gern Fachzeitschriften.\n- Ich möchte bewusster mit Medien umgehen.\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Bildschirm“?",
+          "options": [
+            "الشاشة",
+            "المجلة",
+            "التجربة",
+            "النتيجة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الشاشة"
+        },
+        {
+          "questionDe": "Was bedeutet „notieren“?",
+          "options": [
+            "يسجّل",
+            "يلعب",
+            "يسمع",
+            "يختار"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يسجّل"
+        },
+        {
+          "questionDe": "Was bedeutet „herunterladen“?",
+          "options": [
+            "ينزّل",
+            "يبعت",
+            "يقرأ",
+            "يلغي"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ينزّل"
+        },
+        {
+          "questionDe": "„Sie versuchte, einen Tag ohne Bildschirm ___ bleiben.“",
+          "options": [
+            "zu",
+            "um",
+            "dass",
+            "für"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "„Er spielt am Handy, statt zu ___“",
+          "options": [
+            "lesen",
+            "liest",
+            "gelesen",
+            "las"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "lesen"
+        },
+        {
+          "questionDe": "„Das Ergebnis war ___ interessant, dass er es zeigte.“",
+          "options": [
+            "so",
+            "wie",
+            "als",
+            "sehr"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "so"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie bleibt zu Hause, um zu lernen.",
+            "Sie bleibt zu Hause, um lernen zu.",
+            "Sie bleibt zu Hause, dass zu lernen.",
+            "Sie bleibt zu Hause, für zu lernen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie bleibt zu Hause, um zu lernen."
+        },
+        {
+          "questionDe": "„Ich höre ___ Radio Musik.“",
+          "options": [
+            "in der",
+            "im",
+            "am",
+            "auf dem"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "im"
+        },
+        {
+          "questionDe": "„___ Medien benutzt du am meisten?“",
+          "options": [
+            "Welche",
+            "Welcher",
+            "Welchen",
+            "Welchem"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Welche"
+        },
+        {
+          "questionDe": "Welche Tätigkeit gehört zur Mediennutzung?",
+          "options": [
+            "eine Fachzeitschrift lesen",
+            "einen Kuchen backen",
+            "die Wohnung putzen",
+            "im Garten arbeiten"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "eine Fachzeitschrift lesen"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-05",
+    "subDe": "Mediennutzung",
+    "subAr": ""
+  }
+}

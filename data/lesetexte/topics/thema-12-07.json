@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-12-07",
+  "titleDe": "Erfinder und Erfindungen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-mann-mit-dem-kleinen-wischer",
+      "titleDe": "Der Mann mit dem kleinen Wischer",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Vor über hundert Jahren saß ein Ingenieur in Stuttgart in einer Straßenbahn und dachte über ein Problem nach, das heute niemand mehr kennt. Bei Schnee und Regen mussten die Fahrer damals alle paar Minuten anhalten und die Scheibe selbst putzen. Er zeichnete einen kleinen Wischer, reichte ihn beim Patentamt ein und erhielt nach zwei Jahren das Patent. Zuerst glaubte kaum eine Firma an die Idee, doch dann brachte ein Hersteller den Wischer auf den Markt. Heute gilt der Ingenieur als Pionier, obwohl er selbst nie viel Geld mit seiner Idee verdiente. Wer eine Idee in die Praxis umsetzen will, braucht nicht nur Fantasie, sondern auch Geduld und Ausdauer.",
+          "ar": "منذ أكثر من مئة سنة كان مهندس يجلس في ترام في شتوتغارت ويفكر في مشكلة لم يعد أحد يعرفها اليوم. في الثلج والمطر كان السائقون وقتها يضطرون للتوقف كل بضع دقائق وينظفون الزجاج بأنفسهم. رسم ممسحة صغيرة، وقدّمها إلى مكتب براءات الاختراع، وحصل على البراءة بعد سنتين. في البداية لم تصدّق أي شركة تقريبًا الفكرة، لكن بعد ذلك أنزل مصنّع الممسحة إلى السوق. اليوم يُعتبر المهندس رائدًا، رغم أنه هو نفسه لم يكسب كثيرًا من فكرته. ومن يريد أن يحوّل فكرة إلى واقع يحتاج لا إلى الخيال فقط، بل إلى الصبر والمثابرة أيضًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Vor über hundert Jahren saß ein Ingenieur in Stuttgart in einer Straßenbahn und dachte über ein Problem nach, das heute niemand mehr kennt.",
+          "translationAr": "منذ أكثر من مئة سنة كان مهندس يجلس في ترام في شتوتغارت ويفكر في مشكلة لم يعد أحد يعرفها اليوم.",
+          "keyItems": [
+            "من أكتر من 100 سنة كان في مهندس قاعد في ترام في شتوتغارت وبيفكر في مشكلة محدش يعرفها النهارده.",
+            "saß ماضي قوي من sitzen، وdachte ماضي من denken.",
+            "nachdenken über منفصل: dachte في المكان التاني وnach في الآخر.",
+            "das heute niemand mehr kennt جملة وصف، والفعل في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Vor über fünfzig Jahren saß eine Lehrerin in München in einem Bus und dachte über ein Problem nach, das heute gelöst ist.",
+              "ar": "من أكتر من 50 سنة كانت مدرّسة قاعدة في أتوبيس في ميونخ وبتفكر في مشكلة اتحلّت النهارده.",
+              "focus": ""
+            },
+            {
+              "de": "Vor vielen Jahren saß ein Student in Köln in einem Zug und dachte über eine Frage nach, die heute niemand mehr stellt.",
+              "ar": "من سنين كتير كان طالب قاعد في قطار في كولونيا وبيفكر في سؤال محدش بيسأله النهارده.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Bei Schnee und Regen mussten die Fahrer damals alle paar Minuten anhalten und die Scheibe selbst putzen.",
+          "translationAr": "في الثلج والمطر كان السائقون وقتها يضطرون للتوقف كل بضع دقائق وينظفون الزجاج بأنفسهم.",
+          "keyItems": [
+            "في التلج والمطر السواقين وقتها كانوا لازم يقفوا كل كام دقيقة وينضفوا الإزاز بإيديهم.",
+            "mussten ماضي müssen، وبعده المصدر في الآخر.",
+            "damals معناها «وقتها / في الزمن ده»، وبتأكد إن الحكاية قديمة.",
+            "alle paar Minuten يعني «كل كام دقيقة»، تعبير ثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Bei Wind und Kälte mussten die Arbeiter früher alle paar Stunden pausieren und die Maschine selbst reinigen.",
+              "ar": "في الريح والبرد العمال زمان كانوا لازم يوقفوا كل كام ساعة وينضفوا الماكينة بإيديهم.",
+              "focus": ""
+            },
+            {
+              "de": "Bei Dunkelheit mussten die Fahrer damals alle paar Kilometer anhalten und die Lampen selbst prüfen.",
+              "ar": "في الضلمة السواقين وقتها كانوا لازم يقفوا كل كام كيلو ويشيّكوا على اللمبات بنفسهم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Er zeichnete einen kleinen Wischer, reichte ihn beim Patentamt ein und erhielt nach zwei Jahren das Patent.",
+          "translationAr": "رسم ممسحة صغيرة، وقدّمها إلى مكتب براءات الاختراع، وحصل على البراءة بعد سنتين.",
+          "keyItems": [
+            "رسم ممسحة صغيرة، وقدّمها لمكتب البراءات، وخد البراءة بعد سنتين.",
+            "einreichen منفصل، والبادئة ein رجعت لآخر الجملة.",
+            "erhielt ماضي قوي من erhalten بمعنى «حصل على».",
+            "beim Patentamt = bei + dem، وداتيف بعد bei."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie zeichnete ein kleines Gerät, reichte es beim Patentamt ein und erhielt nach drei Jahren das Patent.",
+              "ar": "رسمت جهاز صغير، وقدّمته لمكتب البراءات، وخدت البراءة بعد 3 سنين.",
+              "focus": ""
+            },
+            {
+              "de": "Er zeichnete einen einfachen Apparat, reichte ihn bei der Behörde ein und erhielt nach einem Jahr die Erlaubnis.",
+              "ar": "رسم جهاز بسيط، وقدّمه للهيئة، وخد التصريح بعد سنة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Zuerst glaubte kaum eine Firma an die Idee, doch dann brachte ein Hersteller den Wischer auf den Markt.",
+          "translationAr": "في البداية لم تصدّق أي شركة تقريبًا الفكرة، لكن بعد ذلك أنزل مصنّع الممسحة إلى السوق.",
+          "keyItems": [
+            "في الأول مفيش شركة تقريبًا صدّقت الفكرة، لكن بعد كده مصنع نزّل الممسحة في السوق.",
+            "glauben an + نصب معناها «يصدّق في / يؤمن بـ».",
+            "kaum eine Firma معناها «تقريبًا مفيش شركة»، وهي نفي ناعم.",
+            "auf den Markt bringen تعبير ثابت معناه «ينزّل السوق»."
+          ],
+          "newExamples": [
+            {
+              "de": "Zuerst glaubte kaum ein Kunde an das Produkt, doch dann brachte eine Firma das Gerät auf den Markt.",
+              "ar": "في الأول مفيش عميل تقريبًا صدّق المنتج، لكن بعد كده شركة نزّلت الجهاز في السوق.",
+              "focus": ""
+            },
+            {
+              "de": "Zuerst glaubte kaum ein Arzt an die Methode, doch dann brachte ein Labor das Medikament auf den Markt.",
+              "ar": "في الأول مفيش دكتور تقريبًا صدّق الطريقة، لكن بعد كده معمل نزّل الدوا في السوق.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Heute gilt der Ingenieur als Pionier, obwohl er selbst nie viel Geld mit seiner Idee verdiente.",
+          "translationAr": "اليوم يُعتبر المهندس رائدًا، رغم أنه هو نفسه لم يكسب كثيرًا من فكرته.",
+          "keyItems": [
+            "النهارده المهندس ده بيتحسب رائد في مجاله، مع إنه هو نفسه عمره ما كسب فلوس كتير من فكرته.",
+            "gelten als + اسم في النصب/الرفع بمعنى «يُعتبر»، ومش بنستخدم wie معاها.",
+            "obwohl جملة ثانوية، والفعل verdiente في آخرها.",
+            "Geld verdienen mit معناها «يكسب فلوس من»، وmit داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute gilt die Ärztin als Expertin, obwohl sie selbst nie viel Geld mit ihrer Idee verdiente.",
+              "ar": "النهارده الدكتورة بتتحسب خبيرة، مع إنها هي نفسها عمرها ما كسبت فلوس كتير من فكرتها.",
+              "focus": ""
+            },
+            {
+              "de": "Heute gilt der Lehrer als Vorbild, obwohl er selbst nie berühmt wurde.",
+              "ar": "النهارده المدرّس بيتحسب قدوة، مع إنه هو نفسه عمره ما بقى مشهور.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Wer eine Idee in die Praxis umsetzen will, braucht nicht nur Fantasie, sondern auch Geduld und Ausdauer.",
+          "translationAr": "ومن يريد أن يحوّل فكرة إلى واقع يحتاج لا إلى الخيال فقط، بل إلى الصبر والمثابرة أيضًا.",
+          "keyItems": [
+            "اللي عايز يحوّل فكرة لواقع، محتاج مش بس خيال، لكن كمان صبر ومثابرة.",
+            "in die Praxis umsetzen معناها «يحوّل لواقع»، وin die نصب لأن فيه حركة.",
+            "nicht nur ... sondern auch بتضيف حاجة أهم من الأولى.",
+            "Wer ... will جملة وصفية في أول الجملة، والفعل will في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer ein Projekt in die Praxis umsetzen will, braucht nicht nur Geld, sondern auch Geduld.",
+              "ar": "اللي عايز يحوّل مشروع لواقع، محتاج مش بس فلوس، لكن صبر كمان.",
+              "focus": ""
+            },
+            {
+              "de": "Wer eine Sprache lernen will, braucht nicht nur Talent, sondern auch Ausdauer.",
+              "ar": "اللي عايز يتعلم لغة، محتاج مش بس موهبة، لكن مثابرة كمان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Ingenieur — المهندس\n- **Erklärung:** jemand, der technische Geräte und Maschinen entwickelt\n- **Beispiel:** Vor über hundert Jahren saß ein Ingenieur in Stuttgart in einer Straßenbahn.\n\n##### die Straßenbahn — الترام\n- **Erklärung:** ein Fahrzeug auf Schienen, das durch die Stadt fährt\n- **Beispiel:** Ein Ingenieur saß in Stuttgart in einer Straßenbahn.\n\n##### die Scheibe — زجاج النافذة\n- **Synonyme:** das Glas, die Fensterscheibe\n- **Beispiel:** Bei Schnee und Regen mussten die Fahrer die Scheibe selbst putzen.\n\n##### putzen — ينظف\n- **Synonyme:** reinigen, sauber machen\n- **Beispiel:** Die Fahrer mussten die Scheibe selbst putzen.\n\n##### das Patent — براءة الاختراع\n- **Erklärung:** ein staatliches Recht, eine Erfindung allein zu nutzen\n- **Beispiel:** Er erhielt nach zwei Jahren das Patent.\n\n##### das Patentamt — مكتب براءات الاختراع\n- **Erklärung:** die Behörde, die Patente prüft und erteilt\n- **Beispiel:** Er reichte den Wischer beim Patentamt ein.\n\n##### einreichen — يقدّم (طلبًا)\n- **Synonyme:** abgeben, vorlegen\n- **Beispiel:** Er reichte einen kleinen Wischer beim Patentamt ein.\n\n##### der Hersteller — المُصنّع\n- **Synonyme:** der Produzent, der Fabrikant\n- **Beispiel:** Zuerst glaubte kaum eine Firma an die Idee, doch dann fand sich ein Hersteller.\n\n##### auf den Markt bringen — يُنزل إلى السوق\n- **Erklärung:** ein neues Produkt zum Verkauf anbieten\n- **Beispiel:** Der Hersteller brachte den Wischer auf den Markt.\n\n##### als Pionier gelten — يُعتبر رائدًا\n- **Erklärung:** der Erste auf einem Gebiet sein\n- **Beispiel:** Heute gilt der Ingenieur als Pionier.\n\n##### in die Praxis umsetzen — يحوّل إلى واقع\n- **Synonyme:** verwirklichen, realisieren\n- **Beispiel:** Wer eine Idee in die Praxis umsetzen will, braucht Geduld.\n\n##### die Fantasie — الخيال\n- **Synonyme:** die Vorstellungskraft, die Einbildungskraft\n- **Beispiel:** Er braucht nicht nur Fantasie, sondern auch Ausdauer.\n\n##### die Ausdauer — المثابرة\n- **Synonyme:** das Durchhaltevermögen, die Geduld\n- **Beispiel:** Eine Erfindung braucht nicht nur Fantasie, sondern auch Ausdauer.\n\n##### kaum — بالكاد\n- **Synonyme:** fast nicht, so gut wie nicht\n- **Beispiel:** Zuerst glaubte kaum eine Firma an die Idee.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| aus Gerste, Hopfen und Malz bestehen | يتكوّن من الشعير والحشيشة والملت |\n| die Technik revolutionieren | يحدث ثورة في التقنية |\n| ein Medikament entwickeln | يطوّر دواءً |\n| eine Theorie beweisen | يثبت نظرية |\n| ein Experiment durchführen | يجري تجربة |\n| an Berühmtheit und Reichtum denken | يفكر في الشهرة والثراء |\n| einen Vorgang dokumentieren | يوثّق عملية |\n| namentlich bekannt sein | يكون معروفًا بالاسم |\n| als Pionier gelten | يُعتبر رائدًا |\n| ein Patent beim Patentamt einreichen | يقدّم براءة اختراع لمكتب البراءات |\n| den Kampf ums Patent gewinnen | يكسب الصراع على البراءة |\n| ein Patent erhalten | يحصل على براءة اختراع |\n| Das Patentamt erteilt ein Patent. | مكتب البراءات يمنح براءة اختراع. |\n| eine Idee in die Praxis umsetzen | يحوّل فكرة إلى واقع |\n| Ideen schützen | يحمي الأفكار |\n| Ideen gewerblich nutzen | يستفيد من الأفكار تجاريًا |\n| eine Innovation auf den Markt bringen | ينزل ابتكارًا إلى السوق |\n| Erfinder finanziell unterstützen | يدعم المخترعين ماليًا |\n| Fantasie, Kreativität und Ausdauer brauchen | يحتاج خيالًا وإبداعًا ومثابرة |\n| ein bisschen verrückt sein | يكون مجنونًا قليلًا |\n| jemandem das Leben retten | ينقذ حياة شخص |\n| mit einer Idee Geld verdienen | يكسب مالًا من فكرة |\n| an den Erfolg eines Produktes glauben | يؤمن بنجاح منتج |\n| einen Fallschirm auf dem Rücken tragen | يحمل باراشوت على ظهره |\n| den Scheibenwischer erfinden | يخترع ممسحة الزجاج |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| bekannt | معروف | namentlich bekannt |\n| berühmt | مشهور | ein berühmter Erfinder |\n| verrückt | مجنون | ein bisschen verrückt |\n| kreativ | مبدع | kreativ tätig sein |\n| finanziell | مالي | finanzielle Mittel |\n| gewerblich | تجاري | gewerbliche Nutzung |\n| nützlich | مفيد | eine nützliche Erfindung |\n| alt | قديم | eine alte Idee |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der kleine Wischer (مذكر، Nominativ ← -e)\n- die neue Idee (مؤنث، Nominativ ← -e)\n- den berühmten Erfinder (مذكر، Akkusativ ← -en)\n- beim alten Patentamt (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein kleiner Wischer (مذكر، Nominativ ← -er)\n- eine gute Idee (مؤنث، Nominativ ← -e)\n- einen wichtigen Vorgang (مذكر، Akkusativ ← -en)\n- mit einem neuen Patent (محايد، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية.\n- viele kreative Erfinder (جمع، Nominativ ← -e)\n- mit finanziellen Mitteln (جمع، Dativ ← -en)\n- aus gutem Grund (مذكر، Dativ ← -em)\n\n**4. المقارنة (Komparativ / Superlativ):**\n- bekannt ← bekannter ← am bekanntesten\n- verrückt ← verrückter ← am verrücktesten\n- Diese Erfindung ist bekannter als jene. (الاختراع ده أشهر من ده)\n- Das Patentamt ist die wichtigste Stelle für Erfinder. (مكتب البراءات أهم جهة للمخترعين)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Präteritum der starken Verben\nالأفعال القوية بتغيّر جذرها في الماضي، وبتاخد شكل خاص في التصريف.\n- **erhielt** (erhalten) — حصل على\n- **saß** (sitzen) — جلس\n- **glaubte** (glauben) — صدّق (فعل ضعيف)\n- **brachte** (bringen) — جاب / نزّل\n- **verdiente** (verdienen) — كسب\n**Hinweis:** الأفعال القوية زي *erhielt, saß, blieb* لازم تتحفظ من الجدول، لأنها مش بتاخد *-te*.\n\n##### B. „gelten als“\n*gelten als* معناها «يُعتبر»، والاسم بعدها في حالة الرفع/النصب حسب موقعه، ومش بنستخدم *wie*.\n- Er **gilt als** Pionier. — هو بيتحسب رائد.\n- Das **gilt als** schwierig. — ده بيتحسب صعب.\n- Sie **galt** damals **als** Expertin. — كانت وقتها بتتحسب خبيرة.\n**Hinweis:** *gilt* مضارع، *galt* ماضي.\n\n##### C. „bestehen aus“ und „bestehen in“\n- *bestehen aus* + داتيف = بيتكوّن من (مادة/أجزاء).\n- *bestehen in* + داتيف = بيتمثل في (فكرة/أمر).\n- Das Bier **besteht aus** Gerste, Hopfen und Malz. — البيرة بتتكوّن من شعير وحشيشة وملت.\n- Das Problem **besteht in** einem Fehler. — المشكلة بتتمثل في خطأ.\n\n##### D. „obwohl“ und „nicht nur … sondern auch“\n- **Obwohl** er selbst nie viel Geld verdiente, gilt er als Pionier. — مع إنه عمره ما كسب فلوس كتير، بيتحسب رائد.\n- Er braucht **nicht nur** Fantasie, **sondern auch** Geduld. — محتاج مش بس خيال، لكن صبر كمان.\n- **Obwohl** die Idee einfach war, wollte zuerst niemand das Patent. — مع إن الفكرة بسيطة، مفيش حد عايز البراءة في الأول.\n**Hinweis:** *obwohl* = رغم إن. لو بدأت الجملة بـ *obwohl*، الجزء التاني بيبدأ بالفعل."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wer hat das erfunden? | مين اخترع ده؟ |\n| Das wurde vor hundert Jahren erfunden. | ده اتاخترع من مية سنة. |\n| Er gilt als Pionier auf diesem Gebiet. | بيتحسب رائد في المجال ده. |\n| Ich habe ein Patent eingereicht. | قدّمت براءة اختراع. |\n| Das Patentamt hat das Patent erteilt. | مكتب البراءات منح البراءة. |\n| Die Idee wurde schnell geschützt. | الفكرة اتحمت بسرعة. |\n| Er hat die Idee in die Praxis umgesetzt. | حوّل الفكرة لواقع. |\n| Diese Erfindung hat Leben gerettet. | الاختراع ده أنقذ حياة ناس. |\n| Er verdient Geld mit seiner Idee. | بيكسب فلوس من فكرته. |\n| Ich glaube an dieses Produkt. | أنا مؤمن بالمنتج ده. |\n| Man braucht Fantasie und Ausdauer. | الواحد محتاج خيال ومثابرة. |\n| Er ist ein bisschen verrückt. | هو مجنون شوية. |\n| Die Firma unterstützt junge Erfinder. | الشركة بتدعم المخترعين الشباب. |\n| Das besteht aus Glas und Metall. | ده بيتكوّن من زجاج ومعدن. |\n| Zuerst hat kaum jemand daran geglaubt. | في الأول محدش تقريبًا صدّق ده. |\n| Die Innovation kommt nächsten Monat auf den Markt. | الابتكار بينزل السوق الشهر الجاي. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Ingenieur erfindet den Scheibenwischer und wird als Pionier bekannt.\nB. Ein Hersteller in Stuttgart verkauft Straßenbahnen nach Amerika.\nC. Ein Patentamt in Deutschland schließt nach hundert Jahren.\nD. Ein Fahrer putzt jeden Tag die Scheiben seiner Straßenbahn.\n\n##### Aufgabe 2: Detailfragen\n- Wo und wann dachte der Ingenieur über das Problem nach?\n- Warum mussten die Fahrer damals oft anhalten?\n- Was hat der Ingenieur gezeichnet und eingereicht?\n- Wie lange dauerte es, bis er das Patent erhielt?\n- Warum glaubte zuerst kaum eine Firma an die Idee?\n- Was braucht man, wenn man eine Idee in die Praxis umsetzen will?\n\n##### Context Clues\n- **Patentamt** – من السياق: الجهة الرسمية اللي بتحمي الأفكار وتمنح الحق فيها.\n- **Pionier** – من السياق: أول واحد عمل حاجة جديدة، وبقى قدوة لغيره.\n- **Ausdauer** – من السياق: إنك تكمّل وتستحمل لحد ما توصل.\n- **in die Praxis umsetzen** – من السياق: تحوّل الكلام والفكرة لحاجة شغالة فعلًا."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Erfindung findest du am nützlichsten?\n- Kennst du einen Erfinder aus deinem Land?\n- Glaubst du, dass Ideen geschützt werden müssen?\n- Würdest du gern ein Patent anmelden? Wofür?\n- Was braucht man deiner Meinung nach, um etwas Neues zu schaffen?\n- Bist du eher geduldig oder ungeduldig?\n- Hast du schon einmal eine eigene Idee umgesetzt?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer Erfindung, die du kennst. Wer hat sie erfunden? Wann war das? Warum war sie wichtig? Was wäre heute ohne sie anders? Benutze mindestens drei Verben im Präteritum und einen Nebensatz mit *obwohl*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن اختراع تعرفه. مين اخترعه؟ امتى كان؟ ليه كان مهم؟ إيه اللي كان هيتغير النهارده من غيره؟ استخدم على الأقل ثلاثة أفعال في الماضي البسيط (Präteritum) وجملة ثانوية بـ *obwohl*.\n\n##### Hilfreiche Sätze\n- Die Erfindung von ... war sehr wichtig.\n- Er gilt als Pionier, weil ...\n- Zuerst hat kaum jemand daran geglaubt.\n- Dann kam das Produkt auf den Markt.\n- Ohne diese Erfindung wäre mein Alltag anders.\n- Man braucht Geduld und Ausdauer.\n- Ich finde die Idee dahinter genial."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Patent“?",
+          "options": [
+            "براءة الاختراع",
+            "الممسحة",
+            "الترام",
+            "الصبر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "براءة الاختراع"
+        },
+        {
+          "questionDe": "Was bedeutet „einreichen“?",
+          "options": [
+            "يقدّم (طلبًا)",
+            "يحصل على",
+            "يمنح",
+            "يوثّق"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يقدّم (طلبًا)"
+        },
+        {
+          "questionDe": "Was bedeutet „die Ausdauer“?",
+          "options": [
+            "المثابرة",
+            "الخيال",
+            "الشهرة",
+            "الفكرة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المثابرة"
+        },
+        {
+          "questionDe": "„Er gilt ___ Pionier auf diesem Gebiet.“",
+          "options": [
+            "wie",
+            "als",
+            "für",
+            "so"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "als"
+        },
+        {
+          "questionDe": "„Das Bier besteht ___ Gerste, Hopfen und Malz.“",
+          "options": [
+            "in",
+            "aus",
+            "von",
+            "mit"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "aus"
+        },
+        {
+          "questionDe": "„___ er selbst nie viel Geld verdiente, gilt er als Pionier.“",
+          "options": [
+            "Weil",
+            "Obwohl",
+            "Trotzdem",
+            "Wenn"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Obwohl"
+        },
+        {
+          "questionDe": "Was ist das Präteritum von „erhalten“?",
+          "options": [
+            "erhaltete",
+            "erhielt",
+            "erhaltte",
+            "erhalten hat"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "erhielt"
+        },
+        {
+          "questionDe": "„Er braucht nicht nur Fantasie, ___ auch Geduld.“",
+          "options": [
+            "aber",
+            "oder",
+            "sondern",
+            "und nicht"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "sondern"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Zuerst glaubte kaum eine Firma an die Idee.",
+            "Zuerst glaubte kaum eine Firma die Idee an.",
+            "Zuerst kaum eine Firma glaubte an die Idee.",
+            "Zuerst glaubte an die Idee kaum eine Firma nicht."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Zuerst glaubte kaum eine Firma an die Idee."
+        },
+        {
+          "questionDe": "„Wer eine Idee in die Praxis umsetzen will, ___ Geduld.“",
+          "options": [
+            "braucht",
+            "brauchen",
+            "brauchst",
+            "gebraucht"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "braucht"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "12",
+    "mainDe": "Technik, Produkte und Konsum",
+    "mainAr": "التكنولوجيا والمنتجات والاستهلاك",
+    "subId": "12-07",
+    "subDe": "Erfinder und Erfindungen",
+    "subAr": ""
+  }
+}

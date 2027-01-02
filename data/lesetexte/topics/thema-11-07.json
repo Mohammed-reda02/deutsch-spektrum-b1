@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-07",
+  "titleDe": "Multitasking",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "alles-gleichzeitig",
+      "titleDe": "Alles gleichzeitig?",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In einem Büro in Köln testete ein Team zwei Wochen lang, wie Multitasking die Arbeit verändert. Die Mitarbeiter sollten während des Telefonierens Notizen machen und gleichzeitig E-Mails beantworten. Beim Fernsehen am Abend bügelte eine Kollegin und hörte dabei noch Musik. Nach dem Test stellte die Firma fest, dass die Fehlerquote deutlich gestiegen war. Viele verstanden nur die Hälfte der Gespräche, während sie andere Dinge taten. Deshalb beschloss das Team, sich auf eine Sache zu konzentrieren, und die Leistungsfähigkeit stieg wieder.",
+          "ar": "في مكتب في كولونيا، فريق جرّب لمدة أسبوعين إزاي العمل على أكتر من حاجة في نفس الوقت بيغيّر الشغل. الموظفين كان لازم يكتبوا ملاحظات وقت المكالمة وفي نفس الوقت يردوا على إيميلات. وفي التلفزيون بالليل، زميلة كانت بتكوي وبتسمع موسيقى في نفس الوقت. بعد الاختبار، الشركة لقت إن نسبة الغلط زادت بشكل واضح. كتير منهم ما فهموش غير نص الكلام، وهم بيعملوا حاجات تانية. عشان كده الفريق قرر يركّز على حاجة واحدة، والقدرة على الشغل رجعت تزيد."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In einem Büro in Köln testete ein Team zwei Wochen lang, wie Multitasking die Arbeit verändert.",
+          "translationAr": "في مكتب في كولونيا، فريق جرّب لمدة أسبوعين إزاي العمل على أكتر من حاجة في نفس الوقت بيغيّر الشغل.",
+          "keyItems": [
+            "فريق في مكتب بكولونيا جرّب أسبوعين عشان يشوف تأثير الشغل على أكتر من حاجة في نفس الوقت.",
+            "الجملة بدأت بالمكان In einem Büro, فالفعل testete جه قبل الفاعل.",
+            "wie ... verändert سؤال غير مباشر، والفعل المصرّف في الآخر.",
+            "zwei Wochen lang: المدة + lang معناها «لمدة أسبوعين»."
+          ],
+          "newExamples": [
+            {
+              "de": "In einer Schule in Hamburg testete eine Klasse drei Wochen lang, wie Musik das Lernen beeinflusst.",
+              "ar": "في مدرسة في هامبورغ، فصل جرّب تلات أسابيع إزاي الموسيقى بتأثر على المذاكرة.",
+              "focus": ""
+            },
+            {
+              "de": "In einem Krankenhaus in Berlin testete ein Team einen Monat lang, wie Pausen die Arbeit verändern.",
+              "ar": "في مستشفى في برلين، فريق جرّب شهر إزاي الراحات بتغيّر الشغل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Die Mitarbeiter sollten während des Telefonierens Notizen machen und gleichzeitig E-Mails beantworten.",
+          "translationAr": "الموظفين كان لازم يكتبوا ملاحظات وقت المكالمة وفي نفس الوقت يردوا على إيميلات.",
+          "keyItems": [
+            "المطلوب من الموظفين إنهم يكتبوا ملاحظات وهم بيتكلموا في التليفون، وفي نفس اللحظة يردوا على الإيميلات.",
+            "während des Telefonierens: während هنا بتاخد المضاف إليه في الداتيف/الجنيتيف، والاسم مجرّد من الفعل.",
+            "sollten ... machen: المودال في الماضي، والفعل التاني في المصدر في الآخر.",
+            "gleichzeitig ظرف معناه «في نفس الوقت»، ومكانه بعد und."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Schüler sollten während des Zuhörens Notizen machen und gleichzeitig Fragen beantworten.",
+              "ar": "الطلبة كان لازم يكتبوا ملاحظات وقت السماع وفي نفس الوقت يجاوبوا على أسئلة.",
+              "focus": ""
+            },
+            {
+              "de": "Die Fahrer sollten während der Fahrt nicht telefonieren und gleichzeitig auf die Straße achten.",
+              "ar": "السواقين كان لازم ما يتكلموش في التليفون وقت السواقة وفي نفس الوقت يبصوا على الطريق.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Beim Fernsehen am Abend bügelte eine Kollegin und hörte dabei noch Musik.",
+          "translationAr": "وفي التلفزيون بالليل، زميلة كانت بتكوي وبتسمع موسيقى في نفس الوقت.",
+          "keyItems": [
+            "بالليل، وهي بتتفرج على التلفزيون، زميلة كانت بتكوي هدوم وبتسمع أغاني كمان.",
+            "beim Fernsehen = bei + dem + اسم مجرّد من الفعل، ومعناها «وقت / أثناء».",
+            "dabei ظرف بيربط الحدثين: «وفي نفس الوقت».",
+            "bügelte فعل منتظم في الماضي، والجملة بدأت بـ Beim Fernsehen فالفعل جه قبل الفاعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Beim Kochen am Mittag hörte ein Kollege Radio und sprach dabei noch am Telefon.",
+              "ar": "وقت الطبخ الضهر، زميل سمع راديو واتكلم في التليفون في نفس الوقت.",
+              "focus": ""
+            },
+            {
+              "de": "Beim Lesen am Morgen trank sie Kaffee und schrieb dabei noch Nachrichten.",
+              "ar": "وقت القراية الصبح، شربت قهوة وكتبت رسايل في نفس الوقت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Nach dem Test stellte die Firma fest, dass die Fehlerquote deutlich gestiegen war.",
+          "translationAr": "بعد الاختبار، الشركة لقت إن نسبة الغلط زادت بشكل واضح.",
+          "keyItems": [
+            "بعد ما خلص الاختبار، الشركة اكتشفت إن الأغلاط زادت بشكل ملحوظ.",
+            "feststellen, dass معناها «يكتشف / يلاحظ»، والفعل stellte ... fest منفصل.",
+            "gestiegen war هي Plusquamperfekt: حاجة حصلت قبل حاجة تانية في الماضي.",
+            "deutlich ظرف معناه «بشكل واضح»، وبتحط قبل الصفة أو الفعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach dem Kurs stellte der Lehrer fest, dass die Motivation deutlich gesunken war.",
+              "ar": "بعد الكورس، المدرّس اكتشف إن الحافز قل بشكل واضح.",
+              "focus": ""
+            },
+            {
+              "de": "Nach dem Umbau stellte die Firma fest, dass die Kosten stark gestiegen waren.",
+              "ar": "بعد التجديد، الشركة اكتشفت إن التكاليف زادت بقوة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Viele verstanden nur die Hälfte der Gespräche, während sie andere Dinge taten.",
+          "translationAr": "كتير منهم ما فهموش غير نص الكلام، وهم بيعملوا حاجات تانية.",
+          "keyItems": [
+            "معظمهم فهم نص المكالمة بس، لأنهم كانوا بيعملوا حاجة تانية في نفس الوقت.",
+            "während هنا حرف ربط بمعنى «في الوقت اللي»، والفعل taten راح لآخر الجملة.",
+            "nur die Hälfte معناها «نص بس»، وder Gespräche مضاف إليه في الجمع.",
+            "taten ماضي tun الشاذ، والفاعل sie بيرجع على viele."
+          ],
+          "newExamples": [
+            {
+              "de": "Viele hörten nur die Hälfte der Erklärung, während sie auf das Handy schauten.",
+              "ar": "كتير منهم سمعوا نص الشرح بس، وهم بيبصوا على الموبايل.",
+              "focus": ""
+            },
+            {
+              "de": "Einige lasen nur die Hälfte des Textes, während sie Musik hörten.",
+              "ar": "بعضهم قرأ نص النص بس، وهم بيسمعوا موسيقى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Deshalb beschloss das Team, sich auf eine Sache zu konzentrieren, und die Leistungsfähigkeit stieg wieder.",
+          "translationAr": "عشان كده الفريق قرر يركّز على حاجة واحدة، والقدرة على الشغل رجعت تزيد.",
+          "keyItems": [
+            "بسبب النتيجة دي، الفريق قرر يشتغل على حاجة واحدة بس، وقدرته على الشغل رجعت تحسن.",
+            "beschließen, ... zu + Infinitiv: الفعل التاني بييجي في الآخر بـ zu.",
+            "sich konzentrieren auf + Akkusativ فعل انعكاسي معناه «يركّز على».",
+            "Deshalb بتحط الفعل بعديها على طول، لأنها في المكان الأول."
+          ],
+          "newExamples": [
+            {
+              "de": "Deshalb beschloss die Klasse, sich auf ein Thema zu konzentrieren, und die Ergebnisse wurden besser.",
+              "ar": "عشان كده الفصل قرر يركّز على موضوع واحد، والنتايج بقت أحسن.",
+              "focus": ""
+            },
+            {
+              "de": "Deshalb beschloss die Familie, sich auf ein Projekt zu konzentrieren, und die Arbeit lief ruhiger.",
+              "ar": "عشان كده العيلة قررت تركز على مشروع واحد، والشغل مشي أهدى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Multitasking — العمل على عدة مهام في وقت واحد\n- **Erklärung:** mehrere Dinge zur gleichen Zeit machen\n- **Beispiel:** Multitasking verändert die Arbeit im Büro.\n\n##### der Mitarbeiter — الموظف\n- **Synonyme:** Angestellter, Beschäftigter\n- **Beispiel:** Die Mitarbeiter sollten während des Telefonierens Notizen machen.\n\n##### gleichzeitig — في الوقت نفسه\n- **Synonyme:** zur gleichen Zeit, parallel\n- **Beispiel:** Er machte Notizen und beantwortete gleichzeitig E-Mails.\n\n##### die Notiz — الملاحظة\n- **Erklärung:** ein kurzer Text, den man schnell aufschreibt\n- **Beispiel:** Sie machte während des Telefonierens Notizen.\n\n##### beantworten — يجيب على\n- **Synonyme:** erwidern, reagieren auf\n- **Beispiel:** Er beantwortete während des Gesprächs E-Mails.\n\n##### bügeln — يكوي\n- **Erklärung:** Kleidung mit einem heißen Gerät glätten\n- **Beispiel:** Beim Fernsehen bügelte eine Kollegin.\n\n##### feststellen — يكتشف\n- **Synonyme:** erkennen, bemerken\n- **Beispiel:** Die Firma stellte fest, dass die Fehlerquote gestiegen war.\n\n##### die Fehlerquote — نسبة الأخطاء\n- **Erklärung:** der Anteil der Fehler an der ganzen Arbeit\n- **Beispiel:** Nach dem Test war die Fehlerquote deutlich gestiegen.\n\n##### deutlich — بشكل واضح\n- **Synonyme:** klar, merklich\n- **Beispiel:** Die Zahl der Fehler stieg deutlich.\n\n##### steigen — يرتفع\n- **Synonyme:** zunehmen, ansteigen\n- **Beispiel:** Die Leistungsfähigkeit stieg wieder.\n\n##### beschließen — يقرر\n- **Synonyme:** entscheiden, sich entschließen\n- **Beispiel:** Das Team beschloss, sich auf eine Sache zu konzentrieren.\n\n##### sich konzentrieren auf — يركّز على\n- **Synonyme:** sich auf etwas fokussieren\n- **Beispiel:** Man sollte sich auf eine Sache konzentrieren.\n\n##### die Leistungsfähigkeit — القدرة على الإنجاز\n- **Erklärung:** wie viel jemand leisten kann\n- **Beispiel:** Nach dem Test stieg die Leistungsfähigkeit wieder.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| mehrere Tätigkeiten gleichzeitig durchführen | يعمل أكتر من حاجة في نفس الوقت |\n| Dinge zur gleichen Zeit machen | يعمل حاجات في نفس الوقت |\n| beim Fernsehen bügeln | يكوي وهو بيتفرج |\n| beim Telefonieren mitschreiben | يكتب وهو في المكالمة |\n| nur die Hälfte verstehen | يفهم نص الكلام بس |\n| sich auf eine Sache konzentrieren | يركّز على حاجة واحدة |\n| zu einem Ergebnis kommen | يوصل لنتيجة |\n| eine Notiz machen | يكتب ملاحظة |\n| eine E-Mail beantworten | يرد على إيميل |\n| die Fehlerquote steigt | نسبة الغلط بتزيد |\n| die Leistungsfähigkeit sinkt | القدرة على الشغل بتقل |\n| etwas feststellen | يكتشف حاجة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| gleichzeitig | في نفس الوقت | gleichzeitig arbeiten |\n| deutlich | واضح | deutlich steigen |\n| automatisch | أوتوماتيك | automatisch ablaufen |\n| halb | نص | die halbe Zeit |\n| mehrere | أكتر من واحد | mehrere Tätigkeiten |\n| konzentriert | مركّز | konzentriert arbeiten |\n| schwierig | صعب | eine schwierige Aufgabe |\n| ruhig | هادي | ruhig bleiben |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die deutliche Veränderung (مؤنث، Nominativ ← -e)\n- die halbe Stunde (مؤنث، Nominativ ← -e)\n- in der halben Stunde (مؤنث، Dativ ← -en)\n- den schwierigen Test (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein deutlicher Anstieg (مذكر، Nominativ ← -er)\n- eine schwierige Aufgabe (مؤنث، Nominativ ← -e)\n- einen langen Test (مذكر، Akkusativ ← -en)\n- nach einem langen Tag (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية.\n- mehrere Tätigkeiten (جمع، Akkusativ ← -e)\n- viele konzentrierte Menschen (جمع، Nominativ ← -e)\n- mit ruhigen Worten (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** *deutlich ← deutlicher ← am deutlichsten*، و*konzentriert ← konzentrierter ← am konzentriertesten*.\n- Die Fehlerquote war deutlich höher als vorher. (نسبة الغلط كانت أعلى بشكل واضح من الأول)\n- Wer eine Sache macht, arbeitet konzentrierter. (اللي بيعمل حاجة واحدة بيشتغل بتركيز أكتر)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. während: Präposition und Konjunktion\n- كحرف جر: *während* + اسم في الجنيتيف (أو الداتيف في الكلام): *während des Telefonierens, während der Arbeit*.\n- كحرف ربط: *während* + جملة، والفعل المصرّف بيروح لآخر الجملة.\n- Während des Telefonierens machte er Notizen. — وهو في المكالمة كتب ملاحظات.\n- Während sie telefonierte, machte er Notizen. — وهو كانت في المكالمة، هو كتب ملاحظات.\n**Hinweis:** *währenddessen* ظرف معناه «في نفس الوقت»، وبعديه الفعل في المكان التاني.\n\n##### B. beim, zum, nach + nominalisierter Infinitiv\nبنحوّل الفعل لاسم: *das Fernsehen, das Telefonieren, das Lesen*. مع *bei* بنقول *beim*, ومع *zu* بنقول *zum*.\n- Beim Fernsehen bügelt sie. — وهي بتتفرج، بتكوي.\n- Nach dem Essen geht er spazieren. — بعد الأكل بيتمشى.\n- Zum Lernen braucht sie Ruhe. — عشان تذاكر محتاجة هدوء.\n**Hinweis:** الشكل ده بيخلّي الجملة أقصر وأكتر رسمية، ومهم في النصوص المكتوبة.\n\n##### C. Plusquamperfekt\nلو حاجة حصلت قبل حاجة تانية في الماضي، بنستخدم *hatte/war* + Partizip II.\n- Nach dem Test stellte die Firma fest, dass die Fehlerquote gestiegen war. — بعد الاختبار الشركة اكتشفت إن نسبة الغلط كانت زادت.\n- Sie sagte, dass sie den Text schon gelesen hatte. — قالت إنها كانت قرأت النص خلاص.\n**Hinweis:** *nachdem* بتطلب Plusquamperfekt في الجملة الأولى غالبًا.\n\n##### D. Verben mit festen Präpositionen und Reflexivverben\n- *sich konzentrieren auf + Akkusativ*: يركّز على.\n- *achten auf + Akkusativ*: يبص / يهتم بـ.\n- *zu einem Ergebnis kommen*: يوصل لنتيجة.\n- Ich konzentriere mich auf eine Aufgabe. — بركّز على مهمة واحدة.\n- Er achtet auf die Fehler. — بيبص على الأغلاط.\n**Hinweis:** الضمير الانعكاسي بيتغير مع الفاعل: *ich mich, du dich, er sich, wir uns*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich mache oft mehrere Dinge gleichzeitig. | بعمل كتير أكتر من حاجة في نفس الوقت. |\n| Beim Fernsehen bügele ich manchmal. | ساعات بكوي وأنا بتفرج. |\n| Beim Telefonieren schreibe ich mit. | بكتب وأنا في المكالمة. |\n| Ich verstehe nur die Hälfte. | بفهم نص الكلام بس. |\n| Ich muss mich auf eine Sache konzentrieren. | لازم أركّز على حاجة واحدة. |\n| Diese Tätigkeit läuft automatisch ab. | الشغلانة دي بتحصل لوحدها. |\n| Die Leistungsfähigkeit sinkt. | القدرة على الشغل بتقل. |\n| Die Fehlerquote steigt. | نسبة الغلط بتزيد. |\n| Wir sind zu einem Ergebnis gekommen. | وصلنا لنتيجة. |\n| Multitasking ist nicht immer gut. | الشغل على أكتر من حاجة مش دايمًا كويس. |\n| Ich arbeite besser, wenn es ruhig ist. | بشتغل أحسن لما يكون في هدوء. |\n| Ich mache lieber eine Sache nach der anderen. | بفضّل أعمل حاجة ورا حاجة. |\n| Das kostet viel Konzentration. | ده بياخد تركيز كبير. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Team entdeckt, dass Multitasking die Arbeit verschlechtert, und ändert seine Arbeitsweise.\nB. Eine Firma in Köln sucht neue Mitarbeiter für ein Büro.\nC. Eine Kollegin kauft ein neues Bügeleisen für die Firma.\nD. Ein Team macht zwei Wochen Urlaub in Köln.\n\n##### Aufgabe 2: Detailfragen\n- Wo und wie lange testete das Team das Multitasking?\n- Was sollten die Mitarbeiter während des Telefonierens machen?\n- Was machte die Kollegin beim Fernsehen am Abend?\n- Was stellte die Firma nach dem Test fest?\n- Warum verstanden viele nur die Hälfte der Gespräche?\n- Was beschloss das Team am Ende?\n\n##### Context Clues\n- **Multitasking** – من السياق: عمل أكتر من حاجة في نفس اللحظة.\n- **Fehlerquote** – من السياق: رقم بيقيس كمية الأغلاط.\n- **Leistungsfähigkeit** – من السياق: القدرة على إنجاز الشغل.\n- **gleichzeitig** – من السياق: في نفس الوقت، من غير ترتيب."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Machst du oft mehrere Dinge gleichzeitig?\n- Was machst du beim Fernsehen oder beim Telefonieren noch?\n- Kannst du gut zuhören, wenn du etwas anderes machst?\n- Wann ist Multitasking für dich nützlich, und wann nicht?\n- Wo arbeitest du am besten: in Ruhe oder mit vielen Aufgaben?\n- Was machst du, um dich besser zu konzentrieren?\n- Kennst du jemanden, der alles gleichzeitig machen will?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer Situation, in der du mehrere Dinge gleichzeitig gemacht hast. Was hast du gemacht? Was ist passiert? War das Ergebnis gut oder nicht? Benutze mindestens einen Satz mit *während*, einen Ausdruck mit *beim* + Nominalisierung und einen Satz mit *sich konzentrieren auf*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن موقف عملت فيه أكتر من حاجة في نفس الوقت. عملت إيه؟ حصل إيه؟ والنتيجة كانت كويسة ولا لأ؟ استخدم على الأقل جملة بـ *während*، وتعبير بـ *beim* + اسم، وجملة بـ *sich konzentrieren auf*.\n\n##### Hilfreiche Sätze\n- Ich mache oft mehrere Dinge gleichzeitig.\n- Beim Arbeiten höre ich manchmal Musik.\n- Während ich telefonierte, schrieb ich eine E-Mail.\n- Ich verstehe dann nur die Hälfte.\n- Ich muss mich besser konzentrieren.\n- Eine Sache nach der anderen ist besser.\n- So sinkt die Fehlerquote wieder."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „gleichzeitig“?",
+          "options": [
+            "في نفس الوقت",
+            "بعدين",
+            "بصعوبة",
+            "دايمًا"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "في نفس الوقت"
+        },
+        {
+          "questionDe": "Was bedeutet „die Fehlerquote“?",
+          "options": [
+            "نسبة الأغلاط",
+            "عدد الموظفين",
+            "وقت العمل",
+            "القدرة على الشغل"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "نسبة الأغلاط"
+        },
+        {
+          "questionDe": "Was bedeutet „feststellen“?",
+          "options": [
+            "يكتشف",
+            "يلغي",
+            "يقرر",
+            "يزيد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يكتشف"
+        },
+        {
+          "questionDe": "„___ des Telefonierens machte er Notizen.“",
+          "options": [
+            "Während",
+            "Beim",
+            "Nach",
+            "Seit"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Während"
+        },
+        {
+          "questionDe": "„Beim ___ bügelt sie.“",
+          "options": [
+            "Fernsehen",
+            "fernsehen",
+            "ferngesehen",
+            "Fernseher"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Fernsehen"
+        },
+        {
+          "questionDe": "„Nach dem Test stellte die Firma fest, dass die Fehlerquote gestiegen ___“",
+          "options": [
+            "ist",
+            "war",
+            "wird",
+            "sein"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "war"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Während sie telefonierte, machte er Notizen.",
+            "Während sie telefonierte, er machte Notizen.",
+            "Während telefonierte sie, machte er Notizen.",
+            "Während sie telefonierte, machte Notizen er."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Während sie telefonierte, machte er Notizen."
+        },
+        {
+          "questionDe": "„Ich konzentriere ___ auf eine Aufgabe.“",
+          "options": [
+            "mich",
+            "mir",
+            "sich",
+            "dich"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "mich"
+        },
+        {
+          "questionDe": "„Die Leistungsfähigkeit ___ wieder.“",
+          "options": [
+            "stieg",
+            "stiegen",
+            "steigt auf",
+            "gestiegen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "stieg"
+        },
+        {
+          "questionDe": "Was bedeutet „zu einem Ergebnis kommen“?",
+          "options": [
+            "يوصل لنتيجة",
+            "يبدأ من الأول",
+            "يلغي النتيجة",
+            "ينسى النتيجة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يوصل لنتيجة"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-07",
+    "subDe": "Multitasking",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-12-04",
+  "titleDe": "Labels und Werbung",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "warum-wir-trotzdem-kaufen",
+      "titleDe": "Warum wir trotzdem kaufen",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Wer heute einen Joghurt kauft, sieht im Regal oft mehr Labels als Produkte. Die beliebteste Herkunftsbezeichnung der Welt liegt bei der Beliebtheit seit Jahren auf dem ersten Platz. In einer Umfrage in Köln sagten die meisten Verbraucher, dass Werbung sie störe, wenn sie einen Film unterbreche. Trotzdem kaufen viele genau die Produkte, für die im Fernsehen am häufigsten geworben wird. Fachleute warnen vor billigen Plagiaten, weil diese oft schneller kaputtgehen als das Original. Am Ende entscheidet nicht das Label, sondern die Qualität, die man selbst getestet hat.",
+          "ar": "من يشتري اليوم زبادي يرى على الرف علامات تجارية أكثر من المنتجات نفسها. أشهر علامة منشأ في العالم ما زالت تحتل المركز الأول في الشعبية منذ سنوات. في استطلاع في كولونيا قال معظم المستهلكين إن الإعلانات تضايقهم عندما تقاطع فيلمًا. ومع ذلك يشتري كثيرون بالضبط المنتجات التي تُعلن عنها في التلفزيون أكثر من غيرها. ويحذّر الخبراء من التقليد الرخيص، لأنه غالبًا يتعطل أسرع من المنتج الأصلي. وفي النهاية لا تحدد العلامة التجارية القرار، بل الجودة التي جربتها بنفسك."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Wer heute einen Joghurt kauft, sieht im Regal oft mehr Labels als Produkte.",
+          "translationAr": "من يشتري اليوم زبادي يرى على الرف علامات تجارية أكثر من المنتجات نفسها.",
+          "keyItems": [
+            "أي حد بيشتري زبادي النهارده بيلاقي على الرف علامات أكتر من المنتجات نفسها.",
+            "wer هنا معناها «اللي / أي حد»، وبعدها الفعل في الآخر.",
+            "mehr ... als هي صيغة المقارنة: أكتر من.",
+            "im Regal مكان ثابت، فبنستخدم الداتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer heute ein Handy kauft, sieht im Laden oft mehr Angebote als Geräte.",
+              "ar": "أي حد بيشتري موبايل النهارده بيلاقي في المحل عروض أكتر من الأجهزة.",
+              "focus": ""
+            },
+            {
+              "de": "Wer heute Brot kauft, sieht im Supermarkt oft mehr Sorten als Preise.",
+              "ar": "أي حد بيشتري عيش النهارده بيلاقي في السوبر ماركت أنواع أكتر من الأسعار.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Die beliebteste Herkunftsbezeichnung der Welt liegt bei der Beliebtheit seit Jahren auf dem ersten Platz.",
+          "translationAr": "أشهر علامة منشأ في العالم ما زالت تحتل المركز الأول في الشعبية منذ سنوات.",
+          "keyItems": [
+            "أشهر علامة أصل في العالم لسه رقم واحد في الشعبية من سنين.",
+            "beliebteste أعلى درجة من beliebt، والنهاية -e لأنها مع أداة تعريف مؤنث.",
+            "auf dem ersten Platz liegen تعبير ثابت معناه «يحتل المركز الأول».",
+            "seit Jahren مع المضارع، لأن الحكاية مستمرة لحد الآن."
+          ],
+          "newExamples": [
+            {
+              "de": "Die bekannteste Automarke Europas liegt bei den Verkäufen seit Jahren auf dem ersten Platz.",
+              "ar": "أشهر ماركة عربيات في أوروبا لسه رقم واحد في المبيعات من سنين.",
+              "focus": ""
+            },
+            {
+              "de": "Die teuerste Schokolade der Stadt liegt beim Geschmack seit Jahren auf dem ersten Platz.",
+              "ar": "أغلى شوكولاتة في المدينة لسه رقم واحد في الطعم من سنين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "In einer Umfrage in Köln sagten die meisten Verbraucher, dass Werbung sie störe, wenn sie einen Film unterbreche.",
+          "translationAr": "في استطلاع في كولونيا قال معظم المستهلكين إن الإعلانات تضايقهم عندما تقاطع فيلمًا.",
+          "keyItems": [
+            "في استطلاع في كولونيا معظم الناس قالوا إن الإعلان بيضايقهم لما يقطع الفيلم.",
+            "die meisten معناها «معظم»، وبعدها الاسم في الجمع.",
+            "störe / unterbreche في صيغة Konjunktiv I، لأن الكلام منقول غير مباشر.",
+            "wenn هنا شرط متكرر، والفعل في آخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "In einer Umfrage in Berlin sagten die meisten Studenten, dass Lärm sie störe, wenn sie lernen.",
+              "ar": "في استطلاع في برلين معظم الطلبة قالوا إن الدوشة بتضايقهم لما يذاكروا.",
+              "focus": ""
+            },
+            {
+              "de": "In einer Umfrage in Hamburg sagten die meisten Fahrgäste, dass Verspätungen sie stören, wenn sie zur Arbeit fahren.",
+              "ar": "في استطلاع في هامبورغ معظم الركاب قالوا إن التأخير بيضايقهم لما يروحوا الشغل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Trotzdem kaufen viele genau die Produkte, für die im Fernsehen am häufigsten geworben wird.",
+          "translationAr": "ومع ذلك يشتري كثيرون بالضبط المنتجات التي تُعلن عنها في التلفزيون أكثر من غيرها.",
+          "keyItems": [
+            "وبرضه ناس كتير بيشتروا بالظبط المنتجات اللي بيتعملها إعلان في التلفزيون أكتر من غيرها.",
+            "trotzdem في أول الجملة، والفعل بييجي بعدها مباشرة.",
+            "für die ... geworben wird جملة وصف مجهولة مع حرف الجر.",
+            "am häufigsten أعلى درجة من häufig، وبتتكون من am + -sten."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotzdem trinken viele genau die Getränke, für die im Radio am häufigsten geworben wird.",
+              "ar": "وبرضه ناس كتير بيشربوا بالظبط المشروبات اللي بيتعملها إعلان في الراديو أكتر من غيرها.",
+              "focus": ""
+            },
+            {
+              "de": "Trotzdem kaufen viele genau die Schuhe, für die im Internet am meisten geworben wird.",
+              "ar": "وبرضه ناس كتير بيشتروا بالظبط الجزم اللي بيتعملها إعلان على النت أكتر من غيرها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Fachleute warnen vor billigen Plagiaten, weil diese oft schneller kaputtgehen als das Original.",
+          "translationAr": "ويحذّر الخبراء من التقليد الرخيص، لأنه غالبًا يتعطل أسرع من المنتج الأصلي.",
+          "keyItems": [
+            "الخبرا بيحذروا من التقليد الرخيص، لأنه غالبًا بيبوظ أسرع من الأصلي.",
+            "warnen vor + داتيف معناها «يحذّر من»، وحرف الجر دايمًا مع الفعل.",
+            "diese بيرجع على Plagiate الجمع، وده رابط مهم.",
+            "schneller ... als مقارنة بين اتنين، وals بتيجي بعد الصفة."
+          ],
+          "newExamples": [
+            {
+              "de": "Fachleute warnen vor billigen Kopien, weil diese oft schneller kaputtgehen als das Original.",
+              "ar": "الخبرا بيحذروا من النسخ الرخيصة، لأنها غالبًا بتبوظ أسرع من الأصلي.",
+              "focus": ""
+            },
+            {
+              "de": "Ärzte warnen vor starken Tabletten, weil diese oft schneller Nebenwirkungen zeigen als schwache.",
+              "ar": "الدكاترة بيحذروا من الأقراص القوية، لأنها غالبًا بتعمل أعراض جانبية أسرع من الضعيفة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende entscheidet nicht das Label, sondern die Qualität, die man selbst getestet hat.",
+          "translationAr": "وفي النهاية لا تحدد العلامة التجارية القرار، بل الجودة التي جربتها بنفسك.",
+          "keyItems": [
+            "في الآخر مش العلامة هي اللي بتحسم، لكن الجودة اللي انت جربتها بنفسك.",
+            "nicht ... sondern تصحيح: مش ده، لكن ده.",
+            "die ... getestet hat جملة وصف في المفعول به.",
+            "selbst بتأكد إن الشخص عمل الحاجة بنفسه."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende entscheidet nicht der Preis, sondern die Qualität, die man selbst getestet hat.",
+              "ar": "في الآخر مش السعر هو اللي بيحسم، لكن الجودة اللي انت جربتها بنفسك.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende entscheidet nicht die Werbung, sondern das Produkt, das man selbst benutzt hat.",
+              "ar": "في الآخر مش الإعلان هو اللي بيحسم، لكن المنتج اللي انت استخدمته بنفسك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Label — العلامة التجارية\n- **Synonyme:** das Etikett, die Auszeichnung\n- **Beispiel:** Wer heute einen Joghurt kauft, sieht mehr Labels als Produkte.\n\n##### die Herkunftsbezeichnung — علامة المنشأ\n- **Erklärung:** ein Hinweis auf der Verpackung, aus welcher Region ein Produkt kommt\n- **Beispiel:** Die beliebteste Herkunftsbezeichnung der Welt liegt auf dem ersten Platz.\n\n##### die Beliebtheit — الشعبية\n- **Synonyme:** die Popularität\n- **Beispiel:** Bei der Beliebtheit liegt sie seit Jahren auf dem ersten Platz.\n\n##### die Umfrage — الاستطلاع\n- **Synonyme:** die Befragung\n- **Beispiel:** In einer Umfrage in Köln sagten die meisten Verbraucher ihre Meinung.\n\n##### der Verbraucher — المستهلك\n- **Synonyme:** der Kunde, der Endverbraucher\n- **Beispiel:** Die meisten Verbraucher sagen, dass Werbung sie stört.\n\n##### die Werbung — الإعلان\n- **Synonyme:** die Reklame\n- **Beispiel:** Werbung stört, wenn sie einen Film unterbricht.\n\n##### stören — يضايق\n- **Synonyme:** belästigen, nerven\n- **Beispiel:** Viele Verbraucher sagen, dass Werbung sie stört.\n\n##### unterbrechen — يقاطع\n- **Synonyme:** abbrechen, stoppen\n- **Beispiel:** Werbung unterbricht den Film.\n\n##### werben für — يعلن عن\n- **Erklärung:** Reklame für ein Produkt machen\n- **Beispiel:** Viele kaufen die Produkte, für die im Fernsehen am häufigsten geworben wird.\n\n##### trotzdem — رغم ذلك\n- **Synonyme:** dennoch, nichtsdestotrotz\n- **Beispiel:** Trotzdem kaufen viele genau diese Produkte.\n\n##### warnen vor — يحذّر من\n- **Synonyme:** aufmerksam machen auf, mahnen vor\n- **Beispiel:** Fachleute warnen vor billigen Plagiaten.\n\n##### das Plagiat — المنتج المقلد\n- **Synonyme:** die Fälschung, die Kopie\n- **Beispiel:** Plagiate gehen oft schneller kaputt als das Original.\n\n##### kaputtgehen — يتلف\n- **Synonyme:** defekt werden, brechen\n- **Beispiel:** Billige Plagiate gehen schneller kaputt.\n\n##### die Qualität — الجودة\n- **Synonyme:** die Güte, die Beschaffenheit\n- **Beispiel:** Am Ende entscheidet die Qualität.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| das beliebteste Label der Welt sein | يكون أشهر علامة في العالم |\n| bei der Beliebtheit auf dem ersten Platz liegen | يحتل المركز الأول في الشعبية |\n| Produkte loben | يمدح المنتجات |\n| gute Resultate im Bereich Qualität erzielen | يحقق نتائج جيدة في مجال الجودة |\n| vor minderwertigen Produkten warnen | يحذّر من منتجات رديئة |\n| vor billigen Plagiaten warnen | يحذّر من التقليد الرخيص |\n| Werbung für lästig halten | يعتبر الإعلان مزعجًا |\n| Werbung für aufdringlich halten | يعتبر الإعلان متطفلًا |\n| Es stört die Verbraucher, wenn ... | يضايق المستهلكين عندما ... |\n| für ein Produkt werben | يعلن عن منتج |\n| eine Umfrage machen | يعمل استطلاعًا |\n| ein Produkt testen | يجرب منتجًا |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| beliebt | محبوب | das beliebteste Label |\n| lästig | مزعج | Werbung ist lästig. |\n| aufdringlich | متطفل | eine aufdringliche Werbung |\n| minderwertig | رديء | minderwertige Produkte |\n| billig | رخيص | billige Plagiate |\n| gut | جيد | gute Resultate |\n| häufig | كثير | am häufigsten |\n| schnell | سريع | schneller kaputtgehen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- das beliebte Label (محايد، Nominativ ← -e)\n- die gute Qualität (مؤنث، Nominativ ← -e)\n- den billigen Joghurt (مذكر، Akkusativ ← -en)\n- in der neuen Werbung (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein beliebtes Label (محايد، Nominativ ← -es)\n- eine lästige Werbung (مؤنث، Nominativ ← -e)\n- einen billigen Joghurt (مذكر، Akkusativ ← -en)\n- mit einem guten Resultat (محايد، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية.\n- minderwertige Produkte (جمع، Nominativ ← -e)\n- vor billigen Plagiaten (جمع، Dativ ← -en)\n- aus guter Qualität (مؤنث، Dativ ← -er)\n\n**4. المقارنة (Komparativ / Superlativ):**\n- beliebt ← beliebter ← am beliebtesten\n- häufig ← häufiger ← am häufigsten\n- Diese Werbung ist lästiger als die im Radio. (الإعلان ده أزعج من اللي في الراديو)\n- Das ist das beliebteste Label der Welt. (ده أشهر علامة في العالم)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Komparativ mit „als“\nبنضيف *-er* للصفة، وبعدها *als* لما نقارن بين اتنين.\n- Werbung ist **lästiger als** ein gutes Gespräch. — الإعلان أزعج من محادثة حلوة.\n- Plagiate gehen **schneller** kaputt **als** das Original. — التقليد بيبوظ أسرع من الأصلي.\n- Dieses Label ist **bekannter als** jenes. — العلامة دي أشهر من التانية.\n**Hinweis:** *als* بتيجي بعد المقارنة، و*wie* بتيجي مع التساوي: *so gut wie*.\n\n##### B. Superlativ\nأعلى درجة بنعملها بـ *am + -sten* في الحال، أو *der / die / das + -ste* قبل الاسم.\n- Im Fernsehen wird **am häufigsten** geworben. — التلفزيون هو اللي بيتعمل فيه إعلانات أكتر حاجة.\n- Das ist das **beliebteste** Label der Welt. — ده أشهر علامة في العالم.\n- Sie liegt **am ersten Platz**. — هي في المركز الأول.\n**Hinweis:** صفات زي *gut / viel / gern* ليها شكل شاذ: *am besten, am meisten, am liebsten*.\n\n##### C. „je … desto“ und „so … wie“\n- **Je** teurer das Produkt, **desto** weniger kaufen die Leute. — كل ما المنتج يغلى، الناس بتشتري أقل.\n- **Je** häufiger die Werbung, **desto** lästiger wird sie. — كل ما الإعلان يزيد، كل ما يبقى أزعج.\n- Diese Qualität ist **so gut wie** beim Original. — الجودة دي زي الأصلي بالظبط.\n**Hinweis:** بعد *je* و*desto* الفعل بيروح الآخر.\n\n##### D. „Es stört … wenn“ und Konnektoren\n- **Es stört** die Verbraucher, **wenn** die Werbung den Film unterbricht. — الإعلان بيضايق المستهلكين لما يقطع الفيلم.\n- Die Werbung ist laut. **Trotzdem** kaufen viele das Produkt. — الإعلان عالي، وبرضه ناس كتير بتشتري المنتج.\n- Das Label ist teuer. **Deshalb** kaufe ich es nicht. — العلامة غالية، عشان كده مش بشتريها.\n**Hinweis:** بعد *trotzdem* و*deshalb* الفعل بييجي في المكان التاني، وبعد *weil* بيروح الآخر."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Das ist das beliebteste Label der Welt. | ده أشهر علامة في العالم. |\n| Diese Marke liegt auf dem ersten Platz. | الماركة دي في المركز الأول. |\n| Ich halte Werbung für lästig. | أنا شايف الإعلان مزعج. |\n| Ich finde die Werbung zu aufdringlich. | أنا شايف الإعلان متطفل زيادة. |\n| Es stört mich, wenn die Werbung den Film unterbricht. | بيضايقني لما الإعلان يقطع الفيلم. |\n| Ich achte auf die Herkunftsbezeichnung. | براعي علامة المنشأ. |\n| Ich kaufe lieber das Original. | بفضّل أشتري الأصلي. |\n| Vor billigen Plagiaten wird gewarnt. | فيه تحذير من التقليد الرخيص. |\n| Die Qualität ist besser als beim Original. | الجودة أحسن من الأصلي. |\n| Das Produkt hat gute Resultate erzielt. | المنتج حقق نتائج حلوة. |\n| Diese Werbung gefällt mir überhaupt nicht. | الإعلان ده مش عاجبني خالص. |\n| Für mich entscheidet die Qualität, nicht das Label. | بالنسبة لي الجودة هي اللي بتحسم، مش العلامة. |\n| Ich habe das Produkt selbst getestet. | أنا جربت المنتج بنفسي. |\n| In der Umfrage sagten die meisten ... | في الاستطلاع معظم الناس قالوا ... |\n| Je teurer, desto weniger kaufe ich. | كل ما يغلى، كل ما أشتري أقل. |\n| Ich vergleiche die Preise, bevor ich kaufe. | بقارن الأسعار قبل ما أشتري. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Kölner Supermarkt verkauft nur noch Joghurt mit Label.\nB. Der Text zeigt, wie Werbung und Labels das Kaufverhalten beeinflussen.\nC. Der Text erklärt, wie man Plagiate selbst herstellt.\nD. Der Text berichtet über eine neue Fernsehsendung in Köln.\n\n##### Aufgabe 2: Detailfragen\n- Was sieht man beim Joghurtkauf im Regal?\n- Welchen Platz liegt die beliebteste Herkunftsbezeichnung der Welt?\n- Was sagten die Verbraucher in der Umfrage in Köln?\n- Warum kaufen viele trotzdem bestimmte Produkte?\n- Wovor warnen die Fachleute, und warum?\n- Was entscheidet am Ende wirklich?\n\n##### Context Clues\n- **Herkunftsbezeichnung** – من السياق: علامة بتقول المنتج جاي منين.\n- **lästig** – من السياق: حاجة بتضايق وبتقطع اللي انت بتحبه.\n- **Plagiat** – من السياق: نسخة مقلدة رخيصة من منتج أصلي.\n- **Qualität** – من السياق: حلاوة المنتج وقوة تصنيعه، مش شكله."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Werbung findest du besonders lästig, und warum?\n- Glaubst du, dass teure Labels wirklich besser sind?\n- Hast du schon einmal ein Plagiat gekauft? Warst du zufrieden?\n- Wo siehst du Werbung am häufigsten?\n- Achtest du auf die Herkunftsbezeichnung eines Produkts?\n- Kaufst du lieber im Internet oder im Geschäft?\n- Was überzeugt dich mehr: Werbung oder eigene Erfahrung?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten über ein Produkt, das du wegen der Werbung gekauft hast. Was war das? Wo hast du die Werbung gesehen? War das Produkt so gut, wie die Werbung versprochen hat? Würdest du es wieder kaufen? Benutze mindestens zwei Vergleiche mit *als* oder *wie* und einen Superlativ.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن منتج اشتريته بسبب الإعلان. كان إيه؟ شفت الإعلان فين؟ المنتج طلع حلو زي ما الإعلان قال؟ هتشتريه تاني؟ استخدم على الأقل مقارنتين بـ *als* أو *wie* وصيغة تفضيل (Superlativ) مرة.\n\n##### Hilfreiche Sätze\n- Ich habe ... gekauft, weil die Werbung sehr gut war.\n- Die Werbung war besser als das Produkt.\n- Für mich ist ... das beste Produkt.\n- Ich halte diese Werbung für zu aufdringlich.\n- Es stört mich, wenn ...\n- Ich kaufe lieber das Original als ein Plagiat.\n- In Zukunft achte ich mehr auf die Qualität."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Werbung“?",
+          "options": [
+            "الإعلان",
+            "الجودة",
+            "الرف",
+            "الاستطلاع"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الإعلان"
+        },
+        {
+          "questionDe": "Was bedeutet „warnen vor“?",
+          "options": [
+            "يحذّر من",
+            "يمدح",
+            "يقارن",
+            "يشتري"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يحذّر من"
+        },
+        {
+          "questionDe": "Was bedeutet „minderwertig“?",
+          "options": [
+            "رديء الجودة",
+            "غالي",
+            "محبوب",
+            "جديد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "رديء الجودة"
+        },
+        {
+          "questionDe": "„Diese Werbung ist ___ als die im Radio.“",
+          "options": [
+            "lästig",
+            "lästiger",
+            "am lästigsten",
+            "lästige"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "lästiger"
+        },
+        {
+          "questionDe": "„Das ist das ___ Label der Welt.“",
+          "options": [
+            "beliebte",
+            "beliebter",
+            "beliebteste",
+            "beliebtesten"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "beliebteste"
+        },
+        {
+          "questionDe": "„Im Fernsehen wird __ häufigsten geworben.“",
+          "options": [
+            "der",
+            "am",
+            "im",
+            "auf"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "am"
+        },
+        {
+          "questionDe": "„Es stört die Verbraucher, ___ die Werbung den Film unterbricht.“",
+          "options": [
+            "dass",
+            "weil",
+            "wenn",
+            "ob"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "wenn"
+        },
+        {
+          "questionDe": "„___ häufiger die Werbung, desto lästiger wird sie.“",
+          "options": [
+            "Je",
+            "So",
+            "Wie",
+            "Als"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Je"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Trotzdem kaufen viele dieses Produkt.",
+            "Trotzdem viele kaufen dieses Produkt.",
+            "Trotzdem kaufen dieses Produkt viele nicht.",
+            "Trotzdem dieses Produkt kaufen viele."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Trotzdem kaufen viele dieses Produkt."
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Qualität ist so gut wie beim Original.",
+            "Die Qualität ist so gut als beim Original.",
+            "Die Qualität ist besser wie beim Original.",
+            "Die Qualität ist am gut wie beim Original."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Qualität ist so gut wie beim Original."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "12",
+    "mainDe": "Technik, Produkte und Konsum",
+    "mainAr": "التكنولوجيا والمنتجات والاستهلاك",
+    "subId": "12-04",
+    "subDe": "Labels und Werbung",
+    "subAr": ""
+  }
+}

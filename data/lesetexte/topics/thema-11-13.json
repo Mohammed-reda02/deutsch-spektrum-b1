@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-13",
+  "titleDe": "Nachrichten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "drei-meldungen-an-einem-abend",
+      "titleDe": "Drei Meldungen an einem Abend",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In Bremen hat am Dienstag ein Gespräch zwischen den Behörden stattgefunden, weil die Kommunikation zwischen den Ämtern seit Monaten zur Diskussion steht. Die Stadt will eine neue Datenbank aufbauen, damit alle Kontrollen schneller durchgeführt werden können. Außerdem sollen die Regeln für den Wochenmarkt vereinheitlicht werden, weil für jeden Markt andere Vorschriften gelten. Viele Händler finden die Pläne gut, trotzdem haben sie Angst, dass die Kosten für sie steigen. Allerdings verspricht die Stadt, dass sie die Gebühren in diesem Jahr nicht erhöhen wird. Am Ende der Sendung sagt der Redakteur, dass er mit einem Ergebnis erst im März rechnet.",
+          "ar": "في بريمن جرى يوم الثلاثاء حديث بين الجهات الرسمية، لأن التواصل بين الدوائر موضوع نقاش منذ شهور. تريد المدينة بناء قاعدة بيانات جديدة لكي يمكن تنفيذ كل عمليات المراقبة بشكل أسرع. وإضافة إلى ذلك يجب توحيد قواعد سوق الأسبوع، لأن لكل سوق لوائح مختلفة. كثير من التجار يرون أن الخطط جيدة، ومع ذلك يخافون من أن ترتفع التكاليف عليهم. غير أن المدينة تعد بأنها لن ترفع الرسوم هذه السنة. وفي نهاية البرنامج يقول المحرر إنه لا يتوقع نتيجة قبل مارس."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In Bremen hat am Dienstag ein Gespräch zwischen den Behörden stattgefunden, weil die Kommunikation zwischen den Ämtern seit Monaten zur Diskussion steht.",
+          "translationAr": "في بريمن جرى يوم الثلاثاء حديث بين الجهات الرسمية، لأن التواصل بين الدوائر موضوع نقاش منذ شهور.",
+          "keyItems": [
+            "يوم التلات في بريمن حصل اجتماع بين الجهات الرسمية، لأن التواصل بين المكاتب موضوع نقاش من شهور.",
+            "stattfinden فعل منفصل، وفي الماضي المركب بنقول hat stattgefunden.",
+            "zur Diskussion stehen تعبير ثابت: «مطروح للنقاش».",
+            "seit Monaten + المضارع: الموضوع بدأ من شهور ولسه مستمر."
+          ],
+          "newExamples": [
+            {
+              "de": "In Leipzig hat am Montag ein Gespräch zwischen den Schulen stattgefunden, weil die Kommunikation zwischen den Lehrern seit Wochen zur Diskussion steht.",
+              "ar": "يوم الاتنين في لايبزيغ حصل حديث بين المدارس، لأن التواصل بين المدرسين موضوع نقاش من أسابيع.",
+              "focus": ""
+            },
+            {
+              "de": "In Hamburg hat am Freitag ein Treffen zwischen den Vereinen stattgefunden, weil die Zusammenarbeit zwischen den Clubs seit einem Jahr zur Diskussion steht.",
+              "ar": "يوم الجمعة في هامبورغ حصل لقاء بين الجمعيات، لأن التعاون بين الأندية موضوع نقاش من سنة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Die Stadt will eine neue Datenbank aufbauen, damit alle Kontrollen schneller durchgeführt werden können.",
+          "translationAr": "تريد المدينة بناء قاعدة بيانات جديدة لكي يمكن تنفيذ كل عمليات المراقبة بشكل أسرع.",
+          "keyItems": [
+            "المدينة عايزة تعمل قاعدة بيانات جديدة عشان كل المراجعات تتعمل أسرع.",
+            "aufbauen فعل منفصل: will ... aufbauen.",
+            "damit جملة هدف، والفعل المصرّف في آخرها: können.",
+            "durchgeführt werden مبني للمجهول + الفعل المساعد في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Firma will ein neues System aufbauen, damit alle Bestellungen schneller bearbeitet werden können.",
+              "ar": "الشركة عايزة تعمل نظام جديد عشان كل الطلبات تتظبط أسرع.",
+              "focus": ""
+            },
+            {
+              "de": "Die Schule will eine neue Liste aufbauen, damit alle Termine schneller gefunden werden können.",
+              "ar": "المدرسة عايزة تعمل قائمة جديدة عشان كل المواعيد تتلاقى أسرع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Außerdem sollen die Regeln für den Wochenmarkt vereinheitlicht werden, weil für jeden Markt andere Vorschriften gelten.",
+          "translationAr": "وإضافة إلى ذلك يجب توحيد قواعد سوق الأسبوع، لأن لكل سوق لوائح مختلفة.",
+          "keyItems": [
+            "وكمان المفروض تتوحد قواعد سوق الأسبوع، لأن كل سوق ليه لوائح مختلفة.",
+            "außerdem بتربط معلومة جديدة، وبعدها الفعل بييجي فورًا: sollen ....",
+            "vereinheitlicht werden مبني للمجهول: تتوحد.",
+            "es gelten Regeln: gelten معناها «ساري/مطبق»، والفاعل هنا Vorschriften."
+          ],
+          "newExamples": [
+            {
+              "de": "Außerdem sollen die Regeln für die Bibliothek vereinheitlicht werden, weil für jede Filiale andere Vorschriften gelten.",
+              "ar": "وكمان المفروض تتوحد قواعد المكتبة، لأن كل فرع ليه لوائح مختلفة.",
+              "focus": ""
+            },
+            {
+              "de": "Außerdem sollen die Regeln für die Parkplätze vereinheitlicht werden, weil für jede Straße andere Vorschriften gelten.",
+              "ar": "وكمان المفروض تتوحد قواعد الجراجات، لأن كل شارع ليه لوائح مختلفة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Viele Händler finden die Pläne gut, trotzdem haben sie Angst, dass die Kosten für sie steigen.",
+          "translationAr": "كثير من التجار يرون أن الخطط جيدة، ومع ذلك يخافون من أن ترتفع التكاليف عليهم.",
+          "keyItems": [
+            "تجار كتير شايفين الخطط حلوة، ومع كده خايفين إن التكاليف تزيد عليهم.",
+            "trotzdem معناها «ومع ذلك»، وبعدها الفعل فورًا: haben sie.",
+            "Angst haben, dass ... = يخاف إن، والفعل في آخر الجملة الثانوية.",
+            "für sie معناها «بالنسبة لهم / عليهم»."
+          ],
+          "newExamples": [
+            {
+              "de": "Viele Eltern finden die Idee gut, trotzdem haben sie Angst, dass die Schule zu teuer wird.",
+              "ar": "أهالي كتير شايفين الفكرة حلوة، ومع كده خايفين إن المدرسة تبقى غالية أوي.",
+              "focus": ""
+            },
+            {
+              "de": "Viele Studenten finden den Plan gut, trotzdem haben sie Angst, dass die Prüfung zu schwer wird.",
+              "ar": "طلبة كتير شايفين الخطة حلوة، ومع كده خايفين إن الامتحان يبقى صعب أوي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Allerdings verspricht die Stadt, dass sie die Gebühren in diesem Jahr nicht erhöhen wird.",
+          "translationAr": "غير أن المدينة تعد بأنها لن ترفع الرسوم هذه السنة.",
+          "keyItems": [
+            "بس المدينة بتوعد إنها مش هتزوّد الرسوم السنة دي.",
+            "allerdings معناها «لكن / غير أن»، وبتربط تصحيح أو استدراك.",
+            "versprechen, dass ... = يوعد بأن، والفعل في الآخر.",
+            "erhöhen wird: المستقبل بـwerden في آخر الجملة الثانوية."
+          ],
+          "newExamples": [
+            {
+              "de": "Allerdings verspricht die Firma, dass sie die Preise in diesem Jahr nicht erhöhen wird.",
+              "ar": "بس الشركة بتوعد إنها مش هتزوّد الأسعار السنة دي.",
+              "focus": ""
+            },
+            {
+              "de": "Allerdings verspricht der Verein, dass er die Beiträge im nächsten Jahr nicht erhöhen wird.",
+              "ar": "بس الجمعية بتوعد إنها مش هتزوّد الاشتراكات السنة الجاية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende der Sendung sagt der Redakteur, dass er mit einem Ergebnis erst im März rechnet.",
+          "translationAr": "وفي نهاية البرنامج يقول المحرر إنه لا يتوقع نتيجة قبل مارس.",
+          "keyItems": [
+            "في آخر البرنامج المحرر قال إنه مش متوقع نتيجة قبل مارس.",
+            "mit etwas rechnen = يتوقع حاجة.",
+            "erst معناها «مش قبل / لسه»، وبتأخر التوقع.",
+            "dass ... rechnet: الفعل في آخر الجملة الثانوية."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende der Sitzung sagt die Chefin, dass sie mit einer Antwort erst im Juni rechnet.",
+              "ar": "في آخر الاجتماع المديرة قالت إنها مش متوقعة رد قبل يونيو.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende des Gesprächs sagt der Lehrer, dass er mit den Ergebnissen erst im Mai rechnet.",
+              "ar": "في آخر الكلام المدرس قال إنه مش متوقع النتايج قبل مايو.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Meldung — الخبر\n- **Synonyme:** Nachricht, Bericht\n- **Beispiel:** Drei Meldungen an einem Abend.\n\n##### die Behörde — الجهة الرسمية\n- **Erklärung:** eine staatliche Stelle, die bestimmte Aufgaben hat\n- **Beispiel:** In Bremen hat ein Gespräch zwischen den Behörden stattgefunden.\n\n##### stattfinden — يُعقد\n- **Synonyme:** sich ereignen, ablaufen\n- **Beispiel:** Das Gespräch hat am Dienstag stattgefunden.\n\n##### zur Diskussion stehen — مطروح للنقاش\n- **Erklärung:** über etwas wird gerade öffentlich gesprochen und gestritten\n- **Beispiel:** Die Kommunikation zwischen den Ämtern steht seit Monaten zur Diskussion.\n\n##### vereinheitlichen — يوحّد\n- **Synonyme:** angleichen, einheitlich machen\n- **Beispiel:** Die Regeln für den Wochenmarkt sollen vereinheitlicht werden.\n\n##### die Vorschrift — اللائحة\n- **Synonyme:** die Regel, die Bestimmung\n- **Beispiel:** Für jeden Markt gelten andere Vorschriften.\n\n##### gelten — يسري\n- **Synonyme:** gültig sein, zutreffen\n- **Beispiel:** In Bremen gelten neue Regeln für den Markt.\n\n##### der Händler — التاجر\n- **Synonyme:** Verkäufer, Geschäftsinhaber\n- **Beispiel:** Viele Händler finden die Pläne gut.\n\n##### die Gebühr — الرسم\n- **Erklärung:** Geld, das man für eine öffentliche Leistung bezahlt\n- **Beispiel:** Die Stadt will die Gebühren in diesem Jahr nicht erhöhen.\n\n##### erhöhen — يرفع\n- **Synonyme:** anheben, steigern\n- **Beispiel:** Die Gebühren werden in diesem Jahr nicht erhöht.\n\n##### rechnen mit — يتوقع\n- **Synonyme:** erwarten, ausgehen von\n- **Beispiel:** Der Redakteur rechnet erst im März mit einem Ergebnis.\n\n##### versprechen — يعد\n- **Synonyme:** zusagen, zusichern\n- **Beispiel:** Die Stadt verspricht, die Gebühren nicht zu erhöhen.\n\n##### durchführen — ينفذ\n- **Synonyme:** ausführen, realisieren\n- **Beispiel:** Alle Kontrollen sollen schneller durchgeführt werden.\n\n##### aufbauen — ينشئ\n- **Synonyme:** errichten, aufstellen\n- **Beispiel:** Die Stadt will eine neue Datenbank aufbauen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Gespräche führen | يجري محادثات |\n| Vorschläge machen / unterbreiten | يقدم اقتراحات |\n| Ergebnisse erwarten | يتوقع نتائج |\n| zu einem Ergebnis kommen | يصل إلى نتيجة |\n| Die Kommunikation steht zur Diskussion. | التواصل مطروح للنقاش. |\n| Lebensmittel biologisch herstellen | ينتج مواد غذائية عضوية |\n| Es gelten Regeln. | هناك قواعد سارية. |\n| Regeln vereinheitlichen | يوحّد القواعد |\n| eine Datenbank aufbauen | ينشئ قاعدة بيانات |\n| Kontrollen durchführen | ينفذ عمليات مراقبة |\n| das Leben verlängern | يطيل الحياة |\n| weniger an schweren Krankheiten leiden | يعاني أقل من الأمراض الشديدة |\n| eine Straße sperren | يغلق شارعًا |\n| eine Bombe entschärfen | يبطل مفعول قنبلة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| neu | جديد | eine neue Datenbank |\n| schnell | سريع | schneller durchgeführt |\n| ander | آخر / مختلف | andere Vorschriften |\n| gut | جيد | die Pläne gut finden |\n| teuer | غالي | zu teuer werden |\n| schwer | صعب / شديد | schwere Krankheiten |\n| biologisch | عضوي | biologische Lebensmittel |\n| letzt | الأخير | in der letzten Sendung |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات والجمع.\n- die neue Datenbank (مؤنث، Nominativ ← -e)\n- die schnellen Kontrollen (جمع، Nominativ ← -en)\n- den neuen Plan (مذكر، Akkusativ ← -en)\n- in der letzten Sendung (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein neues Gesetz (محايد، Nominativ ← -es)\n- eine schnelle Antwort (مؤنث، Nominativ ← -e)\n- ein gutes Ergebnis (محايد، Nominativ ← -es)\n- einen neuen Vorschlag (مذكر، Akkusativ ← -en)\n- mit einer klaren Regel (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد النهاية القوية.\n- andere Vorschriften (جمع، Nominativ ← -e)\n- gute Ergebnisse (جمع، Akkusativ ← -e)\n- mit schweren Krankheiten (جمع، Dativ ← -en)\n- aus biologischer Herstellung (مؤنث، Dativ ← -er)\n\n**4. المقارنة (Komparativ):** بنستخدم *als* للمقارنة، و*immer* + تفضيل للتغير المستمر.\n- schnell ← schneller ← am schnellsten\n- teuer ← teurer ← am teuersten\n- Die Kontrollen sind jetzt schneller als früher. (المراجعات بقت أسرع من زمان)\n- Die Mieten werden immer teurer. (الإيجارات بقت تغلى أكتر وأكتر)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. deshalb / darum / daher — Folge\nالكلمات دي بتقول إن الجملة التانية نتيجة للأولى. وبعدها الفعل بييجي في الموضع الثاني مباشرة (الفاعل بعد الفعل).\n- Die Ämter sprechen nicht miteinander, deshalb gibt es viele Probleme. — المكاتب مش بتتكلم مع بعض، عشان كده فيه مشاكل كتير.\n- Die Regeln sind unklar, darum braucht die Stadt eine neue Datenbank. — القواعد مش واضحة، عشان كده المدينة محتاجة قاعدة بيانات جديدة.\n- Die Kosten steigen, daher erhöht die Stadt die Gebühren. — التكاليف بتزيد، وبالتالي المدينة بترفع الرسوم.\n**Hinweis:** *deshalb* بتحل محل *weil* بس بالعكس: *weil* = السبب، *deshalb* = النتيجة.\n\n##### B. trotzdem / allerdings — Gegensatz\n* *trotzdem* = «ومع ذلك»: بتيجي بعد جملة، والجملة اللي بعدها بتعكس المتوقع.\n* *allerdings* = «لكن / غير أن»: بتيجي في أول الجملة أو في وسطها، وبتخفف الحكم.\n- Viele Händler finden die Pläne gut, trotzdem haben sie Angst. — تجار كتير شايفين الخطط حلوة، ومع كده خايفين.\n- Das ist eine gute Idee, allerdings ist sie sehr teuer. — دي فكرة حلوة، لكنها غالية جدًا.\n- Er ist krank, trotzdem geht er zur Arbeit. — هو مريض، ومع كده بيروح الشغل.\n**Hinweis:** *trotzdem* بتربط جملتين متعاكستين، و*obwohl* بيعمل نفس الشغل لكن جملة ثانوية: *Obwohl er krank ist, geht er zur Arbeit.*\n\n##### C. außerdem / zusätzlich — Ergänzung\n- Die Stadt baut eine Datenbank. Außerdem vereinheitlicht sie die Regeln. — المدينة بتبني قاعدة بيانات. وكمان بتوحد القواعد.\n- Die Gebühren bleiben gleich, außerdem werden die Kontrollen schneller. — الرسوم هتفضل زي ما هي، وكمان المراجعات هتبقى أسرع.\n**Hinweis:** *außerdem* بتربط معلومة جديدة، وبعدها الفعل فورًا: *außerdem haben sie Angst*.\n\n##### D. Wortstellung nach Konnektoren\nلو الكلمة الربطة في أول الجملة، الفعل بياخد الموضع الثاني والفاعل بييجي بعده.\n- deshalb: Deshalb **gibt** es viele Probleme.\n- trotzdem: Trotzdem **haben** sie Angst.\n- außerdem: Außerdem **sollen** die Regeln vereinheitlicht werden.\n- allerdings: Allerdings **verspricht** die Stadt, dass ...\n**Hinweis:** الخطأ الشائع: *Trotzdem sie haben Angst* — لأ، لازم *Trotzdem haben sie Angst*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Die Behörden führen Gespräche. | الجهات الرسمية تجري محادثات. |\n| Die Stadt macht einen Vorschlag. | المدينة تقدم اقتراحًا. |\n| Man erwartet Ergebnisse im März. | من المتوقع نتائج في مارس. |\n| Die Gespräche kommen langsam zu einem Ergebnis. | المحادثات تصل ببطء إلى نتيجة. |\n| Die Kommunikation zwischen den Behörden steht zur Diskussion. | التواصل بين الجهات الرسمية مطروح للنقاش. |\n| Die Firma stellt Lebensmittel biologisch her. | الشركة تنتج مواد غذائية عضوية. |\n| Für den Markt gelten besondere Regeln. | للسوق قواعد خاصة سارية. |\n| Die Regeln sollen vereinheitlicht werden. | القواعد يجب أن تُوحَّد. |\n| Die Stadt baut eine Datenbank auf. | المدينة تنشئ قاعدة بيانات. |\n| Die Behörden führen Kontrollen durch. | الجهات الرسمية تنفذ عمليات مراقبة. |\n| Diese Maßnahmen verlängern das Leben. | هذه الإجراءات تطيل الحياة. |\n| Die Menschen leiden weniger an schweren Krankheiten. | الناس يعانون أقل من الأمراض الشديدة. |\n| Die Polizei sperrt die Straße. | الشرطة تغلق الشارع. |\n| Experten entschärfen die Bombe. | الخبراء يبطلون مفعول القنبلة. |\n| Ich rechne mit einer Antwort erst im März. | أتوقع ردًا في مارس فقط. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Redakteur berichtet über Pläne der Stadt Bremen und über die Reaktionen der Händler.\nB. Ein Händler beschwert sich über zu hohe Gebühren und schließt seinen Laden.\nC. Die Stadt Bremen kauft einen neuen Wochenmarkt und verkauft ihn weiter.\nD. Ein Redakteur erklärt, warum er keine Nachrichten mehr lesen möchte.\n\n##### Aufgabe 2: Detailfragen\n- Was hat am Dienstag in Bremen stattgefunden, und warum?\n- Was will die Stadt aufbauen, und wozu?\n- Warum sollen die Regeln für den Wochenmarkt vereinheitlicht werden?\n- Wie reagieren die Händler auf die Pläne?\n- Was verspricht die Stadt den Händlern?\n- Wann rechnet der Redakteur mit einem Ergebnis?\n\n##### Context Clues\n- **Behörden** – من السياق: كلمة رسمية مرتبطة بالمدينة والدوائر، ومعناها الجهات الرسمية.\n- **vereinheitlicht** – من السياق: بيتكلم عن قواعد مختلفة لكل سوق، يعني توحيدها.\n- **Gebühren** – من السياق: حاجة بيدفعها التجار وبتخص الشغل في السوق.\n- **rechnet mit** – من السياق: بيتكلم عن وقت النتيجة في المستقبل، يعني يتوقع."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Liest oder hörst du regelmäßig Nachrichten? Woher?\n- Welche Nachricht hat dich in der letzten Zeit überrascht?\n- Glaubst du, dass die Behörden in deinem Land gut miteinander kommunizieren?\n- Findest du, dass Regeln überall gleich sein sollten, oder lieber für jede Stadt anders?\n- Wärst du bereit, mehr Gebühren zu zahlen, wenn die Kontrollen besser werden?\n- Wie wichtig ist es dir, dass Nachrichten wahrheitsgemäß sind?\n- Würdest du gern einmal bei einer Zeitung oder einem Sender arbeiten?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer Nachricht aus deiner Stadt oder deinem Land. Worum ging es? Was war das Problem? Wie haben die Menschen reagiert? Was ist am Ende passiert? Benutze mindestens drei Konnektoren aus dieser Lektion (*deshalb*, *trotzdem*, *außerdem*, *allerdings*).\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن خبر من مدينتك أو بلدك. كان عن إيه؟ المشكلة كانت إيه؟ الناس عملت إيه؟ وفي الآخر حصل إيه؟ استخدم على الأقل تلات أدوات ربط من الدرس (*deshalb*, *trotzdem*, *außerdem*, *allerdings*).\n\n##### Hilfreiche Sätze\n- In meiner Stadt gab es in der letzten Woche eine wichtige Nachricht.\n- Es ging darum, dass ...\n- Viele Menschen waren nicht zufrieden, deshalb ...\n- Die Behörden haben versprochen, dass ...\n- Trotzdem gibt es noch Probleme.\n- Außerdem haben die Kontrollen nicht gut funktioniert.\n- Ich rechne damit, dass sich die Lage bald ändert."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Behörde“?",
+          "options": [
+            "التاجر",
+            "الجهة الرسمية",
+            "الرسوم",
+            "البرنامج"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الجهة الرسمية"
+        },
+        {
+          "questionDe": "Was bedeutet „vereinheitlichen“?",
+          "options": [
+            "يقسّم",
+            "يوحّد",
+            "يزيد",
+            "يلغي"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يوحّد"
+        },
+        {
+          "questionDe": "Was bedeutet „rechnen mit“?",
+          "options": [
+            "يحسب",
+            "يتوقع",
+            "يوعد",
+            "ينسى"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يتوقع"
+        },
+        {
+          "questionDe": "„Die Regeln sind unklar, ___ braucht die Stadt eine neue Datenbank.“",
+          "options": [
+            "weil",
+            "deshalb",
+            "obwohl",
+            "dass"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "deshalb"
+        },
+        {
+          "questionDe": "„Viele Händler finden die Pläne gut, ___ haben sie Angst.“",
+          "options": [
+            "deshalb",
+            "trotzdem",
+            "außerdem",
+            "damit"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "trotzdem"
+        },
+        {
+          "questionDe": "„Die Stadt baut eine Datenbank. ___ vereinheitlicht sie die Regeln.“",
+          "options": [
+            "Trotzdem",
+            "Außerdem",
+            "Obwohl",
+            "Damit"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Außerdem"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Trotzdem sie haben Angst.",
+            "Trotzdem haben sie Angst.",
+            "Trotzdem haben Angst sie.",
+            "Trotzdem sie Angst haben."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Trotzdem haben sie Angst."
+        },
+        {
+          "questionDe": "„Die Stadt verspricht, dass sie die Gebühren nicht ___“",
+          "options": [
+            "erhöhen wird",
+            "wird erhöhen",
+            "erhöhen werden",
+            "erhöht wird"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "erhöhen wird"
+        },
+        {
+          "questionDe": "„Die Kontrollen ___ schneller durchgeführt werden.“",
+          "options": [
+            "können",
+            "könnt",
+            "kann",
+            "gekonnt"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "können"
+        },
+        {
+          "questionDe": "„___ er krank ist, geht er zur Arbeit.“",
+          "options": [
+            "Trotzdem",
+            "Obwohl",
+            "Deshalb",
+            "Außerdem"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Obwohl"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-13",
+    "subDe": "Nachrichten",
+    "subAr": ""
+  }
+}

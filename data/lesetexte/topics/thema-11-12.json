@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-12",
+  "titleDe": "Audiovisuelle Medien",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-tag-im-fernsehstudio",
+      "titleDe": "Ein Tag im Fernsehstudio",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Lea macht in diesem Monat ein Praktikum bei einem kleinen Fernsehsender in Köln, weil sie später einmal Reporterin werden will. Am ersten Morgen erklärt ihr der Redakteur, dass er jeden Tag viele Nachrichten verfolgen muss, um die Bürger wahrheitsgemäß zu informieren. Danach darf sie einer Kostümbildnerin helfen, die für eine neue Serie historische Kleider entwirft. Damit die Zuschauer die Sendung verstehen, muss das Team schnell Entscheidungen treffen und alle Texte prüfen. Am Nachmittag schreibt Lea ihren ersten eigenen Beitrag, und der Produzent sagt, dass sie dafür gute Sprachkenntnisse braucht. Am Abend ist sie müde, aber sie sagt, dass sie ein aufregendes Leben führen möchte und dass sie für diesen Beruf eine große Portion Idealismus braucht.",
+          "ar": "ليا تعمل هذا الشهر تدريبًا في محطة تلفزيون صغيرة في كولونيا، لأنها تريد أن تصبح مراسلة في المستقبل. في الصباح الأول يشرح لها المحرر أنه يجب عليه متابعة كثير من الأخبار كل يوم لكي يُعلم المواطنين بالحقيقة. بعد ذلك يُسمح لها بمساعدة مصممة أزياء تصمم ملابس تاريخية لمسلسل جديد. ولكي يفهم المشاهدون البرنامج، يجب على الفريق أن يتخذ قرارات سريعة وأن يراجع كل النصوص. وبعد الظهر تكتب ليا أول تقرير خاص بها، ويقول المنتج إنها تحتاج لذلك معرفة لغوية جيدة. وفي المساء تكون متعبة، لكنها تقول إنها تريد أن تعيش حياة مثيرة وإنها تحتاج في هذه المهنة قدرًا كبيرًا من المثالية."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Lea macht in diesem Monat ein Praktikum bei einem kleinen Fernsehsender in Köln, weil sie später einmal Reporterin werden will.",
+          "translationAr": "ليا تعمل هذا الشهر تدريبًا في محطة تلفزيون صغيرة في كولونيا، لأنها تريد أن تصبح مراسلة في المستقبل.",
+          "keyItems": [
+            "ليا بتعمل تدريب الشهر ده في محطة تلفزيون صغيرة في كولونيا، لأنها عايزة تبقى مراسلة بعدين.",
+            "ein Praktikum machen تعبير ثابت: يعمل تدريبًا عمليًا.",
+            "bei einem Fernsehsender: bei + Dativ = عند جهة/شركة.",
+            "weil + آخر الجملة، والفعل المساعد will في النهاية."
+          ],
+          "newExamples": [
+            {
+              "de": "Omar macht in diesem Sommer ein Praktikum bei einer kleinen Zeitung in Bonn, weil er später einmal Journalist werden will.",
+              "ar": "عمر بيعمل تدريب الصيف ده في جريدة صغيرة في بون، لأنه عايز يبقى صحفي بعدين.",
+              "focus": ""
+            },
+            {
+              "de": "Sara macht in diesem Jahr ein Praktikum bei einem kleinen Theater in Weimar, weil sie später einmal Schauspielerin werden will.",
+              "ar": "سارة بتعمل تدريب السنة دي في مسرح صغير في فايمار، لأنها عايزة تبقى ممثلة بعدين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am ersten Morgen erklärt ihr der Redakteur, dass er jeden Tag viele Nachrichten verfolgen muss, um die Bürger wahrheitsgemäß zu informieren.",
+          "translationAr": "في الصباح الأول يشرح لها المحرر أنه يجب عليه متابعة كثير من الأخبار كل يوم لكي يُعلم المواطنين بالحقيقة.",
+          "keyItems": [
+            "أول يوم الصبح المحرر شرح لها إنه لازم يتابع أخبار كتير كل يوم عشان يقول للمواطنين الحقيقة.",
+            "erklärt ihr: ihr داتيف بمعنى «لها»، والجملة بتبدأ بالمفعول فالفاعل بييجي بعد الفعل.",
+            "um ... zu informieren جملة هدف، والفعل في الآخر بـzu.",
+            "dass ... muss: الفعل المساعد في آخر الجملة الثانوية."
+          ],
+          "newExamples": [
+            {
+              "de": "Am ersten Tag erklärt ihm der Trainer, dass er jeden Abend viele Übungen machen muss, um seine Technik zu verbessern.",
+              "ar": "أول يوم المدرب شرح له إنه لازم يعمل تمارين كتير كل مساء عشان يحسّن تقنيته.",
+              "focus": ""
+            },
+            {
+              "de": "Am ersten Abend erklärt ihr die Lehrerin, dass sie jeden Tag viele Wörter lernen muss, um den Test zu bestehen.",
+              "ar": "أول مساء المدرسة شرحت لها إنها لازم تتعلم كلمات كتير كل يوم عشان تنجح في الامتحان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Danach darf sie einer Kostümbildnerin helfen, die für eine neue Serie historische Kleider entwirft.",
+          "translationAr": "بعد ذلك يُسمح لها بمساعدة مصممة أزياء تصمم ملابس تاريخية لمسلسل جديد.",
+          "keyItems": [
+            "وبعد كده سُمح لها تساعد مصممة أزياء بتصمم هدوم تاريخية لمسلسل جديد.",
+            "dürfen معناها «يُسمح له»، وبتحل محل können في سياق الإذن.",
+            "jemandem helfen + Dativ: نساعد حد، من غير für.",
+            "die ... entwirft جملة وصفية في حالة الفاعل بترجع على Kostümbildnerin."
+          ],
+          "newExamples": [
+            {
+              "de": "Danach darf er einem Kameramann helfen, der für eine neue Sendung kurze Filme dreht.",
+              "ar": "بعد كده سُمح له يساعد مصور كاميرا بيصور أفلام قصيرة لبرنامج جديد.",
+              "focus": ""
+            },
+            {
+              "de": "Danach darf sie einem Maskenbildner helfen, der für das Theater besondere Masken macht.",
+              "ar": "بعد كده سُمح لها تساعد خبير مكياج بيعمل ماسكات خاصة للمسرح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Damit die Zuschauer die Sendung verstehen, muss das Team schnell Entscheidungen treffen und alle Texte prüfen.",
+          "translationAr": "ولكي يفهم المشاهدون البرنامج، يجب على الفريق أن يتخذ قرارات سريعة وأن يراجع كل النصوص.",
+          "keyItems": [
+            "وعشان المشاهدين يفهموا البرنامج، الفريق لازم ياخد قرارات بسرعة ويراجع كل النصوص.",
+            "damit جملة هدف، والفعل المصرّف بيروح لآخر الجملة: verstehen.",
+            "Entscheidungen treffen تعبير ثابت: يتخذ قرارات.",
+            "الجملة الرئيسية بتبدأ بالفعل muss، لأن الجملة الثانوية خدت المكان الأول."
+          ],
+          "newExamples": [
+            {
+              "de": "Damit die Schüler die Aufgabe verstehen, muss die Lehrerin langsam sprechen und alle Beispiele erklären.",
+              "ar": "عشان الطلبة يفهموا الواجب، المدرسة لازم تتكلم ببطء وتشرح كل الأمثلة.",
+              "focus": ""
+            },
+            {
+              "de": "Damit die Gäste sich wohlfühlen, muss das Team schnell arbeiten und alle Tische prüfen.",
+              "ar": "عشان الضيوف يرتاحوا، الفريق لازم يشتغل بسرعة ويراجع كل الترابيزات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Nachmittag schreibt Lea ihren ersten eigenen Beitrag, und der Produzent sagt, dass sie dafür gute Sprachkenntnisse braucht.",
+          "translationAr": "وبعد الظهر تكتب ليا أول تقرير خاص بها، ويقول المنتج إنها تحتاج لذلك معرفة لغوية جيدة.",
+          "keyItems": [
+            "بعد الضهر ليا كتبت أول تقرير ليها لوحدها، والمنتج قال إنها محتاجة معرفة لغات كويسة عشان كده.",
+            "einen Beitrag schreiben: في الإعلام معناها «يكتب تقريرًا/مادة».",
+            "dafür بترجع على الحاجة اللي اتقالت قبلها (كتابة التقرير).",
+            "dass ... braucht: جملة ثانوية والفعل في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Nachmittag schreibt er seinen ersten eigenen Text, und der Redakteur sagt, dass er dafür viel Geduld braucht.",
+              "ar": "بعد الظهر كتب أول نص ليه لوحده، والمحرر قال إنه محتاج صبر كتير عشان كده.",
+              "focus": ""
+            },
+            {
+              "de": "Am Morgen schreibt sie ihre erste eigene Bewerbung, und die Kollegin sagt, dass sie dafür klare Sätze braucht.",
+              "ar": "الصبح كتبت أول طلب توظيف ليها لوحدها، والزميلة قالت إنها محتاجة جمل واضحة عشان كده.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend ist sie müde, aber sie sagt, dass sie ein aufregendes Leben führen möchte und dass sie für diesen Beruf eine große Portion Idealismus braucht.",
+          "translationAr": "وفي المساء تكون متعبة، لكنها تقول إنها تريد أن تعيش حياة مثيرة وإنها تحتاج في هذه المهنة قدرًا كبيرًا من المثالية.",
+          "keyItems": [
+            "بالليل بتبقى تعبانة، بس بتقول إنها عايزة تعيش حياة مليانة أحداث وإن المهنة دي محتاجة منها كمية كبيرة من المثالية.",
+            "dass اتكررت مرتين، والفعل في آخر كل جملة.",
+            "möchte = يود، صيغة مؤدبة من mögen.",
+            "eine große Portion Idealismus تعبير مجازي: كمية كبيرة من المثالية."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend ist er erschöpft, aber er sagt, dass er ein ruhiges Leben führen möchte und dass er für diesen Beruf viel Geduld braucht.",
+              "ar": "بالليل بيبقى مرهق، بس بيقول إنه عايز يعيش حياة هادية وإن المهنة دي محتاجة صبر كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend ist sie zufrieden, aber sie sagt, dass sie mehr Zeit für die Familie möchte und dass sie für diese Arbeit eine große Portion Kraft braucht.",
+              "ar": "بالليل بتبقى راضية، بس بتقول إنها عايزة وقت أكتر للعيلة وإن الشغل ده محتاج كمية كبيرة من القوة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Praktikum — التدريب العملي\n- **Erklärung:** eine kurze Zeit, in der man in einem Beruf arbeitet, um ihn zu lernen\n- **Beispiel:** Lea macht ein Praktikum bei einem Fernsehsender.\n\n##### der Fernsehsender — المحطة التلفزيونية\n- **Erklärung:** eine Firma, die Fernsehprogramme macht\n- **Beispiel:** Sie macht ein Praktikum bei einem kleinen Fernsehsender.\n\n##### verfolgen — يتابع\n- **Synonyme:** beobachten, mitverfolgen\n- **Beispiel:** Der Redakteur muss jeden Tag viele Nachrichten verfolgen.\n\n##### wahrheitsgemäß — وفقًا للحقيقة\n- **Synonyme:** korrekt, der Wahrheit entsprechend\n- **Beispiel:** Die Bürger sollen wahrheitsgemäß informiert werden.\n\n##### der Redakteur — المحرر\n- **Erklärung:** jemand, der Texte für Zeitung, Radio oder Fernsehen bearbeitet\n- **Beispiel:** Am ersten Morgen erklärt ihr der Redakteur die Arbeit.\n\n##### entwerfen — يصمم\n- **Synonyme:** gestalten, designen\n- **Beispiel:** Die Kostümbildnerin entwirft historische Kleider.\n\n##### die Sendung — البرنامج\n- **Synonyme:** die Ausstrahlung, die Show\n- **Beispiel:** Damit die Zuschauer die Sendung verstehen, prüft das Team alle Texte.\n\n##### der Zuschauer — المشاهد\n- **Erklärung:** jemand, der fernsieht\n- **Beispiel:** Viele Zuschauer sehen die Sendung am Abend.\n\n##### prüfen — يراجع\n- **Synonyme:** kontrollieren, überprüfen\n- **Beispiel:** Das Team muss alle Texte prüfen.\n\n##### der Beitrag — التقرير\n- **Synonyme:** Reportage, Bericht\n- **Beispiel:** Am Nachmittag schreibt Lea ihren ersten eigenen Beitrag.\n\n##### die Sprachkenntnisse — المعرفة اللغوية\n- **Erklärung:** wie gut jemand eine Sprache spricht und versteht\n- **Beispiel:** Der Produzent sagt, dass sie gute Sprachkenntnisse braucht.\n\n##### aufregend — مثير\n- **Synonyme:** spannend, ereignisreich\n- **Beispiel:** Sie möchte ein aufregendes Leben führen.\n\n##### der Idealismus — المثالية\n- **Erklärung:** die Haltung, an gute Ziele zu glauben und dafür zu arbeiten\n- **Beispiel:** Für diesen Beruf braucht sie eine große Portion Idealismus.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| eine Filmproduktion künstlerisch leiten | يقود إنتاج فيلم فنيًا |\n| eine bestimmte Person darstellen | يمثل شخصية معينة |\n| für die Bildgestaltung verantwortlich sein | يكون مسؤولًا عن تكوين الصورة |\n| Kostüme entwerfen | يصمم أزياء |\n| Ton- und Bildaufnahmen planen | يخطط لتسجيلات الصوت والصورة |\n| über aktuelle Ereignisse berichten | يقدم تقارير عن الأحداث الجارية |\n| Menschen schminken und frisieren | يضع المكياج ويصفف الشعر |\n| Texte für Filme schreiben | يكتب نصوصًا للأفلام |\n| finanzielle Bedingungen schaffen | يهيئ الظروف المالية |\n| eigene Beiträge schreiben | يكتب تقارير خاصة به |\n| auf dem aktuellen Stand der Dinge sein | يكون على علم بآخر المستجدات |\n| Nachrichten verfolgen und vergleichen | يتابع الأخبار ويقارنها |\n| die Bürger wahrheitsgemäß informieren | يُعلم المواطنين بالحقيقة |\n| über gute Sprachkenntnisse verfügen | يمتلك معرفة لغوية جيدة |\n| schnelle Entscheidungen treffen | يتخذ قرارات سريعة |\n| eine große Portion Idealismus haben | يمتلك قدرًا كبيرًا من المثالية |\n| ein aufregendes Leben führen | يعيش حياة مثيرة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | bei einem kleinen Fernsehsender |\n| historisch | تاريخي | historische Kleider |\n| schnell | سريع | schnelle Entscheidungen |\n| müde | متعب | Am Abend ist sie müde. |\n| aufregend | مثير | ein aufregendes Leben |\n| gut | جيد | gute Sprachkenntnisse |\n| eigen | خاص | ihren ersten eigenen Beitrag |\n| aktuell | حالي | aktuelle Ereignisse |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات والجمع.\n- der kleine Fernsehsender (مذكر، Nominativ ← -e)\n- die historischen Kleider (جمع، Akkusativ ← -en)\n- den ersten eigenen Beitrag (مذكر، Akkusativ ← -en)\n- bei dem kleinen Sender (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein kleines Praktikum (محايد، Nominativ ← -es)\n- eine neue Serie (مؤنث، Nominativ ← -e)\n- ein guter Beitrag (مذكر، Nominativ ← -er)\n- einen schnellen Blick (مذكر، Akkusativ ← -en)\n- mit einer großen Portion Idealismus (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد النهاية القوية.\n- gute Sprachkenntnisse (جمع، Akkusativ ← -e)\n- historische Kleider (جمع، Nominativ ← -e)\n- mit schnellen Entscheidungen (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** بنستخدم *als* للمقارنة، و*am ...-sten* للتفضيل.\n- schnell ← schneller ← am schnellsten\n- gut ← besser ← am besten\n- Die Arbeit beim Fernsehen ist aufregender als im Büro. (الشغل في التلفزيون أكثر إثارة من المكتب)\n- Am schnellsten arbeitet das Team am Morgen. (الفريق بيشتغل أسرع حاجة الصبح)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Finalsatz mit „um ... zu\"\nلو الفاعل في الجملتين واحد، بنستخدم *um ... zu* + المصدر في آخر الجملة.\n- Sie macht ein Praktikum, um Erfahrung zu sammeln. — هي بتعمل تدريب عشان تجمع خبرة.\n- Er verfolgt die Nachrichten, um gut informiert zu sein. — هو بيتابع الأخبار عشان يكون عارف كل حاجة.\n- Ich lerne Deutsch, um in Deutschland zu arbeiten. — بتعلم ألماني عشان أشتغل في ألمانيا.\n**Hinweis:** *um ... zu* بترد على سؤال «ليه؟» أو «لأي هدف؟»، والفعل في الآخر بـ*zu*.\n\n##### B. Finalsatz mit „damit\"\nلو الفاعل مختلف، لازم نستخدم *damit* + جملة كاملة والفعل في آخرها.\n- Damit die Zuschauer die Sendung verstehen, muss das Team schnell arbeiten. — عشان المشاهدين يفهموا البرنامج، الفريق لازم يشتغل بسرعة.\n- Ich erkläre es langsam, damit alle es verstehen. — بشرحه ببطء عشان الكل يفهم.\n- Der Redakteur spricht deutlich, damit die Bürger ihn hören. — المحرر بيتكلم بوضوح عشان المواطنين يسمعوه.\n**Hinweis:** لو الفاعل واحد، *damit* بتبقى غلط في الأغلب، والأفضل *um ... zu*.\n\n##### C. um ... zu oder damit?\n- فاعل واحد ← *um ... zu*: Sie arbeitet viel, um Karriere zu machen.\n- فاعلين مختلفين ← *damit*: Sie arbeitet viel, damit ihre Kinder es besser haben.\n- مع الأفعال المساعدة والمنفصلة، *um ... zu* بتفضل شغالة: *Er steht früh auf, um den Zug zu erreichen.*\n**Hinweis:** لو مش متأكد، اسأل نفسك: مين اللي بيعمل الهدف؟ لو نفسه، يبقى *um ... zu*.\n\n##### D. Berufsbezeichnungen: männlich und weiblich\nفي الألماني كل مهنة ليها شكل مذكر وشكل مؤنث، والمؤنث بياخد *-in* في الآخر.\n- der Regisseur ← die Regisseurin\n- der Schauspieler ← die Schauspielerin\n- der Redakteur ← die Redakteurin\n- der Produzent ← die Produzentin\n- der Reporter ← die Reporterin\n- der Kameramann ← die Kamerafrau\n**Hinweis:** في الجمع بنقول *die Reporterinnen*، ولو الوظيفة مش معروفة بنستخدم *der/die* مع بعض: *der/die Redakteur/in*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Der Regisseur leitet eine komplette Filmproduktion künstlerisch. | المخرج يقود إنتاج فيلم كامل فنيًا. |\n| Der Schauspieler stellt eine bestimmte Person dar. | الممثل يمثل شخصية معينة. |\n| Der Kameramann ist für die Bildgestaltung verantwortlich. | مصور الكاميرا مسؤول عن تكوين الصورة. |\n| Die Kostümbildnerin entwirft Kostüme. | مصممة الأزياء تصمم الأزياء. |\n| Der Mediengestalter plant Ton- und Bildaufnahmen. | مصمم الوسائط يخطط لتسجيلات الصوت والصورة. |\n| Der Reporter berichtet über aktuelle Ereignisse. | المراسل يقدم تقارير عن الأحداث الجارية. |\n| Die Maskenbildnerin schminkt und frisiert die Schauspieler. | خبيرة المكياج تضع المكياج وتصفف شعر الممثلين. |\n| Der Drehbuchautor schreibt Texte für Filme. | كاتب السيناريو يكتب نصوصًا للأفلام. |\n| Der Produzent schafft die finanziellen Bedingungen. | المنتج يهيئ الظروف المالية. |\n| Der Nachrichtenredakteur wertet Agenturmeldungen aus. | محرر الأخبار يعالج تقارير الوكالات. |\n| Ich schreibe eigene Beiträge. | أكتب تقارير خاصة بي. |\n| Ich bin immer auf dem aktuellen Stand der Dinge. | أنا دائمًا على علم بآخر المستجدات. |\n| Er verfolgt und vergleicht die Nachrichten. | هو يتابع الأخبار ويقارنها. |\n| Die Bürger werden wahrheitsgemäß informiert. | المواطنون يُعلمون بالحقيقة. |\n| Man braucht gute Sprachkenntnisse. | الإنسان يحتاج معرفة لغوية جيدة. |\n| Wir müssen schnelle Entscheidungen treffen. | لازم نتخذ قرارات سريعة. |\n| Für diesen Beruf braucht man Idealismus. | هذه المهنة تحتاج مثالية. |\n| Sie führt ein aufregendes Leben. | هي تعيش حياة مثيرة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Lea macht ein Praktikum bei einem Fernsehsender und lernt, wie die Arbeit dort funktioniert.\nB. Lea arbeitet seit vielen Jahren als Produzentin bei einem großen Sender.\nC. Lea sucht eine neue Wohnung in Köln und besucht deshalb ein Studio.\nD. Lea will nicht mehr beim Fernsehen arbeiten, weil die Arbeit zu leicht ist.\n\n##### Aufgabe 2: Detailfragen\n- Wo macht Lea ihr Praktikum, und was will sie später werden?\n- Was erklärt ihr der Redakteur am ersten Morgen?\n- Wem darf Lea danach helfen, und was entwirft diese Person?\n- Was muss das Team tun, damit die Zuschauer die Sendung verstehen?\n- Was sagt der Produzent über Leas ersten Beitrag?\n- Warum braucht sie nach ihrer eigenen Meinung eine große Portion Idealismus?\n\n##### Context Clues\n- **Praktikum** – من السياق: حاجة بيعملها شخص لسه بيبدأ، عشان يتعلم شغل معين.\n- **verfolgen** – من السياق: مرتبطة بالأخبار وبتحصل كل يوم، يعني متابعة مستمرة.\n- **entwirft** – من السياق: فعل بيتقال عن الهدوم والتصميم قبل التنفيذ.\n- **Idealismus** – من السياق: حاجة الشخص محتاجها في مهنة صعبة ومثيرة، يعني إيمان بالمهنة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Würdest du gern bei einem Fernsehsender arbeiten, oder interessiert dich das nicht?\n- Welchen Beruf aus den Medien findest du am interessantesten?\n- Wie oft siehst du Nachrichten im Fernsehen oder im Internet?\n- Was braucht man deiner Meinung nach für einen Beruf im Fernsehen?\n- Hast du schon einmal ein Praktikum gemacht? Wo und wie war es?\n- Was ist dir bei einer Sendung wichtig: die Information oder die Unterhaltung?\n- Welche Serie oder welche Sendung siehst du regelmäßig, und warum?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten über einen Beruf, der dich interessiert. Was macht man in diesem Beruf? Welche Fähigkeiten braucht man dafür? Was ist daran schwierig? Benutze mindestens zwei Finalsätze mit *um ... zu* und einen Finalsatz mit *damit*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن مهنة بتحبها. الإنسان بيعمل إيه في المهنة دي؟ محتاج إيه عشان يشتغلها؟ وإيه الصعب فيها؟ استخدم على الأقل جملتين هدف بـ*um ... zu* وجملة هدف بـ*damit*.\n\n##### Hilfreiche Sätze\n- Ich würde gern als ... arbeiten, weil ...\n- In diesem Beruf muss man ...\n- Man braucht dafür gute Sprachkenntnisse.\n- Ich mache ein Praktikum, um Erfahrung zu sammeln.\n- Die Arbeit ist anstrengend, aber aufregend.\n- Damit man Erfolg hat, muss man viel arbeiten.\n- Ich interessiere mich für diese Arbeit, weil sie nie langweilig wird."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Zuschauer“?",
+          "options": [
+            "المشاهد",
+            "المحرر",
+            "المنتج",
+            "المراسل"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المشاهد"
+        },
+        {
+          "questionDe": "Was bedeutet „entwerfen“?",
+          "options": [
+            "يبيع",
+            "يصمم",
+            "يراجع",
+            "يتابع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يصمم"
+        },
+        {
+          "questionDe": "Was bedeutet „prüfen“?",
+          "options": [
+            "يراجع / يفحص",
+            "ينسى",
+            "يشرح",
+            "يختار"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يراجع / يفحص"
+        },
+        {
+          "questionDe": "„Lea macht ein Praktikum, ___ Erfahrung zu sammeln.“",
+          "options": [
+            "damit",
+            "um",
+            "dass",
+            "weil"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "„___ die Zuschauer die Sendung verstehen, muss das Team schnell arbeiten.“",
+          "options": [
+            "Um",
+            "Damit",
+            "Dass",
+            "Weil"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Damit"
+        },
+        {
+          "questionDe": "„Sie arbeitet viel, ___ ihre Kinder es besser haben.“",
+          "options": [
+            "um",
+            "damit",
+            "zu",
+            "dass"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "damit"
+        },
+        {
+          "questionDe": "„Der Redakteur verfolgt die Nachrichten, ___ die Bürger zu informieren.“",
+          "options": [
+            "damit",
+            "um",
+            "dass",
+            "für"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "Was ist die weibliche Form von „der Reporter“?",
+          "options": [
+            "die Reportere",
+            "die Reporterin",
+            "die Reporteur",
+            "die Reporters"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "die Reporterin"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er macht ein Praktikum, damit er Geld verdienen kann.",
+            "Er macht ein Praktikum, damit er kann Geld verdienen.",
+            "Er macht ein Praktikum, damit Geld verdienen er kann.",
+            "Er macht ein Praktikum, damit er Geld kann verdienen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Er macht ein Praktikum, damit er Geld verdienen kann."
+        },
+        {
+          "questionDe": "„Am Abend ist sie müde, ___ sie sagt, dass ihr die Arbeit gefällt.“",
+          "options": [
+            "aber",
+            "weil",
+            "damit",
+            "dass"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "aber"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-12",
+    "subDe": "Audiovisuelle Medien",
+    "subAr": ""
+  }
+}

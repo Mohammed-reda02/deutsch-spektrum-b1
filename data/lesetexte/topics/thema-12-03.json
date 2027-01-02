@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-12-03",
+  "titleDe": "Besitz/Eigentum",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zehn-jahre-zehntausend-dinge",
+      "titleDe": "Zehn Jahre, zehntausend Dinge",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Judith wohnt seit zehn Jahren in derselben kleinen Wohnung in Berlin, und trotzdem hat sie das Gefühl, dass ihre Sachen jedes Jahr mehr werden. Am Wochenende hat sie alle Gegenstände gezählt, die in ihrem Schrank, in den Regalen und unter dem Bett lagen. Das Ergebnis war überraschend: Sie besitzt fast zehntausend Dinge, von denen sie die Hälfte nie benutzt. Eine Freundin, die eine Datenbank erstellt hat, trug jedes Teil mit einem Foto ein. Dabei kam etwas Ungewöhnliches heraus: Die Dinge, die Judith am liebsten hat, sind alt und haben fast keinen Wert. Jetzt denkt sie darüber nach, wie sie ihr Einkaufsverhalten ändern kann, und will in Zukunft nur noch das kaufen, was sie wirklich braucht.",
+          "ar": "تعيش جوديث منذ عشر سنوات في نفس الشقة الصغيرة في برلين، ومع ذلك تشعر أن أشياءها تزداد كل سنة. في نهاية الأسبوع أحصت كل الأشياء التي كانت في خزانتها وعلى الرفوف وتحت السرير. كانت النتيجة مفاجئة: إنها تملك تقريبًا عشرة آلاف شيء، نصفها لا تستخدمه أبدًا. صديقة لها أنشأت قاعدة بيانات، سجّلت فيها كل قطعة مع صورة. وظهر من ذلك شيء غير عادي: الأشياء التي تحبها جوديث أكثر من غيرها قديمة ولا قيمة لها تقريبًا. الآن تفكر في كيف يمكن أن تغيّر سلوكها في الشراء، وتريد في المستقبل أن تشتري فقط ما تحتاجه فعلًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Judith wohnt seit zehn Jahren in derselben kleinen Wohnung in Berlin, und trotzdem hat sie das Gefühl, dass ihre Sachen jedes Jahr mehr werden.",
+          "translationAr": "تعيش جوديث منذ عشر سنوات في نفس الشقة الصغيرة في برلين، ومع ذلك تشعر أن أشياءها تزداد كل سنة.",
+          "keyItems": [
+            "جوديث ساكنة في نفس الشقة الصغيرة في برلين من 10 سنين، وبرضه حاسة إن حاجاتها بتزيد كل سنة.",
+            "seit مع المضارع معناها «من ... لحد الآن»، ومش بنستخدم الماضي.",
+            "derselben يعني «نفس»، وبتأكد إن المكان ما اتغيرش.",
+            "das Gefühl, dass ... اسم + جملة dass توضح الإحساس."
+          ],
+          "newExamples": [
+            {
+              "de": "Karim wohnt seit fünf Jahren in derselben kleinen Straße in Kairo, und trotzdem hat er das Gefühl, dass seine Arbeit jedes Jahr schwerer wird.",
+              "ar": "كريم ساكن في نفس الشارع الصغير في القاهرة من 5 سنين، وبرضه حاسس إن شغله بيصعب كل سنة.",
+              "focus": ""
+            },
+            {
+              "de": "Lena arbeitet seit drei Jahren in derselben Firma in München, und trotzdem hat sie das Gefühl, dass die Aufgaben jedes Jahr mehr werden.",
+              "ar": "لينا شغالة في نفس الشركة في ميونخ من 3 سنين، وبرضه حاسة إن المهام بتزيد كل سنة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am Wochenende hat sie alle Gegenstände gezählt, die in ihrem Schrank, in den Regalen und unter dem Bett lagen.",
+          "translationAr": "في نهاية الأسبوع أحصت كل الأشياء التي كانت في خزانتها وعلى الرفوف وتحت السرير.",
+          "keyItems": [
+            "في الويك إند عدّت كل الحاجات اللي كانت في الدولاب وعلى الرفوف وتحت السرير.",
+            "die ... lagen جملة وصف للجمع، وdie هي الفاعل في الجملة الوصفية.",
+            "in den Regalen داتيف جمع، لأن المكان ثابت (Wo?).",
+            "unter dem Bett داتيف كمان، لأن unter هنا مكان ثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Samstag hat er alle Sachen gezählt, die in seinem Zimmer, in den Schubladen und unter dem Sofa lagen.",
+              "ar": "يوم السبت عدّ كل الحاجات اللي كانت في أوضته وفي الأدراج وتحت الكنبة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend hat sie alle Bücher gezählt, die in ihrem Regal, auf dem Tisch und neben dem Bett lagen.",
+              "ar": "بالليل عدّت كل الكتب اللي كانت على الرف وعلى الترابيزة وجنب السرير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Das Ergebnis war überraschend: Sie besitzt fast zehntausend Dinge, von denen sie die Hälfte nie benutzt.",
+          "translationAr": "كانت النتيجة مفاجئة: إنها تملك تقريبًا عشرة آلاف شيء، نصفها لا تستخدمه أبدًا.",
+          "keyItems": [
+            "النتيجة كانت مفاجأة: معاها تقريبًا 10 آلاف حاجة، ونصهم عمرها ما استخدمتهم.",
+            "von denen وصف للجمع في الداتيف، لأن الفعل benutzen محتاج von.",
+            "die Hälfte بتيجي بعد الوصف كتأكيد للجزء.",
+            "nie نفي قوي معناه «أبدًا»، أقوى من nicht."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie besitzt fast dreihundert Kleider, von denen sie die Hälfte nie trägt.",
+              "ar": "معاها تقريبًا 300 هدوم، ونصهم عمرها ما لبستهم.",
+              "focus": ""
+            },
+            {
+              "de": "Er besitzt fast hundert Werkzeuge, von denen er die Hälfte nie braucht.",
+              "ar": "معاه تقريبًا 100 عدة، ونصهم عمره ما احتاجهم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Eine Freundin, die eine Datenbank erstellt hat, trug jedes Teil mit einem Foto ein.",
+          "translationAr": "صديقة لها أنشأت قاعدة بيانات، سجّلت فيها كل قطعة مع صورة.",
+          "keyItems": [
+            "صاحبتها عملت قاعدة بيانات، وسجّلت فيها كل قطعة مع صورة.",
+            "الجملة الوصفية die ... erstellt hat جاية جوه الجملة، بين فاصلتين.",
+            "eintragen منفصل، والبادئة ein رجعت لآخر الجملة.",
+            "mit einem Foto معناها «مع صورة»، وmit داتيف دايمًا."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Kollege, der eine Liste erstellt hat, trug jedes Produkt mit einem Preis ein.",
+              "ar": "زميل عمل ليستة، سجّل فيها كل منتج مع السعر.",
+              "focus": ""
+            },
+            {
+              "de": "Eine Nachbarin, die ein Heft gekauft hat, trug jeden Gegenstand mit einem Datum ein.",
+              "ar": "جارة اشترت كشكول، سجّلت فيه كل حاجة مع التاريخ.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Dabei kam etwas Ungewöhnliches heraus: Die Dinge, die Judith am liebsten hat, sind alt und haben fast keinen Wert.",
+          "translationAr": "وظهر من ذلك شيء غير عادي: الأشياء التي تحبها جوديث أكثر من غيرها قديمة ولا قيمة لها تقريبًا.",
+          "keyItems": [
+            "وطلع من ده حاجة غريبة: الحاجات اللي جوديث بتحبها أكتر من كل حاجة قديمة وملهاش قيمة تقريبًا.",
+            "herauskommen منفصل، وheraus رجعت لآخر الجملة الرئيسية.",
+            "etwas Ungewöhnliches: بعد etwas الصفة بتاخد -es.",
+            "am liebsten أعلى درجة في الحب، مش am meisten."
+          ],
+          "newExamples": [
+            {
+              "de": "Dabei kam etwas Wichtiges heraus: Die Sachen, die er am liebsten hat, sind billig und haben keinen Wert.",
+              "ar": "وطلع من ده حاجة مهمة: الحاجات اللي هو بيحبها أكتر حاجة رخيصة وملهاش قيمة.",
+              "focus": ""
+            },
+            {
+              "de": "Dabei kam etwas Trauriges heraus: Die Fotos, die sie am liebsten mag, sind alt und fast kaputt.",
+              "ar": "وطلع من ده حاجة محزنة: الصور اللي هي بتحبها أكتر حاجة قديمة وقربت تبوظ.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Jetzt denkt sie darüber nach, wie sie ihr Einkaufsverhalten ändern kann, und will in Zukunft nur noch das kaufen, was sie wirklich braucht.",
+          "translationAr": "الآن تفكر في كيف يمكن أن تغيّر سلوكها في الشراء، وتريد في المستقبل أن تشتري فقط ما تحتاجه فعلًا.",
+          "keyItems": [
+            "دلوقتي بتفكر إزاي تغيّر طريقة شرائها، وعايزة من دلوقتي تشتري بس اللي هي محتاجاه فعلًا.",
+            "darüber nachdenken, wie ... الفعل المنفصل + جملة سؤال غير مباشر.",
+            "nur noch يعني «بس من دلوقتي ورايح»، وفيها معنى القرار.",
+            "das kaufen, was ...: was وصف بعد ضمير محايد."
+          ],
+          "newExamples": [
+            {
+              "de": "Jetzt denkt er darüber nach, wie er sein Essverhalten ändern kann, und will nur noch das essen, was ihm wirklich gut tut.",
+              "ar": "دلوقتي بيفكر إزاي يغيّر طريقة أكله، وعايز ياكل بس اللي بينفعه فعلًا.",
+              "focus": ""
+            },
+            {
+              "de": "Jetzt denkt sie darüber nach, wie sie ihre Arbeitszeit ändern kann, und will nur noch das machen, was wirklich wichtig ist.",
+              "ar": "دلوقتي بتفكر إزاي تغيّر وقت شغلها، وعايزة تعمل بس اللي مهم فعلًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Besitz — الملكية\n- **Erklärung:** alles, was jemandem gehört\n- **Beispiel:** Sie hat das Gefühl, dass ihr Besitz jedes Jahr größer wird.\n\n##### besitzen — يملك\n- **Synonyme:** haben, sein Eigen nennen\n- **Beispiel:** Sie besitzt fast zehntausend Dinge.\n\n##### der Gegenstand — الغرض\n- **Synonyme:** das Ding, die Sache\n- **Beispiel:** Sie hat alle Gegenstände gezählt.\n\n##### zählen — يعد\n- **Synonyme:** abzählen, durchzählen\n- **Beispiel:** Am Wochenende hat sie alle Gegenstände gezählt.\n\n##### überraschend — مفاجئ\n- **Synonyme:** erstaunlich, unerwartet\n- **Beispiel:** Das Ergebnis war überraschend.\n\n##### das Regal — الرف\n- **Erklärung:** ein Brett an der Wand, auf das man Dinge stellt\n- **Beispiel:** Die Gegenstände lagen im Schrank und in den Regalen.\n\n##### benutzen — يستعمل\n- **Synonyme:** verwenden, nutzen\n- **Beispiel:** Die Hälfte der Dinge hat sie nie benutzt.\n\n##### eintragen — يسجّل\n- **Synonyme:** erfassen, notieren\n- **Beispiel:** Die Freundin trug jedes Teil mit einem Foto in die Datenbank ein.\n\n##### die Datenbank — قاعدة البيانات\n- **Erklärung:** ein System, in dem Daten gespeichert und gesucht werden\n- **Beispiel:** Eine Freundin hat eine Datenbank erstellt.\n\n##### ungewöhnlich — غير عادي\n- **Synonyme:** seltsam, außergewöhnlich\n- **Beispiel:** Dabei kam etwas Ungewöhnliches heraus.\n\n##### der Wert — القيمة\n- **Erklärung:** wie viel Geld oder Bedeutung etwas hat\n- **Beispiel:** Die geliebten Dinge haben fast keinen Wert.\n\n##### das Einkaufsverhalten — سلوك الشراء\n- **Erklärung:** die Art und Weise, wie jemand einkauft\n- **Beispiel:** Sie will ihr Einkaufsverhalten ändern.\n\n##### der Schrank — الدولاب\n- **Erklärung:** ein Möbelstück mit Türen, in dem man Kleidung aufbewahrt\n- **Beispiel:** Die Gegenstände lagen in ihrem Schrank.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Gegenstände brauchen | يحتاج أشياء |\n| Dinge wegwerfen | يرمي حاجات |\n| Sachen verschenken | يهب حاجات |\n| Produkte verwenden | يستعمل منتجات |\n| 10 000 Dinge besitzen | يملك 10 آلاف شيء |\n| sich in Judiths Besitz befinden | يكون في ملكية جوديث |\n| die Habseligkeiten zählen | يعد الأشياء الشخصية |\n| eine Datenbank erstellen | ينشئ قاعدة بيانات |\n| etwas in eine Datenbank eintragen | يسجّل شيئًا في قاعدة بيانات |\n| das Gegenteil beweisen | يثبت العكس |\n| ein Experiment machen | يعمل تجربة |\n| ein Experiment abbrechen | يوقف تجربة |\n| über etwas nachdenken | يفكر في شيء |\n| das Einkaufsverhalten ändern | يغيّر سلوك الشراء |\n| beim Einkaufen auf den Preis achten | يراعي السعر عند الشراء |\n| eine Vorliebe für schöne Kleider haben | عنده ميل للهدوم الحلوة |\n| zu einem Ergebnis kommen | يصل إلى نتيجة |\n| Konsequenzen aus etwas ziehen | يستخلص العواقب من شيء |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| überraschend | مفاجئ | ein überraschendes Ergebnis |\n| ungewöhnlich | غير عادي | etwas Ungewöhnliches |\n| alt | قديم | alte Dinge |\n| neu | جديد | neue Sachen |\n| wertvoll | ثمين | ein wertvolles Bild |\n| billig | رخيص | billige Produkte |\n| teuer | غالي | teure Möbel |\n| unnötig | غير ضروري | unnötige Käufe |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die kleine Wohnung (مؤنث، Nominativ ← -e)\n- das alte Regal (محايد، Nominativ ← -e)\n- den ganzen Schrank (مذكر، Akkusativ ← -en)\n- in dem kleinen Zimmer (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein überraschendes Ergebnis (محايد، Nominativ ← -es)\n- eine alte Datenbank (مؤنث، Nominativ ← -e)\n- einen neuen Gegenstand (مذكر، Akkusativ ← -en)\n- mit einem kleinen Foto (محايد، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية، وبعد *etwas / nichts / viel* بنستخدم *-es*.\n- etwas Ungewöhnliches (بعد etwas ← -es)\n- viele unnötige Dinge (جمع، Akkusativ ← -e)\n- aus altem Holz (مذكر، Dativ ← -em)\n\n**4. المقارنة (Komparativ / Superlativ):**\n- alt ← älter ← am ältesten\n- wertvoll ← wertvoller ← am wertvollsten\n- Die alten Dinge sind ihr am liebsten. (الحاجات القديمة هي اللي بتحبها أكتر حاجة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Relativsätze im Nominativ\nالجملة الوصفية بتبدأ بـ *der / die / das* وبترجع على الاسم اللي قبلها، والفعل في آخرها.\n- Die Freundin, **die** eine Datenbank erstellt hat, ist Lehrerin. — الصاحبة اللي عملت قاعدة بيانات مدرّسة.\n- Der Gegenstand, **der** unter dem Bett lag, war kaputt. — الحاجة اللي كانت تحت السرير كانت بايظة.\n- Das Regal, **das** im Zimmer steht, ist neu. — الرف اللي في الأوضة جديد.\n**Hinweis:** النوع والعدد بيمشوا مع الاسم اللي قبل الفاصلة، مش مع اللي بعدها.\n\n##### B. Relativsätze im Akkusativ\nلو الفعل في الجملة الوصفية محتاج مفعول مباشر، الضمير بيبقى *den / die / das / die*.\n- Die Dinge, **die** Judith am liebsten hat, sind alt. — الحاجات اللي جوديث بتحبها أكتر حاجة قديمة.\n- Das Teil, **das** sie nie benutzt, liegt im Schrank. — القطعة اللي عمرها ما استخدمتها في الدولاب.\n- Der Kauf, **den** sie später bereut, war billig. — الشراء اللي ندمت عليه بعدين كان رخيص.\n\n##### C. Relativsätze im Dativ und mit Präposition\nلو الفعل محتاج داتيف أو حرف جر، الضمير بياخد الشكل المناسب، وحرف الجر بيجي قبله.\n- die Dinge, **von denen** sie die Hälfte nie benutzt — الحاجات اللي نصها عمرها ما استخدمته\n- die Freundin, **mit der** sie gesprochen hat — الصاحبة اللي اتكلمت معاها\n- das Ergebnis, **über das** alle reden — النتيجة اللي الكل بيتكلم عنها\n**Hinweis:** *denen* هي الداتيف الجمع، وبنجيبها من جدول الضماير.\n\n##### D. „das kaufen, was …“ und „nur noch“\nبعد *das / etwas / nichts* بنستخدم *was* بدل *das* في الجملة الوصفية.\n- Sie will nur noch **das** kaufen, **was** sie wirklich braucht. — عايزة تشتري بس اللي محتاجاه فعلًا.\n- Er hat **etwas** gefunden, **was** ihm gefällt. — لقى حاجة بتعجبه.\n- **Nur noch** معناها «بس من دلوقتي ورايح»، وفيها قرار.\n**Hinweis:** *nur* لوحدها «بس»، لكن *nur noch* فيها معنى التغيير للمستقبل."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wie viele Dinge besitzt du? | عندك كام حاجة؟ |\n| Das gehört mir. | ده بتاعي. |\n| Das befindet sich in meinem Besitz. | ده في ملكيتي. |\n| Ich brauche das nicht mehr. | مش محتاج ده تاني. |\n| Ich kann das wegwerfen. | أقدر أرمي ده. |\n| Ich möchte das verschenken. | عايز أهب ده. |\n| Ich habe eine Vorliebe für alte Sachen. | عندي ميل للحاجات القديمة. |\n| Ich denke oft über mein Einkaufsverhalten nach. | بفكر كتير في طريقة شرائي. |\n| Beim Einkaufen achte ich auf den Preis. | وقت الشراء براعي السعر. |\n| Wir sind zu einem Ergebnis gekommen. | وصلنا لنتيجة. |\n| Ich muss Konsequenzen daraus ziehen. | لازم أستخلص العواقب من ده. |\n| Das Gegenteil ist der Fall. | العكس هو الصحيح. |\n| Ich habe eine Liste erstellt. | عملت ليستة. |\n| Ich trage alles in eine Datenbank ein. | بسجّل كل حاجة في قاعدة بيانات. |\n| Die Hälfte davon benutze ich nie. | نصهم عمرى ما استخدمتهم. |\n| Das hat keinen Wert für mich. | ملهاش قيمة بالنسبة لي. |\n| Ich kaufe nur noch, was ich wirklich brauche. | بشتري بس اللي محتاجه فعلًا. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Judith zieht in eine größere Wohnung in Berlin um.\nB. Judith entdeckt, dass sie zu viele Dinge besitzt, und will ihr Kaufverhalten ändern.\nC. Judith verkauft ihre Datenbank an eine Freundin.\nD. Judith sucht ein altes Foto in ihrem Schrank.\n\n##### Aufgabe 2: Detailfragen\n- Wie lange wohnt Judith schon in ihrer Wohnung?\n- Was hat sie am Wochenende gemacht?\n- Wie viele Dinge besitzt sie ungefähr?\n- Wer hat die Datenbank erstellt, und was wurde eingetragen?\n- Was war an den Dingen ungewöhnlich, die sie am liebsten hat?\n- Was will sie in Zukunft kaufen?\n\n##### Context Clues\n- **Habseligkeiten** – من السياق: الحاجات الشخصية الصغيرة اللي مع الواحد.\n- **Datenbank** – من السياق: مكان منظّم بيتسجل فيه كل حاجة بالتفصيل.\n- **Einkaufsverhalten** – من السياق: الطريقة اللي الواحد بيشتري بيها، وإمتى وليه.\n- **Wert** – من السياق: قد إيه الحاجة مهمة أو غالية."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie viele Dinge besitzt du ungefähr?\n- Welche Sachen hebst du auf, obwohl du sie nicht brauchst?\n- Hast du eine Vorliebe für bestimmte Produkte?\n- Kaufst du mehr im Internet oder im Geschäft?\n- Wann hast du das letzte Mal etwas weggeworfen?\n- Achtest du beim Einkaufen auf den Preis oder auf die Qualität?\n- Was bedeutet für dich „Eigentum“?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten über deine eigenen Sachen. Was besitzt du? Welche Dinge brauchst du wirklich, und welche nicht? Hast du schon einmal etwas verschenkt oder weggeworfen? Was möchtest du in Zukunft anders machen? Benutze mindestens zwei Relativsätze und einen Satz mit *nur noch*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن حاجاتك أنت. بتملك إيه؟ إيه الحاجات اللي محتاجها فعلًا وإيه اللي مش محتاجها؟ وهبت أو رميت حاجة قبل كده؟ عايز تغيّر إيه في المستقبل؟ استخدم على الأقل جملتين وصفيّتين (Relativsätze) وجملة بـ *nur noch*.\n\n##### Hilfreiche Sätze\n- Ich besitze viele Dinge, die ich nicht brauche.\n- Diese Sache gehört mir seit vielen Jahren.\n- Ich habe eine Vorliebe für ...\n- Ich möchte etwas verschenken, was ich nicht mehr benutze.\n- Beim Einkaufen achte ich besonders auf ...\n- Ich will nur noch das kaufen, was ...\n- Für mich hat das keinen großen Wert."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „besitzen“?",
+          "options": [
+            "يبيع",
+            "يملك",
+            "يعد",
+            "يرمي"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يملك"
+        },
+        {
+          "questionDe": "Was bedeutet „wegwerfen“?",
+          "options": [
+            "يرمي",
+            "يهب",
+            "يسجّل",
+            "يثبت"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يرمي"
+        },
+        {
+          "questionDe": "Was bedeutet „die Vorliebe“?",
+          "options": [
+            "العكس",
+            "النتيجة",
+            "الميل / التفضيل",
+            "القيمة"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "الميل / التفضيل"
+        },
+        {
+          "questionDe": "„Die Dinge, ___ Judith am liebsten hat, sind alt.“",
+          "options": [
+            "der",
+            "den",
+            "die",
+            "das"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "die"
+        },
+        {
+          "questionDe": "„Sie besitzt viele Dinge, von ___ sie die Hälfte nie benutzt.“",
+          "options": [
+            "denen",
+            "die",
+            "der",
+            "den"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "denen"
+        },
+        {
+          "questionDe": "„Die Freundin, ___ eine Datenbank erstellt hat, heißt Anna.“",
+          "options": [
+            "die",
+            "den",
+            "der",
+            "dem"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "die"
+        },
+        {
+          "questionDe": "Welcher Satz enthält einen Relativsatz?",
+          "options": [
+            "Judith wohnt in Berlin.",
+            "Judith zählt ihre Sachen.",
+            "Judith hat eine Freundin, die eine Datenbank erstellt hat.",
+            "Judith will weniger kaufen."
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Judith hat eine Freundin, die eine Datenbank erstellt hat."
+        },
+        {
+          "questionDe": "„Ich will nur noch das kaufen, ___ ich wirklich brauche.“",
+          "options": [
+            "das",
+            "was",
+            "wer",
+            "der"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "was"
+        },
+        {
+          "questionDe": "„Sie denkt ___ ihr Einkaufsverhalten nach.“",
+          "options": [
+            "über",
+            "an",
+            "für",
+            "von"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "über"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Das Regal, das im Zimmer steht, ist neu.",
+            "Das Regal, der im Zimmer steht, ist neu.",
+            "Das Regal, den im Zimmer steht, ist neu.",
+            "Das Regal, die im Zimmer steht, ist neu."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Das Regal, das im Zimmer steht, ist neu."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "12",
+    "mainDe": "Technik, Produkte und Konsum",
+    "mainAr": "التكنولوجيا والمنتجات والاستهلاك",
+    "subId": "12-03",
+    "subDe": "Besitz/Eigentum",
+    "subAr": ""
+  }
+}

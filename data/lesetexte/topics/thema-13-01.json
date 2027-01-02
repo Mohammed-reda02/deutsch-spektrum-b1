@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-13-01",
+  "titleDe": "Tiere",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-besuch-im-tierheim",
+      "titleDe": "Ein Besuch im Tierheim",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit einem Monat geht Familie Yilmaz jeden Samstag ins Tierheim am Stadtrand, weil die Kinder endlich einen Hund haben möchten. Die Mutter hatte früher Angst vor großen Hunden, aber eine Tierärztin erklärte ihr, dass man mit Geduld und Ruhe fast alles lernen kann. Im Tierheim leben mehr als fünfzig Tiere: Hunde, Katzen, Kaninchen und sogar zwei kleine Schlangen. Besonders der alte Hund Bruno hat es der Familie angetan, weil er ruhig auf dem Boden liegt und die Kinder nur beobachtet. Nach mehreren Gesprächen mit der Leiterin dürfen sie Bruno am nächsten Wochenende mit nach Hause nehmen. Jetzt kauft die Familie einen Korb, eine Leine und Futter, und die Kinder zählen die Tage bis zur Abholung.",
+          "ar": "منذ شهر تذهب عائلة يلماز كل سبت إلى مأوى الحيوانات في طرف المدينة، لأن الأطفال يريدون أخيرًا أن يكون عندهم كلب. كانت الأم في الماضي تخاف من الكلاب الكبيرة، لكن طبيبة بيطرية شرحت لها أنه يمكن تعلّم كل شيء تقريبًا بالصبر والهدوء. في المأوى يعيش أكثر من خمسين حيوانًا: كلاب وقطط وأرانب وحتى ثعبانان صغيران. والكلب العجوز برونو على وجه الخصوص قد أسر قلب العائلة، لأنه يستلقي بهدوء على الأرض ولا يفعل سوى مراقبة الأطفال. بعد عدة أحاديث مع مديرة المأوى، يُسمح لهم بأخذ برونو معهم إلى البيت في نهاية الأسبوع القادم. والآن تشتري العائلة سلة وحزامًا وطعامًا، والأطفال يعدّون الأيام حتى موعد أخذه."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit einem Monat geht Familie Yilmaz jeden Samstag ins Tierheim am Stadtrand, weil die Kinder endlich einen Hund haben möchten.",
+          "translationAr": "منذ شهر تذهب عائلة يلماز كل سبت إلى مأوى الحيوانات في طرف المدينة، لأن الأطفال يريدون أخيرًا أن يكون عندهم كلب.",
+          "keyItems": [
+            "بقالهم شهر كل سبت بيروحوا المأوى، والسبب إن العيال عايزين كلب خلاص.",
+            "Seit einem Monat جاية في الأول، فالفعل geht جاي بعدها على طول.",
+            "ins = in + das، لأنهم رايحين مكان جديد (Wohin؟).",
+            "haben möchten: الفعل المساعد في الآخر، لأن weil بتبعت الفعل لآخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit zwei Wochen fährt Ahmed jeden Freitag zum Tierarzt, weil sein Kater nicht mehr frisst.",
+              "ar": "بقاله أسبوعين أحمد بيروح للدكتور البيطري كل جمعة، لأن قطه بطل ياكل.",
+              "focus": ""
+            },
+            {
+              "de": "Seit einem Jahr geht Mona jeden Sonntag in den Park, weil sie dort die Vögel beobachten möchte.",
+              "ar": "بقالها سنة منى بتروح الجنينة كل حد، لأنها عايزة تتفرج على العصافير هناك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Die Mutter hatte früher Angst vor großen Hunden, aber eine Tierärztin erklärte ihr, dass man mit Geduld und Ruhe fast alles lernen kann.",
+          "translationAr": "كانت الأم في الماضي تخاف من الكلاب الكبيرة، لكن طبيبة بيطرية شرحت لها أنه يمكن تعلّم كل شيء تقريبًا بالصبر والهدوء.",
+          "keyItems": [
+            "زمان كانت الأم خايفة من الكلاب الكبيرة، بس دكتورة بيطرية فهمتها إن بالصبر والهدوء الواحد يقدر يتعلم أي حاجة تقريبًا.",
+            "Angst vor + Dativ تعبير ثابت: الخوف من حاجة.",
+            "erklärte ihr: ihr مفعول غير مباشر، يعني «شرحت لها».",
+            "dass في وسط الجملة، والفعل kann راح لآخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Vater hatte früher Angst vor kleinen Spinnen, aber sein Nachbar erklärte ihm, dass die meisten Spinnen harmlos sind.",
+              "ar": "الأب زمان كان خايف من العناكب الصغيرة، بس جاره فهمه إن أغلب العناكب مش مؤذية.",
+              "focus": ""
+            },
+            {
+              "de": "Die Studentin hatte früher Angst vor dem Sprechen, aber ihre Lehrerin erklärte ihr, dass man mit Übung sicherer wird.",
+              "ar": "الطالبة زمان كانت خايفة من الكلام، بس مدرّستها فهمتها إن الواحد بالتمرين بيبقى واثق أكتر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Im Tierheim leben mehr als fünfzig Tiere: Hunde, Katzen, Kaninchen und sogar zwei kleine Schlangen.",
+          "translationAr": "في المأوى يعيش أكثر من خمسين حيوانًا: كلاب وقطط وأرانب وحتى ثعبانان صغيران.",
+          "keyItems": [
+            "في المأوى عايش أكتر من 50 حيوان: كلاب وقطط وأرانب وكمان تعبانين صغيرين.",
+            "Im = in + dem، ودي حالة المكان الثابت (Wo؟).",
+            "mehr als معناها «أكتر من»، وبتيجي قبل الرقم.",
+            "النقطتين (:) بتفتح قائمة، والأسماء بعدها في الجمع."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Garten leben mehr als zwanzig Vögel: Amseln, Spatzen und zwei kleine Tauben.",
+              "ar": "في الجنينة عايش أكتر من عشرين عصفور: شحرور وعصافير وحمامتين صغيرين.",
+              "focus": ""
+            },
+            {
+              "de": "Im Stall leben mehr als zehn Tiere: Pferde, Ziegen und drei kleine Schafe.",
+              "ar": "في الزريبة عايش أكتر من عشر حيوانات: خيول وماعز وتلات خرفان صغيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Besonders der alte Hund Bruno hat es der Familie angetan, weil er ruhig auf dem Boden liegt und die Kinder nur beobachtet.",
+          "translationAr": "والكلب العجوز برونو على وجه الخصوص قد أسر قلب العائلة، لأنه يستلقي بهدوء على الأرض ولا يفعل سوى مراقبة الأطفال.",
+          "keyItems": [
+            "الكلب العجوز برونو بالذات كسب قلب العيلة، لأنه قاعد هادي على الأرض وبيتفرج على العيال وبس.",
+            "jemandem etwas antun هنا معناها «يخطف القلب»، مش معناها الحرفي.",
+            "auf dem Boden داتيف، لأننا بنقول هو فين (Wo؟).",
+            "nur beobachtet في الآخر: الفعل التاني في الجملة الثانوية بيروح لآخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Besonders die kleine Katze Mia hat es dem Studenten angetan, weil sie abends auf dem Sofa sitzt und ihn nur anschaut.",
+              "ar": "القطة الصغيرة ميا بالذات خطفت قلب الطالب، لأنها بتقعد على الكنبة بالليل وبتتفرج عليه وبس.",
+              "focus": ""
+            },
+            {
+              "de": "Besonders das alte Pferd Lotte hat es den Kindern angetan, weil es ruhig auf der Wiese steht und sie nur beobachtet.",
+              "ar": "الحصان العجوز لوتة بالذات خطف قلب العيال، لأنه واقف هادي على الحشيش وبيتفرج عليهم وبس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Nach mehreren Gesprächen mit der Leiterin dürfen sie Bruno am nächsten Wochenende mit nach Hause nehmen.",
+          "translationAr": "بعد عدة أحاديث مع مديرة المأوى، يُسمح لهم بأخذ برونو معهم إلى البيت في نهاية الأسبوع القادم.",
+          "keyItems": [
+            "بعد كام كلام مع مديرة المأوى، مسموح لهم ياخدوا برونو معاهم البيت نهاية الأسبوع الجاي.",
+            "dürfen يعني «مسموح له»، مش «لازم».",
+            "mit nach Hause nehmen: تلات أجزاء مع بعض، والفعل nehmen في الآخر.",
+            "am nächsten Wochenende داتيف، وnächsten بتاخد -en بعد am."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach einem kurzen Gespräch mit dem Lehrer dürfen die Kinder den Hund am Freitag mit nach Hause nehmen.",
+              "ar": "بعد كلام قصير مع المدرّس، مسموح للعيال ياخدوا الكلب معاهم البيت يوم الجمعة.",
+              "focus": ""
+            },
+            {
+              "de": "Nach vielen Gesprächen mit der Vermieterin darf die Familie die Katze am Montag mit in die Wohnung nehmen.",
+              "ar": "بعد كلام كتير مع صاحبة الشقة، مسموح للعيلة تاخد القطة معاها الشقة يوم الاثنين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Jetzt kauft die Familie einen Korb, eine Leine und Futter, und die Kinder zählen die Tage bis zur Abholung.",
+          "translationAr": "والآن تشتري العائلة سلة وحزامًا وطعامًا، والأطفال يعدّون الأيام حتى موعد أخذه.",
+          "keyItems": [
+            "دلوقتي العيلة بتشتري سلة وحزام وكلب، والعيال بيعدّوا الأيام لحد ما ياخدوه.",
+            "einen Korb وeine Leine في النصب، لأنهم مفعول مباشر.",
+            "bis zur = bis + zu + der، وzu بتاخد الداتيف دايمًا.",
+            "und بتربط جملتين كاملتين، وكل جملة ليها فعلها في المكان التاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Jetzt kauft der Vater einen Napf, ein Kissen und Futter, und die Kinder zählen die Tage bis zur Abholung.",
+              "ar": "دلوقتي الأب بيشتري طبق وكومة وكلب، والعيال بيعدّوا الأيام لحد ما ياخدوه.",
+              "focus": ""
+            },
+            {
+              "de": "Jetzt bestellt die Frau ein Buch, eine Decke und Spielzeug, und die Kinder zählen die Tage bis zur Ankunft.",
+              "ar": "دلوقتي الست بتطلب كتاب وبطانية ولعب، والعيال بيعدّوا الأيام لحد ما توصل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Tierheim — مأوى الحيوانات\n- **Erklärung:** ein Haus, in dem Tiere ohne Besitzer leben\n- **Beispiel:** Jeden Samstag geht die Familie ins Tierheim am Stadtrand.\n\n##### der Stadtrand — أطراف المدينة\n- **Erklärung:** der Bereich am Ende der Stadt\n- **Beispiel:** Das Tierheim liegt am Stadtrand.\n\n##### die Angst vor — الخوف من\n- **Synonyme:** die Furcht vor\n- **Beispiel:** Die Mutter hatte früher Angst vor großen Hunden.\n\n##### die Tierärztin — الطبيبة البيطرية\n- **Erklärung:** eine Ärztin für Tiere\n- **Beispiel:** Eine Tierärztin erklärte ihr, dass man mit Geduld fast alles lernen kann.\n\n##### die Geduld — الصبر\n- **Synonyme:** die Ausdauer, die Ruhe\n- **Beispiel:** Mit Geduld und Ruhe kann man fast alles lernen.\n\n##### beobachten — يراقب\n- **Synonyme:** betrachten, zuschauen\n- **Beispiel:** Der Hund liegt auf dem Boden und beobachtet die Kinder.\n\n##### der Boden — الأرضية\n- **Synonyme:** der Fußboden, die Erde\n- **Beispiel:** Bruno liegt ruhig auf dem Boden.\n\n##### die Leine — المقود\n- **Erklärung:** ein Band, mit dem man einen Hund führt\n- **Beispiel:** Jetzt kauft die Familie einen Korb, eine Leine und Futter.\n\n##### das Futter — طعام الحيوانات\n- **Erklärung:** das Essen für Tiere\n- **Beispiel:** Die Familie kauft Korb, Leine und Futter.\n\n##### die Leiterin — المديرة\n- **Erklärung:** eine Frau, die eine Einrichtung leitet\n- **Beispiel:** Nach mehreren Gesprächen mit der Leiterin dürfen sie Bruno mitnehmen.\n\n##### es jemandem angetan haben — يأسر قلب شخص\n- **Erklärung:** jemandem besonders gut gefallen\n- **Beispiel:** Besonders der alte Hund Bruno hat es der Familie angetan.\n\n##### abholen — يستلم / يأخذ معه\n- **Synonyme:** holen, mitnehmen\n- **Beispiel:** Die Kinder zählen die Tage bis zur Abholung.\n\n##### zählen — يعدّ\n- **Synonyme:** abzählen, mitzählen\n- **Beispiel:** Die Kinder zählen die Tage bis zur Abholung.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ins Tierheim gehen | يذهب إلى مأوى الحيوانات |\n| ein Haustier haben | يكون عنده حيوان أليف |\n| ein Lieblingstier haben | يكون له حيوان مفضل |\n| Angst vor Hunden haben | يخاف من الكلاب |\n| Tiere faszinierend finden | يجد الحيوانات مدهشة |\n| ein Tier beobachten | يراقب حيوانًا |\n| mit Geduld und Ruhe | بالصبر والهدوء |\n| einen Hund mit nach Hause nehmen | يأخذ كلبًا معه إلى البيت |\n| Futter kaufen | يشتري طعام الحيوانات |\n| die Tage zählen | يعدّ الأيام |\n| Tiere füttern | يطعم الحيوانات |\n| ein Tier aus dem Tierheim holen | يأخذ حيوانًا من المأوى |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| alt | عجوز / قديم | der alte Hund Bruno |\n| groß | كبير | große Hunde |\n| klein | صغير | zwei kleine Schlangen |\n| ruhig | هادئ | ruhig auf dem Boden |\n| geduldig | صبور | eine geduldige Frau |\n| laut | عالٍ / مزعج | ein lauter Hund |\n| gefährlich | خطير | gefährliche Schlangen |\n| süß | لطيف / حلو | ein süßes Kaninchen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der alte Hund (مذكر، Nominativ ← -e)\n- die kleine Schlange (مؤنث، Nominativ ← -e)\n- im kleinen Tierheim (محايد، Dativ ← -en)\n- den alten Hund (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي كانت هتاخدها أداة التعريف، لأن أداة النكرة مش شايلة العلامة كاملة.\n- ein alter Hund (مذكر، Nominativ ← -er)\n- ein kleines Kaninchen (محايد، Nominativ ← -es)\n- eine ruhige Katze (مؤنث، Nominativ ← -e)\n- einen kleinen Korb (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة (الجمع أو مع كلمات زي viele, mehrere, zwei):** الصفة بتاخد النهاية القوية.\n- alte Hunde (جمع، Nominativ ← -e)\n- viele kleine Tiere (جمع، Akkusativ ← -e)\n- nach mehreren langen Gesprächen (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er في المقارنة، و*am ... -sten* في التفضيل، وكثير من الصفات القصيرة بتاخد Umlaut.\n- alt ← älter ← am ältesten\n- groß ← größer ← am größten\n- Der alte Hund ist ruhiger als die kleinen Katzen. (الكلب العجوز أهدى من القطط الصغيرة)\n- Am liebsten spielen die Kinder mit dem Hund. (أكتر حاجة بيحبوها العيال إنهم يلعبوا مع الكلب)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Wechselpräpositionen: in, an, auf\nحروف الجر *in, an, auf, über, unter, vor, hinter, neben, zwischen* بتاخد الداتيف لو إحنا بنقول المكان الثابت (Wo?) والنصب لو في حركة أو اتجاه (Wohin?).\n- Sie geht ins Tierheim. — هي رايحة المأوى. (Wohin? ← Akkusativ، و*ins* = in + das)\n- Im Tierheim leben viele Tiere. — في المأوى عايش حيوانات كتير. (Wo? ← Dativ)\n- Er liegt auf dem Boden. — هو ممدد على الأرض. (Wo? ← Dativ)\n- Die Katze springt auf den Tisch. — القطة بتنط على الترابيزة. (Wohin? ← Akkusativ)\n**Hinweis:** *am* = an + dem، و*im* = in + dem، و*ins* = in + das. الأفعال *gehen, fahren, legen, stellen* غالبًا معاها نصب، والأفعال *sein, liegen, stehen, wohnen* غالبًا معاها داتيف.\n\n##### B. Komparativ und Superlativ\nلما نقارن بين حاجتين بنستخدم *-er + als*، ولما نقول إن حاجة هي الأعلى بنستخدم *am ... -sten*. الصفات القصيرة بتاخد Umlaut في المقارنة والتفضيل.\n- Bruno ist alt, aber die Katze ist älter. — برونو عجوز، لكن القطة أكبر منه سنًا.\n- Das Kaninchen ist kleiner als der Hund. — الأرنب أصغر من الكلب.\n- Die Schlange ist am gefährlichsten. — الثعبان هو الأخطر.\n- Mehr als fünfzig Tiere leben hier. — أكتر من خمسين حيوان عايشين هنا.\n**Hinweis:** بنقول *viel älter* أو *etwas älter*، مش *mehr älter*. وفي التفضيل بنقول *am liebsten* (أكتر حاجة بحبها).\n\n##### C. Verben mit Präpositionen\nبعض الأفعال بتيجي مع حرف جر ثابت، والحرف ده بيحدد الحالة: *Angst haben vor + Dativ*, *sich interessieren für + Akkusativ*, *sich freuen auf + Akkusativ*, *sprechen über + Akkusativ*, *sich kümmern um + Akkusativ*.\n- Die Mutter hat Angst vor großen Hunden. — الأم بتخاف من الكلاب الكبيرة.\n- Die Kinder interessieren sich für Schlangen. — العيال مهتمين بالثعابين.\n- Sie freuen sich auf den Hund. — هم مستنيين الكلب بفرحة.\n- Wir sprechen über das Tierheim. — إحنا بنتكلم عن المأوى.\n**Hinweis:** السؤال بيكون *Wovor hast du Angst?* والرد *Vor dem Hund.* يعني الحرف بيرجع في الرد.\n\n##### D. Zeitangabe am Satzanfang\nلما الجملة تبدأ بزمن، الفعل بيفضل في المكان التاني والفاعل بييجي بعده على طول.\n- Seit einem Monat geht Familie Yilmaz ins Tierheim. — بقالهم شهر عيلة يلماز بتروح المأوى.\n- Am nächsten Wochenende nehmen sie Bruno mit. — نهاية الأسبوع الجاي هياخدوا برونو معاهم.\n- Jeden Samstag besuchen die Kinder die Tiere. — كل سبت العيال بيزوروا الحيوانات.\n**Hinweis:** الترتيب هنا: زمن + فعل + فاعل + باقي الجملة. لو الزمن في الآخر، الترتيب العادي بيفضل زي ما هو."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich finde Tiere faszinierend. | أجد الحيوانات مدهشة. |\n| Ich habe ein Haustier. | عندي حيوان أليف. |\n| Mein Lieblingstier ist ... | حيواني المفضل هو ... |\n| Ich habe Angst vor ... | أخاف من ... |\n| Hast du Angst vor Hunden? | هل تخاف من الكلاب؟ |\n| Ich interessiere mich für Tiere. | أنا مهتم بالحيوانات. |\n| Wir gehen oft ins Tierheim. | نحن نذهب كثيرًا إلى مأوى الحيوانات. |\n| Wir möchten einen Hund haben. | نريد أن يكون عندنا كلب. |\n| Der Hund ist sehr ruhig und freundlich. | الكلب هادئ وودود جدًا. |\n| Er beobachtet die Kinder nur. | هو يراقب الأطفال فقط. |\n| Wir kümmern uns um die Tiere. | نحن نهتم بالحيوانات. |\n| Wir füttern die Tiere jeden Morgen. | نطعم الحيوانات كل صباح. |\n| Der Hund darf mit nach Hause. | مسموح للكلب أن يأتي معنا إلى البيت. |\n| Mit Geduld lernt man alles. | بالصبر يتعلم الإنسان كل شيء. |\n| Ich habe früher Angst gehabt. | كنت أخاف في الماضي. |\n| Jetzt fühle ich mich sicher. | الآن أشعر بالأمان. |\n| Tiere brauchen Ruhe und Geduld. | الحيوانات تحتاج إلى الهدوء والصبر. |\n| Wir zählen die Tage bis zur Abholung. | نعدّ الأيام حتى موعد أخذه. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Familie sucht im Tierheim einen Hund und darf ihn bald mitnehmen.\nB. Eine Tierärztin erklärt Kindern, wie gefährlich Schlangen sind.\nC. Eine Familie verkauft ihr Haustier an ein Tierheim am Stadtrand.\nD. Zwei Kinder arbeiten jeden Samstag in einem Zoo.\n\n##### Aufgabe 2: Detailfragen\n- Wie oft geht die Familie ins Tierheim?\n- Warum gehen sie überhaupt dorthin?\n- Wovor hatte die Mutter früher Angst?\n- Wie viele Tiere leben im Tierheim, und welche Arten werden genannt?\n- Warum hat es der Familie besonders Bruno angetan?\n- Was kauft die Familie jetzt, und was machen die Kinder in der Zwischenzeit?\n\n##### Context Clues\n- **Tierheim** – من السياق: مكان فيه كلاب وقطط وأرانب، والناس بتروحه عشان تاخد حيوان.\n- **Geduld** – من السياق: الحاجة اللي بتخلي الواحد يتعلم حاجة صعبة بالراحة، عكس الاستعجال.\n- **hat es der Familie angetan** – من السياق: تعبير معناه إن الكلب عجبهم جدًا وكسب قلبهم.\n- **Abholung** – من السياق: اليوم اللي هياخدوا فيه الكلب من المأوى للبيت."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Hast du ein Haustier, oder hattest du früher eins?\n- Welches Tier findest du faszinierend, und warum?\n- Wovor hast du Angst, und wie gehst du damit um?\n- Warum halten viele Menschen in Deutschland einen Hund oder eine Katze?\n- Was braucht ein Tier im Alltag, und wer kümmert sich darum?\n- Warst du schon einmal in einem Tierheim oder in einem Zoo?\n- Sollten Kinder mit Tieren aufwachsen? Warum oder warum nicht?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Tier, das du kennst oder gern hättest. Welches Tier ist es? Wo hast du es kennengelernt? Wie sieht sein Alltag aus? Was braucht es, und was macht es besonders? Sprich in ganzen Sätzen, benutze Wechselpräpositionen mit Dativ und Akkusativ und mindestens einen Vergleich mit *als*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن حيوان تعرفه أو نفسك يكون عندك. إيه هو الحيوان؟ عرفت عنه فين؟ شكله إيه ويومه بيمشي إزاي؟ محتاج إيه، وإيه اللي بيميزه؟ اتكلم بجمل كاملة، واستخدم حروف الجر اللي بتاخد داتيف ونصب (in, an, auf) ومقارنة واحدة على الأقل بـ *als*.\n\n##### Hilfreiche Sätze\n- Mein Lieblingstier ist ...\n- Ich habe Angst vor ..., aber ich finde sie interessant.\n- Das Tier lebt bei uns zu Hause / im Garten.\n- Am liebsten beobachte ich ...\n- Mit Geduld kann man viel lernen.\n- Ein Tier braucht Ruhe, Futter und Zeit.\n- Ich kümmere mich jeden Tag um ...\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Tierheim“?",
+          "options": [
+            "طبيب الحيوانات",
+            "مأوى الحيوانات",
+            "طعام الحيوانات",
+            "حديقة الحيوانات"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "مأوى الحيوانات"
+        },
+        {
+          "questionDe": "Was bedeutet „die Geduld“?",
+          "options": [
+            "الخوف",
+            "الصبر",
+            "الهدوء",
+            "السرعة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الصبر"
+        },
+        {
+          "questionDe": "Was bedeutet „beobachten“?",
+          "options": [
+            "يراقب",
+            "يشتري",
+            "يعدّ",
+            "يستلقي"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يراقب"
+        },
+        {
+          "questionDe": "„Im Tierheim ___ mehr als fünfzig Tiere.“",
+          "options": [
+            "lebt",
+            "leben",
+            "lebst",
+            "lebe"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "leben"
+        },
+        {
+          "questionDe": "„Besonders der ___ Hund Bruno hat es der Familie angetan.“",
+          "options": [
+            "alte",
+            "alten",
+            "alter",
+            "altes"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "alte"
+        },
+        {
+          "questionDe": "„Die Familie geht ___ Tierheim.“ Welche Form ist richtig?",
+          "options": [
+            "in dem",
+            "im",
+            "ins",
+            "in der"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ins"
+        },
+        {
+          "questionDe": "„Er liegt ruhig ___ Boden.“",
+          "options": [
+            "auf den",
+            "auf dem",
+            "auf der",
+            "auf das"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "auf dem"
+        },
+        {
+          "questionDe": "„Die Mutter hat Angst ___ großen Hunden.“",
+          "options": [
+            "für",
+            "über",
+            "von",
+            "vor"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "vor"
+        },
+        {
+          "questionDe": "„Der Hund ist ruhig, ___ die Katze ist lauter.“",
+          "options": [
+            "weil",
+            "aber",
+            "dass",
+            "obwohl"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "aber"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Seit einem Monat geht Familie Yilmaz jeden Samstag ins Tierheim.",
+            "Seit einem Monat Familie Yilmaz geht jeden Samstag ins Tierheim.",
+            "Seit einem Monat geht jeden Samstag Familie Yilmaz ins Tierheim.",
+            "Seit einem Monat Familie Yilmaz jeden Samstag ins Tierheim geht."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Seit einem Monat geht Familie Yilmaz jeden Samstag ins Tierheim."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "13",
+    "mainDe": "Natur, Umwelt und Wetter",
+    "mainAr": "الطبيعة والبيئة والطقس",
+    "subId": "13-01",
+    "subDe": "Tiere",
+    "subAr": ""
+  }
+}

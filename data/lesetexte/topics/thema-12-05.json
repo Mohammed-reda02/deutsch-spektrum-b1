@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-12-05",
+  "titleDe": "Produkte und ihre Eigenschaften",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "das-neue-telefon-im-test",
+      "titleDe": "Das neue Telefon im Test",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Jeden Herbst kommen neue Geräte auf den Markt, und die Kunden vergleichen sie inzwischen genauer als früher. Das neue Modell soll einen größeren Bildschirm haben und mit schärferen Fotos überzeugen. Der Akku muss jeden Abend an ein Netzteil angeschlossen werden, sonst hält er keine zwei Tage. Das Gehäuse besteht aus Glas, und das Gerät kann mit einem Passwort oder mit dem Fingerabdruck geschützt werden. Kritiker sagen, dass das Design spektakulär ist, aber dass der Preis nicht zum Preis-Leistungs-Verhältnis passt. Wer sich den Kauf noch überlegen will, sollte nicht zu lange warten, weil das Interesse an solchen Produkten schnell sinkt.",
+          "ar": "كل خريف تظهر أجهزة جديدة في السوق، وصار العملاء يقارنونها بدقة أكبر من قبل. يُفترض أن يكون للموديل الجديد شاشة أكبر وأن يقنع بصور أوضح. يجب توصيل البطارية كل مساء بمحول كهرباء، وإلا فلن تصمد يومين. الهيكل مصنوع من الزجاج، ويمكن حماية الجهاز بكلمة مرور أو ببصمة الإصبع. يقول النقاد إن التصميم مبهر، لكن السعر لا يتناسب مع قيمة مقابل السعر. ومن يريد أن يفكر في الشراء أكثر فعليه ألا ينتظر طويلًا، لأن الاهتمام بمثل هذه المنتجات يتراجع بسرعة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Jeden Herbst kommen neue Geräte auf den Markt, und die Kunden vergleichen sie inzwischen genauer als früher.",
+          "translationAr": "كل خريف تظهر أجهزة جديدة في السوق، وصار العملاء يقارنونها بدقة أكبر من قبل.",
+          "keyItems": [
+            "كل خريف بينزل أجهزة جديدة في السوق، والناس بقت تقارنهم بدقة أكتر من الأول.",
+            "auf den Markt kommen معناها «ينزل السوق»، وauf den نصب لأن فيه حركة.",
+            "inzwischen معناها «بقى / في الفترة دي»، وبتربط الماضي بالحاضر.",
+            "genauer als früher مقارنة: أدق من الأول."
+          ],
+          "newExamples": [
+            {
+              "de": "Jeden Sommer kommen neue Handys auf den Markt, und die Kunden vergleichen sie inzwischen sorgfältiger als früher.",
+              "ar": "كل صيف بينزل موبايلات جديدة في السوق، والناس بقت تقارنهم بعناية أكتر من الأول.",
+              "focus": ""
+            },
+            {
+              "de": "Jeden Winter kommen neue Autos auf den Markt, und die Käufer vergleichen sie inzwischen kritischer als früher.",
+              "ar": "كل شتا بينزل عربيات جديدة في السوق، والمشترين بقوا يقارنوهم بنقد أكتر من الأول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Das neue Modell soll einen größeren Bildschirm haben und mit schärferen Fotos überzeugen.",
+          "translationAr": "يُفترض أن يكون للموديل الجديد شاشة أكبر وأن يقنع بصور أوضح.",
+          "keyItems": [
+            "الموديل الجديد المفروض تكون شاشته أكبر، ويقنع الناس بصور أوضح.",
+            "soll هنا بتقول كلام الشركة أو المتوقع، مش إلزام.",
+            "einen größeren Bildschirm نصب، والصفة بعد أداة النكرة خدت -en.",
+            "überzeugen mit معناها «يقنع بـ»، وحرف الجر mit داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Das neue Modell soll einen helleren Bildschirm haben und mit besseren Fotos überzeugen.",
+              "ar": "الموديل الجديد المفروض تكون شاشته أنور، ويقنع بصور أحسن.",
+              "focus": ""
+            },
+            {
+              "de": "Das neue Fahrrad soll einen stärkeren Motor haben und mit einem niedrigeren Preis überzeugen.",
+              "ar": "العجلة الجديدة المفروض يكون موتورها أقوى، وتقنع بسعر أقل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Der Akku muss jeden Abend an ein Netzteil angeschlossen werden, sonst hält er keine zwei Tage.",
+          "translationAr": "يجب توصيل البطارية كل مساء بمحول كهرباء، وإلا فلن تصمد يومين.",
+          "keyItems": [
+            "البطارية لازم تتوصل كل ليلة بالشاحن، وإلا مش هتعيش يومين.",
+            "muss ... angeschlossen werden مبني للمجهول مع فعل مساعد، والترتيب: Partizip II + werden في الآخر.",
+            "sonst معناها «وإلا»، وبتجيب نتيجة سلبية للشرط.",
+            "keine zwei Tage نفي مع المدة: مش هتصمد يومين."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Gerät muss jeden Tag an den Strom angeschlossen werden, sonst hält es keine vier Stunden.",
+              "ar": "الجهاز لازم يتوصل بالكهربا كل يوم، وإلا مش هيعيش 4 ساعات.",
+              "focus": ""
+            },
+            {
+              "de": "Die Maschine muss jede Woche gereinigt werden, sonst arbeitet sie nicht mehr richtig.",
+              "ar": "الماكينة لازم تتنضف كل أسبوع، وإلا مش هتشتغل صح تاني.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Das Gehäuse besteht aus Glas, und das Gerät kann mit einem Passwort oder mit dem Fingerabdruck geschützt werden.",
+          "translationAr": "الهيكل مصنوع من الزجاج، ويمكن حماية الجهاز بكلمة مرور أو ببصمة الإصبع.",
+          "keyItems": [
+            "الهيكل من الزجاج، والجهاز ممكن يتحمي بكلمة سر أو ببصمة الإصبع.",
+            "bestehen aus معناها «مصنوع من»، وحرف الجر aus داتيف.",
+            "kann ... geschützt werden قدرة في المبني للمجهول.",
+            "oder بتربط بديلين بنفس حرف الجر، فبنكرر mit."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Gehäuse besteht aus Metall, und das Gerät kann mit einem Code geschützt werden.",
+              "ar": "الهيكل من المعدن، والجهاز ممكن يتحمي بكود.",
+              "focus": ""
+            },
+            {
+              "de": "Der Rahmen besteht aus Holz, und das Fenster kann mit einem Schloss gesichert werden.",
+              "ar": "البرواز من الخشب، والشباك ممكن يتأمّن بقفل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Kritiker sagen, dass das Design spektakulär ist, aber dass der Preis nicht zum Preis-Leistungs-Verhältnis passt.",
+          "translationAr": "يقول النقاد إن التصميم مبهر، لكن السعر لا يتناسب مع قيمة مقابل السعر.",
+          "keyItems": [
+            "النقاد بيقولوا التصميم جامد، لكن السعر مش مناسب لقيمة المنتج.",
+            "dass اتكررت بعد aber، وكل جملة الفعل فيها في الآخر.",
+            "passen zu معناها «يتناسب مع»، وحرف الجر zu داتيف.",
+            "Preis-Leistungs-Verhältnis كلمة مركبة: السعر مقابل الأداء."
+          ],
+          "newExamples": [
+            {
+              "de": "Kritiker sagen, dass die Kamera gut ist, aber dass der Preis nicht zur Qualität passt.",
+              "ar": "النقاد بيقولوا الكاميرا حلوة، لكن السعر مش مناسب للجودة.",
+              "focus": ""
+            },
+            {
+              "de": "Kunden sagen, dass das Design schön ist, aber dass die Laufzeit nicht zum Preis passt.",
+              "ar": "العملاء بيقولوا التصميم حلو، لكن مدة التشغيل مش مناسبة للسعر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Wer sich den Kauf noch überlegen will, sollte nicht zu lange warten, weil das Interesse an solchen Produkten schnell sinkt.",
+          "translationAr": "ومن يريد أن يفكر في الشراء أكثر فعليه ألا ينتظر طويلًا، لأن الاهتمام بمثل هذه المنتجات يتراجع بسرعة.",
+          "keyItems": [
+            "اللي عايز يفكر في الشراء شوية كمان، ما يستناش كتير، لأن الاهتمام بالمنتجات دي بينزل بسرعة.",
+            "sich etwas überlegen معناها «يفكر في حاجة ويقرر»، والضمير بيرجع للفاعل.",
+            "sollte نصيحة، أخف من muss.",
+            "das Interesse an + داتيف، وan هنا مش مكان."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer sich die Entscheidung noch überlegen will, sollte nicht zu lange warten, weil die Preise schnell steigen.",
+              "ar": "اللي عايز يفكر في القرار شوية كمان، ما يستناش كتير، لأن الأسعار بتغلى بسرعة.",
+              "focus": ""
+            },
+            {
+              "de": "Wer sich das Angebot noch ansehen will, sollte nicht zu lange warten, weil die Geräte schnell verkauft sind.",
+              "ar": "اللي عايز يشوف العرض كمان، ما يستناش كتير، لأن الأجهزة بتتباع بسرعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### auf den Markt kommen — ينزل السوق\n- **Erklärung:** ab dann kann man ein neues Produkt kaufen\n- **Beispiel:** Jeden Herbst kommen neue Geräte auf den Markt.\n\n##### vergleichen — يقارن\n- **Synonyme:** gegenüberstellen, abwägen\n- **Beispiel:** Die Kunden vergleichen die Geräte genauer als früher.\n\n##### der Bildschirm — الشاشة\n- **Synonyme:** der Monitor, das Display\n- **Beispiel:** Das neue Modell soll einen größeren Bildschirm haben.\n\n##### überzeugen — يقنع\n- **Synonyme:** beeindrucken, für sich gewinnen\n- **Beispiel:** Das Gerät soll mit schärferen Fotos überzeugen.\n\n##### scharf — واضح / حاد\n- **Synonyme:** deutlich, klar\n- **Beispiel:** Das Telefon macht schärfere Fotos als früher.\n\n##### das Netzteil — محول الكهرباء\n- **Erklärung:** ein Teil, mit dem man ein Gerät an den Strom anschließt\n- **Beispiel:** Der Akku muss jeden Abend an ein Netzteil angeschlossen werden.\n\n##### das Gehäuse — الهيكل\n- **Erklärung:** die äußere Hülle eines Geräts\n- **Beispiel:** Das Gehäuse besteht aus Glas.\n\n##### schützen — يحمي\n- **Synonyme:** sichern, absichern\n- **Beispiel:** Das Gerät kann mit einem Passwort geschützt werden.\n\n##### der Fingerabdruck — بصمة الإصبع\n- **Erklärung:** das Muster auf der Haut der Fingerspitze, das ein Gerät erkennen kann\n- **Beispiel:** Man kann das Telefon mit dem Fingerabdruck schützen.\n\n##### der Kritiker — الناقد\n- **Synonyme:** der Rezensent, der Beurteiler\n- **Beispiel:** Kritiker sagen, dass das Design spektakulär ist.\n\n##### spektakulär — مبهر\n- **Synonyme:** beeindruckend, aufsehenerregend\n- **Beispiel:** Das Design ist spektakulär.\n\n##### das Preis-Leistungs-Verhältnis — العلاقة بين السعر والأداء\n- **Erklärung:** wie viel Qualität man für sein Geld bekommt\n- **Beispiel:** Der Preis passt nicht zum Preis-Leistungs-Verhältnis.\n\n##### das Interesse — الاهتمام\n- **Synonyme:** die Aufmerksamkeit, die Neugier\n- **Beispiel:** Das Interesse an solchen Produkten sinkt schnell.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Produkt entwerfen | يصمّم منتجًا |\n| ein Produkt entwickeln | يطوّر منتجًا |\n| auf den Markt kommen | ينزل السوق |\n| ein Produkt auf dem Markt einführen | يقدّم منتجًا في السوق |\n| Marktführer werden | يصبح رائد السوق |\n| zum Erfolg der Firma beitragen | يساهم في نجاح الشركة |\n| ein Produkt massentauglich machen | يجعل المنتج مناسبًا للجماهير |\n| ein spektakuläres Design haben | له تصميم مبهر |\n| aus Glas sein | يكون من الزجاج |\n| wasserdicht sein | يكون مقاومًا للماء |\n| sehr angenehm in der Hand liegen | مريح جدًا في اليد |\n| über einen größeren Bildschirm verfügen | يتوفر فيه شاشة أكبر |\n| mit schärferen Fotos überzeugen | يقنع بصور أوضح |\n| das Gerät an ein Netzteil anschließen | يوصّل الجهاز بمحول كهرباء |\n| das Smartphone mit einem Passwort schützen | يحمي الموبايل بكلمة مرور |\n| ein gutes Preis-Leistungs-Verhältnis bieten | يقدّم قيمة جيدة مقابل السعر |\n| sich den Kauf noch einmal überlegen | يفكر في الشراء مرة أخرى |\n| mit der Entscheidung nicht zu lange warten | لا ينتظر طويلًا بالقرار |\n| Das Interesse an einem Produkt steigt. | الاهتمام بالمنتج يزيد. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| neu | جديد | das neue Modell |\n| groß | كبير | ein größerer Bildschirm |\n| scharf | واضح | schärfere Fotos |\n| spektakulär | مبهر | ein spektakuläres Design |\n| leistungsstark | قوي | ein leistungsstarkes Gerät |\n| wasserdicht | مقاوم للماء | ein wasserdichtes Handy |\n| angenehm | مريح | angenehm in der Hand |\n| riesig | ضخم | ein riesiges Interesse |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- das neue Modell (محايد، Nominativ ← -e)\n- die schärfere Kamera (مؤنث، Nominativ ← -e)\n- den größeren Bildschirm (مذكر، Akkusativ ← -en)\n- mit dem neuen Passwort (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش بتحملها.\n- ein spektakuläres Design (محايد، Nominativ ← -es)\n- eine wasserdichte Tasche (مؤنث، Nominativ ← -e)\n- einen leistungsstarken Akku (مذكر، Akkusativ ← -en)\n- mit einem schärferen Foto (محايد، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية.\n- schärfere Fotos (جمع، Akkusativ ← -e)\n- aus besonderem Glas (محايد، Dativ ← -em)\n- mit neuen Geräten (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ / Superlativ):**\n- scharf ← schärfer ← am schärfsten\n- gut ← besser ← am besten\n- Der Bildschirm ist größer als beim alten Modell. (الشاشة أكبر من الموديل القديم)\n- Das Preis-Leistungs-Verhältnis ist hier am besten. (القيمة مقابل السعر هنا هي الأفضل)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv mit Modalverben\nلو فيه *muss / kann / soll / darf*، الفعل المساعد بيروح الآخر في صيغة المصدر: Partizip II + werden + Modalverb.\n- Der Akku **muss** angeschlossen **werden**. — البطارية لازم تتوصل.\n- Das Gerät **kann** geschützt **werden**. — الجهاز ممكن يتحمي.\n- Das Produkt **soll** nächste Woche vorgestellt **werden**. — المنتج المفروض يتعرض الأسبوع الجاي.\n**Hinweis:** الترتيب في الآخر: Partizip II ثم *werden* ثم الفعل المساعد.\n\n##### B. Verben mit Präpositionen\nأفعال كتير بتيجي مع حرف جر ثابت، والحرف ده جزء من الفعل ولازم يتحفظ معاه.\n- Das Gehäuse **besteht aus** Glas. — الهيكل من الزجاج.\n- Das Gerät **verfügt über** einen größeren Speicher. — الجهاز فيه مساحة تخزين أكبر.\n- Die Kamera **überzeugt mit** schärferen Fotos. — الكاميرا بتقنع بصور أوضح.\n- Der Preis **passt zu** der Qualität. — السعر مناسب للجودة.\n**Hinweis:** *bestehen aus* + داتيف، *verfügen über* + نصب، *überzeugen mit* + داتيف.\n\n##### C. Nominalisierung: das Interesse an, der Kauf\nأفعال بتتحول لأسامي، والاسم بيرجع ياخد حرف الجر بتاع الفعل.\n- **das Interesse an** einem Produkt — الاهتمام بمنتج\n- **sich für** etwas **entscheiden** ← **die Entscheidung für** etwas — القرار على حاجة\n- **etwas kaufen** ← **der Kauf** — الشراء\n- Das Interesse an solchen Produkten **sinkt** schnell. — الاهتمام بالمنتجات دي بينزل بسرعة.\n**Hinweis:** الاسم المؤنث من الفعل غالبًا بياخد *-ung*: *die Entscheidung, die Entwicklung*.\n\n##### D. „Wer … will / sollte“\n- **Wer** sich den Kauf überlegen **will**, sollte nicht zu lange warten. — اللي عايز يفكر في الشراء ما يستناش كتير.\n- **Wer** ein gutes Angebot sucht, **sollte** die Preise vergleichen. — اللي بيدور على عرض حلو لازم يقارن الأسعار.\n- **Wer** viel Geld ausgibt, **bekommt** oft bessere Qualität. — اللي بيدفع فلوس كتير غالبًا بياخد جودة أحسن.\n**Hinweis:** *wer* في أول الجملة، والفعل بتاعها في آخرها، وبعد الفاصلة الجملة الرئيسية."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Das Gerät ist neu auf dem Markt. | الجهاز جديد في السوق. |\n| Es verfügt über einen größeren Bildschirm. | فيه شاشة أكبر. |\n| Das Gehäuse besteht aus Glas. | الهيكل من الزجاج. |\n| Das Handy ist wasserdicht. | الموبايل مقاوم للماء. |\n| Es liegt sehr angenehm in der Hand. | مريح جدًا في اليد. |\n| Das Preis-Leistungs-Verhältnis ist gut. | القيمة مقابل السعر حلوة. |\n| Ich muss den Akku jeden Abend anschließen. | لازم أوصّل البطارية كل مساء. |\n| Das Gerät kann mit einem Passwort geschützt werden. | الجهاز ممكن يتحمي بكلمة مرور. |\n| Die Fotos sind schärfer als beim alten Modell. | الصور أوضح من الموديل القديم. |\n| Ich möchte mich noch einmal überlegen. | عايز أفكر تاني. |\n| Ich sollte nicht zu lange warten. | ما ينفعش أستنى كتير. |\n| Das Interesse an diesem Produkt ist riesig. | الاهتمام بالمنتج ده ضخم. |\n| Das Design überzeugt mich nicht. | التصميم مش مقنعني. |\n| Der Preis passt nicht zur Qualität. | السعر مش مناسب للجودة. |\n| Das Produkt kommt nächsten Monat auf den Markt. | المنتج بينزل السوق الشهر الجاي. |\n| Ich vergleiche die Geräte, bevor ich kaufe. | بقارن الأجهزة قبل ما أشتري. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein neues Telefon wird vorgestellt und kritisch bewertet.\nB. Ein Hersteller schließt seine Fabrik in Deutschland.\nC. Ein Kunde repariert sein altes Telefon selbst.\nD. Ein Geschäft verkauft nur noch Glasgehäuse.\n\n##### Aufgabe 2: Detailfragen\n- Wann kommen die neuen Geräte auf den Markt?\n- Was soll das neue Modell haben und womit soll es überzeugen?\n- Was muss mit dem Akku jeden Abend passieren?\n- Woraus besteht das Gehäuse, und wie kann das Gerät geschützt werden?\n- Was sagen die Kritiker über Design und Preis?\n- Warum sollte man mit der Entscheidung nicht lange warten?\n\n##### Context Clues\n- **Markt** – من السياق: المكان اللي المنتجات بتتباع فيه، مش سوق خضار.\n- **Netzteil** – من السياق: الحاجة اللي بتوصل الجهاز بالكهربا.\n- **Preis-Leistungs-Verhältnis** – من السياق: مقارنة بين السعر واللي بتاخده مقابل الفلوس.\n- **sinkt** – من السياق: عكس *steigt*، يعني بيقل."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welches technische Produkt hast du zuletzt gekauft?\n- Achtest du beim Kauf auf das Design oder auf die Leistung?\n- Wie wichtig ist dir ein gutes Preis-Leistungs-Verhältnis?\n- Wie lange hält bei dir ein Handy?\n- Würdest du ein Gerät kaufen, das gerade erst auf den Markt gekommen ist?\n- Was bedeutet für dich Qualität bei einem Produkt?\n- Vergleichest du die Preise im Internet, bevor du kaufst?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten ein Produkt, das du besitzt oder gern kaufen möchtest. Wie sieht es aus? Welche Eigenschaften hat es? Was gefällt dir daran, und was nicht? Ist der Preis angemessen? Benutze mindestens zwei Sätze im Passiv mit einem Modalverb und zwei Verben mit Präposition (*bestehen aus, verfügen über, überzeugen mit*).\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين منتجًا تملكه أو تحب تشتريه. شكله إيه؟ إيه خصائصه؟ إيه اللي عاجبك فيه وإيه اللي لأ؟ السعر مناسب؟ استخدم على الأقل جملتين في المبني للمجهول مع فعل مساعد، وفعلين مع حرف جر (*bestehen aus, verfügen über, überzeugen mit*).\n\n##### Hilfreiche Sätze\n- Ich habe mir ... gekauft.\n- Das Gerät besteht aus ...\n- Es verfügt über ...\n- Was mir besonders gefällt, ist ...\n- Der Preis ist für mich zu hoch.\n- Das Preis-Leistungs-Verhältnis stimmt hier.\n- Ich würde es wieder kaufen, weil ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Netzteil“?",
+          "options": [
+            "الشاشة",
+            "محول الكهرباء",
+            "الهيكل",
+            "البصمة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "محول الكهرباء"
+        },
+        {
+          "questionDe": "Was bedeutet „wasserdicht“?",
+          "options": [
+            "مقاوم للماء",
+            "خفيف",
+            "غالي",
+            "سريع"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "مقاوم للماء"
+        },
+        {
+          "questionDe": "Was bedeutet „sinken“?",
+          "options": [
+            "يزيد",
+            "يقل",
+            "يقنع",
+            "يحمي"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يقل"
+        },
+        {
+          "questionDe": "„Der Akku ___ jeden Abend angeschlossen werden.“",
+          "options": [
+            "muss",
+            "musst",
+            "müssen",
+            "gemusst"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "muss"
+        },
+        {
+          "questionDe": "„Das Gehäuse besteht ___ Glas.“",
+          "options": [
+            "von",
+            "mit",
+            "aus",
+            "über"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "aus"
+        },
+        {
+          "questionDe": "„Das Gerät verfügt ___ einen größeren Speicher.“",
+          "options": [
+            "über",
+            "aus",
+            "an",
+            "auf"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "über"
+        },
+        {
+          "questionDe": "Welcher Satz steht im Passiv mit Modalverb?",
+          "options": [
+            "Das Gerät kann man mit einem Passwort schützen.",
+            "Das Gerät kann mit einem Passwort geschützt werden.",
+            "Das Gerät schützt ein Passwort.",
+            "Das Passwort schützt das Gerät."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Das Gerät kann mit einem Passwort geschützt werden."
+        },
+        {
+          "questionDe": "„Das Interesse ___ solchen Produkten sinkt schnell.“",
+          "options": [
+            "für",
+            "an",
+            "auf",
+            "über"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "an"
+        },
+        {
+          "questionDe": "„Wer sich den Kauf überlegen will, ___ nicht zu lange warten.“",
+          "options": [
+            "sollte",
+            "solltest",
+            "sollten",
+            "soll"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "sollte"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Der Preis passt nicht zur Qualität.",
+            "Der Preis passt nicht in die Qualität.",
+            "Der Preis passt nicht auf die Qualität.",
+            "Der Preis passt nicht über die Qualität."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Der Preis passt nicht zur Qualität."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "12",
+    "mainDe": "Technik, Produkte und Konsum",
+    "mainAr": "التكنولوجيا والمنتجات والاستهلاك",
+    "subId": "12-05",
+    "subDe": "Produkte und ihre Eigenschaften",
+    "subAr": ""
+  }
+}

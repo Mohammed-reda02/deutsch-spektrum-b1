@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-06",
+  "titleDe": "Fernsehen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-streit-um-die-fernbedienung",
+      "titleDe": "Der Streit um die Fernbedienung",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Sonntagabend saßen vier Familienmitglieder vor dem Fernseher und stritten sich fast eine halbe Stunde. Der Vater wollte am liebsten einen Dokumentarfilm über Tiere sehen, weil er Reportagen liebt. Die Tochter fand Serien spannender und sagte, dass die meisten Zuschauer in ihrem Alter Serien schauen. Die Mutter schlug eine politische Sendung vor, doch niemand in der Familie war davon begeistert. Am Ende entschieden sie sich für eine Show, die auf Platz zwei der beliebtesten Sendungen lag. Nach dem Film merkte der Vater, dass man gemeinsam mehr Spaß hat, wenn alle zufrieden sind.",
+          "ar": "مساء الحد قعد أربعة من العيلة قدام التلفزيون واتخانقوا تقريبًا نص ساعة. الأب كان نفسه أكتر حاجة يشوف فيلم وثائقي عن الحيوانات، لأنه بيحب التقارير. البنت شافت إن المسلسلات أكتر تشويق وقالت إن أغلب المشاهدين في سنها بيتفرجوا على مسلسلات. الأم اقترحت برنامج سياسي، بس محدش في العيلة اتحمس له. في الآخر اختاروا برنامج مسابقات كان في المركز التاني في قائمة البرامج المحبوبة. بعد الفيلم، الأب لاحظ إن الواحد بيتبسط أكتر لما كلهم يبقوا راضيين."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Sonntagabend saßen vier Familienmitglieder vor dem Fernseher und stritten sich fast eine halbe Stunde.",
+          "translationAr": "مساء الحد قعد أربعة من العيلة قدام التلفزيون واتخانقوا تقريبًا نص ساعة.",
+          "keyItems": [
+            "يوم الحد بالليل، أربعة من العيلة قعدوا قدام التلفزيون وخدوا في خلاف قرابة نص ساعة.",
+            "الجملة بدأت بالزمان، فالفعل saßen جه قبل الفاعل الطويل.",
+            "sich streiten فعل انعكاسي معناه «يتخانقوا»، والضمير sich ثابت مع الجمع.",
+            "fast eine halbe Stunde: fast معناها «تقريبًا»، وبتيجي قبل المدة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Freitagabend saßen drei Freunde im Wohnzimmer und stritten sich fast eine Stunde.",
+              "ar": "مساء الجمعة قعد تلاتة أصحاب في الصالة واتخانقوا تقريبًا ساعة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Samstagmorgen saßen zwei Kollegen im Büro und diskutierten fast zwei Stunden.",
+              "ar": "صباح السبت قعد زميلين في المكتب واتناقشوا تقريبًا ساعتين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Der Vater wollte am liebsten einen Dokumentarfilm über Tiere sehen, weil er Reportagen liebt.",
+          "translationAr": "الأب كان نفسه أكتر حاجة يشوف فيلم وثائقي عن الحيوانات، لأنه بيحب التقارير.",
+          "keyItems": [
+            "الأب كان عايز يشوف فيلم وثائقي عن الحيوانات أكتر من أي حاجة، لأنه بيحب نوع التقارير ده.",
+            "am liebsten هي التفضيل في الحب: gern ← lieber ← am liebsten.",
+            "wollte ... sehen: المودال في الماضي، والفعل التاني في المصدر في الآخر.",
+            "weil بعّتت liebt لآخر الجملة الثانوية."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Mutter wollte am liebsten eine Komödie sehen, weil sie lustige Filme liebt.",
+              "ar": "الأم كانت نفسها تشوف كوميديا أكتر من أي حاجة، لأنها بتحب الأفلام المضحكة.",
+              "focus": ""
+            },
+            {
+              "de": "Der Sohn wollte am liebsten ein Fußballspiel sehen, weil er Sport mag.",
+              "ar": "الابن كان نفسه يشوف ماتش كورة أكتر من أي حاجة، لأنه بيحب الرياضة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Tochter fand Serien spannender und sagte, dass die meisten Zuschauer in ihrem Alter Serien schauen.",
+          "translationAr": "البنت شافت إن المسلسلات أكتر تشويق وقالت إن أغلب المشاهدين في سنها بيتفرجوا على مسلسلات.",
+          "keyItems": [
+            "البنت اعتبرت المسلسلات أكتر تشويق، وقالت إن معظم اللي في سنها بيتفرجوا على مسلسلات.",
+            "spannender صفة مقارنة، ومكانها بعد المفعول في النصب.",
+            "die meisten Zuschauer معناها «أغلب المشاهدين»، وبعدها الفعل في الجمع.",
+            "in ihrem Alter: in + الداتيف، وihrem بيرجع على البنت."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Sohn fand Dokumentarfilme interessanter und sagte, dass die meisten Schüler in seiner Klasse Reportagen schauen.",
+              "ar": "الابن اعتبر الأفلام الوثائقية أكتر تشويق وقال إن معظم الطلبة في فصله بيتفرجوا على تقارير.",
+              "focus": ""
+            },
+            {
+              "de": "Die Kollegin fand Shows lustiger und sagte, dass die meisten Leute in ihrem Büro Shows mögen.",
+              "ar": "الزميلة اعتبرت برامج المسابقات أمتع وقالت إن معظم الناس في مكتبها بيحبوا البرامج دي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Mutter schlug eine politische Sendung vor, doch niemand in der Familie war davon begeistert.",
+          "translationAr": "الأم اقترحت برنامج سياسي، بس محدش في العيلة اتحمس له.",
+          "keyItems": [
+            "الأم قالت خلينا نشوف برنامج سياسي، لكن مفيش حد في البيت عجبه الاقتراح.",
+            "schlug ... vor فعل منفصل في الماضي، والبادئة vor راحت للآخر.",
+            "doch حرف ربط معناه «لكن»، وبعديه الفعل في المكان التاني.",
+            "davon begeistert: davon بيرجع على الاقتراح، وbegeistert معناها «متحمس»."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Lehrer schlug ein Buch über Geschichte vor, doch niemand in der Klasse war davon begeistert.",
+              "ar": "المدرّس اقترح كتاب عن التاريخ، بس محدش في الفصل اتحمس له.",
+              "focus": ""
+            },
+            {
+              "de": "Der Vater schlug einen Ausflug in die Berge vor, doch die Kinder waren davon nicht begeistert.",
+              "ar": "الأب اقترح رحلة للجبال، بس الولاد ما اتحمسوش لها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Ende entschieden sie sich für eine Show, die auf Platz zwei der beliebtesten Sendungen lag.",
+          "translationAr": "في الآخر اختاروا برنامج مسابقات كان في المركز التاني في قائمة البرامج المحبوبة.",
+          "keyItems": [
+            "في النهاية اختاروا برنامج مسابقات، وكان ترتيبه التاني في البرامج اللي الناس بتحبها.",
+            "sich entscheiden für يعني «يختار»، و für بتاخد النصب.",
+            "die ... lag جملة وصف (Relativsatz)، والفعل lag في الآخر.",
+            "auf Platz zwei تعبير ثابت معناه «في المركز التاني»، وauf هنا بتاخد الداتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende entschieden sie sich für einen Film, der auf Platz drei der beliebtesten Filme lag.",
+              "ar": "في الآخر اختاروا فيلم كان في المركز التالت في الأفلام المحبوبة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende entschied er sich für ein Buch, das auf Platz eins der Bestsellerliste lag.",
+              "ar": "في الآخر اختار كتاب كان في المركز الأول في قائمة الأكثر مبيعًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Nach dem Film merkte der Vater, dass man gemeinsam mehr Spaß hat, wenn alle zufrieden sind.",
+          "translationAr": "بعد الفيلم، الأب لاحظ إن الواحد بيتبسط أكتر لما كلهم يبقوا راضيين.",
+          "keyItems": [
+            "بعد ما خلص الفيلم، الأب فهم إن الفرجة مع بعض أمتع لما كل واحد يبقى مبسوط.",
+            "mehr Spaß haben: المقارنة بـ mehr مع الاسم، مش vieler.",
+            "wenn هنا بمعنى «لما / إذا»، والفعل sind راح لآخر الجملة.",
+            "الجملة فيها dass + جملة wenn جوه بعض، وكل فعل راح لآخر جزئه."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach dem Essen merkte die Mutter, dass man gemeinsam mehr Freude hat, wenn alle mithelfen.",
+              "ar": "بعد الأكل، الأم لاحظت إن الواحد بيفرح أكتر لما كلهم يساعدوا.",
+              "focus": ""
+            },
+            {
+              "de": "Nach dem Ausflug merkte er, dass man mehr lernt, wenn man zusammen arbeitet.",
+              "ar": "بعد الرحلة، لاحظ إن الواحد بيتعلم أكتر لما يشتغل مع بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Fernbedienung — الريموت\n- **Erklärung:** das Gerät, mit dem man den Fernseher steuert\n- **Beispiel:** Der Streit begann mit der Fernbedienung.\n\n##### sich streiten — يتخانق\n- **Synonyme:** zanken, sich zoffen\n- **Beispiel:** Die vier stritten sich fast eine halbe Stunde.\n\n##### der Dokumentarfilm — الفيلم الوثائقي\n- **Erklärung:** ein Film über echte Ereignisse oder Tiere\n- **Beispiel:** Der Vater wollte einen Dokumentarfilm über Tiere sehen.\n\n##### die Reportage — التقرير\n- **Synonyme:** Bericht, Report\n- **Beispiel:** Er liebt Reportagen über Tiere.\n\n##### die Serie — المسلسل\n- **Erklärung:** eine Geschichte in vielen Folgen\n- **Beispiel:** Die Tochter fand Serien spannender.\n\n##### der Zuschauer — المشاهد\n- **Erklärung:** jemand, der sich eine Sendung anschaut\n- **Beispiel:** Die meisten Zuschauer in ihrem Alter schauen Serien.\n\n##### begeistert — متحمس\n- **Synonyme:** entzückt, enthusiastisch\n- **Beispiel:** Niemand in der Familie war davon begeistert.\n\n##### sich entscheiden für — يختار\n- **Synonyme:** sich entschließen zu, wählen\n- **Beispiel:** Am Ende entschieden sie sich für eine Show.\n\n##### beliebt — محبوب\n- **Synonyme:** gefragt, geschätzt\n- **Beispiel:** Die Show lag auf Platz zwei der beliebtesten Sendungen.\n\n##### der Platz — المركز\n- **Erklärung:** die Position in einer Liste oder Rangfolge\n- **Beispiel:** Die Show lag auf Platz zwei.\n\n##### zufrieden — راضٍ\n- **Synonyme:** froh, glücklich\n- **Beispiel:** Alle waren am Ende zufrieden.\n\n##### gemeinsam — معًا\n- **Synonyme:** zusammen, miteinander\n- **Beispiel:** Gemeinsam hat man mehr Spaß.\n\n##### die Sendung — البرنامج\n- **Synonyme:** Programm, Ausstrahlung\n- **Beispiel:** Die Mutter schlug eine politische Sendung vor.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| fernsehen | يتفرج على التلفزيون |\n| eine Sendung sehen | يشوف برنامج |\n| sich für etwas entscheiden | يختار حاجة |\n| einen Film vorschlagen | يقترح فيلم |\n| auf Platz eins liegen | يبقى في المركز الأول |\n| auf Platz zwei folgen | ييجي في المركز التاني |\n| Platz drei belegen | يحتل المركز التالت |\n| sehr beliebt sein | يبقى محبوب جدًا |\n| viele Zuschauer haben | عنده مشاهدين كتير |\n| Das Interesse steigt. | الاهتمام بيزيد. |\n| Das Interesse sinkt. | الاهتمام بيقل. |\n| Spaß haben | يتبسط |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| spannend | مشوق | eine spannende Serie |\n| politisch | سياسي | eine politische Sendung |\n| beliebt | محبوب | die beliebtesten Sendungen |\n| lustig | مضحك | ein lustiger Film |\n| gemeinsam | مع بعض | gemeinsam sehen |\n| zufrieden | راضي | alle sind zufrieden |\n| lang | طويل | ein langer Film |\n| neu | جديد | ein neuer Trend |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der politische Film (مذكر، Nominativ ← -e)\n- die beliebtesten Sendungen (جمع، Nominativ ← -en)\n- den spannenden Film (مذكر، Akkusativ ← -en)\n- in dem neuen Programm (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein spannender Film (مذكر، Nominativ ← -er)\n- eine politische Sendung (مؤنث، Nominativ ← -e)\n- einen langen Film (مذكر، Akkusativ ← -en)\n- mit einem lustigen Film (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية.\n- viele beliebte Sendungen (جمع، Akkusativ ← -e)\n- neue Trends (جمع، Nominativ ← -e)\n- mit politischen Themen (جمع، Dativ ← -en)\n\n**4. المقارنة والتفضيل (Komparativ und Superlativ):**\n- spannend ← spannender ← am spannendsten\n- gern ← lieber ← am liebsten\n- viele ← mehr ← am meisten\n- Serien finde ich spannender als Reportagen. (المسلسلات عندي أكتر تشويق من التقارير)\n- Am liebsten sehe ich Dokumentarfilme. (أكتر حاجة بحب أشوفها الأفلام الوثائقية)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. gern, lieber, am liebsten\nعشان نقول إحنا بنحب نعمل حاجة إزاي: *gern* (بحب)، *lieber* (أحب)، *am liebsten* (أكتر حاجة بحبها).\n- Ich sehe gern Serien. — بحب أتفرج على مسلسلات.\n- Ich sehe lieber Filme. — بحب الأفلام أكتر.\n- Am liebsten sehe ich Reportagen. — أكتر حاجة بحبها التقارير.\n**Hinweis:** *am liebsten* لو جت أول الجملة، الفعل بييجي بعدها على طول.\n\n##### B. Komparativ und Superlativ\nالمقارنة: الصفة + *-er* + *als*. التفضيل: *am* + الصفة + *-sten*. الصفات القصيرة بتاخد Umlaut كتير: *alt → älter, groß → größer*.\n- Serien sind spannender als Nachrichten. — المسلسلات أكتر تشويق من الأخبار.\n- Das ist die beliebteste Sendung. — ده أكتر برنامج محبوب.\n- Diese Show liegt auf dem ersten Platz. — البرنامج ده في المركز الأول.\n**Hinweis:** *mehr* و*am meisten* بنستخدمهم مع الأسماء والأفعال، مش مع الصفات.\n\n##### C. Relativsätze\nالجملة الوصفية بتبدأ بالضمير النسبي (*der, die, das, die* جمع)، والفعل المصرّف بيروح لآخرها.\n- Sie wählten eine Show, die auf Platz zwei lag. — اختاروا برنامج كان في المركز التاني.\n- Das ist der Film, den wir gestern gesehen haben. — ده الفيلم اللي شفناه إمبارح.\n**Hinweis:** حالة الضمير النسبي بتتبع وظيفته في الجملة الوصفية، مش في الجملة الأساسية.\n\n##### D. Konnektoren: aber, doch, sondern\n- *aber* و*doch* معناهم «لكن»، و*doch* أقوى شوية ومكتوبة أكتر في الكلام الرسمي.\n- *sondern* بتيجي بعد نفي، ومعناها «لكن» بمعنى «بل».\n- Der Vater wollte einen Film sehen, doch die Kinder wollten eine Show. — الأب كان عايز فيلم، لكن الولاد كانوا عايزين برنامج مسابقات.\n- Er wollte keinen Krimi, sondern eine Komödie. — ما كانش عايز فيلم جريمة، بل كوميديا.\n**Hinweis:** بعد *aber, doch, sondern* الفعل بييجي في المكان التاني عادي."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich sehe gern Spielfilme. | بحب أشوف أفلام روائية. |\n| Am liebsten sehe ich Dokumentarfilme. | أكتر حاجة بحبها الأفلام الوثائقية. |\n| Ich mag Serien und Shows. | بحب المسلسلات وبرامج المسابقات. |\n| Diese Sendung ist sehr beliebt. | البرنامج ده محبوب جدًا. |\n| Sie hat viele Zuschauer. | عنده مشاهدين كتير. |\n| Die Sendung liegt auf dem Spitzenplatz. | البرنامج في المركز الأول. |\n| Auf Platz zwei folgt eine Serie. | في المركز التاني مسلسل. |\n| Platz drei belegt eine Reportage. | المركز التالت لتقرير. |\n| Das ist kein neuer Trend. | ده مش ترند جديد. |\n| Das bietet keine Überraschungen. | ده ما فيهوش مفاجآت. |\n| Das Interesse an der Sendung steigt. | الاهتمام بالبرنامج بيزيد. |\n| Wir müssen uns für eine Sendung entscheiden. | لازم نختار برنامج. |\n| Was läuft heute im Fernsehen? | إيه اللي بيتعرض النهاردة في التلفزيون؟ |\n| Das finde ich langweilig. | ده عندي ممل. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Familie kann sich nicht einigen, was sie im Fernsehen sieht, und findet am Ende eine Lösung.\nB. Ein Vater kauft einen neuen Fernseher für die ganze Familie.\nC. Eine Familie besucht ein Fernsehstudio in Berlin.\nD. Eine Tochter möchte Schauspielerin werden.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo saßen die Familienmitglieder?\n- Wie lange stritten sie sich?\n- Was wollte der Vater am liebsten sehen?\n- Warum wollte die Tochter eine Serie sehen?\n- Welche Sendung schlug die Mutter vor, und wie reagierte die Familie?\n- Für welche Sendung entschieden sie sich am Ende?\n\n##### Context Clues\n- **stritten sich** – من السياق: خلاف بين الناس على حاجة.\n- **am liebsten** – من السياق: أعلى درجة في الحب والتفضيل.\n- **begeistert** – من السياق: إحساس حماس إيجابي.\n- **zufrieden** – من السياق: رضا، عكس الزعل."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Siehst du gern fern, oder schaust du lieber Videos im Internet?\n- Welche Sendungen siehst du am liebsten?\n- Wie entscheidest du dich, wenn du etwas Neues sehen willst?\n- Streitest du dich manchmal mit anderen über das Programm?\n- Was hältst du von Dokumentarfilmen und Reportagen?\n- Welche Sendung ist in deinem Land besonders beliebt?\n- Was machst du, wenn im Fernsehen nichts Interessantes läuft?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deinem Fernsehabend. Was siehst du gern, was lieber und was am liebsten? Mit wem siehst du fern, und wer entscheidet das Programm? Benutze *gern, lieber, am liebsten* und mindestens einen Vergleich mit *als*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن ليلة تلفزيون عندك. بتحب تشوف إيه، وإيه أكتر، وإيه أكتر حاجة بتحبها؟ بتتفرج مع مين، ومين اللي بيختار البرنامج؟ استخدم *gern, lieber, am liebsten* ومقارنة واحدة على الأقل بـ *als*.\n\n##### Hilfreiche Sätze\n- Ich sehe gern Dokumentarfilme.\n- Am liebsten sehe ich Serien am Abend.\n- Diese Sendung ist bei jungen Leuten sehr beliebt.\n- Wir müssen uns heute für ein Programm entscheiden.\n- Ich finde Reportagen interessanter als Shows.\n- Das Programm bietet keine Überraschungen.\n- Ich sehe lieber Videos auf dem Handy.\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Sendung“?",
+          "options": [
+            "البرنامج",
+            "الشاشة",
+            "المشاهد",
+            "الفيلم"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "البرنامج"
+        },
+        {
+          "questionDe": "Was bedeutet „beliebt“?",
+          "options": [
+            "محبوب",
+            "طويل",
+            "سياسي",
+            "جديد"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "محبوب"
+        },
+        {
+          "questionDe": "Was bedeutet „am liebsten“?",
+          "options": [
+            "أكتر حاجة بحبها",
+            "أحسن من غيري",
+            "بصعوبة",
+            "قليل"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "أكتر حاجة بحبها"
+        },
+        {
+          "questionDe": "„Ich sehe ___ Serien als Filme.“",
+          "options": [
+            "gern",
+            "lieber",
+            "am liebsten",
+            "viel"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "lieber"
+        },
+        {
+          "questionDe": "„Serien sind ___ als Nachrichten.“",
+          "options": [
+            "spannend",
+            "spannender",
+            "am spannendsten",
+            "spannende"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "spannender"
+        },
+        {
+          "questionDe": "„Das ist die ___ Sendung.“",
+          "options": [
+            "beliebte",
+            "beliebter",
+            "beliebteste",
+            "beliebten"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "beliebteste"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie entschieden sich für eine Show, die auf Platz zwei lag.",
+            "Sie entschieden sich für eine Show, die lag auf Platz zwei.",
+            "Sie entschieden sich für eine Show, die auf Platz zwei liegen.",
+            "Sie entschieden sich für eine Show, auf Platz zwei die lag."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie entschieden sich für eine Show, die auf Platz zwei lag."
+        },
+        {
+          "questionDe": "„Die Mutter schlug eine politische Sendung ___“",
+          "options": [
+            "vor",
+            "an",
+            "auf",
+            "zu"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "vor"
+        },
+        {
+          "questionDe": "„___ dem Film merkte der Vater etwas Wichtiges.“",
+          "options": [
+            "Vor",
+            "Nach",
+            "Seit",
+            "In"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Nach"
+        },
+        {
+          "questionDe": "Was bedeutet „Das Interesse sinkt“?",
+          "options": [
+            "الاهتمام بيزيد",
+            "الاهتمام بيقل",
+            "الاهتمام ثابت",
+            "مفيش اهتمام"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الاهتمام بيقل"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-06",
+    "subDe": "Fernsehen",
+    "subAr": ""
+  }
+}

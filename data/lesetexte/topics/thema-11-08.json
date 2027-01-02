@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-08",
+  "titleDe": "Aktuelles",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "die-nachrichten-am-freitagabend",
+      "titleDe": "Die Nachrichten am Freitagabend",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit ein paar Monaten interessiert sich Yusuf mehr für die Nachrichten aus Deutschland als für die Ergebnisse der Bundesliga. Am Freitagabend saß er mit seiner Mitbewohnerin in der Küche und las in der Zeitung, dass in seiner Stadt dreihundert neue Wohnungen fertiggestellt werden. In dem Artikel wurde auch erklärt, welche Maßnahmen die Stadt gegen die hohen Mieten treffen will. Danach hörten die beiden im Radio, dass die Gespräche zwischen den Parteien am Montag fortgesetzt werden. Besonders lange blieb Yusuf bei einem Bericht über die Mücken hängen, die in diesem Sommer gefährliche Krankheiten übertragen. Am Ende sagte er zu Lena, dass er früher nie gedacht hätte, wie viel in einer einzigen Woche passiert.",
+          "ar": "منذ بضعة أشهر يهتم يوسف بأخبار ألمانيا أكثر من نتائج الدوري الألماني. مساء الجمعة جلس مع شريكته في السكن في المطبخ وقرأ في الجريدة أنه سيتم الانتهاء من بناء ثلاثمائة شقة جديدة في مدينته. وفي المقال شُرح أيضًا ما هي الإجراءات التي تريد المدينة اتخاذها ضد الإيجارات المرتفعة. بعد ذلك سمع الاثنان في الراديو أن المحادثات بين الأحزاب ستُستأنف يوم الاثنين. وأطول وقت توقف يوسف عند تقرير عن البعوض الذي ينقل أمراضًا خطيرة هذا الصيف. وفي النهاية قال لينا إنه لم يكن يتخيل من قبل كم يحدث في أسبوع واحد."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit ein paar Monaten interessiert sich Yusuf mehr für die Nachrichten aus Deutschland als für die Ergebnisse der Bundesliga.",
+          "translationAr": "منذ بضعة أشهر يهتم يوسف بأخبار ألمانيا أكثر من نتائج الدوري الألماني.",
+          "keyItems": [
+            "من كام شهر كده يوسف بقى يهتم بأخبار ألمانيا أكتر من نتايج الدوري، والأهمية دي لسه مستمرة.",
+            "seit + Dativ معناها «من ... لحد دلوقتي»، والحاجة بدأت في الماضي ولسه مكمّلة.",
+            "sich interessieren für فعل بيرجع للفاعل، فبنقول interessiert sich، وfür بتقفل الجملة.",
+            "mehr ... als مقارنة بين حاجتين: أكتر من."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit zwei Jahren interessiert sich Mona mehr für Politik als für Mode.",
+              "ar": "من سنتين منى بقت مهتمة بالسياسة أكتر من الموضة.",
+              "focus": ""
+            },
+            {
+              "de": "Seit einem Monat interessiert sich Karim mehr für Wirtschaft als für Sport.",
+              "ar": "من شهر كريم بقى مهتم بالاقتصاد أكتر من الرياضة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am Freitagabend saß er mit seiner Mitbewohnerin in der Küche und las in der Zeitung, dass in seiner Stadt dreihundert neue Wohnungen fertiggestellt werden.",
+          "translationAr": "مساء الجمعة جلس مع شريكته في السكن في المطبخ وقرأ في الجريدة أنه سيتم الانتهاء من بناء ثلاثمائة شقة جديدة في مدينته.",
+          "keyItems": [
+            "مساء الجمعة قعد في المطبخ مع اللي ساكن معاها وقرأ في الجريدة إن ٣٠٠ شقة جديدة بتتسلّم في مدينته.",
+            "saß وlas ماضي بسيط (Präteritum)، وده طبيعي في الحكاية المكتوبة.",
+            "dass بترمي الفعل المصرّف لآخر الجملة: fertiggestellt werden.",
+            "werden ... fertiggestellt مبني للمجهول: الشقق هي اللي بتخلص، من غير ما نقول مين بيبنيها."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Samstagmorgen saß sie mit ihrer Schwester im Wohnzimmer und las im Internet, dass in ihrem Viertel zwei neue Schulen gebaut werden.",
+              "ar": "صباح السبت قعدت مع أختها في الصالة وقرأت على النت إن مدرستين جداد بيتبنوا في حيّها.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntagabend saß er mit seinem Nachbarn auf dem Balkon und las im Magazin, dass in der Stadt ein neues Krankenhaus geplant wird.",
+              "ar": "مساء الأحد قعد مع جاره على الشرفة وقرأ في المجلة إن مستشفى جديد بيتخطط له في المدينة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "In dem Artikel wurde auch erklärt, welche Maßnahmen die Stadt gegen die hohen Mieten treffen will.",
+          "translationAr": "وفي المقال شُرح أيضًا ما هي الإجراءات التي تريد المدينة اتخاذها ضد الإيجارات المرتفعة.",
+          "keyItems": [
+            "والمقال كمان شرح إيه الإجراءات اللي المدينة عايزة تاخدها ضد غلو الإيجارات.",
+            "wurde ... erklärt مبني للمجهول في الماضي: «اتشرح»، ومش مهم مين شرح.",
+            "welche Maßnahmen ... جملة ثانوية جوه جملة، فالفعل will راح لآخرها.",
+            "Maßnahmen treffen تعبير ثابت بمعنى «يتخذ إجراءات»، مش machen."
+          ],
+          "newExamples": [
+            {
+              "de": "In dem Bericht wurde auch erklärt, welche Pläne die Firma gegen den Lärm machen will.",
+              "ar": "في التقرير كمان اتشرح إيه الخطط اللي الشركة عايزة تعملها ضد الضوضاء.",
+              "focus": ""
+            },
+            {
+              "de": "In dem Text wurde auch gezeigt, welche Regeln die Schule für die Handys einführen will.",
+              "ar": "في النص كمان اتوضح إيه القواعد اللي المدرسة عايزة تدخلها للموبايلات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Danach hörten die beiden im Radio, dass die Gespräche zwischen den Parteien am Montag fortgesetzt werden.",
+          "translationAr": "بعد ذلك سمع الاثنان في الراديو أن المحادثات بين الأحزاب ستُستأنف يوم الاثنين.",
+          "keyItems": [
+            "وبعد كده سمعوا الاتنين في الراديو إن المحادثات بين الأحزاب هتكمّل يوم الاثنين.",
+            "die beiden معناها «الاتنين»، وبتوفر عليك إنك تكرر الأسماء.",
+            "fortgesetzt werden: البادئة fort- بترجع في Partizip، والفعل في المبني للمجهول.",
+            "zwischen den Parteien: بعد zwischen بنستخدم الداتيف لما تكون الحالة ثابتة."
+          ],
+          "newExamples": [
+            {
+              "de": "Danach lasen die beiden in der Zeitung, dass die Arbeiten an der Brücke im April fortgesetzt werden.",
+              "ar": "بعد كده قرأوا الاتنين في الجريدة إن الشغل في الكوبري هيتكمل في أبريل.",
+              "focus": ""
+            },
+            {
+              "de": "Später hörten die beiden im Fernsehen, dass die Gespräche über den neuen Park im Herbst fortgesetzt werden.",
+              "ar": "بعدين سمعوا الاتنين في التلفزيون إن المحادثات عن الحديقة الجديدة هتتكمل في الخريف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Besonders lange blieb Yusuf bei einem Bericht über die Mücken hängen, die in diesem Sommer gefährliche Krankheiten übertragen.",
+          "translationAr": "وأطول وقت توقف يوسف عند تقرير عن البعوض الذي ينقل أمراضًا خطيرة هذا الصيف.",
+          "keyItems": [
+            "يوسف وقف وقت طويل أوي عند تقرير عن البعوض اللي بينقل أمراض خطيرة الصيف ده.",
+            "hängen bleiben فعل منفصل: blieb ... hängen، ومعناه الحرفي «فضل متعلق»، والمجازي «اشتغل باله ووقف عنده».",
+            "die ... übertragen جملة وصف (Relativsatz) بترجع على Mücken، والفعل في آخرها.",
+            "bei einem Bericht يعني «عند تقرير»، مش «في تقرير»."
+          ],
+          "newExamples": [
+            {
+              "de": "Besonders lange blieb Sara bei einem Bericht über die Wölfe hängen, die in dieser Region wieder leben.",
+              "ar": "سارة وقفت وقت طويل عند تقرير عن الذئاب اللي عايشة تاني في المنطقة دي.",
+              "focus": ""
+            },
+            {
+              "de": "Besonders lange blieb er bei einem Artikel über die Fische hängen, die im Fluss nicht mehr genug Nahrung finden.",
+              "ar": "وقف وقت طويل عند مقال عن السمك اللي مش لاقي أكل كفاية في النهر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende sagte er zu Lena, dass er früher nie gedacht hätte, wie viel in einer einzigen Woche passiert.",
+          "translationAr": "وفي النهاية قال لينا إنه لم يكن يتخيل من قبل كم يحدث في أسبوع واحد.",
+          "keyItems": [
+            "وفي الآخر قال للينا إنه زمان عمره ما كان يتخيل قد إيه بيحصل حاجات في أسبوع واحد.",
+            "hätte gedacht صيغة Konjunktiv II للماضي، وبتيجي كتير في الكلام المنقول.",
+            "جوه الـdass فيه جملة تانية بـwie viel، والفعل passiert في الآخر.",
+            "einer einzigen Woche التأكيد بـeinzigen بيقول «أسبوع واحد بس»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende sagte sie zu ihrem Bruder, dass sie früher nie gedacht hätte, wie schnell ein Jahr vorbeigeht.",
+              "ar": "في الآخر قالت لأخوها إنها زمان عمرها ما تخيلت قد إيه السنة بتعدي بسرعة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende sagte er zu seinem Freund, dass er früher nie gedacht hätte, wie anstrengend ein Umzug ist.",
+              "ar": "في الآخر قال لصاحبه إنه زمان عمره ما تخيل قد إيه النقل متعب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Nachricht — الخبر\n- **Synonyme:** Meldung, Information\n- **Beispiel:** Er interessiert sich mehr für die Nachrichten aus Deutschland.\n\n##### sich interessieren für — يهتم بـ\n- **Synonyme:** Interesse haben an, sich beschäftigen mit\n- **Beispiel:** Yusuf interessiert sich für die Nachrichten.\n\n##### die Mitbewohnerin — شريكة السكن\n- **Erklärung:** eine Person, die mit einem in einer Wohnung wohnt\n- **Beispiel:** Er saß mit seiner Mitbewohnerin in der Küche.\n\n##### fertigstellen — يُنجز (البناء)\n- **Synonyme:** abschließen, beenden\n- **Beispiel:** In der Stadt werden dreihundert neue Wohnungen fertiggestellt.\n\n##### der Artikel — المقال\n- **Synonyme:** Beitrag, Text\n- **Beispiel:** In dem Artikel wurde erklärt, welche Maßnahmen geplant sind.\n\n##### die Maßnahme — الإجراء\n- **Synonyme:** Aktion, Schritt\n- **Beispiel:** Die Stadt will Maßnahmen gegen die hohen Mieten treffen.\n\n##### die Miete — الإيجار\n- **Erklärung:** das Geld, das man für eine Wohnung jeden Monat zahlt\n- **Beispiel:** Die Mieten in der Stadt sind hoch.\n\n##### fortsetzen — يستأنف\n- **Synonyme:** weiterführen, weitermachen\n- **Beispiel:** Die Gespräche werden am Montag fortgesetzt.\n\n##### der Bericht — التقرير\n- **Synonyme:** Reportage, Meldung\n- **Beispiel:** Er blieb bei einem Bericht über die Mücken hängen.\n\n##### gefährlich — خطير\n- **Synonyme:** riskant, bedrohlich\n- **Beispiel:** Die Krankheiten, die die Mücken übertragen, sind gefährlich.\n\n##### die Krankheit — المرض\n- **Synonyme:** Erkrankung\n- **Beispiel:** Mücken können Krankheiten übertragen.\n\n##### übertragen — ينقل (مرضًا)\n- **Erklärung:** eine Krankheit von einem Lebewesen auf ein anderes bringen\n- **Beispiel:** Die Mücken übertragen in diesem Sommer gefährliche Krankheiten.\n\n##### hängen bleiben bei — يتوقف عند\n- **Erklärung:** bei einem Thema stecken bleiben und nicht weitergehen\n- **Beispiel:** Yusuf blieb lange bei einem Bericht hängen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| sich für Neuigkeiten interessieren | يهتم بالأخبار الجديدة |\n| neue Wohnungen fertigstellen | ينهي بناء شقق جديدة |\n| Maßnahmen treffen | يتخذ إجراءات |\n| an einer Besprechung teilnehmen | يشارك في اجتماع |\n| Ergebnisse erwarten | يتوقع نتائج |\n| unterschiedliche Folgen haben | له نتائج مختلفة |\n| mit der finanziellen Situation zufrieden sein | يكون راضيًا عن الوضع المالي |\n| Geld auf der Bank sparen | يوفّر فلوس في البنك |\n| vor einer Gefahr warnen | يحذّر من خطر |\n| tödliche Krankheiten übertragen | ينقل أمراضًا قاتلة |\n| Gespräche finden statt | المحادثات تحدث / تُعقد |\n| im Mittelpunkt stehen | يكون في مركز الاهتمام |\n| zum Weltkulturerbe gehören | يكون ضمن التراث العالمي |\n| Die Sonne scheint. | الشمس مشرقة. |\n| Es ist wolkig. Es regnet. | الجو غائم. بتمطر. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| neu | جديد | dreihundert neue Wohnungen |\n| hoch | مرتفع | die hohen Mieten |\n| gefährlich | خطير | gefährliche Krankheiten |\n| einzeln | واحد فقط | in einer einzigen Woche |\n| aktuell | حالي / حديث | die aktuellen Nachrichten |\n| politisch | سياسي | ein politisches Gespräch |\n| wichtig | مهم | eine wichtige Maßnahme |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى وفي الجمع.\n- die hohen Mieten (جمع، Akkusativ ← -en)\n- der aktuelle Bericht (مذكر، Nominativ ← -e)\n- in dem aktuellen Artikel (مذكر، Dativ ← -en)\n- die neue Wohnung (مؤنث، Nominativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة مش بتشيل العلامة كاملة.\n- ein neuer Bericht (مذكر، Nominativ ← -er)\n- eine gefährliche Krankheit (مؤنث، Nominativ ← -e)\n- ein einzelnes Wort (محايد، Nominativ ← -es)\n- einen neuen Artikel (مذكر، Akkusativ ← -en)\n- mit einer neuen Maßnahme (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو بعد viele, einige, ein paar):** الصفة بتاخد النهاية القوية.\n- hohe Mieten (جمع، Nominativ ← -e)\n- gefährliche Krankheiten (جمع، Akkusativ ← -e)\n- viele neue Wohnungen (جمع، Akkusativ ← -e)\n- wichtige Maßnahmen (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل -sten، ومع التأكيد بنستخدم *viel* مش *mehr*.\n- hoch ← höher ← am höchsten\n- gefährlich ← gefährlicher ← am gefährlichsten\n- Die Mieten sind höher als früher. (الإيجارات أعلى من زمان)\n- Der Bericht über die Mücken war am interessantesten. (التقرير عن البعوض كان الأكثر تشويقًا)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens\nالمبني للمجهول في المضارع بنعمله بـ*werden* + Partizip II. بنستخدمه لما المهم هو الحدث نفسه، مش اللي بيعمله.\n- Dreihundert neue Wohnungen werden fertiggestellt. — ٣٠٠ شقة جديدة بتتسلّم.\n- In dem Artikel wird erklärt, welche Maßnahmen geplant sind. — في المقال بيتشرح إيه الإجراءات المخططة.\n- Die Gespräche werden am Montag fortgesetzt. — المحادثات هتكمّل يوم الاثنين.\n**Hinweis:** لو عايزين نقول مين اللي بيعمل الحاجة بنستخدم *von*: *Der Artikel wurde von einer Journalistin geschrieben.*\n\n##### B. Passiv Präteritum\nفي الحكاية المكتوبة بنستخدم *wurde / wurden* + Partizip II.\n- In dem Artikel wurde auch erklärt, welche Maßnahmen die Stadt treffen will. — وفي المقال كمان اتشرح إيه الإجراءات اللي المدينة عايزة تاخدها.\n- Die Wohnungen wurden im Sommer gebaut. — الشقق اتبنت في الصيف.\n- Das Gespräch wurde am Montag fortgesetzt. — المحادثة اتكملت يوم الاثنين.\n**Hinweis:** الفرق بسيط: *wird gemacht* = بيتعمل دلوقتي أو بعدين، *wurde gemacht* = اتعمل في الماضي.\n\n##### C. Passiv mit Modalverben\nمع الأفعال المساعدة (können, müssen, sollen, wollen) الجملة بتبقى: Modalverb + ... + Partizip II + werden. الـ*werden* بتروح لآخر الجملة في صيغة المصدر.\n- Die Gespräche müssen am Montag fortgesetzt werden. — المحادثات لازم تكمّل يوم الاثنين.\n- Die Mieten sollen in diesem Jahr nicht steigen. — الإيجارات المفروض ما تغلاش السنة دي.\n- Diese Maßnahmen können schnell umgesetzt werden. — الإجراءات دي ممكن تتنفذ بسرعة.\n**Hinweis:** الفعل المساعد في الموضع الثاني، والـ*werden* في الآخر — ده أشهر ترتيب بيغلط فيه الطلبة.\n\n##### D. Passiv ohne Handelnden\nكتير في الأخبار بنشيل الفاعل خالص، لأن اللي عمل الحاجة مش مهم أو مش معروف.\n- Im Radio wurde berichtet, dass es am Wochenende regnet. — في الراديو اتقال إنها هتمطر في الويك إند.\n- Es wird erwartet, dass die Ergebnisse morgen kommen. — من المتوقع إن النتايج تيجي بكرة.\n- Im Moment wird über die hohen Mieten viel diskutiert. — دلوقتي بيتكلموا كتير عن غلو الإيجارات.\n**Hinweis:** *Es wird ...* في أول الجملة أسلوب خبر مشهور جدًا، وبيفضّل في النصوص الرسمية."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich interessiere mich für Neuigkeiten aus dem Inland. | أهتم بأخبار الداخل. |\n| Er interessiert sich für Neuigkeiten aus dem Ausland. | هو يهتم بأخبار الخارج. |\n| In der Stadt werden neue Wohnungen fertiggestellt. | في المدينة يتم إنهاء شقق جديدة. |\n| Die Regierung will Maßnahmen treffen. | الحكومة تريد اتخاذ إجراءات. |\n| Ich nehme an einer Besprechung teil. | أشارك في اجتماع. |\n| Wir erwarten die Ergebnisse am Montag. | نتوقع النتائج يوم الاثنين. |\n| Die Entscheidung hat unterschiedliche Folgen. | القرار له نتائج مختلفة. |\n| Viele Familien sind mit der finanziellen Situation nicht zufrieden. | عائلات كتير مش راضية عن الوضع المالي. |\n| Ich spare Geld auf der Bank. | بوفّر فلوس في البنك. |\n| Sie gibt viel Geld für Reisen aus. | هي بتصرف فلوس كتير على السفر. |\n| Das Geschäft bringt keinen Gewinn. | المحل مش بيحقق ربح. |\n| Die Galerie bietet Kunstwerke an. | الجاليري بيعرض أعمالًا فنية. |\n| Experten warnen vor einer Gefahr. | الخبراء بيحذروا من خطر. |\n| Mücken übertragen tödliche Krankheiten. | البعوض بينقل أمراضًا قاتلة. |\n| Die Gespräche finden am Montag statt. | المحادثات بتحصل يوم الاثنين. |\n| Das Thema steht im Mittelpunkt. | الموضوع في مركز الاهتمام. |\n| Die Altstadt gehört zum Weltkulturerbe. | البلدة القديمة ضمن التراث العالمي. |\n| Die Sonne scheint, es ist wolkig, es regnet. | الشمس مشرقة، الجو غائم، بتمطر. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Yusuf liest jeden Abend nur die Sportnachrichten und interessiert sich nicht für Politik.\nB. Yusuf interessiert sich für die Nachrichten und bleibt an einem Abend bei mehreren Berichten hängen.\nC. Yusuf arbeitet als Journalist bei einer großen Zeitung in Hannover.\nD. Yusuf sucht eine neue Wohnung, weil seine Miete zu hoch ist.\n\n##### Aufgabe 2: Detailfragen\n- Seit wann interessiert sich Yusuf mehr für die Nachrichten als für Fußball?\n- Wo und mit wem saß er am Freitagabend?\n- Was wird in seiner Stadt gebaut?\n- Gegen was will die Stadt Maßnahmen treffen?\n- Wann werden die Gespräche zwischen den Parteien fortgesetzt?\n- Warum blieb Yusuf bei dem Bericht über die Mücken besonders lange hängen?\n\n##### Context Clues\n- **fertiggestellt** – من السياق: فعل متعلق بالبناء والشقق الجديدة، ومعناه إن البناء خلص.\n- **Maßnahmen** – من السياق: كلمة رسمية بتيجي مع *treffen*، ومعناها إجراءات بتتاخد لحل مشكلة.\n- **fortgesetzt** – من السياق: معناها إن حاجة بدأت وهتكمّل بعد توقف، زي المحادثات.\n- **übertragen** – من السياق: البعوض بيعمل حاجة خطيرة مع الأمراض، يعني بينقلها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Interessierst du dich für die Nachrichten in Deutschland, oder liest du lieber etwas anderes?\n- Woher bekommst du deine Informationen: aus der Zeitung, aus dem Radio oder aus dem Internet?\n- Wann hast du zum letzten Mal etwas Neues in den Nachrichten gehört?\n- Welches Thema steht für dich im Moment im Mittelpunkt?\n- Gibt es in deiner Stadt ein Problem, über das viel diskutiert wird?\n- Wie war das Wetter in dieser Woche bei dir?\n- Was hast du diese Woche gemacht, das du vorher nie gedacht hättest?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer Nachricht, die dich diese Woche beschäftigt hat. Wo hast du sie gehört oder gelesen? Worum ging es genau? Warum bliebst du bei diesem Bericht hängen? Was hast du danach gedacht? Sprich in ganzen Sätzen, benutze das Passiv mindestens zweimal und einen Nebensatz mit *dass*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن خبر شغلك بالك الأسبوع ده. سمعته أو قرأته فين؟ كان عن إيه بالظبط؟ ليه وقفت عنده؟ وبعدها فكرت في إيه؟ اتكلم بجمل كاملة، واستخدم المبني للمجهول (Passiv) مرتين على الأقل، وجملة ثانوية بـ*dass*.\n\n##### Hilfreiche Sätze\n- Ich habe diese Woche in der Zeitung gelesen, dass ...\n- Im Radio wurde berichtet, dass ...\n- Besonders lange blieb ich bei einem Bericht über ... hängen.\n- Das Thema steht im Moment im Mittelpunkt.\n- Ich interessiere mich mehr für ... als für ...\n- Danach habe ich gedacht, dass ...\n- In meiner Stadt werden gerade viele neue Wohnungen gebaut."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Maßnahme“?",
+          "options": [
+            "النتيجة",
+            "الإجراء",
+            "التقرير",
+            "الضوضاء"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الإجراء"
+        },
+        {
+          "questionDe": "Was bedeutet „fortsetzen“?",
+          "options": [
+            "يوقف",
+            "يستأنف / يكمّل",
+            "يشرح",
+            "ينقل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يستأنف / يكمّل"
+        },
+        {
+          "questionDe": "Was bedeutet „übertragen“ in diesem Text?",
+          "options": [
+            "ينقل (مرضًا)",
+            "يترجم",
+            "يوصل (رسالة)",
+            "يبني"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ينقل (مرضًا)"
+        },
+        {
+          "questionDe": "„Die Stadt will gegen die ___ Mieten kämpfen.“",
+          "options": [
+            "hohe",
+            "hohen",
+            "hoher",
+            "hohes"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "hohen"
+        },
+        {
+          "questionDe": "„Er las in der Zeitung, dass dreihundert neue Wohnungen fertiggestellt ___“",
+          "options": [
+            "wird",
+            "werden",
+            "wurde",
+            "geworden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "„In dem Artikel wurde auch erklärt, welche Maßnahmen die Stadt treffen will.“ In welcher Form steht dieser Satz?",
+          "options": [
+            "Aktiv Präsens",
+            "Aktiv Perfekt",
+            "Passiv Präteritum",
+            "Passiv Präsens"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Passiv Präteritum"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Danach hörten die beiden im Radio, dass die Gespräche am Montag werden fortgesetzt.",
+            "Danach hörten die beiden im Radio, dass die Gespräche am Montag fortgesetzt werden.",
+            "Danach hörten die beiden im Radio, dass werden die Gespräche am Montag fortgesetzt.",
+            "Danach hörten die beiden im Radio, dass die Gespräche werden am Montag fortgesetzt."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Danach hörten die beiden im Radio, dass die Gespräche am Montag fortgesetzt werden."
+        },
+        {
+          "questionDe": "„Seit einem Jahr interessiert er ___ für Politik.“",
+          "options": [
+            "ihn",
+            "sich",
+            "ihm",
+            "er"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sich"
+        },
+        {
+          "questionDe": "„Besonders lange blieb er bei einem Bericht ___ die Mücken hängen.“",
+          "options": [
+            "über",
+            "für",
+            "von",
+            "auf"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "über"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Gespräche müssen am Montag fortgesetzt werden.",
+            "Die Gespräche müssen am Montag werden fortgesetzt.",
+            "Die Gespräche müssen werden am Montag fortgesetzt.",
+            "Die Gespräche werden müssen am Montag fortgesetzt."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Gespräche müssen am Montag fortgesetzt werden."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-08",
+    "subDe": "Aktuelles",
+    "subAr": ""
+  }
+}

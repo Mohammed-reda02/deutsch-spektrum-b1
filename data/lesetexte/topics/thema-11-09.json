@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-09",
+  "titleDe": "Krimis",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "spannung-am-sonntagabend",
+      "titleDe": "Spannung am Sonntagabend",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am liebsten liest Nadia am Sonntagabend Krimis, weil sie nach einer langen Woche etwas braucht, das sie völlig ablenkt. Ihr Lieblingskrimi spielt in Hamburg, und die Hauptfigur ist eine Kommissarin, die seit zwanzig Jahren Straftaten aufklärt. In dem Roman, den sie gerade liest, bittet die Polizei die Nachbarn um Mithilfe, weil ein Fahrrad aus dem Hof verschwunden ist. Die Kommissarin, deren Kollege krank ist, spricht mit einem Mann, der jede Nacht im Hof steht. Am Ende kann sie den Täter verhaften, und die Nachbarn, denen am Anfang niemand geglaubt hatte, feiern zusammen im Hof. Nadia sagt, dass ein guter Krimi Spannung bieten muss, aber dass am Ende immer die Bösen besiegt werden.",
+          "ar": "في الغالب تقرأ نادية روايات الجريمة مساء الأحد، لأنها بعد أسبوع طويل تحتاج شيئًا يشغلها تمامًا. رواية الجريمة المفضلة عندها تدور أحداثها في هامبورغ، والشخصية الرئيسية فيها محققة تحل جرائم منذ عشرين سنة. في الرواية التي تقرأها الآن، تطلب الشرطة من الجيران المساعدة، لأن عجلة اختفت من الفناء. المحققة، التي زميلها مريض، تتحدث مع رجل يقف في الفناء كل ليلة. وفي النهاية تستطيع القبض على الجاني، والجيران الذين لم يصدقهم أحد في البداية يحتفلون معًا في الفناء. وتقول نادية إن رواية الجريمة الجيدة لازم تقدم تشويقًا، لكن في النهاية دائمًا يُهزم الأشرار."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am liebsten liest Nadia am Sonntagabend Krimis, weil sie nach einer langen Woche etwas braucht, das sie völlig ablenkt.",
+          "translationAr": "في الغالب تقرأ نادية روايات الجريمة مساء الأحد، لأنها بعد أسبوع طويل تحتاج شيئًا يشغلها تمامًا.",
+          "keyItems": [
+            "نادية بتحب تقرأ روايات جريمة مساء الأحد، لأنها بعد أسبوع طويل محتاجة حاجة تشغلها خالص عن الدنيا.",
+            "am liebsten معناها «أكتر حاجة بيحبها»، وبتحل محل gern في التفضيل.",
+            "weil بترمي الفعل المصرّف لآخر الجملة: braucht.",
+            "das sie völlig ablenkt جملة وصف بترجع على etwas، والفعل في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Am liebsten hört Omar am Freitagabend Musik, weil er nach einer lauten Woche etwas braucht, das ihn ruhig macht.",
+              "ar": "عمر بيحب يسمع موسيقى مساء الجمعة، لأنه بعد أسبوع صاخب محتاج حاجة تهديه.",
+              "focus": ""
+            },
+            {
+              "de": "Am liebsten geht Lea am Samstagmorgen schwimmen, weil sie nach einer sitzenden Woche etwas braucht, das ihren Körper bewegt.",
+              "ar": "ليا بتحب تروح تعوم صباح السبت، لأنها بعد أسبوع قعدة محتاجة حاجة تحرك جسمها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Ihr Lieblingskrimi spielt in Hamburg, und die Hauptfigur ist eine Kommissarin, die seit zwanzig Jahren Straftaten aufklärt.",
+          "translationAr": "رواية الجريمة المفضلة عندها تدور أحداثها في هامبورغ، والشخصية الرئيسية فيها محققة تحل جرائم منذ عشرين سنة.",
+          "keyItems": [
+            "روايتها المفضلة أحداثها في هامبورغ، والبطل فيها محققة بتحل جرائم من عشرين سنة.",
+            "spielt in Hamburg الفعل spielen بيتقال عن أحداث فيلم أو رواية.",
+            "die ... aufklärt جملة وصف في حالة الفاعل (Nominativ)، وبترجع على Kommissarin.",
+            "seit zwanzig Jahren + المضارع: الحاجة بدأت من عشرين سنة ولسه مستمرة."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Lieblingsfilm spielt in Berlin, und die Hauptfigur ist ein Lehrer, der seit zehn Jahren an einer Schule arbeitet.",
+              "ar": "فيلمه المفضل أحداثه في برلين، والبطل فيه مدرس بيشتغل في مدرسة من عشر سنين.",
+              "focus": ""
+            },
+            {
+              "de": "Ihr Lieblingsroman spielt in Wien, und die Hauptfigur ist eine Ärztin, die seit fünf Jahren in einem Dorf hilft.",
+              "ar": "روايتها المفضلة أحداثها في فيينا، والبطلة فيها دكتورة بتساعد في قرية من خمس سنين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "In dem Roman, den sie gerade liest, bittet die Polizei die Nachbarn um Mithilfe, weil ein Fahrrad aus dem Hof verschwunden ist.",
+          "translationAr": "في الرواية التي تقرأها الآن، تطلب الشرطة من الجيران المساعدة، لأن عجلة اختفت من الفناء.",
+          "keyItems": [
+            "في الرواية اللي بتقرأها دلوقتي، الشرطة بتطلب من الجيران يساعدوها، لأن عجلة غابت من الفناء.",
+            "den sie gerade liest جملة وصف في حالة المفعول (Akkusativ)، لأن Roman مذكر مفعول.",
+            "jemanden um Hilfe bitten تعبير ثابت: يطلب من حد مساعدة.",
+            "weil + آخر الجملة: verschwunden ist."
+          ],
+          "newExamples": [
+            {
+              "de": "In dem Film, den wir gestern gesehen haben, fragt die Polizei die Nachbarn um Mithilfe, weil ein Auto aus der Straße verschwunden ist.",
+              "ar": "في الفيلم اللي شفناه امبارح، الشرطة بتطلب من الجيران يساعدوها، لأن عربية غابت من الشارع.",
+              "focus": ""
+            },
+            {
+              "de": "In dem Buch, das sie gerade liest, bittet die Lehrerin die Eltern um Mithilfe, weil ein Handy aus der Klasse verschwunden ist.",
+              "ar": "في الكتاب اللي بتقرأه دلوقتي، المدرسة بتطلب من الأهل يساعدوها، لأن موبايل غاب من الفصل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Kommissarin, deren Kollege krank ist, spricht mit einem Mann, der jede Nacht im Hof steht.",
+          "translationAr": "المحققة، التي زميلها مريض، تتحدث مع رجل يقف في الفناء كل ليلة.",
+          "keyItems": [
+            "المحققة اللي زميلها مريض بتتكلم مع راجل واقف في الفناء كل ليلة.",
+            "deren ضمير وصل في حالة الملكية (Genitiv) للمؤنث: «اللي بتاعها».",
+            "der jede Nacht im Hof steht جملة وصف تانية في حالة الفاعل بترجع على Mann.",
+            "jede Nacht معناها «كل ليلة»، وبتيجي في نفس الشكل دايمًا."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Lehrerin, deren Sohn krank ist, spricht mit einem Vater, der jeden Morgen vor der Schule wartet.",
+              "ar": "المدرسة اللي ابنها مريض بتتكلم مع أب بيستنى كل صباح قدام المدرسة.",
+              "focus": ""
+            },
+            {
+              "de": "Der Journalist, dessen Kamera kaputt ist, spricht mit einer Frau, die jeden Tag im Café sitzt.",
+              "ar": "الصحفي اللي كاميرته باظت بيتكلم مع ست بتقعد في القهوة كل يوم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Ende kann sie den Täter verhaften, und die Nachbarn, denen am Anfang niemand geglaubt hatte, feiern zusammen im Hof.",
+          "translationAr": "وفي النهاية تستطيع القبض على الجاني، والجيران الذين لم يصدقهم أحد في البداية يحتفلون معًا في الفناء.",
+          "keyItems": [
+            "في الآخر قدرت تقبض على اللي عمل الحاجة، والجيران اللي محدش صدّقهم في الأول احتفلوا مع بعض في الفناء.",
+            "denen ضمير وصل في حالة الداتيف للجمع، لأن الفعل glauben بياخد داتيف.",
+            "niemand معناها «محدش»، وبتيجي مكان الفاعل في الجملة الوصفية.",
+            "am Ende معناها «في الآخر»، وعكسها am Anfang."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende kann die Polizistin den Mann verhaften, und die Kollegen, denen am Anfang niemand geglaubt hatte, feiern zusammen im Büro.",
+              "ar": "في الآخر قدرت الشرطية تقبض على الراجل، والزمايل اللي محدش صدّقهم في الأول احتفلوا مع بعض في المكتب.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende kann er den Dieb verhaften, und die Frauen, denen am Anfang niemand geglaubt hatte, feiern zusammen im Laden.",
+              "ar": "في الآخر قدر يقبض على الحرامي، والستات اللي محدش صدّقهم في الأول احتفلوا مع بعض في المحل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Nadia sagt, dass ein guter Krimi Spannung bieten muss, aber dass am Ende immer die Bösen besiegt werden.",
+          "translationAr": "وتقول نادية إن رواية الجريمة الجيدة لازم تقدم تشويقًا، لكن في النهاية دائمًا يُهزم الأشرار.",
+          "keyItems": [
+            "نادية بتقول إن رواية الجريمة الحلوة لازم يكون فيها تشويق، بس في الآخر الأشرار دايمًا بيتغلبوا.",
+            "dass اتكررت بعد aber، والاتنين الفعل فيهم في الآخر.",
+            "Spannung bieten تعبير ثابت: يقدم تشويقًا.",
+            "die Bösen صفة بقت اسم: «الأشرار»، وbesiegt werden مبني للمجهول."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara sagt, dass ein guter Film Spannung bieten muss, aber dass am Ende immer die Guten gewinnen.",
+              "ar": "سارة بتقول إن الفيلم الحلو لازم يكون فيه تشويق، بس في الآخر الحلوين دايمًا بيكسبوا.",
+              "focus": ""
+            },
+            {
+              "de": "Der Lehrer sagt, dass eine gute Geschichte Spannung bieten muss, aber dass am Ende immer eine klare Antwort kommt.",
+              "ar": "المدرس بيقول إن الحكاية الحلوة لازم يكون فيها تشويق، بس في الآخر دايمًا بييجي رد واضح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Krimi — الرواية البوليسية\n- **Erklärung:** eine Geschichte über ein Verbrechen, das aufgeklärt wird\n- **Beispiel:** Am liebsten liest Nadia am Sonntagabend Krimis.\n\n##### die Spannung — التشويق\n- **Synonyme:** Aufregung, Anspannung\n- **Beispiel:** Ein guter Krimi muss Spannung bieten.\n\n##### ablenken — يصرف الانتباه\n- **Synonyme:** zerstreuen, auf andere Gedanken bringen\n- **Beispiel:** Sie braucht etwas, das sie völlig ablenkt.\n\n##### die Straftat — الجريمة\n- **Synonyme:** Delikt, Verbrechen\n- **Beispiel:** Die Kommissarin klärt seit zwanzig Jahren Straftaten auf.\n\n##### aufklären — يكشف (جريمة)\n- **Synonyme:** lösen, klären\n- **Beispiel:** Die Polizei will den Fall schnell aufklären.\n\n##### um Mithilfe bitten — يطلب المساعدة\n- **Erklärung:** jemanden offiziell um Hilfe bitten\n- **Beispiel:** Die Polizei bittet die Nachbarn um Mithilfe.\n\n##### verschwinden — يختفي\n- **Synonyme:** abhandenkommen, weg sein\n- **Beispiel:** Ein Fahrrad ist aus dem Hof verschwunden.\n\n##### der Täter — الجاني\n- **Synonyme:** der Verbrecher\n- **Beispiel:** Der Täter wird am Ende verhaftet.\n\n##### verhaften — يقبض على\n- **Synonyme:** festnehmen\n- **Beispiel:** Am Ende verhaftet sie den Täter.\n\n##### besiegen — يهزم\n- **Synonyme:** schlagen, überwinden\n- **Beispiel:** Am Ende werden immer die Bösen besiegt.\n\n##### die Hauptfigur — الشخصية الرئيسية\n- **Erklärung:** die wichtigste Person in einer Geschichte\n- **Beispiel:** Die Hauptfigur ist eine Kommissarin in Hamburg.\n\n##### die Kommissarin — المحققة\n- **Erklärung:** eine Beamtin bei der Polizei, die Fälle untersucht\n- **Beispiel:** Die Hauptfigur ist eine Kommissarin.\n\n##### der Hof — الفناء\n- **Erklärung:** der freie Platz zwischen den Häusern\n- **Beispiel:** Die Nachbarn feiern zusammen im Hof.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| am liebsten Krimis lesen | يقرأ روايات جريمة أكثر من أي شيء |\n| am liebsten Krimis sehen | يشاهد أفلام جريمة أكثر من أي شيء |\n| Mord und Totschlag | قتل وقتل عمد (تعبير عن العنف) |\n| Spannung bieten | يقدّم تشويقًا |\n| Straftaten aufklären | يحل الجرائم |\n| um Mithilfe bitten | يطلب المساعدة |\n| Spitzenreiter bei der Verbrecherjagd sein | المتصدر في مطاردة المجرمين |\n| den Täter verhaften | يقبض على الجاني |\n| die Bösen besiegen | يهزم الأشرار |\n| einen Verdacht haben | يكون عنده شك |\n| eine Spur verfolgen | يتتبع أثرًا |\n| einen Zeugen befragen | يستجوب شاهدًا |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| spannend | مشوّق | ein spannender Krimi |\n| lang | طويل | nach einer langen Woche |\n| krank | مريض | deren Kollege krank ist |\n| völlig | تمامًا | sie völlig ablenkt |\n| gut | جيد / حلو | ein guter Krimi |\n| böse | شرير | die Bösen |\n| letzt | الأخير | am letzten Sonntag |\n| verdächtig | مريب | ein verdächtiger Mann |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات والجمع.\n- der spannende Krimi (مذكر، Nominativ ← -e)\n- die lange Woche (مؤنث، Dativ بعد *nach* ← -en)\n- in dem neuen Roman (مذكر، Dativ ← -en)\n- die Bösen (جمع، Nominativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة النكرة مش بتحملها.\n- ein spannender Krimi (مذكر، Nominativ ← -er)\n- eine lange Woche (مؤنث، Nominativ ← -e)\n- ein gutes Ende (محايد، Nominativ ← -es)\n- einen verdächtigen Mann (مذكر، Akkusativ ← -en)\n- mit einem kranken Kollegen (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد النهاية القوية، وده شائع مع الجمع والكلمات زي *etwas, viel, wenig*.\n- spannende Krimis (جمع، Akkusativ ← -e)\n- gute Bücher (جمع، Nominativ ← -e)\n- etwas Neues (محايد بعد *etwas* ← -es)\n- nach langer Zeit (مؤنث، Dativ ← -er)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، وبنستخدم *als* للمقارنة و*am liebsten* للتفضيل.\n- spannend ← spannender ← am spannendsten\n- gut ← besser ← am besten\n- Ein Krimi ist spannender als ein Liebesroman. (رواية الجريمة أكثر تشويقًا من رواية الحب)\n- Am liebsten lese ich am Sonntagabend. (أكتر حاجة بحبها إني أقرأ مساء الأحد)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Relativsatz im Nominativ\nالجملة الوصفية بتوصف اسم قبلها، وضمير الوصل بياخد حالة الاسم اللي بيرجع عليه في الجملة الوصفية نفسها.\n- die Kommissarin, die seit zwanzig Jahren Straftaten aufklärt — المحققة اللي بتحل جرائم من عشرين سنة\n- der Mann, der jede Nacht im Hof steht — الراجل اللي واقف في الفناء كل ليلة\n- das Fahrrad, das aus dem Hof verschwunden ist — العجلة اللي غابت من الفناء\n**Hinweis:** ضمير الوصل هنا فاعل في الجملة الوصفية، عشان كده في Nominativ.\n\n##### B. Relativsatz im Akkusativ\nلو ضمير الوصل مفعول في الجملة الوصفية، بياخد Akkusativ.\n- In dem Roman, den sie gerade liest, ... — في الرواية اللي بتقرأها دلوقتي\n- Der Film, den wir gestern gesehen haben, war spannend. — الفيلم اللي شفناه امبارح كان مشوق.\n- Die Spur, die die Polizei gefunden hat, war alt. — الأثر اللي الشرطة لقيته كان قديم.\n**Hinweis:** *den* للمذكر، *die* للمؤنث والجمع، *das* للمحايد — في حالة النصب المذكر بس هو اللي بيتغير.\n\n##### C. Relativsatz im Dativ und Genitiv\n- Dativ: *dem / der / denen* — die Nachbarn, denen niemand geglaubt hatte\n- Genitiv: *dessen / deren* — die Kommissarin, deren Kollege krank ist\n- Die Frau, der ich geholfen habe, wohnt nebenan. — الست اللي ساعدتها ساكنة جنبي.\n- Der Mann, dessen Auto kaputt ist, wartet vor der Tür. — الراجل اللي عربيته باظت واقف قدام الباب.\n**Hinweis:** الفعل *glauben, helfen, danken* بياخدوا Dativ، عشان كده ضمير الوصل معاهم بيبقى Dativ.\n\n##### D. Relativsatz mit Präposition\nلو الفعل محتاج حرف جر، الحرف بييجي قبل ضمير الوصل.\n- der Mann, mit dem sie spricht — الراجل اللي بتتكلم معاه\n- das Buch, über das alle reden — الكتاب اللي كل الناس بتتكلم عنه\n- die Stadt, in der sie wohnt — المدينة اللي ساكنة فيها\n**Hinweis:** ترتيب الجملة الوصفية ثابت: ضمير الوصل أول، والفعل المصرّف آخر."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Am liebsten sehe ich Krimis. | أكثر ما أحب أن أشاهد أفلام الجريمة. |\n| Am liebsten lese ich Krimis. | أكثر ما أحب أن أقرأ روايات الجريمة. |\n| In dem Krimi geht es um Mord und Totschlag. | رواية الجريمة دي عن القتل والقتل العمد. |\n| Ein guter Krimi bietet Spannung. | رواية الجريمة الحلوة بتقدم تشويقًا. |\n| Die Polizei klärt die Straftat auf. | الشرطة بتحل الجريمة. |\n| Die Polizei bittet die Bürger um Mithilfe. | الشرطة بتطلب من المواطنين المساعدة. |\n| Er ist Spitzenreiter bei der Verbrecherjagd. | هو المتصدر في مطاردة المجرمين. |\n| Am Ende wird der Täter verhaftet. | في النهاية بيتقبض على الجاني. |\n| Die Polizei verhaftet den Täter. | الشرطة بتقبض على الجاني. |\n| Im Film besiegen die Guten die Bösen. | في الفيلم الحلوين بيهزموا الأشرار. |\n| Ich habe einen Verdacht. | عندي شك. |\n| Die Polizei verfolgt eine Spur. | الشرطة بتتتبع أثرًا. |\n| Der Zeuge wird befragt. | الشاهد بيتستجوب. |\n| Der Film war sehr spannend. | الفيلم كان مشوق جدًا. |\n| Ich brauche etwas, das mich ablenkt. | محتاج حاجة تشغلني. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Nadia schreibt selbst einen Krimi über eine Kommissarin in Hamburg.\nB. Nadia liest am Sonntagabend gern Krimis und erzählt von dem, den sie gerade liest.\nC. Nadia arbeitet bei der Polizei und klärt jeden Tag Straftaten auf.\nD. Nadia findet Krimis langweilig und liest lieber Liebesromane.\n\n##### Aufgabe 2: Detailfragen\n- Warum liest Nadia am Sonntagabend am liebsten Krimis?\n- Wo spielt ihr Lieblingskrimi, und wer ist die Hauptfigur?\n- Warum bittet die Polizei in dem Roman die Nachbarn um Mithilfe?\n- Mit wem spricht die Kommissarin, und warum ist ihr Kollege nicht dabei?\n- Was passiert am Ende mit dem Täter?\n- Was muss ein guter Krimi nach Nadias Meinung bieten?\n\n##### Context Clues\n- **ablenkt** – من السياق: حاجة بتعملها بعد أسبوع طويل، ومعناها إنها بتشغل الذهن عن التعب.\n- **aufklärt** – من السياق: شغل المحققة مع الجرائم، ومعناها تحل الجريمة وتكشفها.\n- **verschwunden** – من السياق: العجلة كانت في الفناء وبعدين مبقيتش، يعني اختفت.\n- **verhaften** – من السياق: نهاية التحقيق مع الجاني، ومعناها القبض عليه."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Liest oder siehst du gern Krimis, oder magst du lieber andere Geschichten?\n- Wann hast du zum letzten Mal einen Krimi gelesen oder gesehen?\n- Wer ist deine Lieblingsfigur in einem Film oder in einem Buch, und warum?\n- Was brauchst du nach einer langen Woche, um dich abzulenken?\n- Glaubst du, dass die Polizei im echten Leben alle Straftaten aufklärt?\n- Findest du Spannung im Alltag angenehm oder unangenehm?\n- Wie enden die Geschichten, die du magst: immer gut, oder auch traurig?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Krimi, den du gelesen oder gesehen hast. Wo spielt die Geschichte? Wer ist die Hauptfigur? Was ist passiert, und wie endet die Geschichte? Benutze mindestens drei Relativsätze (mit *der, die, das* oder *den*) und einen Nebensatz mit *weil*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن رواية أو فيلم جريمة قريته أو شفته. الأحداث فين؟ مين الشخصية الرئيسية؟ حصل إيه، والنهاية كانت إزاي؟ استخدم على الأقل تلات جمل وصفية (Relativsätze) بـ*der, die, das* أو *den*، وجملة ثانوية بـ*weil*.\n\n##### Hilfreiche Sätze\n- Ich lese am liebsten Krimis, weil ...\n- Die Hauptfigur ist eine Kommissarin, die ...\n- In der Geschichte geht es um einen Mann, der ...\n- Am Ende wird der Täter verhaftet.\n- Der Film war so spannend, dass ...\n- Ich brauche nach der Arbeit etwas, das mich ablenkt.\n- Ich finde Krimis besser als Liebesromane, weil ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Spannung“?",
+          "options": [
+            "التشويق",
+            "الهدوء",
+            "الشك",
+            "الأثر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "التشويق"
+        },
+        {
+          "questionDe": "Was bedeutet „aufklären“?",
+          "options": [
+            "يخفي",
+            "يحل / يكشف",
+            "يهرب",
+            "يقبض"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يحل / يكشف"
+        },
+        {
+          "questionDe": "Was bedeutet „der Täter“?",
+          "options": [
+            "الشاهد",
+            "الجاني",
+            "الشرطي",
+            "المحقق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الجاني"
+        },
+        {
+          "questionDe": "„Ihr Lieblingskrimi spielt in Hamburg, und die Hauptfigur ist eine Kommissarin, ___ seit zwanzig Jahren Straftaten aufklärt.“",
+          "options": [
+            "der",
+            "den",
+            "die",
+            "das"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "die"
+        },
+        {
+          "questionDe": "„In dem Roman, ___ sie gerade liest, bittet die Polizei die Nachbarn um Mithilfe.“",
+          "options": [
+            "den",
+            "dem",
+            "der",
+            "das"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "den"
+        },
+        {
+          "questionDe": "„Die Kommissarin, ___ Kollege krank ist, spricht mit einem Mann.“",
+          "options": [
+            "dessen",
+            "deren",
+            "denen",
+            "der"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "deren"
+        },
+        {
+          "questionDe": "„Die Nachbarn, ___ am Anfang niemand geglaubt hatte, feiern im Hof.“",
+          "options": [
+            "die",
+            "denen",
+            "deren",
+            "den"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "denen"
+        },
+        {
+          "questionDe": "„Nadia braucht etwas, ___ sie völlig ablenkt.“",
+          "options": [
+            "der",
+            "die",
+            "das",
+            "dem"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "das"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am liebsten liest Nadia am Sonntagabend Krimis.",
+            "Am liebsten Nadia liest am Sonntagabend Krimis.",
+            "Am liebsten liest am Sonntagabend Nadia Krimis.",
+            "Am liebsten Nadia am Sonntagabend liest Krimis."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Am liebsten liest Nadia am Sonntagabend Krimis."
+        },
+        {
+          "questionDe": "„Ein guter Krimi muss Spannung ___“",
+          "options": [
+            "bieten",
+            "bietet",
+            "geboten",
+            "biete"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "bieten"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-09",
+    "subDe": "Krimis",
+    "subAr": ""
+  }
+}

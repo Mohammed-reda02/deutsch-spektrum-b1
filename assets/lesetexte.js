@@ -2,7 +2,7 @@
   "use strict";
   const INDEX="data/lesetexte/index.json", CATALOG="data/lesetexte/themenkatalog.json", B1_INDEX="data/lesetexte/b1-inhaltsverzeichnis.json", $=id=>document.getElementById(id);
   const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  let indexData=null,catalogData=null,b1IndexData=null,topicData=null,currentText=null,quizSession=null,showAll=false;
+  let indexData=null,catalogData=null,b1IndexData=null,topicData=null,currentText=null,quizSession=null,showAll=true;
   const state=()=>{const raw=window.PROGRESS_APP?.load?.()?.lesetexteState||{},attempts=raw.attempts&&typeof raw.attempts==="object"&&!Array.isArray(raw.attempts)?raw.attempts:{};return{...raw,completed:Array.isArray(raw.completed)?raw.completed.filter(x=>typeof x==="string"):[],bookmarks:Array.isArray(raw.bookmarks)?raw.bookmarks.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[],sentenceBookmarks:Array.isArray(raw.sentenceBookmarks)?raw.sentenceBookmarks.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[],attempts:Object.fromEntries(Object.entries(attempts).map(([key,value])=>[key,Array.isArray(value)?value.filter(x=>x&&typeof x==="object"&&!Array.isArray(x)):[]]))};};
   function saveState(next){if(window.PROGRESS_APP?.saveLesetexteState)window.PROGRESS_APP.saveLesetexteState(next);else localStorage.setItem((window.SITE_CONFIG?.ID||"site")+"_LESETEXTE",JSON.stringify(next));}
   async function getLearningJson(path,force=false){
@@ -432,18 +432,45 @@
   
   
   
-  function printHtml(html){
+  // Print choices as [name, label, default, allowed values or [min, max]]; remembered per browser.
+  const PRINT_KEY="lesetextePrint",PRINT_FIELDS=[
+    ["orientation","اتجاه الصفحة","landscape",{portrait:"بالطول",landscape:"بالعرض"}],
+    ["columns","عدد الأعمدة","2",{1:"1",2:"2",3:"3"}],
+    ["text","خط النص العادي (pt)",11,[7,20]],
+    ["sub","خط العناوين الفرعية (pt)",13,[8,26]],
+    ["main","خط العنوان الرئيسي (pt)",18,[10,36]]];
+  function printSettings(raw){
+    return Object.fromEntries(PRINT_FIELDS.map(([name,,fallback,allowed])=>{const v=raw?.[name];
+      if(Array.isArray(allowed))return [name,Number(v)?Math.min(allowed[1],Math.max(allowed[0],Number(v))):fallback];
+      return [name,Object.hasOwn(allowed,v)?String(v):fallback];}));
+  }
+  function askPrint(print){
+    let saved;try{saved=JSON.parse(localStorage.getItem(PRINT_KEY));}catch{}
+    const now=printSettings(saved),dialog=document.createElement("dialog"),box="w-28 p-2 rounded-lg border bg-white dark:bg-slate-900";
+    dialog.className="rounded-2xl p-5 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100";dialog.dir="rtl";dialog.setAttribute("aria-label","إعدادات الطباعة");
+    dialog.innerHTML='<form method="dialog" class="space-y-3"><h2 class="font-extrabold">إعدادات الطباعة</h2>'+PRINT_FIELDS.map(([name,label,,allowed])=>'<label class="flex items-center justify-between gap-4"><span>'+label+'</span>'+(Array.isArray(allowed)?'<input type="number" name="'+name+'" min="'+allowed[0]+'" max="'+allowed[1]+'" value="'+now[name]+'" class="'+box+'">':'<select name="'+name+'" class="'+box+'">'+Object.entries(allowed).map(([v,text])=>'<option value="'+v+'"'+(v===now[name]?" selected":"")+'>'+text+'</option>').join("")+'</select>')+'</label>').join("")+'<div class="flex gap-2 justify-end pt-2"><button value="cancel" formnovalidate class="px-4 py-2 rounded-lg border">إلغاء</button><button value="print" class="px-4 py-2 rounded-lg bg-brand-700 text-white font-bold">طباعة</button></div></form>';
+    dialog.addEventListener("close",()=>{
+      const chosen=printSettings(Object.fromEntries(new FormData(dialog.querySelector("form")))),ok=dialog.returnValue==="print";
+      dialog.remove();if(!ok)return;
+      try{localStorage.setItem(PRINT_KEY,JSON.stringify(chosen));}catch{}
+      print(chosen);
+    });
+    document.body.appendChild(dialog);dialog.showModal();
+  }
+  // Blocks may break across columns and pages so the text flows without gaps.
+  function printCss(o){return '@page{size:A4 '+o.orientation+';margin:9mm}body.lesetexte-printing>*:not(.lese-print){display:none!important}.lese-print{display:none;box-sizing:border-box;width:100%;font-family:Inter,Arial,sans-serif;color:#111;font-size:'+o.text+'pt}.lese-print *{font-size:inherit!important;line-height:1.45!important;break-inside:auto!important;page-break-inside:auto!important}.lese-print h1,.lese-print .lese-print-block>h2{font-size:'+o.main+'pt!important}.lese-print h2,.lese-print h3,.lese-print h4{font-size:'+o.sub+'pt!important;break-after:avoid;page-break-after:avoid}.lese-print .ar-text{font-size:.9em!important}.lese-print .lese-print-block{margin:0 0 7px}.lese-print article,.lese-print .lese-block{border:1px solid #ddd;border-radius:7px;padding:8px;margin:0 0 7px}.lese-print p{orphans:2;widows:2}.lese-print .reveal-on-scroll{transform:none!important;opacity:1!important;will-change:auto!important;transition:none!important;animation:none!important}.lese-print table{width:100%;border-collapse:collapse}.lese-print thead{display:table-header-group}.lese-print tr{break-inside:avoid!important;page-break-inside:avoid!important}.lese-print td,.lese-print th{border:1px solid #ddd;padding:3px}.lese-print [data-lese-trans]{display:block!important}@media print{body.lesetexte-printing>.lese-print{display:block;column-count:'+o.columns+';column-gap:7mm}.lese-print,.lese-print *{color:#111!important;background-color:transparent!important;box-shadow:none!important}.lese-print .ar-text{color:#555!important}body.lesetexte-printing{font-family:Inter,Arial,sans-serif;color:#111}}';}
+  function printHtml(html,options){
     const root=document.createElement("main");root.className="lese-print";root.innerHTML=html;root.querySelectorAll("button").forEach(b=>b.remove());
     const style=document.createElement("style");
-    style.textContent='@page{size:A4 landscape;margin:9mm}body.lesetexte-printing>*:not(.lese-print){display:none!important}.lese-print{display:none;box-sizing:border-box;width:100%;font-family:Inter,Arial,sans-serif;color:#111}.lese-print .lese-print-block{break-inside:auto;page-break-inside:auto;margin:0 0 7px;border:1px solid #ddd;border-radius:7px;padding:8px}.lese-print article{break-inside:avoid;page-break-inside:avoid}.lese-print .lese-vocab-block{break-inside:auto!important;page-break-inside:auto!important}.lese-print p{orphans:3;widows:3}.lese-print .de-text{font-size:13pt}.lese-print .ar-text{font-size:9pt;color:#555!important}.lese-print .lese-print-block>h2{column-span:all;margin-bottom:4mm}.lese-print .reveal-on-scroll{transform:none!important;opacity:1!important;will-change:auto!important;transition:none!important;animation:none!important}.lese-print .lese-main-text{column-span:all;margin-bottom:4mm}.lese-print .lese-main-text>.flex.gap-2.items-start{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7mm;align-items:start}.lese-print .lese-main-text>.flex.gap-2.items-start>div:first-child{display:contents}.lese-print .lese-main-text .de-text{grid-column:1}.lese-print .lese-main-text [data-lese-trans]{grid-column:2;margin-top:0;padding:3mm;border:1px solid #ddd;border-radius:5px;background:#fafafa!important}.lese-print .lese-main-text .bg-amber-50{grid-column:1/-1}.lese-print table{width:100%;border-collapse:collapse;font-size:8pt;break-inside:auto;page-break-inside:auto}.lese-print thead{display:table-header-group}.lese-print tr,.lese-print th,.lese-print td{break-inside:avoid;page-break-inside:avoid}.lese-print td,.lese-print th{border:1px solid #ddd;padding:3px}.lese-print [data-lese-trans]{display:block!important}@media print{body.lesetexte-printing>.lese-print{display:block;column-count:3;column-gap:7mm;column-fill:balance}.lese-print,.lese-print *{color:#111!important;background-color:transparent!important;box-shadow:none!important}.lese-print .ar-text{color:#555!important}body.lesetexte-printing{font-family:Inter,Arial,sans-serif;color:#111}}';
+    style.textContent=printCss(options);
     document.head.appendChild(style);document.body.appendChild(root);document.body.classList.add("lesetexte-printing");
     const cleanup=()=>{document.body.classList.remove("lesetexte-printing");root.remove();style.remove();window.removeEventListener("afterprint",cleanup);clearTimeout(cleanupTimer);};
     window.addEventListener("afterprint",cleanup);const cleanupTimer=setTimeout(cleanup,60000);window.print();
   }
-  function printCurrent(){if(!currentText)return;const root=$("contentViewport").cloneNode(true);root.querySelectorAll("button").forEach(b=>b.remove());root.querySelectorAll("[data-lese-trans]").forEach(e=>e.classList.remove("hidden"));printHtml(root.innerHTML);}
+  function printCurrent(options){if(!currentText)return;const root=$("contentViewport").cloneNode(true);root.querySelectorAll("button").forEach(b=>b.remove());root.querySelectorAll("[data-lese-trans]").forEach(e=>e.classList.remove("hidden"));printHtml(root.innerHTML,options);}
   // Called by the sidebar "Als PDF speichern" button; false lets the site print the index pages.
-  function printView(){const [topic,text]=(window.SPEKTRUM_LESSON||"").split("/");if(text){printCurrent();return true;}if(topic&&topic!=="all"){printTopic(topic);return true;}return false;}
-  async function printTopic(id){const meta=(await getIndex()).topics.find(t=>t.id===id);if(!meta)return;const d=await getTopic(meta);const html=d.texts.map(t=>'<section class="lese-print-block"><h2 class="de-text text-xl font-extrabold mb-3">'+esc(t.titleDe||t.id)+'</h2>'+((t.blocks||[]).map((b,i,allBlocks)=>renderBlock(b,i,allBlocks)).join(""))+'</section>').join("");printHtml(html);}
+  function printView(){const [topic,text]=(window.SPEKTRUM_LESSON||"").split("/");if(text){askPrint(printCurrent);return true;}if(topic&&topic!=="all"){askPrint(options=>printTopic(topic,options));return true;}return false;}
+  async function printTopic(id,options){const meta=(await getIndex()).topics.find(t=>t.id===id);if(!meta)return;const d=await getTopic(meta);const html=d.texts.map(t=>'<section class="lese-print-block"><h2 class="de-text text-xl font-extrabold mb-3">'+esc(t.titleDe||t.id)+'</h2>'+((t.blocks||[]).map((b,i,allBlocks)=>renderBlock(b,i,allBlocks)).join(""))+'</section>').join("");printHtml(html,options);}
   async function renderProgressSummary(){
     const host=$("lesetexte-progress-card"),resultsHost=$("lesetexte-results-card");
     if(!host||!resultsHost)return;

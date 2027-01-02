@@ -4832,6 +4832,7 @@ function normalizeMixedDirectionSubtree(root) {
 
       async function printCurrentViewAsPDF() {
         window.SPEKTRUM_TRACK_ANALYTICS?.("print_requested", { examId: null });
+        if (currentViewMode === "lesetexte" && window.LESETEXTE?.printView?.()) return;
         if (currentViewMode === "shortcuts" && !shortcutsPrintSelection) {
           openShortcutsPrintSelection();
           return;

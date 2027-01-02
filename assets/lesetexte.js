@@ -313,7 +313,7 @@
   async function openText(topicId,textId,draw=true){const meta=(await getIndex()).topics.find(t=>t.id===topicId);const d=await getTopic(meta);currentText=d.texts.find(t=>t.id===textId);if(!currentText){await renderBookIndex();return;}if(draw)renderText();}
   function renderText(){at(topicData.topicId+"/"+currentText.id);const s=state(),key=topicData.topicId+":"+currentText.id,done=s.completed.includes(key),blocks=(currentText.blocks||[]).map(renderBlock).join("");shell(heading(currentText.titleDe||currentText.id,'',bookmarkButton(s.bookmarks.some(x=>x.key===key),'LESETEXTE.saveText(this)',"حفظ النص"))+''+(currentText.introAr?'<p class="ar-text p-4 rounded-xl bg-slate-50 dark:bg-slate-900">'+esc(currentText.introAr)+'</p>':"")+'<div class="space-y-3">'+blocks+'</div><div class="no-print p-4 rounded-xl border flex flex-wrap items-center justify-center gap-3" dir="ltr"><button type="button" onclick="LESETEXTE.startQuiz()" class="px-4 py-2 rounded-lg bg-brand-700 text-white font-bold">'+(s.attempts[key]?.length?"Test wiederholen":"Test starten")+'</button><button onclick="LESETEXTE.complete()" class="px-4 py-2 rounded-lg '+(done?"bg-emerald-700 text-white":"bg-slate-100 dark:bg-slate-700")+'">'+(done?"Erledigt ✓":"Als erledigt markieren")+'</button></div>');}
   function toggleOne(id){document.querySelectorAll('[data-lese-trans="'+CSS.escape(id)+'"]').forEach(el=>el.classList.toggle("hidden"));}
-  function updateGlobalTranslationButton(){const btn=$("lesetexteSidebarTranslations");if(!btn)return;const label=showAll?"Übersetzung ausblenden":"Übersetzung anzeigen";btn.title=label;btn.setAttribute("aria-label",label);const text=btn.querySelector(".lesetexte-translation-label");if(text)text.textContent=label;}function setSidebarControl(active){const btn=$("lesetexteSidebarTranslations");if(!btn)return;btn.classList.toggle("hidden",!active);updateGlobalTranslationButton();}function toggleAll(){showAll=!showAll;document.querySelectorAll("[data-lese-trans]").forEach(el=>el.classList.toggle("hidden",!showAll));updateGlobalTranslationButton();if(currentText)renderText();}
+  function updateGlobalTranslationButton(){const btn=$("lesetexteSidebarTranslations");if(!btn)return;const label=showAll?"Übersetzung ausblenden":"Übersetzung anzeigen";btn.title=label;btn.setAttribute("aria-label",label);const text=btn.querySelector(".lesetexte-translation-label");if(text)text.textContent=label;}function setSidebarControl(active){const btn=$("lesetexteSidebarTranslations");if(!btn)return;btn.classList.toggle("hidden",!active);updateGlobalTranslationButton();}function toggleAll(){showAll=!showAll;document.querySelectorAll("[data-lese-trans]").forEach(el=>el.classList.toggle("hidden",!showAll));updateGlobalTranslationButton();}
   function complete(){const s=state(),k=topicData.topicId+":"+currentText.id,i=s.completed.indexOf(k);if(i<0)s.completed.push(k);else s.completed.splice(i,1);s.completedUpdatedAt=Date.now();saveState(s);renderText();}
   // Adds the item or removes it, then repaints the button that was tapped.
   function toggleSaved(list,same,item,button){
@@ -327,7 +327,7 @@
   function saveSentence(id,button){const b=currentText.blocks.find((x,i)=>(x.id||"block-"+i)===id);if(!b)return;toggleSaved("sentenceBookmarks",x=>x.blockId===id&&x.textId===currentText.id&&x.topicId===topicData.topicId,{topicId:topicData.topicId,textId:currentText.id,blockId:id,sentence:b.de||b.textDe||b.sentenceDe||""},button);}
   function startQuiz(){
     const questions=currentText?.quiz||[];
-    if(questions.length!==10){window.showToast?.("الاختبار يجب أن يحتوي على 10 أسئلة بالضبط.");return;}
+    if(questions.length!==10){window.showToast?.("Der Test braucht genau 10 Fragen.");return;}
     at(topicData.topicId+"/"+currentText.id+"/quiz");
     quizSession={questions,index:0,answers:Array(questions.length).fill(null),submitted:false,correct:0};
     renderQuizPage();
@@ -344,15 +344,15 @@
         return '<button type="button" class="lese-quiz-option '+(selected?'is-selected':'')+'" data-lese-option="'+oi+'" aria-pressed="'+selected+'" onclick="LESETEXTE.chooseAnswer('+qi+','+oi+')"><span class="w-6 h-6 rounded-full border flex items-center justify-center text-xs font-extrabold shrink-0">'+String.fromCharCode(65+oi)+'</span><span class="min-w-0"><span class="de-text block" dir="ltr">'+esc(optionLabel(option))+'</span>'+(optionArabic(option)?'<span class="ar-text block text-sm mt-1">'+esc(optionArabic(option))+'</span>':'')+'</span></button>';
       }).join("");
       const feedback=quizSession.submitted?renderQuestionFeedback(q,qi):"";
-      return '<article class="lese-quiz-question space-y-3" id="lese-quiz-question-'+qi+'" data-quiz-question="'+qi+'"><div class="flex items-start justify-between gap-3"><span class="lese-block-tag">السؤال '+(qi+1)+' من '+questions.length+'</span></div><h2 class="font-extrabold text-base sm:text-lg de-text" dir="ltr">'+esc(q.questionDe||q.question||"")+'</h2>'+(q.questionAr?'<p class="ar-text text-sm">'+esc(q.questionAr)+'</p>':'')+'<div class="grid gap-2">'+options+'</div>'+feedback+'</article>';
+      return '<article class="lese-quiz-question space-y-3" id="lese-quiz-question-'+qi+'" data-quiz-question="'+qi+'"><h2 class="font-extrabold text-base sm:text-lg de-text" dir="ltr">'+(qi+1)+'. '+esc(q.questionDe||q.question||"")+'</h2>'+(q.questionAr?'<p class="ar-text text-sm">'+esc(q.questionAr)+'</p>':'')+'<div class="grid gap-2">'+options+'</div>'+feedback+'</article>';
     }).join("");
     const answered=quizSession.answers.filter(x=>x!==null).length;
-    const top=heading("اختبار: "+(currentText.titleDe||""),'LESETEXTE.renderText()').replace('<h1 ','<h1 dir="rtl" ');
-    const progress='<div class="rounded-xl border p-3 flex flex-wrap items-center justify-between gap-2"><span class="text-sm font-bold">إجاباتك</span><span id="lese-quiz-progress" class="text-xs text-slate-500">'+answered+' / '+questions.length+' أسئلة مجابة</span></div>';
+    const top=heading("Test: "+(currentText.titleDe||"")).replace('<h1 ','<h1 dir="ltr" ');
+    const progress='<div class="rounded-xl border p-3 flex flex-wrap items-center justify-between gap-2" dir="ltr"><span class="text-sm font-bold">Deine Antworten</span><span id="lese-quiz-progress" class="text-xs text-slate-500">'+answered+' / '+questions.length+' beantwortet</span></div>';
     const action=quizSession.submitted
       ? '<button type="button" onclick="LESETEXTE.startQuiz()" class="px-4 py-3 rounded-xl bg-brand-700 text-white font-bold">Test wiederholen</button>'
-      : '<div class="space-y-2"><p id="lese-quiz-warning" class="text-sm text-amber-700 dark:text-amber-300" aria-live="polite"></p><button type="button" onclick="LESETEXTE.submitQuiz()" class="px-5 py-3 rounded-xl bg-brand-700 text-white font-extrabold">إنهاء الاختبار وتصحيح الإجابات</button></div>';
-    const summary=quizSession.submitted?'<section class="rounded-2xl border p-5 text-center bg-white dark:bg-slate-800"><div class="text-4xl font-extrabold">'+Math.round(quizSession.correct/questions.length*100)+'%</div><p class="font-bold mt-1">'+quizSession.correct+' من '+questions.length+' إجابات صحيحة</p></section>':"";
+      : '<div class="space-y-2"><p id="lese-quiz-warning" class="text-sm text-amber-700 dark:text-amber-300" aria-live="polite"></p><button type="button" onclick="LESETEXTE.submitQuiz()" class="px-5 py-3 rounded-xl bg-brand-700 text-white font-extrabold">Test abgeben</button></div>';
+    const summary=quizSession.submitted?'<section class="rounded-2xl border p-5 text-center bg-white dark:bg-slate-800"><div class="text-4xl font-extrabold">'+Math.round(quizSession.correct/questions.length*100)+'%</div><p class="font-bold mt-1" dir="ltr">'+quizSession.correct+' von '+questions.length+' richtig</p></section>':"";
     shell(top+progress+summary+'<div class="grid gap-3">'+cards+'</div><div class="flex justify-end">'+action+'</div>');
   }
   function chooseAnswer(questionIndex,optionIndex){
@@ -367,20 +367,20 @@
       button.setAttribute("aria-pressed",String(selected));
     });
     const progress=$("lese-quiz-progress");
-    if(progress)progress.textContent=quizSession.answers.filter(x=>x!==null).length+" / "+quizSession.questions.length+" أسئلة مجابة";
+    if(progress)progress.textContent=quizSession.answers.filter(x=>x!==null).length+" / "+quizSession.questions.length+" beantwortet";
     const warning=$("lese-quiz-warning");if(warning)warning.textContent="";
   }
   function renderQuestionFeedback(question,index){
     const chosen=quizSession.answers[index],correct=correctIndex(question),ok=chosen===correct;
     const chosenOption=question.options?.[chosen],correctOption=question.options?.[correct];
     const explanation=question.explanationAr||question.explanationDe||question.explain||question.explanation||"";
-    return '<div class="mt-3 p-3 rounded-xl '+(ok?'lese-quiz-result-correct':'lese-quiz-result-wrong')+'"><b>'+(ok?'إجابة صحيحة ✓':'إجابة غير صحيحة')+'</b><p class="text-sm mt-2"><strong>إجابتك:</strong> <span class="de-text" dir="ltr">'+esc(optionLabel(chosenOption))+'</span></p><p class="text-sm mt-1"><strong>الإجابة الصحيحة:</strong> <span class="de-text" dir="ltr">'+esc(optionLabel(correctOption))+'</span>'+(optionArabic(correctOption)?'<span class="ar-text block">'+esc(optionArabic(correctOption))+'</span>':'')+'</p>'+(explanation?'<p class="text-sm mt-2">'+esc(explanation)+'</p>':'')+'</div>';
+    return '<div class="mt-3 p-3 rounded-xl '+(ok?'lese-quiz-result-correct':'lese-quiz-result-wrong')+'"><b>'+(ok?'Richtig ✓':'Falsch')+'</b><p class="text-sm mt-2"><strong>Deine Antwort:</strong> <span class="de-text" dir="ltr">'+esc(optionLabel(chosenOption))+'</span></p><p class="text-sm mt-1"><strong>Richtige Antwort:</strong> <span class="de-text" dir="ltr">'+esc(optionLabel(correctOption))+'</span>'+(optionArabic(correctOption)?'<span class="ar-text block">'+esc(optionArabic(correctOption))+'</span>':'')+'</p>'+(explanation?'<p class="text-sm mt-2">'+esc(explanation)+'</p>':'')+'</div>';
   }
   function submitQuiz(){
     if(!quizSession||quizSession.submitted)return;
     const unanswered=quizSession.answers.findIndex(answer=>answer===null);
     if(unanswered!==-1){
-      const warning=$("lese-quiz-warning");if(warning)warning.textContent="لسه فيه "+quizSession.answers.filter(x=>x===null).length+" أسئلة من غير إجابة.";
+      const warning=$("lese-quiz-warning");if(warning)warning.textContent="Noch ohne Antwort: "+quizSession.answers.filter(x=>x===null).length;
       $("lese-quiz-question-"+unanswered)?.scrollIntoView({behavior:"smooth",block:"center"});
       return;
     }

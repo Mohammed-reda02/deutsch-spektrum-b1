@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-10",
+  "titleDe": "Volksfeste",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "das-riesenrad-am-dorfrand",
+      "titleDe": "Das Riesenrad am Dorfrand",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit 1898 findet in dem kleinen Dorf Kirchbrunn jedes Jahr im August ein Volksfest statt, das heute weit über die Region hinaus bekannt ist. Damals trafen sich die Bauern nach der Ernte auf dem Marktplatz und feierten drei Tage lang mit Musik und Tanz. Seitdem die Gemeinde vor dreißig Jahren eine neue Straße gebaut hat, kommen auch Besucher aus Stuttgart und Ulm zu dem Fest. Die Hauptattraktion ist ein altes Riesenrad, das seit vielen Jahren derselben Familie gehört. Wer eine Tracht tragen möchte, kann sich am Eingang ein Dirndl oder eine Lederhose ausleihen, und für Kinder gibt es seit diesem Jahr ein eigenes Zelt mit Spielen. Die Organisatoren sind stolz auf ihr Fest, denn seit über hundert Jahren haben die Menschen hier einen Ort, an dem sie sich jedes Jahr wiedersehen.",
+          "ar": "منذ عام 1898 يُقام في قرية كيرشبرون الصغيرة كل عام في أغسطس مهرجان شعبي أصبح اليوم معروفًا خارج المنطقة بكثير. في ذلك الوقت كان المزارعون يلتقون بعد الحصاد في ساحة السوق ويحتفلون ثلاثة أيام بالموسيقى والرقص. ومنذ أن بنت البلدية طريقًا جديدًا قبل ثلاثين سنة، يأتي إلى المهرجان زوار من شتوتغارت وأولم أيضًا. الجاذبية الرئيسية هي عجلة دوارة قديمة تعود منذ سنوات كثيرة إلى العائلة نفسها. ومن يريد أن يرتدي زيًا تقليديًا يمكنه أن يستعير عند المدخل تنورة ديرندل أو بنطالًا جلديًا، وللأطفال توجد منذ هذه السنة خيمة خاصة فيها ألعاب. والمنظمون فخورون بمهرجانهم، لأن الناس هنا لديهم منذ أكثر من مئة عام مكان يلتقون فيه كل سنة من جديد."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit 1898 findet in dem kleinen Dorf Kirchbrunn jedes Jahr im August ein Volksfest statt, das heute weit über die Region hinaus bekannt ist.",
+          "translationAr": "منذ عام 1898 يُقام في قرية كيرشبرون الصغيرة كل عام في أغسطس مهرجان شعبي أصبح اليوم معروفًا خارج المنطقة بكثير.",
+          "keyItems": [
+            "من سنة 1898 في قرية صغيرة اسمها كيرشبرون بيعملوا كل أغسطس مهرجان شعبي، والنهارده الناس بره المنطقة كلها عارفاه.",
+            "Seit 1898 في الأول، والفعل findet ... statt في المكان التاني لأن الفعل منفصل.",
+            "stattfinden فعل بادئته بتنفصل: findet قدام وstatt في الآخر.",
+            "das ... bekannt ist جملة وصفية للمهرجان، والفعل بيروح آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit 1950 findet in dem kleinen Ort am See jedes Jahr im Juli ein Musikfest statt, das heute weit über die Region hinaus bekannt ist.",
+              "ar": "من سنة 1950 في البلد الصغير اللي على البحيرة بيعملوا كل يوليو مهرجان موسيقى، والنهارده معروف بره المنطقة.",
+              "focus": ""
+            },
+            {
+              "de": "Seit 2005 findet in der Altstadt jedes Jahr im Dezember ein Markt statt, der bei Touristen sehr beliebt ist.",
+              "ar": "من سنة 2005 في البلد القديمة بيعملوا كل ديسمبر سوق، وهو محبوب جدًا عند السياح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Damals trafen sich die Bauern nach der Ernte auf dem Marktplatz und feierten drei Tage lang mit Musik und Tanz.",
+          "translationAr": "في ذلك الوقت كان المزارعون يلتقون بعد الحصاد في ساحة السوق ويحتفلون ثلاثة أيام بالموسيقى والرقص.",
+          "keyItems": [
+            "زمان، المزارعين كانوا بيتجمعوا بعد الحصاد في الميدان ويحتفلوا 3 أيام بالمزيكا والرقص.",
+            "Damals كلمة بتفتح حكاية قديمة، وبعدها الماضي على طول.",
+            "sich treffen فعل بيرجع لصاحبه: trafen sich = تجمعوا هم نفسهم.",
+            "drei Tage lang معناها «لمدة 3 أيام»، وlang بتيجي بعد المدة."
+          ],
+          "newExamples": [
+            {
+              "de": "Damals trafen sich die Familien nach der Arbeit im Hof und feierten bis spät in die Nacht.",
+              "ar": "زمان العيلات كانت بتتجمع بعد الشغل في الحوش وتحتفل لحد متأخر بالليل.",
+              "focus": ""
+            },
+            {
+              "de": "Damals trafen sich die Nachbarn nach dem Regen auf der Straße und sprachen stundenlang miteinander.",
+              "ar": "زمان الجيران كانوا بيتجمعوا بعد المطر في الشارع ويتكلموا ساعات مع بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Seitdem die Gemeinde vor dreißig Jahren eine neue Straße gebaut hat, kommen auch Besucher aus Stuttgart und Ulm zu dem Fest.",
+          "translationAr": "ومنذ أن بنت البلدية طريقًا جديدًا قبل ثلاثين سنة، يأتي إلى المهرجان زوار من شتوتغارت وأولم أيضًا.",
+          "keyItems": [
+            "من ساعة ما البلدية بنت طريق جديد من 30 سنة، بقى يجي ناس من شتوتغارت وأولم كمان.",
+            "Seitdem بتبدأ جملة ثانوية، والفعل gebaut hat راح آخرها.",
+            "vor dreißig Jahren بتحدد إمتى حصل البناء، وvor هنا معناها «قبل».",
+            "بعد الفاصلة الجملة الرئيسية بتبدأ بالفعل kommen، مش بالفاعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Seitdem die Stadt einen neuen Bahnhof gebaut hat, kommen auch Gäste aus anderen Ländern in das kleine Hotel.",
+              "ar": "من ساعة ما المدينة بنت محطة جديدة، بقى يجي ضيوف من بلاد تانية للفندق الصغير.",
+              "focus": ""
+            },
+            {
+              "de": "Seitdem der Verein die alten Räume renoviert hat, kommen auch Familien aus den Nachbardörfern zu den Kursen.",
+              "ar": "من ساعة ما الجمعية جددت الأوض القديمة، بقت عيلات من القرى المجاورة بتيجي للكورسات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Hauptattraktion ist ein altes Riesenrad, das seit vielen Jahren derselben Familie gehört.",
+          "translationAr": "الجاذبية الرئيسية هي عجلة دوارة قديمة تعود منذ سنوات كثيرة إلى العائلة نفسها.",
+          "keyItems": [
+            "أهم حاجة في المهرجان عجلة كبيرة قديمة، وهي ملك نفس العيلة من سنين طويلة.",
+            "Hauptattraktion كلمة مركبة: Haupt (رئيسي) + Attraktion (جاذبية).",
+            "das ... gehört جملة وصفية، والفعل gehört في الآخر.",
+            "seit vielen Jahren معناها «من سنين كتيرة» وبتتطلب الداتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Hauptattraktion ist ein kleines Karussell, das seit dreißig Jahren derselben Familie gehört.",
+              "ar": "أهم حاجة في المهرجان كاروسيل صغير، وهو ملك نفس العيلة من تلاتين سنة.",
+              "focus": ""
+            },
+            {
+              "de": "Die Hauptattraktion ist ein altes Schiff, das seit hundert Jahren dem Verein gehört.",
+              "ar": "أهم حاجة هي مركب قديم، وهو ملك الجمعية من مية سنة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Wer eine Tracht tragen möchte, kann sich am Eingang ein Dirndl oder eine Lederhose ausleihen, und für Kinder gibt es seit diesem Jahr ein eigenes Zelt mit Spielen.",
+          "translationAr": "ومن يريد أن يرتدي زيًا تقليديًا يمكنه أن يستعير عند المدخل تنورة ديرندل أو بنطالًا جلديًا، وللأطفال توجد منذ هذه السنة خيمة خاصة فيها ألعاب.",
+          "keyItems": [
+            "أي حد عايز يلبس الزي التقليدي يقدر يستلف ديرندل أو بنطال جلد عند الباب، والأطفال بقى لهم خيمة بلعب خاصة بيهم من السنة دي.",
+            "Wer ... في الأول معناها «أي حد اللي…»، وبعدها الفعل على طول.",
+            "möchte ... kann: الفعل المصرّف بييجي في المكان التاني من كل جزء من الجملة.",
+            "sich ausleihen فعل بيرجع لصاحبه: بيستلف لنفسه حاجة ويرجّعها."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer ein Fahrrad braucht, kann sich am Bahnhof ein Rad ausleihen, und für Kinder gibt es einen kleinen Park.",
+              "ar": "أي حد محتاج عجلة يقدر يستلف واحدة من المحطة، وفي بارك صغير للأطفال.",
+              "focus": ""
+            },
+            {
+              "de": "Wer eine Decke möchte, kann sich am Eingang eine ausleihen, und für die Kinder gibt es warme Getränke.",
+              "ar": "أي حد عايز بطانية يقدر يستلف واحدة عند المدخل، وفي مشروبات سخنة للأطفال.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Die Organisatoren sind stolz auf ihr Fest, denn seit über hundert Jahren haben die Menschen hier einen Ort, an dem sie sich jedes Jahr wiedersehen.",
+          "translationAr": "والمنظمون فخورون بمهرجانهم، لأن الناس هنا لديهم منذ أكثر من مئة عام مكان يلتقون فيه كل سنة من جديد.",
+          "keyItems": [
+            "المنظمين فخورين بمهرجانهم، لأن الناس هنا عندهم مكان بيتقابلوا فيه كل سنة من أكتر من 100 سنة.",
+            "stolz auf بتاخد حرف جر ثابت: فخور بـ.",
+            "denn بتيجي بعد الفاصلة وترجع سبب، لكن الفعل بيفضل في مكانه الطبيعي.",
+            "an dem = مكان اللقاء، وan dem هنا بمعنى «فيه»."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Eltern sind stolz auf ihre Kinder, denn seit vielen Jahren helfen sie im Verein mit.",
+              "ar": "الأهل فخورين بولادهم، لأنهم من سنين بيساعدوا في الجمعية.",
+              "focus": ""
+            },
+            {
+              "de": "Der Trainer ist stolz auf die Mannschaft, denn seit dem Winter hat sie kein Spiel verloren.",
+              "ar": "المدرب فخور بالفريق، لأنهم من الشتا ما خسروا ولا ماتش.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### stattfinden — يُقام\n- **Synonyme:** ablaufen, abgehalten werden\n- **Beispiel:** Seit 1898 findet in Kirchbrunn jedes Jahr ein Volksfest statt.\n\n##### das Volksfest — المهرجان الشعبي\n- **Erklärung:** ein großes Fest für alle Leute einer Gegend\n- **Beispiel:** Das Volksfest ist weit über die Region hinaus bekannt.\n\n##### die Ernte — الحصاد\n- **Erklärung:** das Einsammeln der Feldfrüchte im Sommer\n- **Beispiel:** Die Bauern trafen sich nach der Ernte auf dem Marktplatz.\n\n##### die Gemeinde — البلدية\n- **Synonyme:** Kommune, Ort\n- **Beispiel:** Die Gemeinde hat vor dreißig Jahren eine Straße gebaut.\n\n##### die Hauptattraktion — الجاذبية الرئيسية\n- **Erklärung:** das, was die meisten Besucher anzieht\n- **Beispiel:** Die Hauptattraktion ist ein altes Riesenrad.\n\n##### das Riesenrad — العجلة الدوارة\n- **Erklärung:** ein großes Rad mit Kabinen auf einem Fest\n- **Beispiel:** Das Riesenrad gehört seit vielen Jahren derselben Familie.\n\n##### gehören — يملك / يخص\n- **Erklärung:** jemandes Eigentum sein\n- **Beispiel:** Das Riesenrad gehört derselben Familie.\n\n##### die Tracht — الزي التقليدي\n- **Erklärung:** die typische Kleidung einer Region\n- **Beispiel:** Wer eine Tracht tragen möchte, kann sie ausleihen.\n\n##### ausleihen — يستعير\n- **Synonyme:** borgen, mieten\n- **Beispiel:** Am Eingang kann man ein Dirndl ausleihen.\n\n##### der Eingang — المدخل\n- **Synonyme:** Zugang, Tür\n- **Beispiel:** Am Eingang bekommt man ein Dirndl oder eine Lederhose.\n\n##### stolz — فخور\n- **Synonyme:** erfreut, zufrieden\n- **Beispiel:** Die Organisatoren sind stolz auf ihr Fest.\n\n##### derselbe — نفسه\n- **Erklärung:** genau der gleiche, nicht ein anderer\n- **Beispiel:** Das Riesenrad gehört derselben Familie.\n\n##### sich wiedersehen — يلتقي من جديد\n- **Synonyme:** sich erneut treffen\n- **Beispiel:** Die Menschen haben einen Ort, an dem sie sich jedes Jahr wiedersehen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Fest findet statt | مهرجان يُقام |\n| auf ein Fest stolz sein | يكون فخورًا بمهرجان |\n| die Hauptattraktion sein | يكون الجاذبية الرئيسية |\n| eine Tracht tragen | يلبس زيًا تقليديًا |\n| sich mit Freunden amüsieren | يمرح مع الأصدقاء |\n| für Kinder geeignet sein | مناسب للأطفال |\n| eine Fahrt mit dem Riesenrad machen | يركب العجلة الدوارة |\n| Schiffe besichtigen | يتفرج على المراكب |\n| eine neue Straße bauen | يبني طريقًا جديدًا |\n| weit über die Region hinaus bekannt sein | معروف خارج المنطقة بكثير |\n| seit vielen Jahren derselben Familie gehören | يخص نفس العائلة من سنين |\n| jedes Jahr im August stattfinden | يُقام كل عام في أغسطس |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | das kleine Dorf |\n| alt | قديم | ein altes Riesenrad |\n| neu | جديد | eine neue Straße |\n| bekannt | معروف | weit bekannt |\n| stolz | فخور | stolz auf das Fest |\n| eigen | خاص | ein eigenes Zelt |\n| traditionell | تقليدي | eine traditionelle Tracht |\n| bunt | ملوّن | ein buntes Fest |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- das kleine Dorf (محايد، Nominativ ← -e)\n- die neue Straße (مؤنث، Nominativ ← -e)\n- in dem kleinen Dorf (محايد، Dativ ← -en)\n- auf dem alten Marktplatz (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة النكرة مش قادرة تحملها.\n- ein altes Riesenrad (محايد، Nominativ ← -es)\n- eine neue Straße (مؤنث، Nominativ ← -e)\n- ein eigenes Zelt (محايد، Akkusativ ← -es)\n- für einen kleinen Ort (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد النهاية القوية، وده شائع مع الجمع.\n- alte Traditionen (جمع، Nominativ ← -e)\n- viele bekannte Feste (جمع، Akkusativ ← -e)\n- mit frischen Brötchen (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** بنقارن بـ*als*، وبنستخدم *viel* للتأكيد.\n- bekannt ← bekannter ← am bekanntesten\n- Das Fest ist heute viel bekannter als früher. (المهرجان النهارده معروف أكتر بكتير من الأول)\n- Im August ist es hier voller als im Mai. (في أغسطس المكان بيبقى مليان أكتر من مايو)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. seit + Dativ\n*seit* معناها «من / منذ»، وبتيجي مع الداتيف. ولو الحكاية لسه مكمّلة بنستخدم المضارع، مش الماضي.\n- Seit 1898 findet das Fest jedes Jahr statt. — من سنة 1898 المهرجان بيُقام كل سنة.\n- Seit vielen Jahren gehört das Riesenrad derselben Familie. — من سنين كتيرة العجلة ملك نفس العيلة.\n- Seit einem Monat wohne ich in Kirchbrunn. — من شهر ساكن في كيرشبرون.\n**Hinweis:** الألماني بيقول *Seit drei Jahren lerne ich Deutsch* (مضارع)، مش الماضي، لأن الحكاية لسه شغالة.\n\n##### B. Nebensatz mit seitdem\n*seitdem* معناها «من ساعة ما»، وبتبدأ جملة ثانوية والفعل بيروح آخرها. الزمن فيها ماضي، والجملة الرئيسية مضارع.\n- Seitdem die Gemeinde eine Straße gebaut hat, kommen mehr Besucher. — من ساعة ما البلدية بنت طريق، بقى يجي زوار أكتر.\n- Seitdem das Fest bekannter ist, sind die Hotels im August voll. — من ساعة ما المهرجان بقى معروف أكتر، الفنادق بتبقى مليانة في أغسطس.\n- Seitdem ich hier wohne, gehe ich jedes Jahr hin. — من ساعة ما سكنت هنا، بروح كل سنة.\n**Hinweis:** *seitdem* كلمة واحدة. لو جت *seit dem Jahr 1990* دي حرف جر + أداة تعريف، مش رابط جملة.\n\n##### C. Temporale Präpositionen\n- *vor* + Dativ: قبل (من الزمن الحالي): *vor dreißig Jahren*\n- *nach* + Dativ: بعد: *nach der Ernte*\n- *während* + Genitiv: أثناء: *während des Festes*\n- *bis* + Akkusativ: لحد: *bis Sonntag*\n- *ab* + Dativ: من (بداية): *ab Montag*\n- *im* + Dativ: في الشهر: *im August*\n**Hinweis:** *vor* لوحدها بمعنى «قبل»، لكن *vor dem Eingang* معناها «قدام المدخل» مكانيًا.\n\n##### D. Wer-Sätze\n*Wer* في أول الجملة معناها «أي شخص اللي…». الجملة بتشتغل كفاعل، والفعل المصرّف بييجي بعد الفاصلة على طول.\n- Wer eine Tracht tragen möchte, kann sich ein Dirndl ausleihen. — أي حد عايز يلبس زي تقليدي يقدر يستلف ديرندل.\n- Wer früh kommt, bekommt einen guten Platz. — اللي بييجي بدري بيلاقي مكان حلو.\n- Wer kein Ticket hat, darf nicht hinein. — اللي معهوش تذكرة مينفعش يدخل.\n**Hinweis:** *Wer* هنا مش سؤال. السؤال بيكون *Wer kommt?*، لكن هنا الجملة خبرية."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| ein wichtiges Fest sein | يكون مهرجانًا مهمًا |\n| jedes Jahr seit 1898 stattfinden | يُقام كل عام منذ 1898 |\n| auf ein Fest stolz sein | يكون فخورًا بمهرجان |\n| die Hauptattraktion sein | يكون الجاذبية الرئيسية |\n| das Besondere an einem Fest sein | الشيء المميز في مهرجان |\n| eine Tracht tragen | يلبس زيًا تقليديًا |\n| sich mit Freunden amüsieren | يمرح مع الأصدقاء |\n| für Kinder und Familien geeignet sein | مناسب للأطفال والعائلات |\n| Tanzgruppen sehen können | يقدر يشوف فرق رقص |\n| eine Fahrt mit dem Riesenrad machen | يركب العجلة الدوارة |\n| Kreuzfahrtschiffe besichtigen | يتفرج على سفن الرحلات |\n| etwas interessant finden | يجد شيئًا مثيرًا للاهتمام |\n| Das Fest findet im August statt | المهرجان بيُقام في أغسطس |\n| Die Besucher kommen aus der ganzen Region | الزوار بيجوا من المنطقة كلها |\n| Der Eintritt ist für Kinder frei | الدخول مجاني للأطفال |\n| Es gibt viele Stände mit Essen | في كشكات كتير فيها أكل |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Dorf will sein altes Riesenrad verkaufen, weil es zu teuer ist.\nB. Ein kleines Volksfest besteht seit über hundert Jahren und hat sich mit der Zeit verändert.\nC. Eine Familie aus Stuttgart sucht Arbeit auf einem Volksfest in Ulm.\nD. Die Gemeinde Kirchbrunn baut eine neue Straße und schließt das Fest.\n\n##### Aufgabe 2: Detailfragen\n- Seit wann gibt es das Volksfest in Kirchbrunn?\n- Warum feierten die Bauern früher auf dem Marktplatz?\n- Was hat sich verändert, seitdem die neue Straße gebaut wurde?\n- Wem gehört das Riesenrad?\n- Was können Besucher am Eingang ausleihen?\n- Was gibt es in diesem Jahr zum ersten Mal für Kinder?\n\n##### Context Clues\n- **Ernte** – من السياق: شغل المزارعين اللي بيحصل قبل الاحتفال.\n- **Tracht** – من السياق: لبس تقليدي بيستلفه الزوار عند المدخل.\n- **Hauptattraktion** – من السياق: الحاجة اللي كل الناس بتيجي عشانها.\n- **wiedersehen** – من السياق: الناس بترجع لنفس المكان كل سنة عشان تتقابل."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Gibt es in deiner Stadt ein Fest, das jedes Jahr stattfindet?\n- Warst du schon einmal auf einem Volksfest in Deutschland?\n- Welche Kleidung trägst du gern bei einem Fest?\n- Was ist für dich die Hauptattraktion eines guten Festes?\n- Feierst du lieber mit der Familie oder mit Freunden?\n- Wie lange sollte ein Fest dauern, damit es schön bleibt?\n- Was würdest du einem Gast aus Deutschland über deine Feste erzählen?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten ein Fest in deiner Heimat. Seit wann gibt es das Fest? Wer kommt? Was isst und trinkt man dort? Was hat sich in den letzten Jahren verändert? Benutze mindestens zwei Sätze mit *seit* und einen Satz mit *seitdem*.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين مهرجانًا في بلدك. من إمتى المهرجان ده موجود؟ مين بييجي؟ الناس بتاكل وتشرب إيه؟ وإيه اللي اتغير في السنين الأخيرة؟ استخدم جملتين على الأقل بـ*seit* وجملة واحدة بـ*seitdem*.\n\n##### Hilfreiche Sätze\n- In meiner Stadt gibt es seit ... ein Fest.\n- Das Fest findet jedes Jahr im ... statt.\n- Seitdem ..., kommen viel mehr Besucher.\n- Die Hauptattraktion ist ...\n- Man kann dort ... essen und trinken.\n- Für Kinder gibt es ...\n- Ich bin stolz darauf, dass ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Dorf“?",
+          "options": [
+            "المدينة",
+            "الطريق",
+            "القرية",
+            "الخيمة"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "القرية"
+        },
+        {
+          "questionDe": "Was bedeutet „ausleihen“?",
+          "options": [
+            "يستعير",
+            "يشتري",
+            "يبيع",
+            "ينسى"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يستعير"
+        },
+        {
+          "questionDe": "Was bedeutet „stolz“?",
+          "options": [
+            "حزين",
+            "غاضب",
+            "خائف",
+            "فخور"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "فخور"
+        },
+        {
+          "questionDe": "„Seit 1898 ___ in Kirchbrunn jedes Jahr ein Volksfest statt.“",
+          "options": [
+            "finde",
+            "findet",
+            "finden",
+            "findest"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "findet"
+        },
+        {
+          "questionDe": "„Die Hauptattraktion ist ein ___ Riesenrad.“",
+          "options": [
+            "alte",
+            "alten",
+            "altes",
+            "alter"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "altes"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Seitdem die Gemeinde hat eine Straße gebaut, kommen mehr Besucher.",
+            "Seitdem die Gemeinde eine Straße gebaut hat, kommen mehr Besucher.",
+            "Seitdem die Gemeinde eine Straße gebaut, kommen mehr Besucher hat.",
+            "Seitdem hat die Gemeinde eine Straße gebaut, kommen mehr Besucher."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seitdem die Gemeinde eine Straße gebaut hat, kommen mehr Besucher."
+        },
+        {
+          "questionDe": "„___ dreißig Jahren gibt es die neue Straße.“",
+          "options": [
+            "Vor",
+            "Seit",
+            "Nach",
+            "Bis"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Vor"
+        },
+        {
+          "questionDe": "„Wer eine Tracht tragen möchte, ___ sich ein Dirndl ausleihen.“",
+          "options": [
+            "können",
+            "kannst",
+            "könnt",
+            "kann"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "kann"
+        },
+        {
+          "questionDe": "„Das Fest ist heute viel ___ als früher.“",
+          "options": [
+            "bekannt",
+            "bekannter",
+            "am bekanntesten",
+            "bekannte"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "bekannter"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Organisatoren sind stolz auf ihr Fest, denn seit hundert Jahren die Menschen hier zusammenkommen.",
+            "Die Organisatoren auf ihr Fest sind stolz, denn seit hundert Jahren kommen die Menschen hier zusammen.",
+            "Die Organisatoren sind stolz auf ihr Fest, denn seit hundert Jahren kommen die Menschen hier zusammen.",
+            "Die Organisatoren sind stolz auf ihr Fest, denn seit hundert Jahren kommen hier die Menschen zusammen nicht."
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Die Organisatoren sind stolz auf ihr Fest, denn seit hundert Jahren kommen die Menschen hier zusammen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-10",
+    "subDe": "Volksfeste",
+    "subAr": ""
+  }
+}

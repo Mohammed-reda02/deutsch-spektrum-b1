@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-12",
+  "titleDe": "Kulturelle Gepflogenheiten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-erste-termin-in-stuttgart",
+      "titleDe": "Der erste Termin in Stuttgart",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Hany im letzten Jahr nach Stuttgart kam, hatte er in seinem neuen Büro gleich einen wichtigen Termin. Er wollte höflich sein und gab dem Chef zuerst die Hand, weil er dachte, dass wichtige Personen zuerst begrüßt werden müssen. Seine Kollegin erklärte ihm später, dass man in Deutschland beim Grüßen lächeln sollte und dass man sich nicht verbeugen muss. Hany fand es schwierig, mit kulturellen Unterschieden sicher umzugehen, und er hatte Angst, etwas Unhöfliches zu sagen. Deshalb begann er, jeden Tag ein paar Minuten mit seinen Kollegen zu sprechen, um die Alltagskultur besser zu verstehen. Heute sagt er, dass er niemandem offen widersprechen würde, bevor er nicht weiß, wie die andere Person reagiert.",
+          "ar": "عندما وصل هاني إلى شتوتغارت في السنة الماضية، كان لديه في مكتبه الجديد موعد مهم على الفور. أراد أن يكون مهذبًا فمدّ يده إلى المدير أولًا، لأنه ظنّ أن الأشخاص المهمين يجب أن يُسلَّم عليهم أولًا. شرحت له زميلته لاحقًا أنه ينبغي للمرء في ألمانيا أن يبتسم عند التحية، وأنه لا يجب أن ينحني. وجد هاني صعوبة في التعامل بثقة مع الاختلافات الثقافية، وكان يخاف أن يقول شيئًا غير مهذب. لذلك بدأ يتحدث كل يوم بضع دقائق مع زملائه لكي يفهم ثقافة الحياة اليومية بشكل أفضل. واليوم يقول إنه لن يعترض على أحد بشكل مباشر قبل أن يعرف كيف ستتفاعل الشخص الآخر."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Hany im letzten Jahr nach Stuttgart kam, hatte er in seinem neuen Büro gleich einen wichtigen Termin.",
+          "translationAr": "عندما وصل هاني إلى شتوتغارت في السنة الماضية، كان لديه في مكتبه الجديد موعد مهم على الفور.",
+          "keyItems": [
+            "لما هاني وصل شتوتغارت السنة اللي فاتت، لقى في مكتبه الجديد على طول موعد مهم.",
+            "Als بتبدأ حكاية حصلت مرة واحدة في الماضي، والفعل kam بيروح آخر الجملة.",
+            "hatte ... einen Termin معناها «كان عنده موعد»، مش «خد موعد».",
+            "gleich هنا معناها «على طول / من أول يوم»، مش «متساوي»."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Sara im letzten Monat nach München kam, hatte sie in ihrer neuen Firma gleich ein wichtiges Gespräch.",
+              "ar": "لما سارة وصلت ميونخ الشهر اللي فات، لقيت في شركتها الجديدة على طول مقابلة مهمة.",
+              "focus": ""
+            },
+            {
+              "de": "Als Omar im Winter nach Hamburg kam, hatte er in seiner neuen Wohnung gleich einen Termin mit dem Vermieter.",
+              "ar": "لما عمر وصل هامبورغ في الشتا، كان عنده في شقته الجديدة على طول موعد مع صاحب الشقة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Er wollte höflich sein und gab dem Chef zuerst die Hand, weil er dachte, dass wichtige Personen zuerst begrüßt werden müssen.",
+          "translationAr": "أراد أن يكون مهذبًا فمدّ يده إلى المدير أولًا، لأنه ظنّ أن الأشخاص المهمين يجب أن يُسلَّم عليهم أولًا.",
+          "keyItems": [
+            "كان عايز يبقى مؤدب، فمدّ إيده للمدير الأول، لأنه فاكر إن الناس المهمة هي اللي بتتسلم عليها الأول.",
+            "wollte ماضي wollen، وبعده sein في الآخر: كان عايز يبقى.",
+            "die Hand geben تعبير ثابت معناه «يسلّم باليد»، وdem Chef داتيف لأنه الشخص اللي بياخد.",
+            "dachte, dass ... müssen: رأي + dass + فعل ناقص في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Er wollte freundlich sein und gab der Kollegin zuerst die Hand, weil er dachte, dass Frauen zuerst begrüßt werden müssen.",
+              "ar": "كان عايز يبقى ودود، فمدّ إيده للزميلة الأول، لأنه فاكر إن الستات بيتسلم عليهم الأول.",
+              "focus": ""
+            },
+            {
+              "de": "Sie wollte ruhig bleiben und gab dem Gast zuerst die Hand, weil sie dachte, dass Gäste zuerst begrüßt werden müssen.",
+              "ar": "كانت عايزة تفضل هادية، فمدّت إيدها للضيف الأول، لأنها فاكرة إن الضيوف بيتسلم عليهم الأول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Seine Kollegin erklärte ihm später, dass man in Deutschland beim Grüßen lächeln sollte und dass man sich nicht verbeugen muss.",
+          "translationAr": "شرحت له زميلته لاحقًا أنه ينبغي للمرء في ألمانيا أن يبتسم عند التحية، وأنه لا يجب أن ينحني.",
+          "keyItems": [
+            "زميلته شرحت له بعد كده إن الواحد في ألمانيا المفروض يبتسم وهو بيسلم، ومش لازم ينحني خالص.",
+            "sollte من sollen في صيغة Konjunktiv II: المفروض / يُستحسن.",
+            "beim Grüßen = bei dem Grüßen: وقت التحية، والفعل بقى اسم.",
+            "sich verbeugen فعل بيرجع لصاحبه، ومعناه ينحني تحية."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Lehrerin erklärte uns später, dass man beim Sprechen langsam sprechen sollte und dass man nicht alles auf einmal sagen muss.",
+              "ar": "المدرسة شرحت لنا بعد كده إن الواحد المفروض يتكلم بالراحة وهو بيتكلم، ومش لازم يقول كل حاجة مرة واحدة.",
+              "focus": ""
+            },
+            {
+              "de": "Der Trainer erklärte ihm später, dass man beim Training viel Wasser trinken sollte und dass man nicht jeden Tag trainieren muss.",
+              "ar": "المدرب شرحت له بعد كده إن الواحد المفروض يشرب مية كتير في التمرين، ومش لازم يتمرن كل يوم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Hany fand es schwierig, mit kulturellen Unterschieden sicher umzugehen, und er hatte Angst, etwas Unhöfliches zu sagen.",
+          "translationAr": "وجد هاني صعوبة في التعامل بثقة مع الاختلافات الثقافية، وكان يخاف أن يقول شيئًا غير مهذب.",
+          "keyItems": [
+            "هاني حس إنه صعب يتعامل بثقة مع الاختلافات الثقافية، وكان خايف يقول حاجة قليلة الأدب.",
+            "fand es schwierig, ... umzugehen: es شايلة مكان الفكرة اللي جاية بعد الفاصلة.",
+            "Angst haben, ... zu sagen: الخوف + فعل في صيغة المصدر بـzu.",
+            "etwas Unhöfliches: etwas + صفة بنهاية -es، معناها «حاجة وحشة من النوع ده»."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie fand es schwierig, mit den neuen Regeln sicher umzugehen, und sie hatte Angst, einen Fehler zu machen.",
+              "ar": "هي حسّت إنه صعب تتعامل بثقة مع القواعد الجديدة، وكانت خايفة تعمل غلطة.",
+              "focus": ""
+            },
+            {
+              "de": "Er fand es schwierig, mit so vielen Namen umzugehen, und er hatte Angst, jemanden falsch anzusprechen.",
+              "ar": "هو حس إنه صعب يتعامل مع الأسماء الكتير دي، وكان خايف ينده على حد بالغلط.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Deshalb begann er, jeden Tag ein paar Minuten mit seinen Kollegen zu sprechen, um die Alltagskultur besser zu verstehen.",
+          "translationAr": "لذلك بدأ يتحدث كل يوم بضع دقائق مع زملائه لكي يفهم ثقافة الحياة اليومية بشكل أفضل.",
+          "keyItems": [
+            "عشان كده بدأ يتكلم كل يوم كام دقيقة مع زمايله، عشان يفهم حياة الناس اليومية أحسن.",
+            "begann er, ... zu sprechen: بعد beginnen الفعل التاني بييجي بـzu.",
+            "um ... zu verstehen معناها «عشان / لكي»، وum في الأول وzu في الآخر.",
+            "jeden Tag في النص، عشان الجملة طويلة وده أوضح مكان للوقت."
+          ],
+          "newExamples": [
+            {
+              "de": "Deshalb begann sie, jeden Abend ein paar Seiten zu lesen, um die Sprache besser zu verstehen.",
+              "ar": "عشان كده بدأت تقرا كل ليلة كام صفحة، عشان تفهم اللغة أحسن.",
+              "focus": ""
+            },
+            {
+              "de": "Deshalb begann er, jeden Morgen mit dem Rad zu fahren, um schneller zur Arbeit zu kommen.",
+              "ar": "عشان كده بدأ يروح بالعجلة كل صباح، عشان يوصل الشغل أسرع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Heute sagt er, dass er niemandem offen widersprechen würde, bevor er nicht weiß, wie die andere Person reagiert.",
+          "translationAr": "واليوم يقول إنه لن يعترض على أحد بشكل مباشر قبل أن يعرف كيف ستتفاعل الشخص الآخر.",
+          "keyItems": [
+            "دلوقتي بيقول إنه مش هيعارض حد قدام الناس، قبل ما يعرف الشخص التاني بيرد إزاي.",
+            "würde ... widersprechen صيغة Konjunktiv II: كان هيعمل كذا / بيعمل كذا في الحالة دي.",
+            "niemandem داتيف، لأن widersprechen بتاخد داتيف: يعترض على حد.",
+            "bevor ... nicht في الألماني معناها «قبل ما…»، والـnicht دي جزء من التركيب."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute sagt sie, dass sie niemandem offen widersprechen würde, bevor sie nicht die ganze Geschichte kennt.",
+              "ar": "دلوقتي بتقول إنها مش هتعارض حد قدام الناس قبل ما تعرف الحكاية كلها.",
+              "focus": ""
+            },
+            {
+              "de": "Heute sagt er, dass er keine Entscheidung treffen würde, bevor er nicht mit seiner Familie gesprochen hat.",
+              "ar": "دلوقتي بيقول إنه مش هياخد قرار قبل ما يتكلم مع عيلته.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Gepflogenheit — العُرف / العادة\n- **Synonyme:** Gewohnheit, Sitte\n- **Beispiel:** Kulturelle Gepflogenheiten sind von Land zu Land verschieden.\n\n##### höflich — مهذب\n- **Synonyme:** freundlich, zuvorkommend\n- **Beispiel:** Er wollte höflich sein und gab dem Chef die Hand.\n\n##### begrüßen — يحيّي / يسلّم على\n- **Synonyme:** grüßen, willkommen heißen\n- **Beispiel:** Wichtige Personen werden zuerst begrüßt.\n\n##### sich verbeugen — ينحني تحيةً\n- **Erklärung:** den Oberkörper zur Begrüßung nach vorne beugen\n- **Beispiel:** In Deutschland muss man sich nicht verbeugen.\n\n##### der Unterschied — الفرق / الاختلاف\n- **Synonyme:** Differenz, Abweichung\n- **Beispiel:** Kulturelle Unterschiede sind am Anfang nicht leicht.\n\n##### umgehen mit — يتعامل مع\n- **Synonyme:** behandeln, sich verhalten gegenüber\n- **Beispiel:** Er fand es schwierig, mit den Unterschieden sicher umzugehen.\n\n##### unhöflich — غير مهذب\n- **Synonyme:** unverschämt, grob\n- **Beispiel:** Er hatte Angst, etwas Unhöfliches zu sagen.\n\n##### die Alltagskultur — ثقافة الحياة اليومية\n- **Erklärung:** die Gewohnheiten des normalen Lebens\n- **Beispiel:** Er wollte die Alltagskultur besser verstehen.\n\n##### widersprechen — يعترض / يخالف\n- **Synonyme:** entgegnen, dagegenreden\n- **Beispiel:** Er würde niemandem offen widersprechen.\n\n##### offen — صريح / بصراحة\n- **Synonyme:** direkt, ehrlich\n- **Beispiel:** Er widerspricht niemandem offen.\n\n##### reagieren — يتفاعل / يرد\n- **Synonyme:** antworten, sich verhalten\n- **Beispiel:** Er wartet, wie die andere Person reagiert.\n\n##### lächeln — يبتسم\n- **Erklärung:** das Gesicht freundlich bewegen, ohne zu lachen\n- **Beispiel:** Beim Grüßen sollte man lächeln.\n\n##### der Termin — الموعد\n- **Synonyme:** Verabredung, Treffen\n- **Beispiel:** Er hatte im neuen Büro gleich einen wichtigen Termin.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| jemandem zur Begrüßung die Hand geben | يمد يده لشخص عند التحية |\n| mit dem Kopf nicken | يومئ برأسه |\n| kulturelle Gepflogenheiten akzeptieren | يتقبل الأعراف الثقافية |\n| sich über kulturelle Unterschiede informieren | يستعلم عن الاختلافات الثقافية |\n| mit anderen Traditionen gut umgehen | يتعامل جيدًا مع تقاليد أخرى |\n| Körperkontakt vermeiden | يتجنب التلامس الجسدي |\n| wichtige Personen zuerst begrüßen | يسلّم على الأشخاص المهمين أولًا |\n| pünktlich sein | يكون في الموعد |\n| sich verspäten | يتأخر |\n| viel Geduld haben | يكون صبورًا جدًا |\n| zur Alltagskultur gehören | يكون جزءًا من ثقافة الحياة اليومية |\n| etwas als unhöflich empfinden | يجد شيئًا غير مهذب |\n| dem Gesprächspartner offen widersprechen | يعترض على طرف الحوار مباشرة |\n| eine große Rolle spielen | يلعب دورًا كبيرًا |\n| sich im internationalen Umfeld bewegen | يتحرك في محيط دولي |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| wichtig | مهم | ein wichtiger Termin |\n| höflich | مهذب | er wollte höflich sein |\n| unhöflich | غير مهذب | etwas Unhöfliches |\n| kulturell | ثقافي | kulturelle Unterschiede |\n| schwierig | صعب | es war schwierig |\n| offen | صريح / مفتوح | offen widersprechen |\n| international | دولي | ein internationales Umfeld |\n| pünktlich | دقيق الموعد | pünktlich kommen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der wichtige Termin (مذكر، Nominativ ← -e)\n- die kulturelle Frage (مؤنث، Nominativ ← -e)\n- in dem neuen Büro (محايد، Dativ ← -en)\n- den offenen Widerspruch (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة.\n- ein wichtiger Termin (مذكر، Nominativ ← -er)\n- ein neues Büro (محايد، Nominativ ← -es)\n- eine höfliche Antwort (مؤنث، Nominativ ← -e)\n- mit einem kulturellen Unterschied (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية، وشائعة مع *etwas / nichts / viel*.\n- etwas Unhöfliches (محايد، Akkusativ ← -es)\n- nichts Neues (محايد، Akkusativ ← -es)\n- viele kulturelle Unterschiede (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ):** المقارنة بـ*als*، والتأكيد بـ*viel*.\n- höflich ← höflicher ← am höflichsten\n- In Deutschland ist man oft direkter als in Ägypten. (في ألمانيا الناس غالبًا أكثر مباشرة من مصر)\n- Diese Regel ist viel wichtiger als die andere. (القاعدة دي أهم بكتير من التانية)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Konjunktiv II mit sollte\n* sollte* معناها «المفروض / يُستحسن». بنستخدمها لما ندي نصيحة أو نقول إيه الصح، من غير أمر مباشر.\n- Man sollte beim Grüßen lächeln. — المفروض الواحد يبتسم وقت التحية.\n- Du solltest früher kommen. — المفروض تيجي بدري.\n- Man sollte sich vorher informieren. — المفروض الواحد يستعلم قبلها.\n**Hinweis:** *sollte* ألطف من *muss*. *Du musst* أمر، لكن *du solltest* نصيحة.\n\n##### B. würde + Infinitiv\n* würde* + المصدر = «كان هيعمل / بيعمل في الحالة دي». بنستخدمها مع أفعال كتير بدل صيغة Konjunktiv II القديمة.\n- Er würde niemandem offen widersprechen. — هو مش هيعارض حد قدام الناس.\n- Ich würde gern mehr über die Kultur lernen. — كان نفسي أتعلم أكتر عن الثقافة.\n- Würdest du das auch so machen? — كنت هتعمل كده كمان؟\n**Hinweis:** مع *sein, haben* والأفعال الناقصة بنستخدم الصيغة القديمة: *wäre, hätte, könnte, müsste*.\n\n##### C. Infinitiv mit zu\nبعد أفعال زي *beginnen, anfangen, versuchen, vergessen, Angst haben* بييجي الفعل التاني بـ*zu* في الآخر.\n- Er begann, jeden Tag mit den Kollegen zu sprechen. — بدأ يتكلم كل يوم مع الزمايل.\n- Sie versuchte, ruhig zu bleiben. — حاولت تفضل هادية.\n- Ich habe Angst, einen Fehler zu machen. — أنا خايف أعمل غلطة.\n**Hinweis:** مع الأفعال المنفصلة بيدخل *zu* بين البادئة والفعل: *anzufangen, aufzustehen*.\n\n##### D. um ... zu + Infinitiv\n*um ... zu* بتقول الهدف: «عشان / لكي». بتيجي لما الفاعل واحد في الجملتين.\n- Er sprach mit den Kollegen, um die Alltagskultur zu verstehen. — اتكلم مع الزمايل عشان يفهم ثقافة الحياة اليومية.\n- Sie lernt Deutsch, um in Deutschland zu studieren. — بتتعلم ألماني عشان تدرس في ألمانيا.\n- Ich stehe früh auf, um pünktlich zu sein. — بصحى بدري عشان أكون في الموعد.\n**Hinweis:** لو الفاعل مختلف بنستخدم *damit*: *Ich erkläre es langsam, damit er es versteht.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| in fremden Ländern leben und studieren | يعيش ويدرس في بلاد غريبة |\n| in einem internationalen Umfeld arbeiten | يعمل في محيط دولي |\n| eine große Rolle spielen | يلعب دورًا كبيرًا |\n| sich über kulturelle Unterschiede informieren | يستعلم عن الاختلافات الثقافية |\n| kulturelle Gepflogenheiten akzeptieren | يتقبل الأعراف الثقافية |\n| mit anderen Traditionen gut umgehen | يتعامل جيدًا مع تقاليد أخرى |\n| jemandem zur Begrüßung die Hand geben | يمد يده لشخص عند التحية |\n| mit dem Kopf nicken | يومئ برأسه |\n| sich verbeugen | ينحني تحيةً |\n| Körperkontakt vermeiden | يتجنب التلامس الجسدي |\n| wichtige Personen zuerst begrüßen | يسلّم على المهمين أولًا |\n| beim Grüßen lächeln | يبتسم عند التحية |\n| pünktlich sein | يكون في الموعد |\n| sich verspäten | يتأخر |\n| zur Alltagskultur gehören | يكون جزءًا من ثقافة الحياة اليومية |\n| etwas als unhöflich empfinden | يجد شيئًا غير مهذب |\n| dem Gesprächspartner nicht offen widersprechen | لا يعترض على طرف الحوار مباشرة |\n| über die eigenen Leistungen sprechen | يتكلم عن إنجازاته |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Ingenieur aus Ägypten verliert seinen Job, weil er sich falsch begrüßt hat.\nB. Ein neuer Kollege lernt, wie man sich in einem deutschen Büro verhält, und versteht die kulturellen Regeln langsam.\nC. Eine deutsche Firma sucht Mitarbeiter für ein Büro in Kairo.\nD. Eine Kollegin erklärt die Geschichte der deutschen Höflichkeit.\n\n##### Aufgabe 2: Detailfragen\n- Was hatte Hany gleich in seinem neuen Büro?\n- Wem gab er zuerst die Hand, und warum?\n- Was sollte man in Deutschland beim Grüßen tun?\n- Was muss man beim Grüßen nicht tun?\n- Warum begann er, jeden Tag mit den Kollegen zu sprechen?\n- Was macht er heute nicht mehr so schnell?\n\n##### Context Clues\n- **Gepflogenheiten** – من السياق: عادات الناس في التعامل اليومي، مش قوانين مكتوبة.\n- **verbeugen** – من السياق: حركة بالجسم في التحية، والزميلة قالت إنها مش مطلوبة.\n- **Alltagskultur** – من السياق: الحياة اليومية العادية، مش المتاحف والحفلات.\n- **offen widersprechen** – من السياق: إنك تقول لحد في وشه إنه غلط."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie begrüßt man sich in deinem Land?\n- Was war für dich in Deutschland am Anfang ungewohnt?\n- Findest du, dass Deutsche direkt oder höflich sind?\n- Was machst du, wenn du eine Regel nicht kennst?\n- Ist Pünktlichkeit für dich wichtig?\n- Wie reagierst du, wenn jemand dir offen widerspricht?\n- Was würdest du einem Deutschen über die Höflichkeit in deinem Land erklären?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer Situation, in der du einen kulturellen Unterschied bemerkt hast. Wo war das? Was war anders? Wie hast du reagiert? Was würdest du heute anders machen? Benutze mindestens zwei Sätze mit *sollte* oder *würde* und einen Satz mit *um ... zu*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن موقف لاحظت فيه اختلاف ثقافي. كان فين؟ إيه اللي كان مختلف؟ تصرفت إزاي؟ وإيه اللي كنت هتعمله بشكل مختلف النهارده؟ استخدم جملتين على الأقل بـ*sollte* أو *würde* وجملة واحدة بـ*um ... zu*.\n\n##### Hilfreiche Sätze\n- In meinem Land gibt man sich zur Begrüßung die Hand.\n- Am Anfang war das für mich ungewohnt.\n- Man sollte vorher fragen, wie es hier üblich ist.\n- Ich würde beim nächsten Mal anders reagieren.\n- Ich habe viel Geduld gelernt.\n- Für mich spielt Pünktlichkeit eine große Rolle.\n- Ich informiere mich vorher über die Kultur."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Begrüßung“?",
+          "options": [
+            "الوداع",
+            "الموعد",
+            "التحية",
+            "الحديث"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "التحية"
+        },
+        {
+          "questionDe": "Was bedeutet „sich verspäten“?",
+          "options": [
+            "يصل مبكرًا",
+            "يتأخر",
+            "يستعجل",
+            "يعود"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يتأخر"
+        },
+        {
+          "questionDe": "Was bedeutet „unhöflich“?",
+          "options": [
+            "مهذب جدًا",
+            "صامت",
+            "مشغول",
+            "غير مهذب"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "غير مهذب"
+        },
+        {
+          "questionDe": "„Man ___ beim Grüßen lächeln.“",
+          "options": [
+            "sollte",
+            "solltest",
+            "sollten",
+            "solltet"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "sollte"
+        },
+        {
+          "questionDe": "„Er fand es schwierig, mit kulturellen ___ umzugehen.“",
+          "options": [
+            "Unterschiede",
+            "Unterschied",
+            "Unterschieden",
+            "Unterschieds"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Unterschieden"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er begann, jeden Tag mit den Kollegen zu sprechen.",
+            "Er begann, jeden Tag mit den Kollegen sprechen zu.",
+            "Er begann, zu jeden Tag mit den Kollegen sprechen.",
+            "Er begann, jeden Tag mit den Kollegen sprechen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Er begann, jeden Tag mit den Kollegen zu sprechen."
+        },
+        {
+          "questionDe": "„Er sprach mit den Kollegen, ___ die Kultur besser zu verstehen.“",
+          "options": [
+            "damit",
+            "um",
+            "dass",
+            "weil"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "„Heute sagt er, dass er niemandem offen ___ würde.“",
+          "options": [
+            "widerspricht",
+            "widersprochen",
+            "widersprechend",
+            "widersprechen"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "widersprechen"
+        },
+        {
+          "questionDe": "„etwas ___ sagen“ – was passt?",
+          "options": [
+            "Unhöfliche",
+            "Unhöflichen",
+            "Unhöfliches",
+            "Unhöflicher"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Unhöfliches"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich habe Angst, einen Fehler zu machen.",
+            "Ich habe Angst, zu einen Fehler machen.",
+            "Ich habe Angst, einen Fehler machen zu.",
+            "Ich habe Angst einen Fehler zu machen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich habe Angst, einen Fehler zu machen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-12",
+    "subDe": "Kulturelle Gepflogenheiten",
+    "subAr": ""
+  }
+}

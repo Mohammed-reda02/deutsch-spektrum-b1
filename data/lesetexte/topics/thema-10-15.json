@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-15",
+  "titleDe": "Frauenwahlrecht",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-lange-weg-zum-wahlrecht",
+      "titleDe": "Der lange Weg zum Wahlrecht",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Vor mehr als hundert Jahren durften Frauen in Deutschland nicht wählen, und sie konnten auch nicht über ihr eigenes Leben mitbestimmen. Viele Frauen wollten das ändern und setzten sich in Vereinen für ihre Rechte ein. Sie mussten oft gegen starke Widerstände kämpfen, weil viele Männer ihnen die Politik nicht zutrauten. Um die Öffentlichkeit zu überzeugen, organisierten sie Versammlungen und schrieben Artikel in eigenen Zeitungen. Im Jahr 1918 durften Frauen zum ersten Mal wählen, und kurz danach konnten sie auch selbst für ein Parlament kandidieren. Bis heute erinnert ein Denkmal in Berlin an die Frauen, die für das Wahlrecht gekämpft haben, und Schüler lernen in der Schule, wie lange dieser Weg war.",
+          "ar": "قبل أكثر من مئة عام لم يكن مسموحًا للنساء في ألمانيا بالتصويت، ولم يكنّ قادرات أيضًا على المشاركة في تقرير حياتهن. أرادت نساء كثيرات تغيير ذلك وكرّسن أنفسهن في جمعيات لحقوقهن. وكان عليهن في الغالب أن يناضلن ضد مقاومة قوية، لأن كثيرًا من الرجال لم يثقوا في قدرة النساء على السياسة. ولكي يقنعن الرأي العام نظّمن تجمعات وكتبن مقالات في صحف خاصة بهن. وفي عام 1918 سُمح للنساء بالتصويت للمرة الأولى، وبعد ذلك بقليل استطعن أيضًا الترشح بأنفسهن لبرلمان. وحتى اليوم يذكّر نصب تذكاري في برلين بالنساء اللواتي ناضلن من أجل حق التصويت، ويتعلم التلاميذ في المدرسة كم كان هذا الطريق طويلًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Vor mehr als hundert Jahren durften Frauen in Deutschland nicht wählen, und sie konnten auch nicht über ihr eigenes Leben mitbestimmen.",
+          "translationAr": "قبل أكثر من مئة عام لم يكن مسموحًا للنساء في ألمانيا بالتصويت، ولم يكنّ قادرات أيضًا على المشاركة في تقرير حياتهن.",
+          "keyItems": [
+            "من أكتر من 100 سنة، الستات في ألمانيا مكانوش مسموح لهم يصوّتوا، ومكانوش قادرين يشاركوا في قرارات حياتهم.",
+            "durften ماضي dürfen: كان مسموح، وهنا في النفي معناها «مكانش مسموح».",
+            "Vor mehr als hundert Jahren بتيجي مع الداتيف، ومعناها «قبل أكتر من 100 سنة».",
+            "mitbestimmen فعل بادئته بتنفصل: bestimmen قدام وmit في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Vor mehr als fünfzig Jahren durften Schüler in dieser Stadt nicht selbst wählen, und sie konnten auch nicht über ihre Schule mitbestimmen.",
+              "ar": "من أكتر من 50 سنة، التلاميذ في المدينة دي مكانوش مسموح لهم يختاروا بنفسهم، ومكانوش قادرين يشاركوا في قرارات مدرستهم.",
+              "focus": ""
+            },
+            {
+              "de": "Vor vielen Jahren durften Frauen in manchen Berufen nicht arbeiten, und sie konnten auch nicht über ihr Gehalt sprechen.",
+              "ar": "من سنين كتيرة، الستات في شغلانات معينة مكانوش مسموح لهم يشتغلوا، ومكانوش قادرين يتكلموا عن مرتبهم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Viele Frauen wollten das ändern und setzten sich in Vereinen für ihre Rechte ein.",
+          "translationAr": "أرادت نساء كثيرات تغيير ذلك وكرّسن أنفسهن في جمعيات لحقوقهن.",
+          "keyItems": [
+            "ستات كتير كانوا عايزين يغيّروا ده، فاشتغلوا في جمعيات عشان حقوقهم.",
+            "sich einsetzen für فعل بيرجع لصاحبه + حرف جر ثابت: يكرّس نفسه لحاجة.",
+            "setzten ... ein فعل منفصل في الماضي: setzten قدام وein في الآخر.",
+            "das ändern: das شايلة كل اللي اتقال قبلها، يعني الوضع ده كله."
+          ],
+          "newExamples": [
+            {
+              "de": "Viele Eltern wollten das ändern und setzten sich in Vereinen für bessere Schulen ein.",
+              "ar": "أهالي كتير كانوا عايزين يغيّروا ده، فاشتغلوا في جمعيات عشان مدارس أحسن.",
+              "focus": ""
+            },
+            {
+              "de": "Viele Nachbarn wollten das ändern und setzten sich in Gruppen für einen sauberen Park ein.",
+              "ar": "جيران كتير كانوا عايزين يغيّروا ده، فاشتغلوا في مجموعات عشان جنينة نضيفة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Sie mussten oft gegen starke Widerstände kämpfen, weil viele Männer ihnen die Politik nicht zutrauten.",
+          "translationAr": "وكان عليهن في الغالب أن يناضلن ضد مقاومة قوية، لأن كثيرًا من الرجال لم يثقوا في قدرة النساء على السياسة.",
+          "keyItems": [
+            "كان لازم يناضلوا كتير ضد مقاومة قوية، لأن رجالة كتير مكانوش واثقين إن الستات فاهمة في السياسة.",
+            "mussten ماضي müssen: كان لازم، وده اضطرار مش اختيار.",
+            "gegen ... kämpfen: يناضل ضد، وgegen بتاخد النصب.",
+            "jemandem etwas zutrauen: zutrauen بتيجي مع داتيف للشخص: يثق إن حد قادر على حاجة."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie mussten oft gegen starke Widerstände kämpfen, weil viele Kollegen ihnen die neue Aufgabe nicht zutrauten.",
+              "ar": "كان لازم يناضلوا كتير ضد مقاومة قوية، لأن زمايل كتير مكانوش واثقين إنهم قادرين على المهمة الجديدة.",
+              "focus": ""
+            },
+            {
+              "de": "Er musste lange gegen viele Zweifel kämpfen, weil seine Familie ihm das Studium nicht zutraute.",
+              "ar": "كان لازم يناضل كتير ضد شكوك كتيرة، لأن عيلته مكانتش واثقة إنه يقدر يكمل الدراسة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Um die Öffentlichkeit zu überzeugen, organisierten sie Versammlungen und schrieben Artikel in eigenen Zeitungen.",
+          "translationAr": "ولكي يقنعن الرأي العام نظّمن تجمعات وكتبن مقالات في صحف خاصة بهن.",
+          "keyItems": [
+            "عشان يقنعوا الناس، عملوا تجمعات وكتبوا مقالات في جرانين بتاعتهم هم.",
+            "Um ... zu überzeugen في الأول: عشان + مصدر، والهدف بيقف قدام.",
+            "organisierten وschrieben ماضي، والاتنين بيكملوا بعض بنفس الفاعل.",
+            "in eigenen Zeitungen: eigen معناها «بتاعهم هم»، مش بتاع حد تاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Um die Nachbarn zu überzeugen, organisierten sie Treffen und schrieben Briefe an die Stadt.",
+              "ar": "عشان يقنعوا الجيران، عملوا لقاءات وكتبوا خطابات للمدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Um die Kunden zu überzeugen, organisierten sie kleine Feste und schrieben Texte für die Zeitung.",
+              "ar": "عشان يقنعوا العملاء، عملوا حفلات صغيرة وكتبوا نصوص للجرنان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Im Jahr 1918 durften Frauen zum ersten Mal wählen, und kurz danach konnten sie auch selbst für ein Parlament kandidieren.",
+          "translationAr": "وفي عام 1918 سُمح للنساء بالتصويت للمرة الأولى، وبعد ذلك بقليل استطعن أيضًا الترشح بأنفسهن لبرلمان.",
+          "keyItems": [
+            "سنة 1918 الستات صوّتوا أول مرة، وبعدها بشوية قدروا يترشحوا هم نفسهم للبرلمان.",
+            "Im Jahr 1918 طريقة رسمية لقول السنة، وim بتيجي مع الداتيف.",
+            "zum ersten Mal تعبير ثابت معناه «لأول مرة».",
+            "konnten ماضي können: قدروا / كانوا قادرين."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Jahr 1990 durften die Menschen zum ersten Mal frei wählen, und kurz danach konnten sie auch eigene Parteien gründen.",
+              "ar": "سنة 1990 الناس صوّتوا بحرية أول مرة، وبعدها بشوية قدروا يعملوا أحزاب بتاعتهم.",
+              "focus": ""
+            },
+            {
+              "de": "Im Jahr 2005 durften die Studenten zum ersten Mal selbst abstimmen, und kurz danach konnten sie auch im Rat mitarbeiten.",
+              "ar": "سنة 2005 الطلبة صوّتوا بنفسهم أول مرة، وبعدها بشوية قدروا يشاركوا في المجلس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Bis heute erinnert ein Denkmal in Berlin an die Frauen, die für das Wahlrecht gekämpft haben, und Schüler lernen in der Schule, wie lange dieser Weg war.",
+          "translationAr": "وحتى اليوم يذكّر نصب تذكاري في برلين بالنساء اللواتي ناضلن من أجل حق التصويت، ويتعلم التلاميذ في المدرسة كم كان هذا الطريق طويلًا.",
+          "keyItems": [
+            "لحد النهارده في نصب تذكاري في برلين بيفكّر بالستات اللي ناضلوا عشان حق التصويت، والتلاميذ بيتعلموا في المدرسة إن الطريق ده كان قد إيه طويل.",
+            "erinnert ... an فعل بحرف جر ثابت: يذكّر بـ.",
+            "die ... gekämpft haben جملة وصفية في الماضي المركب، والفعل المساعد راح الآخر.",
+            "wie lange سؤال غير مباشر جوه الجملة، والفعل war راح آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Bis heute erinnert ein Denkmal in der Stadt an die Arbeiter, die für bessere Löhne gekämpft haben, und Kinder lernen in der Schule, wie schwer diese Zeit war.",
+              "ar": "لحد النهارده في نصب تذكاري في المدينة بيفكّر بالعمال اللي ناضلوا عشان أجور أحسن، والأطفال بيتعلموا في المدرسة إن الوقت ده كان قد إيه صعب.",
+              "focus": ""
+            },
+            {
+              "de": "Bis heute erinnert ein kleines Museum an die Familien, die nach dem Krieg hier angekommen sind, und Schüler lernen, wie wichtig diese Geschichte ist.",
+              "ar": "لحد النهارده في متحف صغير بيفكّر بالعيلات اللي وصلوا هنا بعد الحرب، والتلاميذ بيتعلموا إن الحكاية دي مهمة قد إيه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Wahlrecht — حق التصويت\n- **Erklärung:** das Recht, bei einer Wahl zu wählen\n- **Beispiel:** Der Weg zum Wahlrecht war lang.\n\n##### mitbestimmen — يشارك في القرار\n- **Synonyme:** mitentscheiden, mitreden\n- **Beispiel:** Frauen konnten nicht über ihr eigenes Leben mitbestimmen.\n\n##### sich einsetzen für — يكرّس نفسه لـ\n- **Synonyme:** kämpfen für, sich stark machen für\n- **Beispiel:** Sie setzten sich in Vereinen für ihre Rechte ein.\n\n##### der Verein — الجمعية / النادي\n- **Erklärung:** eine Gruppe von Menschen mit einem gemeinsamen Ziel\n- **Beispiel:** Sie organisierten sich in Vereinen.\n\n##### der Widerstand — المقاومة\n- **Synonyme:** Ablehnung, Gegenwehr\n- **Beispiel:** Sie mussten gegen starke Widerstände kämpfen.\n\n##### kämpfen für — يناضل من أجل\n- **Synonyme:** sich einsetzen für, streiten für\n- **Beispiel:** Sie kämpften für das Wahlrecht.\n\n##### zutrauen — يثق في قدرة أحد\n- **Erklärung:** glauben, dass jemand etwas kann\n- **Beispiel:** Viele Männer trauten ihnen die Politik nicht zu.\n\n##### die Öffentlichkeit — العلن / الرأي العام\n- **Erklärung:** alle Menschen, die davon erfahren können\n- **Beispiel:** Um die Öffentlichkeit zu überzeugen, organisierten sie Versammlungen.\n\n##### überzeugen — يقنع\n- **Synonyme:** gewinnen, umstimmen\n- **Beispiel:** Sie wollten die Öffentlichkeit überzeugen.\n\n##### die Versammlung — التجمع / الاجتماع\n- **Synonyme:** Treffen, Zusammenkunft\n- **Beispiel:** Sie organisierten Versammlungen und schrieben Artikel.\n\n##### kandidieren — يترشح\n- **Erklärung:** bei einer Wahl mitmachen wollen\n- **Beispiel:** Kurz danach konnten sie für ein Parlament kandidieren.\n\n##### das Denkmal — النصب التذكاري\n- **Erklärung:** ein Bauwerk, das an eine Person oder ein Ereignis erinnert\n- **Beispiel:** Bis heute erinnert ein Denkmal in Berlin an die Frauen.\n\n##### erinnern an — يذكّر بـ\n- **Synonyme:** gedenken, hinweisen auf\n- **Beispiel:** Ein Denkmal erinnert an die Frauen, die gekämpft haben.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| sich für die Rechte der Frauen einsetzen | يكرّس نفسه لحقوق النساء |\n| wählen dürfen | يُسمح له بالتصويت |\n| zu Wahlen zugelassen werden | يُقبل في الانتخابات |\n| das Wahlrecht einführen | يُدخل حق التصويت |\n| für das Frauenwahlrecht kämpfen | يناضل من أجل حق تصويت النساء |\n| gegen Widerstände kämpfen | يناضل ضد مقاومة |\n| Mitbestimmungsrechte bekommen | يحصل على حقوق المشاركة |\n| einen Verein gründen | يؤسس جمعية |\n| an Wahlen teilnehmen | يشارك في الانتخابات |\n| die Öffentlichkeit überzeugen | يقنع الرأي العام |\n| für ein Parlament kandidieren | يترشح لبرلمان |\n| an etwas erinnern | يذكّر بشيء |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| stark | قوي | starke Widerstände |\n| eigen | خاص | das eigene Leben |\n| politisch | سياسي | politische Rechte |\n| gleich | متساوٍ | gleiche Rechte |\n| lang | طويل | ein langer Weg |\n| wichtig | مهم | eine wichtige Entscheidung |\n| öffentlich | علني | die öffentliche Diskussion |\n| alt | قديم | ein altes Denkmal |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der lange Weg (مذكر، Nominativ ← -e)\n- die politische Frage (مؤنث، Nominativ ← -e)\n- gegen den starken Widerstand (مذكر، Akkusativ ← -en)\n- in dem eigenen Verein (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة.\n- ein langer Weg (مذكر، Nominativ ← -er)\n- eine wichtige Wahl (مؤنث، Nominativ ← -e)\n- ein eigenes Recht (محايد، Akkusativ ← -es)\n- mit einer starken Stimme (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية.\n- gleiche Rechte (جمع، Nominativ ← -e)\n- viele politische Fragen (جمع، Akkusativ ← -e)\n- trotz starker Widerstände (جمع، Genitiv ← -er)\n\n**4. المقارنة (Komparativ):** المقارنة بـ*als*، والتأكيد بـ*viel*.\n- stark ← stärker ← am stärksten\n- Heute sind die Rechte viel stärker als früher. (النهارده الحقوق أقوى بكتير من الأول)\n- Der Weg war länger als erwartet. (الطريق كان أطول من المتوقع)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Modalverben im Präteritum\n*dürfen, können, müssen, wollen, sollen, mögen* في الماضي: *durfte, konnte, musste, wollte, sollte, mochte*. الفعل التاني بيروح آخر الجملة في صيغة المصدر.\n- Frauen durften nicht wählen. — الستات مكانوش مسموح لهم يصوّتوا.\n- Sie konnten nicht mitbestimmen. — مكانوش قادرين يشاركوا في القرار.\n- Sie mussten kämpfen. — كان لازم يناضلوا.\n- Sie wollten das ändern. — كانوا عايزين يغيّروا ده.\n**Hinweis:** في الماضي البسيط مفيش *ge-* مع الفعل الناقص، ومفيش *haben*: بنقول *Sie mussten kämpfen*، مش *Sie haben kämpfen gemusst*.\n\n##### B. Verben mit festen Präpositionen\nبعض الأفعال بتيجي مع حرف جر ثابت، والحرف ده لازم يتحفظ مع الفعل.\n- sich einsetzen **für** + Akk — sich für ihre Rechte einsetzen\n- kämpfen **für / gegen** + Akk — für das Wahlrecht kämpfen\n- teilnehmen **an** + Dat — an Wahlen teilnehmen\n- sich interessieren **für** + Akk — sich für Politik interessieren\n- erinnern **an** + Akk — an die Frauen erinnern\n- sprechen **über** + Akk — über die Geschichte sprechen\n**Hinweis:** لو الحاجة شخص، بنستخدم *da-* أو *wo-*: *Dafür setze ich mich ein.* / *Wofür setzt du dich ein?*\n\n##### C. Wortstellung der Angaben: TeKaMoLo\nترتيب التفاصيل في الجملة الألمانية: الزمن (Temporal) ← السبب (Kausal) ← الطريقة (Modal) ← المكان (Lokal).\n- Sie kämpften **1918** **wegen der neuen Gesetze** **mit viel Geduld** **in den Städten**. — ناضلوا سنة 1918 بسبب القوانين الجديدة بصبر كبير في المدن.\n- Ich fahre **morgen** **wegen der Arbeit** **mit dem Zug** **nach Berlin**. — بسافر بكرة بسبب الشغل بالقطر لبرلين.\n**Hinweis:** الترتيب ده مش قانون مقدس، لكنه الأكثر طبيعية. لو حاجة مهمة، ممكن تنقلها للأول.\n\n##### D. werden: drei Funktionen\n- فعل كامل = يصبح: *Sie wurde Politikerin.* (بقت سياسية)\n- مساعد المجهول: *Das Gesetz wurde 1918 geändert.* (القانون اتغير سنة 1918)\n- مساعد المستقبل: *Die Rechte werden stärker werden.* (الحقوق هتبقى أقوى)\n**Hinweis:** لو شفت *werden* مرتين ورا بعض، واحدة مساعد مستقبل والتانية فعل كامل: *Es wird kalt werden.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| sich für die Rechte der Frauen einsetzen | يكرّس نفسه لحقوق النساء |\n| wählen dürfen | يُسمح له بالتصويت |\n| an Wahlen teilnehmen | يشارك في الانتخابات |\n| zu Wahlen zugelassen werden | يُقبل في الانتخابات |\n| das Wahlrecht für Frauen einführen | يُدخل حق التصويت للنساء |\n| für das Frauenwahlrecht kämpfen | يناضل من أجل حق تصويت النساء |\n| gegen Widerstände kämpfen | يناضل ضد مقاومة |\n| Mitbestimmungsrechte bekommen | يحصل على حقوق المشاركة |\n| einen Verband gründen | يؤسس اتحادًا |\n| die Öffentlichkeit überzeugen | يقنع الرأي العام |\n| an etwas erinnern | يذكّر بشيء |\n| für ein Parlament kandidieren | يترشح لبرلمان |\n| Bis heute gilt das als großer Fortschritt | لحد اليوم ده بيتعد تقدم كبير |\n| Alle Stimmen zählen gleich | كل الأصوات بتتساوى |\n| Ich finde, das war ein wichtiger Schritt | أنا شايف إن دي كانت خطوة مهمة |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frauen in Deutschland mussten lange für das Wahlrecht kämpfen, bis sie 1918 zum ersten Mal wählen durften.\nB. Ein Denkmal in Berlin wurde gebaut, weil es zu wenige Parlamente gab.\nC. Eine Zeitung berichtet über das Leben von Männern in Deutschland.\nD. Schüler in Berlin lernen heute nicht mehr über Geschichte.\n\n##### Aufgabe 2: Detailfragen\n- Was durften Frauen vor hundert Jahren in Deutschland nicht?\n- Wo setzten sich die Frauen für ihre Rechte ein?\n- Warum war der Kampf schwierig?\n- Wie versuchten sie, die Öffentlichkeit zu überzeugen?\n- Was passierte im Jahr 1918?\n- Woran erinnert ein Denkmal in Berlin heute?\n\n##### Context Clues\n- **Wahlrecht** – من السياق: حق مرتبط بالتصويت والانتخابات.\n- **Widerstände** – من السياق: حاجات بتمنع التغيير، والناس لازم تناضل ضدها.\n- **Öffentlichkeit** – من السياق: كل الناس، مش مجموعة صغيرة مقفولة.\n- **zutrauten** – من السياق: إن حد يثق إنك قادر على حاجة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Rechte sind dir persönlich wichtig?\n- Kennst du eine Frau, die für etwas gekämpft hat?\n- Wie hat sich die Situation von Frauen in deinem Land verändert?\n- Findest du, dass alle Menschen heute die gleichen Rechte haben?\n- Warum ist es wichtig, wählen zu gehen?\n- Was würdest du tun, wenn du ein Recht nicht hättest?\n- Welche Veränderung wünschst du dir für die nächsten Jahre?\n\n##### Sprechaufgabe\n**Deutsch:** Sprich 1–2 Minuten über ein Recht, das dir wichtig ist. Warum ist es wichtig? Wer hat dafür gekämpft? Was musste man dafür tun? Was wird sich in Zukunft ändern? Benutze mindestens drei Modalverben im Präteritum und zwei Verben mit Präposition.\n\n**بالعربية:** اتكلم دقيقة إلى دقيقتين عن حق مهم بالنسبالك. ليه هو مهم؟ مين ناضل عشانه؟ إيه اللي كان لازم يتعمل عشانه؟ وإيه اللي هيتغير في المستقبل؟ استخدم تلات أفعال ناقصة على الأقل في الماضي وفعلين بحرف جر ثابت.\n\n##### Hilfreiche Sätze\n- Für mich ist das Recht auf ... sehr wichtig.\n- Früher durften die Menschen nicht ...\n- Viele haben dafür gekämpft, dass ...\n- Sie mussten gegen starke Widerstände kämpfen.\n- Ich setze mich für ... ein.\n- Bis heute erinnert ... an ...\n- In Zukunft wird sich hoffentlich ... ändern."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Wahlrecht“?",
+          "options": [
+            "القانون",
+            "حق التصويت",
+            "البرلمان",
+            "الجمعية"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "حق التصويت"
+        },
+        {
+          "questionDe": "Was bedeutet „überzeugen“?",
+          "options": [
+            "يرفض",
+            "ينسى",
+            "يقنع",
+            "يمنع"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يقنع"
+        },
+        {
+          "questionDe": "Was bedeutet „der Widerstand“?",
+          "options": [
+            "المقاومة",
+            "الدعم",
+            "النقاش",
+            "التقدم"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المقاومة"
+        },
+        {
+          "questionDe": "„Vor hundert Jahren ___ Frauen nicht wählen.“",
+          "options": [
+            "dürfen",
+            "gedurft",
+            "durfte",
+            "durften"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "durften"
+        },
+        {
+          "questionDe": "„Sie mussten gegen starke Widerstände ___“",
+          "options": [
+            "gekämpft",
+            "kämpfte",
+            "kämpfen",
+            "zu kämpfen"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "kämpfen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie setzten sich in Vereinen für ihre Rechte ein.",
+            "Sie setzten in Vereinen sich für ihre Rechte ein.",
+            "Sie setzten sich in Vereinen ein für ihre Rechte.",
+            "Sie sich setzten in Vereinen für ihre Rechte ein."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie setzten sich in Vereinen für ihre Rechte ein."
+        },
+        {
+          "questionDe": "„Ein Denkmal erinnert ___ die Frauen.“",
+          "options": [
+            "für",
+            "an",
+            "über",
+            "gegen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "an"
+        },
+        {
+          "questionDe": "„Im Jahr 1918 ___ Frauen zum ersten Mal wählen.“",
+          "options": [
+            "durfte",
+            "darf",
+            "gedurft",
+            "durften"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "durften"
+        },
+        {
+          "questionDe": "„trotz starker ___“",
+          "options": [
+            "Widerstand",
+            "Widerständen",
+            "Widerstände",
+            "Widerstandes"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Widerstände"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Um die Öffentlichkeit zu überzeugen, organisierten sie Versammlungen.",
+            "Um die Öffentlichkeit überzeugen, organisierten sie Versammlungen.",
+            "Um zu die Öffentlichkeit überzeugen, organisierten sie Versammlungen.",
+            "Um die Öffentlichkeit zu überzeugen, sie organisierten Versammlungen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Um die Öffentlichkeit zu überzeugen, organisierten sie Versammlungen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-15",
+    "subDe": "Frauenwahlrecht",
+    "subAr": ""
+  }
+}

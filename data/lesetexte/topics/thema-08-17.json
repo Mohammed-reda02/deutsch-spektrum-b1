@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-17",
+  "titleDe": "Probleme im Urlaub und im Verkehr",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "eine-uberraschung-an-der-mosel",
+      "titleDe": "Eine Überraschung an der Mosel",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Familie Berger hatte für das Wochenende eine Ferienwohnung an der Mosel gemietet, weil sie sich nur erholen wollte. Als sie am Freitagabend ankamen, wartete eine Überraschung auf sie: Das Haus nebenan wurde umgebaut. Obwohl das Zimmer sauber war, beschwerten sie sich an der Rezeption über den Lärm. Die Mitarbeiterin sagte, dass das Hotel komplett ausgebucht war und dass sie leider kein anderes Zimmer anbieten konnte. Nachdem die Familie eine Stunde in der Warteschlange gestanden hatte, bekam sie wenigstens einen Preisnachlass. Deshalb blieben sie nur eine Nacht, aber die Kinder fanden den Ausflug trotzdem lustig.",
+          "ar": "عيلة بيرغر كانت أجّرت شقة مصيف على نهر الموزل للويك إند، لأنها كانت عايزة ترتاح بس. ولما وصلوا مساء الجمعة، كان مستنيهم مفاجأة: البيت اللي جنبهم كان بيتجدد. ورغم إن الأوضة كانت نضيفة، إلا إنهم اشتكوا في الاستقبال من الدوشة. الموظفة قالت إن الفندق كامل محجوز، وإنها للأسف ما تقدرش توفرلهم أوضة تانية. وبعد ما العيلة وقفت ساعة في الطابور، خدوا على الأقل خصم في السعر. عشان كده قعدوا ليلة واحدة بس، لكن العيال شافوا الرحلة رغم كده مضحكة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Familie Berger hatte für das Wochenende eine Ferienwohnung an der Mosel gemietet, weil sie sich nur erholen wollte.",
+          "translationAr": "كانت عائلة بيرغر قد استأجرت شقة مصيف على نهر الموزل لعطلة نهاية الأسبوع، لأنها أرادت أن ترتاح فقط.",
+          "keyItems": [
+            "عيلة بيرغر أجّرت شقة على النهر للويك إند، عشان ترتاح وبس.",
+            "hatte ... gemietet الماضي الأسبق (Plusquamperfekt)، لأن الإيجار حصل قبل الوصول.",
+            "weil sie sich erholen wollte: الفعل wollte في آخر الجملة الثانوية، والمصدر قبله.",
+            "an der Mosel: an + Dativ للمكان الثابت على النهر."
+          ],
+          "newExamples": [
+            {
+              "de": "Familie Klein hatte für den Urlaub ein Hotel an der Ostsee gebucht, weil sie sich nur erholen wollte.",
+              "ar": "عيلة كلاين كانت حجزت فندق على بحر البلطيق للإجازة، لأنها كانت عايزة ترتاح بس.",
+              "focus": ""
+            },
+            {
+              "de": "Wir hatten für das Wochenende eine Ferienwohnung im Schwarzwald gemietet, weil wir wandern wollten.",
+              "ar": "إحنا كنا أجّرنا شقة في الغابة السودا للويك إند، لأننا كنا عايزين نمشي في الطبيعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Als sie am Freitagabend ankamen, wartete eine Überraschung auf sie: Das Haus nebenan wurde umgebaut.",
+          "translationAr": "عندما وصلوا مساء الجمعة، كانت هناك مفاجأة تنتظرهم: البيت المجاور كان يُجدَّد.",
+          "keyItems": [
+            "لما وصلوا مساء الجمعة، لقوا مفاجأة: البيت اللي جنبهم كان بيتجدد.",
+            "Als للحدث الواحد في الماضي، والفعل ankamen منفصل في آخر الجملة الثانوية.",
+            "wartete ... auf sie: warten auf + Akkusativ، والفاعل eine Überraschung في الموضع التاني.",
+            "wurde umgebaut مبني للمجهول في الماضي."
+          ],
+          "newExamples": [
+            {
+              "de": "Als wir am Samstagabend ankamen, wartete eine Überraschung auf uns: Das Restaurant war geschlossen.",
+              "ar": "لما وصلنا مساء السبت، كانت مستنيتنا مفاجأة: المطعم كان مقفول.",
+              "focus": ""
+            },
+            {
+              "de": "Als sie am Sonntagmorgen ankamen, wartete eine Überraschung auf sie: Das Zimmer war schon vergeben.",
+              "ar": "لما وصلوا صباح الحد، كانت مستنيتهم مفاجأة: الأوضة كانت محجوزة خلاص.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Obwohl das Zimmer sauber war, beschwerten sie sich an der Rezeption über den Lärm.",
+          "translationAr": "رغم أن الغرفة كانت نظيفة، إلا أنهم اشتكوا في الاستقبال من الضوضاء.",
+          "keyItems": [
+            "رغم إن الأوضة نضيفة، اشتكوا في الاستقبال من الدوشة.",
+            "Obwohl بتفتح جملة تنازلية، والفعل war في آخرها.",
+            "sich beschweren über + Akkusativ = يشتكي من حاجة، وفعل انعكاسي.",
+            "an der Rezeption: an + Dativ للمكان الثابت."
+          ],
+          "newExamples": [
+            {
+              "de": "Obwohl das Essen gut war, beschwerten sie sich über den lauten Saal.",
+              "ar": "رغم إن الأكل كان حلو، اشتكوا من القاعة الصاخبة.",
+              "focus": ""
+            },
+            {
+              "de": "Obwohl der Zug pünktlich war, beschwerten sich die Fahrgäste über die Kälte.",
+              "ar": "رغم إن القطر كان في الموعد، الركاب اشتكوا من البرد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Mitarbeiterin sagte, dass das Hotel komplett ausgebucht war und dass sie leider kein anderes Zimmer anbieten konnte.",
+          "translationAr": "قالت الموظفة إن الفندق كان محجوزًا بالكامل، وإنها للأسف لم تستطع تقديم غرفة أخرى.",
+          "keyItems": [
+            "الموظفة قالت إن الفندق كامل محجوز، وإنها ما تقدرش تدّيهم أوضة تانية.",
+            "جملتين بـ dass، والاتنين الفعل المساعد في آخرهم.",
+            "ausgebucht صفة من فعل ausbuchen، معناها «محجوز بالكامل».",
+            "leider في أول الجملة الثانوية، وkonnte في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Mitarbeiter sagte, dass das Hotel komplett ausgebucht war und dass er leider nichts ändern konnte.",
+              "ar": "الموظف قال إن الفندق كامل محجوز وإنه للأسف ما يقدرش يغير حاجة.",
+              "focus": ""
+            },
+            {
+              "de": "Die Rezeptionistin sagte, dass alle Zimmer belegt waren und dass sie nur ein kleines Zimmer anbieten konnte.",
+              "ar": "موظفة الاستقبال قالت إن كل الأوض محجوزة وإنها تقدر تدّي أوضة صغيرة بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Nachdem die Familie eine Stunde in der Warteschlange gestanden hatte, bekam sie wenigstens einen Preisnachlass.",
+          "translationAr": "بعد أن وقفت العائلة ساعة في الطابور، حصلت على خصم في السعر على الأقل.",
+          "keyItems": [
+            "بعد ما وقفوا ساعة في الطابور، خدوا على الأقل خصم في السعر.",
+            "Nachdem + Plusquamperfekt، لأن الوقوف حصل قبل الخصم.",
+            "in der Warteschlange stehen تعبير ثابت معناه «يقف في الطابور».",
+            "wenigstens معناها «على الأقل»، وبتخفف من وطأة المشكلة."
+          ],
+          "newExamples": [
+            {
+              "de": "Nachdem wir zwei Stunden in der Warteschlange gestanden hatten, bekamen wir wenigstens freie Getränke.",
+              "ar": "بعد ما وقفنا ساعتين في الطابور، خدنا على الأقل مشروبات ببلاش.",
+              "focus": ""
+            },
+            {
+              "de": "Nachdem sie lange mit der Rezeption gesprochen hatte, bekam sie wenigstens ein anderes Zimmer.",
+              "ar": "بعد ما اتكلمت فترة طويلة مع الاستقبال، خدت على الأقل أوضة تانية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Deshalb blieben sie nur eine Nacht, aber die Kinder fanden den Ausflug trotzdem lustig.",
+          "translationAr": "لذلك بقوا ليلة واحدة فقط، لكن الأطفال رأوا أن الرحلة كانت مضحكة رغم ذلك.",
+          "keyItems": [
+            "عشان كده قعدوا ليلة واحدة بس، لكن العيال شافوا الرحلة رغم كده مضحكة.",
+            "Deshalb بتربط النتيجة، والفعل blieben بييجي قبل الفاعل.",
+            "nur eine Nacht بتأكد المدة القصيرة، وaber بتحوّل الاتجاه.",
+            "trotzdem هنا ظرف جوه الجملة، مش رابط في الأول."
+          ],
+          "newExamples": [
+            {
+              "de": "Deshalb fuhren sie am nächsten Tag zurück, aber die Kinder fanden die Reise trotzdem schön.",
+              "ar": "عشان كده رجعوا تاني يوم، لكن العيال شافوا الرحلة رغم كده حلوة.",
+              "focus": ""
+            },
+            {
+              "de": "Deshalb buchten sie ein anderes Hotel, aber die Eltern fanden die Woche trotzdem anstrengend.",
+              "ar": "عشان كده حجزوا فندق تاني، لكن الأهل شافوا الأسبوع رغم كده متعب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### sich erholen — يرتاح\n- **Synonyme:** ausruhen, entspannen\n- **Beispiel:** Familie Berger wollte sich am Wochenende nur erholen.\n\n##### die Ferienwohnung — شقة المصيف\n- **Erklärung:** eine Wohnung, die man für ein paar Tage mietet\n- **Beispiel:** Sie hatte eine Ferienwohnung an der Mosel gemietet.\n\n##### die Überraschung — المفاجأة\n- **Erklärung:** etwas, das man nicht erwartet hat\n- **Beispiel:** Als sie am Freitagabend ankamen, wartete eine Überraschung auf sie.\n\n##### sich beschweren — يشتكي\n- **Synonyme:** reklamieren, klagen\n- **Beispiel:** Obwohl das Zimmer sauber war, beschwerten sie sich über den Lärm.\n\n##### die Rezeption — الاستقبال\n- **Synonyme:** Empfang, Anmeldung\n- **Beispiel:** Sie beschwerten sich an der Rezeption über den Lärm.\n\n##### ausgebucht — محجوز بالكامل\n- **Synonyme:** voll belegt, belegt\n- **Beispiel:** Das Hotel war komplett ausgebucht.\n\n##### die Warteschlange — الطابور\n- **Synonyme:** Schlange, Reihe\n- **Beispiel:** Die Familie stand eine Stunde in der Warteschlange.\n\n##### der Preisnachlass — الخصم في السعر\n- **Synonyme:** Rabatt, Ermäßigung\n- **Beispiel:** Wenigstens bekamen sie einen Preisnachlass.\n\n##### umbauen — يجدّد / يعيد البناء\n- **Synonyme:** renovieren, verändern\n- **Beispiel:** Das Haus nebenan wurde umgebaut.\n\n##### der Lärm — الضوضاء\n- **Synonyme:** Krach, Geräusch\n- **Beispiel:** Sie beschwerten sich über den Lärm von der Baustelle.\n\n##### anbieten — يعرض / يقدّم\n- **Synonyme:** vorschlagen, bereitstellen\n- **Beispiel:** Das Hotel konnte leider kein anderes Zimmer anbieten.\n\n##### der Ausflug — الرحلة القصيرة\n- **Synonyme:** Fahrt, Trip\n- **Beispiel:** Die Kinder fanden den Ausflug trotzdem lustig.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| das Wochenende irgendwo verbringen | يقضي الويك إند في مكان |\n| sich entspannen wollen | يريد أن يسترخي |\n| gute Bewertungen haben | عنده تقييمات كويسة |\n| den üblichen Stau überstehen | يعدّي الزحمة المعتادة |\n| im Hotel ankommen | يوصل الفندق |\n| eine Überraschung wartet auf jemanden | مفاجأة مستنية حد |\n| sich über das Zimmer beschweren | يشتكي من الأوضة |\n| komplett ausgebucht sein | يكون محجوز بالكامل |\n| in der Warteschlange stehen | يقف في الطابور |\n| umgebaut werden | يتجدد |\n| neben einer Baustelle liegen | يقع جنب ورشة بناء |\n| nette Leute treffen | يقابل ناس لطفاء |\n| einen Motorschaden haben | عنده عطل في الموتور |\n| nicht weiterfahren können | ما يقدرش يكمل الطريق |\n| eine Ferienwohnung mieten | يستأجر شقة مصيف |\n| die Sachen packen und zurückfahren | يحزم الحاجات ويرجع |\n| Geld zurückhaben wollen | يريد استعادة فلوسه |\n| Elektronische Anzeigen fallen aus. | الشاشات الإلكترونية بتتعطل. |\n| sich an die Mitarbeiter wenden | يتوجه للموظفين |\n| Es hat sich ein Unfall ereignet. | حصل حادث. |\n| Alle Fahrspuren sind gesperrt. | كل حارات الطريق مقفولة. |\n| Ein Stau entsteht durch Schaulustige. | زحمة بتحصل بسبب المتفرجين. |\n| die Umleitung nutzen | يستخدم التحويلة |\n| um Verständnis bitten | يطلب التفهم |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| sauber | نظيف | ein sauberes Zimmer |\n| laut | صاخب | ein lauter Saal |\n| komplett | كامل | komplett ausgebucht |\n| frei | متاح | ein freies Zimmer |\n| nett | لطيف | nette Leute |\n| üblich | معتاد | der übliche Stau |\n| elektronisch | إلكتروني | elektronische Anzeigen |\n| gesperrt | مقفول | gesperrte Fahrspuren |\n| anstrengend | متعب | eine anstrengende Woche |\n| lustig | مضحك | ein lustiger Ausflug |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- das saubere Zimmer (محايد، Nominativ ← -e)\n- der übliche Stau (مذكر، Nominativ ← -e)\n- die laute Straße (مؤنث، Nominativ ← -e)\n- an der kleinen Rezeption (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الناقصة من الأداة.\n- ein sauberes Zimmer (محايد، Nominativ ← -es)\n- ein lauter Saal (مذكر، Nominativ ← -er)\n- eine kleine Wohnung (مؤنث، Nominativ ← -e)\n- mit einem freundlichen Mitarbeiter (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية، وبتظهر في الجمع.\n- nette Leute (جمع، Akkusativ ← -e)\n- gute Bewertungen (جمع، Akkusativ ← -e)\n- wegen schlechter Bewertungen (جمع، Genitiv ← -er)\n\n**4. المقارنة:**\n- laut ← lauter ← am lautesten\n- teuer ← teurer ← am teuersten\n- Das Zimmer war lauter als gedacht. (الأوضة كانت أزعج مما توقعنا)\n- Am liebsten wären wir zu Hause geblieben. (أحلى حاجة كنا نقعد في البيت)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Konzessiv: obwohl und trotzdem\n*obwohl* بتربط جملتين متناقضتين في جملة واحدة، والفعل بيروح للآخر. *trotzdem* ظرف رابط في جملة لوحدها، والفعل بعده بييجي قبل الفاعل.\n- Obwohl das Zimmer sauber war, beschwerten sie sich. — رغم إن الأوضة كانت نضيفة، اشتكوا.\n- Das Zimmer war sauber. Trotzdem beschwerten sie sich. — الأوضة كانت نضيفة. رغم كده اشتكوا.\n**Hinweis:** ممنوع نجمع الاتنين: *Obwohl ..., trotzdem ...* غلط في جملة واحدة.\n\n##### B. Konsekutiv: deshalb, deswegen, daher\nالتلاتة معناهم «عشان كده / لذلك»، وبيربطوا نتيجة بحاجة قبلهم. الفعل بعدهم بييجي مباشرة.\n- Das Hotel war ausgebucht, deshalb blieben sie nur eine Nacht. — الفندق كان كامل، عشان كده قعدوا ليلة واحدة.\n- Es regnete stark, deswegen blieben wir drinnen. — كانت بتمطر جامد، عشان كده قعدنا جوه.\n- Die Anzeigen fielen aus, daher mussten wir fragen. — الشاشات تعطلت، عشان كده كان لازم نسأل.\n**Hinweis:** *deshalb* أشيع في الكلام، و*daher* رسمية أكتر.\n\n##### C. Reflexive Verben\nفيه أفعال في الألماني بتيجي مع ضمير بيرجع على الفاعل. الضمير بيتغير حسب الفاعل، والفعل ممكن ياخد حرف جر ثابت.\n- sich beschweren über — يشتكي من\n- sich entspannen — يسترخي\n- sich erholen — يرتاح\n- sich ereignen — يحدث (حادث)\n- sich wenden an — يتوجه إلى\n- Ich beschwere mich über das Zimmer. — بشتكي من الأوضة.\n- Wir haben uns gut erholt. — ارتحنا كويس.\n**Hinweis:** *sich* في النصب: mich, dich, sich, uns, euch, sich.\n\n##### D. Plusquamperfekt\nالماضي الأسبق بيقول حاجة حصلت قبل حاجة تانية في الماضي: *hatte / war* + Partizip II. بييجي كتير مع *nachdem*.\n- Nachdem sie gestanden hatte, bekam sie einen Nachlass. — بعد ما وقفت، خدت خصم.\n- Er hatte das Zimmer gebucht, bevor er ankam. — كان حجز الأوضة قبل ما يوصل.\n- Wir waren schon gefahren, als der Anruf kam. — كنا مشينا خلاص لما التليفون جيه.\n**Hinweis:** مع *nachdem* القاعدة ثابتة: الماضي الأسبق في الأول، والماضي البسيط في التاني."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wir wollten uns nur erholen. | كنا عايزين نرتاح بس. |\n| Das Hotel hatte gute Bewertungen. | الفندق كان عنده تقييمات كويسة. |\n| Wir haben den üblichen Stau überstanden. | عدّينا الزحمة المعتادة. |\n| Eine Überraschung wartete auf uns. | كانت مستنيتنا مفاجأة. |\n| Ich möchte mich über das Zimmer beschweren. | عايز أشتكي من الأوضة. |\n| Das Hotel ist leider komplett ausgebucht. | الفندق للأسف كامل محجوز. |\n| Wir haben eine Stunde in der Warteschlange gestanden. | وقفنا ساعة في الطابور. |\n| Das Haus nebenan wird umgebaut. | البيت اللي جنبنا بيتجدد. |\n| Wir haben einen Motorschaden. | عندنا عطل في الموتور. |\n| Wir können leider nicht weiterfahren. | للأسف ما نقدرش نكمل الطريق. |\n| Ich möchte mein Geld zurückhaben. | عايز أستعيد فلوسي. |\n| Elektronische Anzeigen fallen oft aus. | الشاشات الإلكترونية بتتعطل كتير. |\n| Bitte wenden Sie sich an die Mitarbeiter. | من فضلك توجه للموظفين. |\n| Es hat sich ein Unfall ereignet. | حصل حادث. |\n| Alle Fahrspuren sind gesperrt. | كل حارات الطريق مقفولة. |\n| Bitte nutzen Sie die Umleitung. | من فضلك استخدم التحويلة. |\n| Es kommt zu einer Verspätung. | فيه تأخير جاي. |\n| Wir bitten um Verständnis. | بنطلب منكم التفهم. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Familie erlebt in ihrer Ferienwohnung Probleme und bekommt am Ende nur teilweise Hilfe.\nB. Eine Familie kauft ein altes Haus an der Mosel und baut es um.\nC. Eine Familie verbringt einen perfekten Urlaub ohne Probleme.\nD. Eine Familie arbeitet im Hotel an der Rezeption.\n\n##### Aufgabe 2: Detailfragen\n- Was hatte die Familie für das Wochenende gemietet?\n- Warum wollte die Familie wegfahren?\n- Was war die Überraschung am Freitagabend?\n- Worüber beschwerten sie sich, und wo?\n- Warum konnte die Mitarbeiterin kein anderes Zimmer anbieten?\n- Was bekam die Familie am Ende?\n\n##### Context Clues\n- **umgebaut** – من السياق: فعل مرتبط بالبناء والبيوت، ومصدر المشكلة هنا.\n- **ausgebucht** – من السياق: حالة الفندق لما مفيش أوض فاضية.\n- **Warteschlange** – من السياق: صف ناس واقفين مستنيين دورهم.\n- **Preisnachlass** – من السياق: تخفيض في السعر كتعويض عن مشكلة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Hast du schon einmal ein Problem im Hotel gehabt?\n- Was machst du, wenn das Zimmer nicht so ist wie beschrieben?\n- Beschwerst du dich, oder sagst du nichts?\n- Hast du schon einmal im Stau gestanden? Wie lange?\n- Was machst du, wenn dein Auto oder der Zug nicht weiterfährt?\n- Willst du in so einem Fall dein Geld zurückhaben?\n- Wie entspannst du dich nach einem anstrengenden Tag?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Problem auf einer Reise oder unterwegs. Was ist passiert? Wie hast du reagiert? Wer hat dir geholfen? Wie ist die Sache ausgegangen? Benutze *obwohl* einmal, *deshalb* einmal und einen Satz mit *sich beschweren*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن مشكلة حصلتلك في سفر أو في الطريق. حصل إيه؟ تصرفت إزاي؟ مين ساعدك؟ الموضوع خلص إزاي؟ استخدم *obwohl* مرة، و*deshalb* مرة، وجملة واحدة بـ *sich beschweren*.\n\n##### Hilfreiche Sätze\n- Als wir ankamen, wartete eine Überraschung auf uns.\n- Obwohl das Zimmer sauber war, war es sehr laut.\n- Ich habe mich an der Rezeption beschwert.\n- Deshalb haben wir nur eine Nacht geblieben.\n- Ich möchte mein Geld zurückhaben.\n- Wir haben eine Stunde in der Warteschlange gestanden.\n- Am Ende haben wir wenigstens einen Preisnachlass bekommen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „sich beschweren“?",
+          "options": [
+            "يشتكي",
+            "يرتاح",
+            "يحجز",
+            "يحزم"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يشتكي"
+        },
+        {
+          "questionDe": "Was bedeutet „ausgebucht“?",
+          "options": [
+            "محجوز بالكامل",
+            "مفتوح",
+            "مقفول",
+            "رخيص"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "محجوز بالكامل"
+        },
+        {
+          "questionDe": "Was bedeutet „die Warteschlange“?",
+          "options": [
+            "الطابور",
+            "التحويلة",
+            "الحارة",
+            "الشاشة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الطابور"
+        },
+        {
+          "questionDe": "„___ das Zimmer sauber war, beschwerten sie sich.“",
+          "options": [
+            "Trotzdem",
+            "Obwohl",
+            "Deshalb",
+            "Weil"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Obwohl"
+        },
+        {
+          "questionDe": "„Das Hotel war ausgebucht, ___ blieben sie nur eine Nacht.“",
+          "options": [
+            "obwohl",
+            "trotzdem",
+            "deshalb",
+            "weil"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "deshalb"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Obwohl das Zimmer sauber war, beschwerten sie sich.",
+            "Obwohl das Zimmer sauber war, trotzdem beschwerten sie sich.",
+            "Trotzdem das Zimmer sauber war, beschwerten sie sich.",
+            "Obwohl das Zimmer war sauber, beschwerten sie sich."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Obwohl das Zimmer sauber war, beschwerten sie sich."
+        },
+        {
+          "questionDe": "„Ich beschwere ___ über den Lärm.“",
+          "options": [
+            "mich",
+            "mir",
+            "sich",
+            "dich"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "mich"
+        },
+        {
+          "questionDe": "„___ sie eine Stunde gewartet hatte, bekam sie einen Nachlass.“",
+          "options": [
+            "Nachdem",
+            "Als",
+            "Obwohl",
+            "Deshalb"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Nachdem"
+        },
+        {
+          "questionDe": "„Wir können leider nicht weiter___ .“",
+          "options": [
+            "fahren",
+            "gefahren",
+            "fahrt",
+            "fährt"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "fahren"
+        },
+        {
+          "questionDe": "Welche Form passt? „Das ist ein ___ Zimmer.“",
+          "options": [
+            "sauberer",
+            "sauberes",
+            "saubere",
+            "sauberen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sauberes"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-17",
+    "subDe": "Probleme im Urlaub und im Verkehr",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-01",
+  "titleDe": "E-Mails (Anfang und Ende)",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "die-e-mail-an-die-chefin",
+      "titleDe": "Die E-Mail an die Chefin",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am ersten Tag in der neuen Firma bekam Layla eine kleine, aber wichtige Aufgabe von ihrer Chefin. Sie sollte einer Kundin schreiben und einen Termin für die nächste Woche vorschlagen. Zuerst tippte Layla eine kurze Nachricht mit „Hallo“ und „Tschüss“, genau wie sie es jeden Tag an ihre Freundinnen schrieb. Dann merkte sie, dass eine E-Mail an eine Kundin anders klingen muss, und sie begann noch einmal von vorne. Am Ende schrieb sie „Sehr geehrte Frau Weber“ und beendete den Brief mit „Mit freundlichen Grüßen“. Die Chefin las die Nachricht und sagte, dass die Form jetzt richtig sei.",
+          "ar": "في أول يوم في الشركة الجديدة، أخدت ليلى مهمة صغيرة لكن مهمة من مديرتها. كان لازم تكتب لعميلة وتقترح موعد في الأسبوع الجاي. في الأول كتبت رسالة قصيرة فيها «أهلاً» و«سلام»، زي ما كانت بتكتب كل يوم لصاحباتها. بعد كده لاحظت إن الإيميل لعميلة لازم يكون شكله مختلف، فبدأت تاني من الأول. في الآخر كتبت «عزيزتي السيدة فيبر» وختمت الرسالة بـ «مع أطيب التحيات». المديرة قرأت الرسالة وقالت إن الشكل بقى صح دلوقتي."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am ersten Tag in der neuen Firma bekam Layla eine kleine, aber wichtige Aufgabe von ihrer Chefin.",
+          "translationAr": "في أول يوم في الشركة الجديدة، أخدت ليلى مهمة صغيرة لكن مهمة من مديرتها.",
+          "keyItems": [
+            "ليلى في أول يوم ليه في الشركة أخدت مهمة من المديرة، المهمة صغيرة بس مهمة.",
+            "الجملة بدأت بالمكان والزمان، فالفعل bekam جه قبله الفاعل Layla.",
+            "eine kleine, aber wichtige Aufgabe فيها صفتين متضادتين في الإحساس ومربوطين بـ aber.",
+            "von ihrer Chefin بيقول مين اللي أدّى المهمة، وihrer بيرجع على ليلى."
+          ],
+          "newExamples": [
+            {
+              "de": "Am zweiten Tag in der neuen Abteilung bekam Omar eine kurze, aber schwierige Aufgabe von seinem Chef.",
+              "ar": "في تاني يوم في القسم الجديد، أخد عمر مهمة قصيرة بس صعبة من مديره.",
+              "focus": ""
+            },
+            {
+              "de": "Am ersten Morgen im neuen Kurs bekam Sara eine kleine, aber nützliche Information von ihrer Lehrerin.",
+              "ar": "في أول صباح في الكورس الجديد، أخدت سارة معلومة صغيرة بس مفيدة من مدرّستها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie sollte einer Kundin schreiben und einen Termin für die nächste Woche vorschlagen.",
+          "translationAr": "كان لازم تكتب لعميلة وتقترح موعد في الأسبوع الجاي.",
+          "keyItems": [
+            "المطلوب منها كان إنها تكتب لعميلة وتقترح عليها موعد الأسبوع الجاي.",
+            "sollte هنا مش «يجب» قوية، هي «كان مطلوب منها» بحسب الشغل.",
+            "einer Kundin في حالة الداتيف، لأن schreiben بتاخد مفعول في الداتيف (تكتب لمين).",
+            "vorschlagen في آخر الجملة لأن الفعل التاني بعد und بيكمّل نفس الصيغة."
+          ],
+          "newExamples": [
+            {
+              "de": "Er sollte einem Kunden antworten und einen neuen Preis vorschlagen.",
+              "ar": "كان لازم يرد على عميل ويقترح سعر جديد.",
+              "focus": ""
+            },
+            {
+              "de": "Sie sollte einer Kollegin helfen und eine Lösung für das Problem vorschlagen.",
+              "ar": "كان لازم تساعد زميلة وتقترح حل للمشكلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Zuerst tippte Layla eine kurze Nachricht mit „Hallo“ und „Tschüss“, genau wie sie es jeden Tag an ihre Freundinnen schrieb.",
+          "translationAr": "في الأول كتبت ليلى رسالة قصيرة فيها «أهلاً» و«سلام»، زي ما كانت بتكتب كل يوم لصاحباتها.",
+          "keyItems": [
+            "أول حاجة عملتها ليلى إنها كتبت رسالة قصيرة بـ «أهلاً» و«سلام»، بنفس الطريقة اللي بتكتب بيها لصاحباتها كل يوم.",
+            "Zuerst معناها «في الأول»، وبعدها بييجي الفعل على طول.",
+            "genau wie معناها «بالظبط زي»، وهي اللي بتربط المقارنة.",
+            "es في wie sie es schrieb بيرجع على الرسالة نفسها، مش على حاجة جديدة."
+          ],
+          "newExamples": [
+            {
+              "de": "Zuerst schrieb Karim eine lange Nachricht mit „Hi“ und „Bis dann“, genau wie er es jeden Abend an seine Freunde schrieb.",
+              "ar": "في الأول كتب كريم رسالة طويلة فيها «هاي» و«سلام»، زي ما كان بيكتب كل مساء لأصحابه.",
+              "focus": ""
+            },
+            {
+              "de": "Zuerst malte Nour ein kleines Bild mit Farben und Formen, genau wie sie es jeden Tag in der Schule machte.",
+              "ar": "في الأول رسمت نور صورة صغيرة بألوان وأشكال، زي ما كانت بتعمل كل يوم في المدرسة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Dann merkte sie, dass eine E-Mail an eine Kundin anders klingen muss, und sie begann noch einmal von vorne.",
+          "translationAr": "بعد كده لاحظت إن الإيميل لعميلة لازم يكون شكله مختلف، فبدأت تاني من الأول.",
+          "keyItems": [
+            "بعد شوية فهمت إن الإيميل لعميلة لازم يبان رسمي أكتر، فرجعت تبدأ من الصفر تاني.",
+            "merken هنا معناها «يلاحظ / يستوعب»، مش «يتذكر».",
+            "dass بعّتت الفعل muss لآخر الجملة الثانوية.",
+            "noch einmal von vorne تعبير كامل معناه «من الأول تاني»."
+          ],
+          "newExamples": [
+            {
+              "de": "Dann merkte er, dass ein Brief an eine Behörde anders aussehen muss, und er begann noch einmal von vorne.",
+              "ar": "بعد كده لاحظ إن الخطاب لمصلحة حكومية لازم يبان شكله مختلف، فبدأ تاني من الأول.",
+              "focus": ""
+            },
+            {
+              "de": "Dann merkte sie, dass ein Gespräch mit dem Chef anders klingt, und sie begann noch einmal von vorne.",
+              "ar": "بعد كده لاحظت إن الكلام مع المدير لازم يكون شكله مختلف، فبدأت تاني من الأول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Ende schrieb sie „Sehr geehrte Frau Weber“ und beendete den Brief mit „Mit freundlichen Grüßen“.",
+          "translationAr": "في الآخر كتبت «عزيزتي السيدة فيبر» وختمت الرسالة بـ «مع أطيب التحيات».",
+          "keyItems": [
+            "في نهاية الرسالة كتبت التحية الرسمية في الأول، وختمت بـ «مع أطيب التحيات».",
+            "Am Ende معناها «في الآخر / في النهاية»، وبتيجي في أول الجملة كتير.",
+            "Sehr geehrte هي التحية الرسمية، وبتتكتب بحرف كبير لأنها جوه جملة تحية.",
+            "beenden فعل منتظم: beendete، وبعدها المفعول في النصب den Brief."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende schrieb er „Sehr geehrter Herr Sommer“ und beendete die E-Mail mit „Viele Grüße“.",
+              "ar": "في الآخر كتب «عزيزي السيد زومر» وختم الإيميل بـ «تحياتي».",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende schrieb sie „Liebe Frau König“ und beendete den Text mit „Herzliche Grüße“.",
+              "ar": "في الآخر كتبت «عزيزتي السيدة كونيغ» وختمت النص بـ «تحياتي القلبية».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Die Chefin las die Nachricht und sagte, dass die Form jetzt richtig sei.",
+          "translationAr": "المديرة قرأت الرسالة وقالت إن الشكل بقى صح دلوقتي.",
+          "keyItems": [
+            "المديرة قريت الرسالة وقالت إن شكلها بقى مظبوط.",
+            "las هي ماضي lesen الشاذ، مش lest.",
+            "dass ... sei هنا Konjunktiv I، لأننا بننقل كلام حد تاني.",
+            "jetzt بتوضح إن التصحيح حصل في النهاية، بعد المحاولة الأولى."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Lehrer las den Text und sagte, dass die Antwort jetzt richtig sei.",
+              "ar": "المدرّس قرأ النص وقال إن الإجابة بقيت صح دلوقتي.",
+              "focus": ""
+            },
+            {
+              "de": "Die Kollegin las die Nachricht und sagte, dass der Ton jetzt freundlich sei.",
+              "ar": "الزميلة قرأت الرسالة وقالت إن النبرة بقت ودودة دلوقتي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### vorschlagen — يقترح\n- **Synonyme:** anbieten, empfehlen\n- **Beispiel:** Sie sollte einen Termin für die nächste Woche vorschlagen.\n\n##### die Kundin — العميلة\n- **Erklärung:** eine Frau, die etwas bei einer Firma kauft\n- **Beispiel:** Sie sollte einer Kundin schreiben.\n\n##### tippen — يكتب على الكيبورد\n- **Synonyme:** schreiben, eintippen\n- **Beispiel:** Zuerst tippte Layla eine kurze Nachricht.\n\n##### merken — يلاحظ\n- **Synonyme:** bemerken, feststellen\n- **Beispiel:** Dann merkte sie, dass eine E-Mail anders klingen muss.\n\n##### klingen — يبدو في السمع\n- **Synonyme:** wirken, sich anhören\n- **Beispiel:** Eine E-Mail an eine Kundin muss anders klingen.\n\n##### von vorne beginnen — يبدأ من الأول\n- **Synonyme:** neu anfangen, noch einmal starten\n- **Beispiel:** Sie begann noch einmal von vorne.\n\n##### die Anrede — التحية في أول الرسالة\n- **Erklärung:** die Worte, mit denen ein Brief beginnt\n- **Beispiel:** Die Anrede muss zur Kundin passen.\n\n##### der Gruß — التحية في آخر الرسالة\n- **Erklärung:** die Worte am Ende eines Briefes\n- **Beispiel:** Sie beendete den Brief mit einem Gruß.\n\n##### beenden — ينهي\n- **Synonyme:** abschließen, zu Ende bringen\n- **Beispiel:** Sie beendete den Brief mit freundlichen Grüßen.\n\n##### die Form — الشكل / الصيغة\n- **Synonyme:** Stil, Gestaltung\n- **Beispiel:** Die Chefin sagte, dass die Form jetzt richtig sei.\n\n##### höflich — مهذب\n- **Synonyme:** freundlich, zuvorkommend\n- **Beispiel:** Eine E-Mail an eine Kundin muss höflich sein.\n\n##### formell — رسمي\n- **Synonyme:** offiziell, förmlich\n- **Beispiel:** Die formelle Anrede lautet: Sehr geehrte Frau Weber.\n\n##### der Termin — الموعد\n- **Synonyme:** Verabredung, Treffen\n- **Beispiel:** Sie schlug einen Termin für die nächste Woche vor.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| eine Aufgabe bekommen | يستلم مهمة |\n| einen Termin vorschlagen | يقترح موعد |\n| eine E-Mail schreiben | يكتب إيميل |\n| eine Nachricht tippen | يكتب رسالة على الكيبورد |\n| etwas merken | يلاحظ حاجة |\n| von vorne beginnen | يبدأ من الأول |\n| eine E-Mail beenden | يختم إيميل |\n| mit freundlichen Grüßen | مع أطيب التحيات |\n| eine Nachricht lesen | يقرأ رسالة |\n| höflich klingen | يبان مؤدب |\n| die richtige Form finden | يلاقي الشكل الصح |\n| an eine Kundin schreiben | يكتب لعميلة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| neu | جديد | die neue Firma |\n| wichtig | مهم | eine wichtige Aufgabe |\n| klein | صغير | eine kleine Aufgabe |\n| kurz | قصير | eine kurze Nachricht |\n| anders | مختلف | anders klingen |\n| richtig | صح | die richtige Form |\n| höflich | مؤدب | eine höfliche E-Mail |\n| formell | رسمي | eine formelle Anrede |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die neue Firma (مؤنث، Nominativ ← -e)\n- der wichtige Termin (مذكر، Nominativ ← -e)\n- in der neuen Firma (مؤنث، Dativ ← -en)\n- die richtige Form (مؤنث، Akkusativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- eine kleine Aufgabe (مؤنث، Nominativ ← -e)\n- ein wichtiger Termin (مذكر، Nominativ ← -er)\n- einen neuen Termin (مذكر، Akkusativ ← -en)\n- mit einer kurzen Nachricht (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات مثل viele, ein paar):** الصفة بتاخد نهاية قوية.\n- viele wichtige Aufgaben (جمع، Nominativ ← -e)\n- mit freundlichen Grüßen (جمع، Dativ ← -en)\n- aus neuen Firmen (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، وبنستخدم *viel* للتأكيد مش *mehr*.\n- höflich ← höflicher ← am höflichsten\n- kurz ← kürzer ← am kürzesten\n- Diese E-Mail klingt viel höflicher. (الإيميل ده بيبان مؤدب أكتر بكتير)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Höfliche Anrede in E-Mails\nفي الإيميل الرسمي بنبدأ بـ *Sehr geehrte Frau ...* أو *Sehr geehrter Herr ...* أو *Sehr geehrte Damen und Herren*. في الإيميل الودود بنبدأ بـ *Liebe Frau ...* أو *Hallo ...*. في الآخر بنكتب *Mit freundlichen Grüßen* (رسمي) أو *Viele Grüße* / *Liebe Grüße* (ودود).\n- Sehr geehrte Frau Weber, ich schreibe Ihnen wegen des Termins. — عزيزتي السيدة فيبر، بكتب لحضرتك بخصوص الموعد.\n- Mit freundlichen Grüßen — مع أطيب التحيات\n**Hinweis:** بعد التحية الأولى بنكتب فاصلة، وبعدها بنكمل الجملة بحرف صغير.\n\n##### B. Modalverben im Präteritum\n*sollen, müssen, können, wollen, dürfen, mögen* في الماضي البسيط: *sollte, musste, konnte, wollte, durfte, mochte*. الفعل التاني بييجي في آخر الجملة في صيغة المصدر.\n- Sie sollte einer Kundin schreiben. — كان لازم تكتب لعميلة.\n- Er musste die E-Mail zweimal lesen. — كان لازم يقرأ الإيميل مرتين.\n- Ich konnte den Termin nicht ändern. — ما قدرتش أغيّر الموعد.\n**Hinweis:** في الكلام اليومي كتير بنقول *Sie hat schreiben sollen*، لكن في النص المكتوب بنفضل *sollte*.\n\n##### C. Nebensätze mit dass und Konjunktiv I\nبعد *sagen, denken, glauben, lesen* بنستخدم *dass*، والفعل المصرّف بيروح لآخر الجملة. لو بننقل كلام حد تاني بنستخدم Konjunktiv I: *sei, habe, könne*.\n- Die Chefin sagte, dass die Form richtig sei. — المديرة قالت إن الشكل صح.\n- Er sagt, dass er die Nachricht schon gelesen habe. — بيقول إنه قرأ الرسالة بالفعل.\n**Hinweis:** Konjunktiv I مهم في الأخبار والتقارير، لأننا بننقل كلام من غير ما نقول إنه صح.\n\n##### D. Verben mit Dativ und Akkusativ\nبعض الأفعال بتاخد مفعولين: *schreiben, geben, schicken, erklären, zeigen* بتاخد الشخص في الداتيف والحاجة في النصب.\n- Sie schrieb einer Kundin eine Nachricht. — كتبت رسالة لعميلة.\n- Er gab seinem Chef den Brief. — إدّى الخطاب لمديره.\n- Ich schicke dir die Datei. — هبعتلك الملف.\n**Hinweis:** ترتيب المفاعيل: الشخص قبل الحاجة لو الاتنين أسماء، لكن الضمير بييجي الأول: *Ich schicke sie dir.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Sehr geehrte Damen und Herren, | السادة المحترمين، |\n| Sehr geehrte Frau Weber, | عزيزتي السيدة فيبر، |\n| Sehr geehrter Herr Winter, | عزيزي السيد فينتر، |\n| Liebe Frau Sommer, | عزيزتي السيدة زومر، |\n| Hallo Peter, | أهلاً بيتر، |\n| ich schreibe Ihnen wegen ... | بكتب لحضرتك بخصوص ... |\n| ich möchte einen Termin vorschlagen. | أريد أن أقترح موعدًا. |\n| vielen Dank für Ihre Nachricht. | شكرًا جزيلاً على رسالتك. |\n| Könnten Sie mir bitte ... ? | ممكن حضرتك تبعتلي ... ؟ |\n| Ich freue mich auf Ihre Antwort. | أنتظر ردك بفارغ الصبر. |\n| Mit freundlichen Grüßen | مع أطيب التحيات |\n| Mit besten Grüßen | مع أفضل التحيات |\n| Viele Grüße | تحياتي |\n| Liebe Grüße | تحياتي الودية |\n| Bis bald. | إلى قريب. |\n| Ich melde mich später. | هكلمك بعدين. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Layla sucht einen neuen Job in einer anderen Firma.\nB. Layla lernt, wie man eine höfliche E-Mail an eine Kundin schreibt.\nC. Layla schreibt jeden Tag private Nachrichten an ihre Chefin.\nD. Layla bekommt eine Beschwerde von einer Kundin.\n\n##### Aufgabe 2: Detailfragen\n- Wann bekam Layla die Aufgabe?\n- Von wem bekam sie die Aufgabe?\n- Was sollte sie in der E-Mail vorschlagen?\n- Wie schrieb Layla die erste Nachricht?\n- Warum begann sie noch einmal von vorne?\n- Was sagte die Chefin am Ende?\n\n##### Context Clues\n- **Aufgabe** – من السياق: حاجة المديرة طلبتها من ليلى في الشغل.\n- **Kundin** – من السياق: شخص خارج الشركة، والإيميل ليها لازم يكون رسمي.\n- **merkte** – من السياق: لحظة الفهم بعد الكتابة الأولى.\n- **Form** – من السياق: الشكل الرسمي للرسالة: التحية والختام."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Schreibst du lieber E-Mails oder Nachrichten auf dem Handy?\n- An wen schreibst du oft, und wie beginnst du die Nachricht?\n- Hast du schon einmal eine formelle E-Mail auf Deutsch geschrieben?\n- Was ist für dich in einer E-Mail wichtig: die Form oder der Inhalt?\n- Wie beendest du deine Nachrichten normalerweise?\n- Hast du dich schon einmal bei einer Anrede vertan?\n- Was machst du, wenn du nicht weißt, ob „du“ oder „Sie“ richtig ist?\n\n##### Sprechaufgabe\n**Deutsch:** Schreib in 1–2 Minuten eine kurze E-Mail an eine Firma und sprich sie laut aus. Beginne mit einer formellen Anrede, nenne deinen Grund und schlage einen Termin vor. Beende die E-Mail mit einem passenden Gruß. Benutze mindestens zwei Sätze mit *dass* und einen Satz mit *sollte*.\n\n**بالعربية:** اكتب في دقيقة إلى دقيقتين إيميل قصير لشركة واقرأه بصوت عالي. ابدأ بتحية رسمية، قول سببك، واقترح موعد. اختم الرسالة بتحية مناسبة. استخدم على الأقل جملتين بـ *dass* وجملة واحدة بـ *sollte*.\n\n##### Hilfreiche Sätze\n- Sehr geehrte Frau ..., ich schreibe Ihnen wegen ...\n- Ich möchte einen Termin für nächste Woche vorschlagen.\n- Könnten Sie mir bitte sagen, ob ... ?\n- Vielen Dank für Ihre Nachricht.\n- Ich freue mich auf Ihre Antwort.\n- Mit freundlichen Grüßen\n- Liebe Grüße an dich und bis bald.\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Aufgabe“?",
+          "options": [
+            "المهمة",
+            "الإيميل",
+            "التحية",
+            "الشركة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المهمة"
+        },
+        {
+          "questionDe": "Was bedeutet „vorschlagen“?",
+          "options": [
+            "يختم",
+            "يقترح",
+            "يلاحظ",
+            "يقرأ"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يقترح"
+        },
+        {
+          "questionDe": "Was bedeutet „höflich“?",
+          "options": [
+            "طويل",
+            "مؤدب",
+            "صعب",
+            "جديد"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "مؤدب"
+        },
+        {
+          "questionDe": "„Am ersten Tag in der neuen Firma ___ Layla eine wichtige Aufgabe.“",
+          "options": [
+            "bekam",
+            "bekommen",
+            "bekommt",
+            "bekamst"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "bekam"
+        },
+        {
+          "questionDe": "„Sie sollte einer Kundin ___.“",
+          "options": [
+            "schreibt",
+            "schreiben",
+            "geschrieben",
+            "schrieb"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "schreiben"
+        },
+        {
+          "questionDe": "„Sie schrieb ___ Kundin eine Nachricht.“",
+          "options": [
+            "eine",
+            "einer",
+            "einen",
+            "einem"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "einer"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Dann merkte sie, dass eine E-Mail an eine Kundin anders klingen muss.",
+            "Dann merkte sie, dass eine E-Mail an eine Kundin muss anders klingen.",
+            "Dann merkte sie, dass muss eine E-Mail an eine Kundin anders klingen.",
+            "Dann merkte sie, eine E-Mail an eine Kundin anders klingen muss."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Dann merkte sie, dass eine E-Mail an eine Kundin anders klingen muss."
+        },
+        {
+          "questionDe": "Welche Anrede ist formell?",
+          "options": [
+            "Hallo Frau Weber,",
+            "Liebe Frau Weber,",
+            "Sehr geehrte Frau Weber,",
+            "Tschüss Frau Weber,"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Sehr geehrte Frau Weber,"
+        },
+        {
+          "questionDe": "„Die Chefin las die Nachricht und sagte, dass die Form jetzt richtig ___“",
+          "options": [
+            "ist",
+            "sei",
+            "war",
+            "sein"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sei"
+        },
+        {
+          "questionDe": "Welcher Gruß passt am Ende einer formellen E-Mail?",
+          "options": [
+            "Bis bald!",
+            "Mit freundlichen Grüßen",
+            "Liebe Grüße",
+            "Tschüss"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Mit freundlichen Grüßen"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-01",
+    "subDe": "E-Mails (Anfang und Ende)",
+    "subAr": ""
+  }
+}

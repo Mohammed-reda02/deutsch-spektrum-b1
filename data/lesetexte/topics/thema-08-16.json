@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-16",
+  "titleDe": "Entdecker und Abenteurer",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "humboldt-im-museum",
+      "titleDe": "Humboldt im Museum",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Im Museum für Naturkunde in Berlin wird zurzeit eine Ausstellung über Alexander von Humboldt gezeigt. Der Forscher reiste vor mehr als zweihundert Jahren durch Südamerika und zeichnete dort eine Landkarte der Anden. Viele seiner Beobachtungen dienten später als Grundlage für die Arbeit anderer Wissenschaftler. Wegen seiner genauen Beschreibungen konnten viele Pflanzen zum ersten Mal klassifiziert werden. Ein Teil der Ausstellung muss noch bis Ende des Monats aufgebaut werden, deshalb sind nur wenige Räume offen. Trotz der kleinen Fläche kommen jeden Tag viele Schulklassen, und eine Lehrerin sagte, dass ihre Schüler hier mehr lernen als im Unterricht.",
+          "ar": "في متحف التاريخ الطبيعي في برلين بيتعرض دلوقتي معرض عن ألكسندر فون همبولت. العالم ده سافر أكتر من ميتين سنة في أمريكا الجنوبية ورسم هناك خريطة لجبال الأنديز. ملاحظاته الكتير خدمت بعدها كأساس لشغل علما تانيين. وبسبب وصفه الدقيق قدرت نباتات كتير تتصنّف لأول مرة. جزء من المعرض لسه لازم يتبني لحد آخر الشهر، عشان كده أوض قليلة بس اللي مفتوحة. ورغم المساحة الصغيرة بييجي كل يوم فصول مدرسية كتير، ومدرسة قالت إن تلاميذها بيتعلموا هنا أكتر من الحصة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Im Museum für Naturkunde in Berlin wird zurzeit eine Ausstellung über Alexander von Humboldt gezeigt.",
+          "translationAr": "يُعرض حاليًا في متحف التاريخ الطبيعي في برلين معرض عن ألكسندر فون همبولت.",
+          "keyItems": [
+            "دلوقتي في متحف التاريخ الطبيعي في برلين فيه معرض عن همبولت.",
+            "wird ... gezeigt مبني للمجهول في المضارع، ومين اللي بيعرض مش مهم.",
+            "zurzeit معناها «دلوقتي / حاليًا»، ومش محتاجة حرف جر.",
+            "eine Ausstellung über + Akkusativ: الحرف الثابت للمعرض عن موضوع."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Museum in Dresden wird zurzeit eine Ausstellung über alte Karten gezeigt.",
+              "ar": "دلوقتي في متحف دريسدن فيه معرض عن الخرايط القديمة.",
+              "focus": ""
+            },
+            {
+              "de": "In der Bibliothek wird zurzeit ein Vortrag über Entdecker vorbereitet.",
+              "ar": "دلوقتي في المكتبة بيتحضّر عرض عن المستكشفين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Der Forscher reiste vor mehr als zweihundert Jahren durch Südamerika und zeichnete dort eine Landkarte der Anden.",
+          "translationAr": "سافر الباحث قبل أكثر من مئتي عام عبر أمريكا الجنوبية، ورسم هناك خريطة لجبال الأنديز.",
+          "keyItems": [
+            "العالم ده سافر أكتر من ميتين سنة في أمريكا الجنوبية، ورسم هناك خريطة الأنديز.",
+            "vor mehr als zweihundert Jahren: vor + Dativ لتحديد الماضي، وmehr als معناها «أكتر من».",
+            "der Anden: مضاف إليه في الجمع، وder دي أداة تعريف الجمع في الجنبتیف.",
+            "zeichnete ماضي منتظم من zeichnen (يرسم)."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Forscher reiste vor hundert Jahren durch Afrika und zeichnete dort eine Landkarte der Wüste.",
+              "ar": "العالم ده سافر من مية سنة في أفريقيا ورسم هناك خريطة الصحراء.",
+              "focus": ""
+            },
+            {
+              "de": "Die Forscherin reiste vor fünfzig Jahren durch Asien und zeichnete eine Karte der Gebirge.",
+              "ar": "العالمة دي سافرت من خمسين سنة في آسيا ورسمت خريطة الجبال.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Viele seiner Beobachtungen dienten später als Grundlage für die Arbeit anderer Wissenschaftler.",
+          "translationAr": "خدمت ملاحظاته الكثيرة لاحقًا كأساس لعمل علماء آخرين.",
+          "keyItems": [
+            "ملاحظاته الكتير بقيت بعدها أساس لشغل علما تانيين.",
+            "seiner Beobachtungen: مضاف إليه في الجمع، وseiner بتيجي بدل der.",
+            "als Grundlage für etwas dienen تعبير ثابت معناه «يكون أساسًا لحاجة».",
+            "anderer Wissenschaftler: المضاف إليه في الجمع بياخد -er في الصفة من غير أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Viele seiner Notizen dienten später als Grundlage für die Arbeit junger Forscher.",
+              "ar": "ملاحظاته الكتير بقيت بعدها أساس لشغل علما شباب.",
+              "focus": ""
+            },
+            {
+              "de": "Seine Karten dienten später als Grundlage für die Arbeit anderer Reisender.",
+              "ar": "خرايطه بقيت بعدها أساس لشغل مسافرين تانيين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Wegen seiner genauen Beschreibungen konnten viele Pflanzen zum ersten Mal klassifiziert werden.",
+          "translationAr": "بسبب أوصافه الدقيقة أمكن تصنيف نباتات كثيرة للمرة الأولى.",
+          "keyItems": [
+            "بسبب وصفه الدقيق قدرت نباتات كتير تتصنّف لأول مرة.",
+            "Wegen حرف جر بياخد الجنیتیف، وهنا seiner genauen Beschreibungen.",
+            "konnten ... klassifiziert werden: مبني للمجهول مع فعل مساعد، والفعلين في الآخر.",
+            "zum ersten Mal معناها «لأول مرة»، وبتتكرر كتير في النصوص العلمية."
+          ],
+          "newExamples": [
+            {
+              "de": "Wegen seiner guten Karten konnten viele Wege zum ersten Mal beschrieben werden.",
+              "ar": "بسبب خرايطه الكويسة قدرت طرق كتير تتوصف لأول مرة.",
+              "focus": ""
+            },
+            {
+              "de": "Wegen der genauen Zeichnungen konnten viele Tiere später klassifiziert werden.",
+              "ar": "بسبب الرسومات الدقيقة قدرت حيوانات كتير تتصنّف بعدها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Ein Teil der Ausstellung muss noch bis Ende des Monats aufgebaut werden, deshalb sind nur wenige Räume offen.",
+          "translationAr": "لا يزال جزء من المعرض يجب أن يُبنى حتى نهاية الشهر، لذلك فإن عددًا قليلًا فقط من القاعات مفتوح.",
+          "keyItems": [
+            "جزء من المعرض لسه لازم يتبني لحد آخر الشهر، عشان كده أوض قليلة بس مفتوحة.",
+            "muss ... aufgebaut werden: مبني للمجهول مع müssen، وwerden في آخر الجملة.",
+            "Ein Teil der Ausstellung: der Ausstellung مضاف إليه مؤنث.",
+            "deshalb بتربط النتيجة، والفعل بعدها بييجي قبل الفاعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Teil des Gebäudes muss noch renoviert werden, deshalb sind nur zwei Räume offen.",
+              "ar": "جزء من المبنى لسه لازم يتجدد، عشان كده أوضتين بس مفتوحين.",
+              "focus": ""
+            },
+            {
+              "de": "Ein Teil der Karten muss noch gedruckt werden, deshalb ist der Shop heute zu.",
+              "ar": "جزء من الخرايط لسه لازم يتطبع، عشان كده المحل مقفول النهاردة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Trotz der kleinen Fläche kommen jeden Tag viele Schulklassen, und eine Lehrerin sagte, dass ihre Schüler hier mehr lernen als im Unterricht.",
+          "translationAr": "ورغم المساحة الصغيرة تأتي كل يوم فصول مدرسية كثيرة، وقالت إحدى المدرسات إن تلاميذها يتعلمون هنا أكثر مما في الحصة.",
+          "keyItems": [
+            "ورغم إن المكان صغير، بييجي كل يوم فصول مدرسية كتير، ومدرسة قالت إن تلاميذها بيتعلموا هنا أكتر من الحصة.",
+            "Trotz حرف جر بياخد الجنیتیف: der kleinen Fläche.",
+            "kommen في الموضع التاني بعد Trotz، والفاعل viele Schulklassen بعده.",
+            "mehr ... als مقارنة، والجملة الوصفية بـ dass الفعل فيها في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotz der kleinen Wohnung kommen oft Gäste, und alle sagen, dass sie sich hier wohlfühlen.",
+              "ar": "ورغم إن الشقة صغيرة بييجي ضيوف كتير، والكل بيقول إنهم مرتاحين هنا.",
+              "focus": ""
+            },
+            {
+              "de": "Trotz des schlechten Wetters kommen viele Besucher, und der Guide sagt, dass die Tour trotzdem stattfindet.",
+              "ar": "ورغم الجو الوحش بييجي زوار كتير، والمرشد بيقول إن الجولة هتحصل رغم كده.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Forscher — الباحث / العالم\n- **Synonyme:** Wissenschaftler, Entdecker\n- **Beispiel:** Der Forscher reiste vor mehr als zweihundert Jahren durch Südamerika.\n\n##### die Forschung — البحث العلمي\n- **Synonyme:** Wissenschaft, Untersuchung\n- **Beispiel:** Seine Forschung über die Anden war sehr wichtig.\n\n##### erforschen — يستكشف علميًا\n- **Synonyme:** untersuchen, erkunden\n- **Beispiel:** Humboldt erforschte die Natur in Südamerika.\n\n##### die Ausstellung — المعرض\n- **Synonyme:** Schau, Präsentation\n- **Beispiel:** Im Museum wird eine Ausstellung über Humboldt gezeigt.\n\n##### die Beobachtung — الملاحظة\n- **Synonyme:** Wahrnehmung, Feststellung\n- **Beispiel:** Viele seiner Beobachtungen waren später sehr wichtig.\n\n##### beobachten — يراقب\n- **Synonyme:** betrachten, verfolgen\n- **Beispiel:** Er beobachtete Pflanzen und Berge in Südamerika.\n\n##### die Grundlage — الأساس\n- **Synonyme:** Basis, Ausgangspunkt\n- **Beispiel:** Seine Beobachtungen dienten als Grundlage für andere Wissenschaftler.\n\n##### die Beschreibung — الوصف\n- **Synonyme:** Darstellung, Schilderung\n- **Beispiel:** Wegen seiner genauen Beschreibungen konnten viele Pflanzen klassifiziert werden.\n\n##### klassifizieren — يصنّف\n- **Synonyme:** einordnen, sortieren\n- **Beispiel:** Viele Pflanzen konnten zum ersten Mal klassifiziert werden.\n\n##### die Fläche — المساحة\n- **Synonyme:** Areal, Bereich\n- **Beispiel:** Trotz der kleinen Fläche kommen jeden Tag viele Schulklassen.\n\n##### aufbauen — يبني / يجهّز\n- **Synonyme:** errichten, einrichten\n- **Beispiel:** Ein Teil der Ausstellung muss noch aufgebaut werden.\n\n##### der Unterricht — الحصة / الدرس\n- **Synonyme:** Schule, Lehrstunde\n- **Beispiel:** Die Schüler lernen hier mehr als im Unterricht.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| an einer Expedition teilnehmen | يشارك في بعثة علمية |\n| ein Gebiet erforschen | يستكشف منطقة |\n| eine Karte von einem Gebiet erstellen | يعمل خريطة لمنطقة |\n| Pflanzen klassifizieren | يصنّف النباتات |\n| einen Begriff prägen | يصوغ مصطلحًا |\n| neue Arten entdecken | يكتشف أنواعًا جديدة |\n| eine Landkarte zeichnen | يرسم خريطة |\n| als Grundlage für etwas dienen | يكون أساسًا لحاجة |\n| sich für eine Sprache interessieren | يهتم بلغة |\n| Beobachtungen aufschreiben | يكتب الملاحظات |\n| eine Ausstellung zeigen | يعرض معرضًا |\n| zum ersten Mal beschreiben | يوصف لأول مرة |\n| als Grundlage für die Arbeit anderer dienen | يكون أساسًا لشغل الآخرين |\n| einen Vortrag über einen Forscher halten | يقدّم عرضًا عن عالم |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| genau | دقيق | genaue Beschreibungen |\n| berühmt | مشهور | ein berühmter Forscher |\n| wissenschaftlich | علمي | eine wissenschaftliche Arbeit |\n| klein | صغير | eine kleine Fläche |\n| offen | مفتوح | offene Räume |\n| neu | جديد | neue Arten |\n| unbekannt | مجهول | unbekannte Gebiete |\n| gefährlich | خطير | eine gefährliche Expedition |\n| interessant | مثير للاهتمام | eine interessante Ausstellung |\n| alt | قديم | alte Karten |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der berühmte Forscher (مذكر، Nominativ ← -e)\n- die genaue Beschreibung (مؤنث، Nominativ ← -e)\n- das alte Museum (محايد، Nominativ ← -e)\n- der kleinen Fläche (مؤنث، Genitiv ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الناقصة من الأداة.\n- ein berühmter Forscher (مذكر، Nominativ ← -er)\n- ein genaues Bild (محايد، Nominativ ← -es)\n- eine neue Art (مؤنث، Nominativ ← -e)\n- wegen eines kleinen Fehlers (مذكر، Genitiv ← -en)\n\n**3. بدون أداة:** النهاية القوية، وبتظهر في الجنبتیف الجمع.\n- die Arbeit anderer Wissenschaftler (جمع، Genitiv ← -er)\n- trotz schlechter Karten (جمع، Genitiv ← -er)\n- mit genauen Beschreibungen (جمع، Dativ ← -en)\n\n**4. المقارنة:**\n- genau ← genauer ← am genauesten\n- viel ← mehr ← am meisten\n- Seine Karten waren genauer als die alten. (خرايطه كانت أدق من القديمة)\n- Hier lernen die Schüler mehr als im Unterricht. (هنا التلاميذ بيتعلموا أكتر من الحصة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Der Genitiv\nالجنیتیف بيقول «بتاع مين» أو «تبع إيه». أداة التعريف: *des* للمذكر والمحايد + *-s / -es* على الاسم، و*der* للمؤنث والجمع من غير نهاية.\n- die Karte des Forschers — خريطة الباحث\n- die Arbeit des Museums — شغل المتحف\n- die Beschreibung der Pflanze — وصف النبتة\n- die Arbeit anderer Wissenschaftler — شغل علما تانيين\n**Hinweis:** الأسماء القصيرة بتاخد *-es*: *des Kindes*, *des Landes*.\n\n##### B. Präpositionen mit Genitiv\n*wegen, trotz, während, statt* بتاخد الجنیتیف. في الكلام السريع بيستخدموا الداتيف معاها كتير، لكن في الكتابة الجنیتیف هو الصح.\n- wegen des Wetters — بسبب الجو\n- trotz der kleinen Fläche — رغم المساحة الصغيرة\n- während der Reise — أثناء الرحلة\n- statt eines Buches — بدل كتاب\n**Hinweis:** في النصوص الرسمية والمعارض والمتاحف هتلاقي الجنیتیف معاهم دايمًا.\n\n##### C. Passiv mit Modalverben\nالمبني للمجهول مع الأفعال المساعدة بيمشي كده: *muss / kann / soll* + Partizip II + *werden*، و*werden* بتروح آخر الجملة في صيغة المصدر.\n- Ein Teil muss noch aufgebaut werden. — جزء لسه لازم يتبني.\n- Viele Pflanzen konnten klassifiziert werden. — نباتات كتير قدرت تتصنّف.\n- Die Karten sollen digitalisiert werden. — الخرايط المفروض تتحول رقمي.\n**Hinweis:** لو الجملة في الماضي، الفعل المساعد هو اللي بيتصرّف: *musste ... aufgebaut werden*.\n\n##### D. Nomen aus Verben\nفي النصوص العلمية الأفعال بتتحول لأسماء، وده بيدّي أسلوب رسمي ومختصر.\n- erforschen → die Erforschung\n- entdecken → die Entdeckung\n- beobachten → die Beobachtung\n- beschreiben → die Beschreibung\n- klassifizieren → die Klassifikation\n**Hinweis:** أسماء المؤنث دي غالبًا بتاخد *-ung*، وبتيجي مع *von* أو الجنیتیف: *die Erforschung des Gebiets*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Er hat an einer Expedition teilgenommen. | شارك في بعثة علمية. |\n| Sie hat ein unbekanntes Gebiet erforscht. | استكشفت منطقة مجهولة. |\n| Er hat eine Karte des Gebiets erstellt. | عمل خريطة للمنطقة. |\n| Sie hat neue Pflanzen klassifiziert. | صنّفت نباتات جديدة. |\n| Er hat einen Begriff geprägt. | صاغ مصطلحًا. |\n| Sie hat neue Arten entdeckt. | اكتشفت أنواعًا جديدة. |\n| Seine Arbeit diente als Grundlage für weitere Forschung. | شغله كان أساس لبحث أكتر. |\n| Ich interessiere mich für fremde Sprachen. | مهتم بلغات غريبة. |\n| Das war eine gefährliche Expedition. | دي كانت بعثة خطيرة. |\n| Die Ausstellung wird noch aufgebaut. | المعرض لسه بيتبني. |\n| Die Karten können im Museum betrachtet werden. | الخرايط تنفع تتشاف في المتحف. |\n| Wegen des Wetters wurde die Reise verschoben. | بسبب الجو الرحلة اتأجلت. |\n| Trotz der Schwierigkeiten hat er weitergemacht. | رغم الصعوبات كمّل. |\n| Er hat ein Tagebuch über seine Reise geschrieben. | كتب مفكرة عن رحلته. |\n| Das Museum zeigt eine Ausstellung über Entdecker. | المتحف بيعرض معرض عن المستكشفين. |\n| Die Schüler lernen hier mehr als im Unterricht. | التلاميذ بيتعلموا هنا أكتر من الحصة. |\n| Er gilt als einer der größten Forscher. | بيتعد من أكبر العلما. |\n| Die Entdeckung war ein wichtiger Moment. | الاكتشاف كان لحظة مهمة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Museum zeigt eine Ausstellung über einen großen Forscher und seine Arbeit.\nB. Ein Museum in Berlin schließt, weil es zu klein ist.\nC. Ein Forscher kauft heute eine Landkarte der Anden.\nD. Schulklassen bauen ein neues Museum in Berlin.\n\n##### Aufgabe 2: Detailfragen\n- Wo wird die Ausstellung über Humboldt gezeigt?\n- Wann reiste Humboldt durch Südamerika?\n- Was zeichnete er dort?\n- Wofür dienten seine Beobachtungen später?\n- Warum sind nur wenige Räume offen?\n- Wer kommt jeden Tag ins Museum?\n\n##### Context Clues\n- **Forscher** – من السياق: شخص بيدرس الطبيعة ويكتشف حاجات جديدة.\n- **Grundlage** – من السياق: الشيء اللي بيتبني عليه شغل تاني بعده.\n- **klassifiziert** – من السياق: فعل بيتعمل مع النباتات والأنواع لتقسيمها.\n- **Fläche** – من السياق: حجم المكان، والكلام هنا إنه صغير."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Kennst du einen berühmten Entdecker oder Forscher?\n- Warst du schon einmal in einem Naturkundemuseum?\n- Würdest du gern an einer Expedition teilnehmen?\n- Was würdest du auf einer Expedition erforschen wollen?\n- Interessierst du dich für alte Karten oder für Geschichte?\n- Lernst du lieber im Museum oder im Unterricht?\n- Welche Erfindung oder Entdeckung findest du am wichtigsten?\n\n##### Sprechaufgabe\n**Deutsch:** Stell dir vor, du machst eine Expedition. Erzähl in 1–2 Minuten: Wohin gehst du? Was willst du erforschen? Wer kommt mit? Was muss vorher vorbereitet werden? Benutze mindestens zwei Genitivformen und einen Satz im Passiv mit einem Modalverb.\n\n**بالعربية:** تخيل إنك رايح بعثة علمية. احكِ في دقيقة إلى دقيقتين: رايح فين؟ عايز تبحث في إيه؟ مين رايح معاك؟ إيه اللي لازم يتجهز قبلها؟ استخدم على الأقل صيغتين جنیتیف، وجملة واحدة مبنية للمجهول مع فعل مساعد.\n\n##### Hilfreiche Sätze\n- Ich möchte ein unbekanntes Gebiet erforschen.\n- Die Arbeit des Forschers war sehr wichtig.\n- Wegen des Wetters müssen wir warten.\n- Die Karten müssen noch gedruckt werden.\n- Trotz der Schwierigkeiten machen wir weiter.\n- Ich interessiere mich für die Geschichte der Entdecker.\n- Das wäre eine große Entdeckung."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „erforschen“?",
+          "options": [
+            "يرسم",
+            "يستكشف علميًا",
+            "يشارك",
+            "يبيع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يستكشف علميًا"
+        },
+        {
+          "questionDe": "Was bedeutet „die Entdeckung“?",
+          "options": [
+            "الاكتشاف",
+            "الخريطة",
+            "المعرض",
+            "الملاحظة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الاكتشاف"
+        },
+        {
+          "questionDe": "Was bedeutet „die Grundlage“?",
+          "options": [
+            "النتيجة",
+            "الأساس",
+            "المساحة",
+            "الرحلة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الأساس"
+        },
+        {
+          "questionDe": "„Das ist die Karte ___ Forschers.“",
+          "options": [
+            "des",
+            "der",
+            "dem",
+            "den"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "des"
+        },
+        {
+          "questionDe": "„___ der kleinen Fläche kommen viele Besucher.“",
+          "options": [
+            "Wegen",
+            "Trotz",
+            "Während",
+            "Statt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Trotz"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ein Teil muss noch aufgebaut werden.",
+            "Ein Teil muss noch werden aufgebaut.",
+            "Ein Teil muss noch aufgebaut geworden.",
+            "Ein Teil werden muss noch aufgebaut."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ein Teil muss noch aufgebaut werden."
+        },
+        {
+          "questionDe": "„Viele Pflanzen konnten zum ersten Mal ___ werden.“",
+          "options": [
+            "klassifizieren",
+            "klassifiziert",
+            "klassifizierte",
+            "klassifizierend"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "klassifiziert"
+        },
+        {
+          "questionDe": "„Die Arbeit ___ Wissenschaftler war sehr wichtig.“",
+          "options": [
+            "anderer",
+            "andere",
+            "anderen",
+            "anderes"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "anderer"
+        },
+        {
+          "questionDe": "Was ist das Nomen von „beobachten“?",
+          "options": [
+            "die Beobachtung",
+            "die Beobachten",
+            "der Beobacht",
+            "das Beobachtenheit"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "die Beobachtung"
+        },
+        {
+          "questionDe": "Welche Form passt? „Er war ein ___ Forscher.“",
+          "options": [
+            "berühmte",
+            "berühmter",
+            "berühmtes",
+            "berühmten"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "berühmter"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-16",
+    "subDe": "Entdecker und Abenteurer",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-06",
+  "titleDe": "Deutsche Politik",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "wie-wird-man-bundeskanzler",
+      "titleDe": "Wie wird man Bundeskanzler?",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In Deutschland wählen die Bürger alle vier Jahre den Bundestag. Der Bundestag ist das Parlament, in dem über neue Gesetze entschieden wird. Nach der Wahl wird der Bundeskanzler oder die Bundeskanzlerin vom Parlament gewählt. Der Bundespräsident hat vor allem repräsentative Aufgaben und vertritt das Land im Ausland. Wenn die Parteien keine gemeinsame Lösung finden, dauert die Regierungsbildung oft mehrere Wochen. Viele junge Leute sagen, dass sie sich mehr Informationen über Politik in der Schule wünschen.",
+          "ar": "في ألمانيا ينتخب المواطنون البرلمان الاتحادي كل أربع سنوات. والبرلمان الاتحادي هو المجلس النيابي الذي تُتخذ فيه القرارات بشأن القوانين الجديدة. وبعد الانتخابات يُنتخب المستشار الاتحادي أو المستشارة الاتحادية من قِبل البرلمان. أما الرئيس الاتحادي فمهامه تمثيلية في المقام الأول، وهو يمثّل البلاد في الخارج. وإذا لم تجد الأحزاب حلًا مشتركًا، فإن تشكيل الحكومة يستغرق غالبًا عدة أسابيع. ويقول كثير من الشباب إنهم يتمنون مزيدًا من المعلومات عن السياسة في المدرسة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In Deutschland wählen die Bürger alle vier Jahre den Bundestag.",
+          "translationAr": "في ألمانيا ينتخب المواطنون البرلمان الاتحادي كل أربع سنوات.",
+          "keyItems": [
+            "في ألمانيا المواطنين بيعملوا انتخاب للبرلمان كل أربع سنين.",
+            "wählen فعل عادي، والفاعل die Bürger جاي بعد الفعل لأن الجملة بدأت بالمكان.",
+            "alle vier Jahre معناها «كل أربع سنين»، ودي صيغة تكرار ثابتة.",
+            "den Bundestag في Akkusativ لأنه مفعول مباشر."
+          ],
+          "newExamples": [
+            {
+              "de": "In Deutschland wählen die Bürger alle fünf Jahre das Stadtparlament.",
+              "ar": "في ألمانيا المواطنين بينتخبوا مجلس المدينة كل خمس سنين.",
+              "focus": ""
+            },
+            {
+              "de": "In vielen Ländern wählen die Menschen alle vier Jahre eine neue Regierung.",
+              "ar": "في بلاد كتير الناس بينتخبوا حكومة جديدة كل أربع سنين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Der Bundestag ist das Parlament, in dem über neue Gesetze entschieden wird.",
+          "translationAr": "والبرلمان الاتحادي هو المجلس النيابي الذي تُتخذ فيه القرارات بشأن القوانين الجديدة.",
+          "keyItems": [
+            "البرلمان هو المكان اللي بيتقرر فيه القوانين الجديدة.",
+            "in dem بترجع على das Parlament، وفي Dativ لأنها مكان.",
+            "entschieden wird: مبني للمجهول، والفعل المساعد في الآخر لأنها جملة وصفية.",
+            "über etwas entscheiden: الفعل بياخد über + Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Stadtrat ist das Gremium, in dem über neue Straßen entschieden wird.",
+              "ar": "مجلس المدينة هو الهيئة اللي بيتقرر فيها الشوارع الجديدة.",
+              "focus": ""
+            },
+            {
+              "de": "Das Gericht ist der Ort, in dem über den Fall entschieden wird.",
+              "ar": "المحكمة هي المكان اللي بيتقرر فيه في القضية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Nach der Wahl wird der Bundeskanzler oder die Bundeskanzlerin vom Parlament gewählt.",
+          "translationAr": "وبعد الانتخابات يُنتخب المستشار الاتحادي أو المستشارة الاتحادية من قِبل البرلمان.",
+          "keyItems": [
+            "بعد الانتخابات البرلمان هو اللي بينتخب المستشار.",
+            "wird … gewählt: مبني للمجهول، والفاعل الحقيقي جاي بـ vom (von + dem).",
+            "nach der Wahl: nach بتاخد Dativ دايمًا.",
+            "oder بتربط بديلين، والفعل بيفضل مفرد."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach der Wahl wird der neue Bürgermeister vom Stadtrat gewählt.",
+              "ar": "بعد الانتخابات المجلس هو اللي بينتخب العمدة الجديد.",
+              "focus": ""
+            },
+            {
+              "de": "Nach dem Wettbewerb wird der Gewinner von einer Jury gewählt.",
+              "ar": "بعد المسابقة لجنة هي اللي بتختار الفايز.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Der Bundespräsident hat vor allem repräsentative Aufgaben und vertritt das Land im Ausland.",
+          "translationAr": "أما الرئيس الاتحادي فمهامه تمثيلية في المقام الأول، وهو يمثّل البلاد في الخارج.",
+          "keyItems": [
+            "الرئيس مهمته الأساسية إنه يمثّل البلد، مش إنه يدير كل حاجة.",
+            "vor allem معناها «قبل كل حاجة / بالأساس».",
+            "vertreten فعل شاذ شوية: er vertritt, er vertrat, er hat vertreten.",
+            "im Ausland = in + dem Ausland، ودي دايمًا Dativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Botschafter hat vor allem repräsentative Aufgaben und vertritt sein Land im Ausland.",
+              "ar": "السفير مهامه بالأساس تمثيلية وبيمثّل بلده في الخارج.",
+              "focus": ""
+            },
+            {
+              "de": "Der Direktor hat viele organisatorische Aufgaben und vertritt die Firma bei Terminen.",
+              "ar": "المدير عنده مهام تنظيمية كتير وبيمثّل الشركة في المواعيد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Wenn die Parteien keine gemeinsame Lösung finden, dauert die Regierungsbildung oft mehrere Wochen.",
+          "translationAr": "وإذا لم تجد الأحزاب حلًا مشتركًا، فإن تشكيل الحكومة يستغرق غالبًا عدة أسابيع.",
+          "keyItems": [
+            "لو الأحزاب ماوصلوش لحل مشترك، تشكيل الحكومة بياخد أسابيع كتير.",
+            "wenn للشرط، والفعل finden بيروح آخر الجملة الثانوية.",
+            "keine gemeinsame Lösung: keine مع المؤنث في Akkusativ.",
+            "dauert هنا معناها «بياخد وقت»، مش «يدوم» بس."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn die Firmen keine gemeinsame Lösung finden, dauert das Projekt mehrere Monate.",
+              "ar": "لو الشركات ماوصلوش لحل مشترك، المشروع بياخد شهور.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn die Familie kein passendes Haus findet, dauert die Suche oft ein Jahr.",
+              "ar": "لو العيلة ملقيتش بيت مناسب، البحث بياخد سنة غالبًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Viele junge Leute sagen, dass sie sich mehr Informationen über Politik in der Schule wünschen.",
+          "translationAr": "ويقول كثير من الشباب إنهم يتمنون مزيدًا من المعلومات عن السياسة في المدرسة.",
+          "keyItems": [
+            "شباب كتير بيقولوا إنهم عايزين معلومات أكتر عن السياسة في المدرسة.",
+            "sich wünschen بتيجي مع ضمير بيرجع على الفاعل: sie wünschen sich.",
+            "mehr Informationen: mehr مش بتاخد نهاية، والاسم بعدها جمع.",
+            "über Politik: über هنا للموضوع، وبتاخد Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Viele Eltern sagen, dass sie sich mehr Zeit für ihre Kinder wünschen.",
+              "ar": "أهالي كتير بيقولوا إنهم عايزين وقت أكتر لعيالهم.",
+              "focus": ""
+            },
+            {
+              "de": "Viele Studenten sagen, dass sie sich mehr Praxis im Studium wünschen.",
+              "ar": "طلبة كتير بيقولوا إنهم عايزين تدريب عملي أكتر في الدراسة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### wählen — ينتخب\n- **Synonyme:** seine Stimme geben, abstimmen\n- **Beispiel:** In Deutschland wählen die Bürger alle vier Jahre den Bundestag.\n\n##### der Bürger — المواطن\n- **Synonyme:** Staatsbürger, Einwohner\n- **Beispiel:** Die Bürger wählen alle vier Jahre den Bundestag.\n\n##### der Bundestag — البرلمان الاتحادي\n- **Erklärung:** das Parlament der Bundesrepublik Deutschland\n- **Beispiel:** Der Bundestag ist das Parlament, in dem über neue Gesetze entschieden wird.\n\n##### das Gesetz — القانون\n- **Synonyme:** Regel, Vorschrift\n- **Beispiel:** Im Bundestag wird über neue Gesetze entschieden.\n\n##### entscheiden — يقرر\n- **Synonyme:** beschließen, bestimmen\n- **Beispiel:** Über neue Gesetze wird im Parlament entschieden.\n\n##### die Wahl — الانتخابات\n- **Synonyme:** Abstimmung, Stimmabgabe\n- **Beispiel:** Nach der Wahl wird der Bundeskanzler vom Parlament gewählt.\n\n##### die Partei — الحزب\n- **Erklärung:** eine Gruppe von Politikern mit gemeinsamen Zielen\n- **Beispiel:** Wenn die Parteien keine gemeinsame Lösung finden, dauert die Regierungsbildung lange.\n\n##### die Regierung — الحكومة\n- **Synonyme:** Kabinett, Regierungsmannschaft\n- **Beispiel:** Die Regierungsbildung dauert oft mehrere Wochen.\n\n##### vertreten — يمثّل\n- **Synonyme:** repräsentieren, stehen für\n- **Beispiel:** Der Bundespräsident vertritt das Land im Ausland.\n\n##### das Ausland — الخارج\n- **Erklärung:** alle anderen Länder außer dem eigenen\n- **Beispiel:** Der Bundespräsident vertritt das Land im Ausland.\n\n##### repräsentativ — تمثيلي\n- **Erklärung:** so, dass man das Land nach außen zeigt\n- **Beispiel:** Der Bundespräsident hat vor allem repräsentative Aufgaben.\n\n##### die Mehrheit — الأغلبية\n- **Erklärung:** mehr als die Hälfte der Stimmen\n- **Beispiel:** Für die Wahl des Kanzlers braucht man die Mehrheit im Parlament.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| den Bundestag wählen | ينتخب البرلمان |\n| an der Wahl teilnehmen | يشارك في الانتخابات |\n| über Gesetze entscheiden | يقرر في القوانين |\n| ein Gesetz ändern | يعدّل قانونًا |\n| den Kanzler wählen | ينتخب المستشار |\n| repräsentative Aufgaben übernehmen | يتولى مهام تمثيلية |\n| das Land international vertreten | يمثّل البلد دوليًا |\n| die Richtlinien der Politik bestimmen | يحدد خطوط السياسة |\n| die Regierungsgeschäfte führen | يدير شؤون الحكومة |\n| eine Partei wählen | ينتخب حزبًا |\n| Kompromisse schließen | يعمل تسويات |\n| Minister ernennen | يعيّن وزراء |\n| Staatsgäste empfangen | يستقبل ضيوف الدولة |\n| auf den sozialen Frieden achten | يهتم بالسلم الاجتماعي |\n| eine gemeinsame Lösung finden | يلاقي حل مشترك |\n| sich für Politik interessieren | يهتم بالسياسة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| repräsentativ | تمثيلي | repräsentative Aufgaben |\n| politisch | سياسي | politische Themen |\n| gemeinsam | مشترك | eine gemeinsame Lösung |\n| jung | شاب | junge Leute |\n| neu | جديد | neue Gesetze |\n| wichtig | مهم | eine wichtige Entscheidung |\n| international | دولي | international vertreten |\n| sozial | اجتماعي | sozialer Frieden |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die neue Regierung (مؤنث، Nominativ ← -e)\n- der politische Dialog (مذكر، Nominativ ← -e)\n- über das neue Gesetz (محايد، Akkusativ ← -e)\n- mit der neuen Mehrheit (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي بتوضّح الجنس والحالة.\n- eine gemeinsame Lösung (مؤنث، Akkusativ ← -e)\n- ein wichtiges Gesetz (محايد، Nominativ ← -es)\n- einen neuen Minister (مذكر، Akkusativ ← -en)\n- in einer freien Wahl (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, mehr):** الصفة بتاخد نهاية قوية.\n- viele junge Leute (جمع، Nominativ ← -e)\n- mehr politische Informationen (جمع، Akkusativ ← -e)\n- repräsentative Aufgaben (جمع، Akkusativ ← -e)\n\n**4. المقارنة والتفضيل:** الصفة القصيرة بتاخد -er للمقارنة، و *der/die/das …-ste* للتفضيل.\n- wichtig ← wichtiger ← am wichtigsten\n- Diese Wahl ist wichtiger als die letzte. (الانتخابات دي أهم من اللي فاتت)\n- Das ist die wichtigste Entscheidung des Jahres. (ده أهم قرار في السنة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv mit Modalverben\nمع الفعل المساعد بيقف الفعل المساعد في المكان التاني، و *Partizip II + werden* بيروحوا آخر الجملة.\n- Der Kanzler muss vom Parlament gewählt werden. — المستشار لازم البرلمان ينتخبه.\n- Die Gesetze sollen schneller entschieden werden. — القوانين المفروض تتقرر أسرع.\n- Das Grundgesetz kann nur mit einer Mehrheit geändert werden. — الدستور مايتغيّرش غير بأغلبية.\n**Hinweis:** الترتيب ثابت: *Partizip II* الأول وبعده *werden*.\n\n##### B. Komposita\nالألماني بيجمع كلمات مع بعض: الكلمة الأولى بتوصف، والأخيرة بتحدد النوع والجنس.\n- der Bund + der Tag ← der Bundestag — البرلمان الاتحادي\n- die Regierung + die Bildung ← die Regierungsbildung — تشكيل الحكومة\n- die Wahl + das Ergebnis ← das Wahlergebnis — نتيجة الانتخابات\n- das Volk + die Abstimmung ← die Volksabstimmung — استفتاء شعبي\n**Hinweis:** جنس الكلمة بييجي دايمًا من الكلمة الأخيرة: *der Bundestag*, *die Regierungsbildung*.\n\n##### C. Nebensätze mit wenn\n*wenn* للشرط أو التكرار، والفعل المصرّف بيروح آخر الجملة. ولو *wenn* بدأت الكلام، الجملة الرئيسية بيجي الفعل بعدها فورًا.\n- Wenn die Parteien keine Lösung finden, dauert es Wochen. — لو الأحزاب ملقيتش حل، بياخد أسابيع.\n- Wenn ich Zeit habe, lese ich die Nachrichten. — لو عندي وقت، بقرا الأخبار.\n- Immer wenn eine Wahl ist, sprechen alle darüber. — كل مرة يكون فيه انتخابات، الكل بيتكلم عنها.\n**Hinweis:** *als* للماضي مرة واحدة، و*wenn* للتكرار أو المستقبل.\n\n##### D. Verben mit Präpositionen: über, von, für\n- über etwas entscheiden — يقرر في حاجة (Akkusativ)\n- von jemandem gewählt werden — يتنتخب من حد (Dativ)\n- sich für Politik interessieren — يهتم بالسياسة (Akkusativ)\n- über Politik sprechen — يتكلم عن السياسة (Akkusativ)\n**Hinweis:** السؤال بـ *Worüber?* (عن إيه) و*Von wem?* (من مين)."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| In Deutschland wählt man alle vier Jahre. | في ألمانيا بننتخب كل أربع سنين. |\n| Der Bundestag ist das Parlament. | البرلمان الاتحادي هو المجلس النيابي. |\n| Über Gesetze wird im Parlament entschieden. | القوانين بيتقرر فيها في البرلمان. |\n| Der Kanzler wird vom Parlament gewählt. | المستشار بيتنتخب من البرلمان. |\n| Der Bundespräsident vertritt das Land. | الرئيس الاتحادي بيمثّل البلد. |\n| Er übernimmt repräsentative Aufgaben. | هو بيتولى مهام تمثيلية. |\n| Die Regierung führt die Geschäfte. | الحكومة بتدير الشؤون. |\n| Eine Partei braucht die Mehrheit. | الحزب محتاج الأغلبية. |\n| Wenn es keine Mehrheit gibt, dauert es lange. | لو مفيش أغلبية، بياخد وقت طويل. |\n| Ich interessiere mich für Politik. | أنا مهتم بالسياسة. |\n| Ich habe noch nie gewählt. | عمري ما انتخبت. |\n| Wann ist die nächste Wahl? | الانتخابات الجاية امتى؟ |\n| Welche Partei wählst du? | بتنتخب أنهي حزب؟ |\n| Das Thema ist mir wichtig. | الموضوع ده مهم بالنسبالي. |\n| Ich finde, dass die Politik zu wenig erklärt wird. | أنا شايف إن السياسة مش بتتشرح كفاية. |\n| Man sollte mehr über Politik sprechen. | المفروض نتكلم عن السياسة أكتر. |\n| Die Entscheidung wurde lange diskutiert. | القرار اتناقش كتير. |\n| Ich lese die Nachrichten jeden Morgen. | بقرا الأخبار كل صباح. |\n| Das Gesetz wurde 2019 geändert. | القانون اتعدّل سنة 2019. |\n| Viele junge Leute wünschen sich mehr Information. | شباب كتير بيتمنوا معلومات أكتر. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Anleitung, wie man Mitglied einer Partei wird.\nB. Ein kurzer Überblick darüber, wie Politik in Deutschland funktioniert.\nC. Ein Bericht über die letzte Bundestagswahl und ihre Ergebnisse.\nD. Ein Vergleich zwischen dem Bundespräsidenten und einem Minister.\n\n##### Aufgabe 2: Detailfragen\n- Wie oft wählen die Bürger in Deutschland den Bundestag?\n- Wo wird über neue Gesetze entschieden?\n- Wer wählt den Bundeskanzler oder die Bundeskanzlerin?\n- Welche Aufgaben hat der Bundespräsident vor allem?\n- Was passiert, wenn die Parteien keine gemeinsame Lösung finden?\n- Wie lange dauert die Regierungsbildung dann oft?\n- Was wünschen sich viele junge Leute?\n\n##### Context Clues\n- **Bundestag** – من السياق: كلمة مركبة من «Bund» و«Tag»، والمقصود بيها البرلمان.\n- **gewählt** – من السياق: فعل مرتبط بالانتخابات والبرلمان.\n- **repräsentativ** – من السياق: بيوصف مهام الرئيس، يعني تمثيلية مش إدارية.\n- **Regierungsbildung** – من السياق: كلمة مركبة بتتكلم عن تكوين الحكومة بعد الانتخابات."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Interessierst du dich für Politik? Warum oder warum nicht?\n- Ab welchem Alter darf man in deinem Land wählen?\n- Hast du schon einmal gewählt? Wie war das?\n- Welche Themen sind dir politisch am wichtigsten?\n- Wo informierst du dich über Politik?\n- Sollte man über Politik in der Schule mehr sprechen?\n- Würdest du selbst gern politisch aktiv sein?\n\n##### Sprechaufgabe\n**Deutsch:** Erklär in 1–2 Minuten, wie man in deinem Land eine Regierung bildet. Wer wird gewählt, wer entscheidet, und wie lange dauert das? Benutze mindestens drei Passivsätze und zwei Nebensätze mit *wenn*.\n\n**بالعربية:** اشرح في دقيقة إلى دقيقتين إزاي الحكومة بتتكوّن في بلدك. مين بيتنتخب، مين بيقرر، وبياخد وقت قد إيه؟ استخدم على الأقل تلات جمل بالمبني للمجهول وجملتين بـ *wenn*.\n\n##### Hilfreiche Sätze\n- In meinem Land wird das Parlament alle ... Jahre gewählt.\n- Über Gesetze wird im Parlament entschieden.\n- Der Präsident wird vom Volk gewählt.\n- Wenn es keine Mehrheit gibt, dauert es lange.\n- Viele junge Leute interessieren sich nicht für Politik.\n- Meiner Meinung nach sollte man mehr darüber sprechen.\n- Das ist ein wichtiges Thema für die Gesellschaft."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „wählen“?",
+          "options": [
+            "يقرر",
+            "ينتخب",
+            "يمثّل",
+            "يعدّل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ينتخب"
+        },
+        {
+          "questionDe": "Was bedeutet „das Gesetz“?",
+          "options": [
+            "الحكومة",
+            "الحزب",
+            "القانون",
+            "النائب"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "القانون"
+        },
+        {
+          "questionDe": "Was bedeutet „die Mehrheit“?",
+          "options": [
+            "الأغلبية",
+            "الأقلية",
+            "المهمة",
+            "الجايزة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الأغلبية"
+        },
+        {
+          "questionDe": "„Der Kanzler muss vom Parlament ___ werden.“",
+          "options": [
+            "gewählt",
+            "wählen",
+            "wählt",
+            "gewählt werden"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "gewählt"
+        },
+        {
+          "questionDe": "„Über neue Gesetze ___ im Parlament entschieden.“",
+          "options": [
+            "hat",
+            "wird",
+            "werden",
+            "ist"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wird"
+        },
+        {
+          "questionDe": "„Das ist die ___ Entscheidung des Jahres.“",
+          "options": [
+            "wichtiger",
+            "wichtigste",
+            "wichtigsten",
+            "am wichtigsten"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wichtigste"
+        },
+        {
+          "questionDe": "„Viele ___ Leute interessieren sich für Politik.“",
+          "options": [
+            "junge",
+            "jungen",
+            "junger",
+            "junges"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "junge"
+        },
+        {
+          "questionDe": "„___ die Parteien keine Lösung finden, dauert es lange.“",
+          "options": [
+            "Als",
+            "Dass",
+            "Wenn",
+            "Ob"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Wenn"
+        },
+        {
+          "questionDe": "„Der Präsident vertritt das Land ___ Ausland.“",
+          "options": [
+            "im",
+            "in der",
+            "am",
+            "zum"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "im"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Über Gesetze wird im Parlament entschieden.",
+            "Über Gesetze wird im Parlament entscheiden.",
+            "Über Gesetze werden im Parlament entschieden wird.",
+            "Über Gesetze entschieden wird im Parlament."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Über Gesetze wird im Parlament entschieden."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-06",
+    "subDe": "Deutsche Politik",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-03",
+  "titleDe": "Informationen über eine Stadt",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "leipzig-in-zahlen",
+      "titleDe": "Leipzig in Zahlen",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Leipzig liegt im Osten von Deutschland und hat etwa sechshunderttausend Einwohner. Die Stadt wird in alten Dokumenten schon im Jahr 1015 erwähnt. In der Innenstadt gibt es viele Passagen, in denen man auch bei Regen trocken einkaufen kann. Jedes Jahr werden mehr als dreihunderttausend Besucher zur Buchmesse gezählt. Weil die Mieten in Berlin stark gestiegen sind, ziehen immer mehr junge Familien nach Leipzig. Wer die Stadt mit dem Fahrrad entdecken will, findet überall gut ausgebaute Wege.",
+          "ar": "تقع لايبزيغ في شرق ألمانيا ويبلغ عدد سكانها حوالي ستمائة ألف نسمة. وقد ذُكرت المدينة في وثائق قديمة منذ عام 1015. وفي وسط المدينة توجد ممرات كثيرة يمكن للمرء أن يتسوق فيها دون أن يبتل حتى عند نزول المطر. وكل عام يُحصى أكثر من ثلاثمائة ألف زائر لمعرض الكتاب. ولأن الإيجارات في برلين ارتفعت بقوة، تنتقل أعداد متزايدة من العائلات الشابة إلى لايبزيغ. ومن يريد اكتشاف المدينة بالدراجة يجد في كل مكان طرقًا مجهزة تجهيزًا جيدًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Leipzig liegt im Osten von Deutschland und hat etwa sechshunderttausend Einwohner.",
+          "translationAr": "تقع لايبزيغ في شرق ألمانيا ويبلغ عدد سكانها حوالي ستمائة ألف نسمة.",
+          "keyItems": [
+            "لايبزيغ في شرق ألمانيا وعدد سكانها حوالي ستميت ألف واحد.",
+            "liegen للبلد والمدينة، ومعناها «تقع» مش «تنام».",
+            "etwa معناها «حوالي»، وبتيجي قبل الرقم على طول.",
+            "Einwohner اسم بيتجمع من غير نهاية إضافية: sechshunderttausend Einwohner."
+          ],
+          "newExamples": [
+            {
+              "de": "Dresden liegt im Osten von Deutschland und hat etwa fünfhundertfünfzigtausend Einwohner.",
+              "ar": "دريسدن في شرق ألمانيا وعدد سكانها حوالي خمسمية وخمسين ألف.",
+              "focus": ""
+            },
+            {
+              "de": "Tanta liegt im Norden von Ägypten und hat etwa fünfhunderttausend Einwohner.",
+              "ar": "طنطا في شمال مصر وعدد سكانها حوالي خمسمية ألف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Die Stadt wird in alten Dokumenten schon im Jahr 1015 erwähnt.",
+          "translationAr": "وقد ذُكرت المدينة في وثائق قديمة منذ عام 1015.",
+          "keyItems": [
+            "المدينة مذكورة في وثايق قديمة من سنة 1015.",
+            "wird … erwähnt: المبني للمجهول في الحاضر، والفعل الأساسي في الآخر.",
+            "in alten Dokumenten: الصفة خدت -en لأن الاسم في Dativ جمع.",
+            "schon هنا معناها «من وقتها / بالفعل»، وبتأكد إن الحكاية قديمة."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Stadt wird in alten Briefen schon im Jahr 1240 erwähnt.",
+              "ar": "المدينة مذكورة في جوابات قديمة من سنة 1240.",
+              "focus": ""
+            },
+            {
+              "de": "Das Dorf wird in einer Karte schon im Jahr 1580 erwähnt.",
+              "ar": "القرية مذكورة في خريطة من سنة 1580.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "In der Innenstadt gibt es viele Passagen, in denen man auch bei Regen trocken einkaufen kann.",
+          "translationAr": "وفي وسط المدينة توجد ممرات كثيرة يمكن للمرء أن يتسوق فيها دون أن يبتل حتى عند نزول المطر.",
+          "keyItems": [
+            "في وسط البلد فيه ممرات كتير، تقدر تشتري فيها وانت ناشف حتى لو الدنيا بتمطر.",
+            "es gibt دايمًا بعدها Akkusativ: viele Passagen.",
+            "in denen جملة وصف بترجع على الجمع، و denen Dativ جمع.",
+            "auch bei Regen معناها «حتى لو بتمطر»، و bei هنا للظروف."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Zentrum gibt es viele Cafés, in denen man auch bei Kälte draußen sitzen kann.",
+              "ar": "في الوسط فيه قهاوي كتير، تقدر تقعد فيها بره حتى لو الدنيا برد.",
+              "focus": ""
+            },
+            {
+              "de": "Am Bahnhof gibt es kleine Geschäfte, in denen man auch am Sonntag einkaufen kann.",
+              "ar": "في المحطة فيه محلات صغيرة، تقدر تشتري منها حتى يوم الحد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Jedes Jahr werden mehr als dreihunderttausend Besucher zur Buchmesse gezählt.",
+          "translationAr": "وكل عام يُحصى أكثر من ثلاثمائة ألف زائر لمعرض الكتاب.",
+          "keyItems": [
+            "كل سنة بيتحسب أكتر من 3 مليون زاير لمعرض الكتاب.",
+            "werden … gezählt: مبني للمجهول، والفعل في الآخر.",
+            "mehr als معناها «أكتر من»، وبتيجي قبل الرقم.",
+            "zur Buchmesse = zu + der، و zu بتاخد Dativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Jedes Jahr werden mehr als zwei Millionen Gäste zum Stadtfest gezählt.",
+              "ar": "كل سنة بيتحسب أكتر من مليونين زاير لمهرجان المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Im Sommer werden mehr als hunderttausend Fahrräder in der Stadt gezählt.",
+              "ar": "في الصيف بيتحسب أكتر من مية ألف عجلة في المدينة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Weil die Mieten in Berlin stark gestiegen sind, ziehen immer mehr junge Familien nach Leipzig.",
+          "translationAr": "ولأن الإيجارات في برلين ارتفعت بقوة، تنتقل أعداد متزايدة من العائلات الشابة إلى لايبزيغ.",
+          "keyItems": [
+            "عشان الإيجارات في برلين غليت أوي، عيالت شباب أكتر وأكتر بتنقل لايبزيغ.",
+            "الجملة بدأت بـ weil، فالجملة الرئيسية بيجي الفعل بعدها على طول: ziehen … Familien.",
+            "immer mehr معناها «أكتر وأكتر»، وبتوصف زيادة مستمرة.",
+            "nach Leipzig ziehen: nach مع المدن، و ziehen هنا معناها «ينتقل للسكن»."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil die Mieten in München sehr hoch sind, ziehen immer mehr Studenten nach Halle.",
+              "ar": "عشان الإيجارات في ميونخ عالية أوي، طلبة أكتر وأكتر بينقلوا هاله.",
+              "focus": ""
+            },
+            {
+              "de": "Weil die Preise steigen, kaufen immer mehr Familien kleinere Autos.",
+              "ar": "عشان الأسعار بتغلى، عيالت أكتر وأكتر بتشتري عربيات أصغر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Wer die Stadt mit dem Fahrrad entdecken will, findet überall gut ausgebaute Wege.",
+          "translationAr": "ومن يريد اكتشاف المدينة بالدراجة يجد في كل مكان طرقًا مجهزة تجهيزًا جيدًا.",
+          "keyItems": [
+            "أي حد عايز يستكشف المدينة بالعجلة هيلاقي في كل حتة طرق معمولة كويس.",
+            "Wer … will جملة ثانوية، والفعل في آخرها، وبعدها الجملة الرئيسية على طول.",
+            "mit dem Fahrrad: وسيلة، و mit دايمًا Dativ.",
+            "gut ausgebaute Wege: صفة مركبة، ونهايتها -e لأنها جمع في Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer die Altstadt zu Fuß entdecken will, findet überall kleine Gassen und schöne Plätze.",
+              "ar": "أي حد عايز يستكشف البلدة القديمة على رجليه هيلاقي زقايق صغيرة وميادين حلوة.",
+              "focus": ""
+            },
+            {
+              "de": "Wer günstig essen will, findet in dieser Straße viele kleine Lokale.",
+              "ar": "أي حد عايز ياكل رخيص هيلاقي في الشارع ده مطاعم صغيرة كتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Einwohner — الساكن\n- **Synonyme:** Bewohner, Stadtbewohner\n- **Beispiel:** Leipzig hat etwa sechshunderttausend Einwohner.\n\n##### erwähnen — يذكر\n- **Synonyme:** nennen, ansprechen\n- **Beispiel:** Die Stadt wird in alten Dokumenten schon im Jahr 1015 erwähnt.\n\n##### das Dokument — الوثيقة\n- **Synonyme:** Urkunde, Schriftstück\n- **Beispiel:** Die Stadt wird in alten Dokumenten schon im Jahr 1015 erwähnt.\n\n##### die Passage — الممر / الجاليريا\n- **Erklärung:** ein überdachter Weg zwischen Geschäften\n- **Beispiel:** In der Innenstadt gibt es viele Passagen.\n\n##### trocken — جاف\n- **Synonyme:** nicht nass, regenfrei\n- **Beispiel:** In den Passagen kann man auch bei Regen trocken einkaufen.\n\n##### die Miete — الإيجار\n- **Erklärung:** das Geld, das man jeden Monat für eine Wohnung zahlt\n- **Beispiel:** Die Mieten in Berlin sind stark gestiegen.\n\n##### steigen — يرتفع\n- **Synonyme:** zunehmen, wachsen\n- **Beispiel:** Weil die Mieten in Berlin stark gestiegen sind, ziehen mehr Familien nach Leipzig.\n\n##### ziehen — ينتقل للسكن\n- **Synonyme:** umziehen, übersiedeln\n- **Beispiel:** Immer mehr junge Familien ziehen nach Leipzig.\n\n##### die Messe — المعرض\n- **Synonyme:** Ausstellung, Fachausstellung\n- **Beispiel:** Jedes Jahr kommen mehr als dreihunderttausend Besucher zur Buchmesse.\n\n##### der Besucher — الزائر\n- **Synonyme:** Gast, Tourist\n- **Beispiel:** Mehr als dreihunderttausend Besucher werden zur Buchmesse gezählt.\n\n##### zählen — يعد / يُحصى\n- **Synonyme:** rechnen, abzählen\n- **Beispiel:** Jedes Jahr werden mehr als dreihunderttausend Besucher gezählt.\n\n##### ausgebaut — مجهّز / معمول\n- **Synonyme:** gebaut, eingerichtet\n- **Beispiel:** Wer mit dem Fahrrad fahren will, findet überall gut ausgebaute Wege.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| in der Mitte von Deutschland liegen | تقع في وسط ألمانيا |\n| etwa 600 000 Einwohner haben | عدد سكانها حوالي 600 ألف |\n| in Dokumenten erwähnt werden | تُذكر في الوثائق |\n| es gibt viele Museen | فيه متاحف كتير |\n| einen großen Flughafen haben | عندها مطار كبير |\n| über 1200 Jahre alt sein | عمرها أكتر من 1200 سنة |\n| zur Messe kommen | ييجي للمعرض |\n| Besucher zählen | يعد الزوار |\n| die Mieten steigen | الإيجارات بتغلى |\n| nach Leipzig ziehen | ينتقل للسكن في لايبزيغ |\n| die Stadt mit dem Fahrrad entdecken | يكتشف المدينة بالعجلة |\n| gut ausgebaute Wege | طرق مجهزة كويس |\n| auf eine lange Geschichte zurückblicken | لها تاريخ طويل |\n| eine wichtige Rolle spielen | بيلعب دور مهم |\n| Informationen über die Stadt lesen | يقرا معلومات عن المدينة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| alt | قديم | alte Dokumente |\n| jung | شاب | junge Familien |\n| groß | كبير | ein großer Flughafen |\n| klein | صغير | kleine Passagen |\n| trocken | ناشف | trocken einkaufen |\n| bekannt | معروف | eine bekannte Messe |\n| günstig | رخيص | günstige Mieten |\n| gut ausgebaut | مجهز كويس | gut ausgebaute Wege |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die alte Stadt (مؤنث، Nominativ ← -e)\n- der große Flughafen (مذكر، Nominativ ← -e)\n- in der alten Innenstadt (مؤنث، Dativ ← -en)\n- mit dem neuen Fahrrad (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي بتوضّح الجنس والحالة.\n- ein großer Flughafen (مذكر، Nominativ ← -er)\n- eine kleine Passage (مؤنث، Nominativ ← -e)\n- einen großen Markt (مذكر، Akkusativ ← -en)\n- in einer alten Straße (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, mehr):** الصفة بتاخد نهاية قوية.\n- viele junge Familien (جمع، Nominativ ← -e)\n- mehr als dreihunderttausend ausländische Besucher (جمع، Akkusativ ← -e)\n- gut ausgebaute Wege (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er للمقارنة و *am …-sten* للتفضيل.\n- alt ← älter ← am ältesten\n- Leipzig ist kleiner als Berlin. (لايبزيغ أصغر من برلين)\n- Die Mieten sind hier viel günstiger als in München. (الإيجارات هنا أرخص بكتير من ميونخ)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens\nالمبني للمجهول بنعمله بـ *werden* + Partizip II. بنستخدمه لما المهم هو الحدث نفسه مش اللي عمله.\n- Die Stadt wird im Jahr 1015 erwähnt. — المدينة بتُذكر سنة 1015.\n- Jedes Jahr werden dreihunderttausend Besucher gezählt. — كل سنة بيتحسب تلتومية ألف زاير.\n- In Leipzig werden viele neue Wohnungen gebaut. — في لايبزيغ بيتبني شقق جديدة كتير.\n- Das Museum wird am Montag geschlossen. — المتحف بيتقفل يوم الاثنين.\n**Hinweis:** الفاعل الحقيقي ممكن يتقال بـ *von*: *Die Ausstellung wird von der Stadt finanziert.* ولو مفيش فاعل، بنسيبه خالص.\n\n##### B. Zahlen und Mengenangaben\n*etwa / rund* = حوالي، *mehr als / über* = أكتر من، *fast* = تقريبًا، *nur* = بس.\n- etwa 600 000 Einwohner — حوالي 600 ألف ساكن\n- mehr als dreihunderttausend Besucher — أكتر من تلتومية ألف زاير\n- über 1200 Jahre alt — أكتر من 1200 سنة\n- fast die Hälfte der Studenten — تقريبًا نص الطلبة\n**Hinweis:** الأرقام الكبيرة بتتكتب في الألماني من غير فواصل: 600000، وفي النص بنقراها بالألف والمليون.\n\n##### C. Relativsätze\nجملة الوصف بترجع على اسم قبلها وبتاخد نفس جنسه وحالته، والفعل بيروح آخر الجملة. ولو الاسم في Dativ أو مع حرف جر، الحرف بيقف قبل الأداة.\n- die Passagen, in denen man einkaufen kann — الممرات اللي تقدر تشتري فيها\n- die Stadt, die im Osten liegt — المدينة اللي في الشرق\n- der Flughafen, den viele Touristen nutzen — المطار اللي سياح كتير بيستخدموه\n- die Familien, die nach Leipzig ziehen — العيالت اللي بتنتقل لايبزيغ\n**Hinweis:** في Dativ جمع بنقول *denen*، وفي Akkusativ مذكر بنقول *den*.\n\n##### D. es gibt und haben mit Zahlen\n*es gibt* بياخد Akkusativ، و*haben* بنستخدمها مع المدينة نفسها.\n- In Leipzig gibt es viele Museen. — في لايبزيغ متاحف كتير.\n- Die Stadt hat einen großen Flughafen. — المدينة عندها مطار كبير.\n- Es gibt hier keinen Bahnhof. — مفيش محطة قطر هنا.\n- Die Stadt hat etwa 600 000 Einwohner. — المدينة عدد سكانها حوالي 600 ألف.\n**Hinweis:** *keinen* مع المذكر في Akkusativ، و*keine* مع المؤنث والجمع."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Wo liegt die Stadt? | المدينة فين؟ |\n| Die Stadt liegt im Osten von Deutschland. | المدينة في شرق ألمانيا. |\n| Wie alt ist die Stadt? | المدينة عمرها كام سنة؟ |\n| Leipzig ist über 800 Jahre alt. | لايبزيغ عمرها أكتر من 800 سنة. |\n| Wie viele Einwohner hat die Stadt? | عدد سكان المدينة كام؟ |\n| In der Stadt leben etwa 600 000 Menschen. | في المدينة عايشين حوالي 600 ألف واحد. |\n| Was gibt es in der Stadt? | فيه إيه في المدينة؟ |\n| Es gibt viele Museen und Parks. | فيه متاحف وجناين كتير. |\n| Die Stadt hat einen großen Flughafen. | المدينة عندها مطار كبير. |\n| Die Stadt ist für ihre Messe bekannt. | المدينة معروفة بمعرضها. |\n| Wofür ist die Stadt bekannt? | المدينة معروفة بإيه؟ |\n| Seit wann wird die Stadt erwähnt? | من امتى المدينة مذكورة؟ |\n| Was kann man hier machen? | الواحد يقدر يعمل إيه هنا؟ |\n| Man kann hier gut einkaufen. | الواحد يقدر يشتري كويس هنا. |\n| Die Mieten sind hier noch günstig. | الإيجارات هنا لسه رخيصة. |\n| Immer mehr Familien ziehen hierher. | عيالت أكتر وأكتر بتنتقل هنا. |\n| Die Stadt liegt direkt am Fluss. | المدينة على النهر على طول. |\n| Ich möchte mehr über die Stadt wissen. | عايز أعرف أكتر عن المدينة. |\n| Gibt es eine Stadtführung? | فيه جولة في المدينة؟ |\n| Wo bekomme ich einen Stadtplan? | أجيب خريطة المدينة منين؟ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Bericht über das Wetter und die Parks in Leipzig.\nB. Ein Überblick über Leipzig: Lage, Geschichte, Zahlen und Entwicklung.\nC. Eine Anleitung, wie man in Leipzig eine Wohnung mietet.\nD. Ein Vergleich zwischen der Buchmesse und dem Stadtfest.\n\n##### Aufgabe 2: Detailfragen\n- Wo liegt Leipzig?\n- Wie viele Einwohner hat die Stadt etwa?\n- Seit wann wird die Stadt in Dokumenten erwähnt?\n- Warum kann man in den Passagen auch bei Regen einkaufen?\n- Wie viele Besucher kommen jedes Jahr zur Buchmesse?\n- Warum ziehen viele junge Familien nach Leipzig?\n- Was findet man, wenn man die Stadt mit dem Fahrrad entdecken will?\n\n##### Context Clues\n- **Einwohner** – من السياق: رقم كبير مرتبط بمدينة، يعني عدد السكان.\n- **erwähnt** – من السياق: حاجة مرتبطة بوثائق قديمة وسنة قديمة، يعني مذكورة.\n- **Passagen** – من السياق: أماكن جوه المدينة الواحد بيسوق فيها ومش بيتبل.\n- **ausgebaute** – من السياق: بيوصف الطرق للعجلة، يعني معمولة ومجهزة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie heißt deine Stadt, und wo liegt sie genau?\n- Wie viele Einwohner hat deine Stadt ungefähr?\n- Was gibt es in deiner Stadt, das Touristen interessant finden?\n- Wie alt ist deine Stadt, und was weißt du über ihre Geschichte?\n- Was hat sich in deiner Stadt in den letzten Jahren verändert?\n- Würdest du lieber in einer großen Stadt oder in einer kleinen Stadt leben? Warum?\n- Wie kann man deine Stadt am besten entdecken?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten deine Stadt für einen Gast aus Deutschland. Sag, wo sie liegt, wie viele Menschen dort leben, was es dort gibt und was man unbedingt sehen sollte. Benutze mindestens vier Zahlenangaben (*etwa, mehr als, rund*) und zwei Sätze im Passiv.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين مدينتك لضيف ألماني. قول هي فين، كام واحد عايش فيها، فيها إيه، وإيه اللي لازم يشوفه. استخدم على الأقل أربع أرقام (etwa, mehr als, rund) وجملتين بالمبني للمجهول (Passiv).\n\n##### Hilfreiche Sätze\n- Meine Stadt liegt im Norden von Ägypten.\n- Sie hat etwa ... Einwohner.\n- In meiner Stadt gibt es viele ...\n- Die Stadt ist über ... Jahre alt.\n- Jedes Jahr werden viele Besucher gezählt.\n- Man sollte unbedingt ... besuchen.\n- Am besten entdeckt man die Stadt zu Fuß."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Einwohner“?",
+          "options": [
+            "المعرض",
+            "الساكن / المواطن",
+            "الممر",
+            "الإيجار"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الساكن / المواطن"
+        },
+        {
+          "questionDe": "Was bedeutet „steigen“?",
+          "options": [
+            "يرتفع",
+            "ينخفض",
+            "يذكر",
+            "ينتقل"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يرتفع"
+        },
+        {
+          "questionDe": "Was bedeutet „entdecken“?",
+          "options": [
+            "يعد",
+            "يدفع",
+            "يكتشف",
+            "يفتح"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يكتشف"
+        },
+        {
+          "questionDe": "„Die Stadt hat einen ___ Flughafen.“",
+          "options": [
+            "großes",
+            "große",
+            "großen",
+            "großer"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "großen"
+        },
+        {
+          "questionDe": "„Es gibt hier viele ___ Museen.“",
+          "options": [
+            "interessante",
+            "interessanter",
+            "interessantes",
+            "interessanten"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "interessante"
+        },
+        {
+          "questionDe": "„Die Stadt ___ im Jahr 1015 erwähnt.“",
+          "options": [
+            "hat",
+            "wird",
+            "ist",
+            "werden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wird"
+        },
+        {
+          "questionDe": "„Jedes Jahr ___ viele Besucher gezählt.“",
+          "options": [
+            "wird",
+            "werden",
+            "ist",
+            "hat"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "„In der Innenstadt gibt es Passagen, ___ man einkaufen kann.“",
+          "options": [
+            "die",
+            "den",
+            "denen",
+            "in denen"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "in denen"
+        },
+        {
+          "questionDe": "„Die Stadt liegt ___ Osten von Deutschland.“",
+          "options": [
+            "in der",
+            "im",
+            "am",
+            "beim"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "im"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Es gibt in der Stadt viele Museen.",
+            "Es gibt in der Stadt viel Museen.",
+            "Es gibt in der Stadt vielen Museen.",
+            "Es gibt in der Stadt viele Museum."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Es gibt in der Stadt viele Museen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-03",
+    "subDe": "Informationen über eine Stadt",
+    "subAr": ""
+  }
+}

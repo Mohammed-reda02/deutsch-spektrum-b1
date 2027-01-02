@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-14",
+  "titleDe": "Politik und Politiker",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-tag-im-bundestag",
+      "titleDe": "Ein Tag im Bundestag",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Montag fuhr eine Schulklasse aus Trier mit dem Bus nach Berlin, obwohl die Fahrt fast acht Stunden dauerte. Die Schüler wollten sehen, wie Politik wirklich funktioniert, und deshalb besuchten sie zuerst den Bundestag. Eine Mitarbeiterin erklärte ihnen, dass das Staatsoberhaupt repräsentative Aufgaben übernimmt, während die Regierung die Richtlinien der Politik bestimmt. Damit die Jugendlichen nicht nur zuhören, durften sie später in kleinen Gruppen mit einer Abgeordneten sprechen. Die Abgeordnete sagte, dass sie in den nächsten Jahren mehr für Schulen tun wird und dass sie trotz vieler Diskussionen Kompromisse schließen muss. Obwohl viele Schüler am Anfang wenig Interesse hatten, werden einige von ihnen im nächsten Jahr sicher wieder nach Berlin fahren.",
+          "ar": "يوم الاثنين سافر صف مدرسي من ترير بالأتوبيس إلى برلين، رغم أن الرحلة استمرت قرابة ثماني ساعات. أراد التلاميذ أن يروا كيف تعمل السياسة فعليًا، ولذلك زاروا أولًا البرلمان الاتحادي. وشرحت لهم موظفة أن رئيس الدولة يتولى مهام تمثيلية، بينما تحدد الحكومة خطوط السياسة. ولكي لا يكتفي الشباب بالاستماع فقط، سُمح لهم لاحقًا بالتحدث في مجموعات صغيرة مع إحدى النواب. وقالت النائبة إنها ستفعل في السنوات القادمة أكثر من أجل المدارس، وإنها مضطرة رغم كثرة النقاشات إلى إبرام تسويات. ورغم أن كثيرًا من التلاميذ كان لديهم في البداية اهتمام قليل، فإن بعضهم سيسافر بالتأكيد إلى برلين مرة أخرى في السنة القادمة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Montag fuhr eine Schulklasse aus Trier mit dem Bus nach Berlin, obwohl die Fahrt fast acht Stunden dauerte.",
+          "translationAr": "يوم الاثنين سافر صف مدرسي من ترير بالأتوبيس إلى برلين، رغم أن الرحلة استمرت قرابة ثماني ساعات.",
+          "keyItems": [
+            "يوم الاتنين فصل من ترير راح برلين بالأتوبيس، مع إن الطريق خد تقريبًا 8 ساعات.",
+            "Am Montag في الأول، فالفعل fuhr جه بعده على طول.",
+            "obwohl بتبدأ جملة ثانوية معناها «رغم إن»، والفعل dauerte بيروح آخرها.",
+            "aus Trier بتقول مصدر الفصل، وnach Berlin بتقول الوجهة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Freitag fuhr eine Gruppe aus Kiel mit dem Zug nach München, obwohl die Fahrt fast neun Stunden dauerte.",
+              "ar": "يوم الجمعة مجموعة من كيل راحت ميونخ بالقطر، مع إن الرحلة خدت تقريبًا 9 ساعات.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntag fuhr eine Familie aus Kassel mit dem Auto an die Ostsee, obwohl die Straße sehr voll war.",
+              "ar": "يوم الحد عيلة من كاسل راحت بحر الشمال بالعربية، مع إن الطريق كان مليان جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Die Schüler wollten sehen, wie Politik wirklich funktioniert, und deshalb besuchten sie zuerst den Bundestag.",
+          "translationAr": "أراد التلاميذ أن يروا كيف تعمل السياسة فعليًا، ولذلك زاروا أولًا البرلمان الاتحادي.",
+          "keyItems": [
+            "التلاميذ كانوا عايزين يشوفوا السياسة بتشتغل إزاي في الحقيقة، وعشان كده راحوا البرلمان الأول.",
+            "wollten sehen: فعل ناقص + مصدر في الآخر.",
+            "wie Politik funktioniert جملة سؤال غير مباشر، والفعل بيروح آخرها.",
+            "deshalb بتيجي بعد und وبعدها الفعل على طول: deshalb besuchten sie."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Studenten wollten sehen, wie ein Krankenhaus wirklich funktioniert, und deshalb besuchten sie zuerst die Notaufnahme.",
+              "ar": "الطلبة كانوا عايزين يشوفوا المستشفى بيشتغل إزاي في الحقيقة، وعشان كده راحوا قسم الطوارئ الأول.",
+              "focus": ""
+            },
+            {
+              "de": "Die Kinder wollten wissen, wie Brot gebacken wird, und deshalb gingen sie zuerst zur Bäckerei.",
+              "ar": "الأطفال كانوا عايزين يعرفوا العيش بيتعمل إزاي، وعشان كده راحوا المخبز الأول.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Eine Mitarbeiterin erklärte ihnen, dass das Staatsoberhaupt repräsentative Aufgaben übernimmt, während die Regierung die Richtlinien der Politik bestimmt.",
+          "translationAr": "وشرحت لهم موظفة أن رئيس الدولة يتولى مهام تمثيلية، بينما تحدد الحكومة خطوط السياسة.",
+          "keyItems": [
+            "موظفة شرحت لهم إن رئيس الدولة بيعمل مهام تمثيلية، وفي نفس الوقت الحكومة هي اللي بتحدد اتجاه السياسة.",
+            "erklärte ihnen: jemandem etwas erklären بتيجي مع داتيف للشخص.",
+            "dass ... übernimmt: الفعل راح آخر الجملة الثانوية.",
+            "während هنا رابط بين جملتين معناه «بينما»، والفعل bestimmt راح الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Kollege erklärte ihnen, dass der Chef die Termine plant, während die Mitarbeiter die Berichte schreiben.",
+              "ar": "زميل شرحت لهم إن المدير بيخطط المواعيد، بينما الموظفين بيكتبوا التقارير.",
+              "focus": ""
+            },
+            {
+              "de": "Die Lehrerin erklärte ihnen, dass die Eltern die Regeln bestimmen, während die Schüler die Ideen sammeln.",
+              "ar": "المدرسة شرحت لهم إن الأهل بيحددوا القواعد، بينما التلاميذ بيجمعوا الأفكار.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Damit die Jugendlichen nicht nur zuhören, durften sie später in kleinen Gruppen mit einer Abgeordneten sprechen.",
+          "translationAr": "ولكي لا يكتفي الشباب بالاستماع فقط، سُمح لهم لاحقًا بالتحدث في مجموعات صغيرة مع إحدى النواب.",
+          "keyItems": [
+            "عشان الشباب ما يبقوش بس بيسمعوا، سمحوا لهم بعد كده يتكلموا في مجموعات صغيرة مع نائبة.",
+            "Damit بتيجي أول الجملة الثانوية، والفعل zuhören بيروح آخرها.",
+            "nicht nur معناها «مش بس»، وبتفتح توقع إن في حاجة تانية.",
+            "durften ماضي dürfen: كان مسموح لهم."
+          ],
+          "newExamples": [
+            {
+              "de": "Damit die Kinder nicht nur zuschauen, durften sie später selbst mitmachen.",
+              "ar": "عشان الأطفال ما يبقوش بس بيتفرجوا، سمحوا لهم بعد كده يشاركوا بنفسهم.",
+              "focus": ""
+            },
+            {
+              "de": "Damit die Gäste nicht nur lesen, durften sie später Fragen stellen.",
+              "ar": "عشان الضيوف ما يبقوش بس بيقروا، سمحوا لهم بعد كده يسألوا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Die Abgeordnete sagte, dass sie in den nächsten Jahren mehr für Schulen tun wird und dass sie trotz vieler Diskussionen Kompromisse schließen muss.",
+          "translationAr": "وقالت النائبة إنها ستفعل في السنوات القادمة أكثر من أجل المدارس، وإنها مضطرة رغم كثرة النقاشات إلى إبرام تسويات.",
+          "keyItems": [
+            "النائبة قالت إنها في السنين الجاية هتعمل أكتر للمدارس، وإنها لازم توصل لحلول وسط مع إن في نقاشات كتير.",
+            "wird ... tun صيغة المستقبل: الفعل wird في النص و tun في الآخر.",
+            "dass اتكررت مرتين، وكل مرة الفعل بيروح آخر جملتها.",
+            "Kompromisse schließen تعبير ثابت معناه «يوصل لتسوية»."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Lehrer sagte, dass er im nächsten Jahr mehr Projekte machen wird und dass er trotz vieler Termine Zeit für die Klasse findet.",
+              "ar": "المدرس قال إنه السنة الجاية هيعمل مشاريع أكتر، وإنه رغم المواعيد الكتيرة بيلاقي وقت للفصل.",
+              "focus": ""
+            },
+            {
+              "de": "Die Ärztin sagte, dass sie in den nächsten Monaten mehr Kurse anbieten wird und dass sie trotz vieler Patienten weiterforschen muss.",
+              "ar": "الدكتورة قالت إنها في الشهور الجاية هتقدم كورسات أكتر، وإنها رغم المرضى الكتير لازم تكمل بحث.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Obwohl viele Schüler am Anfang wenig Interesse hatten, werden einige von ihnen im nächsten Jahr sicher wieder nach Berlin fahren.",
+          "translationAr": "ورغم أن كثيرًا من التلاميذ كان لديهم في البداية اهتمام قليل، فإن بعضهم سيسافر بالتأكيد إلى برلين مرة أخرى في السنة القادمة.",
+          "keyItems": [
+            "مع إن تلاميذ كتير في الأول مكانوش مهتمين، بعضهم أكيد هيرجع برلين السنة الجاية.",
+            "Obwohl في الأول، فالجملة الرئيسية بتبدأ بالفعل werden.",
+            "am Anfang wenig Interesse hatten: الفعل في الآخر لأن الجملة ثانوية.",
+            "werden ... fahren مستقبل، وsicher هنا معناها «أكيد»."
+          ],
+          "newExamples": [
+            {
+              "de": "Obwohl viele Gäste am Anfang wenig Interesse hatten, werden einige von ihnen im nächsten Sommer sicher wieder ins Museum kommen.",
+              "ar": "مع إن ضيوف كتير في الأول مكانوش مهتمين، بعضهم أكيد هيرجع المتحف الصيف الجاي.",
+              "focus": ""
+            },
+            {
+              "de": "Obwohl die Klasse am Anfang wenig Lust hatte, werden einige Schüler im nächsten Jahr sicher wieder an dem Projekt teilnehmen.",
+              "ar": "مع إن الفصل في الأول مكانش عنده نفس، بعض التلاميذ أكيد هيشاركوا في المشروع السنة الجاية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Staatsoberhaupt — رئيس الدولة\n- **Erklärung:** die höchste Person im Staat\n- **Beispiel:** Das Staatsoberhaupt übernimmt repräsentative Aufgaben.\n\n##### repräsentativ — تمثيلي\n- **Erklärung:** so, dass man den Staat nach außen vertritt\n- **Beispiel:** Das Staatsoberhaupt hat repräsentative Aufgaben.\n\n##### die Regierung — الحكومة\n- **Synonyme:** Kabinett, die Regierenden\n- **Beispiel:** Die Regierung bestimmt die Richtlinien der Politik.\n\n##### die Richtlinie — الخط التوجيهي\n- **Synonyme:** Vorgabe, Leitlinie\n- **Beispiel:** Die Regierung bestimmt die Richtlinien der Politik.\n\n##### bestimmen — يحدد\n- **Synonyme:** festlegen, entscheiden\n- **Beispiel:** Die Regierung bestimmt die Richtlinien der Politik.\n\n##### der Abgeordnete — النائب\n- **Erklärung:** eine gewählte Person im Parlament\n- **Beispiel:** Die Schüler durften mit einer Abgeordneten sprechen.\n\n##### der Kompromiss — التسوية\n- **Erklärung:** eine Lösung, mit der beide Seiten leben können\n- **Beispiel:** Sie muss oft Kompromisse schließen.\n\n##### schließen — يُبرم / يغلق\n- **Synonyme:** abschließen, eingehen\n- **Beispiel:** Trotz vieler Diskussionen muss sie Kompromisse schließen.\n\n##### die Diskussion — النقاش\n- **Synonyme:** Gespräch, Debatte\n- **Beispiel:** Trotz vieler Diskussionen muss sie Kompromisse schließen.\n\n##### der Bundestag — البرلمان الاتحادي\n- **Erklärung:** das Parlament der Bundesrepublik Deutschland\n- **Beispiel:** Die Schüler besuchten zuerst den Bundestag.\n\n##### funktionieren — يعمل / يشتغل\n- **Synonyme:** laufen, klappen\n- **Beispiel:** Die Schüler wollten sehen, wie Politik wirklich funktioniert.\n\n##### das Interesse — الاهتمام\n- **Synonyme:** Aufmerksamkeit, Neugier\n- **Beispiel:** Viele Schüler hatten am Anfang wenig Interesse.\n\n##### die Schulklasse — الفصل المدرسي\n- **Erklärung:** eine Gruppe von Schülern, die zusammen lernt\n- **Beispiel:** Eine Schulklasse aus Trier fuhr mit dem Bus nach Berlin.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Land international vertreten | يمثّل بلدًا دوليًا |\n| repräsentative Aufgaben übernehmen | يتولى مهام تمثيلية |\n| die Richtlinien der Politik bestimmen | يحدد خطوط السياسة |\n| Verträge unterzeichnen | يوقّع اتفاقيات |\n| Minister ernennen | يعيّن وزراء |\n| Staatsgäste empfangen | يستقبل ضيوف الدولة |\n| Kompromisse schließen | يبرم تسويات |\n| über die Zusammenarbeit sprechen | يتحدث عن التعاون |\n| auf den sozialen Frieden achten | يراعي السلام الاجتماعي |\n| an Wahlen teilnehmen | يشارك في الانتخابات |\n| eine Partei wählen | يختار حزبًا |\n| über Gesetze entscheiden | يقرر في القوانين |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| politisch | سياسي | eine politische Frage |\n| repräsentativ | تمثيلي | repräsentative Aufgaben |\n| wichtig | مهم | ein wichtiger Termin |\n| jung | شاب | junge Leute |\n| klein | صغير | kleine Gruppen |\n| sicher | أكيد / آمن | sicher wieder kommen |\n| international | دولي | internationale Zusammenarbeit |\n| sozial | اجتماعي | der soziale Frieden |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die politische Frage (مؤنث، Nominativ ← -e)\n- der wichtige Termin (مذكر، Nominativ ← -e)\n- in kleinen Gruppen (جمع، Dativ ← -en)\n- den repräsentativen Aufgaben (جمع، Dativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة.\n- ein wichtiger Termin (مذكر، Nominativ ← -er)\n- eine politische Diskussion (مؤنث، Nominativ ← -e)\n- ein kleines Büro (محايد، Akkusativ ← -es)\n- mit einer jungen Abgeordneten (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** النهاية القوية.\n- viele junge Leute (جمع، Akkusativ ← -e)\n- wenige interessierte Schüler (جمع، Nominativ ← -e)\n- trotz großer Unterschiede (جمع، Genitiv ← -er)\n\n**4. المقارنة (Komparativ):** المقارنة بـ*als*، والتأكيد بـ*viel*.\n- wichtig ← wichtiger ← am wichtigsten\n- Für viele ist Bildung wichtiger als Steuern. (بالنسبة لناس كتير التعليم أهم من الضرايب)\n- Das neue Gesetz ist viel komplizierter als das alte. (القانون الجديد أعقد بكتير من القديم)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Nebensatz mit obwohl\n*obwohl* معناها «رغم إن». بتبدأ جملة ثانوية، والفعل بيروح آخرها. لو جت في الأول، الجملة الرئيسية بتبدأ بالفعل.\n- Obwohl die Fahrt lange dauerte, fuhren sie nach Berlin. — رغم إن الرحلة كانت طويلة، راحوا برلين.\n- Obwohl viele Schüler wenig Interesse hatten, fuhren einige wieder hin. — رغم إن تلاميذ كتير كان عندهم اهتمام قليل، بعضهم راح تاني.\n- Er kam pünktlich, obwohl der Bus Verspätung hatte. — وصل في الموعد رغم إن الأتوبيس كان متأخر.\n**Hinweis:** *trotzdem* هي الظرف المقابل: *Es regnete. Trotzdem gingen wir raus.*\n\n##### B. damit und um ... zu\n*damit* و*um ... zu* الاتنين بيعبّروا عن الهدف. لو الفاعل واحد، الأفضل *um ... zu*. لو الفاعل مختلف، لازم *damit*.\n- Damit die Jugendlichen nicht nur zuhören, durften sie sprechen. — عشان الشباب ما يبقوش بس بيسمعوا، سمحوا لهم يتكلموا.\n- Ich erkläre es langsam, damit alle es verstehen. — بشرحه بالراحة عشان الكل يفهمه.\n- Ich lerne Deutsch, um in Deutschland zu arbeiten. — بتعلم ألماني عشان أشتغل في ألمانيا.\n**Hinweis:** بعد *damit* الفعل بيروح الآخر، وبعد *um* بييجي *zu* + مصدر في الآخر.\n\n##### C. während als Konjunktion\n*während* بمعنى «بينما» بتربط جملتين بتحصلوا في نفس الوقت، والفعل بيروح آخر الجملة التانية. (وهي كمان حرف جر بمعنى «أثناء» + مضاف إليه.)\n- Das Staatsoberhaupt übernimmt repräsentative Aufgaben, während die Regierung die Politik bestimmt. — رئيس الدولة بيتولى مهام تمثيلية، بينما الحكومة بتحدد السياسة.\n- Ich koche, während meine Frau die Kinder abholt. — بطبخ بينما مراتي بتروح تجيب الأطفال.\n**Hinweis:** في الكلام اليومي بيستخدموا *während* كتير مع المضارع، حتى لو الحكاية ماضية.\n\n##### D. Futur I\n*werden* + المصدر = المستقبل. في الألماني المضارع كفاية للحكاية عن المستقبل، لكن Futur I بيدي وعد أو توقع أقوى.\n- Sie wird in den nächsten Jahren mehr für Schulen tun. — هتعمل أكتر للمدارس في السنين الجاية.\n- Einige werden sicher wieder nach Berlin fahren. — بعضهم أكيد هيرجع برلين.\n- Es wird morgen regnen. — هتمطر بكرة.\n**Hinweis:** *werden* بيتصرّف، والمصدر بيفضل في آخر الجملة."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| das offizielle Staatsoberhaupt sein | يكون رئيس الدولة الرسمي |\n| ein Land international vertreten | يمثّل بلدًا دوليًا |\n| repräsentative Aufgaben übernehmen | يتولى مهام تمثيلية |\n| auf den sozialen Frieden achten | يراعي السلام الاجتماعي |\n| die Richtlinien der Politik bestimmen | يحدد خطوط السياسة |\n| Verträge unterzeichnen | يوقّع اتفاقيات |\n| Minister ernennen | يعيّن وزراء |\n| Staatsgäste empfangen | يستقبل ضيوف الدولة |\n| über die Zusammenarbeit sprechen | يتحدث عن التعاون |\n| Kompromisse schließen | يبرم تسويات |\n| über einen akademischen Abschluss verfügen | حاصل على شهادة جامعية |\n| an einer Wahl teilnehmen | يشارك في انتخابات |\n| Der Bundestag entscheidet über Gesetze | البرلمان يقرر في القوانين |\n| Die Regierung führt die Geschäfte | الحكومة تدير الأعمال |\n| Ich interessiere mich für Politik | أنا مهتم بالسياسة |\n| Meine Stimme zählt | صوتي مهم |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Schulklasse fährt nach Berlin und lernt bei einem Besuch im Bundestag, wie Politik arbeitet.\nB. Eine Abgeordnete sucht Schüler für ein neues Schulprojekt in Trier.\nC. Der Bundestag wird in ein anderes Gebäude umziehen.\nD. Eine Klasse beschwert sich über die lange Busfahrt nach Berlin.\n\n##### Aufgabe 2: Detailfragen\n- Woher kam die Schulklasse, und wie lange dauerte die Fahrt?\n- Warum besuchten die Schüler zuerst den Bundestag?\n- Welche Aufgaben hat das Staatsoberhaupt, und was macht die Regierung?\n- Was durften die Schüler später tun?\n- Was verspricht die Abgeordnete für die nächsten Jahre?\n- Was werden einige Schüler im nächsten Jahr tun?\n\n##### Context Clues\n- **Abgeordnete** – من السياق: شخص بيشتغل في البرلمان ويمثّل الناس.\n- **repräsentativ** – من السياق: مهام فيها تمثيل البلد، مش إدارة يومية.\n- **Kompromisse** – من السياق: حل وسط بيطلع بعد نقاش، ومحدش بياخد كل حاجة.\n- **Staatsoberhaupt** – من السياق: أعلى منصب في الدولة، بيمثّل البلد للخارج."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Interessierst du dich für Politik, und warum?\n- Wie funktioniert die Politik in deinem Land?\n- Warst du schon einmal in einem Parlament oder Rathaus?\n- Was sollte die Regierung für junge Leute tun?\n- Findest du es wichtig, wählen zu gehen?\n- Welches politische Thema ist dir am wichtigsten?\n- Was würdest du ändern, wenn du Politiker wärst?\n\n##### Sprechaufgabe\n**Deutsch:** Sprich 1–2 Minuten über ein politisches Thema, das dir wichtig ist. Warum ist es wichtig? Was sollte die Regierung tun? Was wirst du selbst tun? Benutze mindestens zwei Sätze mit *obwohl* oder *damit* und einen Satz im Futur I.\n\n**بالعربية:** اتكلم دقيقة إلى دقيقتين عن موضوع سياسي مهم بالنسبالك. ليه هو مهم؟ الحكومة المفروض تعمل إيه؟ وأنت نفسك هتعمل إيه؟ استخدم جملتين على الأقل بـ*obwohl* أو *damit* وجملة واحدة بصيغة المستقبل.\n\n##### Hilfreiche Sätze\n- Für mich ist ... das wichtigste Thema.\n- Obwohl ..., finde ich, dass ...\n- Die Regierung sollte ...\n- Damit die Menschen ..., muss ...\n- In den nächsten Jahren wird ...\n- Ich werde mich mehr für ... interessieren.\n- Meiner Meinung nach ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Regierung“?",
+          "options": [
+            "البرلمان",
+            "الحزب",
+            "الحكومة",
+            "الوزير"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "الحكومة"
+        },
+        {
+          "questionDe": "Was bedeutet „unterzeichnen“?",
+          "options": [
+            "يقرأ",
+            "يرفض",
+            "يرسل",
+            "يوقّع"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "يوقّع"
+        },
+        {
+          "questionDe": "Was bedeutet „der Kompromiss“?",
+          "options": [
+            "النقاش",
+            "التسوية",
+            "القرار",
+            "القانون"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "التسوية"
+        },
+        {
+          "questionDe": "„___ die Fahrt lange dauerte, fuhren sie nach Berlin.“",
+          "options": [
+            "Obwohl",
+            "Trotzdem",
+            "Weil",
+            "Damit"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Obwohl"
+        },
+        {
+          "questionDe": "„Die Abgeordnete sagte, dass sie mehr für Schulen ___ wird.“",
+          "options": [
+            "tut",
+            "getan",
+            "tun",
+            "tue"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "tun"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Damit die Jugendlichen hören nicht nur zu, durften sie sprechen.",
+            "Damit die Jugendlichen nicht nur zuhören, durften sie sprechen.",
+            "Damit nicht nur die Jugendlichen zuhören durften, sie sprechen.",
+            "Damit die Jugendlichen zuhören nicht nur, sie durften sprechen."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Damit die Jugendlichen nicht nur zuhören, durften sie sprechen."
+        },
+        {
+          "questionDe": "„Das Staatsoberhaupt übernimmt repräsentative Aufgaben, ___ die Regierung die Politik bestimmt.“",
+          "options": [
+            "obwohl",
+            "damit",
+            "dass",
+            "während"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "während"
+        },
+        {
+          "questionDe": "„Einige Schüler ___ im nächsten Jahr wieder nach Berlin fahren.“",
+          "options": [
+            "werden",
+            "wird",
+            "werdet",
+            "werde"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "„mit einer ___ Abgeordneten“",
+          "options": [
+            "junge",
+            "junger",
+            "jungen",
+            "junges"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "jungen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Obwohl viele Schüler hatten wenig Interesse, werden einige wieder hinfahren.",
+            "Obwohl viele Schüler wenig Interesse hatten, werden einige wieder hinfahren.",
+            "Obwohl viele Schüler wenig Interesse hatten, einige werden wieder hinfahren.",
+            "Trotzdem viele Schüler wenig Interesse hatten, werden einige wieder hinfahren."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Obwohl viele Schüler wenig Interesse hatten, werden einige wieder hinfahren."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-14",
+    "subDe": "Politik und Politiker",
+    "subAr": ""
+  }
+}

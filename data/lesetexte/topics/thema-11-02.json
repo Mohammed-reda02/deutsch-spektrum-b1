@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-11-02",
+  "titleDe": "Anrede und Gruß in E-Mails",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "du-oder-sie",
+      "titleDe": "Du oder Sie?",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In seinem Praktikum musste Jonas zum ersten Mal viele E-Mails an Kunden schreiben. Am dritten Tag kopierte er den Text von einem Kollegen, ohne auf die Anrede zu achten. Der Kunde antwortete sehr kurz, weil ihn das „Hallo Jonas“ und das „du“ in der Nachricht ärgerte. Sein Mentor erklärte ihm ruhig, dass man Kunden und fremde Menschen immer mit „Sie“ anspricht und „Ihnen“ schreibt. Seitdem liest Jonas jede Adresse zweimal und wählt die Anrede nach dem Empfänger. Heute weiß er, dass ein falscher Gruß eine gute Nachricht kaputt machen kann.",
+          "ar": "في التدريب العملي بتاعه، كان لازم يوناس يكتب لأول مرة إيميلات كتير للعملاء. في اليوم التالت نسخ النص من زميل، من غير ما يبص على التحية. العميل رد بكلام قصير جدًا، لأن «أهلاً يوناس» و«إنت» في الرسالة ضايقوه. المدرّب بتاعه شرح له بهدوء إن العميل والناس الغريبة بنكلمهم دايمًا بـ «حضرتك» وبنكتب «لحضرتك». من ساعتها يوناس بيقرأ العنوان مرتين وبيختار التحية على حسب اللي بيبعت له. النهاردة هو عارف إن تحية غلط ممكن تخرب رسالة كويسة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In seinem Praktikum musste Jonas zum ersten Mal viele E-Mails an Kunden schreiben.",
+          "translationAr": "في التدريب العملي بتاعه، كان لازم يوناس يكتب لأول مرة إيميلات كتير للعملاء.",
+          "keyItems": [
+            "في فترة التدريب، أول مرة في حياته، كان لازم يكتب إيميلات كتير لعملاء.",
+            "musste ماضي müssen، والفعل schreiben بيروح لآخر الجملة.",
+            "zum ersten Mal تعبير ثابت معناه «لأول مرة».",
+            "an Kunden يعني «للعملاء»، وan هنا مش مكان، هي اتجاه الرسالة."
+          ],
+          "newExamples": [
+            {
+              "de": "In ihrem Praktikum musste Sara zum ersten Mal viele Briefe an Behörden schreiben.",
+              "ar": "في التدريب بتاعها، كان لازم سارة تكتب لأول مرة خطابات كتير لمصالح حكومية.",
+              "focus": ""
+            },
+            {
+              "de": "In seiner Ausbildung musste Ali zum ersten Mal viele Berichte an seinen Chef schreiben.",
+              "ar": "في تدريبه، كان لازم علي يكتب لأول مرة تقارير كتير لمديره.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am dritten Tag kopierte er den Text von einem Kollegen, ohne auf die Anrede zu achten.",
+          "translationAr": "في اليوم التالت نسخ النص من زميل، من غير ما يبص على التحية.",
+          "keyItems": [
+            "تاني أو تالت يوم، خد النص جاهز من زميل، وما ركزش على التحية خالص.",
+            "ohne ... zu + Infinitiv معناها «من غير ما يعمل حاجة».",
+            "achten auf + Akkusativ فعل بيتصرّف مع حرف الجر auf، ومعناه «يركّز على».",
+            "kopierte فعل منتظم في الماضي: الجذر + te."
+          ],
+          "newExamples": [
+            {
+              "de": "Am zweiten Tag schickte er die Datei an einen Kunden, ohne auf den Namen zu achten.",
+              "ar": "في اليوم التاني بعت الملف لعميل، من غير ما يبص على الاسم.",
+              "focus": ""
+            },
+            {
+              "de": "Am ersten Abend las sie den Vertrag, ohne auf die Zahlen zu achten.",
+              "ar": "في أول مساء قرأت العقد، من غير ما تبص على الأرقام.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Der Kunde antwortete sehr kurz, weil ihn das „Hallo Jonas“ und das „du“ in der Nachricht ärgerte.",
+          "translationAr": "العميل رد بكلام قصير جدًا، لأن «أهلاً يوناس» و«إنت» في الرسالة ضايقوه.",
+          "keyItems": [
+            "العميل رد بكلمتين، والسبب إن التحية الودودة و«إنت» زعّلوه.",
+            "weil بعّتت الفعل ärgerte لآخر الجملة.",
+            "ihn مفعول في النصب، بيرجع على العميل، مش على يوناس.",
+            "ärgern معناها «يزعّل / يضايق»، وبتاخد المفعول في النصب مباشرة."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Chefin antwortete sehr spät, weil sie der Ton in der E-Mail ärgerte.",
+              "ar": "المديرة ردت متأخر جدًا، لأن نبرة الإيميل ضايقوها.",
+              "focus": ""
+            },
+            {
+              "de": "Der Lehrer sprach lange mit ihm, weil ihn der Fehler im Text ärgerte.",
+              "ar": "المدرّس اتكلم معاه كتير، لأن الغلط في النص ضايقه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Sein Mentor erklärte ihm ruhig, dass man Kunden und fremde Menschen immer mit „Sie“ anspricht und „Ihnen“ schreibt.",
+          "translationAr": "المدرّب بتاعه شرح له بهدوء إن العميل والناس الغريبة بنكلمهم دايمًا بـ «حضرتك» وبنكتب «لحضرتك».",
+          "keyItems": [
+            "المدرب شرح له من غير عصبية إن أي عميل أو حد غريب لازم يتكلم معاه بـ «حضرتك».",
+            "erklärte ihm فيها مفعولين: ihm (يوناس) وdass (الشرح نفسه).",
+            "man معناها «الواحد / الناس بشكل عام»، وبعدها الفعل دايمًا مفرد.",
+            "Sie وIhnen هنا مكتوبين بحرف كبير، لأنهم صيغة احترام."
+          ],
+          "newExamples": [
+            {
+              "de": "Seine Kollegin erklärte ihm freundlich, dass man ältere Menschen immer mit „Sie“ anspricht.",
+              "ar": "زميلته شرحت له بلطف إن الناس الكبيرة بنكلمهم دايمًا بـ «حضرتك».",
+              "focus": ""
+            },
+            {
+              "de": "Der Trainer erklärte ihnen deutlich, dass man Gäste immer mit „Sie“ begrüßt.",
+              "ar": "المدرب شرح لهم بوضوح إن الضيوف بنسلّم عليهم دايمًا بـ «حضرتك».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Seitdem liest Jonas jede Adresse zweimal und wählt die Anrede nach dem Empfänger.",
+          "translationAr": "من ساعتها يوناس بيقرأ العنوان مرتين وبيختار التحية على حسب اللي بيبعت له.",
+          "keyItems": [
+            "بعد الموقف ده، بقى يقرأ عنوان الإيميل مرتين ويختار التحية على حسب الشخص اللي بيبعت له.",
+            "seitdem معناها «من ساعتها»، وبعدها الفعل في المكان التاني، والزمن غالبًا حاضر.",
+            "jede Adresse مفعول في النصب، وAdresse مؤنث فبتاخد jede.",
+            "nach dem Empfänger يعني «على حسب المستلم»، وnach هنا مش زمان ولا مكان."
+          ],
+          "newExamples": [
+            {
+              "de": "Seitdem prüft Karim jede Nummer zweimal und wählt die Wörter nach dem Kunden.",
+              "ar": "من ساعتها كريم بيراجع كل رقم مرتين وبيختار الكلام على حسب العميل.",
+              "focus": ""
+            },
+            {
+              "de": "Seitdem liest sie jede Mail zweimal und wählt den Gruß nach der Person.",
+              "ar": "من ساعتها بتقرأ كل إيميل مرتين وبتختار التحية على حسب الشخص.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Heute weiß er, dass ein falscher Gruß eine gute Nachricht kaputt machen kann.",
+          "translationAr": "النهاردة هو عارف إن تحية غلط ممكن تخرب رسالة كويسة.",
+          "keyItems": [
+            "دلوقتي فهم إن تحية واحدة غلط كفاية إنها تخرب رسالة مكتوبة حلو.",
+            "weiß فعل شاذ، وماضيه wusste، ومصدره wissen.",
+            "dass بعّتت الفعلين kaputt machen وkann لآخر الجملة.",
+            "kaputt machen فعل مركب مع machen، والجزء التاني بيروح لآخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute weiß sie, dass ein falscher Termin eine gute Idee kaputt machen kann.",
+              "ar": "النهاردة هي عارفة إن موعد غلط ممكن يخرب فكرة كويسة.",
+              "focus": ""
+            },
+            {
+              "de": "Heute weiß er, dass ein falsches Wort ein gutes Gespräch kaputt machen kann.",
+              "ar": "النهاردة هو عارف إن كلمة غلط ممكن تخرب كلام حلو.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Praktikum — التدريب العملي\n- **Erklärung:** eine Zeit, in der man in einer Firma arbeitet, um zu lernen\n- **Beispiel:** In seinem Praktikum musste Jonas viele E-Mails schreiben.\n\n##### die Anrede — التحية في أول الرسالة\n- **Erklärung:** die Worte, mit denen man jemanden in einem Brief anspricht\n- **Beispiel:** Er kopierte den Text, ohne auf die Anrede zu achten.\n\n##### achten auf — يركّز على / ينتبه لـ\n- **Synonyme:** beachten, aufpassen auf\n- **Beispiel:** Er achtete nicht auf die Anrede.\n\n##### ärgern — يضايق\n- **Synonyme:** verärgern, stören\n- **Beispiel:** Der Kunde war über die persönliche Anrede verärgert.\n\n##### ansprechen — يخاطب\n- **Synonyme:** anreden, sich wenden an\n- **Beispiel:** Man spricht fremde Kunden mit der Sie-Form an.\n\n##### der Empfänger — المستلم\n- **Synonyme:** Adressat, der Angeschriebene\n- **Beispiel:** Er wählt die Anrede nach dem Empfänger.\n\n##### seitdem — من ساعتها\n- **Synonyme:** seither, von da an\n- **Beispiel:** Seitdem liest Jonas jede Adresse zweimal.\n\n##### der Kollege — الزميل\n- **Erklärung:** jemand, der in derselben Firma arbeitet\n- **Beispiel:** Er kopierte den Text von einem Kollegen.\n\n##### der Mentor — المرشد\n- **Erklärung:** eine erfahrene Person, die einem Neuen hilft\n- **Beispiel:** Sein Mentor erklärte ihm ruhig die Regeln.\n\n##### kaputt machen — يخرّب\n- **Synonyme:** zerstören, verderben\n- **Beispiel:** Ein falscher Gruß kann eine gute Nachricht kaputt machen.\n\n##### die Adresse — العنوان\n- **Erklärung:** die Angabe, an die eine Nachricht geht\n- **Beispiel:** Er liest jede Adresse zweimal.\n\n##### wählen — يختار\n- **Synonyme:** auswählen, sich entscheiden für\n- **Beispiel:** Er wählt die Anrede nach dem Empfänger.\n\n##### fremd — غريب\n- **Synonyme:** unbekannt, nicht vertraut\n- **Beispiel:** Fremde Menschen spricht man mit der Sie-Form an.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| auf etwas achten | يركّز على حاجة |\n| einen Text kopieren | ينسخ نص |\n| eine E-Mail an Kunden schreiben | يكتب إيميل للعملاء |\n| kurz antworten | يرد باختصار |\n| jemanden mit „Sie“ ansprechen | يخاطب حد بـ «حضرتك» |\n| die Anrede wählen | يختار التحية |\n| nach dem Empfänger wählen | يختار على حسب المستلم |\n| etwas kaputt machen | يخرّب حاجة |\n| einen Fehler erklären | يشرح غلط |\n| den Gruß ändern | يغيّر التحية |\n| „Mit besten Grüßen“ schreiben | يكتب «مع أفضل التحيات» |\n| „Liebe Grüße“ schreiben | يكتب «تحياتي الودية» |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| erst | الأول | zum ersten Mal |\n| dritt | التالت | am dritten Tag |\n| kurz | قصير | eine kurze Antwort |\n| ruhig | هادي | ruhig erklären |\n| fremd | غريب | fremde Menschen |\n| falsch | غلط | ein falscher Gruß |\n| gut | كويس | eine gute Nachricht |\n| höflich | مؤدب | eine höfliche Anrede |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der dritte Tag (مذكر، Nominativ ← -e)\n- am dritten Tag (مذكر، Dativ ← -en)\n- die gute Nachricht (مؤنث، Akkusativ ← -e)\n- den falschen Gruß (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein falscher Gruß (مذكر، Nominativ ← -er)\n- eine kurze Antwort (مؤنث، Nominativ ← -e)\n- einen höflichen Gruß (مذكر، Akkusativ ← -en)\n- mit einer ruhigen Stimme (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية.\n- fremde Menschen (جمع، Akkusativ ← -e)\n- viele kurze Mails (جمع، Nominativ ← -e)\n- aus fremden Ländern (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** بنستخدم -er للمقارنة و*am ... -sten* للتفضيل.\n- kurz ← kürzer ← am kürzesten\n- höflich ← höflicher ← am höflichsten\n- Eine kurze Antwort ist besser als keine Antwort. (الرد القصير أحسن من مفيش رد)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. du oder Sie?\n*du* بنستخدمها مع العيلة والأصحاب والزملاء القريبين والطلبة. *Sie* (بحرف كبير) بنستخدمها مع الغرباء والعملاء والمديرين والرسميات. التصريف مع *Sie* زي الجمع: *Sie kommen, Sie haben, Sie schreiben*.\n- Wie heißen Sie? — اسم حضرتك إيه؟\n- Wie heißt du? — اسمك إيه؟\n**Hinweis:** الغلط في *du* و*Sie* مش غلط لغوي بس، هو كمان غلط في الأدب.\n\n##### B. Possessivartikel in der Höflichkeitsform\nمع *Sie* بنستخدم *Ihr / Ihre / Ihren* (بحرف كبير): *Ihr Name, Ihre Adresse, Ihren Termin*. مع *du* بنستخدم *dein / deine / deinen*.\n- Wie ist Ihr Name? — اسم حضرتك إيه؟\n- Ist das Ihre Adresse? — ده عنوان حضرتك؟\n- Ich habe Ihren Brief gelesen. — قريت خطاب حضرتك.\n**Hinweis:** لو *ihr* بحرف صغير معناها «بتاعهم» أو «بتاعكم» لجمع، فلازم تركّز على الحرف الكبير.\n\n##### C. Anrede und Gruß: formell, halbformell, informell\n- formell: *Sehr geehrte Frau König,* ... *Mit freundlichen Grüßen*\n- halbformell: *Guten Tag Herr Müller,* / *Liebe Frau König,* ... *Mit besten Grüßen* / *Viele Grüße*\n- informell: *Hallo Claudia,* / *Liebe Petra,* ... *Liebe Grüße* / *Bis bald*\n- Sehr geehrte Frau König, vielen Dank für Ihre Nachricht. — عزيزتي السيدة كونيغ، شكرًا جزيلاً على رسالتك.\n- Hallo Peter, wie geht es dir? — أهلاً بيتر، إزيك؟\n**Hinweis:** التحية والختام لازم يكونوا من نفس المستوى: رسمي مع رسمي، وودود مع ودود.\n\n##### D. Kommas und Großschreibung in der Anrede\nبعد التحية الأولى بنكتب فاصلة، وبعدها الجملة بتكمل بحرف صغير (مش كبير زي الإنجليزي). *Sie, Ihnen, Ihr* في الخطاب الرسمي بنكتبهم بحرف كبير.\n- Sehr geehrte Frau Weber, ich schreibe Ihnen wegen des Termins. — عزيزتي السيدة فيبر، بكتب لحضرتك بخصوص الموعد.\n- Hallo Sara, ich habe deine Nachricht gelesen. — أهلاً سارة، قريت رسالتك.\n**Hinweis:** في الإيميل الرسمي مبنستخدمش علامات تعجب كتير، وبنكتب الختام في سطر لوحده."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Sehr geehrte Frau König, | عزيزتي السيدة كونيغ، |\n| Sehr geehrter Herr Müller, | عزيزي السيد مولر، |\n| Guten Tag Herr Müller, | تحياتي يا سيد مولر، |\n| Liebe Frau König, | عزيزتي السيدة كونيغ، |\n| Hallo Claudia, | أهلاً كلوديا، |\n| Liebe Petra, | عزيزتي بيترا، |\n| Wie geht es Ihnen? | إزاي حضرتك؟ |\n| Wie geht es dir? | إزيك إنت؟ |\n| Mit freundlichen Grüßen | مع أطيب التحيات |\n| Mit besten Grüßen | مع أفضل التحيات |\n| Mit herzlichen Grüßen | مع تحياتي القلبية |\n| Herzliche Grüße | تحياتي القلبية |\n| Viele Grüße | تحياتي |\n| Liebe Grüße | تحياتي الودية |\n| Bis bald. | إلى قريب. |\n| Ich wünsche Ihnen einen schönen Tag. | أتمنى لحضرتك يوم جميل. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Jonas sucht einen neuen Praktikumsplatz in einer anderen Firma.\nB. Jonas lernt, dass die richtige Anrede in E-Mails wichtig ist.\nC. Jonas schreibt jeden Tag private Nachrichten an seinen Mentor.\nD. Jonas bekommt eine neue Adresse von einem Kunden.\n\n##### Aufgabe 2: Detailfragen\n- Wo arbeitete Jonas, als die Geschichte passierte?\n- Wann kopierte er den Text von einem Kollegen?\n- Warum antwortete der Kunde nur sehr kurz?\n- Was erklärte der Mentor dem Praktikanten?\n- Was macht Jonas seitdem, bevor er eine E-Mail schreibt?\n- Was weiß Jonas heute über einen falschen Gruß?\n\n##### Context Clues\n- **Anrede** – من السياق: أول كلمة في الرسالة، زي «Sehr geehrte ...».\n- **ärgerte** – من السياق: إحساس العميل اللي خلاه يرد بكلام قصير.\n- **Mentor** – من السياق: شخص في الشغل بيشرح للمتدرب ويعلّمه.\n- **Empfänger** – من السياق: الشخص اللي بيستلم الرسالة، عكس المرسل."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wen sprichst du mit „du“ an, und wen mit „Sie“?\n- Ist das in deiner Sprache auch so, oder ist es anders?\n- Hast du schon einmal jemanden aus Versehen geduzt?\n- Welche Anrede benutzt du bei deinem Arzt oder deiner Ärztin?\n- Wie klingt für dich die deutsche Anrede „Sehr geehrte ...“?\n- Welchen Gruß schreibst du an eine Firma?\n- Was ist dir lieber: eine kurze oder eine höfliche Nachricht?\n\n##### Sprechaufgabe\n**Deutsch:** Stell dir vor, du schreibst zwei kurze Nachrichten: eine an eine Freundin und eine an eine fremde Firma. Sprich beide Nachrichten laut aus und achte auf Anrede, Gruß und die Form von „Sie“. Erkläre danach in zwei Sätzen, was sich geändert hat.\n\n**بالعربية:** تخيل إنك بتكتب رسالتين قصيرتين: واحدة لصاحبتك وواحدة لشركة غريبة. اقرأ الاتنين بصوت عالي وركّز على التحية والختام وصيغة «حضرتك». بعد كده اشرح في جملتين إيه اللي اتغير.\n\n##### Hilfreiche Sätze\n- Ich spreche meinen Chef mit „Sie“ an.\n- Meine Freunde duze ich natürlich.\n- In meiner Sprache ist das ein bisschen anders.\n- Sehr geehrte Damen und Herren, ich habe eine Frage.\n- Hallo Sara, wie geht es dir?\n- Viele Grüße und bis bald.\n- Ich achte jetzt mehr auf die Anrede.\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Anrede“?",
+          "options": [
+            "التحية في أول الرسالة",
+            "التحية في آخر الرسالة",
+            "العنوان",
+            "المهمة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "التحية في أول الرسالة"
+        },
+        {
+          "questionDe": "Was bedeutet „der Empfänger“?",
+          "options": [
+            "المرسل",
+            "المستلم",
+            "المدير",
+            "العميل"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المستلم"
+        },
+        {
+          "questionDe": "Was bedeutet „seitdem“?",
+          "options": [
+            "قبل كده",
+            "من ساعتها",
+            "بعدين",
+            "في الأول"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "من ساعتها"
+        },
+        {
+          "questionDe": "„Wie geht es ___?“ (formell)",
+          "options": [
+            "dir",
+            "dich",
+            "Ihnen",
+            "euch"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Ihnen"
+        },
+        {
+          "questionDe": "„Ich habe ___ Brief gelesen.“ (formell, an eine Person)",
+          "options": [
+            "deinen",
+            "Ihren",
+            "ihren",
+            "seinen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Ihren"
+        },
+        {
+          "questionDe": "Welche Anrede ist halbformell?",
+          "options": [
+            "Hallo Peter,",
+            "Sehr geehrte Damen und Herren,",
+            "Guten Tag Herr Müller,",
+            "Hi Leute,"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Guten Tag Herr Müller,"
+        },
+        {
+          "questionDe": "Welcher Gruß passt zu „Sehr geehrte Frau König,“?",
+          "options": [
+            "Bis bald!",
+            "Liebe Grüße",
+            "Mit freundlichen Grüßen",
+            "Tschüss"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Mit freundlichen Grüßen"
+        },
+        {
+          "questionDe": "„Er kopierte den Text, ohne auf die Anrede ___“",
+          "options": [
+            "achten",
+            "zu achten",
+            "achtet",
+            "geachtet"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zu achten"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Der Kunde antwortete kurz, weil ihn das „du“ ärgerte.",
+            "Der Kunde antwortete kurz, weil ärgerte ihn das „du“.",
+            "Der Kunde antwortete kurz, weil das „du“ ihn ärgerte nicht.",
+            "Der Kunde antwortete kurz, weil er ärgerte das „du“."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Der Kunde antwortete kurz, weil ihn das „du“ ärgerte."
+        },
+        {
+          "questionDe": "Wen spricht man mit „Sie“ an?",
+          "options": [
+            "die eigene Schwester",
+            "einen guten Freund",
+            "einen fremden Kunden",
+            "die eigenen Kinder"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "einen fremden Kunden"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "11",
+    "mainDe": "Medien und Kommunikation",
+    "mainAr": "الإعلام والتواصل",
+    "subId": "11-02",
+    "subDe": "Anrede und Gruß in E-Mails",
+    "subAr": ""
+  }
+}

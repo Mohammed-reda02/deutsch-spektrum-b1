@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-01",
+  "titleDe": "In der Stadt",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-samstag-in-der-stadt",
+      "titleDe": "Ein Samstag in der Stadt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Samstagmorgen fährt Lena mit der Straßenbahn in die Innenstadt, weil sie für ihre Schwester ein Geschenk kaufen möchte. Zuerst geht sie in die Bäckerei am Marktplatz und trinkt dort einen Kaffee. Auf dem Weg zum Museum bleibt sie vor einem Straßenmusiker stehen und hört ihm zehn Minuten zu. Mittags trifft sie ihren Freund Tom in einem kleinen Restaurant hinter der Paulskirche. Am Nachmittag besuchen sie zusammen das Museum für Moderne Kunst, das direkt am Main liegt. Am Abend steht Lena auf der alten Brücke und schaut auf die beleuchteten Hochhäuser, bevor sie mit der letzten Straßenbahn nach Hause fährt.",
+          "ar": "في صباح السبت تركب لينا الترام إلى وسط المدينة، لأنها تريد أن تشتري هدية لأختها. أولًا تدخل المخبز عند ساحة السوق وتشرب هناك قهوة. وفي الطريق إلى المتحف تتوقف أمام عازف في الشارع وتستمع إليه عشر دقائق. في الظهر تلتقي بصديقها توم في مطعم صغير خلف كنيسة بولس. بعد الظهر يزوران معًا متحف الفن الحديث، الذي يقع مباشرة على نهر الماين. وفي المساء تقف لينا على الجسر القديم وتنظر إلى ناطحات السحاب المضاءة، قبل أن تعود إلى البيت بالترام الأخير."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Samstagmorgen fährt Lena mit der Straßenbahn in die Innenstadt, weil sie für ihre Schwester ein Geschenk kaufen möchte.",
+          "translationAr": "في صباح السبت تركب لينا الترام إلى وسط المدينة، لأنها تريد أن تشتري هدية لأختها.",
+          "keyItems": [
+            "صباح السبت لينا بتركب الترام ورايحة وسط البلد، عشان عايزة تجيب هدية لأختها.",
+            "in die Innenstadt فيها حركة واتجاه، فبناخد die مش der.",
+            "weil بترمي الفعل möchte لآخر الجملة.",
+            "für ihre Schwester معناها «لأختها»، و für دايمًا معاها Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Montagmorgen fährt Karim mit dem Bus in die Stadt, weil er für seinen Bruder ein Buch kaufen möchte.",
+              "ar": "صباح الاثنين كريم بيركب الأتوبيس ورايح البلد، عشان عايز يشتري كتاب لأخوه.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitagabend geht Mona zu Fuß in die Altstadt, weil sie für ihre Freundin ein Kleid suchen möchte.",
+              "ar": "مساء الجمعة منى بتمشي على رجليها للحتة القديمة، عشان بتدور على فستان لصاحبتها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Zuerst geht sie in die Bäckerei am Marktplatz und trinkt dort einen Kaffee.",
+          "translationAr": "أولًا تدخل المخبز عند ساحة السوق وتشرب هناك قهوة.",
+          "keyItems": [
+            "في الأول بتروح المخبز اللي عند ساحة السوق، وتشرب هناك قهوة.",
+            "zuerst بترتّب الحكاية: الأول، وبعدين…",
+            "am Marktplatz = an + dem، يعني «عند الساحة» وبتاخد Dativ.",
+            "einen Kaffee جاية في Akkusativ لأن الفعل trinken بياخد مفعول مباشر."
+          ],
+          "newExamples": [
+            {
+              "de": "Zuerst geht er in die Apotheke am Bahnhof und kauft dort Medikamente.",
+              "ar": "في الأول بيروح الصيدلية اللي عند المحطة ويشتري هناك دوا.",
+              "focus": ""
+            },
+            {
+              "de": "Zuerst geht sie in das Café an der Ecke und isst dort ein Stück Kuchen.",
+              "ar": "في الأول بتروح القهوة اللي على الناصية وتاكل هناك قطعة تورتة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Auf dem Weg zum Museum bleibt sie vor einem Straßenmusiker stehen und hört ihm zehn Minuten zu.",
+          "translationAr": "وفي الطريق إلى المتحف تتوقف أمام عازف في الشارع وتستمع إليه عشر دقائق.",
+          "keyItems": [
+            "وهي رايحة المتحف وقفت قدام عازف في الشارع وسمعت له عشر دقايق.",
+            "auf dem Weg zum Museum معناها «وهي في الطريق للمتحف»، و dem هنا Dativ.",
+            "stehen bleiben فعل فيه كلمتين: bleibt بيمشي مع الفاعل و stehen بيروح الآخر.",
+            "zuhören بياخد الضمير في Dativ: ihm zuhören = يسمع له."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf dem Weg zum Bahnhof bleibt er vor einem Plakat stehen und liest es genau.",
+              "ar": "وهو رايح المحطة وقف قدام إعلان وقره بالتفصيل.",
+              "focus": ""
+            },
+            {
+              "de": "Auf dem Weg zur Arbeit bleibt sie vor einem Blumenstand stehen und kauft zwei Rosen.",
+              "ar": "وهي رايحة الشغل وقفت قدام بائع ورد واشترت وردتين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Mittags trifft sie ihren Freund Tom in einem kleinen Restaurant hinter der Paulskirche.",
+          "translationAr": "في الظهر تلتقي بصديقها توم في مطعم صغير خلف كنيسة بولس.",
+          "keyItems": [
+            "في نص النهار قابلت صاحبها توم في مطعم صغير ورا كنيسة بولس.",
+            "ihren Freund في Akkusativ، وده بيوضّح إن ihr هنا صاحبة الفاعل.",
+            "hinter der Paulskirche: hinter مع Dativ هنا لأنها مكان ثابت.",
+            "in einem kleinen Restaurant: الصفة خدت -en لأن الاسم في Dativ بعد in."
+          ],
+          "newExamples": [
+            {
+              "de": "Abends trifft er seinen Kollegen Ali in einem kleinen Café neben dem Theater.",
+              "ar": "بالليل قابل زميله علي في قهوة صغيرة جنب المسرح.",
+              "focus": ""
+            },
+            {
+              "de": "Mittags trifft sie ihre Schwester in einem alten Lokal hinter dem Rathaus.",
+              "ar": "في الظهر قابلت أختها في مطعم قديم ورا البلدية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Nachmittag besuchen sie zusammen das Museum für Moderne Kunst, das direkt am Main liegt.",
+          "translationAr": "بعد الظهر يزوران معًا متحف الفن الحديث، الذي يقع مباشرة على نهر الماين.",
+          "keyItems": [
+            "بعد الظهر راحوا مع بعض متحف الفن الحديث، وهو قاعد على النهر على طول.",
+            "das بعد الفاصلة مش أداة تعريف، دي جملة وصف بترجع على المتحف.",
+            "liegen هنا معناها «يقع / موجود في مكان»، مش «ينام».",
+            "direkt am Main = an + dem Main، يعني «على النهر على طول»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Vormittag besichtigen sie zusammen das Schloss, das auf einem Berg über der Stadt liegt.",
+              "ar": "قبل الظهر زاروا مع بعض القصر اللي قاعد على جبل فوق المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Wochenende besucht er allein die Ausstellung, die im dritten Stock des Hauses liegt.",
+              "ar": "في الويك إند زار لوحده المعرض اللي في الدور التالت من المبنى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend steht Lena auf der alten Brücke und schaut auf die beleuchteten Hochhäuser, bevor sie mit der letzten Straßenbahn nach Hause fährt.",
+          "translationAr": "وفي المساء تقف لينا على الجسر القديم وتنظر إلى ناطحات السحاب المضاءة، قبل أن تعود إلى البيت بالترام الأخير.",
+          "keyItems": [
+            "بالليل وقفت لينا على الجسر القديم وبصّت على العمارات العالية المضوّية، وبعدين رجعت البيت بآخر ترام.",
+            "auf der alten Brücke: مكان ثابت ← Dativ، والصفة خدت -en.",
+            "schauen auf + Akkusativ: الفعل بيوصف اتجاه النظر.",
+            "bevor زي weil: الفعل المصرّف بيروح آخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend steht er auf dem alten Turm und schaut auf die dunklen Dächer, bevor er ins Hotel zurückgeht.",
+              "ar": "بالليل وقف على البرج القديم وبصّ على السطوح الغامقة، وبعدين رجع الفندق.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntag sitzt sie am Fenster und schaut auf die leeren Straßen, bevor sie mit dem Zug abfährt.",
+              "ar": "يوم الحد قعدت عند الشباك وبصّت على الشوارع الفاضية، وبعدين سافرت بالقطر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Straßenbahn — الترام\n- **Erklärung:** ein Fahrzeug auf Schienen, das in der Stadt fährt\n- **Beispiel:** Lena fährt mit der Straßenbahn in die Innenstadt.\n\n##### die Innenstadt — وسط المدينة\n- **Synonyme:** Stadtzentrum, City\n- **Beispiel:** Am Samstagmorgen fährt Lena mit der Straßenbahn in die Innenstadt.\n\n##### die Bäckerei — المخبز\n- **Erklärung:** ein Geschäft, in dem man Brot und Brötchen kauft\n- **Beispiel:** Zuerst geht sie in die Bäckerei am Marktplatz.\n\n##### der Marktplatz — ساحة السوق\n- **Synonyme:** Markt, Platz\n- **Beispiel:** Die Bäckerei liegt direkt am Marktplatz.\n\n##### der Straßenmusiker — عازف الشارع\n- **Erklärung:** ein Musiker, der auf der Straße spielt\n- **Beispiel:** Sie bleibt vor einem Straßenmusiker stehen.\n\n##### zuhören — يستمع إلى\n- **Synonyme:** hinhören, lauschen\n- **Beispiel:** Sie hört ihm zehn Minuten zu.\n\n##### das Geschenk — الهدية\n- **Synonyme:** Präsent, Mitbringsel\n- **Beispiel:** Sie möchte für ihre Schwester ein Geschenk kaufen.\n\n##### die Brücke — الجسر\n- **Erklärung:** ein Bau, der über einen Fluss oder eine Straße führt\n- **Beispiel:** Am Abend steht Lena auf der alten Brücke.\n\n##### beleuchtet — مضاء\n- **Synonyme:** hell, angestrahlt\n- **Beispiel:** Sie schaut auf die beleuchteten Hochhäuser.\n\n##### das Hochhaus — ناطحة السحاب\n- **Erklärung:** ein sehr hohes Haus mit vielen Stockwerken\n- **Beispiel:** Vom Fluss aus sieht man die beleuchteten Hochhäuser.\n\n##### die Apotheke — الصيدلية\n- **Erklärung:** ein Geschäft, in dem man Medikamente kauft\n- **Beispiel:** Die Apotheke am Marktplatz hat auch samstags offen.\n\n##### die Fahrkarte — تذكرة السفر\n- **Synonyme:** Ticket, Fahrschein\n- **Beispiel:** Für die Straßenbahn braucht sie eine Fahrkarte.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| mit der Straßenbahn fahren | يذهب بالترام |\n| in die Innenstadt fahren | يذهب إلى وسط المدينة |\n| ein Geschenk kaufen | يشتري هدية |\n| einen Kaffee trinken | يشرب قهوة |\n| auf dem Weg sein | يكون في الطريق |\n| vor etwas stehen bleiben | يتوقف أمام شيء |\n| jemandem zuhören | يستمع إلى شخص |\n| ins Museum gehen | يذهب إلى المتحف |\n| Geld abheben | يسحب نقودًا |\n| eine Fahrkarte kaufen | يشتري تذكرة |\n| Medikamente kaufen | يشتري أدوية |\n| eine Konferenz besuchen | يحضر مؤتمرًا |\n| im Hotel übernachten | يبيت في فندق |\n| ein Hotelzimmer suchen | يبحث عن غرفة في فندق |\n| über Arbeit und Familie reden | يتكلم عن العمل والعيلة |\n| nach Hause fahren | يعود إلى البيت |\n| zu Fuß gehen | يمشي على قدميه |\n| zu Hause bleiben | يفضل في البيت |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| alt | قديم | die alte Brücke |\n| klein | صغير | ein kleines Restaurant |\n| modern | حديث | Moderne Kunst |\n| beleuchtet | مضاء | die beleuchteten Hochhäuser |\n| letzt | الأخير | die letzte Straßenbahn |\n| beruflich | بسبب العمل | beruflich in Frankfurt sein |\n| weit | بعيد | nicht weit von hier |\n| voll | ممتلئ | die Straßen sind voll |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die alte Brücke (مؤنث، Nominativ ← -e)\n- der kleine Kaffee (مذكر، Nominativ ← -e)\n- auf der alten Brücke (مؤنث، Dativ ← -en)\n- in dem kleinen Restaurant (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن أداة النكرة مش شايلة العلامة كاملة.\n- ein kleines Restaurant (محايد، Nominativ ← -es)\n- eine kleine Bäckerei (مؤنث، Nominativ ← -e)\n- einen kleinen Kaffee (مذكر، Akkusativ ← -en)\n- vor einem kleinen Museum (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات مثل viele, einige):** الصفة بتاخد نهاية قوية.\n- viele beleuchtete Hochhäuser (جمع، Akkusativ ← -e)\n- einige kleine Geschäfte (جمع، Akkusativ ← -e)\n- alte Brücken (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، وبنستخدم *viel* للتأكيد ومش بنستخدم *mehr*.\n- alt ← älter ← am ältesten\n- Die Altstadt ist viel älter als die Neustadt. (البلدة القديمة أقدم بكتير من الجديدة)\n- Der Weg zum Museum ist kürzer als ich dachte. (الطريق للمتحف أقصر مما كنت فاكر)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Wechselpräpositionen: Wo? und Wohin?\nحروف المكان *in, an, auf, über, unter, vor, hinter, neben, zwischen* بتاخد Dativ لما نتكلم عن مكان ثابت (Wo?) وAkkusativ لما يكون فيه حركة أو اتجاه (Wohin?).\n- Lena fährt in die Innenstadt. — لينا رايحة وسط البلد (Wohin? ← Akkusativ)\n- Lena ist in der Innenstadt. — لينا في وسط البلد (Wo? ← Dativ)\n- Sie geht in die Bäckerei. — بتروح المخبز (Wohin?)\n- Sie ist in der Bäckerei. — هي في المخبز (Wo?)\n- Auf dem Weg zum Museum bleibt sie stehen. — وهي في الطريق للمتحف وقفت (Wo?)\n**Hinweis:** السؤال بيفرّق: *Wohin gehst du?* ← Akkusativ، و *Wo bist du?* ← Dativ.\n\n##### B. Nebensätze mit weil und Modalverben\nفي الجملة الثانوية الفعل المصرّف بيروح آخر الجملة. ولو فيه فعل مساعد زي *möchte, muss, kann, will*، الفعل المساعد هو اللي بيروح الآخر والفعل الأصلي بيقف قبله في صيغة المصدر.\n- …, weil sie ein Geschenk kaufen möchte. — لأنها عايزة تشتري هدية\n- …, weil er die Stadt noch nicht kennt. — لأنه لسه ما يعرفش المدينة\n- …, weil wir heute ins Museum gehen wollen. — لأننا عايزين نروح المتحف النهاردة\n- Ich bleibe zu Hause, weil ich müde bin. — بفضل في البيت لأني تعبان\n**Hinweis:** لو الجملة الثانوية بدأت الكلام، الجملة الرئيسية بيجي بعدها الفعل فورًا: *Weil ich müde bin, bleibe ich zu Hause.*\n\n##### C. Trennbare Verben\nأفعال زي *zuhören, ankommen, einkaufen, aufstehen, mitkommen* بادئتها بتنفصل في الجملة الرئيسية: الجزء المصرّف في المكان التاني، والبادئة في آخر الجملة.\n- Sie hört ihm zehn Minuten zu. — بتسمع له عشر دقايق\n- Er bleibt vor dem Musiker stehen. — وقف قدام العازف\n- Ich kaufe am Samstag ein. — بشتري يوم السبت\n**Hinweis:** *stehen bleiben* بيمشي بنفس الطريقة: *bleibt … stehen*. وفي الجملة الثانوية بيرجعوا مع بعض: *…, weil sie ihm zuhört.*\n\n##### D. Zeitangaben: am, im, um\nبنقول *am* مع الأيام وأجزاء اليوم، و*im* مع الشهور والفصول، و*um* مع الساعة بالظبط.\n- am Samstagmorgen — صباح السبت\n- am Abend — بالليل\n- im September — في سبتمبر\n- im Sommer — في الصيف\n- um sieben Uhr — الساعة سبعة\n- mittags, nachmittags, abends — «في الظهر»، «بعد الظهر»، «بالليل» بيجوا من غير حرف جر\n**Hinweis:** *am* = an + dem، و*im* = in + dem، والاتنين مختصرين."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich gehe heute in die Stadt. | أنا رايح البلد النهاردة. |\n| Gehen wir ins Museum? | نروح المتحف؟ |\n| Ich muss noch Geld abheben. | لسه محتاج أسحب نقود. |\n| Wo kann ich Fahrkarten kaufen? | أقدر أشتري تذاكر منين؟ |\n| Ich brauche Medikamente. | محتاج أدوية. |\n| Ich suche ein Hotelzimmer. | بدور على غرفة في فندق. |\n| Ich übernachte zwei Nächte im Hotel. | هبيت ليلتين في الفندق. |\n| Ich bin beruflich in Frankfurt. | أنا في فرانكفورت بسبب الشغل. |\n| Ich besuche eine Konferenz. | أنا رايح مؤتمر. |\n| Ich lese gerade Informationen über die Stadt. | بقرا دلوقتي معلومات عن المدينة. |\n| Wir reden über Arbeit und Familie. | بنتكلم عن الشغل والعيلة. |\n| Wie komme ich in die Innenstadt? | أوصل وسط البلد إزاي؟ |\n| Mit der Straßenbahn dauert es zwanzig Minuten. | بالترام بياخد عشرين دقيقة. |\n| Ich treffe mich mit einem Freund. | هقابل صاحب لي. |\n| Ich möchte ein Geschenk kaufen. | عايز أشتري هدية. |\n| Der Marktplatz ist nicht weit von hier. | ساحة السوق مش بعيدة من هنا. |\n| Ich kenne die Stadt noch nicht. | لسه ما أعرفش المدينة. |\n| Ich habe den ganzen Tag in der Stadt verbracht. | قضيت اليوم كله في البلد. |\n| Am Abend bin ich zu Hause geblieben. | بالليل فضلت في البيت. |\n| Der Eintritt kostet zehn Euro. | الدخول بعشرة يورو. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Lena sucht eine neue Wohnung in der Innenstadt.\nB. Lena verbringt einen freien Samstag in der Stadt und entdeckt dabei viele Orte.\nC. Lena arbeitet jeden Samstag in einer Bäckerei am Marktplatz.\nD. Lena fährt mit ihrer Schwester für zwei Wochen in den Urlaub.\n\n##### Aufgabe 2: Detailfragen\n- Wann und womit fährt Lena in die Innenstadt?\n- Warum fährt sie überhaupt in die Stadt?\n- Was macht sie zuerst in der Bäckerei?\n- Wie lange hört sie dem Straßenmusiker zu?\n- Wo trifft sie ihren Freund Tom?\n- Was machen die beiden am Nachmittag?\n- Wie fährt Lena am Abend nach Hause?\n\n##### Context Clues\n- **Innenstadt** – من السياق: المكان اللي بيروحه الناس بالترام عشان يشتروا حاجات، يعني وسط البلد.\n- **stehen bleiben** – من السياق: وقف في نص الطريق، مش مشي.\n- **zuhören** – من السياق: فعل مرتبط بالموسيقى والوقت (عشر دقايق).\n- **beleuchtet** – من السياق: بيوصف العمارات بالليل، يعني مضوّية."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie oft gehst du in die Innenstadt, und was machst du dort?\n- Wie kommst du in deiner Stadt von einem Ort zum anderen?\n- Welches Museum oder welchen Ort in deiner Stadt zeigst du einem Gast zuerst?\n- Wo triffst du dich am liebsten mit Freunden?\n- Was machst du, wenn du an einem Samstag frei hast?\n- Gibt es in deiner Stadt einen Platz, an dem Musiker spielen?\n- Was gefällt dir an deiner Stadt nicht?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Tag in deiner Stadt. Wohin bist du gegangen? Wen hast du getroffen? Was hast du dort gemacht? Benutze mindestens drei Wechselpräpositionen mit Dativ oder Akkusativ und zwei Sätze mit *weil*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن يوم قضّيته في مدينتك. رحت فين؟ قابلت مين؟ عملت إيه هناك؟ استخدم على الأقل ثلاثة حروف مكان (in, an, auf) مرة مع Dativ ومرة مع Akkusativ، وجملتين بـ *weil*.\n\n##### Hilfreiche Sätze\n- Am Samstag bin ich in die Innenstadt gefahren.\n- Zuerst bin ich in die Bäckerei gegangen.\n- Auf dem Weg zum Museum habe ich einen Freund getroffen.\n- Ich bin mit der Straßenbahn gefahren, weil es schneller ist.\n- Am Abend habe ich auf der Brücke gestanden.\n- In meiner Stadt gibt es viele kleine Cafés.\n- Ich kenne die Stadt schon ziemlich gut."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Straßenbahn“?",
+          "options": [
+            "المخبز",
+            "الترام",
+            "الجسر",
+            "الهدية"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الترام"
+        },
+        {
+          "questionDe": "Was bedeutet „zuhören“?",
+          "options": [
+            "ينظر",
+            "يشتري",
+            "يستمع إلى",
+            "يتوقف"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يستمع إلى"
+        },
+        {
+          "questionDe": "Was bedeutet „die Innenstadt“?",
+          "options": [
+            "وسط المدينة",
+            "البلدة القديمة",
+            "ساحة السوق",
+            "ناطحة السحاب"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "وسط المدينة"
+        },
+        {
+          "questionDe": "„Sie geht in ___ Bäckerei am Marktplatz.“",
+          "options": [
+            "der",
+            "die",
+            "dem",
+            "des"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "die"
+        },
+        {
+          "questionDe": "„Am Abend steht Lena auf ___ alten Brücke.“",
+          "options": [
+            "die",
+            "der",
+            "den",
+            "das"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "„Mittags trifft sie ihren Freund in ___ kleinen Restaurant.“",
+          "options": [
+            "ein",
+            "eine",
+            "einem",
+            "einen"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "einem"
+        },
+        {
+          "questionDe": "„Ich gehe heute ins Museum.“ Welcher Fall steht nach „ins“?",
+          "options": [
+            "Nominativ",
+            "Akkusativ",
+            "Dativ",
+            "Genitiv"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Akkusativ"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Samstagmorgen fährt Lena in die Innenstadt.",
+            "Am Samstagmorgen Lena fährt in die Innenstadt.",
+            "Am Samstagmorgen fährt in die Innenstadt Lena.",
+            "Am Samstagmorgen Lena in die Innenstadt fährt."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Am Samstagmorgen fährt Lena in die Innenstadt."
+        },
+        {
+          "questionDe": "„Auf dem Weg zum Museum bleibt sie vor einem Musiker ___ .“",
+          "options": [
+            "stehen",
+            "steht",
+            "gestanden",
+            "zu stehen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "stehen"
+        },
+        {
+          "questionDe": "„Sie bleibt zu Hause, ___ sie müde ist.“",
+          "options": [
+            "dass",
+            "weil",
+            "ob",
+            "wenn"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "weil"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-01",
+    "subDe": "In der Stadt",
+    "subAr": ""
+  }
+}

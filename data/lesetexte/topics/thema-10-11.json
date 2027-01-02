@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-11",
+  "titleDe": "Kulturveranstaltungen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "premiere-im-kino-am-park",
+      "titleDe": "Premiere im Kino am Park",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In Leipzig gibt es ein kleines Kino, das vor hundert Jahren eröffnet wurde und das viele Leute nur „Kino am Park“ nennen. Letzte Woche hatte dort ein Stück Premiere, das junge Schauspieler aus der ganzen Stadt gemeinsam erarbeitet haben. Das Publikum, das zum ersten Mal kam, war überrascht, weil die Zuschauer mitten auf der Bühne sitzen durften. Die Regisseurin, die selbst in Leipzig studiert hat, wollte eine Aufführung zeigen, bei der man Kultur mit allen Sinnen erlebt. Nach der Vorstellung, die fast zwei Stunden dauerte, blieben viele Gäste im Saal und sprachen mit den Schauspielern. Das nächste Programm, das im Herbst beginnt, enthält eine Veranstaltung über Architektur und eine Ausstellung mit alten Fotos.",
+          "ar": "في لايبزيغ يوجد سينما صغيرة افتُتحت قبل مئة عام ويسميها كثير من الناس فقط «سينما عند الحديقة». الأسبوع الماضي كان فيها عرض أول لمسرحية أعدّها معًا ممثلون شباب من كل المدينة. الجمهور، الذي جاء للمرة الأولى، تفاجأ لأن المشاهدين سُمح لهم بالجلوس في وسط المنصة. المخرجة، التي درست هي نفسها في لايبزيغ، أرادت أن تعرض عملًا يعيش فيه المرء الثقافة بكل الحواس. وبعد العرض، الذي استمر قرابة ساعتين، بقي ضيوف كثيرون في القاعة وتحدثوا مع الممثلين. والبرنامج القادم، الذي يبدأ في الخريف، يضم فعالية عن العمارة ومعرضًا فيه صور قديمة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In Leipzig gibt es ein kleines Kino, das vor hundert Jahren eröffnet wurde und das viele Leute nur „Kino am Park“ nennen.",
+          "translationAr": "في لايبزيغ توجد سينما صغيرة افتُتحت قبل مئة عام ويسميها كثير من الناس فقط «سينما عند الحديقة».",
+          "keyItems": [
+            "في لايبزيغ في سينما صغيرة اتفتحت من 100 سنة، وناس كتير بيسموها بس «سينما الحديقة».",
+            "das ... eröffnet wurde جملة وصفية للسينما، والفعل بيروح آخرها.",
+            "في جملتين وصفيّتين ورا بعض، والتانية بتبدأ بـund das وبترجع نفس الاسم.",
+            "gibt es ترتيب ثابت: الفعل الأول وبعده es، وبعدهم المفعول."
+          ],
+          "newExamples": [
+            {
+              "de": "In Dresden gibt es ein kleines Theater, das vor fünfzig Jahren eröffnet wurde und das alle nur „Theater am Fluss“ nennen.",
+              "ar": "في دريسدن في مسرح صغير اتفتح من 50 سنة، والناس كلها بتسميه بس «المسرح اللي على النهر».",
+              "focus": ""
+            },
+            {
+              "de": "In Bremen gibt es ein altes Museum, das vor hundert Jahren gebaut wurde und das viele Schüler nur „das Schifffahrtshaus“ nennen.",
+              "ar": "في بريمن في متحف قديم اتبني من 100 سنة، وتلاميذ كتير بيسموه بس «بيت المراكب».",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Letzte Woche hatte dort ein Stück Premiere, das junge Schauspieler aus der ganzen Stadt gemeinsam erarbeitet haben.",
+          "translationAr": "الأسبوع الماضي كان فيها عرض أول لمسرحية أعدّها معًا ممثلون شباب من كل المدينة.",
+          "keyItems": [
+            "الأسبوع اللي فات كان أول عرض لمسرحية، وممثلين شباب من المدينة كلها اشتغلوا عليها مع بعض.",
+            "Premiere haben تعبير ثابت معناه «أول عرض».",
+            "das ... erarbeitet haben جملة وصفية، والفعل المركب كله راح الآخر.",
+            "gemeinsam معناها «مع بعض»، وبتقف قبل التصريف التالت على طول."
+          ],
+          "newExamples": [
+            {
+              "de": "Letzte Woche hatte dort ein Musikstück Premiere, das junge Musiker aus der ganzen Region gemeinsam erarbeitet haben.",
+              "ar": "الأسبوع اللي فات كان أول عرض لقطعة موسيقية، وموسيقيين شباب من المنطقة كلها اشتغلوا عليها مع بعض.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitag hatte ein Tanzprojekt Premiere, das Schüler aus drei Schulen gemeinsam vorbereitet haben.",
+              "ar": "يوم الجمعة كان أول عرض لمشروع رقص، وتلاميذ من تلات مدارس حضّروه مع بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Das Publikum, das zum ersten Mal kam, war überrascht, weil die Zuschauer mitten auf der Bühne sitzen durften.",
+          "translationAr": "الجمهور، الذي جاء للمرة الأولى، تفاجأ لأن المشاهدين سُمح لهم بالجلوس في وسط المنصة.",
+          "keyItems": [
+            "الجمهور اللي كان جاي أول مرة اتفاجئ، لأنهم سُمح لهم يقعدوا في نص المسرح نفسه.",
+            "das zum ersten Mal kam جملة وصفية جوه الجملة، ومفصولة بفاصلتين.",
+            "durften ماضي dürfen: كان مسموح لهم.",
+            "mitten auf der Bühne معناها «في نص المنصة بالظبط»، مش جنبها."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Publikum, das aus dem ganzen Land kam, war überrascht, weil die Zuschauer mitten im Saal stehen durften.",
+              "ar": "الجمهور اللي جه من البلد كلها اتفاجئ، لأنهم سُمح لهم يقفوا في نص القاعة.",
+              "focus": ""
+            },
+            {
+              "de": "Die Gäste, die zum ersten Mal da waren, waren überrascht, weil sie die Bilder anfassen durften.",
+              "ar": "الضيوف اللي كانوا أول مرة هناك اتفاجئوا، لأنهم سُمح لهم يلمسوا اللوحات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Regisseurin, die selbst in Leipzig studiert hat, wollte eine Aufführung zeigen, bei der man Kultur mit allen Sinnen erlebt.",
+          "translationAr": "المخرجة، التي درست هي نفسها في لايبزيغ، أرادت أن تعرض عملًا يعيش فيه المرء الثقافة بكل الحواس.",
+          "keyItems": [
+            "المخرجة، وهي نفسها درست في لايبزيغ، كانت عايزة تعمل عرض الناس فيه تحس بالثقافة بكل حواسها.",
+            "bei der اسم موصول بحرف جر: العرض اللي الواحد بيحس جواه.",
+            "mit allen Sinnen تعبير ثابت معناه «بكل الحواس».",
+            "man فاعل عام معناه «الواحد / الناس»، وبياخد الفعل في صيغة هو."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Regisseurin, die selbst in Berlin gearbeitet hat, wollte eine Aufführung zeigen, bei der man die Stadt mit allen Sinnen erlebt.",
+              "ar": "المخرجة، وهي نفسها اشتغلت في برلين، كانت عايزة تعمل عرض الناس فيه تحس بالمدينة بكل حواسها.",
+              "focus": ""
+            },
+            {
+              "de": "Der Musiker, der selbst aus Spanien kommt, wollte ein Konzert geben, bei dem man die Musik auch sehen kann.",
+              "ar": "الموسيقي، وهو نفسه من إسبانيا، كان عايز يعمل حفلة الناس فيها يشوفوا المزيكا كمان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Nach der Vorstellung, die fast zwei Stunden dauerte, blieben viele Gäste im Saal und sprachen mit den Schauspielern.",
+          "translationAr": "وبعد العرض، الذي استمر قرابة ساعتين، بقي ضيوف كثيرون في القاعة وتحدثوا مع الممثلين.",
+          "keyItems": [
+            "بعد العرض، وهو خد تقريبًا ساعتين، ناس كتير فضلوا في القاعة واتكلموا مع الممثلين.",
+            "Nach der Vorstellung في الأول، وبعدها الجملة الوصفية، وبعدها الفعل blieben.",
+            "dauerte من dauern: استمر / خد وقت.",
+            "blieben ماضي bleiben، وsprachen ماضي sprechen، والاتنين أفعال قوية."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach dem Konzert, das fast drei Stunden dauerte, blieben viele Besucher im Saal und sprachen mit der Band.",
+              "ar": "بعد الحفلة، وهي خدت تقريبًا 3 ساعات، ناس كتير فضلوا في القاعة واتكلموا مع الفرقة.",
+              "focus": ""
+            },
+            {
+              "de": "Nach der Führung, die eine Stunde dauerte, blieben einige Gäste im Museum und stellten viele Fragen.",
+              "ar": "بعد الجولة، وهي خدت ساعة، كام ضيف فضلوا في المتحف وسألوا أسئلة كتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Das nächste Programm, das im Herbst beginnt, enthält eine Veranstaltung über Architektur und eine Ausstellung mit alten Fotos.",
+          "translationAr": "والبرنامج القادم، الذي يبدأ في الخريف، يضم فعالية عن العمارة ومعرضًا فيه صور قديمة.",
+          "keyItems": [
+            "البرنامج اللي جاي، وبيبدأ في الخريف، فيه فعالية عن العمارة ومعرض صور قديمة.",
+            "das im Herbst beginnt جملة وصفية، والفعل في آخرها.",
+            "über Architektur معناها «عن العمارة»، وüber بتيجي مع المواضيع.",
+            "eine Ausstellung mit alten Fotos: mit بتقول إيه اللي جوه المعرض."
+          ],
+          "newExamples": [
+            {
+              "de": "Das nächste Programm, das im Januar beginnt, enthält eine Veranstaltung über Musik und eine Ausstellung mit alten Instrumenten.",
+              "ar": "البرنامج اللي جاي، وبيبدأ في يناير، فيه فعالية عن المزيكا ومعرض فيه آلات قديمة.",
+              "focus": ""
+            },
+            {
+              "de": "Der neue Kurs, der im September beginnt, enthält eine Stunde über Grammatik und eine Übung mit kurzen Texten.",
+              "ar": "الكورس الجديد، وبيبدأ في سبتمبر، فيه ساعة عن القواعد وتمرين بنصوص قصيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### eröffnen — يفتتح\n- **Synonyme:** aufmachen, starten\n- **Beispiel:** Das Kino wurde vor hundert Jahren eröffnet.\n\n##### die Premiere — العرض الأول\n- **Erklärung:** die erste Aufführung eines Stücks\n- **Beispiel:** Letzte Woche hatte dort ein Stück Premiere.\n\n##### erarbeiten — يُعِدّ بالعمل المشترك\n- **Synonyme:** ausarbeiten, entwickeln\n- **Beispiel:** Junge Schauspieler haben das Stück gemeinsam erarbeitet.\n\n##### das Publikum — الجمهور\n- **Synonyme:** die Zuschauer, die Gäste\n- **Beispiel:** Das Publikum war überrascht.\n\n##### überrascht — متفاجئ\n- **Synonyme:** erstaunt, verblüfft\n- **Beispiel:** Das Publikum war überrascht.\n\n##### die Bühne — المسرح / المنصة\n- **Erklärung:** die Fläche im Theater, auf der gespielt wird\n- **Beispiel:** Die Zuschauer durften mitten auf der Bühne sitzen.\n\n##### mitten — في الوسط\n- **Synonyme:** in der Mitte, zentral\n- **Beispiel:** Die Zuschauer saßen mitten auf der Bühne.\n\n##### die Regisseurin — المخرجة\n- **Erklärung:** die Frau, die eine Aufführung oder einen Film leitet\n- **Beispiel:** Die Regisseurin hat selbst in Leipzig studiert.\n\n##### die Aufführung — العرض\n- **Synonyme:** Vorstellung, Vorführung\n- **Beispiel:** Die Aufführung dauerte fast zwei Stunden.\n\n##### erleben — يعيش / يختبر\n- **Synonyme:** erfahren, mitbekommen\n- **Beispiel:** Man erlebt Kultur mit allen Sinnen.\n\n##### dauern — يستمر / يأخذ وقتًا\n- **Synonyme:** andauern, sich hinziehen\n- **Beispiel:** Die Vorstellung dauerte fast zwei Stunden.\n\n##### der Saal — القاعة\n- **Erklärung:** ein großer Raum für viele Menschen\n- **Beispiel:** Viele Gäste blieben im Saal.\n\n##### enthalten — يضم / يحتوي\n- **Synonyme:** umfassen, beinhalten\n- **Beispiel:** Das nächste Programm enthält eine Veranstaltung über Architektur.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Kultur mit allen Sinnen erleben | يعيش الثقافة بكل الحواس |\n| Premiere haben | يكون له عرض أول |\n| ein Stück erarbeiten | يُعِدّ مسرحية |\n| spannende Aufführungen zeigen | يقدّم عروضًا مشوقة |\n| viele Besucher anziehen | يجذب زوارًا كثيرين |\n| sich im Saal bewegen | يتحرك في القاعة |\n| mit dem Publikum spielen | يلعب مع الجمهور |\n| eine Veranstaltung über Architektur anbieten | يقدّم فعالية عن العمارة |\n| eine Ausstellung konzipieren | يصمم معرضًا |\n| im Mittelpunkt stehen | يكون في المركز |\n| goldene Zeiten wieder aufleben lassen | يعيد إحياء العصور الذهبية |\n| Karten im Vorverkauf kaufen | يشتري التذاكر مسبقًا |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | ein kleines Kino |\n| jung | شاب | junge Schauspieler |\n| überrascht | متفاجئ | das Publikum war überrascht |\n| alt | قديم | alte Fotos |\n| spannend | مشوّق | eine spannende Aufführung |\n| gemeinsam | مشترك | ein gemeinsames Projekt |\n| kulturell | ثقافي | ein kulturelles Programm |\n| bekannt | معروف | eine bekannte Regisseurin |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- das kleine Kino (محايد، Nominativ ← -e)\n- die junge Regisseurin (مؤنث، Nominativ ← -e)\n- in dem kleinen Kino (محايد، Dativ ← -en)\n- den alten Fotos (جمع، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة الناقصة.\n- ein kleines Kino (محايد، Nominativ ← -es)\n- eine junge Schauspielerin (مؤنث، Nominativ ← -e)\n- ein spannendes Stück (محايد، Akkusativ ← -es)\n- für einen kleinen Saal (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة:** النهاية القوية، وغالبًا مع الجمع.\n- alte Fotos (جمع، Nominativ ← -e)\n- viele junge Leute (جمع، Akkusativ ← -e)\n- mit neuen Ideen (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** المقارنة بـ*als*، والتأكيد بـ*viel*.\n- spannend ← spannender ← am spannendsten\n- Das Stück ist spannender als der Film. (المسرحية مشوقة أكتر من الفيلم)\n- Dieses Kino ist viel älter als das andere. (السينما دي أقدم بكتير من التانية)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Relativsatz: Grundregel\nالجملة الوصفية بتوصف اسم قبلها، وبتدخل جوه الجملة. الاسم الموصول بياخد جنس وعدد الاسم اللي بيوصفه، لكن حالته (Nominativ/Akkusativ/Dativ) بتيجي من شغله جوه الجملة الوصفية. والفعل بيروح آخر الجملة.\n- das Kino, das 1925 eröffnet wurde — السينما اللي اتفتحت سنة 1925\n- ein Stück, das junge Leute erarbeitet haben — مسرحية شباب حضّروها\n- die Gäste, die im Saal blieben — الضيوف اللي فضلوا في القاعة\n**Hinweis:** بعد الفاصلة الفعل المصرّف بييجي في آخر الجملة الوصفية، وبعدها الجملة الرئيسية بتكمل.\n\n##### B. Relativpronomen im Akkusativ und Dativ\n- Akkusativ: *den* (مذكر)، *die* (مؤنث)، *das* (محايد)، *die* (جمع)\n- Dativ: *dem*، *der*، *dem*، *denen*\n- Der Film, den ich gestern gesehen habe, war toll. — الفيلم اللي شفته امبارح كان حلو.\n- Die Frau, der ich geholfen habe, ist meine Nachbarin. — الست اللي ساعدتها جارتي.\n- Die Schüler, denen das Stück gefällt, kommen wieder. — التلاميذ اللي المسرحية عجبتهم هيرجعوا.\n**Hinweis:** الحالة بتيجي من الفعل جوه الجملة الوصفية: *helfen* بتاخد داتيف، فبنقول *der ich geholfen habe*.\n\n##### C. Relativsatz mit Präposition\nلو الفعل محتاج حرف جر، الحرف بيقف قبل الاسم الموصول.\n- eine Aufführung, bei der man Kultur erlebt — عرض الواحد بيحس فيه بالثقافة\n- ein Projekt, mit dem die Schule arbeitet — مشروع المدرسة بتشتغل بيه\n- ein Saal, in dem man sitzen darf — قاعة مسموح تقعد فيها\n**Hinweis:** بنختار حرف الجر من الفعل: *teilnehmen an*, *sprechen über*, *arbeiten mit*.\n\n##### D. Relativsatz am Satzanfang\nالجملة الوصفية ممكن تيجي في أول الجملة كلها، وبعدها الفعل المصرّف على طول.\n- Nach der Vorstellung, die zwei Stunden dauerte, blieben viele Gäste. — بعد العرض، اللي خد ساعتين، ناس كتير فضلت.\n- Das nächste Programm, das im Herbst beginnt, enthält zwei Veranstaltungen. — البرنامج الجاي، اللي بيبدأ في الخريف، فيه فعاليتين.\n- Wer das Stück gesehen hat, spricht noch tagelang darüber. — اللي شاف المسرحية لسه بيتكلم عنها أيام.\n**Hinweis:** الجملة الوصفية بين فاصلتين: واحدة قبلها وواحدة بعدها، ومينفعش تنسى التانية."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Kultur mit allen Sinnen erleben | يعيش الثقافة بكل الحواس |\n| viele Besucher anziehen | يجذب زوارًا كثيرين |\n| spannende Aufführungen zeigen | يقدّم عروضًا مشوقة |\n| eine Veranstaltung über Architektur anbieten | يقدّم فعالية عن العمارة |\n| ein Stück erarbeiten | يُعِدّ مسرحية |\n| Premiere haben | يكون له عرض أول |\n| sich im Saal bewegen | يتحرك في القاعة |\n| mit dem Publikum spielen | يلعب مع الجمهور |\n| aus dem neuesten Buch lesen | يقرأ من أحدث كتاب |\n| goldene Zeiten wieder aufleben lassen | يعيد إحياء العصور الذهبية |\n| Karten im Vorverkauf kaufen | يشتري التذاكر مسبقًا |\n| Die Aufführung dauert zwei Stunden | العرض بيستمر ساعتين |\n| Der Eintritt kostet zwölf Euro | الدخول باثني عشر يورو |\n| Das Museum ist am Montag geschlossen | المتحف مقفول يوم الاتنين |\n| Ich interessiere mich für Kultur | أنا مهتم بالثقافة |\n| Das Konzert war ausverkauft | الحفلة كانت نافدة التذاكر |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein altes Kino in Leipzig wird geschlossen, weil niemand mehr kommt.\nB. In einem alten Kino zeigt eine junge Gruppe ein neues Stück und bringt das Publikum näher an die Bühne.\nC. Eine Regisseurin sucht Schauspieler für einen Film über Architektur.\nD. Eine Ausstellung mit alten Fotos zieht in eine neue Stadt um.\n\n##### Aufgabe 2: Detailfragen\n- Wie alt ist das Kino, und wie nennen es die Leute?\n- Wer hat das Stück erarbeitet?\n- Warum war das Publikum überrascht?\n- Wo hat die Regisseurin studiert?\n- Wie lange dauerte die Vorstellung?\n- Was enthält das nächste Programm?\n\n##### Context Clues\n- **Premiere** – من السياق: أول مرة بيتعرض فيها العمل قدام الناس.\n- **erarbeitet** – من السياق: شغل جماعي خد وقت، مش حاجة جاهزة.\n- **Saal** – من السياق: المكان اللي الناس بتقعد فيه جوه المبنى.\n- **Sinnen** – من السياق: مع *mit allen*، يعني إن التجربة بتيجي من كل حاجة، مش من العين بس."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Warst du schon einmal in einem Theater oder bei einer Premiere?\n- Gehst du lieber ins Kino oder ins Museum, und warum?\n- Welche Veranstaltung in deiner Stadt würdest du einem Gast zeigen?\n- Was macht für dich eine gute Aufführung aus?\n- Hast du schon einmal selbst etwas auf einer Bühne gemacht?\n- Wie wichtig ist Kultur für eine Stadt?\n- Was würdest du in einem Museum über deine Heimat zeigen?\n\n##### Sprechaufgabe\n**Deutsch:** Stell in 1–2 Minuten eine Kulturveranstaltung vor, die du besucht hast. Wo war das? Was wurde gezeigt? Wie war das Publikum? Was hat dir gefallen? Benutze mindestens drei Relativsätze und einen Satz mit *weil*.\n\n**بالعربية:** قدّم في دقيقة إلى دقيقتين فعالية ثقافية رحت لها. كانت فين؟ كانوا بيعرضوا إيه؟ الجمهور كان إزاي؟ وإيه اللي عجبك؟ استخدم تلات جمل وصفية على الأقل وجملة واحدة بـ*weil*.\n\n##### Hilfreiche Sätze\n- Ich war letzte Woche bei einer Aufführung, die ...\n- Das Stück, das ich gesehen habe, war ...\n- Das Publikum war überrascht, weil ...\n- Besonders gut hat mir gefallen, dass ...\n- Die Veranstaltung dauert etwa ...\n- Ich interessiere mich sehr für ...\n- So etwas würde ich gern wieder sehen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Aufführung“?",
+          "options": [
+            "القاعة",
+            "العرض",
+            "التذكرة",
+            "الصورة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "العرض"
+        },
+        {
+          "questionDe": "Was bedeutet „dauern“?",
+          "options": [
+            "يبدأ",
+            "ينتهي",
+            "يفتح",
+            "يستمر"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "يستمر"
+        },
+        {
+          "questionDe": "Was bedeutet „das Publikum“?",
+          "options": [
+            "الجمهور",
+            "الممثلون",
+            "المخرجون",
+            "العمال"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الجمهور"
+        },
+        {
+          "questionDe": "„Das Kino, ___ vor hundert Jahren eröffnet wurde, ist heute noch offen.“",
+          "options": [
+            "der",
+            "den",
+            "das",
+            "dem"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "das"
+        },
+        {
+          "questionDe": "„Das Publikum war ___ als erwartet.“",
+          "options": [
+            "überrascht",
+            "überraschter",
+            "am überraschtesten",
+            "überraschte"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "überraschter"
+        },
+        {
+          "questionDe": "„Die Regisseurin wollte eine Aufführung zeigen, ___ man Kultur mit allen Sinnen erlebt.“",
+          "options": [
+            "bei dem",
+            "bei das",
+            "bei der",
+            "bei den"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "bei der"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Nach der Vorstellung, die dauerte zwei Stunden, blieben viele Gäste im Saal.",
+            "Nach der Vorstellung, zwei Stunden die dauerte, blieben viele Gäste im Saal.",
+            "Nach der Vorstellung, blieben die zwei Stunden dauerte, viele Gäste im Saal.",
+            "Nach der Vorstellung, die zwei Stunden dauerte, blieben viele Gäste im Saal."
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Nach der Vorstellung, die zwei Stunden dauerte, blieben viele Gäste im Saal."
+        },
+        {
+          "questionDe": "„Die Schüler, ___ das Stück gefällt, kommen wieder.“",
+          "options": [
+            "denen",
+            "den",
+            "die",
+            "der"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "denen"
+        },
+        {
+          "questionDe": "„Das nächste Programm ___ eine Ausstellung mit alten Fotos.“",
+          "options": [
+            "enthalten",
+            "enthält",
+            "enthaltet",
+            "enthältst"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "enthält"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Das Stück, das die Schüler haben erarbeitet, hatte letzte Woche Premiere.",
+            "Das Stück, die Schüler erarbeitet haben, hatte letzte Woche Premiere.",
+            "Das Stück, das die Schüler erarbeitet haben, hatte letzte Woche Premiere.",
+            "Das Stück, das die Schüler erarbeitet, hatte letzte Woche Premiere hat."
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Das Stück, das die Schüler erarbeitet haben, hatte letzte Woche Premiere."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-11",
+    "subDe": "Kulturveranstaltungen",
+    "subAr": ""
+  }
+}

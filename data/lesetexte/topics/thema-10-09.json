@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-09",
+  "titleDe": "Musikfestivals",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zwischen-buhnen-und-zelten",
+      "titleDe": "Zwischen Bühnen und Zelten",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Jeden Sommer wird eine große Wiese bei Moorbach für drei Tage in ein Dorf aus Zelten verwandelt. Das Festival wurde vor zwanzig Jahren von fünf Freunden gegründet, die einfach nur ihre Lieblingsbands hören wollten. Heute stehen auf dem Gelände über acht Bühnen, und die Eintrittskarten sind schon im Winter ausverkauft. Weil die Besucherzahlen jedes Jahr steigen, werden inzwischen Bustouren aus Hamburg und Berlin organisiert. Für die Toiletten und Duschen muss jedes Jahr viel Geld bezahlt werden, deshalb arbeiten viele junge Leute als Helfer und bekommen dafür ein freies Ticket. Die Organisatoren sagen, dass die Ausgaben diesmal höher als die Einnahmen waren, aber sie freuen sich über das Wachstum und planen schon das nächste Festival.",
+          "ar": "في كل صيف يتحول مرج كبير قرب مورباخ لمدة ثلاثة أيام إلى قرية من الخيام. تأسس المهرجان قبل عشرين سنة على يد خمسة أصدقاء أرادوا ببساطة أن يسمعوا فرقهم المفضلة. اليوم تقف على أرض المهرجان أكثر من ثماني منصات، وتذاكر الدخول تكون قد نفدت بالفعل في الشتاء. ولأن أعداد الزوار تزداد كل عام، تُنظَّم في الفترة الحالية رحلات بالحافلات من هامبورغ وبرلين. ومن أجل المراحيض والدشات يجب أن يُدفع كل عام مال كثير، لذلك يعمل كثير من الشباب كمساعدين ويحصلون مقابل ذلك على تذكرة مجانية. ويقول المنظمون إن المصروفات هذه المرة كانت أعلى من الإيرادات، لكنهم يفرحون بالنمو ويخططون بالفعل للمهرجان القادم."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Jeden Sommer wird eine große Wiese bei Moorbach für drei Tage in ein Dorf aus Zelten verwandelt.",
+          "translationAr": "في كل صيف يتحول مرج كبير قرب مورباخ لمدة ثلاثة أيام إلى قرية من الخيام.",
+          "keyItems": [
+            "كل صيف مرج كبير جنب مورباخ بيتحول 3 أيام لقرية خيام. مش مهم مين اللي بيعمل ده، المهم اللي بيحصل.",
+            "wird ... verwandelt ده المبني للمجهول: الحاجة بتتحول، مش حد معيّن بيعملها.",
+            "Jeden Sommer جاية في الأول عشان الوقت، والفعل بعدها على طول.",
+            "für drei Tage معناها «لمدة 3 أيام»، مش «قبل» زي ما حد ممكن يفتكر."
+          ],
+          "newExamples": [
+            {
+              "de": "Jeden Winter wird der Marktplatz für zwei Wochen in eine Eisbahn verwandelt.",
+              "ar": "كل شتا ميدان السوق بيتحول لمدة أسبوعين لمضمار تزحلق على الجليد.",
+              "focus": ""
+            },
+            {
+              "de": "Jeden September wird die alte Fabrik für ein Wochenende in eine Kunstgalerie verwandelt.",
+              "ar": "كل سبتمبر المصنع القديم بيتحول لمدة ويك إند لمعرض فنون.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Das Festival wurde vor zwanzig Jahren von fünf Freunden gegründet, die einfach nur ihre Lieblingsbands hören wollten.",
+          "translationAr": "تأسس المهرجان قبل عشرين سنة على يد خمسة أصدقاء أرادوا ببساطة أن يسمعوا فرقهم المفضلة.",
+          "keyItems": [
+            "خمسة أصحاب أسسوا المهرجان من 20 سنة، وكانوا بس عايزين يسمعوا الفرق اللي بيحبوها.",
+            "wurde ... gegründet ماضي المبني للمجهول، وvor zwanzig Jahren بتقول إمتى حصل.",
+            "von fünf Freunden بتقول مين عمل الحاجة، وvon هي اللي بتجيب صاحب الفعل في المجهول.",
+            "die ... wollten جملة وصفية للفريق، والفعل بيروح آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Verein wurde vor zehn Jahren von ein paar Nachbarn gegründet, die einen Garten teilen wollten.",
+              "ar": "الجمعية اتأسست من عشر سنين على إيد كام جار كانوا عايزين يتشاركوا جنينة.",
+              "focus": ""
+            },
+            {
+              "de": "Die Zeitung wurde vor fünf Jahren von zwei Studenten gegründet, die über ihre Stadt schreiben wollten.",
+              "ar": "الجرنان اتأسس من خمس سنين على إيد طالبين كانوا عايزين يكتبوا عن مدينتهم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Heute stehen auf dem Gelände über acht Bühnen, und die Eintrittskarten sind schon im Winter ausverkauft.",
+          "translationAr": "اليوم تقف على أرض المهرجان أكثر من ثماني منصات، وتذاكر الدخول تكون قد نفدت بالفعل في الشتاء.",
+          "keyItems": [
+            "دلوقتي في المكان أكتر من 8 مسارح، والتذاكر بتخلص بدري أوي، من الشتا نفسه.",
+            "sind ... ausverkauft مش مجهول بحركة، ده وصف حالة: التذاكر خلصت وخلاص.",
+            "über acht معناها «أكتر من 8»، مش «فوق» بالمعنى المكاني.",
+            "schon بتقول إن الحاجة بتحصل بدري أكتر من المتوقع."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute stehen auf dem Platz über zwanzig Stände, und die besten Plätze sind schon am Morgen ausverkauft.",
+              "ar": "النهارده في الميدان أكتر من عشرين كشك، وأحسن أماكن بتخلص الصبح بدري.",
+              "focus": ""
+            },
+            {
+              "de": "Heute hängen in der Halle über hundert Bilder, und die Kataloge sind schon am ersten Tag ausverkauft.",
+              "ar": "النهارده في القاعة أكتر من مية لوحة، والكتالوجات بتخلص من أول يوم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Weil die Besucherzahlen jedes Jahr steigen, werden inzwischen Bustouren aus Hamburg und Berlin organisiert.",
+          "translationAr": "ولأن أعداد الزوار تزداد كل عام، تُنظَّم في الفترة الحالية رحلات بالحافلات من هامبورغ وبرلين.",
+          "keyItems": [
+            "عشان عدد الزوار بيزيد كل سنة، بقوا ينظموا أتوبيسات جاية من هامبورغ وبرلين.",
+            "Weil فتحت جملة ثانوية، فالفعل steigen راح آخرها.",
+            "بعد الفاصلة الجملة الرئيسية بتبدأ بالفعل werden، لأن أول مكان خده الـweil.",
+            "inzwischen معناها «في الفترة دي / دلوقتي»، وبتوضح إن الحكاية دي جديدة."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil die Nachfrage jedes Jahr wächst, werden inzwischen zusätzliche Kurse am Abend angeboten.",
+              "ar": "عشان الطلب بيزيد كل سنة، بقوا يقدموا كورسات زيادة بالليل.",
+              "focus": ""
+            },
+            {
+              "de": "Weil immer mehr Familien kommen, werden inzwischen Kindergruppen am Wochenende organisiert.",
+              "ar": "عشان عائلات أكتر بتيجي، بقوا ينظموا مجموعات أطفال في الويك إند.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Für die Toiletten und Duschen muss jedes Jahr viel Geld bezahlt werden, deshalb arbeiten viele junge Leute als Helfer und bekommen dafür ein freies Ticket.",
+          "translationAr": "ومن أجل المراحيض والدشات يجب أن يُدفع كل عام مال كثير، لذلك يعمل كثير من الشباب كمساعدين ويحصلون مقابل ذلك على تذكرة مجانية.",
+          "keyItems": [
+            "الحمامات والدشاش بتكلف فلوس كتير كل سنة، عشان كده شباب كتير بيشتغلوا مساعدين وياخدوا تذكرة ببلاش.",
+            "muss ... bezahlt werden: فعل ناقص + werden + التصريف التالت = لازم يتدفع.",
+            "deshalb بتحوّل الكلام لنتيجة، والفعل بعدها بييجي على طول.",
+            "dafür معناها «مقابل ده»، وهي اللي بتربط الشغل بالمكافأة."
+          ],
+          "newExamples": [
+            {
+              "de": "Für die neuen Fenster muss in diesem Jahr viel Geld bezahlt werden, deshalb sammeln die Nachbarn gemeinsam.",
+              "ar": "الشبابيك الجديدة لازم يتدفع فيها فلوس كتير السنة دي، عشان كده الجيران بيجمعوا مع بعض.",
+              "focus": ""
+            },
+            {
+              "de": "Für das Essen muss jeden Tag frisch eingekauft werden, deshalb fährt Oma schon um sieben zum Markt.",
+              "ar": "الأكل لازم يتشرى طازة كل يوم، عشان كده تيتا بتروح السوق الساعة سبعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Die Organisatoren sagen, dass die Ausgaben diesmal höher als die Einnahmen waren, aber sie freuen sich über das Wachstum und planen schon das nächste Festival.",
+          "translationAr": "ويقول المنظمون إن المصروفات هذه المرة كانت أعلى من الإيرادات، لكنهم يفرحون بالنمو ويخططون بالفعل للمهرجان القادم.",
+          "keyItems": [
+            "المنظمين بيقولوا إن المصاريف كانت أكتر من الدخل المرة دي، بس مبسوطين إن المهرجان كبر وبيفكروا في اللي جاي.",
+            "dass نقلت الكلام، والفعل waren راح آخر الجملة الثانوية.",
+            "höher als هي صيغة المقارنة: أعلى من.",
+            "sich freuen über فعل بيرجع لصاحبه، وüber بتيجي مع الفرحة من حاجة حصلت."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Trainer sagt, dass das Spiel schwerer als erwartet war, aber die Mannschaft freut sich über den zweiten Platz.",
+              "ar": "المدرب بيقول إن الماتش كان أصعب من المتوقع، بس الفريق مبسوط بالمركز التاني.",
+              "focus": ""
+            },
+            {
+              "de": "Die Lehrerin sagt, dass die Prüfung länger als geplant war, aber die Klasse freut sich über die guten Ergebnisse.",
+              "ar": "المدرسة بتقول إن الامتحان كان أطول من المخطط، بس الفصل مبسوط بالنتايج الحلوة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Wiese — المرج\n- **Synonyme:** Rasenfläche, Grünfläche\n- **Beispiel:** Eine große Wiese wird für drei Tage zum Zeltdorf.\n\n##### verwandeln — يحوّل\n- **Synonyme:** umgestalten, verändern\n- **Beispiel:** Die Wiese wird in ein Dorf aus Zelten verwandelt.\n\n##### gründen — يؤسس\n- **Synonyme:** ins Leben rufen, aufbauen\n- **Beispiel:** Das Festival wurde vor zwanzig Jahren gegründet.\n\n##### das Gelände — الأرض المخصصة / المكان\n- **Erklärung:** eine größere Fläche, die zu einer Veranstaltung gehört\n- **Beispiel:** Auf dem Gelände stehen über acht Bühnen.\n\n##### ausverkauft — نافد التذاكر\n- **Erklärung:** alle Karten sind schon verkauft\n- **Beispiel:** Die Eintrittskarten sind schon im Winter ausverkauft.\n\n##### die Besucherzahl — عدد الزوار\n- **Erklärung:** wie viele Menschen zu einer Veranstaltung kommen\n- **Beispiel:** Die Besucherzahlen steigen jedes Jahr.\n\n##### steigen — يزيد / يرتفع\n- **Synonyme:** wachsen, zunehmen\n- **Beispiel:** Die Besucherzahlen steigen jedes Jahr.\n\n##### organisieren — ينظّم\n- **Synonyme:** planen, vorbereiten\n- **Beispiel:** Inzwischen werden Bustouren aus Hamburg organisiert.\n\n##### der Helfer — المساعد\n- **Erklärung:** jemand, der bei einer Veranstaltung mitarbeitet\n- **Beispiel:** Viele junge Leute arbeiten als Helfer.\n\n##### die Ausgaben — المصروفات\n- **Synonyme:** Kosten, Unkosten\n- **Beispiel:** Die Ausgaben waren höher als die Einnahmen.\n\n##### die Einnahmen — الإيرادات\n- **Synonyme:** Erlöse, Einkünfte\n- **Beispiel:** Diesmal waren die Einnahmen niedriger als die Ausgaben.\n\n##### das Wachstum — النمو\n- **Synonyme:** Zunahme, Anstieg\n- **Beispiel:** Die Organisatoren freuen sich über das Wachstum.\n\n##### der Organisator — المنظّم\n- **Synonyme:** Veranstalter, Planer\n- **Beispiel:** Die Organisatoren planen schon das nächste Festival.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Festival organisieren | ينظّم مهرجانًا |\n| ein Instrument spielen | يعزف على آلة موسيقية |\n| ein Konzert geben | يقدّم حفلة موسيقية |\n| auf eine Idee kommen | تخطر له فكرة |\n| eine Wiese für das Festival vermieten | يؤجّر مرجًا للمهرجان |\n| über acht Bühnen verfügen | يضم أكثر من ثماني منصات |\n| als Helfer arbeiten | يعمل كمساعد |\n| ein freies Ticket bekommen | يحصل على تذكرة مجانية |\n| Geld verdienen | يكسب مالًا |\n| Gewinne erzielen | يحقق أرباحًا |\n| sich über das Wachstum freuen | يفرح بالنمو |\n| die Eintrittskarten sind ausverkauft | التذاكر نافدة |\n| die Besucherzahlen nehmen zu | أعداد الزوار تزداد |\n| die Ausgaben sind höher als die Einnahmen | المصروفات أعلى من الإيرادات |\n| Toiletten und Duschen stehen bereit | المراحيض والدشات جاهزة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| groß | كبير | eine große Wiese |\n| alt | قديم | die alte Fabrik |\n| jung | صغير السن | viele junge Leute |\n| frei | مجاني / حر | ein freies Ticket |\n| hoch | عالٍ | die Ausgaben sind höher |\n| bekannt | معروف | ein bekanntes Festival |\n| voll | ممتلئ | das Gelände ist voll |\n| musikalisch | موسيقي | ein musikalisches Programm |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die große Wiese (مؤنث، Nominativ ← -e)\n- der junge Helfer (مذكر، Nominativ ← -e)\n- auf dem großen Gelände (محايد، Dativ ← -en)\n- die vielen Besucher (جمع، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة مش شايلة العلامة كاملة.\n- ein großes Festival (محايد، Nominativ ← -es)\n- eine große Bühne (مؤنث، Nominativ ← -e)\n- ein freies Ticket (محايد، Akkusativ ← -es)\n- für einen jungen Helfer (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات مثل viele, ein paar):** الصفة بتاخد نهاية قوية.\n- junge Leute (جمع، Nominativ ← -e)\n- viele neue Zelte (جمع، Akkusativ ← -e)\n- ausverkaufte Karten (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، وبنستخدم *als* للمقارنة و*viel* للتأكيد.\n- hoch ← höher ← am höchsten\n- Die Ausgaben sind höher als die Einnahmen. (المصروفات أعلى من الإيرادات)\n- Das Festival ist viel größer als früher. (المهرجان أكبر بكتير من الأول)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens\nفي المبني للمجهول المهم اللي بيحصل، مش اللي بيعمله. الصيغة: *werden* + التصريف التالت (Partizip II). الفاعل الحقيقي ممكن ييجي بـ*von* أو ميجيش خالص.\n- Jeden Sommer wird die Wiese in ein Dorf aus Zelten verwandelt. — كل صيف المرج بيتحول لقرية خيام.\n- Bustouren werden aus Hamburg und Berlin organisiert. — أتوبيسات بتتنظم من هامبورغ وبرلين.\n- Die Karten werden im Winter verkauft. — التذاكر بتتباع في الشتا.\n**Hinweis:** الترتيب في الجملة الرئيسية: *werden* في المكان التاني، والتصريف التالت في الآخر.\n\n##### B. Passiv Präteritum\nفي الحكاية الماضية بنستخدم *wurde* + التصريف التالت. ده الشكل اللي بيجي في النصوص المكتوبة.\n- Das Festival wurde vor zwanzig Jahren gegründet. — المهرجان اتأسس من عشرين سنة.\n- Die erste Bühne wurde 1998 aufgebaut. — أول منصة اتبنت سنة 1998.\n- Viele Zelte wurden von den Helfern aufgestellt. — خيام كتير نصّبها المساعدين.\n**Hinweis:** *wurde* للمفرد، و*wurden* للجمع: *Die Karten wurden schnell verkauft.*\n\n##### C. Passiv mit Modalverben\nمع *muss, kann, soll, darf* بنستخدم: فعل ناقص + التصريف التالت + *werden*. الـ*werden* بيفضل في الآخر مصدر.\n- Für die Duschen muss viel Geld bezahlt werden. — الدشاش لازم يتدفع فيها فلوس كتير.\n- Das Gelände kann nur mit einem Ticket betreten werden. — المكان مينفعش تدخله غير بتذكرة.\n- Die Bühne soll bis Freitag aufgebaut werden. — المنصة المفروض تتبني قبل الجمعة.\n**Hinweis:** الفعل الناقص بيتصرّف في المكان التاني، والتصريف التالت + werden بيقفوا في الآخر.\n\n##### D. Zustandspassiv: sein + Partizip II\nلما نتكلم عن النتيجة أو الحالة، مش عن الحركة، بنستخدم *sein* + التصريف التالت.\n- Die Eintrittskarten sind ausverkauft. — التذاكر نافدة (حالة).\n- Das Gelände ist jeden Abend voll. — المكان مليان كل ليلة.\n- Die Bühnen sind schon aufgebaut. — المنصات مبنيّة خلاص.\n**Hinweis:** قارن: *Die Karten werden verkauft* (بيتباعوا، حركة) و*Die Karten sind verkauft* (اتباعوا، نتيجة)."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Hardrock und Heavy Metal hören | يسمع هارد روك وهيفي ميتال |\n| auf eine Idee kommen | تخطر له فكرة |\n| ein Instrument spielen | يعزف على آلة موسيقية |\n| ein Festival privat organisieren | ينظّم مهرجانًا بشكل خاص |\n| ein Konzert geben | يقدّم حفلة موسيقية |\n| eine Wiese für das Festival vermieten | يؤجّر مرجًا للمهرجان |\n| erste finanzielle Erfolge feiern | يحقق أول نجاحات مالية |\n| über acht Bühnen verfügen | يضم أكثر من ثماني منصات |\n| Toiletten und Duschen stehen bereit | المراحيض والدشات جاهزة |\n| als Helfer beim Festival arbeiten | يعمل مساعدًا في المهرجان |\n| mit dem Verkauf von Bier Geld verdienen | يكسب مالًا من بيع البيرة |\n| Gewinne erzielen | يحقق أرباحًا |\n| Bustouren werden organisiert | تُنظَّم رحلات بالأتوبيس |\n| Die Zahl der Zuschauer steigt langsam an | عدد المشاهدين يزداد ببطء |\n| Die Eintrittskarten sind ausverkauft | التذاكر نافدة |\n| Die Ausgaben sind höher als die Einnahmen | المصروفات أعلى من الإيرادات |\n| Die Besucherzahlen nehmen zu | أعداد الزوار تزداد |\n| sich über das Wachstum des Festivals freuen | يفرح بنمو المهرجان |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein kleines Dorf in Mecklenburg sucht neue Einwohner für die Zeit nach dem Festival.\nB. Ein Festival ist aus einer privaten Idee entstanden und mit den Jahren stark gewachsen.\nC. Eine Band aus Hamburg sucht einen Platz für ihr erstes Konzert in Berlin.\nD. Die Gemeinde Moorbach will die Wiese in Zukunft nicht mehr vermieten.\n\n##### Aufgabe 2: Detailfragen\n- Wer hat das Festival gegründet, und wann war das?\n- Warum kommen heute Busse aus Hamburg und Berlin?\n- Wie viele Bühnen gibt es inzwischen auf dem Gelände?\n- Warum bekommen die Helfer ein freies Ticket?\n- Wie ist die finanzielle Lage des Festivals in diesem Jahr?\n- Worüber freuen sich die Organisatoren trotzdem?\n\n##### Context Clues\n- **verwandelt** – من السياق: الفعل بيوصف تغيير كامل، والمرج بيبقى حاجة تانية خالص.\n- **ausverkauft** – من السياق: مرتبط بالتذاكر والشتا، ومعناه إن مفيش حاجة فاضلة.\n- **Helfer** – من السياق: ناس بتشتغل مقابل تذكرة، مش مقابل فلوس.\n- **Wachstum** – من السياق: الكلام عن أرقام بتزيد سنة ورا سنة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Warst du schon einmal auf einem großen Festival oder Konzert?\n- Welche Musik hörst du am liebsten, und warum?\n- Spielst du ein Instrument, oder möchtest du eines lernen?\n- Was brauchst du, wenn du drei Tage im Zelt schläfst?\n- Würdest du lieber als Besucher oder als Helfer mitmachen?\n- Was ist dir bei einer Veranstaltung wichtig: die Musik, die Leute oder das Essen?\n- Glaubst du, dass große Festivals für kleine Dörfer gut sind?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Fest oder Konzert, das du selbst erlebt hast. Wo war es? Wer war dabei? Was hat dir gefallen, und was war schwierig? Sprich in ganzen Sätzen und benutze mindestens zwei Sätze im Passiv sowie einen Satz mit *weil*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن حفلة أو مهرجان أنت عشته بنفسك. كان فين؟ مين كان معاك؟ إيه اللي عجبك وإيه اللي كان صعب؟ اتكلم بجمل كاملة، واستخدم جملتين على الأقل بالمبني للمجهول وجملة واحدة بـ*weil*.\n\n##### Hilfreiche Sätze\n- Ich war im letzten Jahr auf einem Festival in ...\n- Die Eintrittskarten waren schnell ausverkauft.\n- Auf dem Gelände gibt es über ... Bühnen.\n- Am besten hat mir ... gefallen.\n- Schwierig war, dass ...\n- Viele Helfer arbeiten dort, weil ...\n- Ich würde gern wieder hinfahren, obwohl ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Bühne“?",
+          "options": [
+            "المرج",
+            "المنصة",
+            "الخيمة",
+            "التذكرة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المنصة"
+        },
+        {
+          "questionDe": "Was bedeutet „ausverkauft“?",
+          "options": [
+            "رخيص",
+            "مفتوح",
+            "نافد / مبيع بالكامل",
+            "قديم"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "نافد / مبيع بالكامل"
+        },
+        {
+          "questionDe": "Was bedeutet „die Einnahmen“?",
+          "options": [
+            "الإيرادات",
+            "المصروفات",
+            "الأرباح",
+            "الديون"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الإيرادات"
+        },
+        {
+          "questionDe": "„Jeden Sommer wird eine große ___ in ein Dorf aus Zelten verwandelt.“",
+          "options": [
+            "Wiesen",
+            "Wieser",
+            "Wieses",
+            "Wiese"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Wiese"
+        },
+        {
+          "questionDe": "„Die Ausgaben sind ___ als die Einnahmen.“",
+          "options": [
+            "hoch",
+            "höher",
+            "am höchsten",
+            "hoher"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "höher"
+        },
+        {
+          "questionDe": "„Das Festival ___ vor zwanzig Jahren gegründet.“",
+          "options": [
+            "wurde",
+            "ist",
+            "hat",
+            "werden"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wurde"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Für die Duschen muss viel Geld werden bezahlt.",
+            "Für die Duschen muss bezahlt viel Geld werden.",
+            "Für die Duschen muss viel Geld bezahlt werden.",
+            "Für die Duschen viel Geld muss bezahlt werden."
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Für die Duschen muss viel Geld bezahlt werden."
+        },
+        {
+          "questionDe": "„___ die Besucherzahlen jedes Jahr steigen, werden Bustouren organisiert.“",
+          "options": [
+            "Dass",
+            "Weil",
+            "Ob",
+            "Wenn"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Weil"
+        },
+        {
+          "questionDe": "„Die Eintrittskarten ___ schon im Winter ausverkauft.“",
+          "options": [
+            "werden",
+            "haben",
+            "wird",
+            "sind"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "sind"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Viele junge Leute arbeiten als Helfer und bekommen dafür ein freies Ticket.",
+            "Viele junge Leute arbeiten als Helfer und bekommen ein freies Ticket dafür.",
+            "Viele junge Leute als Helfer arbeiten und dafür ein freies Ticket bekommen.",
+            "Viele junge Leute arbeiten und als Helfer dafür bekommen ein freies Ticket."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Viele junge Leute arbeiten als Helfer und bekommen dafür ein freies Ticket."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-09",
+    "subDe": "Musikfestivals",
+    "subAr": ""
+  }
+}

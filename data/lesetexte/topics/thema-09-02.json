@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-09-02",
+  "titleDe": "Freizeitaktivitäten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-sonntag-ohne-plan",
+      "titleDe": "Ein Sonntag ohne Plan",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Sonntagmorgen sitzt Jonas noch im Schlafanzug auf der Couch, trinkt Kaffee und überlegt, was er mit dem freien Tag anfangen soll. Seine Schwester Nora möchte wandern gehen, weil sie in der Woche kaum Zeit für Sport hat. Sein Freund Malik schlägt dagegen vor, mit dem Rad zum Kanal zu fahren und dort ein Picknick zu machen. Nach dem Frühstück beschließen sie, zuerst eine Stunde im Garten zu arbeiten und danach ins Museum zu gehen, das sonntags nur fünf Euro kostet. Am Abend sitzen alle zusammen in einer kleinen Kneipe, reden über wichtige und unwichtige Dinge und lachen viel. Jonas sagt, dass er früher lieber ferngesehen hat, aber dass ein Tag mit Freunden ihm heute viel mehr bedeutet.",
+          "ar": "يوم الأحد الصبح جوناس لسه في بيجامته قاعد على الكنبة، بيشرب قهوة وبيفكر يعمل إيه في اليوم الفاضي. أخته نورا عايزة تروح تتمشى في الطبيعة، لأنها خلال الأسبوع بالعافية عندها وقت للرياضة. صاحبه مالك على العكس بيقترح إنهم يروحوا بالعجلة للترعة ويعملوا بيك نيك هناك. بعد الفطار قرروا يشتغلوا ساعة الأول في الحديقة، وبعدها يروحوا المتحف، اللي يوم الأحد بيكلف خمس يورو بس. بالليل بيقعدوا كلهم مع بعض في بار صغير، يتكلموا في مواضيع مهمة وتافهة ويضحكوا كتير. جوناس بيقول إنه زمان كان بيحب يتفرج على التلفزيون أكتر، لكن دلوقتي يوم مع الأصحاب معناه ليه أكتر بكتير."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Sonntagmorgen sitzt Jonas noch im Schlafanzug auf der Couch, trinkt Kaffee und überlegt, was er mit dem freien Tag anfangen soll.",
+          "translationAr": "يوم الأحد الصبح جوناس لسه في بيجامته قاعد على الكنبة، بيشرب قهوة وبيفكر يعمل إيه في اليوم الفاضي.",
+          "keyItems": [
+            "صباح الأحد جوناس لسه في بيجامته على الكنبة، بيشرب قهوة وبيفكر يعمل إيه في اليوم اللي مفيش فيه شغل.",
+            "Am Sonntagmorgen في الأول، فالفعل sitzt بييجي بعدها على طول والفاعل بعديه.",
+            "im Schlafanzug = في بيجامته، وin هنا معاها Dativ لأن دي حالة ثابتة (Wo?).",
+            "was er ... anfangen soll سؤال غير مباشر: الفعل المصرّف soll في الآخر، وanfangen قبله متصل."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Samstagmorgen sitzt Sara noch im Bett, liest Nachrichten und überlegt, was sie mit dem freien Tag machen soll.",
+              "ar": "صباح السبت سارة لسه في السرير، بتقرا الأخبار وبتفكر تعمل إيه في اليوم الفاضي.",
+              "focus": ""
+            },
+            {
+              "de": "Am Feiertag sitzt er noch am Küchentisch, trinkt Tee und überlegt, wen er heute anrufen kann.",
+              "ar": "في يوم الإجازة هو لسه على طرابيزة المطبخ، بيشرب شاي وبيفكر يتصل بمين النهاردة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Seine Schwester Nora möchte wandern gehen, weil sie in der Woche kaum Zeit für Sport hat.",
+          "translationAr": "أخته نورا عايزة تروح تتمشى في الطبيعة، لأنها خلال الأسبوع بالعافية عندها وقت للرياضة.",
+          "keyItems": [
+            "أخته نورا عايزة تمشي في الطبيعة، لأن وقتها في الأسبوع قليل جدًا للرياضة.",
+            "möchte + Infinitiv في الآخر: möchte wandern gehen.",
+            "weil بترمي الفعل المصرّف hat لآخر الجملة.",
+            "kaum معناها «بالعافية / قليل جدًا»، وهي أقوى من nicht viel."
+          ],
+          "newExamples": [
+            {
+              "de": "Seine Kollegin möchte joggen gehen, weil sie im Büro kaum Zeit für Bewegung hat.",
+              "ar": "زميلته عايزة تروح تجري، لأنها في المكتب بالعافية عندها وقت للحركة.",
+              "focus": ""
+            },
+            {
+              "de": "Sein Bruder möchte schwimmen gehen, weil er am Wochenende kaum Zeit für Sport hat.",
+              "ar": "أخوه عايز يروح يعوم، لأنه في الويك إند بالعافية عنده وقت للرياضة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Sein Freund Malik schlägt dagegen vor, mit dem Rad zum Kanal zu fahren und dort ein Picknick zu machen.",
+          "translationAr": "صاحبه مالك على العكس بيقترح إنهم يروحوا بالعجلة للترعة ويعملوا بيك نيك هناك.",
+          "keyItems": [
+            "صاحبه مالك على العكس بيقترح إنهم ياخدوا العجل ويطلعوا للترعة ويعملوا بيك نيك هناك.",
+            "vorschlagen فعل منفصل: schlägt في المكان التاني وvor في آخر الجملة الرئيسية.",
+            "dagegen معناها «على العكس»، بتربط اقتراحه باقتراح أخته اللي قبله.",
+            "mit dem Rad (Dativ) وzum Kanal (zu + dem)، وبعدها zu fahren وzu machen."
+          ],
+          "newExamples": [
+            {
+              "de": "Seine Schwester schlägt dagegen vor, mit dem Bus in die Stadt zu fahren und dort einen Kaffee zu trinken.",
+              "ar": "أخته على العكس بتقترح إنهم يروحوا بالباص للمدينة ويشربوا قهوة هناك.",
+              "focus": ""
+            },
+            {
+              "de": "Sein Nachbar schlägt dagegen vor, zu Hause zu bleiben und einen Film zu sehen.",
+              "ar": "جاره على العكس بيقترح إنهم يفضلوا في البيت ويتفرجوا على فيلم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Nach dem Frühstück beschließen sie, zuerst eine Stunde im Garten zu arbeiten und danach ins Museum zu gehen, das sonntags nur fünf Euro kostet.",
+          "translationAr": "بعد الفطار قرروا يشتغلوا ساعة الأول في الحديقة، وبعدها يروحوا المتحف، اللي يوم الأحد بيكلف خمس يورو بس.",
+          "keyItems": [
+            "بعد الفطار قرروا يشتغلوا ساعة في الحديقة الأول، وبعد كده يروحوا المتحف، والمتحف يوم الأحد تمنه خمس يورو بس.",
+            "nach dem Frühstück = بعد الفطار، وnach دايمًا معاها Dativ.",
+            "beschließen, ... zu: الفعل بياخد جملة مصدرية بـ zu في الآخر.",
+            "das sonntags nur fünf Euro kostet جملة وصفية (Relativsatz) والفعل kostet في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach dem Mittagessen beschließen sie, zuerst eine Stunde zu lernen und danach ins Kino zu gehen, das montags nur vier Euro kostet.",
+              "ar": "بعد الغدا قرروا يذاكروا ساعة الأول وبعدين يروحوا السينما، اللي يوم الاتنين بتكلف أربع يورو بس.",
+              "focus": ""
+            },
+            {
+              "de": "Nach der Arbeit beschließen sie, zuerst einzukaufen und danach ins Schwimmbad zu gehen, das abends länger offen ist.",
+              "ar": "بعد الشغل قرروا يشتروا الأول وبعدين يروحوا حمام السباحة اللي فاتح لوقت أطول بالليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Abend sitzen alle zusammen in einer kleinen Kneipe, reden über wichtige und unwichtige Dinge und lachen viel.",
+          "translationAr": "بالليل بيقعدوا كلهم مع بعض في بار صغير، يتكلموا في مواضيع مهمة وتافهة ويضحكوا كتير.",
+          "keyItems": [
+            "بالليل بيقعدوا كلهم مع بعض في بار صغير، يتكلموا في مواضيع مهمة ومواضيع تافهة، ويضحكوا كتير.",
+            "Am Abend في الأول، فالفعل sitzen بعدها والفاعل alle بعده.",
+            "in einer kleinen Kneipe: مكان ثابت (Wo?) فبناخد Dativ، والصفة بعد أداة النكرة بتاخد -en.",
+            "über wichtige und unwichtige Dinge: über معاها Akkusativ، والصفة قبل الجمع النكرة بتاخد -e."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend sitzen alle zusammen in einem kleinen Café, reden über alte Zeiten und lachen viel.",
+              "ar": "بالليل بيقعدوا كلهم مع بعض في كافيه صغير، يتكلموا عن أيام زمان ويضحكوا كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Am Wochenende sitzen sie zusammen in einem ruhigen Park, reden über die Arbeit und entspannen sich.",
+              "ar": "في الويك إند بيقعدوا مع بعض في حديقة هادية، يتكلموا عن الشغل ويرتاحوا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Jonas sagt, dass er früher lieber ferngesehen hat, aber dass ein Tag mit Freunden ihm heute viel mehr bedeutet.",
+          "translationAr": "جوناس بيقول إنه زمان كان بيحب يتفرج على التلفزيون أكتر، لكن دلوقتي يوم مع الأصحاب معناه ليه أكتر بكتير.",
+          "keyItems": [
+            "جوناس بيقول إنه في الأول كان بيفضّل يتفرج على التلفزيون، لكن دلوقتي اليوم اللي بيعديه مع أصحابه بقى معناه ليه أكبر بكتير.",
+            "dass اتكررت بعد aber، والاتنين الفعل المصرّف فيهم في الآخر.",
+            "ferngesehen hat: الماضي المركب جوه الجملة الثانوية، والـ hat في الآخر، والفعل المنفصل رجع متصل.",
+            "ihm Dativ معناه «بالنسبة له»، وviel mehr مقارنة مؤكدة."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara sagt, dass sie früher lieber zu Hause geblieben ist, aber dass ein Abend mit Freunden ihr heute viel mehr bedeutet.",
+              "ar": "سارة بتقول إنها زمان كانت بتحب تفضل في البيت أكتر، لكن دلوقتي قعدة مع الأصحاب معناها ليها أكتر بكتير.",
+              "focus": ""
+            },
+            {
+              "de": "Er sagt, dass er früher lieber allein gereist ist, aber dass eine Reise mit der Familie ihm heute viel mehr bedeutet.",
+              "ar": "هو بيقول إنه زمان كان بيحب يسافر لوحده أكتر، لكن دلوقتي سفرة مع العيلة معناها ليه أكتر بكتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Freizeit — وقت الفراغ\n- **Synonyme:** freie Zeit, Muße\n- **Beispiel:** Am Sonntag hat Jonas endlich Freizeit.\n\n##### überlegen — يفكر / يتدبّر\n- **Synonyme:** nachdenken, sich fragen\n- **Beispiel:** Jonas überlegt, was er mit dem freien Tag anfangen soll.\n\n##### wandern — يمشي في الطبيعة\n- **Synonyme:** eine Wanderung machen, laufen\n- **Beispiel:** Seine Schwester Nora möchte wandern gehen.\n\n##### vorschlagen — يقترح\n- **Synonyme:** anregen, empfehlen\n- **Beispiel:** Sein Freund Malik schlägt vor, mit dem Rad zum Kanal zu fahren.\n\n##### beschließen — يقرر\n- **Synonyme:** entscheiden, sich einigen\n- **Beispiel:** Nach dem Frühstück beschließen sie, zuerst im Garten zu arbeiten.\n\n##### das Picknick — البيك نيك\n- **Erklärung:** ein Essen im Freien, das man mitnimmt\n- **Beispiel:** Am Kanal wollen sie ein Picknick machen.\n\n##### die Kneipe — البار\n- **Synonyme:** Lokal, Wirtschaft\n- **Beispiel:** Am Abend sitzen alle zusammen in einer kleinen Kneipe.\n\n##### regelmäßig — بانتظام\n- **Synonyme:** oft, gleichmäßig\n- **Beispiel:** Für Sport hat sie in der Woche kaum Zeit, deshalb möchte sie sich regelmäßig bewegen.\n\n##### faulenzen — يتكاسل\n- **Synonyme:** nichts tun, sich ausruhen\n- **Beispiel:** Am Sonntag möchte Jonas nicht nur auf der Couch sitzen und faulenzen.\n\n##### der Alltag — الروتين اليومي\n- **Synonyme:** Routine, tägliches Leben\n- **Beispiel:** Ein Tag ohne Plan ist ein guter Ausgleich zum Alltag.\n\n##### fernsehen — يتفرج على التلفزيون\n- **Erklärung:** Sendungen im Fernsehen anschauen\n- **Beispiel:** Jonas hat früher lieber ferngesehen.\n\n##### bedeuten — يعني / يكون له معنى\n- **Synonyme:** gelten als, wichtig sein\n- **Beispiel:** Ein Tag mit Freunden bedeutet ihm heute viel mehr.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Sport treiben | يعمل رياضة |\n| Rad fahren | يركب عجلة |\n| spazieren gehen | يتمشى |\n| ein Picknick machen | يعمل بيك نيك |\n| ins Museum gehen | يروح المتحف |\n| im Garten arbeiten | يشتغل في الحديقة |\n| auf der Couch sitzen | يقعد على الكنبة |\n| etwas mit Freunden unternehmen | يعمل حاجة مع الأصحاب |\n| keine Zeit für Sport haben | معندوش وقت للرياضة |\n| etwas für die Gesundheit tun | يعمل حاجة لصالح صحته |\n| einen Vorschlag machen | يقدم اقتراح |\n| einen Plan machen | يعمل خطة |\n| die Zeit vergessen | ينسى الوقت |\n| zum Alltag gehören | يكون جزء من الروتين |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| frei | فاضي | der freie Tag |\n| klein | صغير | eine kleine Kneipe |\n| wichtig | مهم | wichtige Dinge |\n| unwichtig | تافه / غير مهم | unwichtige Dinge |\n| ruhig | هادي | ein ruhiger Park |\n| regelmäßig | منتظم | regelmäßig Sport treiben |\n| sportlich | رياضي | eine sportliche Familie |\n| gemütlich | مريح / دافي | ein gemütlicher Abend |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der freie Tag (مذكر، Nominativ ← -e)\n- die kleine Kneipe (مؤنث، Nominativ ← -e)\n- in der kleinen Kneipe (مؤنث، Dativ ← -en)\n- das ruhige Wochenende (محايد، Nominativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة مش شايلة العلامة كاملة.\n- ein freier Tag (مذكر، Nominativ ← -er)\n- ein kleines Café (محايد، Nominativ ← -es)\n- in einer kleinen Kneipe (مؤنث، Dativ ← -en)\n- einen wichtigen Termin (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات زي viele, ein paar):** الصفة بتاخد نهاية قوية.\n- wichtige Dinge (جمع، Akkusativ ← -e)\n- viele ruhige Abende (جمع، Nominativ ← -e)\n- ein paar sportliche Freunde (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، والزيادة بنقولها بـ *viel* مش *mehr*، والمقارنة بـ *als*.\n- gern ← lieber ← am liebsten\n- viel ← mehr ← am meisten\n- Ein Tag mit Freunden bedeutet ihm viel mehr als ein Tag vor dem Fernseher. (يوم مع الأصحاب معناه ليه أكتر بكتير من يوم قدام التلفزيون)\n- Sie geht lieber wandern als joggen. (هي بتحب تتمشى في الطبيعة أكتر من الجري)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Vorschläge machen und reagieren\nعشان تقترح حاجة على حد فيه أكتر من شكل، وكل شكل بياخد تركيبة مختلفة.\n- Wie wäre es mit einem Picknick am Kanal? — إيه رأيك في بيك نيك على الترعة؟\n- Sollen wir ins Museum gehen? — نروح المتحف؟\n- Ich schlage vor, mit dem Rad zu fahren. — أنا أقترح نروح بالعجلة.\n- Gute Idee, aber ich habe keine Zeit. — فكرة حلوة، بس معنديش وقت.\n**Hinweis:** *Wie wäre es mit ...* معاها Dativ، و*Sollen wir ...?* الفعل بعدها في الآخر.\n\n##### B. Infinitiv mit zu\nأفعال زي *beschließen, vorschlagen, vorhaben, versuchen* بتحتاج جملة مصدرية بـ *zu* في آخر الجملة.\n- Sie beschließen, ins Museum zu gehen. — قرروا يروحوا المتحف.\n- Ich versuche, jeden Tag Sport zu treiben. — بحاول أعمل رياضة كل يوم.\n- Wir haben vor, am Wochenende zu wandern. — إحنا ناويين نتمشى في الطبيعة الويك إند.\n**Hinweis:** في الفعل المنفصل الـ *zu* بتخش بين البادئة والفعل: *Ich habe vor, früh aufzustehen.*\n\n##### C. Relativsätze\nالجملة الوصفية بتوصف اسم قبلها، والفعل المصرّف بيروح لآخرها، و*der/die/das* بياخدوا الجنس والحالة من الاسم اللي بيوصفوه.\n- das Museum, das sonntags nur fünf Euro kostet — المتحف اللي يوم الأحد بيكلف خمس يورو بس\n- die Kneipe, die wir gestern besucht haben — البار اللي زرناه امبارح\n- der Freund, mit dem ich wandern gehe — الصاحب اللي بروح أمشي معاه\n**Hinweis:** حرف الجر بيروح قبل أداة الوصف: *die Kneipe, in der wir sitzen.*\n\n##### D. Komparativ und Vergleiche\nبنقارن بين حاجتين بـ *als*، والفرق بنوصفه بـ *viel* أو *kaum* أو *etwas*.\n- Ein Tag mit Freunden bedeutet ihm mehr als Fernsehen. — يوم مع الأصحاب معناه ليه أكتر من التلفزيون.\n- Sie hat kaum Zeit für Sport. — بالعافية عندها وقت للرياضة.\n- Im Winter machen wir weniger Ausflüge als im Sommer. — في الشتا بنعمل رحلات أقل من الصيف.\n**Hinweis:** لو عايزين نأكد الفرق بنحط *viel* قبل صيغة المقارنة: *viel mehr, viel besser, viel ruhiger*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Was machst du in deiner Freizeit? | بتعمل إيه في وقت فراغك؟ |\n| Ich habe knapp vier Stunden Freizeit. | عندي أقل من أربع ساعات وقت فراغ. |\n| Ich habe über vier Stunden freie Zeit. | عندي أكتر من أربع ساعات وقت فاضي. |\n| Ich sitze gern auf der Couch und sehe fern. | بحب أقعد على الكنبة وأتفرج على التلفزيون. |\n| Ich surfe im Internet. | بتصفح النت. |\n| Ich kommuniziere in sozialen Netzwerken. | بتواصل على السوشيال ميديا. |\n| Ich chatte mit Freunden. | بشات مع أصحابي. |\n| Ich unternehme etwas mit der Familie. | بعمل حاجة مع العيلة. |\n| Ich rede gern über wichtige Dinge. | بحب أتكلم في مواضيع مهمة. |\n| Manchmal will ich nur nichts tun und faulenzen. | ساعات مش عايز أعمل حاجة غير إني أتكلس. |\n| Ich treibe regelmäßig Sport. | بعمل رياضة بانتظام. |\n| Ich habe für Sport keine Zeit. | معنديش وقت للرياضة. |\n| Ich gehe gern spazieren und wandern. | بحب أتمشى وأمشي في الطبيعة. |\n| Wir fahren am Wochenende Rad. | بنركب عجلة الويك إند. |\n| Ich lese gern Zeitung. | بحب أقرا الجرايد. |\n| Wir feiern gern Partys. | بنحب نعمل حفلات. |\n| Ich tue etwas für meine Gesundheit. | بعمل حاجة لصالح صحتي. |\n| Ich mache gern etwas Schönes mit Freunden. | بحب أعمل حاجة حلوة مع أصحابي. |\n| Das gehört zu meinem Alltag. | ده جزء من روتيني. |\n| Wie wäre es mit einem Picknick? | إيه رأيك في بيك نيك؟ |\n| Sollen wir ins Museum gehen? | نروح المتحف؟ |\n| Gute Idee, aber ich habe keine Zeit. | فكرة حلوة، بس معنديش وقت. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Jonas bleibt den ganzen Sonntag allein zu Hause und schläft.\nB. Drei Freunde planen ihren freien Tag gemeinsam und machen am Ende viel zusammen.\nC. Nora und Malik streiten sich den ganzen Tag über das Museum.\nD. Jonas sucht einen neuen Job für den Sonntag.\n\n##### Aufgabe 2: Detailfragen\n- Was macht Jonas am Sonntagmorgen?\n- Was möchte Nora machen, und warum?\n- Was schlägt Malik vor?\n- Was beschließen sie nach dem Frühstück?\n- Wie viel kostet das Museum am Sonntag?\n- Wo sind sie am Abend, und worüber reden sie?\n\n##### Context Clues\n- **kaum** – من السياق: عكس «كثير»، معناها إن الوقت اللي عندها للرياضة قليل جدًا.\n- **schlägt ... vor** – من السياق: فعل قبل اقتراح عن حاجة يعملوها، يعني يقترح.\n- **beschließen** – من السياق: بعد الكلام عن اقتراحين، معناها إنهم استقروا على قرار.\n- **bedeutet** – من السياق: فعل بيتكلم عن قيمة الحاجة بالنسبة لواحد، يعني معناها ليه."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was machst du an einem freien Tag, wenn du keinen Plan hast?\n- Wie viel Freizeit hast du in der Woche wirklich?\n- Treibst du regelmäßig Sport, oder hast du dafür keine Zeit?\n- Was machst du lieber: zu Hause bleiben oder etwas mit Freunden unternehmen?\n- Gehst du gern ins Museum, ins Kino oder in eine Kneipe?\n- Was bedeutet für dich ein guter Sonntag?\n- Was hast du früher in deiner Freizeit gemacht, und was machst du heute?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem freien Tag, den du mit Freunden oder mit deiner Familie verbracht hast. Was habt ihr geplant, und wer hat was vorgeschlagen? Was habt ihr am Ende gemacht, und was hat dir am besten gefallen? Sprich in ganzen Sätzen, benutze mindestens zwei Sätze mit *zu* + Infinitiv und einen Vergleich mit *als*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن يوم فاضي قضيته مع أصحابك أو عيلتك. خططتوا تعملوا إيه، ومين اقترح إيه؟ عملتوا إيه في الآخر، وإيه أكتر حاجة عجبتك؟ اتكلم بجمل كاملة، واستخدم جملتين على الأقل بـ *zu* + مصدر، ومقارنة واحدة بـ *als*.\n\n##### Hilfreiche Sätze\n- Am freien Tag mache ich meistens ...\n- Ich schlage vor, dass wir ...\n- Wie wäre es mit ...?\n- Wir haben beschlossen, ... zu ...\n- Am Ende sind wir ... gegangen.\n- Am besten hat mir ... gefallen.\n- Ich bleibe lieber zu Hause, weil ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „faulenzen“?",
+          "options": [
+            "يتكاسل",
+            "يجري",
+            "يقترح",
+            "يقرر"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يتكاسل"
+        },
+        {
+          "questionDe": "Was bedeutet „die Kneipe“?",
+          "options": [
+            "المتحف",
+            "البار",
+            "الحديقة",
+            "البيك نيك"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "البار"
+        },
+        {
+          "questionDe": "Was bedeutet „regelmäßig“?",
+          "options": [
+            "أبدًا",
+            "بسرعة",
+            "بانتظام",
+            "بصعوبة"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "بانتظام"
+        },
+        {
+          "questionDe": "„Sie fahren mit dem ___ Rad zum Kanal.“",
+          "options": [
+            "alten",
+            "alte",
+            "alter",
+            "altes"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "alten"
+        },
+        {
+          "questionDe": "„Am Abend sitzen sie in ___ kleinen Kneipe.“",
+          "options": [
+            "eine",
+            "einer",
+            "einen",
+            "einem"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "einer"
+        },
+        {
+          "questionDe": "„Jonas überlegt, was er mit dem freien Tag ___ soll.“",
+          "options": [
+            "anfangen",
+            "anfängt",
+            "angefangen",
+            "anzufangen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "anfangen"
+        },
+        {
+          "questionDe": "„Sie beschließen, ins Museum ___ gehen.“",
+          "options": [
+            "dass",
+            "um",
+            "zu",
+            "für"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "„Ein Tag mit Freunden bedeutet ihm viel ___ als ein Tag vor dem Fernseher.“",
+          "options": [
+            "mehr",
+            "viel",
+            "lieber",
+            "gern"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "viel"
+        },
+        {
+          "questionDe": "„Das Museum, ___ sonntags nur fünf Euro kostet, ist sehr klein.“",
+          "options": [
+            "der",
+            "die",
+            "das",
+            "den"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "das"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Abend sie sitzen zusammen in einer Kneipe.",
+            "Am Abend sitzen sie zusammen in einer Kneipe.",
+            "Am Abend sitzen zusammen sie in einer Kneipe.",
+            "Am Abend in einer Kneipe sie sitzen zusammen."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Am Abend sitzen sie zusammen in einer Kneipe."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "09",
+    "mainDe": "Freizeit, Sport und Kultur",
+    "mainAr": "الترفيه والرياضة والثقافة",
+    "subId": "09-02",
+    "subDe": "Freizeitaktivitäten",
+    "subAr": ""
+  }
+}

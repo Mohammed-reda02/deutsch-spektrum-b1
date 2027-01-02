@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-09-01",
+  "titleDe": "Hobbys",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "musik-aus-dem-dritten-stock",
+      "titleDe": "Musik aus dem dritten Stock",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Jeden Samstag um zehn Uhr steht Lena auf, holt ihre alte Gitarre aus dem Schrank und setzt sich ans offene Fenster. Sie spielt seit drei Jahren in einer kleinen Band, aber am liebsten spielt sie allein zu Hause, weil sie dann keine Noten lesen muss. Ihr Nachbar Herr Özdemir hört die Musik durch die Wand und klopft manchmal im Takt mit dem Fuß auf den Boden. Er selbst sammelt seit vielen Jahren Briefmarken und fotografiert gern alte Häuser in der Stadt. Manchmal klingelt er bei Lena und fragt: „Spielst du heute auch ein Lied für mich?“ Dann lachen beide, und eine Stunde später sitzen sie zusammen auf dem Balkon, reden über Musik und vergessen die Zeit.",
+          "ar": "كل سبت الساعة عشرة لينا بتصحى، وتطلّع جيتارها القديم من الدولاب، وتقعد جنب الشباك المفتوح. هي بتعزف في فرقة صغيرة من ثلاث سنين، لكن أكتر حاجة بتحبها إنها تعزف لوحدها في البيت، لأنها كده مش محتاجة تقرا نوتة. جارها الأستاذ أوزدمير بيسمع الموسيقى من ورا الحيطة، وساعات بيخبط برجله على الأرضية على نفس الإيقاع. هو نفسه بيجمع طوابع من سنين طويلة، وبيحب يصوّر البيوت القديمة في المدينة. ساعات بيرن جرس لينا ويسألها: «هتعزفي النهاردة كمان أغنية ليا؟» وبعدين الاتنين بيضحكوا، وبعد ساعة بيقعدوا مع بعض على الشرفة، يتكلموا عن الموسيقى وينسوا الوقت."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Jeden Samstag um zehn Uhr steht Lena auf, holt ihre alte Gitarre aus dem Schrank und setzt sich ans offene Fenster.",
+          "translationAr": "كل سبت الساعة عشرة لينا بتصحى، وتطلّع جيتارها القديم من الدولاب، وتقعد جنب الشباك المفتوح.",
+          "keyItems": [
+            "كل سبت الساعة عشرة الصبح لينا بتصحى وتطلّع جيتارها القديم من الدولاب وتقعد جنب الشباك المفتوح. حاجة ثابتة بتعملها كل أسبوع.",
+            "aufstehen فعل منفصل: steht في المكان التاني وauf في آخر الجملة.",
+            "jeden Samstag من غير حرف جر، ولما تيجي في الأول الفعل بييجي بعدها على طول.",
+            "ans offene Fenster = an + das، وفيه حركة (هي بتقعد ناحية الشباك) فبناخد Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Jeden Morgen um sieben Uhr steht Omar auf, holt sein Fahrrad aus dem Keller und fährt zur Arbeit.",
+              "ar": "كل صباح الساعة سبعة عمر بيصحى، ويطلّع عجلته من البدروم، ويروح الشغل.",
+              "focus": ""
+            },
+            {
+              "de": "Jeden Freitag um sechs Uhr steht Sara auf, holt ihre Sportschuhe aus dem Schrank und geht in den Park.",
+              "ar": "كل جمعة الساعة ستة سارة بتصحى، وتطلّع جزمة الرياضة من الدولاب، وتروح الحديقة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie spielt seit drei Jahren in einer kleinen Band, aber am liebsten spielt sie allein zu Hause, weil sie dann keine Noten lesen muss.",
+          "translationAr": "هي بتعزف في فرقة صغيرة من ثلاث سنين، لكن أكتر حاجة بتحبها إنها تعزف لوحدها في البيت، لأنها كده مش محتاجة تقرا نوتة.",
+          "keyItems": [
+            "بتعزف في فرقة من 3 سنين، لكن أكتر حاجة بتحبها إنها تعزف لوحدها في البيت، لأنها كده مش لازم تقرا نوتة.",
+            "seit drei Jahren معناها «من 3 سنين»، وبتيجي مع المضارع مش الماضي.",
+            "am liebsten هي أعلى درجة من gern: gern ← lieber ← am liebsten.",
+            "weil بترمي الفعل muss لآخر الجملة، والـ Infinitiv lesen بييجي بعديه."
+          ],
+          "newExamples": [
+            {
+              "de": "Er spielt seit zwei Jahren in einem Verein, aber am liebsten trainiert er allein im Park, weil er dann keinen Trainer braucht.",
+              "ar": "هو بيلعب في نادي من سنتين، لكن أكتر حاجة بيحبها إنه يتدرب لوحده في الحديقة، لأنه كده مش محتاج مدرب.",
+              "focus": ""
+            },
+            {
+              "de": "Sie singt seit einem Jahr im Chor, aber am liebsten singt sie in der Küche, weil sie dann keine Noten lesen muss.",
+              "ar": "هي بتغني في كورال من سنة، لكن أكتر حاجة بتحبها إنها تغني في المطبخ، لأنها كده مش محتاجة تقرا نوتة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Ihr Nachbar Herr Özdemir hört die Musik durch die Wand und klopft manchmal im Takt mit dem Fuß auf den Boden.",
+          "translationAr": "جارها الأستاذ أوزدمير بيسمع الموسيقى من ورا الحيطة، وساعات بيخبط برجله على الأرضية على نفس الإيقاع.",
+          "keyItems": [
+            "الجار أوزدمير بيسمع الموسيقى من ورا الحيطة، وساعات بيخبط برجله على الأرضية على نفس الإيقاع.",
+            "durch die Wand = من ورا الحيطة، وdurch دايمًا معاها Akkusativ.",
+            "im Takt تعبير ثابت معناه «على نفس الإيقاع»، وim = in + dem.",
+            "mit dem Fuß = برجله، وmit دايمًا معاها Dativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Nachbar hört das Klavier durch die Wand und singt manchmal leise mit.",
+              "ar": "الجار بيسمع البيانو من ورا الحيطة، وساعات بيغني معاه بهدوء.",
+              "focus": ""
+            },
+            {
+              "de": "Die Kollegin hört das Radio durch die Tür und klopft im Takt mit dem Stift auf den Tisch.",
+              "ar": "الزميلة بتسمع الراديو من ورا الباب، وبتخبط بالقلم على المكتب على نفس الإيقاع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Er selbst sammelt seit vielen Jahren Briefmarken und fotografiert gern alte Häuser in der Stadt.",
+          "translationAr": "هو نفسه بيجمع طوابع من سنين طويلة، وبيحب يصوّر البيوت القديمة في المدينة.",
+          "keyItems": [
+            "هو نفسه بيجمع طوابع من سنين طويلة، وبيحب يصوّر البيوت القديمة اللي في المدينة.",
+            "selbst هنا معناها «هو نفسه»، وبتيجي بعد الفاعل للتأكيد.",
+            "seit vielen Jahren برضه مع المضارع، لأن العادة لسه مستمرة لحد دلوقتي.",
+            "الفعلين sammelt وfotografiert كل واحد واخد مفعول Akkusativ: الطوابع والبيوت."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie selbst kocht seit vielen Jahren und fotografiert gern neue Gerichte.",
+              "ar": "هي نفسها بتطبخ من سنين طويلة، وبيحب تصوّر الأكل الجديد.",
+              "focus": ""
+            },
+            {
+              "de": "Er selbst malt seit zehn Jahren und sammelt gern alte Bilder.",
+              "ar": "هو نفسه بيرسم من عشر سنين، وبيحب يجمع الصور القديمة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Manchmal klingelt er bei Lena und fragt: „Spielst du heute auch ein Lied für mich?“",
+          "translationAr": "ساعات بيرن جرس لينا ويسألها: «هتعزفي النهاردة كمان أغنية ليا؟»",
+          "keyItems": [
+            "ساعات بيرن جرسها ويسألها لو هتعزفله النهاردة كمان أغنية.",
+            "bei jemandem klingeln = يرن جرس حد، وbei معاها Dativ دايمًا.",
+            "auch هنا معناها «كمان»، وبتيجي بعد الفعل المساعد وقبل المفعول.",
+            "für mich = ليا، وfür معاها Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Manchmal klingelt die Nachbarin bei uns und fragt: „Kochst du heute auch eine Suppe für mich?“",
+              "ar": "ساعات الجارة بترن جرسنا وتسأل: هتطبخي النهاردة كمان شوربة ليا؟",
+              "focus": ""
+            },
+            {
+              "de": "Manchmal klingelt sein Freund bei ihm und fragt: „Hast du heute auch Zeit für ein Spiel?“",
+              "ar": "ساعات صاحبه بيرن جرسه ويسأله: عندك النهاردة كمان وقت للعبة؟",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Dann lachen beide, und eine Stunde später sitzen sie zusammen auf dem Balkon, reden über Musik und vergessen die Zeit.",
+          "translationAr": "وبعدين الاتنين بيضحكوا، وبعد ساعة بيقعدوا مع بعض على الشرفة، يتكلموا عن الموسيقى وينسوا الوقت.",
+          "keyItems": [
+            "وبعدين الاتنين بيضحكوا، وبعد ساعة بيقعدوا مع بعض على الشرفة، يتكلموا عن الموسيقى وينسوا الوقت خالص.",
+            "Dann في الأول، فالفعل lachen بييجي بعدها على طول والفاعل beide بعده.",
+            "eine Stunde später تعبير زمني جاهز معناه «بعد ساعة».",
+            "تلات أفعال ورا بعض بنفس الفاعل: sitzen, reden, vergessen، ومفيش بينهم غير فاصلة."
+          ],
+          "newExamples": [
+            {
+              "de": "Dann lachen beide, und zwei Stunden später sitzen sie zusammen in der Küche, trinken Tee und vergessen die Arbeit.",
+              "ar": "وبعدين الاتنين بيضحكوا، وبعد ساعتين بيقعدوا مع بعض في المطبخ، يشربوا شاي وينسوا الشغل.",
+              "focus": ""
+            },
+            {
+              "de": "Dann freuen sich beide, und zehn Minuten später laufen sie zusammen zum See, schwimmen und vergessen die Hitze.",
+              "ar": "وبعدين الاتنين يفرحوا، وبعد عشر دقايق بيجروا مع بعض للبحيرة، يعوموا وينسوا الحر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Hobby — الهواية\n- **Synonyme:** Freizeitbeschäftigung, Steckenpferd\n- **Beispiel:** Musik ist für Lena ein wichtiges Hobby.\n\n##### die Gitarre — الجيتار\n- **Erklärung:** ein Musikinstrument mit sechs Saiten\n- **Beispiel:** Jeden Samstag holt Lena ihre alte Gitarre aus dem Schrank.\n\n##### der Schrank — الدولاب\n- **Erklärung:** ein hohes Möbelstück, in dem man Kleidung aufbewahrt\n- **Beispiel:** Sie holt ihre alte Gitarre aus dem Schrank.\n\n##### sammeln — يجمع\n- **Synonyme:** zusammensuchen, zusammentragen\n- **Beispiel:** Herr Özdemir sammelt seit vielen Jahren Briefmarken.\n\n##### die Briefmarke — الطابع البريدي\n- **Erklärung:** ein kleines Papier, das man auf einen Brief klebt\n- **Beispiel:** Er sammelt seit vielen Jahren Briefmarken.\n\n##### der Nachbar — الجار\n- **Erklärung:** jemand, der im Haus daneben wohnt\n- **Beispiel:** Ihr Nachbar Herr Özdemir hört die Musik durch die Wand.\n\n##### die Wand — الحيطة\n- **Erklärung:** die Fläche, die ein Zimmer begrenzt\n- **Beispiel:** Er hört die Musik durch die Wand.\n\n##### klopfen — يخبط\n- **Synonyme:** pochen, schlagen\n- **Beispiel:** Manchmal klopft er im Takt mit dem Fuß auf den Boden.\n\n##### der Takt — الإيقاع\n- **Synonyme:** Rhythmus, Metrum\n- **Beispiel:** Er klopft im Takt mit dem Fuß auf den Boden.\n\n##### das Lied — الأغنية\n- **Synonyme:** Song, Musikstück\n- **Beispiel:** Spielst du heute auch ein Lied für mich?\n\n##### klingeln — يرن الجرس\n- **Synonyme:** läuten, schellen\n- **Beispiel:** Manchmal klingelt er bei Lena.\n\n##### vergessen — ينسى\n- **Erklärung:** nicht mehr an etwas denken\n- **Beispiel:** Sie reden über Musik und vergessen die Zeit.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Instrument spielen | يعزف آلة موسيقية |\n| Gitarre spielen | يعزف جيتار |\n| im Takt klopfen | يخبط على نفس الإيقاع |\n| Briefmarken sammeln | يجمع طوابع |\n| Fotos machen | يصوّر صور |\n| bei jemandem klingeln | يرن جرس حد |\n| Zeit für etwas haben | عنده وقت لحاجة |\n| die Zeit vergessen | ينسى الوقت |\n| über Musik reden | يتكلم عن الموسيقى |\n| gern Musik hören | بيحب يسمع موسيقى |\n| ein Hobby haben | عنده هواية |\n| etwas zusammen machen | يعملوا حاجة مع بعض |\n| Spaß machen | يبسّط / يضحّك |\n| zu Hause bleiben | يفضل في البيت |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| alt | قديم | eine alte Gitarre / alte Häuser |\n| offen | مفتوح | das offene Fenster |\n| klein | صغير | eine kleine Band |\n| allein | لوحده | sie spielt allein |\n| zusammen | مع بعض | sie sitzen zusammen |\n| ruhig | هادي | ein ruhiger Abend |\n| musikalisch | موسيقي | eine musikalische Familie |\n| beliebt | محبوب | ein beliebtes Hobby |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die alte Gitarre (مؤنث، Nominativ ← -e)\n- das offene Fenster (محايد، Akkusativ ← -e)\n- der kleine Verein (مذكر، Nominativ ← -e)\n- in der kleinen Band (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة «مش شايلة» العلامة كاملة.\n- ein altes Lied (محايد، Nominativ ← -es)\n- eine kleine Band (مؤنث، Nominativ ← -e)\n- einen ruhigen Abend (مذكر، Akkusativ ← -en)\n- mit einem alten Radio (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات زي viele, ein paar):** الصفة بتاخد نهاية قوية.\n- alte Häuser (جمع، Akkusativ ← -e)\n- viele neue Lieder (جمع، Nominativ ← -e)\n- ein paar ruhige Abende (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، وللتأكيد بنستخدم *viel* مش *mehr*.\n- gern ← lieber ← am liebsten\n- laut ← lauter ← am lautesten\n- Sie spielt lieber allein als in der Band. (هي بتحب تعزف لوحدها أكتر من الفرقة)\n- Er hört viel lauter Musik als seine Nachbarn. (هو بيسمع موسيقى أعلى بكتير من جيرانه)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. gern – lieber – am liebsten\nبنقول إحنا بنحب نعمل حاجة إزاي بالثلاث كلمات دول. *gern* بعد الفعل على طول، *lieber* للمقارنة بين حاجتين، و*am liebsten* لأعلى درجة.\n- Ich spiele gern Gitarre. — بحب أعزف جيتار.\n- Ich höre lieber Musik, als fernzusehen. — بحب أسمع موسيقى أكتر من إني أتفرج على التلفزيون.\n- Am liebsten spiele ich am Samstag. — أكتر حاجة بحبها إني ألعب يوم السبت.\n- Spielst du gern Fußball? — بتحب تلعب كورة؟\n**Hinweis:** *gern* بتيجي بعد الفعل المصرّف وقبل المفعول: *Ich spiele gern Tennis.* ومش بنقول *Ich gern spiele*.\n\n##### B. Trennbare Verben\nأفعال زي *aufstehen, fernsehen, einkaufen, anfangen, mitkommen* البادئة فيها بتنفصل في الجملة الرئيسية: الجزء المصرّف في المكان التاني، والبادئة في آخر الجملة.\n- Lena steht jeden Samstag um zehn Uhr auf. — لينا بتصحى كل سبت الساعة عشرة.\n- Ich fange um neun Uhr mit der Arbeit an. — ببدأ الشغل الساعة تسعة.\n- Kommst du heute mit? — جاي معانا النهاردة؟\n**Hinweis:** في الجملة الثانوية الفعل بيرجع متصل: *..., weil sie jeden Samstag um zehn Uhr aufsteht.*\n\n##### C. Modalverben + Infinitiv am Satzende\nمع *muss, kann, will, möchte, soll* الفعل التاني بييجي في آخر الجملة في صيغة الـ Infinitiv.\n- Sie muss keine Noten lesen. — هي مش لازم تقرا نوتة.\n- Er kann sehr gut Gitarre spielen. — هو بيعرف يعزف جيتار كويس جدًا.\n- Wir wollen am Wochenende wandern gehen. — إحنا عايزين نروح نتمشى في الطبيعة الويك إند.\n**Hinweis:** لو الجملة فيها فعل منفصل، البادئة بتفضل مع الـ Infinitiv في الآخر: *Sie will heute nicht fernsehen.*\n\n##### D. Zeitangaben\nالزمن في الألماني ممكن ييجي في أول الجملة، والفعل بعديه على طول. و*seit* معاها Dativ وبتيجي مع المضارع.\n- Jeden Samstag spielt sie Gitarre. — كل سبت بتعزف جيتار.\n- Am Wochenende hat er mehr Zeit. — في الويك إند عنده وقت أكتر.\n- Seit drei Jahren spielt sie in einer Band. — من ثلاث سنين وهي بتعزف في فرقة.\n- Eine Stunde später sitzen sie auf dem Balkon. — بعد ساعة بيقعدوا على الشرفة.\n**Hinweis:** *jeden* بتتصرّف زي أداة التعريف في النصب: jeden Tag, jede Woche, jedes Jahr."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Was machst du gern? | بتحب تعمل إيه؟ |\n| Was machen Sie gern? | حضرتك بتحب تعمل إيه؟ (رسمي) |\n| Ich spiele gern Fußball. | بحب ألعب كورة. |\n| Ich spiele gern Tennis. | بحب ألعب تنس. |\n| Ich spiele gern Musik. | بحب أعزف موسيقى. |\n| Ich spiele gern Computerspiele. | بحب ألعب ألعاب كمبيوتر. |\n| Hörst du gern Musik? | بتحب تسمع موسيقى؟ |\n| Ich höre gern Musik. | بحب أسمع موسيقى. |\n| Er kocht gern. | هو بيحب يطبخ. |\n| Sie macht gern Gymnastik. | هي بتحب تعمل تمارين رياضية. |\n| Wir tanzen gern. | إحنا بنحب نرقص. |\n| Ihr schwimmt gern. | إنتوا بتحبوا تعوموا. |\n| Sie fotografieren gern. | هما بيحبوا يصوّروا. |\n| Fotografieren Sie auch gern? | حضرتك بتحب تصوّر كمان؟ |\n| Ich sammle gern Briefmarken. | بحب أجمع طوابع. |\n| Am liebsten spiele ich Gitarre. | أكتر حاجة بحبها إني أعزف جيتار. |\n| Mein Hobby ist Musik. | هوايتي الموسيقى. |\n| Ich habe leider wenig Zeit für mein Hobby. | للأسف عندي وقت قليل لهوايتي. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Lena verkauft ihre Gitarre und zieht in eine andere Stadt.\nB. Zwei Nachbarn haben verschiedene Hobbys und verbringen trotzdem gern Zeit zusammen.\nC. Herr Özdemir ärgert sich über die laute Musik aus dem dritten Stock.\nD. Lena besucht jeden Samstag einen Gitarrenkurs an der Musikschule.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo spielt Lena Gitarre?\n- Seit wann spielt sie in einer kleinen Band?\n- Warum spielt sie am liebsten allein zu Hause?\n- Was sammelt Herr Özdemir seit vielen Jahren?\n- Was fragt er sie manchmal?\n- Was machen die beiden am Ende?\n\n##### Context Clues\n- **im Takt** – من السياق: الكلمة مرتبطة بالموسيقى وبالخبط بالرجل، يعني على نفس الإيقاع.\n- **sammelt** – من السياق: فعل بيتكرر مع حاجة بتتجمع مع الوقت، وهنا الطوابع.\n- **klingelt** – من السياق: فعل قبل الكلام المباشر، يعني يرن الجرس عشان يزور حد.\n- **vergessen die Zeit** – من السياق: عكس إنهم يستعجلوا، يعني قعدوا كتير من غير ما يحسوا."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was machst du in deiner Freizeit am liebsten?\n- Hast du ein Hobby, und seit wann machst du es?\n- Spielst du ein Instrument, oder hast du es als Kind gelernt?\n- Hörst du lieber Musik oder siehst du lieber fern?\n- Was sammelst du, oder was hast du früher gesammelt?\n- Machst du dein Hobby allein oder mit anderen Menschen?\n- Wie viel Zeit hast du in der Woche für deine Hobbys?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deinem Lieblingshobby. Was machst du gern, und seit wann? Wo machst du es, und mit wem? Warum gefällt dir dieses Hobby? Sprich in ganzen Sätzen, benutze *gern*, *lieber* und *am liebsten* und mindestens zwei Sätze mit *weil*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن هوايتك المفضلة. بتحب تعمل إيه، ومن إمتى؟ بتعملها فين، ومع مين؟ وليه الهواية دي عاجبانك؟ اتكلم بجمل كاملة، واستخدم *gern* و*lieber* و*am liebsten*، وجملتين على الأقل بـ *weil*.\n\n##### Hilfreiche Sätze\n- Mein Hobby ist ...\n- Ich spiele gern ...\n- Seit ... Jahren mache ich ...\n- Am liebsten mache ich das am Wochenende.\n- Ich mache das meistens allein / mit Freunden.\n- Das gefällt mir, weil ...\n- Ich habe leider wenig Zeit für mein Hobby.\n\n---"
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Schrank“?",
+          "options": [
+            "الدولاب",
+            "الشرفة",
+            "الحيطة",
+            "الطابع"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الدولاب"
+        },
+        {
+          "questionDe": "Was bedeutet „sammeln“?",
+          "options": [
+            "ينسى",
+            "يجمع",
+            "يرن",
+            "يعزف"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يجمع"
+        },
+        {
+          "questionDe": "Was bedeutet „die Wand“?",
+          "options": [
+            "الشباك",
+            "الأرضية",
+            "الحيطة",
+            "الأغنية"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "الحيطة"
+        },
+        {
+          "questionDe": "„Sie holt ihre ___ Gitarre aus dem Schrank.“",
+          "options": [
+            "alter",
+            "altes",
+            "alte",
+            "alten"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "alte"
+        },
+        {
+          "questionDe": "„Er fotografiert gern ___ Häuser in der Stadt.“",
+          "options": [
+            "alte",
+            "alten",
+            "alter",
+            "altes"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "alte"
+        },
+        {
+          "questionDe": "„Jeden Samstag ___ Lena um zehn Uhr ___ .“",
+          "options": [
+            "steht … auf",
+            "auf … steht",
+            "steht … an",
+            "an … steht"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "steht … auf"
+        },
+        {
+          "questionDe": "„Sie spielt am liebsten allein, ___ sie dann keine Noten lesen muss.“",
+          "options": [
+            "dass",
+            "weil",
+            "wenn",
+            "ob"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "weil"
+        },
+        {
+          "questionDe": "„Ich höre gern Musik, aber ich ___ Gitarre.“",
+          "options": [
+            "spielt gern",
+            "spiele lieber",
+            "spielen lieber",
+            "lieber spiele gern"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "spiele lieber"
+        },
+        {
+          "questionDe": "„___ drei Jahren spielt sie in einer kleinen Band.“",
+          "options": [
+            "Vor",
+            "Seit",
+            "Nach",
+            "Für"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seit"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Manchmal er klingelt bei Lena.",
+            "Manchmal klingelt er bei Lena.",
+            "Manchmal klingelt bei Lena er.",
+            "Manchmal er bei Lena klingelt."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Manchmal klingelt er bei Lena."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "09",
+    "mainDe": "Freizeit, Sport und Kultur",
+    "mainAr": "الترفيه والرياضة والثقافة",
+    "subId": "09-01",
+    "subDe": "Hobbys",
+    "subAr": ""
+  }
+}

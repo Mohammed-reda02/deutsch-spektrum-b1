@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-02",
+  "titleDe": "Im Hotel",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-zimmer-fur-eine-nacht",
+      "titleDe": "Ein Zimmer für eine Nacht",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Weil sein Zug erst am nächsten Morgen weiterfährt, braucht Herr Yilmaz für eine Nacht ein Zimmer in Hamburg. An der Rezeption fragt er höflich, ob noch ein Einzelzimmer frei ist. Die Rezeptionistin sagt, dass er Glück hat, weil gerade jemand abgesagt hat. Sie erklärt ihm, dass der Preis mit Frühstück ist und dass er das WLAN kostenlos benutzen kann. Im Zimmer angekommen, öffnet er sofort das Fenster und legt seinen Koffer in den Schrank. Am nächsten Morgen muss er schon um sechs Uhr an der Rezeption bezahlen, weil sein Zug sehr früh abfährt.",
+          "ar": "لأن قطاره لن يكمل رحلته إلا في صباح اليوم التالي، يحتاج السيد يلماز غرفة في هامبورغ لليلة واحدة. عند الاستقبال يسأل بأدب إن كانت هناك غرفة فردية ما زالت متاحة. تقول موظفة الاستقبال إنه محظوظ، لأن أحدهم ألغى حجزه للتو. وتوضح له أن السعر يشمل الفطور، وأنه يستطيع استخدام الواي فاي مجانًا. وعندما يدخل الغرفة يفتح النافذة فورًا ويضع حقيبته في الدولاب. وفي صباح اليوم التالي يجب أن يدفع عند الاستقبال في السادسة تمامًا، لأن قطاره يتحرك مبكرًا جدًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Weil sein Zug erst am nächsten Morgen weiterfährt, braucht Herr Yilmaz für eine Nacht ein Zimmer in Hamburg.",
+          "translationAr": "لأن قطاره لن يكمل رحلته إلا في صباح اليوم التالي، يحتاج السيد يلماز غرفة في هامبورغ لليلة واحدة.",
+          "keyItems": [
+            "قطاره مش مكمّل غير بكرة الصبح، فمحتاج غرفة في هامبورغ ليلة واحدة.",
+            "weil بدأت الجملة، فالفعل weiterfährt راح آخر الجملة الثانوية.",
+            "بعد الجملة الثانوية بييجي الفعل على طول: braucht Herr Yilmaz.",
+            "erst هنا معناها «مش قبل / بس في»، وبتوضّح إن الوقت لسه بعيد."
+          ],
+          "newExamples": [
+            {
+              "de": "Weil sein Flug erst am Abend startet, braucht Herr Klein für einen Tag ein Zimmer am Flughafen.",
+              "ar": "لأن طيارته مش هتقلع غير بالليل، محتاج السيد كلاين غرفة في المطار ليوم واحد.",
+              "focus": ""
+            },
+            {
+              "de": "Weil die Wohnung noch nicht fertig ist, braucht Frau Sahin für zwei Wochen ein Zimmer im Hotel.",
+              "ar": "لأن الشقة لسه ما خلصتش، محتاجة الست شاهين غرفة في الفندق لأسبوعين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "An der Rezeption fragt er höflich, ob noch ein Einzelzimmer frei ist.",
+          "translationAr": "عند الاستقبال يسأل بأدب إن كانت هناك غرفة فردية ما زالت متاحة.",
+          "keyItems": [
+            "عند الاستقبال سأل بأدب: فيه لسه غرفة لفرد واحد فاضية؟",
+            "ob معناها «إن كان / إذا»، وبتنقل السؤال من غير سؤال مباشر.",
+            "في السؤال غير المباشر الفعل بيروح آخر الجملة: ob … frei ist.",
+            "frei sein هنا معناها «فاضي / متاح»، وبتُستخدم كتير في الفنادق."
+          ],
+          "newExamples": [
+            {
+              "de": "An der Rezeption fragt sie freundlich, ob noch ein Doppelzimmer frei ist.",
+              "ar": "عند الاستقبال سألت بلطف: فيه لسه غرفة مزدوجة فاضية؟",
+              "focus": ""
+            },
+            {
+              "de": "Am Bahnhof fragt er kurz, ob der nächste Zug noch Plätze hat.",
+              "ar": "في المحطة سأل بسرعة: القطر الجاي لسه فيه أماكن؟",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Rezeptionistin sagt, dass er Glück hat, weil gerade jemand abgesagt hat.",
+          "translationAr": "تقول موظفة الاستقبال إنه محظوظ، لأن أحدهم ألغى حجزه للتو.",
+          "keyItems": [
+            "موظفة الاستقبال قالتله إنه محظوظ، لأن واحد لسه ملغي حجزه دلوقتي.",
+            "dass و weil جملتين ثانويتين، والفعل في الاتنين في الآخر.",
+            "Glück haben تعبير ثابت معناه «يكون محظوظ».",
+            "gerade هنا معناها «لسه دلوقتي»، وبتدّي إحساس التوقيت."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Kollegin sagt, dass er Glück hat, weil gerade ein Termin frei geworden ist.",
+              "ar": "الزميلة قالت إنه محظوظ، لأن ميعاد لسه فاضي دلوقتي.",
+              "focus": ""
+            },
+            {
+              "de": "Der Verkäufer sagt, dass sie Glück hat, weil gerade ein Paar Schuhe zurückgekommen ist.",
+              "ar": "البياع قال إنها محظوظة، لأن جزمة لسه راجعة للمحل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Sie erklärt ihm, dass der Preis mit Frühstück ist und dass er das WLAN kostenlos benutzen kann.",
+          "translationAr": "وتوضح له أن السعر يشمل الفطور، وأنه يستطيع استخدام الواي فاي مجانًا.",
+          "keyItems": [
+            "وضّحتله إن السعر شامل الفطار، وإنه يقدر يستخدم الواي فاي ببلاش.",
+            "dass اتكررت مرتين، والفعل في كل جملة ثانوية في الآخر.",
+            "mit Frühstück يعني «بالفطار / شامل الفطار»، و mit دايمًا Dativ.",
+            "kann في الآخر، و benutzen قبله في المصدر."
+          ],
+          "newExamples": [
+            {
+              "de": "Er erklärt ihr, dass der Preis mit Frühstück ist und dass sie den Parkplatz kostenlos benutzen kann.",
+              "ar": "وضّحلها إن السعر شامل الفطار، وإنها تقدر تستخدم الجراج ببلاش.",
+              "focus": ""
+            },
+            {
+              "de": "Sie erklärt ihm, dass das Zimmer ruhig ist und dass er den Aufzug jederzeit benutzen kann.",
+              "ar": "وضّحتله إن الغرفة هادية، وإنه يقدر يستخدم الأسانسير في أي وقت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Im Zimmer angekommen, öffnet er sofort das Fenster und legt seinen Koffer in den Schrank.",
+          "translationAr": "وعندما يدخل الغرفة يفتح النافذة فورًا ويضع حقيبته في الدولاب.",
+          "keyItems": [
+            "أول ما دخل الغرفة فتح الشباك على طول وحطّ شنطته في الدولاب.",
+            "Im Zimmer angekommen جملة مختصرة معناها «لما وصل الغرفة».",
+            "in den Schrank فيها حركة، فبناخد den (Akkusativ) مش dem.",
+            "sofort كلمة صغيرة بتدّي سرعة: فورًا."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Hotel angekommen, öffnet sie sofort das Fenster und legt ihren Mantel in den Schrank.",
+              "ar": "أول ما وصلت الفندق فتحت الشباك على طول وحطّت بالطوها في الدولاب.",
+              "focus": ""
+            },
+            {
+              "de": "In der Wohnung angekommen, öffnet er sofort die Vorhänge und stellt seine Tasche in die Ecke.",
+              "ar": "أول ما وصل الشقة فتح الستاير على طول وحطّ شنطته في الركن.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am nächsten Morgen muss er schon um sechs Uhr an der Rezeption bezahlen, weil sein Zug sehr früh abfährt.",
+          "translationAr": "وفي صباح اليوم التالي يجب أن يدفع عند الاستقبال في السادسة تمامًا، لأن قطاره يتحرك مبكرًا جدًا.",
+          "keyItems": [
+            "تاني يوم الصبح لازم يدفع عند الاستقبال الساعة ستة بالظبط، لأن قطاره ماشي بدري جدًا.",
+            "muss … bezahlen: الفعل المساعد في المكان التاني والفعل الأصلي في الآخر.",
+            "an der Rezeption مكان ثابت، فـ an بتاخد Dativ.",
+            "um sechs Uhr للساعة بالظبط، وam Morgen لليوم."
+          ],
+          "newExamples": [
+            {
+              "de": "Am nächsten Tag muss sie schon um sieben Uhr am Bahnhof sein, weil ihr Bus sehr früh abfährt.",
+              "ar": "تاني يوم لازم تكون في المحطة الساعة سبعة، لأن الأتوبيس بتاعها ماشي بدري جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend muss er schon um acht Uhr im Hotel zurück sein, weil die Rezeption früh schließt.",
+              "ar": "بالليل لازم يرجع الفندق الساعة تمانية، لأن الاستقبال بيقفل بدري.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Rezeption — الاستقبال\n- **Synonyme:** Empfang, Anmeldung\n- **Beispiel:** An der Rezeption fragt er höflich, ob noch ein Einzelzimmer frei ist.\n\n##### das Einzelzimmer — الغرفة الفردية\n- **Erklärung:** ein Zimmer für eine Person\n- **Beispiel:** Er fragt, ob noch ein Einzelzimmer frei ist.\n\n##### das Doppelzimmer — الغرفة المزدوجة\n- **Erklärung:** ein Zimmer für zwei Personen\n- **Beispiel:** Für zwei Personen braucht man ein Doppelzimmer.\n\n##### kostenlos — مجاني\n- **Synonyme:** gratis, umsonst\n- **Beispiel:** Das WLAN kann er kostenlos benutzen.\n\n##### absagen — يلغي\n- **Synonyme:** abbestellen, streichen\n- **Beispiel:** Gerade hat jemand abgesagt, deshalb hat er Glück.\n\n##### höflich — بأدب\n- **Synonyme:** freundlich, zuvorkommend\n- **Beispiel:** An der Rezeption fragt er höflich nach einem Zimmer.\n\n##### das Frühstück — الفطور\n- **Erklärung:** das Essen am Morgen\n- **Beispiel:** Der Preis ist mit Frühstück.\n\n##### benutzen — يستخدم\n- **Synonyme:** verwenden, nutzen\n- **Beispiel:** Er kann das WLAN kostenlos benutzen.\n\n##### weiterfahren — يكمل الرحلة\n- **Synonyme:** weiterreisen, die Fahrt fortsetzen\n- **Beispiel:** Er kann erst am nächsten Morgen weiterfahren.\n\n##### der Koffer — حقيبة السفر\n- **Erklärung:** eine große Tasche für die Reise\n- **Beispiel:** Im Zimmer legt er seinen Koffer in den Schrank.\n\n##### der Schlüssel — المفتاح\n- **Erklärung:** ein kleiner Gegenstand, mit dem man eine Tür öffnet\n- **Beispiel:** An der Rezeption bekommt er den Schlüssel für sein Zimmer.\n\n##### bezahlen — يدفع\n- **Synonyme:** zahlen, begleichen\n- **Beispiel:** Am nächsten Morgen muss er schon um sechs Uhr bezahlen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Zimmer brauchen | يحتاج غرفة |\n| ein Zimmer suchen | يبحث عن غرفة |\n| ein Zimmer nehmen | ياخد الغرفة |\n| eine Reservierung haben | عنده حجز |\n| ein Einzelzimmer für eine Nacht | غرفة فردية لليلة |\n| Was kostet das Zimmer pro Nacht? | الغرفة بكام في الليلة؟ |\n| Ist der Preis mit Frühstück? | السعر شامل الفطار؟ |\n| Gibt es WLAN? | فيه واي فاي؟ |\n| das WLAN benutzen | يستخدم الواي فاي |\n| Glück haben | يكون محظوظ |\n| absagen müssen | يضطر يلغي |\n| bar bezahlen | يدفع نقدًا |\n| mit Kreditkarte zahlen | يدفع بالبطاقة |\n| persönliche Angaben machen | يكتب البيانات الشخصية |\n| den Schlüssel abgeben | يسلّم المفتاح |\n| auschecken müssen | يضطر يعمل خروج |\n| im Hotel übernachten | يبيت في فندق |\n| das Fenster öffnen | يفتح الشباك |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| frei | فاضي / متاح | ein freies Zimmer |\n| höflich | مؤدب | eine höfliche Frage |\n| kostenlos | مجاني | kostenloses WLAN |\n| ruhig | هادي | ein ruhiges Zimmer |\n| persönlich | شخصي | persönliche Angaben |\n| früh | مبكر | ein früher Zug |\n| bequem | مريح | ein bequemes Bett |\n| freundlich | ودود | eine freundliche Antwort |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- das freie Zimmer (محايد، Nominativ ← -e)\n- der frühe Zug (مذكر، Nominativ ← -e)\n- an der kleinen Rezeption (مؤنث، Dativ ← -en)\n- in dem ruhigen Zimmer (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي بتوضّح الجنس والحالة، لأن أداة النكرة مش شايلة العلامة كاملة.\n- ein freies Einzelzimmer (محايد، Nominativ ← -es)\n- eine höfliche Frage (مؤنث، Nominativ ← -e)\n- einen freundlichen Kollegen (مذكر، Akkusativ ← -en)\n- mit einem kostenlosen Frühstück (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige):** الصفة بتاخد نهاية قوية.\n- kostenlose Getränke (جمع، Akkusativ ← -e)\n- viele ruhige Zimmer (جمع، Nominativ ← -e)\n- persönliche Angaben (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد -er، وبنستخدم *viel* للتأكيد ومش *mehr*.\n- früh ← früher ← am frühesten\n- Mein Zug fährt viel früher als deiner. (قطاري بيمشي أقدم بكتير من بتاعك)\n- Dieses Zimmer ist ruhiger als das Zimmer im ersten Stock. (الغرفة دي أهدى من اللي في الدور الأول)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Modalverben: möchten, müssen, können, dürfen\nالفعل المساعد بيقف في المكان التاني والفعل الأصلي بيروح آخر الجملة في صيغة المصدر. *möchten* للطلب المؤدب، و*müssen* للواجب، و*können* للقدرة، و*dürfen* للسماح.\n- Ich möchte bitte ein Einzelzimmer. — عايز غرفة فردية لو سمحت.\n- Er muss um sechs Uhr bezahlen. — لازم يدفع الساعة ستة.\n- Sie können das WLAN kostenlos benutzen. — تقدروا تستخدموا الواي فاي مجانًا.\n- Man darf hier nicht rauchen. — ممنوع التدخين هنا.\n**Hinweis:** *möchte* تصريفها غريبة شوية: ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie möchten.\n\n##### B. Indirekte Fragen mit ob\nلو السؤال جوابه «آه / لأ»، بننقله بـ *ob* والفعل بيروح الآخر. ولو السؤال فيه أداة استفهام (wo, wann, was, wie)، بنحتفظ بالأداة والفعل بيروح الآخر برضه.\n- Ist noch ein Zimmer frei? ← Er fragt, ob noch ein Zimmer frei ist.\n- Wo ist die Rezeption? ← Er fragt, wo die Rezeption ist.\n- Wann fährt der Zug? ← Sie fragt, wann der Zug fährt.\n- Was kostet das Zimmer? ← Ich möchte wissen, was das Zimmer kostet.\n**Hinweis:** في الكلام المؤدب بنستخدم كتير: *Könnten Sie mir sagen, ob …?*\n\n##### C. dass-Sätze mit Modalverben\nفي جملة *dass* الفعل المساعد بيروح آخر الجملة، والفعل الأصلي بيقف قبله.\n- Sie sagt, dass er das WLAN benutzen kann. — بتقول إنه يقدر يستخدم الواي فاي.\n- Er erklärt, dass er früh bezahlen muss. — بيوضّح إنه لازم يدفع بدري.\n- Ich glaube, dass das Zimmer zu teuer ist. — أعتقد إن الغرفة غالية أوي.\n**Hinweis:** لو الجملة الثانوية بدأت الكلام، الفعل الرئيسي بييجي بعدها فورًا: *Dass er früh bezahlen muss, weiß er schon.*\n\n##### D. Perfekt mit haben\nفي الكلام اليومي بنحكي اللي حصل بالماضي المركب: *haben* أو *sein* + Partizip II. الأفعال العادية بتاخد *haben*.\n- Jemand hat abgesagt. — حد ألغى.\n- Ich habe das Zimmer schon bezahlt. — دفعت الغرفة خلاص.\n- Er hat den Schlüssel abgegeben. — سلّم المفتاح.\n- Wir sind gestern angekommen. — وصلنا امبارح (فعل حركة ← sein)\n**Hinweis:** الأفعال المنفصلة بيدخل *ge-* في النص: *abgesagt, abgegeben, angekommen*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich möchte bitte ein Einzelzimmer für eine Nacht. | عايز غرفة فردية لليلة لو سمحت. |\n| Ich möchte bitte ein Doppelzimmer für zwei Nächte. | عايز غرفة مزدوجة لليلتين لو سمحت. |\n| Ich habe eine Reservierung. | عندي حجز. |\n| Ich habe keine Reservierung. | ما عنديش حجز. |\n| Was kostet das Zimmer pro Nacht? | الغرفة بكام في الليلة؟ |\n| Ist der Preis mit Frühstück? | السعر شامل الفطار؟ |\n| Gibt es WLAN? | فيه واي فاي؟ |\n| Ich nehme das Zimmer. | هاخد الغرفة. |\n| Ich zahle bar. | هدفع نقدًا. |\n| Ich zahle mit Kreditkarte. | هدفع بالبطاقة. |\n| Wir brauchen noch Ihre persönlichen Angaben. | لسه محتاجين بياناتك الشخصية. |\n| Wann ist das Frühstück? | الفطار امتى؟ |\n| Bis wann muss ich auschecken? | لازم أعمل خروج لحد امتى؟ |\n| Kann ich mein Gepäck hier lassen? | أقدر أسيب شنطي هنا؟ |\n| Der Schlüssel, bitte. | المفتاح لو سمحت. |\n| Das Zimmer ist zu laut. | الغرفة دوشة أوي. |\n| Ich möchte ein anderes Zimmer. | عايز غرفة تانية. |\n| Vielen Dank, das Zimmer ist sehr schön. | شكرًا جزيلًا، الغرفة جميلة جدًا. |\n| Könnten Sie mir sagen, ob noch ein Zimmer frei ist? | ممكن تقولي إذا كان فيه غرفة فاضية لسه؟ |\n| Ich brauche eine Quittung. | محتاج إيصال. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Herr Yilmaz sucht eine Wohnung in Hamburg für seine Familie.\nB. Herr Yilmaz findet für eine Nacht ein Hotelzimmer und muss früh bezahlen.\nC. Herr Yilmaz arbeitet seit Jahren an der Rezeption eines Hotels.\nD. Herr Yilmaz verliert seinen Koffer am Bahnhof.\n\n##### Aufgabe 2: Detailfragen\n- Warum braucht Herr Yilmaz ein Zimmer in Hamburg?\n- Was fragt er an der Rezeption?\n- Warum hat er Glück?\n- Was ist im Preis enthalten?\n- Was darf er kostenlos benutzen?\n- Was macht er, als er ins Zimmer kommt?\n- Wann muss er am nächsten Morgen bezahlen?\n\n##### Context Clues\n- **Rezeption** – من السياق: المكان اللي بندفع فيه ونسأل عن الغرف في الفندق.\n- **abgesagt** – من السياق: سبب الحظ، يعني حد شال حجزه فبقيت غرفة فاضية.\n- **kostenlos** – من السياق: بيوصف الواي فاي، يعني من غير فلوس.\n- **auschecken** – من السياق: حاجة بنعملها الصبح قبل ما نسيب الفندق."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Hast du schon einmal in einem Hotel übernachtet? Wo war das?\n- Was ist dir in einem Hotel am wichtigsten: der Preis, die Lage oder das Frühstück?\n- Wie buchst du normalerweise ein Zimmer?\n- Was machst du, wenn das Zimmer nicht sauber ist?\n- Übernachtest du lieber im Hotel oder in einer Ferienwohnung?\n- Wie viel gibst du für eine Nacht im Hotel aus?\n- Was fragst du an der Rezeption zuerst?\n\n##### Sprechaufgabe\n**Deutsch:** Stell dir vor, du kommst spät am Abend in einer fremden Stadt an und brauchst ein Zimmer. Sprich in 1–2 Minuten an der Rezeption: Begrüße höflich, frage nach einem Zimmer, frag nach dem Preis und nach dem Frühstück und sag, wie du bezahlen möchtest. Benutze mindestens drei Modalverben und eine indirekte Frage mit *ob*.\n\n**بالعربية:** تخيّل إنك وصلت مدينة غريبة بالليل ومحتاج غرفة. اتكلم في دقيقة إلى دقيقتين عند الاستقبال: سلّم بأدب، اسأل عن غرفة، اسأل عن السعر والفطار، وقول هتدفع إزاي. استخدم على الأقل ثلاثة أفعال مساعدة (möchte, muss, kann) وسؤال غير مباشر واحد بـ *ob*.\n\n##### Hilfreiche Sätze\n- Guten Abend, ich brauche ein Zimmer für eine Nacht.\n- Ich habe leider keine Reservierung.\n- Könnten Sie mir sagen, ob noch ein Zimmer frei ist?\n- Was kostet das Zimmer pro Nacht?\n- Ist der Preis mit Frühstück?\n- Ich nehme das Zimmer.\n- Ich zahle mit Kreditkarte."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Rezeption“?",
+          "options": [
+            "الدولاب",
+            "الاستقبال",
+            "الفطور",
+            "المفتاح"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الاستقبال"
+        },
+        {
+          "questionDe": "Was bedeutet „kostenlos“?",
+          "options": [
+            "غالي",
+            "مجاني",
+            "هادي",
+            "مبكر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "مجاني"
+        },
+        {
+          "questionDe": "Was bedeutet „absagen“?",
+          "options": [
+            "يلغي",
+            "يدفع",
+            "يفتح",
+            "يوضح"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يلغي"
+        },
+        {
+          "questionDe": "„Ich möchte ein ___ Zimmer.“",
+          "options": [
+            "ruhiges",
+            "ruhige",
+            "ruhigen",
+            "ruhiger"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ruhiges"
+        },
+        {
+          "questionDe": "„Er wohnt in einem ___ Hotel.“",
+          "options": [
+            "kleine",
+            "kleinen",
+            "kleiner",
+            "kleines"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "kleinen"
+        },
+        {
+          "questionDe": "„Ich ___ bitte ein Einzelzimmer.“",
+          "options": [
+            "möchte",
+            "möchtest",
+            "möchten",
+            "möchtet"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "möchte"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er fragt, ob ist noch ein Zimmer frei.",
+            "Er fragt, ob noch ein Zimmer frei ist.",
+            "Er fragt, ob noch ein Zimmer ist frei.",
+            "Er fragt, ob noch frei ein Zimmer ist."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Er fragt, ob noch ein Zimmer frei ist."
+        },
+        {
+          "questionDe": "„Sie sagt, dass er das WLAN benutzen ___ .“",
+          "options": [
+            "kann",
+            "können",
+            "gekonnt",
+            "zu können"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "kann"
+        },
+        {
+          "questionDe": "„___ Preis ist mit Frühstück.“",
+          "options": [
+            "Der",
+            "Den",
+            "Dem",
+            "Des"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Der"
+        },
+        {
+          "questionDe": "„Ich ___ das Zimmer gestern schon bezahlt.“",
+          "options": [
+            "bin",
+            "habe",
+            "hatte",
+            "werde"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "habe"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-02",
+    "subDe": "Im Hotel",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-13",
+  "titleDe": "Historische Fakten und Sehenswürdigkeiten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "eine-mauer-die-geschichten-erzahlt",
+      "titleDe": "Eine Mauer, die Geschichten erzählt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Mitten in Berlin steht ein Museum, dessen Ausstellung sich dem Alltag in der DDR widmet. Wegen des großen Interesses der Besucher ist das Haus seit Jahren fast immer voll. Während der Führung erzählt eine Frau von ihrer Kindheit in der Stadt, und viele Gäste hören schweigend zu. Trotz der vielen Fotos und Dokumente bleibt die bekannteste Szene der deutsch-deutschen Geschichte für junge Leute oft schwer zu verstehen. Das Museum, das über Spenden finanziert wird, zeigt auch originale Räume, die man betreten darf. Am Ende der Ausstellung erklingt eine Glocke, und die Besucher verlassen den Saal mit dem Gefühl, dass Geschichte nicht nur in Büchern steht.",
+          "ar": "في وسط برلين يقف متحف يكرّس معرضه للحياة اليومية في ألمانيا الشرقية. وبسبب الاهتمام الكبير من الزوار يكون البيت منذ سنوات شبه ممتلئ دائمًا. وأثناء الجولة تحكي امرأة عن طفولتها في المدينة، ويستمع ضيوف كثيرون في صمت. ورغم الصور والوثائق الكثيرة يبقى أشهر مشهد في التاريخ الألماني الألماني صعب الفهم في الغالب على الشباب. المتحف، الذي يُموَّل من التبرعات، يعرض أيضًا غرفًا أصلية يُسمح بدخولها. وفي نهاية المعرض يرنّ جرس، ويخرج الزوار من القاعة بإحساس أن التاريخ لا يوجد في الكتب فقط."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Mitten in Berlin steht ein Museum, dessen Ausstellung sich dem Alltag in der DDR widmet.",
+          "translationAr": "في وسط برلين يقف متحف يكرّس معرضه للحياة اليومية في ألمانيا الشرقية.",
+          "keyItems": [
+            "في نص برلين في متحف، ومعرضه مخصص لحياة الناس العادية في ألمانيا الشرقية.",
+            "dessen اسم موصول في المضاف إليه: معرضُه هو.",
+            "sich widmen + داتيف: يكرّس نفسه لحاجة، والفعل بيرجع لصاحبه.",
+            "الجملة بدأت بالمكان Mitten in Berlin، فالفعل steht جه بعده على طول."
+          ],
+          "newExamples": [
+            {
+              "de": "Mitten in Leipzig steht ein Museum, dessen Ausstellung sich dem Leben der Arbeiter widmet.",
+              "ar": "في نص لايبزيغ في متحف، ومعرضه مخصص لحياة العمال.",
+              "focus": ""
+            },
+            {
+              "de": "Am Rand der Stadt steht ein kleines Haus, dessen Geschichte viele Leute interessiert.",
+              "ar": "على طرف المدينة في بيت صغير، وحكايته بتهم ناس كتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Wegen des großen Interesses der Besucher ist das Haus seit Jahren fast immer voll.",
+          "translationAr": "وبسبب الاهتمام الكبير من الزوار يكون البيت منذ سنوات شبه ممتلئ دائمًا.",
+          "keyItems": [
+            "عشان الزوار مهتمين جدًا، البيت من سنين تقريبًا دايمًا مليان.",
+            "Wegen حرف جر بياخد المضاف إليه (Genitiv): بسبب.",
+            "des großen Interesses: أداة التعريف des + الصفة -en + الاسم -es.",
+            "der Besucher هنا مضاف إليه جمع، ونهايته -er من غير تغيير."
+          ],
+          "newExamples": [
+            {
+              "de": "Wegen des schlechten Wetters ist der Park seit Tagen fast immer leer.",
+              "ar": "بسبب الجو الوحش الجنينة من أيام تقريبًا فاضية دايمًا.",
+              "focus": ""
+            },
+            {
+              "de": "Wegen der hohen Preise sind die Hotels in diesem Sommer nicht ausgebucht.",
+              "ar": "بسبب الأسعار العالية الفنادق الصيف ده مش مليانة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Während der Führung erzählt eine Frau von ihrer Kindheit in der Stadt, und viele Gäste hören schweigend zu.",
+          "translationAr": "وأثناء الجولة تحكي امرأة عن طفولتها في المدينة، ويستمع ضيوف كثيرون في صمت.",
+          "keyItems": [
+            "وفي وسط الجولة ست بتتحكي عن طفولتها في المدينة، وضيوف كتير بيسمعوا من غير كلام.",
+            "Während هنا حرف جر للمدة (أثناء)، وبياخد المضاف إليه.",
+            "von ihrer Kindheit: von + داتيف، وihrer بترجع على المرأة.",
+            "zuhören فعل منفصل: hören قدام وzu في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Während der Pause erzählt ein Kollege von seiner Arbeit in Hamburg, und alle hören interessiert zu.",
+              "ar": "في الاستراحة زميل بيحكي عن شغله في هامبورغ، والكل بيسمع باهتمام.",
+              "focus": ""
+            },
+            {
+              "de": "Während des Unterrichts erzählt die Lehrerin von ihrer Reise nach Wien, und die Schüler hören ruhig zu.",
+              "ar": "في الحصة المدرسة بتحكي عن رحلتها في فيينا، والتلاميذ بيسمعوا بهدوء.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Trotz der vielen Fotos und Dokumente bleibt die bekannteste Szene der deutsch-deutschen Geschichte für junge Leute oft schwer zu verstehen.",
+          "translationAr": "ورغم الصور والوثائق الكثيرة يبقى أشهر مشهد في التاريخ الألماني الألماني صعب الفهم في الغالب على الشباب.",
+          "keyItems": [
+            "رغم كل الصور والوثائق، أشهر مشهد في تاريخ الألمانيتين لسه صعب على الشباب يفهموه.",
+            "Trotz حرف جر بياخد المضاف إليه: رغم.",
+            "der vielen Fotos: der هنا للمضاف إليه جمع، والصفة بتاخد -en.",
+            "schwer zu verstehen: صفة + zu + مصدر = صعب الفهم."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotz der vielen Erklärungen bleibt die Regel für die Klasse oft schwer zu verstehen.",
+              "ar": "رغم الشروح الكتير، القاعدة لسه صعبة على الفصل يفهموها.",
+              "focus": ""
+            },
+            {
+              "de": "Trotz des langen Textes bleibt die Geschichte für die Leser leicht zu verstehen.",
+              "ar": "رغم النص الطويل، الحكاية لسه سهلة على القراء يفهموها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Das Museum, das über Spenden finanziert wird, zeigt auch originale Räume, die man betreten darf.",
+          "translationAr": "المتحف، الذي يُموَّل من التبرعات، يعرض أيضًا غرفًا أصلية يُسمح بدخولها.",
+          "keyItems": [
+            "المتحف، وهو بيتكلف من تبرعات الناس، بيعرض كمان أوض أصلية مسموح تدخلها.",
+            "das ... finanziert wird جملة وصفية بالمجهول، والفعل بيروح آخرها.",
+            "über Spenden معناها «عن طريق التبرعات»، مش «فوق».",
+            "die man betreten darf: man فاعل عام + فعل ناقص في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Theater, das über Spenden finanziert wird, zeigt auch alte Kostüme, die man anfassen darf.",
+              "ar": "المسرح، وهو بيتكلف من تبرعات، بيعرض كمان أزياء قديمة مسموح تلمسها.",
+              "focus": ""
+            },
+            {
+              "de": "Die Bibliothek, die über die Stadt finanziert wird, bietet auch Kurse an, die man kostenlos besuchen darf.",
+              "ar": "المكتبة، وهي بتتمول من المدينة، بتقدم كمان كورسات مسموح تحضرها ببلاش.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende der Ausstellung erklingt eine Glocke, und die Besucher verlassen den Saal mit dem Gefühl, dass Geschichte nicht nur in Büchern steht.",
+          "translationAr": "وفي نهاية المعرض يرنّ جرس، ويخرج الزوار من القاعة بإحساس أن التاريخ لا يوجد في الكتب فقط.",
+          "keyItems": [
+            "في آخر المعرض بيضرب جرس، والزوار بيخرجوا من القاعة حاسين إن التاريخ مش بس في الكتب.",
+            "Am Ende der Ausstellung: Ende هنا مضاف إليه، والتركيب كله معناه «في الآخر».",
+            "erklingt فعل قوي معناه «يرن / يُسمع صوته»، وفاعله eine Glocke جاي بعده.",
+            "mit dem Gefühl, dass ...: اسم + dass + جملة كاملة، والفعل في آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende des Konzerts erklingt eine Glocke, und die Gäste verlassen den Saal mit dem Gefühl, dass Musik mehr als Unterhaltung ist.",
+              "ar": "في آخر الحفلة بيضرب جرس، والضيوف بيخرجوا من القاعة حاسين إن المزيكا أكتر من مجرد تسلية.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende des Films erklingt leise Musik, und die Zuschauer verlassen das Kino mit dem Gefühl, dass sie etwas gelernt haben.",
+              "ar": "في آخر الفيلم بتشتغل مزيكا هادية، والمشاهدين بيخرجوا من السينما حاسين إنهم اتعلموا حاجة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### sich widmen — يكرّس نفسه لـ\n- **Synonyme:** sich kümmern um, sich beschäftigen mit\n- **Beispiel:** Die Ausstellung widmet sich dem Alltag in der DDR.\n\n##### der Alltag — الحياة اليومية\n- **Synonyme:** Alltagsleben, das tägliche Leben\n- **Beispiel:** Das Museum zeigt den Alltag in der DDR.\n\n##### die DDR — ألمانيا الشرقية\n- **Erklärung:** die Deutsche Demokratische Republik, 1949 bis 1990\n- **Beispiel:** Die Ausstellung widmet sich dem Alltag in der DDR.\n\n##### die Mauer — السور\n- **Erklärung:** die Grenze, die Berlin jahrelang geteilt hat\n- **Beispiel:** In Berlin steht eine Mauer, die Geschichten erzählt.\n\n##### die Führung — الجولة الإرشادية\n- **Erklärung:** eine Tour mit Erklärungen von einem Fachmann\n- **Beispiel:** Während der Führung erzählt eine Frau von ihrer Kindheit.\n\n##### die Kindheit — الطفولة\n- **Synonyme:** Kinderzeit, frühe Jahre\n- **Beispiel:** Sie erzählt von ihrer Kindheit in der Stadt.\n\n##### schweigend — في صمت\n- **Synonyme:** still, wortlos\n- **Beispiel:** Viele Gäste hören schweigend zu.\n\n##### trotz — رغم\n- **Erklärung:** obwohl etwas anderes dagegen spricht\n- **Beispiel:** Trotz der vielen Fotos bleibt die Szene schwer zu verstehen.\n\n##### finanzieren — يموّل\n- **Synonyme:** bezahlen, die Kosten tragen\n- **Beispiel:** Das Museum wird über Spenden finanziert.\n\n##### die Spende — التبرع\n- **Synonyme:** Beitrag, Gabe\n- **Beispiel:** Das Museum lebt von Spenden.\n\n##### betreten — يدخل\n- **Synonyme:** hineingehen, eintreten\n- **Beispiel:** Man darf originale Räume betreten.\n\n##### erklingen — يُسمع / يرن\n- **Synonyme:** ertönen, zu hören sein\n- **Beispiel:** Am Ende der Ausstellung erklingt eine Glocke.\n\n##### die Glocke — الجرس\n- **Erklärung:** ein Metallkörper, der einen lauten Ton macht\n- **Beispiel:** Am Ende erklingt eine Glocke.\n\n##### verlassen — يترك / يخرج من\n- **Synonyme:** weggehen von, hinausgehen aus\n- **Beispiel:** Die Besucher verlassen den Saal mit einem Gefühl.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| eine Ausstellung zeigen | يعرض معرضًا |\n| eine Ausstellung konzipieren | يصمم معرضًا |\n| im Mittelpunkt stehen | يكون في المركز |\n| an etwas erinnern | يذكّر بشيء |\n| sich dem Alltag widmen | يكرّس نفسه للحياة اليومية |\n| sich mit Alltagsthemen beschäftigen | يشتغل بمواضيع الحياة اليومية |\n| über Spenden finanziert werden | يُموَّل من التبرعات |\n| originale Räume besichtigen | يتفرج على غرف أصلية |\n| große Symbolkraft haben | له قوة رمزية كبيرة |\n| als Zeichen für die Freiheit gelten | يُعد رمزًا للحرية |\n| dem Verlauf der Mauer folgen | يتتبع مسار السور |\n| bei Besuchern sehr beliebt sein | يكون محبوبًا عند الزوار |\n| eine Geschichte erzählen | يحكي حكاية |\n| einen authentischen Hintergrund haben | له خلفية أصيلة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| groß | كبير | das große Interesse |\n| bekannt | معروف | die bekannteste Szene |\n| original | أصلي | originale Räume |\n| schwer | صعب | schwer zu verstehen |\n| jung | شاب | junge Leute |\n| voll | ممتلئ | das Haus ist voll |\n| historisch | تاريخي | ein historisches Gebäude |\n| beliebt | محبوب | bei Besuchern beliebt |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die bekannte Szene (مؤنث، Nominativ ← -e)\n- das originale Zimmer (محايد، Nominativ ← -e)\n- des großen Interesses (محايد، Genitiv ← -en)\n- den historischen Saal (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة.\n- ein bekanntes Museum (محايد، Nominativ ← -es)\n- eine große Ausstellung (مؤنث، Nominativ ← -e)\n- eines großen Interesses (محايد، Genitiv ← -en)\n- mit einem historischen Foto (محايد، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية، وخاصة في المضاف إليه الجمع.\n- trotz vieler alter Fotos (جمع، Genitiv ← -er)\n- wegen schlechter Nachrichten (جمع، Genitiv ← -er)\n- aus originalen Räumen (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ):** المقارنة بـ*als*، والتأكيد بـ*viel*.\n- bekannt ← bekannter ← am bekanntesten\n- Diese Szene ist die bekannteste der Geschichte. (المشهد ده هو الأشهر في التاريخ)\n- Das Museum ist heute viel beliebter als früher. (المتحف النهارده محبوب أكتر بكتير من الأول)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Genitiv: Artikel und Endungen\nالمضاف إليه بيقول «بتاع / خاص بـ». الأدوات: *des* (مذكر ومحايد) + *-s/-es* على الاسم، و*der* (مؤنث وجمع) من غير نهاية إضافية.\n- das Ende der Ausstellung — نهاية المعرض\n- die Geschichte des Hauses — تاريخ البيت\n- die Meinung der Besucher — رأي الزوار\n- wegen des großen Interesses — بسبب الاهتمام الكبير\n**Hinweis:** الأسماء القصيرة بتاخد *-es*: *des Hauses*، والطويلة *-s*: *des Museums*.\n\n##### B. Relativpronomen im Genitiv: dessen / deren\nلو الحاجة بقت ملك لاسم قبلها، بنستخدم *dessen* (مذكر/محايد) أو *deren* (مؤنث/جمع) في الجملة الوصفية.\n- ein Museum, dessen Ausstellung modern ist — متحف معرضُه حديث\n- eine Stadt, deren Geschichte alt ist — مدينة تاريخُها قديم\n- die Gäste, deren Fotos im Saal hängen — الضيوف اللي صورهم معلقة في القاعة\n**Hinweis:** بعد *dessen/deren* الاسم بييجي بدون أداة تعريف: *dessen Ausstellung*، مش *dessen die Ausstellung*.\n\n##### C. Präpositionen mit Genitiv\n*wegen* (بسبب)، *während* (أثناء)، *trotz* (رغم)، *statt* (بدلًا من). كلهم بياخدوا المضاف إليه.\n- wegen des Regens — بسبب المطر\n- während der Führung — أثناء الجولة\n- trotz der vielen Fotos — رغم الصور الكتيرة\n- statt eines Gesprächs — بدلًا من حديث\n**Hinweis:** في الكلام اليومي أحيانًا بيستخدموا الداتيف بعد *wegen* و*trotz*، لكن في النصوص المكتوبة المضاف إليه هو الصح.\n\n##### D. Nominalisierung\nكتير من الأفعال والصفات بتبقى أسماء في النصوص الرسمية، وده بيديها طابع جدي.\n- besuchen → der Besuch (الزيارة)\n- führen → die Führung (الجولة)\n- interessieren → das Interesse (الاهتمام)\n- ausstellen → die Ausstellung (المعرض)\n- spenden → die Spende (التبرع)\n**Hinweis:** كل الأسماء دي مؤنث غير *der Besuch* و*das Interesse*، والجنس بيتحدد من نهاية الكلمة: *-ung* دايمًا مؤنث."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| die Geschichte der Berliner Mauer zeigen | يعرض تاريخ سور برلين |\n| im Mittelpunkt stehen | يكون في المركز |\n| an den Bau der Mauer erinnern | يذكّر ببناء السور |\n| sich dem Alltag in der DDR widmen | يكرّس نفسه لحياة ألمانيا الشرقية اليومية |\n| über Themen des Alltags informieren | يعطي معلومات عن مواضيع الحياة اليومية |\n| eine Ausstellung konzipieren | يصمم معرضًا |\n| dem Verlauf der Mauer folgen | يتتبع مسار السور |\n| eine Geschichte erzählen | يحكي حكاية |\n| einen authentischen Hintergrund haben | له خلفية أصيلة |\n| große Symbolkraft haben | له قوة رمزية كبيرة |\n| über Spenden finanziert werden | يُموَّل من التبرعات |\n| als Zeichen für die Freiheit gelten | يُعد رمزًا للحرية |\n| Die Glocke erklingt | الجرس يرن |\n| bei Besuchern sehr beliebt sein | يكون محبوبًا عند الزوار |\n| originale Räume besichtigen | يتفرج على غرف أصلية |\n| Der Eintritt ist frei | الدخول مجاني |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Museum in Berlin zeigt die Geschichte der Teilung und macht sie für Besucher erlebbar.\nB. Eine Frau sucht Fotos aus ihrer Kindheit in einem alten Haus.\nC. Ein Museum in Berlin wird geschlossen, weil es zu wenige Spenden bekommt.\nD. Junge Leute interessieren sich nicht mehr für Geschichte.\n\n##### Aufgabe 2: Detailfragen\n- Wo steht das Museum, und was zeigt es?\n- Warum ist das Haus fast immer voll?\n- Was erzählt die Frau während der Führung?\n- Warum ist die bekannteste Szene für junge Leute schwer zu verstehen?\n- Wie wird das Museum finanziert?\n- Was passiert am Ende der Ausstellung?\n\n##### Context Clues\n- **widmet** – من السياق: المعرض بيخصص كل محتواه لحاجة واحدة.\n- **Führung** – من السياق: حد بيمشي مع الزوار ويشرح لهم.\n- **Spenden** – من السياق: فلوس بتيجي من الناس، مش من الدولة.\n- **Gefühl** – من السياق: حاجة الزوار بيخرجوا بيها، مش معلومة مكتوبة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Sehenswürdigkeit in deiner Stadt würdest du einem Gast zeigen?\n- Warst du schon einmal in einem Museum über Geschichte?\n- Was macht eine Ausstellung für dich interessant?\n- Sollten Museen Geld kosten oder frei sein?\n- Wie kann man jungen Leuten Geschichte näher bringen?\n- Welches historische Ereignis deines Landes würdest du ausstellen?\n- Was bedeutet dir persönlich ein Denkmal?\n\n##### Sprechaufgabe\n**Deutsch:** Stell in 1–2 Minuten eine Sehenswürdigkeit oder ein Museum vor, das du kennst. Wo ist es? Was kann man dort sehen? Warum ist es wichtig? Benutze mindestens zwei Genitivformen (mit *des/der* oder *wegen/trotz/während*) und einen Relativsatz mit *dessen* oder *deren*.\n\n**بالعربية:** قدّم في دقيقة إلى دقيقتين معلمًا سياحيًا أو متحفًا تعرفه. هو فين؟ تقدر تشوف فيه إيه؟ وليه هو مهم؟ استخدم شكلين على الأقل من المضاف إليه (بـ*des/der* أو *wegen/trotz/während*) وجملة وصفية بـ*dessen* أو *deren*.\n\n##### Hilfreiche Sätze\n- In meiner Stadt gibt es eine Sehenswürdigkeit, deren Geschichte ...\n- Wegen ... kommen viele Besucher.\n- Während der Führung erfährt man, dass ...\n- Trotz ... ist das Museum gut besucht.\n- Besonders beeindruckend finde ich ...\n- Am Ende der Ausstellung ...\n- Ich würde jedem empfehlen, dorthin zu gehen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Sehenswürdigkeit“?",
+          "options": [
+            "المتحف",
+            "المكان السياحي",
+            "التذكرة",
+            "الجولة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المكان السياحي"
+        },
+        {
+          "questionDe": "Was bedeutet „finanzieren“?",
+          "options": [
+            "يموّل",
+            "يبيع",
+            "يفتح",
+            "يمنع"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يموّل"
+        },
+        {
+          "questionDe": "Was bedeutet „betreten“?",
+          "options": [
+            "يخرج",
+            "يفتح",
+            "يدخل",
+            "يغلق"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يدخل"
+        },
+        {
+          "questionDe": "„Mitten in Berlin steht ein Museum, ___ Ausstellung sich dem Alltag widmet.“",
+          "options": [
+            "deren",
+            "das",
+            "dem",
+            "dessen"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "dessen"
+        },
+        {
+          "questionDe": "„Wegen ___ Wetters ist der Park leer.“",
+          "options": [
+            "der schlechten",
+            "des schlechten",
+            "dem schlechten",
+            "das schlechte"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "des schlechten"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Während die Führung erzählt eine Frau von ihrer Kindheit.",
+            "Während der Führung eine Frau erzählt von ihrer Kindheit.",
+            "Während Führung der erzählt eine Frau von ihrer Kindheit.",
+            "Während der Führung erzählt eine Frau von ihrer Kindheit."
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Während der Führung erzählt eine Frau von ihrer Kindheit."
+        },
+        {
+          "questionDe": "„___ der vielen Fotos bleibt die Szene schwer zu verstehen.“",
+          "options": [
+            "Trotz",
+            "Trotzdem",
+            "Obwohl",
+            "Wegen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Trotz"
+        },
+        {
+          "questionDe": "„Das Museum zeigt originale Räume, ___ man betreten darf.“",
+          "options": [
+            "das",
+            "der",
+            "die",
+            "denen"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "die"
+        },
+        {
+          "questionDe": "„trotz vieler alter ___“",
+          "options": [
+            "Foto",
+            "Fotos",
+            "Foten",
+            "Fotose"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Fotos"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Das Museum, das über Spenden finanziert, ist bei Besuchern sehr beliebt.",
+            "Das Museum, die über Spenden finanziert wird, ist bei Besuchern sehr beliebt.",
+            "Das Museum, wird über Spenden finanziert, ist bei Besuchern sehr beliebt.",
+            "Das Museum, das über Spenden finanziert wird, ist bei Besuchern sehr beliebt."
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Das Museum, das über Spenden finanziert wird, ist bei Besuchern sehr beliebt."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-13",
+    "subDe": "Historische Fakten und Sehenswürdigkeiten",
+    "subAr": ""
+  }
+}

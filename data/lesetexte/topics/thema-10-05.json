@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-05",
+  "titleDe": "Über eine Veranstaltung berichten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "die-grune-woche",
+      "titleDe": "Die Grüne Woche",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Die Grüne Woche findet seit 1926 jeden Januar in Berlin statt. In diesem Jahr haben mehr als dreihunderttausend Menschen die Messe besucht. Hersteller aus über sechzig Ländern haben ihre Produkte präsentiert und zum Probieren eingeladen. Besonders gut sind die vielen Bioprodukte angekommen, weil immer mehr Kunden auf die Herkunft achten. Am letzten Tag wurde ein Preis für das beste regionale Produkt vergeben. Eine Besucherin sagte am Ausgang, dass sie im nächsten Jahr wiederkommen will.",
+          "ar": "يُقام «الأسبوع الأخضر» منذ عام 1926 كل يناير في برلين. وفي هذا العام زار المعرض أكثر من ثلاثمائة ألف شخص. وقد عرض المنتجون من أكثر من ستين دولة منتجاتهم ودعوا الزوار إلى التجربة. وقد لاقت المنتجات العضوية الكثيرة قبولًا خاصًا، لأن عددًا متزايدًا من العملاء يهتم بمصدر المنتج. وفي اليوم الأخير مُنحت جائزة لأفضل منتج محلي. وقالت إحدى الزائرات عند الخروج إنها تريد العودة في العام المقبل."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Die Grüne Woche findet seit 1926 jeden Januar in Berlin statt.",
+          "translationAr": "يُقام «الأسبوع الأخضر» منذ عام 1926 كل يناير في برلين.",
+          "keyItems": [
+            "معرض الأسبوع الأخضر بيتعمل من سنة 1926 كل يناير في برلين.",
+            "stattfinden فعل منفصل: findet … statt.",
+            "seit 1926 معناها «من سنة 1926 لحد دلوقتي»، و seit بتاخد Dativ.",
+            "jeden Januar في Akkusativ، ودي طريقة ثابتة لتكرار الزمن."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Buchmesse findet seit 1949 jeden Oktober in Frankfurt statt.",
+              "ar": "معرض الكتاب بيتعمل من سنة 1949 كل أكتوبر في فرانكفورت.",
+              "focus": ""
+            },
+            {
+              "de": "Das Stadtfest findet seit 1985 jeden Sommer am Marktplatz statt.",
+              "ar": "مهرجان المدينة بيتعمل من سنة 1985 كل صيف في ساحة السوق.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "In diesem Jahr haben mehr als dreihunderttausend Menschen die Messe besucht.",
+          "translationAr": "وفي هذا العام زار المعرض أكثر من ثلاثمائة ألف شخص.",
+          "keyItems": [
+            "السنة دي أكتر من تلتومية ألف واحد زاروا المعرض.",
+            "haben … besucht: الماضي المركب، و besucht في الآخر.",
+            "mehr als معناها «أكتر من»، وبتيجي قبل الرقم على طول.",
+            "die Messe في Akkusativ لأن besuchen بياخد مفعول مباشر."
+          ],
+          "newExamples": [
+            {
+              "de": "Im letzten Jahr haben mehr als fünfzigtausend Menschen das Museum besucht.",
+              "ar": "السنة اللي فاتت أكتر من خمسين ألف واحد زاروا المتحف.",
+              "focus": ""
+            },
+            {
+              "de": "In diesem Monat haben über zweitausend Gäste das Konzert besucht.",
+              "ar": "الشهر ده أكتر من ألفين ضيف حضروا الحفلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Hersteller aus über sechzig Ländern haben ihre Produkte präsentiert und zum Probieren eingeladen.",
+          "translationAr": "وقد عرض المنتجون من أكثر من ستين دولة منتجاتهم ودعوا الزوار إلى التجربة.",
+          "keyItems": [
+            "مصنّعين من أكتر من ستين بلد عرضوا منتجاتهم وقالوا للناس جرّبوا.",
+            "aus über sechzig Ländern: aus بتاخد Dativ جمع، والنهاية -n على الاسم.",
+            "zum Probieren = zu + dem، ومعناها «عشان يجرّبوا».",
+            "haben … präsentiert und … eingeladen: الفعل المساعد واحد للفعلين."
+          ],
+          "newExamples": [
+            {
+              "de": "Bäcker aus zwanzig Städten haben ihre Brote präsentiert und zum Kosten eingeladen.",
+              "ar": "عيّاشين من عشرين مدينة عرضوا عيشهم ودعوا الناس تجرّب.",
+              "focus": ""
+            },
+            {
+              "de": "Winzer aus drei Ländern haben ihre Weine präsentiert und zum Probieren eingeladen.",
+              "ar": "أصحاب كروم من تلات بلاد عرضوا نبيتهم ودعوا الناس تجرّب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Besonders gut sind die vielen Bioprodukte angekommen, weil immer mehr Kunden auf die Herkunft achten.",
+          "translationAr": "وقد لاقت المنتجات العضوية الكثيرة قبولًا خاصًا، لأن عددًا متزايدًا من العملاء يهتم بمصدر المنتج.",
+          "keyItems": [
+            "المنتجات العضوية عجبت الناس جدًا، لأن عملاء أكتر وأكتر بقوا يبصّوا المنتج جاي منين.",
+            "ankommen هنا معناها «يلاقي قبول»، مش «يوصل».",
+            "sind … angekommen: فعل حركة، فالماضي المركب بـ sein.",
+            "achten auf + Akkusativ: يعني «يهتم بـ / يبصّ لـ»."
+          ],
+          "newExamples": [
+            {
+              "de": "Besonders gut sind die neuen Fahrräder angekommen, weil immer mehr Leute in der Stadt fahren.",
+              "ar": "العجل الجديد عجب الناس جدًا، لأن ناس أكتر وأكتر بقوا يركبوا في المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Besonders gut sind die kleinen Wohnungen angekommen, weil viele Studenten wenig Geld haben.",
+              "ar": "الشقق الصغيرة عجبت الناس جدًا، لأن طلبة كتير معاهم فلوس قليلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am letzten Tag wurde ein Preis für das beste regionale Produkt vergeben.",
+          "translationAr": "وفي اليوم الأخير مُنحت جائزة لأفضل منتج محلي.",
+          "keyItems": [
+            "في آخر يوم اتّدى جايزة لأحسن منتج محلي.",
+            "wurde … vergeben: مبني للمجهول في الماضي، ومش مهم مين اللي دّى الجايزة.",
+            "am letzten Tag: am + Dativ، والصفة خدت -en.",
+            "für das beste regionale Produkt: تفضيل، والنهاية -e لأن الاسم محايد Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Am letzten Abend wurde ein Preis für das beste Brot vergeben.",
+              "ar": "في آخر ليلة اتّدت جايزة لأحسن عيش.",
+              "focus": ""
+            },
+            {
+              "de": "Am Sonntag wurde ein Preis für die beste Idee vergeben.",
+              "ar": "يوم الحد اتّدت جايزة لأحسن فكرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Eine Besucherin sagte am Ausgang, dass sie im nächsten Jahr wiederkommen will.",
+          "translationAr": "وقالت إحدى الزائرات عند الخروج إنها تريد العودة في العام المقبل.",
+          "keyItems": [
+            "واحدة من الزوار قالت وهي خارجة إنها عايزة ترجع السنة الجاية.",
+            "sagte ماضي بسيط، وده شائع في التقارير والأخبار.",
+            "dass sie … will: الفعل المساعد will في الآخر.",
+            "im nächsten Jahr: im + Dativ، والصفة -en."
+          ],
+          "newExamples": [
+            {
+              "de": "Ein Besucher sagte am Eingang, dass er im nächsten Jahr mit seiner Familie kommen will.",
+              "ar": "واحد من الزوار قال عند الدخول إنه عايز ييجي السنة الجاية مع عيلته.",
+              "focus": ""
+            },
+            {
+              "de": "Eine Studentin sagte am Ende, dass sie den Kurs noch einmal machen will.",
+              "ar": "طالبة قالت في الآخر إنها عايزة تعمل الكورس تاني.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### stattfinden — يُقام\n- **Erklärung:** an einem Ort und zu einer Zeit passieren\n- **Beispiel:** Die Grüne Woche findet seit 1926 jeden Januar in Berlin statt.\n\n##### die Veranstaltung — الفعالية\n- **Synonyme:** Event, Ereignis\n- **Beispiel:** Die Grüne Woche ist eine große Veranstaltung in Berlin.\n\n##### die Messe — المعرض\n- **Synonyme:** Ausstellung, Fachausstellung\n- **Beispiel:** In diesem Jahr haben mehr als dreihunderttausend Menschen die Messe besucht.\n\n##### der Hersteller — المصنّع\n- **Synonyme:** Produzent, Fabrikant\n- **Beispiel:** Hersteller aus über sechzig Ländern haben ihre Produkte präsentiert.\n\n##### präsentieren — يعرض\n- **Synonyme:** vorstellen, zeigen\n- **Beispiel:** Viele Hersteller haben ihre Produkte präsentiert.\n\n##### probieren — يجرّب / يتذوق\n- **Synonyme:** kosten, testen\n- **Beispiel:** Die Hersteller haben zum Probieren eingeladen.\n\n##### die Herkunft — المصدر / الأصل\n- **Synonyme:** Ursprung, Abstammung\n- **Beispiel:** Immer mehr Kunden achten auf die Herkunft der Produkte.\n\n##### achten auf — يهتم بـ\n- **Synonyme:** beachten, aufpassen auf\n- **Beispiel:** Immer mehr Kunden achten auf die Herkunft.\n\n##### vergeben — يمنح\n- **Synonyme:** verleihen, geben\n- **Beispiel:** Am letzten Tag wurde ein Preis für das beste regionale Produkt vergeben.\n\n##### regional — محلي / إقليمي\n- **Synonyme:** lokal, einheimisch\n- **Beispiel:** Der Preis ging an das beste regionale Produkt.\n\n##### der Stand — الجناح / الكشك\n- **Synonyme:** Messestand, Bude\n- **Beispiel:** Am Stand der Bio-Hersteller konnte man die Produkte probieren.\n\n##### der Ausgang — الخروج\n- **Erklärung:** die Stelle, durch die man ein Gebäude verlässt\n- **Beispiel:** Eine Besucherin sagte am Ausgang, dass sie wiederkommen will.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| eine Veranstaltung besuchen | يحضر فعالية |\n| an einer Messe teilnehmen | يشارك في معرض |\n| seit 1926 stattfinden | يُقام من سنة 1926 |\n| Produkte präsentieren | يعرض منتجات |\n| zum Probieren einladen | يدعو للتجربة |\n| gut ankommen | يلاقي قبول |\n| auf die Herkunft achten | يهتم بالمصدر |\n| einen Preis vergeben | يمنح جايزة |\n| eine bedeutende Veranstaltung sein | يكون حدثًا مهمًا |\n| ein Markenzeichen sein | يكون علامة مميزة |\n| Besucher anziehen | يجذب الزوار |\n| Waren anbieten | يعرض بضاعة |\n| Geld für Geschenke ausgeben | يصرف فلوس على الهدايا |\n| wiederkommen wollen | يريد أن يرجع |\n| einen Stand aufbauen | ينصب كشكًا |\n| über eine Veranstaltung berichten | يتكلم/يكتب عن فعالية |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| bedeutend | مهم | eine bedeutende Veranstaltung |\n| regional | محلي | regionale Produkte |\n| biologisch | عضوي | biologische Produkte |\n| international | دولي | ein internationales Publikum |\n| gut | جيد | gut ankommen |\n| letzt | الأخير | am letzten Tag |\n| bekannt | معروف | eine bekannte Messe |\n| groß | كبير | eine große Ausstellung |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die bedeutende Messe (مؤنث، Nominativ ← -e)\n- der letzte Tag (مذكر، Nominativ ← -e)\n- am letzten Tag (مذكر، Dativ ← -en)\n- für das beste Produkt (محايد، Akkusativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي بتوضّح الجنس والحالة.\n- eine bedeutende Veranstaltung (مؤنث، Nominativ ← -e)\n- ein internationales Publikum (محايد، Nominativ ← -es)\n- einen guten Preis (مذكر، Akkusativ ← -en)\n- in einem großen Saal (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, mehr als):** الصفة بتاخد نهاية قوية.\n- viele regionale Produkte (جمع، Akkusativ ← -e)\n- mehr als sechzig internationale Hersteller (جمع، Nominativ ← -e)\n- biologische Lebensmittel (جمع، Akkusativ ← -e)\n\n**4. المقارنة والتفضيل:** الصفة القصيرة بتاخد -er للمقارنة، و *am …-sten* أو *der/die/das …-ste* للتفضيل.\n- gut ← besser ← am besten\n- Die Messe ist dieses Jahr besser als im letzten Jahr. (المعرض السنة دي أحسن من السنة اللي فاتت)\n- Das ist das beste regionale Produkt. (ده أحسن منتج محلي)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Perfekt mit haben und sein\nالماضي المركب في الكلام: *haben* + Partizip II لمعظم الأفعال، و *sein* + Partizip II مع أفعال الحركة والتغيّر (*kommen, fahren, ankommen, gehen*).\n- Wir haben die Messe besucht. — زرنا المعرض.\n- Die Hersteller haben ihre Produkte präsentiert. — المصنعين عرضوا منتجاتهم.\n- Viele Besucher sind nach Berlin gekommen. — زوار كتير جم برلين.\n- Die Produkte sind gut angekommen. — المنتجات لاقت قبول.\n**Hinweis:** الأفعال على *be-* و*ver-* و*er-* مش بتاخد *ge-*: *besucht, präsentiert, vergeben*.\n\n##### B. seit mit Dativ\n*seit* معناها «من … لحد دلوقتي» وبتاخد Dativ، وبتيجي مع المضارع لأن الحكاية مستمرة.\n- seit 1926 — من سنة 1926\n- seit einem Jahr — من سنة\n- seit drei Monaten — من تلات شهور\n- Seit wann wohnst du in Berlin? — ساكن في برلين من امتى؟\n**Hinweis:** في العربي بنقول «من سنة 1926 لحد دلوقتي»، ومش بنستخدم الماضي مع *seit*.\n\n##### C. Verben mit Präpositionen\nأفعال كتير بتيجي مع حرف جر ثابت: *teilnehmen an* + Dativ، *achten auf* + Akkusativ، *sich interessieren für* + Akkusativ، *sprechen über* + Akkusativ.\n- Viele Firmen nehmen an der Messe teil. — شركات كتير بتشارك في المعرض.\n- Ich achte auf die Herkunft der Produkte. — بهتم بمصدر المنتجات.\n- Wir sprechen über die Veranstaltung. — بنتكلم عن الفعالية.\n- Sie interessiert sich für regionale Produkte. — هي مهتمة بالمنتجات المحلية.\n**Hinweis:** لو الجملة فيها *dass*، الحرف بيرجع في الجملة الثانوية: *Ich achte darauf, dass …*\n\n##### D. Präteritum in Berichten\nفي التقرير والخبر المكتوب بنستخدم الماضي البسيط، وفي الكلام بنستخدم الماضي المركب.\n- Die Messe fand im Januar statt. — المعرض اتقام في يناير.\n- Eine Besucherin sagte, dass … — زايرة قالت إن…\n- Am letzten Tag wurde ein Preis vergeben. — في آخر يوم اتّدت جايزة.\n- Viele Gäste kamen aus dem Ausland. — ضيوف كتير جم من بره.\n**Hinweis:** في نفس التقرير ممكن نلاقي الاتنين: *Sie sagte, dass sie viele Produkte probiert hat.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Die Messe findet seit 1926 in Berlin statt. | المعرض بيُقام في برلين من سنة 1926. |\n| Es nehmen 100 000 Menschen teil. | بيشارك 100 ألف واحد. |\n| Die Veranstaltung ist sehr bedeutend. | الفعالية مهمة جدًا. |\n| Die Hersteller laden zum Essen ein. | المنتجون بيدعوا للأكل. |\n| Besucher können die Produkte kaufen. | الزوار يقدروا يشتروا المنتجات. |\n| Ein Markenzeichen sind die Bioprodukte. | المنتجات العضوية علامة مميزة. |\n| Wann findet die Messe statt? | المعرض بيقام امتى؟ |\n| Wie viele Besucher kommen jedes Jahr? | بييجي كام زاير كل سنة؟ |\n| Was kann man dort probieren? | الواحد يقدر يجرّب إيه هناك؟ |\n| Der Eintritt ist kostenlos. | الدخول مجاني. |\n| Ich habe die Messe im Januar besucht. | زرت المعرض في يناير. |\n| Besonders gut sind die regionalen Produkte angekommen. | المنتجات المحلية لاقت قبول خاص. |\n| Am letzten Tag wurde ein Preis vergeben. | في آخر يوم اتّدت جايزة. |\n| Ich will nächstes Jahr wiederkommen. | عايز أرجع السنة الجاية. |\n| Die Preise sind etwas höher als im Supermarkt. | الأسعار أعلى شوية من السوبر ماركت. |\n| Es war sehr voll, aber interessant. | كان زحمة جدًا، لكنه كان مشوّق. |\n| Hast du etwas gekauft? | اشتريت حاجة؟ |\n| Ich habe nur ein kleines Geschenk gekauft. | اشتريت هدية صغيرة بس. |\n| Wie hat es dir gefallen? | عجبك إزاي؟ |\n| Das war eine tolle Veranstaltung. | كانت فعالية جميلة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Bericht über die Preise von Bioprodukten im Supermarkt.\nB. Ein Bericht über die Grüne Woche in Berlin und ihre Besucher.\nC. Eine Anleitung, wie man in Berlin ein Hotel findet.\nD. Ein Vergleich zwischen der Grünen Woche und der Buchmesse.\n\n##### Aufgabe 2: Detailfragen\n- Seit wann findet die Grüne Woche statt, und wann findet sie statt?\n- Wie viele Menschen haben die Messe in diesem Jahr besucht?\n- Aus wie vielen Ländern kommen die Hersteller?\n- Wozu haben die Hersteller die Besucher eingeladen?\n- Warum kommen die Bioprodukte besonders gut an?\n- Was wurde am letzten Tag vergeben?\n- Was sagte eine Besucherin am Ausgang?\n\n##### Context Clues\n- **stattfinden** – من السياق: فعل مرتبط بمعرض وموعد ثابت كل سنة.\n- **Hersteller** – من السياق: ناس بيعرضوا منتجاتهم من بلاد كتير.\n- **ankommen** – من السياق: هنا مش بمعنى الوصول، السياق بيقول «عجب الناس».\n- **vergeben** – من السياق: فعل مرتبط بالجايزة في آخر يوم."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Warst du schon einmal auf einer Messe oder einem großen Fest? Wie war es?\n- Welche Veranstaltung in deiner Stadt besuchst du jedes Jahr?\n- Was gefällt dir an solchen Veranstaltungen, und was gefällt dir nicht?\n- Kaufst du dort etwas, oder schaust du nur?\n- Achte du beim Einkaufen auf die Herkunft der Produkte?\n- Wie viele Menschen waren ungefähr dort?\n- Würdest du lieber ein Fest im Sommer oder im Winter besuchen?\n\n##### Sprechaufgabe\n**Deutsch:** Berichte in 1–2 Minuten über eine Veranstaltung, auf der du warst. Sag, wann und wo sie stattgefunden hat, wer teilgenommen hat, was dir gefallen hat und ob du wiederkommen willst. Benutze mindestens vier Sätze im Perfekt und einen Satz mit *weil*.\n\n**بالعربية:** اتكلم في دقيقة إلى دقيقتين عن فعالية حضرتها. قول اتقامت امتى وفين، مين شارك فيها، عجبك إيه، وهترجع تاني ولا لأ. استخدم على الأقل أربع جمل في الماضي المركب (Perfekt) وجملة واحدة بـ *weil*.\n\n##### Hilfreiche Sätze\n- Ich habe letztes Jahr eine Messe besucht.\n- Die Veranstaltung hat im Januar stattgefunden.\n- Viele Menschen haben daran teilgenommen.\n- Besonders gut hat mir ... gefallen.\n- Ich habe dort ... probiert und gekauft.\n- Es war voll, aber die Stimmung war gut.\n- Nächstes Jahr will ich wiederkommen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „stattfinden“?",
+          "options": [
+            "يُقام",
+            "يمنح",
+            "يشارك",
+            "يعرض"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يُقام"
+        },
+        {
+          "questionDe": "Was bedeutet „die Herkunft“?",
+          "options": [
+            "المصدر / الأصل",
+            "الجايزة",
+            "الجودة",
+            "الكشك"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المصدر / الأصل"
+        },
+        {
+          "questionDe": "Was bedeutet „teilnehmen“?",
+          "options": [
+            "يجرّب",
+            "يشارك",
+            "يدعو",
+            "يرجع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يشارك"
+        },
+        {
+          "questionDe": "„Am letzten Tag wurde ein Preis ___ .“",
+          "options": [
+            "vergeben",
+            "vergibt",
+            "vergab",
+            "zu vergeben"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "vergeben"
+        },
+        {
+          "questionDe": "„Das ist eine ___ Veranstaltung.“",
+          "options": [
+            "bedeutendes",
+            "bedeutende",
+            "bedeutender",
+            "bedeutenden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "bedeutende"
+        },
+        {
+          "questionDe": "„Viele Hersteller haben ihre Produkte ___ .“",
+          "options": [
+            "präsentieren",
+            "präsentiert",
+            "präsentierte",
+            "zu präsentieren"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "präsentiert"
+        },
+        {
+          "questionDe": "„Viele Besucher ___ nach Berlin gekommen.“",
+          "options": [
+            "haben",
+            "sind",
+            "werden",
+            "waren"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sind"
+        },
+        {
+          "questionDe": "„Die Messe findet ___ 1926 statt.“",
+          "options": [
+            "vor",
+            "seit",
+            "für",
+            "über"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "seit"
+        },
+        {
+          "questionDe": "„Viele Firmen nehmen ___ der Messe teil.“",
+          "options": [
+            "an",
+            "auf",
+            "in",
+            "von"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "an"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich achte auf die Herkunft der Produkte.",
+            "Ich achte die Herkunft auf der Produkte.",
+            "Ich achte an die Herkunft der Produkte.",
+            "Ich achte für die Herkunft der Produkte."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich achte auf die Herkunft der Produkte."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-05",
+    "subDe": "Über eine Veranstaltung berichten",
+    "subAr": ""
+  }
+}

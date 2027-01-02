@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-08-18",
+  "titleDe": "Umwelt und Verkehr",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-projekt-fur-den-bus",
+      "titleDe": "Ein Projekt für den Bus",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In der Klasse 10b in Freiburg haben die Schüler letzte Woche ein Projekt zum Thema Verkehr gemacht. Sie haben die Wege ihrer Familien gezählt und herausgefunden, dass nur ein Drittel der Eltern mit dem Bus oder mit dem Fahrrad zur Arbeit fährt. Autos verursachen in der Stadt mehr CO2 als Busse und Bahnen, weil sie meistens nur eine Person befördern. Je mehr Menschen öffentliche Verkehrsmittel benutzen, desto weniger Treibgase entstehen in der Stadt. Während die einen lieber mit dem Auto fahren, möchten die anderen einen besseren Busfahrplan. Am Ende schrieben die Schüler einen Brief an die Stadt, und der Bürgermeister sagte, dass der Bus bald öfter fahren soll.",
+          "ar": "في فصل 10b في فرايبورغ عمل التلاميذ الأسبوع اللي فات مشروع عن موضوع المواصلات. عدّوا مشاوير عيلاتهم واكتشفوا إن تلت الأهل بس بيروحوا الشغل بالأتوبيس أو بالعجلة. العربيات بتسبب في المدينة CO2 أكتر من الأتوبيسات والقطر، لأنها في الغالب بتنقل شخص واحد بس. وكل ما ناس أكتر تستخدم المواصلات العامة، كل ما تطلع غازات دفيئة أقل في المدينة. وفي حين إن ناس بتفضل العربية، ناس تانية عايزة جدول أتوبيس أحسن. وفي الآخر كتب التلاميذ خطاب للمدينة، والعمدة قال إن الأتوبيس المفروض يمشي بسرعة أكتر قريب."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In der Klasse 10b in Freiburg haben die Schüler letzte Woche ein Projekt zum Thema Verkehr gemacht.",
+          "translationAr": "في الفصل 10b في فرايبورغ أنجز التلاميذ الأسبوع الماضي مشروعًا عن موضوع المواصلات.",
+          "keyItems": [
+            "فصل 10b في فرايبورغ عملوا الأسبوع اللي فات مشروع عن المواصلات.",
+            "haben ... gemacht الماضي المركب، والفعل الثالث في آخر الجملة.",
+            "zum Thema Verkehr: تعبير ثابت معناه «عن موضوع المواصلات».",
+            "In der Klasse ... in Freiburg في الأول، فالفعل قبل الفاعل."
+          ],
+          "newExamples": [
+            {
+              "de": "In der Klasse 9a in Hamburg haben die Schüler letzte Woche ein Projekt zum Thema Müll gemacht.",
+              "ar": "فصل 9a في هامبورغ عملوا الأسبوع اللي فات مشروع عن الزبالة.",
+              "focus": ""
+            },
+            {
+              "de": "In der Klasse 8c in Köln haben die Schüler dieses Jahr ein Projekt zum Thema Wasser gemacht.",
+              "ar": "فصل 8c في كولونيا عملوا السنة دي مشروع عن المية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie haben die Wege ihrer Familien gezählt und herausgefunden, dass nur ein Drittel der Eltern mit dem Bus oder mit dem Fahrrad zur Arbeit fährt.",
+          "translationAr": "عدّوا مشاوير عائلاتهم واكتشفوا أن ثلث الآباء والأمهات فقط يذهبون إلى العمل بالحافلة أو بالدراجة.",
+          "keyItems": [
+            "عدّوا مشاوير عيلاتهم وطلع إن تلت الأهل بس بيروحوا الشغل بالأتوبيس أو بالعجلة.",
+            "ihrer Familien: مضاف إليه للجمع، والضمير بيرجع على التلاميذ.",
+            "ein Drittel der Eltern: الكسور بتاخد الجنیتیف بعدها، والفعل بيفضل مفرد.",
+            "herausgefunden فعل منفصل في الماضي المركب، والـ heraus رجع جوه الفعل."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie haben die Wege ihrer Nachbarn gezählt und herausgefunden, dass nur die Hälfte der Leute zu Fuß geht.",
+              "ar": "عدّوا مشاوير جيرانهم واكتشفوا إن نص الناس بس بيمشوا على رجليهم.",
+              "focus": ""
+            },
+            {
+              "de": "Sie haben die Autos ihrer Straße gezählt und herausgefunden, dass ein Viertel der Familien kein Auto hat.",
+              "ar": "عدّوا عربيات شارعهم واكتشفوا إن ربع العيلات ماعندهمش عربية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Autos verursachen in der Stadt mehr CO2 als Busse und Bahnen, weil sie meistens nur eine Person befördern.",
+          "translationAr": "تسبب السيارات في المدينة CO2 أكثر من الحافلات والقطارات، لأنها في الغالب تنقل شخصًا واحدًا فقط.",
+          "keyItems": [
+            "العربيات بتطلع في المدينة CO2 أكتر من الأتوبيسات والقطر، لأنها غالبًا بتنقل واحد بس.",
+            "mehr ... als مقارنة بين كمية، وals هي اللي بتقول «من».",
+            "weil بترمي الفعل befördern لآخر الجملة.",
+            "meistens معناها «في الغالب»، وبتيجي قبل الفعل العادي."
+          ],
+          "newExamples": [
+            {
+              "de": "Flugzeuge verursachen mehr CO2 als Züge, weil sie viel Treibstoff brauchen.",
+              "ar": "الطيارات بتطلع CO2 أكتر من القطر، لأنها بتستهلك وقود كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Motorräder verursachen in der Stadt mehr Lärm als Fahrräder, weil sie lautere Motoren haben.",
+              "ar": "الموتوسيكلات بتعمل في المدينة دوشة أكتر من العجل، لأن موتورها أعلى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Je mehr Menschen öffentliche Verkehrsmittel benutzen, desto weniger Treibgase entstehen in der Stadt.",
+          "translationAr": "كلما استخدم عدد أكبر من الناس المواصلات العامة، قلّت الغازات الدفيئة الناتجة في المدينة.",
+          "keyItems": [
+            "كل ما ناس أكتر تركب المواصلات العامة، كل ما الغازات الدفيئة تقل في المدينة.",
+            "Je ... desto ... صيغة الربط بين زيادة ونتيجة، والاتنين معاهم صفة في المقارنة.",
+            "öffentliche Verkehrsmittel: صفة + اسم في الجمع، والنهاية -e هنا.",
+            "entstehen فعل قوي: entstehen → entstanden، وهنا في المضارع مع weniger."
+          ],
+          "newExamples": [
+            {
+              "de": "Je mehr Leute mit dem Fahrrad fahren, desto weniger Stau gibt es in der Stadt.",
+              "ar": "كل ما ناس أكتر تركب العجلة، كل ما الزحمة تقل في المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Je billiger die Tickets sind, desto mehr Familien benutzen den Bus.",
+              "ar": "كل ما التذاكر تبقى أرخص، كل ما عيلات أكتر تستخدم الأتوبيس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Während die einen lieber mit dem Auto fahren, möchten die anderen einen besseren Busfahrplan.",
+          "translationAr": "بينما يفضّل بعضهم السفر بالسيارة، يريد الآخرون جدول حافلات أفضل.",
+          "keyItems": [
+            "في ناس بتفضل العربية، وفي نفس الوقت ناس تانية عايزة جدول أتوبيس أحسن.",
+            "Während تربط جملتين متضاربتين في نفس الوقت، والفعل fahren في آخر الأولى.",
+            "die einen ... die anderen تعبير معناه «بعضهم ... والبعض الآخر».",
+            "einen besseren Busfahrplan: نصب مذكر، والصفة في المقارنة بتاخد -en."
+          ],
+          "newExamples": [
+            {
+              "de": "Während die einen lieber zu Hause bleiben, möchten die anderen am Wochenende wegfahren.",
+              "ar": "بينما ناس بتفضل تقعد في البيت، ناس تانية عايزة تسافر الويك إند.",
+              "focus": ""
+            },
+            {
+              "de": "Während die einen mehr Parkplätze wollen, fordern die anderen mehr Fahrradwege.",
+              "ar": "بينما ناس عايزة مواقف أكتر، ناس تانية بتطالب بممرات عجل أكتر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende schrieben die Schüler einen Brief an die Stadt, und der Bürgermeister sagte, dass der Bus bald öfter fahren soll.",
+          "translationAr": "في النهاية كتب التلاميذ خطابًا إلى المدينة، وقال رئيس البلدية إن الحافلة يجب أن تسير قريبًا مرات أكثر.",
+          "keyItems": [
+            "في الآخر كتبوا خطاب للمدينة، والعمدة قال إن الأتوبيس المفروض يمشي مرات أكتر قريب.",
+            "einen Brief an die Stadt: an + Akkusativ مع الكتابة لجهة.",
+            "schrieben ماضي schreiben، وفيه تغيير في حرف العلة.",
+            "dass der Bus bald öfter fahren soll: soll في آخر الجملة الثانوية، وöfter مقارنة من oft."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende schrieben die Eltern einen Brief an die Schule, und der Direktor sagte, dass der Unterricht später beginnen soll.",
+              "ar": "في الآخر كتب الأهل خطاب للمدرسة، والمدير قال إن الحصة المفروض تبدأ متأخر.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende schrieb die Klasse einen Brief an die Firma, und der Chef sagte, dass mehr Busse fahren sollen.",
+              "ar": "في الآخر كتب الفصل خطاب للشركة، والمدير قال إن لازم أتوبيسات أكتر تمشي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Umwelt — البيئة\n- **Synonyme:** Natur, Umgebung\n- **Beispiel:** Wer die Umwelt schonen will, fährt mit dem Bus.\n\n##### der Umweltschutz — حماية البيئة\n- **Synonyme:** Naturschutz, Klimaschutz\n- **Beispiel:** In der Schule machen die Schüler ein Projekt zum Umweltschutz.\n\n##### verursachen — يسبب\n- **Synonyme:** auslösen, hervorrufen\n- **Beispiel:** Autos verursachen in der Stadt mehr CO2 als Busse.\n\n##### befördern — ينقل\n- **Synonyme:** transportieren, bringen\n- **Beispiel:** Ein Auto befördert meistens nur eine Person.\n\n##### öffentliche Verkehrsmittel — المواصلات العامة\n- **Erklärung:** Busse und Bahnen, die jeder benutzen kann\n- **Beispiel:** Je mehr Menschen öffentliche Verkehrsmittel benutzen, desto weniger Treibgase entstehen.\n\n##### die Treibgase — الغازات الدفيئة\n- **Synonyme:** Klimagase, Emissionen\n- **Beispiel:** Je mehr Menschen den Bus benutzen, desto weniger Treibgase entstehen in der Stadt.\n\n##### herausfinden — يكتشف / يتوصل إلى\n- **Synonyme:** ermitteln, feststellen\n- **Beispiel:** Die Schüler haben herausgefunden, dass nur ein Drittel der Eltern mit dem Bus fährt.\n\n##### das Drittel — الثلث\n- **Erklärung:** einer von drei gleichen Teilen\n- **Beispiel:** Nur ein Drittel der Eltern fährt mit dem Bus oder mit dem Fahrrad.\n\n##### der Bürgermeister — رئيس البلدية\n- **Erklärung:** der Chef einer Stadt\n- **Beispiel:** Der Bürgermeister sagte, dass der Bus bald öfter fahren soll.\n\n##### der Busfahrplan — جدول الأتوبيس\n- **Erklärung:** eine Liste mit den Zeiten, wann der Bus fährt\n- **Beispiel:** Die anderen möchten einen besseren Busfahrplan.\n\n##### benutzen — يستخدم\n- **Synonyme:** verwenden, nutzen\n- **Beispiel:** Immer mehr Menschen benutzen den Bus.\n\n##### zurücklegen — يقطع مسافة\n- **Synonyme:** fahren, schaffen\n- **Beispiel:** Viele legen den Weg zur Arbeit mit dem Auto zurück.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| CO2-Emissionen verursachen | يسبب انبعاثات كربون |\n| zu den größten Umweltverschmutzern zählen | يعد من أكبر الملوثين للبيئة |\n| besonders klimafreundlich sein | يكون صديقًا للمناخ بشكل خاص |\n| besonders klimaschädlich sein | يكون ضارًا بالمناخ بشكل خاص |\n| viele Menschen befördern | ينقل ناس كتير |\n| in der Statistik am besten abschneiden | يحقق أفضل نتيجة في الإحصاء |\n| in der Statistik am schlechtesten abschneiden | يحقق أسوأ نتيجة في الإحصاء |\n| öffentliche Verkehrsmittel benutzen | يستخدم المواصلات العامة |\n| mit Strom fahren | يسير بالكهرباء |\n| mit Benzin fahren | يسير بالبنزين |\n| einen Weg zu Fuß zurücklegen | يقطع طريقًا على رجليه |\n| einen Weg mit dem Fahrrad zurücklegen | يقطع طريقًا بالعجلة |\n| das Klima schonen | يحافظ على المناخ |\n| den Geldbeutel schonen | يحافظ على الميزانية |\n| die Wege zählen | يعد المشاوير |\n| ein Projekt machen | يعمل مشروعًا |\n| einen Brief an die Stadt schreiben | يكتب خطابًا للمدينة |\n| einen besseren Busfahrplan wollen | يريد جدول أتوبيس أحسن |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| öffentlich | عام | öffentliche Verkehrsmittel |\n| klimafreundlich | صديق للمناخ | ein klimafreundliches Auto |\n| klimaschädlich | ضار بالمناخ | klimaschädliche Flüge |\n| besser | أفضل | ein besserer Busfahrplan |\n| teuer | غالي | teure Tickets |\n| billig | رخيص | billige Busse |\n| sauber | نظيف | saubere Luft |\n| laut | صاخب | laute Autos |\n| schnell | سريع | schnelle Züge |\n| voll | ممتلئ | volle Busse |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف:** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der öffentliche Verkehr (مذكر، Nominativ ← -e)\n- die saubere Luft (مؤنث، Nominativ ← -e)\n- das neue Projekt (محايد، Nominativ ← -e)\n- mit dem schnellen Bus (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة:** الصفة بتحمل العلامة الناقصة من الأداة.\n- ein besseres Angebot (محايد، Nominativ ← -es)\n- ein klimafreundliches Auto (محايد، Nominativ ← -es)\n- eine gute Idee (مؤنث، Nominativ ← -e)\n- einen besseren Busfahrplan (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة:** النهاية القوية، وخاصة في الجمع.\n- öffentliche Verkehrsmittel (جمع، Akkusativ ← -e)\n- viele klimafreundliche Autos (جمع، Akkusativ ← -e)\n- mit sauberen Bussen (جمع، Dativ ← -en)\n\n**4. المقارنة:** *viel, wenig, oft, gut* ليهم أشكال خاصة.\n- viel ← mehr ← am meisten\n- wenig ← weniger ← am wenigsten\n- oft ← öfter ← am häufigsten\n- gut ← besser ← am besten\n- Je mehr Leute mitfahren, desto weniger Autos fahren. (كل ما ناس تركب، كل ما عربيات أقل تمشي)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. je ... desto / umso\n*je* + مقارنة في جملة أولى، و*desto* + مقارنة في الجملة التانية. المعنى: كلما زاد كذا، زاد أو قلّ كذا. الفعل بعد *desto* بييجي في الآخر.\n- Je mehr Menschen den Bus benutzen, desto weniger Autos fahren. — كل ما ناس أكتر تركب الأتوبيس، كل ما عربيات أقل تمشي.\n- Je billiger das Ticket ist, desto mehr Familien fahren mit. — كل ما التذكرة تبقى أرخص، كل ما عيلات أكتر تركب.\n- Je länger man wartet, desto voller wird der Bus. — كل ما تستنى أكتر، كل ما الأتوبيس يبقى مليان أكتر.\n**Hinweis:** *umso* بديل لـ *desto* بنفس المعنى، وممنوع نستخدم *wie* في الصيغة دي.\n\n##### B. Zahlen und Prozent ausdrücken\nالإحصاء بيتكلم بأرقام وكسور، والكسر بياخد الجنیتیف بعده.\n- ein Drittel der Eltern — تلت الأهل\n- die Hälfte der Familien — نص العيلات\n- ein Viertel der Schüler — ربع التلاميذ\n- 16 Prozent der Deutschen — 16% من الألمان\n- jede zweite Person — كل تاني شخص\n**Hinweis:** بعد النسبة الفعل بيفضل مفرد: *Ein Drittel der Eltern fährt mit dem Bus.*\n\n##### C. immer + Komparativ\n*immer* + مقارنة بتقول إن الحاجة بتزيد أو بتقل باستمرار، وده تعبير شائع في نصوص البيئة.\n- immer mehr Menschen — ناس أكتر وأكتر\n- immer weniger Autos — عربيات أقل وأقل\n- immer teurer — غالي أكتر وأكتر\n- Der Verkehr wird immer lauter. — المواصلات بقت أعلى وأعلى صوتًا.\n**Hinweis:** مش بنقول *mehr immer*، الترتيب ثابت: *immer* الأول.\n\n##### D. Nebensätze mit während\n*Während* بتربط جملتين بيحصلوا في نفس الوقت، وكمان بتستخدم للمقابلة بين حاجتين مختلفتين. الفعل بيروح للآخر.\n- Während die einen mit dem Auto fahren, nehmen die anderen den Bus. — بينما ناس بتركب العربية، ناس تانية بتركب الأتوبيس.\n- Während die Preise steigen, bleibt das Angebot gleich. — بينما الأسعار بتزيد، العرض بيفضل زي ما هو.\n**Hinweis:** لو *während* جت في أول الجملة، الجملة الرئيسية بييجي فيها الفعل بعد الفاصلة مباشرة."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Der Verkehr verursacht viele CO2-Emissionen. | المواصلات بتسبب انبعاثات كربون كتير. |\n| Autos zählen zu den größten Umweltverschmutzern. | العربيات بتتعد من أكبر الملوثين للبيئة. |\n| Der Bus ist besonders klimafreundlich. | الأتوبيس صديق للمناخ بشكل خاص. |\n| Flugzeuge sind besonders klimaschädlich. | الطيارات ضارة بالمناخ بشكل خاص. |\n| Ein Bus befördert viele Menschen. | الأتوبيس بينقل ناس كتير. |\n| In der Statistik schneidet die Bahn am besten ab. | في الإحصاء القطر بيحقق أفضل نتيجة. |\n| Ich benutze öffentliche Verkehrsmittel. | بستخدم المواصلات العامة. |\n| Das Auto fährt mit Strom. | العربية بتمشي بالكهرباء. |\n| Ich lege den Weg zu Fuß zurück. | بقطع الطريق على رجليا. |\n| Ich fahre mit dem Fahrrad zur Arbeit. | بروح الشغل بالعجلة. |\n| So schonen wir das Klima und den Geldbeutel. | كده بنحافظ على المناخ وعلى الميزانية. |\n| Je mehr Leute mitfahren, desto weniger CO2 entsteht. | كل ما ناس تركب، كل ما الكربون يقل. |\n| Immer mehr Menschen fahren mit dem Zug. | ناس أكتر وأكتر بتركب القطر. |\n| Ein Drittel der Familien hat kein Auto. | تلت العيلات ماعندهمش عربية. |\n| Während die einen fliegen, fahren die anderen mit dem Zug. | بينما ناس بتطير، ناس تانية بتركب القطر. |\n| Das Projekt war ein Erfolg. | المشروع كان نجاح. |\n| Wir müssen mehr für die Umwelt tun. | لازم نعمل أكتر للبيئة. |\n| Die Stadt soll mehr Busse kaufen. | المدينة المفروض تشتري أتوبيسات أكتر. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Schulklasse untersucht den Verkehr ihrer Familien und fordert bessere Busse.\nB. Eine Schulklasse kauft neue Fahrräder für die ganze Stadt.\nC. Der Bürgermeister verbietet alle Autos in Freiburg.\nD. Eine Klasse schreibt einen Brief gegen den Bau einer neuen Schule.\n\n##### Aufgabe 2: Detailfragen\n- In welcher Klasse und wo war das Projekt?\n- Was haben die Schüler gezählt?\n- Wie viele Eltern fahren mit dem Bus oder mit dem Fahrrad?\n- Warum verursachen Autos mehr CO2 als Busse?\n- Was möchten die einen und was die anderen?\n- An wen haben die Schüler einen Brief geschrieben, und was sagte der Bürgermeister?\n\n##### Context Clues\n- **verursachen** – من السياق: فعل مرتبط بالمشاكل والانبعاثات، ومعناه إن حاجة بتعمل حاجة وحشة.\n- **befördern** – من السياق: فعل بيتكلم عن نقل الناس في المركبات.\n- **entstehen** – من السياق: الغازات اللي بتطلع في المدينة لما الناس تركب مواصلات عامة.\n- **abschneiden** – من السياق: فعل بيتكلم عن نتيجة في إحصاء أو مقارنة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie fährst du normalerweise zur Arbeit oder zum Kurs?\n- Was macht die Stadt, in der du wohnst, für die Umwelt?\n- Findest du Autos in der Innenstadt ein Problem?\n- Benutzt du in Ägypten öffentliche Verkehrsmittel?\n- Was könnte man tun, damit weniger Autos fahren?\n- Ahnst du, wie viel CO2 ein Flug verursacht?\n- Was tust du selbst für die Umwelt?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten über den Verkehr in deiner Stadt. Wie kommen die Leute zur Arbeit? Was ist das größte Problem? Was sollte die Stadt ändern? Benutze *je ... desto* einmal, einen Vergleich mit *als* und mindestens eine Zahl mit Prozent oder einem Bruch.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن المواصلات في مدينتك. الناس بتروح الشغل إزاي؟ أكبر مشكلة إيه؟ المدينة المفروض تغيّر إيه؟ استخدم *je ... desto* مرة، ومقارنة بـ *als*، ورقم واحد على الأقل بالنسبة المئوية أو الكسر.\n\n##### Hilfreiche Sätze\n- Bei uns fahren die meisten Leute mit dem Auto.\n- Je mehr Busse fahren, desto weniger Stau gibt es.\n- Ein Drittel der Leute benutzt öffentliche Verkehrsmittel.\n- Autos verursachen mehr CO2 als Busse.\n- Die Stadt sollte mehr Fahrradwege bauen.\n- Ich lege kurze Wege zu Fuß zurück.\n- So schonen wir das Klima und den Geldbeutel."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Umwelt“?",
+          "options": [
+            "البيئة",
+            "المدينة",
+            "الحافلة",
+            "الإحصاء"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "البيئة"
+        },
+        {
+          "questionDe": "Was bedeutet „verursachen“?",
+          "options": [
+            "ينقل",
+            "يسبب",
+            "يعد",
+            "يقطع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يسبب"
+        },
+        {
+          "questionDe": "Was bedeutet „befördern“?",
+          "options": [
+            "ينقل",
+            "يشتري",
+            "يشتكي",
+            "يحافظ"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ينقل"
+        },
+        {
+          "questionDe": "„Je mehr Menschen den Bus benutzen, ___ weniger Autos fahren.“",
+          "options": [
+            "als",
+            "wie",
+            "desto",
+            "weil"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "desto"
+        },
+        {
+          "questionDe": "„Ein Drittel der Eltern ___ mit dem Bus.“",
+          "options": [
+            "fahren",
+            "fährt",
+            "fahrt",
+            "fährst"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "fährt"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Während die einen mit dem Auto fahren, nehmen die anderen den Bus.",
+            "Während die einen mit dem Auto fahren, die anderen nehmen den Bus.",
+            "Während die einen fahren mit dem Auto, nehmen die anderen den Bus.",
+            "Während die einen mit dem Auto fahren, nehmen den Bus die anderen auch."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Während die einen mit dem Auto fahren, nehmen die anderen den Bus."
+        },
+        {
+          "questionDe": "„Autos verursachen mehr CO2 ___ Busse.“",
+          "options": [
+            "wie",
+            "als",
+            "desto",
+            "je"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "als"
+        },
+        {
+          "questionDe": "„Der Verkehr wird ___ lauter.“",
+          "options": [
+            "mehr",
+            "viel",
+            "immer",
+            "sehr"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "immer"
+        },
+        {
+          "questionDe": "„Ich lege den Weg ___ zurück.“",
+          "options": [
+            "zu Fuß",
+            "mit Füßen",
+            "auf Fuß",
+            "im Fuß"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu Fuß"
+        },
+        {
+          "questionDe": "Welche Form passt? „Wir brauchen einen ___ Busfahrplan.“",
+          "options": [
+            "bessere",
+            "besserer",
+            "besseren",
+            "besseres"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "besseren"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "08",
+    "mainDe": "Reisen und Verkehr",
+    "mainAr": "السفر والمواصلات",
+    "subId": "08-18",
+    "subDe": "Umwelt und Verkehr",
+    "subAr": ""
+  }
+}

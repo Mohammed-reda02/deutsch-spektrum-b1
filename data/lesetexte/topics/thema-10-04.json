@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-04",
+  "titleDe": "Informationen über Berliner Sehenswürdigkeiten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "berlin-von-oben",
+      "titleDe": "Berlin von oben",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Der Fernsehturm am Alexanderplatz ist mit 368 Metern das höchste Bauwerk Deutschlands. Von der Aussichtsplattform aus hat man den besten Blick über die ganze Stadt. Die East-Side-Gallery, die an der Spree liegt, wurde 1990 von Künstlern aus aller Welt bemalt. Im Deutschen Technikmuseum, das man mit der U-Bahn erreicht, dürfen Besucher einige alte Maschinen sogar anfassen. Am Abend wurde das Reichstagsgebäude, in dem das Parlament sitzt, hell beleuchtet. Viele Touristen sagen, dass Berlin die spannendste Hauptstadt Europas ist.",
+          "ar": "برج التلفزيون عند ساحة ألكسندر، بارتفاع 368 مترًا، هو أعلى مبنى في ألمانيا. ومن المنصة العلوية للمشاهدة يكون للإنسان أفضل منظر على المدينة كلها. أما معرض الجدار الشرقي، الواقع على نهر الشبريه، فقد رسمه فنانون من كل العالم عام 1990. وفي متحف التقنية الألماني، الذي يُوصل إليه بالمترو، يُسمح للزوار بلمس بعض الآلات القديمة. وفي المساء أُضيء مبنى الرايخستاغ، الذي يجلس فيه البرلمان، إضاءة قوية. ويقول كثير من السياح إن برلين هي أكثر العواصم الأوروبية إثارة للاهتمام."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Der Fernsehturm am Alexanderplatz ist mit 368 Metern das höchste Bauwerk Deutschlands.",
+          "translationAr": "برج التلفزيون عند ساحة ألكسندر، بارتفاع 368 مترًا، هو أعلى مبنى في ألمانيا.",
+          "keyItems": [
+            "برج التلفزيون اللي عند ساحة ألكسندر هو أعلى مبنى في ألمانيا، وطوله 368 متر.",
+            "das höchste Bauwerk: تفضيل (Superlativ) وبياخد am …-sten أو der/die/das …-ste.",
+            "mit 368 Metern: mit بتوصف المقاس، ودايمًا Dativ.",
+            "Deutschlands هنا مضاف ليه، يعني «أعلى مبنى في ألمانيا» من غير von."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Frauenkirche in München ist mit 99 Metern das höchste Gebäude der Altstadt.",
+              "ar": "كنيسة السيدة في ميونخ، بارتفاع 99 متر، هي أعلى مبنى في البلدة القديمة.",
+              "focus": ""
+            },
+            {
+              "de": "Die Brücke am Hafen ist mit 120 Metern die längste Brücke der Region.",
+              "ar": "الجسر اللي عند المينا، بطول 120 متر، هو أطول جسر في المنطقة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Von der Aussichtsplattform aus hat man den besten Blick über die ganze Stadt.",
+          "translationAr": "ومن المنصة العلوية للمشاهدة يكون للإنسان أفضل منظر على المدينة كلها.",
+          "keyItems": [
+            "من فوق المنصة بتشوف أحسن منظر على المدينة كلها.",
+            "von … aus معناها «من فوق / من ناحية»، وبتاخد Dativ.",
+            "man ضمير عام معناه «الواحد / أي حد».",
+            "den besten Blick: صفة تفضيل مع أداة تعريف، فالنهاية -en في Akkusativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Vom Dach des Hotels aus hat man den schönsten Blick auf den Fluss.",
+              "ar": "من فوق سطح الفندق بتشوف أجمل منظر على النهر.",
+              "focus": ""
+            },
+            {
+              "de": "Von der Brücke aus hat man einen guten Blick auf die alten Häuser.",
+              "ar": "من على الجسر بتشوف منظر حلو على البيوت القديمة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die East-Side-Gallery, die an der Spree liegt, wurde 1990 von Künstlern aus aller Welt bemalt.",
+          "translationAr": "أما معرض الجدار الشرقي، الواقع على نهر الشبريه، فقد رسمه فنانون من كل العالم عام 1990.",
+          "keyItems": [
+            "جاليري الحيط الشرقي، اللي على النهر، رسموه فنانين من كل الدنيا سنة 1990.",
+            "wurde … bemalt: مبني للمجهول في الماضي، و wurde للفاعل المفرد.",
+            "von Künstlern بيقول مين اللي عمل الحاجة، و von بتاخد Dativ.",
+            "الجملة الوصفية die an der Spree liegt قعدت جوه الجملة بين فاصلتين."
+          ],
+          "newExamples": [
+            {
+              "de": "Die alte Mauer, die am Fluss steht, wurde 1989 von jungen Künstlern bemalt.",
+              "ar": "الحيطة القديمة اللي على النهر رُسمت سنة 1989 بواسطة فنانين شباب.",
+              "focus": ""
+            },
+            {
+              "de": "Das kleine Museum, das am Markt liegt, wurde vor zwei Jahren von Studenten renoviert.",
+              "ar": "المتحف الصغير اللي في السوق اتعمّلت له صيانة قبل سنتين بواسطة طلبة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Im Deutschen Technikmuseum, das man mit der U-Bahn erreicht, dürfen Besucher einige alte Maschinen sogar anfassen.",
+          "translationAr": "وفي متحف التقنية الألماني، الذي يُوصل إليه بالمترو، يُسمح للزوار بلمس بعض الآلات القديمة.",
+          "keyItems": [
+            "في متحف التقنية، اللي بتروحه بالمترو، الزوار مسموح لهم يلمسوا بعض المكن القديم كمان.",
+            "dürfen معناها «مسموح»، و müssen معناها «لازم»، خد بالك من الفرق.",
+            "anfassen فعل منفصل، وهنا جاي في الآخر مصدر لأن قبله dürfen.",
+            "sogar معناها «حتى / كمان»، وبتزوّد الإحساس بالمفاجأة."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Stadtmuseum, das man zu Fuß erreicht, dürfen Kinder einige alte Sachen sogar ausprobieren.",
+              "ar": "في متحف المدينة، اللي بتروحه على رجليك، الأطفال مسموح لهم يجرّبوا حاجات قديمة كمان.",
+              "focus": ""
+            },
+            {
+              "de": "Im botanischen Garten, den man mit dem Bus erreicht, dürfen Besucher die Pflanzen fotografieren.",
+              "ar": "في الجنينة النباتية، اللي بتروحها بالأتوبيس، الزوار مسموح لهم يصوّروا الزرع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Abend wurde das Reichstagsgebäude, in dem das Parlament sitzt, hell beleuchtet.",
+          "translationAr": "وفي المساء أُضيء مبنى الرايخستاغ، الذي يجلس فيه البرلمان، إضاءة قوية.",
+          "keyItems": [
+            "بالليل مبنى البرلمان، اللي البرلمان قاعد جواه، اتضوّى بقوة.",
+            "wurde … beleuchtet: مبني للمجهول في الماضي، والحدث أهم من الفاعل.",
+            "in dem بترجع على المبنى (محايد) وفي Dativ لأنها مكان ثابت.",
+            "hell هنا ظرف معناه «بقوة / بنور قوي»، مش صفة."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend wurde das alte Rathaus, in dem die Stadt arbeitet, hell beleuchtet.",
+              "ar": "بالليل مبنى البلدية القديم، اللي المدينة بتشتغل جواه، اتضوّى بقوة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Wochenende wurde der Dom, in dem der Chor singt, mit vielen Lichtern geschmückt.",
+              "ar": "في الويك إند الكاتدرائية، اللي الكور بيغني جواها، اتزينت بنور كتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Viele Touristen sagen, dass Berlin die spannendste Hauptstadt Europas ist.",
+          "translationAr": "ويقول كثير من السياح إن برلين هي أكثر العواصم الأوروبية إثارة للاهتمام.",
+          "keyItems": [
+            "سياح كتير بيقولوا إن برلين هي أكتر عاصمة في أوروبا فيها حياة وحركة.",
+            "dass بتحوّل الكلام المنقول، والفعل ist في الآخر.",
+            "die spannendste تفضيل مع أداة التعريف، والنهاية -e لأنها مؤنث Nominativ.",
+            "Europas مضاف ليه، يعني «عواصم أوروبا» من غير von."
+          ],
+          "newExamples": [
+            {
+              "de": "Viele Studenten sagen, dass Leipzig die günstigste Großstadt Deutschlands ist.",
+              "ar": "طلبة كتير بيقولوا إن لايبزيغ أرخص مدينة كبيرة في ألمانيا.",
+              "focus": ""
+            },
+            {
+              "de": "Viele Gäste sagen, dass Hamburg der schönste Hafen Europas ist.",
+              "ar": "ضيوف كتير بيقولوا إن هامبورغ أجمل مينا في أوروبا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Bauwerk — المبنى / المنشأ\n- **Synonyme:** Gebäude, Bau\n- **Beispiel:** Der Fernsehturm ist das höchste Bauwerk Deutschlands.\n\n##### der Fernsehturm — برج التلفزيون\n- **Erklärung:** ein hoher Turm für Fernsehsignale, den man auch besichtigen kann\n- **Beispiel:** Der Fernsehturm am Alexanderplatz ist 368 Meter hoch.\n\n##### die Aussichtsplattform — منصة المشاهدة\n- **Synonyme:** Aussichtsterrasse, Plattform\n- **Beispiel:** Von der Aussichtsplattform aus hat man den besten Blick über die Stadt.\n\n##### der Ausblick — المنظر / الإطلالة\n- **Synonyme:** Aussicht, Blick\n- **Beispiel:** Der Ausblick von der Plattform ist einmalig.\n\n##### das Wahrzeichen — رمز المدينة\n- **Synonyme:** Symbol, Erkennungszeichen\n- **Beispiel:** Der Fernsehturm ist das Wahrzeichen Berlins.\n\n##### bemalen — يرسم على\n- **Synonyme:** anmalen, gestalten\n- **Beispiel:** Die East-Side-Gallery wurde 1990 von Künstlern aus aller Welt bemalt.\n\n##### der Künstler — الفنان\n- **Synonyme:** Maler, Kunstschaffender\n- **Beispiel:** Künstler aus aller Welt haben die Mauer bemalt.\n\n##### erreichen — يصل إلى\n- **Synonyme:** hinkommen, gelangen\n- **Beispiel:** Das Deutsche Technikmuseum erreicht man mit der U-Bahn.\n\n##### anfassen — يلمس\n- **Synonyme:** berühren, greifen\n- **Beispiel:** Besucher dürfen einige alte Maschinen sogar anfassen.\n\n##### beleuchten — يضيء\n- **Synonyme:** anstrahlen, erhellen\n- **Beispiel:** Am Abend wurde das Reichstagsgebäude hell beleuchtet.\n\n##### die Hauptstadt — العاصمة\n- **Erklärung:** die Stadt, in der die Regierung eines Landes sitzt\n- **Beispiel:** Berlin ist die Hauptstadt Deutschlands.\n\n##### spannend — مشوّق\n- **Synonyme:** aufregend, interessant\n- **Beispiel:** Viele Touristen sagen, dass Berlin die spannendste Hauptstadt Europas ist.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Wahrzeichen von Berlin sein | يكون رمزًا لبرلين |\n| einen fantastischen Ausblick bieten | بيقدّم منظر رائع |\n| eine Aussichtsplattform haben | عنده منصة مشاهدة |\n| ein Stück Berliner Mauer sein | جزء من سور برلين |\n| an der Spree liegen | يقع على نهر الشبريه |\n| Kunstwerke zeigen | يعرض أعمالًا فنية |\n| die Mauer bemalen | يرسم على السور |\n| etwas kostenlos sehen | يشوف حاجة ببلاش |\n| technische Entwicklungen präsentieren | يعرض تطورات تقنية |\n| historische Verkehrsmittel zeigen | يعرض وسائل مواصلات قديمة |\n| Objekte anfassen dürfen | مسموح يلمس الأشياء |\n| im Bundeskanzleramt arbeiten | يشتغل في مكتب المستشارية |\n| im Reichstagsgebäude sitzen | يجلس في مبنى الرايخستاغ |\n| bei Besuchern sehr beliebt sein | محبوب جدًا عند الزوار |\n| eine Ausstellung besuchen | يزور معرضًا |\n| einen Blick über die Stadt haben | عنده منظر على المدينة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| hoch | عالي | das höchste Bauwerk |\n| berühmt | مشهور | eine berühmte Galerie |\n| historisch | تاريخي | historische Verkehrsmittel |\n| kostenlos | مجاني | kostenlose Kunstwerke |\n| hell | مضيء | hell beleuchtet |\n| alt | قديم | alte Maschinen |\n| spannend | مشوّق | die spannendste Hauptstadt |\n| fantastisch | رائع | ein fantastischer Ausblick |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- das höchste Bauwerk (محايد، Nominativ ← -e)\n- der beste Blick (مذكر، Nominativ ← -e)\n- den besten Blick (مذكر، Akkusativ ← -en)\n- von der alten Plattform (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي بتوضّح الجنس والحالة.\n- ein berühmter Turm (مذكر، Nominativ ← -er)\n- eine kostenlose Ausstellung (مؤنث، Nominativ ← -e)\n- einen fantastischen Ausblick (مذكر، Akkusativ ← -en)\n- in einem historischen Museum (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, einige):** الصفة بتاخد نهاية قوية.\n- viele berühmte Bauwerke (جمع، Akkusativ ← -e)\n- einige alte Maschinen (جمع، Akkusativ ← -e)\n- historische Gebäude (جمع، Nominativ ← -e)\n\n**4. التفضيل (Superlativ):** بنستخدم *der/die/das …-ste* قبل الاسم، و *am …-sten* بعد الفعل.\n- hoch ← höher ← am höchsten\n- Der Fernsehturm ist das höchste Bauwerk. (برج التلفزيون هو أعلى مبنى)\n- Von hier sieht man am besten. (من هنا بتشوف أحسن منظر)\n- Berlin ist größer als Leipzig, aber kleiner als London. (برلين أكبر من لايبزيغ وأصغر من لندن)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Superlativ\nالتفضيل بياخد *der/die/das …-ste* لو جاي قبل اسم، و *am …-sten* لو جاي بعد الفعل. الصفات القصيرة بتاخد أوملاوت: *alt → älteste, hoch → höchste, groß → größte*.\n- der höchste Turm — أعلى برج\n- die älteste Universität — أقدم جامعة\n- Der Fernsehturm ist am höchsten. — برج التلفزيون هو الأعلى.\n- Das ist der beste Blick über die Stadt. — ده أحسن منظر على المدينة.\n**Hinweis:** *hoch* و*nahe* و*gut* تصريفهم غير منتظم: *höher/höchste*, *näher/nächste*, *besser/beste*.\n\n##### B. Passiv Präteritum\nالماضي في المبني للمجهول: *wurde* + Partizip II. الجمع بياخد *wurden*.\n- Die Galerie wurde 1990 bemalt. — الجاليري اتّرسمت سنة 1990.\n- Das Gebäude wurde hell beleuchtet. — المبنى اتضوّى بقوة.\n- Die Museen wurden 1950 gebaut. — المتاحف اتبنت سنة 1950.\n- Die Ausstellung wurde gestern eröffnet. — المعرض اتفتح امبارح.\n**Hinweis:** لو عايزين نقول مين عمل الحاجة، بنستخدم *von* + Dativ: *Das Bild wurde von einem Studenten gemalt.*\n\n##### C. Relativsätze mit Präpositionen\nلو الفعل في جملة الوصف محتاج حرف جر، الحرف بيقف قبل الأداة، والحالة بتتحدد بالحرف.\n- das Museum, in dem das Parlament sitzt — المتحف اللي البرلمان قاعد جواه\n- die Galerie, an der Spree liegt — الجاليري اللي على النهر\n- der Turm, von dem man alles sieht — البرج اللي بتشوف منه كل حاجة\n- die Künstler, von denen die Bilder stammen — الفنانين اللي الصور منهم\n**Hinweis:** *in dem* للمكان الثابت (محايد)، و*in den* لو حركة على مذكر، و*in denen* للجمع.\n\n##### D. Angaben mit mit und von\n*mit* بتيجي للمقاس والوسيلة، و*mit … aus* أو *von … aus* للبداية المكانية. الاتنين Dativ.\n- mit 368 Metern — بارتفاع 368 متر\n- mit der U-Bahn — بالمترو\n- von der Plattform aus — من على المنصة\n- mit dem Fahrrad — بالعجلة\n**Hinweis:** *mit* + Dativ دايمًا، حتى لو الاسم مذكر: *mit dem Bus*, *mit einem Freund*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Was muss man in Berlin sehen? | لازم تشوف إيه في برلين؟ |\n| Der Fernsehturm ist ein Wahrzeichen der Stadt. | برج التلفزيون رمز المدينة. |\n| Er ist 368 Meter hoch. | ارتفاعه 368 متر. |\n| Die Plattform bietet einen fantastischen Ausblick. | المنصة بتقدّم منظر رائع. |\n| Jährlich kommen rund eine Million Besucher. | بييجي حوالي مليون زاير في السنة. |\n| Die Galerie liegt an der Spree. | الجاليري على نهر الشبريه. |\n| Die Mauer wurde von Künstlern bemalt. | السور اترسم بواسطة فنانين. |\n| Jeder kann die Kunstwerke kostenlos sehen. | أي حد يقدر يشوف الأعمال الفنية ببلاش. |\n| Das Museum präsentiert technische Entwicklungen. | المتحف بيعرض تطورات تقنية. |\n| Man kann einige Objekte anfassen. | الواحد يقدر يلمس بعض الأشياء. |\n| Im Reichstagsgebäude sitzt das Parlament. | في مبنى الرايخستاغ قاعد البرلمان. |\n| Wo ist der Eingang? | الدخول فين؟ |\n| Was kostet der Eintritt? | الدخول بكام؟ |\n| Gibt es eine Führung auf Englisch? | فيه جولة بالانجليزي؟ |\n| Bis wann ist das Museum geöffnet? | المتحف فاتح لحد امتى؟ |\n| Darf man hier fotografieren? | مسموح نصوّر هنا؟ |\n| Das Gebäude wurde 1894 eröffnet. | المبنى اتفتح سنة 1894. |\n| Es lohnt sich, hier hochzugehen. | يستاهل تطلع هنا. |\n| Von hier aus sieht man die ganze Stadt. | من هنا بتشوف المدينة كلها. |\n| Das ist bei Touristen sehr beliebt. | ده محبوب جدًا عند السياح. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Bericht über die Geschichte des Zweiten Weltkriegs in Berlin.\nB. Ein kurzer Überblick über bekannte Sehenswürdigkeiten in Berlin.\nC. Eine Anleitung, wie man in Berlin eine Wohnung findet.\nD. Ein Vergleich zwischen deutschen und europäischen Hauptstädten.\n\n##### Aufgabe 2: Detailfragen\n- Wie hoch ist der Fernsehturm, und wo steht er?\n- Was gibt es auf dem Turm außer der Plattform?\n- Was sieht man von der Plattform aus?\n- Wo liegt die East-Side-Gallery, und wer hat sie bemalt?\n- Was dürfen Besucher im Technikmuseum anfassen?\n- Wer arbeitet im Bundeskanzleramt, und wer sitzt im Reichstagsgebäude?\n- Was sagen viele Touristen über Berlin?\n\n##### Context Clues\n- **Wahrzeichen** – من السياق: حاجة مشهورة بتميّز المدينة، كل واحد يعرفها من صورها.\n- **Aussichtsplattform** – من السياق: مكان فوق البرج بتشوف منه المدينة كلها.\n- **bemalt** – من السياق: فعل مرتبط بالفنانين والسور.\n- **beleuchtet** – من السياق: حاجة بتحصل بالليل للمبنى، يعني اتضوّى."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Sehenswürdigkeit in deiner Stadt würdest du einem Gast zuerst zeigen?\n- Warst du schon einmal auf einem hohen Turm? Wie war der Blick?\n- Gehst du gern in Museen? Welches Museum hat dir am besten gefallen?\n- Was ist für dich ein Wahrzeichen deiner Stadt?\n- Fotografierst du, wenn du unterwegs bist? Was fotografierst du am liebsten?\n- Was sollte ein Besucher in deiner Stadt auf keinen Fall verpassen?\n- Findest du es besser, eine Stadt allein oder mit einer Führung zu entdecken?\n\n##### Sprechaufgabe\n**Deutsch:** Stell in 1–2 Minuten zwei Sehenswürdigkeiten deiner Stadt vor, als wärst du ein Reiseführer. Sag, wo sie liegen, wie alt oder wie hoch sie sind, was man dort machen kann und warum sie interessant sind. Benutze mindestens zwei Superlative und zwei Sätze im Passiv.\n\n**بالعربية:** قدّم في دقيقة إلى دقيقتين مكانين مشهورين في مدينتك كأنك مرشد سياحي. قول هما فين، عمرهم أو ارتفاعهم كام، تعمل إيه هناك، وليه هما مهمين. استخدم على الأقل صفتين تفضيل (Superlativ) وجملتين بالمبني للمجهول.\n\n##### Hilfreiche Sätze\n- Die bekannteste Sehenswürdigkeit meiner Stadt ist ...\n- Sie liegt im Zentrum, direkt am Fluss.\n- Das Gebäude wurde im Jahr ... gebaut.\n- Von dort aus hat man einen fantastischen Blick.\n- Man kann dort Fotos machen und Kaffee trinken.\n- Der Eintritt kostet nur wenige Euro.\n- Das lohnt sich auf jeden Fall."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Ausblick“?",
+          "options": [
+            "الدخول",
+            "المنظر",
+            "البرج",
+            "السور"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "المنظر"
+        },
+        {
+          "questionDe": "Was bedeutet „anfassen“?",
+          "options": [
+            "يلمس",
+            "يضيء",
+            "يرسم",
+            "يزور"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يلمس"
+        },
+        {
+          "questionDe": "Was bedeutet „das Wahrzeichen“?",
+          "options": [
+            "العاصمة",
+            "الرمز المميز للمدينة",
+            "المتحف",
+            "المنصة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الرمز المميز للمدينة"
+        },
+        {
+          "questionDe": "„Das ist das ___ Bauwerk Deutschlands.“",
+          "options": [
+            "hohe",
+            "höchste",
+            "höher",
+            "am höchsten"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "höchste"
+        },
+        {
+          "questionDe": "„Von der Plattform hat man den ___ Blick.“",
+          "options": [
+            "beste",
+            "besten",
+            "bester",
+            "bestes"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "besten"
+        },
+        {
+          "questionDe": "„Die Galerie ___ 1990 bemalt.“",
+          "options": [
+            "hat",
+            "wurde",
+            "wurde bemalt",
+            "wird"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wurde"
+        },
+        {
+          "questionDe": "„Das Museum, ___ man mit der U-Bahn erreicht, ist sehr groß.“",
+          "options": [
+            "das",
+            "dem",
+            "den",
+            "der"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "das"
+        },
+        {
+          "questionDe": "„Das Reichstagsgebäude, in ___ das Parlament sitzt, ist alt.“",
+          "options": [
+            "das",
+            "den",
+            "dem",
+            "der"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "dem"
+        },
+        {
+          "questionDe": "„Der Turm ist ___ 368 Metern das höchste Bauwerk.“",
+          "options": [
+            "mit",
+            "von",
+            "in",
+            "auf"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "mit"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Viele Touristen sagen, dass Berlin ist die spannendste Hauptstadt.",
+            "Viele Touristen sagen, dass Berlin die spannendste Hauptstadt ist.",
+            "Viele Touristen sagen, Berlin ist dass die spannendste Hauptstadt.",
+            "Viele Touristen sagen, dass ist Berlin die spannendste Hauptstadt."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Viele Touristen sagen, dass Berlin die spannendste Hauptstadt ist."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-04",
+    "subDe": "Informationen über Berliner Sehenswürdigkeiten",
+    "subAr": ""
+  }
+}

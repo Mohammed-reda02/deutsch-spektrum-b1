@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-07",
+  "titleDe": "Historische Städte",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "eine-stadt-mit-geschichte-heidelberg",
+      "titleDe": "Eine Stadt mit Geschichte: Heidelberg",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Heidelberg liegt am Neckar und blickt auf eine Geschichte von mehr als achthundert Jahren zurück. Die Universität wurde 1386 gegründet und zählt damit zu den ältesten Universitäten Europas. Über der Altstadt steht die Ruine des Schlosses, das im siebzehnten Jahrhundert zerstört wurde. Von der Terrasse des Schlosses hat man einen Blick auf die Dächer der Stadt und den Fluss. In den engen Gassen der Altstadt befinden sich kleine Buchhandlungen, die man leicht übersieht. Jedes Jahr kommen Millionen Besucher, um die Geschichte dieser Stadt zu entdecken.",
+          "ar": "تقع هايدلبرغ على نهر النيكار وتنظر إلى تاريخ يمتد أكثر من ثمانمائة عام. وقد أُسست الجامعة عام 1386، وبذلك تُعد من أقدم جامعات أوروبا. وفوق البلدة القديمة تقف أطلال القصر، الذي دُمّر في القرن السابع عشر. ومن شرفة القصر يكون للإنسان منظر على أسطح المدينة والنهر. وفي أزقة البلدة القديمة الضيقة توجد مكتبات صغيرة لا ينتبه إليها المرء بسهولة. وكل عام يأتي ملايين الزوار لاكتشاف تاريخ هذه المدينة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Heidelberg liegt am Neckar und blickt auf eine Geschichte von mehr als achthundert Jahren zurück.",
+          "translationAr": "تقع هايدلبرغ على نهر النيكار وتنظر إلى تاريخ يمتد أكثر من ثمانمائة عام.",
+          "keyItems": [
+            "هايدلبرغ على النهر، وتاريخها أطول من 800 سنة.",
+            "zurückblicken auf فعل منفصل معناه «ينظر للوراء على / له تاريخ».",
+            "von mehr als achthundert Jahren: von هنا بتوصف المدة، وبتاخد Dativ.",
+            "blickt … zurück: zurück راحت آخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Trier liegt an der Mosel und blickt auf eine Geschichte von mehr als zweitausend Jahren zurück.",
+              "ar": "ترير على نهر الموزيل وتاريخها أكتر من ألفين سنة.",
+              "focus": ""
+            },
+            {
+              "de": "Die Stadt an der Donau blickt auf eine lange Geschichte von über tausend Jahren zurück.",
+              "ar": "المدينة اللي على الدانوب ليها تاريخ طويل أكتر من ألف سنة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Die Universität wurde 1386 gegründet und zählt damit zu den ältesten Universitäten Europas.",
+          "translationAr": "وقد أُسست الجامعة عام 1386، وبذلك تُعد من أقدم جامعات أوروبا.",
+          "keyItems": [
+            "الجامعة اتأسست سنة 1386، وعلشان كده هي من أقدم جامعات أوروبا.",
+            "wurde … gegründet: مبني للمجهول في الماضي، ومش مهم مين أسسها.",
+            "zählen zu + Dativ: يعني «يُعد من / ينتمي لـ».",
+            "den ältesten: تفضيل جمع في Dativ، والنهاية -en."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Universität wurde 1450 gegründet und zählt zu den bekanntesten Hochschulen des Landes.",
+              "ar": "الجامعة اتأسست سنة 1450، وتُعد من أشهر الجامعات في البلد.",
+              "focus": ""
+            },
+            {
+              "de": "Das Museum wurde 1902 gegründet und zählt zu den größten Museen der Region.",
+              "ar": "المتحف اتأسس سنة 1902، ويُعد من أكبر متاحف المنطقة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Über der Altstadt steht die Ruine des Schlosses, das im siebzehnten Jahrhundert zerstört wurde.",
+          "translationAr": "وفوق البلدة القديمة تقف أطلال القصر، الذي دُمّر في القرن السابع عشر.",
+          "keyItems": [
+            "فوق البلد القديمة فيه أطلال قصر، والقصر ده اتخرّب في القرن السبعتاشر.",
+            "des Schlosses: مضاف ليه (Genitiv)، والنهاية -es.",
+            "das … zerstört wurde: جملة وصفية، والفعل المساعد في الآخر.",
+            "im siebzehnten Jahrhundert: im + Dativ، والصفة خدت -en."
+          ],
+          "newExamples": [
+            {
+              "de": "Über dem Markt steht die Ruine der Kirche, die im fünfzehnten Jahrhundert zerstört wurde.",
+              "ar": "فوق السوق فيه أطلال كنيسة اتخرّبت في القرن الخمستاشر.",
+              "focus": ""
+            },
+            {
+              "de": "Am Rand der Stadt steht der Turm des Rathauses, das im Krieg beschädigt wurde.",
+              "ar": "على طرف المدينة فيه برج البلدية اللي اتأذى في الحرب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Von der Terrasse des Schlosses hat man einen Blick auf die Dächer der Stadt und den Fluss.",
+          "translationAr": "ومن شرفة القصر يكون للإنسان منظر على أسطح المدينة والنهر.",
+          "keyItems": [
+            "من على تراس القصر بتشوف سطوح المدينة والنهر.",
+            "des Schlosses و der Stadt: مضاف ليه (Genitiv) مرتين في جملة واحدة.",
+            "Blick auf + Akkusativ: الاتجاه اللي بنبص عليه.",
+            "die Dächer: جمع das Dach، وبياخد أوملاوت."
+          ],
+          "newExamples": [
+            {
+              "de": "Von der Terrasse des Hotels hat man einen Blick auf die Gärten der Stadt.",
+              "ar": "من تراس الفندق بتشوف جناين المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Von dem Hügel aus hat man einen Blick auf die Türme der Altstadt und den See.",
+              "ar": "من على التل بتشوف أبراج البلدة القديمة والبحيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "In den engen Gassen der Altstadt befinden sich kleine Buchhandlungen, die man leicht übersieht.",
+          "translationAr": "وفي أزقة البلدة القديمة الضيقة توجد مكتبات صغيرة لا ينتبه إليها المرء بسهولة.",
+          "keyItems": [
+            "في زقايق البلد القديمة الضيقة فيه مكتبات صغيرة، الواحد بيعدي عليها ومش واخد باله.",
+            "sich befinden معناها «يوجد / يقع»، وبتيجي مع مكان.",
+            "die man leicht übersieht: جملة وصفية في Akkusativ، و man فاعل.",
+            "eng صفة قصيرة، وهنا خدت -en لأن الاسم جمع في Dativ."
+          ],
+          "newExamples": [
+            {
+              "de": "In den kleinen Straßen des Viertels befinden sich viele Cafés, die man leicht übersieht.",
+              "ar": "في شوارع الحي الصغيرة فيه قهاوي كتير، الواحد بيعدي عليها ومش واخد باله.",
+              "focus": ""
+            },
+            {
+              "de": "In den alten Häusern der Stadt befinden sich Wohnungen, die man schwer findet.",
+              "ar": "في بيوت المدينة القديمة فيه شقق صعب الواحد يلاقيها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Jedes Jahr kommen Millionen Besucher, um die Geschichte dieser Stadt zu entdecken.",
+          "translationAr": "وكل عام يأتي ملايين الزوار لاكتشاف تاريخ هذه المدينة.",
+          "keyItems": [
+            "كل سنة بييجي ملايين الزوار عشان يكتشفوا تاريخ المدينة دي.",
+            "um … zu + Infinitiv بتقول الهدف: «عشان».",
+            "dieser Stadt: Genitiv للمؤنث، والنهاية -er.",
+            "Millionen Besucher: بعد Millionen الاسم بييجي جمع من غير أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Jedes Jahr kommen Tausende Touristen, um die Kirchen der Stadt zu besichtigen.",
+              "ar": "كل سنة بييجي آلاف السياح عشان يزوروا كنائس المدينة.",
+              "focus": ""
+            },
+            {
+              "de": "Viele Studenten kommen nach Heidelberg, um hier Medizin zu studieren.",
+              "ar": "طلبة كتير بييجوا هايدلبرغ عشان يدرسوا طب هنا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### zurückblicken auf — ينظر إلى تاريخ\n- **Synonyme:** zurückschauen auf, sich erinnern an\n- **Beispiel:** Heidelberg blickt auf eine Geschichte von mehr als achthundert Jahren zurück.\n\n##### gründen — يؤسس\n- **Synonyme:** ins Leben rufen, errichten\n- **Beispiel:** Die Universität wurde 1386 gegründet.\n\n##### das Jahrhundert — القرن\n- **Erklärung:** ein Zeitraum von hundert Jahren\n- **Beispiel:** Das Schloss wurde im siebzehnten Jahrhundert zerstört.\n\n##### zerstören — يدمر\n- **Synonyme:** vernichten, kaputt machen\n- **Beispiel:** Das Schloss wurde im siebzehnten Jahrhundert zerstört.\n\n##### die Ruine — الأطلال\n- **Synonyme:** Überrest, Trümmer\n- **Beispiel:** Über der Altstadt steht die Ruine des Schlosses.\n\n##### das Schloss — القصر\n- **Synonyme:** Palast, Burg\n- **Beispiel:** Über der Altstadt steht das Schloss.\n\n##### die Terrasse — التراس\n- **Synonyme:** Plattform, Freisitz\n- **Beispiel:** Von der Terrasse des Schlosses hat man einen Blick auf die Stadt.\n\n##### das Dach — السطح\n- **Erklärung:** die obere Abdeckung eines Hauses\n- **Beispiel:** Von der Terrasse hat man einen Blick auf die Dächer der Stadt.\n\n##### die Gasse — الزقاق\n- **Synonyme:** kleine Straße, Gässchen\n- **Beispiel:** In den engen Gassen der Altstadt gibt es kleine Buchhandlungen.\n\n##### die Buchhandlung — مكتبة بيع الكتب\n- **Erklärung:** ein Geschäft, in dem man Bücher kauft\n- **Beispiel:** In den Gassen gibt es kleine Buchhandlungen.\n\n##### übersehen — يفوّت / ما ياخدش باله\n- **Synonyme:** nicht bemerken, verpassen\n- **Beispiel:** Die kleinen Buchhandlungen übersieht man leicht.\n\n##### entdecken — يكتشف\n- **Synonyme:** finden, erkunden\n- **Beispiel:** Jedes Jahr kommen Millionen Besucher, um die Stadt zu entdecken.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| auf eine lange Geschichte zurückblicken | لها تاريخ طويل |\n| eine Universität gründen | يؤسس جامعة |\n| zu den ältesten Universitäten zählen | تُعد من أقدم الجامعات |\n| aus dem 13. Jahrhundert stammen | ترجع للقرن التلاتاشر |\n| ein bedeutendes Bildungszentrum sein | تكون مركزًا تعليميًا مهمًا |\n| sich innerhalb der Stadtmauer befinden | يقع جوه سور المدينة |\n| ein bedeutendes Bauwerk sein | يكون مبنى مهمًا |\n| ein mittelalterliches Bild zeigen | يعرض صورة من العصور الوسطى |\n| zur Sehenswürdigkeit gehören | يكون من الأماكن السياحية |\n| ein Wahrzeichen der Stadt sein | يكون رمز المدينة |\n| die Geschichte der Stadt entdecken | يكتشف تاريخ المدينة |\n| im 17. Jahrhundert zerstört werden | يتدمر في القرن ال17 |\n| Einwohner haben | عندها سكان |\n| in der Mitte von Deutschland liegen | تقع في وسط ألمانيا |\n| wichtig für die Entwicklung sein | مهم لتطور المدينة |\n| zu einer Kunstmetropole werden | تبقى عاصمة فنية |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| alt | قديم | die alte Stadt |\n| eng | ضيق | enge Gassen |\n| mittelalterlich | من العصور الوسطى | mittelalterliche Gebäude |\n| sehenswert | يستحق الزيارة | eine sehenswerte Altstadt |\n| bedeutend | مهم | ein bedeutendes Bauwerk |\n| historisch | تاريخي | historische Gebäude |\n| berühmt | مشهور | eine berühmte Universität |\n| klein | صغير | kleine Buchhandlungen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die alte Universität (مؤنث، Nominativ ← -e)\n- der berühmte Dom (مذكر، Nominativ ← -e)\n- in der engen Gasse (مؤنث، Dativ ← -en)\n- das mittelalterliche Bild (محايد، Akkusativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي بتوضّح الجنس والحالة.\n- eine sehenswerte Altstadt (مؤنث، Nominativ ← -e)\n- ein bedeutendes Bauwerk (محايد، Nominativ ← -es)\n- einen langen Weg (مذكر، Akkusativ ← -en)\n- aus einem alten Jahrhundert (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, Millionen):** الصفة بتاخد نهاية قوية.\n- viele historische Gebäude (جمع، Akkusativ ← -e)\n- Millionen ausländische Besucher (جمع، Nominativ ← -e)\n- enge Gassen und kleine Plätze (جمع، Akkusativ ← -e)\n\n**4. المقارنة والتفضيل:** الصفة القصيرة بتاخد -er للمقارنة، و *der/die/das …-ste* للتفضيل.\n- alt ← älter ← am ältesten\n- Heidelberg ist älter als München. (هايدلبرغ أقدم من ميونخ)\n- Das ist die älteste Universität Europas. (دي أقدم جامعة في أوروبا)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Genitiv\nالمضاف ليه بيجاوب على سؤال «بتاع مين؟». المذكر والمحايد بياخدوا *-s* أو *-es*، والمؤنث والجمع بياخدوا *-er*، وأداة التعريف بتبقى *des / der*.\n- die Ruine des Schlosses — أطلال القصر\n- die Dächer der Stadt — سطوح المدينة\n- die Geschichte dieser Stadt — تاريخ المدينة دي\n- der Turm eines alten Rathauses — برج بلدية قديمة\n**Hinweis:** في الكلام بنستخدم كتير *von* + Dativ بدل المضاف ليه: *die Ruine von dem Schloss*.\n\n##### B. Passiv Präteritum mit Gründungs- und Zerstörungsverben\n*werden* في الماضي (*wurde / wurden*) + Partizip II. بنستخدمه كتير في تاريخ المدن والمباني.\n- Die Universität wurde 1386 gegründet. — الجامعة اتأسست سنة 1386.\n- Das Schloss wurde im 17. Jahrhundert zerstört. — القصر اتدمر في القرن ال17.\n- Die Stadtmauer wurde im Mittelalter gebaut. — سور المدينة اتبنى في العصور الوسطى.\n- Viele Häuser wurden nach dem Krieg neu aufgebaut. — بيوت كتير اتبنت من جديد بعد الحرب.\n**Hinweis:** لو الجملة فيها *im 17. Jahrhundert*، الماضي البسيط هو الطبيعي، مش الماضي المركب.\n\n##### C. um … zu + Infinitiv\nلما الفاعل واحد في الجملتين، بنقول الهدف بـ *um … zu*. ولو الفاعل مختلف، بنستخدم *damit*.\n- Viele Besucher kommen, um die Stadt zu sehen. — زوار كتير بييجوا عشان يشوفوا المدينة.\n- Ich lerne Deutsch, um in Deutschland zu studieren. — بتعلم ألماني عشان أدرس في ألمانيا.\n- Er steht früh auf, um den Zug zu nehmen. — بيصحى بدري عشان يلحق القطر.\n**Hinweis:** الفعل في الآخر في صيغة المصدر، و *zu* قبل الفعل. والأفعال المنفصلة بترجع مع بعض: *um einzukaufen*.\n\n##### D. Verben mit festen Präpositionen\n- zurückblicken auf + Akkusativ — ينظر إلى\n- zählen zu + Dativ — يُعد من\n- sich befinden in + Dativ — يوجد في\n- stammen aus + Dativ — يرجع أصله إلى\n- gehören zu + Dativ — ينتمي إلى\n**Hinweis:** الحرف ثابت مع الفعل، ولازم تحفظه مع الفعل نفسه."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Die Stadt liegt am Fluss. | المدينة على النهر. |\n| Sie blickt auf eine lange Geschichte zurück. | لها تاريخ طويل. |\n| Die Universität wurde 1386 gegründet. | الجامعة اتأسست سنة 1386. |\n| Das Gebäude stammt aus dem 13. Jahrhundert. | المبنى من القرن التلاتاشر. |\n| Die Stadt hat 160 000 Einwohner. | المدينة عدد سكانها 160 ألف. |\n| Das Schloss ist besonders sehenswert. | القصر يستحق الزيارة بشكل خاص. |\n| Die Altstadt ist ein Wahrzeichen der Stadt. | البلدة القديمة رمز المدينة. |\n| Im Zentrum befinden sich viele kleine Geschäfte. | في الوسط فيه محلات صغيرة كتير. |\n| Die Kirche wurde im Krieg zerstört. | الكنيسة اتدمرت في الحرب. |\n| Was ist die bekannteste Sehenswürdigkeit? | أشهر مكان سياحي إيه؟ |\n| Gibt es eine Führung durch die Altstadt? | فيه جولة في البلدة القديمة؟ |\n| Wie alt ist dieses Gebäude? | المبنى ده عمره كام سنة؟ |\n| Ich möchte die Geschichte der Stadt entdecken. | عايز أكتشف تاريخ المدينة. |\n| Die Gassen sind sehr eng. | الزقايق ضيقة جدًا. |\n| Von hier hat man einen schönen Blick. | من هنا فيه منظر حلو. |\n| Die Stadt ist ein bedeutendes Bildungszentrum. | المدينة مركز تعليمي مهم. |\n| Viele Touristen kommen, um das Schloss zu sehen. | سياح كتير بييجوا عشان يشوفوا القصر. |\n| Das Museum zeigt ein mittelalterliches Bild. | المتحف بيعرض صورة من العصور الوسطى. |\n| Die Stadtmauer ist noch gut erhalten. | سور المدينة لسه محفوظ كويس. |\n| Ich interessiere mich für Geschichte. | أنا مهتم بالتاريخ. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Anleitung für einen Tagesausflug mit dem Fahrrad.\nB. Ein Überblick über Heidelberg, seine Geschichte und seine Sehenswürdigkeiten.\nC. Ein Bericht über das Studium an einer deutschen Universität.\nD. Ein Vergleich zwischen Heidelberg und anderen Großstädten.\n\n##### Aufgabe 2: Detailfragen\n- An welchem Fluss liegt Heidelberg?\n- Wie lange ist die Geschichte der Stadt ungefähr?\n- Wann wurde die Universität gegründet?\n- Zu welchen Universitäten zählt sie damit?\n- Was steht über der Altstadt, und wann wurde es zerstört?\n- Was sieht man von der Terrasse des Schlosses?\n- Was befindet sich in den engen Gassen der Altstadt?\n\n##### Context Clues\n- **zurückblicken** – من السياق: فعل مرتبط بالتاريخ، يعني المدينة ليها ماضي طويل.\n- **gegründet** – من السياق: فعل مرتبط بسنة 1386 وجامعة.\n- **Ruine** – من السياق: حاجة اتخرّبت وباقي منها جزء.\n- **übersieht** – من السياق: حاجة صغيرة الواحد بيعدي عليها من غير ما ياخد باله."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie alt ist deine Stadt, und was weißt du über ihre Geschichte?\n- Gibt es in deiner Stadt ein altes Gebäude, das du magst?\n- Warst du schon einmal in einer historischen Altstadt? Wo war das?\n- Was sollte man in deiner Stadt erhalten, und was dürfte man verändern?\n- Interessierst du dich mehr für alte oder für moderne Architektur?\n- Welche historische Stadt würdest du gern besuchen?\n- Findest du es wichtig, dass junge Leute Geschichte lernen?\n\n##### Sprechaufgabe\n**Deutsch:** Stell in 1–2 Minuten eine historische Stadt vor, die du kennst. Sag, wo sie liegt, wie alt sie ist, was dort gebaut oder zerstört wurde und was man heute sehen kann. Benutze den Genitiv mindestens zweimal und zwei Sätze mit *um … zu*.\n\n**بالعربية:** قدّم في دقيقة إلى دقيقتين مدينة تاريخية تعرفها. قول هي فين، عمرها كام، اتبنى أو اتدمر فيها إيه، وتقدر تشوف إيه النهاردة. استخدم المضاف إليه (Genitiv) مرتين على الأقل وجملتين بـ *um … zu*.\n\n##### Hilfreiche Sätze\n- Meine Stadt ist über ... Jahre alt.\n- Die Universität / die Moschee wurde im Jahr ... gebaut.\n- Das Gebäude wurde im Krieg zerstört und später wieder aufgebaut.\n- Die Altstadt ist ein Wahrzeichen der Stadt.\n- Viele Touristen kommen, um die Altstadt zu sehen.\n- In den engen Gassen befinden sich kleine Geschäfte.\n- Die Geschichte der Stadt finde ich sehr interessant."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „zerstören“?",
+          "options": [
+            "يؤسس",
+            "يدمر",
+            "يكتشف",
+            "يعد"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يدمر"
+        },
+        {
+          "questionDe": "Was bedeutet „die Gasse“?",
+          "options": [
+            "السطح",
+            "الزقاق",
+            "التراس",
+            "القصر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الزقاق"
+        },
+        {
+          "questionDe": "Was bedeutet „gründen“?",
+          "options": [
+            "يؤسس",
+            "يدمر",
+            "يقع",
+            "ينتمي"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يؤسس"
+        },
+        {
+          "questionDe": "„Die Universität wurde 1386 ___ .“",
+          "options": [
+            "gegründet",
+            "gründen",
+            "gründet",
+            "gegründet wurde"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "gegründet"
+        },
+        {
+          "questionDe": "„Das ist die Ruine ___ Schlosses.“",
+          "options": [
+            "der",
+            "den",
+            "des",
+            "dem"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "des"
+        },
+        {
+          "questionDe": "„Von der Terrasse hat man einen Blick auf die Dächer ___ Stadt.“",
+          "options": [
+            "die",
+            "der",
+            "den",
+            "dem"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "„Viele kommen, ___ die Stadt zu sehen.“",
+          "options": [
+            "dass",
+            "um",
+            "weil",
+            "ob"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "„In den ___ Gassen gibt es kleine Geschäfte.“",
+          "options": [
+            "engen",
+            "enge",
+            "enger",
+            "enges"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "engen"
+        },
+        {
+          "questionDe": "„Das Schloss ___ im 17. Jahrhundert zerstört.“",
+          "options": [
+            "hat",
+            "ist",
+            "wurde",
+            "wird"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "wurde"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Universität zählt zu den ältesten Universitäten Europas.",
+            "Die Universität zählt an den ältesten Universitäten Europas.",
+            "Die Universität zählt für die ältesten Universitäten Europas.",
+            "Die Universität zählt auf den ältesten Universitäten Europas."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Universität zählt zu den ältesten Universitäten Europas."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-07",
+    "subDe": "Historische Städte",
+    "subAr": ""
+  }
+}

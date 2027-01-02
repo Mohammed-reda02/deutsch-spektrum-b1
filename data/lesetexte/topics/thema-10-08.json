@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-10-08",
+  "titleDe": "Weihnachtsfest und Weihnachtsmarkt",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-nurnberger-christkindlesmarkt",
+      "titleDe": "Der Nürnberger Christkindlesmarkt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Weihnachten ist das wichtigste Familienfest in Deutschland. Der Nürnberger Christkindlesmarkt zählt zu den ältesten Weihnachtsmärkten und wird jedes Jahr in der Altstadt aufgebaut. Wenn am ersten Advent die Lichter angehen, riechen die Gassen nach Lebkuchen und gebrannten Mandeln. Geschenke werden in Deutschland traditionell am Heiligen Abend unter den Weihnachtsbaum gelegt. Während die Eltern zu Hause kochen, kaufen die Kinder auf dem Markt kleine Sachen für ihre Geschwister. Für die Region ist der Markt ein wichtiger Wirtschaftsfaktor, weil jedes Jahr Tausende Touristen kommen.",
+          "ar": "عيد الميلاد هو أهم عيد عائلي في ألمانيا. ويُعد سوق الميلاد في نورنبورغ من أقدم أسواق الميلاد، ويُقام كل عام في البلدة القديمة. وعندما تُضاء الأنوار في أول أحد من زمن المجيء، تفوح من الأزقة رائحة كعك الزنجبيل واللوز المحمّص بالسكر. وفي ألمانيا تُوضع الهدايا تقليديًا ليلة عيد الميلاد تحت شجرة الميلاد. وبينما يطبخ الوالدان في البيت، يشتري الأطفال في السوق أشياء صغيرة لإخوتهم. وبالنسبة للمنطقة يُعد السوق عاملًا اقتصاديًا مهمًا، لأن آلاف السياح يأتون كل عام."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Weihnachten ist das wichtigste Familienfest in Deutschland.",
+          "translationAr": "عيد الميلاد هو أهم عيد عائلي في ألمانيا.",
+          "keyItems": [
+            "الكريسماس هو أهم عيد للعيلة في ألمانيا.",
+            "das wichtigste Familienfest: تفضيل مع أداة تعريف، والنهاية -e للمحايد.",
+            "Familienfest كلمة مركبة: Familie + Fest، والجنس من الكلمة الأخيرة.",
+            "Weihnachten بيتعامل معاملة المفرد في الجملة دي."
+          ],
+          "newExamples": [
+            {
+              "de": "Ramadan ist das wichtigste Familienfest in vielen Ländern.",
+              "ar": "رمضان هو أهم عيد عائلي في بلاد كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Der Geburtstag ist für viele Kinder das schönste Fest im Jahr.",
+              "ar": "عيد الميلاد الشخصي بالنسبة لأطفال كتير أجمل عيد في السنة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Der Nürnberger Christkindlesmarkt zählt zu den ältesten Weihnachtsmärkten und wird jedes Jahr in der Altstadt aufgebaut.",
+          "translationAr": "ويُعد سوق الميلاد في نورنبورغ من أقدم أسواق الميلاد، ويُقام كل عام في البلدة القديمة.",
+          "keyItems": [
+            "سوق الكريسماس في نورنبورغ من أقدم الأسواق، وبيتبني كل سنة في البلد القديمة.",
+            "zu den ältesten Weihnachtsmärkten: تفضيل جمع في Dativ، والنهاية -en.",
+            "wird … aufgebaut: مبني للمجهول، والفعل المنفصل هنا مش منفصل في الآخر.",
+            "Nürnberger صفة من اسم مدينة، وبتاخد النهاية -er ومش بتتصرف."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Dresdner Striezelmarkt zählt zu den ältesten Märkten und wird jedes Jahr im Zentrum aufgebaut.",
+              "ar": "سوق دريسدن يُعد من أقدم الأسواق وبيتبني كل سنة في الوسط.",
+              "focus": ""
+            },
+            {
+              "de": "Das Münchner Oktoberfest zählt zu den größten Festen und wird jedes Jahr im September gefeiert.",
+              "ar": "أوكتوبرفيست ميونخ يُعد من أكبر المهرجانات وبيتحتفل بيه كل سنة في سبتمبر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Wenn am ersten Advent die Lichter angehen, riechen die Gassen nach Lebkuchen und gebrannten Mandeln.",
+          "translationAr": "وعندما تُضاء الأنوار في أول أحد من زمن المجيء، تفوح من الأزقة رائحة كعك الزنجبيل واللوز المحمّص بالسكر.",
+          "keyItems": [
+            "أول ما الأنوار تنوّر في أول أحد قبل الكريسماس، الزقايق بتبقى ريحتها زنجبيل ولوز محمّص.",
+            "wenn بتربط وقت، والفعل angehen راح آخر الجملة الثانوية.",
+            "am ersten Advent: am + Dativ، والصفة -en.",
+            "riechen nach + Dativ: يعني «ريحته زي»، مش «يشم»."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn am Abend die Lichter angehen, riecht der Platz nach Kaffee und Kuchen.",
+              "ar": "أول ما الأنوار تنوّر بالليل، الميدان بتبقى ريحته قهوة وتورتة.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn es draußen kalt wird, riecht die Küche nach Suppe und Brot.",
+              "ar": "أول ما الدنيا تبرد بره، المطبخ بتبقى ريحته شوربة وعيش.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Geschenke werden in Deutschland traditionell am Heiligen Abend unter den Weihnachtsbaum gelegt.",
+          "translationAr": "وفي ألمانيا تُوضع الهدايا تقليديًا ليلة عيد الميلاد تحت شجرة الميلاد.",
+          "keyItems": [
+            "في ألمانيا الهدايا بتتحط تحت شجرة الكريسماس ليلة العيد.",
+            "werden … gelegt: مبني للمجهول، ومش مهم مين اللي بيحط.",
+            "unter den Weihnachtsbaum: حركة ← Akkusativ، والصفة خدت -en.",
+            "am Heiligen Abend: اسم مركب من صفة واسم، وبياخد am + Dativ."
+          ],
+          "newExamples": [
+            {
+              "de": "Geschenke werden in vielen Familien am Abend vor dem Fest unter den Tisch gelegt.",
+              "ar": "في عيالت كتير الهدايا بتتحط تحت الترابيزة ليلة العيد.",
+              "focus": ""
+            },
+            {
+              "de": "Blumen werden in Deutschland oft am Geburtstag überreicht.",
+              "ar": "الورد في ألمانيا بيتّدى كتير في عيد الميلاد الشخصي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Während die Eltern zu Hause kochen, kaufen die Kinder auf dem Markt kleine Sachen für ihre Geschwister.",
+          "translationAr": "وبينما يطبخ الوالدان في البيت، يشتري الأطفال في السوق أشياء صغيرة لإخوتهم.",
+          "keyItems": [
+            "وفي نفس الوقت اللي الأهل فيه بيطبخوا في البيت، الولاد بيشتروا حاجات صغيرة من السوق لأخواتهم.",
+            "während معناها «في نفس الوقت اللي»، والفعل بيروح آخر الجملة الثانوية.",
+            "auf dem Markt: مكان ثابت ← Dativ.",
+            "für ihre Geschwister: für + Akkusativ، و die Geschwister جمع."
+          ],
+          "newExamples": [
+            {
+              "de": "Während der Vater arbeitet, spielen die Kinder im Garten.",
+              "ar": "وفي نفس الوقت اللي الأب فيه بيشتغل، الولاد بيلعبوا في الجنينة.",
+              "focus": ""
+            },
+            {
+              "de": "Während die Mutter einkauft, räumt der Sohn die Küche auf.",
+              "ar": "وفي نفس الوقت اللي الأم فيه بتشتري، الابن بيرتب المطبخ.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Für die Region ist der Markt ein wichtiger Wirtschaftsfaktor, weil jedes Jahr Tausende Touristen kommen.",
+          "translationAr": "وبالنسبة للمنطقة يُعد السوق عاملًا اقتصاديًا مهمًا، لأن آلاف السياح يأتون كل عام.",
+          "keyItems": [
+            "السوق مهم لاقتصاد المنطقة، لأن كل سنة بييجي آلاف السياح.",
+            "Wirtschaftsfaktor كلمة مركبة: Wirtschaft + Faktor، والجنس مذكر.",
+            "weil جملة ثانوية، والفعل kommen في الآخر.",
+            "Tausende Touristen: بعد Tausende الاسم بييجي جمع من غير أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Für die Stadt ist der Hafen ein wichtiger Wirtschaftsfaktor, weil viele Schiffe hier ankommen.",
+              "ar": "بالنسبة للمدينة المينا عامل اقتصادي مهم، لأن سفن كتير بتوصل هنا.",
+              "focus": ""
+            },
+            {
+              "de": "Für das Dorf ist der Tourismus ein wichtiger Wirtschaftsfaktor, weil viele Gäste im Sommer kommen.",
+              "ar": "بالنسبة للقرية السياحة عامل اقتصادي مهم، لأن ضيوف كتير بييجوا في الصيف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Familienfest — العيد العائلي\n- **Erklärung:** ein Fest, das man mit der Familie feiert\n- **Beispiel:** Weihnachten ist das wichtigste Familienfest in Deutschland.\n\n##### zählen zu — يُعدّ من\n- **Synonyme:** gehören zu, gerechnet werden zu\n- **Beispiel:** Der Markt zählt zu den ältesten Weihnachtsmärkten.\n\n##### die Altstadt — البلدة القديمة\n- **Erklärung:** der alte Teil einer Stadt mit engen Gassen\n- **Beispiel:** Der Markt wird jedes Jahr in der Altstadt aufgebaut.\n\n##### aufbauen — ينصب / يبني\n- **Synonyme:** aufstellen, errichten\n- **Beispiel:** Die Stände werden jedes Jahr neu aufgebaut.\n\n##### der Advent — زمن المجيء قبل الكريسماس\n- **Erklärung:** die vier Wochen vor Weihnachten\n- **Beispiel:** Am ersten Advent gehen die Lichter an.\n\n##### die Gasse — الزقاق\n- **Synonyme:** kleine Straße, Weg\n- **Beispiel:** Die Gassen riechen nach Lebkuchen und Mandeln.\n\n##### riechen nach — تفوح منه رائحة\n- **Erklärung:** einen Geruch haben, der an etwas erinnert\n- **Beispiel:** Auf dem Markt riecht es nach Lebkuchen.\n\n##### der Lebkuchen — كعك الزنجبيل\n- **Erklärung:** ein süßes Gewürzgebäck, typisch für Weihnachten\n- **Beispiel:** Die Gassen riechen nach Lebkuchen.\n\n##### gebrannte Mandeln — اللوز المحمّص بالسكر\n- **Erklärung:** eine warme Süßigkeit aus Mandeln und Zucker\n- **Beispiel:** Auf dem Markt kauft man gebrannte Mandeln.\n\n##### der Heilige Abend — ليلة عيد الميلاد\n- **Erklärung:** der Abend des 24. Dezember\n- **Beispiel:** Die Geschenke liegen am Heiligen Abend unter dem Baum.\n\n##### traditionell — تقليدي\n- **Synonyme:** nach alter Gewohnheit, wie immer\n- **Beispiel:** Geschenke werden traditionell am Heiligen Abend gelegt.\n\n##### angehen — يضيء / يبدأ\n- **Synonyme:** leuchten, losgehen\n- **Beispiel:** Wenn die Lichter angehen, beginnt die Adventszeit.\n\n##### der Wirtschaftsfaktor — العامل الاقتصادي\n- **Erklärung:** etwas, das viel Geld in eine Region bringt\n- **Beispiel:** Der Markt ist ein wichtiger Wirtschaftsfaktor für die Region.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| das wichtigste Familienfest sein | يكون أهم عيد عائلي |\n| den Weihnachtsbaum mit dem Fest verbinden | يربط شجرة الميلاد بالعيد |\n| Geschenke überreichen | يقدّم هدايا |\n| Geschenke unter den Baum legen | يحط الهدايا تحت الشجرة |\n| zu den ältesten Märkten zählen | يُعد من أقدم الأسواق |\n| eine lange Tradition haben | له تقليد طويل |\n| in Dokumenten erwähnt werden | يُذكر في الوثائق |\n| sich im Sprachraum ausbreiten | ينتشر في النطاق اللغوي |\n| ein fester Bestandteil sein | يكون جزءًا ثابتًا |\n| Verkaufsstände errichten | ينصب أكشاك بيع |\n| besondere Waren anbieten | يعرض بضاعة مميزة |\n| ein wichtiger Wirtschaftsfaktor sein | يكون عاملًا اقتصاديًا مهمًا |\n| von den Märkten profitieren | يستفيد من الأسواق |\n| Geld für Geschenke ausgeben | يصرف فلوس على الهدايا |\n| die Liste der Geschenke anführen | يتصدر قايمة الهدايا |\n| nach Lebkuchen riechen | ريحته كعك زنجبيل |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| wichtig | مهم | das wichtigste Fest |\n| alt | قديم | die ältesten Märkte |\n| traditionell | تقليدي | traditionell gelegt |\n| fest | ثابت | ein fester Bestandteil |\n| historisch | تاريخي | historische Dokumente |\n| besonder | مميز | besondere Waren |\n| gebrannt | محمّص بالسكر | gebrannte Mandeln |\n| beliebt | محبوب | die beliebtesten Geschenke |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- das wichtigste Fest (محايد، Nominativ ← -e)\n- der älteste Markt (مذكر، Nominativ ← -e)\n- am Heiligen Abend (مذكر، Dativ ← -en)\n- unter den Weihnachtsbaum (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي بتوضّح الجنس والحالة.\n- ein wichtiger Markt (مذكر، Nominativ ← -er)\n- eine lange Tradition (مؤنث، Akkusativ ← -e)\n- einen festen Bestandteil (مذكر، Akkusativ ← -en)\n- in einem kleinen Dorf (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, Tausende):** الصفة بتاخد نهاية قوية.\n- viele besondere Waren (جمع، Akkusativ ← -e)\n- Tausende ausländische Touristen (جمع، Nominativ ← -e)\n- historische Dokumente (جمع، Akkusativ ← -e)\n\n**4. المقارنة والتفضيل:** الصفة القصيرة بتاخد -er للمقارنة، و *der/die/das …-ste* للتفضيل.\n- wichtig ← wichtiger ← am wichtigsten\n- beliebt ← beliebter ← am beliebtesten\n- Der Markt in Nürnberg ist bekannter als der Markt in meiner Stadt. (سوق نورنبورغ أشهر من سوق مدينتي)\n- Weihnachten ist das wichtigste Fest im Jahr. (الكريسماس أهم عيد في السنة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Temporale Nebensätze: wenn, als, während\n*wenn* للتكرار أو المستقبل، *als* لمرة واحدة في الماضي، *während* لحاجتين بيحصلوا في نفس الوقت. وفي كل الحالات الفعل بيروح آخر الجملة.\n- Wenn die Lichter angehen, riecht es nach Lebkuchen. — أول ما الأنوار تنوّر، الريحة بتبقى زنجبيل.\n- Als ich klein war, haben wir jedes Jahr den Markt besucht. — لما كنت صغير، كنا كل سنة نروح السوق.\n- Während die Eltern kochen, kaufen die Kinder Geschenke. — وفي نفس الوقت اللي الأهل بيطبخوا، الولاد بيشتروا هدايا.\n**Hinweis:** لو الجملة الثانوية بدأت الكلام، الجملة الرئيسية بيجي الفعل بعدها على طول.\n\n##### B. Passiv Perfekt\nالماضي في المبني للمجهول: *ist / sind* + Partizip II + *worden*. بنستخدمه لما النتيجة لسه مهمة دلوقتي.\n- Der Markt ist in der Altstadt aufgebaut worden. — السوق اتبنى في البلد القديمة.\n- Die Geschenke sind unter den Baum gelegt worden. — الهدايا اتحطّت تحت الشجرة.\n- Viele Stände sind neu errichtet worden. — أكشاك كتير اتنصبت من جديد.\n**Hinweis:** *worden* مش *geworden* في المبني للمجهول.\n\n##### C. Genitiv bei Zeit- und Ortsangaben\n- am ersten Advent — في أول أحد من زمن المجيء\n- im siebzehnten Jahrhundert — في القرن السبعتاشر\n- am Heiligen Abend — ليلة عيد الميلاد\n- während der Weihnachtszeit — خلال وقت الكريسماس\n**Hinweis:** الصفة بعد *am* و*im* بتاخد *-en* لأنها Dativ، والاسم الكبير بيبدأ بحرف كبير.\n\n##### D. Präpositionen: unter, auf, zu, für\n*unter* و*auf* من حروف المكان اللي بتاخد Dativ للثابت وAkkusativ للحركة. و*zu* و*bei* دايمًا Dativ. و*für* دايمًا Akkusativ.\n- unter den Weihnachtsbaum (حركة ← Akkusativ) — تحت الشجرة\n- unter dem Baum (ثابت ← Dativ) — تحت الشجرة\n- auf dem Markt (ثابت ← Dativ) — في السوق\n- zu Hause — في البيت\n- für die Region — بالنسبة للمنطقة\n**Hinweis:** *zu Hause* = في البيت، لكن *nach Hause* = إلى البيت."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Weihnachten ist das wichtigste Familienfest. | الكريسماس أهم عيد عائلي. |\n| Der Markt zählt zu den ältesten Weihnachtsmärkten. | السوق يُعد من أقدم أسواق الميلاد. |\n| Er hat eine lange Tradition. | له تقليد طويل. |\n| Der Markt wird jedes Jahr aufgebaut. | السوق بيتبني كل سنة. |\n| Die Geschenke werden am Heiligen Abend überreicht. | الهدايا بتتّدى ليلة العيد. |\n| Wir legen die Geschenke unter den Baum. | بنحط الهدايا تحت الشجرة. |\n| Es riecht nach Lebkuchen und Mandeln. | الريحة زنجبيل ولوز. |\n| Was wünschst du dir zu Weihnachten? | عايز إيه هدية الكريسماس؟ |\n| Ich wünsche mir ein Buch. | عايز كتاب. |\n| Wie feiert man Weihnachten in Deutschland? | الكريسماس بيتحتفل بيه إزاي في ألمانيا؟ |\n| Bei uns feiert man das Fest mit der Familie. | عندنا العيد بيتحتفل بيه مع العيلة. |\n| Am ersten Advent schmücken wir den Baum. | في أول أحد بنزيّن الشجرة. |\n| Der Markt ist ein wichtiger Wirtschaftsfaktor. | السوق عامل اقتصادي مهم. |\n| Die Preise auf dem Markt sind etwas höher. | الأسعار في السوق أعلى شوية. |\n| Ich gebe jedes Jahr viel Geld für Geschenke aus. | بصرف كل سنة فلوس كتير على الهدايا. |\n| Was ist das beliebteste Geschenk? | أشهر هدية إيه؟ |\n| Die Kinder kaufen kleine Sachen für die Familie. | الولاد بيشتروا حاجات صغيرة للعيلة. |\n| Viele Touristen kommen jedes Jahr hierher. | سياح كتير بييجوا هنا كل سنة. |\n| Es ist kalt, aber die Stimmung ist schön. | الجو برد، لكن الجو العام حلو. |\n| Ich war noch nie auf einem Weihnachtsmarkt. | عمري ما رحت سوق ميلاد. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Rezept für Lebkuchen und gebrannte Mandeln.\nB. Ein Überblick über das Weihnachtsfest und den Nürnberger Christkindlesmarkt.\nC. Eine Anleitung, wie man in Nürnberg ein Hotel bucht.\nD. Ein Vergleich zwischen Weihnachten und anderen deutschen Festen.\n\n##### Aufgabe 2: Detailfragen\n- Welches Fest ist in Deutschland das wichtigste Familienfest?\n- Zu welchen Märkten zählt der Nürnberger Christkindlesmarkt?\n- Wo wird der Markt jedes Jahr aufgebaut?\n- Wann gehen die Lichter an?\n- Wonach riechen die Gassen?\n- Wann und wo werden die Geschenke hingelegt?\n- Was machen die Eltern und was machen die Kinder gleichzeitig?\n- Warum ist der Markt für die Region wichtig?\n\n##### Context Clues\n- **Christkindlesmarkt** – من السياق: كلمة مركبة فيها «Markt»، والمقصود سوق الميلاد.\n- **Advent** – من السياق: وقت قبل الكريسماس، لما الأنوار بتنوّر.\n- **Lebkuchen** – من السياق: حاجة ليها ريحة مرتبطة بالسوق والكريسماس.\n- **Wirtschaftsfaktor** – من السياق: كلمة مركبة عن الفلوس والسياح والمنطقة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welches Fest ist in deiner Familie das wichtigste, und wie feiert ihr es?\n- Bekommst du Geschenke, oder machst du lieber selbst welche?\n- Warst du schon einmal auf einem Weihnachtsmarkt? Wie war es?\n- Welches Fest in deinem Land ähnelt Weihnachten?\n- Was riecht für dich nach Fest?\n- Wie viel Geld gibst du für Geschenke aus?\n- Feierst du Feste lieber mit der Familie oder mit Freunden?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Fest in deinem Land. Wann findet es statt, wer kommt zusammen, was wird gegessen und welche Traditionen gibt es? Benutze zwei Nebensätze mit *wenn* oder *während* und zwei Sätze im Passiv.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن عيد في بلدك. بيتعمل امتى، مين بيتجمع، بيتاكل إيه، وفيه إيه من التقاليد؟ استخدم جملتين بـ *wenn* أو *während* وجملتين بالمبني للمجهول.\n\n##### Hilfreiche Sätze\n- Das wichtigste Fest in meiner Familie ist ...\n- Wir feiern es jedes Jahr im ...\n- Wenn das Fest beginnt, kommt die ganze Familie zusammen.\n- Während die Mutter kocht, decken die Kinder den Tisch.\n- Bei uns werden viele Süßigkeiten gegessen.\n- Die Geschenke werden am Abend überreicht.\n- Für mich bedeutet dieses Fest Zeit mit der Familie."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „überreichen“?",
+          "options": [
+            "يصرف",
+            "يقدّم / يسلّم",
+            "ينصب",
+            "يستفيد"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يقدّم / يسلّم"
+        },
+        {
+          "questionDe": "Was bedeutet „der Bestandteil“?",
+          "options": [
+            "المكوّن / الجزء",
+            "الكشك",
+            "التقليد",
+            "الهدية"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المكوّن / الجزء"
+        },
+        {
+          "questionDe": "Was bedeutet „ausgeben“ (Geld)?",
+          "options": [
+            "يكسب",
+            "يصرف",
+            "يستفيد",
+            "يذكر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يصرف"
+        },
+        {
+          "questionDe": "„Weihnachten ist das ___ Fest in Deutschland.“",
+          "options": [
+            "wichtigste",
+            "wichtiger",
+            "wichtigsten",
+            "am wichtigsten"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "wichtigste"
+        },
+        {
+          "questionDe": "„Die Geschenke werden unter ___ Weihnachtsbaum gelegt.“",
+          "options": [
+            "dem",
+            "der",
+            "den",
+            "des"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "den"
+        },
+        {
+          "questionDe": "„Wenn die Lichter ___, riechen die Gassen nach Lebkuchen.“",
+          "options": [
+            "angehen",
+            "ankommen",
+            "anbieten",
+            "ausgeben"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "angehen"
+        },
+        {
+          "questionDe": "„Während die Eltern ___, kaufen die Kinder Geschenke.“",
+          "options": [
+            "kochen",
+            "kocht",
+            "kochten",
+            "zu kochen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "kochen"
+        },
+        {
+          "questionDe": "„Der Markt ist in der Altstadt aufgebaut ___ .“",
+          "options": [
+            "geworden",
+            "worden",
+            "wird",
+            "werden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "worden"
+        },
+        {
+          "questionDe": "„Der Markt zählt zu den ___ Weihnachtsmärkten.“",
+          "options": [
+            "älteste",
+            "ältesten",
+            "ältester",
+            "ältestes"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ältesten"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Für die Region ist der Markt ein wichtiger Wirtschaftsfaktor.",
+            "Für die Region der Markt ist ein wichtiger Wirtschaftsfaktor.",
+            "Für die Region ist ein wichtiger Wirtschaftsfaktor der Markt.",
+            "Für die Region ist der Markt wichtiger ein Wirtschaftsfaktor."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Für die Region ist der Markt ein wichtiger Wirtschaftsfaktor."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "10",
+    "mainDe": "Städte, Orte und Gesellschaft",
+    "mainAr": "المدن والأماكن والمجتمع",
+    "subId": "10-08",
+    "subDe": "Weihnachtsfest und Weihnachtsmarkt",
+    "subAr": ""
+  }
+}

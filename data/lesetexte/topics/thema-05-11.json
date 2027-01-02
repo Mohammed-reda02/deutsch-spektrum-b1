@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-11",
+  "titleDe": "Einkaufen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zwei-kilo-tomaten-und-ein-gutes-gesprach",
+      "titleDe": "Zwei Kilo Tomaten und ein gutes Gespräch",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Samstagmorgen geht Frau Özdemir wie jede Woche auf den Markt in der Nähe ihrer Wohnung. Sie kauft dort lieber als im Supermarkt, weil das Gemüse frischer ist und die Preise oft niedriger sind. An einem Stand kosten zwei Kilo Tomaten 4,50 Euro, am nächsten Stand nur 3,80 Euro. Frau Özdemir vergleicht die Preise genau und fragt den Verkäufer, woher die Tomaten kommen. Der Verkäufer erklärt ihr, dass seine Tomaten aus der Region kommen und dass sie deshalb schneller verkauft werden müssen. Am Ende kauft sie bei ihm, weil sie findet, dass die Qualität wichtiger ist als der niedrigste Preis.",
+          "ar": "في صباح السبت تذهب السيدة أوزدمير ككل أسبوع إلى السوق القريب من شقتها. وهي تشتري هناك عن حبّ أكثر من السوبر ماركت، لأن الخضروات طازجة أكثر والأسعار غالبًا أقل. عند أحد الأكشاك يكلف كيلوغراما الطماطم 4,50 يورو، وعند الكشك التالي 3,80 يورو فقط. والسيدة أوزدمير تقارن الأسعار بدقة وتسأل البائع من أين تأتي الطماطم. ويشرح لها البائع أن طماطمه تأتي من المنطقة، ولذلك يجب أن تُباع بشكل أسرع. وفي النهاية تشتري منه، لأنها ترى أن الجودة أهم من أقل سعر."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Samstagmorgen geht Frau Özdemir wie jede Woche auf den Markt in der Nähe ihrer Wohnung.",
+          "translationAr": "في صباح السبت تذهب السيدة أوزدمير ككل أسبوع إلى السوق القريب من شقتها.",
+          "keyItems": [
+            "كل سبت الصبح مدام أوزدمير بتنزل السوق اللي جنب بيتها، زي كل أسبوع.",
+            "auf den Markt: حركة (Wohin?) فبتاخد النصب den، مش dem.",
+            "in der Nähe ihrer Wohnung: تعبير ثابت بمعنى «قريب من»، وبعده داتيف.",
+            "wie jede Woche معناها «زي كل أسبوع»، وwie هنا للمقارنة بالتساوي."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Sonntagmorgen geht Herr Lang wie jeden Monat auf den Flohmarkt in der Nähe seines Hauses.",
+              "ar": "كل حد الصبح السيد لانغ بينزل سوق المستعمل اللي جنب بيته، زي كل شهر.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitagabend geht sie wie immer in den Supermarkt in der Nähe ihrer Arbeit.",
+              "ar": "كل جمعة بالليل بتنزل السوبر ماركت اللي جنب شغلها، زي كل مرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sie kauft dort lieber als im Supermarkt, weil das Gemüse frischer ist und die Preise oft niedriger sind.",
+          "translationAr": "وهي تشتري هناك عن حبّ أكثر من السوبر ماركت، لأن الخضروات طازجة أكثر والأسعار غالبًا أقل.",
+          "keyItems": [
+            "هي بتحب تشتري من هناك أكتر من السوبر ماركت، لأن الخضار طازة أكتر والأسعار غالبًا أقل.",
+            "lieber als: المقارنة بتاعة gern، وبعدها als لأنها مقارنة تفاضل.",
+            "frischer وniedriger صفتين في المقارنة، ومابناخدوش mehr قبلهم.",
+            "weil بتبعتها الجملة الثانوية، والفعل ist وsind في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Er trinkt dort lieber als zu Hause, weil der Kaffee stärker ist und die Leute freundlicher sind.",
+              "ar": "هو بيحب يشرب هناك أكتر من البيت، لأن القهوة أقوى والناس ألطف.",
+              "focus": ""
+            },
+            {
+              "de": "Sie isst dort lieber als in der Kantine, weil das Essen wärmer ist und die Portionen größer sind.",
+              "ar": "هي بتحب تاكل هناك أكتر من الكانتين، لأن الأكل أسخن والحصة أكبر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "An einem Stand kosten zwei Kilo Tomaten 4,50 Euro, am nächsten Stand nur 3,80 Euro.",
+          "translationAr": "عند أحد الأكشاك يكلف كيلوغراما الطماطم 4,50 يورو، وعند الكشك التالي 3,80 يورو فقط.",
+          "keyItems": [
+            "عند كشك الطماطم بكيلوين بـ4,50 يورو، وعند الكشك اللي بعده بـ3,80 بس.",
+            "kosten في الجمع معناها «تكلف»، والكمية zwei Kilo هي الفاعل.",
+            "am nächsten Stand: تفصيل في المكان، والصفة أخدت -en بعد am.",
+            "الرقم 3,80 Euro: في الألماني الفاصلة للقرش، مش النقطة."
+          ],
+          "newExamples": [
+            {
+              "de": "An einem Stand kosten drei Kilo Kartoffeln 2,90 Euro, am nächsten Stand nur 2,20 Euro.",
+              "ar": "عند كشك تلات كيلو بطاطس بـ2,90 يورو، واللي بعده بـ2,20 بس.",
+              "focus": ""
+            },
+            {
+              "de": "An einem Laden kostet ein Kilo Äpfel 1,99 Euro, im Supermarkt nur 1,49 Euro.",
+              "ar": "عند محل كيلو التفاح بـ1,99 يورو، وفي السوبر ماركت بـ1,49 بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Frau Özdemir vergleicht die Preise genau und fragt den Verkäufer, woher die Tomaten kommen.",
+          "translationAr": "والسيدة أوزدمير تقارن الأسعار بدقة وتسأل البائع من أين تأتي الطماطم.",
+          "keyItems": [
+            "مدام أوزدمير بتقارن الأسعار كويس، وبتسأل البياع الطماطم جاية منين.",
+            "vergleicht فعل من عيلة vergleichen، ومعناه يقارن، وبياخد مفعول في النصب.",
+            "fragt den Verkäufer, woher ...: بعد السؤال بييجي سؤال غير مباشر والفعل في الآخر.",
+            "woher معناها «منين»، وهي بتسأل عن المصدر."
+          ],
+          "newExamples": [
+            {
+              "de": "Er vergleicht die Angebote genau und fragt den Verkäufer, woher der Käse kommt.",
+              "ar": "هو بيقارن العروض كويس ويسأل البياع الجبنة جاية منين.",
+              "focus": ""
+            },
+            {
+              "de": "Sie vergleicht die Preise im Internet und fragt die Nachbarin, woher sie ihr Gemüse bekommt.",
+              "ar": "هي بتقارن الأسعار على النت وتسأل الجارة خضارها بتجيبه منين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Der Verkäufer erklärt ihr, dass seine Tomaten aus der Region kommen und dass sie deshalb schneller verkauft werden müssen.",
+          "translationAr": "ويشرح لها البائع أن طماطمه تأتي من المنطقة، ولذلك يجب أن تُباع بشكل أسرع.",
+          "keyItems": [
+            "البياع بيقولها إن الطماطم بتاعته من المنطقة، وعشان كده لازم تتباع بسرعة أكتر.",
+            "erklärt ihr: erklären بياخد الشخص في الداتيف (ihr) والحاجة في النصب.",
+            "aus der Region: حرف aus + داتيف، وبيقول المصدر.",
+            "verkauft werden müssen: مبني للمجهول + مودال في الآخر، الترتيب Partizip II ثم werden ثم المودال."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Bäcker erklärt uns, dass sein Brot aus der Region kommt und dass es deshalb jeden Tag frisch gebacken werden muss.",
+              "ar": "الفرّان بيقول لنا إن عيشه من المنطقة، وعشان كده لازم يتعمل طازة كل يوم.",
+              "focus": ""
+            },
+            {
+              "de": "Der Bauer erklärt ihr, dass sein Obst aus dem Garten kommt und dass es schnell gegessen werden muss.",
+              "ar": "الفلاح بيقولها إن فاكهته من الجنينة، ولازم تتاكل بسرعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende kauft sie bei ihm, weil sie findet, dass die Qualität wichtiger ist als der niedrigste Preis.",
+          "translationAr": "وفي النهاية تشتري منه، لأنها ترى أن الجودة أهم من أقل سعر.",
+          "keyItems": [
+            "في الآخر اشترت منه، لأنها شايفة إن الجودة أهم من أرخص سعر.",
+            "bei ihm معناها «عنده / من عنده»، وbei + داتيف.",
+            "wichtiger als: المقارنة بتاخد -er وبعدها als.",
+            "der niedrigste Preis: التفضيل بعد أداة التعريف بياخد -ste."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende kauft er beim Biobauern, weil er findet, dass die Herkunft wichtiger ist als der Preis.",
+              "ar": "في الآخر اشترى من المزارع العضوي، لأنه شايف إن المصدر أهم من السعر.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende nimmt sie das teurere Kleid, weil sie findet, dass die Qualität wichtiger ist als das Geld.",
+              "ar": "في الآخر خدت الفستان الأغلى، لأنها شايفة إن الجودة أهم من الفلوس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Markt — السوق\n- **Synonyme:** Marktplatz, Wochenmarkt\n- **Beispiel:** Am Samstagmorgen geht sie auf den Markt.\n\n##### der Stand — الكشك (في السوق)\n- **Erklärung:** ein kleiner Tisch mit einem Dach, auf dem ein Verkäufer seine Waren zeigt\n- **Beispiel:** An einem Stand kosten zwei Kilo Tomaten 4,50 Euro.\n\n##### der Verkäufer — البائع\n- **Erklärung:** ein Mann, der in einem Geschäft oder auf dem Markt etwas verkauft\n- **Beispiel:** Sie fragt den Verkäufer, woher die Tomaten kommen.\n\n##### vergleichen — يقارن\n- **Synonyme:** prüfen, gegenüberstellen\n- **Beispiel:** Frau Özdemir vergleicht die Preise genau.\n\n##### der Preis — السعر\n- **Synonyme:** Kosten, Betrag\n- **Beispiel:** Die Preise auf dem Markt sind oft niedriger.\n\n##### die Qualität — الجودة\n- **Synonyme:** Güte, Beschaffenheit\n- **Beispiel:** Für sie ist die Qualität wichtiger als der niedrigste Preis.\n\n##### niedrig — منخفض\n- **Synonyme:** gering, günstig\n- **Beispiel:** Die Preise sind hier oft niedriger als im Supermarkt.\n\n##### die Region — المنطقة\n- **Synonyme:** Gegend, Umgebung\n- **Beispiel:** Seine Tomaten kommen aus der Region.\n\n##### deshalb — لهذا السبب\n- **Synonyme:** darum, deswegen\n- **Beispiel:** Sie kommen aus der Region und müssen deshalb schneller verkauft werden.\n\n##### in der Nähe — قريب من\n- **Erklärung:** nicht weit von einem Ort entfernt\n- **Beispiel:** Der Markt ist in der Nähe ihrer Wohnung.\n\n##### kosten — يكلّف / بـ\n- **Erklärung:** einen bestimmten Preis haben\n- **Beispiel:** Zwei Kilo Tomaten kosten 4,50 Euro.\n\n##### erklären — يشرح\n- **Synonyme:** erläutern, deutlich machen\n- **Beispiel:** Der Verkäufer erklärt ihr, woher die Tomaten kommen.\n\n##### am Ende — في الآخر\n- **Synonyme:** schließlich, zum Schluss\n- **Beispiel:** Am Ende kauft sie bei ihm.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| auf den Markt gehen | يذهب إلى السوق |\n| einkaufen gehen | يذهب للتسوق |\n| Was darf es sein? | ماذا تريد؟ (عند البائع) |\n| Ich hätte gern zwei Kilo Rindfleisch. | أريد كيلوين لحم بقر. |\n| Möchten Sie noch etwas? | تريد شيئًا آخر؟ |\n| Kommt noch was dazu? | يزيد شيء؟ |\n| Wie viel darf es denn sein? | كم تريد بالضبط؟ |\n| im Angebot sein | يكون في العرض |\n| mal probieren | يجرّب مرة |\n| Wie viel kosten die Tomaten? | كم تكلف الطماطم؟ |\n| Die Preise vergleichen | يقارن الأسعار |\n| auf die Qualität achten | يهتم بالجودة |\n| Das macht 27,90 Euro. | المجموع 27,90 يورو. |\n| Ist das alles? | هذا كل شيء؟ |\n| Dann bekomme ich 27,90 Euro. | إذًا أستلم 27,90 يورو. |\n| an der Kasse bezahlen | يدفع عند الكاشير |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| frisch | طازج | frischer als im Supermarkt |\n| niedrig | منخفض | niedrigere Preise |\n| teuer | غالٍ | teurer als im Markt |\n| billig | رخيص | billige Angebote |\n| günstig | بسعر مناسب | ein günstiger Preis |\n| nah | قريب | der nahe Markt |\n| genau | دقيق | genau vergleichen |\n| wichtig | مهم | die wichtigere Frage |\n| gut | جيد | das beste Gemüse |\n| reif | ناضج | reife Tomaten |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- der niedrige Preis (مذكر، Nominativ ← -e)\n- die frische Tomate (مؤنث، Nominativ ← -e)\n- am nächsten Stand (مذكر، Dativ ← -en)\n- den besten Käse (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة النكرة مش بتحملها.\n- ein günstiger Preis (مذكر، Nominativ ← -er)\n- ein frisches Gemüse (محايد، Nominativ ← -es)\n- eine reife Tomate (مؤنث، Nominativ ← -e)\n- einen niedrigen Preis (مذكر، Akkusativ ← -en)\n- in einer kleinen Tüte (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية، وبعد *viele, einige, zwei Kilo* الجمع غالبًا *-e* أو *-er*.\n- frische Tomaten (جمع، Nominativ ← -e)\n- zwei Kilo reife Tomaten (جمع، Akkusativ ← -e)\n- mit frischen Kräutern (جمع، Dativ ← -en)\n\n**4. المقارنة والتفضيل:** المقارنة *-er* + *als*، والتفضيل *am ...-sten* أو *der/die/das ...-ste*.\n- frisch ← frischer ← am frischesten\n- teuer ← teurer ← am teuersten\n- gut ← besser ← am besten\n- Das Gemüse ist frischer als im Supermarkt. (الخضار طازة أكتر من السوبر ماركت)\n- Am billigsten ist der Stand am Ende der Straße. (أرخص مكان هو الكشك اللي في آخر الشارع)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Der Komparativ\nالمقارنة بين حاجتين: الصفة + *-er*، وبعدها *als*. بعض الصفات القصيرة بتاخد Umlaut.\n- frisch → frischer — أطزج\n- niedrig → niedriger — أقل\n- teuer → teurer — أغلى\n- groß → größer — أكبر\n- alt → älter — أقدم\n- Das Gemüse auf dem Markt ist frischer. — الخضار في السوق أطزج.\n**Hinweis:** مابنقولش *mehr billig*؛ الصفة نفسها بتاخد *-er*. و*mehr* بنستخدمها مع الأسماء والكلمات الطويلة زي *mehr Geduld*.\n\n##### B. Der Superlativ\nالتفضيل ليه شكلين: *am ...-sten* (لما بنقارن فعل)، و*der/die/das ...-ste* (لما بنوصف اسم).\n- am billigsten — الأرخص\n- am besten — الأحسن\n- am nächsten — الأقرب\n- der niedrigste Preis — أقل سعر\n- Das ist der beste Stand auf dem Markt. — ده أحسن كشك في السوق.\n- Am billigsten kaufe ich am Ende der Straße. — أرخص حاجة بشتريها في آخر الشارع.\n**Hinweis:** الصفات اللي بتنتهي بـ*-e* أو *-el* بتقصّر: *teuer → am teuersten*، *dunkel → am dunkelsten*.\n\n##### C. Vergleiche mit „als“ und „wie“\n*als* بتيجي مع المقارنة (أكتر/أقل)، و*wie* بتيجي مع التساوي (زي بعض).\n- Er kauft lieber auf dem Markt als im Supermarkt. — بيحب يشتري من السوق أكتر من السوبر ماركت.\n- Die Qualität ist wichtiger als der Preis. — الجودة أهم من السعر.\n- Das Gemüse ist so frisch wie beim Bauern. — الخضار طازة زي عند الفلاح.\n- Sie kauft genauso gern dort wie hier. — بتحب تشتري هناك زي هنا بالظبط.\n**Hinweis:** الغلطة الشائعة: *besser wie* — الصح *besser als*. المقارنة دايمًا *als*.\n\n##### D. Fragen beim Einkaufen\nفي السؤال عن الكمية والسعر بنستخدم *wie viel*، وعن الاختيار *welcher/welche/welches*، وعن النوع *was für ein*.\n- Wie viel kostet das Kilo Tomaten? — كيلو الطماطم بكام؟\n- Wie viel darf es denn sein? — تحب كمية قد إيه؟\n- Welche Tomaten möchten Sie? — أنهي طماطم تحب؟\n- Was für ein Käse ist das? — ده جبنة نوعها إيه؟\n- Woher kommen diese Äpfel? — التفاح ده جاي منين؟\n**Hinweis:** *welcher* بيتصرف زي أداة التعريف: *welcher, welche, welches, welchen*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Was darf es sein? | ماذا تريد؟ (البائع) |\n| Ich möchte bitte zwei Kilo Tomaten. | أريد كيلوين طماطم من فضلك. |\n| Ich hätte gern ein halbes Kilo Käse. | أريد نص كيلو جبنة. |\n| Ich brauche noch eine Packung Butter. | أحتاج عبوة زبدة أخرى. |\n| Möchten Sie noch etwas? | تريد شيئًا آخر؟ |\n| Wie viel darf es denn sein? | كم تريد بالضبط؟ |\n| Was kostet das Kilo? | الكيلو بكام؟ |\n| Wie viel kosten die Äpfel? | التفاح بكام؟ |\n| Diese Tomaten sehen gut aus. | الطماطم دي شكلها حلو. |\n| Haben Sie heute etwas im Angebot? | عندك حاجة في العرض النهارده؟ |\n| Kann ich das mal probieren? | ممكن أجرّبه؟ |\n| Das schmeckt wirklich gut. | طعمه حلو بجد. |\n| Nein, danke, das ist alles. | لا شكرًا، ده كل حاجة. |\n| Das macht zusammen 12,40 Euro. | المجموع 12,40 يورو. |\n| Ich möchte bitte mit Karte bezahlen. | أريد أن أدفع بالكارت من فضلك. |\n| Woher kommen diese Tomaten? | الطماطم دي جاية منين؟ |\n| Ich vergleiche lieber die Preise. | أحب أقارن الأسعار. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Özdemir kauft jeden Samstag auf dem Markt ein und vergleicht Preise und Qualität.\nB. Frau Özdemir arbeitet als Verkäuferin auf dem Markt und berät Kunden.\nC. Frau Özdemir kauft nur im Supermarkt, weil alles dort billiger ist.\nD. Frau Özdemir sucht eine neue Wohnung in der Nähe des Marktes.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wohin geht Frau Özdemir jede Woche?\n- Warum kauft sie lieber auf dem Markt als im Supermarkt?\n- Wie viel kosten zwei Kilo Tomaten am ersten und am zweiten Stand?\n- Was fragt sie den Verkäufer?\n- Woher kommen die Tomaten des Verkäufers?\n- Warum kauft sie am Ende bei ihm?\n\n##### Context Clues\n- **Stand** – من السياق: مكان في السوق بيتباع فيه حاجة، والكلام عن طماطم وأسعار.\n- **vergleicht** – من السياق: الفعل مرتبط بالأسعار وأكتر من مكان واحد.\n- **Region** – من السياق: كلمة بتقول المصدر، وجاية بعد *aus*.\n- **niedrigste** – من السياق: عكس *hoch*، ومرتبطة بالسعر."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wo kaufst du normalerweise ein: im Supermarkt oder auf dem Markt?\n- Was kostet in deinem Land ein Kilo Tomaten?\n- Vergleichst du die Preise, bevor du etwas kaufst?\n- Achtet du mehr auf den Preis oder auf die Qualität?\n- Was kaufst du jede Woche immer wieder?\n- Gefällt dir der Markt in deiner Stadt? Warum?\n- Was ist dir beim Einkaufen wichtig?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, wo und wie du einkaufst. Gehst du lieber auf den Markt oder in den Supermarkt? Was ist dort billiger und was ist teurer? Vergleiche zwei Geschäfte mit mindestens drei Komparativen und einem Superlativ. Benutze auch *als* und *wie*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين بتشتري منين وإزاي. بتحب السوق ولا السوبر ماركت؟ وإيه اللي أرخص هناك وإيه اللي أغلى؟ قارن بين مكانين بتلات مقارنات على الأقل وبصيغة تفضيل واحدة. واستخدم *als* و*wie*.\n\n##### Hilfreiche Sätze\n- Ich kaufe meistens im Supermarkt ein, weil ...\n- Auf dem Markt ist das Gemüse frischer als ...\n- Ich vergleiche die Preise, bevor ich ...\n- Für mich ist die Qualität wichtiger als der Preis.\n- Das Kilo kostet bei uns ungefähr ...\n- Ich achte besonders auf ...\n- Am liebsten kaufe ich ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Stand“?",
+          "options": [
+            "الكاشير",
+            "الكشك / البسطة",
+            "الفاتورة",
+            "العبوة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الكشك / البسطة"
+        },
+        {
+          "questionDe": "Was bedeutet „im Angebot“?",
+          "options": [
+            "في العرض",
+            "على الحساب",
+            "طازج",
+            "غالٍ"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "في العرض"
+        },
+        {
+          "questionDe": "Was bedeutet „vergleichen“?",
+          "options": [
+            "يدفع",
+            "يجرّب",
+            "يقارن",
+            "يختار"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يقارن"
+        },
+        {
+          "questionDe": "„Das Gemüse auf dem Markt ist ___ als im Supermarkt.“",
+          "options": [
+            "frisch",
+            "frischer",
+            "am frischesten",
+            "frisches"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "frischer"
+        },
+        {
+          "questionDe": "„Das ist der ___ Preis in der Stadt.“",
+          "options": [
+            "niedrig",
+            "niedriger",
+            "niedrigste",
+            "niedrigsten"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "niedrigste"
+        },
+        {
+          "questionDe": "„Die Qualität ist wichtiger ___ der Preis.“",
+          "options": [
+            "wie",
+            "als",
+            "so",
+            "dass"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "als"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er kauft lieber auf dem Markt wie im Supermarkt.",
+            "Er kauft lieber auf dem Markt als im Supermarkt.",
+            "Er kauft mehr lieber auf dem Markt als im Supermarkt.",
+            "Er kauft am lieber auf dem Markt als im Supermarkt."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Er kauft lieber auf dem Markt als im Supermarkt."
+        },
+        {
+          "questionDe": "„___ kostet das Kilo Tomaten?“",
+          "options": [
+            "Welcher",
+            "Was für",
+            "Wie viel",
+            "Woher"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Wie viel"
+        },
+        {
+          "questionDe": "„Sie fragt den Verkäufer, ___ die Tomaten kommen.“",
+          "options": [
+            "dass",
+            "woher",
+            "wohin",
+            "weil"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "woher"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Am Samstagmorgen geht Frau Özdemir auf den Markt.",
+            "Am Samstagmorgen geht Frau Özdemir auf dem Markt.",
+            "Am Samstagmorgen Frau Özdemir geht auf den Markt.",
+            "Am Samstagmorgen geht auf den Markt Frau Özdemir."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Am Samstagmorgen geht Frau Özdemir auf den Markt."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-11",
+    "subDe": "Einkaufen",
+    "subAr": ""
+  }
+}

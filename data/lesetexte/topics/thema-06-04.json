@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-04",
+  "titleDe": "Sport",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zweimal-in-der-woche-zum-training",
+      "titleDe": "Zweimal in der Woche zum Training",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Vor zwei Jahren hat sich Nadia in einem Sportverein in Bremen angemeldet, obwohl sie damals überhaupt keinen Sport mochte. Zweimal in der Woche geht sie jetzt zum Training, und am Sonntag läuft sie mit einer Gruppe durch den Park. Ihr Trainer sagt, dass sie sich langsam auf einen Marathon vorbereiten soll, damit sie ihren Körper nicht überlastet. Obwohl sie manchmal kaum Zeit hat, nimmt sie sich jeden Abend eine halbe Stunde für Yoga. Im Frühling möchte sie an einem Wettkampf teilnehmen und bis ins Ziel kommen, auch wenn sie nicht gewinnt. Heute sagt sie, dass Sport ihr mehr Energie gibt und dass sie sich körperlich viel fitter fühlt.",
+          "ar": "قبل عامين سجّلت نادية اسمها في نادٍ رياضي في بريمن، رغم أنها لم تكن تحب الرياضة إطلاقًا في ذلك الوقت. والآن تذهب إلى التدريب مرتين في الأسبوع، ويوم الأحد تجري مع مجموعة في الحديقة. ويقول مدربها إن عليها أن تستعد ببطء لماراثون، حتى لا تُرهق جسمها. ورغم أنها لا تجد وقتًا أحيانًا، فإنها تخصّص كل مساء نصف ساعة لليوغا. وفي الربيع تريد أن تشارك في مسابقة وأن تصل إلى خط النهاية، حتى لو لم تفز. واليوم تقول إن الرياضة تعطيها طاقة أكثر، وإنها تشعر بأنها أكثر لياقة بكثير."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Vor zwei Jahren hat sich Nadia in einem Sportverein in Bremen angemeldet, obwohl sie damals überhaupt keinen Sport mochte.",
+          "translationAr": "قبل عامين سجّلت نادية اسمها في نادٍ رياضي في بريمن، رغم أنها لم تكن تحب الرياضة إطلاقًا في ذلك الوقت.",
+          "keyItems": [
+            "من سنتين نادية سجلت في نادي رياضي في بريمن، مع إنها وقتها مكانتش بتحب الرياضة خالص.",
+            "sich anmelden فعل انعكاسي منفصل: hat sich ... angemeldet.",
+            "obwohl بتفتح جملة ثانوية والفعل mochte راح للآخر.",
+            "überhaupt keinen Sport نفي قوي: «مش أي رياضة خالص»."
+          ],
+          "newExamples": [
+            {
+              "de": "Vor einem Jahr hat sich Omar in einem Sportverein in Köln angemeldet, obwohl er damals überhaupt keine Zeit hatte.",
+              "ar": "من سنة عمر سجل في نادي رياضي في كولونيا، مع إنه وقتها مكانش عنده وقت خالص.",
+              "focus": ""
+            },
+            {
+              "de": "Vor drei Jahren hat sich Sara in einem Fitnessstudio in Hamburg angemeldet, obwohl sie damals lieber zu Hause saß.",
+              "ar": "من تلات سنين سارة سجلت في جيم في هامبورغ، مع إنها وقتها كانت بتحب تقعد في البيت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Zweimal in der Woche geht sie jetzt zum Training, und am Sonntag läuft sie mit einer Gruppe durch den Park.",
+          "translationAr": "والآن تذهب إلى التدريب مرتين في الأسبوع، ويوم الأحد تجري مع مجموعة في الحديقة.",
+          "keyItems": [
+            "دلوقتي بتروح التمرين مرتين في الأسبوع، ويوم الحد بتجري مع جروب في الحديقة.",
+            "zweimal in der Woche تعبير ثابت للتكرار، وin هنا معناها «في».",
+            "zum Training = zu + dem، والـTraining محايد فبيبقى zum.",
+            "durch den Park نصب، لأن durch من حروف الحركة."
+          ],
+          "newExamples": [
+            {
+              "de": "Dreimal in der Woche geht er jetzt zum Training, und am Samstag schwimmt er mit einem Freund im See.",
+              "ar": "دلوقتي بيروح التمرين تلات مرات في الأسبوع، ويوم السبت بيعوم مع صاحبه في البحيرة.",
+              "focus": ""
+            },
+            {
+              "de": "Einmal in der Woche geht sie zum Kurs, und am Abend läuft sie mit ihrer Schwester durch den Wald.",
+              "ar": "مرة في الأسبوع بتروح الكورس، وبالليل بتجري مع أختها في الغابة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Ihr Trainer sagt, dass sie sich langsam auf einen Marathon vorbereiten soll, damit sie ihren Körper nicht überlastet.",
+          "translationAr": "ويقول مدربها إن عليها أن تستعد ببطء لماراثون، حتى لا تُرهق جسمها.",
+          "keyItems": [
+            "المدرب بيقول إنها لازم تحضّر للماراثون بهدوء، عشان ما ترهقش جسمها.",
+            "sich auf etwas vorbereiten فعل انعكاسي بحرف جر auf + نصب.",
+            "soll في آخر الجملة الثانوية، وvorbereiten مصدر قبله.",
+            "damit بتفتح جملة غرض، والفعل überlastet راح للآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Ihr Trainer sagt, dass er sich langsam auf einen Wettkampf vorbereiten soll, damit er seinen Rücken nicht überlastet.",
+              "ar": "المدرب بيقول إنه لازم يحضّر للمسابقة بهدوء عشان ما يرهقش ضهره.",
+              "focus": ""
+            },
+            {
+              "de": "Der Arzt sagt, dass sie sich gut auf die Operation vorbereiten soll, damit sie keine Angst hat.",
+              "ar": "الدكتور بيقول إنها لازم تحضّر للعملية كويس عشان ما تخافش.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Obwohl sie manchmal kaum Zeit hat, nimmt sie sich jeden Abend eine halbe Stunde für Yoga.",
+          "translationAr": "ورغم أنها لا تجد وقتًا أحيانًا، فإنها تخصّص كل مساء نصف ساعة لليوغا.",
+          "keyItems": [
+            "مع إنها ساعات مفيش عندها وقت خالص، بس بتدي لنفسها نص ساعة كل ليلة لليوغا.",
+            "obwohl جملة ثانوية في الأول، فبعد الفاصلة الجملة الرئيسية والفعل nimmt على طول.",
+            "sich Zeit nehmen تعبير ثابت معناه «يخصص وقت لنفسه».",
+            "kaum معناها «بالعافية / قليل خالص»، مش «مش»."
+          ],
+          "newExamples": [
+            {
+              "de": "Obwohl er kaum Zeit hat, nimmt er sich jeden Morgen zwanzig Minuten für Gymnastik.",
+              "ar": "مع إنه بالعافية عنده وقت، بياخد لنفسه عشرين دقيقة كل صبح للجمباز.",
+              "focus": ""
+            },
+            {
+              "de": "Obwohl sie viel arbeitet, nimmt sie sich am Wochenende zwei Stunden für ihre Familie.",
+              "ar": "مع إنها بتشتغل كتير، بتاخد لنفسها في الويك إند ساعتين لعيلتها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Im Frühling möchte sie an einem Wettkampf teilnehmen und bis ins Ziel kommen, auch wenn sie nicht gewinnt.",
+          "translationAr": "وفي الربيع تريد أن تشارك في مسابقة وأن تصل إلى خط النهاية، حتى لو لم تفز.",
+          "keyItems": [
+            "في الربيع عايزة تشارك في مسابقة وتوصل لخط النهاية، حتى لو ما فازتش.",
+            "teilnehmen an + داتيف: an einem Wettkampf.",
+            "bis ins Ziel kommen تعبير ثابت: «يوصل لخط النهاية».",
+            "auch wenn معناها «حتى لو»، ودي جملة ثانوية كمان."
+          ],
+          "newExamples": [
+            {
+              "de": "Im Sommer möchte er an einem Marathon teilnehmen und bis ins Ziel kommen, auch wenn er nicht schnell ist.",
+              "ar": "في الصيف عايز يشارك في ماراثون ويوصل لخط النهاية، حتى لو مش سريع.",
+              "focus": ""
+            },
+            {
+              "de": "Im Herbst möchte sie an einem Schwimmwettkampf teilnehmen und bis ins Ziel kommen, auch wenn sie erst seit einem Jahr trainiert.",
+              "ar": "في الخريف عايزة تشارك في مسابقة عوم وتوصل لخط النهاية، حتى لو بتتمرن من سنة بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Heute sagt sie, dass Sport ihr mehr Energie gibt und dass sie sich körperlich viel fitter fühlt.",
+          "translationAr": "واليوم تقول إن الرياضة تعطيها طاقة أكثر، وإنها تشعر بأنها أكثر لياقة بكثير.",
+          "keyItems": [
+            "دلوقتي بتقول إن الرياضة بتديها طاقة أكتر، وإنها حاسة إن جسمها بقى أليق بكتير.",
+            "gibt في الآخر بعد dass، والفاعل Sport جاي قبل المفعولين.",
+            "ihr داتيف: «ليها»، لأن الرياضة بتدي الطاقة لها.",
+            "viel fitter مقارنة، وبنقول viel مش mehr."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute sagt er, dass Schwimmen ihm mehr Kraft gibt und dass er sich im Wasser viel wohler fühlt.",
+              "ar": "دلوقتي بيقول إن العوم بيديه قوة أكتر، وإنه حاسس إنه مرتاح في المية أكتر بكتير.",
+              "focus": ""
+            },
+            {
+              "de": "Heute sagt sie, dass der Verein ihr mehr Freunde gebracht hat und dass sie sich viel selbstsicherer fühlt.",
+              "ar": "دلوقتي بتقول إن النادي جابلها أصحاب أكتر وإنها حاسة إنها واثقة في نفسها أكتر بكتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### sich anmelden — يسجل\n- **Synonyme:** sich einschreiben, beitreten\n- **Beispiel:** Nadia hat sich in einem Sportverein angemeldet.\n\n##### der Sportverein — النادي الرياضي\n- **Erklärung:** ein Verein, in dem Menschen zusammen Sport machen\n- **Beispiel:** Sie ist seit zwei Jahren in einem Sportverein.\n\n##### das Training — التمرين\n- **Erklärung:** die Übungen, die man regelmäßig macht, um besser zu werden\n- **Beispiel:** Zweimal in der Woche geht sie zum Training.\n\n##### der Trainer — المدرب\n- **Erklärung:** jemand, der einer Gruppe zeigt, wie man trainiert\n- **Beispiel:** Ihr Trainer sagt, dass sie sich langsam vorbereiten soll.\n\n##### vorbereiten — يجهّز\n- **Synonyme:** sich fertig machen, planen\n- **Beispiel:** Sie bereitet sich auf einen Marathon vor.\n\n##### überlasten — يرهق / يحمل فوق الطاقة\n- **Erklärung:** dem Körper zu viel zumuten\n- **Beispiel:** Sie soll ihren Körper nicht überlasten.\n\n##### der Wettkampf — المسابقة\n- **Synonyme:** Wettbewerb, Turnier\n- **Beispiel:** Im Frühling möchte sie an einem Wettkampf teilnehmen.\n\n##### teilnehmen — يشارك\n- **Synonyme:** mitmachen, dabei sein\n- **Beispiel:** Sie möchte an einem Wettkampf teilnehmen.\n\n##### das Ziel — خط النهاية / الهدف\n- **Erklärung:** der Punkt, an dem ein Rennen endet\n- **Beispiel:** Sie möchte bis ins Ziel kommen.\n\n##### gewinnen — يكسب\n- **Synonyme:** siegen, Erster werden\n- **Beispiel:** Auch wenn sie nicht gewinnt, ist sie zufrieden.\n\n##### die Energie — الطاقة\n- **Synonyme:** Kraft, Ausdauer\n- **Beispiel:** Sport gibt ihr mehr Energie.\n\n##### obwohl — رغم أن\n- **Erklärung:** ein Wort, das einen Gegensatz einleitet: Es ist so, und trotzdem passiert das andere\n- **Beispiel:** Obwohl sie kaum Zeit hat, nimmt sie sich eine halbe Stunde für Yoga.\n\n##### kaum — بالكاد\n- **Synonyme:** fast nicht, wenig\n- **Beispiel:** Sie hat manchmal kaum Zeit.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Sport treiben | يمارس الرياضة |\n| Mitglied in einem Sportverein sein | عضو في نادي رياضي |\n| Sportsendungen im Fernsehen sehen | يتفرج على برامج رياضية في التلفزيون |\n| Yoga aus Spaß machen | يعمل يوغا للمتعة |\n| an Wettkämpfen teilnehmen | يشارك في مسابقات |\n| an einem Marathonlauf teilnehmen | يشارك في ماراثون |\n| sich auf einen Wettkampf vorbereiten | يحضّر لمسابقة |\n| ans Ziel kommen | يوصل لخط النهاية |\n| Sportveranstaltungen besuchen | يحضر فعاليات رياضية |\n| zu Fußballspielen gehen | يروح ماتشات كورة |\n| fünf Stunden in der Woche trainieren | يتمرن خمس ساعات في الأسبوع |\n| sich eine Stunde Zeit nehmen | ياخد لنفسه ساعة |\n| zum Training gehen | يروح التمرين |\n| ins Fitnessstudio gehen | يروح الجيم |\n| etwas für die Fitness tun | يعمل حاجة للياقته |\n| sich viel bewegen | يتحرك كتير |\n| sich zu wenig bewegen | يتحرك قليل جدًا |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| fit | لائق | viel fitter |\n| körperlich | جسدي | sich körperlich fit fühlen |\n| sportlich | رياضي | ein sportlicher Mensch |\n| langsam | بطيء | sich langsam vorbereiten |\n| schnell | سريع | ein schneller Läufer |\n| müde | تعبان | nach dem Training müde sein |\n| stark | قوي | starke Muskeln |\n| gesund | صحي | Sport ist gesund |\n| halb | نص | eine halbe Stunde |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der sportliche Trainer (مذكر، Nominativ ← -e)\n- die halbe Stunde (مؤنث، Akkusativ ← -e)\n- mit dem neuen Trainer (مذكر، Dativ ← -en)\n- nach dem langen Training (محايد، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش حاملتها.\n- ein sportlicher Trainer (مذكر، Nominativ ← -er)\n- eine halbe Stunde (مؤنث، Akkusativ ← -e)\n- einen langen Marathon (مذكر، Akkusativ ← -en)\n- in einem kleinen Verein (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- starke Muskeln (جمع، Akkusativ ← -e)\n- mit viel Energie (بدون صفة)\n- aus Spaß (بدون صفة)\n\n**4. المقارنة (Komparativ):** *-er* للمقارنة، و*am ... -sten* للتفضيل.\n- fit ← fitter ← am fittesten\n- schnell ← schneller ← am schnellsten\n- stark ← stärker ← am stärksten\n- Sie fühlt sich viel fitter als vor zwei Jahren. (حاسة إنها أليق بكتير من سنتين)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Nebensätze mit obwohl\n*obwohl* معناها «رغم إن»، وبتربط حاجة حصلت مع حاجة تانية كانت هتمنعها. الفعل بيروح للآخر.\n- Obwohl sie keinen Sport mochte, hat sie sich angemeldet. — رغم إنها مكانتش بتحب الرياضة، سجلت.\n- Er geht zum Training, obwohl er müde ist. — بيروح التمرين رغم إنه تعبان.\n- Obwohl es regnet, läuft sie jeden Morgen. — رغم إن الدنيا بتمطر، بتجري كل صباح.\n**Hinweis:** *obwohl* عكس *weil* في المعنى: *weil* سبب، و*obwohl* حاجة متوقعة تعطّل بس حصلت.\n\n##### B. trotzdem und deshalb\n*deshalb* معناها «علشان كده» (نتيجة)، و*trotzdem* معناها «مع كده» (نتيجة عكس المتوقع). الاتنين فعلهم بييجي على طول بعدهم.\n- Sie mochte keinen Sport. Trotzdem hat sie sich angemeldet. — مكانتش بتحب الرياضة. مع كده سجلت.\n- Sie fühlt sich fitter. Deshalb trainiert sie weiter. — حاسة إنها أليق. علشان كده بتكمل تمرين.\n- Ich habe kaum Zeit. Trotzdem mache ich jeden Abend Yoga. — بالعافية عندي وقت. مع كده بعمل يوغا كل ليلة.\n**Hinweis:** *trotzdem* لوحدها كلمة، مش *trotz* + جملة. *trotz* بتاخد اسم في الجينيتيف: *trotz des Regens*.\n\n##### C. damit und um ... zu\n*damit* جملة غرض والفعل في الآخر، و*um ... zu* + مصدر لما الفاعل واحد في الجملتين.\n- Ich trainiere, damit ich stärker werde. — بتمرن عشان أبقى أقوى.\n- Sie läuft langsam, damit sie ihren Körper nicht überlastet. — بتجري بهدوء عشان ما ترهقش جسمها.\n- Sie geht zum Training, um fit zu bleiben. — بتروح التمرين عشان تفضل لائقة.\n**Hinweis:** لو الفاعل واحد، الأفضل *um ... zu*. لو الفاعل مختلف، لازم *damit*.\n\n##### D. Reflexive Verben im Akkusativ\nأفعال زي *sich anmelden, sich vorbereiten, sich bewegen, sich fühlen, sich Zeit nehmen* بتاخد ضمير انعكاسي بيرجع على الفاعل.\n- ich melde mich an / du meldest dich an / er meldet sich an / wir melden uns an\n- Ich fühle mich fit. — حاسس إني لائق.\n- Er bereitet sich auf den Marathon vor. — بيحضّر للماراثون.\n- Sie nimmt sich jeden Abend Zeit. — بتاخد لنفسها وقت كل ليلة.\n**Hinweis:** *sich* هنا في النصب، ومش بنقول *ich fühle mir fit*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich treibe dreimal in der Woche Sport. | بمارس الرياضة تلات مرات في الأسبوع. |\n| Ich bin Mitglied in einem Sportverein. | أنا عضو في نادي رياضي. |\n| Ich gehe zweimal in der Woche zum Training. | بروح التمرين مرتين في الأسبوع. |\n| Ich mache Yoga aus Spaß. | بعمل يوغا للمتعة. |\n| Ich bereite mich auf einen Wettkampf vor. | بحضّر لمسابقة. |\n| Ich nehme an einem Marathonlauf teil. | بشارك في ماراثون. |\n| Ich möchte bis ins Ziel kommen. | عايز أوصل لخط النهاية. |\n| Ich gehe ins Fitnessstudio. | بروح الجيم. |\n| Ich tue etwas für meine Fitness. | بعمل حاجة للياقتي. |\n| Ich bewege mich zu wenig. | بتحرك قليل جدًا. |\n| Ich nehme mir eine Stunde Zeit. | باخد لنفسي ساعة. |\n| Ich fühle mich körperlich fit. | حاسس إن جسمي لائق. |\n| Ich sehe Sportsendungen im Fernsehen. | بتفرج على برامج رياضية في التلفزيون. |\n| Ich gehe gern zu Fußballspielen. | بحب أروح ماتشات الكورة. |\n| Obwohl ich müde bin, gehe ich zum Training. | رغم إني تعبان، بروح التمرين. |\n| Ich habe kaum Zeit, aber ich mache trotzdem Sport. | بالعافية عندي وقت، بس مع كده بعمل رياضة. |\n| Ich trainiere, damit ich stärker werde. | بتمرن عشان أبقى أقوى. |\n| Sport gibt mir Energie. | الرياضة بتديني طاقة. |\n| Welche Sportart machst du? | بتلعب أي رياضة؟ |\n| Ich spiele Handball. | بلعب كرة يد. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Nadia hat mit Sport angefangen und trainiert heute regelmäßig für einen Wettkampf.\nB. Nadia sucht einen neuen Trainer, weil ihr der alte Verein nicht gefällt.\nC. Nadia macht nur Yoga und interessiert sich nicht für Wettkämpfe.\nD. Nadia hat mit Sport aufgehört, weil sie keine Zeit mehr hat.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo hat sich Nadia angemeldet?\n- Wie oft geht sie jetzt zum Training, und was macht sie am Sonntag?\n- Was sagt der Trainer, und warum soll sie sich langsam vorbereiten?\n- Wie viel Zeit nimmt sie sich jeden Abend für Yoga?\n- Was möchte sie im Frühling machen?\n- Was sagt sie heute über Sport und über ihren Körper?\n\n##### Context Clues\n- **angemeldet** – من السياق: الفعل مرتبط بالنادي والاشتراك، يعني «سجل».\n- **überlastet** – من السياق: حاجة وحشة للجسم، عكس إنه يبقى كويس.\n- **kaum** – من السياق: قريبة من «مفيش»، و*obwohl* بعدها بتقول إنها بتعمل الحاجة رغم كده.\n- **Ziel** – من السياق: نهاية المسابقة، المكان اللي بيوصل له الجري."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Treibst du Sport? Wenn ja, welche Sportart, und wie oft?\n- Warst du schon einmal Mitglied in einem Sportverein?\n- Was ist für dich schwieriger: mit Sport anzufangen oder dabeizubleiben?\n- Nimmst du an Wettkämpfen teil, oder machst du Sport nur für dich?\n- Wie viele Stunden in der Woche hast du wirklich für Bewegung?\n- Welche Sportart möchtest du gern ausprobieren, und warum?\n- Was machst du, wenn du keine Zeit für Training hast?\n\n##### Sprechaufgabe\n**Deutsch:** Sprich 1–2 Minuten über Sport in deinem Leben. Welchen Sport machst du, wie oft, und wie fühlst du dich danach? Benutze mindestens zwei Nebensätze mit *obwohl*, einen Satz mit *damit* oder *um ... zu* und drei reflexive Verben (*sich fühlen, sich bewegen, sich Zeit nehmen*).\n\n**بالعربية:** اتكلم دقيقة إلى دقيقتين عن الرياضة في حياتك. بتلعب إيه، كام مرة، وحاسس بإيه بعدها؟ استخدم على الأقل جملتين ثانويتين بـ*obwohl*، وجملة بـ*damit* أو *um ... zu*، وتلات أفعال انعكاسية (*sich fühlen, sich bewegen, sich Zeit nehmen*).\n\n##### Hilfreiche Sätze\n- Ich treibe zweimal in der Woche Sport.\n- Obwohl ich wenig Zeit habe, gehe ich regelmäßig laufen.\n- Ich fühle mich nach dem Training viel besser.\n- Ich trainiere, damit ich fit bleibe.\n- Ich nehme mir am Wochenende eine Stunde Zeit für Bewegung.\n- Ich möchte gern an einem Wettkampf teilnehmen.\n- Sport gibt mir Energie und macht mich ruhiger."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Wettkampf“?",
+          "options": [
+            "التمرين",
+            "المدرب",
+            "المسابقة",
+            "النادي"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "المسابقة"
+        },
+        {
+          "questionDe": "Was bedeutet „teilnehmen“?",
+          "options": [
+            "يشارك",
+            "يتمرن",
+            "يفوز",
+            "يجري"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يشارك"
+        },
+        {
+          "questionDe": "Was bedeutet „sich bewegen“?",
+          "options": [
+            "يستريح",
+            "ينام",
+            "يسبح",
+            "يتحرك"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "يتحرك"
+        },
+        {
+          "questionDe": "„Obwohl sie kaum Zeit hat, ___ sie sich jeden Abend Zeit für Yoga.“",
+          "options": [
+            "nehmen",
+            "nimmt",
+            "nimmst",
+            "genommen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "nimmt"
+        },
+        {
+          "questionDe": "„Sie geht ins ___ , um fit zu bleiben.“",
+          "options": [
+            "Fitnessstudio",
+            "Fitnessstudios",
+            "Fitnessstudium",
+            "Fitnessstudien"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Fitnessstudio"
+        },
+        {
+          "questionDe": "„Ich trainiere, ___ ich stärker werde.“",
+          "options": [
+            "weil",
+            "obwohl",
+            "damit",
+            "trotzdem"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "damit"
+        },
+        {
+          "questionDe": "„Ich fühle ___ nach dem Training viel besser.“",
+          "options": [
+            "mir",
+            "mich",
+            "ich",
+            "mein"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "mich"
+        },
+        {
+          "questionDe": "„Sie nimmt an ___ Wettkampf teil.“",
+          "options": [
+            "ein",
+            "einen",
+            "einer",
+            "einem"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "einem"
+        },
+        {
+          "questionDe": "„Ich habe keine Zeit. ___ gehe ich zum Training.“",
+          "options": [
+            "Deshalb",
+            "Weil",
+            "Trotzdem",
+            "Damit"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Trotzdem"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Obwohl sie müde ist, geht sie zum Training.",
+            "Obwohl sie müde ist, sie geht zum Training.",
+            "Obwohl sie ist müde, geht sie zum Training.",
+            "Obwohl müde sie ist, geht zum Training sie."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Obwohl sie müde ist, geht sie zum Training."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-04",
+    "subDe": "Sport",
+    "subAr": ""
+  }
+}

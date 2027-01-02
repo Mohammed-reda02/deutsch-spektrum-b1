@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-12",
+  "titleDe": "Hausmittel",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-ingwertee-von-der-grossmutter",
+      "titleDe": "Der Ingwertee von der Großmutter",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Wenn Anna im Winter erkältet ist, kocht sie sich einen Kräutertee mit Honig und Ingwer. Das Rezept hat sie von ihrer Großmutter bekommen, die es wiederum von ihrer Mutter gelernt hat. Viele dieser Hausmittel werden von Generation zu Generation weitergegeben und sind bis heute beliebt. Ingwer kann entzündungshemmend wirken und wird oft bei Magenproblemen verwendet. Bei einem Insektenstich kann ein Tropfen Kamillentee die Haut beruhigen. Anna glaubt trotzdem, dass man bei starken Schmerzen zum Arzt gehen sollte, weil Hausmittel nur helfen, wenn die Krankheit nicht ernst ist.",
+          "ar": "عندما تصاب آنا بالزكام في الشتاء، تُعِدّ لنفسها شاي أعشاب بالعسل والزنجبيل. الوصفة أخذتها من جدتها، التي تعلمتها بدورها من أمها. كثير من هذه العلاجات المنزلية ينتقل من جيل إلى جيل، ولا يزال محبوبًا حتى اليوم. الزنجبيل يمكن أن يعمل مضادًا للالتهاب، ويُستخدم كثيرًا في مشاكل المعدة. وعند لسعة حشرة يمكن لقطرة من شاي البابونج أن تهدّئ الجلد. لكن آنا ترى مع ذلك أنه يجب الذهاب إلى الطبيب عند الآلام القوية، لأن العلاجات المنزلية تساعد فقط عندما لا يكون المرض خطيرًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Wenn Anna im Winter erkältet ist, kocht sie sich einen Kräutertee mit Honig und Ingwer.",
+          "translationAr": "عندما تصاب آنا بالزكام في الشتاء، تُعِدّ لنفسها شاي أعشاب بالعسل والزنجبيل.",
+          "keyItems": [
+            "لما آنا بتاخد برد في الشتاء، بتعمل لنفسها شاي أعشاب بالعسل والزنجبيل.",
+            "erkältet sein صفة + sein، ومعناها «عنده زكام»، مش Erkältung haben بس.",
+            "sich هنا معناه «لنفسها»: هي بتعمل الشاي لنفسها.",
+            "mit Honig und Ingwer: mit + Dativ، والمكونات بتيجي بعدها من غير أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn Omar im Herbst erkältet ist, kocht er sich eine Suppe mit Zwiebeln und Knoblauch.",
+              "ar": "لما عمر بياخد برد في الخريف، بيعمل لنفسه شوربة بالبصل والثوم.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn sie im Winter müde ist, macht sie sich einen Tee mit Zitrone und Honig.",
+              "ar": "لما بتحس بتعب في الشتاء، بتعمل لنفسها شاي بالليمون والعسل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Das Rezept hat sie von ihrer Großmutter bekommen, die es wiederum von ihrer Mutter gelernt hat.",
+          "translationAr": "الوصفة أخذتها من جدتها، التي تعلمتها بدورها من أمها.",
+          "keyItems": [
+            "الوصفة خدتها من جدتها، وجدتها هي كمان اتعلمتها من أمها.",
+            "hat ... bekommen = Perfekt، وge- مش موجودة لأن الفعل أصله bekommen.",
+            "die جملة وصل بترجع على Großmutter، والفعل راح آخرها.",
+            "wiederum معناها «بدورها / كذلك»، وبتنقل السلسلة لشخص تاني."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Rezept hat er von seinem Onkel bekommen, der es wiederum von seinem Vater gelernt hat.",
+              "ar": "الوصفة خدها من عمه، وعمه هو كمان اتعلمها من أبوه.",
+              "focus": ""
+            },
+            {
+              "de": "Den Tipp hat sie von ihrer Kollegin bekommen, die ihn wiederum von ihrem Arzt gehört hat.",
+              "ar": "النصيحة خدتها من زميلتها، وزميلتها هي كمان سمعتها من دكتورها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Viele dieser Hausmittel werden von Generation zu Generation weitergegeben und sind bis heute beliebt.",
+          "translationAr": "كثير من هذه العلاجات المنزلية ينتقل من جيل إلى جيل، ولا يزال محبوبًا حتى اليوم.",
+          "keyItems": [
+            "علاجات البيت دي بتتنقل من جيل لجيل، ولسه الناس بتحبها لحد النهارده.",
+            "werden ... weitergegeben = Passiv مع فعل منفصل، وweiter فضلت جوه الـ Partizip.",
+            "von Generation zu Generation تعبير ثابت: «من جيل لجيل»، مش ترجمة حرفية.",
+            "bis heute = «لحد النهارده»، وbeliebt صفة معناها «محبوب»."
+          ],
+          "newExamples": [
+            {
+              "de": "Viele alte Lieder werden von Generation zu Generation weitergegeben und sind bis heute bekannt.",
+              "ar": "أغاني قديمة كتير بتتنقل من جيل لجيل ولسه معروفة لحد النهارده.",
+              "focus": ""
+            },
+            {
+              "de": "Viele Rezepte werden in der Familie weitergegeben und sind bis heute beliebt.",
+              "ar": "وصفات كتير بتتنقل في العيلة ولسه محبوبة لحد النهارده.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Ingwer kann entzündungshemmend wirken und wird oft bei Magenproblemen verwendet.",
+          "translationAr": "الزنجبيل يمكن أن يعمل مضادًا للالتهاب، ويُستخدم كثيرًا في مشاكل المعدة.",
+          "keyItems": [
+            "الزنجبيل ممكن يشتغل مضاد للالتهاب، وكمان بيتستخدم كتير في مشاكل المعدة.",
+            "kann ... wirken: الفعل المساعد في المكان التاني، والمصدر في الآخر.",
+            "entzündungshemmend صفة طويلة مبنية من Entzündung + hemmend: «مضاد للالتهاب».",
+            "bei + Dativ هنا معناها «في حالة / عند»، مش «عند شخص»."
+          ],
+          "newExamples": [
+            {
+              "de": "Kamille kann beruhigend wirken und wird oft bei Hautproblemen verwendet.",
+              "ar": "البابونج ممكن يشتغل مهدئ وبيتستخدم كتير في مشاكل الجلد.",
+              "focus": ""
+            },
+            {
+              "de": "Honig kann antibakteriell wirken und wird oft bei Halsschmerzen verwendet.",
+              "ar": "العسل ممكن يشتغل مضاد بكتيريا وبيتستخدم كتير في ألم الزور.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Bei einem Insektenstich kann ein Tropfen Kamillentee die Haut beruhigen.",
+          "translationAr": "وعند لسعة حشرة يمكن لقطرة من شاي البابونج أن تهدّئ الجلد.",
+          "keyItems": [
+            "لو حشرة لسعتك، نقطة شاي بابونج ممكن تهدّي الجلد.",
+            "bei einem Insektenstich: bei + Dativ بتقول الحالة اللي بنستخدم فيها العلاج.",
+            "kann ... beruhigen: kann في المكان التاني، وberuhigen في الآخر.",
+            "Insektenstich اسم مركّب: Insekt + Stich (لسعة/غرزة)."
+          ],
+          "newExamples": [
+            {
+              "de": "Bei einer Erkältung kann ein warmes Getränk den Hals beruhigen.",
+              "ar": "في حالة الزكام، مشروب سخن ممكن يهدّي الزور.",
+              "focus": ""
+            },
+            {
+              "de": "Bei Kopfschmerzen kann ein Spaziergang an der frischen Luft helfen.",
+              "ar": "في الصداع، مشية في الهوا الطلق ممكن تساعد.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Anna glaubt trotzdem, dass man bei starken Schmerzen zum Arzt gehen sollte, weil Hausmittel nur helfen, wenn die Krankheit nicht ernst ist.",
+          "translationAr": "لكن آنا ترى مع ذلك أنه يجب الذهاب إلى الطبيب عند الآلام القوية، لأن العلاجات المنزلية تساعد فقط عندما لا يكون المرض خطيرًا.",
+          "keyItems": [
+            "بس آنا لسه شايفة إن الألم القوي لازم يروح بيه للدكتور، لأن علاجات البيت بتساعد بس لو المرض مش خطير.",
+            "trotzdem بتربط الجملة باللي قبلها وتقول «مع كل الكلام ده».",
+            "man ... sollte: man معناها «الواحد / الناس»، وsollte نصيحة مهذبة.",
+            "جوه جملة dass فيه جملة weil وجواها wenn، وكل واحدة فعلها في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Vater glaubt trotzdem, dass man bei Fieber zu Hause bleiben sollte, weil der Körper Ruhe braucht.",
+              "ar": "والده لسه شايف إن الواحد لما يكون عنده سخونية لازم يقعد في البيت، لأن الجسم محتاج راحة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie glaubt trotzdem, dass man bei starkem Husten zum Arzt gehen sollte, weil Hausmittel nicht immer genug sind.",
+              "ar": "هي لسه شايفة إن الكحة القوية لازم يروح بيها للدكتور، لأن علاجات البيت مش دايمًا كفاية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### erkältet sein — مصاب بالبرد\n- **Erklärung:** eine leichte Krankheit mit Husten und Schnupfen haben\n- **Beispiel:** Wenn Anna im Winter erkältet ist, kocht sie einen Kräutertee.\n\n##### das Hausmittel — علاج منزلي\n- **Erklärung:** eine einfache Behandlung mit Dingen aus der Küche oder dem Garten\n- **Beispiel:** Viele dieser Hausmittel sind bis heute beliebt.\n\n##### das Rezept — الوصفة\n- **Erklärung:** eine Anleitung, wie man etwas zubereitet\n- **Beispiel:** Das Rezept hat sie von ihrer Großmutter bekommen.\n\n##### der Kräutertee — شاي الأعشاب\n- **Erklärung:** ein Tee aus getrockneten Pflanzen\n- **Beispiel:** Sie kocht einen Kräutertee mit Honig und Ingwer.\n\n##### weitergeben — ينقل\n- **Synonyme:** überliefern, vermitteln\n- **Beispiel:** Die Hausmittel werden von Generation zu Generation weitergegeben.\n\n##### die Generation — الجيل\n- **Erklärung:** alle Menschen, die etwa im gleichen Alter geboren sind\n- **Beispiel:** Die Rezepte gehen von Generation zu Generation weiter.\n\n##### beliebt — محبوب\n- **Synonyme:** geschätzt, gefragt\n- **Beispiel:** Diese Hausmittel sind bis heute beliebt.\n\n##### wirken — يؤثر\n- **Synonyme:** helfen, Einfluss haben\n- **Beispiel:** Ingwer kann entzündungshemmend wirken.\n\n##### verwenden — يستخدم\n- **Synonyme:** benutzen, anwenden\n- **Beispiel:** Ingwer wird oft bei Magenproblemen verwendet.\n\n##### beruhigen — يهدئ\n- **Synonyme:** lindern, entspannen\n- **Beispiel:** Ein Tropfen Kamillentee kann die Haut beruhigen.\n\n##### die Haut — الجلد\n- **Erklärung:** die äußere Schicht des Körpers\n- **Beispiel:** Der Kamillentee beruhigt die Haut.\n\n##### der Insektenstich — لدغة حشرة\n- **Erklärung:** eine kleine Wunde, die ein Insekt macht\n- **Beispiel:** Bei einem Insektenstich hilft Kamillentee.\n\n##### ernst — خطير\n- **Synonyme:** schwer, gefährlich\n- **Beispiel:** Hausmittel helfen nur, wenn die Krankheit nicht ernst ist.\n\n##### die Krankheit — المرض\n- **Synonyme:** Erkrankung, Leiden\n- **Beispiel:** Bei einer ernsten Krankheit sollte man zum Arzt gehen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Kräutertee trinken | يشرب شاي أعشاب |\n| ein Rezept weitergeben | يمرر وصفة |\n| von Generation zu Generation | من جيل إلى جيل |\n| bei Krankheiten helfen | يساعد في الأمراض |\n| die Schmerzen lindern | يخفف الآلام |\n| entzündungshemmend wirken | يعمل مضادًا للالتهاب |\n| eine antibakterielle Wirkung haben | له تأثير مضاد للبكتيريا |\n| bei Magenproblemen verwendet werden | يُستخدم في مشاكل المعدة |\n| als Mittel gegen Migräne dienen | يعمل كعلاج للصداع النصفي |\n| einen Insektenstich desinfizieren | يعقّم لسعة حشرة |\n| Dämpfe einatmen | يستنشق البخار |\n| in Tablettenform verkaufen | يبيع في شكل أقراص |\n| zu Ingwer greifen | يلجأ إلى الزنجبيل |\n| zum Einsatz kommen | يُستخدم |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| entzündungshemmend | مضاد للالتهاب | entzündungshemmend wirken |\n| antibakteriell | مضاد للبكتيريا | eine antibakterielle Wirkung |\n| beliebt | محبوب | bis heute beliebt |\n| gesund | صحّي | ein gesundes Hausmittel |\n| warm | دافئ | ein warmer Tee |\n| stark | قوي | starke Schmerzen |\n| ernst | خطير | eine ernste Krankheit |\n| alt | قديم | ein altes Rezept |\n| frisch | طازج | frische Kräuter |\n| natürlich | طبيعي | natürliche Mittel |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der warme Tee (مذكر، Nominativ ← -e)\n- den warmen Tee (مذكر، Akkusativ ← -en)\n- die natürlichen Mittel (جمع، Akkusativ ← -en)\n- bei der starken Erkältung (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة الناقصة.\n- ein warmer Tee (مذكر، Nominativ ← -er)\n- ein altes Rezept (محايد، Nominativ ← -es)\n- eine natürliche Wirkung (مؤنث، Akkusativ ← -e)\n- mit einem alten Rezept (محايد، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- starke Schmerzen (جمع، Akkusativ ← -e)\n- frische Kräuter (جمع، Akkusativ ← -e)\n- natürliche Hausmittel (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ):** *gesund ← gesünder ← am gesündesten*، و*besser als*.\n- Ein Hausmittel ist gesünder als eine Tablette. (علاج البيت أصح من قرص)\n- Bei starken Schmerzen ist der Arzt besser als ein Tee. (في الألم القوي الدكتور أحسن من شاي)\n- Am besten trinkst du warmen Tee mit Honig. (أحسن حاجة تشرب شاي سخن بالعسل)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv mit Modalverben\nالتركيب: *Modalverb + Partizip II + werden*. الفعل المساعد في المكان التاني، و*werden* في الآخر.\n- Ingwer kann bei Magenproblemen verwendet werden. — الزنجبيل ممكن يُستخدم في مشاكل المعدة.\n- Die Tabletten sollen nach dem Essen genommen werden. — الأقراص المفروض تتاخد بعد الأكل.\n- Die Salbe muss zweimal am Tag benutzt werden. — المرهم لازم يُستخدم مرتين في اليوم.\n- Alte Rezepte können leicht weitergegeben werden. — الوصفات القديمة ممكن تتنقل بسهولة.\n**Hinweis:** في الماضي: *musste gemacht werden*، وفي المستقبل: *wird gemacht werden*.\n\n##### B. Verben mit Präpositionen\nكل فعل وله حرفه الثابت، والحرف بيفضل معاه حتى لو المعنى اتغير شوية.\n- helfen bei + Dativ: Der Tee hilft bei Erkältungen. — الشاي بيساعد في الزكام.\n- wirken gegen + Akkusativ: Ingwer wirkt gegen Entzündungen. — الزنجبيل بيأثر ضد الالتهابات.\n- dienen als: Der Tee dient als Mittel gegen Husten. — الشاي بيعمل كعلاج للكحة.\n- greifen zu + Dativ: Bei Halsschmerzen greife ich zu Honig. — في ألم الزور بلجأ للعسل.\n- verwenden bei + Dativ: Kamille wird bei Hautproblemen verwendet. — البابونج بيتستخدم في مشاكل الجلد.\n**Hinweis:** السؤال: *Wogegen hilft das?* — *Wobei hilft das?* — *Wofür ist das gut?*\n\n##### C. Konnektoren: obwohl und trotzdem\n*obwohl* جملة ثانوية (الفعل في الآخر)، و*trotzdem* ظرف في أول الجملة الرئيسية والفعل بعده مباشرة.\n- Obwohl der Tee bitter ist, trinkt sie ihn jeden Morgen. — رغم إن الشاي مر، بتشربه كل صباح.\n- Der Tee ist bitter. Trotzdem trinkt sie ihn. — الشاي مر. ومع كده بتشربه.\n- Obwohl Hausmittel beliebt sind, geht sie bei Fieber zum Arzt. — رغم إن علاجات البيت محبوبة، بتروح للدكتور لما يكون فيه سخونية.\n- Ich habe keine Zeit. Trotzdem mache ich jeden Tag Yoga. — معنديش وقت. ومع كده بعمل يوجا كل يوم.\n**Hinweis:** *obwohl* و*trotzdem* بيعبّروا عن نفس المعنى، بس التركيب مختلف. مينفعش الاتنين في جملة واحدة.\n\n##### D. Passiv mit „von“ + Dativ\nلما نعرف مين بيعمل الحكاية، بنستخدم *von + Dativ* (ومن الشخص) أو *durch + Akkusativ* (ومن الوسيلة).\n- Die Rezepte werden von der Großmutter weitergegeben. — الوصفات بتتنقل من الجدة.\n- Der Tee wird von Anna jeden Abend gekocht. — الشاي بتعمله آنا كل ليلة.\n- Die Krankheit wird durch Viren ausgelöst. — المرض بيسببه فيروسات.\n- Die Salbe wird von vielen Patienten benutzt. — المرهم بيستخدمه مرضى كتير.\n**Hinweis:** *von* للأشخاص، و*durch* للأسباب والوسائل."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Bei einer Erkältung trinke ich Kräutertee. | في الزكام بشرب شاي أعشاب. |\n| Mein Rezept habe ich von meiner Mutter. | الوصفة بتاعتي من أمي. |\n| Das Mittel hilft bei Kopfschmerzen. | الدوا بيساعد في الصداع. |\n| Ingwer wirkt entzündungshemmend. | الزنجبيل مضاد للالتهاب. |\n| Honig hat eine antibakterielle Wirkung. | العسل له تأثير مضاد للبكتيريا. |\n| Kamille wird oft bei Magenproblemen verwendet. | البابونج بيتستخدم كتير في مشاكل المعدة. |\n| Bei Halsschmerzen greife ich zu warmem Tee. | في ألم الزور بلجأ للشاي السخن. |\n| Ich atme bei Husten Dämpfe ein. | في الكحة بستنشق البخار. |\n| Das Hausmittel lindert die Beschwerden. | العلاج المنزلي بيخفف الأعراض. |\n| Das Rezept wird in meiner Familie weitergegeben. | الوصفة بتتنقل في عيلتنا. |\n| Hausmittel sind bis heute beliebt. | علاجات البيت لسه محبوبة لحد النهارده. |\n| Obwohl es hilft, gehe ich bei Fieber zum Arzt. | رغم إنه بيساعد، بروح للدكتور في السخونية. |\n| Ich glaube nicht an alle Hausmittel. | مش بآمن بكل علاجات البيت. |\n| Bei starken Schmerzen sollte man zum Arzt gehen. | في الألم القوي لازم الواحد يروح للدكتور. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Anna kauft in der Apotheke Tabletten, weil sie keine Hausmittel mag.\nB. Anna benutzt ein altes Familienrezept und weiß trotzdem, wann ein Arzt nötig ist.\nC. Anna verkauft Kräutertee an ihre Nachbarn.\nD. Anna erklärt, warum Ingwer in Deutschland verboten ist.\n\n##### Aufgabe 2: Detailfragen\n- Was macht Anna, wenn sie im Winter erkältet ist?\n- Von wem hat sie das Rezept bekommen, und woher hat die Großmutter es?\n- Was passiert mit vielen Hausmitteln bis heute?\n- Wie wirkt Ingwer, und wann wird er verwendet?\n- Was kann bei einem Insektenstich helfen?\n- Wann helfen Hausmittel nach Annas Meinung nicht mehr?\n\n##### Context Clues\n- **Hausmittel** – من السياق: كلمة مركبة من *Haus* و*Mittel*، ومعناها علاج بيتعمل في البيت مش في الصيدلية.\n- **lindern** – من السياق: فعل بيتقال مع *Schmerzen*، معناه يخفف مش يشفي تمامًا.\n- **weitergegeben** – من السياق: الفعل اللي بيوصف نقل الوصفة من جيل لجيل.\n- **greifen zu** – من السياق: تعبير معناه يلجأ لحاجة ويستعملها، مش «يمسك بيده» حرفيًا."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Hausmittel kennst du aus deiner Familie?\n- Was trinkst du, wenn du erkältet bist?\n- Glaubst du, dass Kräutertee wirklich hilft?\n- Welches Mittel benutzt du bei Kopfschmerzen?\n- Wer hat dir diese Rezepte beigebracht?\n- Wann gehst du lieber direkt zum Arzt?\n- Hast du schon einmal ein Hausmittel ausprobiert, das nicht geholfen hat?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einem Hausmittel aus deiner Familie. Wie heißt es? Wofür benutzt man es? Wie wird es gemacht, und hilft es wirklich? Benutze mindestens zwei Passivsätze mit *werden* und einen Satz mit *obwohl* oder *trotzdem*.\n\n**بالعربية:** احكي من دقيقة لدقيقتين عن علاج بيتي في عيلتك. اسمه إيه؟ بيتستخدم لإيه؟ بيتعمل إزاي، وبيساعد فعلًا؟ استخدم على الأقل جملتين مبني للمجهول بـ *werden*، وجملة بـ *obwohl* أو *trotzdem*.\n\n##### Hilfreiche Sätze\n- In meiner Familie wird bei Erkältung ein Tee mit Honig gemacht.\n- Dieses Mittel hilft bei Halsschmerzen.\n- Es wird von Generation zu Generation weitergegeben.\n- Ich greife bei Fieber lieber zu Tabletten.\n- Obwohl das Hausmittel alt ist, wirkt es gut.\n- Bei starken Schmerzen gehe ich zum Arzt.\n- Ich glaube, dass Hausmittel nur bei kleinen Problemen helfen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Hausmittel“?",
+          "options": [
+            "العلاج المنزلي",
+            "غرفة النوم",
+            "الوصفة الطبية",
+            "الصيدلية"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "العلاج المنزلي"
+        },
+        {
+          "questionDe": "Was bedeutet „lindern“?",
+          "options": [
+            "يزيد",
+            "يخفف",
+            "يمنع",
+            "يبيع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يخفف"
+        },
+        {
+          "questionDe": "Was bedeutet „beliebt“?",
+          "options": [
+            "محبوب",
+            "ممنوع",
+            "خطير",
+            "غالي"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "محبوب"
+        },
+        {
+          "questionDe": "„Wenn Anna erkältet ist, kocht sie ___ einen Tee.“",
+          "options": [
+            "sich",
+            "ihr",
+            "sie",
+            "ihn"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "sich"
+        },
+        {
+          "questionDe": "„Das Rezept hat sie von ihrer ___ bekommen.“",
+          "options": [
+            "Großmutter",
+            "Großmutters",
+            "der Großmutter",
+            "Großmütter"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Großmutter"
+        },
+        {
+          "questionDe": "„Ingwer kann entzündungshemmend ___ .“",
+          "options": [
+            "wirkt",
+            "wirken",
+            "gewirkt",
+            "wirke"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wirken"
+        },
+        {
+          "questionDe": "„Viele Hausmittel werden von Generation zu Generation ___ .“",
+          "options": [
+            "weitergeben",
+            "weitergegeben",
+            "weitergebe",
+            "gibt weiter"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "weitergegeben"
+        },
+        {
+          "questionDe": "„___ der Tee bitter ist, trinkt sie ihn.“",
+          "options": [
+            "Trotzdem",
+            "Weil",
+            "Obwohl",
+            "Damit"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Obwohl"
+        },
+        {
+          "questionDe": "„Kamille wird oft ___ Magenproblemen verwendet.“",
+          "options": [
+            "für",
+            "bei",
+            "an",
+            "über"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "bei"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Die Salbe muss zweimal am Tag benutzt werden.",
+            "Die Salbe muss zweimal am Tag benutzen werden.",
+            "Die Salbe muss zweimal am Tag werden benutzt.",
+            "Die Salbe muss benutzt zweimal am Tag werden."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Die Salbe muss zweimal am Tag benutzt werden."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-12",
+    "subDe": "Hausmittel",
+    "subAr": ""
+  }
+}

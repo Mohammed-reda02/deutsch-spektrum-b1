@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-10",
+  "titleDe": "Ratschläge/Tipps geben",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "drei-tipps-fur-mehr-energie",
+      "titleDe": "Drei Tipps für mehr Energie",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Frau Weber hat in letzter Zeit oft Kopfschmerzen und fühlt sich am Nachmittag schwach. Ihre Tochter sagt: „Du solltest weniger Kaffee trinken und jeden Abend eine halbe Stunde spazieren gehen.“ „Es wäre auch gut, wenn du früher ins Bett gehen würdest“, fügt sie hinzu. Frau Weber lacht und antwortet, dass sie das schon hundertmal gehört hat. Trotzdem versucht sie, die Tipps auszuprobieren, und schreibt jeden Abend auf, wie sie sich fühlt. Nach zwei Wochen merkt sie, dass sie wieder mehr Energie hat, wenn sie auf ihren Körper hört.",
+          "ar": "السيدة فيبر أصبح عندها صداع متكرر في الفترة الأخيرة وتشعر بالضعف بعد الظهر. تقول لها ابنتها: «المفروض تشربي قهوة أقل وتمشي نصف ساعة كل مساء». وتضيف: «سيكون من الجيد أيضًا لو نمتِ أبكر». تضحك السيدة فيبر وترد بأنها سمعت هذا مئة مرة. ومع ذلك تحاول أن تجرب النصائح، وتكتب كل مساء كيف تشعر. وبعد أسبوعين تلاحظ أن لديها طاقة أكبر من جديد عندما تستمع إلى جسدها."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Frau Weber hat in letzter Zeit oft Kopfschmerzen und fühlt sich am Nachmittag schwach.",
+          "translationAr": "السيدة فيبر أصبح عندها صداع متكرر في الفترة الأخيرة وتشعر بالضعف بعد الظهر.",
+          "keyItems": [
+            "السيدة فيبر في الفترة الأخيرة صداعها بقى كتير، وبعد الضهر بتحس إن جسمها ضعيف.",
+            "in letzter Zeit تعبير ثابت معناه «في الفترة الأخيرة»، وletzter هنا ملوش نهاية قوية.",
+            "Kopfschmerzen جمع وبياخد haben من غير أداة.",
+            "fühlt sich ... schwach: الفعل الانعكاسي sich fühlen + صفة، والصفة بتيجي في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Herr Bauer hat in letzter Zeit oft Rückenschmerzen und fühlt sich am Abend sehr müde.",
+              "ar": "السيد باور في الفترة الأخيرة ضهره بيوجعه كتير وبالليل بيحس إنه تعبان جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Sara hat in letzter Zeit wenig Zeit und fühlt sich am Wochenende gestresst.",
+              "ar": "سارة في الفترة الأخيرة وقتها قليل وبتحس بالويك إند إنها متوترة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Ihre Tochter sagt: „Du solltest weniger Kaffee trinken und jeden Abend eine halbe Stunde spazieren gehen.“",
+          "translationAr": "تقول لها ابنتها: «المفروض تشربي قهوة أقل وتمشي نصف ساعة كل مساء».",
+          "keyItems": [
+            "بنتها بتقولها: «الأحسن تشربي قهوة أقل، وتنزلي تتمشي نص ساعة كل ليلة».",
+            "solltest هي Konjunktiv II من sollen، وبتحوّل الأمر لنصيحة هادية مش أمر.",
+            "بعد solltest الفعل الأصلي في المصدر في آخر الجملة.",
+            "weniger معناها «أقل»، وبتيجي قبل الاسم من غير أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Du solltest mehr Wasser trinken und jeden Morgen zehn Minuten laufen.",
+              "ar": "الأحسن تشرب مياه أكتر وتجري 10 دقايق كل صباح.",
+              "focus": ""
+            },
+            {
+              "de": "Du solltest weniger Salz essen und jeden Abend früher schlafen.",
+              "ar": "الأحسن تاكل ملح أقل وتنام بدري كل ليلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "„Es wäre auch gut, wenn du früher ins Bett gehen würdest“, fügt sie hinzu.",
+          "translationAr": "وتضيف: «سيكون من الجيد أيضًا لو نمتِ أبكر».",
+          "keyItems": [
+            "وبتكمّل: «هيبقى حلو كمان لو تنامي بدري».",
+            "Es wäre gut, wenn ... صيغة نصيحة مهذبة جدًا، وbin فيها Konjunktiv II.",
+            "würdest ... gehen = würde + المصدر، والاتنين بيلفّوا حوالين الجملة الثانوية.",
+            "ins Bett gehen = «ينام / يروح السرير»، وins = in + das."
+          ],
+          "newExamples": [
+            {
+              "de": "Es wäre gut, wenn du mehr Pausen machen würdest.",
+              "ar": "هيبقى حلو لو تعمل فترات راحة أكتر.",
+              "focus": ""
+            },
+            {
+              "de": "Es wäre besser, wenn wir zusammen ins Fitnessstudio gehen würden.",
+              "ar": "هيبقى أحسن لو نروح الجيم مع بعض.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Frau Weber lacht und antwortet, dass sie das schon hundertmal gehört hat.",
+          "translationAr": "تضحك السيدة فيبر وترد بأنها سمعت هذا مئة مرة.",
+          "keyItems": [
+            "السيدة فيبر ضحكت وردّت إنها سمعت الكلام ده مية مرة.",
+            "antworten, dass ...: الكلام اللي اتقال بيروح في جملة ثانوية والفعل في الآخر.",
+            "hundertmal رقم + mal بيدّي إحساس التكرار الكبير، وبيتكتبوا كلمة واحدة.",
+            "schon هنا معناها «من زمان / خلاص»، مش «قريب»."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Vater lacht und antwortet, dass er diesen Tipp schon oft gehört hat.",
+              "ar": "والده ضحك وردّ إنه سمع النصيحة دي كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Sie antwortet, dass sie jeden Morgen eine halbe Stunde spazieren geht.",
+              "ar": "هي بترد إنها بتتمشى نص ساعة كل صباح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Trotzdem versucht sie, die Tipps auszuprobieren, und schreibt jeden Abend auf, wie sie sich fühlt.",
+          "translationAr": "ومع ذلك تحاول أن تجرب النصائح، وتكتب كل مساء كيف تشعر.",
+          "keyItems": [
+            "ومع كل ده، بتحاول تجرب النصايح، وكل ليلة بتكتب إزاي حاسة.",
+            "trotzdem = «مع ذلك»، وبتيجي في أول الجملة والفعل بعدها مباشرة.",
+            "versuchen, ... auszuprobieren: zu بيدخل جوه الفعل المنفصل (aus + zu + probieren).",
+            "aufschreiben فعل منفصل: schreibt ... auf، والجزء التاني في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotzdem versucht er, die Übungen jeden Tag zu machen, und schreibt auf, wie lange er trainiert.",
+              "ar": "ومع كل ده بيحاول يعمل التمارين كل يوم، وبيكتب مدة تمرينه.",
+              "focus": ""
+            },
+            {
+              "de": "Trotzdem versucht sie, weniger Süßes zu essen, und notiert jeden Abend, was sie gegessen hat.",
+              "ar": "ومع كل ده بتحاول تاكل حلويات أقل، وكل ليلة بتسجل أكلت إيه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Nach zwei Wochen merkt sie, dass sie wieder mehr Energie hat, wenn sie auf ihren Körper hört.",
+          "translationAr": "وبعد أسبوعين تلاحظ أن لديها طاقة أكبر من جديد عندما تستمع إلى جسدها.",
+          "keyItems": [
+            "بعد أسبوعين حسّت إن طاقتها رجعت تزيد، لما بقت تسمع كلام جسمها.",
+            "merken, dass ... = «يلاحظ إن»، والفعل في الجملة الثانوية في الآخر.",
+            "جوه جملة dass فيه جملة wenn تانية، وكل واحدة فيهم فعلها في الآخر.",
+            "auf den Körper hören تعبير معناه «يسمع إشارات جسمه»، مش «يسمع صوت»."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach einem Monat merkt er, dass er besser schläft, wenn er abends keinen Kaffee trinkt.",
+              "ar": "بعد شهر حس إنه بينام أحسن، لما مايشربش قهوة بالليل.",
+              "focus": ""
+            },
+            {
+              "de": "Nach drei Wochen merkt sie, dass sie weniger Kopfschmerzen hat, wenn sie mehr Wasser trinkt.",
+              "ar": "بعد 3 أسابيع لاحظت إن صداعها قل، لما بقت تشرب مياه أكتر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Tipp — النصيحة\n- **Synonyme:** Ratschlag, Hinweis\n- **Beispiel:** Die Tochter gibt ihrer Mutter drei Tipps.\n\n##### der Kopfschmerz — الصداع\n- **Erklärung:** Schmerzen im Kopf\n- **Beispiel:** Frau Weber hat oft Kopfschmerzen.\n\n##### schwach — ضعيف\n- **Synonyme:** kraftlos, müde\n- **Beispiel:** Am Nachmittag fühlt sie sich schwach.\n\n##### spazieren gehen — يتمشى\n- **Synonyme:** einen Spaziergang machen, bummeln\n- **Beispiel:** Du solltest jeden Abend eine halbe Stunde spazieren gehen.\n\n##### hinzufügen — يضيف\n- **Synonyme:** ergänzen, anfügen\n- **Beispiel:** Es wäre auch gut, wenn du früher ins Bett gehst, fügt sie hinzu.\n\n##### antworten — يرد\n- **Synonyme:** erwidern, reagieren\n- **Beispiel:** Frau Weber antwortet, dass sie das schon oft gehört hat.\n\n##### trotzdem — مع ذلك\n- **Synonyme:** dennoch, nichtsdestotrotz\n- **Beispiel:** Trotzdem versucht sie, die Tipps auszuprobieren.\n\n##### ausprobieren — يجرب\n- **Synonyme:** testen, versuchen\n- **Beispiel:** Sie versucht, die Tipps auszuprobieren.\n\n##### aufschreiben — يسجل\n- **Synonyme:** notieren, festhalten\n- **Beispiel:** Sie schreibt jeden Abend auf, wie sie sich fühlt.\n\n##### merken — يلاحظ\n- **Synonyme:** bemerken, spüren\n- **Beispiel:** Nach zwei Wochen merkt sie, dass sie mehr Energie hat.\n\n##### der Körper — الجسم\n- **Erklärung:** alles am Menschen, was man anfassen kann\n- **Beispiel:** Sie hört auf ihren Körper.\n\n##### die Energie — الطاقة\n- **Synonyme:** Kraft, Ausdauer\n- **Beispiel:** Nach zwei Wochen hat sie wieder mehr Energie.\n\n##### auf etwas hören — ينتبه لـ\n- **Erklärung:** beachten, was etwas einem sagt\n- **Beispiel:** Sie hat mehr Energie, wenn sie auf ihren Körper hört.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Rat geben | يعطي نصيحة |\n| einen Tipp geben | يعطي نصيحة عملية |\n| Du solltest ... | المفروض تعمل ... |\n| Es wäre gut, wenn ... | هيبقى حلو لو ... |\n| ins Bett gehen | يروح ينام |\n| spazieren gehen | يتمشى |\n| auf den Körper hören | يسمع إشارات جسمه |\n| mehr Energie haben | عنده طاقة أكبر |\n| sich schwach fühlen | يحس إنه ضعيف |\n| einen Tipp ausprobieren | يجرّب نصيحة |\n| aufschreiben, wie man sich fühlt | يكتب إحساسه |\n| in letzter Zeit | في الفترة الأخيرة |\n| eine Pause machen | ياخد استراحة |\n| auf etwas aufpassen | ينتبه لحاجة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| schwach | ضعيف | sich schwach fühlen |\n| stark | قوي | starke Kopfschmerzen |\n| gut | جيد | es wäre gut |\n| besser | أفضل | es wäre besser |\n| früh | مبكر | früher ins Bett gehen |\n| spät | متأخر | zu spät essen |\n| müde | متعب | am Nachmittag müde sein |\n| ruhig | هادئ | ruhig bleiben |\n| gesund | صحّي | gesund leben |\n| nervös | متوتر | vor dem Termin nervös sein |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die letzte Woche (مؤنث، Nominativ ← -e)\n- in der letzten Zeit (مؤنث، Dativ ← -en)\n- den ganzen Tag (مذكر، Akkusativ ← -en)\n- die ersten Tipps (جمع، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة الناقصة في الأداة.\n- ein guter Tipp (مذكر، Nominativ ← -er)\n- eine gute Idee (مؤنث، Nominativ ← -e)\n- ein gutes Frühstück (محايد، Nominativ ← -es)\n- mit einem guten Tipp (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- gute Tipps (جمع، Akkusativ ← -e)\n- wenig Kaffee (مذكر، Akkusativ — من غير نهاية لأنه كمية)\n- mehr Energie (مؤنث، Akkusativ — من غير نهاية)\n- kalte Getränke (جمع، Akkusativ ← -e)\n\n**4. المقارنة (Komparativ) والدرجة العليا:** *gut ← besser ← am besten*، و*früh ← früher ← am frühesten*.\n- Du solltest früher ins Bett gehen. (المفروض تنام بدري أكتر)\n- Es wäre besser, wenn du mehr Pausen machst. (هيبقى أحسن لو تاخد راحات أكتر)\n- Am besten gehst du jeden Abend spazieren. (أحسن حاجة تتمشى كل ليلة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Konjunktiv II: sollte, wäre, würde, könnte\nبنستخدم Konjunktiv II للنصيحة المهذبة والرغبة، مش للأمر المباشر. الأفعال الشهيرة: *sollte, wäre, hätte, würde, könnte, müsste, dürfte*.\n- Du solltest weniger Kaffee trinken. — المفروض تشرب قهوة أقل.\n- Es wäre gut, wenn du früher schlafen würdest. — هيبقى حلو لو تنام بدري.\n- Du könntest auch einen Kräutertee probieren. — تقدر كمان تجرب شاي أعشاب.\n- Ich würde an deiner Stelle mehr Pausen machen. — لو مكانك، هاخد راحات أكتر.\n**Hinweis:** *sollte* هي الصيغة الأكثر استخدامًا للنصيحة، وبعدها الفعل في المصدر في الآخر.\n\n##### B. Wenn-Sätze mit Konjunktiv II\nلو الشرط مش واقعي أو مؤدب، بنستخدم Konjunktiv II في الجملتين: *wäre ... würde*.\n- Wenn du früher ins Bett gehen würdest, hättest du mehr Energie. — لو نمت بدري، كان عندك طاقة أكتر.\n- Es wäre besser, wenn du weniger sitzen würdest. — هيبقى أحسن لو تقعد أقل.\n- Wenn ich du wäre, würde ich zum Arzt gehen. — لو كنت مكانك، كنت روحت للدكتور.\n**Hinweis:** الجملة الثانوية بتقدر تيجي الأول أو بعد الجملة الرئيسية. لو جت الأول، الجملة الرئيسية بتبدأ بالفعل: *Wenn ich Zeit hätte, würde ich mehr Sport machen.*\n\n##### C. Imperativ: Ratschläge direkt geben\nالأمر بيختلف حسب الشخص اللي بنكلمه.\n- du: *Trink weniger Kaffee! Geh früher ins Bett!* — اشرب قهوة أقل! نام بدري!\n- du + فعل منفصل: *Steh früher auf!* — اصحى بدري!\n- ihr: *Trinkt mehr Wasser!* — اشربوا مياه أكتر!\n- Sie (رسمي): *Gehen Sie früher ins Bett!* — ناموا بدري!\n- wir: *Machen wir eine Pause!* — ناخد استراحة!\n**Hinweis:** الأمر بـ *du* من غير *du*، والفعل بياخد *-e* أحيانًا: *Geh! / Gehe!*\n\n##### D. zu + Infinitiv\nبعد أفعال زي *versuchen, anfangen, aufhören, vergessen, hoffen* بنستخدم *zu* + المصدر.\n- Sie versucht, die Tipps auszuprobieren. — بتحاول تجرب النصايح.\n- Er vergisst oft, genug zu trinken. — بينسى كتير يشرب كفاية.\n- Ich hoffe, bald wieder fit zu sein. — بتمنى أكون لائق تاني قريب.\n- Fang an, jeden Tag spazieren zu gehen! — ابدأ تتمشى كل يوم!\n**Hinweis:** في الأفعال المنفصلة *zu* بيدخل في النص: *aufzustehen, auszuprobieren, einzukaufen*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Du solltest mehr schlafen. | المفروض تنام أكتر. |\n| Sie sollten weniger Kaffee trinken. | حضرتك المفروض تشرب قهوة أقل. |\n| Es wäre gut, wenn du ... | هيبقى حلو لو أنت ... |\n| Es wäre besser, wenn Sie ... | هيبقى أحسن لو حضرتك ... |\n| Ich würde dir raten, ... | أنا أنصحك إنك ... |\n| Ich kann dir nur empfehlen, ... | ماقدرش غير أنصحك إنك ... |\n| An deiner Stelle würde ich ... | لو كنت مكانك كنت ... |\n| Warum versuchst du nicht, ...? | ما تجربش إنك ...؟ |\n| Hast du es schon mit ... versucht? | جربت ... قبل كده؟ |\n| Du könntest auch ... | تقدر كمان ... |\n| Das ist ein guter Tipp. | دي نصيحة كويسة. |\n| Danke für den Rat! | شكرًا على النصيحة! |\n| Ich habe den Tipp ausprobiert. | جربت النصيحة. |\n| Das hat mir sehr geholfen. | ده ساعدني جدًا. |\n| Hör auf deinen Körper! | اسمع كلام جسمك! |\n| Mach dir keine Sorgen! | ما تقلقش! |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Frau Weber sucht einen neuen Job, weil sie am Nachmittag schwach ist.\nB. Frau Weber bekommt von ihrer Tochter Ratschläge und probiert sie aus.\nC. Frau Weber erklärt ihrer Tochter, wie man Kaffee richtig trinkt.\nD. Frau Weber geht jeden Abend eine halbe Stunde ins Fitnessstudio.\n\n##### Aufgabe 2: Detailfragen\n- Welche Probleme hat Frau Weber in letzter Zeit?\n- Was empfiehlt ihre Tochter ihr?\n- Welche zwei Tipps gibt die Tochter genau?\n- Wie reagiert Frau Weber zuerst auf die Tipps?\n- Was macht sie trotzdem jeden Abend?\n- Was merkt sie nach zwei Wochen?\n\n##### Context Clues\n- **solltest** – من السياق: كلمة قبل نصيحة مباشرة، معناها «المفروض».\n- **fügt hinzu** – من السياق: الفعل اللي بيقدم كلام إضافي من نفس المتكلم.\n- **ausprobieren** – من السياق: الفعل اللي معناه يجرب حاجة جديدة عشان يشوف نتيجتها.\n- **merkt** – من السياق: فعل معناه يلاحظ تغييرًا حصل بعد فترة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welchen Tipp hast du in letzter Zeit bekommen?\n- Wer gibt dir oft Ratschläge: deine Familie, Freunde oder Kollegen?\n- Hörst du auf Ratschläge, oder machst du lieber deine eigenen Erfahrungen?\n- Was sagst du, wenn ein Freund immer müde ist?\n- Welchen Tipp würdest du jemandem geben, der nicht schlafen kann?\n- Hast du einen Tipp ausprobiert, der wirklich geholfen hat?\n- Welchen Ratschlag würdest du deinem früheren Ich geben?\n\n##### Sprechaufgabe\n**Deutsch:** Gib in 1–2 Minuten drei Ratschläge für ein gesünderes Leben. Benutze *Du solltest ...*, *Es wäre gut, wenn du ... würdest* und einen Imperativ. Erkläre zu jedem Tipp, warum er hilft. Sprich in ganzen Sätzen und frage am Ende deinen Partner, ob er den Tipp ausprobieren möchte.\n\n**بالعربية:** ادّي في دقيقة لدقيقتين 3 نصايح لحياة أصح. استخدم *Du solltest...* و*Es wäre gut, wenn du ... würdest* وصيغة أمر واحدة. اشرح لكل نصيحة ليه بتساعد. اتكلم بجمل كاملة، وفي الآخر اسأل اللي قدامك لو عايز يجرب النصيحة.\n\n##### Hilfreiche Sätze\n- Du solltest jeden Tag eine halbe Stunde spazieren gehen.\n- Es wäre gut, wenn du weniger Kaffee trinken würdest.\n- An deiner Stelle würde ich früher ins Bett gehen.\n- Ich habe diesen Tipp selbst ausprobiert.\n- Das hat mir wirklich geholfen.\n- Hör auf deinen Körper, er sagt dir, was er braucht.\n- Danke für den Rat, ich probiere es aus."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Tipp“?",
+          "options": [
+            "النصيحة",
+            "المرض",
+            "الموعد",
+            "الطاقة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "النصيحة"
+        },
+        {
+          "questionDe": "Was bedeutet „empfehlen“?",
+          "options": [
+            "ينسى",
+            "يوصي",
+            "ينتظر",
+            "يضحك"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يوصي"
+        },
+        {
+          "questionDe": "Was bedeutet „merken“?",
+          "options": [
+            "يلاحظ",
+            "يسأل",
+            "يكتب",
+            "يجيب"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يلاحظ"
+        },
+        {
+          "questionDe": "„Du solltest weniger Kaffee ___ .“",
+          "options": [
+            "trinkst",
+            "trinken",
+            "trinkt",
+            "getrunken"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "trinken"
+        },
+        {
+          "questionDe": "„Es wäre gut, wenn du früher ins Bett ___ .“",
+          "options": [
+            "gehst",
+            "gehen würdest",
+            "gegangen bist",
+            "gehen wirst"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "gehen würdest"
+        },
+        {
+          "questionDe": "„Es wäre besser, wenn du mehr Pausen ___ .“",
+          "options": [
+            "machst",
+            "machen würdest",
+            "gemacht hast",
+            "machen willst"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "machen würdest"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie versucht, die Tipps auszuprobieren.",
+            "Sie versucht, auszuprobieren die Tipps.",
+            "Sie versucht, die Tipps zu ausprobieren.",
+            "Sie versucht, die Tipps ausprobieren zu."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Sie versucht, die Tipps auszuprobieren."
+        },
+        {
+          "questionDe": "„Trotzdem ___ sie jeden Abend auf, wie sie sich fühlt.“",
+          "options": [
+            "schreibt",
+            "aufschreibt",
+            "schreibt auf",
+            "auf schreibt"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "schreibt auf"
+        },
+        {
+          "questionDe": "„Ich ___ dir raten, mehr Wasser zu trinken.“",
+          "options": [
+            "werde",
+            "würde",
+            "wurdest",
+            "geworden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "würde"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Wenn ich du wäre, ich würde zum Arzt gehen.",
+            "Wenn ich du wäre, würde ich zum Arzt gehen.",
+            "Wenn ich wäre du, würde ich zum Arzt gehen.",
+            "Wenn ich du wäre, ich zum Arzt gehen würde."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Wenn ich du wäre, würde ich zum Arzt gehen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-10",
+    "subDe": "Ratschläge/Tipps geben",
+    "subAr": ""
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-10",
+  "titleDe": "Köche und kochen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "vom-salatwaschen-zum-eigenen-restaurant",
+      "titleDe": "Vom Salatwaschen zum eigenen Restaurant",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Als Tim nach der Schule in einer kleinen Küche in Hamburg anfing, durfte er am ersten Tag nur Salat waschen und Zwiebeln schneiden. Nachdem er drei Jahre lang jeden Abend bis Mitternacht gearbeitet hatte, begann er eine richtige Ausbildung als Koch. Sein Chef zeigte ihm, wie man Fleisch richtig anbrät und wie man eine Suppe mit frischen Kräutern würzt. In dieser Zeit lernte er, dass ein gutes Gericht nicht viele Zutaten braucht, sondern gute Zutaten. Vor zwei Jahren eröffnete er mit einem Freund ein kleines Restaurant, das heute zu den besten der Stadt gehört. Tim sagt, dass er jeden Tag noch etwas Neues lernen möchte und dass ihm die Gäste wichtiger sind als jeder Preis.",
+          "ar": "عندما بدأ تيم العمل بعد المدرسة في مطبخ صغير في هامبورغ، لم يكن مسموحًا له في اليوم الأول إلا بغسل السلطة وتقطيع البصل. وبعد أن عمل ثلاث سنوات كل مساء حتى منتصف الليل، بدأ تدريبًا حقيقيًا كمطبخ. وأوضح له رئيسه كيف يُحمّر اللحم بشكل صحيح، وكيف يُتبّل الحساء بالأعشاب الطازجة. وفي هذه الفترة تعلّم أن الطبق الجيد لا يحتاج إلى مكونات كثيرة، بل إلى مكونات جيدة. وقبل سنتين افتتح مع صديق له مطعمًا صغيرًا، وهو اليوم من أفضل مطاعم المدينة. ويقول تيم إنه يريد أن يتعلّم شيئًا جديدًا كل يوم، وإن الضيوف أهم عنده من أي جائزة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Als Tim nach der Schule in einer kleinen Küche in Hamburg anfing, durfte er am ersten Tag nur Salat waschen und Zwiebeln schneiden.",
+          "translationAr": "عندما بدأ تيم العمل بعد المدرسة في مطبخ صغير في هامبورغ، لم يكن مسموحًا له في اليوم الأول إلا بغسل السلطة وتقطيع البصل.",
+          "keyItems": [
+            "لما تيم بدأ شغل في مطبخ صغير في هامبورغ بعد المدرسة، أول يوم مسموح له بس يغسل خس ويقطع بصل.",
+            "als تفتح حكاية حصلت مرة واحدة في الماضي، والفعل بيروح الآخر.",
+            "anfing فعل منفصل في الماضي: an + fing، والبادئة اتحركت للآخر.",
+            "durfte ماضي dürfen: كان مسموح له، مش كان قادر."
+          ],
+          "newExamples": [
+            {
+              "de": "Als Sara nach dem Studium in einer kleinen Bäckerei anfing, durfte sie am ersten Tag nur Brötchen backen.",
+              "ar": "لما سارة بدأت شغل في فرن صغير بعد الجامعة، أول يوم مسموح لها بس تعمل عيش صغير.",
+              "focus": ""
+            },
+            {
+              "de": "Als Omar nach der Schule in einem Café anfing, durfte er am ersten Tag nur Tassen spülen.",
+              "ar": "لما عمر بدأ شغل في كافيه بعد المدرسة، أول يوم مسموح له بس يغسل كوبايات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Nachdem er drei Jahre lang jeden Abend bis Mitternacht gearbeitet hatte, begann er eine richtige Ausbildung als Koch.",
+          "translationAr": "وبعد أن عمل ثلاث سنوات كل مساء حتى منتصف الليل، بدأ تدريبًا حقيقيًا كمطبخ.",
+          "keyItems": [
+            "بعد ما اشتغل تلات سنين كل ليلة لحد نص الليل، بدأ تدريب حقيقي إنه يبقى طباخ.",
+            "nachdem بتحتاج زمنين مختلفين: اللي حصل الأول بياخد Plusquamperfekt (hatte gearbeitet).",
+            "drei Jahre lang معناها «لمدة تلات سنين»، والـlang بتوضح المدة.",
+            "als Koch معناها «كطباخ»، وals هنا مش حرف زمن."
+          ],
+          "newExamples": [
+            {
+              "de": "Nachdem sie zwei Jahre lang in einem Hotel gearbeitet hatte, begann sie eine Ausbildung als Köchin.",
+              "ar": "بعد ما اشتغلت سنتين في فندق، بدأت تدريب إنها تبقى طباخة.",
+              "focus": ""
+            },
+            {
+              "de": "Nachdem er ein Jahr lang Kurse besucht hatte, begann er ein Studium an der Universität.",
+              "ar": "بعد ما حضر كورسات سنة، بدأ دراسة في الجامعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Sein Chef zeigte ihm, wie man Fleisch richtig anbrät und wie man eine Suppe mit frischen Kräutern würzt.",
+          "translationAr": "وأوضح له رئيسه كيف يُحمّر اللحم بشكل صحيح، وكيف يُتبّل الحساء بالأعشاب الطازجة.",
+          "keyItems": [
+            "رئيسه في الشغل وراه إزاي اللحمة بتتحمّر صح، وإزاي الشوربة بتتبّل بأعشاب طازة.",
+            "zeigte ihm: الفعل zeigen بياخد مفعولين، والتاني (الشخص) في الداتيف.",
+            "wie man ... جملة ثانوية بمعنى «إزاي الواحد يعمل ...»، والفعل في الآخر.",
+            "anbrät فعل منفصل: an + brät، والبادئة بتروح الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Großmutter zeigte ihr, wie man Brot backt und wie man Teig richtig knetet.",
+              "ar": "الجدة ورتها إزاي العيش بيتعمل وإزاي العجين بيتعجن صح.",
+              "focus": ""
+            },
+            {
+              "de": "Der Lehrer zeigte den Studenten, wie man einen Text schnell liest und wie man Fragen dazu stellt.",
+              "ar": "المدرس ورا الطلبة إزاي النص بيتقرا بسرعة وإزاي الأسئلة بتتسأل عليه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "In dieser Zeit lernte er, dass ein gutes Gericht nicht viele Zutaten braucht, sondern gute Zutaten.",
+          "translationAr": "وفي هذه الفترة تعلّم أن الطبق الجيد لا يحتاج إلى مكونات كثيرة، بل إلى مكونات جيدة.",
+          "keyItems": [
+            "في الفترة دي فهم إن الأكل الشاطر مش محتاج مكونات كتير، لكن محتاج مكونات كويسة.",
+            "nicht ..., sondern ... بمعنى «مش ... لكن ...»، وهي بتبدّل المعنى مش بتنفيه بس.",
+            "lernte er, dass: بعد الفاصلة الفعل بيروح الآخر.",
+            "braucht هنا بمعنى «محتاج»، ومفعولها في النصب."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie lernte schnell, dass ein gutes Gespräch nicht viele Worte braucht, sondern die richtigen Worte.",
+              "ar": "هي فهمت بسرعة إن الكلام الحلو مش محتاج كلام كتير، لكن محتاج الكلام الصح.",
+              "focus": ""
+            },
+            {
+              "de": "Er merkte, dass ein guter Tag nicht viel Geld braucht, sondern gute Freunde.",
+              "ar": "هو حس إن اليوم الحلو مش محتاج فلوس كتير، لكن محتاج أصحاب كويسين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Vor zwei Jahren eröffnete er mit einem Freund ein kleines Restaurant, das heute zu den besten der Stadt gehört.",
+          "translationAr": "وقبل سنتين افتتح مع صديق له مطعمًا صغيرًا، وهو اليوم من أفضل مطاعم المدينة.",
+          "keyItems": [
+            "من سنتين فتح مع صاحبه مطعم صغير، والنهارده المطعم ده من أحسن مطاعم البلد.",
+            "Vor zwei Jahren مع الماضي معناها «من سنتين» (حاجة خلصت)، مش «من سنتين لحد الآن».",
+            "das heute ... gehört جملة وصف (Relativsatz) بتوصف المطعم، والفعل في الآخر.",
+            "zu den besten gehören معناها «يكون من أحسن ...»، والحرف هنا zu + داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Vor drei Jahren eröffnete sie mit ihrer Schwester eine kleine Bäckerei, die heute zu den beliebtesten der Stadt gehört.",
+              "ar": "من تلات سنين فتحت مع أختها فرن صغير، والنهارده من أشهر حاجات البلد.",
+              "focus": ""
+            },
+            {
+              "de": "Vor einem Jahr kaufte er mit seiner Frau ein altes Haus, das heute zu den schönsten der Straße gehört.",
+              "ar": "من سنة اشترى مع مراته بيت قديم، والنهارده من أحلى بيوت الشارع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Tim sagt, dass er jeden Tag noch etwas Neues lernen möchte und dass ihm die Gäste wichtiger sind als jeder Preis.",
+          "translationAr": "ويقول تيم إنه يريد أن يتعلّم شيئًا جديدًا كل يوم، وإن الضيوف أهم عنده من أي جائزة.",
+          "keyItems": [
+            "تيم بيقول إنه عايز يتعلم حاجة جديدة كل يوم، وإن الضيوف أهم عنده من أي جايزة.",
+            "etwas Neues: بعد etwas الصفة بتاخد -es وبتتكتب بحرف كبير، لأنها بقت اسم.",
+            "ihm في ihm die Gäste هو اللي بيسأل «مين عنده»، يعني «بالنسبة له».",
+            "wichtiger ... als هي المقارنة: أهم من، وals بتيجي بعدها."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie sagt, dass sie jeden Monat etwas Neues ausprobieren möchte und dass ihr die Familie wichtiger ist als die Arbeit.",
+              "ar": "هي بتقول إنها عايزة تجرب حاجة جديدة كل شهر، وإن العيلة أهم عندها من الشغل.",
+              "focus": ""
+            },
+            {
+              "de": "Der Koch sagt, dass ihm frische Zutaten wichtiger sind als ein teures Gericht.",
+              "ar": "الطباخ بيقول إن المكونات الطازة أهم عنده من الطبق الغالي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Ausbildung — التدريب المهني\n- **Erklärung:** eine Lehre von zwei bis drei Jahren, in der man einen Beruf lernt\n- **Beispiel:** Nach drei Jahren begann er eine richtige Ausbildung als Koch.\n\n##### anbraten — يحمّر\n- **Erklärung:** Fleisch oder Gemüse kurz in heißem Fett braten\n- **Beispiel:** Sein Chef zeigte ihm, wie man Fleisch richtig anbrät.\n\n##### würzen — يتبّل\n- **Erklärung:** Salz, Pfeffer oder Kräuter ins Essen geben\n- **Beispiel:** Er würzt die Suppe mit frischen Kräutern.\n\n##### die Zutat — المكوّن\n- **Erklärung:** das, was man zum Kochen braucht, zum Beispiel Mehl, Eier oder Fleisch\n- **Beispiel:** Ein gutes Gericht braucht nicht viele Zutaten.\n\n##### die Kräuter — الأعشاب\n- **Erklärung:** kleine grüne Pflanzen wie Petersilie oder Basilikum, die dem Essen Geschmack geben\n- **Beispiel:** Er kauft frische Kräuter für die Suppe.\n\n##### eröffnen — يفتتح\n- **Synonyme:** aufmachen, gründen\n- **Beispiel:** Vor zwei Jahren eröffnete er mit einem Freund ein kleines Restaurant.\n\n##### der Gast — الضيف / الزبون\n- **Synonyme:** Besucher, Kunde\n- **Beispiel:** Die Gäste kommen jeden Abend in sein kleines Restaurant.\n\n##### schneiden — يقطع\n- **Synonyme:** zerteilen, klein machen\n- **Beispiel:** Am ersten Tag durfte er nur Zwiebeln schneiden.\n\n##### die Zwiebel — البصل\n- **Erklärung:** ein Gemüse mit vielen Schichten, das beim Schneiden Tränen macht\n- **Beispiel:** Er wusch den Salat und schnitt Zwiebeln.\n\n##### die Mitternacht — نص الليل\n- **Erklärung:** zwölf Uhr in der Nacht\n- **Beispiel:** Er arbeitete jeden Abend bis Mitternacht.\n\n##### gehören zu — يكون من\n- **Synonyme:** zählen zu, dazugehören\n- **Beispiel:** Das Restaurant gehört heute zu den besten der Stadt.\n\n##### der Chef — رئيس العمل\n- **Synonyme:** Vorgesetzter, Leiter\n- **Beispiel:** Sein Chef zeigte ihm, wie man eine Suppe mit Kräutern würzt.\n\n##### der Preis — السعر / الجائزة\n- **Erklärung:** das Geld, das man für etwas bezahlt\n- **Beispiel:** Die Gäste sind ihm wichtiger als jeder Preis.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| mit der Ausbildung beginnen | يبدأ التدريب |\n| das Studium abbrechen | يقطع الدراسة |\n| den Eltern beim Kochen zusehen | يشاهد والديه وهما يطبخان |\n| ein Restaurant eröffnen | يفتتح مطعمًا |\n| eine Idee realisieren | يحقّق فكرة |\n| gern nach Rezept kochen | يحب الطبخ حسب الوصفة |\n| den Salat waschen | يغسل السلطة |\n| die Zwiebeln schneiden | يقطع البصل |\n| das Brot backen | يخبز العيش |\n| das Fleisch anbraten | يحمّر اللحم |\n| die Kartoffeln kochen | يسلق البطاطس |\n| das Gericht würzen | يتبّل الطبق |\n| zu den großen Köchen gehören | يكون من كبار الطباخين |\n| einen Michelin-Stern bekommen | يحصل على نجمة ميشلان |\n| ein Geheimtipp sein | يكون مكانًا يعرفه القليلون فقط |\n| bis Mitternacht arbeiten | يعمل حتى منتصف الليل |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | eine kleine Küche |\n| richtig | صحيح | richtig anbraten |\n| frisch | طازج | frische Kräuter |\n| gut | جيد | ein gutes Gericht |\n| neu | جديد | etwas Neues |\n| berühmt | مشهور | ein berühmter Koch |\n| beliebt | محبوب | ein beliebtes Restaurant |\n| wichtig | مهم | die wichtigen Gäste |\n| teuer | غالٍ | ein teures Gericht |\n| geduldig | صبور | ein geduldiger Lehrer |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die kleine Küche (مؤنث، Nominativ ← -e)\n- das frische Brot (محايد، Nominativ ← -e)\n- mit den frischen Kräutern (جمع، Dativ ← -en)\n- den richtigen Beruf (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة النكرة مش قادرة تحملها.\n- ein guter Koch (مذكر، Nominativ ← -er)\n- ein kleines Restaurant (محايد، Nominativ ← -es)\n- eine richtige Ausbildung (مؤنث، Nominativ ← -e)\n- einen kleinen Topf (مذكر، Akkusativ ← -en)\n- in einem berühmten Restaurant (محايد، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية، وده شائع جدًا بعد *etwas, viel, wenig*.\n- etwas Neues (محايد، Akkusativ ← -es، بحرف كبير)\n- viel frisches Gemüse (محايد، Akkusativ ← -es)\n- mit frischen Kräutern (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ und Superlativ):** بعض الصفات القصيرة بتاخد Umlaut في المقارنة.\n- wichtig ← wichtiger ← am wichtigsten\n- gut ← besser ← am besten\n- teuer ← teurer ← am teuersten\n- Die Gäste sind ihm wichtiger als jeder Preis. (الضيوف أهم عنده من أي جايزة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. „nachdem“ mit Plusquamperfekt\n*Nachdem* بتربط حاجتين: حاجة حصلت الأول، وحاجة حصلت بعدها. الجملة اللي بعد *nachdem* بتبقى في Plusquamperfekt (*hatte* + Partizip II)، والجملة التانية في الماضي العادي.\n- Nachdem er drei Jahre gearbeitet hatte, begann er die Ausbildung. — بعد ما اشتغل تلات سنين، بدأ التدريب.\n- Nachdem sie den Salat gewaschen hatte, schnitt sie die Zwiebeln. — بعد ما غسلت السلطة، قطعت البصل.\n- Nachdem das Fleisch angebraten war, gab er die Kräuter dazu. — بعد ما اللحمة اتحمّرت، حط الأعشاب.\n- Nachdem wir gegessen hatten, bezahlten wir. — بعد ما أكلنا، دفعنا.\n**Hinweis:** لو الزمنين واحد، مابنستخدموش *nachdem*؛ بنقول *Als* أو *Wenn*. القاعدة: زمنين مختلفين مع *nachdem*.\n\n##### B. Das Präteritum starker Verben\nالأفعال القوية بتغيّر جذرها في الماضي ومابتاخدش *-te*. في النص المكتوب بنستخدم Präteritum، وفي الكلام Perfekt.\n- anfangen → er fing an — بدأ\n- beginnen → er begann — بدأ\n- zeigen → er zeigte — أوضح (فعل ضعيف)\n- essen → er aß — أكل\n- geben → er gab — أعطى\n- nehmen → er nahm — أخذ\n**Hinweis:** لازم نحفظ الفعل القوي بصيغته: *beginnen – begann – hat begonnen*. الأفعال الضعيفة سهلة: *zeigen – zeigte – hat gezeigt*.\n\n##### C. Der Infinitiv mit „zu“\nبعض الأفعال والأسماء بتيجي معها *zu* + المصدر في آخر الجملة: *beginnen, lernen, versuchen, brauchen, vergessen, anfangen, es ist wichtig*.\n- Er begann, eine Ausbildung zu machen. — بدأ يعمل تدريب.\n- Er lernte, richtig zu würzen. — اتعلّم يتبّل صح.\n- Ein gutes Gericht braucht nicht viel Salz zu haben. — الطبق الجيد مش محتاج يكون فيه ملح كتير.\n- Es ist wichtig, frische Zutaten zu kaufen. — من المهم إننا نشتري مكونات طازة.\n**Hinweis:** في الأفعال المنفصلة *zu* بتروح بين البادئة والفعل: *Er versucht, das Fleisch anzubraten.*\n\n##### D. Passiv mit Modalverben\nلو عايزين نقول «لازم يتعمل» أو «ممكن يتعمل»، بنستخدم المودال + Partizip II + *werden* في آخر الجملة.\n- Der Salat muss gewaschen werden. — السلطة لازم تتغسل.\n- Das Fleisch muss langsam gebraten werden. — اللحمة لازم تتحمّر ببطء.\n- Die Suppe kann mit Kräutern gewürzt werden. — الشوربة ممكن تتبّل بالأعشاب.\n- Das Brot soll jeden Morgen frisch gebacken werden. — العيش المفروض يتعمل طازة كل صباح.\n**Hinweis:** الترتيب في الآخر ثابت: Partizip II ثم *werden*. و*werden* بتبقى في صيغة المصدر، مش متصرفة."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich koche gern und oft. | أحب الطبخ وأطبخ كثيرًا. |\n| Ich koche nach Rezept. | أطبخ حسب الوصفة. |\n| Ich habe als Kind meinen Eltern beim Kochen zugesehen. | كنت أشاهد والديّ وهما يطبخان وأنا طفل. |\n| Ich möchte einen Kochkurs machen. | أريد أن آخذ دورة طبخ. |\n| Das Gericht braucht frische Zutaten. | الطبق يحتاج مكونات طازجة. |\n| Man muss das Fleisch langsam anbraten. | يجب تحمير اللحم ببطء. |\n| Man muss die Zwiebeln klein schneiden. | يجب تقطيع البصل صغيرًا. |\n| Die Suppe muss noch gewürzt werden. | الحساء يجب أن يُتبّل بعد. |\n| Das schmeckt mir sehr gut. | هذا يعجبني جدًا في الطعم. |\n| Das ist eine Spezialität des Hauses. | هذه أكلة البيت المشهورة. |\n| Das Restaurant ist ein Geheimtipp. | المطعم مكان يعرفه القليلون. |\n| Der Koch gehört zu den besten der Stadt. | الطباخ من أفضل من في المدينة. |\n| Er hat einen Michelin-Stern bekommen. | حصل على نجمة ميشلان. |\n| Ich möchte ein Restaurant eröffnen. | أريد أن أفتتح مطعمًا. |\n| Ich habe mit der Ausbildung begonnen. | بدأت التدريب. |\n| Kochen ist für mich wie Meditation. | الطبخ بالنسبة لي مثل التأمل. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Tim hat als Junge in Hamburg geheiratet und arbeitet jetzt in einer Fabrik.\nB. Tim hat klein angefangen, viel gelernt und führt heute sein eigenes Restaurant.\nC. Tim hat sein Studium abgebrochen und sucht jetzt einen Job in Berlin.\nD. Tim kauft jeden Tag Fertiggerichte für sein Restaurant.\n\n##### Aufgabe 2: Detailfragen\n- Was durfte Tim an seinem ersten Tag in der Küche machen?\n- Wie lange hat er jeden Abend bis Mitternacht gearbeitet?\n- Was hat ihm sein Chef gezeigt?\n- Was hat Tim über gute Gerichte und Zutaten gelernt?\n- Wann und mit wem hat er sein Restaurant eröffnet?\n- Was ist Tim wichtiger als jeder Preis?\n\n##### Context Clues\n- **anbrät** – من السياق: فعل في المطبخ مرتبط باللحم والنار، ومعناه التحمير.\n- **Zutaten** – من السياق: الأشياء اللي بنحطها في الطبق، ومعاها *viele* و*gute*.\n- **Geheimtipp** – من السياق: حاجة كويسة مش كل الناس تعرفها.\n- **gehört zu** – من السياق: بيقول إن المطعم بقى جزء من أحسن المطاعم."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Kochst du gern, und was kochst du am liebsten?\n- Wer hat dir das Kochen beigebracht?\n- Kochst du nach Rezept oder frei?\n- Welches Gericht aus deinem Land möchtest du einem Deutschen zeigen?\n- Warum ist Kochen in vielen Familien wichtig?\n- Möchtest du einen Kochkurs machen? Warum?\n- Was ist für dich ein gutes Restaurant?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten, wie du kochen gelernt hast. Wer hat dir geholfen? Was war am Anfang schwer? Was kochst du heute am liebsten, und wie machst du es? Benutze mindestens zwei Sätze mit *nachdem* und zwei Sätze mit *muss ... werden*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين إزاي اتعلمت تطبخ. مين اللي ساعدك؟ وإيه اللي كان صعب في الأول؟ وإيه اللي بتطبخه أحب حاجة النهارده وإزاي بتعمله؟ استخدم جملتين على الأقل بـ*nachdem* وجملتين بـ*muss ... werden*.\n\n##### Hilfreiche Sätze\n- Ich habe das Kochen von meiner Mutter gelernt.\n- Am Anfang war es schwer, weil ...\n- Nachdem ich ..., habe ich ...\n- Man muss die Zwiebeln klein schneiden.\n- Das Fleisch muss langsam gebraten werden.\n- Am liebsten koche ich ...\n- Ich möchte gern einen Kochkurs machen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Zutat“?",
+          "options": [
+            "المكون",
+            "الوصفة",
+            "الطاسة",
+            "الجائزة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "المكون"
+        },
+        {
+          "questionDe": "Was bedeutet „würzen“?",
+          "options": [
+            "يغسل",
+            "يقطّع",
+            "يتبّل",
+            "يخبز"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يتبّل"
+        },
+        {
+          "questionDe": "Was bedeutet „die Ausbildung“?",
+          "options": [
+            "المطعم",
+            "التدريب المهني",
+            "الضيف",
+            "الأعشاب"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "التدريب المهني"
+        },
+        {
+          "questionDe": "„Nachdem er drei Jahre gearbeitet ___, begann er die Ausbildung.“",
+          "options": [
+            "hat",
+            "hatte",
+            "war",
+            "wurde"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "hatte"
+        },
+        {
+          "questionDe": "„Er begann, eine Ausbildung ___ machen.“",
+          "options": [
+            "zu",
+            "um",
+            "für",
+            "an"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "„Der Salat ___ gewaschen werden.“",
+          "options": [
+            "muss",
+            "ist",
+            "hat",
+            "wird"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "muss"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Als Tim in Hamburg anfing, durfte er nur Salat waschen.",
+            "Als Tim in Hamburg anfing, er durfte nur Salat waschen.",
+            "Als Tim anfing in Hamburg, durfte nur er Salat waschen.",
+            "Als Tim in Hamburg durfte anfangen, er nur Salat waschen."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Als Tim in Hamburg anfing, durfte er nur Salat waschen."
+        },
+        {
+          "questionDe": "„Ein gutes Gericht braucht nicht viele Zutaten, ___ gute Zutaten.“",
+          "options": [
+            "aber",
+            "sondern",
+            "oder",
+            "denn"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "sondern"
+        },
+        {
+          "questionDe": "„Vor zwei Jahren ___ er ein kleines Restaurant.“",
+          "options": [
+            "eröffnet",
+            "eröffnete",
+            "hat eröffnet",
+            "eröffnen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "eröffnete"
+        },
+        {
+          "questionDe": "„Die Gäste sind ihm wichtiger ___ jeder Preis.“",
+          "options": [
+            "wie",
+            "als",
+            "so",
+            "dass"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "als"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-10",
+    "subDe": "Köche und kochen",
+    "subAr": ""
+  }
+}

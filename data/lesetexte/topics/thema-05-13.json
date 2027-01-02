@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-13",
+  "titleDe": "Ernährung und Essgewohnheiten",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-burojob-und-viele-kalorien",
+      "titleDe": "Ein Bürojob und viele Kalorien",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit Herr Becker in einem Büro arbeitet, sitzt er fast den ganzen Tag, und körperlich muss er nicht mehr so schwer arbeiten wie früher. Aus diesem Grund nimmt er zu viele Kalorien auf, ohne sich genug zu bewegen. Sein Arzt hat ihm geraten, mehr Gemüse zu essen und weniger Fertiggerichte zu kaufen. Herr Becker versucht jetzt, jeden Tag eine halbe Stunde zu Fuß zu gehen, um wieder fitter zu werden. Mittags nimmt er sich Zeit für eine warme Mahlzeit, statt schnell ein Brot am Schreibtisch zu essen. Er sagt, dass es nicht leicht ist, alles zu ändern, aber dass er sich nach zwei Monaten schon besser fühlt.",
+          "ar": "منذ أن يعمل السيد بيكر في مكتب، يجلس تقريبًا طوال اليوم، ولم يعد عليه أن يعمل جسديًا بجهد كبير كما كان من قبل. ولهذا السبب فهو يحصل على سعرات حرارية أكثر من اللازم، من دون أن يتحرك بما يكفي. وقد نصحه طبيبه بأن يأكل خضروات أكثر وأن يشتري وجبات جاهزة أقل. ويحاول السيد بيكر الآن أن يسير على قدميه نصف ساعة كل يوم لكي يصبح أكثر رشاقة مرة أخرى. وفي وقت الظهيرة يأخذ لنفسه وقتًا لوجبة ساخنة، بدلًا من أن يأكل رغيفًا بسرعة على مكتبه. ويقول إنه ليس سهلًا أن يغيّر كل شيء، لكنه يشعر بعد شهرين أنه أفضل حالًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit Herr Becker in einem Büro arbeitet, sitzt er fast den ganzen Tag, und körperlich muss er nicht mehr so schwer arbeiten wie früher.",
+          "translationAr": "منذ أن يعمل السيد بيكر في مكتب، يجلس تقريبًا طوال اليوم، ولم يعد عليه أن يعمل جسديًا بجهد كبير كما كان من قبل.",
+          "keyItems": [
+            "من ساعة ما بيكر بقى يشتغل في مكتب، بيقعد تقريبًا طول اليوم، ومابقاش محتاج يشقى بجسمه زي زمان.",
+            "Seit ... arbeitet جملة ثانوية بـseit، والفعل بيروح الآخر.",
+            "nicht mehr so ... wie früher مقارنة بالنفي: «مش زي زمان».",
+            "körperlich ظرف جاي في أول الجملة، وبيوصف نوع الشغل."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit sie zu Hause arbeitet, sitzt sie fast den ganzen Tag, und körperlich muss sie nicht mehr so viel laufen wie früher.",
+              "ar": "من ساعة ما بقت تشتغل من البيت، بتقعد تقريبًا طول اليوم، ومابقيتش محتاجة تمشي كتير زي زمان.",
+              "focus": ""
+            },
+            {
+              "de": "Seit er das Auto hat, fährt er überall hin, und körperlich muss er nicht mehr so viel tragen wie früher.",
+              "ar": "من ساعة ما بقى عنده عربية، بيروح كل حاجة بالعربية، ومابقاش محتاج يشيل كتير زي زمان.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Aus diesem Grund nimmt er zu viele Kalorien auf, ohne sich genug zu bewegen.",
+          "translationAr": "ولهذا السبب فهو يحصل على سعرات حرارية أكثر من اللازم، من دون أن يتحرك بما يكفي.",
+          "keyItems": [
+            "وعشان كده بياخد سعرات أكتر من اللازم، من غير ما يتحرك كفاية.",
+            "Aus diesem Grund تعبير ثابت معناه «لهذا السبب»، وبيبدأ بيه الجملة.",
+            "zu viele معناها «أكتر من اللازم»؛ zu قبل الكمية بتبالغ.",
+            "ohne ... zu + المصدر معناها «من غير ما ...»، والفعل مش مصرّف."
+          ],
+          "newExamples": [
+            {
+              "de": "Aus diesem Grund isst er zu viele Süßigkeiten, ohne auf die Zähne zu achten.",
+              "ar": "وعشان كده بياكل حلويات أكتر من اللازم، من غير ما يهتم بسنانه.",
+              "focus": ""
+            },
+            {
+              "de": "Aus diesem Grund trinkt sie zu viel Kaffee, ohne genug Wasser zu trinken.",
+              "ar": "وعشان كده بتشرب قهوة أكتر من اللازم، من غير ما تشرب مياه كفاية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Sein Arzt hat ihm geraten, mehr Gemüse zu essen und weniger Fertiggerichte zu kaufen.",
+          "translationAr": "وقد نصحه طبيبه بأن يأكل خضروات أكثر وأن يشتري وجبات جاهزة أقل.",
+          "keyItems": [
+            "دكتوره نصحه ياكل خضار أكتر ويشتري أكل جاهز أقل.",
+            "hat ihm geraten = نصحه، والفعل raten بياخد الشخص في الداتيف.",
+            "zu essen وzu kaufen مصدر بـzu، والـzu بتروح قبل الفعل مباشرة.",
+            "mehr / weniger مع الأسماء بتيجي قبلها وبتبقى ثابتة الشكل."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Ärztin hat ihr geraten, mehr Wasser zu trinken und weniger Cola zu kaufen.",
+              "ar": "الدكتورة نصتحتها تشرب مياه أكتر وتشتري كولا أقل.",
+              "focus": ""
+            },
+            {
+              "de": "Der Trainer hat ihnen geraten, jeden Tag zu trainieren und weniger Zucker zu essen.",
+              "ar": "المدرب نصحهم يتمرنوا كل يوم وياكلوا سكر أقل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Herr Becker versucht jetzt, jeden Tag eine halbe Stunde zu Fuß zu gehen, um wieder fitter zu werden.",
+          "translationAr": "ويحاول السيد بيكر الآن أن يسير على قدميه نصف ساعة كل يوم لكي يصبح أكثر رشاقة مرة أخرى.",
+          "keyItems": [
+            "بيكر بيحاول دلوقتي يمشي نص ساعة كل يوم على رجله، عشان يبقى أخف وأشطر تاني.",
+            "versucht ..., zu gehen: بعد versuchen بييجي المصدر بـzu.",
+            "zu Fuß gehen تعبير ثابت معناه «يمشي على رجله»، مش «يذهب بالقدم».",
+            "um ... zu werden بتقول الهدف: «عشان / لكي»."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie versucht jetzt, jeden Morgen zwanzig Minuten zu schwimmen, um gesünder zu werden.",
+              "ar": "هي بتحاول دلوقتي تعوم عشرين دقيقة كل صباح عشان تبقى أصح.",
+              "focus": ""
+            },
+            {
+              "de": "Er versucht jetzt, früher aufzustehen, um mehr Zeit für das Frühstück zu haben.",
+              "ar": "هو بيحاول دلوقتي يصحى بدري عشان يلاقي وقت أكتر للفطار.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Mittags nimmt er sich Zeit für eine warme Mahlzeit, statt schnell ein Brot am Schreibtisch zu essen.",
+          "translationAr": "وفي وقت الظهيرة يأخذ لنفسه وقتًا لوجبة ساخنة، بدلًا من أن يأكل رغيفًا بسرعة على مكتبه.",
+          "keyItems": [
+            "بالنهار بياخد وقت لنفسه لأكلة سخنة، بدل ما ياكل عيش بسرعة على المكتب.",
+            "sich Zeit nehmen für تعبير ثابت: «ياخد وقت لحاجة».",
+            "statt ... zu essen معناها «بدل ما ...»، وبعدها المصدر بـzu.",
+            "am Schreibtisch مكان ثابت فداتيف، ومعناها «على المكتب»."
+          ],
+          "newExamples": [
+            {
+              "de": "Abends nimmt sie sich Zeit für ein Gespräch mit den Kindern, statt schnell fernzusehen.",
+              "ar": "بالليل بتاخد وقت لكلام مع الولاد، بدل ما تتفرج على التلفزيون بسرعة.",
+              "focus": ""
+            },
+            {
+              "de": "Er nimmt sich Zeit für das Frühstück, statt im Auto ein Brot zu essen.",
+              "ar": "هو بياخد وقت للفطار، بدل ما ياكل عيش في العربية.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Er sagt, dass es nicht leicht ist, alles zu ändern, aber dass er sich nach zwei Monaten schon besser fühlt.",
+          "translationAr": "ويقول إنه ليس سهلًا أن يغيّر كل شيء، لكنه يشعر بعد شهرين أنه أفضل حالًا.",
+          "keyItems": [
+            "بيقول إن تغيير كل حاجة مش سهل، بس بعد شهرين بقى حاسس إنه أحسن.",
+            "es ist nicht leicht, ... zu ändern: es شغلانتها تشيل مكان المصدر، والمصدر بييجي في الآخر.",
+            "dass اتكررت بعد aber، والفعل بيروح الآخر في الجملتين.",
+            "sich besser fühlen بتيجي معاها ضمير بيرجع للفاعل، والمقارنة في besser."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie sagt, dass es nicht einfach ist, jeden Tag Sport zu machen, aber dass sie sich nach drei Wochen stärker fühlt.",
+              "ar": "هي بتقول إن ممارسة الرياضة كل يوم مش سهلة، بس بعد تلات أسابيع حاسة إنها أقوى.",
+              "focus": ""
+            },
+            {
+              "de": "Er sagt, dass es schwer ist, mit dem Rauchen aufzuhören, aber dass er sich nach einem Monat freier fühlt.",
+              "ar": "هو بيقول إن بطلان السجاير صعب، بس بعد شهر حاسس إنه أحر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Ernährung — التغذية\n- **Synonyme:** Essen, Kost\n- **Beispiel:** Seine Ernährung hat sich in den letzten Jahren verändert.\n\n##### die Kalorien — الكالوري\n- **Erklärung:** die Energie im Essen, die der Körper speichert\n- **Beispiel:** Er nimmt zu viele Kalorien auf, ohne sich genug zu bewegen.\n\n##### zunehmen — يزيد وزنه\n- **Erklärung:** schwerer werden\n- **Beispiel:** Wer wenig Sport macht und viel isst, nimmt schnell zu.\n\n##### sich bewegen — يتحرك\n- **Erklärung:** den Körper in Bewegung bringen, zum Beispiel gehen, laufen oder Sport machen\n- **Beispiel:** Er muss sich mehr bewegen.\n\n##### raten — ينصح\n- **Synonyme:** empfehlen, vorschlagen\n- **Beispiel:** Sein Arzt hat ihm geraten, mehr Gemüse zu essen.\n\n##### körperlich — جسماني / بدني\n- **Synonyme:** physisch\n- **Beispiel:** Körperlich muss er nicht mehr so schwer arbeiten wie früher.\n\n##### der Bürojob — شغل المكتب\n- **Erklärung:** eine Arbeit, bei der man den ganzen Tag am Schreibtisch sitzt\n- **Beispiel:** Seit er einen Bürojob hat, sitzt er fast den ganzen Tag.\n\n##### der Schreibtisch — مكتب الكتابة\n- **Erklärung:** ein Tisch, an dem man arbeitet oder schreibt\n- **Beispiel:** Er isst sein Brot schnell am Schreibtisch.\n\n##### statt — بدلًا من\n- **Synonyme:** anstelle von\n- **Beispiel:** Mittags nimmt er sich Zeit für eine warme Mahlzeit statt für ein Brot.\n\n##### ändern — يغيّر\n- **Synonyme:** verändern, umstellen\n- **Beispiel:** Es ist nicht leicht, alles zu ändern.\n\n##### aus diesem Grund — لهذا السبب\n- **Synonyme:** deshalb, darum\n- **Beispiel:** Aus diesem Grund nimmt er zu viele Kalorien auf.\n\n##### die Bewegung — الحركة\n- **Erklärung:** jede Tätigkeit, bei der sich der Körper bewegt\n- **Beispiel:** Nach der Arbeit fehlt ihm die Bewegung.\n\n##### genug — كفاية\n- **Synonyme:** ausreichend\n- **Beispiel:** Er bewegt sich nicht genug.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| zum Leben gehören | يكون جزءًا من الحياة |\n| Nährstoffe aufnehmen | يمتص العناصر الغذائية |\n| Kalorien aufnehmen | يحصل على سعرات حرارية |\n| körperlich schwer arbeiten | يعمل بجهد جسدي كبير |\n| den ganzen Tag im Büro sitzen | يجلس طوال اليوم في المكتب |\n| sich zu wenig bewegen | يتحرك قليلًا جدًا |\n| negative Auswirkungen auf die Gesundheit haben | له تأثيرات سلبية على الصحة |\n| eine flexible Zeitplanung brauchen | يحتاج تنظيمًا مرنًا للوقت |\n| in den Terminplan passen | يناسب جدول المواعيد |\n| sich keine Zeit für das Essen nehmen | لا يأخذ وقتًا للأكل |\n| ein warmes Gericht bevorzugen | يفضّل طبقًا ساخنًا |\n| als gesund gelten | يُعتبر صحيًا |\n| sich von Fertiggerichten ernähren | يتغذى على الوجبات الجاهزة |\n| mehr Geld für Fleisch zahlen | يدفع فلوسًا أكثر مقابل اللحم |\n| zu Fuß gehen | يمشي على قدمه |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| körperlich | جسدي | körperliche Arbeit |\n| gesund | صحي | gesunde Ernährung |\n| negativ | سلبي | negative Auswirkungen |\n| flexibel | مرن | eine flexible Zeitplanung |\n| warm | ساخن | eine warme Mahlzeit |\n| kalt | بارد | ein kaltes Gericht |\n| fit | رشيق | wieder fitter werden |\n| schwer | صعب / ثقيل | schwer arbeiten |\n| leicht | سهل | nicht leicht zu ändern |\n| täglich | يومي | die tägliche Bewegung |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die gesunde Ernährung (مؤنث، Nominativ ← -e)\n- das warme Gericht (محايد، Nominativ ← -e)\n- in der täglichen Arbeit (مؤنث، Dativ ← -en)\n- den negativen Einfluss (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة النكرة مش بتحملها.\n- ein gesunder Plan (مذكر، Nominativ ← -er)\n- ein warmes Mittagessen (محايد، Nominativ ← -es)\n- eine flexible Zeitplanung (مؤنث، Nominativ ← -e)\n- einen gesunden Alltag (مذكر، Akkusativ ← -en)\n- mit einer kleinen Änderung (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية، وخصوصًا في الجمع والتعبيرات العامة.\n- gesunde Ernährung (مؤنث، Nominativ ← -e)\n- negative Auswirkungen (جمع، Akkusativ ← -e)\n- mit frischen Zutaten (جمع، Dativ ← -en)\n\n**4. المقارنة والتفضيل:** المقارنة *-er* + *als*، والتفضيل *am ...-sten*.\n- fit ← fitter ← am fittesten\n- gesund ← gesünder ← am gesündesten\n- viel ← mehr ← am meisten\n- Er fühlt sich nach zwei Monaten besser. (حاسس إنه أحسن بعد شهرين)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Der Infinitiv mit „zu“\nبعض الأفعال والتعبيرات بتحتاج *zu* + المصدر: *versuchen, vergessen, anfangen, aufhören, raten, hoffen, es ist wichtig / leicht / schwer / gesund*.\n- Er versucht, mehr Gemüse zu essen. — بيحاول ياكل خضار أكتر.\n- Der Arzt hat ihm geraten, weniger Zucker zu essen. — الدكتور نصحه ياكل سكر أقل.\n- Es ist nicht leicht, alles zu ändern. — مش سهل إنه يغيّر كل حاجة.\n- Ich habe vergessen, Brot zu kaufen. — نسيت أشتري عيش.\n**Hinweis:** الفعل المصرّف في الموضع الثاني، و*zu* + المصدر في آخر الجملة. في الأفعال المنفصلة *zu* بتروح جوه: *Er versucht, früher aufzustehen.*\n\n##### B. „um ... zu“, „statt ... zu“, „ohne ... zu“\nتلات تراكيب بالمصدر: *um ... zu* للهدف، *statt ... zu* للبديل، *ohne ... zu* للحاجة اللي ماحصلتش.\n- Er geht zu Fuß, um fitter zu werden. — بيمشي على رجله عشان يبقى أشطر.\n- Sie isst Obst, statt Süßigkeiten zu kaufen. — بتاكل فاكهة بدل ما تشتري حلويات.\n- Er nimmt Kalorien auf, ohne sich zu bewegen. — بياخد سعرات من غير ما يتحرك.\n- Ich lerne Deutsch, um in Deutschland zu arbeiten. — بتعلم ألماني عشان أشتغل في ألمانيا.\n**Hinweis:** *um ... zu* بنستخدمها لما الفاعل واحد في الجملتين. لو الفاعل مختلف، بنستخدم *damit*.\n\n##### C. Konnektoren: deshalb, trotzdem, obwohl\n*deshalb* بتقول النتيجة (ولهذا)، *obwohl* بتقول التناقض في جملة ثانوية، و*trotzdem* بتبدأ الجملة بالتناقض.\n- Er sitzt den ganzen Tag, deshalb bewegt er sich zu wenig. — بيقعد طول اليوم، وعشان كده بيتحرك قليل.\n- Obwohl er wenig Zeit hat, kocht er jeden Tag. — رغم إن وقته قليل، بيطبخ كل يوم.\n- Er hat wenig Zeit, trotzdem kocht er jeden Tag. — وقته قليل، ومع كده بيطبخ كل يوم.\n- Ich esse wenig Zucker, deshalb fühle ich mich besser. — باكل سكر قليل، وعشان كده حاسس إني أحسن.\n**Hinweis:** بعد *deshalb* و*trotzdem* الفعل بييجي فورًا (الموضع الثاني)، لكن بعد *obwohl* الفعل بيروح الآخر.\n\n##### D. „zu viel“, „zu wenig“, „genug“\n*zu* قبل الكمية معناها «أكتر من اللازم»، و*genug* معناها «كفاية»، و*wenig* لوحدها «قليل» مش «قليل جدًا».\n- zu viele Kalorien — سعرات أكتر من اللازم\n- zu wenig Zeit — وقت أقل من اللازم\n- genug Wasser — مياه كفاية\n- Er trinkt zu viel Kaffee und zu wenig Wasser. — بيشرب قهوة أكتر من اللازم ومياه أقل من اللازم.\n- Ich habe nicht genug Zeit für das Frühstück. — معنديش وقت كفاية للفطار.\n**Hinweis:** *viel* و*wenig* في الجمع بيتصرفوا زي الصفة: *zu viele Kalorien, zu wenige Stunden*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich esse zu viele Süßigkeiten. | آكل حلويات أكثر من اللازم. |\n| Ich bewege mich zu wenig. | أتحرك أقل من اللازم. |\n| Ich sitze den ganzen Tag im Büro. | أجلس طوال اليوم في المكتب. |\n| Ich habe keine Zeit für das Frühstück. | ليس عندي وقت للفطار. |\n| Ich nehme mir Zeit für das Mittagessen. | آخذ وقتًا للغداء. |\n| Ich versuche, mehr Gemüse zu essen. | أحاول أن آكل خضروات أكثر. |\n| Ich möchte abnehmen. | أريد أن أنقص وزني. |\n| Ich ernähre mich von Fertiggerichten. | أتغذى على الوجبات الجاهزة. |\n| Ich bevorzuge ein warmes Gericht. | أفضل طبقًا ساخنًا. |\n| Ich koche nicht jeden Tag. | لا أطبخ كل يوم. |\n| Ich brauche eine flexible Zeitplanung. | أحتاج تنظيمًا مرنًا للوقت. |\n| Ich gehe zu Fuß zur Arbeit. | أذهب إلى العمل مشيًا. |\n| Das hat negative Auswirkungen auf die Gesundheit. | هذا له تأثيرات سلبية على الصحة. |\n| Bewegung gehört zum Leben. | الحركة جزء من الحياة. |\n| Ich fühle mich nach dem Sport besser. | أشعر أنني أفضل بعد الرياضة. |\n| Was isst du normalerweise mittags? | ماذا تأكل عادة في الغداء؟ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Herr Becker arbeitet als Koch in einer Kantine und kocht jeden Tag für 200 Leute.\nB. Herr Becker muss wegen seines Bürojobs seine Ernährung und Bewegung ändern.\nC. Herr Becker hat ein neues Büro gefunden und sucht jetzt eine Wohnung.\nD. Herr Becker kauft jeden Tag Fertiggerichte, weil er keine Zeit hat.\n\n##### Aufgabe 2: Detailfragen\n- Warum sitzt Herr Becker fast den ganzen Tag?\n- Warum nimmt er zu viele Kalorien auf?\n- Was hat ihm sein Arzt geraten?\n- Was versucht er jeden Tag zu machen, und warum?\n- Was macht er mittags anders als früher?\n- Wie fühlt er sich nach zwei Monaten?\n\n##### Context Clues\n- **Kalorien** – من السياق: كلمة مرتبطة بالأكل والطاقة، ومعاها *zu viele*.\n- **Nährstoffe** – من السياق: الحاجات المفيدة اللي بتوصل للجسم من الأكل.\n- **Auswirkungen** – من السياق: الكلمة جاية مع *negative* و*auf die Gesundheit*، يعني التأثير.\n- **bevorzugen** – من السياق: معناها إنه يختار حاجة أكتر من التانية."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie viele Stunden sitzt du jeden Tag?\n- Bewegst du dich genug, oder eher zu wenig?\n- Was isst du mittags, wenn du wenig Zeit hast?\n- Kochst du jeden Tag, oder kaufst du Fertiggerichte?\n- Was möchtest du an deiner Ernährung ändern?\n- Glaubst du, dass Stress das Essen beeinflusst?\n- Was machst du, um gesund zu bleiben?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten über deinen Alltag und deine Ernährung. Wann isst du, und was? Bewegst du dich genug? Was möchtest du ändern, und warum? Benutze mindestens zwei Sätze mit *um ... zu*, zwei mit *deshalb* und einen mit *obwohl*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن يومك وأكلك. بتاكل إمتى وإيه؟ بتتحرك كفاية؟ وإيه اللي عايز تغيّره وليه؟ استخدم جملتين على الأقل بـ*um ... zu*، وجملتين بـ*deshalb*، وجملة بـ*obwohl*.\n\n##### Hilfreiche Sätze\n- Ich sitze leider den ganzen Tag, deshalb ...\n- Ich versuche, mehr ... zu essen.\n- Ich nehme mir keine Zeit für das Frühstück, weil ...\n- Ich gehe zu Fuß, um ...\n- Obwohl ich wenig Zeit habe, ...\n- Seit ich ..., fühle ich mich ...\n- In Zukunft möchte ich ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „sich bewegen“?",
+          "options": [
+            "يجلس",
+            "يتحرك",
+            "يأكل",
+            "ينام"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يتحرك"
+        },
+        {
+          "questionDe": "Was bedeutet „die Auswirkung“?",
+          "options": [
+            "التأثير",
+            "الوجبة",
+            "السعرات",
+            "الصحة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "التأثير"
+        },
+        {
+          "questionDe": "Was bedeutet „bevorzugen“?",
+          "options": [
+            "يشتري",
+            "ينسى",
+            "يفضّل",
+            "ينصح"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يفضّل"
+        },
+        {
+          "questionDe": "„Er versucht, mehr Gemüse ___ essen.“",
+          "options": [
+            "zu",
+            "um",
+            "an",
+            "für"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "„Er geht zu Fuß, ___ fitter zu werden.“",
+          "options": [
+            "statt",
+            "ohne",
+            "um",
+            "dass"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "„___ er wenig Zeit hat, kocht er jeden Tag.“",
+          "options": [
+            "Deshalb",
+            "Trotzdem",
+            "Obwohl",
+            "Weil"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Obwohl"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er sitzt den ganzen Tag, deshalb bewegt er sich zu wenig.",
+            "Er sitzt den ganzen Tag, deshalb er sich zu wenig bewegt.",
+            "Er sitzt den ganzen Tag, deshalb bewegt sich er zu wenig.",
+            "Er sitzt den ganzen Tag, deshalb zu wenig er sich bewegt."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Er sitzt den ganzen Tag, deshalb bewegt er sich zu wenig."
+        },
+        {
+          "questionDe": "„Er nimmt ___ Kalorien auf.“",
+          "options": [
+            "zu viel",
+            "zu viele",
+            "viel zu",
+            "zu vielen"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zu viele"
+        },
+        {
+          "questionDe": "„Der Arzt hat ihm ___, weniger Zucker zu essen.“",
+          "options": [
+            "geraten",
+            "geratet",
+            "geraten hat",
+            "raten"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "geraten"
+        },
+        {
+          "questionDe": "„Es ist nicht leicht, alles ___ ändern.“",
+          "options": [
+            "um zu",
+            "zu",
+            "statt zu",
+            "ohne"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "zu"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-13",
+    "subDe": "Ernährung und Essgewohnheiten",
+    "subAr": ""
+  }
+}

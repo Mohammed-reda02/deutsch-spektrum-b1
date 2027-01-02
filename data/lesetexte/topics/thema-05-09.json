@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-09",
+  "titleDe": "Essgewohnheiten und Lebensmittel",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-neuer-speiseplan-fur-familie-krause",
+      "titleDe": "Ein neuer Speiseplan für Familie Krause",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In vielen deutschen Familien wird abends nur eine kalte Mahlzeit gegessen, weil das Abendbrot seit Generationen zum Alltag gehört. Bei Familie Krause in Leipzig wurde diese Regel lange Zeit eingehalten, doch seit einem Jahr wird jeden Abend warm gekocht. Die Mutter kauft zweimal pro Woche frisches Obst und Gemüse auf dem Markt, und die Fertiggerichte aus dem Supermarkt werden nicht mehr gekauft. Die Kinder haben am Anfang laut protestiert, weil sie Pizza aus der Tiefkühltruhe lieber mochten. Heute wird gemeinsam in der Küche gearbeitet, und jeder darf ein Gericht aussuchen. Frau Krause sagt, dass weniger Fleisch gegessen wird und dass die ganze Familie sich fitter fühlt.",
+          "ar": "في كثير من العائلات الألمانية لا تُؤكل في المساء إلا وجبة باردة، لأن عشاء المساء البارد ينتمي إلى الحياة اليومية منذ أجيال. وفي عائلة كراوزه في لايبزيغ ظلّت هذه القاعدة محترمة لوقت طويل، لكن منذ سنة يُطبخ في كل مساء طعام ساخن. الأم تشتري مرتين في الأسبوع فاكهة وخضروات طازجة من السوق، والوجبات الجاهزة من السوبر ماركت لم تعد تُشترى. احتجّ الأطفال بصوت عالٍ في البداية، لأنهم كانوا يحبّون البيتزا من المجمّد أكثر. واليوم يعمل الجميع معًا في المطبخ، ولكل واحد أن يختار طبقًا. وتقول السيدة كراوزه إن اللحم يُؤكل بكمية أقل، وإن العائلة كلها تشعر بأنها أصبحت أكثر رشاقة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In vielen deutschen Familien wird abends nur eine kalte Mahlzeit gegessen, weil das Abendbrot seit Generationen zum Alltag gehört.",
+          "translationAr": "في كثير من العائلات الألمانية لا تُؤكل في المساء إلا وجبة باردة، لأن عشاء المساء البارد ينتمي إلى الحياة اليومية منذ أجيال.",
+          "keyItems": [
+            "في عائلات ألمانية كتير، العشاء بيكون حاجة ساقعة بس، لأن عادة «عشاء المساء» بقالها أجيال عندهم.",
+            "wird ... gegessen هو المبني للمجهول: الحدث بيحصل، ومش مهم مين اللي بيعمله.",
+            "nur eine kalte Mahlzeit معناها «وجبة باردة واحدة بس»، والـnur هي اللي بتنقل المعنى.",
+            "seit Generationen بتيجي معاها الداتيف، ومعناها «من أيام الأجداد لحد دلوقتي»."
+          ],
+          "newExamples": [
+            {
+              "de": "In vielen Familien wird sonntags ein großer Kuchen gebacken, weil die Großmutter das immer gemacht hat.",
+              "ar": "في عائلات كتير بيتعمل يوم الحد كيكة كبيرة، لأن الجدة كانت دايمًا بتعمل كده.",
+              "focus": ""
+            },
+            {
+              "de": "In manchen Städten wird abends nur wenig gegessen, weil die Menschen mittags warm essen.",
+              "ar": "في مدن معينة بيتاكل بالليل شوية صغيرة بس، لأن الناس بتاكل سخن بالنهار.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Bei Familie Krause in Leipzig wurde diese Regel lange Zeit eingehalten, doch seit einem Jahr wird jeden Abend warm gekocht.",
+          "translationAr": "وفي عائلة كراوزه في لايبزيغ ظلّت هذه القاعدة محترمة لوقت طويل، لكن منذ سنة يُطبخ في كل مساء طعام ساخن.",
+          "keyItems": [
+            "عيلة كراوزه في لايبزيغ التزموا بالقاعدة دي فترة طويلة، بس من سنة بقوا يطبخوا سخن كل ليلة.",
+            "wurde ... eingehalten ماضي المبني للمجهول، والفعل einhalten بيفصل في الجملة العادية.",
+            "doch هنا بمعنى «لكن»، وبتربط بين حاجة قديمة وحاجة جديدة.",
+            "seit einem Jahr + المضارع wird, لأن الحاجة لسه مستمرة لحد الآن."
+          ],
+          "newExamples": [
+            {
+              "de": "Bei Familie Weber wurde die Tradition lange Zeit gepflegt, doch seit zwei Jahren wird jeden Sonntag zusammen gefrühstückt.",
+              "ar": "عيلة فيبر حافظت على التقليد ده فترة طويلة، بس من سنتين بقوا يفطروا مع بعض كل حد.",
+              "focus": ""
+            },
+            {
+              "de": "In dieser Küche wurde früher viel gebraten, doch seit einem Monat wird nur noch gedämpft.",
+              "ar": "في المطبخ ده كانوا بيقروا كتير زمان، بس من شهر بقوا بيطبخوا على البخار بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Mutter kauft zweimal pro Woche frisches Obst und Gemüse auf dem Markt, und die Fertiggerichte aus dem Supermarkt werden nicht mehr gekauft.",
+          "translationAr": "الأم تشتري مرتين في الأسبوع فاكهة وخضروات طازجة من السوق، والوجبات الجاهزة من السوبر ماركت لم تعد تُشترى.",
+          "keyItems": [
+            "الأم بتنزل السوق مرتين في الأسبوع تجيب فاكهة وخضار طازة، والأكل الجاهز من السوبر ماركت مابقوش يشتروه.",
+            "pro Woche معناها «في الأسبوع»، وبعدها الاسم في حالة النصب أو بدون أداة.",
+            "frisches Obst und Gemüse: الصفة frisch أخدت -es لأن Obst محايد ونكرة.",
+            "nicht mehr معناها «مش تاني / مابقاش»، مش نفي عادي زي nicht."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Vater kauft dreimal pro Woche frisches Brot beim Bäcker, und die Kekse aus dem Automaten werden nicht mehr gekauft.",
+              "ar": "الأب بيشتري تلات مرات في الأسبوع عيش طازة من الفرن، والبسكوت من الماكينة مابقوش بيشتروه.",
+              "focus": ""
+            },
+            {
+              "de": "Sie kauft einmal pro Woche frischen Fisch auf dem Markt, und die Suppen aus der Dose werden nicht mehr gekauft.",
+              "ar": "هي بتشتري مرة في الأسبوع سمك طازة من السوق، والشوربة المعلبة مابقوش بيشتروها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Kinder haben am Anfang laut protestiert, weil sie Pizza aus der Tiefkühltruhe lieber mochten.",
+          "translationAr": "احتجّ الأطفال بصوت عالٍ في البداية، لأنهم كانوا يحبّون البيتزا من المجمّد أكثر.",
+          "keyItems": [
+            "الولاد عملوا دوشة واحتجوا في الأول، لأن البيتزا اللي من الفريزر كانت أحب ليهم.",
+            "haben ... protestiert ماضي مركب (Perfekt)، وده اللي بنستخدمه في الكلام.",
+            "lieber هي المقارنة بتاعة gern، ومعناها «أكتر»، ومابتاخدش mehr.",
+            "aus der Tiefkühltruhe بيقول مصدر الحاجة: من الفريزر."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Gäste haben am Anfang leise protestiert, weil sie den Kuchen ohne Zucker lieber mochten.",
+              "ar": "الضيوف احتجوا بهدوء في الأول، لأنهم كانوا بيحبوا الكيكة بدون سكر أكتر.",
+              "focus": ""
+            },
+            {
+              "de": "Die Studenten haben am Anfang laut protestiert, weil sie Nudeln mit Tomatensoße lieber aßen.",
+              "ar": "الطلبة احتجوا بصوت عالي في الأول، لأنهم كانوا بيحبوا المكرونة بصلصة الطماطم أكتر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Heute wird gemeinsam in der Küche gearbeitet, und jeder darf ein Gericht aussuchen.",
+          "translationAr": "اليوم يعمل الجميع معًا في المطبخ، ولكل واحد أن يختار طبقًا.",
+          "keyItems": [
+            "دلوقتي كلهم بيشتغلوا مع بعض في المطبخ، وكل واحد له حق إنه يختار طبق.",
+            "wird ... gearbeitet مبني للمجهول بدون فاعل، والحدث هو المهم.",
+            "gemeinsam معناها «مع بعض»، وبتيجي قبل حرف المكان عادة.",
+            "darf = مسموح له / من حقه، وaussuchen فعل منفصل، aus في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute wird gemeinsam im Garten gearbeitet, und jedes Kind darf eine Blume pflanzen.",
+              "ar": "النهارده كلهم بيشتغلوا مع بعض في الجنينة، وكل طفل له حق يزرع وردة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Wochenende wird gemeinsam eingekauft, und jeder darf ein Lebensmittel auswählen.",
+              "ar": "في الويك إند بيشتروا مع بعض، وكل واحد له حق يختار حاجة من الأكل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Frau Krause sagt, dass weniger Fleisch gegessen wird und dass die ganze Familie sich fitter fühlt.",
+          "translationAr": "وتقول السيدة كراوزه إن اللحم يُؤكل بكمية أقل، وإن العائلة كلها تشعر بأنها أصبحت أكثر رشاقة.",
+          "keyItems": [
+            "مدام كراوزه بتقول إنهم بقوا ياكلوا لحمة أقل، وإن العيلة كلها حاسة إنها بقت أخف وأشطر.",
+            "dass اتكررت مرتين، والفعل المصرّف بيروح الآخر في الجملتين.",
+            "weniger Fleisch معناها «لحم أقل»، ومضادها mehr.",
+            "sich fühlen بتيجي معاها ضمير بيرجع للفاعل: die Familie fühlt sich."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Arzt sagt, dass weniger Zucker gegessen wird und dass die Patienten sich besser fühlen.",
+              "ar": "الدكتور بيقول إن السكر بيتاكل أقل، وإن المرضى حاسين إنهم أحسن.",
+              "focus": ""
+            },
+            {
+              "de": "Sie sagt, dass mehr Gemüse gekocht wird und dass die Kinder sich stärker fühlen.",
+              "ar": "هي بتقول إن الخضار بيتطبخ أكتر، وإن الولاد حاسين إنهم أقوى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Mahlzeit — الوجبة\n- **Erklärung:** das Essen zu einer bestimmten Zeit, zum Beispiel Frühstück oder Abendessen\n- **Beispiel:** Abends wird in vielen Familien nur eine kalte Mahlzeit gegessen.\n\n##### das Abendbrot — العشاء البارد\n- **Erklärung:** das kalte Essen am Abend mit Brot, Käse und Wurst\n- **Beispiel:** Das Abendbrot gehört seit Generationen zum Alltag.\n\n##### die Gewohnheit — العادة\n- **Synonyme:** Brauch, Routine\n- **Beispiel:** Warm zu kochen war in dieser Familie keine Gewohnheit.\n\n##### einhalten — يلتزم بـ\n- **Erklärung:** eine Regel oder einen Plan genau befolgen\n- **Beispiel:** Lange Zeit wurde diese Regel eingehalten.\n\n##### die Regel — القاعدة\n- **Synonyme:** Vorschrift, Ordnung\n- **Beispiel:** Diese Regel wurde lange Zeit eingehalten.\n\n##### das Fertiggericht — الأكل الجاهز\n- **Erklärung:** ein Gericht aus der Packung, das schnell fertig ist\n- **Beispiel:** Fertiggerichte aus dem Supermarkt werden nicht mehr gekauft.\n\n##### protestieren — يعترض\n- **Synonyme:** sich beschweren, widersprechen\n- **Beispiel:** Die Kinder haben am Anfang laut protestiert.\n\n##### die Tiefkühltruhe — المجمّد (الفريزر)\n- **Erklärung:** ein Gerät, in dem das Essen bei minus 18 Grad gefroren bleibt\n- **Beispiel:** Die Pizza aus der Tiefkühltruhe mochten die Kinder lieber.\n\n##### gemeinsam — مع بعض\n- **Synonyme:** zusammen, miteinander\n- **Beispiel:** Heute wird gemeinsam in der Küche gearbeitet.\n\n##### aussuchen — يختار\n- **Synonyme:** auswählen, wählen\n- **Beispiel:** Jeder darf ein Gericht aussuchen.\n\n##### der Alltag — الحياة اليومية\n- **Erklärung:** das normale Leben an jedem Tag\n- **Beispiel:** Das Abendbrot gehört zum Alltag.\n\n##### die Generation — الجيل\n- **Erklärung:** alle Menschen, die ungefähr im selben Alter sind\n- **Beispiel:** Seit Generationen wird abends kalt gegessen.\n\n##### das Gericht — الطبق\n- **Synonyme:** Speise, Essen\n- **Beispiel:** Frau Krause kocht jeden Abend ein warmes Gericht.\n\n##### fit — لائق بدنيًا\n- **Erklärung:** körperlich gesund und leistungsfähig\n- **Beispiel:** Die ganze Familie fühlt sich fitter.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein Lieblingsgericht haben | يكون له طبق مفضل |\n| am liebsten (Nudeln) essen | يأكل (المكرونة) أكثر من أي شيء |\n| Vegetarier sein | يكون نباتيًا |\n| täglich Obst und Gemüse essen | يأكل فاكهة وخضارًا يوميًا |\n| Süßigkeiten mögen | يحب الحلويات |\n| selbst kochen | يطبخ بنفسه |\n| frisch kochen | يطبخ طازجًا |\n| Fertiggerichte kaufen | يشتري وجبات جاهزة |\n| auf dem Markt einkaufen | يشتري من السوق |\n| beim Biobauern kaufen | يشتري من مزارع الأغذية العضوية |\n| eine große Rolle spielen | يلعب دورًا كبيرًا |\n| auf die Qualität achten | يهتم بالجودة |\n| auf die Herkunft achten | يهتم بمصدر المنتج |\n| den Preis vergleichen | يقارن السعر |\n| im Internet nach Produktinformationen suchen | يبحث في الإنترنت عن معلومات المنتج |\n| neben dem Essen fernsehen | يتفرج على التلفزيون وأكل بجانبه |\n| zu wenig Zeit für gesunde Ernährung haben | يكون عنده وقت قليل جدًا للأكل الصحي |\n| sich von Fertiggerichten ernähren | يتغذى على الوجبات الجاهزة |\n| zum Alltag gehören | يكون جزءًا من الحياة اليومية |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| kalt | بارد | eine kalte Mahlzeit |\n| warm | ساخن | warm kochen |\n| frisch | طازج | frisches Obst |\n| gesund | صحي | gesunde Ernährung |\n| täglich | يومي | die tägliche Mahlzeit |\n| fertig | جاهز | ein fertiges Gericht |\n| laut | بصوت عالٍ | laut protestieren |\n| gemeinsam | مشترك | ein gemeinsames Essen |\n| fit | رشيق | die Familie fühlt sich fitter |\n| süß | حلو | süße Getränke |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- die kalte Mahlzeit (مؤنث، Nominativ ← -e)\n- das frische Obst (محايد، Nominativ ← -e)\n- in der gemeinsamen Küche (مؤنث، Dativ ← -en)\n- den frischen Fisch (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد العلامة اللي كانت الأداة النكرة هتاخدها لو كانت أداة تعريف.\n- ein kalter Abend (مذكر، Nominativ ← -er)\n- ein frisches Brot (محايد، Nominativ ← -es)\n- eine gesunde Mahlzeit (مؤنث، Nominativ ← -e)\n- einen fertigen Kuchen (مذكر، Akkusativ ← -en)\n- in einem kleinen Supermarkt (محايد، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات مثل viele, einige, manche):** الصفة بتاخد نهاية قوية.\n- frische Lebensmittel (جمع، Nominativ ← -e)\n- viele gesunde Gerichte (جمع، Nominativ ← -e)\n- mit frischen Kräutern (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er، والتفضيل بياخد *am ...-sten*، و*lieber* هي مقارنة *gern*.\n- gesund ← gesünder ← am gesündesten\n- Die Familie fühlt sich fitter. (العيلة حاسة إنها بقت أشطر)\n- Am liebsten esse ich Nudeln. (أكتر حاجة بحبها المكرونة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Das Passiv im Präsens\nفي المبني للمجهول بنستخدم *werden* + التصريف الثاني (Partizip II). المهم هو الحدث نفسه، مش الشخص اللي بيعمله. الفاعل القديم ممكن يتشال خالص أو ييجي بعد *von*.\n- In Deutschland wird abends kalt gegessen. — في ألمانيا بياكلوا بارد بالليل.\n- Jeden Abend wird warm gekocht. — كل مساء بيتطبخ سخن.\n- Frisches Obst wird auf dem Markt gekauft. — الفاكهة الطازة بتتشرى من السوق.\n- Weniger Fleisch wird gegessen. — اللحمة بتتاكل أقل.\n**Hinweis:** *werden* بتتصرف حسب الزمن والشخص، والـPartizip II بيفضل ثابت في آخر الجملة.\n\n##### B. Das Passiv im Präteritum\nفي الماضي بنستخدم *wurde* + Partizip II. ده اللي بنلاقيه في الحكايات والتقارير.\n- Diese Regel wurde lange eingehalten. — القاعدة دي اتالتزم بها فترة طويلة.\n- Früher wurde in dieser Küche viel gebraten. — زمان كان بيتقلي في المطبخ ده كتير.\n- Das Essen wurde schnell serviert. — الأكل اتقدم بسرعة.\n- Die Fertiggerichte wurden nicht mehr gekauft. — الوجبات الجاهزة مابقالوش بيتشتروا.\n**Hinweis:** في الكلام العادي الألمان بيفضلوا *ist ... worden*: *Das Essen ist schnell serviert worden.* لكن في النص المكتوب *wurde* أوضح.\n\n##### C. Verben mit festen Präpositionen\nبعض الأفعال بتيجي مع حرف جر ثابت، والحرف ده هو اللي بيدينا المعنى. لازم نحفظ الفعل مع حرفه.\n- auf die Qualität achten — يهتم بالجودة (achten auf + Akk)\n- sich von Fertiggerichten ernähren — يتغذى على الوجبات الجاهزة (sich ernähren von + Dat)\n- nach Produktinformationen suchen — يبحث عن معلومات المنتج (suchen nach + Dat)\n- zum Alltag gehören — ينتمي للحياة اليومية (gehören zu + Dat)\n- sich für gesunde Ernährung interessieren — يهتم بالأكل الصحي (sich interessieren für + Akk)\n**Hinweis:** في السؤال بنستخدم *Worauf achtest du?* و*Wonach suchst du?* — الحرف بيتحول لـ*wo-* في الأول.\n\n##### D. „seit“ mit Dativ\n*seit* معناها «من ... لحد الآن»، وبتيجي دايمًا مع الداتيف. ولو الحاجة لسه مستمرة، الفعل بيبقى في المضارع مش في الماضي.\n- seit einem Jahr — من سنة\n- seit Generationen — من أجيال\n- Seit einem Jahr wird jeden Abend warm gekocht. — من سنة وهم بيطبخوا سخن كل ليلة.\n- Ich koche seit zwei Jahren ohne Fertiggerichte. — أنا بطبخ من سنتين بدون أكل جاهز.\n**Hinweis:** *seit* + مدة = الحاجة مستمرة. لو قصدنا إن الحاجة خلصت، بنستخدم *vor*: *Vor einem Jahr habe ich angefangen.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Was essen Sie gern? | ماذا تحب أن تأكل؟ |\n| Ich esse am liebsten ... | آكل أكثر شيء ... |\n| Ich mag ... sehr. | أحب ... جدًا. |\n| Ich bin Vegetarier. | أنا نباتي. |\n| Ich esse täglich Obst und Gemüse. | آكل فاكهة وخضارًا يوميًا. |\n| Ich habe ein Lieblingsgericht. | عندي طبق مفضل. |\n| Ich koche selbst und frisch. | أطبخ بنفسي وطازجًا. |\n| Ich kaufe Lebensmittel auf dem Markt. | أشتري المواد الغذائية من السوق. |\n| Ich kaufe beim Biobauern. | أشتري من مزارع الأغذية العضوية. |\n| Ich achte auf die Qualität der Lebensmittel. | أهتم بجودة المواد الغذائية. |\n| Ich achte auf die Herkunft. | أهتم بمصدر المنتج. |\n| Ich vergleiche die Preise. | أقارن الأسعار. |\n| Ich suche im Internet nach Produktinformationen. | أبحث في الإنترنت عن معلومات المنتج. |\n| Fertiggerichte esse ich selten. | نادرًا ما آكل الوجبات الجاهزة. |\n| Ich habe zu wenig Zeit für gesunde Ernährung. | عندي وقت قليل جدًا للأكل الصحي. |\n| Das spielt eine große Rolle. | هذا يلعب دورًا كبيرًا. |\n| Zum Frühstück esse ich ... | على الفطار آكل ... |\n| Mittags esse ich in der Kantine. | بالنهار آكل في الكانتين. |\n| Abends esse ich meistens kalt. | بالليل آكل غالبًا حاجة ساقعة. |\n| Ich möchte gesünder leben. | أريد أن أعيش بشكل أصح. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Familie in Leipzig hat ihre Essgewohnheiten verändert und kocht jetzt jeden Abend selbst.\nB. Eine Familie in Leipzig hat ein neues Restaurant eröffnet und sucht Personal.\nC. Eine Familie in Leipzig kauft jeden Tag Fertiggerichte im Supermarkt.\nD. Eine Familie in Leipzig macht Urlaub auf dem Land und lernt Bauern kennen.\n\n##### Aufgabe 2: Detailfragen\n- Was wird in vielen deutschen Familien abends gegessen?\n- Wie lange wurde die alte Regel bei Familie Krause eingehalten?\n- Was kauft die Mutter zweimal pro Woche auf dem Markt?\n- Warum haben die Kinder am Anfang protestiert?\n- Wer darf heute beim Kochen ein Gericht aussuchen?\n- Was sagt Frau Krause über Fleisch und über die Familie?\n\n##### Context Clues\n- **Mahlzeit** – من السياق: كلمة مرتبطة بالأكل والوقت (المساء)، ومعاها صفة *kalt*.\n- **Fertiggerichte** – من السياق: حاجة جاهزة بتتشرى من السوبر ماركت، عكس الأكل اللي بيتطبخ في البيت.\n- **eingehalten** – من السياق: فعل مرتبط بـ*Regel*، يعني الالتزام بقاعدة.\n- **protestiert** – من السياق: رد فعل الأطفال على تغيير في الأكل، ومعاها *laut*."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was isst du am liebsten, und warum?\n- Wie viele Mahlzeiten isst du pro Tag?\n- Kochst du selbst, oder kaufst du Fertiggerichte?\n- Wo kaufst du deine Lebensmittel ein?\n- Achtet du auf die Qualität oder auf den Preis?\n- Isst du täglich Obst und Gemüse?\n- Was möchtest du an deinen Essgewohnheiten ändern?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deinen Essgewohnheiten. Was isst du morgens, mittags und abends? Kochst du selbst oder kaufst du Fertiggerichte? Wo kaufst du ein? Was hat sich in den letzten Jahren verändert? Sprich in ganzen Sätzen und benutze mindestens drei Passivsätze mit *werden*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن عادات الأكل عندك. بتاكل إيه الصبح والضهر وبالليل؟ بتطبخ بنفسك ولا بتشتري أكل جاهز؟ بتشتري منين؟ وإيه اللي اتغير في آخر كام سنة؟ اتكلم بجمل كاملة، واستخدم تلات جمل على الأقل بالمبني للمجهول مع *werden*.\n\n##### Hilfreiche Sätze\n- Ich esse am liebsten ...\n- Zum Frühstück esse ich meistens ...\n- Ich kaufe meine Lebensmittel auf dem Markt.\n- Ich achte auf die Qualität und auf die Herkunft.\n- Fertiggerichte esse ich nur selten.\n- In den letzten Jahren hat sich viel verändert, weil ...\n- Ich möchte mehr Gemüse essen und weniger Zucker."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Mahlzeit“?",
+          "options": [
+            "القاعدة",
+            "الوجبة",
+            "الجيل",
+            "السوق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الوجبة"
+        },
+        {
+          "questionDe": "Was bedeutet „das Fertiggericht“?",
+          "options": [
+            "الوجبة الجاهزة",
+            "الطبق المفضل",
+            "المجمّد",
+            "المطبخ"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الوجبة الجاهزة"
+        },
+        {
+          "questionDe": "Was bedeutet „frisch“?",
+          "options": [
+            "ساخن",
+            "بارد",
+            "طازج",
+            "جاهز"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "طازج"
+        },
+        {
+          "questionDe": "„In vielen Familien ___ abends kalt gegessen.“",
+          "options": [
+            "werden",
+            "wird",
+            "ist",
+            "hat"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wird"
+        },
+        {
+          "questionDe": "„Sie kauft zweimal pro Woche ___ Obst.“",
+          "options": [
+            "frische",
+            "frischen",
+            "frisches",
+            "frischer"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "frisches"
+        },
+        {
+          "questionDe": "„Die Fertiggerichte ___ nicht mehr gekauft.“",
+          "options": [
+            "wurden",
+            "werden",
+            "worden",
+            "geworden"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich achte auf die Qualität der Lebensmittel.",
+            "Ich achte die Qualität auf der Lebensmittel.",
+            "Ich auf die Qualität achte der Lebensmittel.",
+            "Ich achte der Qualität auf die Lebensmittel."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich achte auf die Qualität der Lebensmittel."
+        },
+        {
+          "questionDe": "„___ einem Jahr wird jeden Abend warm gekocht.“",
+          "options": [
+            "Vor",
+            "Seit",
+            "Für",
+            "In"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Seit"
+        },
+        {
+          "questionDe": "„Frau Krause sagt, ___ weniger Fleisch gegessen wird.“",
+          "options": [
+            "weil",
+            "ob",
+            "dass",
+            "wenn"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "dass"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Heute wird gemeinsam in der Küche gearbeitet.",
+            "Heute wird gemeinsam in der Küche arbeiten.",
+            "Heute gearbeitet wird gemeinsam in der Küche.",
+            "Heute wird gearbeitet gemeinsam in der Küche."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Heute wird gemeinsam in der Küche gearbeitet."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-09",
+    "subDe": "Essgewohnheiten und Lebensmittel",
+    "subAr": ""
+  }
+}

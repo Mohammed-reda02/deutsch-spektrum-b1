@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-05",
+  "titleDe": "Gesundheitssystem",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "eine-uberweisung-zum-facharzt",
+      "titleDe": "Eine Überweisung zum Facharzt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Wenn man in Deutschland krank wird, geht man zuerst zu einem Hausarzt, der auch Allgemeinmediziner genannt wird. In der Praxis wird der Patient untersucht, und bei Bedarf werden Medikamente oder eine Physiotherapie verschrieben. Wer seit Wochen starke Rückenschmerzen hat, wird oft zu einem Facharzt überwiesen. Auf einen Termin beim Facharzt wird manchmal mehrere Wochen gewartet. Die Behandlungskosten werden von der Krankenkasse übernommen, wenn man gesetzlich versichert ist. Bei einer schweren Krankheit kommt der Patient ins Krankenhaus, und dort wird jeden Tag genau kontrolliert, ob die Behandlung wirkt.",
+          "ar": "عندما يمرض المرء في ألمانيا، يذهب أولًا إلى طبيب أسرة، ويُسمى أيضًا طبيبًا عامًا. وفي العيادة يُفحص المريض، وعند الحاجة تُوصف له أدوية أو علاج طبيعي. ومن يعاني منذ أسابيع من آلام قوية في الظهر يُحوَّل غالبًا إلى طبيب مختص. وأحيانًا يُنتظر عدة أسابيع للحصول على موعد عند الطبيب المختص. وتتحمل شركة التأمين الصحي تكاليف العلاج إذا كان الشخص مؤمَّنًا تأمينًا حكوميًا. وفي حالة مرض خطير يدخل المريض إلى المستشفى، وهناك يُراقَب كل يوم بدقة ما إذا كان العلاج يعمل."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Wenn man in Deutschland krank wird, geht man zuerst zu einem Hausarzt, der auch Allgemeinmediziner genannt wird.",
+          "translationAr": "عندما يمرض المرء في ألمانيا، يذهب أولًا إلى طبيب أسرة، ويُسمى أيضًا طبيبًا عامًا.",
+          "keyItems": [
+            "لما حد يمرض في ألمانيا، بيروح الأول لدكتور أسرة، والناس بتسميه كمان طبيب عام.",
+            "man فاعل عام، والفعل معاها بياخد -t.",
+            "der ... genannt wird جملة وصف (Relativsatz)، والفعل راح للآخر.",
+            "genannt wird مبني للمجهول: «بيتسمى»، مش «بيسموه هو»."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn man in Deutschland krank wird, geht man zuerst zu einem Arzt, der auch Hausarzt genannt wird.",
+              "ar": "لما حد يمرض في ألمانيا بيروح الأول لدكتور، والناس بتسميه دكتور أسرة.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn man in Köln arbeiten will, braucht man eine Anmeldung, die auch Meldebescheinigung genannt wird.",
+              "ar": "لما حد عايز يشتغل في كولونيا، محتاج تسجيل، والناس بتسميه شهادة تسجيل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "In der Praxis wird der Patient untersucht, und bei Bedarf werden Medikamente oder eine Physiotherapie verschrieben.",
+          "translationAr": "وفي العيادة يُفحص المريض، وعند الحاجة تُوصف له أدوية أو علاج طبيعي.",
+          "keyItems": [
+            "في العيادة الدكتور بيكشف على المريض، ولو محتاج بيكتب له دوا أو علاج طبيعي.",
+            "wird ... untersucht وwerden ... verschrieben: مبني للمجهول، والفاعل مش مهم.",
+            "bei Bedarf تعبير ثابت معناه «عند الحاجة».",
+            "werden بالجمع لأن اللي بيتوصف حاجتين: دوا وعلاج."
+          ],
+          "newExamples": [
+            {
+              "de": "In der Klinik wird der Patient untersucht, und bei Bedarf werden Tabletten oder eine Spritze verschrieben.",
+              "ar": "في العيادة المريض بيتكشف، ولو محتاج بيتكتب له أقراص أو حقنة.",
+              "focus": ""
+            },
+            {
+              "de": "In der Schule wird jedes Kind geprüft, und bei Bedarf werden zusätzliche Stunden angeboten.",
+              "ar": "في المدرسة كل طفل بيتقيّم، ولو محتاج بيتقدم له حصص زيادة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Wer seit Wochen starke Rückenschmerzen hat, wird oft zu einem Facharzt überwiesen.",
+          "translationAr": "ومن يعاني منذ أسابيع من آلام قوية في الظهر يُحوَّل غالبًا إلى طبيب مختص.",
+          "keyItems": [
+            "اللي عنده ألم قوي في ضهره من أسابيع، غالبًا بيتحوّل لدكتور متخصص.",
+            "Wer في الأول معناها «اللي»، والجملة اللي بعدها فعلها في الآخر.",
+            "überwiesen = Partizip II من überweisen، والجملة مبنية للمجهول.",
+            "zu einem Facharzt نصب، لأن überweisen zu بتاخد حركة واتجاه."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer seit Monaten starke Knieschmerzen hat, wird oft zu einem Spezialisten überwiesen.",
+              "ar": "اللي عنده ألم قوي في ركبته من شهور، غالبًا بيتحول لمتخصص.",
+              "focus": ""
+            },
+            {
+              "de": "Wer seit Tagen hohes Fieber hat, wird sofort in die Klinik überwiesen.",
+              "ar": "اللي عنده سخونية عالية من أيام، بيتحول على طول للمستشفى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Auf einen Termin beim Facharzt wird manchmal mehrere Wochen gewartet.",
+          "translationAr": "وأحيانًا يُنتظر عدة أسابيع للحصول على موعد عند الطبيب المختص.",
+          "keyItems": [
+            "ساعات بتستنى أسابيع عشان تاخد ميعاد عند الدكتور المتخصص.",
+            "wird ... gewartet مبني للمجهول من غير فاعل: «بيتستنى»، ومحدش بيقول مين اللي بيستنى.",
+            "auf einen Termin نصب، لأن warten auf بتاخد auf + نصب.",
+            "beim Facharzt = bei + dem، داتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf einen Termin beim Zahnarzt wird manchmal zwei Wochen gewartet.",
+              "ar": "ساعات بتستنى أسبوعين عشان تاخد ميعاد عند دكتور الأسنان.",
+              "focus": ""
+            },
+            {
+              "de": "Auf eine Antwort von der Behörde wird oft einen Monat gewartet.",
+              "ar": "غالبًا بتستنى شهر عشان تاخد رد من المصحلة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Die Behandlungskosten werden von der Krankenkasse übernommen, wenn man gesetzlich versichert ist.",
+          "translationAr": "وتتحمل شركة التأمين الصحي تكاليف العلاج إذا كان الشخص مؤمَّنًا تأمينًا حكوميًا.",
+          "keyItems": [
+            "مصاريف العلاج بتتحملها شركة التأمين الصحي، لو انت مؤمن تأمين حكومي.",
+            "von der Krankenkasse بتقول مين اللي بيعمل الفعل في جملة المجهول.",
+            "werden ... übernommen جمع، لأن الفاعل die Kosten جمع.",
+            "wenn man gesetzlich versichert ist: الفعل ist في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Fahrtkosten werden von der Firma übernommen, wenn man dienstlich reist.",
+              "ar": "مصاريف السفر بتتحملها الشركة، لو انت مسافر في شغل.",
+              "focus": ""
+            },
+            {
+              "de": "Die Miete wird von der Versicherung übernommen, wenn die Wohnung beschädigt ist.",
+              "ar": "الإيجار بتتحمله شركة التأمين، لو الشقة اتخربت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Bei einer schweren Krankheit kommt der Patient ins Krankenhaus, und dort wird jeden Tag genau kontrolliert, ob die Behandlung wirkt.",
+          "translationAr": "وفي حالة مرض خطير يدخل المريض إلى المستشفى، وهناك يُراقَب كل يوم بدقة ما إذا كان العلاج يعمل.",
+          "keyItems": [
+            "لو المرض خطير المريض بيدخل المستشفى، وهناك بيتابعوا كل يوم بدقة إذا كان العلاج بيأثر ولا لأ.",
+            "ins Krankenhaus = in + das، نصب لأن فيه حركة واتجاه.",
+            "wird ... kontrolliert مبني للمجهول، والفاعل مخفي.",
+            "ob معناها «إذا / هل»، ودي جملة ثانوية والفعل wirkt في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Bei einer schweren Verletzung kommt der Spieler ins Krankenhaus, und dort wird jeden Tag kontrolliert, ob die Wunde heilt.",
+              "ar": "لو الإصابة خطيرة اللاعب بيدخل المستشفى، وهناك بيتابعوا كل يوم إذا كان الجرح بيطيب.",
+              "focus": ""
+            },
+            {
+              "de": "Bei starkem Fieber bleibt das Kind zu Hause, und dort wird jeden Morgen gemessen, ob die Temperatur sinkt.",
+              "ar": "لو السخونية عالية الطفل بيفضل في البيت، وهناك كل صباح بيقيسوا إذا كانت الحرارة بتنزل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Überweisung — التحويل\n- **Erklärung:** ein Blatt vom Hausarzt, mit dem man zu einem Facharzt gehen darf\n- **Beispiel:** Er bekommt eine Überweisung zum Facharzt.\n\n##### der Facharzt — طبيب متخصص\n- **Erklärung:** ein Arzt, der sich auf eine Körperregion oder eine Krankheit spezialisiert hat\n- **Beispiel:** Auf einen Termin beim Facharzt wartet man mehrere Wochen.\n\n##### der Hausarzt — طبيب الأسرة\n- **Erklärung:** der Arzt, zu dem man zuerst geht, wenn man krank ist\n- **Beispiel:** Zuerst geht man zu einem Hausarzt.\n\n##### der Patient — المريض\n- **Erklärung:** jemand, der von einem Arzt behandelt wird\n- **Beispiel:** In der Praxis wird der Patient untersucht.\n\n##### bei Bedarf — عند الحاجة\n- **Synonyme:** wenn nötig, falls nötig\n- **Beispiel:** Bei Bedarf werden Medikamente verschrieben.\n\n##### verschreiben — يكتب روشتة\n- **Erklärung:** ein Medikament auf einem Rezept erlauben\n- **Beispiel:** Der Arzt verschreibt ihm eine Physiotherapie.\n\n##### die Rückenschmerzen — وجع الظهر\n- **Erklärung:** Schmerzen im hinteren Teil des Körpers\n- **Beispiel:** Wer seit Wochen starke Rückenschmerzen hat, wird überwiesen.\n\n##### die Behandlung — العلاج\n- **Synonyme:** Therapie, Kur\n- **Beispiel:** Die Behandlungskosten übernimmt die Krankenkasse.\n\n##### die Krankenkasse — التأمين الصحي\n- **Erklärung:** eine Institution, die die Kosten für den Arzt bezahlt\n- **Beispiel:** Die Kosten werden von der Krankenkasse übernommen.\n\n##### übernehmen — يتحمل / ياخد على عاتقه\n- **Synonyme:** bezahlen, tragen\n- **Beispiel:** Die Krankenkasse übernimmt die Behandlungskosten.\n\n##### gesetzlich — قانوني\n- **Erklärung:** nach den Regeln des Staates\n- **Beispiel:** Wenn man gesetzlich versichert ist, zahlt die Kasse.\n\n##### die Krankheit — المرض\n- **Synonyme:** Erkrankung, Leiden\n- **Beispiel:** Bei einer schweren Krankheit kommt der Patient ins Krankenhaus.\n\n##### wirken — يأثر / يجيب نتيجة\n- **Synonyme:** helfen, einen Effekt haben\n- **Beispiel:** Jeden Tag wird kontrolliert, ob die Behandlung wirkt.\n\n##### kontrollieren — يتابع / يفحص\n- **Synonyme:** prüfen, überwachen\n- **Beispiel:** Dort wird jeden Tag genau kontrolliert.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| krank werden / krank sein | يمرض / يكون مريض |\n| zu einem Hausarzt gehen | يروح لدكتور أسرة |\n| Patienten untersuchen und behandeln | يفحص المرضى ويعالجهم |\n| Medikamente verschreiben | يوصف أدوية |\n| eine Physiotherapie verschreiben | يوصف علاج طبيعي |\n| Medikamente aus der Apotheke holen | يجيب الأدوية من الصيدلية |\n| den Patienten zu einem Facharzt überweisen | يحوّل المريض لدكتور مختص |\n| auf einen Termin beim Facharzt warten | ينتظر ميعاد عند المختص |\n| die Behandlungskosten übernehmen | يتحمل تكاليف العلاج |\n| bei einer Krankenkasse versichert sein | مؤمَّن في شركة تأمين صحي |\n| gesetzlich krankenversichert sein | مؤمَّن تأمين حكومي |\n| ins Krankenhaus kommen | يدخل المستشفى |\n| eine Operation brauchen | محتاج عملية |\n| bei schweren Krankheiten | في الأمراض الخطيرة |\n| einen Termin vereinbaren | يحجز موعد |\n| die Versichertenkarte zeigen | يورّي بطاقة التأمين |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| gesetzlich | حكومي / قانوني | gesetzlich versichert |\n| privat | خاص | eine private Krankenkasse |\n| schwer | خطير | eine schwere Krankheit |\n| stark | قوي | starke Rückenschmerzen |\n| genau | دقيق | genau kontrolliert |\n| ärztlich | طبي | eine ärztliche Untersuchung |\n| medizinisch | طبي | eine medizinische Behandlung |\n| krank | مريض | ein kranker Patient |\n| gesund | سليم | wieder gesund werden |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der kranke Patient (مذكر، Nominativ ← -e)\n- die schwere Krankheit (مؤنث، Nominativ ← -e)\n- bei dem starken Fieber (محايد، Dativ ← -en)\n- den gesetzlichen Termin (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش حاملتها.\n- ein kranker Patient (مذكر، Nominativ ← -er)\n- eine schwere Krankheit (مؤنث، Nominativ ← -e)\n- einen starken Schmerz (مذكر، Akkusativ ← -en)\n- bei einer privaten Kasse (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- starke Schmerzen (جمع، Akkusativ ← -e)\n- bei schweren Krankheiten (جمع، Dativ ← -en)\n- gesetzlich versichert (بدون نهاية، لأنها ظرف)\n\n**4. المقارنة (Komparativ):** *-er* للمقارنة، و*am ... -sten* للتفضيل.\n- schwer ← schwerer ← am schwersten\n- stark ← stärker ← am stärksten\n- Die Wartezeit ist hier kürzer als in der Stadt. (وقت الانتظار هنا أقصر من المدينة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens: werden + Partizip II\nفي المجهول المهم اللي بيحصل مش اللي بيعمله. بنستخدم *werden* في المكان التاني و*Partizip II* في الآخر.\n- ich werde untersucht / du wirst untersucht / er wird untersucht\n- wir werden untersucht / ihr werdet untersucht / sie werden untersucht\n- Der Patient wird untersucht. — المريض بيتكشف.\n- Die Medikamente werden verschrieben. — الأدوية بتتوصف.\n- Jeden Tag wird kontrolliert, ob das hilft. — كل يوم بيتابعوا إذا كان ده بينفع.\n**Hinweis:** *werden* هو الفعل اللي بيتصرف، و*Partizip II* بيفضل ثابت في الآخر.\n\n##### B. Passiv mit Modalverben\nلو فيه فعل شرطي، بنقول: الفعل الشرطي في المكان التاني + Partizip II + werden في الآخر.\n- Der Patient muss untersucht werden. — المريض لازم يتكشف.\n- Die Kosten müssen übernommen werden. — التكاليف لازم تتحمل.\n- Das Rezept kann per App geschickt werden. — الروشتة ممكن تتبعت بالتطبيق.\n**Hinweis:** الترتيب دايمًا: Partizip II قبل *werden* في آخر الجملة.\n\n##### C. Passiv Präteritum und Perfekt\n*Präteritum* بنقول *wurde*، وفي *Perfekt* بنقول *ist ... worden*.\n- Der Patient wurde gestern untersucht. — المريض اتكشف امبارح.\n- Die Kosten wurden übernommen. — التكاليف اتحملت.\n- Das Krankenhaus ist renoviert worden. — المستشفى اتجدد.\n**Hinweis:** في الماضي المركب بنستخدم *worden* مش *geworden* لما تكون الجملة مجهولة.\n\n##### D. von / durch im Passiv\n*von* + داتيف بتقول الشخص اللي بيعمل الفعل، و*durch* + نصب بتقول الوسيلة أو السبب.\n- Die Kosten werden von der Krankenkasse übernommen. — التكاليف بتتحملها شركة التأمين.\n- Der Termin wird durch die App bestätigt. — الموعد بيتأكد عن طريق التطبيق.\n- Die Krankheit wird durch Viren ausgelöst. — المرض بيتسبب عن طريق فيروسات.\n**Hinweis:** لو الفاعل مش مهم أو مش معروف، بنسيبه خالص: *Hier wird nicht geraucht.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich bin gesetzlich krankenversichert. | أنا مؤمَّن تأمين صحي حكومي. |\n| Ich bin bei einer Krankenkasse versichert. | أنا مؤمَّن في شركة تأمين صحي. |\n| Ich gehe zuerst zu meinem Hausarzt. | بروح الأول لدكتور الأسرة بتاعي. |\n| Ich brauche einen Termin beim Facharzt. | محتاج ميعاد عند دكتور مختص. |\n| Ich habe eine Überweisung vom Hausarzt. | معايا تحويل من دكتور الأسرة. |\n| Der Arzt hat mir Tabletten verschrieben. | الدكتور كتب لي أقراص. |\n| Ich hole die Medikamente aus der Apotheke. | بجيب الأدوية من الصيدلية. |\n| Werden die Kosten übernommen? | التكاليف بتتحمل؟ |\n| Die Behandlung wird von der Kasse bezahlt. | العلاج بتدفعه شركة التأمين. |\n| Ich muss eine Physiotherapie machen. | لازم أعمل علاج طبيعي. |\n| Ich warte seit drei Wochen auf einen Termin. | بستنى ميعاد من تلات أسابيع. |\n| Bei schweren Krankheiten kommt man ins Krankenhaus. | في الأمراض الخطيرة الواحد بيدخل المستشفى. |\n| Ich brauche eine Operation. | محتاج عملية. |\n| Wo kann ich mich untersuchen lassen? | فين أقدر أتكشف؟ |\n| Wie lange dauert die Behandlung? | العلاج بياخد قد إيه؟ |\n| Muss ich das selbst bezahlen? | لازم أدفع ده بنفسي؟ |\n| Meine Versichertenkarte, bitte. | بطاقة التأمين بتاعتي، لو سمحت. |\n| Gute Besserung! | ألف سلامة! |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Der Text erklärt, wie das deutsche Gesundheitssystem in der Praxis funktioniert.\nB. Der Text erzählt die Geschichte eines Arztes, der nach Deutschland gekommen ist.\nC. Der Text vergleicht die Preise von Medikamenten in verschiedenen Apotheken.\nD. Der Text beschreibt, wie man in Deutschland eine Krankenkasse gründet.\n\n##### Aufgabe 2: Detailfragen\n- Zu wem geht man in Deutschland zuerst, wenn man krank wird?\n- Wie wird der Hausarzt auch genannt?\n- Was passiert in der Praxis mit dem Patienten?\n- Wohin wird jemand überwiesen, der seit Wochen starke Rückenschmerzen hat?\n- Wie lange wartet man manchmal auf einen Termin beim Facharzt?\n- Wer übernimmt die Behandlungskosten, und unter welcher Bedingung?\n\n##### Context Clues\n- **Hausarzt** – من السياق: كلمة مركبة من *Haus* و*Arzt*، والدكتور الأول اللي بتروح له.\n- **überwiesen** – من السياق: حاجة بيعملها الدكتور الأول عشان تروح لدكتور تاني متخصص.\n- **übernommen** – من السياق: مرتبطة بالتكاليف، يعني حد تاني بيدفع.\n- **wirkt** – من السياق: الكلمة عن العلاج، يعني «بيأثر / بينفع»."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie funktioniert das Gesundheitssystem in deinem Land?\n- Hast du eine Krankenversicherung, und was zahlt sie?\n- Gehst du lieber zum Hausarzt oder direkt zum Facharzt?\n- Wie lange musst du auf einen Termin beim Arzt warten?\n- Warst du schon einmal in einem Krankenhaus?\n- Was kostet ein Arztbesuch in deinem Land?\n- Was würdest du am Gesundheitssystem in deinem Land ändern?\n\n##### Sprechaufgabe\n**Deutsch:** Erklär in 1–2 Minuten, wie man in deinem Land zum Arzt geht. Was macht man zuerst, wer untersucht einen, und wer bezahlt die Behandlung? Benutze mindestens vier Passivsätze im Präsens und einen Satz mit *wenn*.\n\n**بالعربية:** اشرح في دقيقة إلى دقيقتين إزاي الواحد بيروح للدكتور في بلدك. بيعمل إيه الأول، مين بيكشف عليه، ومين بيدفع العلاج؟ استخدم على الأقل أربع جمل مبنية للمجهول في المضارع، وجملة واحدة بـ*wenn*.\n\n##### Hilfreiche Sätze\n- In meinem Land geht man zuerst zu einem Hausarzt.\n- Der Patient wird untersucht und bekommt ein Rezept.\n- Die Kosten werden von der Kasse übernommen.\n- Auf einen Termin wird oft lange gewartet.\n- Bei schweren Krankheiten kommt man ins Krankenhaus.\n- Wenn man nicht versichert ist, muss man alles selbst bezahlen.\n- Meiner Meinung nach sollte die Behandlung schneller organisiert werden."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Facharzt“?",
+          "options": [
+            "طبيب الأسرة",
+            "الطبيب المختص",
+            "المريض",
+            "الصيدلي"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الطبيب المختص"
+        },
+        {
+          "questionDe": "Was bedeutet „verschreiben“?",
+          "options": [
+            "يفحص",
+            "يدفع",
+            "يوصف (دواء)",
+            "يحوّل"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يوصف (دواء)"
+        },
+        {
+          "questionDe": "Was bedeutet „die Krankenkasse“?",
+          "options": [
+            "شركة التأمين الصحي",
+            "المستشفى",
+            "العيادة",
+            "الصيدلية"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "شركة التأمين الصحي"
+        },
+        {
+          "questionDe": "„Der Patient ___ jeden Tag untersucht.“",
+          "options": [
+            "werden",
+            "wirst",
+            "geworden",
+            "wird"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "wird"
+        },
+        {
+          "questionDe": "„Die Kosten müssen übernommen ___.“",
+          "options": [
+            "wird",
+            "worden",
+            "werden",
+            "werdend"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "„Die Behandlungskosten werden ___ der Krankenkasse übernommen.“",
+          "options": [
+            "durch",
+            "von",
+            "mit",
+            "für"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "von"
+        },
+        {
+          "questionDe": "„Der Patient wurde gestern ___ .“",
+          "options": [
+            "untersucht",
+            "untersuchen",
+            "untersuche",
+            "untersuchtet"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "untersucht"
+        },
+        {
+          "questionDe": "„___ man in Deutschland krank wird, geht man zuerst zum Hausarzt.“",
+          "options": [
+            "Dass",
+            "Ob",
+            "Wenn",
+            "Damit"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Wenn"
+        },
+        {
+          "questionDe": "„Wer starke Schmerzen hat, wird oft ___ einem Facharzt überwiesen.“",
+          "options": [
+            "bei",
+            "in",
+            "auf",
+            "zu"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Auf einen Termin wird manchmal lange warten.",
+            "Auf einen Termin wird manchmal lange gewartet.",
+            "Auf einen Termin manchmal wird lange gewartet.",
+            "Auf einen Termin wird gewartet manchmal lange."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Auf einen Termin wird manchmal lange gewartet."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-05",
+    "subDe": "Gesundheitssystem",
+    "subAr": ""
+  }
+}

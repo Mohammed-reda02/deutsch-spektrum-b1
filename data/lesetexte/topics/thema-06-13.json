@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-13",
+  "titleDe": "Vor- und Nachteile nennen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "eine-app-fur-die-gesundheit",
+      "titleDe": "Eine App für die Gesundheit",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In der Redaktion der Studentenzeitung diskutieren drei Studenten über Gesundheits-Apps. Sara sagt, dass sie die App jeden Tag benutzt und dass sie dadurch mehr Sport macht als früher. Jonas sieht das anders: Einerseits kann man mit solchen Apps seine Bewegung kontrollieren, andererseits denkt er zu viel über Zahlen nach. Er hält es für einen Nachteil, dass viele Nutzer sich nur noch auf die Gesundheit konzentrieren. Frau Sahin von der Volkshochschule meint, dass Gesundheits-Apps mehr Vorteile als Nachteile bieten, wenn man sie nicht zu ernst nimmt. Am Ende sind sich alle einig, dass eine App kein Arzt ist und dass der eigene Körper das wichtigste Signal bleibt.",
+          "ar": "في تحرير صحيفة الطلبة يناقش ثلاثة طلاب تطبيقات الصحة. تقول سارة إنها تستخدم التطبيق كل يوم وإنها بذلك تمارس رياضة أكثر من قبل. يرى يوناس الأمر بشكل مختلف: من ناحية يمكن للمرء أن يتحكم في حركته بمثل هذه التطبيقات، ومن ناحية أخرى فهو يفكر في الأرقام أكثر من اللازم. وهو يعتبره عيبًا أن كثيرًا من المستخدمين صاروا يركزون على الصحة فقط. أما السيدة شاهين من مركز التعليم الشعبي فترى أن تطبيقات الصحة تقدّم مزايا أكثر من العيوب، إذا لم يأخذها المرء بجدية زائدة. وفي النهاية الجميع متفقون على أن التطبيق ليس طبيبًا وأن الجسم نفسه يبقى أهم إشارة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In der Redaktion der Studentenzeitung diskutieren drei Studenten über Gesundheits-Apps.",
+          "translationAr": "في تحرير صحيفة الطلبة يناقش ثلاثة طلاب تطبيقات الصحة.",
+          "keyItems": [
+            "في تحرير جريدة الطلبة، 3 طلبة بيتناقشوا عن تطبيقات الصحة.",
+            "diskutieren über + Akkusativ = «يتناقش عن»، والحرف ثابت مع الفعل.",
+            "der Redaktion في الداتيف لأن in هنا مكان ثابت (Wo?).",
+            "Gesundheits-Apps اسم مركّب: Gesundheit + s + Apps، والـ s بتربط الجزئين."
+          ],
+          "newExamples": [
+            {
+              "de": "In der Redaktion der Schulzeitung diskutieren vier Schüler über gesundes Essen.",
+              "ar": "في تحرير جريدة المدرسة، 4 طلبة بيتناقشوا عن الأكل الصحي.",
+              "focus": ""
+            },
+            {
+              "de": "In der Redaktion der Universitätszeitung diskutieren zwei Studenten über Sport im Alltag.",
+              "ar": "في تحرير جريدة الجامعة، طالبين بيتناقشوا عن الرياضة في اليومي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Sara sagt, dass sie die App jeden Tag benutzt und dass sie dadurch mehr Sport macht als früher.",
+          "translationAr": "تقول سارة إنها تستخدم التطبيق كل يوم وإنها بذلك تمارس رياضة أكثر من قبل.",
+          "keyItems": [
+            "سارة بتقول إنها بتستخدم التطبيق كل يوم، وإنها بسببه بقت تعمل رياضة أكتر من الأول.",
+            "dass اتكررت مرتين، وكل جملة فعلها في الآخر.",
+            "dadurch = «بسبب ده / بذلك»، وبترجع على الحاجة اللي اتقالت قبلها.",
+            "mehr Sport als früher: المقارنة بـ als، والصفة/الكمية قبلها."
+          ],
+          "newExamples": [
+            {
+              "de": "Omar sagt, dass er die App jeden Abend benutzt und dass er dadurch besser schläft als früher.",
+              "ar": "عمر بيقول إنه بيستخدم التطبيق كل ليلة، وإنه بسببه بينام أحسن من الأول.",
+              "focus": ""
+            },
+            {
+              "de": "Sie sagt, dass sie weniger Kaffee trinkt und dass sie dadurch ruhiger ist als früher.",
+              "ar": "هي بتقول إنها بتشرب قهوة أقل، وإنها بقت أهدى من الأول بسببه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Jonas sieht das anders: Einerseits kann man mit solchen Apps seine Bewegung kontrollieren, andererseits denkt er zu viel über Zahlen nach.",
+          "translationAr": "يرى يوناس الأمر بشكل مختلف: من ناحية يمكن للمرء أن يتحكم في حركته بمثل هذه التطبيقات، ومن ناحية أخرى فهو يفكر في الأرقام أكثر من اللازم.",
+          "keyItems": [
+            "يوناس شايف الموضوع غير كده: من ناحية، الواحد يقدر يتحكم في حركته بالتطبيقات دي، ومن ناحية تانية هو بيفكر في الأرقام أكتر من اللازم.",
+            "einerseits ... andererseits رابطان بيفتحوا المقارنة بين وشين للحاجة.",
+            "solchen جمع في الداتيف بعد mit، ومعناها «زي دي / مثل هذه».",
+            "nachdenken über فعل منفصل: denkt ... nach، والفعل بيرجع آخره."
+          ],
+          "newExamples": [
+            {
+              "de": "Einerseits spart man Zeit, andererseits verliert man die Kontrolle über den Tag.",
+              "ar": "من ناحية بتوفر وقت، ومن ناحية تانية بتفقد السيطرة على يومك.",
+              "focus": ""
+            },
+            {
+              "de": "Einerseits ist die App praktisch, andererseits kostet sie Geld.",
+              "ar": "من ناحية التطبيق عملي، ومن ناحية تانية بيكلف فلوس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Er hält es für einen Nachteil, dass viele Nutzer sich nur noch auf die Gesundheit konzentrieren.",
+          "translationAr": "وهو يعتبره عيبًا أن كثيرًا من المستخدمين صاروا يركزون على الصحة فقط.",
+          "keyItems": [
+            "وهو شايف إنه عيب إن مستخدمين كتير بقوا يركزوا على الصحة وبس.",
+            "etwas für + Akkusativ halten = «يعتبر حاجة كذا»، وes بترجع على الفكرة اللي جاية بعدين.",
+            "sich konzentrieren auf + Akkusativ = «يركز على»، والضمير بيرجع على الفاعل.",
+            "nur noch معناها «بقى بس»، وبتدّي إحساس التضييق."
+          ],
+          "newExamples": [
+            {
+              "de": "Sie hält es für einen Vorteil, dass man mit der App seine Ziele erreichen kann.",
+              "ar": "هي شايفة إنه ميزة إن الواحد يقدر يوصل لأهدافه بالتطبيق.",
+              "focus": ""
+            },
+            {
+              "de": "Er hält es für ein Problem, dass viele Schüler sich nur noch auf Noten konzentrieren.",
+              "ar": "هو شايف إنها مشكلة إن طلبة كتير بقوا يركزوا على الدرجات وبس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Frau Sahin von der Volkshochschule meint, dass Gesundheits-Apps mehr Vorteile als Nachteile bieten, wenn man sie nicht zu ernst nimmt.",
+          "translationAr": "أما السيدة شاهين من مركز التعليم الشعبي فترى أن تطبيقات الصحة تقدّم مزايا أكثر من العيوب، إذا لم يأخذها المرء بجدية زائدة.",
+          "keyItems": [
+            "السيدة شاهين من مركز التعليم الشعبي شايفة إن تطبيقات الصحة ميزاتها أكتر من عيوبها، بشرط ما ناخدهاش بجدية زيادة.",
+            "meinen, dass ... = «يرى / يقول رأيه»، والفعل في الآخر.",
+            "mehr Vorteile als Nachteile: المقارنة بـ mehr ... als.",
+            "wenn man ... nicht zu ernst nimmt: zu + صفة معناها «أكتر من اللازم»، وernst nehmen = «ياخد بجدية»."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Lehrer meint, dass digitale Medien mehr Vorteile als Nachteile bieten, wenn man sie richtig benutzt.",
+              "ar": "المدرس شايف إن الوسايط الرقمية ميزاتها أكتر من عيوبها، لو الواحد استخدمها صح.",
+              "focus": ""
+            },
+            {
+              "de": "Die Trainerin meint, dass Sport mehr Vorteile als Nachteile bietet, wenn man nicht zu viel trainiert.",
+              "ar": "المدربة شايفة إن الرياضة ميزاتها أكتر من عيوبها، لو الواحد مايتمرنش أكتر من اللازم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Ende sind sich alle einig, dass eine App kein Arzt ist und dass der eigene Körper das wichtigste Signal bleibt.",
+          "translationAr": "وفي النهاية الجميع متفقون على أن التطبيق ليس طبيبًا وأن الجسم نفسه يبقى أهم إشارة.",
+          "keyItems": [
+            "في الآخر الكل متفقين إن التطبيق مش دكتور، وإن جسمك نفسه هو أهم إشارة.",
+            "sich einig sein = «يكونوا متفقين»، والضمير sich في الجمع معناها «مع بعض».",
+            "dass اتكررت مرتين، وكل جملة فعلها في الآخر.",
+            "das wichtigste Signal: صفة في الدرجة العليا + اسم في النصب."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende sind sich alle einig, dass Bewegung wichtiger als Zahlen ist.",
+              "ar": "في الآخر الكل متفقين إن الحركة أهم من الأرقام.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende sind sich die Eltern einig, dass das Kind mehr schlafen muss.",
+              "ar": "في الآخر الأهل متفقين إن الطفل لازم ينام أكتر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Vorteil — الميزة\n- **Synonyme:** Pluspunkt, Nutzen\n- **Beispiel:** Gesundheits-Apps haben mehr Vorteile als Nachteile.\n\n##### der Nachteil — العيب\n- **Synonyme:** Minuspunkt, Schwäche\n- **Beispiel:** Er hält es für einen Nachteil.\n\n##### diskutieren — يناقش\n- **Synonyme:** besprechen, debattieren\n- **Beispiel:** Drei Studenten diskutieren über Gesundheits-Apps.\n\n##### einerseits ... andererseits — من ناحية... ومن ناحية أخرى\n- **Erklärung:** zwei Seiten einer Sache nennen\n- **Beispiel:** Einerseits kann man seine Bewegung kontrollieren, andererseits denkt man zu viel über Zahlen nach.\n\n##### dadurch — بسبب ذلك\n- **Synonyme:** damit, auf diese Weise\n- **Beispiel:** Sie benutzt die App jeden Tag und macht dadurch mehr Sport.\n\n##### der Nutzer — المستخدم\n- **Synonyme:** Anwender, Benutzer\n- **Beispiel:** Viele Nutzer konzentrieren sich nur noch auf die Gesundheit.\n\n##### sich einig sein — يتفقون\n- **Synonyme:** einer Meinung sein, übereinstimmen\n- **Beispiel:** Am Ende sind sich alle einig.\n\n##### das Signal — الإشارة\n- **Synonyme:** Zeichen, Hinweis\n- **Beispiel:** Der eigene Körper bleibt das wichtigste Signal.\n\n##### ernst nehmen — يأخذ على محمل الجد\n- **Synonyme:** beachten, wichtig nehmen\n- **Beispiel:** Man soll die Apps nicht zu ernst nehmen.\n\n##### halten für — يعتبر\n- **Erklärung:** eine bestimmte Meinung über etwas haben\n- **Beispiel:** Er hält es für einen Nachteil.\n\n##### die Redaktion — هيئة التحرير\n- **Erklärung:** die Gruppe von Leuten, die eine Zeitung schreiben\n- **Beispiel:** In der Redaktion der Studentenzeitung wird diskutiert.\n\n##### die Bewegung — الحركة\n- **Synonyme:** Sport, Aktivität\n- **Beispiel:** Mit solchen Apps kann man seine Bewegung kontrollieren.\n\n##### meinen — يرى\n- **Synonyme:** denken, finden\n- **Beispiel:** Frau Sahin meint, dass Apps mehr Vorteile bieten.\n\n##### die Gesundheit — الصحة\n- **Erklärung:** der Zustand, gesund zu sein\n- **Beispiel:** Viele Nutzer konzentrieren sich nur auf die Gesundheit.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Vor- und Nachteile nennen | يذكر المزايا والعيوب |\n| meiner Meinung nach | في رأيي |\n| ich bin der Meinung, dass ... | أنا من رأي إن ... |\n| als Vorteil sehe ich, dass ... | بشوف إن الميزة إن ... |\n| ich halte es für einen Nachteil, dass ... | أنا شايف إنه عيب إن ... |\n| mehr Vorteile als Nachteile bieten | يقدم مزايا أكتر من العيوب |\n| seine Bewegung kontrollieren | يتحكم في حركته |\n| sich auf die Gesundheit konzentrieren | يركز على الصحة |\n| sich einig sein | يكونوا متفقين |\n| eine Rolle spielen | يلعب دورًا |\n| etwas ernst nehmen | يأخذ حاجة بجدية |\n| ein Argument nennen | يذكر حجة |\n| den Fortschritt sehen | يشوف التقدم |\n| auf die Signale hören | يسمع الإشارات |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| wichtig | مهم | das wichtigste Signal |\n| praktisch | عملي | eine praktische App |\n| nützlich | مفيد | ein nützliches Werkzeug |\n| sinnvoll | منطقي | eine sinnvolle Idee |\n| gefährlich | خطير | ein gefährlicher Trend |\n| gesund | صحّي | gesunde Bewegung |\n| ernst | جدي / خطير | etwas ernst nehmen |\n| kritisch | نقدي | eine kritische Meinung |\n| teuer | غالي | eine teure App |\n| kostenlos | مجاني | eine kostenlose App |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع، و*-en* في باقي الحالات. وفي الدرجة العليا نفس القاعدة.\n- das wichtigste Signal (محايد، Nominativ ← -e)\n- den wichtigsten Punkt (مذكر، Akkusativ ← -en)\n- die besten Argumente (جمع، Akkusativ ← -en)\n- in der letzten Diskussion (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة الناقصة في الأداة.\n- ein wichtiger Punkt (مذكر، Nominativ ← -er)\n- ein wichtiges Signal (محايد، Nominativ ← -es)\n- eine praktische App (مؤنث، Nominativ ← -e)\n- mit einem klaren Argument (محايد، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- gute Argumente (جمع، Akkusativ ← -e)\n- mehr Vorteile als Nachteile (جمع، Akkusativ ← -e)\n- kritische Meinungen (جمع، Nominativ ← -e)\n\n**4. المقارنة والدرجة العليا (Komparativ und Superlativ):** *wichtig ← wichtiger ← am wichtigsten*.\n- Apps sind praktisch, aber der Körper ist wichtiger. (التطبيقات عملية، بس الجسم أهم)\n- Das wichtigste Signal ist der eigene Körper. (أهم إشارة هي جسمك نفسه)\n- Am besten fragt man einen Arzt. (أحسن حاجة الواحد يسأل دكتور)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Komparativ und Superlativ\nالمقارنة بـ *-er + als*، والدرجة العليا بـ *am + -sten* أو مع أداة التعريف *-ste*.\n- mehr Vorteile als Nachteile — مزايا أكتر من عيوب\n- besser als früher — أحسن من الأول\n- Das wichtigste Signal bleibt der Körper. — أهم إشارة تفضل الجسم.\n- Am gesündesten ist regelmäßige Bewegung. — أصح حاجة هي الحركة المنتظمة.\n**Hinweis:** صفات قصيرة بتاخد Umlaut: *groß ← größer*, *gesund ← gesünder*, *stark ← stärker*. وفي الدرجة العليا: *am meisten*, *am besten*, *am liebsten*.\n\n##### B. Zweiteilige Konnektoren\nبنستخدمهم لما نتكلم عن وشين للحاجة.\n- einerseits ... andererseits: Einerseits ist die App praktisch, andererseits kostet sie Zeit. — من ناحية التطبيق عملي، ومن ناحية تانية بياخد وقت.\n- zwar ... aber: Die App ist zwar nützlich, aber sie ersetzt keinen Arzt. — التطبيق مفيد بجد، بس مايعوضش الدكتور.\n- nicht nur ... sondern auch: Sie hilft nicht nur beim Sport, sondern auch beim Schlafen. — هي بتساعد مش بس في الرياضة، كمان في النوم.\n- sowohl ... als auch: Sowohl Sara als auch Jonas benutzen die App. — سارة ويوناس الاتنين بيستخدموا التطبيق.\n**Hinweis:** *aber* الفعل بييجي بعدها مباشرة، و*sondern* بتيجي بعد نفي.\n\n##### C. Die eigene Meinung ausdrücken\nفيه أكتر من صيغة، وكل واحدة ليها درجة تأكيد مختلفة.\n- Meiner Meinung nach haben Apps mehr Vorteile. — في رأيي التطبيقات ميزاتها أكتر.\n- Ich bin der Meinung, dass Apps mehr Vorteile haben. — أنا من رأي إن التطبيقات ميزاتها أكتر.\n- Als Vorteil sehe ich, dass man seine Bewegung kontrollieren kann. — بشوف إن الميزة إن الواحد يقدر يتحكم في حركته.\n- Ich halte es für einen Nachteil, dass man zu viel über Zahlen nachdenkt. — أنا شايف إنه عيب إن الواحد يفكر في الأرقام كتير.\n- Ich finde, dass ... / Ich glaube, dass ... — أنا شايف إن ... / أنا بظن إن ...\n**Hinweis:** بعد *meiner Meinung nach* الفعل بييجي بعده على طول، لأنها مش جملة ثانوية.\n\n##### D. Vergleiche mit als, wie und je ... desto\n*als* للمقارنة (أكتر/أقل)، و*wie* للمساواة، و*je ... desto* للربط بين زيادة وزيادة.\n- Sie macht mehr Sport als früher. — بتعمل رياضة أكتر من الأول.\n- Er ist genauso sportlich wie sein Bruder. — هو رياضي زي أخوه بالظبط.\n- Je mehr man sitzt, desto müder wird man. — كل ما الواحد يقعد أكتر، بيبقى تعبان أكتر.\n- Je länger man wartet, desto schlimmer werden die Schmerzen. — كل ما الواحد يستنى أكتر، الألم بيزيد.\n**Hinweis:** *wie* مع *so ... wie*، و*als* مع *-er / mehr*. مينفعش *als* مع المساواة."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Meiner Meinung nach ... | في رأيي ... |\n| Ich bin der Meinung, dass ... | أنا من رأي إن ... |\n| Ich finde, dass ... | أنا شايف إن ... |\n| Als Vorteil sehe ich, dass ... | بشوف إن الميزة إن ... |\n| Als Nachteil sehe ich, dass ... | بشوف إن العيب إن ... |\n| Ich halte es für einen Vorteil, dass ... | أنا شايف إنه ميزة إن ... |\n| Ich halte es für einen Nachteil, dass ... | أنا شايف إنه عيب إن ... |\n| Gesundheits-Apps bieten mehr Vorteile als Nachteile. | تطبيقات الصحة ميزاتها أكتر من عيوبها. |\n| Ein wichtiger Vorteil ist, dass ... | ميزة مهمة هي إن ... |\n| Ein großer Nachteil ist, dass ... | عيب كبير هو إن ... |\n| Einerseits ..., andererseits ... | من ناحية ...، ومن ناحية تانية ... |\n| Zwar ..., aber ... | صحيح إن ...، بس ... |\n| Da stimme ich dir zu. | أنا متفق معاك في ده. |\n| Da bin ich anderer Meinung. | أنا رأيي مختلف في ده. |\n| Am Ende sind wir uns einig. | في الآخر إحنا متفقين. |\n| Für mich überwiegen die Vorteile. | بالنسبة لي الميزات أكتر. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Drei Studenten diskutieren über die Vor- und Nachteile von Gesundheits-Apps.\nB. Drei Studenten programmieren zusammen eine neue Gesundheits-App.\nC. Frau Sahin verbietet Gesundheits-Apps an der Volkshochschule.\nD. Sara sucht einen Arzt, weil ihre App nicht funktioniert.\n\n##### Aufgabe 2: Detailfragen\n- Wo und mit wem diskutieren die Studenten?\n- Was sagt Sara über die App?\n- Welchen Vorteil und welchen Nachteil nennt Jonas?\n- Was hält Jonas für einen Nachteil?\n- Wie ist die Meinung von Frau Sahin?\n- Worüber sind sich am Ende alle einig?\n\n##### Context Clues\n- **Vorteil** – من السياق: كلمة بتتقابل مع *Nachteil*، ومعناها الحاجة الكويسة في الموضوع.\n- **einig** – من السياق: كلمة في آخر النص بعد *alle*, معناها إن الكل بقى عنده نفس الرأي.\n- **überwiegen** – من السياق: فعل معناه إن حاجة بقت أكتر وأقوى من التانية في المقارنة.\n- **ernst nehmen** – من السياق: تعبير معناه يعطي للحاجة أهمية أكتر من اللازم."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Benutzt du eine App für Sport oder Gesundheit? Welche?\n- Was ist für dich der größte Vorteil von solchen Apps?\n- Welchen Nachteil siehst du?\n- Glaubst du, dass Zahlen beim Sport motivieren oder stressen?\n- Wie oft gehst du zum Arzt, und wie oft fragst du zuerst das Internet?\n- Was ist dir wichtiger: ein gesunder Lebensstil oder gute Medikamente?\n- Kann Technik deiner Meinung nach einen Arzt ersetzen?\n\n##### Sprechaufgabe\n**Deutsch:** Nenne in 1–2 Minuten zwei Vorteile und zwei Nachteile von Gesundheits-Apps. Benutze *Meiner Meinung nach ...*, *Als Vorteil sehe ich, dass ...* und *Ich halte es für einen Nachteil, dass ...*. Vergleiche am Ende mit *mehr ... als* oder *je ... desto* und sage, welche Seite für dich stärker ist.\n\n**بالعربية:** اذكر في دقيقة لدقيقتين ميزتين وعيبين لتطبيقات الصحة. استخدم *Meiner Meinung nach...* و*Als Vorteil sehe ich, dass...* و*Ich halte es für einen Nachteil, dass...*. وفي الآخر قارن بـ *mehr ... als* أو *je ... desto*، وقول أنهي ناحية أقوى بالنسبة لك.\n\n##### Hilfreiche Sätze\n- Meiner Meinung nach bieten Gesundheits-Apps mehr Vorteile als Nachteile.\n- Ein großer Vorteil ist, dass man seine Ziele sehen kann.\n- Ich halte es für einen Nachteil, dass man zu viel über Zahlen nachdenkt.\n- Einerseits motiviert die App, andererseits macht sie Stress.\n- Je mehr ich messe, desto weniger höre ich auf meinen Körper.\n- Für mich überwiegen die Vorteile.\n- Am Ende ist der Körper wichtiger als jede App."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Vorteil“?",
+          "options": [
+            "الميزة",
+            "العيب",
+            "الرأي",
+            "الإشارة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الميزة"
+        },
+        {
+          "questionDe": "Was bedeutet „sich einig sein“?",
+          "options": [
+            "يكون مختلفًا",
+            "يكون متفقًا",
+            "يكون غاضبًا",
+            "يكون متعبًا"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يكون متفقًا"
+        },
+        {
+          "questionDe": "Was bedeutet „bieten“?",
+          "options": [
+            "يقدّم",
+            "يمنع",
+            "ينسى",
+            "يشتري"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يقدّم"
+        },
+        {
+          "questionDe": "„Gesundheits-Apps bieten mehr Vorteile ___ Nachteile.“",
+          "options": [
+            "wie",
+            "als",
+            "so",
+            "denn"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "als"
+        },
+        {
+          "questionDe": "„Das ___ Signal bleibt der eigene Körper.“",
+          "options": [
+            "wichtig",
+            "wichtige",
+            "wichtiger",
+            "wichtigste"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "wichtigste"
+        },
+        {
+          "questionDe": "„Er hält es ___ einen Nachteil, dass viele Nutzer zu viel messen.“",
+          "options": [
+            "als",
+            "wie",
+            "für",
+            "an"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "für"
+        },
+        {
+          "questionDe": "„___ kann man mit Apps seine Bewegung kontrollieren, andererseits denkt man zu viel über Zahlen nach.“",
+          "options": [
+            "Einerseits",
+            "Trotzdem",
+            "Obwohl",
+            "Deshalb"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Einerseits"
+        },
+        {
+          "questionDe": "„___ mehr man sitzt, desto müder wird man.“",
+          "options": [
+            "Wenn",
+            "Je",
+            "So",
+            "Als"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Je"
+        },
+        {
+          "questionDe": "„Sie sagt, ___ sie die App jeden Tag benutzt.“",
+          "options": [
+            "weil",
+            "ob",
+            "wenn",
+            "dass"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "dass"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Meiner Meinung nach haben Apps mehr Vorteile als Nachteile.",
+            "Meiner Meinung nach Apps haben mehr Vorteile als Nachteile.",
+            "Meiner Meinung nach mehr Vorteile haben Apps als Nachteile.",
+            "Meiner Meinung nach haben mehr Vorteile Apps als Nachteile."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Meiner Meinung nach haben Apps mehr Vorteile als Nachteile."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-13",
+    "subDe": "Vor- und Nachteile nennen",
+    "subAr": ""
+  }
+}

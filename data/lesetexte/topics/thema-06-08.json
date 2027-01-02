@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-08",
+  "titleDe": "Gesund und fit im Alltag",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-samstag-ohne-auto",
+      "titleDe": "Ein Samstag ohne Auto",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit drei Monaten arbeitet Lena in einem Büro in Leipzig und sitzt fast den ganzen Tag am Schreibtisch. Ihre Kollegin hat ihr erzählt, dass sie jeden Morgen mit dem Fahrrad zur Arbeit fährt und sich danach viel fitter fühlt. Am Anfang war Lena unsicher, weil sie seit der Schulzeit keinen Sport mehr getrieben hatte. Sie beschloss, jeden Tag zwanzig Minuten zu Fuß zu gehen und nur noch zweimal in der Woche Fleisch zu essen. Mit einer kleinen App auf dem Handy kann sie kontrollieren, wie viele Schritte sie am Tag macht. Wenn sie abends müde nach Hause kommt, ruht sie sich zuerst eine halbe Stunde aus und geht dann noch eine Runde in den Park.",
+          "ar": "منذ ثلاثة أشهر تعمل لينا في مكتب في لايبزيغ وتجلس تقريبًا طوال اليوم على مكتبها. أخبرتها زميلتها أنها تذهب كل صباح بالدراجة إلى العمل وأنها تشعر بعد ذلك بأنها أكثر لياقة بكثير. في البداية كانت لينا غير واثقة، لأنها لم تمارس أي رياضة منذ أيام المدرسة. قررت أن تمشي عشرين دقيقة كل يوم على قدميها وأن تأكل اللحم مرتين في الأسبوع فقط. وباستخدام تطبيق صغير على الهاتف تستطيع أن تتحكم في عدد الخطوات التي تمشيها في اليوم. وعندما تعود مساءً متعبة إلى البيت، تستريح أولًا نصف ساعة ثم تخرج بعدها في جولة في الحديقة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit drei Monaten arbeitet Lena in einem Büro in Leipzig und sitzt fast den ganzen Tag am Schreibtisch.",
+          "translationAr": "منذ ثلاثة أشهر تعمل لينا في مكتب في لايبزيغ وتجلس تقريبًا طوال اليوم على مكتبها.",
+          "keyItems": [
+            "لينا بقالها 3 شهور بتشتغل في مكتب في لايبزيغ، وقاعدة على المكتب اليوم كله تقريبًا. ده سبب المشكلة.",
+            "seit معاها الداتيف دايمًا، ومعناها «منذ»، وبتحتاج فعل في المضارع لأن الحكاية لسه مستمرة.",
+            "fast den ganzen Tag: fast يعني «تقريبًا»، وden ganzen Tag في حالة النصب.",
+            "am Schreibtisch يعني «على المكتب»، وam = an + dem."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit zwei Jahren arbeitet Karim in einer Bank in Frankfurt und sitzt fast den ganzen Tag am Computer.",
+              "ar": "من سنتين كريم بيشتغل في بنك في فرانكفورت وقاعد على الكمبيوتر اليوم كله تقريبًا.",
+              "focus": ""
+            },
+            {
+              "de": "Seit einem Monat lernt Sara in einer Sprachschule in Berlin und sitzt fast den ganzen Tag mit einem Buch am Fenster.",
+              "ar": "من شهر سارة بتتعلم في مدرسة لغات في برلين وقاعدة يومها كله تقريبًا مع كتاب عند الشباك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Ihre Kollegin hat ihr erzählt, dass sie jeden Morgen mit dem Fahrrad zur Arbeit fährt und sich danach viel fitter fühlt.",
+          "translationAr": "أخبرتها زميلتها أنها تذهب كل صباح بالدراجة إلى العمل وأنها تشعر بعد ذلك بأنها أكثر لياقة بكثير.",
+          "keyItems": [
+            "زميلتها حكت لها إنها بتروح الشغل كل صباح بالعجلة، وبعد كده بتحس إنها أنشط بكتير.",
+            "hat erzählt ده Perfekt، والكلام اللي اتقال جاي بعد dass في الآخر.",
+            "zur Arbeit fahren يعني «يروح الشغل»، وzur = zu + der.",
+            "viel fitter: بنقول viel مش mehr، والصفة بتاخد -er للمقارنة."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Bruder hat ihm erzählt, dass er jeden Abend mit dem Hund im Wald läuft und sich danach viel ruhiger fühlt.",
+              "ar": "أخوه حكاله إنه كل مساء بيجري مع الكلب في الغابة وبعدها بيحس إنه أهدى بكتير.",
+              "focus": ""
+            },
+            {
+              "de": "Ihre Nachbarin hat ihr erzählt, dass sie jeden Tag zu Fuß zum Markt geht und sich danach viel wohler fühlt.",
+              "ar": "جارتها حكتلها إنها كل يوم بتروح السوق على رجليها وبعدها بتحس إنها مرتاحة أكتر بكتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Am Anfang war Lena unsicher, weil sie seit der Schulzeit keinen Sport mehr getrieben hatte.",
+          "translationAr": "في البداية كانت لينا غير واثقة، لأنها لم تمارس أي رياضة منذ أيام المدرسة.",
+          "keyItems": [
+            "في الأول لينا كانت مش متأكدة من نفسها، لأنها ما عملتش رياضة من أيام المدرسة.",
+            "weil بتبعتها الجملة الثانوية، والفعل المصرّف بيروح آخر الجملة.",
+            "seit der Schulzeit + الماضي التام: الحكاية بدأت في الماضي ولسه هي السبب دلوقتي.",
+            "keinen Sport في النصب، لأن Sport treiben بياخد مفعول مباشر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Anfang war Omar unsicher, weil er seit dem Umzug keinen Sport mehr getrieben hatte.",
+              "ar": "في الأول عمر كان مش متأكد، لأنه من وقت ما انتقل ما عملش رياضة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Anfang war sie unsicher, weil sie seit der Hochzeit nicht mehr geschwommen war.",
+              "ar": "في الأول كانت مش متأكدة، لأنها من وقت الجواز ما عومتش تاني.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Sie beschloss, jeden Tag zwanzig Minuten zu Fuß zu gehen und nur noch zweimal in der Woche Fleisch zu essen.",
+          "translationAr": "قررت أن تمشي عشرين دقيقة كل يوم على قدميها وأن تأكل اللحم مرتين في الأسبوع فقط.",
+          "keyItems": [
+            "قررت تمشي 20 دقيقة كل يوم على رجليها، وتاكل لحمة مرتين في الأسبوع بس.",
+            "beschließen, zu + Infinitiv: القرار بياخد zu قبل الفعل، والفعل بيروح آخر الجملة.",
+            "zu Fuß gehen تعبير ثابت معناه «يمشي على رجليه»، مش «يروح بالرجل».",
+            "nur noch معناها «بس / لم يبقَ غير»، وبتدّي إحساس التغيير عن الأول."
+          ],
+          "newExamples": [
+            {
+              "de": "Er beschloss, jeden Morgen zehn Minuten zu Fuß zur Arbeit zu gehen und nur noch einmal pro Woche Fastfood zu essen.",
+              "ar": "قرر يمشي كل صباح 10 دقايق للشغل على رجليه، وماياكلش فاست فود غير مرة في الأسبوع.",
+              "focus": ""
+            },
+            {
+              "de": "Sie beschloss, jeden Abend eine halbe Stunde zu lesen und nur noch am Wochenende fernzusehen.",
+              "ar": "قررت تقرا كل مساء نص ساعة، وتتفرج على التلفزيون في الويك إند بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Mit einer kleinen App auf dem Handy kann sie kontrollieren, wie viele Schritte sie am Tag macht.",
+          "translationAr": "وباستخدام تطبيق صغير على الهاتف تستطيع أن تتحكم في عدد الخطوات التي تمشيها في اليوم.",
+          "keyItems": [
+            "بتطبيق صغير على الموبايل، بقت تقدر تشوف وتتحكم في عدد الخطوات اللي بتمشيها في اليوم.",
+            "الفعل المساعد kann في المكان التاني، والفعل الأصلي kontrollieren في الآخر.",
+            "wie viele تفتح سؤال غير مباشر، والفعل بيروح آخره.",
+            "mit + Dativ هنا معناها «بواسطة / باستخدام»."
+          ],
+          "newExamples": [
+            {
+              "de": "Mit einer kleinen Uhr am Arm kann er kontrollieren, wie oft sein Herz am Tag schnell schlägt.",
+              "ar": "بساعة صغيرة على دراعه، يقدر يشوف كام مرة قلبه بينبض بسرعة في اليوم.",
+              "focus": ""
+            },
+            {
+              "de": "Mit einem kleinen Notizbuch in der Tasche kann sie kontrollieren, wie viel sie jeden Tag ausgibt.",
+              "ar": "بدفتر صغير في الشنطة، تقدر تتحكم في كام بتصرف كل يوم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Wenn sie abends müde nach Hause kommt, ruht sie sich zuerst eine halbe Stunde aus und geht dann noch eine Runde in den Park.",
+          "translationAr": "وعندما تعود مساءً متعبة إلى البيت، تستريح أولًا نصف ساعة ثم تخرج بعدها في جولة في الحديقة.",
+          "keyItems": [
+            "لما ترجع البيت بالليل تعبانة، بترتاح نص ساعة الأول، وبعدها بتنزل تتمشى لفة في الحديقة.",
+            "wenn هنا معناها «لما / كل مرة»، والفعل kommt راح آخر الجملة الثانوية.",
+            "sich ausruhen فعل انعكاسي، والضمير sich بيرجع على الفاعل.",
+            "eine Runde gehen يعني «يتمشى لفة»، وin den Park في النصب لأن فيها حركة."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn er mittags hungrig nach Hause kommt, isst er zuerst eine Suppe und geht dann noch eine Runde an den Fluss.",
+              "ar": "لما يرجع البيت جعان الضهر، ياكل شوربة الأول وبعدين ينزل يتمشى لفة على النيل.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn sie nach der Arbeit gestresst nach Hause kommt, hört sie zuerst eine halbe Stunde Musik und geht dann noch eine Runde in den Garten.",
+              "ar": "لما ترجع من الشغل متوترة، تسمع مزيكا نص ساعة الأول وبعدين تنزل تتمشى لفة في الجنينة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Schreibtisch — مكتب العمل\n- **Erklärung:** ein Tisch, an dem man im Büro arbeitet\n- **Beispiel:** Lena sitzt fast den ganzen Tag am Schreibtisch.\n\n##### fit — لائق بدنيًا\n- **Synonyme:** in Form, trainiert\n- **Beispiel:** Nach dem Fahrradfahren fühlt sie sich viel fitter.\n\n##### unsicher — غير واثق\n- **Synonyme:** verunsichert, zögernd\n- **Beispiel:** Am Anfang war Lena unsicher.\n\n##### Sport treiben — يمارس الرياضة\n- **Erklärung:** sich regelmäßig bewegen und trainieren\n- **Beispiel:** Sie hatte seit der Schulzeit keinen Sport mehr getrieben.\n\n##### beschließen — يقرر\n- **Synonyme:** entscheiden, sich vornehmen\n- **Beispiel:** Sie beschloss, jeden Tag zwanzig Minuten zu Fuß zu gehen.\n\n##### zu Fuß gehen — يمشي على قدميه\n- **Synonyme:** laufen, zu Fuß unterwegs sein\n- **Beispiel:** Sie geht jeden Tag zwanzig Minuten zu Fuß.\n\n##### kontrollieren — يراقب\n- **Synonyme:** prüfen, überwachen\n- **Beispiel:** Mit einer App kann sie ihre Schritte kontrollieren.\n\n##### der Schritt — الخطوة\n- **Erklärung:** eine Bewegung mit einem Fuß beim Gehen\n- **Beispiel:** Die App zeigt, wie viele Schritte sie am Tag macht.\n\n##### müde — متعب\n- **Synonyme:** erschöpft, schlapp\n- **Beispiel:** Abends kommt sie müde nach Hause.\n\n##### sich ausruhen — يستريح\n- **Synonyme:** sich erholen, eine Pause machen\n- **Beispiel:** Sie ruht sich zuerst eine halbe Stunde aus.\n\n##### die Runde — الجولة\n- **Erklärung:** ein Weg, der am Ende wieder zum Start zurückführt\n- **Beispiel:** Danach geht sie noch eine Runde in den Park.\n\n##### die Schulzeit — أيام المدرسة\n- **Erklärung:** die Jahre, in denen man zur Schule geht\n- **Beispiel:** Seit der Schulzeit hatte sie keinen Sport gemacht.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| auf die Ernährung achten | ينتبه إلى التغذية |\n| sich gesund ernähren | يتغذى بشكل صحي |\n| regelmäßig Sport treiben | يمارس الرياضة بانتظام |\n| ins Fitnessstudio gehen | يذهب إلى صالة الرياضة |\n| eine App benutzen | يستخدم تطبيقًا |\n| sein Ziel erreichen | يحقق هدفه |\n| sich viel bewegen | يتحرك كثيرًا |\n| sich ausruhen | يستريح |\n| sich gestresst fühlen | يشعر بالتوتر |\n| zu Fuß gehen | يمشي على قدميه |\n| mit dem Fahrrad fahren | يذهب بالدراجة |\n| eine Runde gehen | يتمشى لفة |\n| Nahrungsergänzungsmittel nehmen | يتناول مكمّلات غذائية |\n| sich mit dem Thema beschäftigen | ينشغل بالموضوع |\n| zu Hause bleiben | يبقى في البيت |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| gesund | صحّي | sich gesund ernähren |\n| fit | لائق | viel fitter fühlen |\n| müde | متعب | abends müde nach Hause kommen |\n| gestresst | متوتر | sich gestresst fühlen |\n| unkonzentriert | غير مركّز | am Nachmittag unkonzentriert sein |\n| vegetarisch | نباتي | sich vegetarisch ernähren |\n| regelmäßig | منتظم | regelmäßig Sport treiben |\n| täglich | يومي | täglich laufen |\n| sportlich | رياضيّ | ein sportlicher Kollege |\n| ganz | كل / كامل | den ganzen Tag |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der ganze Tag (مذكر، Nominativ ← -e)\n- den ganzen Tag (مذكر، Akkusativ ← -en)\n- die kleine App (مؤنث، Nominativ ← -e)\n- in der kleinen App (مؤنث، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، لأن الأداة النكرة مش شايلة العلامة كاملة.\n- eine kleine App (مؤنث، Akkusativ ← -e)\n- ein gesunder Plan (مذكر، Nominativ ← -er)\n- ein gesundes Frühstück (محايد، Nominativ ← -es)\n- mit einer kleinen App (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات مثل viele, ein paar):** الصفة بتاخد نهاية قوية.\n- viele neue Schritte (جمع، Akkusativ ← -e)\n- ein paar gesunde Ideen (جمع، Akkusativ ← -e)\n- regelmäßige Bewegung (مؤنث، Nominativ ← -e)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد *-er*، والتأكيد بيبقى بـ *viel* مش *mehr*.\n- fit ← fitter ← am fittesten\n- gesund ← gesünder ← am gesündesten\n- Sie fühlt sich viel fitter. (هي بتحس إنها أنشط بكتير)\n- Sport ist besser als Kaffee. (الرياضة أحسن من القهوة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Modalverben mit Infinitiv am Satzende\nالفعل المساعد (kann, muss, will, soll, darf, möchte) بياخد المكان التاني وبيتصرف، والفعل الأصلي بيروح آخر الجملة في صيغة المصدر.\n- Mit einer kleinen App kann sie ihre Schritte kontrollieren. — بتطبيق صغير تقدر تتحكم في خطواتها.\n- Sie will jeden Tag zwanzig Minuten gehen. — هي عايزة تمشي 20 دقيقة كل يوم.\n- Er muss mehr Wasser trinken. — لازم يشرب مياه أكتر.\n- Wir sollen weniger Fleisch essen. — المفروض ناكل لحمة أقل.\n**Hinweis:** في الجملة الثانوية الفعل المساعد بيروح الآخر كمان: *..., weil sie ihre Schritte kontrollieren kann.*\n\n##### B. Nebensätze mit wenn\n*wenn* تعني «لما / لو»، والفعل المصرّف بيروح آخر الجملة. لو الجملة الثانوية جت الأول، الجملة الرئيسية بتبدأ بالفعل.\n- Wenn sie abends müde nach Hause kommt, ruht sie sich aus. — لما ترجع البيت تعبانة، بترتاح.\n- Wenn man jeden Tag läuft, wird man schneller müde. — لما الواحد يجري كل يوم، بيتعب أسرع.\n- Ich gehe ins Fitnessstudio, wenn ich Zeit habe. — بروح الجيم لما يكون عندي وقت.\n**Hinweis:** *wenn* للشرط والتكرار، و*als* للمرة الواحدة في الماضي.\n\n##### C. Komparativ\nبنقارن بـ *-er* + *als*. الصفة القصيرة بتاخد Umlaut في بعض الحالات (alt ← älter, gesund ← gesünder).\n- fit ← fitter: Sie fühlt sich fitter als früher. — بتحس إنها أنشط من الأول.\n- viel + Komparativ: viel fitter, viel besser — أنشط بكتير، أحسن بكتير.\n- mehr + اسم: mehr Bewegung, mehr Energie — حركة أكتر، طاقة أكتر.\n**Hinweis:** مع *als* بنستخدم المقارنة، ومع *wie* بنستخدم الدرجة العادية: *so fit wie früher*.\n\n##### D. Verben mit Präpositionen\nبعض الأفعال بتيجي مع حرف جر ثابت، والحرف ده هو اللي بيحدد الحالة.\n- achten auf + Akkusativ: Sie achtet auf ihre Ernährung. — هي بتهتم بتغذيتها.\n- sich beschäftigen mit + Dativ: Er beschäftigt sich mit dem Thema. — هو منشغل بالموضوع.\n- sich fühlen + Adjektiv: Sie fühlt sich fit. — هي بتحس إنها لائقة.\n- sich ausruhen von + Dativ: Ich ruhe mich von der Arbeit aus. — برتاح من الشغل.\n**Hinweis:** الحرف مش بيتغير مع الضمير: *darauf achten*, *damit beschäftigen*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich treibe dreimal pro Woche Sport. | بمارس الرياضة 3 مرات في الأسبوع. |\n| Ich gehe jeden Tag zu Fuß zur Arbeit. | بروح الشغل كل يوم على رجليا. |\n| Ich achte auf meine Ernährung. | باهتم بتغذيتي. |\n| Ich esse nur noch zweimal pro Woche Fleisch. | باكل لحمة مرتين في الأسبوع بس. |\n| Ich ernähre mich vegetarisch. | بتغذى نباتي. |\n| Ich benutze eine App für meine Fitness. | بستخدم تطبيق للياقتي. |\n| Ich fühle mich viel fitter als früher. | بحس إني أنشط بكتير من الأول. |\n| Ich fühle mich oft gestresst. | بحس إني متوتر كتير. |\n| Ich bin am Nachmittag oft müde. | بعد الضهر بكون تعبان كتير. |\n| Ich ruhe mich abends eine halbe Stunde aus. | برتاح بالليل نص ساعة. |\n| Ich gehe ins Fitnessstudio. | بروح صالة الرياضة. |\n| Ich versuche, mich mehr zu bewegen. | بحاول أتحرك أكتر. |\n| Ich habe mein Ziel erreicht. | وصلت لهدفي. |\n| Sport hilft mir beim Abschalten. | الرياضة بتساعدني أفصل دماغي. |\n| Ich nehme keine Nahrungsergänzungsmittel. | مش باخد مكملات غذائية. |\n| Am Wochenende mache ich Yoga. | في الويك إند بعمل يوجا. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Lena sucht einen neuen Job in Leipzig, weil ihr Büro zu weit weg ist.\nB. Lena verändert ihren Alltag, um gesünder und fitter zu leben.\nC. Lena kauft ein neues Fahrrad und fährt damit in den Urlaub.\nD. Lena macht eine Diät und isst nur noch Gemüse.\n\n##### Aufgabe 2: Detailfragen\n- Wo arbeitet Lena, und wie lange schon?\n- Was hat ihre Kollegin ihr erzählt?\n- Warum war Lena am Anfang unsicher?\n- Was hat Lena beschlossen?\n- Womit kontrolliert sie ihre Schritte?\n- Was macht sie abends, wenn sie müde nach Hause kommt?\n\n##### Context Clues\n- **fit** – من السياق: كلمة بتوصف حالة الجسم بعد الحركة والرياضة، عكس müde und schwach.\n- **beschloss** – من السياق: فعل الماضي من beschließen، يعني اتخذ قرارًا واضحًا.\n- **kontrollieren** – من السياق: الفعل المرتبط بالأرقام على الهاتف، يعني يشوف ويعرف بالضبط.\n- **Runde** – من السياق: كلمة بتتكرر مع gehen im Park، يعني لفة صغيرة سريعة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie viele Stunden am Tag sitzt du?\n- Treibst du Sport, oder hast du dafür keine Zeit?\n- Wie ernährst du dich: gesund, vegetarisch oder eher unregelmäßig?\n- Wie fühlst du dich am Nachmittag: fit oder müde?\n- Was machst du, wenn du gestresst bist?\n- Benutzt du eine App für deine Gesundheit?\n- Was möchtest du in deinem Alltag ändern?\n\n##### Sprechaufgabe\n**Deutsch:** Sprich in 1–2 Minuten über deinen Alltag und deine Gesundheit. Wie viel sitzt du am Tag? Wie ernährst du dich? Was machst du für deinen Körper, und was möchtest du ändern? Benutze mindestens drei Modalverben mit Infinitiv am Satzende und zwei Sätze mit *wenn*.\n\n**بالعربية:** اتكلم من دقيقة لدقيقتين عن يومك وصحتك. بتقعد كام ساعة في اليوم؟ بتاكل إزاي؟ بتعمل إيه لجسمك، وعايز تغيّر إيه؟ استخدم على الأقل 3 أفعال مساعدة (Modalverben) والمصدر في آخر الجملة، وجملتين بـ *wenn*.\n\n##### Hilfreiche Sätze\n- Ich sitze fast den ganzen Tag am Schreibtisch.\n- Ich möchte mich mehr bewegen, weil ...\n- Ich versuche, jeden Tag zu Fuß zu gehen.\n- Ich fühle mich viel fitter als früher.\n- Wenn ich müde bin, ruhe ich mich zuerst aus.\n- Ich achte jetzt mehr auf meine Ernährung.\n- Ich glaube, dass kleine Schritte große Wirkung haben."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „sich ernähren“?",
+          "options": [
+            "يتغذى",
+            "يستخدم",
+            "يستريح",
+            "يتحرك"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يتغذى"
+        },
+        {
+          "questionDe": "Was bedeutet „regelmäßig“?",
+          "options": [
+            "بانتظام",
+            "أحيانًا",
+            "بسرعة",
+            "بصعوبة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "بانتظام"
+        },
+        {
+          "questionDe": "Was bedeutet „erreichen“?",
+          "options": [
+            "ينسى",
+            "يبدأ",
+            "يحقق / يصل إلى",
+            "يختار"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يحقق / يصل إلى"
+        },
+        {
+          "questionDe": "„Er sitzt fast den ___ Tag am Schreibtisch.“",
+          "options": [
+            "ganze",
+            "ganzen",
+            "ganzer",
+            "ganzes"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ganzen"
+        },
+        {
+          "questionDe": "„Sie fühlt sich mit einer ___ App viel fitter.“",
+          "options": [
+            "kleinen",
+            "kleine",
+            "kleiner",
+            "kleines"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "kleinen"
+        },
+        {
+          "questionDe": "„Mit einer kleinen App ___ sie ihre Schritte kontrollieren.“",
+          "options": [
+            "kontrolliert",
+            "kann",
+            "kann kontrollieren",
+            "kontrollieren kann"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "kann"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie beschloss, jeden Tag zwanzig Minuten zu Fuß gehen.",
+            "Sie beschloss, jeden Tag zwanzig Minuten zu Fuß zu gehen.",
+            "Sie beschloss, zu Fuß gehen jeden Tag zwanzig Minuten.",
+            "Sie beschloss jeden Tag zu Fuß zu gehen zwanzig Minuten."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Sie beschloss, jeden Tag zwanzig Minuten zu Fuß zu gehen."
+        },
+        {
+          "questionDe": "„Sie ruht sich zuerst eine halbe Stunde ___ .“",
+          "options": [
+            "an",
+            "auf",
+            "aus",
+            "ein"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "aus"
+        },
+        {
+          "questionDe": "„___ sie abends müde nach Hause kommt, ruht sie sich aus.“",
+          "options": [
+            "Dass",
+            "Ob",
+            "Wenn",
+            "Weil"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Wenn"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Weil sie seit der Schulzeit keinen Sport getrieben hatte, war sie unsicher.",
+            "Weil sie hatte seit der Schulzeit keinen Sport getrieben, war sie unsicher.",
+            "Weil sie seit der Schulzeit keinen Sport getrieben hatte, war unsicher sie.",
+            "Weil sie seit der Schulzeit keinen Sport getrieben hatte, sie war unsicher."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Weil sie seit der Schulzeit keinen Sport getrieben hatte, war sie unsicher."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-08",
+    "subDe": "Gesund und fit im Alltag",
+    "subAr": ""
+  }
+}

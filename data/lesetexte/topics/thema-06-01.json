@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-01",
+  "titleDe": "Der Körper",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zehn-finger-und-zehn-zehen",
+      "titleDe": "Zehn Finger und zehn Zehen",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit zwei Wochen steht Jonas jeden Morgen neben dem Bett seiner Tochter und zählt leise ihre Finger. Das Mädchen ist noch sehr klein, aber es hat schon viele Haare auf dem Kopf und große, dunkle Augen. Wenn es die Hand öffnet, sieht man fünf kleine Finger, und am Fuß sind es genauso viele Zehen. Die Ärztin im Krankenhaus in Leipzig hat gesagt, dass Nase, Mund und Ohren völlig gesund sind. Jonas legt seine Hand auf ihren Bauch, spürt ihren ruhigen Atem und berührt vorsichtig ihren Rücken. Am Abend schreibt er seiner Mutter, dass das Kind zehn Finger, zehn Zehen und einen sehr lauten Schrei hat.",
+          "ar": "منذ أسبوعين يقف يوناس كل صباح بجانب سرير ابنته ويعدّ أصابعها بهدوء. البنت ما زالت صغيرة جدًا، لكن لديها بالفعل شعر كثير على رأسها وعينان كبيرتان داكنتان. وعندما تفتح يدها يرى المرء خمسة أصابع صغيرة، وفي القدم يوجد عدد مماثل من أصابع القدم. وقد قالت الطبيبة في المستشفى في لايبزيغ إن الأنف والفم والأذنين سليمة تمامًا. يضع يوناس يده على بطنها، ويشعر بأنفاسها الهادئة، ويلمس ظهرها بحرص. وفي المساء يكتب لأمه أن الطفل لديه عشرة أصابع في اليد وعشرة في القدمين وصوت صراخ عالٍ جدًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit zwei Wochen steht Jonas jeden Morgen neben dem Bett seiner Tochter und zählt leise ihre Finger.",
+          "translationAr": "منذ أسبوعين يقف يوناس كل صباح بجانب سرير ابنته ويعدّ أصابعها بهدوء.",
+          "keyItems": [
+            "بقاله أسبوعين يوناس بيقف كل صباح جنب سرير بنته ويعدّ صوابعها بهدوء. حاجة بيعملها كل يوم من غير ما يزهق.",
+            "seit معناها «من / منذ» وبتيجي مع الداتيف: seit zwei Wochen.",
+            "الجملة بدأت بالزمن، فالفعل steht جه على طول بعده، والفاعل Jonas بعد الفعل.",
+            "seiner Tochter جينيتيف (إضافة)، لأن السرير سرير ابنته: das Bett seiner Tochter."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit drei Tagen steht Sara jeden Abend neben dem Bett ihres Sohnes und zählt leise seine Zehen.",
+              "ar": "من تلات أيام سارة بتقف كل مساء جنب سرير ابنها وتعدّ صوابع رجليه بهدوء.",
+              "focus": ""
+            },
+            {
+              "de": "Seit einer Woche sitzt Omar jeden Morgen am Fenster und beobachtet die Straße.",
+              "ar": "من أسبوع عمر بيقعد كل صباح عند الشباك ويراقب الشارع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Das Mädchen ist noch sehr klein, aber es hat schon viele Haare auf dem Kopf und große, dunkle Augen.",
+          "translationAr": "البنت ما زالت صغيرة جدًا، لكن لديها بالفعل شعر كثير على رأسها وعينان كبيرتان داكنتان.",
+          "keyItems": [
+            "البنت لسه صغيرة خالص، بس عندها شعر كتير على راسها وعنيها كبيرة وغامقة. يعني حاجات كتير بقت باينة وهي لسه صغيرة.",
+            "es بيرجع على das Mädchen، لأن الكلمة محايدة فبنستخدم es مش sie.",
+            "auf dem Kopf داتيف، لأن الشعر «على» الراس ومش بيتحرك.",
+            "große, dunkle Augen جمع من غير أداة، فالصفة بتاخد -e."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Kind ist noch sehr klein, aber es hat schon viele Zähne im Mund und große, runde Ohren.",
+              "ar": "الطفل لسه صغير خالص، بس عنده سنان كتير في بقّه وودان كبيرة ومستديرة.",
+              "focus": ""
+            },
+            {
+              "de": "Der Junge ist erst fünf, aber er hat schon lange Beine und sehr kräftige Arme.",
+              "ar": "الولد عنده خمس سنين بس، لكن عنده رجلين طويلة ودراعات قوية جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Wenn es die Hand öffnet, sieht man fünf kleine Finger, und am Fuß sind es genauso viele Zehen.",
+          "translationAr": "وعندما تفتح يدها يرى المرء خمسة أصابع صغيرة، وفي القدم يوجد عدد مماثل من أصابع القدم.",
+          "keyItems": [
+            "لما تفتح إيدها تشوف خمس صوابع صغيرة، وفي رجلها نفس العدد بالظبط من صوابع الرجل.",
+            "wenn هنا معناها «لما / كل مرة»، لأن الحكاية بتتكرر مش حصلت مرة واحدة.",
+            "man كلمة عامة معناها «الواحد / أي حد»، والفعل معاها بياخد -t.",
+            "am Fuß = an + dem، ودي داتيف مختصرة."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn er den Mund öffnet, sieht man zwei große Zähne, und am Hals trägt er eine kleine Kette.",
+              "ar": "لما يفتح بقّه تشوف سنتين كبار، وفي رقبته لابس سلسلة صغيرة.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn sie die Augen schließt, sieht man ihre langen Wimpern, und auf der Nase sitzt eine kleine Brille.",
+              "ar": "لما تقفل عنيها تشوف رموشها الطويلة، وعلى مناخيرها قاعدة نظارة صغيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Ärztin im Krankenhaus in Leipzig hat gesagt, dass Nase, Mund und Ohren völlig gesund sind.",
+          "translationAr": "وقد قالت الطبيبة في المستشفى في لايبزيغ إن الأنف والفم والأذنين سليمة تمامًا.",
+          "keyItems": [
+            "الدكتورة في المستشفى في لايبزيغ قالت إن المناخير والبقّ والودان كلها سليمة خالص، مفيش فيها أي حاجة.",
+            "hat gesagt, dass ... جملة ثانوية، فالفعل sind راح لآخر الجملة.",
+            "Nase, Mund und Ohren جمع ومفرد مع بعض، والفعل sind بالجمع لأن الفاعل كله مع بعضه كتير.",
+            "völlig معناها «تمامًا / خالص» وبتقوّي الصفة اللي بعدها."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Ärztin in der Praxis in Hamburg hat gesagt, dass Rücken und Schultern völlig in Ordnung sind.",
+              "ar": "الدكتورة في العيادة في هامبورغ قالت إن الظهر والكتاف تمام التمام.",
+              "focus": ""
+            },
+            {
+              "de": "Der Lehrer in der Schule in Köln hat gesagt, dass die Augen und die Ohren der Kinder sehr gut sind.",
+              "ar": "المدرس في المدرسة في كولونيا قال إن عيون وودان الأطفال كويسة جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Jonas legt seine Hand auf ihren Bauch, spürt ihren ruhigen Atem und berührt vorsichtig ihren Rücken.",
+          "translationAr": "يضع يوناس يده على بطنها، ويشعر بأنفاسها الهادئة، ويلمس ظهرها بحرص.",
+          "keyItems": [
+            "يوناس بيحط إيده على بطنها، ويحس بنَفَسها الهادي، ويلامس ضهرها بحرص شديد.",
+            "auf ihren Bauch نصب، لأن legen فيها حركة (إيده رايحة على البطن).",
+            "ihren ruhigen Atem نصب مذكر، فالصفة والضمير بياخدوا -en.",
+            "التلات أفعال legt, spürt, berührt كلهم لفاعل واحد Jonas، فمش محتاجين نكرر الاسم."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara legt ihre Hand auf seinen Arm, spürt seinen warmen Atem und berührt vorsichtig seine Schulter.",
+              "ar": "سارة بتحط إيدها على دراعه، وتحس بنَفَسه الدافي، وتلامس كتفه بحرص.",
+              "focus": ""
+            },
+            {
+              "de": "Der Vater legt seine Hand auf ihren Kopf, spürt ihre weichen Haare und berührt vorsichtig ihr Ohr.",
+              "ar": "الأب بيحط إيده على راسها، ويحس بشعرها الناعم، ويلامس ودنها بحرص.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend schreibt er seiner Mutter, dass das Kind zehn Finger, zehn Zehen und einen sehr lauten Schrei hat.",
+          "translationAr": "وفي المساء يكتب لأمه أن الطفل لديه عشرة أصابع في اليد وعشرة في القدمين وصوت صراخ عالٍ جدًا.",
+          "keyItems": [
+            "بالليل كتب لأمه إن البيبي عنده عشر صوابع في الإيد وعشر في الرجلين وصريخه عالي جدًا.",
+            "seiner Mutter داتيف، لأن الفعل schreiben بيتاخد شخص في الداتيف.",
+            "einen sehr lauten Schrei نصب مذكر، فالصفة خدت -en.",
+            "dass الجملة اللي بعدها فعلها hat في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend schreibt er seinem Vater, dass das Mädchen einen sehr lauten Husten hat.",
+              "ar": "بالليل كتب لأبوه إن البنت عندها كحة عالية جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend schreibt sie ihrem Bruder, dass das Kind zehn kleine Finger und warme Hände hat.",
+              "ar": "بالليل كتبت لأخوها إن الطفل عنده عشر صوابع صغيرة وإيدين دافيين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Zeh — إصبع القدم\n- **Erklärung:** einer der fünf kleinen Teile am Fuß\n- **Beispiel:** Am Fuß sind es genauso viele Zehen wie Finger.\n\n##### zählen — يعد\n- **Erklärung:** die Zahlen in der richtigen Reihenfolge sagen, eins, zwei, drei\n- **Beispiel:** Jonas zählt leise ihre Finger.\n\n##### leise — هادئ / خافت\n- **Synonyme:** still, gedämpft\n- **Beispiel:** Er zählt leise ihre Finger.\n\n##### das Haar — الشعر\n- **Erklärung:** das, was auf dem Kopf wächst\n- **Beispiel:** Das Mädchen hat schon viele Haare auf dem Kopf.\n\n##### der Bauch — البطن\n- **Synonyme:** Unterleib, Magengegend\n- **Beispiel:** Jonas legt seine Hand auf ihren Bauch.\n\n##### der Atem — النفس\n- **Erklärung:** die Luft, die man ein- und ausatmet\n- **Beispiel:** Er spürt ihren ruhigen Atem.\n\n##### berühren — يلمس\n- **Synonyme:** anfassen, streicheln\n- **Beispiel:** Die Ärztin berührt den Bauch des Kindes.\n\n##### vorsichtig — بحرص\n- **Synonyme:** behutsam, sanft\n- **Beispiel:** Er berührt vorsichtig ihren Rücken.\n\n##### der Rücken — الظهر\n- **Erklärung:** die hintere Seite des Körpers zwischen Nacken und Po\n- **Beispiel:** Am Abend berührt er ihren Rücken ganz leicht.\n\n##### der Schrei — الصرخة\n- **Erklärung:** ein lauter, hoher Ton mit der Stimme\n- **Beispiel:** Das Kind hat einen sehr lauten Schrei.\n\n##### spüren — يحس\n- **Synonyme:** fühlen, merken\n- **Beispiel:** Er spürt die Wärme ihrer kleinen Hand.\n\n##### dunkel — غامق\n- **Synonyme:** tief, schwarz\n- **Beispiel:** Sie hat große, dunkle Augen.\n\n##### gesund — سليم / صحي\n- **Synonyme:** fit, wohl\n- **Beispiel:** Nase, Mund und Ohren sind völlig gesund.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Haare auf dem Kopf haben | عنده شعر على رأسه |\n| große Augen haben | عنده عيون كبيرة |\n| die Hand öffnen | يفتح يده |\n| am Fuß Zehen haben | عنده صوابع في القدم |\n| den Atem spüren | يحس بالنَفَس |\n| jemanden vorsichtig berühren | يلامس حد بحرص |\n| die Hand auf den Bauch legen | يحط إيده على البطن |\n| den Rücken berühren | يلامس الظهر |\n| eine Nachricht schreiben | يكتب رسالة |\n| gesund sein | يكون سليم / معافى |\n| einen lauten Schrei haben | عنده صراخ عالي |\n| den Kopf drehen | يلُف رأسه |\n| mit dem Finger zeigen | يشاور بالإصبع |\n| tief atmen | يتنفس بعمق |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| klein | صغير | ein kleines Mädchen / kleine Finger |\n| groß | كبير | große Augen / ein großer Schrei |\n| dunkel | داكن / غامق | dunkle Augen |\n| gesund | سليم | gesunde Ohren |\n| ruhig | هادئ | ihr ruhiger Atem |\n| laut | عالٍ | ein lauter Schrei |\n| vorsichtig | حذر | er berührt sie vorsichtig |\n| viel | كثير | viele Haare |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- das kleine Mädchen (محايد، Nominativ ← -e)\n- die große Hand (مؤنث، Nominativ ← -e)\n- mit dem lauten Schrei (مذكر، Dativ ← -en)\n- auf den kleinen Finger (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف.\n- ein kleines Mädchen (محايد، Nominativ ← -es)\n- eine kleine Hand (مؤنث، Nominativ ← -e)\n- einen lauten Schrei (مذكر، Akkusativ ← -en)\n- auf einem runden Bauch (مذكر، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو viele, ein paar):** الصفة بتاخد نهاية قوية.\n- große, dunkle Augen (جمع، Akkusativ ← -e)\n- viele kleine Finger (جمع، Akkusativ ← -e)\n- zehn gesunde Zehen (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ / Superlativ):** الصفة القصيرة بتاخد *-er* و*-sten*، وساعات بتحتاج Umlaut.\n- klein ← kleiner ← am kleinsten\n- groß ← größer ← am größten\n- laut ← lauter ← am lautesten\n- Die Hand ist kleiner als der Kopf. (الإيد أصغر من الراس)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Possessivartikel: mein, dein, sein, ihr\nضمير الملكية بياخد نفس نهايات *ein/eine*، وبيتغير حسب الاسم اللي بعده مش حسب صاحبه. *sein* للولد، *ihr* للبنت، والاتنين بياخدوا نفس النهايات.\n- mein Kopf — رأسي / dein Kopf — رأسك / sein Kopf — رأسه / ihr Kopf — رأسها\n- meine Hand — إيدي / seine Hand — إيده / ihre Hand — إيدها\n- ihren Bauch — بطنها (نصب مذكر) / seinen Atem — نَفَسه (نصب مذكر)\n- seiner Tochter — لابنته (داتيف مؤنث) / seiner Mutter — لأمه (داتيف مؤنث)\n**Hinweis:** في الداتيف المؤنث الضمير بياخد *-er*: mit seiner Schwester, bei ihrer Freundin.\n\n##### B. Präpositionen mit Dativ und Akkusativ bei Körperteilen\n*an, auf, in, über, unter* بتاخد الداتيف لو الحاجة ثابتة (Wo?) والنصب لو فيه حركة أو اتجاه (Wohin?).\n- Die Haare sind auf dem Kopf. (Wo? ← Dativ)\n- Er legt die Hand auf ihren Bauch. (Wohin? ← Akkusativ)\n- Der Schal ist um den Hals. (Wohin? ← Akkusativ)\n- Sie trägt eine Kette am Hals. (Wo? ← Dativ)\n**Hinweis:** *am* = an + dem، و*im* = in + dem، و*ans* = an + das.\n\n##### C. Verben mit Akkusativ\nأفعال زي *zählen, öffnen, legen, spüren, berühren, schreiben* بتاخد مفعول في النصب مباشرة، من غير حرف جر.\n- Er zählt ihre Finger. — بيعدّ صوابعها.\n- Sie öffnet die Hand. — بتفتح إيدها.\n- Er berührt ihren Rücken. — بيلامس ضهرها.\n- Sie schreibt eine Nachricht. — بتكتب رسالة.\n**Hinweis:** الاسم المذكر بيتغير في النصب: *der Rücken ← ihren Rücken*.\n\n##### D. Nebensätze mit dass und wenn\nفي الجملة الثانوية الفعل المصرّف بيروح لآخر الجملة. *dass* معناها «إنّ»، و*wenn* معناها «لما / إذا».\n- Die Ärztin hat gesagt, dass alles gesund ist. — الدكتورة قالت إن كل حاجة سليمة.\n- Wenn es die Hand öffnet, sieht man fünf Finger. — لما تفتح إيدها تشوف خمس صوابع.\n- Ich glaube, dass das Kind bald schläft. — أعتقد إن الطفل هينام قريب.\n**Hinweis:** لو الجملة الثانوية جت الأول، بتيجي بعدها الجملة الرئيسية والفعل على طول: *Wenn es die Hand öffnet, sieht man fünf Finger.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Das ist mein Kopf. | ده رأسي. |\n| Das ist meine Hand. | دي إيدي. |\n| Ich habe große Augen. | عندي عيون كبيرة. |\n| Er hat kurze Haare. | عنده شعر قصير. |\n| Sie hat kleine Hände. | عندها إيدين صغيرة. |\n| Ich habe zehn Finger. | عندي عشر صوابع. |\n| Mein Rücken ist gerade. | ضهري مستقيم. |\n| Ich drehe den Kopf nach links. | بلف رأسي للشمال. |\n| Ich hebe den Arm. | برفع دراعي. |\n| Ich öffne die Hand. | بفتح إيدي. |\n| Ich zeige auf meinen Bauch. | بشاور على بطني. |\n| Ich berühre meine Schulter. | بلامس كتفي. |\n| Ich stehe auf einem Bein. | واقف على رِجل واحدة. |\n| Ich atme tief. | بتنفس بعمق. |\n| Ich zähle meine Finger. | بعدّ صوابعي. |\n| Wie groß bist du? | طولك كام؟ |\n| Ich bin 1,72 Meter groß. | طولي 172 سنتيمتر. |\n| Ich habe braune Augen und schwarze Haare. | عندي عيون بني وشعر أسود. |\n| Das Kind hat einen runden Bauch. | الطفل عنده بطن مدور. |\n| Die Ohren sind gesund. | الودان سليمة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein Vater beschreibt den Körper seiner kleinen Tochter und freut sich, dass alles gesund ist.\nB. Ein Vater sucht im Krankenhaus in Leipzig eine neue Wohnung für seine Familie.\nC. Eine Ärztin erklärt in Leipzig, wie man im Krankenhaus arbeitet.\nD. Ein Kind lernt in der Schule die Namen der Körperteile.\n\n##### Aufgabe 2: Detailfragen\n- Wann steht Jonas neben dem Bett seiner Tochter?\n- Wie alt ist das Mädchen ungefähr?\n- Was sieht man, wenn das Kind die Hand öffnet?\n- Was hat die Ärztin über Nase, Mund und Ohren gesagt?\n- Wohin legt Jonas seine Hand?\n- Wem schreibt er am Abend, und was schreibt er?\n\n##### Context Clues\n- **zählt** – من السياق: الفعل المرتبط بالأرقام واليد، Jonas يعدّ واحد، اثنين، ثلاثة.\n- **Zehen** – من السياق: الكلمة مرتبطة بالقدم، ومذكور قبلها إن اليد فيها خمسة أصابع.\n- **völlig** – من السياق: كلمة بتقوّي *gesund*، معناها إن مفيش أي مشكلة.\n- **spürt** – من السياق: حاجة بتحصل بالإيد وبتحتاج هدوء، بعدها الكلام عن النَفَس."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Welche Körperteile kannst du auf Deutsch nennen?\n- Hast du große oder kleine Hände?\n- Welche Farbe haben deine Augen und deine Haare?\n- Wie groß bist du?\n- Welchen Körperteil findest du am wichtigsten, und warum?\n- Wann hast du zum letzten Mal bemerkt, dass dein Körper müde ist?\n- Wie oft denkst du über deinen Körper nach?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten deinen eigenen Körper und den Körper von jemandem aus deiner Familie. Benutze mindestens sechs Körperteile, zwei Possessivartikel im Dativ und zwei Nebensätze mit *dass* und *wenn*. Sprich in ganzen Sätzen.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين جسمك أنت وجسم حد من عيلتك. استخدم على الأقل ستة أجزاء من الجسم، وضميري ملكية في الداتيف، وجملتين ثانويتين مع *dass* و*wenn*. اتكلم بجمل كاملة.\n\n##### Hilfreiche Sätze\n- Mein Kopf, meine Hand und mein Rücken sind ...\n- Ich habe große / kleine Augen.\n- Meine Haare sind schwarz und kurz.\n- Er hat lange Beine und kräftige Arme.\n- Ich lege meine Hand auf meinen Bauch.\n- Wenn ich müde bin, spüre ich meinen Rücken.\n- Ich glaube, dass mein Körper gesund ist."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Rücken“?",
+          "options": [
+            "الرقبة",
+            "البطن",
+            "الظهر",
+            "الكتف"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "الظهر"
+        },
+        {
+          "questionDe": "Was bedeutet „zählen“?",
+          "options": [
+            "يعدّ",
+            "يفتح",
+            "يلمس",
+            "يكتب"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يعدّ"
+        },
+        {
+          "questionDe": "Was bedeutet „das Knie“?",
+          "options": [
+            "القدم",
+            "الفخذ",
+            "الكعب",
+            "الرُكبة"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "الرُكبة"
+        },
+        {
+          "questionDe": "„Das Mädchen hat viele Haare ___ dem Kopf.“",
+          "options": [
+            "in",
+            "auf",
+            "an",
+            "über"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "auf"
+        },
+        {
+          "questionDe": "„Jonas legt seine Hand auf ___ Bauch.“",
+          "options": [
+            "ihr",
+            "ihre",
+            "ihren",
+            "ihres"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ihren"
+        },
+        {
+          "questionDe": "„Er spürt ___ ruhigen Atem.“",
+          "options": [
+            "ihren",
+            "ihr",
+            "ihre",
+            "ihrem"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "ihren"
+        },
+        {
+          "questionDe": "„Die Ärztin hat gesagt, dass Nase, Mund und Ohren gesund sind.“ Wo steht das Verb im Nebensatz?",
+          "options": [
+            "auf Position 1",
+            "am Ende",
+            "auf Position 2",
+            "direkt nach dem Subjekt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "am Ende"
+        },
+        {
+          "questionDe": "„___ es die Hand öffnet, sieht man fünf kleine Finger.“",
+          "options": [
+            "Als",
+            "Dass",
+            "Weil",
+            "Wenn"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Wenn"
+        },
+        {
+          "questionDe": "„Am Abend schreibt er ___ Mutter eine Nachricht.“",
+          "options": [
+            "seiner",
+            "seine",
+            "seinen",
+            "sein"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "seiner"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie hat großen dunklen Augen.",
+            "Sie hat großer dunkler Augen.",
+            "Sie hat große dunkle Augen.",
+            "Sie hat große dunkler Augen."
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Sie hat große dunkle Augen."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-01",
+    "subDe": "Der Körper",
+    "subAr": ""
+  }
+}

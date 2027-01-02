@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-09",
+  "titleDe": "Der Körper und gesundheitliche Probleme",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-termin-beim-facharzt",
+      "titleDe": "Der Termin beim Facharzt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit zwei Wochen hat Herr Yilmaz starke Rückenschmerzen und kann nachts kaum schlafen. Zuerst hat er es mit warmen Duschen und einem Kissen im Rücken versucht. Als die Schmerzen nicht besser wurden, hat er in der Praxis von Dr. Neumann einen Termin gemacht. Die Ärztin hat ihn untersucht und ihm eine Überweisung zum Orthopäden geschrieben. Auf den Termin beim Facharzt musste er leider fünf Wochen warten. Seitdem er zweimal pro Woche zur Physiotherapie geht, wird der Rücken langsam besser.",
+          "ar": "منذ أسبوعين يعاني السيد يلماز من آلام قوية في الظهر ولا يستطيع أن ينام في الليل إلا بصعوبة. في البداية جرّب الدش الساخن ووسادة تحت ظهره. وعندما لم تتحسن الآلام، حجز موعدًا في عيادة الدكتورة نويْمان. فحصته الطبيبة وكتبت له تحويلًا إلى طبيب العظام. لكنه اضطر للأسف إلى الانتظار خمسة أسابيع حتى موعد الطبيب المتخصص. ومنذ أن بدأ يذهب إلى العلاج الطبيعي مرتين في الأسبوع، يتحسن ظهره ببطء."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit zwei Wochen hat Herr Yilmaz starke Rückenschmerzen und kann nachts kaum schlafen.",
+          "translationAr": "منذ أسبوعين يعاني السيد يلماز من آلام قوية في الظهر ولا يستطيع أن ينام في الليل إلا بصعوبة.",
+          "keyItems": [
+            "السيد يلماز عنده ألم قوي في ضهره من أسبوعين، وبالكاد يقدر ينام بالليل.",
+            "Rückenschmerzen جمع دايمًا في الألم: بنقول Ich habe Rückenschmerzen.",
+            "kaum معناها «بصعوبة شديدة / تقريبًا مش»، وهي أقوى من nicht.",
+            "seit + Dativ وبعدها فعل في المضارع، لأن الألم لسه موجود."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit drei Tagen hat Frau Klein starke Kopfschmerzen und kann abends kaum arbeiten.",
+              "ar": "من 3 أيام السيدة كلاين عندها صداع قوي وبالكاد تقدر تشتغل بالليل.",
+              "focus": ""
+            },
+            {
+              "de": "Seit einer Woche hat sein Vater starke Schulterschmerzen und kann den Arm kaum heben.",
+              "ar": "من أسبوع والده عنده ألم قوي في كتفه وبالكاد يقدر يرفع دراعه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Zuerst hat er es mit warmen Duschen und einem Kissen im Rücken versucht.",
+          "translationAr": "في البداية جرّب الدش الساخن ووسادة تحت ظهره.",
+          "keyItems": [
+            "في الأول حاول يعالج نفسه بالدش السخن ووسادة تحت ضهره، بس ده ما نفعش.",
+            "es mit etwas versuchen تعبير ثابت: «يجرّب حاجة»، وes بترجع على المشكلة.",
+            "hat ... versucht = Perfekt، وge- راح في وسط الفعل versucht (الفعل أصله versuchen ومش بياخد ge-).",
+            "mit warmen Duschen جمع في الداتيف، وim Rücken = in + dem."
+          ],
+          "newExamples": [
+            {
+              "de": "Zuerst hat sie es mit einem Kräutertee und viel Schlaf versucht.",
+              "ar": "في الأول جرّبت شاي أعشاب ونوم كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Zuerst hat er es mit kalten Umschlägen und einer Salbe versucht.",
+              "ar": "في الأول جرّب كمادات باردة ومرهم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Als die Schmerzen nicht besser wurden, hat er in der Praxis von Dr. Neumann einen Termin gemacht.",
+          "translationAr": "وعندما لم تتحسن الآلام، حجز موعدًا في عيادة الدكتورة نويْمان.",
+          "keyItems": [
+            "لما الألم ما خفّش، حجز موعد في عيادة الدكتورة نويْمان.",
+            "als للمرة الواحدة في الماضي، والفعل wurden راح آخر الجملة الثانوية.",
+            "einen Termin machen = «يحجز موعد»، وbei بتتقال لو الدكتور: einen Termin bei Dr. Neumann.",
+            "in der Praxis = في العيادة، وPraxis هنا مش «تمرين» بل عيادة طبيب."
+          ],
+          "newExamples": [
+            {
+              "de": "Als das Fieber nicht sinken wollte, hat sie in der Praxis von Dr. Bauer einen Termin gemacht.",
+              "ar": "لما السخونية ما نزلتش، حجزت موعد في عيادة الدكتور باور.",
+              "focus": ""
+            },
+            {
+              "de": "Als der Husten schlimmer wurde, hat er beim Hausarzt einen Termin gemacht.",
+              "ar": "لما الكحة زادت، حجز موعد عند دكتور الأسرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Die Ärztin hat ihn untersucht und ihm eine Überweisung zum Orthopäden geschrieben.",
+          "translationAr": "فحصته الطبيبة وكتبت له تحويلًا إلى طبيب العظام.",
+          "keyItems": [
+            "الدكتورة كشفت عليه وكتبتله تحويل لطبيب عظام.",
+            "untersuchen = يفحص المريض، مش «يبحث» بس.",
+            "ihm داتيف: التحويل مكتوب «له»، مش «إياه».",
+            "Überweisung zum Facharzt: التحويل بيتبعت بـ zu، والـ zum = zu + dem."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Arzt hat sie untersucht und ihr eine Überweisung zum Kardiologen geschrieben.",
+              "ar": "الدكتور فحصها وكتبلها تحويل لطبيب القلب.",
+              "focus": ""
+            },
+            {
+              "de": "Die Ärztin hat ihn untersucht und ihm ein Rezept für Tabletten geschrieben.",
+              "ar": "الدكتورة فحصته وكتبتله روشتة أقراص.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Auf den Termin beim Facharzt musste er leider fünf Wochen warten.",
+          "translationAr": "لكنه اضطر للأسف إلى الانتظار خمسة أسابيع حتى موعد الطبيب المتخصص.",
+          "keyItems": [
+            "للأسف اضطر يستنى 5 أسابيع لحد موعد طبيب العظام.",
+            "warten auf + Akkusativ: «ينتظر حاجة»، والحاجة اللي بنستناها في النصب.",
+            "musste ماضي müssen، والفعل الأصلي warten راح آخر الجملة.",
+            "leider جاية في النص وبتعبّر عن أسف المتكلم، وبتخلي الجملة أهدى."
+          ],
+          "newExamples": [
+            {
+              "de": "Auf einen Termin beim Zahnarzt musste sie leider drei Wochen warten.",
+              "ar": "على موعد عند دكتور الأسنان اضطرت تستنى 3 أسابيع للأسف.",
+              "focus": ""
+            },
+            {
+              "de": "Auf die Ergebnisse der Untersuchung musste er leider zehn Tage warten.",
+              "ar": "على نتيجة الفحص اضطر يستنى 10 أيام للأسف.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Seitdem er zweimal pro Woche zur Physiotherapie geht, wird der Rücken langsam besser.",
+          "translationAr": "ومنذ أن بدأ يذهب إلى العلاج الطبيعي مرتين في الأسبوع، يتحسن ظهره ببطء.",
+          "keyItems": [
+            "من وقت ما بقى يروح العلاج الطبيعي مرتين في الأسبوع، ضهره بقى أحسن شوية بشوية.",
+            "seitdem = «من وقت ما»، والفعل بيروح آخر الجملة الثانوية.",
+            "wird ... besser مش فعل مساعد هنا: werden + صفة معناها «بيبقى / بيتحول».",
+            "zweimal pro Woche تعبير ثابت للتكرار، وpro مش بتتغير."
+          ],
+          "newExamples": [
+            {
+              "de": "Seitdem sie jeden Abend spazieren geht, wird ihr Schlaf langsam besser.",
+              "ar": "من وقت ما بقت تتمشى كل مساء، نومها بقى أحسن بشويش.",
+              "focus": ""
+            },
+            {
+              "de": "Seitdem er weniger Kaffee trinkt, wird sein Magen langsam ruhiger.",
+              "ar": "من وقت ما بقى يشرب قهوة أقل، معدته بقت أهدى بشويش.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Rücken — الظهر\n- **Erklärung:** der hintere Teil des Körpers zwischen Hals und Beinen\n- **Beispiel:** Herr Yilmaz hat starke Rückenschmerzen.\n\n##### der Schmerz — الألم\n- **Synonyme:** Beschwerden, Leiden\n- **Beispiel:** Die Schmerzen wurden nicht besser.\n\n##### kaum — بالكاد\n- **Synonyme:** fast nicht, so gut wie nicht\n- **Beispiel:** Er kann nachts kaum schlafen.\n\n##### das Kissen — الوسادة\n- **Erklärung:** ein weiches Ding, auf das man beim Schlafen den Kopf legt\n- **Beispiel:** Zuerst hat er es mit einem Kissen im Rücken versucht.\n\n##### die Praxis — العيادة\n- **Erklärung:** die Räume, in denen ein Arzt arbeitet\n- **Beispiel:** Er hat in der Praxis von Dr. Neumann einen Termin gemacht.\n\n##### der Termin — الموعد\n- **Synonyme:** Verabredung, Zeitpunkt\n- **Beispiel:** Auf den Termin musste er fünf Wochen warten.\n\n##### untersuchen — يفحص\n- **Synonyme:** prüfen, abtasten\n- **Beispiel:** Die Ärztin hat ihn untersucht.\n\n##### die Überweisung — التحويل الطبي\n- **Erklärung:** ein Papier vom Hausarzt, mit dem man zu einem Facharzt gehen darf\n- **Beispiel:** Sie hat ihm eine Überweisung zum Orthopäden geschrieben.\n\n##### der Facharzt — الطبيب المختص\n- **Erklärung:** ein Arzt mit spezieller Ausbildung für ein Gebiet\n- **Beispiel:** Auf den Termin beim Facharzt musste er lange warten.\n\n##### der Orthopäde — طبيب العظام\n- **Erklärung:** ein Facharzt für Knochen, Gelenke und den Rücken\n- **Beispiel:** Die Überweisung war für den Orthopäden.\n\n##### warten auf — ينتظر\n- **Erklärung:** so lange bleiben, bis etwas kommt\n- **Beispiel:** Er wartet fünf Wochen auf den Termin.\n\n##### die Physiotherapie — العلاج الطبيعي\n- **Erklärung:** eine Behandlung mit Übungen und Bewegung\n- **Beispiel:** Seitdem geht er zweimal pro Woche zur Physiotherapie.\n\n##### besser werden — يتحسن\n- **Synonyme:** sich verbessern, heilen\n- **Beispiel:** Seit der Physiotherapie wird der Rücken langsam besser.\n\n##### stark — شديد\n- **Synonyme:** heftig, groß\n- **Beispiel:** Er hat starke Rückenschmerzen.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Rückenschmerzen haben | عنده ألم في الظهر |\n| Der Rücken tut weh. | الظهر بيوجع. |\n| zum Arzt gehen | يروح للدكتور |\n| einen Termin vereinbaren | يحجز موعدًا |\n| einen Termin machen | يعمل موعدًا |\n| eine Überweisung bekommen | يستلم تحويلًا |\n| auf einen Termin warten | ينتظر موعدًا |\n| untersucht werden | يتم فحصه |\n| behandelt werden | يتم علاجه |\n| die Behandlung bezahlen | يدفع تكلفة العلاج |\n| ein Rezept bekommen | يستلم روشتة |\n| in die Apotheke gehen | يروح الصيدلية |\n| unter Übelkeit leiden | يعاني من الغثيان |\n| Herz-Kreislauf-Probleme haben | عنده مشاكل في القلب والدورة الدموية |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| stark | قوي | starke Rückenschmerzen |\n| warm | دافئ | warme Duschen |\n| kalt | بارد | kalte Umschläge |\n| besser | أحسن | langsam besser werden |\n| langsam | بطيء / تدريجي | langsam besser |\n| gesund | سليم | wieder gesund werden |\n| krank | مريض | seit zwei Wochen krank |\n| ernst | خطير / جدي | eine ernste Krankheit |\n| chronisch | مزمن | chronische Schmerzen |\n| müde | متعب | nachts müde sein |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- die starken Schmerzen (جمع، Nominativ ← -en)\n- den starken Rücken (مذكر، Akkusativ ← -en)\n- in der neuen Praxis (مؤنث، Dativ ← -en)\n- der zweite Termin (مذكر، Nominativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش شايلاها.\n- ein starker Schmerz (مذكر، Nominativ ← -er)\n- eine warme Dusche (مؤنث، Akkusativ ← -e)\n- ein warmes Kissen (محايد، Akkusativ ← -es)\n- mit einem warmen Kissen (محايد، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية.\n- starke Rückenschmerzen (جمع، Akkusativ ← -e)\n- warme Duschen (جمع، Akkusativ ← -e)\n- gute Ärzte (جمع، Nominativ ← -e)\n\n**4. المقارنة (Komparativ):** *gut ← besser ← am besten*، و*besser als* للمقارنة.\n- Der Rücken wird langsam besser. (الظهر بقى أحسن بشويش)\n- Heute fühlt er sich besser als gestern. (النهارده حاسس إنه أحسن من امبارح)\n- Die Wartezeit ist länger als im letzten Jahr. (مدة الانتظار أطول من السنة اللي فاتت)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Perfekt mit haben und sein\nالحكاية في الكلام اليومي بتيجي في الماضي المركب: *haben* أو *sein* في المكان التاني + Partizip II في الآخر.\n- mit haben: أفعال ليها مفعول مباشر (untersucht, gemacht, versucht, geschrieben).\n- mit sein: أفعال الحركة والتغيير (gegangen, geworden, geblieben).\n- Er hat einen Termin gemacht. — هو عمل موعد.\n- Sie hat ihn untersucht. — هي فحصته.\n- Der Rücken ist besser geworden. — الظهر بقى أحسن.\n- Er ist zum Arzt gegangen. — هو راح للدكتور.\n**Hinweis:** الأفعال اللي بتبدأ بـ *be-, ver-, er-* مش بتاخد *ge-*: *versucht, untersucht, bezahlt*.\n\n##### B. Dativobjekt und „wehtun“\nبعض الأفعال بتحتاج مفعول في الداتيف، وأشهرها في الصحة *wehtun* و*schreiben* و*helfen*.\n- Der Rücken tut mir weh. — ضهري بيوجعني.\n- Die Beine tun ihm weh. — رجليه بتوجعه.\n- Die Ärztin hat ihm eine Überweisung geschrieben. — الدكتورة كتبتله تحويل.\n- Das Medikament hilft mir sehr. — الدوا بيساعدني جدًا.\n**Hinweis:** *mir, dir, ihm, ihr, uns, euch, ihnen* هي أشكال الداتيف. الفاعل (اللي بيوجع) بيروح في الأول، والمفعول (اللي بيتوجع) في الداتيف.\n\n##### C. Passiv mit werden (Präsens)\nلما المهم هو الحكاية نفسها مش اللي عملها، بنستخدم *werden* + Partizip II.\n- Der Patient wird untersucht. — المريض بيتفحص.\n- Die Kosten werden von der Kasse übernommen. — التكاليف بتتشال من التأمين.\n- Die Medikamente werden in der Apotheke geholt. — الأدوية بتتجاب من الصيدلية.\n- Er wird zum Facharzt überwiesen. — بيتحوّل لطبيب متخصص.\n**Hinweis:** اللي بيعمل الحكاية بييجي بـ *von + Dativ*، وكثير بنسيبه خالص.\n\n##### D. Nebensätze mit als und seitdem\n*als* للمرة الواحدة في الماضي، و*seitdem* من وقت حصلت حاجة لحد دلوقتي. الاتنين الفعل فيهم بيروح الآخر.\n- Als die Schmerzen nicht besser wurden, machte er einen Termin. — لما الألم ما خفّش، عمل موعد.\n- Seitdem er zur Physiotherapie geht, wird der Rücken besser. — من وقت ما بيروح العلاج الطبيعي، ضهره بيتحسن.\n- Als sie krank war, blieb sie eine Woche zu Hause. — لما كانت مريضة، قعدت أسبوع في البيت.\n- Seitdem ich weniger sitze, habe ich keine Rückenschmerzen mehr. — من وقت ما بقيت أقعد أقل، مابقاش عندي ألم في الضهر.\n**Hinweis:** *wenn* للتكرار في الحاضر، و*als* للمرة الواحدة في الماضي."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich habe starke Rückenschmerzen. | عندي ألم قوي في الضهر. |\n| Mein Rücken tut weh. | ضهري بيوجعني. |\n| Ich fühle mich nicht gut. | مش حاسس إن حالي كويس. |\n| Ich möchte einen Termin machen. | عايز أحجز موعد. |\n| Ich brauche einen Termin beim Facharzt. | محتاج موعد عند طبيب متخصص. |\n| Ich habe eine Überweisung. | معايا تحويل. |\n| Ich habe eine Erkältung. | عندي نزلة برد. |\n| Ich habe Fieber und Husten. | عندي سخونية وكحة. |\n| Mir ist übel. | حاسس بغثيان. |\n| Ich leide unter Migräne. | بعاني من الصداع النصفي. |\n| Hier ist meine Versichertenkarte. | دي كارت التأمين بتاعي. |\n| Ich hole die Medikamente aus der Apotheke. | هجيب الدوا من الصيدلية. |\n| Ich muss noch auf einen Termin warten. | لسه لازم أستنى موعد. |\n| Ich werde zweimal pro Woche behandelt. | بيتعالج مرتين في الأسبوع. |\n| Die Behandlung wird von der Kasse bezahlt. | العلاج بيتدفع من التأمين. |\n| Ich fühle mich schon etwas besser. | حاسس إني أحسن شوية. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Herr Yilmaz sucht einen neuen Hausarzt, weil er mit seiner Ärztin nicht zufrieden ist.\nB. Herr Yilmaz hat Rückenschmerzen und der Weg bis zur richtigen Behandlung dauert lange.\nC. Herr Yilmaz arbeitet als Orthopäde und behandelt Patienten mit Rückenschmerzen.\nD. Herr Yilmaz macht Sport, weil er keine Schmerzen mehr haben will.\n\n##### Aufgabe 2: Detailfragen\n- Wie lange hat Herr Yilmaz schon Rückenschmerzen?\n- Was hat er zuerst gegen die Schmerzen versucht?\n- Wann hat er einen Termin in der Praxis gemacht?\n- Was hat die Ärztin gemacht?\n- Wie lange musste er auf den Termin beim Facharzt warten?\n- Was macht er jetzt zweimal pro Woche, und wie geht es seinem Rücken?\n\n##### Context Clues\n- **kaum** – من السياق: كلمة قبل *schlafen* في جملة عن الألم، معناها إن النوم صعب جدًا.\n- **Überweisung** – من السياق: ورقة بتكتبها الدكتورة عشان المريض يروح لدكتور متخصص.\n- **Praxis** – من السياق: المكان اللي بيتحجز فيه الموعد عند دكتورة، مش تمرين رياضة.\n- **seitdem** – من السياق: بتربط بداية العلاج الطبيعي بتحسّن الظهر بعد كده."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Warst du in den letzten Monaten beim Arzt? Warum?\n- Was tust du, wenn du Kopfschmerzen hast?\n- Hast du manchmal Rückenschmerzen, und was hilft dir?\n- Wie lange musst du in deinem Land auf einen Termin beim Facharzt warten?\n- Gehst du lieber zum Hausarzt oder direkt zum Facharzt?\n- Hast du Angst vor Untersuchungen? Warum?\n- Was machst du, um gesund zu bleiben?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer Krankheit oder einem Arztbesuch. Was hattest du? Was hast du zuerst versucht? Wer hat dir geholfen, und wie lange hat es gedauert, bis es besser wurde? Benutze das Perfekt mit *haben* und *sein*, zwei Dativobjekte (*mir, ihm*) und einen Satz mit *seitdem*.\n\n**بالعربية:** احكي من دقيقة لدقيقتين عن مرض أو زيارة للدكتور. كان عندك إيه؟ جرّبت إيه الأول؟ مين ساعدك، وكم يوم أخدت لحد ما بقيت أحسن؟ استخدم الماضي المركب (Perfekt) مع *haben* و*sein*، ومفعولين في الداتيف، وجملة بـ *seitdem*.\n\n##### Hilfreiche Sätze\n- Ich hatte starke Schmerzen im Rücken.\n- Zuerst habe ich es mit einem Tee versucht.\n- Der Arzt hat mir eine Überweisung geschrieben.\n- Ich musste zwei Wochen auf einen Termin warten.\n- Die Schmerzen tun mir heute noch manchmal weh.\n- Seitdem ich mehr schlafe, fühle ich mich besser.\n- Ich bin froh, dass die Behandlung geholfen hat."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Überweisung“?",
+          "options": [
+            "الروشتة",
+            "التحويل لطبيب متخصص",
+            "الموعد",
+            "الصيدلية"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "التحويل لطبيب متخصص"
+        },
+        {
+          "questionDe": "Was bedeutet „untersuchen“?",
+          "options": [
+            "يفحص",
+            "يعالج",
+            "ينتظر",
+            "يكتب"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يفحص"
+        },
+        {
+          "questionDe": "Was bedeutet „die Apotheke“?",
+          "options": [
+            "العيادة",
+            "المستشفى",
+            "الصيدلية",
+            "المختبر"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "الصيدلية"
+        },
+        {
+          "questionDe": "„Er hat starke ___ .“",
+          "options": [
+            "Rückenschmerz",
+            "Rückenschmerzen",
+            "Rückenschmerzes",
+            "Rückenschmerze"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Rückenschmerzen"
+        },
+        {
+          "questionDe": "„Er hat es mit ___ Duschen versucht.“",
+          "options": [
+            "warme",
+            "warmen",
+            "warmer",
+            "warmes"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "warmen"
+        },
+        {
+          "questionDe": "„Die Ärztin hat ___ eine Überweisung geschrieben.“",
+          "options": [
+            "ihn",
+            "er",
+            "ihm",
+            "sein"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ihm"
+        },
+        {
+          "questionDe": "„Der Patient ___ von der Ärztin untersucht.“",
+          "options": [
+            "hat",
+            "ist",
+            "wird",
+            "werden"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "wird"
+        },
+        {
+          "questionDe": "„___ die Schmerzen nicht besser wurden, machte er einen Termin.“",
+          "options": [
+            "Wenn",
+            "Seitdem",
+            "Dass",
+            "Als"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Als"
+        },
+        {
+          "questionDe": "„Auf den Termin ___ er fünf Wochen warten.“",
+          "options": [
+            "musste",
+            "musst",
+            "gemusst",
+            "müssen hat"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "musste"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Seitdem er zur Physiotherapie geht, wird der Rücken besser.",
+            "Seitdem er zur Physiotherapie geht, der Rücken wird besser.",
+            "Seitdem geht er zur Physiotherapie, wird der Rücken besser.",
+            "Seitdem er geht zur Physiotherapie, wird der Rücken besser."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Seitdem er zur Physiotherapie geht, wird der Rücken besser."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-09",
+    "subDe": "Der Körper und gesundheitliche Probleme",
+    "subAr": ""
+  }
+}

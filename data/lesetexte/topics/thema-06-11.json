@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-11",
+  "titleDe": "Power-Nap",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "zwanzig-minuten-am-mittag",
+      "titleDe": "Zwanzig Minuten am Mittag",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In vielen deutschen Firmen wird mittags ein kurzes Schläfchen gemacht. Der Power-Nap dauert meistens nur zwanzig Minuten und wird ohne Decke und ohne Pyjama gemacht. Früher hatten Mittagsschläfchen keinen guten Ruf, weil sie als Zeichen von Faulheit galten. Heute wissen Forscher, dass ein kurzer Schlaf die Konzentration verbessert und das Herz-Kreislauf-System stärkt. Deshalb richten immer mehr Unternehmen spezielle Schlafräume ein, in denen sich die Mitarbeiter ausruhen können. Wer den Power-Nap regelmäßig macht, hat am Nachmittag mehr Energie als die Kollegen, die mit Kaffee weiterarbeiten.",
+          "ar": "في كثير من الشركات الألمانية تُؤخذ قيلولة قصيرة وقت الظهيرة. تستمر القيلولة القصيرة في العادة عشرين دقيقة فقط وتُؤخذ بدون بطانية وبدون ملابس نوم. في الماضي لم تكن القيلولة تحظى بسمعة جيدة، لأنها كانت تُعدّ علامة على الكسل. أما اليوم فيعرف الباحثون أن النوم القصير يحسّن التركيز ويقوّي جهاز القلب والدورة الدموية. لذلك تقوم شركات أكثر وأكثر بإنشاء غرف نوم خاصة يستطيع الموظفون أن يستريحوا فيها. ومن يأخذ القيلولة بانتظام تكون لديه بعد الظهر طاقة أكبر من زملائه الذين يواصلون العمل بالقهوة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In vielen deutschen Firmen wird mittags ein kurzes Schläfchen gemacht.",
+          "translationAr": "في كثير من الشركات الألمانية تُؤخذ قيلولة قصيرة وقت الظهيرة.",
+          "keyItems": [
+            "في شركات ألمانية كتير، بياخدوا قيلولة صغيرة وقت الضهر.",
+            "wird ... gemacht ده Passiv: المهم هو الفعل نفسه، مش مين عمله.",
+            "ein kurzes Schläfchen محايد في النصب، والتصغير بـ -chen بيخلي الاسم دايمًا محايد.",
+            "mittags ظرف معناه «وقت الضهر»، من غير حرف جر."
+          ],
+          "newExamples": [
+            {
+              "de": "In vielen Büros wird um zwölf Uhr eine kurze Pause gemacht.",
+              "ar": "في مكاتب كتير، بتتعمل استراحة قصيرة الساعة 12.",
+              "focus": ""
+            },
+            {
+              "de": "In vielen Schulen wird nach der Mittagspause ein kurzes Spiel gemacht.",
+              "ar": "في مدارس كتير، بتتعمل لعبة قصيرة بعد استراحة الضهر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Der Power-Nap dauert meistens nur zwanzig Minuten und wird ohne Decke und ohne Pyjama gemacht.",
+          "translationAr": "تستمر القيلولة القصيرة في العادة عشرين دقيقة فقط وتُؤخذ بدون بطانية وبدون ملابس نوم.",
+          "keyItems": [
+            "القيلولة بتاخد غالبًا 20 دقيقة بس، وبتتعمل من غير بطانية ومن غير بيجامة.",
+            "dauern فعل عادي ملوش مفعول، وبياخد مدة زمنية في النصب.",
+            "ohne من غير أداة تعريف، والاسم بعدها في النصب: ohne Decke.",
+            "meistens معناها «في الأغلب»، وهي أقل من immer."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Pause dauert meistens nur zehn Minuten und wird ohne Handy gemacht.",
+              "ar": "الاستراحة بتاخد 10 دقايق بس غالبًا وبتتعمل من غير موبايل.",
+              "focus": ""
+            },
+            {
+              "de": "Der Kurs dauert normalerweise neunzig Minuten und wird ohne Pause gemacht.",
+              "ar": "الكورس بياخد 90 دقيقة عادة وبيتعمل من غير استراحة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Früher hatten Mittagsschläfchen keinen guten Ruf, weil sie als Zeichen von Faulheit galten.",
+          "translationAr": "في الماضي لم تكن القيلولة تحظى بسمعة جيدة، لأنها كانت تُعدّ علامة على الكسل.",
+          "keyItems": [
+            "زمان، القيلولة مكانش ليها سمعة حلوة، لأنها كانت بتتحسب علامة كسل.",
+            "einen guten Ruf haben = «له سمعة كويسة»، والنفي بيبقى keinen guten Ruf.",
+            "als ... gelten = «يتحسب / يتعدّ»، والفعل gelten شاذ: gilt – galt – gegolten.",
+            "Zeichen von Faulheit: von + Dativ بتقول إيه العلامة دي علامة على إيه."
+          ],
+          "newExamples": [
+            {
+              "de": "Früher hatten lange Pausen keinen guten Ruf, weil sie als Zeichen von Schwäche galten.",
+              "ar": "زمان الاستراحات الطويلة مكانش ليها سمعة حلوة، لأنها كانت بتتحسب علامة ضعف.",
+              "focus": ""
+            },
+            {
+              "de": "Früher hatten Hausmittel keinen guten Ruf, weil sie als altmodisch galten.",
+              "ar": "زمان العلاج بالبيت مكانش ليه سمعة حلوة، لأنه كان بيتحسب قديم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Heute wissen Forscher, dass ein kurzer Schlaf die Konzentration verbessert und das Herz-Kreislauf-System stärkt.",
+          "translationAr": "أما اليوم فيعرف الباحثون أن النوم القصير يحسّن التركيز ويقوّي جهاز القلب والدورة الدموية.",
+          "keyItems": [
+            "النهارده الباحثين عارفين إن النوم القصير بيحسّن التركيز وبيقوّي القلب والدورة الدموية.",
+            "wissen, dass ...: الفعل في الجملة الثانوية بيروح الآخر، ولو فيه فعلين معطوفين الاتنين في الآخر.",
+            "die Konzentration verbessern تعبير ثابت: «يحسّن التركيز».",
+            "das Herz-Kreislauf-System اسم مركّب طويل: القلب + الدورة + الجهاز."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute wissen Ärzte, dass Bewegung den Blutdruck senkt und die Stimmung verbessert.",
+              "ar": "النهارده الدكاترة عارفين إن الحركة بتنزّل الضغط و بتحسّن المزاج.",
+              "focus": ""
+            },
+            {
+              "de": "Heute wissen Forscher, dass ein Spaziergang den Stress abbaut und die Nerven stärkt.",
+              "ar": "النهارده الباحثين عارفين إن المشي بينزّل التوتر وبيقوّي الأعصاب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Deshalb richten immer mehr Unternehmen spezielle Schlafräume ein, in denen sich die Mitarbeiter ausruhen können.",
+          "translationAr": "لذلك تقوم شركات أكثر وأكثر بإنشاء غرف نوم خاصة يستطيع الموظفون أن يستريحوا فيها.",
+          "keyItems": [
+            "عشان كده شركات أكتر وأكتر بقت تعمل أوض نوم مخصوصة، الموظفين يقدروا يرتاحوا فيها.",
+            "einrichten فعل منفصل: richten ... ein، والجزء التاني في الآخر.",
+            "in denen ضمير وصل للجمع، وبيرجع على Schlafräume.",
+            "immer mehr = «أكتر وأكتر»، وبتدّي إحساس الزيادة المستمرة."
+          ],
+          "newExamples": [
+            {
+              "de": "Deshalb bauen immer mehr Firmen kleine Küchen ein, in denen die Mitarbeiter kochen können.",
+              "ar": "عشان كده شركات أكتر وأكتر بقت تعمل مطابخ صغيرة، الموظفين يقدروا يطبخوا فيها.",
+              "focus": ""
+            },
+            {
+              "de": "Deshalb richten immer mehr Schulen Ruheräume ein, in denen die Schüler lesen können.",
+              "ar": "عشان كده مدارس أكتر وأكتر بتعمل أوض هدوء، الطلبة يقدروا يقراوا فيها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Wer den Power-Nap regelmäßig macht, hat am Nachmittag mehr Energie als die Kollegen, die mit Kaffee weiterarbeiten.",
+          "translationAr": "ومن يأخذ القيلولة بانتظام تكون لديه بعد الظهر طاقة أكبر من زملائه الذين يواصلون العمل بالقهوة.",
+          "keyItems": [
+            "اللي بيعمل القيلولة بانتظام، بتبقى عنده بعد الضهر طاقة أكتر من زمايله اللي بيكملوا بالقهوة.",
+            "Wer ... هنا معناها «اللي / من»، وبتفتح جملة ثانوية والفعل في آخرها.",
+            "mehr Energie als: المقارنة بـ als بعد mehr.",
+            "die Kollegen, die ... جملة وصل بتوصف الزمايل، والفعل بيروح آخرها."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer jeden Morgen früh aufsteht, hat am Abend mehr Zeit als die Kollegen, die lange schlafen.",
+              "ar": "اللي بيصحى بدري كل صباح، بيبقى عنده وقت بالليل أكتر من زمايله اللي بيناموا كتير.",
+              "focus": ""
+            },
+            {
+              "de": "Wer regelmäßig Pausen macht, arbeitet am Nachmittag besser als die Kollegen, die ohne Pause weitermachen.",
+              "ar": "اللي بياخد راحات بانتظام، بيشتغل بعد الضهر أحسن من زمايله اللي بيكملوا من غير راحة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Schläfchen — القيلولة\n- **Erklärung:** ein kurzer Schlaf am Tag\n- **Beispiel:** In vielen Firmen wird mittags ein kurzes Schläfchen gemacht.\n\n##### dauern — يستغرق\n- **Synonyme:** andauern, währen\n- **Beispiel:** Der Power-Nap dauert meistens nur zwanzig Minuten.\n\n##### die Decke — البطانية\n- **Erklärung:** eine warme Stoffdecke für das Bett\n- **Beispiel:** Der Power-Nap wird ohne Decke gemacht.\n\n##### der Ruf — السمعة\n- **Synonyme:** Ansehen, Image\n- **Beispiel:** Mittagsschläfchen hatten früher keinen guten Ruf.\n\n##### gelten als — يُعتبر\n- **Synonyme:** angesehen werden als, zählen als\n- **Beispiel:** Sie galten als Zeichen von Faulheit.\n\n##### die Faulheit — الكسل\n- **Synonyme:** Trägheit, Untätigkeit\n- **Beispiel:** Früher waren Mittagsschläfchen ein Zeichen von Faulheit.\n\n##### der Forscher — الباحث\n- **Synonyme:** Wissenschaftler, Experte\n- **Beispiel:** Heute wissen Forscher, dass ein kurzer Schlaf hilft.\n\n##### verbessern — يحسّن\n- **Synonyme:** steigern, optimieren\n- **Beispiel:** Ein kurzer Schlaf verbessert die Konzentration.\n\n##### stärken — يقوّي\n- **Synonyme:** kräftigen, festigen\n- **Beispiel:** Er stärkt das Herz-Kreislauf-System.\n\n##### einrichten — يجهز\n- **Synonyme:** aufbauen, gestalten\n- **Beispiel:** Immer mehr Unternehmen richten Schlafräume ein.\n\n##### der Schlafraum — غرفة الراحة\n- **Erklärung:** ein Zimmer in einer Firma, in dem man schlafen kann\n- **Beispiel:** Die Firma richtet spezielle Schlafräume ein.\n\n##### der Mitarbeiter — الموظف\n- **Synonyme:** Angestellter, Beschäftigter\n- **Beispiel:** Die Mitarbeiter können sich dort ausruhen.\n\n##### regelmäßig — بانتظام\n- **Synonyme:** ständig, gleichmäßig\n- **Beispiel:** Wer den Power-Nap regelmäßig macht, hat mehr Energie.\n\n##### die Konzentration — التركيز\n- **Synonyme:** Aufmerksamkeit, Fokus\n- **Beispiel:** Ein kurzer Schlaf verbessert die Konzentration.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Mittagsschlaf machen | يأخذ نومة ظهر |\n| ein kurzes Schläfchen machen | يأخذ قيلولة قصيرة |\n| ein Mittagstief haben | يحس بهبوط بعد الضهر |\n| sich mit Kaffee über den Tag retten | يقضي يومه بالقهوة |\n| die Konzentration verbessern | يحسّن التركيز |\n| Stress abbauen | يخفّض التوتر |\n| das Immunsystem stärken | يقوّي المناعة |\n| keinen guten Ruf haben | ليس له سمعة جيدة |\n| als faul gelten | يُعدّ كسولًا |\n| verboten sein | يكون ممنوعًا |\n| spezielle Schlafräume einrichten | يجهّز غرف نوم خاصة |\n| in den Alltag integriert werden | يتم دمجه في اليومي |\n| ausreichend schlafen | ينام بشكل كافٍ |\n| sich ausruhen | يستريح |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| kurz | قصير | ein kurzes Schläfchen |\n| speziell | خاص | spezielle Schlafräume |\n| gut | جيد | keinen guten Ruf |\n| faul | كسول | als faul gelten |\n| schwach | ضعيف | als schwach gelten |\n| regelmäßig | منتظم | regelmäßig machen |\n| müde | متعب | am Mittag müde sein |\n| wach | صاحٍ | wieder wach sein |\n| produktiv | منتج | produktiver arbeiten |\n| ausreichend | كافٍ | ausreichend schlafen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- das kurze Schläfchen (محايد، Nominativ ← -e)\n- den kurzen Schlaf (مذكر، Akkusativ ← -en)\n- in der kleinen Pause (مؤنث، Dativ ← -en)\n- die speziellen Schlafräume (جمع، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش شايلاها.\n- ein kurzer Schlaf (مذكر، Nominativ ← -er)\n- ein kurzes Schläfchen (محايد، Nominativ ← -es)\n- eine kurze Pause (مؤنث، Akkusativ ← -e)\n- in einem kleinen Raum (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- spezielle Schlafräume (جمع، Akkusativ ← -e)\n- kurze Pausen (جمع، Akkusativ ← -e)\n- starken Kaffee (مذكر، Akkusativ ← -en)\n\n**4. المقارنة (Komparativ):** *mehr Energie als*، و*produktiver als*.\n- Wer schläft, hat mehr Energie als die Kollegen. (اللي بينام بتبقى طاقته أكتر من الزمايل)\n- Nach dem Nap arbeitet sie konzentrierter als vorher. (بعد القيلولة بتشتغل بتركيز أكتر من الأول)\n- Ein kurzer Nap ist besser als ein langer. (القيلولة القصيرة أحسن من الطويلة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv Präsens mit werden\nبنستخدم *werden + Partizip II* لما الحكاية نفسها أهم من اللي عملها.\n- Ein Schläfchen wird gemacht. — بتتعمل قيلولة.\n- Die Konzentration wird verbessert. — التركيز بيتحسّن.\n- Die Schlafräume werden eingerichtet. — غرف النوم بتتجهز.\n- Der Nap wird in den Alltag integriert. — القيلولة بتتدخل في اليومي.\n**Hinweis:** الترتيب: *werden* في المكان التاني، وPartizip II في الآخر. الفاعل الحقيقي ممكن ييجي بـ *von*.\n\n##### B. Passiv Präteritum mit wurde\nفي الماضي البسيط بنستخدم *wurde + Partizip II*.\n- Früher wurde in Deutschland wenig geschlafen. — زمان كان النوم في ألمانيا قليل.\n- Die Räume wurden 2020 eingerichtet. — الغرف اتجهزت سنة 2020.\n- Der Mittagsschlaf wurde lange kritisiert. — نومة الظهر اتنتقدت لفترة طويلة.\n- Viele Studien wurden zu diesem Thema gemacht. — دراسات كتير اتعملت في الموضوع ده.\n**Hinweis:** *wurde* للمفرد، *wurden* للجمع. وفي الماضي المركب: *ist gemacht worden*.\n\n##### C. Relativsätze\nجملة الوصل بتوصف اسم قبلها، والفعل بيروح آخرها. أداة الوصل بتاخد جنس الاسم وحالته في الجملة.\n- die Kollegen, die mit Kaffee weiterarbeiten — الزمايل اللي بيكملوا بالقهوة\n- ein Raum, in dem man schlafen kann — غرفة يقدر الواحد ينام فيها\n- die Firma, die Schlafräume einrichtet — الشركة اللي بتجهز غرف نوم\n- der Schlaf, den Forscher empfehlen — النوم اللي الباحثين بينصحوا بيه\n**Hinweis:** مع حرف الجر: *in denen, mit dem, für die*. الحرف بييجي قبل أداة الوصل.\n\n##### D. Nominalisierung\nالأفعال والصفات بتتحول لأسماء، وده شائع في النصوص الرسمية.\n- schlafen ← der Schlaf, das Schläfchen\n- sich konzentrieren ← die Konzentration\n- faul sein ← die Faulheit\n- sich ausruhen ← die Ruhe\n- verbessern ← die Verbesserung\n- Das Schlafen am Mittag ist gesund. — النوم وقت الضهر صحي.\n**Hinweis:** أسماء المؤنث اللي بتخلص بـ *-ung, -heit, -keit* دايمًا من الأفعال والصفات: *die Verbesserung, die Faulheit, die Möglichkeit*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich mache jeden Mittag einen kurzen Nap. | بأخد قيلولة قصيرة كل يوم الضهر. |\n| Ein Nap dauert bei mir zwanzig Minuten. | القيلولة عندي بتاخد 20 دقيقة. |\n| Nach dem Nap bin ich wieder konzentriert. | بعد القيلولة برجع أركز. |\n| Ich habe oft ein Mittagstief. | كتير بحس بهبوط بعد الضهر. |\n| Ich rette mich mit Kaffee über den Tag. | بقضي يومي بالقهوة. |\n| Ein kurzer Schlaf baut Stress ab. | النوم القصير بينزّل التوتر. |\n| Mittagsschlaf ist bei uns nicht verboten. | القيلولة عندنا مش ممنوعة. |\n| In unserer Firma gibt es keinen Schlafraum. | في شركتنا مفيش غرفة نوم. |\n| Früher hatten Naps keinen guten Ruf. | زمان القيلولة مكانش ليها سمعة حلوة. |\n| Heute gelten sie als Zeichen für harte Arbeit. | النهارده بتتحسب علامة على الشغل الجاد. |\n| Ich kann ohne Nap gut arbeiten. | أقدر أشتغل كويس من غير قيلولة. |\n| Zwanzig Minuten sind genug. | 20 دقيقة كفاية. |\n| Ich fühle mich danach viel wacher. | بعدها بحس إني صاحي أكتر بكتير. |\n| Der Schlafraum wird gut genutzt. | غرفة النوم بتتستخدم كويس. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Warum Mittagsschläfchen im Büro heute besser bewertet werden als früher.\nB. Warum deutsche Firmen keine Pausen mehr erlauben.\nC. Wie man in Deutschland einen Job im Büro findet.\nD. Warum Kaffee am Nachmittag gesünder ist als Schlaf.\n\n##### Aufgabe 2: Detailfragen\n- Was wird in vielen deutschen Firmen mittags gemacht?\n- Wie lange dauert ein Power-Nap meistens?\n- Warum hatten Mittagsschläfchen früher keinen guten Ruf?\n- Was wissen Forscher heute über den kurzen Schlaf?\n- Was richten immer mehr Unternehmen ein, und warum?\n- Wie unterscheidet der Text die Menschen mit Nap von den Kollegen mit Kaffee?\n\n##### Context Clues\n- **Power-Nap** – من السياق: كلمة إنجليزية جاية في نص ألماني ومعناها نومة قصيرة جدًا في النهار.\n- **Mittagstief** – من السياق: كلمة مركبة من *Mittag* و*tief*، بتوصف هبوط الطاقة بعد الأكل.\n- **Ruf** – من السياق: كلمة بتتقال مع *gut/keinen guten* وبتتكلم عن رأي الناس في حاجة.\n- **eingerichtet** – من السياق: فعل عن تجهيز غرف جديدة في الشركات."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Machst du manchmal einen Mittagsschlaf?\n- Wie fühlst du dich nach dem Mittagessen: fit oder müde?\n- Was machst du, wenn du am Nachmittag keine Energie mehr hast?\n- Ist ein Mittagsschlaf bei deiner Arbeit erlaubt?\n- Wie lange sollte ein guter Nap deiner Meinung nach dauern?\n- Trinkst du Kaffee, um wach zu bleiben?\n- Würdest du in einer Firma mit Schlafraum gern arbeiten?\n\n##### Sprechaufgabe\n**Deutsch:** Sprich in 1–2 Minuten über Pausen und Energie am Arbeitsplatz. Wie sieht dein Tag aus? Wann hast du ein Mittagstief? Was hilft dir: Kaffee, Bewegung oder ein kurzer Nap? Benutze das Passiv mit *werden* mindestens zweimal und einen Relativsatz mit *die* oder *der*.\n\n**بالعربية:** اتكلم من دقيقة لدقيقتين عن الراحات والطاقة في الشغل. يومك شكله إيه؟ امتى بتحس بهبوط بعد الضهر؟ إيه اللي بيساعدك: قهوة، حركة، ولا قيلولة قصيرة؟ استخدم المبني للمجهول بـ *werden* مرتين على الأقل، وجملة وصل بـ *die* أو *der*.\n\n##### Hilfreiche Sätze\n- Bei uns wird nach dem Mittagessen eine Pause gemacht.\n- Ich habe oft ein Mittagstief, deshalb trinke ich Kaffee.\n- Ein kurzer Nap von zwanzig Minuten hilft mir sehr.\n- Nach dem Schlaf bin ich wieder konzentriert.\n- In meiner Firma gibt es keinen Schlafraum.\n- Ich finde, dass Pausen in den Arbeitsalltag integriert werden sollten.\n- Wer gut schläft, arbeitet besser."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „das Schläfchen“?",
+          "options": [
+            "قيلولة صغيرة",
+            "غرفة النوم",
+            "البطانية",
+            "السمعة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "قيلولة صغيرة"
+        },
+        {
+          "questionDe": "Was bedeutet „abbauen“ in „Stress abbauen“?",
+          "options": [
+            "يزيد",
+            "يخفّض",
+            "ينام",
+            "ينسى"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يخفّض"
+        },
+        {
+          "questionDe": "Was bedeutet „verboten“?",
+          "options": [
+            "مسموح",
+            "ممنوع",
+            "ممكن",
+            "مفيد"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ممنوع"
+        },
+        {
+          "questionDe": "„In vielen Firmen wird ein Schläfchen ___ .“",
+          "options": [
+            "machen",
+            "gemacht",
+            "machte",
+            "macht"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "gemacht"
+        },
+        {
+          "questionDe": "„Es wird ohne ___ und ohne Pyjama gemacht.“",
+          "options": [
+            "Decke",
+            "Decken",
+            "Deckes",
+            "der Decke"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Decke"
+        },
+        {
+          "questionDe": "„Früher ___ Mittagsschläfchen keinen guten Ruf.“",
+          "options": [
+            "hatte",
+            "hatten",
+            "hat",
+            "habt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "hatten"
+        },
+        {
+          "questionDe": "„Immer mehr Unternehmen richten spezielle Schlafräume ___ .“",
+          "options": [
+            "an",
+            "auf",
+            "ein",
+            "aus"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ein"
+        },
+        {
+          "questionDe": "„..., in ___ sich die Mitarbeiter ausruhen können.“",
+          "options": [
+            "die",
+            "der",
+            "denen",
+            "das"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "denen"
+        },
+        {
+          "questionDe": "„Wer den Nap regelmäßig ___, hat mehr Energie.“",
+          "options": [
+            "macht",
+            "machen",
+            "gemacht",
+            "mache"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "macht"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ein kurzer Schlaf verbessert die Konzentration und stärkt das Immunsystem.",
+            "Ein kurzer Schlaf die Konzentration verbessert und das Immunsystem stärkt.",
+            "Ein kurzer Schlaf verbessert die Konzentration und das Immunsystem stärkt.",
+            "Ein kurzer Schlaf verbessern die Konzentration und stärken das Immunsystem."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ein kurzer Schlaf verbessert die Konzentration und stärkt das Immunsystem."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-11",
+    "subDe": "Power-Nap",
+    "subAr": ""
+  }
+}

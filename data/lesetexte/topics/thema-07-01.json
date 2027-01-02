@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-07-01",
+  "titleDe": "Allgemeine Informationen über das Wohnen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "miete-mitbewohner-und-ein-voller-kuhlschrank",
+      "titleDe": "Miete, Mitbewohner und ein voller Kühlschrank",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "In Deutschland besitzen nur etwa 43 Prozent der Bürger ein eigenes Haus, deshalb wohnt die Mehrheit der Menschen zur Miete. Jonas ist vor zwei Jahren nach Leipzig gezogen, weil die Mieten dort viel niedriger sind als in München. Die Nebenkosten werden jedes Jahr neu berechnet, deshalb wird seine Wohnung langsam immer teurer. In seiner Wohngemeinschaft wird abends gemeinsam gekocht, und danach wird die Küche von allen sauber gemacht. Der teuerste Stadtteil liegt im Süden, dort kostet ein Quadratmeter Wohnfläche fast zwölf Euro. Trotzdem sagt Jonas, dass er gern hier wohnt, weil sein Haushalt nur aus zwei Personen besteht und die Nachbarn sehr hilfsbereit sind.",
+          "ar": "في ألمانيا يمتلك نحو 43 بالمئة فقط من المواطنين بيتًا خاصًا بهم، ولهذا تسكن أغلبية الناس بالإيجار. يوناس انتقل إلى لايبزيغ قبل سنتين، لأن الإيجارات هناك أقل بكثير من ميونخ. تُحسب المصاريف الإضافية للشقة من جديد كل سنة، ولهذا تصبح شقته أغلى قليلًا مع الوقت. في شقته المشتركة يُطبخ مساءً بشكل جماعي، وبعد ذلك ينظّف الجميع المطبخ. أغلى حي في المدينة يقع في الجنوب، وهناك يكلف المتر المربع من مساحة السكن تقريبًا اثني عشر يورو. ومع ذلك يقول يوناس إنه يحب السكن هنا، لأن عدد أفراد منزله شخصان فقط، والجيران متعاونون جدًا."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "In Deutschland besitzen nur etwa 43 Prozent der Bürger ein eigenes Haus, deshalb wohnt die Mehrheit der Menschen zur Miete.",
+          "translationAr": "في ألمانيا يمتلك نحو 43 بالمئة فقط من المواطنين بيتًا خاصًا بهم، ولهذا تسكن أغلبية الناس بالإيجار.",
+          "keyItems": [
+            "في ألمانيا نسبة قليلة بس عندها بيت ملك، وعشان كده الأغلبية بتسكن إيجار.",
+            "besitzen معناها «يملك» بشكل رسمي، أقوى من haben.",
+            "deshalb بتربط النتيجة، وبعدها الفعل بييجي على طول قبل الفاعل.",
+            "nur etwa معناها «حوالي… بس»، وبتخفف الرقم شوية."
+          ],
+          "newExamples": [
+            {
+              "de": "In Ägypten besitzen viele Familien ein eigenes Haus, deshalb wohnen die Kinder oft in derselben Straße.",
+              "ar": "في مصر كتير من العائلات عندها بيت ملك، فالعيال بيسكنوا في نفس الشارع.",
+              "focus": ""
+            },
+            {
+              "de": "In den großen Städten besitzen nur wenige Leute ein eigenes Haus, deshalb wohnen die meisten in Wohnungen.",
+              "ar": "في المدن الكبيرة قليل بس عندهم بيت ملك، فالأغلب بيسكنوا في شقق.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Jonas ist vor zwei Jahren nach Leipzig gezogen, weil die Mieten dort viel niedriger sind als in München.",
+          "translationAr": "يوناس انتقل إلى لايبزيغ قبل سنتين، لأن الإيجارات هناك أقل بكثير من ميونخ.",
+          "keyItems": [
+            "يوناس ساب مكانه وراح لايبزيغ من سنتين، لأن الإيجار هناك أرخص بكتير من ميونخ.",
+            "فعل ziehen في معنى الانتقال بياخد sein في الماضي المركب: ist gezogen.",
+            "viel niedriger als يعني «أرخص بكتير من»، وals هي أداة المقارنة.",
+            "في جملة weil الفعل بيروح الآخر: sind في آخر الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara ist vor einem Jahr nach Halle gezogen, weil die Wohnungen dort viel günstiger sind als in Frankfurt.",
+              "ar": "سارة انتقلت هاله من سنة، لأن الشقق هناك أرخص بكتير من فرانكفورت.",
+              "focus": ""
+            },
+            {
+              "de": "Mein Bruder ist vor drei Jahren nach Dresden gezogen, weil die Arbeit dort ruhiger ist als in Berlin.",
+              "ar": "أخويا انتقل دريسدن من ٣ سنين، لأن الشغل هناك أهدى من برلين.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Nebenkosten werden jedes Jahr neu berechnet, deshalb wird seine Wohnung langsam immer teurer.",
+          "translationAr": "تُحسب المصاريف الإضافية للشقة من جديد كل سنة، ولهذا تصبح شقته أغلى قليلًا مع الوقت.",
+          "keyItems": [
+            "مصاريف الشقة الإضافية بتتحسب من أول وجديد كل سنة، وعشان كده شقته بتغلى شويّة شويّة.",
+            "werden + التصريف الثاني (Partizip II) = المبني للمجهول في المضارع.",
+            "neu berechnet معناها «بيتحسب من جديد»، مش «جديد».",
+            "immer teurer معناها «غالي أكتر وأكتر» مع الوقت."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Heizkosten werden jeden Winter neu berechnet, deshalb wird das Leben im Winter teurer.",
+              "ar": "مصاريف التدفئة بتتحسب من جديد كل شتا، عشان كده الحياة في الشتا بتغلى.",
+              "focus": ""
+            },
+            {
+              "de": "Die Miete wird jedes Jahr erhöht, deshalb wird die Wohnung für viele Familien zu teuer.",
+              "ar": "الإيجار بيزيد كل سنة، عشان كده الشقة بقت غالية أوي على كتير من العائلات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "In seiner Wohngemeinschaft wird abends gemeinsam gekocht, und danach wird die Küche von allen sauber gemacht.",
+          "translationAr": "في شقته المشتركة يُطبخ مساءً بشكل جماعي، وبعد ذلك ينظّف الجميع المطبخ.",
+          "keyItems": [
+            "في شقته المشتركة بيطبخوا مع بعض بالليل، وبعد كده كلهم بينضفوا المطبخ.",
+            "الفاعل مش مهم هنا، عشان كده استخدمنا المبني للمجهول: wird gekocht.",
+            "von allen معناها «من كلهم»، وبتقول مين اللي عمل الحاجة.",
+            "danach معناها «بعد كده»، وبترتّب الأحداث ورا بعضها."
+          ],
+          "newExamples": [
+            {
+              "de": "In unserer Wohngemeinschaft wird sonntags zusammen gefrühstückt, und danach wird das Bad von allen geputzt.",
+              "ar": "في شقتنا المشتركة بيفطروا مع بعض كل حد، وبعدها الحمام بيتنضف من كلنا.",
+              "focus": ""
+            },
+            {
+              "de": "Im Haus wird einmal pro Woche geputzt, und danach wird der Müll von allen rausgebracht.",
+              "ar": "البيت بيتنضف مرة في الأسبوع، وبعد كده كلنا بنطلع الزبالة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Der teuerste Stadtteil liegt im Süden, dort kostet ein Quadratmeter Wohnfläche fast zwölf Euro.",
+          "translationAr": "أغلى حي في المدينة يقع في الجنوب، وهناك يكلف المتر المربع من مساحة السكن تقريبًا اثني عشر يورو.",
+          "keyItems": [
+            "أغلى حي في المدينة في الجنوب، والمتر المربع هناك بيكلف تقريبًا ١٢ يورو.",
+            "teuerste هي صيغة التفضيل من teuer: teuer ← teurer ← am teuersten.",
+            "im Süden يعني «في الجنوب»، وSüden اسم مش صفة.",
+            "فعل kosten بييجي معاه المبلغ على طول من غير حرف جر."
+          ],
+          "newExamples": [
+            {
+              "de": "Der billigste Stadtteil liegt im Norden, dort kostet ein Quadratmeter Wohnfläche nur sechs Euro.",
+              "ar": "أرخص حي في الشمال، والمتر المربع هناك بيكلف ٦ يورو بس.",
+              "focus": ""
+            },
+            {
+              "de": "Der ruhigste Teil der Stadt liegt am Rand, dort kostet ein kleines Haus fast dreihunderttausend Euro.",
+              "ar": "أهدى جزء في المدينة على الطرف، وبيت صغير هناك بيكلف تقريبًا ٣٠٠ ألف يورو.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Trotzdem sagt Jonas, dass er gern hier wohnt, weil sein Haushalt nur aus zwei Personen besteht und die Nachbarn sehr hilfsbereit sind.",
+          "translationAr": "ومع ذلك يقول يوناس إنه يحب السكن هنا، لأن عدد أفراد منزله شخصان فقط، والجيران متعاونون جدًا.",
+          "keyItems": [
+            "ومع كل ده يوناس بيقول إنه مبسوط إنه ساكن هنا، لأن بيته شخصين بس والجيران بيساعدوا جدًا.",
+            "trotzdem معناها «ومع ذلك»، وبتيجي في أول الجملة والفعل بعدها على طول.",
+            "bestehen aus معناها «يتكوّن من»، وحرف الجر aus ثابت معاها.",
+            "جملتين ثانويين ورا بعض: weil … besteht und … sind، والفعل في الآخر في الاتنين."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotzdem sagt Sara, dass sie gern hier wohnt, weil ihr Haushalt nur aus einer Person besteht und die Wohnung sehr ruhig ist.",
+              "ar": "ومع كده سارة بتقول إنها مبسوطة إنها ساكنة هنا، لأن بيتها شخص واحد بس والشقة هادية جدًا.",
+              "focus": ""
+            },
+            {
+              "de": "Trotzdem sagt er, dass die Miete zu hoch ist, weil der Haushalt nur aus zwei Personen besteht und beide wenig verdienen.",
+              "ar": "ومع كده بيقول إن الإيجار عالي أوي، لأن البيت شخصين بس والاتنين بيقبضوا قليل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### die Miete — الإيجار\n- **Synonyme:** Mietzins, Pacht\n- **Beispiel:** Die Mehrheit der Menschen wohnt zur Miete.\n\n##### zur Miete wohnen — يسكن بالإيجار\n- **Erklärung:** in einer Wohnung wohnen, die jemand anderem gehört, und dafür Geld zahlen\n- **Beispiel:** In Deutschland wohnen viele Menschen zur Miete.\n\n##### die Nebenkosten — المصاريف الإضافية\n- **Erklärung:** Kosten für Wasser, Heizung und Müll zusätzlich zur Miete\n- **Beispiel:** Die Nebenkosten werden jedes Jahr neu berechnet.\n\n##### berechnen — يحسب\n- **Synonyme:** kalkulieren, ausrechnen\n- **Beispiel:** Die Nebenkosten werden jedes Jahr neu berechnet.\n\n##### die Wohngemeinschaft — السكن المشترك\n- **Synonyme:** WG, Mitwohnung\n- **Beispiel:** In seiner Wohngemeinschaft wird abends gemeinsam gekocht.\n\n##### gemeinsam — معًا\n- **Synonyme:** zusammen, miteinander\n- **Beispiel:** In der WG wird abends gemeinsam gekocht.\n\n##### der Stadtteil — الحي\n- **Synonyme:** Viertel, Quartier\n- **Beispiel:** Der teuerste Stadtteil liegt im Süden.\n\n##### der Quadratmeter — المتر المربع\n- **Erklärung:** eine Fläche von einem Meter mal einem Meter\n- **Beispiel:** Ein Quadratmeter Wohnfläche kostet fast zwölf Euro.\n\n##### die Wohnfläche — مساحة السكن\n- **Erklärung:** die Größe einer Wohnung in Quadratmetern\n- **Beispiel:** Ein Quadratmeter Wohnfläche kostet fast zwölf Euro.\n\n##### der Haushalt — الأسرة المعيشية\n- **Erklärung:** alle Personen, die zusammen in einer Wohnung leben\n- **Beispiel:** Sein Haushalt besteht nur aus zwei Personen.\n\n##### bestehen aus — يتكون من\n- **Synonyme:** sich zusammensetzen aus\n- **Beispiel:** Sein Haushalt besteht nur aus zwei Personen.\n\n##### hilfsbereit — متعاون\n- **Synonyme:** freundlich, zuvorkommend\n- **Beispiel:** Die Nachbarn sind sehr hilfsbereit.\n\n##### niedrig — منخفض\n- **Synonyme:** gering, günstig\n- **Beispiel:** Die Mieten in Leipzig sind viel niedriger als in München.\n\n##### die Mehrheit — الأغلبية\n- **Synonyme:** Großteil, Majorität\n- **Beispiel:** Die Mehrheit der Menschen wohnt zur Miete.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| ein eigenes Haus besitzen | يملك بيتًا خاصًا |\n| zur Miete wohnen | يسكن بالإيجار |\n| zur Miete sein | يكون مستأجرًا |\n| die Miete zahlen | يدفع الإيجار |\n| hohe Mieten zahlen | يدفع إيجارات عالية |\n| ein Quadratmeter kostet ... | المتر المربع يكلف ... |\n| der Haushalt besteht aus zwei Personen | المنزل يتكوّن من شخصين |\n| in einer Wohngemeinschaft wohnen | يسكن في شقة مشتركة |\n| in eine Wohnung einziehen | ينتقل للسكن في شقة |\n| in eine andere Stadt umziehen | ينتقل إلى مدينة أخرى |\n| die Nebenkosten berechnen | يحسب المصاريف الإضافية |\n| gemeinsam kochen | يطبخون معًا |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| eigen | خاص / ملك | ein eigenes Haus |\n| teuer | غالي | die teuerste Stadt |\n| niedrig | منخفض | niedrige Mieten |\n| hoch | عالٍ | hohe Mieten |\n| gemeinsam | مشترك | ein gemeinsames Kochen |\n| neu | جديد | neu berechnet |\n| hilfsbereit | متعاون | hilfsbereite Nachbarn |\n| ruhig | هادئ | eine ruhige Gegend |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في كل الحالات الأخرى.\n- der teuerste Stadtteil (مذكر، Nominativ ← -e)\n- die eigene Wohnung (مؤنث، Nominativ ← -e)\n- in der ruhigen Gegend (مؤنث، Dativ ← -en)\n- den niedrigen Preis (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتاخد النهاية اللي كانت هتاخدها أداة التعريف، يعني الأداة النكرة «مش شايلة» العلامة كاملة.\n- ein eigenes Haus (محايد، Nominativ ← -es)\n- eine niedrige Miete (مؤنث، Nominativ ← -e)\n- ein teurer Stadtteil (مذكر، Nominativ ← -er)\n- in einer kleinen Wohnung (مؤنث، Dativ ← -en)\n\n**3. بدون أداة (الجمع أو الكلمات زي viele, wenige, etwa 43 Prozent):** الصفة بتاخد النهاية القوية.\n- hohe Mieten (جمع، Nominativ ← -e)\n- viele junge Leute (جمع، Nominativ ← -e)\n- in ruhigen Stadtteilen (جمع، Dativ ← -en)\n\n**4. المقارنة (Komparativ und Superlativ):** الصفة القصيرة بتاخد -er في المقارنة، و*am ...-sten* في التفضيل.\n- niedrig ← niedriger ← am niedrigsten\n- Die Mieten in Leipzig sind viel niedriger als in München. (الإيجارات في لايبزيغ أرخص بكتير من ميونخ)\n- München ist die teuerste Stadt Deutschlands. (ميونخ أغلى مدينة في ألمانيا)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Passiv im Präsens\nالمبني للمجهول بنعمله بـ *werden* + التصريف الثاني في آخر الجملة. بنستخدمه لما الشخص اللي عمل الحاجة مش مهم أو مش معروف.\n- Die Nebenkosten werden jedes Jahr neu berechnet. — المصاريف الإضافية بتتحسب من جديد كل سنة.\n- In der WG wird abends gemeinsam gekocht. — في الشقة المشتركة بيطبخوا مع بعض بالليل.\n- Die Küche wird von allen sauber gemacht. — المطبخ بيتنضف من كلهم.\n**Hinweis:** لو عايزين نقول مين اللي عمل الحاجة، بنستخدم *von* + الداتيف: *von allen*, *von meinem Nachbarn*. و*werden* بتتصرف مع الفاعل الجديد: *Die Küche wird …*, *Die Zimmer werden …*\n\n##### B. Komparativ und Superlativ\nالمقارنة: صفة + *-er* + *als*. التفضيل: *am* + صفة + *-sten*، أو *der/die/das* + صفة + *-ste*.\n- Die Mieten sind niedriger als in München. — الإيجارات أرخص من ميونخ.\n- Leipzig ist billiger als Frankfurt. — لايبزيغ أرخص من فرانكفورت.\n- München ist die teuerste Stadt. — ميونخ أغلى مدينة.\n- Am teuersten wohnt man im Süden. — أغلى سكن في الجنوب.\n**Hinweis:** *gut ← besser ← am besten*, *viel ← mehr ← am meisten*, *gern ← lieber ← am liebsten*. وبنقول *viel niedriger* مش *mehr niedrig*.\n\n##### C. Sätze verbinden: deshalb, weil, denn, trotzdem\n*weil* و*denn* بيعطوا السبب، لكن *weil* بترمي الفعل للآخر و*denn* بتحافظ على ترتيب الجملة العادي. *deshalb* بتعطي النتيجة، و*trotzdem* بتعطي حاجة عكس المتوقع.\n- Die Mieten sind hoch, deshalb wohnt er in einer WG. — الإيجارات عالية، ولهذا بيسكن في شقة مشتركة.\n- Er wohnt in einer WG, weil die Mieten hoch sind. — بيسكن في شقة مشتركة لأن الإيجارات عالية.\n- Er wohnt in einer WG, denn die Mieten sind hoch. — بيسكن في شقة مشتركة، لأن الإيجارات عالية.\n- Die Wohnung ist teuer, trotzdem bleibt er dort. — الشقة غالية، ومع ذلك بيفضل فيها.\n**Hinweis:** بعد *deshalb* و*trotzdem* الفعل بييجي على طول: *Deshalb wohnt er …*\n\n##### D. Zahlen und Prozent\nالأرقام مع *Prozent* بتفضل زي ما هي، والاسم بعدها بييجي في الجمع مع *der*: *43 Prozent der Bürger*.\n- Rund 43 Prozent der Bürger besitzen Wohneigentum. — حوالي 43% من المواطنين عندهم سكن ملك.\n- Etwa 57 Prozent wohnen zur Miete. — حوالي 57% بيسكنوا إيجار.\n- Ein Quadratmeter kostet 15,44 Euro. — المتر المربع بيكلف 15.44 يورو.\n- Die Wohnung ist 60 Quadratmeter groß. — الشقة مساحتها 60 متر.\n**Hinweis:** في الألماني بنكتب الفاصلة العشرية فاصلة مش نقطة: *15,44*, وبنقراها *fünfzehn Komma vier vier*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| In Deutschland gibt es etwa 41 Millionen Privathaushalte. | في ألمانيا حوالي 41 مليون منزل خاص. |\n| Rund 43 Prozent der Bürger besitzen Wohneigentum. | حوالي 43% من المواطنين عندهم سكن ملك. |\n| Viele Menschen haben ein eigenes Haus. | ناس كتير عندها بيت ملك. |\n| Etwa 57 Prozent wohnen zur Miete. | حوالي 57% بيسكنوا إيجار. |\n| Die meisten Haushalte bestehen aus zwei Personen. | أغلب المنازل مكوّنة من شخصين. |\n| Viele junge Leute wohnen in Wohngemeinschaften. | شباب كتير بيسكنوا في شقق مشتركة. |\n| Die teuerste Stadt ist München. | أغلى مدينة هي ميونخ. |\n| In München zahlt man hohe Mieten. | في ميونخ بتدفع إيجارات عالية. |\n| Hier kostet ein Quadratmeter 15,44 Euro Miete. | هنا المتر المربع إيجاره 15.44 يورو. |\n| Ich wohne zur Miete. | أنا ساكن إيجار. |\n| Ich habe eine eigene Wohnung. | عندي شقة ملك. |\n| Meine Wohnung ist 60 Quadratmeter groß. | شقتي مساحتها 60 متر. |\n| Die Miete beträgt 400 Euro. | الإيجار 400 يورو. |\n| Dazu kommen noch die Nebenkosten. | وبيزيد على كده المصاريف الإضافية. |\n| Die Mieten sind hier sehr hoch. | الإيجارات هنا عالية جدًا. |\n| Auf dem Land sind die Mieten niedriger. | في الريف الإيجارات أقل. |\n| Ich wohne in einer Wohngemeinschaft. | أنا ساكن في شقة مشتركة. |\n| Wir teilen uns die Küche und das Bad. | إحنا بنتقاسم المطبخ والحمام. |\n| Ich suche eine Wohnung in der Nähe der Uni. | بدوّر على شقة قريبة من الجامعة. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Wie Jonas eine Wohnung in München gekauft hat.\nB. Wie die Wohnsituation in Deutschland aussieht und warum Jonas in einer Wohngemeinschaft lebt.\nC. Warum Jonas nach Syrien zurückgehen möchte.\nD. Wie man in Deutschland ein Haus baut.\n\n##### Aufgabe 2: Detailfragen\n- Wie viel Prozent der Bürger besitzen in Deutschland ein eigenes Haus?\n- Warum ist Jonas nach Leipzig gezogen?\n- Was wird jedes Jahr neu berechnet?\n- Wer macht in der Wohngemeinschaft die Küche sauber?\n- Wo liegt der teuerste Stadtteil, und was kostet dort ein Quadratmeter?\n- Aus wie vielen Personen besteht Jonas' Haushalt?\n\n##### Context Clues\n- **besitzen** – من السياق: الفعل اللي بيوصف الناس اللي عندها بيت ملك، عكس الإيجار.\n- **Nebenkosten** – من السياق: مبلغ إضافي على الإيجار، بيتحسب كل سنة.\n- **Wohngemeinschaft** – من السياق: سكن مشترك فيه ناس بيطبخوا وينضفوا مع بعض.\n- **Stadtteil** – من السياق: جزء من المدينة، وليه أسعار مختلفة زي الجنوب والشمال."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wohnst du zur Miete oder in einem eigenen Haus?\n- Wie hoch ist die Miete in deiner Stadt?\n- Mit wem teilst du deine Wohnung, und wie funktioniert das?\n- Was sind die Nebenkosten in deiner Wohnung?\n- Welche Stadt in Deutschland ist für dich zu teuer, und warum?\n- Würdest du lieber in einer Wohngemeinschaft oder allein wohnen?\n- Was ist dir beim Wohnen am wichtigsten: Preis, Lage oder Ruhe?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von deiner Wohnsituation. Wo wohnst du, wie groß ist die Wohnung, und wie hoch ist die Miete? Wer wohnt noch dort? Was gefällt dir, und was stört dich? Benutze mindestens zwei Sätze im Passiv mit *werden* und zwei Vergleiche mit *als*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن سكنك. ساكن فين، الشقة مساحتها قد إيه، والإيجار كام؟ مين ساكن معاك؟ إيه اللي عاجبك وإيه اللي مضايقك؟ استخدم جملتين على الأقل بالمبني للمجهول مع *werden*، ومقارنتين بـ *als*.\n\n##### Hilfreiche Sätze\n- Ich wohne in ... zur Miete.\n- Meine Wohnung ist ... Quadratmeter groß.\n- Die Miete beträgt ... Euro, dazu kommen die Nebenkosten.\n- Ich teile die Wohnung mit ...\n- Die Mieten in ... sind höher als in ...\n- Bei uns wird ... von allen gemacht.\n- Am wichtigsten ist für mich ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Miete“?",
+          "options": [
+            "الملكية",
+            "الإيجار",
+            "المتر المربع",
+            "الحي"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الإيجار"
+        },
+        {
+          "questionDe": "Was bedeutet „besitzen“?",
+          "options": [
+            "يستأجر",
+            "يحسب",
+            "يملك",
+            "ينتقل"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يملك"
+        },
+        {
+          "questionDe": "Was bedeutet „hilfsbereit“?",
+          "options": [
+            "متعاون",
+            "غالي",
+            "هادئ",
+            "منخفض"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "متعاون"
+        },
+        {
+          "questionDe": "„In Deutschland besitzen nur etwa 43 Prozent der Bürger ein ___ Haus.“",
+          "options": [
+            "eigenes",
+            "eigene",
+            "eigener",
+            "eigenen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "eigenes"
+        },
+        {
+          "questionDe": "„Der ___ Stadtteil liegt im Süden.“",
+          "options": [
+            "teuerste",
+            "teuersten",
+            "teuerster",
+            "teuerstes"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "teuerste"
+        },
+        {
+          "questionDe": "„Die Nebenkosten ___ jedes Jahr neu berechnet.“",
+          "options": [
+            "ist",
+            "wird",
+            "werden",
+            "sind"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "werden"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er wohnt in einer WG, weil die Mieten sind hoch.",
+            "Er wohnt in einer WG, weil die Mieten hoch sind.",
+            "Er wohnt in einer WG, weil sind die Mieten hoch.",
+            "Er wohnt in einer WG, weil hoch die Mieten sind."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Er wohnt in einer WG, weil die Mieten hoch sind."
+        },
+        {
+          "questionDe": "„Die Mieten in Leipzig sind viel ___ als in München.“",
+          "options": [
+            "niedrig",
+            "niedrigste",
+            "niedriger",
+            "am niedrigsten"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "niedriger"
+        },
+        {
+          "questionDe": "„Die Mieten sind hoch, ___ wohnt er in einer Wohngemeinschaft.“",
+          "options": [
+            "weil",
+            "deshalb",
+            "dass",
+            "ob"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "deshalb"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "In der WG wird abends gemeinsam gekocht.",
+            "In der WG kocht wird abends gemeinsam.",
+            "In der WG wird abends gemeinsam kochen.",
+            "In der WG abends wird gemeinsam gekocht."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "In der WG wird abends gemeinsam gekocht."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "07",
+    "mainDe": "Wohnen und Haushalt",
+    "mainAr": "السكن والمنزل",
+    "subId": "07-01",
+    "subDe": "Allgemeine Informationen über das Wohnen",
+    "subAr": ""
+  }
+}

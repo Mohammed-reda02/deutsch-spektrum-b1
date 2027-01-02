@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-02",
+  "titleDe": "Gesundheit/Krankheit",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-anruf-in-der-praxis-doktor-weber",
+      "titleDe": "Ein Anruf in der Praxis Doktor Weber",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Seit Montag fühlt sich Ralf nicht gut: Er hat Husten, Schnupfen und ein bisschen Fieber. Am Dienstagmorgen ruft er in der Praxis von Doktor Weber an und vereinbart einen Termin für elf Uhr. Die Arzthelferin sagt ihm am Telefon, dass er seine Versichertenkarte mitbringen muss. Der Arzt untersucht ihn kurz und erklärt, dass es nur eine Erkältung ist und dass Ralf drei Tage zu Hause bleiben soll. Ralf bekommt ein Rezept und holt die Medikamente am Nachmittag in der Apotheke. Am Abend liegt er mit einem heißen Tee auf dem Sofa und hofft, dass er nächste Woche wieder Tennis spielen kann.",
+          "ar": "منذ يوم الاثنين لا يشعر رالف بحال جيدة: فهو مصاب بسعال وزكام وقليل من الحمى. وفي صباح الثلاثاء يتصل بعيادة الدكتور فيبر ويحدد موعدًا في الساعة الحادية عشرة. وتقول له المساعدة على الهاتف إنه يجب أن يحضر بطاقة التأمين الخاصة به. ويفحصه الطبيب سريعًا ويوضح أن الأمر مجرد نزلة برد، وأن على رالف أن يبقى في البيت ثلاثة أيام. ويحصل رالف على وصفة طبية ويجلب الأدوية بعد الظهر من الصيدلية. وفي المساء يستلقي على الكنبة بكوب شاي ساخن ويأمل أن يستطيع لعب التنس مرة أخرى الأسبوع القادم."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Seit Montag fühlt sich Ralf nicht gut: Er hat Husten, Schnupfen und ein bisschen Fieber.",
+          "translationAr": "منذ يوم الاثنين لا يشعر رالف بحال جيدة: فهو مصاب بسعال وزكام وقليل من الحمى.",
+          "keyItems": [
+            "من يوم الاثنين رالف حاسس إنه مش كويس: عنده كحة وزكام وشوية سخونية.",
+            "sich fühlen بتيجي مع ضمير بيرجع على الفاعل: er fühlt sich.",
+            "النقطتين (:) بعدها شرح للأعراض، مش جملة جديدة مستقلة.",
+            "ein bisschen Fieber يعني «شوية سخونية»، وFieber هنا مش بتتعدّ."
+          ],
+          "newExamples": [
+            {
+              "de": "Seit gestern fühlt sich Sara nicht gut: Sie hat Kopfschmerzen und ein bisschen Fieber.",
+              "ar": "من امبارح سارة حاسة إنها مش كويسة: عندها صداع وشوية سخونية.",
+              "focus": ""
+            },
+            {
+              "de": "Seit zwei Tagen fühlt sich Omar nicht gut: Er hat Husten und ein bisschen Angst vor dem Arzt.",
+              "ar": "من يومين عمر حاسس إنه مش كويس: عنده كحة وشوية خوف من الدكتور.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Am Dienstagmorgen ruft er in der Praxis von Doktor Weber an und vereinbart einen Termin für elf Uhr.",
+          "translationAr": "وفي صباح الثلاثاء يتصل بعيادة الدكتور فيبر ويحدد موعدًا في الساعة الحادية عشرة.",
+          "keyItems": [
+            "صباح الثلاثاء اتصل بعيادة الدكتور فيبر وحجز ميعاد الساعة 11.",
+            "anrufen فعل منفصل: ruft ... an، والبادئة راحت لآخر الجملة.",
+            "einen Termin vereinbaren تعبير ثابت معناه «يحجز موعد».",
+            "für elf Uhr يعني «الساعة 11»، وfür هنا بتقول الميعاد."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Montagmorgen ruft sie in der Praxis von Doktor Klein an und vereinbart einen Termin für neun Uhr.",
+              "ar": "صباح الاثنين اتصلت بعيادة الدكتور كلاين وحجزت ميعاد الساعة 9.",
+              "focus": ""
+            },
+            {
+              "de": "Am Freitagmorgen ruft er im Krankenhaus an und vereinbart einen Termin für seine Mutter.",
+              "ar": "صباح الجمعة اتصل بالمستشفى وحجز ميعاد لأمه.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Die Arzthelferin sagt ihm am Telefon, dass er seine Versichertenkarte mitbringen muss.",
+          "translationAr": "وتقول له المساعدة على الهاتف إنه يجب أن يحضر بطاقة التأمين الخاصة به.",
+          "keyItems": [
+            "المساعدة قالتله في التليفون إنه لازم يجيب معاه بطاقة التأمين بتاعته.",
+            "sagt ihm داتيف، لأن اللي بنقول له بنحطه في الداتيف.",
+            "mitbringen فعل منفصل، وفي الجملة الثانوية رجع متصل: mitbringen.",
+            "muss في الآخر، لأن الفعل التاني mitbringen راح للمصدر في نهاية الجملة."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Arzthelferin sagt ihm am Telefon, dass er seinen Pass mitbringen muss.",
+              "ar": "المساعدة قالتله في التليفون إنه لازم يجيب معاه جواز سفره.",
+              "focus": ""
+            },
+            {
+              "de": "Der Lehrer sagt ihr am Morgen, dass sie ihre Hausaufgaben mitbringen muss.",
+              "ar": "المدرس قالها الصبح إنها لازم تجيب معاها الواجب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Der Arzt untersucht ihn kurz und erklärt, dass es nur eine Erkältung ist und dass Ralf drei Tage zu Hause bleiben soll.",
+          "translationAr": "ويفحصه الطبيب سريعًا ويوضح أن الأمر مجرد نزلة برد، وأن على رالف أن يبقى في البيت ثلاثة أيام.",
+          "keyItems": [
+            "الدكتور كشف عليه بسرعة وقال إنها نزلة برد بس، وإن رالف لازم يفضل في البيت تلات أيام.",
+            "dass اتكررت مرتين، وكل مرة الفعل بيروح للآخر.",
+            "nur بتصغّر الحكاية: نزلة برد بس، مش حاجة خطيرة.",
+            "soll هنا معناها «لازم / المفروض»، نصيحة قوية من الدكتور."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Arzt untersucht sie kurz und erklärt, dass es nur eine Allergie ist und dass sie zwei Tage im Bett bleiben soll.",
+              "ar": "الدكتور كشف عليها بسرعة وقال إنها حساسية بس، وإنها لازم تفضل في السرير يومين.",
+              "focus": ""
+            },
+            {
+              "de": "Der Arzt untersucht den Jungen und erklärt, dass es nichts Schlimmes ist und dass er viel Wasser trinken soll.",
+              "ar": "الدكتور كشف على الولد وقال إنها حاجة مش خطيرة وإنه لازم يشرب مية كتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Ralf bekommt ein Rezept und holt die Medikamente am Nachmittag in der Apotheke.",
+          "translationAr": "ويحصل رالف على وصفة طبية ويجلب الأدوية بعد الظهر من الصيدلية.",
+          "keyItems": [
+            "رالف خد روشتة، وبعد الظهر راح جاب الدوا من الصيدلية.",
+            "ein Rezept bekommen تعبير ثابت: «ياخد روشتة».",
+            "holt ... ab مش هنا؛ holen لوحدها معناها «يجيب / يستلم».",
+            "in der Apotheke داتيف، لأن المكان ثابت (Wo?)."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara bekommt ein Rezept und holt die Tabletten am Abend in der Apotheke.",
+              "ar": "سارة خدت روشتة وجابت الأقراص بالليل من الصيدلية.",
+              "focus": ""
+            },
+            {
+              "de": "Omar bekommt ein Rezept und holt die Salbe am Morgen aus der Apotheke am Markt.",
+              "ar": "عمر خد روشتة وجاب المرهم الصبح من الصيدلية اللي في السوق.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Am Abend liegt er mit einem heißen Tee auf dem Sofa und hofft, dass er nächste Woche wieder Tennis spielen kann.",
+          "translationAr": "وفي المساء يستلقي على الكنبة بكوب شاي ساخن ويأمل أن يستطيع لعب التنس مرة أخرى الأسبوع القادم.",
+          "keyItems": [
+            "بالليل كان ممدد على الكنبة بكوباية شاي سخنة، وبيدعي إنه الأسبوع الجاي يقدر يلعب تنس تاني.",
+            "mit einem heißen Tee داتيف مذكر، فالصفة خدت -en.",
+            "hoffen, dass ... الجملة الثانوية فالفعل kann راح للآخر.",
+            "wieder معناها «تاني / من جديد»، وهي اللي بتقول إنه كان بيلعب قبل كده."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Abend liegt sie mit einer warmen Suppe auf dem Sofa und hofft, dass sie morgen wieder arbeiten kann.",
+              "ar": "بالليل كانت ممددة على الكنبة بطبق شوربة دافي وبندعي إنها تقدر تشتغل تاني بكرة.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend sitzt er mit einem kalten Getränk auf dem Balkon und hofft, dass er bald wieder laufen kann.",
+              "ar": "بالليل قعد على الشرفة بمشروب ساقع وبيدعي إنه يقدر يجري تاني قريب.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Husten — الكحة\n- **Erklärung:** wenn man laut Luft aus dem Hals stößt, oft bei einer Erkältung\n- **Beispiel:** Seit Montag hat er Husten und Schnupfen.\n\n##### der Schnupfen — الزكام\n- **Erklärung:** wenn die Nase läuft und man schwer atmet\n- **Beispiel:** Er hat Schnupfen und ein bisschen Fieber.\n\n##### das Fieber — السخونية\n- **Erklärung:** eine Körpertemperatur über 38 Grad\n- **Beispiel:** Er hat ein bisschen Fieber.\n\n##### die Praxis — العيادة\n- **Erklärung:** die Räume, in denen ein Arzt arbeitet\n- **Beispiel:** Er ruft in der Praxis von Doktor Weber an.\n\n##### vereinbaren — يحدد / يتفق على\n- **Synonyme:** abmachen, ausmachen\n- **Beispiel:** Er vereinbart einen Termin für elf Uhr.\n\n##### der Termin — الميعاد\n- **Erklärung:** ein festes Datum mit einer Uhrzeit\n- **Beispiel:** Der Termin ist um elf Uhr.\n\n##### die Arzthelferin — مساعدة الطبيب\n- **Erklärung:** eine Frau, die in der Praxis am Empfang arbeitet und dem Arzt hilft\n- **Beispiel:** Die Arzthelferin sagt ihm, was er mitbringen muss.\n\n##### die Versichertenkarte — كارت التأمين\n- **Erklärung:** eine Karte, die zeigt, dass man krankenversichert ist\n- **Beispiel:** Er muss seine Versichertenkarte mitbringen.\n\n##### untersuchen — يفحص\n- **Synonyme:** prüfen, kontrollieren\n- **Beispiel:** Der Arzt untersucht ihn kurz.\n\n##### die Erkältung — نزلة البرد\n- **Erklärung:** eine leichte Krankheit mit Husten, Schnupfen und Fieber\n- **Beispiel:** Es ist nur eine Erkältung.\n\n##### das Rezept — الروشتة\n- **Erklärung:** ein Blatt vom Arzt, mit dem man Medikamente in der Apotheke bekommt\n- **Beispiel:** Ralf bekommt ein Rezept.\n\n##### die Apotheke — الصيدلية\n- **Erklärung:** ein Geschäft, in dem man Medikamente kauft\n- **Beispiel:** Er holt die Medikamente am Nachmittag in der Apotheke.\n\n##### das Medikament — الدواء\n- **Synonyme:** Arznei, Mittel\n- **Beispiel:** Er holt die Medikamente in der Apotheke.\n\n##### hoffen — يأمل\n- **Synonyme:** wünschen, erwarten\n- **Beispiel:** Er hofft, dass er nächste Woche wieder Tennis spielen kann.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| Probleme mit dem Arm haben | عنده مشاكل في الذراع |\n| Der Arm tut weh. | الذراع بتوجع. |\n| nicht mehr Tennis spielen können | ما يقدرش يلعب تنس تاني |\n| einen Termin beim Arzt vereinbaren | يحجز موعد عند الدكتور |\n| eine gesetzliche Krankenversicherung haben | عنده تأمين صحي حكومي |\n| bei der AOK versichert sein | مؤمَّن في AOK |\n| seine Versichertenkarte mitbringen | يجيب بطاقة التأمين معاه |\n| eine Erkältung haben | عنده نزلة برد |\n| Kopfschmerzen haben | عنده صداع |\n| ein Rezept vom Arzt bekommen | ياخد روشتة من الدكتور |\n| die Medikamente aus der Apotheke holen | يجيب الأدوية من الصيدلية |\n| viel schlafen sollen | المفروض ينام كتير |\n| Fieber haben | عنده سخونية |\n| zu Hause bleiben | يفضل في البيت |\n| einen Termin absagen | يلغي الموعد |\n| zum Arzt gehen | يروح للدكتور |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| krank | مريض | ein kranker Mann |\n| gesund | سليم / صحي | gesunde Zähne |\n| heiß | ساخن | ein heißer Tee |\n| warm | دافي | eine warme Suppe |\n| kurz | قصير | der Arzt untersucht ihn kurz |\n| müde | تعبان | nach der Arbeit müde sein |\n| stark | قوي | starke Schmerzen |\n| schwach | ضعيف | ein schwacher Körper |\n| schlimm | خطير / وحش | nichts Schlimmes |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع، و*-en* في كل الحالات التانية.\n- der kranke Mann (مذكر، Nominativ ← -e)\n- die starke Erkältung (مؤنث، Nominativ ← -e)\n- mit dem heißen Tee (مذكر، Dativ ← -en)\n- nach dem kurzen Termin (مذكر، Dativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتشيل العلامة اللي أداة النكرة مش شايلاها.\n- ein kranker Mann (مذكر، Nominativ ← -er)\n- ein heißer Tee (مذكر، Nominativ ← -er)\n- eine starke Erkältung (مؤنث، Nominativ ← -e)\n- mit einem heißen Tee (مذكر، Dativ ← -en)\n- einen kurzen Termin (مذكر، Akkusativ ← -en)\n\n**3. بدون أداة (الجمع أو nichts, viel, ein bisschen):** نهاية قوية.\n- starke Schmerzen (جمع، Akkusativ ← -e)\n- heiße Getränke (جمع، Akkusativ ← -e)\n- nichts Schlimmes (محايد، Akkusativ ← -es)\n- mit viel warmem Wasser (مذكر، Dativ ← -em)\n\n**4. المقارنة (Komparativ):** الصفة القصيرة بتاخد *-er*، وبعدها *als* للمقارنة.\n- krank ← kränker ← am kränksten\n- Heute fühlt er sich schlechter als gestern. (النهاردة حاسس إنه أوحش من امبارح)\n- Der Husten ist schlimmer als am Montag. (الكحة أوحش من يوم الاثنين)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Modalverben: müssen, sollen, können, dürfen\nالفعل الشرطي بيتصرف في المكان التاني، والفعل الأساسي بيروح للمصدر في آخر الجملة.\n- ich muss / du musst / er muss / wir müssen / ihr müsst / sie müssen\n- ich soll / du sollst / er soll / wir sollen / ihr sollt / sie sollen\n- ich kann / du kannst / er kann / wir können / ihr könnt / sie können\n- ich darf / du darfst / er darf / wir dürfen / ihr dürft / sie dürfen\n- Ich muss viel schlafen. — لازم أنام كتير.\n- Er soll zu Hause bleiben. — المفروض يفضل في البيت.\n- Sie kann heute nicht kommen. — مش قادرة تيجي النهاردة.\n- Du darfst kein Eis essen. — ممنوع تاكل آيس كريم.\n**Hinweis:** *müssen* اضطرار من نفسه أو من الظروف، و*sollen* نصيحة أو أمر من حد تاني، و*dürfen* إذن.\n\n##### B. Modalverben im Nebensatz\nفي الجملة الثانوية الفعل الشرطي بيروح لآخر الجملة، والمصدر بيقف قبله على طول.\n- Die Arzthelferin sagt, dass er die Karte mitbringen muss. — المساعدة قالت إنه لازم يجيب الكارت.\n- Der Arzt erklärt, dass Ralf zu Hause bleiben soll. — الدكتور وضّح إن رالف المفروض يفضل في البيت.\n- Ich hoffe, dass ich morgen wieder arbeiten kann. — بأمل إني أقدر أشتغل بكرة تاني.\n**Hinweis:** الترتيب دايمًا: المصدر ثم الفعل الشرطي في الآخر (… spielen kann).\n\n##### C. „weh tun“ und Schmerzen\n*weh tun* بيتقسم: *tut* في المكان التاني و*weh* في الآخر. وممكن نقول *Schmerzen haben* مع الاسم في الجمع.\n- Mein Arm tut weh. — دراعي بيوجعني.\n- Meine Beine tun weh. — رجليا بتوجعني.\n- Ich habe Kopfschmerzen. — عندي صداع.\n- Ich habe starke Rückenschmerzen. — عندي آلام قوية في ضهري.\n**Hinweis:** *tut* للمفرد و*tun* للجمع، ومش بنقول *Ich bin weh*.\n\n##### D. Trennbare Verben\nأفعال زي *anrufen, mitbringen, aufstehen, einkaufen* البادئة بتفصل في الجملة الرئيسية وتروح للآخر.\n- Er ruft in der Praxis an. — بيتصل بالعيادة.\n- Er bringt seine Karte mit. — بيجيب كارت التأمين معاه.\n- Ich stehe um sieben Uhr auf. — بصحى الساعة سبعة.\n**Hinweis:** في الجملة الثانوية الفعل بيرجع متصل: *…, weil er in der Praxis anruft.* وفي الماضي المركب البادئة بتلزق: *Er hat in der Praxis angerufen.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich fühle mich nicht gut. | حاسس إني مش كويس. |\n| Ich habe eine Erkältung. | عندي نزلة برد. |\n| Ich habe Husten und Schnupfen. | عندي كحة وزكام. |\n| Ich habe Fieber. | عندي سخونية. |\n| Ich habe Kopfschmerzen. | عندي صداع. |\n| Mein Arm tut weh. | دراعي بيوجعني. |\n| Ich habe Probleme mit dem Knie. | عندي مشاكل في الركبة. |\n| Ich kann nicht mehr Tennis spielen. | مش قادر ألعب تنس تاني. |\n| Ich möchte einen Termin beim Arzt vereinbaren. | عايز أحجز موعد عند الدكتور. |\n| Wann haben Sie einen Termin frei? | إمتى عندكم ميعاد فاضي؟ |\n| Ich habe eine gesetzliche Krankenversicherung. | عندي تأمين صحي حكومي. |\n| Ich bin bei der AOK versichert. | أنا مؤمَّن في AOK. |\n| Ich bringe meine Versichertenkarte mit. | هجيب بطاقة التأمين معايا. |\n| Der Arzt untersucht mich. | الدكتور بيفحصني. |\n| Ich bekomme ein Rezept vom Arzt. | باخد روشتة من الدكتور. |\n| Ich hole die Medikamente aus der Apotheke. | بجيب الأدوية من الصيدلية. |\n| Der Arzt sagt, ich soll viel schlafen. | الدكتور بيقول لازم أنام كتير. |\n| Ich muss drei Tage zu Hause bleiben. | لازم أفضل في البيت تلات أيام. |\n| Gute Besserung! | ألف سلامة! |\n| Ich hoffe, dass ich bald wieder gesund bin. | بأمل إني أبقى كويس قريب. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ralf hat eine Erkältung, geht zum Arzt und bekommt Medikamente.\nB. Ralf sucht eine neue Apotheke in Dresden und wechselt seine Versicherung.\nC. Ralf arbeitet als Arzt in einer Praxis und untersucht viele Patienten.\nD. Ralf fährt für drei Wochen in den Urlaub, weil er keine Zeit hat.\n\n##### Aufgabe 2: Detailfragen\n- Seit wann fühlt sich Ralf nicht gut?\n- Welche Beschwerden hat er?\n- Wann ruft er in der Praxis an, und für welche Uhrzeit vereinbart er den Termin?\n- Was muss er laut der Arzthelferin mitbringen?\n- Was sagt der Arzt über die Krankheit, und was soll Ralf machen?\n- Wo holt er die Medikamente?\n\n##### Context Clues\n- **Beschwerden** – من السياق: الكلمة معناها الأعراض اللي بتزعّل المريض، زي الكحة والزكام.\n- **vereinbart** – من السياق: الفعل مرتبط بالتليفون والموعد، يعني «يحجز».\n- **Rezept** – من السياق: حاجة بتتاخد من الدكتور وبتنفع في الصيدلية.\n- **untersucht** – من السياق: اللي بيعمله الدكتور بالجسم عشان يعرف المرض."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wann warst du zum letzten Mal krank?\n- Welche Beschwerden hast du, wenn du eine Erkältung hast?\n- Gehst du sofort zum Arzt oder wartest du ein paar Tage?\n- Wie vereinbarst du in deinem Land einen Termin beim Arzt?\n- Hast du eine Krankenversicherung, und wie funktioniert sie?\n- Was machst du, wenn du Fieber hast?\n- Was hilft dir am besten, wenn du krank bist?\n\n##### Sprechaufgabe\n**Deutsch:** Erzähl in 1–2 Minuten von einer Krankheit, die du selbst hattest. Was für Beschwerden hattest du? Bist du zum Arzt gegangen? Was hat er gesagt, und was hast du gemacht? Benutze mindestens drei Modalverben (*müssen, sollen, können, dürfen*) und zwei Nebensätze mit *dass*.\n\n**بالعربية:** احكِ في دقيقة إلى دقيقتين عن مرض حصل لك أنت. إيه الأعراض اللي كانت عندك؟ رحت للدكتور؟ قال إيه، وعملت إيه؟ استخدم على الأقل تلات أفعال شرطية (*müssen, sollen, können, dürfen*) وجملتين ثانويتين مع *dass*.\n\n##### Hilfreiche Sätze\n- Ich hatte letztes Jahr eine starke Erkältung.\n- Ich hatte Husten, Schnupfen und Fieber.\n- Ich musste drei Tage im Bett bleiben.\n- Der Arzt hat gesagt, dass ich viel trinken soll.\n- Ich habe ein Rezept bekommen und die Medikamente geholt.\n- Ich konnte zwei Wochen nicht arbeiten.\n- Gute Besserung! Werd schnell wieder gesund."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Husten“?",
+          "options": [
+            "الزكام",
+            "الكحة",
+            "الحمى",
+            "الصداع"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الكحة"
+        },
+        {
+          "questionDe": "Was bedeutet „die Apotheke“?",
+          "options": [
+            "العيادة",
+            "المستشفى",
+            "المختبر",
+            "الصيدلية"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "الصيدلية"
+        },
+        {
+          "questionDe": "Was bedeutet „vereinbaren“?",
+          "options": [
+            "يحدد / يتفق على",
+            "يفحص",
+            "يلغي",
+            "يكتب"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يحدد / يتفق على"
+        },
+        {
+          "questionDe": "„Die Arzthelferin sagt, dass er die Karte mitbringen ___.“",
+          "options": [
+            "müssen",
+            "musst",
+            "muss",
+            "gemusst"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "muss"
+        },
+        {
+          "questionDe": "„Ralf ___ drei Tage zu Hause bleiben.“",
+          "options": [
+            "sollst",
+            "soll",
+            "sollen",
+            "gesollt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "soll"
+        },
+        {
+          "questionDe": "„Meine Beine ___ weh.“",
+          "options": [
+            "tun",
+            "tut",
+            "tue",
+            "getan"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "tun"
+        },
+        {
+          "questionDe": "„Am Dienstagmorgen ___ er in der Praxis ___.“",
+          "options": [
+            "an ... ruft",
+            "ruft ... auf",
+            "ruft ... an",
+            "anruft ... er"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "ruft ... an"
+        },
+        {
+          "questionDe": "„Er liegt mit ___ heißen Tee auf dem Sofa.“",
+          "options": [
+            "ein",
+            "einem",
+            "einen",
+            "einer"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "einem"
+        },
+        {
+          "questionDe": "„Ich fühle ___ heute nicht gut.“",
+          "options": [
+            "mir",
+            "ich",
+            "mein",
+            "mich"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "mich"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Ich habe eine Erkältung und ich muss zu Hause bleiben.",
+            "Ich habe eine Erkältung und muss ich zu Hause bleiben.",
+            "Ich habe eine Erkältung und ich zu Hause bleiben muss.",
+            "Ich habe eine Erkältung und bleiben muss ich zu Hause."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Ich habe eine Erkältung und ich muss zu Hause bleiben."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-02",
+    "subDe": "Gesundheit/Krankheit",
+    "subAr": ""
+  }
+}

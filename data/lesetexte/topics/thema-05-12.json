@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-12",
+  "titleDe": "Nahrungsmittel, Lieblingsgerichte, Kochen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-auflauf-der-nach-kindheit-schmeckt",
+      "titleDe": "Der Auflauf, der nach Kindheit schmeckt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Wenn Lena an ihre Kindheit denkt, sieht sie sofort die Küche ihrer Großmutter vor sich, in der jeden Sonntag ein Auflauf auf dem Tisch stand. Das Rezept, das die Großmutter nie aufgeschrieben hat, kennt Lena heute fast auswendig. Sie wäscht die Möhren, die noch vom Markt kommen, putzt sie und schneidet sie in kleine Scheiben. Danach brät sie das Hackfleisch an, das sie mit Salz, Pfeffer und Paprika würzt. Zum Schluss bestreut sie alles mit Petersilie, die sie am Morgen auf dem Markt gekauft hat. Für Lena ist dieser Auflauf kein einfaches Gericht, sondern ein Stück Familie, das sie an glückliche Tage erinnert.",
+          "ar": "عندما تفكر لينا في طفولتها، ترى أمامها فورًا مطبخ جدتها، الذي كان يقف فيه كل يوم أحد طبق طاجن في الفرن. والوصفة التي لم تكتبها الجدة أبدًا تعرفها لينا اليوم عن ظهر قلب تقريبًا. وهي تغسل الجزر الذي وصل للتو من السوق، وتنظفه وتقطعه إلى شرائح صغيرة. بعد ذلك تحمّر اللحم المفروم، وتتبّله بالملح والفلفل والبابريكا. وفي النهاية ترشّ فوق كل شيء البقدونس الذي اشترته في الصباح من السوق. وبالنسبة للينا هذا الطاجن ليس طبقًا بسيطًا، بل قطعة من العائلة تذكّرها بأيام سعيدة."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Wenn Lena an ihre Kindheit denkt, sieht sie sofort die Küche ihrer Großmutter vor sich, in der jeden Sonntag ein Auflauf auf dem Tisch stand.",
+          "translationAr": "عندما تفكر لينا في طفولتها، ترى أمامها فورًا مطبخ جدتها، الذي كان يقف فيه كل يوم أحد طبق طاجن في الفرن.",
+          "keyItems": [
+            "لما لينا تفتكر طفولتها، أول حاجة بتشوفها مطبخ جدتها، اللي كان فيه كل حد طاجن على الطرابيزة.",
+            "in der جملة وصف (Relativsatz) بترجع على Küche، وحرف الجر جاي في الأول.",
+            "denkt an فعل بحرف جر ثابت: denken an + نصب.",
+            "stand ماضي stehen، وفعل الجملة الوصفية بيروح الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Wenn Ali an seine Kindheit denkt, sieht er sofort den Hof seines Großvaters vor sich, in dem jeden Abend alle zusammen saßen.",
+              "ar": "لما علي يفتكر طفولته، بيشوف فورًا حوش جده اللي كانوا بيقعدوا فيه كل ليلة مع بعض.",
+              "focus": ""
+            },
+            {
+              "de": "Wenn ich an meine Schule denke, sehe ich den Klassenraum vor mir, in dem wir jeden Morgen gesungen haben.",
+              "ar": "لما أفتكر مدرستي، بشوف الفصل اللي كنا بنغني فيه كل صباح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Das Rezept, das die Großmutter nie aufgeschrieben hat, kennt Lena heute fast auswendig.",
+          "translationAr": "والوصفة التي لم تكتبها الجدة أبدًا تعرفها لينا اليوم عن ظهر قلب تقريبًا.",
+          "keyItems": [
+            "الوصفة اللي الجدة عمرها ما كتبتها، لينا بقت عارفاها عن ظهر قلب تقريبًا.",
+            "das ... hat جملة وصف: das بترجع على Rezept (محايد) وهي مفعول، يعني في حالة النصب.",
+            "auswendig kennen تعبير ثابت معناه «يعرف عن ظهر قلب».",
+            "الجملة الوصفية جاية جوه الجملة، والفعل الأساسي kennt بعدها."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Lied, das meine Mutter immer gesungen hat, kenne ich heute noch auswendig.",
+              "ar": "الأغنية اللي ماما كانت بتغنيها دايمًا، لسه عارفها عن ظهر قلب.",
+              "focus": ""
+            },
+            {
+              "de": "Den Weg, den mein Vater mir gezeigt hat, finde ich heute ohne Karte.",
+              "ar": "الطريق اللي بابا وراني، بلاقيه النهارده من غير خريطة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Sie wäscht die Möhren, die noch vom Markt kommen, putzt sie und schneidet sie in kleine Scheiben.",
+          "translationAr": "وهي تغسل الجزر الذي وصل للتو من السوق، وتنظفه وتقطعه إلى شرائح صغيرة.",
+          "keyItems": [
+            "بتغسل الجزر اللي لسه جاي من السوق، بتنضفه وتقطعه شرائح صغيرة.",
+            "die ... kommen جملة وصف فاعلها die (جمع، مرفوع) وبتشير للجزر.",
+            "vom Markt = von dem Markt، والاختصار شائع جدًا.",
+            "الأفعال wäscht, putzt, schneidet متتابعة بنفس الفاعل sie، فمش محتاج نكررها."
+          ],
+          "newExamples": [
+            {
+              "de": "Er wäscht die Kartoffeln, die noch ganz frisch sind, schält sie und kocht sie zwanzig Minuten.",
+              "ar": "بيغسل البطاطس اللي لسه طازة جدًا، بيقشرها ويسلقها عشرين دقيقة.",
+              "focus": ""
+            },
+            {
+              "de": "Sie wäscht den Salat, der aus dem Garten kommt, und legt ihn in eine große Schüssel.",
+              "ar": "بتغسل الخس اللي جاي من الجنينة وبتحطه في سلطانية كبيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Danach brät sie das Hackfleisch an, das sie mit Salz, Pfeffer und Paprika würzt.",
+          "translationAr": "بعد ذلك تحمّر اللحم المفروم، وتتبّله بالملح والفلفل والبابريكا.",
+          "keyItems": [
+            "بعد كده بتحمّر اللحمة المفرومة، وبتتبّلها بملح وفلفل وبابريكا.",
+            "brät ... an فعل منفصل، والبادئة an بتروح لآخر الجملة.",
+            "das sie ... würzt جملة وصف مفعولها das (محايد، نصب) ويرجع على Hackfleisch.",
+            "mit Salz, Pfeffer und Paprika: mit + داتيف، والأسماء بدون أداة."
+          ],
+          "newExamples": [
+            {
+              "de": "Danach brät er das Hähnchen an, das er mit Zitrone und Kräutern würzt.",
+              "ar": "بعد كده بيحمّر الفراخ اللي بيتبّلها بليمون وأعشاب.",
+              "focus": ""
+            },
+            {
+              "de": "Danach kocht sie die Suppe, die sie mit wenig Salz und viel Petersilie würzt.",
+              "ar": "بعد كده بتسلق الشوربة اللي بتتبّلها بملح قليل وبقدونس كتير.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Zum Schluss bestreut sie alles mit Petersilie, die sie am Morgen auf dem Markt gekauft hat.",
+          "translationAr": "وفي النهاية ترشّ فوق كل شيء البقدونس الذي اشترته في الصباح من السوق.",
+          "keyItems": [
+            "وفي الآخر بترشّ فوق كله بقدونس، اللي كانت اشترته الصبح من السوق.",
+            "bestreuen بياخد mit + داتيف: ترشّ فوقه حاجة.",
+            "die sie ... gekauft hat جملة وصف في الماضي المركب، والـhat بتروح الآخر.",
+            "am Morgen = في الصباح، وauf dem Markt مكان ثابت فداتيف."
+          ],
+          "newExamples": [
+            {
+              "de": "Zum Schluss bestreut er den Kuchen mit Zucker, den er am Morgen gekauft hat.",
+              "ar": "في الآخر بيرشّ على الكيكة سكر، اللي كان اشتراه الصبح.",
+              "focus": ""
+            },
+            {
+              "de": "Zum Schluss bestreut sie den Salat mit Kräutern, die sie im Garten gepflückt hat.",
+              "ar": "في الآخر بترشّ على السلطة أعشاب، اللي كانت قطفتها من الجنينة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Für Lena ist dieser Auflauf kein einfaches Gericht, sondern ein Stück Familie, das sie an glückliche Tage erinnert.",
+          "translationAr": "وبالنسبة للينا هذا الطاجن ليس طبقًا بسيطًا، بل قطعة من العائلة تذكّرها بأيام سعيدة.",
+          "keyItems": [
+            "بالنسبة للينا الطاجن ده مش مجرد أكلة عادية، ده حتة من العيلة بتفكّرها بأيام حلوة.",
+            "kein ..., sondern ... بمعنى «مش ... لكن ...»، والاسم بعد sondern في نفس الحالة.",
+            "das sie ... erinnert جملة وصف فاعلها das (الطاجن) وهو اللي بيفكّرها.",
+            "jemanden an etwas erinnern: الفعل بياخد مفعول + an + نصب."
+          ],
+          "newExamples": [
+            {
+              "de": "Für ihn ist dieses Foto kein Bild, sondern ein Stück Geschichte, das ihn an seine Jugend erinnert.",
+              "ar": "بالنسبة له الصورة دي مش مجرد صورة، دي حتة من التاريخ بتفكّره بشبابه.",
+              "focus": ""
+            },
+            {
+              "de": "Für sie ist dieser Ort kein Restaurant, sondern ein Stück Heimat, das sie an ihre Familie erinnert.",
+              "ar": "بالنسبة لها المكان ده مش مطعم، دي حتة من الوطن بتفكّرها بعيلتها.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Auflauf — طبق مخبوز في الفرن\n- **Erklärung:** ein Gericht aus Kartoffeln, Gemüse oder Nudeln, das im Ofen gebacken wird\n- **Beispiel:** Jeden Sonntag stand ein Auflauf auf dem Tisch.\n\n##### das Rezept — الوصفة\n- **Erklärung:** die Liste der Zutaten und Schritte für ein Gericht\n- **Beispiel:** Das Rezept hat die Großmutter nie aufgeschrieben.\n\n##### auswendig — عن ظهر قلب\n- **Erklärung:** aus dem Kopf, ohne nachzuschauen\n- **Beispiel:** Lena kennt das Rezept fast auswendig.\n\n##### die Möhre — الجزر\n- **Synonyme:** Karotte\n- **Beispiel:** Sie wäscht die Möhren, die noch vom Markt kommen.\n\n##### die Scheibe — الشريحة\n- **Erklärung:** ein dünnes Stück, das man von etwas abschneidet\n- **Beispiel:** Sie schneidet die Möhren in kleine Scheiben.\n\n##### das Hackfleisch — اللحم المفروم\n- **Erklärung:** Fleisch, das durch eine Maschine klein gemacht wurde\n- **Beispiel:** Danach brät sie das Hackfleisch an.\n\n##### bestreuen — يرش\n- **Erklärung:** kleine Stücke oder Pulver über ein Essen streuen\n- **Beispiel:** Zum Schluss bestreut sie alles mit Petersilie.\n\n##### die Petersilie — البقدونس\n- **Erklärung:** ein grünes Kraut mit kleinen Blättern, das man frisch über das Essen streut\n- **Beispiel:** Die Petersilie hat sie am Morgen auf dem Markt gekauft.\n\n##### die Kindheit — الطفولة\n- **Erklärung:** die Zeit, in der man ein Kind ist\n- **Beispiel:** Wenn Lena an ihre Kindheit denkt, sieht sie die Küche ihrer Großmutter.\n\n##### sich erinnern an — يفتكر\n- **Synonyme:** denken an, im Kopf behalten\n- **Beispiel:** Der Auflauf erinnert sie an glückliche Tage.\n\n##### das Stück — القطعة\n- **Synonyme:** Teil, Brocken\n- **Beispiel:** Für Lena ist dieser Auflauf ein Stück Familie.\n\n##### der Pfeffer — الفلفل الأسود\n- **Erklärung:** ein schwarzes Gewürz, das scharf schmeckt\n- **Beispiel:** Sie würzt das Fleisch mit Salz, Pfeffer und Paprika.\n\n##### schmecken — طعمه\n- **Erklärung:** einen bestimmten Geschmack haben\n- **Beispiel:** Der Auflauf schmeckt nach Kindheit.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| zu den Lieblingsgerichten gehören | يكون من الأطباق المفضلة |\n| auf der Suche nach etwas sein | يكون في بحث عن شيء |\n| für etwas bekannt sein | يكون معروفًا بشيء |\n| an glückliche Kindheitstage erinnern | يذكّر بأيام طفولة سعيدة |\n| die Möhren waschen und putzen | يغسل الجزر وينظفه |\n| die Möhren schälen und schneiden | يقشّر الجزر ويقطعه |\n| das Fleisch klopfen | يطرق اللحم |\n| das Fleisch anbraten | يحمّر اللحم |\n| das Fleisch grillen | يشوي اللحم على الفحم |\n| eine Suppe kochen | يطبخ شوربة |\n| die Suppe umrühren | يقلّب الشوربة |\n| rohe Eier verrühren | يخلط بيضًا نيئًا |\n| etwas mit Petersilie bestreuen | يرشّ البقدونس فوق شيء |\n| nach Rezept kochen | يطبخ حسب الوصفة |\n| auswendig kennen | يعرف عن ظهر قلب |\n| ein Stück Familie sein | يكون قطعة من العائلة |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| einfach | بسيط | ein einfaches Gericht |\n| glücklich | سعيد | glückliche Tage |\n| frisch | طازج | frische Möhren |\n| roh | نيء | rohe Eier |\n| klein | صغير | kleine Scheiben |\n| warm | ساخن | ein warmer Auflauf |\n| süß | حلو | süße Süßigkeiten |\n| bekannt | معروف | bekannt für Schokolade |\n| beliebt | محبوب | ein beliebtes Gericht |\n| lecker | لذيذ | ein leckeres Essen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- das einfache Gericht (محايد، Nominativ ← -e)\n- die glücklichen Tage (جمع، Akkusativ ← -en)\n- mit der frischen Petersilie (مؤنث، Dativ ← -en)\n- den kleinen Auflauf (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة النكرة مش بتحملها.\n- ein einfaches Rezept (محايد، Nominativ ← -es)\n- ein glücklicher Tag (مذكر، Nominativ ← -er)\n- eine frische Möhre (مؤنث، Nominativ ← -e)\n- einen warmen Auflauf (مذكر، Akkusativ ← -en)\n- in einer großen Schüssel (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية، وده شائع مع الجمع والكميات.\n- frische Kräuter (جمع، Nominativ ← -e)\n- mit rohen Eiern (جمع، Dativ ← -en)\n- viel frisches Gemüse (محايد، Akkusativ ← -es)\n\n**4. المقارنة والتفضيل:** المقارنة *-er* والتفضيل *am ...-sten*، وبعض الصفات بتاخد Umlaut.\n- lecker ← leckerer ← am leckersten\n- warm ← wärmer ← am wärmsten\n- gern ← lieber ← am liebsten\n- Am liebsten esse ich den Auflauf meiner Großmutter. (أكتر حاجة بحبها الطاجن بتاع جدتي)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Relativsätze im Nominativ\nجملة الوصف بتوصف اسم قبلها، وبترجع عليه بـ*der/die/das* حسب جنسه وعدده. لو الاسم اللي بترجع عليه هو اللي بيعمل الفعل، الضمير بيبقى في حالة الرفع.\n- die Küche, die sehr klein war — المطبخ اللي كان صغير جدًا\n- die Möhren, die vom Markt kommen — الجزر اللي جاي من السوق\n- der Auflauf, der nach Kindheit schmeckt — الطاجن اللي طعمه زي الطفولة\n- das Rezept, das einfach ist — الوصفة اللي بسيطة\n**Hinweis:** الجنس والعدد من الاسم اللي قبل الفاصلة، لكن الحالة (رفع/نصب/جر) من دور الضمير جوه الجملة الوصفية.\n\n##### B. Relativsätze im Akkusativ\nلو الضمير في الجملة الوصفية مفعول، بيبقى في النصب: المذكر *den*، المحايد *das*، المؤنث *die*، الجمع *die*.\n- Das Rezept, das die Großmutter nie aufgeschrieben hat. — الوصفة اللي الجدة عمرها ما كتبتها.\n- Das Hackfleisch, das sie würzt. — اللحمة المفرومة اللي هي بتتبّلها.\n- Die Petersilie, die sie gekauft hat. — البقدونس اللي اشترته.\n- Den Kuchen, den ich gebacken habe, essen alle gern. — الكيكة اللي عملتها كلهم بيحبوا ياكلوها.\n**Hinweis:** الفعل المصرّف بيروح آخر الجملة الوصفية، والـ*hat* أو *habe* بيبقى قبل الـPartizip II.\n\n##### C. Relativsätze mit Präposition\nلو الفعل محتاج حرف جر، الحرف بييجي قبل الضمير الوصفي: *in der, mit dem, von dem, an das*.\n- die Küche, in der ein Auflauf stand — المطبخ اللي كان فيه طاجن\n- das Messer, mit dem ich schneide — السكينة اللي بقطع بيها\n- das Gericht, von dem alle sprechen — الطبق اللي كلهم بيتكلموا عنه\n- die Tage, an die sie sich erinnert — الأيام اللي هي بتفتكرها\n**Hinweis:** الحرف هو اللي بيحدد الحالة: *in* هنا مكان ثابت فداتيف، *mit* داتيف، *von* داتيف، *an* في *erinnern an* نصب.\n\n##### D. Komposita: zusammengesetzte Nomen\nالألماني بيجمع كلمات مع بعض لتكوين اسم جديد. الكلمة الأخيرة بتحدد الجنس والجمع، والكلمة الأولى بتوصف.\n- das Lieblingsgericht = Lieblings- + Gericht — الطبق المفضل\n- die Kindheitstage = Kindheit + Tage — أيام الطفولة\n- das Sonntagsessen = Sonntag + s + Essen — أكلة يوم الحد\n- die Hausmannskost = Hausmann + s + Kost — الأكل البيتي التقليدي\n- die Mittagspause = Mittag + Pause — استراحة الظهر\n**Hinweis:** ساعات بييجي *-s-* أو *-n-* بين الكلمتين للربط، زي *Sonntagsessen*. والجنس دايمًا من الكلمة الأخيرة: *das Gericht* ← *das Lieblingsgericht*."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Mein Lieblingsgericht ist ... | طبقي المفضل هو ... |\n| Zu meinen Lieblingsgerichten gehört ... | من أطباقي المفضلة ... |\n| Ich esse am liebsten ... | آكل أكثر شيء ... |\n| Das Gericht erinnert mich an meine Kindheit. | الطبق ده يفكّرني بطفولتي. |\n| Meine Mutter hat das immer sonntags gekocht. | أمي كانت تطبخه دائمًا يوم الأحد. |\n| Ich kenne das Rezept auswendig. | أعرف الوصفة عن ظهر قلب. |\n| Man muss die Möhren zuerst schälen. | يجب تقشير الجزر أولًا. |\n| Das Fleisch muss man langsam anbraten. | اللحم يجب تحميره ببطء. |\n| Ich bestreue den Auflauf mit Petersilie. | أرشّ البقدونس فوق الطاجن. |\n| Ich bin auf der Suche nach einem guten Rezept. | أنا في بحث عن وصفة جيدة. |\n| Das ist ein einfaches Gericht. | هذا طبق بسيط. |\n| Das schmeckt nach Kindheit. | طعمه زي طعم الطفولة. |\n| Für mich ist das kein Essen, sondern ein Gefühl. | بالنسبة لي هذا ليس أكلًا، بل إحساس. |\n| Ich koche lieber mit frischen Zutaten. | أفضل الطبخ بمكونات طازجة. |\n| Was isst du am liebsten? | ماذا تأكل أكثر شيء؟ |\n| Wie kocht man das? | كيف يُطبخ هذا؟ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Lena sucht ein neues Rezept im Internet, weil sie nicht kochen kann.\nB. Lena kocht ein Gericht ihrer Großmutter, das für sie mit Kindheit und Familie verbunden ist.\nC. Lena arbeitet in einem Restaurant und muss jeden Sonntag 100 Aufläufe kochen.\nD. Lena kauft jeden Tag Fertiggerichte, weil sie keine Zeit hat.\n\n##### Aufgabe 2: Detailfragen\n- Woran denkt Lena, wenn sie an ihre Kindheit denkt?\n- Wann stand der Auflauf auf dem Tisch?\n- Warum kennt Lena das Rezept fast auswendig?\n- Was macht sie zuerst mit den Möhren?\n- Womit würzt sie das Hackfleisch?\n- Was bedeutet der Auflauf für Lena?\n\n##### Context Clues\n- **Auflauf** – من السياق: طبق بيتعمل في الفرن، ومعاه مكونات زي المكرونة أو البطاطس واللحمة.\n- **auswendig** – من السياق: مرتبطة بالمعرفة من غير ما تقرا، لأن الجدة ما كتبتش الوصفة.\n- **bestreut** – من السياق: فعل مرتبط بالبقدونس، يعني الرشّ فوق.\n- **erinnert** – من السياق: الفعل بيقول إن الطبق بيرجّعها لأيام حلوة قديمة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was ist dein Lieblingsgericht, und wer kocht es?\n- Welches Essen erinnert dich an deine Kindheit?\n- Kocht man in deinem Land sonntags anders als an anderen Tagen?\n- Welches Rezept kennst du auswendig?\n- Welche Zutaten brauchst du für dein Lieblingsgericht?\n- Isst du lieber zu Hause oder im Restaurant?\n- Welches Gericht aus deinem Land sollten Deutsche unbedingt probieren?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten dein Lieblingsgericht. Wie heißt es? Welche Zutaten braucht man? Wie kocht man es Schritt für Schritt? Warum magst du es? Benutze mindestens drei Relativsätze mit *der, die, das* und zwei Sätze mit *man muss*.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين طبقتك المفضلة. اسمه إيه؟ محتاج مكونات إيه؟ وبيتعمل إزاي خطوة بخطوة؟ وليه بتحبه؟ استخدم تلات جمل وصفية على الأقل بـ*der, die, das* وجملتين بـ*man muss*.\n\n##### Hilfreiche Sätze\n- Mein Lieblingsgericht ist ..., weil ...\n- Man braucht dafür ... und ...\n- Zuerst muss man ... schneiden.\n- Danach brät man ... an.\n- Das Gericht, das meine Mutter kocht, schmeckt am besten.\n- Es erinnert mich an meine Kindheit, weil ...\n- Ich esse es am liebsten mit ..."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Möhre“?",
+          "options": [
+            "الجزر",
+            "البقدونس",
+            "البصلة",
+            "الطاجن"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الجزر"
+        },
+        {
+          "questionDe": "Was bedeutet „bestreuen“?",
+          "options": [
+            "يقطّع",
+            "يرشّ فوق",
+            "يقشّر",
+            "يقلّب"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يرشّ فوق"
+        },
+        {
+          "questionDe": "Was bedeutet „auswendig“?",
+          "options": [
+            "ببطء",
+            "من كتاب",
+            "عن ظهر قلب",
+            "بالملح"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "عن ظهر قلب"
+        },
+        {
+          "questionDe": "„Das Rezept, ___ die Großmutter nie aufgeschrieben hat, kenne ich.“",
+          "options": [
+            "der",
+            "die",
+            "das",
+            "den"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "das"
+        },
+        {
+          "questionDe": "„Die Möhren, ___ vom Markt kommen, sind sehr frisch.“",
+          "options": [
+            "die",
+            "das",
+            "den",
+            "der"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "die"
+        },
+        {
+          "questionDe": "„Die Küche, ___ ein Auflauf stand, war klein.“",
+          "options": [
+            "in die",
+            "in der",
+            "in dem",
+            "in das"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "in der"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Für Lena ist der Auflauf kein einfaches Gericht, sondern ein Stück Familie.",
+            "Für Lena ist der Auflauf nicht ein einfaches Gericht, aber ein Stück Familie.",
+            "Für Lena ist der Auflauf kein einfaches Gericht, aber ein Stück Familie.",
+            "Für Lena ist der Auflauf nicht einfaches Gericht, sondern Stück Familie."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Für Lena ist der Auflauf kein einfaches Gericht, sondern ein Stück Familie."
+        },
+        {
+          "questionDe": "„Das Fleisch, ___ ich mit Salz würze, ist schon fertig.“",
+          "options": [
+            "das",
+            "der",
+            "den",
+            "dem"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "das"
+        },
+        {
+          "questionDe": "Welches Wort ist ein Kompositum?",
+          "options": [
+            "das Gemüse",
+            "das Lieblingsgericht",
+            "der Fisch",
+            "die Kräuter"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "das Lieblingsgericht"
+        },
+        {
+          "questionDe": "„Danach ___ sie das Hackfleisch an.“",
+          "options": [
+            "bratet",
+            "brät",
+            "braten",
+            "gebraten"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "brät"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-12",
+    "subDe": "Nahrungsmittel, Lieblingsgerichte, Kochen",
+    "subAr": ""
+  }
+}

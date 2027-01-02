@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-06",
+  "titleDe": "Fit und gesund",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "ein-fahrrad-gegen-den-buroalltag",
+      "titleDe": "Ein Fahrrad gegen den Büroalltag",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Thomas sitzt seit Jahren jeden Tag acht Stunden im Büro und hat das Gefühl, dass sein Körper immer schwächer wird. Der Arbeitsdruck wächst, und zwischen Arbeit und Freizeit gibt es bei ihm kaum noch Grenzen. Früher hat er sich selbst als Antisportler bezeichnet und immer eine Ausrede gefunden, um nicht laufen zu müssen. Nach einem langen Gespräch mit seinem Arzt hat er beschlossen, jeden Morgen mit dem Fahrrad zur Arbeit zu fahren. Es ist nicht leicht, nach einem anstrengenden Tag noch etwas für die Fitness zu tun, aber er versucht, sich wenigstens eine Stunde Zeit zu nehmen. Heute sagt er, dass Sport ihm hilft, Stress abzubauen, und dass er sich beim Lernen besser konzentrieren kann.",
+          "ar": "توماس يجلس منذ سنوات ثماني ساعات كل يوم في المكتب، ويشعر أن جسمه يزداد ضعفًا. والضغط في العمل يزيد، ولم يعد لديه تقريبًا حدود بين العمل ووقت الفراغ. في الماضي كان يصف نفسه بأنه ضد الرياضة، وكان يجد دائمًا عذرًا كي لا يضطر إلى الجري. وبعد حديث طويل مع طبيبه قرر أن يذهب إلى العمل كل صباح بالدراجة. ليس سهلًا أن يفعل المرء شيئًا للياقته بعد يوم مرهق، لكنه يحاول أن يخصص لنفسه ساعة على الأقل. واليوم يقول إن الرياضة تساعده على تخفيف التوتر، وإنه يستطيع التركيز بشكل أفضل أثناء التعلّم."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Thomas sitzt seit Jahren jeden Tag acht Stunden im Büro und hat das Gefühl, dass sein Körper immer schwächer wird.",
+          "translationAr": "توماس يجلس منذ سنوات ثماني ساعات كل يوم في المكتب، ويشعر أن جسمه يزداد ضعفًا.",
+          "keyItems": [
+            "توماس قاعد من سنين تمان ساعات كل يوم في المكتب، وحاسس إن جسمه بيضعف يوم ورا يوم.",
+            "das Gefühl haben, dass ... تعبير معناه «يحس إن»، والجملة اللي بعده فعلها في الآخر.",
+            "immer schwächer مقارنة + immer معناها «كل مرة أكتر».",
+            "seit Jahren داتيف جمع، معناها «من سنين»."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara sitzt seit Monaten jeden Tag zehn Stunden am Computer und hat das Gefühl, dass ihre Augen immer müder werden.",
+              "ar": "سارة قاعدة من شهور عشر ساعات كل يوم على الكمبيوتر وحاسة إن عنيها بتتعب أكتر.",
+              "focus": ""
+            },
+            {
+              "de": "Omar arbeitet seit Jahren im Lager und hat das Gefühl, dass sein Rücken immer schwächer wird.",
+              "ar": "عمر بيشتغل من سنين في المخزن وحاسس إن ضهره بيضعف أكتر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Der Arbeitsdruck wächst, und zwischen Arbeit und Freizeit gibt es bei ihm kaum noch Grenzen.",
+          "translationAr": "والضغط في العمل يزيد، ولم يعد لديه تقريبًا حدود بين العمل ووقت الفراغ.",
+          "keyItems": [
+            "ضغط الشغل بيزيد، ومابقاش عنده تقريبًا أي حد فاصل بين الشغل والوقت الفاضي.",
+            "es gibt + نصب: kaum noch Grenzen.",
+            "kaum noch معناها «بالعافية لسه فيه»، يعني الحاجة بتختفي.",
+            "zwischen Arbeit und Freizeit داتيف، لأن zwischen للمدى."
+          ],
+          "newExamples": [
+            {
+              "de": "Der Druck in der Schule wächst, und zwischen Unterricht und Hausaufgaben gibt es kaum noch Pausen.",
+              "ar": "الضغط في المدرسة بيزيد، ومابقاش فيه تقريبًا بريك بين الحصص والواجب.",
+              "focus": ""
+            },
+            {
+              "de": "Der Stress im Krankenhaus wächst, und zwischen den Schichten gibt es kaum noch freie Tage.",
+              "ar": "الضغط في المستشفى بيزيد، ومابقاش فيه تقريبًا أيام فاضية بين الشيفتات.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Früher hat er sich selbst als Antisportler bezeichnet und immer eine Ausrede gefunden, um nicht laufen zu müssen.",
+          "translationAr": "في الماضي كان يصف نفسه بأنه ضد الرياضة، وكان يجد دائمًا عذرًا كي لا يضطر إلى الجري.",
+          "keyItems": [
+            "زمان كان بيوصف نفسه إنه ضد الرياضة، ودايمًا كان بيلاقي عذر عشان ما يضطرش يجري.",
+            "sich als etwas bezeichnen يعني «يوصف نفسه بأنه»، والاسم بعد als مش بيتغير.",
+            "um ... zu + مصدر للهدف، وهنا الهدف هو إنه يهرب من الجري.",
+            "nicht ... zu müssen نفي الاضطرار: «عشان ما يضطرش»."
+          ],
+          "newExamples": [
+            {
+              "de": "Früher hat sie sich selbst als Leseratte bezeichnet und immer eine Ausrede gefunden, um nicht ins Fitnessstudio zu müssen.",
+              "ar": "زمان كانت بتوصف نفسها إنها من عشاق القراية ودايمًا كانت بتلاقي عذر عشان ما تضطرش تروح الجيم.",
+              "focus": ""
+            },
+            {
+              "de": "Früher hat er sich als Musiker bezeichnet und immer einen Grund gefunden, um nicht früh aufstehen zu müssen.",
+              "ar": "زمان كان بيوصف نفسه إنه موسيقي ودايمًا كان بيلاقي سبب عشان ما يضطرش يصحى بدري.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Nach einem langen Gespräch mit seinem Arzt hat er beschlossen, jeden Morgen mit dem Fahrrad zur Arbeit zu fahren.",
+          "translationAr": "وبعد حديث طويل مع طبيبه قرر أن يذهب إلى العمل كل صباح بالدراجة.",
+          "keyItems": [
+            "بعد كلام طويل مع الدكتور بتاعه، قرر إنه يروح الشغل كل صبح بالعجلة.",
+            "beschließen, ... zu + مصدر: «يقرر إنه يعمل حاجة».",
+            "mit seinem Arzt داتيف، وmit dem Fahrrad داتيف كمان.",
+            "zur Arbeit = zu + der، داتيف مؤنث."
+          ],
+          "newExamples": [
+            {
+              "de": "Nach einem langen Gespräch mit seiner Frau hat er beschlossen, jeden Abend mit dem Hund zu laufen.",
+              "ar": "بعد كلام طويل مع مراته قرر إنه يمشي مع الكلب كل ليلة.",
+              "focus": ""
+            },
+            {
+              "de": "Nach einem kurzen Termin beim Arzt hat sie beschlossen, mit dem Bus zur Arbeit zu fahren.",
+              "ar": "بعد ميعاد قصير عند الدكتور قررت إنها تروح الشغل بالأتوبيس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Es ist nicht leicht, nach einem anstrengenden Tag noch etwas für die Fitness zu tun, aber er versucht, sich wenigstens eine Stunde Zeit zu nehmen.",
+          "translationAr": "ليس سهلًا أن يفعل المرء شيئًا للياقته بعد يوم مرهق، لكنه يحاول أن يخصص لنفسه ساعة على الأقل.",
+          "keyItems": [
+            "مش سهل إنك تعمل حاجة للياقتك بعد يوم متعب، بس هو بيحاول ياخد لنفسه ساعة على الأقل.",
+            "Es ist nicht leicht, ... zu + مصدر: الصيغة اللي بنقول بيها «مش سهل إنك تعمل كذا».",
+            "nach einem anstrengenden Tag داتيف مذكر، فالصفة خدت -en.",
+            "versuchen, ... zu + مصدر: «بيحاول إنه يعمل»."
+          ],
+          "newExamples": [
+            {
+              "de": "Es ist nicht leicht, nach einem langen Arbeitstag noch zu kochen, aber sie versucht, jeden Abend frisch zu essen.",
+              "ar": "مش سهل إنك تطبخ بعد يوم شغل طويل، بس هي بتحاول تاكل أكل طازة كل ليلة.",
+              "focus": ""
+            },
+            {
+              "de": "Es ist nicht leicht, früh aufzustehen, aber er versucht, jeden Tag um sechs Uhr zu laufen.",
+              "ar": "مش سهل تصحى بدري، بس هو بيحاول يجري كل يوم الساعة ستة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Heute sagt er, dass Sport ihm hilft, Stress abzubauen, und dass er sich beim Lernen besser konzentrieren kann.",
+          "translationAr": "واليوم يقول إن الرياضة تساعده على تخفيف التوتر، وإنه يستطيع التركيز بشكل أفضل أثناء التعلّم.",
+          "keyItems": [
+            "دلوقتي بيقول إن الرياضة بتساعده يفرّغ التوتر، وإنه بيقدر يركز أحسن وهو بيتعلم.",
+            "helfen بتاخد داتيف: ihm، وبعدها مصدر بـzu: abzubauen.",
+            "abbauen فعل منفصل، وفي صيغة المصدر بـzu بتبقى abzubauen.",
+            "beim Lernen = bei + dem، معناها «وقت / أثناء التعلم»."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute sagt sie, dass Yoga ihr hilft, besser zu schlafen, und dass sie sich am Morgen fitter fühlt.",
+              "ar": "دلوقتي بتقول إن اليوغا بتساعدها تنام أحسن، وإنها حاسة إنها أليق الصبح.",
+              "focus": ""
+            },
+            {
+              "de": "Heute sagt er, dass Spazierengehen ihm hilft, den Kopf frei zu bekommen, und dass er abends ruhiger ist.",
+              "ar": "دلوقتي بيقول إن المشي بيساعده يفضي دماغه، وإنه بالليل بيبقى أهدى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Gefühl — الشعور\n- **Synonyme:** Empfindung, Eindruck\n- **Beispiel:** Er hat das Gefühl, dass sein Körper immer schwächer wird.\n\n##### schwach — ضعيف\n- **Synonyme:** kraftlos, schlapp\n- **Beispiel:** Sein Körper wird immer schwächer.\n\n##### der Arbeitsdruck — ضغط الشغل\n- **Erklärung:** die Belastung, die von der Arbeit kommt\n- **Beispiel:** Der Arbeitsdruck wächst von Jahr zu Jahr.\n\n##### die Freizeit — وقت الفراغ\n- **Erklärung:** die Zeit, in der man nicht arbeitet\n- **Beispiel:** Zwischen Arbeit und Freizeit gibt es kaum noch Grenzen.\n\n##### die Grenze — الحد\n- **Erklärung:** die Linie, wo etwas aufhört und etwas anderes anfängt\n- **Beispiel:** Die Grenze zwischen Arbeit und Freizeit verschwindet.\n\n##### der Antisportler — غير الرياضي\n- **Erklärung:** jemand, der keinen Sport mag und nie trainiert\n- **Beispiel:** Früher hat er sich selbst als Antisportler bezeichnet.\n\n##### die Ausrede — العذر / الحجة\n- **Synonyme:** Entschuldigung, Vorwand\n- **Beispiel:** Er hat immer eine Ausrede gefunden, um nicht laufen zu müssen.\n\n##### beschließen — يقرر\n- **Synonyme:** entscheiden, sich vornehmen\n- **Beispiel:** Er hat beschlossen, mit dem Fahrrad zur Arbeit zu fahren.\n\n##### anstrengend — متعب / مجهد\n- **Synonyme:** kräftezehrend, hart\n- **Beispiel:** Nach einem anstrengenden Tag ist Sport nicht leicht.\n\n##### die Fitness — اللياقة\n- **Erklärung:** der Zustand, in dem der Körper stark und gesund ist\n- **Beispiel:** Er versucht, etwas für seine Fitness zu tun.\n\n##### wenigstens — على الأقل\n- **Synonyme:** mindestens, zumindest\n- **Beispiel:** Er versucht, sich wenigstens eine Stunde Zeit zu nehmen.\n\n##### Stress abbauen — يخفف التوتر\n- **Synonyme:** sich entspannen, zur Ruhe kommen\n- **Beispiel:** Sport hilft ihm, Stress abzubauen.\n\n##### sich konzentrieren — يركز\n- **Synonyme:** sich sammeln, aufpassen\n- **Beispiel:** Er kann sich beim Lernen besser konzentrieren.\n\n##### wachsen — يكبر / يزيد\n- **Synonyme:** zunehmen, steigen\n- **Beispiel:** Der Arbeitsdruck wächst.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| sich körperlich fit fühlen | يحس إن جسمه لائق |\n| gut für den Körper sein | مفيد للجسم |\n| sich beim Lernen besser konzentrieren können | يقدر يركز أحسن وقت التعلم |\n| die Konzentration verbessern | يحسّن التركيز |\n| Stress abbauen | يفرّغ التوتر |\n| das Immunsystem stärken | يقوّي المناعة |\n| den Körper fit halten | يخلي الجسم لائق |\n| die Folgen des Jetlags reduzieren | يقلل آثار إجهاد السفر |\n| gesund sein und bleiben | يكون سليم ويفضل سليم |\n| Sport gibt Energie | الرياضة بتدي طاقة |\n| den ganzen Tag im Büro sitzen | يقعد اليوم كله في المكتب |\n| Der Arbeitsdruck wächst | ضغط العمل بيزيد |\n| keine Grenzen zwischen Arbeit und Freizeit haben | مفيش حدود بين الشغل والفراغ |\n| sich als Antisportler bezeichnen | يوصف نفسه إنه ضد الرياضة |\n| eine Ausrede haben | عنده عذر |\n| den Gesundheitszustand als gut beschreiben | يوصف حالته الصحية إنها كويسة |\n| Sport ist die beste Medizin. | الرياضة أحسن دوا. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| fit | لائق | fit bleiben |\n| gesund | سليم | gesund bleiben |\n| schwach | ضعيف | immer schwächer |\n| anstrengend | مرهق | ein anstrengender Tag |\n| lang | طويل | ein langes Gespräch |\n| leicht | سهل | es ist nicht leicht |\n| regelmäßig | منتظم | regelmäßig trainieren |\n| körperlich | جسدي | sich körperlich fit fühlen |\n| müde | تعبان | abends müde sein |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der anstrengende Tag (مذكر، Nominativ ← -e)\n- die beste Medizin (مؤنث، Nominativ ← -e)\n- nach dem langen Gespräch (محايد، Dativ ← -en)\n- den ganzen Tag (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش حاملتها.\n- ein anstrengender Tag (مذكر، Nominativ ← -er)\n- ein langes Gespräch (محايد، Nominativ ← -es)\n- eine gute Ausrede (مؤنث، Nominativ ← -e)\n- nach einem langen Tag (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- gute Ausreden (جمع، Akkusativ ← -e)\n- regelmäßig Sport treiben (بدون نهاية، لأنها ظرف)\n- etwas für die Fitness (بدون صفة)\n\n**4. المقارنة (Komparativ):** *-er* للمقارنة، و*am ... -sten* للتفضيل.\n- schwach ← schwächer ← am schwächsten\n- anstrengend ← anstrengender ← am anstrengendsten\n- gesund ← gesünder ← am gesündesten\n- Er fühlt sich heute stärker als vor einem Jahr. (حاسس إنه أقوى من سنة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Infinitiv mit zu\nأفعال زي *versuchen, beschließen, hoffen, anfangen, vergessen* بياخدوا مصدر بـ*zu* في آخر الجملة.\n- Er versucht, jeden Morgen zu laufen. — بيحاول يجري كل صباح.\n- Sie hat beschlossen, mehr Wasser zu trinken. — قررت تشرب مية أكتر.\n- Ich hoffe, bald fit zu sein. — بأمل إني أبقى لائق قريب.\n- Er hat vergessen, die Tabletten zu nehmen. — نسي ياخد الأقراص.\n**Hinweis:** في الأفعال المنفصلة الـ*zu* بتروح بين البادئة والفعل: *aufzustehen, abzubauen, einzukaufen*.\n\n##### B. um ... zu und damit\n*um ... zu* + مصدر لما الفاعل واحد، و*damit* لما الفاعل مختلف أو لما تحب توضح أكتر.\n- Er fährt mit dem Fahrrad, um fit zu bleiben. — بيروح بالعجلة عشان يفضل لائق.\n- Er trainiert, damit sein Körper stärker wird. — بيتمرن عشان جسمه يبقى أقوى.\n- Sie steht früh auf, um vor der Arbeit zu laufen. — بتصحى بدري عشان تجري قبل الشغل.\n**Hinweis:** *um ... zu* مش بتاخد فاعل تاني بعدها. لو محتاج فاعل تاني، استخدم *damit*.\n\n##### C. brauchen ... zu\n*brauchen* + *nicht* + مصدر بـ*zu* معناها «مش محتاج تعمل كذا». ومن غير *nicht* بتيجي في أسئلة.\n- Du brauchst nicht jeden Tag zu trainieren. — مش محتاج تتمرن كل يوم.\n- Er braucht sich keine Sorgen zu machen. — مش محتاج يقلق.\n- Brauchst du heute noch einzukaufen? — محتاج تنزل تشتري النهاردة كمان؟\n**Hinweis:** *brauchen ... zu* بتيجي كتير مع *nur* كمان: *Du brauchst nur zehn Minuten zu laufen.*\n\n##### D. „Es ist ... , ... zu ...“\nصيغة بنقول بيها رأي أو تقييم، وبعدها مصدر بـ*zu* في الآخر.\n- Es ist nicht leicht, jeden Tag Sport zu machen. — مش سهل تعمل رياضة كل يوم.\n- Es ist wichtig, sich regelmäßig zu bewegen. — مهم إنك تتحرك بانتظام.\n- Es ist gesund, früh schlafen zu gehen. — صحي إنك تنام بدري.\n**Hinweis:** الصفة بتيجي بعد *Es ist*، وبعد الفاصلة المصدر في الآخر."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich fühle mich körperlich fit. | حاسس إن جسمي لائق. |\n| Sport ist gut für den Körper. | الرياضة مفيدة للجسم. |\n| Ich kann mich beim Lernen besser konzentrieren. | بقدر أركز أحسن وقت التعلم. |\n| Ich versuche, Stress abzubauen. | بحاول أفرّغ التوتر. |\n| Ich möchte mein Immunsystem stärken. | عايز أقوّي مناعتي. |\n| Ich halte meinen Körper fit. | بحافظ على لياقة جسمي. |\n| Ich sitze den ganzen Tag im Büro. | بقعد اليوم كله في المكتب. |\n| Der Arbeitsdruck wächst. | ضغط العمل بيزيد. |\n| Ich habe keine Grenzen zwischen Arbeit und Freizeit. | مفيش عندي حدود بين الشغل والفراغ. |\n| Früher war ich ein Antisportler. | زمان كنت ضد الرياضة. |\n| Ich hatte immer eine Ausrede. | كان عندي دايمًا عذر. |\n| Ich beschreibe meinen Gesundheitszustand als gut. | بوصف حالتي الصحية إنها كويسة. |\n| Sport gibt mir Energie. | الرياضة بتديني طاقة. |\n| Ich nehme mir wenigstens eine Stunde Zeit. | باخد لنفسي ساعة على الأقل. |\n| Es ist nicht leicht, aber ich versuche es. | مش سهل، بس أنا بحاول. |\n| Ich habe beschlossen, mehr zu laufen. | قررت أجري أكتر. |\n| Ich brauche nicht jeden Tag zu trainieren. | مش محتاج أتمرن كل يوم. |\n| Sport ist die beste Medizin. | الرياضة أحسن دوا. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Thomas ändert seinen Alltag, weil sein Körper durch die Büroarbeit schwächer wird.\nB. Thomas sucht einen neuen Job, weil ihm das Büro nicht mehr gefällt.\nC. Thomas hat mit Sport aufgehört, weil er keine Zeit mehr hat.\nD. Thomas erklärt seinem Arzt, wie man ein Fahrrad repariert.\n\n##### Aufgabe 2: Detailfragen\n- Wie viele Stunden sitzt Thomas jeden Tag im Büro?\n- Was ist mit seinem Körper passiert, und wie fühlt er sich?\n- Wie hat er sich früher selbst bezeichnet?\n- Was hat er nach dem Gespräch mit seinem Arzt beschlossen?\n- Warum ist es für ihn nicht leicht, etwas für die Fitness zu tun?\n- Was sagt er heute über Sport, Stress und Lernen?\n\n##### Context Clues\n- **Antisportler** – من السياق: كلمة فيها *Anti*، يعني شخص ضد الرياضة.\n- **Ausrede** – من السياق: حاجة بيقولها الواحد عشان يهرب من حاجة مش عايز يعملها.\n- **beschlossen** – من السياق: قرار واخده بعد كلام طويل، وبعده بدأ يعمل حاجة جديدة.\n- **abzubauen** – من السياق: مرتبطة بالتوتر، يعني يخففه مش يزيده."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wie viel sitzt du an einem normalen Tag?\n- Fühlst du dich körperlich fit, oder möchtest du etwas ändern?\n- Was machst du, um Stress abzubauen?\n- Hast du eine Ausrede, wenn es um Sport geht? Welche?\n- Wie trennst du Arbeit und Freizeit?\n- Was hilft dir, dich beim Lernen besser zu konzentrieren?\n- Was würdest du einem Freund raten, der den ganzen Tag im Büro sitzt?\n\n##### Sprechaufgabe\n**Deutsch:** Sprich 1–2 Minuten über deinen Alltag und deine Fitness. Wie viel sitzt du, wie viel bewegst du dich, und was möchtest du ändern? Benutze mindestens drei Sätze mit *zu* + Infinitiv, einen Satz mit *um ... zu* und einen Satz mit *Es ist ... , ... zu ...*.\n\n**بالعربية:** اتكلم دقيقة إلى دقيقتين عن يومك ولياقتك. بتقعد قد إيه، بتتحرك قد إيه، وعايز تغير إيه؟ استخدم على الأقل تلات جمل فيها *zu* + مصدر، وجملة بـ*um ... zu*، وجملة بـ*Es ist ... , ... zu ...*.\n\n##### Hilfreiche Sätze\n- Ich sitze fast den ganzen Tag am Computer.\n- Ich versuche, jeden Tag zwanzig Minuten zu laufen.\n- Ich habe beschlossen, mehr Wasser zu trinken.\n- Ich brauche nicht ins Fitnessstudio zu gehen, ich laufe draußen.\n- Es ist nicht leicht, nach der Arbeit noch Sport zu machen.\n- Ich fahre mit dem Fahrrad, um fit zu bleiben.\n- Sport hilft mir, Stress abzubauen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „die Ausrede“?",
+          "options": [
+            "القرار",
+            "الضغط",
+            "الراحة",
+            "العذر"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "العذر"
+        },
+        {
+          "questionDe": "Was bedeutet „anstrengend“?",
+          "options": [
+            "مرهق",
+            "ممتع",
+            "سريع",
+            "قصير"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "مرهق"
+        },
+        {
+          "questionDe": "Was bedeutet „das Immunsystem“?",
+          "options": [
+            "جهاز الهضم",
+            "جهاز المناعة",
+            "الجهاز العصبي",
+            "القلب"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "جهاز المناعة"
+        },
+        {
+          "questionDe": "„Er versucht, jeden Morgen ___.“",
+          "options": [
+            "laufen",
+            "läuft",
+            "zu laufen",
+            "gelaufen"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "zu laufen"
+        },
+        {
+          "questionDe": "„Es ist wichtig, sich regelmäßig ___ bewegen.“",
+          "options": [
+            "zu",
+            "um zu",
+            "damit",
+            "dass"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu"
+        },
+        {
+          "questionDe": "„Du ___ nicht jeden Tag zu trainieren.“",
+          "options": [
+            "braucht",
+            "brauchen",
+            "bräuchte",
+            "brauchst"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "brauchst"
+        },
+        {
+          "questionDe": "„Er fährt mit dem Fahrrad, ___ fit zu bleiben.“",
+          "options": [
+            "damit",
+            "dass",
+            "um",
+            "weil"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "um"
+        },
+        {
+          "questionDe": "„Nach einem ___ Tag ist er oft müde.“",
+          "options": [
+            "anstrengend",
+            "anstrengenden",
+            "anstrengende",
+            "anstrengender"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "anstrengenden"
+        },
+        {
+          "questionDe": "„Ich habe beschlossen, mehr Sport ___.“",
+          "options": [
+            "zu machen",
+            "machen",
+            "mache",
+            "gemacht"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "zu machen"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Er hat beschlossen, jeden Morgen mit dem Fahrrad zur Arbeit fahren.",
+            "Er hat beschlossen, zu jeden Morgen mit dem Fahrrad zur Arbeit fahren.",
+            "Er hat beschlossen, jeden Morgen mit dem Fahrrad zur Arbeit zu fährt.",
+            "Er hat beschlossen, jeden Morgen mit dem Fahrrad zur Arbeit zu fahren."
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Er hat beschlossen, jeden Morgen mit dem Fahrrad zur Arbeit zu fahren."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-06",
+    "subDe": "Fit und gesund",
+    "subAr": ""
+  }
+}

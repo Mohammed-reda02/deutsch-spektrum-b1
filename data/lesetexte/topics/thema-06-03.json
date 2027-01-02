@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-03",
+  "titleDe": "Glück und Zufriedenheit",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "was-uns-wirklich-glucklich-macht",
+      "titleDe": "Was uns wirklich glücklich macht",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Eine neue Studie aus Deutschland zeigt, dass sich die meisten Menschen mehr Zeit und weniger Stress wünschen. Die Wissenschaftler haben zweitausend Personen zwischen zwanzig und siebzig Jahren befragt und ihre Antworten genau verglichen. Wer eine liebevolle Familie und gute Freunde hat, fühlt sich am glücklichsten. Überraschend war, dass ein höheres Einkommen nur am Anfang eine große Rolle spielt. Menschen mit einer sinnvollen Tätigkeit sind deutlich zufriedener als Menschen mit einem sehr stressigen Job. Die Forscherin sagt, dass Geld nicht glücklich macht, aber dass es die täglichen Sorgen kleiner macht.",
+          "ar": "تُظهر دراسة جديدة من ألمانيا أن معظم الناس يتمنون وقتًا أكثر وتوترًا أقل. وقد سأل الباحثون ألفي شخص تتراوح أعمارهم بين العشرين والسبعين، وقارنوا إجاباتهم بدقة. ومن لديه أسرة محبة وأصدقاء جيدون يشعر بأنه أسعد الناس. وكان المثير للدهشة أن الدخل الأعلى لا يلعب دورًا كبيرًا إلا في البداية. فالأشخاص الذين يمارسون عملًا ذا معنى أكثر رضا بشكل واضح من الأشخاص الذين لديهم وظيفة مرهقة جدًا. وتقول الباحثة إن المال لا يجعل الإنسان سعيدًا، لكنه يجعل الهموم اليومية أصغر."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Eine neue Studie aus Deutschland zeigt, dass sich die meisten Menschen mehr Zeit und weniger Stress wünschen.",
+          "translationAr": "تُظهر دراسة جديدة من ألمانيا أن معظم الناس يتمنون وقتًا أكثر وتوترًا أقل.",
+          "keyItems": [
+            "دراسة جديدة من ألمانيا بتقول إن أغلب الناس عايزين وقت أكتر وتوتر أقل.",
+            "mehr وweniger جايين من viel وwenig في المقارنة، ومش بنقول mehr Zeit بمعنى «وقت كتير» بس، لأ «وقت أكتر».",
+            "sich ... wünschen فعل انعكاسي، والضمير sich جاي بعد dass على طول.",
+            "die meisten معناها «أغلب»، ودي صيغة تفضيل مش صفة عادية."
+          ],
+          "newExamples": [
+            {
+              "de": "Eine neue Umfrage aus Berlin zeigt, dass sich die meisten Studenten mehr Ruhe und weniger Prüfungen wünschen.",
+              "ar": "استطلاع جديد من برلين بيقول إن أغلب الطلبة عايزين هدوء أكتر وامتحانات أقل.",
+              "focus": ""
+            },
+            {
+              "de": "Ein Bericht aus Hamburg zeigt, dass sich viele Familien mehr Zeit und weniger Arbeit wünschen.",
+              "ar": "تقرير من هامبورغ بيقول إن عيلات كتير عايزة وقت أكتر وشغل أقل.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Die Wissenschaftler haben zweitausend Personen zwischen zwanzig und siebzig Jahren befragt und ihre Antworten genau verglichen.",
+          "translationAr": "وقد سأل الباحثون ألفي شخص تتراوح أعمارهم بين العشرين والسبعين، وقارنوا إجاباتهم بدقة.",
+          "keyItems": [
+            "الباحثين سألوا ألفين شخص من سن 20 لـ 70، وقارنوا إجاباتهم بدقة.",
+            "الماضي المركب haben ... befragt وhaben ... verglichen، والـge- راحت في وسط الفعل.",
+            "zwischen zwanzig und siebzig Jahren داتيف، لأن zwischen هنا للمدى.",
+            "genau ظرف معناها «بدقة»، وبتوصف الفعل verglichen."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Forscher haben fünfhundert Familien zwischen dreißig und fünfzig Jahren befragt und ihre Antworten verglichen.",
+              "ar": "الباحثين سألوا خمسمية عيلة من سن 30 لـ 50 وقارنوا إجاباتهم.",
+              "focus": ""
+            },
+            {
+              "de": "Die Lehrerin hat zwanzig Schüler zwischen zwölf und vierzehn Jahren befragt und ihre Texte genau gelesen.",
+              "ar": "المدرسة سألت عشرين تلميذ من سن 12 لـ 14 وقريت نصوصهم بدقة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Wer eine liebevolle Familie und gute Freunde hat, fühlt sich am glücklichsten.",
+          "translationAr": "ومن لديه أسرة محبة وأصدقاء جيدون يشعر بأنه أسعد الناس.",
+          "keyItems": [
+            "اللي عنده عيلة بتحبه وأصحاب كويسين، ده أسعد واحد في الدنيا.",
+            "Wer في الأول معناها «اللي / من»، والجملة اللي بعدها فعلها في الآخر.",
+            "am glücklichsten صيغة التفضيل، وبنجيبها بـam + الصفة + -sten.",
+            "liebevoll صفة مركبة من Liebe + voll، معناها «مليان حب»."
+          ],
+          "newExamples": [
+            {
+              "de": "Wer einen guten Job und nette Kollegen hat, fühlt sich am wohlsten.",
+              "ar": "اللي عنده شغل كويس وزمايل لطفاء، ده اللي حاسس بأكبر راحة.",
+              "focus": ""
+            },
+            {
+              "de": "Wer jeden Tag Sport macht und gut schläft, fühlt sich am gesündesten.",
+              "ar": "اللي بيعمل رياضة كل يوم وبينام كويس، ده اللي حاسس إنه الأصح.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Überraschend war, dass ein höheres Einkommen nur am Anfang eine große Rolle spielt.",
+          "translationAr": "وكان المثير للدهشة أن الدخل الأعلى لا يلعب دورًا كبيرًا إلا في البداية.",
+          "keyItems": [
+            "اللي فاجأ الجميع إن الدخل لما يزيد دوره الكبير بيبقى في الأول بس.",
+            "الجملة بدأت بـÜberraschend، فالفعل war جه بعده على طول.",
+            "ein höheres Einkommen مقارنة، والصفة خدت -es لأن الاسم محايد في النصب.",
+            "eine Rolle spielen تعبير ثابت معناه «يلعب دور»."
+          ],
+          "newExamples": [
+            {
+              "de": "Überraschend war, dass ein größerer Balkon nur am Anfang eine wichtige Rolle spielt.",
+              "ar": "اللي فاجأ إن البلكونة الأكبر دورها المهم بيبقى في الأول بس.",
+              "focus": ""
+            },
+            {
+              "de": "Interessant war, dass ein teureres Auto nur am Anfang eine große Rolle spielt.",
+              "ar": "اللي كان مثير للاهتمام إن العربية الأغلى دورها الكبير بيبقى في الأول بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Menschen mit einer sinnvollen Tätigkeit sind deutlich zufriedener als Menschen mit einem sehr stressigen Job.",
+          "translationAr": "فالأشخاص الذين يمارسون عملًا ذا معنى أكثر رضا بشكل واضح من الأشخاص الذين لديهم وظيفة مرهقة جدًا.",
+          "keyItems": [
+            "الناس اللي شغلهم ليه معنى بيبقوا راضيين أكتر بكتير من الناس اللي شغلهم مضغوط جدًا.",
+            "zufriedener als: المقارنة بـals، مش wie.",
+            "mit einer sinnvollen Tätigkeit داتيف مؤنث، فالصفة خدت -en.",
+            "deutlich ظرف بيقوّي المقارنة، معناها «بشكل واضح»."
+          ],
+          "newExamples": [
+            {
+              "de": "Menschen mit einem ruhigen Arbeitsplatz sind deutlich zufriedener als Menschen mit einem lauten Büro.",
+              "ar": "الناس اللي مكان شغلهم هادي بيبقوا راضيين أكتر بكتير من الناس اللي مكتبهم فيه دوشة.",
+              "focus": ""
+            },
+            {
+              "de": "Kinder mit vielen Freunden sind meistens glücklicher als Kinder mit einem großen Zimmer.",
+              "ar": "الأطفال اللي عندهم أصحاب كتير غالبًا أسعد من الأطفال اللي عندهم أوضة كبيرة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Die Forscherin sagt, dass Geld nicht glücklich macht, aber dass es die täglichen Sorgen kleiner macht.",
+          "translationAr": "وتقول الباحثة إن المال لا يجعل الإنسان سعيدًا، لكنه يجعل الهموم اليومية أصغر.",
+          "keyItems": [
+            "الباحثة بتقول إن الفلوس مش بتجيب السعادة، بس بتصغّر الهموم اليومية.",
+            "glücklich machen تركيبة: «يخلّي حد سعيد»، والنصب glücklich جاي قبل macht.",
+            "dass اتكررت بعد aber، والاتنين الفعل فيهم في الآخر.",
+            "kleiner مقارنة، والجملة مش بتقول «صغيرة» لأ «أصغر»."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Lehrerin sagt, dass Noten nicht glücklich machen, aber dass sie den Alltag leichter machen.",
+              "ar": "المدرسة بتقول إن الدرجات مش بتجيب السعادة، بس بتخلي اليوم أخف.",
+              "focus": ""
+            },
+            {
+              "de": "Der Trainer sagt, dass Muskeln nicht glücklich machen, aber dass sie den Rücken stärker machen.",
+              "ar": "المدرب بيقول إن العضلات مش بتجيب السعادة، بس بتخلي الضهر أقوى.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Glück — السعادة / الحظ\n- **Synonyme:** Freude, Glücksgefühl\n- **Beispiel:** Was uns wirklich glücklich macht, ist eine alte Frage.\n\n##### die Studie — الدراسة\n- **Erklärung:** eine wissenschaftliche Untersuchung mit vielen Fragen und Zahlen\n- **Beispiel:** Eine neue Studie aus Deutschland zeigt das.\n\n##### der Stress — التوتر\n- **Erklärung:** das Gefühl, zu viel zu tun zu haben und keine Ruhe zu finden\n- **Beispiel:** Die meisten Menschen wünschen sich weniger Stress.\n\n##### befragen — يستجوب / يسأل\n- **Synonyme:** ausfragen, interviewen\n- **Beispiel:** Die Wissenschaftler haben zweitausend Personen befragt.\n\n##### der Wissenschaftler — العالِم\n- **Erklärung:** jemand, der an einer Universität forscht\n- **Beispiel:** Die Wissenschaftler haben die Antworten genau verglichen.\n\n##### liebevoll — حنين / بمحبة\n- **Synonyme:** herzlich, zärtlich\n- **Beispiel:** Wer eine liebevolle Familie hat, fühlt sich am glücklichsten.\n\n##### das Einkommen — الدخل\n- **Synonyme:** Gehalt, Verdienst\n- **Beispiel:** Ein höheres Einkommen spielt nur am Anfang eine große Rolle.\n\n##### die Rolle — الدور\n- **Erklärung:** die Bedeutung, die etwas für eine Sache hat\n- **Beispiel:** Geld spielt nur am Anfang eine große Rolle.\n\n##### sinnvoll — ذو معنى\n- **Synonyme:** nützlich, wertvoll\n- **Beispiel:** Menschen mit einer sinnvollen Tätigkeit sind deutlich zufriedener.\n\n##### die Tätigkeit — النشاط / العمل\n- **Synonyme:** Arbeit, Beschäftigung\n- **Beispiel:** Eine sinnvolle Tätigkeit macht zufriedener als ein stressiger Job.\n\n##### zufrieden — راضٍ\n- **Synonyme:** glücklich, froh\n- **Beispiel:** Sie sind deutlich zufriedener als andere.\n\n##### deutlich — بوضوح\n- **Synonyme:** klar, merklich\n- **Beispiel:** Die Zahlen zeigen deutlich, dass Geld allein nicht glücklich macht.\n\n##### der Forscher — الباحث\n- **Synonyme:** Wissenschaftler\n- **Beispiel:** Die Forscherin sagt, dass Geld nicht glücklich macht.\n\n##### die Sorge — الهم\n- **Synonyme:** Problem, Kummer\n- **Beispiel:** Geld macht die täglichen Sorgen kleiner.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| sich gut / glücklich fühlen | يحس إنه كويس / سعيد |\n| sich am glücklichsten fühlen | يحس إنه الأسعد |\n| zufrieden sein | يكون راضي |\n| Studien zeigen, dass ... | الدراسات بتقول إن ... |\n| nach Meinung der Wissenschaftler | على رأي الباحثين |\n| großen Einfluss auf das Glück haben | له تأثير كبير على السعادة |\n| zu den Glücksfaktoren zählen | بيتحسب من عوامل السعادة |\n| eine Rolle spielen | يلعب دور |\n| Geld verdienen | يكسب فلوس |\n| einen festen Partner haben | عنده شريك ثابت |\n| eine liebevolle Familie haben | عنده عيلة محبة |\n| eine sinnvolle Tätigkeit ausüben | يمارس عمل ذو معنى |\n| ehrenamtliche Aufgaben übernehmen | ياخد مهام تطوعية |\n| materiell abgesichert sein | يكون مضمون ماديًا |\n| eine Voraussetzung für Zufriedenheit sein | شرط للرضا |\n| Geld macht nicht glücklich. | الفلوس مش بتجيب السعادة. |\n| mehr Zeit und weniger Stress wünschen | يتمنى وقت أكتر وتوتر أقل |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| glücklich | سعيد | am glücklichsten |\n| zufrieden | راضٍ | deutlich zufriedener |\n| liebevoll | محب | eine liebevolle Familie |\n| sinnvoll | ذو معنى | eine sinnvolle Tätigkeit |\n| stressig | مرهق | ein stressiger Job |\n| hoch | عالي | ein höheres Einkommen |\n| klein | صغير | die Sorgen kleiner machen |\n| groß | كبير | eine große Rolle |\n| überraschend | مثير للدهشة | überraschend war, dass ... |\n| täglich | يومي | die täglichen Sorgen |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der stressige Job (مذكر، Nominativ ← -e)\n- die liebevolle Familie (مؤنث، Nominativ ← -e)\n- mit dem höheren Einkommen (محايد، Dativ ← -en)\n- die täglichen Sorgen (جمع، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش حاملتها.\n- ein stressiger Job (مذكر، Nominativ ← -er)\n- ein höheres Einkommen (محايد، Nominativ ← -es)\n- eine sinnvolle Tätigkeit (مؤنث، Nominativ ← -e)\n- mit einem stressigen Job (مذكر، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- gute Freunde (جمع، Akkusativ ← -e)\n- mehr Zeit und weniger Stress (بدون نهاية، لأنها مقارنات)\n- aus Deutschland (بدون صفة)\n\n**4. المقارنة (Komparativ und Superlativ):** *-er* للمقارنة، و*am ... -sten* للتفضيل.\n- glücklich ← glücklicher ← am glücklichsten\n- zufrieden ← zufriedener ← am zufriedensten\n- hoch ← höher ← am höchsten\n- groß ← größer ← am größten\n- viel ← mehr ← am meisten\n- gut ← besser ← am besten\n- Sie fühlt sich heute besser als gestern. (حاسة إنها أحسن من امبارح)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Komparativ\nبنضيف *-er* على الصفة، وبعض الصفات بتاخد Umlaut. وبعد المقارنة بنستخدم *als*.\n- schnell ← schneller: Der Zug ist schneller als der Bus. (القطار أسرع من الأتوبيس)\n- alt ← älter: Er ist älter als ich. (هو أكبر مني)\n- hoch ← höher: Das Einkommen ist höher als früher. (الدخل أعلى من زمان)\n- viel ← mehr / wenig ← weniger / gern ← lieber / gut ← besser\n**Hinweis:** *mehr* و*weniger* مش بياخدوا نهاية صفة، بنقول *mehr Zeit* و*weniger Stress*.\n\n##### B. Superlativ\nبنستخدم *am* + الصفة + *-sten*. ولو الصفة قصيرة ومبتنتهيش بـ*-t* أو *-d*، بناخد *-sten* براحتها.\n- am glücklichsten / am zufriedensten / am besten / am meisten\n- Er fühlt sich am wohlsten. — بيحس بأكبر راحة.\n- Sie ist die glücklichste Person im Raum. — هي أسعد واحدة في الأوضة.\n**Hinweis:** قبل الاسم بنستخدم صيغة *die/der ... -ste*، وبعد الفعل بنستخدم *am ... -sten*.\n\n##### C. Vergleiche mit als und wie\n*als* للمقارنة بين حاجتين مختلفتين (أكبر من)، و*wie* للمساواة (زي).\n- Sie ist zufriedener als ihr Bruder. — هي أكتر رضا من أخوها.\n- Er ist genauso glücklich wie seine Frau. — هو سعيد زي مراته بالظبط.\n- Das Leben hier ist teurer als in meiner Heimat. — الحياة هنا أغلى من بلدي.\n**Hinweis:** *nicht so ... wie* معناها «مش زي»: *Er ist nicht so zufrieden wie sie.*\n\n##### D. Sätze mit je ... desto\n*je* + مقارنة في الأول، و*desto* + مقارنة في التاني، والفعل في الجملتين بيروح للآخر.\n- Je mehr Geld er verdient, desto weniger Zeit hat er. — كل ما يكسب فلوس أكتر، كل ما يبقى عنده وقت أقل.\n- Je länger ich schlafe, desto besser fühle ich mich. — كل ما أنام أكتر، كل ما أحس إني أحسن.\n- Je mehr Freunde man hat, desto glücklicher ist man. — كل ما يكون عندك أصحاب أكتر، كل ما تبقى أسعد.\n**Hinweis:** الترتيب دايمًا: je + صفة مقارنة، بعدين الفعل، بعدين desto + صفة مقارنة."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich fühle mich glücklich. | حاسس إني سعيد. |\n| Ich bin mit meinem Leben zufrieden. | أنا راضي عن حياتي. |\n| Studien zeigen, dass ... | الدراسات بتقول إن ... |\n| Nach Meinung der Wissenschaftler ... | على رأي الباحثين ... |\n| Geld spielt eine große Rolle. | الفلوس بتلعب دور كبير. |\n| Eine gute Familie ist für mich am wichtigsten. | العيلة الكويسة أهم حاجة عندي. |\n| Gesundheit zählt zu den Glücksfaktoren. | الصحة بتتحسب من عوامل السعادة. |\n| Ich verdiene genug Geld, aber ich habe wenig Zeit. | بكسب فلوس كفاية، بس عندي وقت قليل. |\n| Eine sinnvolle Tätigkeit macht mich zufrieden. | الشغل اللي ليه معنى بيخليني راضي. |\n| Ich übernehme ehrenamtliche Aufgaben. | باخد مهام تطوعية. |\n| Materiell bin ich abgesichert. | أنا مضمون ماديًا. |\n| Geld macht nicht glücklich. | الفلوس مش بتجيب السعادة. |\n| Ich fühle mich heute besser als gestern. | حاسس إني أحسن النهاردة من امبارح. |\n| Sie ist genauso glücklich wie ihr Mann. | هي سعيدة زي جوزها بالظبط. |\n| Je mehr ich lerne, desto sicherer werde ich. | كل ما أتعلم أكتر، كل ما أبقى واثق أكتر. |\n| Was macht dich glücklich? | إيه اللي بيخليك سعيد؟ |\n| Für mich bedeutet Glück ... | بالنسبة لي السعادة معناها ... |\n| Ich wünsche mir mehr Zeit für meine Familie. | بتمنى وقت أكتر لعيلتي. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Eine Studie zeigt, welche Dinge Menschen wirklich zufrieden machen.\nB. Eine Studie erklärt, wie man in Deutschland mehr Geld verdienen kann.\nC. Eine Forscherin erzählt von ihrer eigenen Familie und ihrem Job.\nD. Eine Studie beweist, dass Stress im Job gesund ist.\n\n##### Aufgabe 2: Detailfragen\n- Was wünschen sich die meisten Menschen laut der Studie?\n- Wie viele Personen haben die Wissenschaftler befragt, und in welchem Alter waren sie?\n- Wer fühlt sich am glücklichsten?\n- Wann spielt ein höheres Einkommen eine große Rolle?\n- Welche Menschen sind deutlich zufriedener als Menschen mit einem stressigen Job?\n- Was sagt die Forscherin über Geld?\n\n##### Context Clues\n- **befragt** – من السياق: الفعل مرتبط بالدراسة والأشخاص، يعني إنهم اتكلموا معاهم وسألوهم.\n- **Rolle** – من السياق: الكلمة جاية مع *spielt*، ومعناها هنا «أهمية» مش دور في مسرحية.\n- **sinnvoll** – من السياق: عكس العمل الفاضي، يعني شغل ليه معنى.\n- **Sorgen** – من السياق: حاجات وحشة بتحصل كل يوم، والفلوس بتصغّرها."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Was macht dich persönlich glücklich?\n- Wie wichtig ist Geld für dich?\n- Fühlst du dich im Moment zufrieden mit deinem Leben?\n- Was ist dir wichtiger: Zeit oder Geld?\n- Wer gehört zu deinem Freundeskreis, und wie oft seht ihr euch?\n- Was war der glücklichste Tag in deinem Leben?\n- Glaubst du, dass man Glück lernen kann?\n\n##### Sprechaufgabe\n**Deutsch:** Sprich 1–2 Minuten über das Thema Glück. Was macht dich glücklich? Was ist dir wichtiger, Zeit oder Geld? Benutze mindestens drei Komparative, zwei Superlative und einen Satz mit *je ... desto*. Vergleiche dich dabei mit einer anderen Person.\n\n**بالعربية:** اتكلم دقيقة إلى دقيقتين عن موضوع السعادة. إيه اللي بيخليك سعيد؟ إيه الأهم عندك، الوقت ولا الفلوس؟ استخدم على الأقل تلات صيغ مقارنة واتنين تفضيل وجملة واحدة بـ*je ... desto*، وقارن نفسك بحد تاني.\n\n##### Hilfreiche Sätze\n- Für mich ist Gesundheit wichtiger als Geld.\n- Ich fühle mich am glücklichsten, wenn ich mit meiner Familie zusammen bin.\n- Je weniger Stress ich habe, desto besser schlafe ich.\n- Meine Freunde sind genauso wichtig wie meine Familie.\n- Geld macht das Leben leichter, aber nicht glücklicher.\n- Ich bin zufrieden, weil ich eine sinnvolle Arbeit habe.\n- Nach meiner Meinung zählt Zeit zu den wichtigsten Glücksfaktoren."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „zufrieden“?",
+          "options": [
+            "غاضب",
+            "مريض",
+            "مشغول",
+            "راضٍ"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "راضٍ"
+        },
+        {
+          "questionDe": "Was bedeutet „das Einkommen“?",
+          "options": [
+            "المصروف",
+            "الدخل",
+            "الدين",
+            "السعر"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "الدخل"
+        },
+        {
+          "questionDe": "Was bedeutet „vergleichen“?",
+          "options": [
+            "يسأل",
+            "يختار",
+            "يقارن",
+            "يوافق"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يقارن"
+        },
+        {
+          "questionDe": "„Sie fühlt sich ___ glücklichsten.“",
+          "options": [
+            "am",
+            "im",
+            "an",
+            "auf"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "am"
+        },
+        {
+          "questionDe": "„Menschen mit einer sinnvollen Tätigkeit sind zufriedener ___ andere.“",
+          "options": [
+            "wie",
+            "als",
+            "so",
+            "dass"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "als"
+        },
+        {
+          "questionDe": "„Er ist genauso glücklich ___ seine Frau.“",
+          "options": [
+            "als",
+            "dass",
+            "von",
+            "wie"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "wie"
+        },
+        {
+          "questionDe": "„___ mehr ich arbeite, desto weniger Zeit habe ich.“",
+          "options": [
+            "Je",
+            "Wenn",
+            "Desto",
+            "Als"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Je"
+        },
+        {
+          "questionDe": "„Die Wissenschaftler haben die Personen ___ und ihre Antworten verglichen.“",
+          "options": [
+            "befragen",
+            "fragt",
+            "befragt",
+            "gefragt"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "befragt"
+        },
+        {
+          "questionDe": "„Ich wünsche ___ mehr Zeit.“",
+          "options": [
+            "mich",
+            "mir",
+            "ich",
+            "mein"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "mir"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Geld macht nicht glücklich, aber es macht kleiner die Sorgen.",
+            "Geld nicht macht glücklich, aber es macht die Sorgen kleiner.",
+            "Geld macht nicht glücklich, aber macht es die Sorgen kleiner.",
+            "Geld macht nicht glücklich, aber es macht die Sorgen kleiner."
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "Geld macht nicht glücklich, aber es macht die Sorgen kleiner."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-03",
+    "subDe": "Glück und Zufriedenheit",
+    "subAr": ""
+  }
+}

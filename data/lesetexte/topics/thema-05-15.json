@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-15",
+  "titleDe": "Restaurants",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "das-alteste-gasthaus-am-markt",
+      "titleDe": "Das älteste Gasthaus am Markt",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Das Gasthaus „Zur Alten Post“ in Bamberg gehört zu den ältesten Restaurants der Stadt und hat einen guten Ruf. Es wurde 1732 gegründet und ist seit fünf Generationen im Besitz der Familie Röhrl. Wegen einer großen Renovierung musste das Restaurant vor drei Jahren für acht Monate schließen. Trotz der hohen Kosten hat die Familie die alten Räume erhalten und nur die Küche modernisiert. Das Markenzeichen des Hauses ist ein Gericht aus Kartoffeln und Speck, das man nur hier bekommt. Heute ist das Lokal ein beliebter Treffpunkt für Künstler, und die Gäste genießen die typischen Speisen in dem Innenhof, der im Sommer geöffnet ist.",
+          "ar": "يعدّ مطعم «إلى البريد القديم» في بامبيرغ من أقدم مطاعم المدينة، وله سمعة جيدة. وقد أُسس عام 1732، وهو منذ خمسة أجيال في ملكية عائلة رورل. وبسبب ترميم كبير اضطر المطعم إلى الإغلاق قبل ثلاث سنوات لمدة ثمانية أشهر. ورغم التكاليف العالية حافظت العائلة على القاعات القديمة، ولم تحدّث سوى المطبخ. والعلامة المميزة للبيت هي طبق من البطاطس ولحم مقدد لا يمكن الحصول عليه إلا هنا. واليوم أصبح المكان نقطة لقاء محبوبة للفنانين، ويستمتع الضيوف بالأطباق التقليدية في الفناء الداخلي المفتوح في الصيف."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Das Gasthaus „Zur Alten Post“ in Bamberg gehört zu den ältesten Restaurants der Stadt und hat einen guten Ruf.",
+          "translationAr": "يعدّ مطعم «إلى البريد القديم» في بامبيرغ من أقدم مطاعم المدينة، وله سمعة جيدة.",
+          "keyItems": [
+            "مطعم «إلى البريد القديم» في بامبيرغ من أقدم مطاعم البلد، وسمعته حلوة.",
+            "gehört zu + داتيف: «يكون من»، والاسم بعدها في الجمع den ältesten Restaurants.",
+            "der Stadt جينيتيف: «بتاع البلد»، ومكانه بعد الاسم مباشرة.",
+            "einen guten Ruf haben تعبير ثابت معناه «له سمعة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Die Bäckerei am Eck gehört zu den bekanntesten Geschäften der Stadt und hat einen guten Ruf.",
+              "ar": "الفرن اللي على الناصية من أشهر محلات البلد وسمعته حلوة.",
+              "focus": ""
+            },
+            {
+              "de": "Dieses Hotel gehört zu den ältesten Häusern der Region und hat einen sehr guten Ruf.",
+              "ar": "الفندق ده من أقدم بيوت المنطقة وسمعته حلوة جدًا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Es wurde 1732 gegründet und ist seit fünf Generationen im Besitz der Familie Röhrl.",
+          "translationAr": "وقد أُسس عام 1732، وهو منذ خمسة أجيال في ملكية عائلة رورل.",
+          "keyItems": [
+            "اتأسس سنة 1732، وبقاله خمسة أجيال في ملكية عيلة رورل.",
+            "wurde ... gegründet ماضي المبني للمجهول: اتأسس.",
+            "im Besitz der Familie معناها «في ملكية العيلة»، وder Familie جينيتيف.",
+            "seit fünf Generationen + المضارع ist، لأن الحاجة لسه مستمرة."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Geschäft wurde 1890 gegründet und ist seit drei Generationen im Besitz der Familie Weber.",
+              "ar": "المحل اتأسس سنة 1890، وبقاله تلات أجيال في ملكية عيلة فيبر.",
+              "focus": ""
+            },
+            {
+              "de": "Das Haus wurde 1925 gebaut und ist seit vier Generationen im Besitz unserer Familie.",
+              "ar": "البيت اتبنى سنة 1925، وبقاله أربع أجيال في ملكية عيلتنا.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Wegen einer großen Renovierung musste das Restaurant vor drei Jahren für acht Monate schließen.",
+          "translationAr": "وبسبب ترميم كبير اضطر المطعم إلى الإغلاق قبل ثلاث سنوات لمدة ثمانية أشهر.",
+          "keyItems": [
+            "بسبب ترميم كبير، المطعم اضطر يقفل من تلات سنين لمدة تمن شهور.",
+            "wegen + جينيتيف: «بسبب»، والاسم بعدها في الجينيتيف.",
+            "musste ... schließen مودال في الماضي + مصدر في الآخر.",
+            "vor drei Jahren معناها «من تلات سنين»، يعني حاجة خلصت."
+          ],
+          "newExamples": [
+            {
+              "de": "Wegen einer kleinen Reparatur musste die Schule vor zwei Wochen für drei Tage schließen.",
+              "ar": "بسبب تصليح صغير، المدرسة اضطرت تقفل من أسبوعين لمدة تلات أيام.",
+              "focus": ""
+            },
+            {
+              "de": "Wegen des schlechten Wetters mussten wir vor einem Monat das Fest absagen.",
+              "ar": "بسبب الجو الوحش، اضطرينا نلغي العيد من شهر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Trotz der hohen Kosten hat die Familie die alten Räume erhalten und nur die Küche modernisiert.",
+          "translationAr": "ورغم التكاليف العالية حافظت العائلة على القاعات القديمة، ولم تحدّث سوى المطبخ.",
+          "keyItems": [
+            "رغم إن التكاليف كانت عالية، العيلة حافظت على القاعات القديمة، وحدّثت المطبخ بس.",
+            "Trotz + جينيتيف: «رغم»، وder hohen Kosten جينيتيف جمع.",
+            "hat ... erhalten ماضي مركب، والـerhalten معناها «حافظ على / صان».",
+            "nur die Küche بتقول إن التحديث كان محدود في حاجة واحدة."
+          ],
+          "newExamples": [
+            {
+              "de": "Trotz der hohen Miete hat er die alte Wohnung behalten und nur das Bad modernisiert.",
+              "ar": "رغم إن الإيجار عالي، حافظ على الشقة القديمة وحدّث الحمام بس.",
+              "focus": ""
+            },
+            {
+              "de": "Trotz der vielen Arbeit hat sie die alten Fotos erhalten und nur ein Regal gekauft.",
+              "ar": "رغم الشغل الكتير، حافظت على الصور القديمة واشترت رف بس.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Das Markenzeichen des Hauses ist ein Gericht aus Kartoffeln und Speck, das man nur hier bekommt.",
+          "translationAr": "والعلامة المميزة للبيت هي طبق من البطاطس ولحم مقدد لا يمكن الحصول عليه إلا هنا.",
+          "keyItems": [
+            "العلامة المشهورة بتاعة المكان طبق بطاطس بجمبون مقدد، مش هتلاقيه غير هنا.",
+            "des Hauses جينيتيف مذكر: «بتاع البيت / المكان».",
+            "das man nur hier bekommt جملة وصف مفعولها في النصب، والفعل في الآخر.",
+            "aus Kartoffeln und Speck: aus + داتيف، وبيقول المكونات."
+          ],
+          "newExamples": [
+            {
+              "de": "Das Markenzeichen des Cafés ist ein Kuchen aus Äpfeln und Zimt, den man nur hier bekommt.",
+              "ar": "العلامة المشهورة بتاعة الكافيه كيكة تفاح وقرفة، مش هتلاقيها غير هنا.",
+              "focus": ""
+            },
+            {
+              "de": "Das Markenzeichen des Ladens ist ein Brot aus Roggen und Honig, das nur an zwei Tagen gebacken wird.",
+              "ar": "العلامة المشهورة بتاعة المحل عيش من الجاودار والعسل، بيتعمل يومين بس في الأسبوع.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Heute ist das Lokal ein beliebter Treffpunkt für Künstler, und die Gäste genießen die typischen Speisen in dem Innenhof, der im Sommer geöffnet ist.",
+          "translationAr": "واليوم أصبح المكان نقطة لقاء محبوبة للفنانين، ويستمتع الضيوف بالأطباق التقليدية في الفناء الداخلي المفتوح في الصيف.",
+          "keyItems": [
+            "النهارده المكان بقى مكان مقابلة محبوب للفنانين، والضيوف بيستمتعوا بالأكل التقليدي في الحوش الداخلي اللي بيفتح في الصيف.",
+            "ein beliebter Treffpunkt بعد أداة النكرة المذكر المرفوع الصفة بتاخد -er.",
+            "in dem Innenhof مكان ثابت فداتيف، والـdem بتشير لـInnenhof.",
+            "der im Sommer geöffnet ist جملة وصف فاعلها der (المذكر، مرفوع)."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute ist das Café ein beliebter Treffpunkt für Studenten, und die Gäste genießen die ruhigen Plätze in dem Garten, der im Sommer geöffnet ist.",
+              "ar": "النهارده الكافيه بقى مكان مقابلة محبوب للطلبة، والضيوف بيستمتعوا بالمكان الهادي في الجنينة اللي بتفتح في الصيف.",
+              "focus": ""
+            },
+            {
+              "de": "Heute ist der Markt ein beliebter Treffpunkt für Familien, und die Leute kaufen das frische Obst in den Ständen, die am Samstag geöffnet sind.",
+              "ar": "النهارده السوق بقى مكان مقابلة محبوب للعيلات، والناس بتشتري الفاكهة الطازة من الأكشاك اللي بتفتح يوم السبت.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### das Gasthaus — المطعم الشعبي\n- **Erklärung:** ein altes Restaurant, in dem man einfache Gerichte aus der Region isst\n- **Beispiel:** Das Gasthaus gehört zu den ältesten Restaurants der Stadt.\n\n##### der Ruf — السمعة\n- **Synonyme:** Ansehen, Image\n- **Beispiel:** Das Gasthaus hat einen guten Ruf.\n\n##### gründen — يؤسس\n- **Synonyme:** aufbauen, ins Leben rufen\n- **Beispiel:** Es wurde 1732 gegründet.\n\n##### der Besitz — الملكية\n- **Synonyme:** Eigentum\n- **Beispiel:** Seit fünf Generationen ist es im Besitz der Familie.\n\n##### die Renovierung — التجديد\n- **Synonyme:** Umbau, Erneuerung\n- **Beispiel:** Wegen einer großen Renovierung musste das Restaurant schließen.\n\n##### schließen — يغلق\n- **Synonyme:** zumachen, aufhören\n- **Beispiel:** Das Restaurant musste für acht Monate schließen.\n\n##### trotz — رغم\n- **Synonyme:** ungeachtet\n- **Beispiel:** Trotz der hohen Kosten hat die Familie die alten Räume erhalten.\n\n##### erhalten — يحافظ على\n- **Synonyme:** bewahren, behalten\n- **Beispiel:** Die alten Räume wurden erhalten.\n\n##### modernisieren — يحدّث\n- **Synonyme:** erneuern, auf den neuen Stand bringen\n- **Beispiel:** Die Familie hat nur die Küche modernisiert.\n\n##### das Markenzeichen — العلامة المميزة\n- **Erklärung:** etwas, das für ein Haus oder eine Firma typisch ist\n- **Beispiel:** Das Markenzeichen des Hauses ist ein Gericht aus Kartoffeln und Speck.\n\n##### der Treffpunkt — مكان اللقاء\n- **Erklärung:** ein Ort, an dem sich Menschen regelmäßig treffen\n- **Beispiel:** Das Lokal ist ein beliebter Treffpunkt für Künstler.\n\n##### der Innenhof — الفناء الداخلي\n- **Erklärung:** ein offener Platz zwischen den Mauern eines Gebäudes\n- **Beispiel:** Die Gäste sitzen in dem Innenhof, der im Sommer geöffnet ist.\n\n##### genießen — يستمتع بـ\n- **Synonyme:** sich freuen an, auskosten\n- **Beispiel:** Die Gäste genießen die typischen Speisen.\n\n##### typisch — نموذجي / مميز\n- **Synonyme:** charakteristisch, landestypisch\n- **Beispiel:** Das Gericht aus Kartoffeln und Speck ist typisch für Bamberg.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| zu den ältesten Restaurants gehören | يكون من أقدم المطاعم |\n| einen guten Ruf haben | له سمعة جيدة |\n| im Besitz der Familie sein | يكون في ملكية العائلة |\n| in Familienbesitz bleiben | يبقى في ملكية العائلة |\n| bei Renovierungen schließen | يغلق أثناء الترميم |\n| die Räume erhalten | يحافظ على القاعات |\n| die Küche modernisieren | يحدّث المطبخ |\n| zum Markenzeichen des Hauses werden | يصبح العلامة المميزة للبيت |\n| eine Spezialität des Hauses sein | يكون تخصص البيت |\n| berühmt sein für seine Kaffeespezialitäten | مشهور بمشروبات القهوة عنده |\n| ein beliebter Treffpunkt sein | يكون نقطة لقاء محبوبة |\n| typische Speisen genießen | يستمتع بالأطباق التقليدية |\n| vegetarische Gerichte anbieten | يقدّم أطباقًا نباتية |\n| in wirtschaftliche Schwierigkeiten geraten | يقع في صعوبات اقتصادية |\n| viel Umsatz machen | يحقق مبيعات كثيرة |\n| jemanden zum Essen einladen | يدعو شخصًا إلى الأكل |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| alt | قديم | die ältesten Restaurants |\n| bekannt | مشهور | die bekanntesten Häuser |\n| beliebt | محبوب | ein beliebter Treffpunkt |\n| typisch | تقليدي | typische Speisen |\n| berühmt | مشهور | berühmt für seine Küche |\n| hoch | مرتفع | hohe Kosten |\n| gut | جيد | ein guter Ruf |\n| schlecht | سيئ | ein schlechter Ruf |\n| modern | حديث | eine moderne Küche |\n| wirtschaftlich | اقتصادي | wirtschaftliche Schwierigkeiten |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- das älteste Gasthaus (محايد، Nominativ ← -e)\n- die typischen Speisen (جمع، Akkusativ ← -en)\n- in dem alten Innenhof (مذكر، Dativ ← -en)\n- den guten Ruf (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة النكرة مش بتحملها.\n- ein beliebter Treffpunkt (مذكر، Nominativ ← -er)\n- ein altes Haus (محايد، Nominativ ← -es)\n- eine moderne Küche (مؤنث، Nominativ ← -e)\n- einen guten Ruf (مذكر، Akkusativ ← -en)\n- in einer kleinen Straße (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية، وكمان بعد *etwas, viel* وأسماء الكميات.\n- typische Speisen (جمع، Nominativ ← -e)\n- mit frischen Zutaten (جمع، Dativ ← -en)\n- trotz hoher Kosten (جمع، Genitiv ← -er)\n\n**4. المقارنة والتفضيل:** المقارنة *-er* + *als*، والتفضيل *am ...-sten* أو *der ...-ste*.\n- alt ← älter ← am ältesten\n- bekannt ← bekannter ← am bekanntesten\n- gut ← besser ← am besten\n- Das ist das älteste Restaurant der Stadt. (ده أقدم مطعم في البلد)\n- Hier schmeckt es am besten. (هنا الأكل أحلى حاجة)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Der Genitiv\nالجينيتيف بيقول «بتاع / ملك مين»، وبييجي بعد الاسم مباشرة. أداة التعريف: *des* (مذكر ومحايد) + *-s* على الاسم، و*der* (مؤنث وجمع) بدون إضافة.\n- die ältesten Restaurants der Stadt — أقدم مطاعم المدينة\n- im Besitz der Familie Röhrl — في ملكية عيلة رورل\n- das Markenzeichen des Hauses — العلامة المميزة للبيت\n- die Kosten des Umbaus — تكاليف الترميم\n- wegen der hohen Preise — بسبب الأسعار العالية\n**Hinweis:** المذكر والمحايد بياخدوا *-s* أو *-es*: *des Hauses, des Restaurants*. والأسماء القصيرة غالبًا *-es*.\n\n##### B. Passiv in der Geschichte\nلما بنحكي تاريخ مكان، بنستخدم المبني للمجهول في الماضي: *wurde* + Partizip II. الفاعل مش مهم، والمهم الحدث وسنته.\n- Es wurde 1732 gegründet. — اتأسس سنة 1732.\n- Das Haus wurde 1900 gebaut. — البيت اتبنى سنة 1900.\n- Die Küche wurde letztes Jahr modernisiert. — المطبخ اتحدّث السنة اللي فاتت.\n- Das Restaurant wurde 2019 renoviert. — المطعم اترمّم سنة 2019.\n**Hinweis:** مع *wurde* بنستخدم Partizip II، ومابنقولش *wurde gegründet hat*. في الكلام العادي: *Es ist 1732 gegründet worden.*\n\n##### C. Besitz ausdrücken\nفيه تلات طرق نقول بيهم إن حاجة ملك حد: *gehören zu* (يكون من)، *im Besitz von* (في ملكية)، *in Familienbesitz sein* (في ملكية العائلة).\n- Das Restaurant gehört der Familie Röhrl. — المطعم بتاع عيلة رورل.\n- Das Restaurant ist im Besitz der Familie Röhrl. — المطعم في ملكية عيلة رورل.\n- Es ist seit fünf Generationen in Familienbesitz. — بقاله خمسة أجيال في ملكية العائلة.\n- Das Haus gehört zu den ältesten der Stadt. — البيت من أقدم بيوت البلد.\n**Hinweis:** *gehören* + داتيف معناها «يكون ملك»، لكن *gehören zu* + داتيف معناها «يكون جزء من / من ضمن».\n\n##### D. Präpositionen mit Genitiv\nشوية حروف جر بتيجي مع الجينيتيف: *wegen* (بسبب)، *trotz* (رغم)، *während* (أثناء)، *statt* (بدلًا من).\n- wegen der Renovierung — بسبب الترميم\n- trotz der hohen Kosten — رغم التكاليف العالية\n- während des Essens — أثناء الأكل\n- statt des alten Tisches — بدلًا من الطرابيزة القديمة\n- Wegen des schlechten Wetters blieben wir zu Hause. — بسبب الجو الوحش فضلنا في البيت.\n**Hinweis:** في الكلام السريع أحيانًا بيستخدموا الداتيف بعد *wegen* و*trotz*: *wegen dem Wetter*. لكن في النص المكتوب الجينيتيف هو الصح."
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich möchte einen Tisch für zwei Personen reservieren. | أريد حجز طاولة لشخصين. |\n| Haben Sie einen Tisch frei? | عندكم طاولة فاضية؟ |\n| Ich habe auf den Namen ... reserviert. | حجزت باسم ... |\n| Das Restaurant gehört zu den besten der Stadt. | المطعم من أفضل مطاعم المدينة. |\n| Das Lokal hat einen guten Ruf. | المكان له سمعة جيدة. |\n| Es ist ein beliebter Treffpunkt. | إنه نقطة لقاء محبوبة. |\n| Was ist die Spezialität des Hauses? | ما تخصص البيت؟ |\n| Ich hätte gern die Speisekarte. | أريد قائمة الطعام. |\n| Was können Sie empfehlen? | بماذا تنصح؟ |\n| Ich nehme das Gericht des Tages. | آخذ طبق اليوم. |\n| Das Essen war hervorragend. | الأكل كان ممتازًا. |\n| Die Rechnung bitte. | الفاتورة من فضلك. |\n| Zahlen Sie zusammen oder getrennt? | الدفع معًا أم منفصلًا؟ |\n| Ich möchte Sie zum Essen einladen. | أريد أن أدعوك إلى الطعام. |\n| Das Restaurant ist dienstags geschlossen. | المطعم مغلق أيام الثلاثاء. |\n| Man kann dort typische Speisen genießen. | يمكن للمرء أن يستمتع هناك بأطباق تقليدية. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Ein altes Gasthaus in Bamberg, seine Geschichte und seine heutige Bedeutung.\nB. Ein neues Restaurant in Bamberg, das erst letztes Jahr eröffnet wurde.\nC. Ein Künstler, der in Bamberg ein Hotel kauft und renoviert.\nD. Ein Koch, der sein Restaurant wegen zu hoher Kosten verkauft.\n\n##### Aufgabe 2: Detailfragen\n- Zu welchen Restaurants der Stadt gehört das Gasthaus?\n- Wann wurde es gegründet, und seit wie vielen Generationen ist es in Familienbesitz?\n- Warum musste das Restaurant vor drei Jahren schließen, und wie lange?\n- Was hat die Familie trotz der hohen Kosten gemacht?\n- Was ist das Markenzeichen des Hauses?\n- Wer besucht das Lokal heute, und wo sitzen die Gäste im Sommer?\n\n##### Context Clues\n- **Ruf** – من السياق: كلمة جاية مع *gut* وبتتكلم عن رأي الناس في المكان.\n- **gegründet** – من السياق: الفعل مرتبط بسنة 1732، يعني بداية المكان.\n- **Renovierung** – من السياق: سبب إغلاق المطعم، ومرتبطة بالتكاليف والتحديث.\n- **Treffpunkt** – من السياق: مكان بييجي فيه الناس، وهنا الفنانين."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Gehst du gern ins Restaurant, oder kochst du lieber zu Hause?\n- Welches Restaurant in deiner Stadt hat einen guten Ruf, und warum?\n- Was ist die Spezialität deiner Region?\n- Warum gehen Menschen gern in alte Lokale?\n- Würdest du gern ein Restaurant eröffnen? Warum?\n- Was ist dir in einem Restaurant wichtig: das Essen, der Service oder die Atmosphäre?\n- Wie oft isst du außer Haus?\n\n##### Sprechaufgabe\n**Deutsch:** Beschreib in 1–2 Minuten ein Restaurant in deiner Stadt. Wie heißt es? Wie alt ist es? Wem gehört es? Was ist die Spezialität des Hauses? Warum gehst du gern dorthin? Benutze mindestens zwei Genitivformen und zwei Passivsätze mit *wurde*.\n\n**بالعربية:** اوصف في دقيقة إلى دقيقتين مطعم في بلدك. اسمه إيه؟ قديم قد إيه؟ مين صاحبه؟ وإيه تخصص البيت؟ وليه بتحب تروحه؟ استخدم صيغتين على الأقل في حالة الجينيتيف وجملتين على الأقل بالمبني للمجهول مع *wurde*.\n\n##### Hilfreiche Sätze\n- In meiner Stadt gibt es ein Restaurant, das ...\n- Es wurde vor vielen Jahren gegründet.\n- Die Spezialität des Hauses ist ...\n- Das Restaurant gehört zu den bekanntesten der Stadt.\n- Man kann dort ... genießen.\n- Ich gehe gern dorthin, weil ...\n- Ich würde es jedem empfehlen."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Ruf“?",
+          "options": [
+            "السمعة",
+            "الترميم",
+            "الفناء",
+            "التكاليف"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "السمعة"
+        },
+        {
+          "questionDe": "Was bedeutet „erhalten“?",
+          "options": [
+            "يغلق",
+            "يحدّث",
+            "يحافظ على",
+            "يبيع"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يحافظ على"
+        },
+        {
+          "questionDe": "Was bedeutet „das Markenzeichen“?",
+          "options": [
+            "قائمة الطعام",
+            "العلامة المميزة",
+            "نقطة اللقاء",
+            "السمعة"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "العلامة المميزة"
+        },
+        {
+          "questionDe": "„Das Gasthaus gehört zu den ältesten Restaurants ___ Stadt.“",
+          "options": [
+            "die",
+            "der",
+            "dem",
+            "den"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "der"
+        },
+        {
+          "questionDe": "„Das ist das Markenzeichen ___ Hauses.“",
+          "options": [
+            "der",
+            "den",
+            "des",
+            "dem"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "des"
+        },
+        {
+          "questionDe": "„___ der hohen Kosten hat die Familie die Räume erhalten.“",
+          "options": [
+            "Wegen",
+            "Trotz",
+            "Während",
+            "Statt"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Trotz"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Das Restaurant wurde 1732 gegründet.",
+            "Das Restaurant wurde 1732 gegründet worden.",
+            "Das Restaurant hat 1732 gegründet.",
+            "Das Restaurant ist 1732 gegründet."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Das Restaurant wurde 1732 gegründet."
+        },
+        {
+          "questionDe": "„Es ist seit fünf Generationen ___ Besitz der Familie.“",
+          "options": [
+            "im",
+            "in der",
+            "in den",
+            "ins"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "im"
+        },
+        {
+          "questionDe": "„Das Gericht, ___ man nur hier bekommt, ist berühmt.“",
+          "options": [
+            "der",
+            "den",
+            "das",
+            "dem"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "das"
+        },
+        {
+          "questionDe": "„Das Lokal ist ein beliebter Treffpunkt ___ Künstler.“",
+          "options": [
+            "für",
+            "auf",
+            "von",
+            "zu"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "für"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-15",
+    "subDe": "Restaurants",
+    "subAr": ""
+  }
+}

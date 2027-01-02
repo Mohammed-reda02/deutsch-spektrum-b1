@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-06-07",
+  "titleDe": "Positives Denken und Gefühle",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "der-ratgeber-auf-dem-nachttisch",
+      "titleDe": "Der Ratgeber auf dem Nachttisch",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Vor einem Jahr hat Miriam einen Ratgeber gekauft, der ein glückliches Leben versprach. In dem Buch steht, dass wir täglich etwa sechzigtausend Gedanken haben und uns oft zu sehr auf unsere Fehler konzentrieren. Am Anfang hat sie sich über jede kleine Panne geärgert und sich Sorgen um Dinge gemacht, die sie nicht ändern konnte. Heute freut sie sich über kleine Erfolge und ist mit ihrem Ergebnis zufrieden, auch wenn nicht alles perfekt ist. Sie hat gelernt, nicht mehr so lange über Probleme nachzudenken, sondern sie einfach zu lösen. Ihr Lieblingssatz aus dem Buch lautet, dass jeder seines Glückes Schmied ist.",
+          "ar": "قبل عام اشترت ميريام كتابًا إرشاديًا كان يَعِد بحياة سعيدة. ويُذكر في الكتاب أن لدينا كل يوم نحو ستين ألف فكرة، وأننا كثيرًا ما نركّز أكثر من اللازم على أخطائنا. وفي البداية كانت تغضب من كل هفوة صغيرة وتقلق على أشياء لم تكن تستطيع تغييرها. أما اليوم فهي تفرح بالنجاحات الصغيرة وترضى بنتيجتها، حتى لو لم يكن كل شيء مثاليًا. وقد تعلمت ألا تفكر طويلًا في المشاكل، بل أن تحلّها ببساطة. وجملتها المفضلة من الكتاب هي أن كل إنسان صانع سعادته بنفسه."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Vor einem Jahr hat Miriam einen Ratgeber gekauft, der ein glückliches Leben versprach.",
+          "translationAr": "قبل عام اشترت ميريام كتابًا إرشاديًا كان يَعِد بحياة سعيدة.",
+          "keyItems": [
+            "من سنة ميريام اشترت كتاب تنمية بشرية، والكتاب ده كان بيوعد بحياة سعيدة.",
+            "der ... versprach جملة وصف للكتاب، والفعل راح للآخر.",
+            "ein glückliches Leben نصب محايد، فالصفة خدت -es.",
+            "versprechen قوية، وماضيها versprach من غير ge-."
+          ],
+          "newExamples": [
+            {
+              "de": "Vor zwei Jahren hat Omar einen Kurs gekauft, der eine neue Sprache versprach.",
+              "ar": "من سنتين عمر اشترى كورس كان بيوعد بلغة جديدة.",
+              "focus": ""
+            },
+            {
+              "de": "Vor einem Monat hat Sara ein Buch gekauft, das schnelle Ergebnisse versprach.",
+              "ar": "من شهر سارة اشترت كتاب كان بيوعد بنتايج سريعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "In dem Buch steht, dass wir täglich etwa sechzigtausend Gedanken haben und uns oft zu sehr auf unsere Fehler konzentrieren.",
+          "translationAr": "ويُذكر في الكتاب أن لدينا كل يوم نحو ستين ألف فكرة، وأننا كثيرًا ما نركّز أكثر من اللازم على أخطائنا.",
+          "keyItems": [
+            "الكتاب بيقول إن دماغنا بيعدي عليها حوالي ستين ألف فكرة في اليوم، وإننا بنركز على أخطائنا أكتر من اللازم.",
+            "In dem Buch steht تعبير معناه «مكتوب في الكتاب».",
+            "sich auf etwas konzentrieren فعل انعكاسي بحرف auf + نصب.",
+            "zu sehr معناها «أكتر من اللازم»، مش «كتير» بس."
+          ],
+          "newExamples": [
+            {
+              "de": "In dem Artikel steht, dass wir täglich zu viel Zeit am Handy verbringen und uns zu wenig bewegen.",
+              "ar": "المقال بيقول إننا بنقضي وقت كتير أوي على الموبايل ونتحرك قليل أوي.",
+              "focus": ""
+            },
+            {
+              "de": "In dem Bericht steht, dass viele Schüler sich zu sehr auf Noten konzentrieren.",
+              "ar": "التقرير بيقول إن طلبة كتير بيركزوا على الدرجات أكتر من اللازم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Am Anfang hat sie sich über jede kleine Panne geärgert und sich Sorgen um Dinge gemacht, die sie nicht ändern konnte.",
+          "translationAr": "وفي البداية كانت تغضب من كل هفوة صغيرة وتقلق على أشياء لم تكن تستطيع تغييرها.",
+          "keyItems": [
+            "في الأول كانت بتزعل من أي غلطة صغيرة، وكانت بتقلق على حاجات مش قادرة تغيرها.",
+            "sich ärgern über + نصب: «يزعل / يتضايق من».",
+            "sich Sorgen machen um + نصب: «يقلق على».",
+            "die sie nicht ändern konnte جملة وصف، والفعل الشرطي في الآخر."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Anfang hat er sich über jeden kleinen Fehler geärgert und sich Sorgen um Dinge gemacht, die er nicht kontrollieren konnte.",
+              "ar": "في الأول كان بيتضايق من أي غلطة صغيرة وبيقلق على حاجات مش قادر يتحكم فيها.",
+              "focus": ""
+            },
+            {
+              "de": "Am Anfang hat sie sich über das Wetter geärgert und sich Sorgen um die Reise gemacht, die sie nicht verschieben konnte.",
+              "ar": "في الأول كانت بتتضايق من الجو وبتقلق على السفر اللي مش قادرة تأجله.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Heute freut sie sich über kleine Erfolge und ist mit ihrem Ergebnis zufrieden, auch wenn nicht alles perfekt ist.",
+          "translationAr": "أما اليوم فهي تفرح بالنجاحات الصغيرة وترضى بنتيجتها، حتى لو لم يكن كل شيء مثاليًا.",
+          "keyItems": [
+            "دلوقتي بتفرح بأي نجاح صغير، ورضيت بالنتيجة اللي وصلت لها، حتى لو مش كل حاجة مظبوطة.",
+            "sich freuen über + نصب: «يفرح بحاجة حصلت».",
+            "zufrieden sein mit + داتيف: «راضي عن».",
+            "auch wenn معناها «حتى لو»، ودي جملة ثانوية."
+          ],
+          "newExamples": [
+            {
+              "de": "Heute freut er sich über kleine Fortschritte und ist mit seinem Job zufrieden, auch wenn nicht alles leicht ist.",
+              "ar": "دلوقتي بيفرح بأي تقدم صغير وراضي عن شغله، حتى لو مش كل حاجة سهلة.",
+              "focus": ""
+            },
+            {
+              "de": "Heute freut sie sich über ihre Noten und ist mit dem Kurs zufrieden, auch wenn sie noch Fehler macht.",
+              "ar": "دلوقتي بتفرح بدرجاتها وراضية عن الكورس، حتى لو لسه بتغلط.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Sie hat gelernt, nicht mehr so lange über Probleme nachzudenken, sondern sie einfach zu lösen.",
+          "translationAr": "وقد تعلمت ألا تفكر طويلًا في المشاكل، بل أن تحلّها ببساطة.",
+          "keyItems": [
+            "اتعلمت إنها ما تفكرش في المشكلة كتير، وبدل كده تحلها على طول.",
+            "über etwas nachdenken فعل منفصل بحرف über + نصب.",
+            "nicht ..., sondern ... معناها «مش كذا، لكن كذا»، وبتغيّر اتجاه الجملة.",
+            "einfach هنا معناها «على طول / ببساطة»، مش «سهل»."
+          ],
+          "newExamples": [
+            {
+              "de": "Er hat gelernt, nicht mehr so lange über Fehler nachzudenken, sondern sie einfach zu korrigieren.",
+              "ar": "اتعلم إنه ما يفكرش في الأخطاء كتير، وبدل كده يصلحها على طول.",
+              "focus": ""
+            },
+            {
+              "de": "Sie hat gelernt, nicht mehr so viel über die Arbeit nachzudenken, sondern sich am Wochenende auszuruhen.",
+              "ar": "اتعلمت إنها ما تفكرش في الشغل كتير، وبدل كده تستريح في الويك إند.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Ihr Lieblingssatz aus dem Buch lautet, dass jeder seines Glückes Schmied ist.",
+          "translationAr": "وجملتها المفضلة من الكتاب هي أن كل إنسان صانع سعادته بنفسه.",
+          "keyItems": [
+            "أحب جملة عندها في الكتاب بتقول إن كل واحد هو اللي بيصنع سعادته بإيده.",
+            "lauten معناها «نصّه / كلامه كذا»، وبنستخدمها مع الجمل والمقولات.",
+            "jeder فاعل، والفعل ist في آخر الجملة الثانوية.",
+            "seines Glückes Schmied صيغة قديمة شوية، ومعناها «صانع سعادته»."
+          ],
+          "newExamples": [
+            {
+              "de": "Sein Lieblingssatz aus dem Vortrag lautet, dass jeder seines Lebens Autor ist.",
+              "ar": "أحب جملة عنده في المحاضرة بتقول إن كل واحد هو مؤلف حياته.",
+              "focus": ""
+            },
+            {
+              "de": "Ihr Lieblingssatz aus dem Kurs lautet, dass man jeden Tag neu anfangen kann.",
+              "ar": "أحب جملة عندها في الكورس بتقول إن الواحد يقدر يبدأ من جديد كل يوم.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### der Ratgeber — الكتاب الإرشادي\n- **Erklärung:** ein Buch mit Tipps für ein besseres Leben\n- **Beispiel:** Vor einem Jahr hat Miriam einen Ratgeber gekauft.\n\n##### versprechen — يوعد\n- **Synonyme:** zusagen, in Aussicht stellen\n- **Beispiel:** Das Buch versprach ein glückliches Leben.\n\n##### der Gedanke — الفكرة\n- **Synonyme:** Idee, Einfall\n- **Beispiel:** Wir haben täglich etwa sechzigtausend Gedanken.\n\n##### täglich — يوميًا\n- **Synonyme:** jeden Tag, tagtäglich\n- **Beispiel:** Sie hat täglich viele Gedanken.\n\n##### sich konzentrieren auf — يركز على\n- **Erklärung:** seine Aufmerksamkeit ganz auf eine Sache richten\n- **Beispiel:** Wir konzentrieren uns oft zu sehr auf unsere Fehler.\n\n##### der Fehler — الخطأ\n- **Synonyme:** Irrtum, Versehen\n- **Beispiel:** Sie denkt zu viel über ihre Fehler nach.\n\n##### sich ärgern über — يتضايق من\n- **Synonyme:** sich aufregen über, verärgert sein\n- **Beispiel:** Am Anfang hat sie sich über jede kleine Panne geärgert.\n\n##### die Panne — الهفوة\n- **Erklärung:** ein kleiner Fehler oder ein kleiner Unfall im Alltag\n- **Beispiel:** Jede kleine Panne hat sie geärgert.\n\n##### sich Sorgen machen — يقلق\n- **Synonyme:** sich beunruhigen, bangen\n- **Beispiel:** Sie machte sich Sorgen um Dinge, die sie nicht ändern konnte.\n\n##### zufrieden — راضٍ\n- **Synonyme:** froh, einverstanden\n- **Beispiel:** Heute ist sie mit ihrem Ergebnis zufrieden.\n\n##### das Ergebnis — النتيجة\n- **Synonyme:** Resultat, Ausgang\n- **Beispiel:** Sie ist mit ihrem Ergebnis zufrieden, auch wenn nicht alles perfekt ist.\n\n##### nachdenken über — يفكر في\n- **Synonyme:** überlegen, grübeln\n- **Beispiel:** Sie denkt nicht mehr so lange über Probleme nach.\n\n##### lösen — يحل\n- **Synonyme:** klären, beheben\n- **Beispiel:** Sie denkt nicht lange nach, sondern löst die Probleme.\n\n##### lauten — نصّه\n- **Erklärung:** mit genau diesen Worten gesagt sein\n- **Beispiel:** Ihr Lieblingssatz lautet, dass jeder seines Glückes Schmied ist.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Ratgeber kaufen | يشتري كتاب إرشادي |\n| ein erfolgreiches Leben versprechen | يوعد بحياة ناجحة |\n| positives Denken lernen | يتعلم التفكير الإيجابي |\n| täglich sechzigtausend Gedanken haben | عنده ستين ألف فكرة كل يوم |\n| sich zu sehr auf Fehler konzentrieren | يركز على الأخطاء أكتر من اللازم |\n| Angst haben, etwas falsch zu machen | يخاف يعمل حاجة غلط |\n| zu lange über Probleme nachdenken | يفكر في المشاكل وقت طويل |\n| Probleme lösen | يحل المشاكل |\n| zu sich selbst freundlich sein | يكون لطيف مع نفسه |\n| sich über Misserfolge ärgern | يتضايق من الفشل |\n| sich über Blumen freuen | يفرح بالورد |\n| mit einem Resultat zufrieden sein | يكون راضي عن نتيجة |\n| auf andere Autofahrer wütend sein | يكون غضبان على سواقين تانيين |\n| über eine schlechte Note traurig sein | يزعل من درجة وحشة |\n| überrascht sein | يكون متفاجئ |\n| Angst vor Misserfolgen haben | يخاف من الفشل |\n| Jeder ist seines Glückes Schmied. | كل واحد صانع سعادته. |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| glücklich | سعيد | ein glückliches Leben |\n| erfolgreich | ناجح | ein erfolgreiches Leben |\n| positiv | إيجابي | positives Denken |\n| freundlich | لطيف | freundlich zu sich sein |\n| zufrieden | راضٍ | mit dem Ergebnis zufrieden |\n| wütend | غضبان | wütend auf den Fahrer |\n| traurig | زعلان | traurig über die Note |\n| überrascht | متفاجئ | überrascht sein |\n| perfekt | مثالي | nicht alles ist perfekt |\n| täglich | يومي | täglich sechzigtausend Gedanken |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** *-e* في المفرد المرفوع، و*-en* في باقي الحالات.\n- der positive Gedanke (مذكر، Nominativ ← -e)\n- die kleine Panne (مؤنث، Nominativ ← -e)\n- mit dem guten Ergebnis (محايد، Dativ ← -en)\n- über die schlechte Note (مؤنث، Akkusativ ← -e)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة مش حاملتها.\n- ein glückliches Leben (محايد، Nominativ ← -es)\n- eine kleine Panne (مؤنث، Nominativ ← -e)\n- einen positiven Gedanken (مذكر، Akkusativ ← -en)\n- mit einem guten Gefühl (محايد، Dativ ← -en)\n\n**3. بدون أداة:** نهاية قوية.\n- positive Gedanken (جمع، Akkusativ ← -e)\n- freundlich zu anderen (بدون نهاية، لأنها ظرف)\n- aus Angst (بدون صفة)\n\n**4. المقارنة (Komparativ):** *-er* للمقارنة، و*am ... -sten* للتفضيل.\n- glücklich ← glücklicher ← am glücklichsten\n- zufrieden ← zufriedener ← am zufriedensten\n- traurig ← trauriger ← am traurigsten\n- Sie ist heute zufriedener als früher. (هي النهاردة أراضى من زمان)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Verben mit Präpositionen\nأفعال كتير بتيجي مع حرف جر ثابت، والحرف بيحدد الحالة. الحرف جزء من الفعل ولازم يتحفظ معاه.\n- sich ärgern über + Akk — يتضايق من\n- sich freuen über + Akk — يفرح بحاجة حصلت\n- sich freuen auf + Akk — يفرح بحاجة جاية\n- zufrieden sein mit + Dat — راضي عن\n- Angst haben vor + Dat — يخاف من\n- sich Sorgen machen um + Akk — يقلق على\n- nachdenken über + Akk — يفكر في\n- sich konzentrieren auf + Akk — يركز على\n- freundlich sein zu + Dat — لطيف مع\n**Hinweis:** الحرف مش بيترجم حرفيًا. *Angst vor* مش «خوف قبل»، دي تركيبة ثابتة.\n\n##### B. Präpositionaladverbien: da(r)- und wo(r)-\nلو الحرف بيرجع على حاجة مش شخص، بنستخدم *da-* + حرف: *darüber, darauf, damit, davon*. ولو بنسأل، بنستخدم *wo-* + حرف: *worüber, worauf, womit*.\n- Ich ärgere mich darüber. — أنا متضايق من ده.\n- Ich freue mich darauf. — أنا مستني ده بفارغ الصبر.\n- Worüber freust du dich? — بتفرح بإيه؟\n- Womit bist du zufrieden? — إنت راضي بإيه؟\n**Hinweis:** لو الحرف بيبدأ بحرف متحرك، بنحط *r* في النص: *darüber, worüber, darauf, worauf*.\n\n##### C. Fragen nach Personen und Sachen\nلو السؤال عن شخص، بنقول *Präposition + wen / wem*. لو عن حاجة، بنقول *wo(r)-*.\n- Über wen ärgerst du dich? — إنت متضايق من مين؟\n- Über was ärgerst du dich? / Worüber ärgerst du dich? — متضايق من إيه؟\n- Mit wem bist du zufrieden? — راضي عن مين؟\n- Womit bist du zufrieden? — راضي بإيه؟\n**Hinweis:** في الكلام بنسمع *über was* كتير، لكن في الامتحان الأفضل *worüber*.\n\n##### D. Adjektive mit Präpositionen\nصفات كتير بتيجي مع حرف جر ثابت، وده بيسهّل الكلام عن المشاعر.\n- zufrieden mit + Dat — راضي عن\n- stolz auf + Akk — فخور بـ\n- traurig über + Akk — زعلان من\n- wütend auf + Akk — غضبان على\n- froh über + Akk — مبسوط بـ\n- Ich bin mit meinem Ergebnis zufrieden. — أنا راضي عن نتيجتي.\n- Sie ist stolz auf ihre Arbeit. — هي فخورة بشغلها.\n- Er ist traurig über die schlechte Note. — هو زعلان من الدرجة الوحشة.\n**Hinweis:** *wütend auf* للشخص، و*wütend über* للموقف: *wütend auf den Fahrer / wütend über den Stau.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich lerne positives Denken. | بتعلم التفكير الإيجابي. |\n| Ich habe täglich viele Gedanken. | عندي أفكار كتير كل يوم. |\n| Ich konzentriere mich zu sehr auf meine Fehler. | بركز على أخطائي أكتر من اللازم. |\n| Ich habe Angst, etwas falsch zu machen. | بخاف أعمل حاجة غلط. |\n| Ich denke zu lange über Probleme nach. | بفكر في المشاكل وقت طويل. |\n| Ich versuche, Probleme sofort zu lösen. | بحاول أحل المشاكل على طول. |\n| Ich bin freundlich zu mir selbst. | أنا لطيف مع نفسي. |\n| Ich ärgere mich über den Stau. | بتضايق من الزحمة. |\n| Ich freue mich über deine Nachricht. | بفرح برسالتك. |\n| Ich freue mich auf das Wochenende. | مستني الويك إند بفارغ الصبر. |\n| Ich bin mit dem Ergebnis zufrieden. | راضي عن النتيجة. |\n| Ich bin wütend auf meinen Kollegen. | أنا غضبان على زميلي. |\n| Ich bin traurig über die schlechte Note. | زعلان من الدرجة الوحشة. |\n| Ich bin überrascht über diese Nachricht. | متفاجئ من الخبر ده. |\n| Ich habe Angst vor Misserfolgen. | بخاف من الفشل. |\n| Worüber freust du dich gerade? | بتفرح بإيه دلوقتي؟ |\n| Womit bist du nicht zufrieden? | إنت مش راضي بإيه؟ |\n| Jeder ist seines Glückes Schmied. | كل واحد صانع سعادته. |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Miriam hat durch einen Ratgeber gelernt, mit ihren Gefühlen und Gedanken anders umzugehen.\nB. Miriam hat ein Buch über die Geschichte Deutschlands geschrieben.\nC. Miriam sucht einen neuen Job, weil sie mit ihrer Arbeit unzufrieden ist.\nD. Miriam hat aufgehört, Bücher zu lesen, weil sie keine Zeit mehr hat.\n\n##### Aufgabe 2: Detailfragen\n- Was hat Miriam vor einem Jahr gekauft, und was versprach das Buch?\n- Wie viele Gedanken haben wir laut dem Buch täglich?\n- Worüber hat sie sich am Anfang geärgert?\n- Worüber freut sie sich heute, und womit ist sie zufrieden?\n- Was hat sie über Probleme gelernt?\n- Wie lautet ihr Lieblingssatz aus dem Buch?\n\n##### Context Clues\n- **Ratgeber** – من السياق: كتاب بيدي نصائح عن الحياة، والكلمة فيها *Rat* (نصيحة).\n- **Panne** – من السياق: حاجة صغيرة غلط بتحصل، والكلمة جاية مع *kleine*.\n- **ärgert** – من السياق: إحساس وحش مرتبط بالأخطاء، عكس *freut*.\n- **Schmied** – من السياق: حد بيصنع حاجة بإيده، والمقصود هنا إن الواحد بيصنع سعادته."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Worüber hast du dich diese Woche geärgert?\n- Worüber hast du dich zuletzt richtig gefreut?\n- Bist du im Moment mit deinem Leben zufrieden?\n- Wovor hast du Angst, wenn du an die Zukunft denkst?\n- Denkst du zu lange über Probleme nach, oder löst du sie schnell?\n- Wie freundlich bist du zu dir selbst?\n- Glaubst du, dass positives Denken wirklich hilft?\n\n##### Sprechaufgabe\n**Deutsch:** Sprich 1–2 Minuten über deine Gefühle und dein Denken. Worüber ärgerst du dich oft, worüber freust du dich, und womit bist du zufrieden? Benutze mindestens fünf Verben oder Adjektive mit Präpositionen und zwei Präpositionaladverbien mit *da-* oder *wo-*.\n\n**بالعربية:** اتكلم دقيقة إلى دقيقتين عن مشاعرك وتفكيرك. بتتضايق من إيه كتير، وبتفرح بإيه، وراضي عن إيه؟ استخدم على الأقل خمس أفعال أو صفات مع حروف جر، واتنين من ظروف الجر المركبة بـ*da-* أو *wo-*.\n\n##### Hilfreiche Sätze\n- Ich ärgere mich oft über kleine Dinge.\n- Ich freue mich über jede gute Nachricht.\n- Ich freue mich auf den nächsten Urlaub.\n- Ich bin mit meiner Arbeit zufrieden.\n- Ich habe Angst vor großen Veränderungen.\n- Ich versuche, freundlich zu mir selbst zu sein.\n- Jeder ist seines Glückes Schmied."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Ratgeber“?",
+          "options": [
+            "المحاضرة",
+            "النصيحة الطبية",
+            "الكتاب الإرشادي",
+            "التقرير"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "الكتاب الإرشادي"
+        },
+        {
+          "questionDe": "Was bedeutet „sich ärgern“?",
+          "options": [
+            "يفرح",
+            "يتضايق",
+            "ينام",
+            "يوافق"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "يتضايق"
+        },
+        {
+          "questionDe": "Was bedeutet „der Misserfolg“?",
+          "options": [
+            "النجاح",
+            "المفاجأة",
+            "الخوف",
+            "الفشل"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "الفشل"
+        },
+        {
+          "questionDe": "„Ich freue mich ___ das Wochenende.“",
+          "options": [
+            "auf",
+            "für",
+            "von",
+            "an"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "auf"
+        },
+        {
+          "questionDe": "„Sie ist mit dem Ergebnis zufrieden.“ Welcher Fall steht nach „mit“?",
+          "options": [
+            "Nominativ",
+            "Akkusativ",
+            "Dativ",
+            "Genitiv"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Dativ"
+        },
+        {
+          "questionDe": "„Ich ärgere mich ___.“",
+          "options": [
+            "darüber",
+            "darum",
+            "damit",
+            "dafür"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "darüber"
+        },
+        {
+          "questionDe": "„___ freust du dich?“",
+          "options": [
+            "Wofür",
+            "Worüber",
+            "Womit",
+            "Woran"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Worüber"
+        },
+        {
+          "questionDe": "„Ich habe Angst ___ Prüfungen.“",
+          "options": [
+            "auf",
+            "über",
+            "für",
+            "vor"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "vor"
+        },
+        {
+          "questionDe": "„Er denkt zu lange ___ das Problem nach.“",
+          "options": [
+            "an",
+            "auf",
+            "über",
+            "von"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "über"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Sie hat gelernt, nicht mehr so lange über Probleme nachdenken.",
+            "Sie hat gelernt, nicht mehr so lange über Probleme nachzudenken.",
+            "Sie hat gelernt, nicht mehr so lange zu über Probleme nachdenken.",
+            "Sie hat gelernt, nicht mehr nachzudenken so lange über Probleme."
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Sie hat gelernt, nicht mehr so lange über Probleme nachzudenken."
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "06",
+    "mainDe": "Gesundheit und Körper",
+    "mainAr": "الصحة والجسم",
+    "subId": "06-07",
+    "subDe": "Positives Denken und Gefühle",
+    "subAr": ""
+  }
+}

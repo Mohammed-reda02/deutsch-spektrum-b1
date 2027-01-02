@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 1,
+  "topicId": "thema-05-14",
+  "titleDe": "Vorschläge und Reaktionen",
+  "titleAr": "",
+  "texts": [
+    {
+      "id": "wo-essen-wir-am-freitag",
+      "titleDe": "Wo essen wir am Freitag?",
+      "titleAr": "",
+      "introAr": "",
+      "blocks": [
+        {
+          "id": "main-text",
+          "type": "paragraph",
+          "title": "Lesetext",
+          "de": "Am Montag sitzen vier Kollegen in der Pause zusammen und überlegen, wo sie am Freitag gemeinsam essen könnten. Jonas schlägt vor, dass sie in das neue vegetarische Restaurant in der Altstadt gehen. Maria hält das für keine gute Idee, weil es dort ziemlich teuer sein soll. Stattdessen könnte man ihrer Meinung nach in der Kantine bleiben und dort etwas Selbstgekochtes mitbringen. Am Ende einigen sie sich darauf, dass jeder ein Gericht aus seinem Land kocht und dass sie das Essen im Büro machen. Alle finden die Idee prima, und Frau Weber sagt, dass sie sich schon auf den Freitag freut.",
+          "ar": "في يوم الاثنين يجلس أربعة من الزملاء معًا في الاستراحة ويفكرون أين يمكن أن يأكلوا معًا يوم الجمعة. يقترح يوناس أن يذهبوا إلى المطعم النباتي الجديد في البلدة القديمة. وترى ماريا أن هذه ليست فكرة جيدة، لأن المطعم يُقال إنه غالٍ جدًا هناك. وبدلًا من ذلك يمكن، في رأيها، أن يبقوا في الكانتين وأن يحضر كل واحد شيئًا مطبوخًا في البيت. وفي النهاية يتفقون على أن يطبخ كل واحد طبقًا من بلده، وأن يحضّروا الأكل في المكتب. والجميع يجد الفكرة رائعة، وتقول السيدة فيبر إنها تفرح بيوم الجمعة من الآن."
+        },
+        {
+          "id": "sentence-1",
+          "type": "sentence_analysis",
+          "title": "Satz 1",
+          "sentenceDe": "Am Montag sitzen vier Kollegen in der Pause zusammen und überlegen, wo sie am Freitag gemeinsam essen könnten.",
+          "translationAr": "في يوم الاثنين يجلس أربعة من الزملاء معًا في الاستراحة ويفكرون أين يمكن أن يأكلوا معًا يوم الجمعة.",
+          "keyItems": [
+            "يوم الاتنين أربع زمايل قاعدين مع بعض في البريك ويفكروا ياكلوا فين مع بعض يوم الجمعة.",
+            "könnten صيغة Konjunktiv II: «كان ممكن / يمكن»، وبتدّي طابع الاقتراح مش التأكيد.",
+            "wo sie ... essen könnten سؤال غير مباشر، والفعل المصرّف بيروح الآخر.",
+            "in der Pause مكان/وقت ثابت فداتيف، ومعناها «في الاستراحة»."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Dienstag sitzen drei Studenten in der Bibliothek zusammen und überlegen, wann sie die Prüfung machen könnten.",
+              "ar": "يوم التلات تلات طلبة قاعدين مع بعض في المكتبة ويفكروا يعملوا الامتحان إمتى.",
+              "focus": ""
+            },
+            {
+              "de": "Am Abend sitzen die Nachbarn im Hof zusammen und überlegen, wie sie das Fest feiern könnten.",
+              "ar": "بالليل الجيران قاعدين مع بعض في الحوش ويفكروا يحتفلوا بالعيد إزاي.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-2",
+          "type": "sentence_analysis",
+          "title": "Satz 2",
+          "sentenceDe": "Jonas schlägt vor, dass sie in das neue vegetarische Restaurant in der Altstadt gehen.",
+          "translationAr": "يقترح يوناس أن يذهبوا إلى المطعم النباتي الجديد في البلدة القديمة.",
+          "keyItems": [
+            "يوناس بيقترح إنهم يروحوا المطعم النباتي الجديد اللي في البلد القديمة.",
+            "schlägt ... vor فعل منفصل: vor بتروح آخر الجملة الرئيسية.",
+            "in das ... Restaurant حركة (Wohin?) فبتاخد النصب.",
+            "dass sie ... gehen جملة ثانوية، والفعل gehen في الآخر من غير تصريف."
+          ],
+          "newExamples": [
+            {
+              "de": "Sara schlägt vor, dass sie am Samstag in den neuen Park am Fluss gehen.",
+              "ar": "سارة بتقترح إنهم يروحوا الجنينة الجديدة اللي على النهر يوم السبت.",
+              "focus": ""
+            },
+            {
+              "de": "Der Chef schlägt vor, dass alle Kollegen einmal pro Monat zusammen frühstücken.",
+              "ar": "المدير بيقترح إن كل الزمايل يفطروا مع بعض مرة في الشهر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-3",
+          "type": "sentence_analysis",
+          "title": "Satz 3",
+          "sentenceDe": "Maria hält das für keine gute Idee, weil es dort ziemlich teuer sein soll.",
+          "translationAr": "وترى ماريا أن هذه ليست فكرة جيدة، لأن المطعم يُقال إنه غالٍ جدًا هناك.",
+          "keyItems": [
+            "ماريا شايفة إن دي مش فكرة حلوة، لأن سمعته إنه غالي شوية هناك.",
+            "hält ... für تعبير ثابت: «يعتبر / يرى إن»، وبياخد مفعولين.",
+            "sein soll معناها «يُقال إنه / المفروض إنه»، وده كلام منقول مش مؤكد.",
+            "ziemlich معناها «إلى حد ما / شوية كبير»، أقوى من ein bisschen."
+          ],
+          "newExamples": [
+            {
+              "de": "Er hält den Plan für keine gute Idee, weil er ziemlich kompliziert sein soll.",
+              "ar": "هو شايف إن الخطة مش فكرة حلوة، لأن سمعتها إنها معقدة شوية.",
+              "focus": ""
+            },
+            {
+              "de": "Sie hält das Hotel für keine gute Wahl, weil es dort sehr laut sein soll.",
+              "ar": "هي شايفة إن الفندق مش اختيار حلو، لأن سمعته إنه دوشة جدًا هناك.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-4",
+          "type": "sentence_analysis",
+          "title": "Satz 4",
+          "sentenceDe": "Stattdessen könnte man ihrer Meinung nach in der Kantine bleiben und dort etwas Selbstgekochtes mitbringen.",
+          "translationAr": "وبدلًا من ذلك يمكن، في رأيها، أن يبقوا في الكانتين وأن يحضر كل واحد شيئًا مطبوخًا في البيت.",
+          "keyItems": [
+            "بدل كده ممكن، في رأيها، يفضلوا في الكانتين وكل واحد يجيب حاجة مطبوخة في البيت.",
+            "Stattdessen ظرف بمعنى «بدلًا من ذلك»، وبيبدأ بيه الجملة.",
+            "ihrer Meinung nach معناها «في رأيها»، وبعدها الفعل بييجي فورًا.",
+            "etwas Selbstgekochtes: الصفة اتحوّلت لاسم بحرف كبير وبـ-es."
+          ],
+          "newExamples": [
+            {
+              "de": "Stattdessen könnte man seiner Meinung nach zu Hause bleiben und dort etwas Selbstgemachtes essen.",
+              "ar": "بدل كده ممكن، في رأيه، يفضلوا في البيت وياكلوا حاجة معمولة في البيت.",
+              "focus": ""
+            },
+            {
+              "de": "Stattdessen könnte man ihrer Meinung nach am Freitag früher anfangen und später nach Hause gehen.",
+              "ar": "بدل كده ممكن، في رأيها، يبدأوا بدري يوم الجمعة ويرجعوا متأخر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-5",
+          "type": "sentence_analysis",
+          "title": "Satz 5",
+          "sentenceDe": "Am Ende einigen sie sich darauf, dass jeder ein Gericht aus seinem Land kocht und dass sie das Essen im Büro machen.",
+          "translationAr": "وفي النهاية يتفقون على أن يطبخ كل واحد طبقًا من بلده، وأن يحضّروا الأكل في المكتب.",
+          "keyItems": [
+            "في الآخر اتفقوا إن كل واحد يطبخ طبق من بلده، وإنهم يعملوا الأكل في المكتب.",
+            "sich einigen auf فعل انعكاسي مع حرف جر: «يتفق على».",
+            "jeder مفرد، فالفعل معاه مفرد: jeder kocht.",
+            "aus seinem Land: aus + داتيف، والضمير بيرجع على jeder."
+          ],
+          "newExamples": [
+            {
+              "de": "Am Ende einigen sie sich darauf, dass jeder eine Aufgabe übernimmt und dass sie sich am Montag wieder treffen.",
+              "ar": "في الآخر اتفقوا إن كل واحد ياخد مهمة وإنهم يتقابلوا تاني يوم الاتنين.",
+              "focus": ""
+            },
+            {
+              "de": "Am Ende einigen wir uns darauf, dass jeder etwas mitbringt und dass wir um sieben anfangen.",
+              "ar": "في الآخر اتفقنا إن كل واحد يجيب حاجة وإننا نبدأ الساعة سبعة.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "sentence-6",
+          "type": "sentence_analysis",
+          "title": "Satz 6",
+          "sentenceDe": "Alle finden die Idee prima, und Frau Weber sagt, dass sie sich schon auf den Freitag freut.",
+          "translationAr": "والجميع يجد الفكرة رائعة، وتقول السيدة فيبر إنها تفرح بيوم الجمعة من الآن.",
+          "keyItems": [
+            "كلهم عجبهم الفكرة جدًا، ومدام فيبر بتقول إنها مستنية الجمعة بفارغ الصبر.",
+            "prima صفة عامية بمعناها «ممتاز / رائع»، ومابتتصرفش.",
+            "sich freuen auf + نصب: «يستنى حاجة بفرحة».",
+            "schon هنا بمعناها «من دلوقتي»، وبتدّي إحساس الترقب."
+          ],
+          "newExamples": [
+            {
+              "de": "Alle finden den Plan super, und Herr Lang sagt, dass er sich schon auf den Urlaub freut.",
+              "ar": "كلهم عجبهم الخطة جدًا، والسيد لانغ بيقول إنه مستني الأجازة بفارغ الصبر.",
+              "focus": ""
+            },
+            {
+              "de": "Alle finden das Fest toll, und die Kinder sagen, dass sie sich schon auf die Ferien freuen.",
+              "ar": "كلهم عجبهم العيد جدًا، والولاد بيقولوا إنهم مستنيين الأجازة بفارغ الصبر.",
+              "focus": ""
+            }
+          ]
+        },
+        {
+          "id": "vocabulary",
+          "type": "markdown",
+          "style": "vocab",
+          "title": "Wortschatz • المفردات",
+          "markdown": "##### vorschlagen — يقترح\n- **Synonyme:** anbieten, empfehlen\n- **Beispiel:** Jonas schlägt vor, in das neue Restaurant zu gehen.\n\n##### der Vorschlag — الاقتراح\n- **Synonyme:** Idee, Anregung\n- **Beispiel:** Marias Vorschlag gefällt nicht allen.\n\n##### überlegen — يفكر / يبص في\n- **Synonyme:** nachdenken, abwägen\n- **Beispiel:** Sie überlegen, wo sie am Freitag essen könnten.\n\n##### die Pause — الاستراحة\n- **Synonyme:** Unterbrechung, Ruhepause\n- **Beispiel:** Am Montag sitzen vier Kollegen in der Pause zusammen.\n\n##### halten für — يعتبره\n- **Synonyme:** finden, betrachten als\n- **Beispiel:** Maria hält das für keine gute Idee.\n\n##### ziemlich — إلى حد كبير\n- **Synonyme:** recht, ganz\n- **Beispiel:** Es soll dort ziemlich teuer sein.\n\n##### die Kantine — الكانتين\n- **Erklärung:** ein Raum in der Firma, in dem die Mitarbeiter essen\n- **Beispiel:** Sie könnten in der Kantine bleiben.\n\n##### sich einigen auf — يتفقوا على\n- **Synonyme:** sich verständigen, zu einer Lösung kommen\n- **Beispiel:** Am Ende einigen sie sich auf ein gemeinsames Essen.\n\n##### prima — تمام\n- **Synonyme:** super, sehr gut\n- **Beispiel:** Alle finden die Idee prima.\n\n##### sich freuen auf — يتشوق لـ\n- **Synonyme:** entgegensehen, warten auf\n- **Beispiel:** Frau Weber freut sich schon auf den Freitag.\n\n##### die Meinung — الرأي\n- **Synonyme:** Ansicht, Auffassung\n- **Beispiel:** Ihrer Meinung nach ist das Restaurant zu teuer.\n\n##### vegetarisch — نباتي\n- **Erklärung:** ohne Fleisch und ohne Fisch\n- **Beispiel:** Sie gehen in das neue vegetarische Restaurant.\n\n##### die Altstadt — البلدة القديمة\n- **Erklärung:** der alte Teil einer Stadt mit alten Häusern\n- **Beispiel:** Das Restaurant liegt in der Altstadt.\n\n##### Wortverbindungen\n\n| التعبير | المعنى |\n|---|---|\n| einen Vorschlag machen | يقدّم اقتراحًا |\n| etwas vorschlagen | يقترح شيئًا |\n| meiner Meinung nach | في رأيي |\n| etwas für eine gute Idee halten | يعتبر شيئًا فكرة جيدة |\n| eine Idee prima finden | يجد فكرة رائعة |\n| zustimmen | يوافق |\n| ablehnen | يرفض |\n| sich auf etwas einigen | يتفق على شيء |\n| etwas gemeinsam machen | يفعل شيئًا معًا |\n| etwas mitbringen | يحضر شيئًا معه |\n| eine Pause machen | يأخذ استراحة |\n| sich auf etwas freuen | يستنى شيئًا بفرح |\n| es ist besser, wenn ... | الأفضل لو ... |\n| ich schlage vor, dass ... | أقترح أن ... |\n| was hältst du davon, wenn ... | ما رأيك لو ... |\n| das machen wir so | نعملها كده |"
+        },
+        {
+          "id": "adjectives",
+          "type": "markdown",
+          "style": "adjective",
+          "title": "Adjektivanalyse • تحليل الصفات",
+          "markdown": "| Adjektiv | المعنى | Beispiel |\n|---|---|---|\n| neu | جديد | ein neues Restaurant |\n| vegetarisch | نباتي | vegetarische Gerichte |\n| teuer | غالٍ | ziemlich teuer |\n| günstig | بسعر مناسب | ein günstiger Ort |\n| gut | جيد | eine gute Idee |\n| prima | رائع | eine prima Idee |\n| gemeinsam | مشترك | ein gemeinsames Essen |\n| selbstgekocht | مطبوخ في البيت | etwas Selbstgekochtes |\n| besser | أفضل | es ist besser, wenn ... |\n| lecker | لذيذ | ein leckeres Gericht |\n\n##### Adjektivdeklination\n\n**1. بعد أداة التعريف (der / die / das):** النهاية *-e* في المفرد المرفوع للمذكر والمؤنث والمحايد، والنهاية *-en* في باقي الحالات.\n- die gute Idee (مؤنث، Nominativ ← -e)\n- das neue Restaurant (محايد، Nominativ ← -e)\n- in der alten Kantine (مؤنث، Dativ ← -en)\n- den besten Vorschlag (مذكر، Akkusativ ← -en)\n\n**2. بعد أداة النكرة (ein / eine / einen):** الصفة بتحمل العلامة اللي الأداة النكرة مش بتحملها.\n- ein guter Vorschlag (مذكر، Nominativ ← -er)\n- ein neues Restaurant (محايد، Nominativ ← -es)\n- eine gute Idee (مؤنث، Nominativ ← -e)\n- einen besseren Plan (مذكر، Akkusativ ← -en)\n- mit einer kleinen Änderung (مؤنث، Dativ ← -en)\n\n**3. بدون أداة:** الصفة بتاخد نهاية قوية، وخصوصًا بعد *etwas, nichts, viel*.\n- etwas Selbstgekochtes (محايد، Akkusativ ← -es)\n- nichts Neues (محايد، Akkusativ ← -es)\n- vegetarische Gerichte (جمع، Nominativ ← -e)\n\n**4. المقارنة والتفضيل:** المقارنة *-er* + *als*، والتفضيل *am ...-sten* أو *der ...-ste*.\n- gut ← besser ← am besten\n- günstig ← günstiger ← am günstigsten\n- teuer ← teurer ← am teuersten\n- Es ist besser, wenn wir zu Hause essen. (الأفضل إننا ناكل في البيت)\n- Das ist der beste Vorschlag. (ده أحسن اقتراح)"
+        },
+        {
+          "id": "grammar",
+          "type": "markdown",
+          "style": "grammar",
+          "title": "Grammatik • القواعد",
+          "markdown": "##### A. Der Konjunktiv II für Vorschläge\nعشان نقترح حاجة بأدب، بنستخدم Konjunktiv II: *könnte, sollte, wäre, hätte, würde*. ده بيخفف الكلام ويخليه اقتراح مش أمر.\n- Wir könnten ins Restaurant gehen. — ممكن نروح المطعم.\n- Du solltest mehr Gemüse essen. — المفروض تاكل خضار أكتر.\n- Es wäre schön, wenn alle kommen. — هيكون حلو لو كلهم جو.\n- Ich hätte gern einen Tisch für vier Personen. — عايز طرابيزة لأربع أشخاص.\n**Hinweis:** الفعل *werden* في Konjunktiv II بيبقى *würde*، وبنستخدمه مع معظم الأفعال: *würde machen, würde kaufen*.\n\n##### B. „Ich schlage vor, dass ...“\nالاقتراح بييجي في جملة ثانوية بعد *dass*، والفعل المصرّف بيروح الآخر.\n- Ich schlage vor, dass wir am Freitag zusammen essen. — أقترح إننا ناكل مع بعض يوم الجمعة.\n- Ich schlage vor, dass jeder etwas mitbringt. — أقترح إن كل واحد يجيب حاجة.\n- Jonas schlägt vor, dass sie ins Restaurant gehen. — يوناس بيقترح إنهم يروحوا المطعم.\n- Ich würde vorschlagen, dass wir zuerst fragen. — كنت هقترح إننا نسأل الأول.\n**Hinweis:** ممكن كمان *Ich schlage vor, ... zu + Infinitiv*: *Ich schlage vor, zusammen zu kochen.*\n\n##### C. „Was hältst du davon, wenn ...“\nده سؤال عن رأي حد في اقتراح. الفعل بعد *wenn* بيروح الآخر، والجواب بيبدأ بـ*Das ist eine gute Idee* أو *Das finde ich nicht so gut*.\n- Was hältst du davon, wenn wir in die Kantine gehen? — رأيك إيه لو رحنا الكانتين؟\n- Was hältst du davon, wenn jeder ein Gericht kocht? — رأيك إيه لو كل واحد طبخ طبق؟\n- Ich denke, es ist besser, wenn wir früher anfangen. — أنا شايف إن الأفضل نبدأ بدري.\n- Wie findest du die Idee? — إيه رأيك في الفكرة؟\n**Hinweis:** *halten von* + داتيف: *Was hältst du von diesem Plan?* — رأيك إيه في الخطة دي؟\n\n##### D. Zustimmen und ablehnen\nللموافقة بنستخدم *Das ist eine gute Idee, Das finde ich prima, Das machen wir so, Einverstanden*. للرفض بأدب: *Das ist keine gute Idee, Das finde ich nicht so gut, Ich denke, es ist besser, wenn ...*.\n- Das ist eine gute Idee! — دي فكرة حلوة!\n- Das finde ich prima. — أنا شايفها رائعة.\n- Das machen wir so. — نعملها كده.\n- Das ist keine gute Idee, weil es zu teuer ist. — دي مش فكرة حلوة، لأنها غالية أوي.\n- Ich denke, es ist besser, wenn wir zu Hause bleiben. — أنا شايف الأفضل نفضل في البيت.\n**Hinweis:** *doch* بترد على سؤال منفي بالإيجاب: *Du kommst nicht? – Doch, ich komme.*"
+        },
+        {
+          "id": "redemittel",
+          "type": "markdown",
+          "style": "redemittel",
+          "title": "Redemittel • تعبيرات مهمة",
+          "markdown": "| Deutsch | عربي |\n|---|---|\n| Ich schlage vor, dass ... | أقترح أن ... |\n| Vielleicht könnten wir ... | ربما يمكننا ... |\n| Wir sollten ... | يجب أن ... |\n| Was hältst du davon, wenn ... | ما رأيك لو ... |\n| Wie wäre es mit ...? | ما رأيك في ...؟ |\n| Ich hätte eine Idee. | عندي فكرة. |\n| Das ist eine gute Idee! | هذه فكرة جيدة! |\n| Das ist keine gute Idee. | هذه ليست فكرة جيدة. |\n| Das machen wir so. | سنفعلها هكذا. |\n| Das finde ich prima. | أرى هذا رائعًا. |\n| Das ist nicht so gut. | هذا ليس جيدًا كثيرًا. |\n| Ich denke, es ist besser, wenn ... | أرى أن الأفضل لو ... |\n| Meiner Meinung nach ... | في رأيي ... |\n| Da bin ich anderer Meinung. | أنا رأيي مختلف في هذا. |\n| Einverstanden! | موافق! |\n| Das ist ein guter Vorschlag. | هذا اقتراح جيد. |\n| Könnten wir das später besprechen? | ممكن نناقش ده بعدين؟ |"
+        },
+        {
+          "id": "reading",
+          "type": "markdown",
+          "style": "reading",
+          "title": "Leseverständnis • فهم المقروء",
+          "markdown": "##### Aufgabe 1: Hauptidee\nWorum geht es im Text hauptsächlich?\nA. Vier Kollegen streiten über ihren Urlaub und können sich nicht einigen.\nB. Vier Kollegen machen Vorschläge für ein gemeinsames Essen und einigen sich am Ende.\nC. Vier Kollegen kaufen jeden Freitag Fertiggerichte in der Kantine.\nD. Vier Kollegen suchen ein neues Büro in der Altstadt.\n\n##### Aufgabe 2: Detailfragen\n- Wann und wo sitzen die Kollegen zusammen?\n- Was schlägt Jonas vor?\n- Warum findet Maria den Vorschlag nicht gut?\n- Was könnte man ihrer Meinung nach stattdessen machen?\n- Worauf einigen sich die Kollegen am Ende?\n- Wie reagieren alle auf die Idee, und was sagt Frau Weber?\n\n##### Context Clues\n- **schlägt vor** – من السياق: الفعل مرتبط بفكرة جديدة بيقدمها حد للمجموعة.\n- **hält das für** – من السياق: التعبير بيقول رأي شخص في فكرة، ومعاه *keine gute Idee*.\n- **Stattdessen** – من السياق: كلمة بتربط رفض الفكرة الأولى بفكرة بديلة.\n- **einigen sie sich** – من السياق: الفعل بيوصف نهاية النقاش، لما كلهم قبلوا حاجة واحدة."
+        },
+        {
+          "id": "speaking",
+          "type": "markdown",
+          "style": "speaking",
+          "title": "Sprechen • المحادثة",
+          "markdown": "##### Persönliche Fragen\n- Wo isst du am liebsten mit Freunden oder Kollegen?\n- Kochst du gern für andere, oder gehst du lieber ins Restaurant?\n- Wie entscheidet ihr in deiner Familie, was gegessen wird?\n- Was sagst du, wenn dir ein Vorschlag nicht gefällt?\n- Hast du schon einmal ein Fest mit Essen für viele Leute organisiert?\n- Welches Gericht aus deinem Land würdest du Kollegen vorschlagen?\n- Findest du, dass man im Büro zusammen essen sollte?\n\n##### Sprechaufgabe\n**Deutsch:** Stell dir vor, du planst mit drei Kollegen ein gemeinsames Essen am Freitag. Mach zwei Vorschläge mit *Ich schlage vor, dass ...* und *Wir könnten ...*, reagiere auf einen Vorschlag mit *Das ist keine gute Idee, weil ...* und einigt euch am Ende. Sprich 1–2 Minuten und benutze den Konjunktiv II.\n\n**بالعربية:** تخيل إنك بتخطط مع تلات زمايل لأكلة مشتركة يوم الجمعة. اعمل اقتراحين بـ*Ich schlage vor, dass ...* و*Wir könnten ...*، وردّ على اقتراح بـ*Das ist keine gute Idee, weil ...*، واتفقوا في الآخر. اتكلم دقيقة إلى دقيقتين واستخدم Konjunktiv II.\n\n##### Hilfreiche Sätze\n- Ich schlage vor, dass wir ...\n- Vielleicht könnten wir ...\n- Was hältst du davon, wenn ...?\n- Das ist eine gute Idee, aber ...\n- Das finde ich nicht so gut, weil ...\n- Ich denke, es ist besser, wenn ...\n- Einverstanden, das machen wir so."
+        }
+      ],
+      "quiz": [
+        {
+          "questionDe": "Was bedeutet „der Vorschlag“?",
+          "options": [
+            "الاقتراح",
+            "الرأي",
+            "القرار",
+            "الاستراحة"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "الاقتراح"
+        },
+        {
+          "questionDe": "Was bedeutet „ablehnen“?",
+          "options": [
+            "يوافق",
+            "يقترح",
+            "يرفض",
+            "يقرر"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "يرفض"
+        },
+        {
+          "questionDe": "Was bedeutet „zustimmen“?",
+          "options": [
+            "يوافق",
+            "يعترض",
+            "يفكر",
+            "يختار"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "يوافق"
+        },
+        {
+          "questionDe": "„Vielleicht ___ wir ins Restaurant gehen.“",
+          "options": [
+            "könnten",
+            "konnten",
+            "können wir",
+            "gekonnt"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "könnten"
+        },
+        {
+          "questionDe": "„Ich schlage vor, ___ wir zusammen kochen.“",
+          "options": [
+            "weil",
+            "dass",
+            "ob",
+            "wenn"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "dass"
+        },
+        {
+          "questionDe": "„Was hältst du davon, ___ wir früher anfangen?“",
+          "options": [
+            "dass",
+            "ob",
+            "wenn",
+            "weil"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "wenn"
+        },
+        {
+          "questionDe": "Welcher Satz ist richtig?",
+          "options": [
+            "Das ist keine gute Idee, weil es zu teuer ist.",
+            "Das ist nicht eine gute Idee, weil es zu teuer ist.",
+            "Das ist kein gute Idee, weil es zu teuer ist.",
+            "Das ist keine gute Idee, weil es ist zu teuer."
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Das ist keine gute Idee, weil es zu teuer ist."
+        },
+        {
+          "questionDe": "„___ Meinung nach ist das Restaurant zu teuer.“",
+          "options": [
+            "Meine",
+            "Meiner",
+            "Meinen",
+            "Mein"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Meiner"
+        },
+        {
+          "questionDe": "„Alle finden die Idee ___.“",
+          "options": [
+            "prima",
+            "primas",
+            "primer",
+            "primen"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "prima"
+        },
+        {
+          "questionDe": "„Es ___ schön, wenn alle kommen.“",
+          "options": [
+            "ist",
+            "wäre",
+            "war",
+            "wird"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "wäre"
+        }
+      ]
+    }
+  ],
+  "category": {
+    "mainId": "05",
+    "mainDe": "Essen und Ernährung",
+    "mainAr": "الطعام والتغذية",
+    "subId": "05-14",
+    "subDe": "Vorschläge und Reaktionen",
+    "subAr": ""
+  }
+}
